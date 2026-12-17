@@ -11,25 +11,25 @@ using PlayMore35.Subsystems;
 namespace PlayMore35.Tests {
     [TestClass]
     public class SubsystemVerbPipelineTests {
-        private (SubsystemEngine engine, SubsystemVerbPipeline pipeline, SubsystemState state) CreateAlchemyEngine(Random? rng = null) {
+        private (SubsystemEngine engine, SubsystemState state) CreateAlchemyEngine(Random? rng = null) {
             var def = FakeRulesCatalog.CreateSyntheticAlchemySubsystem();
             var engine = new SubsystemEngine(def, rng);
-            return (engine, engine.VerbPipeline, new SubsystemState());
+            return (engine, new SubsystemState());
         }
 
-        private (SubsystemEngine engine, SubsystemVerbPipeline pipeline, SubsystemState state) CreateManeuverEngine(Random? rng = null) {
+        private (SubsystemEngine engine, SubsystemState state) CreateManeuverEngine(Random? rng = null) {
             var catalog = new FakeRulesCatalog();
             catalog.TryGetSubsystem("martial_maneuvers", out var def);
             Assert.IsNotNull(def);
             var engine = new SubsystemEngine(def, rng);
-            return (engine, engine.VerbPipeline, new SubsystemState());
+            return (engine, new SubsystemState());
         }
 
         #region Isolated Step Cascades
 
         [TestMethod]
         public void ExecuteVerb_MultiStepCascade_ExecutesSequentialSteps() {
-            var (engine, pipeline, state) = CreateAlchemyEngine();
+            var (engine, state) = CreateAlchemyEngine();
 
             // Set up a custom multi-step cascade:
             // Step 1: transition flask from prepared -> expended
@@ -45,7 +45,7 @@ namespace PlayMore35.Tests {
             engine.SetPoolValue(state, "catalyst", 10);
             engine.SetPoolValue(state, "heat", 1);
 
-            var req = pipeline.ExecuteVerb(state, "alchemical_burst", slotGroup: "flasks", slotIndex: 0);
+            var req = engine.ExecuteVerb(state, "alchemical_burst", slotGroup: "flasks", slotIndex: 0);
 
             Assert.AreEqual(TimelineRefreshRequirement.FullReload, req);
             Assert.AreEqual("expended", engine.GetSlotState(state, "flasks", 0));
@@ -55,7 +55,7 @@ namespace PlayMore35.Tests {
 
         [TestMethod]
         public void ExecuteVerb_MultiStepCascade_HaltsImmediately_WhenTransitionStepFails() {
-            var (engine, pipeline, state) = CreateAlchemyEngine();
+            var (engine, state) = CreateAlchemyEngine();
 
             // Step 1 expects fromState: "prepared", but slot is "empty"
             engine.Definition.Verbs["alchemical_burst"] = new List<SubsystemStep> {
@@ -66,7 +66,7 @@ namespace PlayMore35.Tests {
             engine.AssignSlot(state, "flasks", 0, "Acid Flask", stateName: "empty");
             engine.SetPoolValue(state, "catalyst", 10);
 
-            var req = pipeline.ExecuteVerb(state, "alchemical_burst", slotGroup: "flasks", slotIndex: 0);
+            var req = engine.ExecuteVerb(state, "alchemical_burst", slotGroup: "flasks", slotIndex: 0);
 
             Assert.AreEqual(TimelineRefreshRequirement.None, req);
             Assert.AreEqual("empty", engine.GetSlotState(state, "flasks", 0));
@@ -76,7 +76,7 @@ namespace PlayMore35.Tests {
 
         [TestMethod]
         public void ExecuteVerb_CascadeWithInvokeElementVerb_InvokesNestedElementSteps() {
-            var (engine, pipeline, state) = CreateAlchemyEngine();
+            var (engine, state) = CreateAlchemyEngine();
 
             // Element "Fire Flask" has an element verb "detonate" that consumes 2 heat
             var fireFlask = engine.GetElement("Fire Flask");
@@ -93,7 +93,7 @@ namespace PlayMore35.Tests {
             engine.AssignSlot(state, "flasks", 0, "Fire Flask", stateName: "prepared");
             engine.SetPoolValue(state, "heat", 5);
 
-            var req = pipeline.ExecuteVerb(state, "throw_and_detonate", slotGroup: "flasks", slotIndex: 0);
+            var req = engine.ExecuteVerb(state, "throw_and_detonate", slotGroup: "flasks", slotIndex: 0);
 
             Assert.AreEqual(TimelineRefreshRequirement.FullReload, req);
             Assert.AreEqual("expended", engine.GetSlotState(state, "flasks", 0));
@@ -102,11 +102,11 @@ namespace PlayMore35.Tests {
 
         [TestMethod]
         public void ExecuteStep_AssignStep_DirectlyAssignsSlotAndState() {
-            var (engine, pipeline, state) = CreateAlchemyEngine();
+            var (engine, state) = CreateAlchemyEngine();
 
             var assignStep = SubsystemStep.Assign("flasks", "prepared");
 
-            var req = pipeline.ExecuteStep(state, assignStep, new SubsystemTarget(slotGroup: "flasks", slotIndex: 1, element: "Acid Flask"));
+            var req = engine.ExecuteStep(state, assignStep, new SubsystemTarget(slotGroup: "flasks", slotIndex: 1, element: "Acid Flask"));
 
             Assert.AreEqual(TimelineRefreshRequirement.FullReload, req);
             var slot = engine.GetSlots(state, "flasks")[1];
@@ -142,7 +142,7 @@ namespace PlayMore35.Tests {
 
         [TestMethod]
         public void ExecuteStep_Transition_RandomSelector_TransitionsCandidate_WithoutExecutingFallback() {
-            var (engine, pipeline, state) = CreateManeuverEngine(new Random(42));
+            var (engine, state) = CreateManeuverEngine(new Random(42));
 
             engine.AssignSlot(state, "maneuvers", 0, "Steel Wind", stateName: "withheld");
             engine.AssignSlot(state, "maneuvers", 1, "Sapphire Nightmare Blade", stateName: "withheld");
@@ -156,7 +156,7 @@ namespace PlayMore35.Tests {
                 onEmptyVerb: "deal"
             );
 
-            var req = pipeline.ExecuteStep(state, step);
+            var req = engine.ExecuteStep(state, step);
 
             Assert.AreEqual(TimelineRefreshRequirement.FullReload, req);
             var slots = engine.GetSlots(state, "maneuvers");
@@ -168,7 +168,7 @@ namespace PlayMore35.Tests {
 
         [TestMethod]
         public void ExecuteStep_Transition_RandomSelector_ExecutesOnEmptyVerb_WhenNoCandidatesMatch() {
-            var (engine, pipeline, state) = CreateManeuverEngine(new Random(42));
+            var (engine, state) = CreateManeuverEngine(new Random(42));
 
             // Set up all slots in expended (zero in withheld)
             engine.AssignSlot(state, "maneuvers", 0, "Steel Wind", stateName: "expended");
@@ -189,7 +189,7 @@ namespace PlayMore35.Tests {
                 onEmptyVerb: "deal"
             );
 
-            var req = pipeline.ExecuteStep(state, step);
+            var req = engine.ExecuteStep(state, step);
 
             Assert.AreEqual(TimelineRefreshRequirement.FullReload, req);
             var slots = engine.GetSlots(state, "maneuvers");
@@ -201,7 +201,7 @@ namespace PlayMore35.Tests {
 
         [TestMethod]
         public void ExecuteStep_Transition_RandomSelector_TransitionsMultipleCandidates_WhenCountExceedsOne() {
-            var (engine, pipeline, state) = CreateManeuverEngine(new Random(42));
+            var (engine, state) = CreateManeuverEngine(new Random(42));
 
             engine.AssignSlot(state, "maneuvers", 0, "Steel Wind", stateName: "withheld");
             engine.AssignSlot(state, "maneuvers", 1, "Sapphire Nightmare Blade", stateName: "withheld");
@@ -215,7 +215,7 @@ namespace PlayMore35.Tests {
                 countExpression: "2"
             );
 
-            var req = pipeline.ExecuteStep(state, step);
+            var req = engine.ExecuteStep(state, step);
 
             Assert.AreEqual(TimelineRefreshRequirement.FullReload, req);
             var slots = engine.GetSlots(state, "maneuvers");
@@ -225,7 +225,7 @@ namespace PlayMore35.Tests {
 
         [TestMethod]
         public void ExecuteStep_Transition_RandomSelector_TransitionsAllCandidates_WhenCountExceedsCandidateTotal() {
-            var (engine, pipeline, state) = CreateManeuverEngine(new Random(42));
+            var (engine, state) = CreateManeuverEngine(new Random(42));
 
             engine.AssignSlot(state, "maneuvers", 0, "Steel Wind", stateName: "withheld");
             engine.AssignSlot(state, "maneuvers", 1, "Sapphire Nightmare Blade", stateName: "withheld");
@@ -238,7 +238,7 @@ namespace PlayMore35.Tests {
                 countExpression: "5"
             );
 
-            var req = pipeline.ExecuteStep(state, step);
+            var req = engine.ExecuteStep(state, step);
 
             Assert.AreEqual(TimelineRefreshRequirement.FullReload, req);
             var slots = engine.GetSlots(state, "maneuvers");
@@ -252,7 +252,7 @@ namespace PlayMore35.Tests {
 
         [TestMethod]
         public void ExecuteStep_Transition_ActiveSlotClamping_DeactivatesOldestSlot_WhenExceedingCapacity() {
-            var (engine, pipeline, state) = CreateManeuverEngine();
+            var (engine, state) = CreateManeuverEngine();
 
             // stances capacity is 1 by default
             engine.AssignSlot(state, "stances", 0, "Iron Guard's Glare", stateName: "active");
@@ -265,7 +265,7 @@ namespace PlayMore35.Tests {
                 toState: "active"
             );
 
-            var req = pipeline.ExecuteStep(state, step, new SubsystemTarget(slotIndex: 1));
+            var req = engine.ExecuteStep(state, step, new SubsystemTarget(slotIndex: 1));
 
             Assert.AreEqual(TimelineRefreshRequirement.FullReload, req);
             Assert.AreEqual("inactive", engine.GetSlotState(state, "stances", 0));
@@ -274,7 +274,7 @@ namespace PlayMore35.Tests {
 
         [TestMethod]
         public void ExecuteStep_Transition_ActiveSlotClamping_UsesSelectedIndices_ToDeactivateSpecificSlot() {
-            var (engine, pipeline, state) = CreateManeuverEngine();
+            var (engine, state) = CreateManeuverEngine();
 
             // Set active stances capacity to 2 via EffectPool
             var effects = new EffectPool(new Character());
@@ -294,7 +294,7 @@ namespace PlayMore35.Tests {
                 toState: "active"
             );
 
-            var req = pipeline.ExecuteStep(state, step, new SubsystemTarget(slotIndex: 2, selectedIndices: new List<int> { 1 }), env);
+            var req = engine.ExecuteStep(state, step, new SubsystemTarget(slotIndex: 2, selectedIndices: new List<int> { 1 }), env);
 
             Assert.AreEqual(TimelineRefreshRequirement.FullReload, req);
             Assert.AreEqual("active", engine.GetSlotState(state, "stances", 0, env: env));
@@ -304,7 +304,7 @@ namespace PlayMore35.Tests {
 
         [TestMethod]
         public void ExecuteStep_Transition_ActiveSlotClamping_PreservesFifoOrder_AcrossConsecutiveTransitions() {
-            var (engine, pipeline, state) = CreateManeuverEngine();
+            var (engine, state) = CreateManeuverEngine();
 
             // stances capacity is 1
             engine.AssignSlot(state, "stances", 0, "Stance 0", stateName: "inactive");
@@ -314,16 +314,16 @@ namespace PlayMore35.Tests {
             var step = SubsystemStep.Transition(slotGroup: "stances", selector: "invoked", fromState: "*", toState: "active");
 
             // Activate Slot 0
-            pipeline.ExecuteStep(state, step, new SubsystemTarget(slotIndex: 0));
+            engine.ExecuteStep(state, step, new SubsystemTarget(slotIndex: 0));
             Assert.AreEqual("active", engine.GetSlotState(state, "stances", 0));
 
             // Activate Slot 1 (clamps Slot 0)
-            pipeline.ExecuteStep(state, step, new SubsystemTarget(slotIndex: 1));
+            engine.ExecuteStep(state, step, new SubsystemTarget(slotIndex: 1));
             Assert.AreEqual("inactive", engine.GetSlotState(state, "stances", 0));
             Assert.AreEqual("active", engine.GetSlotState(state, "stances", 1));
 
             // Activate Slot 2 (clamps Slot 1)
-            pipeline.ExecuteStep(state, step, new SubsystemTarget(slotIndex: 2));
+            engine.ExecuteStep(state, step, new SubsystemTarget(slotIndex: 2));
             Assert.AreEqual("inactive", engine.GetSlotState(state, "stances", 0));
             Assert.AreEqual("inactive", engine.GetSlotState(state, "stances", 1));
             Assert.AreEqual("active", engine.GetSlotState(state, "stances", 2));
@@ -331,7 +331,7 @@ namespace PlayMore35.Tests {
 
         [TestMethod]
         public void ExecuteStep_Transition_ActiveSlotClamping_NoOp_WhenSlotAlreadyActive() {
-            var (engine, pipeline, state) = CreateManeuverEngine();
+            var (engine, state) = CreateManeuverEngine();
 
             engine.AssignSlot(state, "stances", 0, "Stance 0", stateName: "active");
             engine.AssignSlot(state, "stances", 1, "Stance 1", stateName: "inactive");
@@ -343,7 +343,7 @@ namespace PlayMore35.Tests {
                 toState: "active"
             );
 
-            var req = pipeline.ExecuteStep(state, step, new SubsystemTarget(slotIndex: 0));
+            var req = engine.ExecuteStep(state, step, new SubsystemTarget(slotIndex: 0));
 
             Assert.AreEqual(TimelineRefreshRequirement.FullReload, req);
             Assert.AreEqual("active", engine.GetSlotState(state, "stances", 0));
@@ -356,12 +356,12 @@ namespace PlayMore35.Tests {
 
         [TestMethod]
         public void ExecuteStep_PoolStep_Consume_DecrementsPoolValue() {
-            var (engine, pipeline, state) = CreateAlchemyEngine();
+            var (engine, state) = CreateAlchemyEngine();
 
             engine.SetPoolValue(state, "catalyst", 10);
             var step = SubsystemStep.Pool("catalyst", "consume", 4);
 
-            var req = pipeline.ExecuteStep(state, step);
+            var req = engine.ExecuteStep(state, step);
 
             Assert.AreEqual(TimelineRefreshRequirement.RecomputeDerived, req);
             Assert.AreEqual(6, engine.GetPoolValue(state, "catalyst"));
@@ -369,12 +369,12 @@ namespace PlayMore35.Tests {
 
         [TestMethod]
         public void ExecuteStep_PoolStep_Recharge_IncrementsPoolValue() {
-            var (engine, pipeline, state) = CreateAlchemyEngine();
+            var (engine, state) = CreateAlchemyEngine();
 
             engine.SetPoolValue(state, "heat", 2);
             var step = SubsystemStep.Pool("heat", "recharge", 3);
 
-            var req = pipeline.ExecuteStep(state, step);
+            var req = engine.ExecuteStep(state, step);
 
             Assert.AreEqual(TimelineRefreshRequirement.RecomputeDerived, req);
             Assert.AreEqual(5, engine.GetPoolValue(state, "heat"));
@@ -382,12 +382,12 @@ namespace PlayMore35.Tests {
 
         [TestMethod]
         public void ExecuteStep_PoolStep_Set_SetsPoolValueDirectly() {
-            var (engine, pipeline, state) = CreateAlchemyEngine();
+            var (engine, state) = CreateAlchemyEngine();
 
             engine.SetPoolValue(state, "catalyst", 2);
             var step = SubsystemStep.Pool("catalyst", "set", 8);
 
-            var req = pipeline.ExecuteStep(state, step);
+            var req = engine.ExecuteStep(state, step);
 
             Assert.AreEqual(TimelineRefreshRequirement.RecomputeDerived, req);
             Assert.AreEqual(8, engine.GetPoolValue(state, "catalyst"));
@@ -395,12 +395,12 @@ namespace PlayMore35.Tests {
 
         [TestMethod]
         public void ExecuteStep_PoolStep_NullOrEmptyOperation_ReturnsNoneWithoutMutation() {
-            var (engine, pipeline, state) = CreateAlchemyEngine();
+            var (engine, state) = CreateAlchemyEngine();
 
             engine.SetPoolValue(state, "heat", 2);
 
-            Assert.AreEqual(TimelineRefreshRequirement.None, pipeline.ExecuteStep(state, null!));
-            Assert.AreEqual(TimelineRefreshRequirement.None, pipeline.ExecuteStep(state, SubsystemStep.Pool("", "consume", 1)));
+            Assert.AreEqual(TimelineRefreshRequirement.None, engine.ExecuteStep(state, null!));
+            Assert.AreEqual(TimelineRefreshRequirement.None, engine.ExecuteStep(state, SubsystemStep.Pool("", "consume", 1)));
             Assert.AreEqual(2, engine.GetPoolValue(state, "heat"));
         }
 
@@ -420,19 +420,18 @@ namespace PlayMore35.Tests {
 
             var env = new SubsystemEnvironment(character: character);
             var engine = new SubsystemEngine(def);
-            var pipeline = new SubsystemVerbPipeline(engine);
             var state = new SubsystemState();
 
             // 1. Forward from SubsystemTarget
             var targetStep = SubsystemStep.Pool("spell_slots", "consume", 1);
             var target = new SubsystemTarget(source: "Wizard", level: 1);
-            Assert.AreEqual(TimelineRefreshRequirement.RecomputeDerived, pipeline.ExecuteStep(state, targetStep, target, env));
+            Assert.AreEqual(TimelineRefreshRequirement.RecomputeDerived, engine.ExecuteStep(state, targetStep, target, env));
             Assert.AreEqual(2, engine.GetPoolValue(state, "spell_slots", "Wizard", 1, env));
             Assert.AreEqual(2, engine.GetPoolValue(state, "spell_slots", "Cleric", 1, env));
 
             // 2. Step-level source/level overrides target
             var overrideStep = SubsystemStep.Pool("spell_slots", "consume", 1, source: "Cleric", level: 1);
-            Assert.AreEqual(TimelineRefreshRequirement.RecomputeDerived, pipeline.ExecuteStep(state, overrideStep, target, env));
+            Assert.AreEqual(TimelineRefreshRequirement.RecomputeDerived, engine.ExecuteStep(state, overrideStep, target, env));
             Assert.AreEqual(1, engine.GetPoolValue(state, "spell_slots", "Cleric", 1, env));
             Assert.AreEqual(2, engine.GetPoolValue(state, "spell_slots", "Wizard", 1, env));
 

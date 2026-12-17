@@ -4,15 +4,7 @@ using System.Linq;
 using PlayMore35.Global;
 
 namespace PlayMore35.Subsystems {
-    public class SubsystemVerbPipeline {
-        private readonly SubsystemEngine engine;
-
-        public SubsystemEngine Engine => engine;
-
-        public SubsystemVerbPipeline(SubsystemEngine engine) {
-            this.engine = engine ?? throw new ArgumentNullException(nameof(engine));
-        }
-
+    public partial class SubsystemEngine {
         public TimelineRefreshRequirement ExecuteVerb(SubsystemState state, string verbName, SubsystemTarget? target, SubsystemEnvironment env = default) {
             return ExecuteVerb(state, verbName, target?.SlotGroup, target?.SlotIndex, target?.Element, target?.Source, target?.SelectedIndices, target?.Level, env);
         }
@@ -43,7 +35,7 @@ namespace PlayMore35.Subsystems {
                     env.Catalog != null &&
                     env.Catalog.TryGetClass(src, out var cls) &&
                     cls.Subsystems != null &&
-                    cls.Subsystems.TryGetValue(engine.Id, out var sf) &&
+                    cls.Subsystems.TryGetValue(Id, out var sf) &&
                     sf.Verbs.ContainsKey(verbName));
                 if (anySourceOverride && slotSources.Count > 0) {
                     TimelineRefreshRequirement totalReq = TimelineRefreshRequirement.None;
@@ -57,10 +49,10 @@ namespace PlayMore35.Subsystems {
 
             SubsystemSlot? invokedSlot = null;
             if (!string.IsNullOrEmpty(slotGroup)) {
-                var slots = engine.GetPaddedSlots(state, slotGroup!, env);
+                var slots = GetPaddedSlots(state, slotGroup!, env);
                 if (slots.Count > 0) {
                     if (slotIndex.HasValue && slotIndex.Value >= 0) {
-                        int flatIdx = engine.ResolveFlatSlotIndex(state, slotGroup!, slotIndex.Value, source, false, env: env);
+                        int flatIdx = ResolveFlatSlotIndex(state, slotGroup!, slotIndex.Value, source, false, env: env);
                         if (flatIdx >= 0 && flatIdx < slots.Count) {
                             invokedSlot = slots[flatIdx];
                         }
@@ -71,10 +63,10 @@ namespace PlayMore35.Subsystems {
                     }
                 }
             } else {
-                foreach (var groupKey in engine.Definition.SlotGroups.Keys) {
-                    var slots = engine.GetPaddedSlots(state, groupKey, env);
+                foreach (var groupKey in Definition.SlotGroups.Keys) {
+                    var slots = GetPaddedSlots(state, groupKey, env);
                     if (slotIndex.HasValue && slotIndex.Value >= 0) {
-                        int flatIdx = engine.ResolveFlatSlotIndex(state, groupKey, slotIndex.Value, source, false, env: env);
+                        int flatIdx = ResolveFlatSlotIndex(state, groupKey, slotIndex.Value, source, false, env: env);
                         if (flatIdx >= 0 && flatIdx < slots.Count && !string.IsNullOrEmpty(slots[flatIdx].Element)) {
                             slotGroup = groupKey;
                             invokedSlot = slots[flatIdx];
@@ -117,12 +109,12 @@ namespace PlayMore35.Subsystems {
                 return TimelineRefreshRequirement.None;
             }
 
-            var elem = engine.GetElement(slot.Element, env.Catalog);
+            var elem = GetElement(slot.Element, env.Catalog);
             List<SubsystemStep>? steps = null;
 
             if (elem != null && elem.Verbs.TryGetValue(verbName, out var elemSteps)) {
                 steps = elemSteps;
-            } else if (engine.Definition.DefaultElementVerbs.TryGetValue(verbName, out var defaultSteps)) {
+            } else if (Definition.DefaultElementVerbs.TryGetValue(verbName, out var defaultSteps)) {
                 steps = defaultSteps;
             }
 
@@ -142,13 +134,13 @@ namespace PlayMore35.Subsystems {
         private TimelineRefreshRequirement ExecuteTransitionStep(SubsystemState state, SubsystemStep step, SubsystemTarget? target, SubsystemEnvironment env) {
             string groupName = !string.IsNullOrEmpty(step.SlotGroup) ? step.SlotGroup : target?.SlotGroup ?? "";
             if (string.IsNullOrEmpty(groupName)) return TimelineRefreshRequirement.None;
-            var raw = engine.EnsureRawSlotList(state, groupName);
+            var raw = EnsureRawSlotList(state, groupName);
             if (raw == null) return TimelineRefreshRequirement.None;
 
             string selector = step.Selector?.ToLowerInvariant() ?? "invoked";
             string from = step.FromState ?? "";
             string to = step.ToState ?? "";
-            engine.Definition.SlotGroups.TryGetValue(groupName, out var groupDef);
+            Definition.SlotGroups.TryGetValue(groupName, out var groupDef);
             bool anyTransitioned = false;
 
             bool MatchesFrom(SubsystemSlot slot) {
@@ -176,7 +168,7 @@ namespace PlayMore35.Subsystems {
                         string statName = targetCap.Stat.Contains("{source}") && !string.IsNullOrEmpty(slot.Source)
                             ? targetCap.Stat.Replace("{source}", slot.Source.Trim().ToLowerInvariant())
                             : targetCap.Stat;
-                        int maxActive = Math.Max(1, engine.ResolveStatOrParam(statName, 1, env));
+                        int maxActive = Math.Max(1, ResolveStatOrParam(statName, 1, env));
                         var currentlyActive = raw
                             .Where(s => s != null && !string.IsNullOrEmpty(s.Element) && s != slot &&
                                         (string.IsNullOrEmpty(slot.Source) || !targetCap.Stat.Contains("{source}") || string.Equals(s.Source, slot.Source, StringComparison.OrdinalIgnoreCase)) &&
@@ -187,7 +179,7 @@ namespace PlayMore35.Subsystems {
                         while (currentlyActive.Count >= maxActive) {
                             SubsystemSlot? toDeactivate = null;
                             if (rawIndex >= 0 && selectedIndices != null && selectedIndices.Count > 0) {
-                                int repFlatIdx = engine.ResolveFlatSlotIndex(state, groupName, selectedIndices[0], targetSource, false, env: env);
+                                int repFlatIdx = ResolveFlatSlotIndex(state, groupName, selectedIndices[0], targetSource, false, env: env);
                                 if (repFlatIdx >= 0 && repFlatIdx < raw.Count) {
                                     var candidate = raw[repFlatIdx];
                                     if (currentlyActive.Contains(candidate)) {
@@ -212,10 +204,10 @@ namespace PlayMore35.Subsystems {
                 slot.State = to;
                 anyTransitioned = true;
                 if (string.Equals(to, "empty", StringComparison.OrdinalIgnoreCase)) {
-                    engine.ResetElementParameters(elemName, env);
+                    ResetElementParameters(elemName, env);
                     slot.Element = "";
                 } else if (!string.Equals(priorState, to, StringComparison.OrdinalIgnoreCase)) {
-                    engine.ResetDeactivatedParameters(elemName, groupName, priorState, to, env);
+                    ResetDeactivatedParameters(elemName, groupName, priorState, to, env);
                 }
             }
 
@@ -223,7 +215,7 @@ namespace PlayMore35.Subsystems {
                 case "invoked":
                     if (rawIndex < 0 && string.IsNullOrEmpty(targetElement) && selectedIndices != null && selectedIndices.Count > 0) {
                         foreach (var idx in selectedIndices) {
-                            int flatIdx = engine.ResolveFlatSlotIndex(state, groupName, idx, targetSource, false, env: env);
+                            int flatIdx = ResolveFlatSlotIndex(state, groupName, idx, targetSource, false, env: env);
                             if (flatIdx >= 0 && flatIdx < raw.Count) {
                                 var slot = raw[flatIdx];
                                 if (MatchesFrom(slot)) {
@@ -235,7 +227,7 @@ namespace PlayMore35.Subsystems {
                     }
                     SubsystemSlot? targetSlot = null;
                     if (rawIndex >= 0) {
-                        int flatIdx = engine.ResolveFlatSlotIndex(state, groupName, rawIndex, targetSource, false, env: env);
+                        int flatIdx = ResolveFlatSlotIndex(state, groupName, rawIndex, targetSource, false, env: env);
                         if (flatIdx >= 0 && flatIdx < raw.Count) {
                             targetSlot = raw[flatIdx];
                         }
@@ -265,7 +257,7 @@ namespace PlayMore35.Subsystems {
                 case "select":
                     if (selectedIndices != null && selectedIndices.Count > 0) {
                         foreach (var idx in selectedIndices) {
-                            int flatIdx = engine.ResolveFlatSlotIndex(state, groupName, idx, targetSource, false, env: env);
+                            int flatIdx = ResolveFlatSlotIndex(state, groupName, idx, targetSource, false, env: env);
                             if (flatIdx >= 0 && flatIdx < raw.Count) {
                                 var slot = raw[flatIdx];
                                 if (MatchesFrom(slot)) {
@@ -276,7 +268,7 @@ namespace PlayMore35.Subsystems {
                     } else {
                         int selIndex = rawIndex;
                         if (selIndex >= 0) {
-                            int flatIdx = engine.ResolveFlatSlotIndex(state, groupName, selIndex, targetSource, false, env: env);
+                            int flatIdx = ResolveFlatSlotIndex(state, groupName, selIndex, targetSource, false, env: env);
                             if (flatIdx >= 0 && flatIdx < raw.Count) {
                                 var slot = raw[flatIdx];
                                 if (MatchesFrom(slot)) {
@@ -306,7 +298,7 @@ namespace PlayMore35.Subsystems {
                     } else {
                         var poolList = new List<SubsystemSlot>(candidates);
                         for (int i = 0; i < count && poolList.Count > 0; i++) {
-                            int pick = engine.Rng.Next(poolList.Count);
+                            int pick = Rng.Next(poolList.Count);
                             TransitionSlot(poolList[pick]);
                             poolList.RemoveAt(pick);
                         }
@@ -323,13 +315,13 @@ namespace PlayMore35.Subsystems {
 
         private List<SubsystemStep>? ResolveVerbSteps(string verbName, string? source, SubsystemEnvironment env) {
             if (!string.IsNullOrEmpty(source) && env.Catalog != null) {
-                if (env.Catalog.TryGetClass(source!, out var cls) && cls.Subsystems != null && cls.Subsystems.TryGetValue(engine.Id, out var subFeature)) {
+                if (env.Catalog.TryGetClass(source!, out var cls) && cls.Subsystems != null && cls.Subsystems.TryGetValue(Id, out var subFeature)) {
                     if (subFeature.Verbs != null && subFeature.Verbs.TryGetValue(verbName, out var classSteps)) {
                         return classSteps;
                     }
                 }
             }
-            if (engine.Definition.Verbs.TryGetValue(verbName, out var defSteps)) {
+            if (Definition.Verbs.TryGetValue(verbName, out var defSteps)) {
                 return defSteps;
             }
             return null;
@@ -348,7 +340,7 @@ namespace PlayMore35.Subsystems {
                     string? targetElement = target?.Element;
 
                     if (selIndex == -1 && !string.IsNullOrEmpty(groupName)) {
-                        var slots = engine.GetSlots(state, groupName!, targetSource, env: env);
+                        var slots = GetSlots(state, groupName!, targetSource, env: env);
                         for (int i = 0; i < slots.Count; i++) {
                             if (string.IsNullOrEmpty(slots[i].Element)) {
                                 selIndex = i;
@@ -358,7 +350,7 @@ namespace PlayMore35.Subsystems {
                         if (selIndex == -1) selIndex = slots.Count;
                     }
                     if (selIndex >= 0 && !string.IsNullOrEmpty(groupName) && !string.IsNullOrEmpty(targetElement)) {
-                        engine.AssignSlot(state, groupName!, selIndex, targetElement!, targetState, targetSource, null, env: env);
+                        AssignSlot(state, groupName!, selIndex, targetElement!, targetState, targetSource, null, env: env);
                     }
                     return TimelineRefreshRequirement.FullReload;
 
@@ -373,7 +365,7 @@ namespace PlayMore35.Subsystems {
 
                     SubsystemSlot? slot = null;
                     if (!string.IsNullOrEmpty(elemGroup) && elemIndex.HasValue && elemIndex.Value >= 0) {
-                        slot = engine.GetSlot(state, elemGroup, elemIndex.Value, elemSource, env: env);
+                        slot = GetSlot(state, elemGroup, elemIndex.Value, elemSource, env: env);
                     }
                     if (slot == null && !string.IsNullOrEmpty(elemName)) {
                         slot = new SubsystemSlot(elemName!, "invoked", elemSource);
@@ -393,13 +385,13 @@ namespace PlayMore35.Subsystems {
                     string op = step.Op?.ToLowerInvariant() ?? "consume";
                     switch (op) {
                         case "consume":
-                            engine.ConsumePool(state, step.PoolId!, step.Amount, poolSource, poolLevel, env);
+                            ConsumePool(state, step.PoolId!, step.Amount, poolSource, poolLevel, env);
                             break;
                         case "recharge":
-                            engine.RechargePool(state, step.PoolId!, step.Amount, poolSource, poolLevel, env);
+                            RechargePool(state, step.PoolId!, step.Amount, poolSource, poolLevel, env);
                             break;
                         case "set":
-                            engine.SetPoolValue(state, step.PoolId!, step.Amount, poolSource, poolLevel, env);
+                            SetPoolValue(state, step.PoolId!, step.Amount, poolSource, poolLevel, env);
                             break;
                     }
                     return TimelineRefreshRequirement.RecomputeDerived;

@@ -7,10 +7,7 @@ using PlayMore35.Global;
 using static PlayMore35.Effects.Constants;
 
 namespace PlayMore35.Subsystems {
-    public class SubsystemEngine {
-        private readonly SubsystemVerbPipeline _verbPipeline;
-
-        public SubsystemVerbPipeline VerbPipeline => _verbPipeline;
+    public partial class SubsystemEngine {
         public SubsystemDefinition Definition { get; }
         public string Id => Definition.Id;
         public string Name => Definition.Name;
@@ -19,7 +16,6 @@ namespace PlayMore35.Subsystems {
         public SubsystemEngine(SubsystemDefinition definition, Random? rng = null) {
             Definition = definition ?? throw new ArgumentNullException(nameof(definition));
             Rng = rng ?? new Random();
-            _verbPipeline = new SubsystemVerbPipeline(this);
         }
 
         public SubsystemEngine(SubsystemDefinition definition)
@@ -181,7 +177,7 @@ namespace PlayMore35.Subsystems {
             return ResolveMaxLevel(def, source, level, env);
         }
 
-        internal int ResolveStatOrParam(string? name, int defaultValue, SubsystemEnvironment env) {
+        private int ResolveStatOrParam(string? name, int defaultValue, SubsystemEnvironment env) {
             if (string.IsNullOrEmpty(name)) return defaultValue;
             if (env.Effects != null && env.Effects.stats.ContainsKey(name)) {
                 return env.GetStatValue(name, defaultValue);
@@ -206,7 +202,7 @@ namespace PlayMore35.Subsystems {
             return null;
         }
 
-        internal List<SubsystemSlot>? EnsureRawSlotList(SubsystemState state, string groupName) {
+        private List<SubsystemSlot>? EnsureRawSlotList(SubsystemState state, string groupName) {
             if (state == null || string.IsNullOrEmpty(groupName) || !Definition.SlotGroups.ContainsKey(groupName)) {
                 return null;
             }
@@ -217,7 +213,7 @@ namespace PlayMore35.Subsystems {
             return list;
         }
 
-        internal static void SetSlotAt(List<SubsystemSlot> list, int index, SubsystemSlot slot) {
+        private static void SetSlotAt(List<SubsystemSlot> list, int index, SubsystemSlot slot) {
             if (index < 0) throw new ArgumentOutOfRangeException(nameof(index), $"Slot index {index} must be non-negative.");
             while (list.Count <= index) {
                 list.Add(new SubsystemSlot("", "", ""));
@@ -225,7 +221,7 @@ namespace PlayMore35.Subsystems {
             list[index] = slot;
         }
 
-        internal static SubsystemSlot GetOrPadSlotAt(List<SubsystemSlot> list, int index) {
+        private static SubsystemSlot GetOrPadSlotAt(List<SubsystemSlot> list, int index) {
             if (index < 0) throw new ArgumentOutOfRangeException(nameof(index), $"Slot index {index} must be non-negative.");
             while (list.Count <= index) {
                 list.Add(new SubsystemSlot("", "", ""));
@@ -233,7 +229,7 @@ namespace PlayMore35.Subsystems {
             return list[index];
         }
 
-        internal IReadOnlyList<SubsystemSlot> GetPaddedSlots(SubsystemState state, string groupName, SubsystemEnvironment env) {
+        private IReadOnlyList<SubsystemSlot> GetPaddedSlots(SubsystemState state, string groupName, SubsystemEnvironment env) {
             var raw = EnsureRawSlotList(state, groupName);
             if (raw == null) return Array.Empty<SubsystemSlot>();
             int cap = GetSlotCapacity(groupName, null, null, env);
@@ -283,7 +279,7 @@ namespace PlayMore35.Subsystems {
             }
         }
 
-        internal string GetDefaultState(string groupName) {
+        private string GetDefaultState(string groupName) {
             if (!string.IsNullOrEmpty(groupName) && Definition.SlotGroups.TryGetValue(groupName, out var def) && !string.IsNullOrEmpty(def.DefaultState)) {
                 return def.DefaultState;
             }
@@ -342,7 +338,7 @@ namespace PlayMore35.Subsystems {
                    (def.Levels.Count > 0 || (!string.IsNullOrEmpty(def.CapacityStat) && def.CapacityStat!.Contains("{level}")));
         }
 
-        internal int ResolveFlatSlotIndex(SubsystemState state, string groupName, int index, string? source, bool createIfMissing, int? level = null, SubsystemEnvironment env = default) {
+        private int ResolveFlatSlotIndex(SubsystemState state, string groupName, int index, string? source, bool createIfMissing, int? level = null, SubsystemEnvironment env = default) {
             if (index < 0) return -1;
             var raw = EnsureRawSlotList(state, groupName);
             if (raw == null) return -1;
@@ -469,7 +465,7 @@ namespace PlayMore35.Subsystems {
             ResetParameterKeys(Definition.GetCategoryParameterNames(elem, category), env);
         }
 
-        internal void ResetDeactivatedParameters(string elementName, string slotGroup, string priorState, string newState, SubsystemEnvironment env = default) {
+        private void ResetDeactivatedParameters(string elementName, string slotGroup, string priorState, string newState, SubsystemEnvironment env = default) {
             if (string.IsNullOrEmpty(elementName)) return;
             var priorCategories = Definition.GetProjectedCategories(slotGroup, priorState);
             var newCategories = Definition.GetProjectedCategories(slotGroup, newState);
@@ -800,18 +796,6 @@ namespace PlayMore35.Subsystems {
             int current = GetPoolValue(state, poolId, source, level, env);
             SetPoolValue(state, poolId, current + amount, source, level, env);
         }
-
-        public TimelineRefreshRequirement ExecuteStep(SubsystemState state, SubsystemStep step, SubsystemTarget? target = null, SubsystemEnvironment env = default) =>
-            _verbPipeline.ExecuteStep(state, step, target, env);
-
-        public TimelineRefreshRequirement InvokeElementVerb(SubsystemState state, string verbName, SubsystemSlot slot, SubsystemEnvironment env = default) =>
-            _verbPipeline.InvokeElementVerb(state, verbName, slot, env);
-
-        public TimelineRefreshRequirement ExecuteVerb(SubsystemState state, string verbName, SubsystemTarget? target, SubsystemEnvironment env = default) =>
-            _verbPipeline.ExecuteVerb(state, verbName, target, env);
-
-        public TimelineRefreshRequirement ExecuteVerb(SubsystemState state, string verbName, string? slotGroup = null, int? slotIndex = null, string? elementName = null, string? source = null, List<int>? selectedIndices = null, SubsystemEnvironment env = default) =>
-            _verbPipeline.ExecuteVerb(state, verbName, slotGroup, slotIndex, elementName, source, selectedIndices, env: env);
 
         public TimelineRefreshRequirement DispatchLifecycle(SubsystemState state, string eventName, SubsystemEnvironment env = default) {
             if (state == null || string.IsNullOrEmpty(eventName) || !IsActive(state, env)) {
