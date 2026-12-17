@@ -229,17 +229,15 @@ namespace PlayMore35.Tests {
             character.classLevels.Clear();
             character.classLevels.Add("Crusader");
             var session = new CharacterSession(character, catalog);
-            var engine = session.GetSubsystem("martial_maneuvers")!;
             var key1 = ProgressionSlotKey.Class("Crusader", 1);
-            engine.SetProgressionSlot("maneuvers", "Crusader", key1, 0, "Crusader's Strike");
-            engine.SetProgressionSlot("maneuvers", "Crusader", key1, 1, "Vanguard Strike");
-            engine.SetProgressionSlot("maneuvers", "Crusader", key1, 2, "Charging Minotaur");
-            engine.SetProgressionSlot("maneuvers", "Crusader", key1, 3, "Douse the Flames");
-            engine.SetProgressionSlot("maneuvers", "Crusader", key1, 4, "Leading the Attack");
-            session.Recalculate();
+            session.SetProgressionSlot("martial_maneuvers", "maneuvers", key1, 0, "Crusader's Strike");
+            session.SetProgressionSlot("martial_maneuvers", "maneuvers", key1, 1, "Vanguard Strike");
+            session.SetProgressionSlot("martial_maneuvers", "maneuvers", key1, 2, "Charging Minotaur");
+            session.SetProgressionSlot("martial_maneuvers", "maneuvers", key1, 3, "Douse the Flames");
+            session.SetProgressionSlot("martial_maneuvers", "maneuvers", key1, 4, "Leading the Attack");
 
             for (int i = 0; i < 5; i++) {
-                engine.ExecuteVerb("ready", "maneuvers", i, source: "Crusader");
+                session.ExecuteSubsystemVerb("martial_maneuvers", "ready", new SubsystemTarget(slotGroup: "maneuvers", slotIndex: i, source: "Crusader"));
             }
 
             using (var form = new MainForm(session)) {
@@ -292,17 +290,15 @@ namespace PlayMore35.Tests {
             character.classLevels.Clear();
             character.classLevels.Add("Crusader");
             var session = new CharacterSession(character, catalog);
-            var engine = session.GetSubsystem("martial_maneuvers")!;
             var key1 = ProgressionSlotKey.Class("Crusader", 1);
-            engine.SetProgressionSlot("maneuvers", "Crusader", key1, 0, "Crusader's Strike");
-            engine.SetProgressionSlot("maneuvers", "Crusader", key1, 1, "Vanguard Strike");
-            engine.SetProgressionSlot("maneuvers", "Crusader", key1, 2, "Charging Minotaur");
-            engine.SetProgressionSlot("maneuvers", "Crusader", key1, 3, "Douse the Flames");
-            engine.SetProgressionSlot("maneuvers", "Crusader", key1, 4, "Leading the Attack");
-            session.Recalculate();
+            session.SetProgressionSlot("martial_maneuvers", "maneuvers", key1, 0, "Crusader's Strike");
+            session.SetProgressionSlot("martial_maneuvers", "maneuvers", key1, 1, "Vanguard Strike");
+            session.SetProgressionSlot("martial_maneuvers", "maneuvers", key1, 2, "Charging Minotaur");
+            session.SetProgressionSlot("martial_maneuvers", "maneuvers", key1, 3, "Douse the Flames");
+            session.SetProgressionSlot("martial_maneuvers", "maneuvers", key1, 4, "Leading the Attack");
 
             for (int i = 0; i < 5; i++) {
-                engine.ExecuteVerb("ready", "maneuvers", i, source: "Crusader");
+                session.ExecuteSubsystemVerb("martial_maneuvers", "ready", new SubsystemTarget(slotGroup: "maneuvers", slotIndex: i, source: "Crusader"));
             }
 
             using (var form = new MainForm(session)) {

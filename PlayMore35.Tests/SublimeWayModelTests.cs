@@ -26,15 +26,13 @@ namespace PlayMore35.Tests {
         [TestMethod]
         public void OutOfCombat_PartitionsReadiedAndKnown_AndFlagsOverCapacity() {
             var session = CreateSession("Warblade");
-            var engine = session.GetSubsystem("martial_maneuvers");
-            Assert.IsNotNull(engine);
 
             // Warblade 1 has 3 readied slots; assign 4 maneuvers in readied state and 1 unreadied
-            engine!.AssignSlot("maneuvers", 0, "Steel Wind", "readied", "Warblade");
-            engine.AssignSlot("maneuvers", 1, "Moment of Perfect Mind", "readied", "Warblade");
-            engine.AssignSlot("maneuvers", 2, "Sapphire Nightmare Blade", "readied", "Warblade");
-            engine.AssignSlot("maneuvers", 3, "Sudden Leap", "unreadied", "Warblade");
-            engine.AssignSlot("maneuvers", 4, "Wolf Fang Strike", "readied", "Warblade");
+            session.ExecuteSubsystemStep("martial_maneuvers", SubsystemStep.Assign("maneuvers", "readied"), new SubsystemTarget(slotIndex: 0, element: "Steel Wind", source: "Warblade"));
+            session.ExecuteSubsystemStep("martial_maneuvers", SubsystemStep.Assign("maneuvers", "readied"), new SubsystemTarget(slotIndex: 1, element: "Moment of Perfect Mind", source: "Warblade"));
+            session.ExecuteSubsystemStep("martial_maneuvers", SubsystemStep.Assign("maneuvers", "readied"), new SubsystemTarget(slotIndex: 2, element: "Sapphire Nightmare Blade", source: "Warblade"));
+            session.ExecuteSubsystemStep("martial_maneuvers", SubsystemStep.Assign("maneuvers", "unreadied"), new SubsystemTarget(slotIndex: 3, element: "Sudden Leap", source: "Warblade"));
+            session.ExecuteSubsystemStep("martial_maneuvers", SubsystemStep.Assign("maneuvers", "readied"), new SubsystemTarget(slotIndex: 4, element: "Wolf Fang Strike", source: "Warblade"));
 
             var model = new SublimeWayModel(session);
 
@@ -50,11 +48,9 @@ namespace PlayMore35.Tests {
         [TestMethod]
         public void Stances_TracksActiveCountCapacityOverCapacity_AndToggles() {
             var session = CreateSession("Warblade");
-            var engine = session.GetSubsystem("martial_maneuvers");
-            Assert.IsNotNull(engine);
 
-            engine!.AssignSlot("stances", 0, "Punishing Stance", "inactive", "Warblade");
-            engine.AssignSlot("stances", 1, "Blood in the Water", "inactive", "Warblade");
+            session.ExecuteSubsystemStep("martial_maneuvers", SubsystemStep.Assign("stances", "inactive"), new SubsystemTarget(slotIndex: 0, element: "Punishing Stance", source: "Warblade"));
+            session.ExecuteSubsystemStep("martial_maneuvers", SubsystemStep.Assign("stances", "inactive"), new SubsystemTarget(slotIndex: 1, element: "Blood in the Water", source: "Warblade"));
 
             var model = new SublimeWayModel(session);
             Assert.AreEqual(2, model.Stances.Count);
@@ -67,7 +63,7 @@ namespace PlayMore35.Tests {
             Assert.IsFalse(model.IsStancesOverCapacity);
 
             // Force two active stances to verify over-capacity detection
-            engine.SetSlotState("stances", 1, "active", "Warblade");
+            session.ExecuteSubsystemStep("martial_maneuvers", SubsystemStep.Assign("stances", "active"), new SubsystemTarget(slotIndex: 1, element: "Blood in the Water", source: "Warblade"));
             model.Refresh();
             Assert.AreEqual(2, model.ActiveStanceCount);
             Assert.IsTrue(model.IsStancesOverCapacity);
@@ -80,13 +76,11 @@ namespace PlayMore35.Tests {
         [TestMethod]
         public void InCombat_Warblade_PartitionsAvailableAndExpended_AndResolvesBulkRecover() {
             var session = CreateSession("Warblade");
-            var engine = session.GetSubsystem("martial_maneuvers")!;
             var key = ProgressionSlotKey.Class("Warblade", 1);
-            engine.SetProgressionSlot("maneuvers", "Warblade", key, 0, "Steel Wind");
-            engine.SetProgressionSlot("maneuvers", "Warblade", key, 1, "Moment of Perfect Mind");
-            session.Recalculate();
-            engine.ExecuteVerb("ready", "maneuvers", 0, source: "Warblade");
-            engine.ExecuteVerb("ready", "maneuvers", 1, source: "Warblade");
+            session.SetProgressionSlot("martial_maneuvers", "maneuvers", key, 0, "Steel Wind");
+            session.SetProgressionSlot("martial_maneuvers", "maneuvers", key, 1, "Moment of Perfect Mind");
+            session.ExecuteSubsystemVerb("martial_maneuvers", "ready", new SubsystemTarget(slotGroup: "maneuvers", slotIndex: 0, source: "Warblade"));
+            session.ExecuteSubsystemVerb("martial_maneuvers", "ready", new SubsystemTarget(slotGroup: "maneuvers", slotIndex: 1, source: "Warblade"));
 
             session.StartCombat();
 
@@ -115,15 +109,13 @@ namespace PlayMore35.Tests {
         [TestMethod]
         public void InCombat_Crusader_PartitionsWithheld_AndResolvesOnCombatRoundGrantVerb() {
             var session = CreateSession("Crusader");
-            var engine = session.GetSubsystem("martial_maneuvers")!;
             var key = ProgressionSlotKey.Class("Crusader", 1);
-            engine.SetProgressionSlot("maneuvers", "Crusader", key, 0, "Crusader's Strike");
-            engine.SetProgressionSlot("maneuvers", "Crusader", key, 1, "Vanguard Strike");
-            engine.SetProgressionSlot("maneuvers", "Crusader", key, 2, "Douse the Flames");
-            engine.SetProgressionSlot("maneuvers", "Crusader", key, 3, "Leading the Attack");
-            session.Recalculate();
+            session.SetProgressionSlot("martial_maneuvers", "maneuvers", key, 0, "Crusader's Strike");
+            session.SetProgressionSlot("martial_maneuvers", "maneuvers", key, 1, "Vanguard Strike");
+            session.SetProgressionSlot("martial_maneuvers", "maneuvers", key, 2, "Douse the Flames");
+            session.SetProgressionSlot("martial_maneuvers", "maneuvers", key, 3, "Leading the Attack");
             for (int i = 0; i < 4; i++) {
-                engine.ExecuteVerb("ready", "maneuvers", i, source: "Crusader");
+                session.ExecuteSubsystemVerb("martial_maneuvers", "ready", new SubsystemTarget(slotGroup: "maneuvers", slotIndex: i, source: "Crusader"));
             }
 
             session.StartCombat();
@@ -148,11 +140,9 @@ namespace PlayMore35.Tests {
         [TestMethod]
         public void InCombat_Swordsage_ResolvesSelectRecoverMode() {
             var session = CreateSession("Swordsage");
-            var engine = session.GetSubsystem("martial_maneuvers")!;
             var key = ProgressionSlotKey.Class("Swordsage", 1);
-            engine.SetProgressionSlot("maneuvers", "Swordsage", key, 0, "Shadow Blade Technique");
-            session.Recalculate();
-            engine.ExecuteVerb("ready", "maneuvers", 0, source: "Swordsage");
+            session.SetProgressionSlot("martial_maneuvers", "maneuvers", key, 0, "Shadow Blade Technique");
+            session.ExecuteSubsystemVerb("martial_maneuvers", "ready", new SubsystemTarget(slotGroup: "maneuvers", slotIndex: 0, source: "Swordsage"));
 
             session.StartCombat();
 
@@ -186,15 +176,13 @@ namespace PlayMore35.Tests {
                 }));
 
             var session = new CharacterSession(character, catalog);
-            var engine = session.GetSubsystem("martial_maneuvers")!;
             var crusaderKey = ProgressionSlotKey.Class("Crusader", 1);
-            engine.SetProgressionSlot("maneuvers", "Crusader", crusaderKey, 0, "Crusader's Strike");
+            session.SetProgressionSlot("martial_maneuvers", "maneuvers", crusaderKey, 0, "Crusader's Strike");
             var warbladeKey = ProgressionSlotKey.Class("Warblade", 1);
-            engine.SetProgressionSlot("maneuvers", "Warblade", warbladeKey, 0, "Steel Wind");
-            session.Recalculate();
-            engine.ExecuteVerb("ready", "maneuvers", 0, source: "Crusader");
-            engine.ExecuteVerb("ready", "maneuvers", 0, source: "Warblade");
-            engine.ExecuteVerb("ready", "maneuvers", 0, source: "Feats");
+            session.SetProgressionSlot("martial_maneuvers", "maneuvers", warbladeKey, 0, "Steel Wind");
+            session.ExecuteSubsystemVerb("martial_maneuvers", "ready", new SubsystemTarget(slotGroup: "maneuvers", slotIndex: 0, source: "Crusader"));
+            session.ExecuteSubsystemVerb("martial_maneuvers", "ready", new SubsystemTarget(slotGroup: "maneuvers", slotIndex: 0, source: "Warblade"));
+            session.ExecuteSubsystemVerb("martial_maneuvers", "ready", new SubsystemTarget(slotGroup: "maneuvers", slotIndex: 0, source: "Feats"));
             session.StartCombat();
 
             var model = new SublimeWayModel(session);

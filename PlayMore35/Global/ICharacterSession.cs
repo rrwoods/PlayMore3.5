@@ -70,6 +70,9 @@ namespace PlayMore35.Global {
 
         void SetFlag(string flagName, bool value);
         void SetParameter(string parameterName, int value);
+        bool AdjustParameter(string parameterName, int delta);
+        bool ResetParametersForUnit(string unit);
+        string FormatDurationFormula(string durationString);
         void ForceHiddenFlagsOff();
 
         StatView GetStatistic(string name);
@@ -115,6 +118,16 @@ namespace PlayMore35.Global {
         void ClearProgressionSwap(string subsystemId, string slotGroup, string source, int classLevel);
         bool EjectLaterSubsystemChoices(string subsystemId, string elementName, int acquisitionLevel);
         IReadOnlyList<SubsystemElement> GetSwapOutCandidates(int levelIndex, string subsystemId, string slotGroup, string source);
+        bool IsSubsystemActive(string subsystemId);
+        IReadOnlyList<string> GetSubsystemActiveSources(string subsystemId);
+        IReadOnlyList<SubsystemSlot> GetSubsystemSlots(string subsystemId, string groupName, string? source = null, int? level = null);
+        SubsystemSlot? GetSubsystemSlot(string subsystemId, string groupName, int index, string? source = null, int? level = null);
+        int GetSubsystemSlotCapacity(string subsystemId, string groupName, string? source = null, int? level = null);
+        int GetSubsystemPoolValue(string subsystemId, string poolId, string? source = null, int? level = null);
+        int GetSubsystemPoolCapacity(string subsystemId, string poolId, string? source = null, int? level = null);
+        TimelineRefreshRequirement ExecuteSubsystemVerb(string subsystemId, string verbName, SubsystemTarget? target = null);
+        TimelineRefreshRequirement ExecuteSubsystemStep(string subsystemId, SubsystemStep step, SubsystemTarget? target = null);
+        TimelineRefreshRequirement DispatchSubsystemLifecycle(string eventName);
         void AddLevel();
         void RemoveLastLevel();
     }

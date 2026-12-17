@@ -1,74 +1,80 @@
 using Microsoft.VisualStudio.TestTools.UnitTesting;
+using Newtonsoft.Json.Linq;
 using PlayMore35.CharacterChoices;
 using PlayMore35.Effects;
 using PlayMore35.Global;
-using PlayMore35.Items;
-using PlayMore35.Subsystems;
-using System;
-using System.Collections.Generic;
+using PlayMore35.Rules;
+using System.Linq;
 
 namespace PlayMore35.Tests {
     [TestClass]
     public class CombatTransitionTests {
-        private (FakeCharacterContext context, Timeline timeline, EffectPool effects) CreateTestContext() {
-            var timeline = new Timeline();
-            var character = new Character { Timeline = timeline };
-            var effects = new EffectPool(character);
-            var context = new FakeCharacterContext(character, effects, new Equipped());
-            return (context, timeline, effects);
+        private static CharacterSession CreateSessionWithEncounterBuff() {
+            var catalog = new FakeRulesCatalog(inner: new GameRulesCatalog());
+            var eff = new Effect("Encounter Ability");
+            eff.Text.Add(new Text {
+                Category = Constants.ACTIONS,
+                Description = "Per-encounter ability.",
+                Resource = new ActionResource(new JObject { ["recharge"] = "encounter", ["uses"] = 5 })
+            });
+            catalog.ExternalEffectsMap["Encounter Ability"] = new ExternalEffect(new JObject { ["effect"] = eff.ToJson() });
+            catalog.ExternalEffectsMap["Encounter Buff Tracker"] = new ExternalEffect(new JObject
+            {
+                ["effect"] = new Effect("Encounter Buff Tracker").ToJson(),
+                ["flags"] = new JArray { new FlagDefinition("EncounterBuffEnded").ToJson() }
+            });
+
+            var character = new Character();
+            character.externalEffects.Add("Encounter Ability");
+            character.externalEffects.Add("Encounter Buff Tracker");
+            return new CharacterSession(character, catalog);
         }
 
         [TestMethod]
         public void StartCombat_SwitchesCombatMode_AndInitializesEncounterTiming() {
-            var (_, timeline, _) = CreateTestContext();
-            timeline.Advance(10); // round 10
+            var session = CreateSessionWithEncounterBuff();
+            session.AdvanceTimeline(10); // round 10
 
-            Assert.IsFalse(timeline.Combat);
+            Assert.IsFalse(session.Timeline.Combat);
 
-            var result = timeline.StartCombat();
+            var result = session.StartCombat();
 
-            Assert.IsTrue(timeline.Combat);
-            Assert.AreEqual(10L, timeline.EncounterStartRound);
-            Assert.AreEqual(timeline.CurrentTime, timeline.EncounterStartTime);
+            Assert.IsTrue(session.Timeline.Combat);
+            Assert.AreEqual(10L, session.Timeline.EncounterStartRound);
+            Assert.AreEqual(session.Timeline.CurrentTime, session.Timeline.EncounterStartTime);
             Assert.AreEqual(TimelineRefreshRequirement.RecomputeDerived, result.RefreshRequirement);
 
             // Repeated call is no-op
-            var secondResult = timeline.StartCombat();
+            var secondResult = session.StartCombat();
             Assert.AreEqual(TimelineRefreshRequirement.None, secondResult.RefreshRequirement);
         }
 
         [TestMethod]
         public void EndCombat_SwitchesCombatMode_ZeroesEncounterParameters_AndExecutesEncounterActions() {
-            var (context, timeline, effects) = CreateTestContext();
-            timeline.StartCombat();
+            var session = CreateSessionWithEncounterBuff();
+            session.StartCombat();
 
-            var encounterParam = new ControllableParameter("encounter_uses", context.Character) {
-                Value = 5
-            };
-            effects.resettableParameters["encounter"].Add(encounterParam);
-
-            var followupFlag = new ControllableFlag("EncounterBuffEnded", context.Character);
-            effects.controllableFlags["EncounterBuffEnded"] = followupFlag;
+            session.SetParameter("Encounter Ability used", 5);
 
             var encounterAction = new SheetAction()
                 .Duration("encounter")
                 .AndThen(new SheetAction().SetFlag("EncounterBuffEnded"));
 
-            timeline.Schedule(encounterAction, "encounter", context);
+            session.PerformAction(encounterAction);
 
-            Assert.AreEqual(5, encounterParam.Value);
-            Assert.IsFalse(followupFlag.On);
+            Assert.AreEqual(5, session.GetControllableParameters().First(p => p.Name == "Encounter Ability used").Value);
+            Assert.IsFalse(session.HasFlag("EncounterBuffEnded"));
 
-            var endResult = timeline.EndCombat();
+            var endResult = session.EndCombat();
 
-            Assert.IsFalse(timeline.Combat);
-            Assert.AreEqual(0, encounterParam.Value);
-            Assert.IsTrue(followupFlag.On);
+            Assert.IsFalse(session.Timeline.Combat);
+            Assert.AreEqual(0, session.GetControllableParameters().First(p => p.Name == "Encounter Ability used").Value);
+            Assert.IsTrue(session.HasFlag("EncounterBuffEnded"));
             Assert.AreEqual(1, endResult.ExpiredActions.Count);
             Assert.AreEqual(TimelineRefreshRequirement.RecomputeDerived, endResult.RefreshRequirement);
 
             // Repeated call is no-op
-            var secondResult = timeline.EndCombat();
+            var secondResult = session.EndCombat();
             Assert.AreEqual(TimelineRefreshRequirement.None, secondResult.RefreshRequirement);
         }
     }

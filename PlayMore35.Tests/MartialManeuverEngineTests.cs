@@ -25,23 +25,25 @@ namespace PlayMore35.Tests {
             return elem;
         }
 
-        private static SubsystemEngine CreateMartialEngine(params SubsystemElement[] maneuvers) {
+        private static (SubsystemEngine engine, SubsystemState state) CreateMartialEngine(params SubsystemElement[] maneuvers) {
             var catalog = new FakeRulesCatalog(maneuvers);
             if (maneuvers == null || maneuvers.Length == 0) {
                 catalog.BuildMartialManeuversSubsystem();
             }
-            var context = new FakeCharacterContext(catalog: catalog);
-            var engine = new SubsystemEngine(catalog.GetSubsystem("martial_maneuvers"), context);
-            return engine;
+            var engine = new SubsystemEngine(catalog.GetSubsystem("martial_maneuvers"));
+            return (engine, new SubsystemState());
         }
 
-        private static SubsystemEngine CreateMartialEngineWithContext(FakeRulesCatalog catalog, FakeCharacterContext context) {
-            if (catalog.GetSubsystem("martial_maneuvers") == null) {
-                catalog.BuildMartialManeuversSubsystem();
+        private static (SubsystemEngine engine, SubsystemState state, SubsystemEnvironment env) CreateMartialEngineWithEnv(
+            IRulesCatalog catalog,
+            EffectPool effects,
+            Character? character = null) {
+            if (catalog is FakeRulesCatalog fake && fake.GetSubsystem("martial_maneuvers") == null) {
+                fake.BuildMartialManeuversSubsystem();
             }
-            context.Catalog = catalog;
-            var engine = new SubsystemEngine(catalog.GetSubsystem("martial_maneuvers"), context);
-            return engine;
+            var engine = new SubsystemEngine(catalog.GetSubsystem("martial_maneuvers"));
+            var env = new SubsystemEnvironment(effects: effects, character: character, catalog: catalog);
+            return (engine, new SubsystemState(), env);
         }
 
         private static void SetStat(EffectPool pool, string statName, int value) {
@@ -113,46 +115,45 @@ namespace PlayMore35.Tests {
         // Source: Tome of Battle, pp. 38, 40
         [TestMethod]
         public void SubsystemEngine_ManagesKnownAndStanceSlots_AndTracksReadied() {
-            var engine = CreateMartialEngine();
-            engine.AssignSlot("maneuvers", 0, "Steel Strike", "available", "Warblade");
-            engine.AssignSlot("maneuvers", 1, "Disarming Strike", "expended", "Warblade");
-            engine.AssignSlot("maneuvers", 2, "Iron Heart Surge", "unreadied", "Warblade");
-            engine.AssignSlot("stances", 0, "Punishing Stance", "active", "Warblade");
+            var (engine, state) = CreateMartialEngine();
+            engine.AssignSlot(state, "maneuvers", 0, "Steel Strike", "available", "Warblade");
+            engine.AssignSlot(state, "maneuvers", 1, "Disarming Strike", "expended", "Warblade");
+            engine.AssignSlot(state, "maneuvers", 2, "Iron Heart Surge", "unreadied", "Warblade");
+            engine.AssignSlot(state, "stances", 0, "Punishing Stance", "active", "Warblade");
 
-            var wbReadied = engine.GetSlots("maneuvers", "Warblade");
+            var wbReadied = engine.GetSlots(state, "maneuvers", "Warblade");
             Assert.AreEqual(2, wbReadied.Count(s => s != null && !string.IsNullOrEmpty(s.Element) && !string.Equals(s.State, "unreadied", StringComparison.OrdinalIgnoreCase)));
-            Assert.AreEqual(1, engine.GetSlots("stances", "Warblade").Count(s => s != null && string.Equals(s.State, "active", StringComparison.OrdinalIgnoreCase)));
+            Assert.AreEqual(1, engine.GetSlots(state, "stances", "Warblade").Count(s => s != null && string.Equals(s.State, "active", StringComparison.OrdinalIgnoreCase)));
 
-            // JSON round-trip on engine.ExportState()
-            var json = (JObject)engine.ExportState().ToJson();
+            // JSON round-trip on SubsystemState
+            var json = (JObject)state.ToJson();
             var restoredState = new SubsystemState(json);
-            var restoredEngine = CreateMartialEngine();
-            restoredEngine.LoadState(restoredState);
+            var (restoredEngine, _) = CreateMartialEngine();
 
-            Assert.AreEqual("Steel Strike", restoredEngine.GetSlotElement("maneuvers", 0, "Warblade"));
-            Assert.AreEqual("available", restoredEngine.GetSlotState("maneuvers", 0, "Warblade"));
-            Assert.AreEqual("Disarming Strike", restoredEngine.GetSlotElement("maneuvers", 1, "Warblade"));
-            Assert.AreEqual("expended", restoredEngine.GetSlotState("maneuvers", 1, "Warblade"));
-            Assert.AreEqual("Iron Heart Surge", restoredEngine.GetSlotElement("maneuvers", 2, "Warblade"));
-            Assert.AreEqual("unreadied", restoredEngine.GetSlotState("maneuvers", 2, "Warblade"));
-            Assert.AreEqual("Punishing Stance", restoredEngine.GetSlotElement("stances", 0, "Warblade"));
-            Assert.AreEqual("active", restoredEngine.GetSlotState("stances", 0, "Warblade"));
+            Assert.AreEqual("Steel Strike", restoredEngine.GetSlotElement(restoredState, "maneuvers", 0, "Warblade"));
+            Assert.AreEqual("available", restoredEngine.GetSlotState(restoredState, "maneuvers", 0, "Warblade"));
+            Assert.AreEqual("Disarming Strike", restoredEngine.GetSlotElement(restoredState, "maneuvers", 1, "Warblade"));
+            Assert.AreEqual("expended", restoredEngine.GetSlotState(restoredState, "maneuvers", 1, "Warblade"));
+            Assert.AreEqual("Iron Heart Surge", restoredEngine.GetSlotElement(restoredState, "maneuvers", 2, "Warblade"));
+            Assert.AreEqual("unreadied", restoredEngine.GetSlotState(restoredState, "maneuvers", 2, "Warblade"));
+            Assert.AreEqual("Punishing Stance", restoredEngine.GetSlotElement(restoredState, "stances", 0, "Warblade"));
+            Assert.AreEqual("active", restoredEngine.GetSlotState(restoredState, "stances", 0, "Warblade"));
         }
 
         [TestMethod]
         public void SubsystemEngine_SlotLookupMethods_ReturnManeuversAndStances() {
-            var engine = CreateMartialEngine();
-            engine.AssignSlot("maneuvers", 0, "Steel Strike", "available", "Warblade");
-            engine.AssignSlot("maneuvers", 1, "Iron Heart Surge", "unreadied", "Warblade");
-            engine.AssignSlot("stances", 0, "Punishing Stance", "active", "Warblade");
+            var (engine, state) = CreateMartialEngine();
+            engine.AssignSlot(state, "maneuvers", 0, "Steel Strike", "available", "Warblade");
+            engine.AssignSlot(state, "maneuvers", 1, "Iron Heart Surge", "unreadied", "Warblade");
+            engine.AssignSlot(state, "stances", 0, "Punishing Stance", "active", "Warblade");
 
-            var allKnown = engine.GetSlots("maneuvers", "Warblade").Where(s => s != null && !string.IsNullOrEmpty(s.Element)).Select(s => s.Element).ToList();
+            var allKnown = engine.GetSlots(state, "maneuvers", "Warblade").Where(s => s != null && !string.IsNullOrEmpty(s.Element)).Select(s => s.Element).ToList();
             Assert.AreEqual(2, allKnown.Count);
             Assert.IsTrue(allKnown.Contains("Steel Strike"));
             Assert.IsTrue(allKnown.Contains("Iron Heart Surge"));
             Assert.IsFalse(allKnown.Contains("Nonexistent"));
 
-            var allStances = engine.GetSlots("stances", "Warblade").Where(s => s != null && !string.IsNullOrEmpty(s.Element)).Select(s => s.Element).ToList();
+            var allStances = engine.GetSlots(state, "stances", "Warblade").Where(s => s != null && !string.IsNullOrEmpty(s.Element)).Select(s => s.Element).ToList();
             Assert.AreEqual(1, allStances.Count);
             Assert.IsTrue(allStances.Contains("Punishing Stance"));
             Assert.IsFalse(allStances.Contains("Nonexistent"));
@@ -206,19 +207,18 @@ namespace PlayMore35.Tests {
         // Source: Tome of Battle, p. 40
         [TestMethod]
         public void SubsystemState_PreservesSourceIsolation_AndRoundTripsJson() {
-            var engine = CreateMartialEngine();
-            engine.AssignSlot("maneuvers", 0, "Steel Strike", "available", "Warblade");
-            engine.AssignSlot("maneuvers", 0, "Crusader's Strike", "available", "Crusader");
+            var (engine, state) = CreateMartialEngine();
+            engine.AssignSlot(state, "maneuvers", 0, "Steel Strike", "available", "Warblade");
+            engine.AssignSlot(state, "maneuvers", 0, "Crusader's Strike", "available", "Crusader");
 
-            var json = (JObject)engine.ExportState().ToJson();
+            var json = (JObject)state.ToJson();
             var restoredState = new SubsystemState(json);
-            var restoredEngine = CreateMartialEngine();
-            restoredEngine.LoadState(restoredState);
+            var (restoredEngine, _) = CreateMartialEngine();
 
-            Assert.AreEqual("Steel Strike", restoredEngine.GetSlotElement("maneuvers", 0, "Warblade"));
-            Assert.AreEqual("Crusader's Strike", restoredEngine.GetSlotElement("maneuvers", 0, "Crusader"));
-            Assert.AreNotEqual(restoredEngine.GetSlotElement("maneuvers", 0, "Warblade"),
-                               restoredEngine.GetSlotElement("maneuvers", 0, "Crusader"));
+            Assert.AreEqual("Steel Strike", restoredEngine.GetSlotElement(restoredState, "maneuvers", 0, "Warblade"));
+            Assert.AreEqual("Crusader's Strike", restoredEngine.GetSlotElement(restoredState, "maneuvers", 0, "Crusader"));
+            Assert.AreNotEqual(restoredEngine.GetSlotElement(restoredState, "maneuvers", 0, "Warblade"),
+                               restoredEngine.GetSlotElement(restoredState, "maneuvers", 0, "Crusader"));
         }
 
         // Source: Tome of Battle, pp. 38, 39
@@ -226,14 +226,14 @@ namespace PlayMore35.Tests {
         public void SubsystemEngine_IsActive_EvaluatesAgainstSourceStats() {
             var catalog = new FakeRulesCatalog();
             catalog.BuildMartialManeuversSubsystem();
-            var context = new FakeCharacterContext(catalog: catalog);
-            var engine = CreateMartialEngineWithContext(catalog, context);
+            var effects = new EffectPool(new Character());
+            var (engine, state, env) = CreateMartialEngineWithEnv(catalog, effects);
 
-            Assert.IsFalse(engine.IsActive);
+            Assert.IsFalse(engine.IsActive(state, env));
 
             // Set maneuvers known:crusader = 1
-            SetStat(context.Effects, "maneuvers known:crusader", 1);
-            Assert.IsTrue(engine.IsActive);
+            SetStat(effects, "maneuvers known:crusader", 1);
+            Assert.IsTrue(engine.IsActive(state, env));
         }
 
         // Source: Tome of Battle, p. 39
@@ -244,17 +244,17 @@ namespace PlayMore35.Tests {
             var stance = CreateManeuver("Punishing Stance", "Iron Heart", 1, "Stance");
             var content = new FakeRulesCatalog(m1, m2, stance);
 
-            var context = new FakeCharacterContext(catalog: content);
-            SetStat(context.Effects, "maneuvers known:warblade", 3);
-            SetStat(context.Effects, "max maneuver level:warblade", 2);
-            SetStat(context.Effects, "stances known:warblade", 1);
+            var effects = new EffectPool(new Character());
+            SetStat(effects, "maneuvers known:warblade", 3);
+            SetStat(effects, "max maneuver level:warblade", 2);
+            SetStat(effects, "stances known:warblade", 1);
 
-            var engine = CreateMartialEngineWithContext(content, context);
+            var (engine, _, env) = CreateMartialEngineWithEnv(content, effects);
 
-            Assert.AreEqual(3, engine.GetSlotCapacity("maneuvers", "Warblade"));
-            Assert.AreEqual(2, engine.GetMaxLevel("maneuvers", "Warblade"));
-            Assert.AreEqual(1, engine.GetSlotCapacity("stances", "Warblade"));
-            Assert.AreEqual(2, engine.GetMaxLevel("stances", "Warblade"));
+            Assert.AreEqual(3, engine.GetSlotCapacity("maneuvers", "Warblade", env: env));
+            Assert.AreEqual(2, engine.GetMaxLevel("maneuvers", "Warblade", env: env));
+            Assert.AreEqual(1, engine.GetSlotCapacity("stances", "Warblade", env: env));
+            Assert.AreEqual(2, engine.GetMaxLevel("stances", "Warblade", env: env));
         }
 
         // Source: Tome of Battle, p. 39
@@ -263,11 +263,11 @@ namespace PlayMore35.Tests {
             var m3 = CreateManeuver("Iron Heart Surge", "Iron Heart", 3);
             var content = new FakeRulesCatalog(m3);
 
-            var context = new FakeCharacterContext(catalog: content);
-            SetStat(context.Effects, "max maneuver level:warblade", 2);
-            var engine = CreateMartialEngineWithContext(content, context);
+            var effects = new EffectPool(new Character());
+            SetStat(effects, "max maneuver level:warblade", 2);
+            var (engine, state, env) = CreateMartialEngineWithEnv(content, effects);
 
-            var warnings = engine.ValidateChoice(null, "Iron Heart Surge", "Warblade");
+            var warnings = engine.ValidateChoice(state, null, "Iron Heart Surge", "Warblade", env: env);
             Assert.IsTrue(warnings.Any(w => w.Message.Contains("exceeds maximum maneuver level 2") && w.Category == ValidationCategory.LevelGate));
         }
 
@@ -278,19 +278,19 @@ namespace PlayMore35.Tests {
             var m2 = CreateManeuver("Disarming Strike", "Iron Heart", 2, "Strike", prereqCount: 1);
             var content = new FakeRulesCatalog(m1, m2);
 
-            var context = new FakeCharacterContext(catalog: content);
-            SetStat(context.Effects, "maneuvers known:warblade", 3);
-            SetStat(context.Effects, "max maneuver level:warblade", 5);
-            var engine = CreateMartialEngineWithContext(content, context);
+            var effects = new EffectPool(new Character());
+            SetStat(effects, "maneuvers known:warblade", 3);
+            SetStat(effects, "max maneuver level:warblade", 5);
+            var (engine, state, env) = CreateMartialEngineWithEnv(content, effects);
 
             // Initially no Iron Heart maneuvers known -> warning
-            var warnings = engine.ValidateChoice(null, "Disarming Strike", "Warblade");
+            var warnings = engine.ValidateChoice(state, null, "Disarming Strike", "Warblade", env: env);
             Assert.IsTrue(warnings.Any(w => w.Message.Contains("Requires 1 Iron Heart maneuver, but only 0 known") && w.Category == ValidationCategory.Prerequisite));
 
             // Learn Steel Strike -> prerequisite satisfied
-            engine.AssignSlot("maneuvers", 0, "Steel Strike", source: "Warblade");
+            engine.AssignSlot(state, "maneuvers", 0, "Steel Strike", source: "Warblade", env: env);
 
-            var satisfiedWarnings = engine.ValidateChoice(null, "Disarming Strike", "Warblade");
+            var satisfiedWarnings = engine.ValidateChoice(state, null, "Disarming Strike", "Warblade", env: env);
             Assert.IsFalse(satisfiedWarnings.Any(w => w.Message.Contains("Requires 1 Iron Heart")));
         }
 
@@ -301,16 +301,16 @@ namespace PlayMore35.Tests {
             var m2 = CreateManeuver("Disarming Strike", "Iron Heart", 2, "Strike", prereqCount: 1);
             var content = new FakeRulesCatalog(stance, m2);
 
-            var context = new FakeCharacterContext(catalog: content);
-            SetStat(context.Effects, "maneuvers known:warblade", 2);
-            SetStat(context.Effects, "stances known:warblade", 1);
-            SetStat(context.Effects, "max maneuver level:warblade", 5);
-            var engine = CreateMartialEngineWithContext(content, context);
+            var effects = new EffectPool(new Character());
+            SetStat(effects, "maneuvers known:warblade", 2);
+            SetStat(effects, "stances known:warblade", 1);
+            SetStat(effects, "max maneuver level:warblade", 5);
+            var (engine, state, env) = CreateMartialEngineWithEnv(content, effects);
 
             // Knowing Punishing Stance fulfills the 1 Iron Heart maneuver requirement
-            engine.AssignSlot("stances", 0, "Punishing Stance", source: "Warblade");
+            engine.AssignSlot(state, "stances", 0, "Punishing Stance", source: "Warblade", env: env);
 
-            var warnings = engine.ValidateChoice(null, "Disarming Strike", "Warblade");
+            var warnings = engine.ValidateChoice(state, null, "Disarming Strike", "Warblade", env: env);
             Assert.IsFalse(warnings.Any(w => w.Message.Contains("Requires 1 Iron Heart")));
         }
 
@@ -320,15 +320,15 @@ namespace PlayMore35.Tests {
             var m1 = CreateManeuver("Steel Strike", "Iron Heart", 1);
             var content = new FakeRulesCatalog(m1);
 
-            var context = new FakeCharacterContext(catalog: content);
-            SetStat(context.Effects, "maneuvers known:warblade", 2);
-            SetStat(context.Effects, "maneuvers known:crusader", 2);
-            var engine = CreateMartialEngineWithContext(content, context);
+            var effects = new EffectPool(new Character());
+            SetStat(effects, "maneuvers known:warblade", 2);
+            SetStat(effects, "maneuvers known:crusader", 2);
+            var (engine, state, env) = CreateMartialEngineWithEnv(content, effects);
 
-            engine.AssignSlot("maneuvers", 0, "Steel Strike", source: "Warblade");
+            engine.AssignSlot(state, "maneuvers", 0, "Steel Strike", source: "Warblade", env: env);
 
             // Attempting to learn Steel Strike under Crusader produces a cross-class duplicate warning
-            var warnings = engine.ValidateChoice(null, "Steel Strike", "Crusader");
+            var warnings = engine.ValidateChoice(state, null, "Steel Strike", "Crusader", env: env);
             Assert.IsTrue(warnings.Any(w => w.Message.Contains("already learned under source 'Warblade'") && w.Category == ValidationCategory.SourceConflict));
         }
 
@@ -339,16 +339,16 @@ namespace PlayMore35.Tests {
             var m2 = CreateManeuver("Steely Strike", "Iron Heart", 1);
             var content = new FakeRulesCatalog(m1, m2);
 
-            var context = new FakeCharacterContext(catalog: content);
-            SetStat(context.Effects, "maneuvers known:warblade", 2);
-            SetStat(context.Effects, "maneuvers readied:warblade", 1);
-            var engine = CreateMartialEngineWithContext(content, context);
+            var effects = new EffectPool(new Character());
+            SetStat(effects, "maneuvers known:warblade", 2);
+            SetStat(effects, "maneuvers readied:warblade", 1);
+            var (engine, state, env) = CreateMartialEngineWithEnv(content, effects);
 
-            engine.AssignSlot("maneuvers", 0, "Steel Strike", "available", "Warblade");
-            engine.AssignSlot("maneuvers", 1, "Steely Strike", "available", "Warblade");
+            engine.AssignSlot(state, "maneuvers", 0, "Steel Strike", "available", "Warblade", env: env);
+            engine.AssignSlot(state, "maneuvers", 1, "Steely Strike", "available", "Warblade", env: env);
 
             // Total readied is 2, capacity is 1
-            var warnings = engine.Validate();
+            var warnings = engine.Validate(state, env);
             Assert.IsTrue(warnings.Any(w => w.Contains("Warblade has 2 readied maneuvers, exceeding maximum of 1.")));
         }
 
@@ -386,92 +386,92 @@ namespace PlayMore35.Tests {
         // Source: Tome of Battle, p. 38
         [TestMethod]
         public void ExpendVerb_TransitionsAvailableToExpended_AndRejectsNonAvailable() {
-            var engine = CreateMartialEngine();
-            engine.AssignSlot("maneuvers", 0, "Steel Strike", "available", "Warblade");
-            engine.AssignSlot("maneuvers", 1, "Disarming Strike", "expended", "Warblade");
-            engine.AssignSlot("maneuvers", 2, "Iron Heart Surge", "unreadied", "Warblade");
-            engine.AssignSlot("maneuvers", 3, "Wall of Blades", "withheld", "Warblade");
+            var (engine, state) = CreateMartialEngine();
+            engine.AssignSlot(state, "maneuvers", 0, "Steel Strike", "available", "Warblade");
+            engine.AssignSlot(state, "maneuvers", 1, "Disarming Strike", "expended", "Warblade");
+            engine.AssignSlot(state, "maneuvers", 2, "Iron Heart Surge", "unreadied", "Warblade");
+            engine.AssignSlot(state, "maneuvers", 3, "Wall of Blades", "withheld", "Warblade");
 
             // Available succeeds and transitions to Expended
-            var req0 = engine.ExecuteVerb("expend", "maneuvers", 0, source: "Warblade");
+            var req0 = engine.ExecuteVerb(state, "expend", "maneuvers", 0, source: "Warblade");
             Assert.AreNotEqual(TimelineRefreshRequirement.None, req0);
-            Assert.AreEqual("expended", engine.GetSlotState("maneuvers", 0, "Warblade"));
+            Assert.AreEqual("expended", engine.GetSlotState(state, "maneuvers", 0, "Warblade"));
 
             // Expended rejects
-            var req1 = engine.ExecuteVerb("expend", "maneuvers", 1, source: "Warblade");
+            var req1 = engine.ExecuteVerb(state, "expend", "maneuvers", 1, source: "Warblade");
             Assert.AreEqual(TimelineRefreshRequirement.None, req1);
-            Assert.AreEqual("expended", engine.GetSlotState("maneuvers", 1, "Warblade"));
+            Assert.AreEqual("expended", engine.GetSlotState(state, "maneuvers", 1, "Warblade"));
 
             // Unreadied rejects
-            var req2 = engine.ExecuteVerb("expend", "maneuvers", 2, source: "Warblade");
+            var req2 = engine.ExecuteVerb(state, "expend", "maneuvers", 2, source: "Warblade");
             Assert.AreEqual(TimelineRefreshRequirement.None, req2);
-            Assert.AreEqual("unreadied", engine.GetSlotState("maneuvers", 2, "Warblade"));
+            Assert.AreEqual("unreadied", engine.GetSlotState(state, "maneuvers", 2, "Warblade"));
 
             // Withheld rejects
-            var req3 = engine.ExecuteVerb("expend", "maneuvers", 3, source: "Warblade");
+            var req3 = engine.ExecuteVerb(state, "expend", "maneuvers", 3, source: "Warblade");
             Assert.AreEqual(TimelineRefreshRequirement.None, req3);
-            Assert.AreEqual("withheld", engine.GetSlotState("maneuvers", 3, "Warblade"));
+            Assert.AreEqual("withheld", engine.GetSlotState(state, "maneuvers", 3, "Warblade"));
         }
 
         // Source: Tome of Battle, p. 40
         [TestMethod]
         public void RecoverWarblade_RecoversAllExpendedManeuvers_PreservingUnreadied() {
-            var engine = CreateMartialEngine();
-            engine.AssignSlot("maneuvers", 0, "Steel Strike", "expended", "Warblade");
-            engine.AssignSlot("maneuvers", 1, "Disarming Strike", "expended", "Warblade");
-            engine.AssignSlot("maneuvers", 2, "Iron Heart Surge", "unreadied", "Warblade");
+            var (engine, state, env) = CreateMartialEngineWithEnv(new FakeRulesCatalog(), new EffectPool(new Character()));
+            engine.AssignSlot(state, "maneuvers", 0, "Steel Strike", "expended", "Warblade");
+            engine.AssignSlot(state, "maneuvers", 1, "Disarming Strike", "expended", "Warblade");
+            engine.AssignSlot(state, "maneuvers", 2, "Iron Heart Surge", "unreadied", "Warblade");
 
-            engine.AssignSlot("maneuvers", 0, "Crusader's Strike", "expended", "Crusader");
+            engine.AssignSlot(state, "maneuvers", 0, "Crusader's Strike", "expended", "Crusader");
 
-            engine.ExecuteVerb("recover", "maneuvers", source: "Warblade");
+            engine.ExecuteVerb(state, "recover", "maneuvers", source: "Warblade", env: env);
 
-            Assert.AreEqual("available", engine.GetSlotState("maneuvers", 0, "Warblade"));
-            Assert.AreEqual("available", engine.GetSlotState("maneuvers", 1, "Warblade"));
-            Assert.AreEqual("unreadied", engine.GetSlotState("maneuvers", 2, "Warblade"));
+            Assert.AreEqual("available", engine.GetSlotState(state, "maneuvers", 0, "Warblade"));
+            Assert.AreEqual("available", engine.GetSlotState(state, "maneuvers", 1, "Warblade"));
+            Assert.AreEqual("unreadied", engine.GetSlotState(state, "maneuvers", 2, "Warblade"));
 
             // Crusader expended slot is unaffected (source isolation)
-            Assert.AreEqual("expended", engine.GetSlotState("maneuvers", 0, "Crusader"));
+            Assert.AreEqual("expended", engine.GetSlotState(state, "maneuvers", 0, "Crusader"));
         }
 
         // Source: Tome of Battle, p. 40
         [TestMethod]
         public void RecoverSwordsage_RecoversSingleChosenManeuver() {
-            var engine = CreateMartialEngine();
-            engine.AssignSlot("maneuvers", 0, "Burning Blade", "expended", "Swordsage");
-            engine.AssignSlot("maneuvers", 1, "Blistering Flourish", "expended", "Swordsage");
-            engine.AssignSlot("maneuvers", 2, "Shadow Jaunt", "unreadied", "Swordsage");
+            var (engine, state, env) = CreateMartialEngineWithEnv(new FakeRulesCatalog(), new EffectPool(new Character()));
+            engine.AssignSlot(state, "maneuvers", 0, "Burning Blade", "expended", "Swordsage");
+            engine.AssignSlot(state, "maneuvers", 1, "Blistering Flourish", "expended", "Swordsage");
+            engine.AssignSlot(state, "maneuvers", 2, "Shadow Jaunt", "unreadied", "Swordsage");
 
-            engine.ExecuteVerb("recover", "maneuvers", 0, source: "Swordsage");
+            engine.ExecuteVerb(state, "recover", "maneuvers", 0, source: "Swordsage", env: env);
 
-            Assert.AreEqual("available", engine.GetSlotState("maneuvers", 0, "Swordsage"));
-            Assert.AreEqual("expended", engine.GetSlotState("maneuvers", 1, "Swordsage"));
-            Assert.AreEqual("unreadied", engine.GetSlotState("maneuvers", 2, "Swordsage"));
+            Assert.AreEqual("available", engine.GetSlotState(state, "maneuvers", 0, "Swordsage"));
+            Assert.AreEqual("expended", engine.GetSlotState(state, "maneuvers", 1, "Swordsage"));
+            Assert.AreEqual("unreadied", engine.GetSlotState(state, "maneuvers", 2, "Swordsage"));
 
             // Attempting to recover unreadied slot does not alter its state
-            engine.ExecuteVerb("recover", "maneuvers", 2, source: "Swordsage");
-            Assert.AreEqual("unreadied", engine.GetSlotState("maneuvers", 2, "Swordsage"));
+            engine.ExecuteVerb(state, "recover", "maneuvers", 2, source: "Swordsage", env: env);
+            Assert.AreEqual("unreadied", engine.GetSlotState(state, "maneuvers", 2, "Swordsage"));
         }
 
         // Source: Tome of Battle, pp. 38, 40
         [TestMethod]
         public void DealCrusader_DealsGrantedManeuversAvailable_AndRemainderWithheld() {
             var catalog = new FakeRulesCatalog();
-            var context = new FakeCharacterContext(catalog: catalog);
-            SetStat(context.Effects, "maneuvers known:crusader", 6);
-            SetStat(context.Effects, "maneuvers granted:crusader", 2);
-            var engine = CreateMartialEngineWithContext(catalog, context);
+            var effects = new EffectPool(new Character());
+            SetStat(effects, "maneuvers known:crusader", 6);
+            SetStat(effects, "maneuvers granted:crusader", 2);
+            var (engine, state, env) = CreateMartialEngineWithEnv(catalog, effects);
 
-            engine.AssignSlot("maneuvers", 0, "Crusader's Strike", "expended", "Crusader");
-            engine.AssignSlot("maneuvers", 1, "Vanguard Strike", "expended", "Crusader");
-            engine.AssignSlot("maneuvers", 2, "Stone Bones", "expended", "Crusader");
-            engine.AssignSlot("maneuvers", 3, "Charging Minotaur", "expended", "Crusader");
-            engine.AssignSlot("maneuvers", 4, "Leading the Attack", "expended", "Crusader");
-            engine.AssignSlot("maneuvers", 5, "Mountain Hammer", "unreadied", "Crusader");
+            engine.AssignSlot(state, "maneuvers", 0, "Crusader's Strike", "expended", "Crusader", env: env);
+            engine.AssignSlot(state, "maneuvers", 1, "Vanguard Strike", "expended", "Crusader", env: env);
+            engine.AssignSlot(state, "maneuvers", 2, "Stone Bones", "expended", "Crusader", env: env);
+            engine.AssignSlot(state, "maneuvers", 3, "Charging Minotaur", "expended", "Crusader", env: env);
+            engine.AssignSlot(state, "maneuvers", 4, "Leading the Attack", "expended", "Crusader", env: env);
+            engine.AssignSlot(state, "maneuvers", 5, "Mountain Hammer", "unreadied", "Crusader", env: env);
 
             engine.SetRandom(new Random(42));
-            engine.ExecuteVerb("deal", "maneuvers", source: "Crusader");
+            engine.ExecuteVerb(state, "deal", "maneuvers", source: "Crusader", env: env);
 
-            var crusaderSlots = engine.GetSlots("maneuvers", "Crusader");
+            var crusaderSlots = engine.GetSlots(state, "maneuvers", "Crusader", env: env);
             var readied = crusaderSlots.Where(s => s != null && !string.IsNullOrEmpty(s.Element) && !string.Equals(s.State, "unreadied", StringComparison.OrdinalIgnoreCase)).ToList();
             Assert.AreEqual(5, readied.Count);
 
@@ -480,147 +480,147 @@ namespace PlayMore35.Tests {
 
             Assert.AreEqual(2, availableCount);
             Assert.AreEqual(3, withheldCount);
-            Assert.AreEqual("unreadied", engine.GetSlotState("maneuvers", 5, "Crusader"));
+            Assert.AreEqual("unreadied", engine.GetSlotState(state, "maneuvers", 5, "Crusader", env));
         }
 
         // Source: Tome of Battle, p. 38
         [TestMethod]
         public void AdvanceCrusaderTurn_GrantsOneWithheldManeuver_EachTurn() {
             var catalog = new FakeRulesCatalog();
-            var context = new FakeCharacterContext(catalog: catalog);
-            SetStat(context.Effects, "maneuvers known:crusader", 5);
-            SetStat(context.Effects, "maneuvers granted:crusader", 2);
-            var engine = CreateMartialEngineWithContext(catalog, context);
+            var effects = new EffectPool(new Character());
+            SetStat(effects, "maneuvers known:crusader", 5);
+            SetStat(effects, "maneuvers granted:crusader", 2);
+            var (engine, state, env) = CreateMartialEngineWithEnv(catalog, effects);
 
-            engine.AssignSlot("maneuvers", 0, "Crusader's Strike", "expended", "Crusader");
-            engine.AssignSlot("maneuvers", 1, "Vanguard Strike", "expended", "Crusader");
-            engine.AssignSlot("maneuvers", 2, "Stone Bones", "expended", "Crusader");
-            engine.AssignSlot("maneuvers", 3, "Charging Minotaur", "expended", "Crusader");
-            engine.AssignSlot("maneuvers", 4, "Leading the Attack", "expended", "Crusader");
+            engine.AssignSlot(state, "maneuvers", 0, "Crusader's Strike", "expended", "Crusader", env: env);
+            engine.AssignSlot(state, "maneuvers", 1, "Vanguard Strike", "expended", "Crusader", env: env);
+            engine.AssignSlot(state, "maneuvers", 2, "Stone Bones", "expended", "Crusader", env: env);
+            engine.AssignSlot(state, "maneuvers", 3, "Charging Minotaur", "expended", "Crusader", env: env);
+            engine.AssignSlot(state, "maneuvers", 4, "Leading the Attack", "expended", "Crusader", env: env);
 
             // Deal hand: 2 Available, 3 Withheld
             engine.SetRandom(new Random(42));
-            engine.ExecuteVerb("deal", "maneuvers", source: "Crusader");
-            Assert.AreEqual(2, engine.GetSlots("maneuvers", "Crusader").Count(s => s != null && string.Equals(s.State, "available", StringComparison.OrdinalIgnoreCase)));
-            Assert.AreEqual(3, engine.GetSlots("maneuvers", "Crusader").Count(s => s != null && string.Equals(s.State, "withheld", StringComparison.OrdinalIgnoreCase)));
+            engine.ExecuteVerb(state, "deal", "maneuvers", source: "Crusader", env: env);
+            Assert.AreEqual(2, engine.GetSlots(state, "maneuvers", "Crusader", env: env).Count(s => s != null && string.Equals(s.State, "available", StringComparison.OrdinalIgnoreCase)));
+            Assert.AreEqual(3, engine.GetSlots(state, "maneuvers", "Crusader", env: env).Count(s => s != null && string.Equals(s.State, "withheld", StringComparison.OrdinalIgnoreCase)));
 
             // Turn 1 advance grants 1 withheld maneuver
             engine.SetRandom(new Random(1));
-            engine.ExecuteVerb("advance_turn", "maneuvers", source: "Crusader");
-            Assert.AreEqual(3, engine.GetSlots("maneuvers", "Crusader").Count(s => s != null && string.Equals(s.State, "available", StringComparison.OrdinalIgnoreCase)));
-            Assert.AreEqual(2, engine.GetSlots("maneuvers", "Crusader").Count(s => s != null && string.Equals(s.State, "withheld", StringComparison.OrdinalIgnoreCase)));
+            engine.ExecuteVerb(state, "advance_turn", "maneuvers", source: "Crusader", env: env);
+            Assert.AreEqual(3, engine.GetSlots(state, "maneuvers", "Crusader", env: env).Count(s => s != null && string.Equals(s.State, "available", StringComparison.OrdinalIgnoreCase)));
+            Assert.AreEqual(2, engine.GetSlots(state, "maneuvers", "Crusader", env: env).Count(s => s != null && string.Equals(s.State, "withheld", StringComparison.OrdinalIgnoreCase)));
 
             // Turn 2 advance grants another withheld maneuver
             engine.SetRandom(new Random(1));
-            engine.ExecuteVerb("advance_turn", "maneuvers", source: "Crusader");
-            Assert.AreEqual(4, engine.GetSlots("maneuvers", "Crusader").Count(s => s != null && string.Equals(s.State, "available", StringComparison.OrdinalIgnoreCase)));
-            Assert.AreEqual(1, engine.GetSlots("maneuvers", "Crusader").Count(s => s != null && string.Equals(s.State, "withheld", StringComparison.OrdinalIgnoreCase)));
+            engine.ExecuteVerb(state, "advance_turn", "maneuvers", source: "Crusader", env: env);
+            Assert.AreEqual(4, engine.GetSlots(state, "maneuvers", "Crusader", env: env).Count(s => s != null && string.Equals(s.State, "available", StringComparison.OrdinalIgnoreCase)));
+            Assert.AreEqual(1, engine.GetSlots(state, "maneuvers", "Crusader", env: env).Count(s => s != null && string.Equals(s.State, "withheld", StringComparison.OrdinalIgnoreCase)));
 
             // Turn 3 advance grants final withheld maneuver
             engine.SetRandom(new Random(1));
-            engine.ExecuteVerb("advance_turn", "maneuvers", source: "Crusader");
-            Assert.AreEqual(5, engine.GetSlots("maneuvers", "Crusader").Count(s => s != null && string.Equals(s.State, "available", StringComparison.OrdinalIgnoreCase)));
-            Assert.AreEqual(0, engine.GetSlots("maneuvers", "Crusader").Count(s => s != null && string.Equals(s.State, "withheld", StringComparison.OrdinalIgnoreCase)));
+            engine.ExecuteVerb(state, "advance_turn", "maneuvers", source: "Crusader", env: env);
+            Assert.AreEqual(5, engine.GetSlots(state, "maneuvers", "Crusader", env: env).Count(s => s != null && string.Equals(s.State, "available", StringComparison.OrdinalIgnoreCase)));
+            Assert.AreEqual(0, engine.GetSlots(state, "maneuvers", "Crusader", env: env).Count(s => s != null && string.Equals(s.State, "withheld", StringComparison.OrdinalIgnoreCase)));
         }
 
         // Source: Tome of Battle, p. 38
         [TestMethod]
         public void AdvanceCrusaderTurn_ReshufflesDeck_WhenWithheldPoolIsEmpty() {
             var catalog = new FakeRulesCatalog();
-            var context = new FakeCharacterContext(catalog: catalog);
-            SetStat(context.Effects, "maneuvers known:crusader", 5);
-            SetStat(context.Effects, "maneuvers granted:crusader", 2);
-            var engine = CreateMartialEngineWithContext(catalog, context);
+            var effects = new EffectPool(new Character());
+            SetStat(effects, "maneuvers known:crusader", 5);
+            SetStat(effects, "maneuvers granted:crusader", 2);
+            var (engine, state, env) = CreateMartialEngineWithEnv(catalog, effects);
 
-            engine.AssignSlot("maneuvers", 0, "Crusader's Strike", "expended", "Crusader");
-            engine.AssignSlot("maneuvers", 1, "Vanguard Strike", "expended", "Crusader");
-            engine.AssignSlot("maneuvers", 2, "Stone Bones", "expended", "Crusader");
-            engine.AssignSlot("maneuvers", 3, "Charging Minotaur", "available", "Crusader");
-            engine.AssignSlot("maneuvers", 4, "Leading the Attack", "available", "Crusader");
+            engine.AssignSlot(state, "maneuvers", 0, "Crusader's Strike", "expended", "Crusader", env: env);
+            engine.AssignSlot(state, "maneuvers", 1, "Vanguard Strike", "expended", "Crusader", env: env);
+            engine.AssignSlot(state, "maneuvers", 2, "Stone Bones", "expended", "Crusader", env: env);
+            engine.AssignSlot(state, "maneuvers", 3, "Charging Minotaur", "available", "Crusader", env: env);
+            engine.AssignSlot(state, "maneuvers", 4, "Leading the Attack", "available", "Crusader", env: env);
 
             // Pool currently has 0 withheld maneuvers
-            Assert.AreEqual(0, engine.GetSlots("maneuvers", "Crusader").Count(s => s != null && string.Equals(s.State, "withheld", StringComparison.OrdinalIgnoreCase)));
+            Assert.AreEqual(0, engine.GetSlots(state, "maneuvers", "Crusader", env: env).Count(s => s != null && string.Equals(s.State, "withheld", StringComparison.OrdinalIgnoreCase)));
 
             // Advancing from empty withheld pool triggers deck reshuffle: 2 Available, 3 Withheld
             engine.SetRandom(new Random(42));
-            engine.ExecuteVerb("advance_turn", "maneuvers", source: "Crusader");
+            engine.ExecuteVerb(state, "advance_turn", "maneuvers", source: "Crusader", env: env);
 
-            Assert.AreEqual(2, engine.GetSlots("maneuvers", "Crusader").Count(s => s != null && string.Equals(s.State, "available", StringComparison.OrdinalIgnoreCase)));
-            Assert.AreEqual(3, engine.GetSlots("maneuvers", "Crusader").Count(s => s != null && string.Equals(s.State, "withheld", StringComparison.OrdinalIgnoreCase)));
-            Assert.AreEqual(0, engine.GetSlots("maneuvers", "Crusader").Count(s => s != null && string.Equals(s.State, "expended", StringComparison.OrdinalIgnoreCase)));
+            Assert.AreEqual(2, engine.GetSlots(state, "maneuvers", "Crusader", env: env).Count(s => s != null && string.Equals(s.State, "available", StringComparison.OrdinalIgnoreCase)));
+            Assert.AreEqual(3, engine.GetSlots(state, "maneuvers", "Crusader", env: env).Count(s => s != null && string.Equals(s.State, "withheld", StringComparison.OrdinalIgnoreCase)));
+            Assert.AreEqual(0, engine.GetSlots(state, "maneuvers", "Crusader", env: env).Count(s => s != null && string.Equals(s.State, "expended", StringComparison.OrdinalIgnoreCase)));
         }
 
         // Source: Tome of Battle, pp. 38, 40
         [TestMethod]
         public void ResetEncounter_RestoresReadiedManeuversAcrossAllSources_AndRedealsCrusader() {
             var catalog = new FakeRulesCatalog();
-            var context = new FakeCharacterContext(catalog: catalog);
-            SetStat(context.Effects, "maneuvers known:warblade", 2);
-            SetStat(context.Effects, "maneuvers known:swordsage", 2);
-            SetStat(context.Effects, "maneuvers known:feats", 1);
-            SetStat(context.Effects, "maneuvers known:crusader", 6);
-            SetStat(context.Effects, "maneuvers granted:crusader", 2);
-            var engine = CreateMartialEngineWithContext(catalog, context);
+            var effects = new EffectPool(new Character());
+            SetStat(effects, "maneuvers known:warblade", 2);
+            SetStat(effects, "maneuvers known:swordsage", 2);
+            SetStat(effects, "maneuvers known:feats", 1);
+            SetStat(effects, "maneuvers known:crusader", 6);
+            SetStat(effects, "maneuvers granted:crusader", 2);
+            var (engine, state, env) = CreateMartialEngineWithEnv(catalog, effects);
 
-            engine.AssignSlot("maneuvers", 0, "Steel Strike", "expended", "Warblade");
-            engine.AssignSlot("maneuvers", 1, "Iron Heart Surge", "unreadied", "Warblade");
+            engine.AssignSlot(state, "maneuvers", 0, "Steel Strike", "expended", "Warblade", env: env);
+            engine.AssignSlot(state, "maneuvers", 1, "Iron Heart Surge", "unreadied", "Warblade", env: env);
 
-            engine.AssignSlot("maneuvers", 0, "Burning Blade", "expended", "Swordsage");
-            engine.AssignSlot("maneuvers", 1, "Shadow Jaunt", "available", "Swordsage");
+            engine.AssignSlot(state, "maneuvers", 0, "Burning Blade", "expended", "Swordsage", env: env);
+            engine.AssignSlot(state, "maneuvers", 1, "Shadow Jaunt", "available", "Swordsage", env: env);
 
-            engine.AssignSlot("maneuvers", 0, "Moment of Perfect Mind", "expended", "Feats");
+            engine.AssignSlot(state, "maneuvers", 0, "Moment of Perfect Mind", "expended", "Feats", env: env);
 
-            engine.AssignSlot("maneuvers", 0, "Crusader's Strike", "expended", "Crusader");
-            engine.AssignSlot("maneuvers", 1, "Vanguard Strike", "expended", "Crusader");
-            engine.AssignSlot("maneuvers", 2, "Stone Bones", "expended", "Crusader");
-            engine.AssignSlot("maneuvers", 3, "Charging Minotaur", "expended", "Crusader");
-            engine.AssignSlot("maneuvers", 4, "Leading the Attack", "expended", "Crusader");
-            engine.AssignSlot("maneuvers", 5, "Mountain Hammer", "unreadied", "Crusader");
+            engine.AssignSlot(state, "maneuvers", 0, "Crusader's Strike", "expended", "Crusader", env: env);
+            engine.AssignSlot(state, "maneuvers", 1, "Vanguard Strike", "expended", "Crusader", env: env);
+            engine.AssignSlot(state, "maneuvers", 2, "Stone Bones", "expended", "Crusader", env: env);
+            engine.AssignSlot(state, "maneuvers", 3, "Charging Minotaur", "expended", "Crusader", env: env);
+            engine.AssignSlot(state, "maneuvers", 4, "Leading the Attack", "expended", "Crusader", env: env);
+            engine.AssignSlot(state, "maneuvers", 5, "Mountain Hammer", "unreadied", "Crusader", env: env);
 
             engine.SetRandom(new Random(42));
-            engine.ExecuteVerb("reset_encounter");
+            engine.ExecuteVerb(state, "reset_encounter", (SubsystemTarget?)null, env);
 
             // Warblade: Expended -> Available, Unreadied -> Unreadied
-            Assert.AreEqual("available", engine.GetSlotState("maneuvers", 0, "Warblade"));
-            Assert.AreEqual("unreadied", engine.GetSlotState("maneuvers", 1, "Warblade"));
+            Assert.AreEqual("available", engine.GetSlotState(state, "maneuvers", 0, "Warblade", env));
+            Assert.AreEqual("unreadied", engine.GetSlotState(state, "maneuvers", 1, "Warblade", env));
 
             // Swordsage: Expended -> Available, Available -> Available
-            Assert.AreEqual("available", engine.GetSlotState("maneuvers", 0, "Swordsage"));
-            Assert.AreEqual("available", engine.GetSlotState("maneuvers", 1, "Swordsage"));
+            Assert.AreEqual("available", engine.GetSlotState(state, "maneuvers", 0, "Swordsage", env));
+            Assert.AreEqual("available", engine.GetSlotState(state, "maneuvers", 1, "Swordsage", env));
 
             // Feats: Expended -> Available
-            Assert.AreEqual("available", engine.GetSlotState("maneuvers", 0, "Feats"));
+            Assert.AreEqual("available", engine.GetSlotState(state, "maneuvers", 0, "Feats", env));
 
             // Crusader: re-deals 5 readied into 2 Available, 3 Withheld; slot 5 remains Unreadied
-            var crSlots = engine.GetSlots("maneuvers", "Crusader");
+            var crSlots = engine.GetSlots(state, "maneuvers", "Crusader", env: env);
             Assert.AreEqual(2, crSlots.Count(s => s != null && string.Equals(s.State, "available", StringComparison.OrdinalIgnoreCase)));
             Assert.AreEqual(3, crSlots.Count(s => s != null && string.Equals(s.State, "withheld", StringComparison.OrdinalIgnoreCase)));
             Assert.AreEqual(0, crSlots.Count(s => s != null && string.Equals(s.State, "expended", StringComparison.OrdinalIgnoreCase)));
-            Assert.AreEqual("unreadied", engine.GetSlotState("maneuvers", 5, "Crusader"));
+            Assert.AreEqual("unreadied", engine.GetSlotState(state, "maneuvers", 5, "Crusader", env));
         }
 
         // Source: Tome of Battle, p. 38
         [TestMethod]
         public void ReadyManeuver_AndUnreadyManeuver_TransitionsSlotLifecycle() {
-            var engine = CreateMartialEngine();
-            engine.AssignSlot("maneuvers", 0, "Steel Strike", "unreadied", "Warblade");
-            engine.AssignSlot("maneuvers", 0, "Crusader's Strike", "unreadied", "Crusader");
+            var (engine, state, env) = CreateMartialEngineWithEnv(new FakeRulesCatalog(), new EffectPool(new Character()));
+            engine.AssignSlot(state, "maneuvers", 0, "Steel Strike", "unreadied", "Warblade");
+            engine.AssignSlot(state, "maneuvers", 0, "Crusader's Strike", "unreadied", "Crusader");
 
             // Ready warblade maneuver -> becomes Available
-            engine.ExecuteVerb("ready", "maneuvers", 0, source: "Warblade");
-            Assert.AreEqual("available", engine.GetSlotState("maneuvers", 0, "Warblade"));
+            engine.ExecuteVerb(state, "ready", "maneuvers", 0, source: "Warblade", env: env);
+            Assert.AreEqual("available", engine.GetSlotState(state, "maneuvers", 0, "Warblade"));
 
             // Unready warblade maneuver -> returns to Unreadied
-            engine.ExecuteVerb("unready", "maneuvers", 0, source: "Warblade");
-            Assert.AreEqual("unreadied", engine.GetSlotState("maneuvers", 0, "Warblade"));
+            engine.ExecuteVerb(state, "unready", "maneuvers", 0, source: "Warblade", env: env);
+            Assert.AreEqual("unreadied", engine.GetSlotState(state, "maneuvers", 0, "Warblade"));
 
             // Ready crusader maneuver -> becomes Withheld
-            engine.ExecuteVerb("ready", "maneuvers", 0, source: "Crusader");
-            Assert.AreEqual("withheld", engine.GetSlotState("maneuvers", 0, "Crusader"));
+            engine.ExecuteVerb(state, "ready", "maneuvers", 0, source: "Crusader", env: env);
+            Assert.AreEqual("withheld", engine.GetSlotState(state, "maneuvers", 0, "Crusader"));
 
             // Unready crusader maneuver -> returns to Unreadied
-            engine.ExecuteVerb("unready", "maneuvers", 0, source: "Crusader");
-            Assert.AreEqual("unreadied", engine.GetSlotState("maneuvers", 0, "Crusader"));
+            engine.ExecuteVerb(state, "unready", "maneuvers", 0, source: "Crusader", env: env);
+            Assert.AreEqual("unreadied", engine.GetSlotState(state, "maneuvers", 0, "Crusader"));
         }
 
         // Source: Tome of Battle, pp. 5, 38, 43
@@ -631,35 +631,35 @@ namespace PlayMore35.Tests {
             var stance3 = CreateManeuver("Hunter's Sense", "Tiger Claw", 1, "Stance");
             var content = new FakeRulesCatalog(stance1, stance2, stance3);
 
-            var context = new FakeCharacterContext(catalog: content);
-            SetStat(context.Effects, "stances known:warblade", 2);
-            SetStat(context.Effects, "stances known:swordsage", 1);
-            var engine = CreateMartialEngineWithContext(content, context);
+            var effects = new EffectPool(new Character());
+            SetStat(effects, "stances known:warblade", 2);
+            SetStat(effects, "stances known:swordsage", 1);
+            var (engine, state, env) = CreateMartialEngineWithEnv(content, effects);
 
-            engine.AssignSlot("stances", 0, "Punishing Stance", "inactive", "Warblade");
-            engine.AssignSlot("stances", 1, "Blood in the Water", "inactive", "Warblade");
-            engine.AssignSlot("stances", 0, "Hunter's Sense", "inactive", "Swordsage");
+            engine.AssignSlot(state, "stances", 0, "Punishing Stance", "inactive", "Warblade", env: env);
+            engine.AssignSlot(state, "stances", 1, "Blood in the Water", "inactive", "Warblade", env: env);
+            engine.AssignSlot(state, "stances", 0, "Hunter's Sense", "inactive", "Swordsage", env: env);
 
             // Adopt warblade stance 0
-            engine.ExecuteVerb("adopt_stance", "stances", 0, source: "Warblade");
-            Assert.AreEqual("active", engine.GetSlotState("stances", 0, "Warblade"));
-            Assert.AreEqual("inactive", engine.GetSlotState("stances", 1, "Warblade"));
-            Assert.AreEqual("inactive", engine.GetSlotState("stances", 0, "Swordsage"));
+            engine.ExecuteVerb(state, "adopt_stance", "stances", 0, source: "Warblade", env: env);
+            Assert.AreEqual("active", engine.GetSlotState(state, "stances", 0, "Warblade", env));
+            Assert.AreEqual("inactive", engine.GetSlotState(state, "stances", 1, "Warblade", env));
+            Assert.AreEqual("inactive", engine.GetSlotState(state, "stances", 0, "Swordsage", env));
 
             // Switch to swordsage stance 0 -> warblade stance 0 is cleared
-            engine.ExecuteVerb("adopt_stance", "stances", 0, source: "Swordsage");
-            Assert.AreEqual("inactive", engine.GetSlotState("stances", 0, "Warblade"));
-            Assert.AreEqual("active", engine.GetSlotState("stances", 0, "Swordsage"));
+            engine.ExecuteVerb(state, "adopt_stance", "stances", 0, source: "Swordsage", env: env);
+            Assert.AreEqual("inactive", engine.GetSlotState(state, "stances", 0, "Warblade", env));
+            Assert.AreEqual("active", engine.GetSlotState(state, "stances", 0, "Swordsage", env));
 
             // Exit single stance
-            engine.ExecuteVerb("exit_stance", "stances", 0, source: "Swordsage");
-            Assert.AreEqual("inactive", engine.GetSlotState("stances", 0, "Swordsage"));
+            engine.ExecuteVerb(state, "exit_stance", "stances", 0, source: "Swordsage", env: env);
+            Assert.AreEqual("inactive", engine.GetSlotState(state, "stances", 0, "Swordsage", env));
 
             // Adopt again, then ExitAllStances
-            engine.ExecuteVerb("adopt_stance", "stances", 1, source: "Warblade");
-            Assert.AreEqual("active", engine.GetSlotState("stances", 1, "Warblade"));
-            engine.ExecuteVerb("exit_all_stances");
-            Assert.AreEqual("inactive", engine.GetSlotState("stances", 1, "Warblade"));
+            engine.ExecuteVerb(state, "adopt_stance", "stances", 1, source: "Warblade", env: env);
+            Assert.AreEqual("active", engine.GetSlotState(state, "stances", 1, "Warblade", env));
+            engine.ExecuteVerb(state, "exit_all_stances", (SubsystemTarget?)null, env);
+            Assert.AreEqual("inactive", engine.GetSlotState(state, "stances", 1, "Warblade", env));
         }
 
         // Source: Tome of Battle, pp. 5, 23, 38, 43
@@ -669,21 +669,21 @@ namespace PlayMore35.Tests {
             var stance2 = CreateManeuver("Blood in the Water", "Tiger Claw", 1, "Stance");
             var content = new FakeRulesCatalog(stance1, stance2);
 
-            var context = new FakeCharacterContext(catalog: content);
-            SetStat(context.Effects, "stances known:warblade", 2);
-            SetStat(context.Effects, "active stances", 2);
-            var engine = CreateMartialEngineWithContext(content, context);
+            var effects = new EffectPool(new Character());
+            SetStat(effects, "stances known:warblade", 2);
+            SetStat(effects, "active stances", 2);
+            var (engine, state, env) = CreateMartialEngineWithEnv(content, effects);
 
-            engine.AssignSlot("stances", 0, "Punishing Stance", "inactive", "Warblade");
-            engine.AssignSlot("stances", 1, "Blood in the Water", "inactive", "Warblade");
+            engine.AssignSlot(state, "stances", 0, "Punishing Stance", "inactive", "Warblade", env: env);
+            engine.AssignSlot(state, "stances", 1, "Blood in the Water", "inactive", "Warblade", env: env);
 
-            engine.ExecuteVerb("adopt_stance", "stances", 0, source: "Warblade");
-            Assert.AreEqual("active", engine.GetSlotState("stances", 0, "Warblade"));
+            engine.ExecuteVerb(state, "adopt_stance", "stances", 0, source: "Warblade", env: env);
+            Assert.AreEqual("active", engine.GetSlotState(state, "stances", 0, "Warblade", env));
 
             // Adopting second stance with active stances = 2 does not clear first stance
-            engine.ExecuteVerb("adopt_stance", "stances", 1, source: "Warblade");
-            Assert.AreEqual("active", engine.GetSlotState("stances", 0, "Warblade"));
-            Assert.AreEqual("active", engine.GetSlotState("stances", 1, "Warblade"));
+            engine.ExecuteVerb(state, "adopt_stance", "stances", 1, source: "Warblade", env: env);
+            Assert.AreEqual("active", engine.GetSlotState(state, "stances", 0, "Warblade", env));
+            Assert.AreEqual("active", engine.GetSlotState(state, "stances", 1, "Warblade", env));
         }
 
         // Source: Tome of Battle, pp. 5, 23, 38, 40, 43
@@ -694,36 +694,36 @@ namespace PlayMore35.Tests {
             var stance3 = CreateManeuver("Hunter's Sense", "Tiger Claw", 1, "Stance");
             var content = new FakeRulesCatalog(stance1, stance2, stance3);
 
-            var context = new FakeCharacterContext(catalog: content);
-            SetStat(context.Effects, "stances known:warblade", 3);
-            SetStat(context.Effects, "active stances", 2);
-            var engine = CreateMartialEngineWithContext(content, context);
+            var effects = new EffectPool(new Character());
+            SetStat(effects, "stances known:warblade", 3);
+            SetStat(effects, "active stances", 2);
+            var (engine, state, env) = CreateMartialEngineWithEnv(content, effects);
 
-            engine.AssignSlot("stances", 0, "Punishing Stance", "inactive", "Warblade");
-            engine.AssignSlot("stances", 1, "Blood in the Water", "inactive", "Warblade");
-            engine.AssignSlot("stances", 2, "Hunter's Sense", "inactive", "Warblade");
+            engine.AssignSlot(state, "stances", 0, "Punishing Stance", "inactive", "Warblade", env: env);
+            engine.AssignSlot(state, "stances", 1, "Blood in the Water", "inactive", "Warblade", env: env);
+            engine.AssignSlot(state, "stances", 2, "Hunter's Sense", "inactive", "Warblade", env: env);
 
             // Adopt stance 0
-            engine.ExecuteVerb("adopt_stance", "stances", 0, source: "Warblade");
-            Assert.AreEqual("active", engine.GetSlotState("stances", 0, "Warblade"));
+            engine.ExecuteVerb(state, "adopt_stance", "stances", 0, source: "Warblade", env: env);
+            Assert.AreEqual("active", engine.GetSlotState(state, "stances", 0, "Warblade", env));
 
             // Adopt stance 1 -> both active
-            engine.ExecuteVerb("adopt_stance", "stances", 1, source: "Warblade");
-            Assert.AreEqual("active", engine.GetSlotState("stances", 0, "Warblade"));
-            Assert.AreEqual("active", engine.GetSlotState("stances", 1, "Warblade"));
-            Assert.AreEqual("inactive", engine.GetSlotState("stances", 2, "Warblade"));
+            engine.ExecuteVerb(state, "adopt_stance", "stances", 1, source: "Warblade", env: env);
+            Assert.AreEqual("active", engine.GetSlotState(state, "stances", 0, "Warblade", env));
+            Assert.AreEqual("active", engine.GetSlotState(state, "stances", 1, "Warblade", env));
+            Assert.AreEqual("inactive", engine.GetSlotState(state, "stances", 2, "Warblade", env));
 
             // Adopt stance 2 -> oldest (stance 0) is deactivated, stances 1 and 2 remain active
-            engine.ExecuteVerb("adopt_stance", "stances", 2, source: "Warblade");
-            Assert.AreEqual("inactive", engine.GetSlotState("stances", 0, "Warblade"));
-            Assert.AreEqual("active", engine.GetSlotState("stances", 1, "Warblade"));
-            Assert.AreEqual("active", engine.GetSlotState("stances", 2, "Warblade"));
+            engine.ExecuteVerb(state, "adopt_stance", "stances", 2, source: "Warblade", env: env);
+            Assert.AreEqual("inactive", engine.GetSlotState(state, "stances", 0, "Warblade", env));
+            Assert.AreEqual("active", engine.GetSlotState(state, "stances", 1, "Warblade", env));
+            Assert.AreEqual("active", engine.GetSlotState(state, "stances", 2, "Warblade", env));
 
             // Adopt stance 0 again -> oldest (stance 1) is deactivated, stances 2 and 0 remain active
-            engine.ExecuteVerb("adopt_stance", "stances", 0, source: "Warblade");
-            Assert.AreEqual("active", engine.GetSlotState("stances", 0, "Warblade"));
-            Assert.AreEqual("inactive", engine.GetSlotState("stances", 1, "Warblade"));
-            Assert.AreEqual("active", engine.GetSlotState("stances", 2, "Warblade"));
+            engine.ExecuteVerb(state, "adopt_stance", "stances", 0, source: "Warblade", env: env);
+            Assert.AreEqual("active", engine.GetSlotState(state, "stances", 0, "Warblade", env));
+            Assert.AreEqual("inactive", engine.GetSlotState(state, "stances", 1, "Warblade", env));
+            Assert.AreEqual("active", engine.GetSlotState(state, "stances", 2, "Warblade", env));
         }
 
         // Source: Tome of Battle, p. 23
@@ -734,26 +734,26 @@ namespace PlayMore35.Tests {
             var stance3 = CreateManeuver("Hunter's Sense", "Tiger Claw", 1, "Stance");
             var content = new FakeRulesCatalog(stance1, stance2, stance3);
 
-            var context = new FakeCharacterContext(catalog: content);
-            SetStat(context.Effects, "stances known:warblade", 3);
-            SetStat(context.Effects, "active stances", 2);
-            var engine = CreateMartialEngineWithContext(content, context);
+            var effects = new EffectPool(new Character());
+            SetStat(effects, "stances known:warblade", 3);
+            SetStat(effects, "active stances", 2);
+            var (engine, state, env) = CreateMartialEngineWithEnv(content, effects);
 
-            engine.AssignSlot("stances", 0, "Punishing Stance", "inactive", "Warblade");
-            engine.AssignSlot("stances", 1, "Blood in the Water", "inactive", "Warblade");
-            engine.AssignSlot("stances", 2, "Hunter's Sense", "inactive", "Warblade");
+            engine.AssignSlot(state, "stances", 0, "Punishing Stance", "inactive", "Warblade", env: env);
+            engine.AssignSlot(state, "stances", 1, "Blood in the Water", "inactive", "Warblade", env: env);
+            engine.AssignSlot(state, "stances", 2, "Hunter's Sense", "inactive", "Warblade", env: env);
 
             // Adopt stances 0 and 1
-            engine.ExecuteVerb("adopt_stance", "stances", 0, source: "Warblade");
-            engine.ExecuteVerb("adopt_stance", "stances", 1, source: "Warblade");
-            Assert.AreEqual("active", engine.GetSlotState("stances", 0, "Warblade"));
-            Assert.AreEqual("active", engine.GetSlotState("stances", 1, "Warblade"));
+            engine.ExecuteVerb(state, "adopt_stance", "stances", 0, source: "Warblade", env: env);
+            engine.ExecuteVerb(state, "adopt_stance", "stances", 1, source: "Warblade", env: env);
+            Assert.AreEqual("active", engine.GetSlotState(state, "stances", 0, "Warblade", env));
+            Assert.AreEqual("active", engine.GetSlotState(state, "stances", 1, "Warblade", env));
 
             // Adopt stance 2, explicitly choosing to replace stance 1 (rather than oldest stance 0)
-            engine.ExecuteVerb("adopt_stance", "stances", 2, null, "Warblade", new List<int> { 1 });
-            Assert.AreEqual("active", engine.GetSlotState("stances", 0, "Warblade"), "Stance 0 should remain active");
-            Assert.AreEqual("inactive", engine.GetSlotState("stances", 1, "Warblade"), "Stance 1 was explicitly replaced");
-            Assert.AreEqual("active", engine.GetSlotState("stances", 2, "Warblade"), "Stance 2 should now be active");
+            engine.ExecuteVerb(state, "adopt_stance", "stances", 2, null, "Warblade", new List<int> { 1 }, env: env);
+            Assert.AreEqual("active", engine.GetSlotState(state, "stances", 0, "Warblade", env), "Stance 0 should remain active");
+            Assert.AreEqual("inactive", engine.GetSlotState(state, "stances", 1, "Warblade", env), "Stance 1 was explicitly replaced");
+            Assert.AreEqual("active", engine.GetSlotState(state, "stances", 2, "Warblade", env), "Stance 2 should now be active");
         }
 
         // Source: Tome of Battle, p. 23
@@ -764,24 +764,24 @@ namespace PlayMore35.Tests {
             var stance3 = CreateManeuver("Hunter's Sense", "Tiger Claw", 1, "Stance");
             var content = new FakeRulesCatalog(stance1, stance2, stance3);
 
-            var context = new FakeCharacterContext(catalog: content);
-            SetStat(context.Effects, "stances known:warblade", 3);
-            SetStat(context.Effects, "active stances", 2);
-            var engine = CreateMartialEngineWithContext(content, context);
+            var effects = new EffectPool(new Character());
+            SetStat(effects, "stances known:warblade", 3);
+            SetStat(effects, "active stances", 2);
+            var (engine, state, env) = CreateMartialEngineWithEnv(content, effects);
 
-            engine.AssignSlot("stances", 0, "Punishing Stance", "inactive", "Warblade");
-            engine.AssignSlot("stances", 1, "Blood in the Water", "inactive", "Warblade");
-            engine.AssignSlot("stances", 2, "Hunter's Sense", "inactive", "Warblade");
+            engine.AssignSlot(state, "stances", 0, "Punishing Stance", "inactive", "Warblade", env: env);
+            engine.AssignSlot(state, "stances", 1, "Blood in the Water", "inactive", "Warblade", env: env);
+            engine.AssignSlot(state, "stances", 2, "Hunter's Sense", "inactive", "Warblade", env: env);
 
             // Start in stance 2
-            engine.ExecuteVerb("adopt_stance", "stances", 2, source: "Warblade");
-            Assert.AreEqual("active", engine.GetSlotState("stances", 2, "Warblade"));
+            engine.ExecuteVerb(state, "adopt_stance", "stances", 2, source: "Warblade", env: env);
+            Assert.AreEqual("active", engine.GetSlotState(state, "stances", 2, "Warblade", env));
 
             // Change both stances simultaneously in a single swift action
-            engine.ExecuteVerb("adopt_stance", "stances", null, null, "Warblade", new List<int> { 0, 1 });
-            Assert.AreEqual("active", engine.GetSlotState("stances", 0, "Warblade"));
-            Assert.AreEqual("active", engine.GetSlotState("stances", 1, "Warblade"));
-            Assert.AreEqual("inactive", engine.GetSlotState("stances", 2, "Warblade"));
+            engine.ExecuteVerb(state, "adopt_stance", "stances", null, null, "Warblade", new List<int> { 0, 1 }, env: env);
+            Assert.AreEqual("active", engine.GetSlotState(state, "stances", 0, "Warblade", env));
+            Assert.AreEqual("active", engine.GetSlotState(state, "stances", 1, "Warblade", env));
+            Assert.AreEqual("inactive", engine.GetSlotState(state, "stances", 2, "Warblade", env));
         }
 
         // Source: ADR-0001
@@ -790,16 +790,16 @@ namespace PlayMore35.Tests {
             var stance1 = CreateManeuver("Punishing Stance", "Iron Heart", 1, "Stance");
             var content = new FakeRulesCatalog(stance1);
 
-            var context = new FakeCharacterContext(catalog: content);
-            SetStat(context.Effects, "stances known:warblade", 2);
-            SetStat(context.Effects, "active stances", 1);
-            var engine = CreateMartialEngineWithContext(content, context);
+            var effects = new EffectPool(new Character());
+            SetStat(effects, "stances known:warblade", 2);
+            SetStat(effects, "active stances", 1);
+            var (engine, state, env) = CreateMartialEngineWithEnv(content, effects);
 
-            engine.AssignSlot("stances", 0, "Punishing Stance", "active", "Warblade");
-            engine.AssignSlot("stances", 1, "Blood in the Water", "active", "Warblade");
+            engine.AssignSlot(state, "stances", 0, "Punishing Stance", "active", "Warblade", env: env);
+            engine.AssignSlot(state, "stances", 1, "Blood in the Water", "active", "Warblade", env: env);
 
             // Two active stances with active stances capacity of 1
-            var warnings = engine.Validate();
+            var warnings = engine.Validate(state, env);
             Assert.IsTrue(warnings.Any(w => w.Contains("Warblade has 2 active stances, exceeding maximum of 1.")));
         }
 
@@ -817,24 +817,25 @@ namespace PlayMore35.Tests {
             stance.AddEffect("benefits", stanceEffect);
             var content = new FakeRulesCatalog(stance);
 
-            var context = new FakeCharacterContext(catalog: content);
-            SetStat(context.Effects, "stances known:warblade", 1);
-            SetStat(context.Effects, "AC", 15);
-            var engine = CreateMartialEngineWithContext(content, context);
+            var character = new Character();
+            var effects = new EffectPool(character);
+            SetStat(effects, "stances known:warblade", 1);
+            SetStat(effects, "AC", 15);
+            var (engine, state, env) = CreateMartialEngineWithEnv(content, effects, character);
 
-            engine.AssignSlot("stances", 0, "Punishing Stance", "inactive", "Warblade");
+            engine.AssignSlot(state, "stances", 0, "Punishing Stance", "inactive", "Warblade", env: env);
 
             // While inactive, ContributeEffects does not add stance modifier
-            var pool = new EffectPool(context.Character);
+            var pool = new EffectPool(character);
             SetStat(pool, "AC", 15);
-            engine.ContributeEffects(pool);
+            engine.ContributeEffects(state, pool, env);
             Assert.AreEqual(15, pool.GetStatValue("AC", null));
 
             // When adopted / active, ContributeEffects applies the -2 penalty
-            engine.ExecuteVerb("adopt_stance", "stances", 0, source: "Warblade");
-            var activePool = new EffectPool(context.Character);
+            engine.ExecuteVerb(state, "adopt_stance", "stances", 0, source: "Warblade", env: env);
+            var activePool = new EffectPool(character);
             SetStat(activePool, "AC", 15);
-            engine.ContributeEffects(activePool);
+            engine.ContributeEffects(state, activePool, env);
             Assert.AreEqual(13, activePool.GetStatValue("AC", null));
         }
 
@@ -842,7 +843,7 @@ namespace PlayMore35.Tests {
         [TestMethod]
         public void ExpendVerb_SchedulesSheetActionForBoostAndCounter_AndExpiresOnTimelineAdvance() {
             var boostEffect = new Effect("Wind Stride Effect")
-                .AddModifier("Speed", new Modifier(10, ModifierTypes.ENHANCEMENT));
+                .AddModifier("Land speed", new Modifier(10, ModifierTypes.ENHANCEMENT));
             var boost = new SubsystemElement {
                 Name = "Wind Stride",
                 Type = "Boost"
@@ -864,62 +865,56 @@ namespace PlayMore35.Tests {
                 )
             };
             var strike = CreateManeuver("Steel Strike", "Iron Heart", 1, "Strike");
-            var content = new FakeRulesCatalog(boost, counter, strike);
+            var content = new FakeRulesCatalog(maneuvers: new[] { boost, counter, strike }, inner: new GameRulesCatalog());
+            content.BuildMartialManeuversSubsystem(new[] { boost, counter, strike });
 
             var character = new Character();
-            var timeline = new Timeline();
-            character.Timeline = timeline;
-            var context = new FakeCharacterContext(character, catalog: content);
-            SetStat(context.Effects, "maneuvers known:warblade", 3);
-            var engine = CreateMartialEngineWithContext(content, context);
+            character.classLevels[0] = "Warblade";
+            var session = new CharacterSession(character, content);
 
-            engine.AssignSlot("maneuvers", 0, "Wind Stride", "available", "Warblade");
-            engine.AssignSlot("maneuvers", 1, "Fire Riposte", "available", "Warblade");
-            engine.AssignSlot("maneuvers", 2, "Steel Strike", "available", "Warblade");
+            session.ExecuteSubsystemStep("martial_maneuvers", SubsystemStep.Assign("maneuvers", "available"), new SubsystemTarget(slotIndex: 0, element: "Wind Stride", source: "Warblade"));
+            session.ExecuteSubsystemStep("martial_maneuvers", SubsystemStep.Assign("maneuvers", "available"), new SubsystemTarget(slotIndex: 1, element: "Fire Riposte", source: "Warblade"));
+            session.ExecuteSubsystemStep("martial_maneuvers", SubsystemStep.Assign("maneuvers", "available"), new SubsystemTarget(slotIndex: 2, element: "Steel Strike", source: "Warblade"));
+
+            int baseSpeed = session.GetStatistic("Land speed").Value;
 
             // 1. Strike transitions to Expended without scheduling timeline action
-            var strikeReq = engine.ExecuteVerb("expend", "maneuvers", 2, source: "Warblade");
+            var strikeReq = session.ExecuteSubsystemVerb("martial_maneuvers", "expend", new SubsystemTarget(slotGroup: "maneuvers", slotIndex: 2, source: "Warblade"));
             Assert.AreNotEqual(TimelineRefreshRequirement.None, strikeReq);
-            Assert.AreEqual("expended", engine.GetSlotState("maneuvers", 2, "Warblade"));
-            Assert.AreEqual(0, timeline.ScheduledActionCount);
+            Assert.AreEqual("expended", session.GetSubsystemSlot("martial_maneuvers", "maneuvers", 2, "Warblade")?.State);
+            Assert.AreEqual(0, session.Timeline.ScheduledActionCount);
 
             // 2. Boost transitions to Expended and schedules SheetAction on Timeline
-            var boostReq = engine.ExecuteVerb("expend", "maneuvers", 0, source: "Warblade");
+            var boostReq = session.ExecuteSubsystemVerb("martial_maneuvers", "expend", new SubsystemTarget(slotGroup: "maneuvers", slotIndex: 0, source: "Warblade"));
             Assert.AreNotEqual(TimelineRefreshRequirement.None, boostReq);
-            Assert.AreEqual("expended", engine.GetSlotState("maneuvers", 0, "Warblade"));
-            Assert.AreEqual(1, timeline.ScheduledActionCount);
-            Assert.AreEqual(1, timeline.GetScheduledActions(1).Count);
-            var scheduledAction = timeline.GetScheduledActions(1)[0];
+            Assert.AreEqual("expended", session.GetSubsystemSlot("martial_maneuvers", "maneuvers", 0, "Warblade")?.State);
+            Assert.AreEqual(1, session.Timeline.ScheduledActionCount);
+            Assert.AreEqual(1, session.Timeline.GetScheduledActions(1).Count);
+            var scheduledAction = session.Timeline.GetScheduledActions(1)[0];
             Assert.IsNotNull(scheduledAction);
             Assert.AreEqual("Wind Stride", scheduledAction.Name);
 
-            // 3. ContributeEffects projects temporary boost effect into EffectPool
-            var pool = new EffectPool(character);
-            SetStat(pool, "Speed", 30);
-            engine.ContributeEffects(pool);
-            Assert.AreEqual(40, pool.GetStatValue("Speed", null));
+            // 3. DynamicState projects temporary boost effect into session statistics
+            Assert.AreEqual(baseSpeed + 10, session.GetStatistic("Land speed").Value);
 
             // 4. Counter transitions to Expended and schedules SheetAction
-            var counterReq = engine.ExecuteVerb("expend", "maneuvers", 1, source: "Warblade");
+            var counterReq = session.ExecuteSubsystemVerb("martial_maneuvers", "expend", new SubsystemTarget(slotGroup: "maneuvers", slotIndex: 1, source: "Warblade"));
             Assert.AreNotEqual(TimelineRefreshRequirement.None, counterReq);
-            Assert.AreEqual("expended", engine.GetSlotState("maneuvers", 1, "Warblade"));
-            Assert.AreEqual(2, timeline.GetScheduledActions(1).Count);
+            Assert.AreEqual("expended", session.GetSubsystemSlot("martial_maneuvers", "maneuvers", 1, "Warblade")?.State);
+            Assert.AreEqual(2, session.Timeline.GetScheduledActions(1).Count);
 
             // 5. Timeline advances 1 round: actions expire, returning refresh requirement, removed from ScheduledActions
-            var advanceResult = timeline.Advance(1, context);
+            var advanceResult = session.AdvanceTimeline(1);
             Assert.IsTrue(advanceResult.RefreshRequirement >= TimelineRefreshRequirement.RecomputeDerived);
-            Assert.AreEqual(0, timeline.ScheduledActionCount);
+            Assert.AreEqual(0, session.Timeline.ScheduledActionCount);
             Assert.AreEqual(2, advanceResult.ExpiredActions.Count);
 
-            // 6. ContributeEffects after expiration no longer applies boost effect
-            var postExpirationPool = new EffectPool(character);
-            SetStat(postExpirationPool, "Speed", 30);
-            engine.ContributeEffects(postExpirationPool);
-            Assert.AreEqual(30, postExpirationPool.GetStatValue("Speed", null));
+            // 6. Session after expiration no longer applies boost effect
+            Assert.AreEqual(baseSpeed, session.GetStatistic("Land speed").Value);
 
             // 7. Maneuver slot remains Expended (does not un-expend)
-            Assert.AreEqual("expended", engine.GetSlotState("maneuvers", 0, "Warblade"));
-            Assert.AreEqual("expended", engine.GetSlotState("maneuvers", 1, "Warblade"));
+            Assert.AreEqual("expended", session.GetSubsystemSlot("martial_maneuvers", "maneuvers", 0, "Warblade")?.State);
+            Assert.AreEqual("expended", session.GetSubsystemSlot("martial_maneuvers", "maneuvers", 1, "Warblade")?.State);
         }
 
         // Source: Tome of Battle, p. 38
@@ -941,65 +936,64 @@ namespace PlayMore35.Tests {
         [TestMethod]
         public void SubsystemEngine_FullCatalogStanceActivation_ModifiesStatsAcrossClasses() {
             var content = new GameRulesCatalog();
-            var context = new FakeCharacterContext(catalog: content);
-            var engine = new SubsystemEngine(content.GetSubsystem("martial_maneuvers"), context);
+            var effects = new EffectPool(new Character());
+            SetStat(effects, "stances known:warblade", 2);
+            SetStat(effects, "stances known:swordsage", 1);
+            SetStat(effects, "stances known:crusader", 1);
+            SetStat(effects, "AC", 15);
+            SetStat(effects, "Land speed", 30);
+            SetStat(effects, "Listen", 4);
+            SetStat(effects, "Will saves", 3);
+            var (engine, state, env) = CreateMartialEngineWithEnv(content, effects);
 
-            SetStat(context.Effects, "stances known:warblade", 2);
-            SetStat(context.Effects, "stances known:swordsage", 1);
-            SetStat(context.Effects, "stances known:crusader", 1);
-            SetStat(context.Effects, "AC", 15);
-            SetStat(context.Effects, "Land speed", 30);
-            SetStat(context.Effects, "Listen", 4);
-            SetStat(context.Effects, "Will saves", 3);
+            engine.AssignSlot(state, "stances", 0, "Punishing Stance", "inactive", "Warblade", env: env);
+            engine.AssignSlot(state, "stances", 1, "Absolute Steel", "inactive", "Warblade", env: env);
 
-            engine.AssignSlot("stances", 0, "Punishing Stance", "inactive", "Warblade");
-            engine.AssignSlot("stances", 1, "Absolute Steel", "inactive", "Warblade");
+            engine.AssignSlot(state, "stances", 0, "Hearing the Air", "inactive", "Swordsage", env: env);
 
-            engine.AssignSlot("stances", 0, "Hearing the Air", "inactive", "Swordsage");
-
-            engine.AssignSlot("stances", 0, "Bolstering Voice", "inactive", "Crusader");
+            engine.AssignSlot(state, "stances", 0, "Bolstering Voice", "inactive", "Crusader", env: env);
 
             // While stances are inactive, base stats are unchanged
-            var baselinePool = new EffectPool(context.Character);
+            var baselinePool = new EffectPool(new Character());
             SetStat(baselinePool, "AC", 15);
             SetStat(baselinePool, "Land speed", 30);
             SetStat(baselinePool, "Listen", 4);
             SetStat(baselinePool, "Will saves", 3);
-            engine.ContributeEffects(baselinePool);
+            engine.ContributeEffects(state, baselinePool, env);
             Assert.AreEqual(15, baselinePool.GetStatValue("AC", null));
             Assert.AreEqual(30, baselinePool.GetStatValue("Land speed", null));
             Assert.AreEqual(4, baselinePool.GetStatValue("Listen", null));
             Assert.AreEqual(3, baselinePool.GetStatValue("Will saves", null));
 
             // Warblade activates Punishing Stance (-2 AC)
-            engine.ExecuteVerb("adopt_stance", "stances", 0, source: "Warblade");
-            var wbPool = new EffectPool(context.Character);
+            engine.ExecuteVerb(state, "adopt_stance", "stances", 0, source: "Warblade", env: env);
+            var wbPool = new EffectPool(new Character());
             SetStat(wbPool, "AC", 15);
             SetStat(wbPool, "Land speed", 30);
-            engine.ContributeEffects(wbPool);
+            engine.ContributeEffects(state, wbPool, env);
             Assert.AreEqual(13, wbPool.GetStatValue("AC", null));
 
             // Warblade switches to Absolute Steel (+10 Land speed)
-            engine.ExecuteVerb("adopt_stance", "stances", 1, source: "Warblade");
-            var wbSpeedPool = new EffectPool(context.Character);
+            engine.ExecuteVerb(state, "adopt_stance", "stances", 1, source: "Warblade", env: env);
+            var wbSpeedPool = new EffectPool(new Character());
             SetStat(wbSpeedPool, "AC", 15);
             SetStat(wbSpeedPool, "Land speed", 30);
-            engine.ContributeEffects(wbSpeedPool);
+            engine.ContributeEffects(state, wbSpeedPool, env);
             Assert.AreEqual(15, wbSpeedPool.GetStatValue("AC", null));
             Assert.AreEqual(40, wbSpeedPool.GetStatValue("Land speed", null));
 
             // Swordsage activates Hearing the Air (+5 Listen)
-            engine.ExecuteVerb("adopt_stance", "stances", 0, source: "Swordsage");
-            var ssPool = new EffectPool(context.Character);
+            engine.ExecuteVerb(state, "adopt_stance", "stances", 0, source: "Swordsage", env: env);
+            var ssPool = new EffectPool(new Character());
             SetStat(ssPool, "Listen", 4);
-            engine.ContributeEffects(ssPool);
+            engine.ContributeEffects(state, ssPool, env);
             Assert.AreEqual(9, ssPool.GetStatValue("Listen", null));
 
             // Crusader activates Bolstering Voice (+2 Will saves)
-            engine.ExecuteVerb("adopt_stance", "stances", 0, source: "Crusader");
-            var crPool = new EffectPool(context.Character);
+            engine.ExecuteVerb(state, "adopt_stance", "stances", 0, source: "Crusader", env: env);
+            var crPool = new EffectPool(new Character());
             SetStat(crPool, "Will saves", 3);
-            engine.ContributeEffects(crPool);
+            engine.ContributeEffects(state, crPool, env);
             Assert.AreEqual(5, crPool.GetStatValue("Will saves", null));
         }
 
@@ -1007,75 +1001,74 @@ namespace PlayMore35.Tests {
         [TestMethod]
         public void SubsystemEngine_FullCatalogRecovery_OperatesAcrossCrusaderSwordsageAndWarblade() {
             var content = new GameRulesCatalog();
-            var context = new FakeCharacterContext(catalog: content);
-            var engine = new SubsystemEngine(content.GetSubsystem("martial_maneuvers"), context);
-
-            SetStat(context.Effects, "maneuvers known:warblade", 2);
-            SetStat(context.Effects, "maneuvers readied:warblade", 2);
-            SetStat(context.Effects, "maneuvers known:swordsage", 2);
-            SetStat(context.Effects, "maneuvers readied:swordsage", 2);
-            SetStat(context.Effects, "maneuvers known:crusader", 3);
-            SetStat(context.Effects, "maneuvers readied:crusader", 3);
-            SetStat(context.Effects, "maneuvers granted:crusader", 2);
+            var effects = new EffectPool(new Character());
+            SetStat(effects, "maneuvers known:warblade", 2);
+            SetStat(effects, "maneuvers readied:warblade", 2);
+            SetStat(effects, "maneuvers known:swordsage", 2);
+            SetStat(effects, "maneuvers readied:swordsage", 2);
+            SetStat(effects, "maneuvers known:crusader", 3);
+            SetStat(effects, "maneuvers readied:crusader", 3);
+            SetStat(effects, "maneuvers granted:crusader", 2);
+            var (engine, state, env) = CreateMartialEngineWithEnv(content, effects);
 
             // 1. Warblade: initiate and recover via swift flourish
-            engine.AssignSlot("maneuvers", 0, "Steel Wind", "available", "Warblade");
-            engine.AssignSlot("maneuvers", 1, "Iron Heart Surge", "available", "Warblade");
+            engine.AssignSlot(state, "maneuvers", 0, "Steel Wind", "available", "Warblade", env: env);
+            engine.AssignSlot(state, "maneuvers", 1, "Iron Heart Surge", "available", "Warblade", env: env);
 
-            engine.ExecuteVerb("expend", "maneuvers", 0, source: "Warblade");
-            Assert.AreEqual("expended", engine.GetSlotState("maneuvers", 0, "Warblade"));
-            engine.ExecuteVerb("recover", "maneuvers", source: "Warblade");
-            Assert.AreEqual("available", engine.GetSlotState("maneuvers", 0, "Warblade"));
+            engine.ExecuteVerb(state, "expend", "maneuvers", 0, source: "Warblade", env: env);
+            Assert.AreEqual("expended", engine.GetSlotState(state, "maneuvers", 0, "Warblade", env));
+            engine.ExecuteVerb(state, "recover", "maneuvers", source: "Warblade", env: env);
+            Assert.AreEqual("available", engine.GetSlotState(state, "maneuvers", 0, "Warblade", env));
 
             // 2. Swordsage: initiate and recover via targeted full-round meditation
-            engine.AssignSlot("maneuvers", 0, "Fire Riposte", "available", "Swordsage");
-            engine.AssignSlot("maneuvers", 1, "Burning Blade", "available", "Swordsage");
+            engine.AssignSlot(state, "maneuvers", 0, "Fire Riposte", "available", "Swordsage", env: env);
+            engine.AssignSlot(state, "maneuvers", 1, "Burning Blade", "available", "Swordsage", env: env);
 
-            engine.ExecuteVerb("expend", "maneuvers", 0, source: "Swordsage");
-            Assert.AreEqual("expended", engine.GetSlotState("maneuvers", 0, "Swordsage"));
-            engine.ExecuteVerb("recover", "maneuvers", 0, source: "Swordsage");
-            Assert.AreEqual("available", engine.GetSlotState("maneuvers", 0, "Swordsage"));
+            engine.ExecuteVerb(state, "expend", "maneuvers", 0, source: "Swordsage", env: env);
+            Assert.AreEqual("expended", engine.GetSlotState(state, "maneuvers", 0, "Swordsage", env));
+            engine.ExecuteVerb(state, "recover", "maneuvers", 0, source: "Swordsage", env: env);
+            Assert.AreEqual("available", engine.GetSlotState(state, "maneuvers", 0, "Swordsage", env));
 
             // 3. Crusader: deal deck, initiate available maneuver, and advance turn to draw withheld
-            engine.AssignSlot("maneuvers", 0, "Crusader's Strike", "available", "Crusader");
-            engine.AssignSlot("maneuvers", 1, "Shield Block", "available", "Crusader");
-            engine.AssignSlot("maneuvers", 2, "Revitalizing Strike", "withheld", "Crusader");
+            engine.AssignSlot(state, "maneuvers", 0, "Crusader's Strike", "available", "Crusader", env: env);
+            engine.AssignSlot(state, "maneuvers", 1, "Shield Block", "available", "Crusader", env: env);
+            engine.AssignSlot(state, "maneuvers", 2, "Revitalizing Strike", "withheld", "Crusader", env: env);
 
-            engine.ExecuteVerb("expend", "maneuvers", 0, source: "Crusader");
-            Assert.AreEqual("expended", engine.GetSlotState("maneuvers", 0, "Crusader"));
+            engine.ExecuteVerb(state, "expend", "maneuvers", 0, source: "Crusader", env: env);
+            Assert.AreEqual("expended", engine.GetSlotState(state, "maneuvers", 0, "Crusader", env));
             engine.SetRandom(new Random(42));
-            engine.ExecuteVerb("advance_turn", "maneuvers", source: "Crusader");
-            Assert.AreEqual("available", engine.GetSlotState("maneuvers", 2, "Crusader"));
+            engine.ExecuteVerb(state, "advance_turn", "maneuvers", source: "Crusader", env: env);
+            Assert.AreEqual("available", engine.GetSlotState(state, "maneuvers", 2, "Crusader", env));
         }
 
         [TestMethod]
         public void AssignSlot_AndClearSlot_Readied_MutateSlotsCorrectly() {
             var strike = CreateManeuver("Steel Wind", "Iron Heart", 1, "Strike");
             var content = new FakeRulesCatalog(strike);
-            var context = new FakeCharacterContext(catalog: content);
-            SetStat(context.Effects, "maneuvers known:warblade", 2);
-            var engine = CreateMartialEngineWithContext(content, context);
+            var effects = new EffectPool(new Character());
+            SetStat(effects, "maneuvers known:warblade", 2);
+            var (engine, state, env) = CreateMartialEngineWithEnv(content, effects);
 
-            engine.AssignSlot("maneuvers", 0, "Steel Wind", source: "Warblade");
-            Assert.AreEqual("Steel Wind", engine.GetSlotElement("maneuvers", 0, "Warblade"));
+            engine.AssignSlot(state, "maneuvers", 0, "Steel Wind", source: "Warblade", env: env);
+            Assert.AreEqual("Steel Wind", engine.GetSlotElement(state, "maneuvers", 0, "Warblade", env));
 
-            engine.ClearSlot("maneuvers", 0, "Warblade");
-            Assert.IsNull(engine.GetSlotElement("maneuvers", 0, "Warblade"));
+            engine.ClearSlot(state, "maneuvers", 0, "Warblade", env: env);
+            Assert.IsNull(engine.GetSlotElement(state, "maneuvers", 0, "Warblade", env));
         }
 
         [TestMethod]
         public void AssignSlot_AndClearSlot_Stances_MutateSlotsCorrectly() {
             var stance = CreateManeuver("Punishing Stance", "Iron Heart", 1, "Stance");
             var content = new FakeRulesCatalog(stance);
-            var context = new FakeCharacterContext(catalog: content);
-            SetStat(context.Effects, "stances known:warblade", 2);
-            var engine = CreateMartialEngineWithContext(content, context);
+            var effects = new EffectPool(new Character());
+            SetStat(effects, "stances known:warblade", 2);
+            var (engine, state, env) = CreateMartialEngineWithEnv(content, effects);
 
-            engine.AssignSlot("stances", 0, "Punishing Stance", source: "Warblade");
-            Assert.AreEqual("Punishing Stance", engine.GetSlotElement("stances", 0, "Warblade"));
+            engine.AssignSlot(state, "stances", 0, "Punishing Stance", source: "Warblade", env: env);
+            Assert.AreEqual("Punishing Stance", engine.GetSlotElement(state, "stances", 0, "Warblade", env));
 
-            engine.ClearSlot("stances", 0, "Warblade");
-            Assert.IsNull(engine.GetSlotElement("stances", 0, "Warblade"));
+            engine.ClearSlot(state, "stances", 0, "Warblade", env: env);
+            Assert.IsNull(engine.GetSlotElement(state, "stances", 0, "Warblade", env));
         }
 
         [TestMethod]
@@ -1111,17 +1104,17 @@ namespace PlayMore35.Tests {
             var strike = CreateManeuver("Steel Wind", "Iron Heart", 1, "Strike");
             var stance = CreateManeuver("Punishing Stance", "Iron Heart", 1, "Stance");
             var content = new FakeRulesCatalog(strike, stance);
-            var context = new FakeCharacterContext(catalog: content);
-            SetStat(context.Effects, "maneuvers known:warblade", 2);
-            SetStat(context.Effects, "stances known:warblade", 2);
-            var engine = CreateMartialEngineWithContext(content, context);
+            var effects = new EffectPool(new Character());
+            SetStat(effects, "maneuvers known:warblade", 2);
+            SetStat(effects, "stances known:warblade", 2);
+            var (engine, state, env) = CreateMartialEngineWithEnv(content, effects);
 
             // Assign stance to maneuver slot
-            engine.AssignSlot("maneuvers", 0, "Punishing Stance", source: "Warblade");
+            engine.AssignSlot(state, "maneuvers", 0, "Punishing Stance", source: "Warblade", env: env);
             // Assign strike to stance slot
-            engine.AssignSlot("stances", 0, "Steel Wind", source: "Warblade");
+            engine.AssignSlot(state, "stances", 0, "Steel Wind", source: "Warblade", env: env);
 
-            var warnings = engine.Validate();
+            var warnings = engine.Validate(state, env);
             Assert.IsTrue(warnings.Any(w => w.Contains("Element 'Punishing Stance' does not match filter 'maneuver' for slot group 'maneuvers'")),
                 $"Expected maneuver slot filter warning, got: {string.Join(", ", warnings)}");
             Assert.IsTrue(warnings.Any(w => w.Contains("Element 'Steel Wind' does not match filter 'stance' for slot group 'stances'")),

@@ -5,6 +5,7 @@ using Newtonsoft.Json.Linq;
 using PlayMore35.CharacterChoices;
 using PlayMore35.Effects;
 using PlayMore35.Global;
+using PlayMore35.Items;
 using PlayMore35.Rules;
 
 namespace PlayMore35.Subsystems {
@@ -100,10 +101,10 @@ namespace PlayMore35.Subsystems {
 
         public string GetStatisticName(string propertyName) => $"{propertyName}:{Name}";
 
-        public StatView GetStatistic(string propertyName, ICharacterContext context) {
+        public StatView GetStatistic(string propertyName, EffectPool? effects, Equipped? equippedItems = null) {
             var statName = GetStatisticName(propertyName);
-            if (context != null && (context.Effects == null || context.Effects.stats.ContainsKey(statName))) {
-                var stat = context.GetStatistic(statName);
+            if (effects != null && effects.stats.ContainsKey(statName)) {
+                var stat = effects.GetStatistic(statName, equippedItems);
                 if (stat != null && (stat.Value != 0 || (stat.Explanation != null && stat.Explanation.Count > 0))) {
                     return stat;
                 }

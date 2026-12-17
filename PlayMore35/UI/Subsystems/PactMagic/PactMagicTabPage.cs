@@ -30,7 +30,7 @@ namespace PlayMore35.UI.Subsystems.PactMagic {
             : this(host, new PactMagicElementPicker(host.Session, new ElementPickerContext {
                 ElementType = "vestige",
                 WarningProvider = elem => host.Session.ValidateProgressionChoice(
-                    new ProgressionChoiceContext(ProgressionChoiceDomain.Subsystem, elem.Name, targetSource: host.Session.GetSubsystem("pact_magic")?.GetActiveSources().FirstOrDefault()))
+                    new ProgressionChoiceContext(ProgressionChoiceDomain.Subsystem, elem.Name, targetSource: host.Session.GetSubsystemActiveSources("pact_magic").FirstOrDefault()))
             })) {
         }
 
@@ -199,15 +199,16 @@ namespace PlayMore35.UI.Subsystems.PactMagic {
 
         private void OnVestigeBindRequested(SubsystemElement vestige, string pactState) {
             var session = _host.Session;
-            var engine = session.GetSubsystem("pact_magic");
-            var group = engine?.GetSlotGroup("vestiges");
 
-            int capacity = group?.Capacity ?? session.GetStatistic("number of vestiges")?.Value ?? 0;
+            int capacity = session.GetSubsystemSlotCapacity("pact_magic", "vestiges");
+            if (capacity <= 0) {
+                capacity = session.GetStatistic("number of vestiges")?.Value ?? 0;
+            }
 
             // Find first available slot index
             int targetSlotIndex = -1;
             for (int i = 0; i < capacity; i++) {
-                var slot = engine?.GetSlot("vestiges", i);
+                var slot = session.GetSubsystemSlot("pact_magic", "vestiges", i);
                 if (slot == null || string.IsNullOrEmpty(slot.Element) || slot.State == "empty") {
                     targetSlotIndex = i;
                     break;
@@ -228,7 +229,7 @@ namespace PlayMore35.UI.Subsystems.PactMagic {
                 SlotIndex = targetSlotIndex,
                 Element = vestige.Name,
                 Verb = verb,
-                Source = engine?.GetActiveSources().FirstOrDefault()
+                Source = session.GetSubsystemActiveSources("pact_magic").FirstOrDefault()
             });
 
             _host.RequestRecalculate();
@@ -242,8 +243,7 @@ namespace PlayMore35.UI.Subsystems.PactMagic {
 
         private void OnVestigeUnbindRequested(SubsystemElement vestige) {
             var session = _host.Session;
-            var engine = session.GetSubsystem("pact_magic");
-            var slots = engine?.GetSlots("vestiges") ?? Array.Empty<SubsystemSlot>();
+            var slots = session.GetSubsystemSlots("pact_magic", "vestiges");
 
             int targetIndex = -1;
             for (int i = 0; i < slots.Count; i++) {

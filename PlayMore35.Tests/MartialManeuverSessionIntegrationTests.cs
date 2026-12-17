@@ -38,12 +38,12 @@ namespace PlayMore35.Tests {
 
             var engine = session.GetSubsystem("martial_maneuvers")!;
             Assert.IsNotNull(engine);
-            Assert.IsTrue(engine.IsActive);
+            Assert.IsTrue(session.IsSubsystemActive("martial_maneuvers"));
 
-            Assert.AreEqual(6, engine.GetSlotCapacity("maneuvers", "Warblade"));
-            Assert.AreEqual(2, engine.GetSlotCapacity("stances", "Warblade"));
-            Assert.AreEqual(3, engine.GetMaxLevel("maneuvers", "Warblade"));
-            Assert.AreEqual(3, engine.GetMaxLevel("stances", "Warblade"));
+            Assert.AreEqual(6, session.GetSubsystemSlotCapacity("martial_maneuvers", "maneuvers", "Warblade"));
+            Assert.AreEqual(2, session.GetSubsystemSlotCapacity("martial_maneuvers", "stances", "Warblade"));
+            Assert.AreEqual(3, session.GetStatistic("max maneuver level:warblade").Value);
+            Assert.AreEqual(3, engine.GetMaxLevel("stances", "Warblade", env: session.CurrentEnvironment));
         }
 
         // Source: Tome of Battle, p. 39
@@ -68,10 +68,10 @@ namespace PlayMore35.Tests {
 
             var engine = session.GetSubsystem("martial_maneuvers")!;
             Assert.IsNotNull(engine);
-            Assert.IsTrue(engine.IsActive);
+            Assert.IsTrue(session.IsSubsystemActive("martial_maneuvers"));
 
-            Assert.AreEqual(3, engine.GetMaxLevel("maneuvers", "Warblade"));
-            Assert.AreEqual(2, engine.GetMaxLevel("maneuvers", "Crusader"));
+            Assert.AreEqual(3, session.GetStatistic("max maneuver level:warblade").Value);
+            Assert.AreEqual(2, session.GetStatistic("max maneuver level:crusader").Value);
         }
 
         // Source: Tome of Battle, pp. 39, 52
@@ -93,10 +93,10 @@ namespace PlayMore35.Tests {
 
             var engine = session.GetSubsystem("martial_maneuvers")!;
             Assert.IsNotNull(engine);
-            Assert.IsTrue(engine.IsActive);
+            Assert.IsTrue(session.IsSubsystemActive("martial_maneuvers"));
 
-            Assert.AreEqual(1, engine.GetSlotCapacity("maneuvers", "Feats"));
-            Assert.AreEqual(1, engine.GetMaxLevel("maneuvers", "Feats"));
+            Assert.AreEqual(1, session.GetSubsystemSlotCapacity("martial_maneuvers", "maneuvers", "Feats"));
+            Assert.AreEqual(1, session.GetStatistic("max maneuver level:feats").Value);
         }
 
         // Source: Tome of Battle, pp. 5, 38, 43, 69
@@ -114,22 +114,22 @@ namespace PlayMore35.Tests {
             // Baseline AC: 10 (no armor, 0 DEX mod)
             Assert.AreEqual(10, session.GetStatistic("AC").Value);
 
-            engine.AssignSlot("stances", 0, "Punishing Stance", "inactive", "Warblade");
+            session.ExecuteSubsystemStep("martial_maneuvers", SubsystemStep.Assign("stances", "inactive"), new SubsystemTarget(slotIndex: 0, element: "Punishing Stance", source: "Warblade"));
             session.Recalculate();
 
             // Inactive stance: AC remains 10
             Assert.AreEqual(10, session.GetStatistic("AC").Value);
 
             // Adopt Punishing Stance (-2 penalty to AC)
-            engine.ExecuteVerb("adopt_stance", "stances", 0, source: "Warblade");
+            session.ExecuteSubsystemVerb("martial_maneuvers", "adopt_stance", new SubsystemTarget(slotGroup: "stances", slotIndex: 0, source: "Warblade"));
             session.Recalculate();
-            Assert.AreEqual("active", engine.GetSlotState("stances", 0, "Warblade"));
+            Assert.AreEqual("active", (session.GetSubsystemSlot("martial_maneuvers", "stances", 0, "Warblade")?.State ?? "empty"));
             Assert.AreEqual(8, session.GetStatistic("AC").Value);
 
             // Exit stance: AC returns to baseline 10
-            engine.ExecuteVerb("exit_stance", "stances", 0, source: "Warblade");
+            session.ExecuteSubsystemVerb("martial_maneuvers", "exit_stance", new SubsystemTarget(slotGroup: "stances", slotIndex: 0, source: "Warblade"));
             session.Recalculate();
-            Assert.AreEqual("inactive", engine.GetSlotState("stances", 0, "Warblade"));
+            Assert.AreEqual("inactive", (session.GetSubsystemSlot("martial_maneuvers", "stances", 0, "Warblade")?.State ?? "empty"));
             Assert.AreEqual(10, session.GetStatistic("AC").Value);
         }
 
@@ -163,8 +163,8 @@ namespace PlayMore35.Tests {
             Assert.AreEqual(6, standardRoutine.Attacks[0].AttackBonus.bonus);
 
             // Set up stance slot and adopt Stance of the Aggressor
-            customEngine.AssignSlot("stances", 0, "Stance of the Aggressor", "inactive", "Warblade");
-            customEngine.ExecuteVerb("adopt_stance", "stances", 0, source: "Warblade");
+            session.ExecuteSubsystemStep("martial_maneuvers", SubsystemStep.Assign("stances", "inactive"), new SubsystemTarget(slotIndex: 0, element: "Stance of the Aggressor", source: "Warblade"));
+            session.ExecuteSubsystemVerb("martial_maneuvers", "adopt_stance", new SubsystemTarget(slotGroup: "stances", slotIndex: 0, source: "Warblade"));
             session.Recalculate();
 
             // Greatsword attack with active stance: +6 + 2 morale = +8
@@ -175,7 +175,7 @@ namespace PlayMore35.Tests {
             Assert.IsTrue(standardRoutine.Attacks[0].AttackBonus.explanation.Any(e => e.Contains("morale") || e.Contains("Aggressor")));
 
             // Exit stance
-            customEngine.ExecuteVerb("exit_all_stances");
+            session.ExecuteSubsystemVerb("martial_maneuvers", "exit_all_stances");
             session.Recalculate();
 
             // Returns to baseline +6
@@ -201,22 +201,22 @@ namespace PlayMore35.Tests {
             Assert.AreEqual(30, session.GetStatistic("Land speed").Value);
 
             // Slot 0: Wind Stride (+10 enhancement bonus to Land speed for 1 round)
-            engine.AssignSlot("maneuvers", 0, "Wind Stride", "unreadied", "Warblade");
+            session.ExecuteSubsystemStep("martial_maneuvers", SubsystemStep.Assign("maneuvers", "unreadied"), new SubsystemTarget(slotIndex: 0, element: "Wind Stride", source: "Warblade"));
             // Slot 1: Steely Strike
-            engine.AssignSlot("maneuvers", 1, "Steely Strike", "unreadied", "Warblade");
+            session.ExecuteSubsystemStep("martial_maneuvers", SubsystemStep.Assign("maneuvers", "unreadied"), new SubsystemTarget(slotIndex: 1, element: "Steely Strike", source: "Warblade"));
 
             // Ready maneuvers
-            engine.ExecuteVerb("ready", "maneuvers", 0, source: "Warblade");
-            engine.ExecuteVerb("ready", "maneuvers", 1, source: "Warblade");
-            Assert.AreEqual("available", engine.GetSlotState("maneuvers", 0, "Warblade"));
-            Assert.AreEqual("available", engine.GetSlotState("maneuvers", 1, "Warblade"));
+            session.ExecuteSubsystemVerb("martial_maneuvers", "ready", new SubsystemTarget(slotGroup: "maneuvers", slotIndex: 0, source: "Warblade"));
+            session.ExecuteSubsystemVerb("martial_maneuvers", "ready", new SubsystemTarget(slotGroup: "maneuvers", slotIndex: 1, source: "Warblade"));
+            Assert.AreEqual("available", (session.GetSubsystemSlot("martial_maneuvers", "maneuvers", 0, "Warblade")?.State ?? "empty"));
+            Assert.AreEqual("available", (session.GetSubsystemSlot("martial_maneuvers", "maneuvers", 1, "Warblade")?.State ?? "empty"));
 
             session.StartCombat();
 
             // Initiate Wind Stride (Boost)
-            var boostReq = engine.ExecuteVerb("expend", "maneuvers", 0, source: "Warblade");
+            var boostReq = session.ExecuteSubsystemVerb("martial_maneuvers", "expend", new SubsystemTarget(slotGroup: "maneuvers", slotIndex: 0, source: "Warblade"));
             Assert.AreNotEqual(TimelineRefreshRequirement.None, boostReq);
-            Assert.AreEqual("expended", engine.GetSlotState("maneuvers", 0, "Warblade"));
+            Assert.AreEqual("expended", (session.GetSubsystemSlot("martial_maneuvers", "maneuvers", 0, "Warblade")?.State ?? "empty"));
 
             // Dynamic recalculation applies boost modifier to Land speed
             session.Recalculate();
@@ -231,17 +231,17 @@ namespace PlayMore35.Tests {
 
             // Land speed returns to baseline 30, but slot remains Expended
             Assert.AreEqual(30, session.GetStatistic("Land speed").Value);
-            Assert.AreEqual("expended", engine.GetSlotState("maneuvers", 0, "Warblade"));
+            Assert.AreEqual("expended", (session.GetSubsystemSlot("martial_maneuvers", "maneuvers", 0, "Warblade")?.State ?? "empty"));
 
             // Initiate Steely Strike (Strike)
-            var strikeReq = engine.ExecuteVerb("expend", "maneuvers", 1, source: "Warblade");
+            var strikeReq = session.ExecuteSubsystemVerb("martial_maneuvers", "expend", new SubsystemTarget(slotGroup: "maneuvers", slotIndex: 1, source: "Warblade"));
             Assert.AreNotEqual(TimelineRefreshRequirement.None, strikeReq);
-            Assert.AreEqual("expended", engine.GetSlotState("maneuvers", 1, "Warblade"));
+            Assert.AreEqual("expended", (session.GetSubsystemSlot("martial_maneuvers", "maneuvers", 1, "Warblade")?.State ?? "empty"));
 
             // Warblade Swift Recovery restores all expended maneuvers
-            engine.ExecuteVerb("recover", "maneuvers", source: "Warblade");
-            Assert.AreEqual("available", engine.GetSlotState("maneuvers", 0, "Warblade"));
-            Assert.AreEqual("available", engine.GetSlotState("maneuvers", 1, "Warblade"));
+            session.ExecuteSubsystemVerb("martial_maneuvers", "recover", new SubsystemTarget(slotGroup: "maneuvers", source: "Warblade"));
+            Assert.AreEqual("available", (session.GetSubsystemSlot("martial_maneuvers", "maneuvers", 0, "Warblade")?.State ?? "empty"));
+            Assert.AreEqual("available", (session.GetSubsystemSlot("martial_maneuvers", "maneuvers", 1, "Warblade")?.State ?? "empty"));
         }
 
         // Source: Tome of Battle, p. 38
@@ -255,10 +255,10 @@ namespace PlayMore35.Tests {
             var session = new CharacterSession(character, catalog);
             var engine = session.GetSubsystem("martial_maneuvers")!;
 
-            engine.AssignSlot("maneuvers", 0, "Wind Stride", "available", "Warblade");
-            engine.AssignSlot("maneuvers", 1, "Steely Strike", "expended", "Warblade");
-            engine.AssignSlot("maneuvers", 2, "Iron Heart Surge", "unreadied", "Warblade");
-            engine.AssignSlot("stances", 0, "Punishing Stance", "active", "Warblade");
+            session.ExecuteSubsystemStep("martial_maneuvers", SubsystemStep.Assign("maneuvers", "available"), new SubsystemTarget(slotIndex: 0, element: "Wind Stride", source: "Warblade"));
+            session.ExecuteSubsystemStep("martial_maneuvers", SubsystemStep.Assign("maneuvers", "expended"), new SubsystemTarget(slotIndex: 1, element: "Steely Strike", source: "Warblade"));
+            session.ExecuteSubsystemStep("martial_maneuvers", SubsystemStep.Assign("maneuvers", "unreadied"), new SubsystemTarget(slotIndex: 2, element: "Iron Heart Surge", source: "Warblade"));
+            session.ExecuteSubsystemStep("martial_maneuvers", SubsystemStep.Assign("stances", "active"), new SubsystemTarget(slotIndex: 0, element: "Punishing Stance", source: "Warblade"));
 
             session.Recalculate();
             Assert.AreEqual(8, session.GetStatistic("AC").Value); // 10 - 2 from active Punishing Stance
@@ -276,26 +276,26 @@ namespace PlayMore35.Tests {
             var restoredSession = new CharacterSession(restoredChar, catalog);
             var restoredEngine = restoredSession.GetSubsystem("martial_maneuvers")!;
             Assert.IsNotNull(restoredEngine);
-            Assert.IsTrue(restoredEngine.IsActive);
+            Assert.IsTrue(restoredSession.IsSubsystemActive("martial_maneuvers"));
 
             // Verify active stance effect is immediately active
             Assert.AreEqual(8, restoredSession.GetStatistic("AC").Value);
 
-            Assert.AreEqual("available", restoredEngine.GetSlotState("maneuvers", 0, "Warblade"));
-            Assert.AreEqual("Wind Stride", restoredEngine.GetSlotElement("maneuvers", 0, "Warblade"));
+            Assert.AreEqual("available", restoredSession.GetSubsystemSlot("martial_maneuvers", "maneuvers", 0, "Warblade")?.State);
+            Assert.AreEqual("Wind Stride", restoredSession.GetSubsystemSlot("martial_maneuvers", "maneuvers", 0, "Warblade")?.Element);
 
-            Assert.AreEqual("expended", restoredEngine.GetSlotState("maneuvers", 1, "Warblade"));
-            Assert.AreEqual("Steely Strike", restoredEngine.GetSlotElement("maneuvers", 1, "Warblade"));
+            Assert.AreEqual("expended", restoredSession.GetSubsystemSlot("martial_maneuvers", "maneuvers", 1, "Warblade")?.State);
+            Assert.AreEqual("Steely Strike", restoredSession.GetSubsystemSlot("martial_maneuvers", "maneuvers", 1, "Warblade")?.Element);
 
-            Assert.AreEqual("unreadied", restoredEngine.GetSlotState("maneuvers", 2, "Warblade"));
-            Assert.AreEqual("Iron Heart Surge", restoredEngine.GetSlotElement("maneuvers", 2, "Warblade"));
+            Assert.AreEqual("unreadied", restoredSession.GetSubsystemSlot("martial_maneuvers", "maneuvers", 2, "Warblade")?.State);
+            Assert.AreEqual("Iron Heart Surge", restoredSession.GetSubsystemSlot("martial_maneuvers", "maneuvers", 2, "Warblade")?.Element);
 
-            Assert.AreEqual("Punishing Stance", restoredEngine.GetSlotElement("stances", 0, "Warblade"));
-            Assert.AreEqual("active", restoredEngine.GetSlotState("stances", 0, "Warblade"));
+            Assert.AreEqual("Punishing Stance", restoredSession.GetSubsystemSlot("martial_maneuvers", "stances", 0, "Warblade")?.Element);
+            Assert.AreEqual("active", restoredSession.GetSubsystemSlot("martial_maneuvers", "stances", 0, "Warblade")?.State);
 
             // Recovery on restored engine works cleanly
-            restoredEngine.ExecuteVerb("recover", "maneuvers", source: "Warblade");
-            Assert.AreEqual("available", restoredEngine.GetSlotState("maneuvers", 1, "Warblade"));
+            restoredSession.ExecuteSubsystemVerb("martial_maneuvers", "recover", new SubsystemTarget(slotGroup: "maneuvers", source: "Warblade"));
+            Assert.AreEqual("available", restoredSession.GetSubsystemSlot("martial_maneuvers", "maneuvers", 1, "Warblade")?.State);
         }
 
         // Source: Tome of Battle, pp. 38, 40
@@ -313,18 +313,18 @@ namespace PlayMore35.Tests {
             Assert.AreEqual(5, session.GetStatistic("maneuvers readied:crusader").Value);
             Assert.AreEqual(2, session.GetStatistic("maneuvers granted:crusader").Value);
 
-            engine.AssignSlot("maneuvers", 0, "Crusader's Strike", "withheld", "Crusader");
-            engine.AssignSlot("maneuvers", 1, "Leading the Attack", "withheld", "Crusader");
-            engine.AssignSlot("maneuvers", 2, "Douse the Flames", "withheld", "Crusader");
-            engine.AssignSlot("maneuvers", 3, "Martial Spirit", "withheld", "Crusader");
-            engine.AssignSlot("maneuvers", 4, "Shield Block", "withheld", "Crusader");
+            session.ExecuteSubsystemStep("martial_maneuvers", SubsystemStep.Assign("maneuvers", "withheld"), new SubsystemTarget(slotIndex: 0, element: "Crusader's Strike", source: "Crusader"));
+            session.ExecuteSubsystemStep("martial_maneuvers", SubsystemStep.Assign("maneuvers", "withheld"), new SubsystemTarget(slotIndex: 1, element: "Leading the Attack", source: "Crusader"));
+            session.ExecuteSubsystemStep("martial_maneuvers", SubsystemStep.Assign("maneuvers", "withheld"), new SubsystemTarget(slotIndex: 2, element: "Douse the Flames", source: "Crusader"));
+            session.ExecuteSubsystemStep("martial_maneuvers", SubsystemStep.Assign("maneuvers", "withheld"), new SubsystemTarget(slotIndex: 3, element: "Martial Spirit", source: "Crusader"));
+            session.ExecuteSubsystemStep("martial_maneuvers", SubsystemStep.Assign("maneuvers", "withheld"), new SubsystemTarget(slotIndex: 4, element: "Shield Block", source: "Crusader"));
 
             // Fixed seed RNG for deterministic dealing
             engine.SetRandom(new Random(42));
-            engine.ExecuteVerb("deal", "maneuvers", source: "Crusader");
+            session.ExecuteSubsystemVerb("martial_maneuvers", "deal", new SubsystemTarget(slotGroup: "maneuvers", source: "Crusader"));
 
             // Exactly 2 granted (Available), 3 Withheld
-            var crusaderSlots = engine.GetSlots("maneuvers", "Crusader");
+            var crusaderSlots = session.GetSubsystemSlots("martial_maneuvers", "maneuvers", "Crusader");
             int availableCount = crusaderSlots.Count(s => s != null && !string.IsNullOrEmpty(s.Element) && string.Equals(s.State, "available", StringComparison.OrdinalIgnoreCase));
             int withheldCount = crusaderSlots.Count(s => s != null && !string.IsNullOrEmpty(s.Element) && string.Equals(s.State, "withheld", StringComparison.OrdinalIgnoreCase));
             Assert.AreEqual(2, availableCount);
@@ -332,21 +332,21 @@ namespace PlayMore35.Tests {
 
             // Initiate one available maneuver
             int availableIndex = crusaderSlots.ToList().FindIndex(s => s != null && !string.IsNullOrEmpty(s.Element) && string.Equals(s.State, "available", StringComparison.OrdinalIgnoreCase));
-            var initReq = engine.ExecuteVerb("expend", "maneuvers", availableIndex, source: "Crusader");
+            var initReq = session.ExecuteSubsystemVerb("martial_maneuvers", "expend", new SubsystemTarget(slotGroup: "maneuvers", slotIndex: availableIndex, source: "Crusader"));
             Assert.AreNotEqual(TimelineRefreshRequirement.None, initReq);
-            Assert.AreEqual("expended", engine.GetSlotState("maneuvers", availableIndex, "Crusader"));
+            Assert.AreEqual("expended", (session.GetSubsystemSlot("martial_maneuvers", "maneuvers", availableIndex, "Crusader")?.State ?? "empty"));
 
             // Advance Crusader turn: 1 Withheld becomes Available
-            engine.ExecuteVerb("advance_turn", "maneuvers", source: "Crusader");
-            crusaderSlots = engine.GetSlots("maneuvers", "Crusader");
+            session.ExecuteSubsystemVerb("martial_maneuvers", "advance_turn", new SubsystemTarget(slotGroup: "maneuvers", source: "Crusader"));
+            crusaderSlots = session.GetSubsystemSlots("martial_maneuvers", "maneuvers", "Crusader");
             int newAvailableCount = crusaderSlots.Count(s => s != null && !string.IsNullOrEmpty(s.Element) && string.Equals(s.State, "available", StringComparison.OrdinalIgnoreCase));
             Assert.AreEqual(2, newAvailableCount); // 1 unexpended + 1 newly granted
             int newWithheldCount = crusaderSlots.Count(s => s != null && !string.IsNullOrEmpty(s.Element) && string.Equals(s.State, "withheld", StringComparison.OrdinalIgnoreCase));
             Assert.AreEqual(2, newWithheldCount);
 
             // Reset encounter: reshuffles and redeals fresh hand of 2 available
-            engine.ExecuteVerb("reset_encounter");
-            crusaderSlots = engine.GetSlots("maneuvers", "Crusader");
+            session.ExecuteSubsystemVerb("martial_maneuvers", "reset_encounter");
+            crusaderSlots = session.GetSubsystemSlots("martial_maneuvers", "maneuvers", "Crusader");
             Assert.AreEqual(2, crusaderSlots.Count(s => s != null && !string.IsNullOrEmpty(s.Element) && string.Equals(s.State, "available", StringComparison.OrdinalIgnoreCase)));
             Assert.AreEqual(3, crusaderSlots.Count(s => s != null && !string.IsNullOrEmpty(s.Element) && string.Equals(s.State, "withheld", StringComparison.OrdinalIgnoreCase)));
             Assert.AreEqual(0, crusaderSlots.Count(s => s != null && !string.IsNullOrEmpty(s.Element) && string.Equals(s.State, "expended", StringComparison.OrdinalIgnoreCase)));
@@ -367,7 +367,7 @@ namespace PlayMore35.Tests {
             var engine = session.GetSubsystem("martial_maneuvers")!;
             Assert.IsNotNull(engine);
 
-            var warbladeSlots = engine.GetSlots("maneuvers", "Warblade");
+            var warbladeSlots = session.GetSubsystemSlots("martial_maneuvers", "maneuvers", "Warblade");
             var featSlot = warbladeSlots.FirstOrDefault(s => s != null && s.IsFeatBound);
             Assert.IsNotNull(featSlot, "Feat-bound slot should exist in Warblade known slots.");
             Assert.AreEqual("Steel Wind", featSlot.Element);
@@ -391,7 +391,7 @@ namespace PlayMore35.Tests {
             var engine = session.GetSubsystem("martial_maneuvers")!;
             Assert.IsNotNull(engine);
 
-            var featSlots = engine.GetSlots("maneuvers", "Feats");
+            var featSlots = session.GetSubsystemSlots("martial_maneuvers", "maneuvers", "Feats");
             var featSlot = featSlots.FirstOrDefault(s => s != null && s.IsFeatBound);
             Assert.IsNotNull(featSlot, "Feat-bound slot should exist in Feats known slots.");
             Assert.AreEqual("Moment of Perfect Mind", featSlot.Element);
@@ -415,7 +415,7 @@ namespace PlayMore35.Tests {
             var engine = session.GetSubsystem("martial_maneuvers")!;
             Assert.IsNotNull(engine);
 
-            var warbladeSlots = engine.GetSlots("maneuvers", "Warblade");
+            var warbladeSlots = session.GetSubsystemSlots("martial_maneuvers", "maneuvers", "Warblade");
             int featSlotIndex = -1;
             for (int i = 0; i < warbladeSlots.Count; i++) {
                 if (warbladeSlots[i] != null && warbladeSlots[i].IsFeatBound) {
@@ -427,12 +427,12 @@ namespace PlayMore35.Tests {
 
             // Attempting to overwrite throws
             Assert.ThrowsException<InvalidOperationException>(() => {
-                engine.AssignSlot("maneuvers", featSlotIndex, "Iron Heart Surge", source: "Warblade");
+                session.ExecuteSubsystemStep("martial_maneuvers", SubsystemStep.Assign("maneuvers"), new SubsystemTarget(slotIndex: featSlotIndex, element: "Iron Heart Surge", source: "Warblade"));
             });
 
             // Attempting to clear throws
             Assert.ThrowsException<InvalidOperationException>(() => {
-                engine.ClearSlot("maneuvers", featSlotIndex, "Warblade");
+                engine.ClearSlot(character.Subsystems["martial_maneuvers"], "maneuvers", featSlotIndex, "Warblade");
             });
         }
 
@@ -451,27 +451,27 @@ namespace PlayMore35.Tests {
             var engine = session.GetSubsystem("martial_maneuvers")!;
             Assert.IsNotNull(engine);
 
-            var warbladeSlots = engine.GetSlots("maneuvers", "Warblade");
+            var warbladeSlots = session.GetSubsystemSlots("martial_maneuvers", "maneuvers", "Warblade");
             int featSlotIndex = warbladeSlots.ToList().FindIndex(s => s != null && s.IsFeatBound);
             Assert.IsTrue(featSlotIndex >= 0);
 
             // Ready the feat-bound maneuver
-            engine.ExecuteVerb("ready", "maneuvers", featSlotIndex, source: "Warblade");
-            Assert.AreEqual("available", engine.GetSlotState("maneuvers", featSlotIndex, "Warblade"));
+            session.ExecuteSubsystemVerb("martial_maneuvers", "ready", new SubsystemTarget(slotGroup: "maneuvers", slotIndex: featSlotIndex, source: "Warblade"));
+            Assert.AreEqual("available", (session.GetSubsystemSlot("martial_maneuvers", "maneuvers", featSlotIndex, "Warblade")?.State ?? "empty"));
 
             // Recalculate session preserves readied state
             session.Recalculate();
-            Assert.AreEqual("available", engine.GetSlotState("maneuvers", featSlotIndex, "Warblade"));
+            Assert.AreEqual("available", (session.GetSubsystemSlot("martial_maneuvers", "maneuvers", featSlotIndex, "Warblade")?.State ?? "empty"));
 
             // Initiate maneuver transitions state to Expended
             session.StartCombat();
-            var req = engine.ExecuteVerb("expend", "maneuvers", featSlotIndex, source: "Warblade");
+            var req = session.ExecuteSubsystemVerb("martial_maneuvers", "expend", new SubsystemTarget(slotGroup: "maneuvers", slotIndex: featSlotIndex, source: "Warblade"));
             Assert.AreNotEqual(TimelineRefreshRequirement.None, req);
-            Assert.AreEqual("expended", engine.GetSlotState("maneuvers", featSlotIndex, "Warblade"));
+            Assert.AreEqual("expended", (session.GetSubsystemSlot("martial_maneuvers", "maneuvers", featSlotIndex, "Warblade")?.State ?? "empty"));
 
             // Warblade recovery restores it
-            engine.ExecuteVerb("recover", "maneuvers", source: "Warblade");
-            Assert.AreEqual("available", engine.GetSlotState("maneuvers", featSlotIndex, "Warblade"));
+            session.ExecuteSubsystemVerb("martial_maneuvers", "recover", new SubsystemTarget(slotGroup: "maneuvers", source: "Warblade"));
+            Assert.AreEqual("available", (session.GetSubsystemSlot("martial_maneuvers", "maneuvers", featSlotIndex, "Warblade")?.State ?? "empty"));
         }
 
         // Source: Tome of Battle, pp. 22, 32
@@ -490,11 +490,11 @@ namespace PlayMore35.Tests {
             Assert.IsNotNull(engine);
 
             // Populate class slots 0, 1, 2
-            engine.AssignSlot("maneuvers", 0, "Moment of Perfect Mind", source: "Warblade");
-            engine.AssignSlot("maneuvers", 1, "Steely Strike", source: "Warblade");
-            engine.AssignSlot("maneuvers", 2, "Wind Stride", source: "Warblade");
+            session.ExecuteSubsystemStep("martial_maneuvers", SubsystemStep.Assign("maneuvers"), new SubsystemTarget(slotIndex: 0, element: "Moment of Perfect Mind", source: "Warblade"));
+            session.ExecuteSubsystemStep("martial_maneuvers", SubsystemStep.Assign("maneuvers"), new SubsystemTarget(slotIndex: 1, element: "Steely Strike", source: "Warblade"));
+            session.ExecuteSubsystemStep("martial_maneuvers", SubsystemStep.Assign("maneuvers"), new SubsystemTarget(slotIndex: 2, element: "Wind Stride", source: "Warblade"));
 
-            var featSlot = engine.GetSlots("maneuvers", "Warblade").FirstOrDefault(s => s != null && s.IsFeatBound);
+            var featSlot = session.GetSubsystemSlots("martial_maneuvers", "maneuvers", "Warblade").FirstOrDefault(s => s != null && s.IsFeatBound);
             Assert.IsNotNull(featSlot);
             Assert.AreEqual("Steel Wind", featSlot.Element);
 
@@ -507,20 +507,20 @@ namespace PlayMore35.Tests {
             Assert.AreEqual(6, session.GetStatistic("maneuvers known:warblade").Value);
 
             // Normal class slots can be retrained (e.g. slot 0 to Iron Heart Surge)
-            engine.AssignSlot("maneuvers", 0, "Iron Heart Surge", source: "Warblade");
-            Assert.AreEqual("Iron Heart Surge", engine.GetSlotElement("maneuvers", 0, "Warblade"));
+            session.ExecuteSubsystemStep("martial_maneuvers", SubsystemStep.Assign("maneuvers"), new SubsystemTarget(slotIndex: 0, element: "Iron Heart Surge", source: "Warblade"));
+            Assert.AreEqual("Iron Heart Surge", session.GetSubsystemSlot("martial_maneuvers", "maneuvers", 0, "Warblade")?.Element);
 
             // Feat-bound slot remains in known slots and cannot be retrained or cleared
-            int featIndex = engine.GetSlots("maneuvers", "Warblade").ToList().FindIndex(s => s != null && s.IsFeatBound);
+            int featIndex = session.GetSubsystemSlots("martial_maneuvers", "maneuvers", "Warblade").ToList().FindIndex(s => s != null && s.IsFeatBound);
             Assert.IsTrue(featIndex >= 0);
-            Assert.AreEqual("Steel Wind", engine.GetSlotElement("maneuvers", featIndex, "Warblade"));
+            Assert.AreEqual("Steel Wind", session.GetSubsystemSlot("martial_maneuvers", "maneuvers", featIndex, "Warblade")?.Element);
 
             Assert.ThrowsException<InvalidOperationException>(() => {
-                engine.AssignSlot("maneuvers", featIndex, "Mountain Hammer", source: "Warblade");
+                session.ExecuteSubsystemStep("martial_maneuvers", SubsystemStep.Assign("maneuvers"), new SubsystemTarget(slotIndex: featIndex, element: "Mountain Hammer", source: "Warblade"));
             });
 
             Assert.ThrowsException<InvalidOperationException>(() => {
-                engine.ClearSlot("maneuvers", featIndex, "Warblade");
+                engine.ClearSlot(character.Subsystems["martial_maneuvers"], "maneuvers", featIndex, "Warblade");
             });
         }
 
@@ -542,10 +542,10 @@ namespace PlayMore35.Tests {
             Assert.IsNotNull(engine);
 
             // Mountain Hammer must project into Crusader known slots, NOT Warblade
-            Assert.IsTrue(engine.GetSlots("maneuvers", "Crusader").Any(s => s != null && string.Equals(s.Element, "Mountain Hammer", StringComparison.OrdinalIgnoreCase)));
-            Assert.IsFalse(engine.GetSlots("maneuvers", "Warblade").Any(s => s != null && string.Equals(s.Element, "Mountain Hammer", StringComparison.OrdinalIgnoreCase)));
+            Assert.IsTrue(session.GetSubsystemSlots("martial_maneuvers", "maneuvers", "Crusader").Any(s => s != null && string.Equals(s.Element, "Mountain Hammer", StringComparison.OrdinalIgnoreCase)));
+            Assert.IsFalse(session.GetSubsystemSlots("martial_maneuvers", "maneuvers", "Warblade").Any(s => s != null && string.Equals(s.Element, "Mountain Hammer", StringComparison.OrdinalIgnoreCase)));
 
-            var crusaderFeatSlot = engine.GetSlots("maneuvers", "Crusader").FirstOrDefault(s => s != null && s.IsFeatBound);
+            var crusaderFeatSlot = session.GetSubsystemSlots("martial_maneuvers", "maneuvers", "Crusader").FirstOrDefault(s => s != null && s.IsFeatBound);
             Assert.IsNotNull(crusaderFeatSlot);
             Assert.AreEqual("Mountain Hammer", crusaderFeatSlot.Element);
             Assert.AreEqual(ProgressionSlotKey.Advancement(3), crusaderFeatSlot.GrantSlot);
@@ -565,9 +565,9 @@ namespace PlayMore35.Tests {
             var session = new CharacterSession(character, catalog);
             var engine = session.GetSubsystem("martial_maneuvers")!;
 
-            int featIndex = engine.GetSlots("maneuvers", "Warblade").ToList().FindIndex(s => s != null && s.IsFeatBound);
+            int featIndex = session.GetSubsystemSlots("martial_maneuvers", "maneuvers", "Warblade").ToList().FindIndex(s => s != null && s.IsFeatBound);
             Assert.IsTrue(featIndex >= 0);
-            engine.ExecuteVerb("ready", "maneuvers", featIndex, source: "Warblade");
+            session.ExecuteSubsystemVerb("martial_maneuvers", "ready", new SubsystemTarget(slotGroup: "maneuvers", slotIndex: featIndex, source: "Warblade"));
 
             // Full character serialization round-trip
             JToken json = character.ToJson();
@@ -575,7 +575,7 @@ namespace PlayMore35.Tests {
             var restoredSession = new CharacterSession(restoredChar, catalog);
             var restoredEngine = restoredSession.GetSubsystem("martial_maneuvers")!;
 
-            var restoredSlot = restoredEngine.GetSlots("maneuvers", "Warblade").FirstOrDefault(s => s != null && s.IsFeatBound);
+            var restoredSlot = restoredSession.GetSubsystemSlots("martial_maneuvers", "maneuvers", "Warblade").FirstOrDefault(s => s != null && s.IsFeatBound);
             Assert.IsNotNull(restoredSlot);
             Assert.AreEqual("Steel Wind", restoredSlot.Element);
             Assert.IsTrue(restoredSlot.IsFeatBound);
@@ -598,17 +598,17 @@ namespace PlayMore35.Tests {
             var session = new CharacterSession(character, catalog);
             var engine = session.GetSubsystem("martial_maneuvers")!;
 
-            Assert.IsTrue(engine.GetSlots("maneuvers", "Warblade").Any(s => s != null && string.Equals(s.Element, "Steel Wind", StringComparison.OrdinalIgnoreCase)));
+            Assert.IsTrue(session.GetSubsystemSlots("martial_maneuvers", "maneuvers", "Warblade").Any(s => s != null && string.Equals(s.Element, "Steel Wind", StringComparison.OrdinalIgnoreCase)));
 
             // Changing the feat choice updates the projected slot name
             session.SetFeatChoice(slot1, "maneuver", "Stone Bones");
-            Assert.IsTrue(engine.GetSlots("maneuvers", "Warblade").Any(s => s != null && string.Equals(s.Element, "Stone Bones", StringComparison.OrdinalIgnoreCase)));
-            Assert.IsFalse(engine.GetSlots("maneuvers", "Warblade").Any(s => s != null && string.Equals(s.Element, "Steel Wind", StringComparison.OrdinalIgnoreCase)));
+            Assert.IsTrue(session.GetSubsystemSlots("martial_maneuvers", "maneuvers", "Warblade").Any(s => s != null && string.Equals(s.Element, "Stone Bones", StringComparison.OrdinalIgnoreCase)));
+            Assert.IsFalse(session.GetSubsystemSlots("martial_maneuvers", "maneuvers", "Warblade").Any(s => s != null && string.Equals(s.Element, "Steel Wind", StringComparison.OrdinalIgnoreCase)));
 
             // Clearing the feat choice removes the projected slot
             session.SetFeatChoice(slot1, "maneuver", "");
-            Assert.IsFalse(engine.GetSlots("maneuvers", "Warblade").Any(s => s != null && string.Equals(s.Element, "Stone Bones", StringComparison.OrdinalIgnoreCase)));
-            Assert.IsFalse(engine.GetSlots("maneuvers", "Warblade").Any(s => s != null && s.IsFeatBound));
+            Assert.IsFalse(session.GetSubsystemSlots("martial_maneuvers", "maneuvers", "Warblade").Any(s => s != null && string.Equals(s.Element, "Stone Bones", StringComparison.OrdinalIgnoreCase)));
+            Assert.IsFalse(session.GetSubsystemSlots("martial_maneuvers", "maneuvers", "Warblade").Any(s => s != null && s.IsFeatBound));
         }
 
         // Source: Tome of Battle, pp. 32, 52
@@ -629,7 +629,7 @@ namespace PlayMore35.Tests {
             // Warblade has 1 base stance known, feat grants +1 -> total 2
             Assert.AreEqual(2, session.GetStatistic("stances known:warblade").Value);
 
-            var stanceSlots = engine.GetSlots("stances", "Warblade");
+            var stanceSlots = session.GetSubsystemSlots("martial_maneuvers", "stances", "Warblade");
             var featSlot = stanceSlots.FirstOrDefault(s => s != null && s.IsFeatBound);
             Assert.IsNotNull(featSlot, "Feat-bound stance slot should exist in Warblade stance slots.");
             Assert.AreEqual("Punishing Stance", featSlot.Element);
@@ -657,7 +657,7 @@ namespace PlayMore35.Tests {
             Assert.AreEqual(1, session.GetStatistic("stances known:feats").Value);
             Assert.AreEqual(1, session.GetStatistic("active stances").Value);
 
-            var featSlots = engine.GetSlots("stances", "Feats");
+            var featSlots = session.GetSubsystemSlots("martial_maneuvers", "stances", "Feats");
             var featSlot = featSlots.FirstOrDefault(s => s != null && s.IsFeatBound);
             Assert.IsNotNull(featSlot, "Feat-bound stance slot should exist in Feats stance slots.");
             Assert.AreEqual("Bolstering Voice", featSlot.Element);
@@ -681,7 +681,7 @@ namespace PlayMore35.Tests {
             var engine = session.GetSubsystem("martial_maneuvers")!;
             Assert.IsNotNull(engine);
 
-            var warbladeSlots = engine.GetSlots("stances", "Warblade");
+            var warbladeSlots = session.GetSubsystemSlots("martial_maneuvers", "stances", "Warblade");
             int featSlotIndex = -1;
             for (int i = 0; i < warbladeSlots.Count; i++) {
                 if (warbladeSlots[i] != null && warbladeSlots[i].IsFeatBound) {
@@ -693,12 +693,12 @@ namespace PlayMore35.Tests {
 
             // Attempting to overwrite throws
             Assert.ThrowsException<InvalidOperationException>(() => {
-                engine.AssignSlot("stances", featSlotIndex, "Hunter's Sense", source: "Warblade");
+                session.ExecuteSubsystemStep("martial_maneuvers", SubsystemStep.Assign("stances"), new SubsystemTarget(slotIndex: featSlotIndex, element: "Hunter's Sense", source: "Warblade"));
             });
 
             // Attempting to clear throws
             Assert.ThrowsException<InvalidOperationException>(() => {
-                engine.ClearSlot("stances", featSlotIndex, "Warblade");
+                engine.ClearSlot(character.Subsystems["martial_maneuvers"], "stances", featSlotIndex, "Warblade");
             });
         }
 
@@ -717,17 +717,17 @@ namespace PlayMore35.Tests {
             var engine = session.GetSubsystem("martial_maneuvers")!;
             Assert.IsNotNull(engine);
 
-            var warbladeSlots = engine.GetSlots("stances", "Warblade");
+            var warbladeSlots = session.GetSubsystemSlots("martial_maneuvers", "stances", "Warblade");
             int featSlotIndex = warbladeSlots.ToList().FindIndex(s => s != null && s.IsFeatBound);
             Assert.IsTrue(featSlotIndex >= 0);
 
             // Adopt the feat-bound stance
-            engine.ExecuteVerb("adopt_stance", "stances", featSlotIndex, source: "Warblade");
-            Assert.AreEqual("active", engine.GetSlotState("stances", featSlotIndex, "Warblade"));
+            session.ExecuteSubsystemVerb("martial_maneuvers", "adopt_stance", new SubsystemTarget(slotGroup: "stances", slotIndex: featSlotIndex, source: "Warblade"));
+            Assert.AreEqual("active", (session.GetSubsystemSlot("martial_maneuvers", "stances", featSlotIndex, "Warblade")?.State ?? "empty"));
 
             // Recalculate session preserves active stance
             session.Recalculate();
-            Assert.AreEqual("active", engine.GetSlotState("stances", featSlotIndex, "Warblade"));
+            Assert.AreEqual("active", (session.GetSubsystemSlot("martial_maneuvers", "stances", featSlotIndex, "Warblade")?.State ?? "empty"));
         }
 
         // Source: Tome of Battle, pp. 32, 52
@@ -745,15 +745,15 @@ namespace PlayMore35.Tests {
             var session = new CharacterSession(character, catalog);
             var engine = session.GetSubsystem("martial_maneuvers")!;
 
-            Assert.IsTrue(engine.GetSlots("stances", "Feats").Any(s => s != null && string.Equals(s.Element, "Bolstering Voice", StringComparison.OrdinalIgnoreCase)));
+            Assert.IsTrue(session.GetSubsystemSlots("martial_maneuvers", "stances", "Feats").Any(s => s != null && string.Equals(s.Element, "Bolstering Voice", StringComparison.OrdinalIgnoreCase)));
 
             // Multiclass to Warblade at level 2
             character.classLevels.Add("Warblade");
             session.Recalculate();
 
             // Stance must remain in Feats pool, not migrated to Warblade
-            Assert.IsTrue(engine.GetSlots("stances", "Feats").Any(s => s != null && string.Equals(s.Element, "Bolstering Voice", StringComparison.OrdinalIgnoreCase)));
-            Assert.IsFalse(engine.GetSlots("stances", "Warblade").Any(s => s != null && string.Equals(s.Element, "Bolstering Voice", StringComparison.OrdinalIgnoreCase)));
+            Assert.IsTrue(session.GetSubsystemSlots("martial_maneuvers", "stances", "Feats").Any(s => s != null && string.Equals(s.Element, "Bolstering Voice", StringComparison.OrdinalIgnoreCase)));
+            Assert.IsFalse(session.GetSubsystemSlots("martial_maneuvers", "stances", "Warblade").Any(s => s != null && string.Equals(s.Element, "Bolstering Voice", StringComparison.OrdinalIgnoreCase)));
         }
 
         // Source: Tome of Battle, pp. 32, 52
@@ -774,10 +774,10 @@ namespace PlayMore35.Tests {
             Assert.IsNotNull(engine);
 
             // Iron Guard's Glare must project into Crusader stance slots, NOT Warblade
-            Assert.IsTrue(engine.GetSlots("stances", "Crusader").Any(s => s != null && string.Equals(s.Element, "Iron Guard's Glare", StringComparison.OrdinalIgnoreCase)));
-            Assert.IsFalse(engine.GetSlots("stances", "Warblade").Any(s => s != null && string.Equals(s.Element, "Iron Guard's Glare", StringComparison.OrdinalIgnoreCase)));
+            Assert.IsTrue(session.GetSubsystemSlots("martial_maneuvers", "stances", "Crusader").Any(s => s != null && string.Equals(s.Element, "Iron Guard's Glare", StringComparison.OrdinalIgnoreCase)));
+            Assert.IsFalse(session.GetSubsystemSlots("martial_maneuvers", "stances", "Warblade").Any(s => s != null && string.Equals(s.Element, "Iron Guard's Glare", StringComparison.OrdinalIgnoreCase)));
 
-            var crusaderFeatSlot = engine.GetSlots("stances", "Crusader").FirstOrDefault(s => s != null && s.IsFeatBound);
+            var crusaderFeatSlot = session.GetSubsystemSlots("martial_maneuvers", "stances", "Crusader").FirstOrDefault(s => s != null && s.IsFeatBound);
             Assert.IsNotNull(crusaderFeatSlot);
             Assert.AreEqual("Iron Guard's Glare", crusaderFeatSlot.Element);
             Assert.AreEqual(ProgressionSlotKey.Advancement(3), crusaderFeatSlot.GrantSlot);
@@ -797,9 +797,9 @@ namespace PlayMore35.Tests {
             var session = new CharacterSession(character, catalog);
             var engine = session.GetSubsystem("martial_maneuvers")!;
 
-            int featIndex = engine.GetSlots("stances", "Warblade").ToList().FindIndex(s => s != null && s.IsFeatBound);
+            int featIndex = session.GetSubsystemSlots("martial_maneuvers", "stances", "Warblade").ToList().FindIndex(s => s != null && s.IsFeatBound);
             Assert.IsTrue(featIndex >= 0);
-            engine.ExecuteVerb("adopt_stance", "stances", featIndex, source: "Warblade");
+            session.ExecuteSubsystemVerb("martial_maneuvers", "adopt_stance", new SubsystemTarget(slotGroup: "stances", slotIndex: featIndex, source: "Warblade"));
 
             // Full character serialization round-trip
             JToken json = character.ToJson();
@@ -807,7 +807,7 @@ namespace PlayMore35.Tests {
             var restoredSession = new CharacterSession(restoredChar, catalog);
             var restoredEngine = restoredSession.GetSubsystem("martial_maneuvers")!;
 
-            var restoredSlot = restoredEngine.GetSlots("stances", "Warblade").FirstOrDefault(s => s != null && s.IsFeatBound);
+            var restoredSlot = restoredSession.GetSubsystemSlots("martial_maneuvers", "stances", "Warblade").FirstOrDefault(s => s != null && s.IsFeatBound);
             Assert.IsNotNull(restoredSlot);
             Assert.AreEqual("Punishing Stance", restoredSlot.Element);
             Assert.IsTrue(restoredSlot.IsFeatBound);
@@ -830,17 +830,17 @@ namespace PlayMore35.Tests {
             var session = new CharacterSession(character, catalog);
             var engine = session.GetSubsystem("martial_maneuvers")!;
 
-            Assert.IsTrue(engine.GetSlots("stances", "Warblade").Any(s => s != null && string.Equals(s.Element, "Punishing Stance", StringComparison.OrdinalIgnoreCase)));
+            Assert.IsTrue(session.GetSubsystemSlots("martial_maneuvers", "stances", "Warblade").Any(s => s != null && string.Equals(s.Element, "Punishing Stance", StringComparison.OrdinalIgnoreCase)));
 
             // Changing the feat choice updates the projected stance name
             session.SetFeatChoice(slot1, "stance", "Hunter's Sense");
-            Assert.IsTrue(engine.GetSlots("stances", "Warblade").Any(s => s != null && string.Equals(s.Element, "Hunter's Sense", StringComparison.OrdinalIgnoreCase)));
-            Assert.IsFalse(engine.GetSlots("stances", "Warblade").Any(s => s != null && string.Equals(s.Element, "Punishing Stance", StringComparison.OrdinalIgnoreCase)));
+            Assert.IsTrue(session.GetSubsystemSlots("martial_maneuvers", "stances", "Warblade").Any(s => s != null && string.Equals(s.Element, "Hunter's Sense", StringComparison.OrdinalIgnoreCase)));
+            Assert.IsFalse(session.GetSubsystemSlots("martial_maneuvers", "stances", "Warblade").Any(s => s != null && string.Equals(s.Element, "Punishing Stance", StringComparison.OrdinalIgnoreCase)));
 
             // Clearing the feat choice removes the projected slot
             session.SetFeatChoice(slot1, "stance", "");
-            Assert.IsFalse(engine.GetSlots("stances", "Warblade").Any(s => s != null && string.Equals(s.Element, "Hunter's Sense", StringComparison.OrdinalIgnoreCase)));
-            Assert.IsFalse(engine.GetSlots("stances", "Warblade").Any(s => s != null && s.IsFeatBound));
+            Assert.IsFalse(session.GetSubsystemSlots("martial_maneuvers", "stances", "Warblade").Any(s => s != null && string.Equals(s.Element, "Hunter's Sense", StringComparison.OrdinalIgnoreCase)));
+            Assert.IsFalse(session.GetSubsystemSlots("martial_maneuvers", "stances", "Warblade").Any(s => s != null && s.IsFeatBound));
         }
 
         [TestMethod]
@@ -859,13 +859,13 @@ namespace PlayMore35.Tests {
             Assert.IsNotNull(engine);
 
             // Populate class slot 0 with the EXACT same maneuver name ("Steel Wind")
-            engine.AssignSlot("maneuvers", 0, "Steel Wind", source: "Warblade");
-            engine.AssignSlot("maneuvers", 1, "Steely Strike", source: "Warblade");
-            engine.AssignSlot("maneuvers", 2, "Moment of Perfect Mind", source: "Warblade");
+            session.ExecuteSubsystemStep("martial_maneuvers", SubsystemStep.Assign("maneuvers"), new SubsystemTarget(slotIndex: 0, element: "Steel Wind", source: "Warblade"));
+            session.ExecuteSubsystemStep("martial_maneuvers", SubsystemStep.Assign("maneuvers"), new SubsystemTarget(slotIndex: 1, element: "Steely Strike", source: "Warblade"));
+            session.ExecuteSubsystemStep("martial_maneuvers", SubsystemStep.Assign("maneuvers"), new SubsystemTarget(slotIndex: 2, element: "Moment of Perfect Mind", source: "Warblade"));
 
             session.Recalculate();
 
-            var knownSlots = engine.GetSlots("maneuvers", "Warblade").ToList();
+            var knownSlots = session.GetSubsystemSlots("martial_maneuvers", "maneuvers", "Warblade").ToList();
             Assert.AreEqual(4, knownSlots.Count, "Warblade should have 3 class slots + 1 feat slot.");
 
             // Slot 0 (class progression slot) must NOT be feat-bound
@@ -881,9 +881,9 @@ namespace PlayMore35.Tests {
             Assert.AreEqual(slot1, knownSlots[3].GrantSlot);
 
             // Class slot 0 should still be retrainable / modifiable as a normal class slot
-            engine.AssignSlot("maneuvers", 0, "Douse the Flames", source: "Warblade");
-            Assert.AreEqual("Douse the Flames", engine.GetSlotElement("maneuvers", 0, "Warblade"));
-            Assert.AreEqual("Steel Wind", engine.GetSlotElement("maneuvers", 3, "Warblade"));
+            session.ExecuteSubsystemStep("martial_maneuvers", SubsystemStep.Assign("maneuvers"), new SubsystemTarget(slotIndex: 0, element: "Douse the Flames", source: "Warblade"));
+            Assert.AreEqual("Douse the Flames", session.GetSubsystemSlot("martial_maneuvers", "maneuvers", 0, "Warblade")?.Element);
+            Assert.AreEqual("Steel Wind", session.GetSubsystemSlot("martial_maneuvers", "maneuvers", 3, "Warblade")?.Element);
         }
 
         [TestMethod]
@@ -902,11 +902,11 @@ namespace PlayMore35.Tests {
             Assert.IsNotNull(engine);
 
             // Populate class stance slot 0 with the EXACT same stance name ("Punishing Stance")
-            engine.AssignSlot("stances", 0, "Punishing Stance", source: "Warblade");
+            session.ExecuteSubsystemStep("martial_maneuvers", SubsystemStep.Assign("stances"), new SubsystemTarget(slotIndex: 0, element: "Punishing Stance", source: "Warblade"));
 
             session.Recalculate();
 
-            var stanceSlots = engine.GetSlots("stances", "Warblade").ToList();
+            var stanceSlots = session.GetSubsystemSlots("martial_maneuvers", "stances", "Warblade").ToList();
             Assert.AreEqual(2, stanceSlots.Count, "Warblade should have 1 class stance slot + 1 feat stance slot.");
 
             // Slot 0 (class progression slot) must NOT be feat-bound
@@ -941,40 +941,40 @@ namespace PlayMore35.Tests {
                 "Vanguard Strike"
             };
             for (int i = 0; i < maneuvers.Length; i++) {
-                engine.AssignSlot("maneuvers", i, maneuvers[i], "available", "Crusader");
+                session.ExecuteSubsystemStep("martial_maneuvers", SubsystemStep.Assign("maneuvers", "available"), new SubsystemTarget(slotIndex: i, element: maneuvers[i], source: "Crusader"));
             }
 
             // Combat start: deals 2 available, 3 withheld
             var startRes = session.StartCombat();
             Assert.AreEqual(TimelineRefreshRequirement.FullReload, startRes.RefreshRequirement);
-            var slots = engine.GetSlots("maneuvers", "Crusader").ToList();
+            var slots = session.GetSubsystemSlots("martial_maneuvers", "maneuvers", "Crusader").ToList();
             Assert.AreEqual(2, slots.Count(s => s.State == "available"));
             Assert.AreEqual(3, slots.Count(s => s.State == "withheld"));
 
             // Round 1 in combat: grants 1 withheld -> 3 available, 2 withheld
             session.AdvanceTimeline(1);
-            slots = engine.GetSlots("maneuvers", "Crusader").ToList();
+            slots = session.GetSubsystemSlots("martial_maneuvers", "maneuvers", "Crusader").ToList();
             Assert.AreEqual(3, slots.Count(s => s.State == "available"));
             Assert.AreEqual(2, slots.Count(s => s.State == "withheld"));
 
             // Rounds 2, 3, 4: round 2 -> 4/1, round 3 -> 5/0, round 4 -> empty withheld triggers reshuffle -> 2 available, 3 withheld
             session.AdvanceTimeline(3);
-            slots = engine.GetSlots("maneuvers", "Crusader").ToList();
+            slots = session.GetSubsystemSlots("martial_maneuvers", "maneuvers", "Crusader").ToList();
             Assert.AreEqual(2, slots.Count(s => s.State == "available"));
             Assert.AreEqual(3, slots.Count(s => s.State == "withheld"));
 
             // Combat end: resets all !unreadied maneuvers to available
             var endRes = session.EndCombat();
             Assert.AreEqual(TimelineRefreshRequirement.FullReload, endRes.RefreshRequirement);
-            slots = engine.GetSlots("maneuvers", "Crusader").ToList();
+            slots = session.GetSubsystemSlots("martial_maneuvers", "maneuvers", "Crusader").ToList();
             Assert.AreEqual(5, slots.Count(s => s.State == "available"));
 
             // Out of combat: expend 1, advance 10 rounds -> resets to available
-            engine.ExecuteVerb("expend", "maneuvers", 0, source: "Crusader");
-            Assert.AreEqual("expended", engine.GetSlotState("maneuvers", 0, "Crusader"));
+            session.ExecuteSubsystemVerb("martial_maneuvers", "expend", new SubsystemTarget(slotGroup: "maneuvers", slotIndex: 0, source: "Crusader"));
+            Assert.AreEqual("expended", (session.GetSubsystemSlot("martial_maneuvers", "maneuvers", 0, "Crusader")?.State ?? "empty"));
             var oocRes = session.AdvanceTimeline(10);
             Assert.AreEqual(TimelineRefreshRequirement.FullReload, oocRes.RefreshRequirement);
-            Assert.AreEqual("available", engine.GetSlotState("maneuvers", 0, "Crusader"));
+            Assert.AreEqual("available", (session.GetSubsystemSlot("martial_maneuvers", "maneuvers", 0, "Crusader")?.State ?? "empty"));
         }
 
         // Source: Tome of Battle, pp. 38, 40
@@ -996,39 +996,39 @@ namespace PlayMore35.Tests {
                 "Sudden Leap"
             };
             for (int i = 0; i < 4; i++) {
-                engine.AssignSlot("maneuvers", i, maneuvers[i], i < 2 ? "expended" : "available", "Swordsage");
+                session.ExecuteSubsystemStep("martial_maneuvers", SubsystemStep.Assign("maneuvers", i < 2 ? "expended" : "available"), new SubsystemTarget(slotIndex: i, element: maneuvers[i], source: "Swordsage"));
             }
             for (int i = 4; i < 6; i++) {
-                engine.AssignSlot("maneuvers", i, maneuvers[i], "unreadied", "Swordsage");
+                session.ExecuteSubsystemStep("martial_maneuvers", SubsystemStep.Assign("maneuvers", "unreadied"), new SubsystemTarget(slotIndex: i, element: maneuvers[i], source: "Swordsage"));
             }
 
             // Combat start: resets !unreadied (expended -> available), leaves unreadied untouched
             var startRes = session.StartCombat();
             Assert.AreEqual(TimelineRefreshRequirement.FullReload, startRes.RefreshRequirement);
-            var slots = engine.GetSlots("maneuvers", "Swordsage").ToList();
+            var slots = session.GetSubsystemSlots("martial_maneuvers", "maneuvers", "Swordsage").ToList();
             Assert.AreEqual(4, slots.Count(s => s.State == "available"));
             Assert.AreEqual(2, slots.Count(s => s.State == "unreadied"));
 
             // In combat round advance: no-op for Swordsage
-            engine.ExecuteVerb("expend", "maneuvers", 0, source: "Swordsage");
+            session.ExecuteSubsystemVerb("martial_maneuvers", "expend", new SubsystemTarget(slotGroup: "maneuvers", slotIndex: 0, source: "Swordsage"));
             session.AdvanceTimeline(1);
-            Assert.AreEqual("expended", engine.GetSlotState("maneuvers", 0, "Swordsage"));
+            Assert.AreEqual("expended", (session.GetSubsystemSlot("martial_maneuvers", "maneuvers", 0, "Swordsage")?.State ?? "empty"));
 
             // Combat end: resets expended -> available, leaves unreadied untouched
             var endRes = session.EndCombat();
             Assert.AreEqual(TimelineRefreshRequirement.FullReload, endRes.RefreshRequirement);
-            slots = engine.GetSlots("maneuvers", "Swordsage").ToList();
+            slots = session.GetSubsystemSlots("martial_maneuvers", "maneuvers", "Swordsage").ToList();
             Assert.AreEqual(4, slots.Count(s => s.State == "available"));
             Assert.AreEqual(2, slots.Count(s => s.State == "unreadied"));
 
             // Out of combat: 9 rounds does not reset, 10th round resets
-            engine.ExecuteVerb("expend", "maneuvers", 0, source: "Swordsage");
+            session.ExecuteSubsystemVerb("martial_maneuvers", "expend", new SubsystemTarget(slotGroup: "maneuvers", slotIndex: 0, source: "Swordsage"));
             session.AdvanceTimeline(9);
-            Assert.AreEqual("expended", engine.GetSlotState("maneuvers", 0, "Swordsage"));
+            Assert.AreEqual("expended", (session.GetSubsystemSlot("martial_maneuvers", "maneuvers", 0, "Swordsage")?.State ?? "empty"));
 
             session.AdvanceTimeline(1);
-            Assert.AreEqual("available", engine.GetSlotState("maneuvers", 0, "Swordsage"));
-            Assert.AreEqual("unreadied", engine.GetSlotState("maneuvers", 4, "Swordsage"));
+            Assert.AreEqual("available", (session.GetSubsystemSlot("martial_maneuvers", "maneuvers", 0, "Swordsage")?.State ?? "empty"));
+            Assert.AreEqual("unreadied", (session.GetSubsystemSlot("martial_maneuvers", "maneuvers", 4, "Swordsage")?.State ?? "empty"));
         }
 
         // Source: Tome of Battle, pp. 10, 16, 22
@@ -1120,7 +1120,7 @@ namespace PlayMore35.Tests {
             Assert.AreEqual("Punishing Stance", sta.SelectedElements[0]);
 
             var engine = session.GetSubsystem("martial_maneuvers")!;
-            var taggedManeuvers = engine.GetSlots("maneuvers", "Warblade")
+            var taggedManeuvers = session.GetSubsystemSlots("martial_maneuvers", "maneuvers", "Warblade")
                 .Where(s => s.GrantSlot != null && s.GrantSlot.Equals(wb1Key))
                 .ToList();
             Assert.AreEqual(3, taggedManeuvers.Count);
@@ -1162,7 +1162,7 @@ namespace PlayMore35.Tests {
 
             // GetSessionAtLevel(2) must include Warblade 1, Crusader 1, and Advancement(1) feat, but exclude Warblade 2
             var lvl2Session = session.GetSessionAtLevel(2);
-            var lvl2WbSlots = lvl2Session.GetSubsystem("martial_maneuvers")!.GetSlots("maneuvers", "Warblade");
+            var lvl2WbSlots = lvl2Session.GetSubsystemSlots("martial_maneuvers", "maneuvers", "Warblade");
             Assert.IsTrue(lvl2WbSlots.Any(s => s.Element == "Steel Wind" && Equals(s.GrantSlot, wb1)));
             Assert.IsTrue(lvl2WbSlots.Any(s => s.Element == "Burning Blade" && Equals(s.GrantSlot, ProgressionSlotKey.Advancement(1))));
             Assert.IsFalse(lvl2WbSlots.Any(s => s.Element == "Action Before Thought"));
@@ -1171,7 +1171,7 @@ namespace PlayMore35.Tests {
             session.SetClassLevel(2, "Fighter");
 
             var engine = session.GetSubsystem("martial_maneuvers")!;
-            var wbSlotsAfter = engine.GetSlots("maneuvers", "Warblade");
+            var wbSlotsAfter = session.GetSubsystemSlots("martial_maneuvers", "maneuvers", "Warblade");
             Assert.IsFalse(wbSlotsAfter.Any(s => Equals(s.GrantSlot, wb2)), "Orphaned Warblade 2 slot must be pruned.");
             Assert.IsTrue(wbSlotsAfter.Any(s => s.Element == "Steel Wind" && Equals(s.GrantSlot, wb1)));
             var featSlot = wbSlotsAfter.FirstOrDefault(s => Equals(s.GrantSlot, ProgressionSlotKey.Advancement(1)));
@@ -1199,7 +1199,7 @@ namespace PlayMore35.Tests {
             // Change level 2 from Warblade to Crusader -> remaining Warblade is now Warblade 1; Warblade 2 is orphaned
             session.SetClassLevel(1, "Crusader");
 
-            var wbSlots = session.GetSubsystem("martial_maneuvers")!.GetSlots("maneuvers", "Warblade");
+            var wbSlots = session.GetSubsystemSlots("martial_maneuvers", "maneuvers", "Warblade");
             Assert.IsTrue(wbSlots.Any(s => s.Element == "Steel Wind" && Equals(s.GrantSlot, wb1)));
             Assert.IsFalse(wbSlots.Any(s => Equals(s.GrantSlot, wb2)));
         }
@@ -1218,18 +1218,18 @@ namespace PlayMore35.Tests {
             session.SetProgressionSlot("martial_maneuvers", "maneuvers", wb1, 2, "Leading the Attack");
 
             var engine = session.GetSubsystem("martial_maneuvers")!;
-            engine.ExecuteVerb("ready", "maneuvers", 0, source: "Warblade");
-            Assert.AreEqual("available", engine.GetSlotState("maneuvers", 0, "Warblade"));
+            session.ExecuteSubsystemVerb("martial_maneuvers", "ready", new SubsystemTarget(slotGroup: "maneuvers", slotIndex: 0, source: "Warblade"));
+            Assert.AreEqual("available", (session.GetSubsystemSlot("martial_maneuvers", "maneuvers", 0, "Warblade")?.State ?? "empty"));
 
             // Commit atomic swap at Warblade 4: Steel Wind -> Mountain Hammer
             session.SetProgressionSwap("martial_maneuvers", "maneuvers", "Warblade", 4, "Steel Wind", "Mountain Hammer");
 
-            var slot = engine.GetSlots("maneuvers", "Warblade").First(s => Equals(s.GrantSlot, wb1) && s.Element == "Mountain Hammer");
+            var slot = session.GetSubsystemSlots("martial_maneuvers", "maneuvers", "Warblade").First(s => Equals(s.GrantSlot, wb1) && s.Element == "Mountain Hammer");
             Assert.AreEqual("unreadied", slot.State, "Swapped-in maneuver must reset to default state.");
-            Assert.IsFalse(engine.GetSlots("maneuvers", "Warblade").Any(s => s.Element == "Steel Wind"));
-            Assert.AreEqual(1, engine.Swaps.Count);
-            Assert.AreEqual("Steel Wind", engine.Swaps[0].OldElement);
-            Assert.AreEqual("Mountain Hammer", engine.Swaps[0].NewElement);
+            Assert.IsFalse(session.GetSubsystemSlots("martial_maneuvers", "maneuvers", "Warblade").Any(s => s.Element == "Steel Wind"));
+            Assert.AreEqual(1, character.Subsystems["martial_maneuvers"].Swaps.Count);
+            Assert.AreEqual("Steel Wind", character.Subsystems["martial_maneuvers"].Swaps[0].OldElement);
+            Assert.AreEqual("Mountain Hammer", character.Subsystems["martial_maneuvers"].Swaps[0].NewElement);
 
             // JSON round-trip preserves Swaps
             var stateJson = (JObject)character.Subsystems["martial_maneuvers"].ToJson();
@@ -1243,15 +1243,15 @@ namespace PlayMore35.Tests {
 
             // Clearing swap reverts back to Steel Wind and removes ledger entry
             session.ClearProgressionSwap("martial_maneuvers", "maneuvers", "Warblade", 4);
-            Assert.AreEqual(0, engine.Swaps.Count);
-            Assert.IsTrue(engine.GetSlots("maneuvers", "Warblade").Any(s => s.Element == "Steel Wind" && Equals(s.GrantSlot, wb1)));
-            Assert.IsFalse(engine.GetSlots("maneuvers", "Warblade").Any(s => s.Element == "Mountain Hammer"));
+            Assert.AreEqual(0, character.Subsystems["martial_maneuvers"].Swaps.Count);
+            Assert.IsTrue(session.GetSubsystemSlots("martial_maneuvers", "maneuvers", "Warblade").Any(s => s.Element == "Steel Wind" && Equals(s.GrantSlot, wb1)));
+            Assert.IsFalse(session.GetSubsystemSlots("martial_maneuvers", "maneuvers", "Warblade").Any(s => s.Element == "Mountain Hammer"));
 
             // Empty either side also reverts cleanly
             session.SetProgressionSwap("martial_maneuvers", "maneuvers", "Warblade", 4, "Steel Wind", "Mountain Hammer");
             session.SetProgressionSwap("martial_maneuvers", "maneuvers", "Warblade", 4, "Steel Wind", "");
-            Assert.AreEqual(0, engine.Swaps.Count);
-            Assert.IsTrue(engine.GetSlots("maneuvers", "Warblade").Any(s => s.Element == "Steel Wind" && Equals(s.GrantSlot, wb1)));
+            Assert.AreEqual(0, character.Subsystems["martial_maneuvers"].Swaps.Count);
+            Assert.IsTrue(session.GetSubsystemSlots("martial_maneuvers", "maneuvers", "Warblade").Any(s => s.Element == "Steel Wind" && Equals(s.GrantSlot, wb1)));
         }
 
         // Source: Tome of Battle, p. 22
@@ -1272,17 +1272,17 @@ namespace PlayMore35.Tests {
             session.SetProgressionSwap("martial_maneuvers", "maneuvers", "Warblade", 6, "Mountain Hammer", "White Raven Tactics");
 
             // Level 3 snapshot: both swaps reverted in reverse order -> Steel Wind
-            var lvl3Slots = session.GetSessionAtLevel(3).GetSubsystem("martial_maneuvers")!.GetSlots("maneuvers", "Warblade");
+            var lvl3Slots = session.GetSessionAtLevel(3).GetSubsystemSlots("martial_maneuvers", "maneuvers", "Warblade");
             Assert.IsTrue(lvl3Slots.Any(s => s.Element == "Steel Wind" && Equals(s.GrantSlot, wb1)));
             Assert.IsFalse(lvl3Slots.Any(s => s.Element == "Mountain Hammer" || s.Element == "White Raven Tactics"));
 
             // Level 5 snapshot: Wb 6 reverted, Wb 4 kept -> Mountain Hammer
-            var lvl5Slots = session.GetSessionAtLevel(5).GetSubsystem("martial_maneuvers")!.GetSlots("maneuvers", "Warblade");
+            var lvl5Slots = session.GetSessionAtLevel(5).GetSubsystemSlots("martial_maneuvers", "maneuvers", "Warblade");
             Assert.IsTrue(lvl5Slots.Any(s => s.Element == "Mountain Hammer" && Equals(s.GrantSlot, wb1)));
             Assert.IsFalse(lvl5Slots.Any(s => s.Element == "Steel Wind" || s.Element == "White Raven Tactics"));
 
             // Level 6 snapshot: live -> White Raven Tactics
-            var lvl6Slots = session.GetSessionAtLevel(6).GetSubsystem("martial_maneuvers")!.GetSlots("maneuvers", "Warblade");
+            var lvl6Slots = session.GetSessionAtLevel(6).GetSubsystemSlots("martial_maneuvers", "maneuvers", "Warblade");
             Assert.IsTrue(lvl6Slots.Any(s => s.Element == "White Raven Tactics" && Equals(s.GrantSlot, wb1)));
 
             // Drop levels 4, 5, 6 -> Recalculate prunes both swaps in reverse order -> Steel Wind
@@ -1291,9 +1291,9 @@ namespace PlayMore35.Tests {
             session.RemoveLastLevel();
 
             var engine = session.GetSubsystem("martial_maneuvers")!;
-            Assert.AreEqual(0, engine.Swaps.Count);
-            Assert.IsTrue(engine.GetSlots("maneuvers", "Warblade").Any(s => s.Element == "Steel Wind" && Equals(s.GrantSlot, wb1)));
-            Assert.IsFalse(engine.GetSlots("maneuvers", "Warblade").Any(s => s.Element == "White Raven Tactics" || s.Element == "Mountain Hammer"));
+            Assert.AreEqual(0, character.Subsystems["martial_maneuvers"].Swaps.Count);
+            Assert.IsTrue(session.GetSubsystemSlots("martial_maneuvers", "maneuvers", "Warblade").Any(s => s.Element == "Steel Wind" && Equals(s.GrantSlot, wb1)));
+            Assert.IsFalse(session.GetSubsystemSlots("martial_maneuvers", "maneuvers", "Warblade").Any(s => s.Element == "White Raven Tactics" || s.Element == "Mountain Hammer"));
         }
 
         // Source: Tome of Battle, pp. 10, 22, 31
@@ -1374,17 +1374,17 @@ namespace PlayMore35.Tests {
             session.ClearProgressionSwap("martial_maneuvers", "maneuvers", "Warblade", 4);
 
             var engine = session.GetSubsystem("martial_maneuvers")!;
-            Assert.AreEqual(1, engine.Swaps.Count);
-            Assert.AreEqual("Steel Wind", engine.Swaps[0].OldElement);
-            Assert.AreEqual("White Raven Tactics", engine.Swaps[0].NewElement);
-            Assert.AreEqual(6, engine.Swaps[0].ClassLevel);
-            Assert.IsTrue(engine.GetSlots("maneuvers", "Warblade").Any(s => s.Element == "White Raven Tactics" && Equals(s.GrantSlot, wb1)));
+            Assert.AreEqual(1, character.Subsystems["martial_maneuvers"].Swaps.Count);
+            Assert.AreEqual("Steel Wind", character.Subsystems["martial_maneuvers"].Swaps[0].OldElement);
+            Assert.AreEqual("White Raven Tactics", character.Subsystems["martial_maneuvers"].Swaps[0].NewElement);
+            Assert.AreEqual(6, character.Subsystems["martial_maneuvers"].Swaps[0].ClassLevel);
+            Assert.IsTrue(session.GetSubsystemSlots("martial_maneuvers", "maneuvers", "Warblade").Any(s => s.Element == "White Raven Tactics" && Equals(s.GrantSlot, wb1)));
 
             // Clearing the remaining Wb 6 swap now reverts directly back to Steel Wind
             session.ClearProgressionSwap("martial_maneuvers", "maneuvers", "Warblade", 6);
-            Assert.AreEqual(0, engine.Swaps.Count);
-            Assert.IsTrue(engine.GetSlots("maneuvers", "Warblade").Any(s => s.Element == "Steel Wind" && Equals(s.GrantSlot, wb1)));
-            Assert.IsFalse(engine.GetSlots("maneuvers", "Warblade").Any(s => s.Element == "White Raven Tactics"));
+            Assert.AreEqual(0, character.Subsystems["martial_maneuvers"].Swaps.Count);
+            Assert.IsTrue(session.GetSubsystemSlots("martial_maneuvers", "maneuvers", "Warblade").Any(s => s.Element == "Steel Wind" && Equals(s.GrantSlot, wb1)));
+            Assert.IsFalse(session.GetSubsystemSlots("martial_maneuvers", "maneuvers", "Warblade").Any(s => s.Element == "White Raven Tactics"));
         }
     }
 }

@@ -170,8 +170,8 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
                 return;
             }
 
-            foreach (var src in engine.GetActiveSources()) {
-                var slots = engine.GetSlots("stances", src);
+            foreach (var src in _session.GetSubsystemActiveSources(SubsystemId)) {
+                var slots = _session.GetSubsystemSlots(SubsystemId, "stances", src);
                 for (int i = 0; i < slots.Count; i++) {
                     var slot = slots[i];
                     if (string.IsNullOrEmpty(slot.Element)) continue;
@@ -193,7 +193,7 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
                 return;
             }
 
-            var activeSources = engine.GetActiveSources();
+            var activeSources = _session.GetSubsystemActiveSources(SubsystemId);
             if (activeSources.Count == 0) {
                 _selectedSource = "";
                 return;
@@ -208,7 +208,7 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
                 string key = src.ToLowerInvariant();
                 int il = _session.GetStatistic($"initiator level:{key}")?.Value ?? 0;
                 int readiedCapacity = _session.GetStatistic($"maneuvers readied:{key}")?.Value ?? 0;
-                var slots = engine.GetSlots("maneuvers", src);
+                var slots = _session.GetSubsystemSlots(SubsystemId, "maneuvers", src);
                 int readiedCount = slots.Count(s =>
                     !string.IsNullOrEmpty(s.Element) &&
                     !string.Equals(s.State, "unreadied", StringComparison.OrdinalIgnoreCase));
@@ -232,7 +232,7 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
                 return;
             }
 
-            var slots = engine.GetSlots("maneuvers", _selectedSource);
+            var slots = _session.GetSubsystemSlots(SubsystemId, "maneuvers", _selectedSource);
             if (!IsInCombat) {
                 ReadiedCapacity = _session.GetStatistic($"maneuvers readied:{_selectedSource.ToLowerInvariant()}")?.Value ?? 0;
                 for (int i = 0; i < slots.Count; i++) {
@@ -251,10 +251,10 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
                 return;
             }
 
-            var feature = engine.GetSourceFeature(_selectedSource);
+            var feature = engine.GetSourceFeature(_selectedSource, _session.Catalog);
             HasWithheldLane = HasWithheldDeckBehavior(feature, slots);
-            ActiveRoundGrantVerb = engine.ResolveLifecycleVerb("on_combat_round", _selectedSource);
-            RecoverMode = ResolveRecoverMode(engine.GetVerbSelector("recover", "maneuvers", _selectedSource));
+            ActiveRoundGrantVerb = engine.ResolveLifecycleVerb("on_combat_round", _selectedSource, _session.Catalog);
+            RecoverMode = ResolveRecoverMode(engine.GetVerbSelector("recover", "maneuvers", _selectedSource, _session.Catalog));
 
             for (int i = 0; i < slots.Count; i++) {
                 var slot = slots[i];

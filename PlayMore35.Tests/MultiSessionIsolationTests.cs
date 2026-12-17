@@ -102,7 +102,7 @@ namespace PlayMore35.Tests {
             var action = new SheetAction()
                 .SetFlag("charging")
                 .Duration("1 round");
-            action.Perform((ICharacterContext)session1);
+            session1.PerformAction(action);
 
             Assert.IsTrue(session1.HasFlag("charging"));
 
@@ -189,10 +189,10 @@ namespace PlayMore35.Tests {
 
             var pactEngine = session.GetSubsystem("pact_magic");
             Assert.IsNotNull(pactEngine, "pact_magic SubsystemEngine should be registered.");
-            Assert.IsTrue(pactEngine.IsActive, "pact_magic SubsystemEngine should be active for Binder.");
-            Assert.AreEqual(1, pactEngine.GetSlotCapacity("vestiges"));
-            Assert.AreEqual("Savnok", pactEngine.GetSlotElement("vestiges", 0));
-            Assert.AreEqual("poor_pact", pactEngine.GetSlotState("vestiges", 0));
+            Assert.IsTrue(session.IsSubsystemActive("pact_magic"), "pact_magic SubsystemEngine should be active for Binder.");
+            Assert.AreEqual(1, session.GetSubsystemSlotCapacity("pact_magic", "vestiges"));
+            Assert.AreEqual("Savnok", session.GetSubsystemSlot("pact_magic", "vestiges", 0)?.Element);
+            Assert.AreEqual("poor_pact", session.GetSubsystemSlot("pact_magic", "vestiges", 0)?.State);
 
             // Assert Equipment
             Assert.IsNotNull(session.Character.equipped.PrimaryHandWeapon);

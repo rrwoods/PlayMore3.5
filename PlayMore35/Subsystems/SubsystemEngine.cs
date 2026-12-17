@@ -8,87 +8,37 @@ using static PlayMore35.Effects.Constants;
 
 namespace PlayMore35.Subsystems {
     public class SubsystemEngine {
-        private readonly Dictionary<string, SubsystemSlotGroup<SubsystemSlot>> slotGroups = new Dictionary<string, SubsystemSlotGroup<SubsystemSlot>>(StringComparer.OrdinalIgnoreCase);
-        private readonly Dictionary<string, int> poolValues = new Dictionary<string, int>(StringComparer.OrdinalIgnoreCase);
-        private readonly List<SubsystemSlot> activeSlotOrder = new List<SubsystemSlot>();
-        private readonly List<SubsystemSwap> swaps = new List<SubsystemSwap>();
-        private readonly ICharacterContext context;
         private readonly SubsystemVerbPipeline _verbPipeline;
 
         public SubsystemVerbPipeline VerbPipeline => _verbPipeline;
-        public ICharacterContext Context => context;
-        public IReadOnlyDictionary<string, SubsystemSlotGroup<SubsystemSlot>> SlotGroups => slotGroups;
-        internal IList<SubsystemSlot> ActiveSlotOrder => activeSlotOrder;
-
         public SubsystemDefinition Definition { get; }
         public string Id => Definition.Id;
         public string Name => Definition.Name;
-        public IReadOnlyList<SubsystemSwap> Swaps => swaps.AsReadOnly();
-        public bool IsActive {
-            get {
-                if (slotGroups.Values.Any(g => g.Capacity > 0)) return true;
-                if (Definition.SlotGroups.Keys.Any(k => GetSlotCapacity(k) > 0)) return true;
-                if (slotGroups.Values.Any(g => g.RawSlots.Any(s => !string.IsNullOrEmpty(s.Element)))) return true;
-                if (Definition.Pools.Any(kvp => GetPoolCapacity(kvp.Key) > 0 || kvp.Value.Levels.Any(l => GetPoolCapacity(kvp.Key, null, l) > 0))) return true;
-                if (poolValues.Keys.Any(k => k.IndexOf('|') >= 0)) return true;
-                if (GetActiveSources().Count > 0) return true;
-                return false;
-            }
-        }
         public Random Rng { get; private set; }
 
-        public SubsystemEngine(SubsystemDefinition definition, ICharacterContext context, Random? rng = null) {
+        public SubsystemEngine(SubsystemDefinition definition, Random? rng = null) {
             Definition = definition ?? throw new ArgumentNullException(nameof(definition));
-            this.context = context ?? throw new ArgumentNullException(nameof(context));
             Rng = rng ?? new Random();
-            InitializeStorage();
             _verbPipeline = new SubsystemVerbPipeline(this);
-
-            if (this.context.Character != null) {
-                if (this.context.Character.Subsystems.TryGetValue(Id, out var state) && state != null) {
-                    LoadState(state);
-                }
-            }
-            foreach (var kvp in Definition.Pools) {
-                if (!poolValues.ContainsKey(kvp.Key)) {
-                    int cap = GetPoolCapacity(kvp.Key);
-                    poolValues[kvp.Key] = cap;
-                }
-            }
-            if (this.context.Character != null && (IsActive || this.context.Character.Subsystems.ContainsKey(Id))) {
-                SyncState();
-            }
         }
 
-        public SubsystemEngine(SubsystemDefinition definition, ICharacterContext context)
-            : this(definition, context, new Random()) { }
+        public SubsystemEngine(SubsystemDefinition definition)
+            : this(definition, new Random()) { }
 
         public void SetRandom(Random rng) {
             Rng = rng ?? new Random();
         }
 
-        private void InitializeStorage() {
-            slotGroups.Clear();
-            activeSlotOrder.Clear();
-            foreach (var kvp in Definition.SlotGroups) {
-                var groupDef = kvp.Value;
-                string groupKey = kvp.Key;
-                var group = new SubsystemSlotGroup<SubsystemSlot>(
-                    capacityProvider: () => ResolveCapacity(groupDef, null),
-                    slotFactory: () => new SubsystemSlot("", "", "")
-                );
-                slotGroups[groupKey] = group;
-            }
-
-            poolValues.Clear();
-            foreach (var kvp in Definition.Pools) {
-                var poolDef = kvp.Value;
-                int cap = poolDef.DefaultCapacity;
-                poolValues[kvp.Key] = cap;
-            }
+        public bool IsActive(SubsystemState? state, SubsystemEnvironment env = default) {
+            if (Definition.SlotGroups.Keys.Any(k => GetSlotCapacity(k, null, null, env) > 0)) return true;
+            if (state != null && state.Slots.Values.Any(list => list != null && list.Any(s => s != null && !string.IsNullOrEmpty(s.Element)))) return true;
+            if (Definition.Pools.Any(kvp => GetPoolCapacity(kvp.Key, null, null, env) > 0 || kvp.Value.Levels.Any(l => GetPoolCapacity(kvp.Key, null, l, env) > 0))) return true;
+            if (state != null && state.Pools.Keys.Any(k => k.IndexOf('|') >= 0)) return true;
+            if (GetActiveSources(env).Count > 0) return true;
+            return false;
         }
 
-        public List<string> GetActiveSources(EffectPool? pool = null) {
+        public List<string> GetActiveSources(SubsystemEnvironment env = default) {
             var sources = new List<string>();
             var seen = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
 
@@ -100,32 +50,31 @@ namespace PlayMore35.Subsystems {
                 }
             }
 
-            if (context.Catalog != null) {
+            if (env.Catalog != null) {
                 var candidateClasses = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
-                if (context.Character != null) {
-                    foreach (var c in context.Character.classLevels) candidateClasses.Add(c);
+                if (env.Character != null) {
+                    foreach (var c in env.Character.classLevels) candidateClasses.Add(c);
                 }
-                var effPool = pool ?? context.Effects;
-                if (effPool != null) {
-                    foreach (var cls in context.Catalog.Classes.Values) {
-                        if (effPool.GetStatValue($"{cls.Name} level", null, 0) > 0) {
+                if (env.Effects != null) {
+                    foreach (var cls in env.Catalog.Classes.Values) {
+                        if (env.Effects.GetStatValue($"{cls.Name} level", env.EquippedItems, 0) > 0) {
                             candidateClasses.Add(cls.Name);
                         }
                     }
                 }
 
                 foreach (var clsName in candidateClasses) {
-                    if (context.Catalog.TryGetClass(clsName, out var cls) && cls.Subsystems != null && cls.Subsystems.ContainsKey(Id)) {
+                    if (env.Catalog.TryGetClass(clsName, out var cls) && cls.Subsystems != null && cls.Subsystems.ContainsKey(Id)) {
                         AddSource(cls.Name);
                     }
                 }
 
-                if (context.Character != null) {
-                    foreach (var fa in context.Character.feats) {
+                if (env.Character != null) {
+                    foreach (var fa in env.Character.feats) {
                         ProgressionSlotKey featSlot = fa.Slot;
                         string featName = fa.Feat;
-                        if (!string.IsNullOrWhiteSpace(featName) && context.Catalog.TryGetFeat(featName, out var feat) && feat.Subsystems != null && feat.Subsystems.Contains(Id)) {
-                            string src = ResolveFeatTargetSource(featSlot);
+                        if (!string.IsNullOrWhiteSpace(featName) && env.Catalog.TryGetFeat(featName, out var feat) && feat.Subsystems != null && feat.Subsystems.Contains(Id)) {
+                            string src = ResolveFeatTargetSource(featSlot, env);
                             AddSource(src);
                         }
                     }
@@ -146,71 +95,71 @@ namespace PlayMore35.Subsystems {
             return result;
         }
 
-        private int ResolveCapacity(SlotGroupDefinition? def, string? source = null, int? level = null) {
+        private int ResolveCapacity(SlotGroupDefinition? def, string? source, int? level, SubsystemEnvironment env) {
             if (def == null) return 0;
             if (!level.HasValue && def.Levels.Count > 0 && !string.IsNullOrEmpty(def.CapacityStat) && def.CapacityStat!.Contains("{level}")) {
-                return def.Levels.Sum(lvl => ResolveCapacity(def, source, lvl));
+                return def.Levels.Sum(lvl => ResolveCapacity(def, source, lvl, env));
             }
             if (!string.IsNullOrEmpty(def.CapacityStat)) {
                 string statTemplate = ExpandTokens(def.CapacityStat!, null, level);
                 if (statTemplate.Contains("{source}")) {
                     if (!string.IsNullOrEmpty(source)) {
                         string statName = ExpandTokens(statTemplate, source, null);
-                        return ResolveStatOrParam(statName, def.FixedCapacity);
+                        return ResolveStatOrParam(statName, def.FixedCapacity, env);
                     }
-                    var sources = GetActiveSources(null);
+                    var sources = GetActiveSources(env);
                     if (sources.Count > 0) {
-                        return sources.Sum(s => ResolveStatOrParam(ExpandTokens(statTemplate, s, null), 0));
+                        return sources.Sum(s => ResolveStatOrParam(ExpandTokens(statTemplate, s, null), 0, env));
                     }
-                    if (context?.Effects != null) {
+                    if (env.Effects != null) {
                         int prefixIdx = statTemplate.IndexOf("{source}", StringComparison.OrdinalIgnoreCase);
                         if (prefixIdx > 0) {
                             string prefix = statTemplate.Substring(0, prefixIdx);
-                            return context.Effects.stats.Keys
+                            return env.Effects.stats.Keys
                                 .Where(k => k.StartsWith(prefix, StringComparison.OrdinalIgnoreCase))
-                                .Sum(k => ResolveStatOrParam(k, 0));
+                                .Sum(k => ResolveStatOrParam(k, 0, env));
                         }
                     }
                     return def.FixedCapacity;
                 }
-                return ResolveStatOrParam(statTemplate, def.FixedCapacity);
+                return ResolveStatOrParam(statTemplate, def.FixedCapacity, env);
             }
             return def.FixedCapacity;
         }
 
-        private int ResolveMaxLevel(SlotGroupDefinition? def, string? source = null, int? level = null) {
+        private int ResolveMaxLevel(SlotGroupDefinition? def, string? source, int? level, SubsystemEnvironment env) {
             if (def?.MaxLevel == null || string.IsNullOrEmpty(def.MaxLevel.Stat)) {
                 return def?.MaxLevel != null ? def.MaxLevel.Base : int.MaxValue;
             }
             if (!level.HasValue && def.Levels.Count > 0 && def.MaxLevel.Stat.Contains("{level}")) {
-                return def.Levels.Max(lvl => ResolveMaxLevel(def, source, lvl));
+                return def.Levels.Max(lvl => ResolveMaxLevel(def, source, lvl, env));
             }
 
             if (def.MaxLevel.Stat.Contains("{source}")) {
                 if (!string.IsNullOrEmpty(source)) {
                     string statName = ExpandTokens(def.MaxLevel.Stat, source, level);
-                    return EvaluateMaxLevelStat(def, statName, source!);
+                    return EvaluateMaxLevelStat(def, statName, source!, env);
                 }
-                var sources = GetActiveSources(null);
+                var sources = GetActiveSources(env);
                 if (sources.Count == 0) return def.MaxLevel.Base;
-                return sources.Max(s => ResolveMaxLevel(def, s, level));
+                return sources.Max(s => ResolveMaxLevel(def, s, level, env));
             }
 
-            return EvaluateMaxLevelStat(def, ExpandTokens(def.MaxLevel.Stat, null, level), null);
+            return EvaluateMaxLevelStat(def, ExpandTokens(def.MaxLevel.Stat, null, level), null, env);
         }
 
-        private int EvaluateMaxLevelStat(SlotGroupDefinition def, string statName, string? source) {
-            bool hasDirectStat = context.Effects != null && context.Effects.stats.ContainsKey(statName);
+        private int EvaluateMaxLevelStat(SlotGroupDefinition def, string statName, string? source, SubsystemEnvironment env) {
+            bool hasDirectStat = env.Effects != null && env.Effects.stats.ContainsKey(statName);
             if (hasDirectStat) {
-                return ResolveStatOrParam(statName, def.MaxLevel.Base);
+                return ResolveStatOrParam(statName, def.MaxLevel.Base, env);
             }
 
             var allEffects = new List<Effect>();
             foreach (var g in Definition.SlotGroups.Values) {
                 allEffects.AddRange(g.GetEffectsForSource(source));
             }
-            if (context.Catalog != null) {
-                foreach (var featDef in context.Catalog.Feats.Values) {
+            if (env.Catalog != null) {
+                foreach (var featDef in env.Catalog.Feats.Values) {
                     if (featDef.Subsystems != null && featDef.Subsystems.Contains(Id)) {
                         foreach (var passiveEffect in featDef.GetEffects("passive")) {
                             if (passiveEffect != null) {
@@ -222,7 +171,7 @@ namespace PlayMore35.Subsystems {
             }
 
             if (allEffects.Count > 0) {
-                var tempPool = new EffectPool(context.Character ?? new Character());
+                var tempPool = new EffectPool(env.Character ?? new Character());
                 tempPool.AddStat(new Statistic(statName));
                 tempPool.AddEffect(new Effect($"{statName} Base")
                     .AddModifier(statName, new Modifier(def.MaxLevel.Base, ModifierTypes.BASE)));
@@ -242,9 +191,9 @@ namespace PlayMore35.Subsystems {
 
                 foreach (var s in allStats) {
                     if (!tempPool.stats.ContainsKey(s)) {
-                        int refVal = ResolveStatOrParam(s, 0);
+                        int refVal = ResolveStatOrParam(s, 0, env);
                         if (s.Equals("character level", StringComparison.OrdinalIgnoreCase) && refVal == 0) {
-                            refVal = context.Character?.classLevels.Count ?? 0;
+                            refVal = env.Character?.classLevels.Count ?? 0;
                         }
                         tempPool.AddStat(new Statistic(s));
                         if (refVal != 0) {
@@ -257,137 +206,101 @@ namespace PlayMore35.Subsystems {
                 foreach (var eff in allEffects) {
                     tempPool.AddEffect(eff);
                 }
-                return tempPool.GetStatistic(statName, context.EquippedItems)?.Value ?? def.MaxLevel.Base;
+                return tempPool.GetStatistic(statName, env.EquippedItems)?.Value ?? def.MaxLevel.Base;
             }
 
-            return ResolveStatOrParam(statName, def.MaxLevel.Base);
+            return ResolveStatOrParam(statName, def.MaxLevel.Base, env);
         }
 
-        public int GetMaxLevel(string groupName, string? source = null, int? level = null) {
+        public int GetMaxLevel(string groupName, string? source = null, int? level = null, SubsystemEnvironment env = default) {
             if (string.IsNullOrEmpty(groupName) || !Definition.SlotGroups.TryGetValue(groupName, out var def)) return int.MaxValue;
-            return ResolveMaxLevel(def, source, level);
+            return ResolveMaxLevel(def, source, level, env);
         }
 
-        internal int ResolveStatOrParam(string? name, int defaultValue) {
+        internal int ResolveStatOrParam(string? name, int defaultValue, SubsystemEnvironment env) {
             if (string.IsNullOrEmpty(name)) return defaultValue;
-            if (context.Effects != null && context.Effects.stats.ContainsKey(name)) {
-                return context.GetStatValue(name, defaultValue);
+            if (env.Effects != null && env.Effects.stats.ContainsKey(name)) {
+                return env.GetStatValue(name, defaultValue);
             }
-            if (context.Effects != null && context.Effects.controllableParameters.TryGetValue(name, out var p)) {
+            if (env.Effects != null && env.Effects.controllableParameters.TryGetValue(name, out var p)) {
                 return p.Value;
             }
-            if (context.Character != null && context.Character.paramValues.TryGetValue(name, out var pv)) {
+            if (env.Character != null && env.Character.paramValues.TryGetValue(name, out var pv)) {
                 return pv;
             }
-            return context.GetStatValue(name, defaultValue);
+            return env.GetStatValue(name, defaultValue);
         }
 
-        public SubsystemElement? GetElement(string elementName) {
+        public SubsystemElement? GetElement(string elementName, Rules.IRulesCatalog? catalog = null) {
             if (string.IsNullOrEmpty(elementName)) return null;
             if (Definition.Elements.TryGetValue(elementName, out var elem)) {
                 return elem;
             }
-            if (context.Catalog is Rules.IRulesCatalog cat) {
-                if (cat.TryGetSubsystem(Id, out var subDef) && subDef.Elements.TryGetValue(elementName, out var catalogElem)) {
-                    return catalogElem;
-                }
+            if (catalog != null && catalog.TryGetSubsystem(Id, out var subDef) && subDef.Elements.TryGetValue(elementName, out var catalogElem)) {
+                return catalogElem;
             }
             return null;
         }
 
-        public void LoadState(SubsystemState state) {
+        internal List<SubsystemSlot>? EnsureRawSlotList(SubsystemState state, string groupName) {
+            if (state == null || string.IsNullOrEmpty(groupName) || !Definition.SlotGroups.ContainsKey(groupName)) {
+                return null;
+            }
+            if (!state.Slots.TryGetValue(groupName, out var list) || list == null) {
+                list = new List<SubsystemSlot>();
+                state.Slots[groupName] = list;
+            }
+            return list;
+        }
+
+        internal static void SetSlotAt(List<SubsystemSlot> list, int index, SubsystemSlot slot) {
+            if (index < 0) throw new ArgumentOutOfRangeException(nameof(index), $"Slot index {index} must be non-negative.");
+            while (list.Count <= index) {
+                list.Add(new SubsystemSlot("", "", ""));
+            }
+            list[index] = slot;
+        }
+
+        internal static SubsystemSlot GetOrPadSlotAt(List<SubsystemSlot> list, int index) {
+            if (index < 0) throw new ArgumentOutOfRangeException(nameof(index), $"Slot index {index} must be non-negative.");
+            while (list.Count <= index) {
+                list.Add(new SubsystemSlot("", "", ""));
+            }
+            return list[index];
+        }
+
+        internal IReadOnlyList<SubsystemSlot> GetPaddedSlots(SubsystemState state, string groupName, SubsystemEnvironment env) {
+            var raw = EnsureRawSlotList(state, groupName);
+            if (raw == null) return Array.Empty<SubsystemSlot>();
+            int cap = GetSlotCapacity(groupName, null, null, env);
+            int count = Math.Max(cap, raw.Count);
+            if (raw.Count >= count) {
+                return raw;
+            }
+            var result = new List<SubsystemSlot>(count);
+            result.AddRange(raw);
+            while (result.Count < count) {
+                result.Add(new SubsystemSlot("", "", ""));
+            }
+            return result;
+        }
+
+        public void TrimSlotsToCapacity(SubsystemState state, SubsystemEnvironment env = default) {
             if (state == null) return;
-            activeSlotOrder.Clear();
-            swaps.Clear();
+            foreach (var groupKey in Definition.SlotGroups.Keys) {
+                var raw = EnsureRawSlotList(state, groupKey);
+                if (raw == null) continue;
 
-            foreach (var kvp in state.Slots) {
-                var group = GetSlotGroup(kvp.Key);
-                if (group != null) {
-                    group.ClearAll();
-                    for (int i = 0; i < kvp.Value.Count; i++) {
-                        var s = kvp.Value[i];
-                        if (s != null) {
-                            var copy = new SubsystemSlot(s.Element, s.State, s.Source, s.GrantSlot, s.Level, s.MinimumPrerequisiteCount);
-                            group[i] = copy;
-                            if (string.Equals(copy.State, "active", StringComparison.OrdinalIgnoreCase)) {
-                                activeSlotOrder.Add(copy);
-                            }
-                        }
-                    }
-                }
-            }
-
-            foreach (var kvp in state.Pools) {
-                poolValues[kvp.Key] = kvp.Value;
-            }
-
-            foreach (var swap in state.Swaps) {
-                if (swap != null) {
-                    swaps.Add(new SubsystemSwap(swap.SlotGroup, swap.Source, swap.ClassLevel, swap.OldElement, swap.NewElement));
-                }
-            }
-        }
-
-        public SubsystemState ExportState() {
-            var state = new SubsystemState();
-            foreach (var kvp in slotGroups) {
-                var groupKey = kvp.Key;
-                var group = kvp.Value;
-                var slots = group.RawSlots;
-                int lastIndex = -1;
-                for (int i = slots.Count - 1; i >= 0; i--) {
-                    var s = slots[i];
-                    if (!string.IsNullOrEmpty(s.Element) || !string.IsNullOrEmpty(s.State) || !string.IsNullOrEmpty(s.Source) || s.Level.HasValue || s.MinimumPrerequisiteCount != 0) {
-                        lastIndex = i;
-                        break;
-                    }
-                }
-                var list = new List<SubsystemSlot>();
-                for (int i = 0; i <= lastIndex; i++) {
-                    var s = slots[i];
-                    list.Add(new SubsystemSlot(s.Element, s.State, s.Source, s.GrantSlot, s.Level, s.MinimumPrerequisiteCount));
-                }
-                state.Slots[groupKey] = list;
-            }
-
-            foreach (var kvp in Definition.Pools) {
-                state.Pools[kvp.Key] = GetPoolValue(kvp.Key);
-            }
-            foreach (var kvp in poolValues) {
-                if (!state.Pools.ContainsKey(kvp.Key)) {
-                    state.Pools[kvp.Key] = kvp.Value;
-                }
-            }
-
-            foreach (var swap in swaps) {
-                state.Swaps.Add(new SubsystemSwap(swap.SlotGroup, swap.Source, swap.ClassLevel, swap.OldElement, swap.NewElement));
-            }
-
-            return state;
-        }
-
-        public void SyncState() {
-            if (context?.Character != null) {
-                if (IsActive || context.Character.Subsystems.ContainsKey(Id)) {
-                    context.Character.Subsystems[Id] = ExportState();
-                }
-            }
-        }
-
-        public void TrimSlotsToCapacity() {
-            foreach (var kvp in slotGroups) {
-                string groupKey = kvp.Key;
-                var group = kvp.Value;
                 var sourceCounts = new Dictionary<string, int>(StringComparer.OrdinalIgnoreCase);
                 int unpartitionedCount = 0;
-                int totalCap = GetSlotCapacity(groupKey, null);
+                int totalCap = GetSlotCapacity(groupKey, null, null, env);
                 var slotsToKeep = new List<SubsystemSlot>();
 
-                foreach (var slot in group.RawSlots) {
+                foreach (var slot in raw) {
                     if (slot.IsFeatBound) {
                         slotsToKeep.Add(slot);
                     } else if (!string.IsNullOrEmpty(slot.Source)) {
-                        int cap = GetSlotCapacity(groupKey, slot.Source);
+                        int cap = GetSlotCapacity(groupKey, slot.Source, null, env);
                         sourceCounts.TryGetValue(slot.Source, out int count);
                         if (count < cap) {
                             slotsToKeep.Add(slot);
@@ -401,30 +314,26 @@ namespace PlayMore35.Subsystems {
                     }
                 }
 
-                group.ClearAll();
-                for (int i = 0; i < slotsToKeep.Count; i++) {
-                    group[i] = slotsToKeep[i];
-                }
+                raw.Clear();
+                raw.AddRange(slotsToKeep);
             }
-            SyncState();
         }
 
-        private string GetDefaultState(string groupName) {
+        internal string GetDefaultState(string groupName) {
             if (!string.IsNullOrEmpty(groupName) && Definition.SlotGroups.TryGetValue(groupName, out var def) && !string.IsNullOrEmpty(def.DefaultState)) {
                 return def.DefaultState;
             }
             return "available";
         }
 
-        private List<int> EnsureSourceSlots(string groupName, string? source, int minCount = 0, int? level = null) {
-            var group = GetSlotGroup(groupName);
-            if (group == null) return new List<int>();
+        private List<int> EnsureSourceSlots(SubsystemState state, string groupName, string? source, int minCount = 0, int? level = null, SubsystemEnvironment env = default) {
+            var raw = EnsureRawSlotList(state, groupName);
+            if (raw == null) return new List<int>();
             if (string.IsNullOrEmpty(source) && !level.HasValue) return new List<int>();
 
             var indices = new List<int>();
-            var currentSlots = group.RawSlots;
-            for (int i = 0; i < currentSlots.Count; i++) {
-                var s = currentSlots[i];
+            for (int i = 0; i < raw.Count; i++) {
+                var s = raw[i];
                 bool sourceMatches = string.IsNullOrEmpty(source)
                     ? string.IsNullOrEmpty(s.Source)
                     : string.Equals(s.Source, source, StringComparison.OrdinalIgnoreCase);
@@ -434,23 +343,22 @@ namespace PlayMore35.Subsystems {
                 }
             }
 
-            int targetCount = Math.Max(minCount, GetSlotCapacity(groupName, source, level));
+            int targetCount = Math.Max(minCount, GetSlotCapacity(groupName, source, level, env));
             string defaultState = GetDefaultState(groupName);
             string slotSource = source ?? "";
 
             while (indices.Count < targetCount) {
                 int flatIdx = -1;
-                var slots = group.RawSlots;
-                for (int i = 0; i < slots.Count; i++) {
-                    if (string.IsNullOrEmpty(slots[i].Element) && string.IsNullOrEmpty(slots[i].Source) && !slots[i].Level.HasValue) {
+                for (int i = 0; i < raw.Count; i++) {
+                    if (string.IsNullOrEmpty(raw[i].Element) && string.IsNullOrEmpty(raw[i].Source) && !raw[i].Level.HasValue) {
                         flatIdx = i;
                         break;
                     }
                 }
                 if (flatIdx == -1) {
-                    flatIdx = slots.Count;
+                    flatIdx = raw.Count;
                 }
-                group[flatIdx] = new SubsystemSlot("", defaultState, slotSource, level: level);
+                SetSlotAt(raw, flatIdx, new SubsystemSlot("", defaultState, slotSource, level: level));
                 indices.Add(flatIdx);
             }
 
@@ -470,10 +378,10 @@ namespace PlayMore35.Subsystems {
                    (def.Levels.Count > 0 || (!string.IsNullOrEmpty(def.CapacityStat) && def.CapacityStat!.Contains("{level}")));
         }
 
-        internal int ResolveFlatSlotIndex(string groupName, int index, string? source, bool createIfMissing, int? level = null) {
+        internal int ResolveFlatSlotIndex(SubsystemState state, string groupName, int index, string? source, bool createIfMissing, int? level = null, SubsystemEnvironment env = default) {
             if (index < 0) return -1;
-            var group = GetSlotGroup(groupName);
-            if (group == null) return -1;
+            var raw = EnsureRawSlotList(state, groupName);
+            if (raw == null) return -1;
             bool sourcePartitioned = !string.IsNullOrEmpty(source) && IsSourcePartitionedGroup(groupName);
             bool levelPartitioned = level.HasValue && IsLevelPartitionedGroup(groupName);
             if (!sourcePartitioned && !levelPartitioned) {
@@ -481,13 +389,13 @@ namespace PlayMore35.Subsystems {
             }
             string? effectiveSource = sourcePartitioned ? source : null;
             int? effectiveLevel = levelPartitioned ? level : null;
-            var indices = EnsureSourceSlots(groupName, effectiveSource, createIfMissing ? index + 1 : 0, effectiveLevel);
+            var indices = EnsureSourceSlots(state, groupName, effectiveSource, createIfMissing ? index + 1 : 0, effectiveLevel, env);
             if (index < indices.Count) {
                 return indices[index];
             }
-            // Fallback if slots were assigned without source tag in single-source setup
-            if (indices.Count == 0 && !levelPartitioned && index < group.Slots.Count) {
-                var s = group.Slots[index];
+            var padded = GetPaddedSlots(state, groupName, env);
+            if (indices.Count == 0 && !levelPartitioned && index < padded.Count) {
+                var s = padded[index];
                 if (string.IsNullOrEmpty(s.Source)) {
                     return index;
                 }
@@ -495,193 +403,195 @@ namespace PlayMore35.Subsystems {
             return -1;
         }
 
-        public void SetSlotState(string groupName, int index, string state, string? source = null) {
-            var slot = GetSlot(groupName, index, source);
+        public void SetSlotState(SubsystemState state, string groupName, int index, string slotState, string? source = null, SubsystemEnvironment env = default) {
+            var slot = GetSlot(state, groupName, index, source, null, env);
             if (slot != null) {
                 string priorState = slot.State;
-                slot.State = state ?? "";
+                slot.State = slotState ?? "";
                 if (string.Equals(slot.State, "empty", StringComparison.OrdinalIgnoreCase)) {
-                    ResetElementParameters(slot.Element);
+                    ResetElementParameters(slot.Element, env);
                     slot.Element = "";
                 } else if (!string.Equals(priorState, slot.State, StringComparison.OrdinalIgnoreCase)) {
-                    ResetDeactivatedParameters(slot.Element, groupName, priorState, slot.State);
+                    ResetDeactivatedParameters(slot.Element, groupName, priorState, slot.State, env);
                 }
-                SyncState();
             }
         }
 
-        public SubsystemSlotGroup<SubsystemSlot>? GetSlotGroup(string groupName) {
-            if (string.IsNullOrEmpty(groupName)) return null;
-            return slotGroups.TryGetValue(groupName, out var group) ? group : null;
-        }
-
-        public IReadOnlyList<SubsystemSlot> GetSlots(string groupName, string? source = null, int? level = null) {
-            var group = GetSlotGroup(groupName);
-            if (group == null) return new List<SubsystemSlot>();
-            Definition.SlotGroups.TryGetValue(groupName, out var def);
+        public IReadOnlyList<SubsystemSlot> GetSlots(SubsystemState state, string groupName, string? source = null, int? level = null, SubsystemEnvironment env = default) {
+            if (state == null || string.IsNullOrEmpty(groupName) || !Definition.SlotGroups.TryGetValue(groupName, out var def)) {
+                return Array.Empty<SubsystemSlot>();
+            }
+            var raw = EnsureRawSlotList(state, groupName)!;
             if (level.HasValue) {
-                var indices = EnsureSourceSlots(groupName, source, 0, level);
-                return indices.Select(i => group[i]).ToList();
+                var indices = EnsureSourceSlots(state, groupName, source, 0, level, env);
+                return indices.Select(i => raw[i]).ToList();
             }
             if (!string.IsNullOrEmpty(source)) {
-                if (def != null && def.Levels.Count > 0) {
+                if (def.Levels.Count > 0) {
                     var allIndices = new List<int>();
                     foreach (var lvl in def.Levels) {
-                        allIndices.AddRange(EnsureSourceSlots(groupName, source, 0, lvl));
+                        allIndices.AddRange(EnsureSourceSlots(state, groupName, source, 0, lvl, env));
                     }
-                    return allIndices.Select(i => group[i]).ToList();
+                    return allIndices.Select(i => raw[i]).ToList();
                 }
-                var indices = EnsureSourceSlots(groupName, source);
-                return indices.Select(i => group[i]).ToList();
+                var indices = EnsureSourceSlots(state, groupName, source, 0, null, env);
+                return indices.Select(i => raw[i]).ToList();
             }
-            if (def != null && !string.IsNullOrEmpty(def.CapacityStat) && def.CapacityStat.Contains("{source}")) {
-                foreach (var src in GetActiveSources(null)) {
+            if (!string.IsNullOrEmpty(def.CapacityStat) && def.CapacityStat.Contains("{source}")) {
+                foreach (var src in GetActiveSources(env)) {
                     if (def.Levels.Count > 0) {
                         foreach (var lvl in def.Levels) {
-                            EnsureSourceSlots(groupName, src, 0, lvl);
+                            EnsureSourceSlots(state, groupName, src, 0, lvl, env);
                         }
                     } else {
-                        EnsureSourceSlots(groupName, src);
+                        EnsureSourceSlots(state, groupName, src, 0, null, env);
                     }
                 }
-            } else if (def != null && def.Levels.Count > 0) {
+            } else if (def.Levels.Count > 0) {
                 foreach (var lvl in def.Levels) {
-                    EnsureSourceSlots(groupName, null, 0, lvl);
+                    EnsureSourceSlots(state, groupName, null, 0, lvl, env);
                 }
             }
-            return group.Slots;
+            return GetPaddedSlots(state, groupName, env);
         }
 
-        public SubsystemSlot? GetSlot(string groupName, int index, string? source = null, int? level = null) {
-            var group = GetSlotGroup(groupName);
-            if (group == null || index < 0) return null;
-            int flatIndex = ResolveFlatSlotIndex(groupName, index, source, createIfMissing: false, level: level);
-            if (flatIndex < 0 || flatIndex >= group.Slots.Count) return null;
-            return group[flatIndex];
+        public SubsystemSlot? GetSlot(SubsystemState state, string groupName, int index, string? source = null, int? level = null, SubsystemEnvironment env = default) {
+            if (state == null || index < 0 || !Definition.SlotGroups.ContainsKey(groupName)) return null;
+            int flatIndex = ResolveFlatSlotIndex(state, groupName, index, source, createIfMissing: false, level: level, env: env);
+            var padded = GetPaddedSlots(state, groupName, env);
+            if (flatIndex < 0 || flatIndex >= padded.Count) return null;
+            var raw = EnsureRawSlotList(state, groupName)!;
+            return GetOrPadSlotAt(raw, flatIndex);
         }
 
-        public int GetSlotCapacity(string groupName, string? source = null, int? level = null) {
+        public int GetSlotCapacity(string groupName, string? source = null, int? level = null, SubsystemEnvironment env = default) {
             if (string.IsNullOrEmpty(groupName) || !Definition.SlotGroups.TryGetValue(groupName, out var def)) return 0;
-            if (!level.HasValue && string.IsNullOrEmpty(source) &&
-                (string.IsNullOrEmpty(def.CapacityStat) || (!def.CapacityStat!.Contains("{source}") && !def.CapacityStat!.Contains("{level}")))) {
-                return GetSlotGroup(groupName)?.Capacity ?? 0;
-            }
-            return Math.Max(0, ResolveCapacity(def, source, level));
+            return Math.Max(0, ResolveCapacity(def, source, level, env));
         }
 
-        public string? GetSlotElement(string groupName, int index, string? source = null) {
-            var slot = GetSlot(groupName, index, source);
-            return string.IsNullOrEmpty(slot?.Element) ? null : slot.Element;
+        public string? GetSlotElement(SubsystemState state, string groupName, int index, string? source = null, SubsystemEnvironment env = default) {
+            var slot = GetSlot(state, groupName, index, source, null, env);
+            return string.IsNullOrEmpty(slot?.Element) ? null : slot!.Element;
         }
 
-        public string GetSlotState(string groupName, int index, string? source = null) {
-            var slot = GetSlot(groupName, index, source);
-            return string.IsNullOrEmpty(slot?.State) ? "empty" : slot.State;
+        public string GetSlotState(SubsystemState state, string groupName, int index, string? source = null, SubsystemEnvironment env = default) {
+            var slot = GetSlot(state, groupName, index, source, null, env);
+            return string.IsNullOrEmpty(slot?.State) ? "empty" : slot!.State;
         }
 
-        public void ResetElementParameters(string elementName) {
+        public void ResetElementParameters(string elementName, SubsystemEnvironment env = default) {
             if (string.IsNullOrEmpty(elementName)) return;
-            var elem = GetElement(elementName);
+            var elem = GetElement(elementName, env.Catalog);
             if (elem == null) return;
             foreach (var paramKey in Definition.GetElementParameterNames(elem)) {
-                if (context?.Character != null) {
-                    context.Character.paramValues[paramKey] = 0;
+                if (env.Character != null) {
+                    env.Character.paramValues[paramKey] = 0;
                 }
-                if (context?.Effects?.controllableParameters != null &&
-                    context.Effects.controllableParameters.TryGetValue(paramKey, out var param)) {
+                if (env.Effects?.controllableParameters != null &&
+                    env.Effects.controllableParameters.TryGetValue(paramKey, out var param)) {
                     param.Value = 0;
                 }
             }
         }
 
-        public void ResetCategoryParameters(string elementName, string category) {
+        public void ResetCategoryParameters(string elementName, string category, SubsystemEnvironment env = default) {
             if (string.IsNullOrEmpty(elementName) || string.IsNullOrEmpty(category)) return;
-            var elem = GetElement(elementName);
+            var elem = GetElement(elementName, env.Catalog);
             if (elem == null) return;
             foreach (var paramKey in Definition.GetCategoryParameterNames(elem, category)) {
-                if (context?.Character != null) {
-                    context.Character.paramValues[paramKey] = 0;
+                if (env.Character != null) {
+                    env.Character.paramValues[paramKey] = 0;
                 }
-                if (context?.Effects?.controllableParameters != null &&
-                    context.Effects.controllableParameters.TryGetValue(paramKey, out var param)) {
+                if (env.Effects?.controllableParameters != null &&
+                    env.Effects.controllableParameters.TryGetValue(paramKey, out var param)) {
                     param.Value = 0;
                 }
             }
         }
 
-        internal void ResetDeactivatedParameters(string elementName, string slotGroup, string priorState, string newState) {
+        internal void ResetDeactivatedParameters(string elementName, string slotGroup, string priorState, string newState, SubsystemEnvironment env = default) {
             if (string.IsNullOrEmpty(elementName)) return;
             var priorCategories = Definition.GetProjectedCategories(slotGroup, priorState);
             var newCategories = Definition.GetProjectedCategories(slotGroup, newState);
             foreach (var cat in priorCategories) {
                 if (!newCategories.Contains(cat)) {
-                    ResetCategoryParameters(elementName, cat);
+                    ResetCategoryParameters(elementName, cat, env);
                 }
             }
         }
 
-        public void AssignSlot(string groupName, int index, string element, string? state = null, string? source = null, ProgressionSlotKey? grantSlot = null, int? level = null, int minimumPrerequisiteCount = 0) {
-            var group = GetSlotGroup(groupName);
-            if (group == null) throw new ArgumentException($"Slot group '{groupName}' not found in subsystem '{Id}'.");
-            string targetState = !string.IsNullOrEmpty(state) ? state : GetDefaultState(groupName);
+        public void AssignSlot(
+            SubsystemState state,
+            string groupName,
+            int index,
+            string element,
+            string? stateName = null,
+            string? source = null,
+            ProgressionSlotKey? grantSlot = null,
+            int? level = null,
+            int minimumPrerequisiteCount = 0,
+            SubsystemEnvironment env = default) {
+            if (state == null) throw new ArgumentNullException(nameof(state));
+            var raw = EnsureRawSlotList(state, groupName);
+            if (raw == null) throw new ArgumentException($"Slot group '{groupName}' not found in subsystem '{Id}'.");
+            string targetState = !string.IsNullOrEmpty(stateName) ? stateName! : GetDefaultState(groupName);
 
-            int flatIndex = ResolveFlatSlotIndex(groupName, index, source, createIfMissing: true, level: level);
-            var existing = (flatIndex >= 0 && flatIndex < group.Slots.Count) ? group[flatIndex] : null;
+            int flatIndex = ResolveFlatSlotIndex(state, groupName, index, source, createIfMissing: true, level: level, env: env);
+            var existing = (flatIndex >= 0 && flatIndex < raw.Count) ? raw[flatIndex] : null;
             if (existing != null && existing.IsFeatBound && grantSlot == null) {
                 throw new InvalidOperationException($"Cannot overwrite feat-bound slot at index {index} (bound to feat '{existing.GrantSlot}').");
             }
             if (existing != null && !string.IsNullOrEmpty(existing.Element)) {
-                ResetElementParameters(existing.Element);
-                activeSlotOrder.Remove(existing);
+                ResetElementParameters(existing.Element, env);
+                state.ActiveSlotOrder.Remove(existing);
             }
-            ResetElementParameters(element);
+            ResetElementParameters(element, env);
             var newSlot = new SubsystemSlot(element, targetState, source ?? existing?.Source, grantSlot, level ?? existing?.Level, minimumPrerequisiteCount);
-            group[flatIndex] = newSlot;
+            SetSlotAt(raw, flatIndex, newSlot);
             if (string.Equals(targetState, "active", StringComparison.OrdinalIgnoreCase)) {
-                activeSlotOrder.Add(newSlot);
+                state.ActiveSlotOrder.Add(newSlot);
             }
-            SyncState();
         }
 
-        public void ClearSlot(string groupName, int index, string? source = null, int? level = null) {
-            var group = GetSlotGroup(groupName);
-            if (group == null || index < 0) return;
-            int flatIndex = ResolveFlatSlotIndex(groupName, index, source, createIfMissing: false, level: level);
-            if (flatIndex >= 0 && flatIndex < group.Slots.Count) {
-                var existing = group[flatIndex];
+        public void ClearSlot(SubsystemState state, string groupName, int index, string? source = null, int? level = null, SubsystemEnvironment env = default) {
+            if (state == null || index < 0) return;
+            var raw = EnsureRawSlotList(state, groupName);
+            if (raw == null) return;
+            int flatIndex = ResolveFlatSlotIndex(state, groupName, index, source, createIfMissing: false, level: level, env: env);
+            if (flatIndex >= 0 && flatIndex < raw.Count) {
+                var existing = raw[flatIndex];
                 if (existing != null) {
                     if (existing.IsFeatBound) {
                         throw new InvalidOperationException($"Cannot clear feat-bound slot at index {index} (bound to feat '{existing.GrantSlot}').");
                     }
                     if (!string.IsNullOrEmpty(existing.Element)) {
-                        ResetElementParameters(existing.Element);
+                        ResetElementParameters(existing.Element, env);
                     }
-                    activeSlotOrder.Remove(existing);
+                    state.ActiveSlotOrder.Remove(existing);
                     if ((!string.IsNullOrEmpty(existing.Source) && IsSourcePartitionedGroup(groupName)) ||
                         (existing.Level.HasValue && IsLevelPartitionedGroup(groupName))) {
-                        group[flatIndex] = new SubsystemSlot("", GetDefaultState(groupName), existing.Source, level: existing.Level);
-                        SyncState();
+                        raw[flatIndex] = new SubsystemSlot("", GetDefaultState(groupName), existing.Source, level: existing.Level);
                         return;
                     }
                 }
-                group.ClearSlot(flatIndex);
+                raw[flatIndex] = new SubsystemSlot("", "", "");
             }
-            SyncState();
         }
 
-        public void SetProgressionSlot(string groupName, string source, ProgressionSlotKey grantKey, int ordinal, string element) {
+        public void SetProgressionSlot(SubsystemState state, string groupName, string source, ProgressionSlotKey grantKey, int ordinal, string element, SubsystemEnvironment env = default) {
+            if (state == null) throw new ArgumentNullException(nameof(state));
             if (grantKey == null) throw new ArgumentNullException(nameof(grantKey));
             if (ordinal < 0) throw new ArgumentOutOfRangeException(nameof(ordinal));
-            var group = GetSlotGroup(groupName);
-            if (group == null) throw new ArgumentException($"Slot group '{groupName}' not found in subsystem '{Id}'.");
+            var raw = EnsureRawSlotList(state, groupName);
+            if (raw == null) throw new ArgumentException($"Slot group '{groupName}' not found in subsystem '{Id}'.");
 
             string defaultState = GetDefaultState(groupName);
-            var matchingIndices = FindProgressionSlotIndices(group, source, grantKey);
+            var matchingIndices = FindProgressionSlotIndices(raw, source, grantKey);
 
             while (matchingIndices.Count <= ordinal) {
                 int targetIdx = -1;
-                for (int i = 0; i < group.RawSlots.Count; i++) {
-                    var s = group.RawSlots[i];
+                for (int i = 0; i < raw.Count; i++) {
+                    var s = raw[i];
                     if (s != null && string.IsNullOrEmpty(s.Element) && s.GrantSlot == null &&
                         (string.IsNullOrEmpty(s.Source) || string.Equals(s.Source, source, StringComparison.OrdinalIgnoreCase))) {
                         targetIdx = i;
@@ -689,131 +599,126 @@ namespace PlayMore35.Subsystems {
                     }
                 }
                 if (targetIdx == -1) {
-                    targetIdx = group.RawSlots.Count;
+                    targetIdx = raw.Count;
                 }
-                group[targetIdx] = new SubsystemSlot("", defaultState, source, grantKey);
+                SetSlotAt(raw, targetIdx, new SubsystemSlot("", defaultState, source, grantKey));
                 matchingIndices.Add(targetIdx);
             }
 
             int flatIndex = matchingIndices[ordinal];
-            var existing = group[flatIndex];
+            var existing = raw[flatIndex];
             if (existing != null && !string.IsNullOrEmpty(existing.Element)) {
-                ResetElementParameters(existing.Element);
-                activeSlotOrder.Remove(existing);
+                ResetElementParameters(existing.Element, env);
+                state.ActiveSlotOrder.Remove(existing);
             }
-            ResetElementParameters(element);
+            ResetElementParameters(element, env);
             string targetState = !string.IsNullOrEmpty(existing?.State) ? existing!.State : defaultState;
             var newSlot = new SubsystemSlot(element, targetState, source, grantKey);
-            group[flatIndex] = newSlot;
+            raw[flatIndex] = newSlot;
             if (string.Equals(targetState, "active", StringComparison.OrdinalIgnoreCase)) {
-                activeSlotOrder.Add(newSlot);
+                state.ActiveSlotOrder.Add(newSlot);
             }
-            SyncState();
         }
 
-        public void ClearProgressionSlot(string groupName, string source, ProgressionSlotKey grantKey, int ordinal) {
-            if (grantKey == null || ordinal < 0) return;
-            var group = GetSlotGroup(groupName);
-            if (group == null) return;
+        public void ClearProgressionSlot(SubsystemState state, string groupName, string source, ProgressionSlotKey grantKey, int ordinal, SubsystemEnvironment env = default) {
+            if (state == null || grantKey == null || ordinal < 0) return;
+            var raw = EnsureRawSlotList(state, groupName);
+            if (raw == null) return;
 
-            var matchingIndices = FindProgressionSlotIndices(group, source, grantKey);
+            var matchingIndices = FindProgressionSlotIndices(raw, source, grantKey);
 
             if (ordinal < matchingIndices.Count) {
                 int flatIndex = matchingIndices[ordinal];
-                var existing = group[flatIndex];
+                var existing = raw[flatIndex];
                 if (existing != null && !string.IsNullOrEmpty(existing.Element)) {
-                    ResetElementParameters(existing.Element);
+                    ResetElementParameters(existing.Element, env);
                 }
                 if (existing != null) {
-                    activeSlotOrder.Remove(existing);
+                    state.ActiveSlotOrder.Remove(existing);
                 }
-                group[flatIndex] = new SubsystemSlot("", GetDefaultState(groupName), source, grantKey);
-                SyncState();
+                raw[flatIndex] = new SubsystemSlot("", GetDefaultState(groupName), source, grantKey);
             }
         }
 
-        public bool ClearLaterProgressionSlots(string elementName, int afterLevel, Func<ProgressionSlotKey, int> getSlotLevel) {
-            if (string.IsNullOrWhiteSpace(elementName) || getSlotLevel == null) return false;
+        public bool ClearLaterProgressionSlots(SubsystemState state, string elementName, int afterLevel, Func<ProgressionSlotKey, int> getSlotLevel, SubsystemEnvironment env = default) {
+            if (state == null || string.IsNullOrWhiteSpace(elementName) || getSlotLevel == null) return false;
             bool changed = false;
 
-            for (int i = swaps.Count - 1; i >= 0; i--) {
-                var swap = swaps[i];
+            for (int i = state.Swaps.Count - 1; i >= 0; i--) {
+                var swap = state.Swaps[i];
                 int swapLevel = getSlotLevel(ProgressionSlotKey.Class(swap.Source, swap.ClassLevel));
                 if (swapLevel > afterLevel && string.Equals(swap.NewElement, elementName, StringComparison.OrdinalIgnoreCase)) {
-                    RevertSwapCore(swap);
-                    swaps.RemoveAt(i);
+                    RevertSwapCore(state, swap, env);
+                    state.Swaps.RemoveAt(i);
                     changed = true;
                 }
             }
 
-            foreach (var kvp in slotGroups) {
+            foreach (var kvp in state.Slots) {
                 string groupName = kvp.Key;
-                var group = kvp.Value;
+                var raw = kvp.Value;
+                if (raw == null) continue;
                 string defaultState = GetDefaultState(groupName);
-                for (int i = 0; i < group.RawSlots.Count; i++) {
-                    var s = group.RawSlots[i];
+                for (int i = 0; i < raw.Count; i++) {
+                    var s = raw[i];
                     if (s == null || s.GrantSlot == null) continue;
                     if (!string.Equals(s.Element, elementName, StringComparison.OrdinalIgnoreCase)) continue;
                     if (getSlotLevel(s.GrantSlot) <= afterLevel) continue;
 
-                    ResetElementParameters(s.Element);
-                    activeSlotOrder.Remove(s);
-                    group[i] = new SubsystemSlot("", defaultState, s.Source, s.GrantSlot);
+                    ResetElementParameters(s.Element, env);
+                    state.ActiveSlotOrder.Remove(s);
+                    raw[i] = new SubsystemSlot("", defaultState, s.Source, s.GrantSlot);
                     changed = true;
                 }
             }
 
-            if (changed) {
-                SyncState();
-            }
             return changed;
         }
 
-        public void SetProgressionSwap(string groupName, string source, int classLevel, string oldElement, string newElement) {
+        public void SetProgressionSwap(SubsystemState state, string groupName, string source, int classLevel, string oldElement, string newElement, SubsystemEnvironment env = default) {
+            if (state == null) throw new ArgumentNullException(nameof(state));
             if (string.IsNullOrWhiteSpace(oldElement) || string.IsNullOrWhiteSpace(newElement)) {
-                ClearProgressionSwap(groupName, source, classLevel);
+                ClearProgressionSwap(state, groupName, source, classLevel, env);
                 return;
             }
 
-            var group = GetSlotGroup(groupName);
-            if (group == null) throw new ArgumentException($"Slot group '{groupName}' not found in subsystem '{Id}'.");
+            var raw = EnsureRawSlotList(state, groupName);
+            if (raw == null) throw new ArgumentException($"Slot group '{groupName}' not found in subsystem '{Id}'.");
 
-            var existingSwap = FindSwap(groupName, source, classLevel);
+            var existingSwap = FindSwap(state, groupName, source, classLevel);
             if (existingSwap != null) {
-                RevertSwapCore(existingSwap);
-                swaps.Remove(existingSwap);
+                RevertSwapCore(state, existingSwap, env);
+                state.Swaps.Remove(existingSwap);
             }
 
-            int targetIndex = FindPriorClassSlotIndex(group, source, classLevel, oldElement);
+            int targetIndex = FindPriorClassSlotIndex(raw, source, classLevel, oldElement);
             if (targetIndex < 0) {
-                if (existingSwap != null) SyncState();
                 throw new InvalidOperationException($"Cannot swap out '{oldElement}': no prior class-granted slot found for '{source}' before class level {classLevel}.");
             }
 
-            var targetSlot = group[targetIndex];
-            ResetElementParameters(targetSlot.Element);
-            activeSlotOrder.Remove(targetSlot);
-            ResetElementParameters(newElement);
-            group[targetIndex] = new SubsystemSlot(newElement, GetDefaultState(groupName), targetSlot.Source, targetSlot.GrantSlot);
-            swaps.Add(new SubsystemSwap(groupName, source, classLevel, oldElement, newElement));
-            SyncState();
+            var targetSlot = raw[targetIndex];
+            ResetElementParameters(targetSlot.Element, env);
+            state.ActiveSlotOrder.Remove(targetSlot);
+            ResetElementParameters(newElement, env);
+            raw[targetIndex] = new SubsystemSlot(newElement, GetDefaultState(groupName), targetSlot.Source, targetSlot.GrantSlot);
+            state.Swaps.Add(new SubsystemSwap(groupName, source, classLevel, oldElement, newElement));
         }
 
-        public void ClearProgressionSwap(string groupName, string source, int classLevel) {
-            var existingSwap = FindSwap(groupName, source, classLevel);
+        public void ClearProgressionSwap(SubsystemState state, string groupName, string source, int classLevel, SubsystemEnvironment env = default) {
+            if (state == null) return;
+            var existingSwap = FindSwap(state, groupName, source, classLevel);
             if (existingSwap == null) return;
 
-            RevertSwapCore(existingSwap);
-            swaps.Remove(existingSwap);
-            SyncState();
+            RevertSwapCore(state, existingSwap, env);
+            state.Swaps.Remove(existingSwap);
         }
 
-        public void PruneOrphanedSwaps(IReadOnlyDictionary<string, int> classLevelCounts) {
-            if (swaps.Count == 0) return;
+        public void PruneOrphanedSwaps(SubsystemState state, IReadOnlyDictionary<string, int> classLevelCounts, SubsystemEnvironment env = default) {
+            if (state == null || state.Swaps.Count == 0) return;
 
             var orphaned = new List<SubsystemSwap>();
-            for (int i = swaps.Count - 1; i >= 0; i--) {
-                var swap = swaps[i];
+            for (int i = state.Swaps.Count - 1; i >= 0; i--) {
+                var swap = state.Swaps[i];
                 int currentLevel = classLevelCounts.TryGetValue(swap.Source, out int lvl) ? lvl : 0;
                 if (swap.ClassLevel > currentLevel) {
                     orphaned.Add(swap);
@@ -823,54 +728,51 @@ namespace PlayMore35.Subsystems {
             if (orphaned.Count == 0) return;
 
             foreach (var swap in orphaned.OrderByDescending(s => s.ClassLevel)) {
-                RevertSwapCore(swap);
-                swaps.Remove(swap);
+                RevertSwapCore(state, swap, env);
+                state.Swaps.Remove(swap);
             }
-            SyncState();
         }
 
-        private SubsystemSwap? FindSwap(string groupName, string source, int classLevel) {
-            return swaps.FirstOrDefault(s =>
+        private static SubsystemSwap? FindSwap(SubsystemState state, string groupName, string source, int classLevel) {
+            return state.Swaps.FirstOrDefault(s =>
                 string.Equals(s.SlotGroup, groupName, StringComparison.OrdinalIgnoreCase) &&
                 string.Equals(s.Source, source, StringComparison.OrdinalIgnoreCase) &&
                 s.ClassLevel == classLevel);
         }
 
-        private void RevertSwapCore(SubsystemSwap swap) {
-            var group = GetSlotGroup(swap.SlotGroup);
-            if (group == null) return;
+        private void RevertSwapCore(SubsystemState state, SubsystemSwap swap, SubsystemEnvironment env) {
+            var raw = EnsureRawSlotList(state, swap.SlotGroup);
+            if (raw == null) return;
 
-            int targetIndex = FindPriorClassSlotIndex(group, swap.Source, swap.ClassLevel, swap.NewElement);
+            int targetIndex = FindPriorClassSlotIndex(raw, swap.Source, swap.ClassLevel, swap.NewElement);
             if (targetIndex < 0) {
-                // If a later swap replaced swap.NewElement with C (laterSwap.OldElement == swap.NewElement),
-                // re-link laterSwap.OldElement to swap.OldElement so the chain remains consistent when swap is removed.
-                for (int i = 0; i < swaps.Count; i++) {
-                    var laterSwap = swaps[i];
+                for (int i = 0; i < state.Swaps.Count; i++) {
+                    var laterSwap = state.Swaps[i];
                     if (laterSwap.ClassLevel > swap.ClassLevel &&
                         string.Equals(laterSwap.SlotGroup, swap.SlotGroup, StringComparison.OrdinalIgnoreCase) &&
                         string.Equals(laterSwap.Source, swap.Source, StringComparison.OrdinalIgnoreCase) &&
                         string.Equals(laterSwap.OldElement, swap.NewElement, StringComparison.OrdinalIgnoreCase)) {
-                        swaps[i] = new SubsystemSwap(laterSwap.SlotGroup, laterSwap.Source, laterSwap.ClassLevel, swap.OldElement, laterSwap.NewElement);
+                        state.Swaps[i] = new SubsystemSwap(laterSwap.SlotGroup, laterSwap.Source, laterSwap.ClassLevel, swap.OldElement, laterSwap.NewElement);
                         break;
                     }
                 }
                 return;
             }
 
-            var currentSlot = group[targetIndex];
-            ResetElementParameters(currentSlot.Element);
-            activeSlotOrder.Remove(currentSlot);
-            ResetElementParameters(swap.OldElement);
-            group[targetIndex] = new SubsystemSlot(swap.OldElement, GetDefaultState(swap.SlotGroup), currentSlot.Source, currentSlot.GrantSlot);
+            var currentSlot = raw[targetIndex];
+            ResetElementParameters(currentSlot.Element, env);
+            state.ActiveSlotOrder.Remove(currentSlot);
+            ResetElementParameters(swap.OldElement, env);
+            raw[targetIndex] = new SubsystemSlot(swap.OldElement, GetDefaultState(swap.SlotGroup), currentSlot.Source, currentSlot.GrantSlot);
         }
 
         private static List<int> FindProgressionSlotIndices(
-            SubsystemSlotGroup<SubsystemSlot> group,
+            List<SubsystemSlot> raw,
             string source,
             ProgressionSlotKey grantKey) {
             var matchingIndices = new List<int>();
-            for (int i = 0; i < group.RawSlots.Count; i++) {
-                var s = group.RawSlots[i];
+            for (int i = 0; i < raw.Count; i++) {
+                var s = raw[i];
                 if (s != null && s.GrantSlot != null && s.GrantSlot.Equals(grantKey) &&
                     string.Equals(s.Source, source, StringComparison.OrdinalIgnoreCase)) {
                     matchingIndices.Add(i);
@@ -879,9 +781,9 @@ namespace PlayMore35.Subsystems {
             return matchingIndices;
         }
 
-        private static int FindPriorClassSlotIndex(SubsystemSlotGroup<SubsystemSlot> group, string source, int classLevel, string elementName) {
-            for (int i = 0; i < group.RawSlots.Count; i++) {
-                var s = group.RawSlots[i];
+        private static int FindPriorClassSlotIndex(List<SubsystemSlot> raw, string source, int classLevel, string elementName) {
+            for (int i = 0; i < raw.Count; i++) {
+                var s = raw[i];
                 if (s != null &&
                     s.GrantSlot != null &&
                     s.GrantSlot.Kind == SlotKind.Class &&
@@ -901,73 +803,72 @@ namespace PlayMore35.Subsystems {
             return level.HasValue ? $"{poolId}|{srcPart}|{level.Value}" : $"{poolId}|{srcPart}";
         }
 
-        public int GetPoolCapacity(string poolId, string? source = null, int? level = null) {
+        public int GetPoolCapacity(string poolId, string? source = null, int? level = null, SubsystemEnvironment env = default) {
             if (string.IsNullOrEmpty(poolId) || !Definition.Pools.TryGetValue(poolId, out var def)) return 0;
-            if (context != null && !string.IsNullOrEmpty(def.CapacityStat)) {
+            if (!string.IsNullOrEmpty(def.CapacityStat) && (env.Effects != null || env.Character != null)) {
                 string statName = ExpandTokens(def.CapacityStat, source, level);
-                return ResolveStatOrParam(statName, def.DefaultCapacity);
+                return ResolveStatOrParam(statName, def.DefaultCapacity, env);
             }
             return def.DefaultCapacity;
         }
 
-        public int GetPoolValue(string poolId, string? source = null, int? level = null) {
-            if (string.IsNullOrEmpty(poolId)) return 0;
-            int cap = GetPoolCapacity(poolId, source, level);
+        public int GetPoolValue(SubsystemState state, string poolId, string? source = null, int? level = null, SubsystemEnvironment env = default) {
+            if (state == null || string.IsNullOrEmpty(poolId)) return 0;
+            int cap = GetPoolCapacity(poolId, source, level, env);
             string key = FormatPoolKey(poolId, source, level);
-            int current = poolValues.TryGetValue(key, out var val) ? val : cap;
+            int current = state.Pools.TryGetValue(key, out var val) ? val : cap;
             return Math.Min(current, cap);
         }
 
-        public void SetPoolValue(string poolId, int value, string? source = null, int? level = null) {
-            if (string.IsNullOrEmpty(poolId)) return;
-            int cap = GetPoolCapacity(poolId, source, level);
+        public void SetPoolValue(SubsystemState state, string poolId, int value, string? source = null, int? level = null, SubsystemEnvironment env = default) {
+            if (state == null || string.IsNullOrEmpty(poolId)) return;
+            int cap = GetPoolCapacity(poolId, source, level, env);
             string key = FormatPoolKey(poolId, source, level);
-            poolValues[key] = Math.Max(0, Math.Min(value, cap));
-            SyncState();
+            state.Pools[key] = Math.Max(0, Math.Min(value, cap));
         }
 
-        public void ConsumePool(string poolId, int amount, string? source = null, int? level = null) {
-            if (string.IsNullOrEmpty(poolId) || amount <= 0) return;
-            int current = GetPoolValue(poolId, source, level);
-            SetPoolValue(poolId, current - amount, source, level);
+        public void ConsumePool(SubsystemState state, string poolId, int amount, string? source = null, int? level = null, SubsystemEnvironment env = default) {
+            if (state == null || string.IsNullOrEmpty(poolId) || amount <= 0) return;
+            int current = GetPoolValue(state, poolId, source, level, env);
+            SetPoolValue(state, poolId, current - amount, source, level, env);
         }
 
-        public void RechargePool(string poolId, int amount, string? source = null, int? level = null) {
-            if (string.IsNullOrEmpty(poolId) || amount <= 0) return;
-            int current = GetPoolValue(poolId, source, level);
-            SetPoolValue(poolId, current + amount, source, level);
+        public void RechargePool(SubsystemState state, string poolId, int amount, string? source = null, int? level = null, SubsystemEnvironment env = default) {
+            if (state == null || string.IsNullOrEmpty(poolId) || amount <= 0) return;
+            int current = GetPoolValue(state, poolId, source, level, env);
+            SetPoolValue(state, poolId, current + amount, source, level, env);
         }
 
-        public TimelineRefreshRequirement ExecuteStep(SubsystemStep step, SubsystemTarget? target = null) =>
-            _verbPipeline.ExecuteStep(step, target);
+        public TimelineRefreshRequirement ExecuteStep(SubsystemState state, SubsystemStep step, SubsystemTarget? target = null, SubsystemEnvironment env = default) =>
+            _verbPipeline.ExecuteStep(state, step, target, env);
 
-        public TimelineRefreshRequirement InvokeElementVerb(string verbName, SubsystemSlot slot) =>
-            _verbPipeline.InvokeElementVerb(verbName, slot);
+        public TimelineRefreshRequirement InvokeElementVerb(SubsystemState state, string verbName, SubsystemSlot slot, SubsystemEnvironment env = default) =>
+            _verbPipeline.InvokeElementVerb(state, verbName, slot, env);
 
-        public TimelineRefreshRequirement ExecuteVerb(string verbName, SubsystemTarget? target) =>
-            _verbPipeline.ExecuteVerb(verbName, target);
+        public TimelineRefreshRequirement ExecuteVerb(SubsystemState state, string verbName, SubsystemTarget? target, SubsystemEnvironment env = default) =>
+            _verbPipeline.ExecuteVerb(state, verbName, target, env);
 
-        public TimelineRefreshRequirement ExecuteVerb(string verbName, string? slotGroup = null, int? slotIndex = null, string? elementName = null, string? source = null, List<int>? selectedIndices = null) =>
-            _verbPipeline.ExecuteVerb(verbName, slotGroup, slotIndex, elementName, source, selectedIndices);
+        public TimelineRefreshRequirement ExecuteVerb(SubsystemState state, string verbName, string? slotGroup = null, int? slotIndex = null, string? elementName = null, string? source = null, List<int>? selectedIndices = null, SubsystemEnvironment env = default) =>
+            _verbPipeline.ExecuteVerb(state, verbName, slotGroup, slotIndex, elementName, source, selectedIndices, env: env);
 
-        public TimelineRefreshRequirement DispatchLifecycle(string eventName) {
-            if (string.IsNullOrEmpty(eventName) || !IsActive) {
+        public TimelineRefreshRequirement DispatchLifecycle(SubsystemState state, string eventName, SubsystemEnvironment env = default) {
+            if (state == null || string.IsNullOrEmpty(eventName) || !IsActive(state, env)) {
                 return TimelineRefreshRequirement.None;
             }
 
-            var sources = GetActiveSources();
+            var sources = GetActiveSources(env);
             if (sources.Count == 0) {
                 if (Definition.Lifecycle.TryGetValue(eventName, out var defVerb) && !string.IsNullOrEmpty(defVerb)) {
-                    return ExecuteVerb(defVerb);
+                    return ExecuteVerb(state, defVerb, (SubsystemTarget?)null, env);
                 }
                 return TimelineRefreshRequirement.None;
             }
 
             TimelineRefreshRequirement highest = TimelineRefreshRequirement.None;
             foreach (var source in sources) {
-                string? verb = ResolveLifecycleVerb(eventName, source);
+                string? verb = ResolveLifecycleVerb(eventName, source, env.Catalog);
                 if (!string.IsNullOrEmpty(verb)) {
-                    var req = ExecuteVerb(verb!, source: source);
+                    var req = ExecuteVerb(state, verb!, source: source, env: env);
                     if (req > highest) {
                         highest = req;
                     }
@@ -976,11 +877,11 @@ namespace PlayMore35.Subsystems {
             return highest;
         }
 
-        public SubsystemFeature? GetSourceFeature(string? source) {
-            if (string.IsNullOrEmpty(source) || context?.Catalog == null) {
+        public SubsystemFeature? GetSourceFeature(string? source, Rules.IRulesCatalog? catalog = null) {
+            if (string.IsNullOrEmpty(source) || catalog == null) {
                 return null;
             }
-            if (context.Catalog.TryGetClass(source!, out var cls) &&
+            if (catalog.TryGetClass(source!, out var cls) &&
                 cls.Subsystems != null &&
                 cls.Subsystems.TryGetValue(Id, out var feature)) {
                 return feature;
@@ -988,12 +889,12 @@ namespace PlayMore35.Subsystems {
             return null;
         }
 
-        public string? ResolveLifecycleVerb(string eventName, string? source = null) {
+        public string? ResolveLifecycleVerb(string eventName, string? source = null, Rules.IRulesCatalog? catalog = null) {
             if (string.IsNullOrEmpty(eventName)) {
                 return null;
             }
 
-            var feature = GetSourceFeature(source);
+            var feature = GetSourceFeature(source, catalog);
             if (feature != null &&
                 feature.Lifecycle.TryGetValue(eventName, out var classVerb) &&
                 !string.IsNullOrEmpty(classVerb)) {
@@ -1007,12 +908,12 @@ namespace PlayMore35.Subsystems {
             return null;
         }
 
-        public string? GetVerbSelector(string verbName, string slotGroup, string? source = null) {
+        public string? GetVerbSelector(string verbName, string slotGroup, string? source = null, Rules.IRulesCatalog? catalog = null) {
             if (string.IsNullOrEmpty(verbName) || string.IsNullOrEmpty(slotGroup)) {
                 return null;
             }
 
-            var feature = GetSourceFeature(source);
+            var feature = GetSourceFeature(source, catalog);
             if (feature != null && feature.Verbs.TryGetValue(verbName, out var featureSteps)) {
                 return featureSteps.FirstOrDefault(s => string.Equals(s.SlotGroup, slotGroup, StringComparison.OrdinalIgnoreCase))?.Selector;
             }
@@ -1024,13 +925,23 @@ namespace PlayMore35.Subsystems {
             return null;
         }
 
-        private string ResolveFeatTargetSource(ProgressionSlotKey? featSlot = null) {
-            if (context is ICharacterSession session && featSlot != null) {
-                return session.ResolveFeatTargetSource(featSlot);
+        private string ResolveFeatTargetSource(ProgressionSlotKey? featSlot, SubsystemEnvironment env) {
+            if (env.Session != null && featSlot != null) {
+                return env.Session.ResolveFeatTargetSource(featSlot);
             }
-            if (context?.Character != null && context?.Catalog != null) {
-                var adept = context.Character.classLevels.FirstOrDefault(c => {
-                    return context.Catalog.TryGetClass(c, out var classDef) &&
+            if (env.Character != null && env.Catalog != null) {
+                if (featSlot != null) {
+                    var assignment = env.Character.feats.FirstOrDefault(fa => fa.Slot.Equals(featSlot));
+                    if (assignment != null && !string.IsNullOrWhiteSpace(assignment.Feat)) {
+                        var featDef = env.Catalog.GetFeat(assignment.Feat);
+                        var classChoice = featDef?.Choices?.FirstOrDefault(c => string.Equals(c.Domain, "CharacterClasses", StringComparison.OrdinalIgnoreCase));
+                        if (classChoice != null) {
+                            return DynamicState.ResolveClassChoice(env.Character, env.Catalog, featSlot, classChoice);
+                        }
+                    }
+                }
+                var adept = env.Character.classLevels.FirstOrDefault(c => {
+                    return env.Catalog.TryGetClass(c, out var classDef) &&
                         classDef.Subsystems != null &&
                         classDef.Subsystems.ContainsKey(Id);
                 });
@@ -1039,20 +950,20 @@ namespace PlayMore35.Subsystems {
             return "Feats";
         }
 
-        public void GrantSlot(string slotGroup, string element, string source, ProgressionSlotKey? grantSlot = null, int minimumPrerequisiteCount = 0) {
-            if (string.IsNullOrEmpty(slotGroup) || string.IsNullOrEmpty(element) || string.IsNullOrEmpty(source)) return;
-            var group = GetSlotGroup(slotGroup);
-            if (group == null) return;
-            if (GetElement(element) == null) return;
+        public void GrantSlot(SubsystemState state, string slotGroup, string element, string source, ProgressionSlotKey? grantSlot = null, int minimumPrerequisiteCount = 0, SubsystemEnvironment env = default) {
+            if (state == null || string.IsNullOrEmpty(slotGroup) || string.IsNullOrEmpty(element) || string.IsNullOrEmpty(source)) return;
+            var raw = EnsureRawSlotList(state, slotGroup);
+            if (raw == null) return;
+            if (GetElement(element, env.Catalog) == null) return;
 
             if (IsSourcePartitionedGroup(slotGroup)) {
-                int totalCap = GetSlotCapacity(slotGroup, source);
-                int totalGrantedForSource = group.RawSlots.Count(s =>
+                int totalCap = GetSlotCapacity(slotGroup, source, null, env);
+                int totalGrantedForSource = raw.Count(s =>
                     s != null &&
                     string.Equals(s.Source, source, StringComparison.OrdinalIgnoreCase) &&
                     s.IsFeatBound);
 
-                bool isNew = !group.RawSlots.Any(s =>
+                bool isNew = !raw.Any(s =>
                     s != null &&
                     grantSlot != null && s.GrantSlot != null && s.GrantSlot.Equals(grantSlot) &&
                     string.Equals(s.Source, source, StringComparison.OrdinalIgnoreCase));
@@ -1063,11 +974,11 @@ namespace PlayMore35.Subsystems {
 
                 int baseClassCapacity = Math.Max(0, totalCap - totalGrantedForSource);
 
-                var sourceIndices = EnsureSourceSlots(slotGroup, source, baseClassCapacity);
+                var sourceIndices = EnsureSourceSlots(state, slotGroup, source, baseClassCapacity, null, env);
                 SubsystemSlot? existingSlot = null;
                 int existingSourceIdx = -1;
                 for (int idx = 0; idx < sourceIndices.Count; idx++) {
-                    var s = group[sourceIndices[idx]];
+                    var s = raw[sourceIndices[idx]];
                     if (grantSlot != null && s.GrantSlot != null && s.GrantSlot.Equals(grantSlot)) {
                         existingSlot = s;
                         existingSourceIdx = idx;
@@ -1080,42 +991,42 @@ namespace PlayMore35.Subsystems {
                     existingSlot.MinimumPrerequisiteCount = minimumPrerequisiteCount;
                     if (existingSourceIdx < baseClassCapacity) {
                         string defState = GetDefaultState(slotGroup);
-                        group[sourceIndices[existingSourceIdx]] = new SubsystemSlot("", defState, source);
-                        var updatedIndices = EnsureSourceSlots(slotGroup, source, Math.Max(baseClassCapacity + 1, sourceIndices.Count));
+                        raw[sourceIndices[existingSourceIdx]] = new SubsystemSlot("", defState, source);
+                        var updatedIndices = EnsureSourceSlots(state, slotGroup, source, Math.Max(baseClassCapacity + 1, sourceIndices.Count), null, env);
                         int targetFlat = -1;
                         for (int idx = baseClassCapacity; idx < updatedIndices.Count; idx++) {
-                            var candidate = group[updatedIndices[idx]];
+                            var candidate = raw[updatedIndices[idx]];
                             if (string.IsNullOrEmpty(candidate.Element)) {
                                 targetFlat = updatedIndices[idx];
                                 break;
                             }
                         }
                         if (targetFlat == -1) {
-                            var more = EnsureSourceSlots(slotGroup, source, updatedIndices.Count + 1);
+                            var more = EnsureSourceSlots(state, slotGroup, source, updatedIndices.Count + 1, null, env);
                             targetFlat = more.Last();
                         }
-                        group[targetFlat] = existingSlot;
+                        SetSlotAt(raw, targetFlat, existingSlot);
                     }
                 } else {
-                    var updatedIndices = EnsureSourceSlots(slotGroup, source, Math.Max(baseClassCapacity + 1, sourceIndices.Count));
+                    var updatedIndices = EnsureSourceSlots(state, slotGroup, source, Math.Max(baseClassCapacity + 1, sourceIndices.Count), null, env);
                     int targetFlat = -1;
                     for (int idx = baseClassCapacity; idx < updatedIndices.Count; idx++) {
-                        var candidate = group[updatedIndices[idx]];
+                        var candidate = raw[updatedIndices[idx]];
                         if (string.IsNullOrEmpty(candidate.Element) && !candidate.IsFeatBound) {
                             targetFlat = updatedIndices[idx];
                             break;
                         }
                     }
                     if (targetFlat == -1) {
-                        var more = EnsureSourceSlots(slotGroup, source, updatedIndices.Count + 1);
+                        var more = EnsureSourceSlots(state, slotGroup, source, updatedIndices.Count + 1, null, env);
                         targetFlat = more.Last();
                     }
-                    group[targetFlat] = new SubsystemSlot(element, GetDefaultState(slotGroup), source, grantSlot, minimumPrerequisiteCount: minimumPrerequisiteCount);
+                    SetSlotAt(raw, targetFlat, new SubsystemSlot(element, GetDefaultState(slotGroup), source, grantSlot, minimumPrerequisiteCount: minimumPrerequisiteCount));
                 }
             } else {
                 SubsystemSlot? existingSlot = null;
-                for (int idx = 0; idx < group.RawSlots.Count; idx++) {
-                    var s = group.RawSlots[idx];
+                for (int idx = 0; idx < raw.Count; idx++) {
+                    var s = raw[idx];
                     if (s != null && grantSlot != null && s.GrantSlot != null && s.GrantSlot.Equals(grantSlot)) {
                         existingSlot = s;
                         break;
@@ -1126,46 +1037,44 @@ namespace PlayMore35.Subsystems {
                     existingSlot.MinimumPrerequisiteCount = minimumPrerequisiteCount;
                 } else {
                     int targetIdx = -1;
-                    for (int idx = 0; idx < group.RawSlots.Count; idx++) {
-                        var s = group.RawSlots[idx];
+                    for (int idx = 0; idx < raw.Count; idx++) {
+                        var s = raw[idx];
                         if (s == null || (string.IsNullOrEmpty(s.Element) && !s.IsFeatBound)) {
                             targetIdx = idx;
                             break;
                         }
                     }
                     if (targetIdx == -1) {
-                        targetIdx = group.RawSlots.Count;
+                        targetIdx = raw.Count;
                     }
-                    group[targetIdx] = new SubsystemSlot(element, GetDefaultState(slotGroup), source, grantSlot, minimumPrerequisiteCount: minimumPrerequisiteCount);
+                    SetSlotAt(raw, targetIdx, new SubsystemSlot(element, GetDefaultState(slotGroup), source, grantSlot, minimumPrerequisiteCount: minimumPrerequisiteCount));
                 }
             }
-
-            SyncState();
         }
 
-        public void PruneStaleGrantedSlots(IEnumerable<(string SlotGroup, string Source, ProgressionSlotKey GrantSlot)> activeGrants) {
-            bool hasAnyGrantSlots = slotGroups.Values.Any(g => g.RawSlots.Any(s => s != null && s.GrantSlot != null));
+        public void PruneStaleGrantedSlots(SubsystemState state, IEnumerable<(string SlotGroup, string Source, ProgressionSlotKey GrantSlot)> activeGrants) {
+            if (state == null) return;
+            bool hasAnyGrantSlots = state.Slots.Values.Any(raw => raw != null && raw.Any(s => s != null && s.GrantSlot != null));
             if (!hasAnyGrantSlots) return;
 
             var activeSet = new HashSet<(string SlotGroup, string Source, ProgressionSlotKey GrantSlot)>(
                 activeGrants.Select(g => (g.SlotGroup.ToLowerInvariant(), g.Source.ToLowerInvariant(), g.GrantSlot))
             );
 
-            bool anyRemoved = false;
-            foreach (var kvp in slotGroups) {
+            foreach (var kvp in state.Slots) {
                 var groupKey = kvp.Key;
-                var group = kvp.Value;
+                var raw = kvp.Value;
+                if (raw == null) continue;
                 var kept = new List<SubsystemSlot>();
                 bool removedAny = false;
-                for (int i = 0; i < group.RawSlots.Count; i++) {
-                    var s = group.RawSlots[i];
+                for (int i = 0; i < raw.Count; i++) {
+                    var s = raw[i];
                     if (s == null) continue;
                     if (s.GrantSlot != null) {
                         var key = (groupKey.ToLowerInvariant(), (s.Source ?? "").ToLowerInvariant(), s.GrantSlot);
                         if (!activeSet.Contains(key)) {
-                            activeSlotOrder.Remove(s);
+                            state.ActiveSlotOrder.Remove(s);
                             removedAny = true;
-                            anyRemoved = true;
                             continue;
                         }
                     }
@@ -1174,23 +1083,19 @@ namespace PlayMore35.Subsystems {
                     }
                 }
                 if (removedAny) {
-                    group.ClearAll();
-                    for (int i = 0; i < kept.Count; i++) {
-                        group[i] = kept[i];
-                    }
+                    raw.Clear();
+                    raw.AddRange(kept);
                 }
-            }
-            if (anyRemoved) {
-                SyncState();
             }
         }
 
-        public void ContributeEffects(EffectPool pool) {
+        public void ContributeEffects(SubsystemState? state, EffectPool pool, SubsystemEnvironment env = default, Timeline? timeline = null) {
             if (pool == null) return;
 
-            var activeSources = GetActiveSources(pool);
+            var activeEnv = new SubsystemEnvironment(pool, env.EquippedItems, env.Character, env.Catalog, env.GrantMinimumPrerequisiteResolver, env.Session);
+            var activeSources = GetActiveSources(activeEnv);
 
-            if ((activeSources.Count > 0 || IsActive) && Definition.ElementStatistics != null && Definition.Elements != null) {
+            if ((activeSources.Count > 0 || IsActive(state, activeEnv)) && Definition.ElementStatistics != null && Definition.Elements != null) {
                 var baseEffect = new Effect($"{Definition.Id} Element Statistics Base");
                 bool hasBaseModifiers = false;
                 foreach (var elem in Definition.Elements.Values) {
@@ -1246,18 +1151,17 @@ namespace PlayMore35.Subsystems {
                 }
             }
 
-            if (Definition.Projections != null) {
+            if (state != null && Definition.Projections != null) {
                 foreach (var rule in Definition.Projections) {
                     if (string.IsNullOrEmpty(rule.SlotGroup)) continue;
-                    var group = GetSlotGroup(rule.SlotGroup);
-                    if (group == null) continue;
+                    if (!state.Slots.TryGetValue(rule.SlotGroup, out var raw) || raw == null) continue;
 
-                    for (int i = 0; i < group.RawSlots.Count; i++) {
-                        var slot = group.RawSlots[i];
+                    for (int i = 0; i < raw.Count; i++) {
+                        var slot = raw[i];
                         if (string.IsNullOrEmpty(slot.Element)) continue;
                         if (!string.Equals(slot.State, rule.State, StringComparison.OrdinalIgnoreCase)) continue;
 
-                        var elem = GetElement(slot.Element);
+                        var elem = GetElement(slot.Element, env.Catalog);
                         if (elem == null) continue;
 
                         foreach (var effectKey in rule.Effects) {
@@ -1272,15 +1176,16 @@ namespace PlayMore35.Subsystems {
                 }
             }
 
-            if (context?.Timeline != null) {
-                foreach (var action in context.Timeline.ActiveActions) {
+            var activeTimeline = timeline ?? env.Character?.Timeline;
+            if (activeTimeline != null) {
+                foreach (var action in activeTimeline.ActiveActions) {
                     if (action == null) continue;
                     if (!string.IsNullOrEmpty(action.Subsystem) && !string.Equals(action.Subsystem, Id, StringComparison.OrdinalIgnoreCase)) {
                         continue;
                     }
                     string elemName = !string.IsNullOrEmpty(action.Element) ? action.Element : action.Name;
                     if (string.IsNullOrEmpty(elemName)) continue;
-                    var elem = GetElement(elemName);
+                    var elem = GetElement(elemName, env.Catalog);
                     if (elem != null) {
                         foreach (var eff in elem.GetEffects("benefits")) {
                             pool.AddEffect(eff);
@@ -1290,50 +1195,53 @@ namespace PlayMore35.Subsystems {
             }
         }
 
-        private bool MatchesFilter(SubsystemElement elem, string filter) {
+        private bool MatchesFilter(SubsystemElement elem, string? filter) {
             if (string.IsNullOrEmpty(filter)) return true;
             if (elem == null) return false;
             if (string.Equals(Id, filter, StringComparison.OrdinalIgnoreCase) ||
                 string.Equals(Name, filter, StringComparison.OrdinalIgnoreCase)) {
                 return true;
             }
-            return elem.MatchesFilter(filter, Definition);
+            return elem.MatchesFilter(filter!, Definition);
         }
 
-        private int? GetMaxAllowedElementLevel(string? targetSource = null, string? slotGroup = null, int? slotLevel = null) {
+        private int? GetMaxAllowedElementLevel(string? targetSource, string? slotGroup, int? slotLevel, SubsystemEnvironment env) {
             if (!Definition.LevelGating.IsEnabled) return null;
             if (!string.IsNullOrEmpty(slotGroup) &&
                 Definition.SlotGroups.TryGetValue(slotGroup!, out var targetGroup) &&
                 targetGroup.MaxLevel != null &&
                 !string.IsNullOrEmpty(targetGroup.MaxLevel.Stat)) {
-                return ResolveMaxLevel(targetGroup, targetSource, slotLevel);
+                return ResolveMaxLevel(targetGroup, targetSource, slotLevel, env);
             }
             var gatedSlotGroups = Definition.SlotGroups.Values
                 .Where(g => g.MaxLevel != null && !string.IsNullOrEmpty(g.MaxLevel.Stat))
                 .ToList();
             if (gatedSlotGroups.Count == 0) return null;
 
-            return gatedSlotGroups.Select(g => ResolveMaxLevel(g, targetSource, slotLevel)).Max();
+            return gatedSlotGroups.Select(g => ResolveMaxLevel(g, targetSource, slotLevel, env)).Max();
         }
 
-        public int CountSamePropertyKnown(string? propertyName, string? propertyValue, string? excludeElementName = null, ProgressionSlotKey? excludeSlot = null) {
+        public int CountSamePropertyKnown(SubsystemState? state, string? propertyName, string? propertyValue, string? excludeElementName = null, ProgressionSlotKey? excludeSlot = null, SubsystemEnvironment env = default) {
+            if (state == null) return 0;
             var distinctKnown = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
-            foreach (var s in slotGroups.Values.SelectMany(g => g.Slots)) {
-                if (string.IsNullOrEmpty(s.Element)) continue;
-                if (excludeSlot != null && s.GrantSlot != null && s.GrantSlot.Equals(excludeSlot)) {
-                    continue;
-                }
-                if (!string.IsNullOrEmpty(excludeElementName) && string.Equals(s.Element, excludeElementName, StringComparison.OrdinalIgnoreCase)) continue;
+            foreach (var groupKey in Definition.SlotGroups.Keys) {
+                foreach (var s in GetPaddedSlots(state, groupKey, env)) {
+                    if (string.IsNullOrEmpty(s.Element)) continue;
+                    if (excludeSlot != null && s.GrantSlot != null && s.GrantSlot.Equals(excludeSlot)) {
+                        continue;
+                    }
+                    if (!string.IsNullOrEmpty(excludeElementName) && string.Equals(s.Element, excludeElementName, StringComparison.OrdinalIgnoreCase)) continue;
 
-                var elem = GetElement(s.Element);
-                if (elem == null) continue;
+                    var elem = GetElement(s.Element, env.Catalog);
+                    if (elem == null) continue;
 
-                if (string.IsNullOrEmpty(propertyName)) {
-                    distinctKnown.Add(elem.Name);
-                } else {
-                    string? val = elem.GetProperty<string>(propertyName);
-                    if (string.Equals(val, propertyValue, StringComparison.OrdinalIgnoreCase)) {
+                    if (string.IsNullOrEmpty(propertyName)) {
                         distinctKnown.Add(elem.Name);
+                    } else {
+                        string? val = elem.GetProperty<string>(propertyName);
+                        if (string.Equals(val, propertyValue, StringComparison.OrdinalIgnoreCase)) {
+                            distinctKnown.Add(elem.Name);
+                        }
                     }
                 }
             }
@@ -1361,17 +1269,19 @@ namespace PlayMore35.Subsystems {
         }
 
         private int CountBuildableSamePropertyKnown(
+            SubsystemState? state,
             string? propertyName,
             string? propertyValue,
             string? excludeElementName = null,
             ProgressionSlotKey? excludeSlot = null,
             string? excludeSlotGroup = null,
-            int? excludeSlotIndex = null) {
+            int? excludeSlotIndex = null,
+            SubsystemEnvironment env = default) {
+            if (state == null) return 0;
             var candidates = new List<(SubsystemElement Elem, int PrereqCount)>();
-            foreach (var kvp in slotGroups) {
-                string groupKey = kvp.Key;
+            foreach (var groupKey in Definition.SlotGroups.Keys) {
                 int grantMatchIndex = 0;
-                foreach (var s in kvp.Value.Slots) {
+                foreach (var s in GetPaddedSlots(state, groupKey, env)) {
                     if (IsExcludedSlot(s, groupKey, ref grantMatchIndex, excludeSlot, excludeSlotGroup, excludeSlotIndex)) {
                         continue;
                     }
@@ -1380,7 +1290,7 @@ namespace PlayMore35.Subsystems {
                         continue;
                     }
 
-                    var elem = GetElement(s.Element);
+                    var elem = GetElement(s.Element, env.Catalog);
                     if (elem == null) continue;
 
                     if (!string.IsNullOrEmpty(propertyName)) {
@@ -1393,7 +1303,7 @@ namespace PlayMore35.Subsystems {
                     int grantPrereq = s.MinimumPrerequisiteCount > 0
                         ? s.MinimumPrerequisiteCount
                         : (s.GrantSlot != null && s.GrantSlot.Kind != SlotKind.Class
-                            ? context.GetGrantMinimumPrerequisite(s.GrantSlot)
+                            ? env.GetGrantMinimumPrerequisite(s.GrantSlot)
                             : 0);
                     int elemPrereq = Math.Max(grantPrereq, elem.GetProperty<int>("prerequisiteCount", 0));
                     candidates.Add((elem, elemPrereq));
@@ -1416,7 +1326,15 @@ namespace PlayMore35.Subsystems {
             return resolvedNames.Count;
         }
 
-        public IReadOnlyList<ValidationWarning> ValidateChoice(ChoiceDescriptor? descriptor, string choiceValue, string? targetSource = null, ProgressionSlotKey? excludeSlot = null, int? excludeSlotIndex = null, int? slotLevel = null) {
+        public IReadOnlyList<ValidationWarning> ValidateChoice(
+            SubsystemState? state,
+            ChoiceDescriptor? descriptor,
+            string choiceValue,
+            string? targetSource = null,
+            ProgressionSlotKey? excludeSlot = null,
+            int? excludeSlotIndex = null,
+            int? slotLevel = null,
+            SubsystemEnvironment env = default) {
             if (string.IsNullOrWhiteSpace(choiceValue)) return Array.Empty<ValidationWarning>();
             if (descriptor != null) {
                 if (!string.Equals(descriptor.Domain, "SubsystemElements", StringComparison.OrdinalIgnoreCase) &&
@@ -1429,18 +1347,18 @@ namespace PlayMore35.Subsystems {
                         return Array.Empty<ValidationWarning>();
                     }
                 } else {
-                    if (GetElement(choiceValue) == null) {
+                    if (GetElement(choiceValue, env.Catalog) == null) {
                         return Array.Empty<ValidationWarning>();
                     }
                 }
             }
             string? filter = descriptor?.Filter;
-            var chosenElem = GetElement(choiceValue);
+            var chosenElem = GetElement(choiceValue, env.Catalog);
             if (chosenElem == null || !MatchesFilter(chosenElem, filter)) {
                 string typeLabel = (!string.IsNullOrEmpty(filter) &&
                                     !string.Equals(filter, Id, StringComparison.OrdinalIgnoreCase) &&
                                     !string.Equals(filter, Name, StringComparison.OrdinalIgnoreCase))
-                    ? filter
+                    ? filter!
                     : "element";
                 return new List<ValidationWarning> {
                     new ValidationWarning($"'{choiceValue}' is not a valid {typeLabel} in subsystem '{Name}'.", ValidationCategory.Invalid)
@@ -1449,21 +1367,21 @@ namespace PlayMore35.Subsystems {
 
             string? effectiveSource = targetSource;
             if (string.IsNullOrWhiteSpace(effectiveSource) && excludeSlot != null) {
-                effectiveSource = ResolveFeatTargetSource(excludeSlot);
+                effectiveSource = ResolveFeatTargetSource(excludeSlot, env);
             }
             if (!string.IsNullOrEmpty(effectiveSource) && (string.Equals(effectiveSource, Id, StringComparison.OrdinalIgnoreCase) || string.Equals(effectiveSource, Name, StringComparison.OrdinalIgnoreCase))) {
-                effectiveSource = GetActiveSources().FirstOrDefault();
+                effectiveSource = GetActiveSources(env).FirstOrDefault();
             }
 
             int? effectiveSlotLevel = slotLevel;
-            if (!effectiveSlotLevel.HasValue && !string.IsNullOrEmpty(descriptor?.SlotGroup) && excludeSlotIndex.HasValue) {
-                effectiveSlotLevel = GetSlot(descriptor!.SlotGroup!, excludeSlotIndex.Value, effectiveSource)?.Level;
+            if (!effectiveSlotLevel.HasValue && state != null && !string.IsNullOrEmpty(descriptor?.SlotGroup) && excludeSlotIndex.HasValue) {
+                effectiveSlotLevel = GetSlot(state, descriptor!.SlotGroup!, excludeSlotIndex.Value, effectiveSource, null, env)?.Level;
             }
 
             var warnings = new List<ValidationWarning>();
-            int? maxAllowed = GetMaxAllowedElementLevel(effectiveSource, descriptor?.SlotGroup, effectiveSlotLevel);
+            int? maxAllowed = GetMaxAllowedElementLevel(effectiveSource, descriptor?.SlotGroup, effectiveSlotLevel, env);
             if (Definition.LevelGating.IsEnabled && (maxAllowed.HasValue || effectiveSlotLevel.HasValue)) {
-                int elemLevel = chosenElem.GetStatistic(Definition.LevelGating.ElementStatistic, context).Value;
+                int elemLevel = chosenElem.GetStatistic(Definition.LevelGating.ElementStatistic, env.Effects, env.EquippedItems).Value;
                 if (maxAllowed.HasValue && elemLevel > maxAllowed.Value) {
                     string srcSuffix = !string.IsNullOrWhiteSpace(effectiveSource) ? $" for {effectiveSource}" : "";
                     string maxLabel = !string.IsNullOrEmpty(Definition.LevelGating.MaxLevelLabel)
@@ -1482,7 +1400,7 @@ namespace PlayMore35.Subsystems {
                 string? prereqProp = Definition.PrerequisiteProperty;
                 string? propVal = !string.IsNullOrEmpty(prereqProp) ? chosenElem.GetProperty<string>(prereqProp) : null;
                 if (string.IsNullOrEmpty(prereqProp) || !string.IsNullOrEmpty(propVal)) {
-                    int known = CountBuildableSamePropertyKnown(prereqProp, propVal, excludeElementName: chosenElem.Name, excludeSlot: excludeSlot, excludeSlotGroup: descriptor?.SlotGroup, excludeSlotIndex: excludeSlotIndex);
+                    int known = CountBuildableSamePropertyKnown(state, prereqProp, propVal, excludeElementName: chosenElem.Name, excludeSlot: excludeSlot, excludeSlotGroup: descriptor?.SlotGroup, excludeSlotIndex: excludeSlotIndex, env: env);
                     if (known < prereqCount) {
                         string targetDesc = FormatPrerequisiteDescription(prereqCount, propVal);
                         warnings.Add(new ValidationWarning($"Requires {prereqCount} {targetDesc}, but only {known} known.", ValidationCategory.Prerequisite));
@@ -1490,26 +1408,29 @@ namespace PlayMore35.Subsystems {
                 }
             }
 
-            foreach (var kvp in slotGroups) {
-                if (Definition.SlotGroups.TryGetValue(kvp.Key, out var slotGroupDef) && slotGroupDef.AllowDuplicates) {
-                    continue;
-                }
-                foreach (var s in kvp.Value.RawSlots) {
-                    if (s == null || !string.Equals(s.Element, chosenElem.Name, StringComparison.OrdinalIgnoreCase)) {
+            if (state != null) {
+                foreach (var kvp in state.Slots) {
+                    if (Definition.SlotGroups.TryGetValue(kvp.Key, out var slotGroupDef) && slotGroupDef.AllowDuplicates) {
                         continue;
                     }
-                    if (excludeSlot != null && s.GrantSlot != null && excludeSlot.Equals(s.GrantSlot)) {
-                        continue;
-                    }
-                    string unit = Definition.PrerequisiteUnit ?? "element";
-                    string titleUnit = char.ToUpperInvariant(unit[0]) + unit.Substring(1);
-                    string verb = Definition.AcquisitionVerb ?? "learned";
-                    if (!string.IsNullOrEmpty(s.Source) &&
-                        !string.IsNullOrEmpty(effectiveSource) &&
-                        !string.Equals(s.Source, effectiveSource, StringComparison.OrdinalIgnoreCase)) {
-                        warnings.Add(new ValidationWarning($"{titleUnit} '{chosenElem.Name}' is already {verb} under source '{s.Source}'.", ValidationCategory.SourceConflict));
-                    } else if (!s.IsGrantedByEquippedItem) {
-                        warnings.Add(new ValidationWarning($"{titleUnit} '{chosenElem.Name}' is already {verb} at an earlier level.", ValidationCategory.SourceConflict));
+                    if (kvp.Value == null) continue;
+                    foreach (var s in kvp.Value) {
+                        if (s == null || !string.Equals(s.Element, chosenElem.Name, StringComparison.OrdinalIgnoreCase)) {
+                            continue;
+                        }
+                        if (excludeSlot != null && s.GrantSlot != null && excludeSlot.Equals(s.GrantSlot)) {
+                            continue;
+                        }
+                        string unit = Definition.PrerequisiteUnit ?? "element";
+                        string titleUnit = char.ToUpperInvariant(unit[0]) + unit.Substring(1);
+                        string verb = Definition.AcquisitionVerb ?? "learned";
+                        if (!string.IsNullOrEmpty(s.Source) &&
+                            !string.IsNullOrEmpty(effectiveSource) &&
+                            !string.Equals(s.Source, effectiveSource, StringComparison.OrdinalIgnoreCase)) {
+                            warnings.Add(new ValidationWarning($"{titleUnit} '{chosenElem.Name}' is already {verb} under source '{s.Source}'.", ValidationCategory.SourceConflict));
+                        } else if (!s.IsGrantedByEquippedItem) {
+                            warnings.Add(new ValidationWarning($"{titleUnit} '{chosenElem.Name}' is already {verb} at an earlier level.", ValidationCategory.SourceConflict));
+                        }
                     }
                 }
             }
@@ -1517,11 +1438,10 @@ namespace PlayMore35.Subsystems {
             if (!string.IsNullOrEmpty(descriptor?.SlotGroup) &&
                 Definition.SlotGroups.TryGetValue(descriptor!.SlotGroup!, out var groupDef) &&
                 !string.IsNullOrEmpty(groupDef.CapacityStat)) {
-                int maxCapacity = ResolveCapacity(groupDef, effectiveSource, effectiveSlotLevel);
-                var group = GetSlotGroup(descriptor.SlotGroup!);
+                int maxCapacity = ResolveCapacity(groupDef, effectiveSource, effectiveSlotLevel, env);
                 int currentAssignedCount = 0;
-                if (group != null) {
-                    currentAssignedCount = group.Slots.Count(s =>
+                if (state != null) {
+                    currentAssignedCount = GetPaddedSlots(state, descriptor.SlotGroup!, env).Count(s =>
                         !string.IsNullOrEmpty(s.Element) &&
                         (string.IsNullOrEmpty(effectiveSource) || string.Equals(s.Source, effectiveSource, StringComparison.OrdinalIgnoreCase)) &&
                         (!effectiveSlotLevel.HasValue || s.Level == effectiveSlotLevel.Value) &&
@@ -1542,24 +1462,26 @@ namespace PlayMore35.Subsystems {
             return !string.IsNullOrEmpty(propertyValue) ? $"{propertyValue} {plural}" : plural;
         }
 
-        public List<string> Validate() {
+        public List<string> Validate(SubsystemState state, SubsystemEnvironment env = default) {
             var warnings = new List<string>();
+            if (state == null) return warnings;
+
             var seenElements = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
 
-            foreach (var kvp in slotGroups) {
+            foreach (var kvp in Definition.SlotGroups) {
                 string groupKey = kvp.Key;
-                var group = kvp.Value;
-                Definition.SlotGroups.TryGetValue(groupKey, out var groupDef);
+                var groupDef = kvp.Value;
+                var slots = GetPaddedSlots(state, groupKey, env);
 
-                for (int i = 0; i < group.Slots.Count; i++) {
-                    var slot = group.Slots[i];
+                for (int i = 0; i < slots.Count; i++) {
+                    var slot = slots[i];
                     if (string.IsNullOrEmpty(slot.Element)) continue;
 
                     if (!(groupDef?.AllowDuplicates ?? false) && !seenElements.Add(slot.Element)) {
                         warnings.Add($"Duplicate element '{slot.Element}' in slot group '{groupKey}'.");
                     }
 
-                    var elem = GetElement(slot.Element);
+                    var elem = GetElement(slot.Element, env.Catalog);
                     if (elem == null) {
                         warnings.Add($"Unknown element '{slot.Element}' in slot group '{groupKey}'.");
                         continue;
@@ -1572,9 +1494,9 @@ namespace PlayMore35.Subsystems {
                     }
 
                     if (Definition.LevelGating.IsEnabled && (groupDef?.MaxLevel != null || slot.Level.HasValue)) {
-                        int elemLevel = elem.GetStatistic(Definition.LevelGating.ElementStatistic, context).Value;
+                        int elemLevel = elem.GetStatistic(Definition.LevelGating.ElementStatistic, env.Effects, env.EquippedItems).Value;
                         if (groupDef?.MaxLevel != null) {
-                            int maxLevel = ResolveMaxLevel(groupDef, slot.Source, slot.Level);
+                            int maxLevel = ResolveMaxLevel(groupDef, slot.Source, slot.Level, env);
                             if (elemLevel > maxLevel) {
                                 warnings.Add($"{elem.Name} (level {elemLevel}) exceeds maximum level {maxLevel} for {slot.Source ?? groupKey}.");
                             }
@@ -1589,7 +1511,7 @@ namespace PlayMore35.Subsystems {
                         string? prereqProp = Definition.PrerequisiteProperty;
                         string? propVal = !string.IsNullOrEmpty(prereqProp) ? elem.GetProperty<string>(prereqProp) : null;
                         if (string.IsNullOrEmpty(prereqProp) || !string.IsNullOrEmpty(propVal)) {
-                            int totalKnown = CountBuildableSamePropertyKnown(prereqProp, propVal, excludeElementName: elem.Name);
+                            int totalKnown = CountBuildableSamePropertyKnown(state, prereqProp, propVal, excludeElementName: elem.Name, env: env);
                             if (totalKnown < prereqCount) {
                                 string targetDesc = FormatPrerequisiteDescription(prereqCount, propVal);
                                 warnings.Add($"{elem.Name} requires {prereqCount} {targetDesc}, but only {totalKnown} known.");
@@ -1601,11 +1523,11 @@ namespace PlayMore35.Subsystems {
                 if (groupDef != null && groupDef.StateCapacities.Count > 0) {
                     foreach (var cap in groupDef.StateCapacities) {
                         if (!cap.Stat.Contains("{source}")) {
-                            var matchingSlots = group.Slots
+                            var matchingSlots = slots
                                 .Where(s => !string.IsNullOrEmpty(s.Element) && cap.States.Any(st => string.Equals(st, s.State, StringComparison.OrdinalIgnoreCase)))
                                 .ToList();
                             int totalCount = matchingSlots.Count;
-                            int max = ResolveStatOrParam(cap.Stat, 0);
+                            int max = ResolveStatOrParam(cap.Stat, 0, env);
                             if (totalCount > max) {
                                 var distinctSources = matchingSlots
                                     .Where(s => !string.IsNullOrEmpty(s.Source))
@@ -1619,7 +1541,7 @@ namespace PlayMore35.Subsystems {
                                 }
                             }
                         } else {
-                            var slotsBySource = group.Slots
+                            var slotsBySource = slots
                                 .Where(s => !string.IsNullOrEmpty(s.Element))
                                 .GroupBy(s => s.Source ?? string.Empty, StringComparer.OrdinalIgnoreCase);
 
@@ -1627,7 +1549,7 @@ namespace PlayMore35.Subsystems {
                                 string src = srcGroup.Key;
                                 int count = srcGroup.Count(s => cap.States.Any(st => string.Equals(st, s.State, StringComparison.OrdinalIgnoreCase)));
                                 string statName = cap.Stat.Replace("{source}", src.Trim().ToLowerInvariant());
-                                int max = ResolveStatOrParam(statName, 0);
+                                int max = ResolveStatOrParam(statName, 0, env);
                                 if (count > max) {
                                     string displaySrc = !string.IsNullOrEmpty(src) ? src : groupDef.Name;
                                     warnings.Add($"{displaySrc} has {count} {cap.Label} {groupDef.Name}, exceeding maximum of {max}.");

@@ -144,9 +144,9 @@ namespace PlayMore35.Tests {
                 DisplayStyle = TextEffectPanel.DisplayMode.MULTI_LINE_WITHOUT_HEADER
             };
 
+            var testCatalog = new FakeRulesCatalog(inner: catalog);
             var character = new Character();
-            var session = new CharacterSession(character, catalog);
-            var context = (ICharacterContext)session;
+            character.externalEffects.Add("Recycled Aura");
 
             var initialAction = new SheetAction { Name = "Initial Action" }
                 .AdjustParam("Recycled Aura stacks", 1);
@@ -156,7 +156,8 @@ namespace PlayMore35.Tests {
                 .AddAction(initialAction)
                 .AddText(SOCIAL, "Initial social description.");
 
-            context.Effects.AddEffect(initialEffect);
+            testCatalog.ExternalEffectsMap["Recycled Aura"] = new ExternalEffect(new Newtonsoft.Json.Linq.JObject { ["effect"] = initialEffect.ToJson() });
+            var session = new CharacterSession(character, testCatalog);
 
             using (var form = new MainForm(session)) {
                 panel.Initialize(form);
@@ -173,7 +174,8 @@ namespace PlayMore35.Tests {
                     .AddAction(new SheetAction { Name = "Updated Action 2" }.AdjustParam("Recycled Aura stacks", 5))
                     .AddText(SOCIAL, "Updated social description.");
 
-                context.Effects.ReplaceEffect(updatedEffect);
+                testCatalog.ExternalEffectsMap["Recycled Aura"] = new ExternalEffect(new Newtonsoft.Json.Linq.JObject { ["effect"] = updatedEffect.ToJson() });
+                session.Recalculate();
                 panel.Update(session.GetTextEffects());
 
                 var recycledLabel = panel.Controls.OfType<Label>().Single(l => l.Text == FormUtils.INDENT + "Recycled Aura");

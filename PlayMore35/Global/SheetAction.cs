@@ -155,59 +155,49 @@ namespace PlayMore35.Global {
             return this;
         }
 
-        public TimelineRefreshRequirement Perform(ICharacterContext context) {
+        public TimelineRefreshRequirement Perform(ICharacterSession? session) {
             TimelineRefreshRequirement requirement = TimelineRefreshRequirement.None;
 
-            if (duration == "encounter" && context != null && !context.Timeline.Combat) {
+            if (duration == "encounter" && session != null && !session.Timeline.Combat) {
                 foreach (var after in actionsAfter) {
-                    var req = after.Perform(context);
+                    var req = after.Perform(session);
                     if (req > requirement) requirement = req;
                 }
                 return requirement;
             }
 
-            var effects = context?.Effects;
-            if (effects != null) {
+            if (session != null) {
+                var knownFlags = new HashSet<string>(session.GetControllableFlags().Select(f => f.Name));
                 flagsToSet.ForEach(x => {
-                    if (effects.controllableFlags.ContainsKey(x)) {
-                        effects.controllableFlags[x].On = true;
+                    if (knownFlags.Contains(x)) {
+                        session.SetFlag(x, true);
                         if (requirement < TimelineRefreshRequirement.RecomputeDerived)
                             requirement = TimelineRefreshRequirement.RecomputeDerived;
                     }
                 });
                 flagsToClear.ForEach(x => {
-                    if (effects.controllableFlags.ContainsKey(x)) {
-                        effects.controllableFlags[x].On = false;
+                    if (knownFlags.Contains(x)) {
+                        session.SetFlag(x, false);
                         if (requirement < TimelineRefreshRequirement.RecomputeDerived)
                             requirement = TimelineRefreshRequirement.RecomputeDerived;
                     }
                 });
                 foreach (var item in paramsToAdjust) {
-                    if (effects.controllableParameters.ContainsKey(item.Key)) {
-                        effects.controllableParameters[item.Key].Value += item.Value;
-                        if (requirement < TimelineRefreshRequirement.RecomputeDerived)
-                            requirement = TimelineRefreshRequirement.RecomputeDerived;
-                    } else if (context?.Character != null) {
-                        var cp = new ControllableParameter(item.Key, context.Character);
-                        cp.Value += item.Value;
-                        effects.controllableParameters[item.Key] = cp;
+                    if (session.AdjustParameter(item.Key, item.Value)) {
                         if (requirement < TimelineRefreshRequirement.RecomputeDerived)
                             requirement = TimelineRefreshRequirement.RecomputeDerived;
                     }
                 }
             }
 
-            if (!string.IsNullOrEmpty(Subsystem) && context != null) {
-                var engine = context.GetSubsystem(Subsystem);
-                if (engine != null) {
-                    var target = new SubsystemTarget(SlotGroup, SlotIndex, Element, Source);
-                    if (!string.IsNullOrEmpty(Verb)) {
-                        var req = engine.ExecuteVerb(Verb, target);
-                        if (req > requirement) requirement = req;
-                    } else if (Step != null) {
-                        var req = engine.ExecuteStep(Step, target);
-                        if (req > requirement) requirement = req;
-                    }
+            if (!string.IsNullOrEmpty(Subsystem) && session != null) {
+                var target = new SubsystemTarget(SlotGroup, SlotIndex, Element, Source);
+                if (!string.IsNullOrEmpty(Verb)) {
+                    var req = session.ExecuteSubsystemVerb(Subsystem!, Verb!, target);
+                    if (req > requirement) requirement = req;
+                } else if (Step != null) {
+                    var req = session.ExecuteSubsystemStep(Subsystem!, Step, target);
+                    if (req > requirement) requirement = req;
                 }
                 if (requirement < TimelineRefreshRequirement.RecomputeDerived) {
                     requirement = TimelineRefreshRequirement.RecomputeDerived;
@@ -216,14 +206,14 @@ namespace PlayMore35.Global {
 
             if (duration == null) {
                 foreach (var after in actionsAfter) {
-                    var req = after.Perform(context);
+                    var req = after.Perform(session);
                     if (req > requirement) requirement = req;
                 }
                 if (requirement == TimelineRefreshRequirement.None && !string.IsNullOrEmpty(Name)) {
                     requirement = TimelineRefreshRequirement.FullReload;
                 }
-            } else if (context != null) {
-                context.Timeline.Schedule(Revert(), duration, context);
+            } else if (session != null) {
+                session.Timeline.Schedule(Revert(), duration, session);
                 if (requirement == TimelineRefreshRequirement.None && !string.IsNullOrEmpty(Name)) {
                     requirement = TimelineRefreshRequirement.FullReload;
                 }

@@ -14,34 +14,37 @@ using System.Linq;
 namespace PlayMore35.Tests {
     [TestClass]
     public class SheetActionTests {
-        private (FakeCharacterContext context, ControllableFlag flag, ControllableParameter param) CreateTestContext() {
+        private CharacterSession CreateTestSession() {
+            var catalog = new FakeRulesCatalog(inner: new GameRulesCatalog());
+            catalog.ExternalEffectsMap["TestFlagEff"] = new ExternalEffect(new JObject
+            {
+                ["effect"] = new Effect("TestFlagEff").ToJson(),
+                ["flags"] = new JArray { new FlagDefinition("TestFlag").ToJson() }
+            });
+            catalog.ExternalEffectsMap["TestParamEff"] = new ExternalEffect(new JObject
+            {
+                ["effect"] = new Effect("TestParamEff").ToJson(),
+                ["params"] = new JArray { new ParameterDefinition("TestParam").ToJson() }
+            });
+
             var character = new Character();
-            var timeline = new Timeline();
-            character.Timeline = timeline;
-
-            var effects = new EffectPool(character);
-            var flag = new ControllableFlag("TestFlag", character);
-            var param = new ControllableParameter("TestParam", character);
-
-            effects.controllableFlags["TestFlag"] = flag;
-            effects.controllableParameters["TestParam"] = param;
-
-            var context = new FakeCharacterContext(character, effects, new Equipped());
-            return (context, flag, param);
+            character.externalEffects.Add("TestFlagEff");
+            character.externalEffects.Add("TestParamEff");
+            return new CharacterSession(character, catalog);
         }
 
         [TestMethod]
-        public void SheetAction_PerformsOnContext_AdjustsFlagsAndParams() {
-            var (context, flag, param) = CreateTestContext();
+        public void SheetAction_PerformsOnSession_AdjustsFlagsAndParams() {
+            var session = CreateTestSession();
 
             var action = new SheetAction()
                 .SetFlag("TestFlag")
                 .AdjustParam("TestParam", 5);
 
-            var requirement = action.Perform(context);
+            var requirement = session.PerformAction(action);
 
-            Assert.IsTrue(flag.On);
-            Assert.AreEqual(5, param.Value);
+            Assert.IsTrue(session.HasFlag("TestFlag"));
+            Assert.AreEqual(5, session.GetControllableParameters().First(p => p.Name == "TestParam").Value);
             Assert.AreEqual(TimelineRefreshRequirement.RecomputeDerived, requirement);
         }
 
@@ -107,19 +110,23 @@ namespace PlayMore35.Tests {
             Assert.IsNotNull(deserialized);
             Assert.IsTrue(action.Matches(deserialized));
 
-            var (context, _, _) = CreateTestContext();
-            var catalog = new GameRulesCatalog();
-            var engine = new SubsystemEngine(catalog.GetSubsystem("pact_magic"), context);
-            context.SubsystemsMap["pact_magic"] = engine;
-            context.Effects.AddStat(new Statistic("number of vestiges"));
-            context.Effects.AddEffect(new Effect("Vestige Slot").AddModifier("number of vestiges", new Modifier(3, ModifierTypes.UNTYPED)));
-            engine.AssignSlot("vestiges", 2, "Aym", "good_pact", "Binder");
-            Assert.AreEqual("Aym", engine.GetSlotElement("vestiges", 2));
+            var character = new Character();
+            for (int i = 0; i < 15; i++) character.classLevels.Add("Binder");
+            var session = new CharacterSession(character, new GameRulesCatalog());
+            session.PerformAction(new SheetAction {
+                Subsystem = "pact_magic",
+                SlotGroup = "vestiges",
+                SlotIndex = 2,
+                Element = "Aym",
+                Source = "Binder",
+                Verb = "bind_good_pact"
+            });
+            Assert.AreEqual("Aym", session.GetSubsystemSlot("pact_magic", "vestiges", 2)?.Element);
 
-            var req = deserialized.Perform(context);
+            var req = session.PerformAction(deserialized);
             Assert.AreEqual(TimelineRefreshRequirement.FullReload, req);
-            Assert.IsNull(engine.GetSlotElement("vestiges", 2));
-            Assert.AreEqual("empty", engine.GetSlotState("vestiges", 2));
+            Assert.IsTrue(string.IsNullOrEmpty(session.GetSubsystemSlot("pact_magic", "vestiges", 2)?.Element));
+            Assert.AreEqual("empty", session.GetSubsystemSlot("pact_magic", "vestiges", 2)?.State);
         }
 
         [TestMethod]
@@ -149,58 +156,64 @@ namespace PlayMore35.Tests {
 
         [TestMethod]
         public void SheetAction_WithDuration_SchedulesReversionOnTimeline() {
-            var (context, flag, param) = CreateTestContext();
+            var session = CreateTestSession();
 
             var action = new SheetAction()
                 .SetFlag("TestFlag")
                 .AdjustParam("TestParam", 4)
                 .Duration("10 rounds");
 
-            action.Perform(context);
+            session.PerformAction(action);
 
-            Assert.IsTrue(flag.On);
-            Assert.AreEqual(4, param.Value);
+            Assert.IsTrue(session.HasFlag("TestFlag"));
+            Assert.AreEqual(4, session.GetControllableParameters().First(p => p.Name == "TestParam").Value);
 
             // Reversion should not have executed yet at round 0
-            Assert.AreEqual(0L, context.Timeline.CurrentRound);
+            Assert.AreEqual(0L, session.Timeline.CurrentRound);
 
             // Advance 9 rounds: still active
-            context.Timeline.Advance(9);
-            Assert.IsTrue(flag.On);
-            Assert.AreEqual(4, param.Value);
+            session.AdvanceTimeline(9);
+            Assert.IsTrue(session.HasFlag("TestFlag"));
+            Assert.AreEqual(4, session.GetControllableParameters().First(p => p.Name == "TestParam").Value);
 
             // Advance 1 more round to round 10: reversion fires!
-            var advanceResult = context.Timeline.Advance(1);
-            Assert.IsFalse(flag.On);
-            Assert.AreEqual(0, param.Value);
+            var advanceResult = session.AdvanceTimeline(1);
+            Assert.IsFalse(session.HasFlag("TestFlag"));
+            Assert.AreEqual(0, session.GetControllableParameters().First(p => p.Name == "TestParam").Value);
             Assert.AreEqual(TimelineRefreshRequirement.RecomputeDerived, advanceResult.RefreshRequirement);
         }
 
         [TestMethod]
         public void SheetAction_ChainedAction_FiresUponExpiration() {
-            var (context, flag, _) = CreateTestContext();
-            var fatiguedFlag = new ControllableFlag("Fatigued", context.Character);
-            context.Effects.controllableFlags["Fatigued"] = fatiguedFlag;
+            var catalog = new FakeRulesCatalog(inner: new GameRulesCatalog());
+            catalog.ExternalEffectsMap["TestFlagEff"] = new ExternalEffect(new JObject
+            {
+                ["effect"] = new Effect("TestFlagEff").ToJson(),
+                ["flags"] = new JArray { new FlagDefinition("TestFlag").ToJson(), new FlagDefinition("Fatigued").ToJson() }
+            });
+            var character = new Character();
+            character.externalEffects.Add("TestFlagEff");
+            var session = new CharacterSession(character, catalog);
 
             var action = new SheetAction()
                 .SetFlag("TestFlag")
                 .Duration("5 rounds")
                 .AndThen(new SheetAction().SetFlag("Fatigued"));
 
-            action.Perform(context);
+            session.PerformAction(action);
 
-            Assert.IsTrue(flag.On);
-            Assert.IsFalse(fatiguedFlag.On);
+            Assert.IsTrue(session.HasFlag("TestFlag"));
+            Assert.IsFalse(session.HasFlag("Fatigued"));
 
             // Advance 4 rounds
-            context.Timeline.Advance(4);
-            Assert.IsTrue(flag.On);
-            Assert.IsFalse(fatiguedFlag.On);
+            session.AdvanceTimeline(4);
+            Assert.IsTrue(session.HasFlag("TestFlag"));
+            Assert.IsFalse(session.HasFlag("Fatigued"));
 
             // Advance 1 round to round 5: duration expires, TestFlag reverts, Fatigued sets to true
-            var advanceResult = context.Timeline.Advance(1);
-            Assert.IsFalse(flag.On);
-            Assert.IsTrue(fatiguedFlag.On);
+            var advanceResult = session.AdvanceTimeline(1);
+            Assert.IsFalse(session.HasFlag("TestFlag"));
+            Assert.IsTrue(session.HasFlag("Fatigued"));
             Assert.AreEqual(TimelineRefreshRequirement.RecomputeDerived, advanceResult.RefreshRequirement);
         }
 
@@ -285,25 +298,27 @@ namespace PlayMore35.Tests {
             Assert.AreEqual("unbind", actions[0].Verb);
         }
 
-        private class SubsystemDispatchSpyContext : FakeCharacterContext {
-            public bool GetSubsystemCalled { get; private set; }
-
-            public override SubsystemEngine? GetSubsystem(string? id) {
-                GetSubsystemCalled = true;
-                return base.GetSubsystem(id);
-            }
-        }
-
         [TestMethod]
-        public void SheetAction_Perform_DispatchesViaGetSubsystem() {
-            var context = new SubsystemDispatchSpyContext();
-            var catalog = new GameRulesCatalog();
-            var engine = new SubsystemEngine(catalog.GetSubsystem("pact_magic"), context);
-            context.SubsystemsMap["pact_magic"] = engine;
+        public void SheetAction_Perform_DispatchesViaSession() {
+            var character = new Character();
+            character.classLevels.Add("Binder");
+            character.classLevels.Add("Binder");
+            character.classLevels.Add("Binder");
+            character.classLevels.Add("Binder");
+            character.classLevels.Add("Binder");
+            character.classLevels.Add("Binder");
+            character.classLevels.Add("Binder");
+            character.classLevels.Add("Binder");
+            var session = new CharacterSession(character, new GameRulesCatalog());
 
-            context.Effects.AddStat(new Statistic("number of vestiges"));
-            context.Effects.AddEffect(new Effect("Vestige Slot").AddModifier("number of vestiges", new Modifier(2, ModifierTypes.UNTYPED)));
-            engine.AssignSlot("vestiges", 1, "Aym", "good_pact", "Binder");
+            session.PerformAction(new SheetAction {
+                Subsystem = "pact_magic",
+                SlotGroup = "vestiges",
+                SlotIndex = 1,
+                Element = "Aym",
+                Source = "Binder",
+                Verb = "bind_good_pact"
+            });
 
             var action = new SheetAction {
                 Subsystem = "pact_magic",
@@ -312,11 +327,10 @@ namespace PlayMore35.Tests {
                 Verb = "unbind"
             };
 
-            var req = action.Perform(context);
+            var req = session.PerformAction(action);
 
-            Assert.IsTrue(context.GetSubsystemCalled, "Perform must dispatch via GetSubsystem.");
             Assert.AreEqual(TimelineRefreshRequirement.FullReload, req);
-            Assert.IsNull(engine.GetSlotElement("vestiges", 1));
+            Assert.IsTrue(string.IsNullOrEmpty(session.GetSubsystemSlot("pact_magic", "vestiges", 1)?.Element));
         }
 
         [TestMethod]
@@ -361,14 +375,17 @@ namespace PlayMore35.Tests {
 
         [TestMethod]
         public void SheetAction_WithDuration_RevertsTransitionStepSymmetrically() {
-            var (context, _, _) = CreateTestContext();
-            var catalog = new GameRulesCatalog();
-            var engine = new SubsystemEngine(catalog.GetSubsystem("pact_magic"), context);
-            context.SubsystemsMap["pact_magic"] = engine;
-
-            context.Effects.AddStat(new Statistic("number of vestiges"));
-            context.Effects.AddEffect(new Effect("Vestige Slot").AddModifier("number of vestiges", new Modifier(2, ModifierTypes.UNTYPED)));
-            engine.AssignSlot("vestiges", 0, "Aym", "good_pact", "Binder");
+            var character = new Character();
+            for (int i = 0; i < 8; i++) character.classLevels.Add("Binder");
+            var session = new CharacterSession(character, new GameRulesCatalog());
+            session.PerformAction(new SheetAction {
+                Subsystem = "pact_magic",
+                SlotGroup = "vestiges",
+                SlotIndex = 0,
+                Element = "Aym",
+                Source = "Binder",
+                Verb = "bind_good_pact"
+            });
 
             var action = new SheetAction {
                 Name = "Temporary Vestige Corruption",
@@ -378,27 +395,27 @@ namespace PlayMore35.Tests {
                 Step = SubsystemStep.Transition("vestiges", "poor_pact", fromState: "good_pact")
             }.Duration("2 rounds");
 
-            action.Perform(context);
-            Assert.AreEqual("poor_pact", engine.GetSlotState("vestiges", 0));
+            session.PerformAction(action);
+            Assert.AreEqual("poor_pact", session.GetSubsystemSlot("pact_magic", "vestiges", 0)?.State);
 
             // Advance 1 round: still corrupt
-            context.Timeline.Advance(1);
-            Assert.AreEqual("poor_pact", engine.GetSlotState("vestiges", 0));
+            session.AdvanceTimeline(1);
+            Assert.AreEqual("poor_pact", session.GetSubsystemSlot("pact_magic", "vestiges", 0)?.State);
 
             // Advance 1 more round: duration expires, reversion fires swapping from/to
-            context.Timeline.Advance(1);
-            Assert.AreEqual("good_pact", engine.GetSlotState("vestiges", 0));
+            session.AdvanceTimeline(1);
+            Assert.AreEqual("good_pact", session.GetSubsystemSlot("pact_magic", "vestiges", 0)?.State);
         }
 
         [TestMethod]
         public void SheetAction_WithDuration_RevertsPoolStepSymmetrically() {
-            var (context, _, _) = CreateTestContext();
+            var catalog = new FakeRulesCatalog(inner: new GameRulesCatalog());
             var syntheticDef = new SubsystemDefinition("alchemy", "Alchemy");
             syntheticDef.Pools["heat"] = new PoolDefinition("heat", defaultCapacity: 10);
-            var engine = new SubsystemEngine(syntheticDef, context);
-            context.SubsystemsMap["alchemy"] = engine;
+            catalog.SubsystemsMap["alchemy"] = syntheticDef;
+            var session = new CharacterSession(new Character(), catalog);
 
-            engine.SetPoolValue("heat", 5);
+            session.ExecuteSubsystemStep("alchemy", SubsystemStep.Pool("heat", "set", 5));
 
             var action = new SheetAction {
                 Name = "Heat Surge",
@@ -406,16 +423,16 @@ namespace PlayMore35.Tests {
                 Step = SubsystemStep.Pool("heat", "consume", 3)
             }.Duration("3 rounds");
 
-            action.Perform(context);
-            Assert.AreEqual(2, engine.GetPoolValue("heat"));
+            session.PerformAction(action);
+            Assert.AreEqual(2, session.GetSubsystemPoolValue("alchemy", "heat"));
 
             // Advance 2 rounds: still active
-            context.Timeline.Advance(2);
-            Assert.AreEqual(2, engine.GetPoolValue("heat"));
+            session.AdvanceTimeline(2);
+            Assert.AreEqual(2, session.GetSubsystemPoolValue("alchemy", "heat"));
 
             // Advance 1 more round to round 3: expiration reverts consume -> recharge
-            context.Timeline.Advance(1);
-            Assert.AreEqual(5, engine.GetPoolValue("heat"));
+            session.AdvanceTimeline(1);
+            Assert.AreEqual(5, session.GetSubsystemPoolValue("alchemy", "heat"));
         }
 
         [TestMethod]

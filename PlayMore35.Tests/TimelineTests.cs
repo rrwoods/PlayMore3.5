@@ -69,18 +69,25 @@ namespace PlayMore35.Tests {
             timeline.StartCombat();
             timeline.EndCombat();
             timeline.Advance(28830);
+            var catalog = new FakeRulesCatalog(inner: new PlayMore35.Rules.GameRulesCatalog());
+            var dayAbility = new Effect("Day Ability");
+            dayAbility.Text.Add(new Text {
+                Category = Constants.ACTIONS,
+                Description = "Daily.",
+                Resource = new JObject { ["recharge"] = "1 day", ["uses"] = 3 } is var rj ? new ActionResource(rj) : null
+            });
+            catalog.ExternalEffectsMap["Day Ability"] = new ExternalEffect(new JObject { ["effect"] = dayAbility.ToJson() });
+
             var character = new Character { Timeline = timeline };
-            var effects = new EffectPool(character);
-            var dayParam = new ControllableParameter("day_res", character) { Value = 2 };
-            effects.resettableParameters["day"].Add(dayParam);
-            var context = new FakeCharacterContext(character, effects, new Equipped());
-            timeline.Context = context;
+            character.externalEffects.Add("Day Ability");
+            var session = new CharacterSession(character, catalog);
+            session.SetParameter("Day Ability used", 2);
 
             var scheduled = new SheetAction { Name = "Unbind vestige slot 0" };
-            timeline.Schedule(scheduled, "1 day", context); // scheduled at 28835 + 14400 = 43235
+            session.Timeline.Schedule(scheduled, "1 day", session); // scheduled at 28835 + 14400 = 43235
 
             // Set campaign time to May 14, 612, 8:15:05 PM (quantizes to 8:15:00 PM)
-            timeline.SetCampaignTime(new DateTime(612, 5, 14, 20, 15, 5));
+            session.SetCampaignTime(new DateTime(612, 5, 14, 20, 15, 5));
 
             Assert.AreEqual(28835L, timeline.CurrentRound);
             Assert.AreEqual(new DateTime(612, 5, 14, 20, 15, 0), timeline.CurrentTime);
@@ -88,7 +95,7 @@ namespace PlayMore35.Tests {
             Assert.AreEqual(new DateTime(612, 5, 12, 20, 12, 0), timeline.EncounterStartTime);
             Assert.AreEqual(new DateTime(28835L * Timeline.TicksPerRound), timeline.MinCampaignTime);
             Assert.AreEqual(1, timeline.GetScheduledActions(43235).Count);
-            Assert.AreEqual(2, dayParam.Value, "SetCampaignTime must not reset periodic parameters.");
+            Assert.AreEqual(2, session.GetControllableParameters().First(p => p.Name == "Day Ability used").Value, "SetCampaignTime must not reset periodic parameters.");
 
             var serialized = (JObject)timeline.ToJson();
             Assert.IsNull(serialized["encounter start time"], "Timeline JSON must omit redundant encounter start time.");
@@ -114,69 +121,74 @@ namespace PlayMore35.Tests {
             var roundZero = new DateTime(2026, 1, 1, 0, 0, 0); // Midnight Thursday
             var timeline = new Timeline();
             timeline.SetCampaignTime(roundZero);
+
+            var catalog = new FakeRulesCatalog(inner: new PlayMore35.Rules.GameRulesCatalog());
+            void AddPeriodic(string name, string recharge) {
+                var eff = new Effect(name);
+                eff.Text.Add(new Text {
+                    Category = Constants.ACTIONS,
+                    Description = name,
+                    Resource = new ActionResource(new JObject { ["recharge"] = recharge, ["uses"] = 5 })
+                });
+                catalog.ExternalEffectsMap[name] = new ExternalEffect(new JObject { ["effect"] = eff.ToJson() });
+            }
+            AddPeriodic("Round Ability", "1 round");
+            AddPeriodic("Min Ability", "1 minute");
+            AddPeriodic("Hour Ability", "1 hour");
+            AddPeriodic("Day Ability", "1 day");
+            AddPeriodic("Week Ability", "1 week");
+
             var character = new Character { Timeline = timeline };
+            character.externalEffects.AddRange(new[] { "Round Ability", "Min Ability", "Hour Ability", "Day Ability", "Week Ability" });
+            var session = new CharacterSession(character, catalog);
 
-            var effects = new EffectPool(character);
-            var roundParam = new ControllableParameter("round_res", character);
-            var minParam = new ControllableParameter("min_res", character);
-            var hourParam = new ControllableParameter("hour_res", character);
-            var dayParam = new ControllableParameter("day_res", character);
-            var weekParam = new ControllableParameter("week_res", character);
+            int GetParam(string name) => session.GetControllableParameters().First(p => p.Name == name).Value;
 
-            roundParam.Value = 3;
-            minParam.Value = 3;
-            hourParam.Value = 3;
-            dayParam.Value = 3;
-            weekParam.Value = 3;
-
-            effects.resettableParameters["round"].Add(roundParam);
-            effects.resettableParameters["minute"].Add(minParam);
-            effects.resettableParameters["hour"].Add(hourParam);
-            effects.resettableParameters["day"].Add(dayParam);
-            effects.resettableParameters["week"].Add(weekParam);
-
-            var context = new FakeCharacterContext(character, effects, new Equipped());
-            timeline.Context = context;
+            session.SetParameter("Round Ability used", 3);
+            session.SetParameter("Min Ability used", 3);
+            session.SetParameter("Hour Ability used", 3);
+            session.SetParameter("Day Ability used", 3);
+            session.SetParameter("Week Ability used", 3);
 
             // 1. Advance 1 round (6s) -> only round parameter resets
-            var resRound = timeline.Advance(1);
-            Assert.AreEqual(0, roundParam.Value);
-            Assert.AreEqual(3, minParam.Value);
-            Assert.AreEqual(3, hourParam.Value);
-            Assert.AreEqual(3, dayParam.Value);
-            Assert.AreEqual(3, weekParam.Value);
+            var resRound = session.AdvanceTimeline(1);
+            Assert.AreEqual(0, GetParam("Round Ability used"));
+            Assert.AreEqual(3, GetParam("Min Ability used"));
+            Assert.AreEqual(3, GetParam("Hour Ability used"));
+            Assert.AreEqual(3, GetParam("Day Ability used"));
+            Assert.AreEqual(3, GetParam("Week Ability used"));
             Assert.AreEqual(TimelineRefreshRequirement.RecomputeDerived, resRound.RefreshRequirement);
 
             // 2. Set round & minute param to 3, advance 9 rounds to reach 10 rounds (1 minute boundary)
-            roundParam.Value = 3;
-            var resMin = timeline.Advance(9);
-            Assert.AreEqual(0, roundParam.Value);
-            Assert.AreEqual(0, minParam.Value);
-            Assert.AreEqual(3, hourParam.Value);
-            Assert.AreEqual(3, dayParam.Value);
-            Assert.AreEqual(3, weekParam.Value);
+            session.SetParameter("Round Ability used", 3);
+            var resMin = session.AdvanceTimeline(9);
+            Assert.AreEqual(0, GetParam("Round Ability used"));
+            Assert.AreEqual(0, GetParam("Min Ability used"));
+            Assert.AreEqual(3, GetParam("Hour Ability used"));
+            Assert.AreEqual(3, GetParam("Day Ability used"));
+            Assert.AreEqual(3, GetParam("Week Ability used"));
             Assert.AreEqual(TimelineRefreshRequirement.RecomputeDerived, resMin.RefreshRequirement);
 
             // 3. Set minute & hour param to 3, advance 590 rounds to reach 600 rounds (1 hour boundary)
-            minParam.Value = 3;
-            var resHour = timeline.Advance(590);
-            Assert.AreEqual(0, minParam.Value);
-            Assert.AreEqual(0, hourParam.Value);
-            Assert.AreEqual(3, dayParam.Value);
-            Assert.AreEqual(3, weekParam.Value);
+            session.SetParameter("Min Ability used", 3);
+            session.AdvanceTimeline(590);
+            Assert.AreEqual(0, GetParam("Min Ability used"));
+            Assert.AreEqual(0, GetParam("Hour Ability used"));
+            Assert.AreEqual(3, GetParam("Day Ability used"));
+            Assert.AreEqual(3, GetParam("Week Ability used"));
 
             // 4. Set hour & day param to 3, advance 13800 rounds to reach 14400 rounds (1 day boundary)
-            hourParam.Value = 3;
-            var resDay = timeline.Advance(13800);
-            Assert.AreEqual(0, hourParam.Value);
-            Assert.AreEqual(0, dayParam.Value);
-            Assert.AreEqual(3, weekParam.Value);
+            session.SetParameter("Hour Ability used", 3);
+            session.AdvanceTimeline(13800);
+            Assert.AreEqual(0, GetParam("Hour Ability used"));
+            Assert.AreEqual(0, GetParam("Day Ability used"));
+            Assert.AreEqual(3, GetParam("Week Ability used"));
 
             // 5. Set day & week param to 3, advance 86400 rounds to reach 100800 rounds (1 week boundary)
-            dayParam.Value = 3;
-            var resWeek = timeline.Advance(86400);
-            Assert.AreEqual(0, dayParam.Value);
-            Assert.AreEqual(0, weekParam.Value);
+            session.SetParameter("Day Ability used", 3);
+            session.AdvanceTimeline(86400);
+            Assert.AreEqual(0, GetParam("Day Ability used"));
+            Assert.AreEqual(0, GetParam("Week Ability used"));
         }
 
         [TestMethod]
@@ -271,47 +283,46 @@ namespace PlayMore35.Tests {
             def.Lifecycle["on_combat_round"] = "tick_round";
             def.Lifecycle["on_combat_end"] = "reset_end";
             def.Elements["Item1"] = new SubsystemElement { Name = "Item1" };
+            var catalog = new FakeRulesCatalog(inner: new PlayMore35.Rules.GameRulesCatalog());
+            catalog.SubsystemsMap["lc_test"] = def;
             var character = new Character();
             character.paramValues["max_ticks"] = 100;
             character.paramValues["max_slots"] = 1;
+            var session = new CharacterSession(character, catalog);
 
-            var context = new FakeCharacterContext(character, new EffectPool(character), new Equipped());
-            var engine = new SubsystemEngine(def, context);
-            context.SubsystemsMap["lc_test"] = engine;
-            engine.AssignSlot("slots", 0, "Item1", "ready");
-            var timeline = character.Timeline;
+            session.ExecuteSubsystemStep("lc_test", SubsystemStep.Assign("slots", "ready"), new SubsystemTarget(slotIndex: 0, element: "Item1"));
 
             // StartCombat -> dispatches on_combat_start -> FullReload
-            var startRes = timeline.StartCombat(context);
+            var startRes = session.StartCombat();
             Assert.AreEqual(TimelineRefreshRequirement.FullReload, startRes.RefreshRequirement);
-            Assert.AreEqual("started", engine.GetSlotState("slots", 0));
+            Assert.AreEqual("started", session.GetSubsystemSlot("lc_test", "slots", 0).State);
 
             // Advance 3 rounds in combat -> dispatches on_combat_round 3 times -> RecomputeDerived
-            var roundRes = timeline.Advance(3, context);
+            var roundRes = session.AdvanceTimeline(3);
             Assert.AreEqual(TimelineRefreshRequirement.RecomputeDerived, roundRes.RefreshRequirement);
-            Assert.AreEqual(97, engine.GetPoolValue("ticks"));
+            Assert.AreEqual(97, session.GetSubsystemPoolValue("lc_test", "ticks"));
 
             // EndCombat -> dispatches on_combat_end -> FullReload
-            engine.AssignSlot("slots", 0, "Item1", "spent");
-            var endRes = timeline.EndCombat(context);
+            session.ExecuteSubsystemStep("lc_test", SubsystemStep.Assign("slots", "spent"), new SubsystemTarget(slotIndex: 0, element: "Item1"));
+            var endRes = session.EndCombat();
             Assert.AreEqual(TimelineRefreshRequirement.FullReload, endRes.RefreshRequirement);
-            Assert.AreEqual("ready", engine.GetSlotState("slots", 0));
+            Assert.AreEqual("ready", session.GetSubsystemSlot("lc_test", "slots", 0).State);
 
             // Out of combat: < 10 rounds does not trigger on_combat_end
-            engine.AssignSlot("slots", 0, "Item1", "spent");
-            var ooc9 = timeline.Advance(9, context);
-            Assert.AreEqual("spent", engine.GetSlotState("slots", 0));
+            session.ExecuteSubsystemStep("lc_test", SubsystemStep.Assign("slots", "spent"), new SubsystemTarget(slotIndex: 0, element: "Item1"));
+            var ooc9 = session.AdvanceTimeline(9);
+            Assert.AreEqual("spent", session.GetSubsystemSlot("lc_test", "slots", 0).State);
             Assert.AreEqual(TimelineRefreshRequirement.None, ooc9.RefreshRequirement);
 
             // Reaching 10+ rounds out of combat triggers on_combat_end once
-            var ooc1 = timeline.Advance(1, context);
-            Assert.AreEqual("ready", engine.GetSlotState("slots", 0));
+            var ooc1 = session.AdvanceTimeline(1);
+            Assert.AreEqual("ready", session.GetSubsystemSlot("lc_test", "slots", 0).State);
             Assert.AreEqual(TimelineRefreshRequirement.FullReload, ooc1.RefreshRequirement);
 
             // Single Advance(10) out of combat also triggers on_combat_end once
-            engine.AssignSlot("slots", 0, "Item1", "spent");
-            var ooc10 = timeline.Advance(10, context);
-            Assert.AreEqual("ready", engine.GetSlotState("slots", 0));
+            session.ExecuteSubsystemStep("lc_test", SubsystemStep.Assign("slots", "spent"), new SubsystemTarget(slotIndex: 0, element: "Item1"));
+            var ooc10 = session.AdvanceTimeline(10);
+            Assert.AreEqual("ready", session.GetSubsystemSlot("lc_test", "slots", 0).State);
             Assert.AreEqual(TimelineRefreshRequirement.FullReload, ooc10.RefreshRequirement);
         }
     }
