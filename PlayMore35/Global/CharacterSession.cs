@@ -16,6 +16,7 @@ namespace PlayMore35.Global {
         private Character character => physical.Character;
         private readonly IReadOnlyCharacter readOnlyCharacter;
         private readonly IRulesCatalog catalog;
+        private readonly InventoryLoadout loadout = new InventoryLoadout();
         private DynamicState dynamicState;
         private readonly Dictionary<string, SubsystemEngine> _subsystems = new Dictionary<string, SubsystemEngine>(StringComparer.OrdinalIgnoreCase);
 
@@ -431,64 +432,16 @@ namespace PlayMore35.Global {
             }
         }
 
-        private WeaponChoice? RemoveEquippedWeaponCore(bool primary) {
-            WeaponChoice? removed = primary ? character.equipped.PrimaryHandWeapon : character.equipped.OffHandWeapon;
-            if (primary) {
-                character.equipped.PrimaryHandWeapon = null;
-            } else {
-                character.equipped.OffHandWeapon = null;
-            }
-            return removed;
-        }
-
-        private ArmorChoice? RemoveDonnedArmorCore() {
-            ArmorChoice? removed = character.equipped.DonnedArmor;
-            character.equipped.DonnedArmor = null;
-            return removed;
-        }
-
-        private ArmorChoice? RemoveEquippedShieldCore() {
-            ArmorChoice? removed = character.equipped.OffHandShield;
-            character.equipped.OffHandShield = null;
-            return removed;
-        }
-
-        public int RemoveItem(string from, string itemName, int quantity) {
-            if (!character.inventory.ContainsKey(from) || !character.inventory[from].items.ContainsKey(itemName)) {
-                return 0;
-            }
-
-            int maxQuantity = character.inventory[from].items[itemName];
-            if (quantity >= maxQuantity) {
-                quantity = maxQuantity;
-                character.inventory[from].items.Remove(itemName);
-            } else {
-                character.inventory[from].items[itemName] -= quantity;
-            }
-
-            if (quantity > 0) {
+        public int RemoveItem(string from, object item, int quantity = 1) {
+            int removed = loadout.RemoveItem(character, from, item, quantity);
+            if (removed > 0) {
                 CommitMutation();
             }
-            return quantity;
+            return removed;
         }
 
         public void RemoveThing(string from, object thing) {
-            if (!character.inventory.ContainsKey(from)) return;
-
-            if (thing is WeaponChoice weapon) {
-                if (character.inventory[from].weapons.Remove(weapon)) {
-                    CommitMutation();
-                }
-            } else if (thing is ArmorChoice armor) {
-                bool removed = armor.IsShield
-                    ? character.inventory[from].shields.Remove(armor)
-                    : character.inventory[from].armor.Remove(armor);
-                if (removed) {
-                    CommitMutation();
-                }
-            } else if (thing is string itemName) {
-                RemoveItem(from, itemName, 1);
-            }
+            RemoveItem(from, thing, 1);
         }
 
         public void AddLocation(string location) {
@@ -508,301 +461,110 @@ namespace PlayMore35.Global {
             }
         }
 
-        private void UnequipWeaponCore(string to, bool primary) {
-            WeaponChoice? unequipped = RemoveEquippedWeaponCore(primary);
-            if (unequipped != null) {
-                character.inventory[to].weapons.Add(unequipped);
+        public void Equip(string from, EquipmentSlot slot, object item) {
+            if (loadout.Equip(character, catalog, from, slot, item)) {
+                CommitMutation();
+            }
+        }
+
+        public void Equip(string from, object item) {
+            if (loadout.Equip(character, catalog, from, null, item)) {
+                CommitMutation();
+            }
+        }
+
+        public void Unequip(EquipmentSlot slot, string to) {
+            if (loadout.Unequip(character, slot, to)) {
+                CommitMutation();
+            }
+        }
+
+        public void Unequip(object item, string to) {
+            if (loadout.Unequip(character, item, to)) {
+                CommitMutation();
             }
         }
 
         public void UnequipWeapon(string to, bool primary) {
-            if (string.IsNullOrEmpty(to) || !character.inventory.ContainsKey(to)) {
-                return;
-            }
-
-            WeaponChoice? current = primary ? character.equipped.PrimaryHandWeapon : character.equipped.OffHandWeapon;
-            if (current == null) {
-                return;
-            }
-
-            UnequipWeaponCore(to, primary);
-            CommitMutation();
-        }
-
-        private void UndonArmorCore(string to) {
-            ArmorChoice? removed = RemoveDonnedArmorCore();
-            if (removed != null) {
-                character.inventory[to].armor.Add(removed);
-            }
+            Unequip(primary ? EquipmentSlot.PrimaryHand : EquipmentSlot.OffHand, to);
         }
 
         public void UndonArmor(string to) {
-            if (string.IsNullOrEmpty(to) || !character.inventory.ContainsKey(to)) {
-                return;
-            }
-
-            if (character.equipped.DonnedArmor == null) {
-                return;
-            }
-
-            UndonArmorCore(to);
-            CommitMutation();
-        }
-
-        private void UnequipShieldCore(string to) {
-            ArmorChoice? removed = RemoveEquippedShieldCore();
-            if (removed != null) {
-                character.inventory[to].shields.Add(removed);
-            }
+            Unequip(EquipmentSlot.Armor, to);
         }
 
         public void UnequipShield(string to) {
-            if (string.IsNullOrEmpty(to) || !character.inventory.ContainsKey(to)) {
-                return;
-            }
-
-            if (character.equipped.OffHandShield == null) {
-                return;
-            }
-
-            UnequipShieldCore(to);
-            CommitMutation();
-        }
-
-        private void UnequipItemCore(Equipped.Slot from, string to) {
-            var items = character.equipped.SlottedItems;
-            if (!items.ContainsKey(from)) return;
-
-            string removed = items[from];
-            items.Remove(from);
-            AddItem(to, removed, 1);
+            Unequip(EquipmentSlot.Shield, to);
         }
 
         public void UnequipItem(Equipped.Slot from, string to) {
-            if (string.IsNullOrEmpty(to) || !character.inventory.ContainsKey(to)) {
-                return;
-            }
-
-            if (!character.equipped.SlottedItems.ContainsKey(from)) {
-                return;
-            }
-
-            UnequipItemCore(from, to);
-            CommitMutation();
-        }
-
-        private void UnequipSlotlessItemCore(string to, string item) {
-            character.equipped.SlotlessItems.Remove(item);
-            AddItem(to, item, 1);
+            Unequip(EquipmentSlotExtensions.FromEquippedSlot(from), to);
         }
 
         public void UnequipSlotlessItem(string to, string item) {
-            if (string.IsNullOrEmpty(to) || !character.inventory.ContainsKey(to)) {
-                return;
-            }
-
-            if (string.IsNullOrEmpty(item) || !character.equipped.SlotlessItems.Contains(item)) {
-                return;
-            }
-
-            UnequipSlotlessItemCore(to, item);
-            CommitMutation();
-        }
-
-        private void EquipWeaponCore(string from, bool primary, WeaponChoice weaponChoice) {
-            character.inventory[from].weapons.Remove(weaponChoice);
-            UnequipWeaponCore(from, primary);
-            if (primary) {
-                character.equipped.PrimaryHandWeapon = weaponChoice;
-            } else {
-                character.equipped.OffHandWeapon = weaponChoice;
-                if (dynamicState.EquippedItems.OffHandShield != null && dynamicState.EquippedItems.OffHandShield.AttackRollPenalty == null) {
-                    UnequipShieldCore(from);
-                }
+            if (!string.IsNullOrEmpty(item) && character.equipped.SlotlessItems.Contains(item)) {
+                Unequip((object)item, to);
             }
         }
 
         public void EquipWeapon(string from, bool primary, WeaponChoice weaponChoice) {
-            if (string.IsNullOrEmpty(from) || weaponChoice == null) {
-                return;
-            }
-
-            if (!character.inventory.ContainsKey(from) || !character.inventory[from].weapons.Contains(weaponChoice)) {
-                return;
-            }
-
-            EquipWeaponCore(from, primary, weaponChoice);
-            CommitMutation();
-        }
-
-        private void DonArmorCore(string from, ArmorChoice armorChoice) {
-            character.inventory[from].armor.Remove(armorChoice);
-            UndonArmorCore(from);
-            character.equipped.DonnedArmor = armorChoice;
+            Equip(from, primary ? EquipmentSlot.PrimaryHand : EquipmentSlot.OffHand, weaponChoice);
         }
 
         public void DonArmor(string from, ArmorChoice armorChoice) {
-            if (string.IsNullOrEmpty(from) || armorChoice == null) {
-                return;
-            }
-
-            if (!character.inventory.ContainsKey(from) || !character.inventory[from].armor.Contains(armorChoice)) {
-                return;
-            }
-
-            DonArmorCore(from, armorChoice);
-            CommitMutation();
-        }
-
-        private void EquipShieldCore(string from, ArmorChoice shieldChoice) {
-            character.inventory[from].shields.Remove(shieldChoice);
-            UnequipShieldCore(from);
-            character.equipped.OffHandShield = shieldChoice;
-            Shield? shield = ShieldFromChoice(shieldChoice);
-            if (shield != null && shield.AttackRollPenalty == null) {
-                UnequipWeaponCore(from, false);
-            }
+            Equip(from, EquipmentSlot.Armor, armorChoice);
         }
 
         public void EquipShield(string from, ArmorChoice shieldChoice) {
-            if (string.IsNullOrEmpty(from) || shieldChoice == null) {
-                return;
-            }
-
-            if (!character.inventory.ContainsKey(from) || !character.inventory[from].shields.Contains(shieldChoice)) {
-                return;
-            }
-
-            EquipShieldCore(from, shieldChoice);
-            CommitMutation();
-        }
-
-        private void EquipItemCore(string from, Equipped.Slot to, string itemName) {
-            if (to == Equipped.Slot.SLOTLESS) {
-                character.equipped.SlotlessItems.Add(itemName);
-                RemoveItem(from, itemName, 1);
-            } else {
-                string? previouslyEquipped = character.equipped.SlottedItems.ContainsKey(to)
-                    ? character.equipped.SlottedItems[to]
-                    : null;
-                character.equipped.SlottedItems[to] = itemName;
-                RemoveItem(from, itemName, 1);
-
-                if (previouslyEquipped != null) {
-                    if (character.inventory[from].items.ContainsKey(previouslyEquipped)) {
-                        character.inventory[from].items[previouslyEquipped] += 1;
-                    } else {
-                        character.inventory[from].items[previouslyEquipped] = 1;
-                    }
-                }
-            }
+            Equip(from, EquipmentSlot.Shield, shieldChoice);
         }
 
         public void EquipItem(string from, Equipped.Slot to, string itemName) {
-            if (string.IsNullOrEmpty(from) || string.IsNullOrEmpty(itemName)) {
-                return;
+            if (!string.IsNullOrEmpty(itemName)) {
+                Equip(from, EquipmentSlotExtensions.FromEquippedSlot(to), itemName);
             }
-
-            if (!character.inventory.ContainsKey(from)) {
-                return;
-            }
-
-            if (!character.inventory[from].items.ContainsKey(itemName) || character.inventory[from].items[itemName] <= 0) {
-                return;
-            }
-
-            if (!catalog.TryGetItem(itemName, out var item) || item.ItemSlot != to) {
-                return;
-            }
-
-            EquipItemCore(from, to, itemName);
-            CommitMutation();
-        }
-
-        private void SwapWeaponsCore() {
-            WeaponChoice swapChoice = character.equipped.PrimaryHandWeapon;
-            character.equipped.PrimaryHandWeapon = character.equipped.OffHandWeapon;
-            character.equipped.OffHandWeapon = swapChoice;
         }
 
         public void SwapWeapons() {
-            if (character.equipped.PrimaryHandWeapon == character.equipped.OffHandWeapon) {
-                return;
+            if (loadout.SwapWeapons(character)) {
+                CommitMutation();
             }
-
-            SwapWeaponsCore();
-            CommitMutation();
         }
 
-        public void MoveItem(string from, string to, object item, int quantity) {
-            if (!character.inventory.ContainsKey(from) || !character.inventory.ContainsKey(to)) {
-                return;
-            }
-
-            using (BeginBatch()) {
-                if (item is string itemName) {
-                    if (character.inventory[from].items.ContainsKey(itemName)) {
-                        quantity = RemoveItem(from, itemName, quantity);
-                        AddItem(to, itemName, quantity);
-                    }
-                } else if (item is WeaponChoice weapon) {
-                    if (character.inventory[from].weapons.Remove(weapon)) {
-                        character.inventory[to].weapons.Add(weapon);
-                        CommitMutation();
-                    }
-                } else if (item is ArmorChoice armor) {
-                    if (armor.IsShield) {
-                        if (character.inventory[from].shields.Remove(armor)) {
-                            character.inventory[to].shields.Add(armor);
-                            CommitMutation();
-                        }
-                    } else if (character.inventory[from].armor.Remove(armor)) {
-                        character.inventory[to].armor.Add(armor);
-                        CommitMutation();
-                    }
-                }
+        public void MoveItem(string from, string to, object item, int quantity = 1) {
+            if (loadout.MoveItem(character, from, to, item, quantity)) {
+                CommitMutation();
             }
         }
 
         public void AddWeapon(string to, string weaponName, List<string> properties) {
-            if (!character.inventory.ContainsKey(to)) return;
-            character.inventory[to].weapons.Add(new WeaponChoice {
-                Name = weaponName,
-                SizeCategory = GetSizeCategory(),
-                MeleeProperties = properties ?? new List<string>()
-            });
-            CommitMutation();
+            if (loadout.AddWeapon(character, to, weaponName, properties, GetSizeCategory())) {
+                CommitMutation();
+            }
         }
 
         public void AddArmor(string to, string armorName, List<string> properties) {
-            if (!character.inventory.ContainsKey(to)) return;
-            character.inventory[to].armor.Add(new ArmorChoice {
-                Name = armorName,
-                SizeCategory = GetSizeCategory(),
-                ArmorProperties = properties ?? new List<string>()
-            });
-            CommitMutation();
+            if (loadout.AddArmor(character, to, armorName, properties, GetSizeCategory())) {
+                CommitMutation();
+            }
         }
 
         public void AddShield(string to, string shieldName, List<string> properties) {
-            if (!character.inventory.ContainsKey(to)) return;
-            character.inventory[to].shields.Add(new ArmorChoice {
-                Name = shieldName,
-                SizeCategory = GetSizeCategory(),
-                ArmorProperties = properties ?? new List<string>(),
-                IsShield = true
-            });
-            CommitMutation();
+            if (loadout.AddShield(character, to, shieldName, properties, GetSizeCategory())) {
+                CommitMutation();
+            }
         }
 
         public void AddItem(string to, string itemName, int quantity = 1) {
-            if (!character.inventory.ContainsKey(to)) return;
-            if (character.inventory[to].items.ContainsKey(itemName)) {
-                character.inventory[to].items[itemName] += quantity;
-            } else {
-                character.inventory[to].items[itemName] = quantity;
+            if (loadout.AddItem(character, catalog, to, itemName, quantity, GetSizeCategory())) {
+                CommitMutation();
             }
-            CommitMutation();
+        }
+
+        public void AddItem(string to, object item, int quantity = 1) {
+            if (loadout.AddItem(character, catalog, to, item, quantity, GetSizeCategory())) {
+                CommitMutation();
+            }
         }
 
         public SortedDictionary<int, List<ProgressionSlotKey>> GetFeatSlots() =>

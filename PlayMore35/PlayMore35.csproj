@@ -108,6 +108,8 @@
     <Compile Include="Global\CharacterSession.cs" />
     <Compile Include="Global\PhysicalState.cs" />
     <Compile Include="Global\DynamicState.cs" />
+    <Compile Include="Global\InventoryLoadout.cs" />
+    <Compile Include="Items\EquipmentSlot.cs" />
     <Compile Include="Global\CarryingCapacityStatus.cs" />
     <Compile Include="Global\StatView.cs" />
     <Compile Include="Global\ToggleView.cs" />
