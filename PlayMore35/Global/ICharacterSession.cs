@@ -96,6 +96,7 @@ namespace PlayMore35.Global {
         string ResolveFeatTargetSource(ProgressionSlotKey? slot);
         IReadOnlyList<string> GetEligibleClassesAtLevel(int level, string? filter = null);
         IReadOnlyList<ValidationWarning> ValidateProgressionChoice(ProgressionChoiceContext context);
+        IReadOnlyDictionary<string, IReadOnlyList<ValidationWarning>> ValidateProgressionChoices(ProgressionChoiceContext templateContext, IEnumerable<string> choiceValues);
         ICharacterSession GetSessionAtLevel(int level, ProgressionSlotKey? validatingSlot = null);
         IReadOnlyList<SubsystemProgressionSlotDescriptor> GetProgressionSlots(int levelIndex);
         void SetProgressionSlot(string subsystemId, string slotGroup, ProgressionSlotKey grantKey, int ordinal, string elementName);

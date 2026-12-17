@@ -1026,6 +1026,34 @@ namespace PlayMore35.UI {
             return new MultiSlotPickerCoordinator(this, levelIndex, group);
         }
 
+        public IReadOnlyDictionary<string, IReadOnlyList<ValidationWarning>> ValidateProgressionSlotCandidates(
+            int levelIndex,
+            ProgressionSlotGroupProjection group,
+            int slotIndex,
+            IEnumerable<string> elementNames
+        ) {
+            if (group == null) throw new ArgumentNullException(nameof(group));
+            if (elementNames == null) throw new ArgumentNullException(nameof(elementNames));
+
+            var choiceDesc = new ChoiceDescriptor(
+                id: group.SlotGroup,
+                label: group.Label,
+                domain: "SubsystemElements",
+                filter: group.Filter,
+                slotGroup: group.SlotGroup
+            );
+            var templateContext = new ProgressionChoiceContext(
+                ProgressionChoiceDomain.Subsystem,
+                choiceValue: "",
+                acquisitionLevel: levelIndex + 1,
+                targetSource: group.Source,
+                descriptor: choiceDesc,
+                slot: group.GrantKey,
+                slotIndex: slotIndex >= 0 ? (int?)slotIndex : null
+            );
+            return session.ValidateProgressionChoices(templateContext, elementNames);
+        }
+
         public IReadOnlyList<ValidationWarning> ValidateProgressionSlotCandidate(
             int levelIndex,
             ProgressionSlotGroupProjection group,

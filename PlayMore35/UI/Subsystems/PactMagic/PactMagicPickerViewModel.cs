@@ -52,7 +52,8 @@ namespace PlayMore35.UI.Subsystems.PactMagic {
                 facetPredicate: card =>
                     _selectedLevelFilterIndex <= 0 ||
                     card.Vestige.GetProperty<int>("level") == _selectedLevelFilterIndex,
-                bypassFilterPredicate: card => card.IsBound && _context.AcquisitionLevel <= 0);
+                bypassFilterPredicate: card => card.IsBound && _context.AcquisitionLevel <= 0,
+                batchWarningProvider: context.BatchWarningProvider);
 
             _core.ElementDelivered += e => ElementDelivered?.Invoke(e);
             _core.ElementsDelivered += list => ElementsDelivered?.Invoke(list);

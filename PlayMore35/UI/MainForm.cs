@@ -853,7 +853,19 @@ namespace PlayMore35 {
                             strip.ActiveSlotIndex = coordinator.ActiveSlotIndex;
                             RefreshAllWarnings();
                         }),
-                        initialSelections: coordinator.RemainingElements);
+                        initialSelections: coordinator.RemainingElements,
+                        batchWarningProvider: elems => {
+                            var byName = presenter.ValidateProgressionSlotCandidates(
+                                levelIndex,
+                                coordinator.Group,
+                                strip.ActiveSlotIndex,
+                                elems.Select(el => el.Name));
+                            var byElem = new Dictionary<SubsystemElement, IReadOnlyList<ValidationWarning>>(elems.Count);
+                            foreach (var el in elems) {
+                                byElem[el] = byName.TryGetValue(el.Name, out var w) ? w : Array.Empty<ValidationWarning>();
+                            }
+                            return byElem;
+                        });
                 };
                 strip.SlotCleared += (s, slotIdx) => {
                     coordinator.ClearSlot(slotIdx);
@@ -906,7 +918,8 @@ namespace PlayMore35 {
             Func<SubsystemElement, IReadOnlyList<ValidationWarning>> warningProvider,
             Action<ISubsystemElementPicker> wirePickerDelivery,
             IReadOnlyList<SubsystemElement>? candidateElements = null,
-            IReadOnlyList<SubsystemElement>? initialSelections = null
+            IReadOnlyList<SubsystemElement>? initialSelections = null,
+            Func<IReadOnlyList<SubsystemElement>, IReadOnlyDictionary<SubsystemElement, IReadOnlyList<ValidationWarning>>>? batchWarningProvider = null
         ) {
             if (activeProgressionReceptor == receptorControl && activeProgressionPicker != null) {
                 return;
@@ -927,7 +940,8 @@ namespace PlayMore35 {
                 AcquisitionLevel = acquisitionLevel,
                 CandidateElements = candidateElements,
                 InitialSelections = initialSelections,
-                WarningProvider = warningProvider
+                WarningProvider = warningProvider,
+                BatchWarningProvider = batchWarningProvider
             };
 
             activeProgressionPicker = provider.CreateElementPicker(session, context);
