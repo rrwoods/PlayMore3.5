@@ -39,6 +39,16 @@ namespace PlayMore35.Global {
         void RemoveGpTransaction(GpTransaction transaction);
         void RenameInventoryLocation(string oldName, string newName);
 
+        void Equip(string from, EquipmentSlot slot, object item);
+        void Equip(string from, object item);
+        void Unequip(EquipmentSlot slot, string to);
+        void Unequip(object item, string to);
+        void SwapWeapons();
+        void MoveItem(string from, string to, object item, int quantity = 1);
+        void AddItem(string to, string itemName, int quantity = 1);
+        void AddItem(string to, object item, int quantity = 1);
+        int RemoveItem(string from, object item, int quantity = 1);
+
         void EquipWeapon(string from, bool primary, WeaponChoice weaponChoice);
         void DonArmor(string from, ArmorChoice armorChoice);
         void EquipShield(string from, ArmorChoice shieldChoice);
@@ -48,12 +58,9 @@ namespace PlayMore35.Global {
         void UnequipShield(string to);
         void UnequipItem(Equipped.Slot from, string to);
         void UnequipSlotlessItem(string to, string item);
-        void SwapWeapons();
-        void MoveItem(string from, string to, object item, int quantity);
         void AddWeapon(string to, string weaponName, List<string> properties);
         void AddArmor(string to, string armorName, List<string> properties);
         void AddShield(string to, string shieldName, List<string> properties);
-        void AddItem(string to, string itemName, int quantity = 1);
         void RemoveThing(string from, object thing);
         void AddLocation(string location);
         void RemoveLocation(string location);
