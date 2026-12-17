@@ -45,22 +45,22 @@ namespace PlayMore35.Tests {
         }
 
         private static void EquipWeapon(CharacterSession session, bool primary, string weaponName) {
-            session.AddWeapon("Pack", weaponName, new List<string>());
+            session.AddItem("Pack", weaponName);
             var weapon = session.Character.inventory["Pack"].weapons.Last();
-            session.EquipWeapon("Pack", primary, weapon);
+            session.Equip("Pack", primary ? EquipmentSlot.PrimaryHand : EquipmentSlot.OffHand, weapon);
         }
 
         private static void DonArmor(CharacterSession session, string armorName, bool spiked = false) {
-            session.AddArmor("Pack", armorName, new List<string>());
+            session.AddItem("Pack", armorName);
             var armor = session.Character.inventory["Pack"].armor.Last();
             armor.Spiked = spiked;
-            session.DonArmor("Pack", armor);
+            session.Equip("Pack", EquipmentSlot.Armor, armor);
         }
 
         private static void EquipShield(CharacterSession session, string shieldName) {
-            session.AddShield("Pack", shieldName, new List<string>());
+            session.AddItem("Pack", shieldName);
             var shield = session.Character.inventory["Pack"].shields.Last();
-            session.EquipShield("Pack", shield);
+            session.Equip("Pack", EquipmentSlot.Shield, shield);
         }
 
         // Source: Player's Handbook 3.5, p. 143
@@ -267,7 +267,7 @@ namespace PlayMore35.Tests {
             Assert.AreEqual("1d8+2", startAtk.BaseDamage.ToString());
 
             // Unequipping shield allows two-handing the morningstar
-            session.UnequipShield("Pack");
+            session.Unequip(EquipmentSlot.Shield, "Pack");
             var twoHandRoutines = session.GetAllRoutines();
             var twoHandStandard = twoHandRoutines.FirstOrDefault(r => r.ActionType == RoutineActionType.Standard && r.Category == RoutineCategory.PrimarySolo);
             Assert.IsNotNull(twoHandStandard);

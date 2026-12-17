@@ -49,19 +49,6 @@ namespace PlayMore35.Global {
         void AddItem(string to, object item, int quantity = 1);
         int RemoveItem(string from, object item, int quantity = 1);
 
-        void EquipWeapon(string from, bool primary, WeaponChoice weaponChoice);
-        void DonArmor(string from, ArmorChoice armorChoice);
-        void EquipShield(string from, ArmorChoice shieldChoice);
-        void EquipItem(string from, Equipped.Slot to, string itemName);
-        void UnequipWeapon(string to, bool primary);
-        void UndonArmor(string to);
-        void UnequipShield(string to);
-        void UnequipItem(Equipped.Slot from, string to);
-        void UnequipSlotlessItem(string to, string item);
-        void AddWeapon(string to, string weaponName, List<string> properties);
-        void AddArmor(string to, string armorName, List<string> properties);
-        void AddShield(string to, string shieldName, List<string> properties);
-        void RemoveThing(string from, object thing);
         void AddLocation(string location);
         void RemoveLocation(string location);
         void CountWeight(string locationName, bool weighs);
