@@ -149,9 +149,8 @@ namespace PlayMore35.Subsystems {
         }
 
         private int EvaluateMaxLevelStat(SlotGroupDefinition def, string statName, string? source, SubsystemEnvironment env) {
-            bool hasDirectStat = env.Effects != null && env.Effects.stats.ContainsKey(statName);
-            if (hasDirectStat) {
-                return ResolveStatOrParam(statName, def.MaxLevel.Base, env);
+            if (env.Effects == null || env.Effects.stats.ContainsKey(statName)) {
+                return ResolveStatOrParam(statName, def.MaxLevel!.Base, env);
             }
 
             var allEffects = new List<Effect>();
@@ -171,45 +170,10 @@ namespace PlayMore35.Subsystems {
             }
 
             if (allEffects.Count > 0) {
-                var tempPool = new EffectPool(env.Character ?? new Character());
-                tempPool.AddStat(new Statistic(statName));
-                tempPool.AddEffect(new Effect($"{statName} Base")
-                    .AddModifier(statName, new Modifier(def.MaxLevel.Base, ModifierTypes.BASE)));
-
-                var allStats = new HashSet<string>(StringComparer.OrdinalIgnoreCase) { statName };
-                foreach (var eff in allEffects) {
-                    var json = eff.ToJson();
-                    foreach (var token in json.SelectTokens("$..['stat value']")) {
-                        string s = (string)token!;
-                        if (!string.IsNullOrEmpty(s)) allStats.Add(s);
-                    }
-                    foreach (var token in json.SelectTokens("$..affects")) {
-                        string s = (string)token!;
-                        if (!string.IsNullOrEmpty(s)) allStats.Add(s);
-                    }
-                }
-
-                foreach (var s in allStats) {
-                    if (!tempPool.stats.ContainsKey(s)) {
-                        int refVal = ResolveStatOrParam(s, 0, env);
-                        if (s.Equals("character level", StringComparison.OrdinalIgnoreCase) && refVal == 0) {
-                            refVal = env.Character?.classLevels.Count ?? 0;
-                        }
-                        tempPool.AddStat(new Statistic(s));
-                        if (refVal != 0) {
-                            tempPool.AddEffect(new Effect($"{s} Base")
-                                .AddModifier(s, new Modifier(refVal, ModifierTypes.BASE)));
-                        }
-                    }
-                }
-
-                foreach (var eff in allEffects) {
-                    tempPool.AddEffect(eff);
-                }
-                return tempPool.GetStatistic(statName, env.EquippedItems)?.Value ?? def.MaxLevel.Base;
+                return env.Effects.EvaluateTransientStat(statName, def.MaxLevel!.Base, allEffects, env.EquippedItems);
             }
 
-            return ResolveStatOrParam(statName, def.MaxLevel.Base, env);
+            return ResolveStatOrParam(statName, def.MaxLevel!.Base, env);
         }
 
         public int GetMaxLevel(string groupName, string? source = null, int? level = null, SubsystemEnvironment env = default) {
