@@ -87,41 +87,7 @@ namespace PlayMore35.Global {
                 var featDef = catalog.GetFeat(featName);
                 if (featDef == null) continue;
 
-                var featChoicesList = new List<string>();
-                var choicesDict = new Dictionary<string, object>(StringComparer.OrdinalIgnoreCase);
-                foreach (var kvp in fa.Choices) {
-                    choicesDict[kvp.Key] = kvp.Value;
-                }
-
-                if (featDef.Choices.Any()) {
-                    foreach (var ch in featDef.Choices) {
-                        object? val = ResolveFeatChoice(character, catalog, featSlot, ch);
-                        if (val != null) {
-                            string strVal = val.ToString();
-                            if (!string.IsNullOrEmpty(strVal)) {
-                                choicesDict[ch.Id] = val;
-                                featChoicesList.Add(strVal);
-                            }
-                        }
-                    }
-                } else {
-                    string? singleChoice = null;
-                    string choiceDesc = featDef.GetProperty<string>("choice", "");
-                    if (!string.IsNullOrEmpty(choiceDesc) && fa.Choices.TryGetValue(choiceDesc, out var namedChoice)) {
-                        singleChoice = namedChoice;
-                    } else if (fa.Choices.TryGetValue("", out var emptyChoice)) {
-                        singleChoice = emptyChoice;
-                    } else if (fa.Choices.Count == 1) {
-                        singleChoice = fa.Choices.Values.First();
-                    }
-                    if (!string.IsNullOrWhiteSpace(singleChoice)) {
-                        featChoicesList.Add(singleChoice);
-                        choicesDict[""] = singleChoice;
-                        if (!string.IsNullOrEmpty(choiceDesc)) {
-                            choicesDict[choiceDesc] = singleChoice;
-                        }
-                    }
-                }
+                var (choicesDict, featChoicesList) = BuildFeatChoices(character, catalog, fa, featDef);
 
                 effects.GenerateFeatEffects(featDef, featChoicesList);
 
@@ -510,6 +476,50 @@ namespace PlayMore35.Global {
             return featDef.Choices.Where(c => c != null).Select(c => c.MinimumPrerequisiteCount).DefaultIfEmpty(0).Max();
         }
 
+        private static (Dictionary<string, object> ChoicesDict, List<string> FeatChoicesList) BuildFeatChoices(
+            Character character,
+            IRulesCatalog catalog,
+            FeatAssignment fa,
+            SubsystemElement featDef) {
+            var featChoicesList = new List<string>();
+            var choicesDict = new Dictionary<string, object>(StringComparer.OrdinalIgnoreCase);
+            foreach (var kvp in fa.Choices) {
+                choicesDict[kvp.Key] = kvp.Value;
+            }
+
+            if (featDef.Choices.Any()) {
+                foreach (var ch in featDef.Choices) {
+                    object? val = ResolveFeatChoice(character, catalog, fa.Slot, ch);
+                    if (val != null) {
+                        string strVal = val.ToString();
+                        if (!string.IsNullOrEmpty(strVal)) {
+                            choicesDict[ch.Id] = val;
+                            featChoicesList.Add(strVal);
+                        }
+                    }
+                }
+            } else {
+                string? singleChoice = null;
+                string choiceDesc = featDef.GetProperty<string>("choice", "");
+                if (!string.IsNullOrEmpty(choiceDesc) && fa.Choices.TryGetValue(choiceDesc, out var namedChoice)) {
+                    singleChoice = namedChoice;
+                } else if (fa.Choices.TryGetValue("", out var emptyChoice)) {
+                    singleChoice = emptyChoice;
+                } else if (fa.Choices.Count == 1) {
+                    singleChoice = fa.Choices.Values.First();
+                }
+                if (!string.IsNullOrWhiteSpace(singleChoice)) {
+                    featChoicesList.Add(singleChoice);
+                    choicesDict[""] = singleChoice;
+                    if (!string.IsNullOrEmpty(choiceDesc)) {
+                        choicesDict[choiceDesc] = singleChoice;
+                    }
+                }
+            }
+
+            return (choicesDict, featChoicesList);
+        }
+
         internal static void ReconcileSubsystems(Character character, SubsystemEnvironment env, bool trimToCapacity = false) {
             IRulesCatalog catalog = env.Catalog;
             if (catalog.Subsystems == null) return;
@@ -523,38 +533,7 @@ namespace PlayMore35.Global {
                 if (string.IsNullOrWhiteSpace(featName)) continue;
                 var featDef = catalog.GetFeat(featName);
                 if (featDef == null) continue;
-                var choicesDict = new Dictionary<string, object>(StringComparer.OrdinalIgnoreCase);
-                foreach (var kvp in fa.Choices) {
-                    choicesDict[kvp.Key] = kvp.Value;
-                }
-
-                if (featDef.Choices.Any()) {
-                    foreach (var ch in featDef.Choices) {
-                        object? val = ResolveFeatChoice(character, catalog, featSlot, ch);
-                        if (val != null) {
-                            string strVal = val.ToString();
-                            if (!string.IsNullOrEmpty(strVal)) {
-                                choicesDict[ch.Id] = val;
-                            }
-                        }
-                    }
-                } else {
-                    string? singleChoice = null;
-                    string choiceDesc = featDef.GetProperty<string>("choice", "");
-                    if (!string.IsNullOrEmpty(choiceDesc) && fa.Choices.TryGetValue(choiceDesc, out var namedChoice)) {
-                        singleChoice = namedChoice;
-                    } else if (fa.Choices.TryGetValue("", out var emptyChoice)) {
-                        singleChoice = emptyChoice;
-                    } else if (fa.Choices.Count == 1) {
-                        singleChoice = fa.Choices.Values.First();
-                    }
-                    if (!string.IsNullOrWhiteSpace(singleChoice)) {
-                        choicesDict[""] = singleChoice;
-                        if (!string.IsNullOrEmpty(choiceDesc)) {
-                            choicesDict[choiceDesc] = singleChoice;
-                        }
-                    }
-                }
+                var (choicesDict, _) = BuildFeatChoices(character, catalog, fa, featDef);
 
                 foreach (var passiveEffect in featDef.GetEffects("passive")) {
                     if (passiveEffect?.Slots == null) continue;
