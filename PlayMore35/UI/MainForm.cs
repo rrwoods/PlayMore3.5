@@ -54,7 +54,7 @@ namespace PlayMore35 {
 
         private Control dragging = null;
         private Size draggingFrom;
-        public Dictionary<Control, ToolTip> toolTips = new Dictionary<Control, ToolTip>();
+        private Dictionary<Control, ToolTip> toolTips = new Dictionary<Control, ToolTip>();
 
         private Dictionary<string, GroupBox> locationGroups = new Dictionary<string, GroupBox>();
         private Dictionary<string, ListBox> locationLists = new Dictionary<string, ListBox>();
@@ -67,7 +67,8 @@ namespace PlayMore35 {
         
         private ICharacterSession session;
         private CharacterSheetPresenter presenter;
-        public ICharacterSession Session => session;
+        internal ICharacterSession Session => session;
+        ICharacterSession ISubsystemUIHost.Session => session;
 
         public void RequestRecalculate() {
             session?.Recalculate();
@@ -198,22 +199,35 @@ namespace PlayMore35 {
             }
         }
 
+        private void DisplayAbilityScoreRow(
+            TextBox strBox, TextBox dexBox, TextBox conBox, TextBox intBox, TextBox wisBox, TextBox chaBox,
+            Func<AbilityScoreProjection, string> selector
+        ) {
+            (string Ability, TextBox Box)[] targets = {
+                (STR, strBox),
+                (DEX, dexBox),
+                (CON, conBox),
+                (INT, intBox),
+                (WIS, wisBox),
+                (CHA, chaBox),
+            };
+            foreach (var (ability, box) in targets) {
+                box.Text = selector(presenter.GetAbilityScore(ability));
+            }
+        }
+
         private void DisplayRacialAbilityModifiers() {
-            txtRacialStr.Text = presenter.GetAbilityScore(STR).RacialModifierText;
-            txtRacialDex.Text = presenter.GetAbilityScore(DEX).RacialModifierText;
-            txtRacialCon.Text = presenter.GetAbilityScore(CON).RacialModifierText;
-            txtRacialInt.Text = presenter.GetAbilityScore(INT).RacialModifierText;
-            txtRacialWis.Text = presenter.GetAbilityScore(WIS).RacialModifierText;
-            txtRacialCha.Text = presenter.GetAbilityScore(CHA).RacialModifierText;
+            DisplayAbilityScoreRow(
+                txtRacialStr, txtRacialDex, txtRacialCon, txtRacialInt, txtRacialWis, txtRacialCha,
+                score => score.RacialModifierText
+            );
         }
 
         private void DisplayTotalAbilityScores() {
-            txtFinalStr.Text = presenter.GetAbilityScore(STR).TotalScoreText;
-            txtFinalDex.Text = presenter.GetAbilityScore(DEX).TotalScoreText;
-            txtFinalCon.Text = presenter.GetAbilityScore(CON).TotalScoreText;
-            txtFinalInt.Text = presenter.GetAbilityScore(INT).TotalScoreText;
-            txtFinalWis.Text = presenter.GetAbilityScore(WIS).TotalScoreText;
-            txtFinalCha.Text = presenter.GetAbilityScore(CHA).TotalScoreText;
+            DisplayAbilityScoreRow(
+                txtFinalStr, txtFinalDex, txtFinalCon, txtFinalInt, txtFinalWis, txtFinalCha,
+                score => score.TotalScoreText
+            );
         }
 
         private EventHandler SelectBonusLanguage(int i) {
@@ -1087,11 +1101,7 @@ namespace PlayMore35 {
         }
 
         private void SessionXp_KeyDown(object sender, KeyEventArgs e) {
-            if (e.KeyCode == Keys.Enter) {
-                e.SuppressKeyPress = true;
-                e.Handled = true;
-                btnAddSession.PerformClick();
-            }
+            HandleEnterKeySubmit(e, btnAddSession);
         }
 
         private void DisplayCharacter() {
@@ -1099,12 +1109,10 @@ namespace PlayMore35 {
             txtAlignment.Text = presenter.Alignment;
             txtGender.Text = presenter.Gender;
 
-            txtAssignedStr.Text = presenter.GetAbilityScore(STR).AssignedScoreText;
-            txtAssignedDex.Text = presenter.GetAbilityScore(DEX).AssignedScoreText;
-            txtAssignedCon.Text = presenter.GetAbilityScore(CON).AssignedScoreText;
-            txtAssignedInt.Text = presenter.GetAbilityScore(INT).AssignedScoreText;
-            txtAssignedWis.Text = presenter.GetAbilityScore(WIS).AssignedScoreText;
-            txtAssignedCha.Text = presenter.GetAbilityScore(CHA).AssignedScoreText;
+            DisplayAbilityScoreRow(
+                txtAssignedStr, txtAssignedDex, txtAssignedCon, txtAssignedInt, txtAssignedWis, txtAssignedCha,
+                score => score.AssignedScoreText
+            );
 
             DisplayRacialAbilityModifiers();
             DisplayTotalAbilityScores();
@@ -1184,6 +1192,14 @@ namespace PlayMore35 {
             RefreshEquipment();
         }
 
+        private static List<string> GetSelectedStrings(ListBox listBox) {
+            List<string> selected = new List<string>(listBox.SelectedItems.Count);
+            foreach (object item in listBox.SelectedItems) {
+                selected.Add((string)item);
+            }
+            return selected;
+        }
+
         private EventHandler AddItem(string locationName, InventoryLocation location) {
             return (object sender, EventArgs e) => {
                 DialogResult result = addItemDialog.ShowDialog();
@@ -1192,34 +1208,22 @@ namespace PlayMore35 {
                 }
 
                 if (addItemDialog.tabAddItem.SelectedTab == addItemDialog.pagWeapons) {
-                    List<string> properties = new List<string>();
-                    foreach (object o in addItemDialog.lstWeaponProperties.SelectedItems) {
-                        properties.Add((string)o);
-                    }
                     session.AddItem(locationName, new WeaponChoice {
                         Name = (string)addItemDialog.lstAddWeapon.SelectedItem,
                         SizeCategory = session.Catalog.GetRace(session.Character.race).SizeCategory,
-                        MeleeProperties = properties
+                        MeleeProperties = GetSelectedStrings(addItemDialog.lstWeaponProperties)
                     });
                 } else if (addItemDialog.tabAddItem.SelectedTab == addItemDialog.pagArmor) {
-                    List<string> properties = new List<string>();
-                    foreach (object o in addItemDialog.lstArmorProperties.SelectedItems) {
-                        properties.Add((string)o);
-                    }
                     session.AddItem(locationName, new ArmorChoice {
                         Name = (string)addItemDialog.lstAddArmor.SelectedItem,
                         SizeCategory = session.Catalog.GetRace(session.Character.race).SizeCategory,
-                        ArmorProperties = properties
+                        ArmorProperties = GetSelectedStrings(addItemDialog.lstArmorProperties)
                     });
                 } else if (addItemDialog.tabAddItem.SelectedTab == addItemDialog.pagShields) {
-                    List<string> properties = new List<string>();
-                    foreach (object o in addItemDialog.lstShieldProperties.SelectedItems) {
-                        properties.Add((string)o);
-                    }
                     session.AddItem(locationName, new ArmorChoice {
                         Name = (string)addItemDialog.lstAddShield.SelectedItem,
                         SizeCategory = session.Catalog.GetRace(session.Character.race).SizeCategory,
-                        ArmorProperties = properties,
+                        ArmorProperties = GetSelectedStrings(addItemDialog.lstShieldProperties),
                         IsShield = true
                     });
                 } else if (addItemDialog.tabAddItem.SelectedTab == addItemDialog.pagItems) {
@@ -1352,21 +1356,49 @@ namespace PlayMore35 {
             dragging = null;
         }
 
+        private void BeginListItemDrag(ListBox list, Point location, int count) {
+            int index = list.IndexFromPoint(location);
+            if (index < 0) {
+                return;
+            }
+
+            draggingItemFrom = list;
+            numberDragging = count;
+            list.DoDragDrop(list.Items[index], DragDropEffects.Move);
+        }
+
+        private void BeginControlItemDrag(Control source, ItemDrag payload) {
+            draggingItemFrom = source;
+            draggingItemFrom.DoDragDrop(payload, DragDropEffects.Move);
+        }
+
+        private static void HandleItemDragEnter(DragEventArgs e, Func<ItemDrag, bool> canAccept) {
+            ItemDrag item = (ItemDrag)e.Data.GetData(typeof(ItemDrag));
+            e.Effect = canAccept(item) ? DragDropEffects.Move : DragDropEffects.None;
+        }
+
+        private void CompleteItemDrop(Action applyDrop) {
+            applyDrop();
+            draggingItemFrom = null;
+            RefreshInventory();
+        }
+
+        private void DropEquippedFromLocation(DragEventArgs e, Func<ItemDrag, bool> isValid, Action<ItemDrag, string> equip) {
+            ItemDrag item = (ItemDrag)e.Data.GetData(typeof(ItemDrag));
+            if (!isValid(item) || !DraggingFromLocation()) {
+                return;
+            }
+
+            CompleteItemDrop(() => equip(item, draggingItemFrom.Parent.Text));
+        }
+
         // Begin dragging an item from a location
         private void LocationItem_MouseMove(object sender, MouseEventArgs e) {
             if (e.Button != MouseButtons.Left) {
                 return;
             }
 
-            ListBox list = (ListBox)sender;
-            int index = list.IndexFromPoint(e.Location);
-            if (index < 0) {
-                return;
-            }
-
-            draggingItemFrom = list;
-            numberDragging = (e.Button == MouseButtons.Right) ? 10 : 1;
-            list.DoDragDrop(list.Items[index], DragDropEffects.Move);
+            BeginListItemDrag((ListBox)sender, e.Location, (e.Button == MouseButtons.Right) ? 10 : 1);
         }
 
         // Drag an item into a location
@@ -1377,193 +1409,146 @@ namespace PlayMore35 {
         // Drop an item into a location
         private void Location_DragDrop(object sender, DragEventArgs e) {
             ListBox targetList = (ListBox)sender;
-            ItemDrag item = (ItemDrag) e.Data.GetData(typeof(ItemDrag));
+            ItemDrag item = (ItemDrag)e.Data.GetData(typeof(ItemDrag));
             string to = targetList.Parent.Text;
 
-            if (draggingItemFrom is ListBox fromList) {
-                if (fromList == lstSlotless) {
-                    session.Unequip((string)item.item, to);
-                } else {
-                    session.MoveItem(fromList.Parent.Text, to, item.item, numberDragging);
+            CompleteItemDrop(() => {
+                if (draggingItemFrom is ListBox fromList) {
+                    if (fromList == lstSlotless) {
+                        session.Unequip((string)item.item, to);
+                    } else {
+                        session.MoveItem(fromList.Parent.Text, to, item.item, numberDragging);
+                    }
+                } else if (draggingItemFrom is Label fromSlot) {
+                    if (fromSlot == txtPrimaryWeapon) {
+                        session.Unequip(EquipmentSlot.PrimaryHand, to);
+                    } else if (fromSlot == txtOffHandWeapon) {
+                        session.Unequip(EquipmentSlot.OffHand, to);
+                    } else if (fromSlot == txtArmor) {
+                        session.Unequip(EquipmentSlot.Armor, to);
+                    } else if (fromSlot == txtShield) {
+                        session.Unequip(EquipmentSlot.Shield, to);
+                    } else {
+                        session.Unequip(EquipmentSlotExtensions.FromEquippedSlot(item.slot), to);
+                    }
                 }
-            } else if (draggingItemFrom is Label fromSlot) {
-                if (fromSlot == txtPrimaryWeapon) {
-                    session.Unequip(EquipmentSlot.PrimaryHand, to);
-                } else if (fromSlot == txtOffHandWeapon) {
-                    session.Unequip(EquipmentSlot.OffHand, to);
-                } else if (fromSlot == txtArmor) {
-                    session.Unequip(EquipmentSlot.Armor, to);
-                } else if (fromSlot == txtShield) {
-                    session.Unequip(EquipmentSlot.Shield, to);
-                } else {
-                    session.Unequip(EquipmentSlotExtensions.FromEquippedSlot(item.slot), to);
-                }
-            }
-
-            draggingItemFrom = null;
-            RefreshInventory();
+            });
         }
 
         // Begin dragging an equipped weapon
         private void Weapon_MouseDown(object sender, MouseEventArgs e) {
-            draggingItemFrom = (Control)sender;
-            draggingItemFrom.DoDragDrop(new ItemDrag {
+            BeginControlItemDrag((Control)sender, new ItemDrag {
                 item = (sender == txtPrimaryWeapon)
                     ? session.Character.equipped.PrimaryHandWeapon
                     : session.Character.equipped.OffHandWeapon
-            }, DragDropEffects.Move);
+            });
         }
 
         // Drag a weapon into a hand
         private void Weapon_DragEnter(object sender, DragEventArgs e) {
-            ItemDrag item = (ItemDrag) e.Data.GetData(typeof(ItemDrag));
-            e.Effect = (item.item is WeaponChoice) ? DragDropEffects.Move : DragDropEffects.None;
+            HandleItemDragEnter(e, item => item.item is WeaponChoice);
         }
 
         // Drop a weapon into a hand
         private void Weapon_DragDrop(object sender, DragEventArgs e) {
-            ItemDrag item = (ItemDrag) e.Data.GetData(typeof(ItemDrag));
-            if (!(item.item is WeaponChoice)) { 
+            ItemDrag item = (ItemDrag)e.Data.GetData(typeof(ItemDrag));
+            if (!(item.item is WeaponChoice weapon)) {
                 return;
             }
 
-            if (
-                ((draggingItemFrom == txtPrimaryWeapon) && (sender == txtOffHandWeapon)) ||
-                ((draggingItemFrom == txtOffHandWeapon) && (sender == txtPrimaryWeapon))
-            ) {
-                session.SwapWeapons();
-            } else {
-                bool primary = sender == txtPrimaryWeapon;
-                session.Equip(draggingItemFrom.Parent.Text, primary ? EquipmentSlot.PrimaryHand : EquipmentSlot.OffHand, (WeaponChoice)item.item);
-            }
-            draggingItemFrom = null;
-            RefreshInventory();
+            CompleteItemDrop(() => {
+                if (
+                    ((draggingItemFrom == txtPrimaryWeapon) && (sender == txtOffHandWeapon)) ||
+                    ((draggingItemFrom == txtOffHandWeapon) && (sender == txtPrimaryWeapon))
+                ) {
+                    session.SwapWeapons();
+                } else {
+                    bool primary = sender == txtPrimaryWeapon;
+                    session.Equip(draggingItemFrom.Parent.Text, primary ? EquipmentSlot.PrimaryHand : EquipmentSlot.OffHand, weapon);
+                }
+            });
         }
 
         // Begin dragging donned armor
         private void Armor_MouseDown(object sender, MouseEventArgs e) {
-            draggingItemFrom = (Control)sender;
-            draggingItemFrom.DoDragDrop(
-                new ItemDrag { item = session.Character.equipped.DonnedArmor },
-                DragDropEffects.Move
-            );
+            BeginControlItemDrag((Control)sender, new ItemDrag { item = session.Character.equipped.DonnedArmor });
         }
 
         // Drag an armor into the armor box
         private void Armor_DragEnter(object sender, DragEventArgs e) {
-            ItemDrag item = (ItemDrag)e.Data.GetData(typeof(ItemDrag));
-            e.Effect = (item.item is ArmorChoice) ? DragDropEffects.Move : DragDropEffects.None;
+            HandleItemDragEnter(e, item => item.item is ArmorChoice);
         }
 
         // Drop an armor into the armor box
         private void Armor_DragDrop(object sender, DragEventArgs e) {
-            ItemDrag item = (ItemDrag) e.Data.GetData(typeof(ItemDrag));
-            if (!(item.item is ArmorChoice) || !DraggingFromLocation()) {
-                return;
-            }
-
-            session.Equip(draggingItemFrom.Parent.Text, EquipmentSlot.Armor, (ArmorChoice)item.item);
-            draggingItemFrom = null;
-            RefreshInventory();
+            DropEquippedFromLocation(
+                e,
+                item => item.item is ArmorChoice,
+                (item, from) => session.Equip(from, EquipmentSlot.Armor, (ArmorChoice)item.item)
+            );
         }
 
         // Begin dragging equipped shield
         private void Shield_MouseDown(object sender, MouseEventArgs e) {
-            draggingItemFrom = (Control)sender;
-            draggingItemFrom.DoDragDrop(
-                new ItemDrag { item = session.Character.equipped.OffHandShield },
-                DragDropEffects.Move
-            );
+            BeginControlItemDrag((Control)sender, new ItemDrag { item = session.Character.equipped.OffHandShield });
         }
 
         // Drag a shield into the shield box
         private void Shield_DragEnter(object sender, DragEventArgs e) {
-            ItemDrag item = (ItemDrag)e.Data.GetData(typeof(ItemDrag));
-            e.Effect = (item.item is ArmorChoice armor && armor.IsShield) ? DragDropEffects.Move : DragDropEffects.None;
+            HandleItemDragEnter(e, item => item.item is ArmorChoice armor && armor.IsShield);
         }
 
-        // Drop an shield into the shield box
+        // Drop a shield into the shield box
         private void Shield_DragDrop(object sender, DragEventArgs e) {
-            ItemDrag item = (ItemDrag)e.Data.GetData(typeof(ItemDrag));
-            if (!(item.item is ArmorChoice armor && armor.IsShield) || !DraggingFromLocation()) {
-                return;
-            }
-
-            session.Equip(draggingItemFrom.Parent.Text, EquipmentSlot.Shield, armor);
-            draggingItemFrom = null;
-            RefreshInventory();
+            DropEquippedFromLocation(
+                e,
+                item => item.item is ArmorChoice armor && armor.IsShield,
+                (item, from) => session.Equip(from, EquipmentSlot.Shield, (ArmorChoice)item.item)
+            );
         }
 
         // Begin dragging an item from a slot
         private void Slot_MouseDown(object sender, MouseEventArgs e) {
-            draggingItemFrom = (Control)sender;
-            draggingItemFrom.DoDragDrop(
-                new ItemDrag {
-                    item = draggingItemFrom.Text, // is this cheating?
-                    slot = (Equipped.Slot) draggingItemFrom.Tag
-                }, 
-                DragDropEffects.Move
-            );
+            Control source = (Control)sender;
+            BeginControlItemDrag(source, new ItemDrag {
+                item = source.Text, // is this cheating?
+                slot = (Equipped.Slot)source.Tag
+            });
         }
 
         // Drag an item into a slot
         private void Slot_DragEnter(object sender, DragEventArgs e) {
             Label targetBox = (Label)sender;
-            ItemDrag item = (ItemDrag) e.Data.GetData(typeof(ItemDrag));
-            e.Effect = (item.slot == (Equipped.Slot)targetBox.Tag) ? DragDropEffects.Move : DragDropEffects.None;
+            HandleItemDragEnter(e, item => item.slot == (Equipped.Slot)targetBox.Tag);
         }
 
         // Drop an item into a slot
         private void Slot_DragDrop(object sender, DragEventArgs e) {
-            Label targetBox = (Label)sender;
-            Equipped.Slot slot = (Equipped.Slot)(targetBox.Tag);
-            ItemDrag itemDrag = (ItemDrag)e.Data.GetData(typeof(ItemDrag));
-            if (slot != itemDrag.slot || !DraggingFromLocation()) {
-                return;
-            }
-
-            string item = (string) (itemDrag.item);
-            session.Equip(draggingItemFrom.Parent.Text, EquipmentSlotExtensions.FromEquippedSlot(slot), item);
-            draggingItemFrom = null;
-            RefreshInventory();
+            Equipped.Slot slot = (Equipped.Slot)((Label)sender).Tag;
+            DropEquippedFromLocation(
+                e,
+                itemDrag => slot == itemDrag.slot,
+                (itemDrag, from) => session.Equip(from, EquipmentSlotExtensions.FromEquippedSlot(slot), (string)itemDrag.item)
+            );
         }
 
         // Begin dragging an item from slotless
         private void Slotless_MouseDown(object sender, MouseEventArgs e) {
-            ListBox list = (ListBox)sender;
-            int index = list.IndexFromPoint(e.Location);
-            if (index < 0) {
-                return;
-            }
-
-            draggingItemFrom = list;
-            numberDragging = 1;
-            list.DoDragDrop(list.Items[index], DragDropEffects.Move);
+            BeginListItemDrag((ListBox)sender, e.Location, 1);
         }
 
         // Drag an item into slotless
         private void Slotless_DragEnter(object sender, DragEventArgs e) {
-            ItemDrag item = (ItemDrag) e.Data.GetData(typeof(ItemDrag));
-            e.Effect = ((item.slot == Equipped.Slot.SLOTLESS) && (item.item is string))
-                ? DragDropEffects.Move
-                : DragDropEffects.None;
+            HandleItemDragEnter(e, item => (item.slot == Equipped.Slot.SLOTLESS) && (item.item is string));
         }
 
         // Drop an item into slotless
         private void Slotless_DragDrop(object sender, DragEventArgs e) {
-            if (!DraggingFromLocation()) {
-                return;
-            }
-
-            ItemDrag item = (ItemDrag)e.Data.GetData(typeof(ItemDrag));
-            if (!(item.item is string)) {
-                return;
-            }
-
-            ListBox targetList = (ListBox)sender;
-            session.Equip(draggingItemFrom.Parent.Text, EquipmentSlot.Slotless, (string)item.item);
-            draggingItemFrom = null;
-            RefreshInventory();
+            DropEquippedFromLocation(
+                e,
+                item => item.item is string,
+                (item, from) => session.Equip(from, EquipmentSlot.Slotless, (string)item.item)
+            );
         }
 
         private void RefreshInventory() {
@@ -1602,12 +1587,16 @@ namespace PlayMore35 {
             }
         }
 
-        private void TransactionGp_KeyDown(object sender, KeyEventArgs e) {
+        private static void HandleEnterKeySubmit(KeyEventArgs e, Button submitButton) {
             if (e.KeyCode == Keys.Enter) {
                 e.SuppressKeyPress = true;
                 e.Handled = true;
-                btnAddTransaction.PerformClick();
+                submitButton.PerformClick();
             }
+        }
+
+        private void TransactionGp_KeyDown(object sender, KeyEventArgs e) {
+            HandleEnterKeySubmit(e, btnAddTransaction);
         }
 
         private void AddLocation_Click(object sender, EventArgs e) {
@@ -1715,21 +1704,25 @@ namespace PlayMore35 {
             }
             timelinePanel.Initialize(session, RefreshEffects, RefreshLedgerGameTimes, RefreshActiveSubsystemTabs);
 
-            txtHead.Tag = Equipped.Slot.HEAD;
-            txtFace.Tag = Equipped.Slot.FACE;
-            txtNeck.Tag = Equipped.Slot.NECK;
-            txtTorso.Tag = Equipped.Slot.TORSO;
-            txtBody.Tag = Equipped.Slot.BODY;
-            txtWaist.Tag = Equipped.Slot.WAIST;
-            txtShoulders.Tag = Equipped.Slot.SHOULDERS;
-            txtArms.Tag = Equipped.Slot.ARMS;
-            txtHands.Tag = Equipped.Slot.HANDS;
-            txtRing1.Tag = Equipped.Slot.RING1;
-            txtRing2.Tag = Equipped.Slot.RING2;
-            txtFeet.Tag = Equipped.Slot.FEET;
-            slotBoxes = new List<Label> {
-                txtHead, txtFace, txtNeck, txtTorso, txtBody, txtWaist, txtShoulders, txtArms, txtHands, txtRing1, txtRing2, txtFeet
+            (Label Box, Equipped.Slot Slot)[] slotMappings = {
+                (txtHead, Equipped.Slot.HEAD),
+                (txtFace, Equipped.Slot.FACE),
+                (txtNeck, Equipped.Slot.NECK),
+                (txtTorso, Equipped.Slot.TORSO),
+                (txtBody, Equipped.Slot.BODY),
+                (txtWaist, Equipped.Slot.WAIST),
+                (txtShoulders, Equipped.Slot.SHOULDERS),
+                (txtArms, Equipped.Slot.ARMS),
+                (txtHands, Equipped.Slot.HANDS),
+                (txtRing1, Equipped.Slot.RING1),
+                (txtRing2, Equipped.Slot.RING2),
+                (txtFeet, Equipped.Slot.FEET),
             };
+            slotBoxes = new List<Label>(slotMappings.Length);
+            foreach (var (box, slot) in slotMappings) {
+                box.Tag = slot;
+                slotBoxes.Add(box);
+            }
 
             RefreshEffects();
 
