@@ -60,7 +60,6 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
         private ICharacterSession? _timelineSession;
 
         private readonly List<StanceRowEntry> _stanceRows = new List<StanceRowEntry>();
-        private readonly List<string> _sourceTabLabels = new List<string>();
         private readonly List<ManeuverCardControl> _readiedCards = new List<ManeuverCardControl>();
         private readonly List<ManeuverCardControl> _knownCards = new List<ManeuverCardControl>();
         private readonly List<ManeuverCardControl> _availableCards = new List<ManeuverCardControl>();
@@ -68,39 +67,6 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
         private readonly List<ManeuverCardControl> _expendedCards = new List<ManeuverCardControl>();
         private readonly ManeuverLaneDescriptor[] _lanes;
         private SubsystemElement? _selectedElement;
-
-        public ManeuverDetailsControl DetailsControl => _detailsControl;
-        public TimelinePanel TimelinePanel => _timelinePanel;
-        public string ActiveStancesHeaderText => _lblStancesHeader.Text;
-        public bool IsStancesOverCapacity => _lblStancesWarning.Visible;
-        public string StancesWarningText => _lblStancesWarning.Visible ? _lblStancesWarning.Text : "";
-        public IReadOnlyList<string> SourceTabLabels => _sourceTabLabels;
-        public string SelectedSource => _model.SelectedSource;
-        public bool IsInCombat => _model.IsInCombat;
-        public IReadOnlyList<ManeuverCardControl> ReadiedCards => _readiedCards;
-        public IReadOnlyList<ManeuverCardControl> KnownCards => _knownCards;
-        public IReadOnlyList<ManeuverCardControl> AvailableCards => _availableCards;
-        public IReadOnlyList<ManeuverCardControl> WithheldCards => _withheldCards;
-        public IReadOnlyList<ManeuverCardControl> ExpendedCards => _expendedCards;
-        public string ReadiedHeaderText => _lblReadiedHeader.Text;
-        public string AvailableHeaderText => _lblAvailableHeader.Text;
-        public string WithheldHeaderText => _lblWithheldHeader.Text;
-        public string ExpendedHeaderText => _lblExpendedHeader.Text;
-        public bool IsReadiedOverCapacity => _lblReadiedWarning.Visible;
-        public string ReadiedWarningText => _lblReadiedWarning.Visible ? _lblReadiedWarning.Text : "";
-        public bool IsWithheldLaneVisible => _withheldHeaderRow.Visible;
-        public bool IsGrantNextButtonVisible => _btnGrantNext.Visible;
-        public bool IsRecoverAllButtonVisible => _btnRecoverAll.Visible;
-        public bool IsRecoverAllButtonEnabled => _btnRecoverAll.Enabled;
-        public int AvailableHeaderTop => _availableHeaderRow.Top;
-        public int AvailableCardsTop => _availableCardsPanel.Top;
-        public int WithheldHeaderTop => _withheldHeaderRow.Top;
-        public int WithheldCardsTop => _withheldCardsPanel.Top;
-        public int ExpendedHeaderTop => _expendedHeaderRow.Top;
-        public int ExpendedCardsTop => _expendedCardsPanel.Top;
-
-        public IReadOnlyList<string> ActiveStanceNames =>
-            _stanceRows.Where(r => r.Entry.IsActive).Select(r => r.Entry.Element.Name).ToList();
 
         public SublimeWayTabPage(ISubsystemUIHost host) {
             _host = host ?? throw new ArgumentNullException(nameof(host));
@@ -437,29 +403,19 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
             }
         }
 
-        public void SelectSource(string source) {
+        private void SelectSource(string source) {
             if (string.IsNullOrEmpty(source)) return;
             _model.SelectSource(source);
             RefreshSourceTabs();
             RefreshManeuverLanes();
         }
 
-        public void ClickStance(string stanceName) {
-            var entry = _stanceRows.FirstOrDefault(r =>
-                string.Equals(r.Entry.Element.Name, stanceName, StringComparison.OrdinalIgnoreCase));
-            if (entry != null) {
-                OnStanceButtonClicked(entry);
-            }
-        }
-
         private void RefreshSourceTabs() {
-            _sourceTabLabels.Clear();
             _sourceTabsPanel.SuspendLayout();
             try {
                 _sourceTabsPanel.Controls.Clear();
                 foreach (var src in _model.Sources) {
                     string label = FormatSourceTabLabel(src);
-                    _sourceTabLabels.Add(label);
 
                     var btn = new Button {
                         AutoSize = true,
@@ -491,14 +447,14 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
             return $"{src.DisplayName} · IL {src.InitiatorLevel} ({src.ReadiedCount}/{src.ReadiedCapacity})";
         }
 
-        public void PerformGrantNextClick() {
+        private void PerformGrantNextClick() {
             if (_btnGrantNext.Visible && _btnGrantNext.Enabled && _model.CanGrantNext) {
                 _model.GrantNext();
                 NotifyHostAndRefresh();
             }
         }
 
-        public void PerformRecoverAllClick() {
+        private void PerformRecoverAllClick() {
             if (_btnRecoverAll.Visible && _btnRecoverAll.Enabled && _model.CanRecoverAll) {
                 _model.RecoverAll();
                 NotifyHostAndRefresh();

@@ -1,4 +1,5 @@
 using System;
+using System.Collections.Generic;
 using System.IO;
 using System.Linq;
 using System.Reflection;
@@ -221,6 +222,16 @@ namespace PlayMore35.Tests {
             }
         }
 
+        private static IEnumerable<T> FindDescendants<T>(Control root) where T : Control {
+            foreach (Control child in root.Controls) {
+                if (child is T match) yield return match;
+                foreach (var nested in FindDescendants<T>(child)) yield return nested;
+            }
+        }
+
+        private static bool HasVisibleLaneHeader(SublimeWayTabPage page, string expectedText) =>
+            FindDescendants<Label>(page).Any(l => l.Parent != null && l.Parent.Visible && l.Text == expectedText);
+
         // Source: Tome of Battle, pp. 9, 10, 22
         [TestMethod]
         public void MainForm_TimelineCombatLifecycle_SynchronizesSublimeWayTabPage() {
@@ -248,8 +259,11 @@ namespace PlayMore35.Tests {
                 var maneuversTab = tabMain.TabPages.Cast<TabPage>().First(t => t.Text == "Maneuvers");
                 var page = maneuversTab.Controls.OfType<SublimeWayTabPage>().First();
 
-                Assert.IsFalse(page.IsInCombat);
-                Assert.AreEqual(5, page.ReadiedCards.Count);
+                tabMain.SelectedTab = maneuversTab;
+                Application.DoEvents();
+                Assert.IsFalse(session.Timeline.Combat);
+                Assert.IsTrue(HasVisibleLaneHeader(page, "Readied (5/5)"));
+                Assert.AreEqual(5, FindDescendants<ManeuverCardControl>(page).Count(c => c.Parent != null && c.Parent.Visible));
 
                 // Select timeline host tab and click "Enter combat" -> StartCombat()
                 if (form.timelinePanel.Parent is TabPage hostTab) {
@@ -261,25 +275,39 @@ namespace PlayMore35.Tests {
                 btnCombat.PerformClick();
                 Application.DoEvents();
 
-                Assert.IsTrue(page.IsInCombat);
-                Assert.AreEqual(2, page.AvailableCards.Count);
-                Assert.AreEqual(3, page.WithheldCards.Count);
+                tabMain.SelectedTab = maneuversTab;
+                Application.DoEvents();
+                Assert.IsTrue(session.Timeline.Combat);
+                Assert.IsTrue(HasVisibleLaneHeader(page, "Available (2)"));
+                Assert.IsTrue(HasVisibleLaneHeader(page, "Withheld (3)"));
 
                 // Click "Next Round" -> Advance(1) grants 1 more Crusader maneuver
+                if (form.timelinePanel.Parent is TabPage hostTab2) {
+                    tabMain.SelectedTab = hostTab2;
+                    Application.DoEvents();
+                }
                 var btnNextRound = form.timelinePanel.Controls.OfType<Button>().First(b => b.Text == "Next Round");
                 btnNextRound.PerformClick();
                 Application.DoEvents();
 
-                Assert.AreEqual(3, page.AvailableCards.Count);
-                Assert.AreEqual(2, page.WithheldCards.Count);
+                tabMain.SelectedTab = maneuversTab;
+                Application.DoEvents();
+                Assert.IsTrue(HasVisibleLaneHeader(page, "Available (3)"));
+                Assert.IsTrue(HasVisibleLaneHeader(page, "Withheld (2)"));
 
                 // Click "End combat" -> EndCombat() resets to Readied / Known out of combat
+                if (form.timelinePanel.Parent is TabPage hostTab3) {
+                    tabMain.SelectedTab = hostTab3;
+                    Application.DoEvents();
+                }
                 btnCombat.PerformClick();
                 Application.DoEvents();
 
-                Assert.IsFalse(page.IsInCombat);
-                Assert.AreEqual(5, page.ReadiedCards.Count);
-                Assert.AreEqual(0, page.AvailableCards.Count);
+                tabMain.SelectedTab = maneuversTab;
+                Application.DoEvents();
+                Assert.IsFalse(session.Timeline.Combat);
+                Assert.IsTrue(HasVisibleLaneHeader(page, "Readied (5/5)"));
+                Assert.IsFalse(HasVisibleLaneHeader(page, "Available (0)"));
             }
         }
 
@@ -312,31 +340,32 @@ namespace PlayMore35.Tests {
                 tabMain.SelectedTab = maneuversTab;
                 Application.DoEvents();
 
-                var maneuversCombatBtn = page.TimelinePanel.Controls.OfType<Button>().First(b => b.Text == "Enter combat");
+                var pageTimeline = FindDescendants<TimelinePanel>(page).First();
+                var maneuversCombatBtn = pageTimeline.Controls.OfType<Button>().First(b => b.Text == "Enter combat");
                 var statsCombatBtn = form.timelinePanel.Controls.OfType<Button>().First(b => b.Text == "Enter combat");
 
                 maneuversCombatBtn.PerformClick();
                 Application.DoEvents();
 
-                Assert.IsTrue(page.IsInCombat);
-                Assert.AreEqual(2, page.AvailableCards.Count);
-                Assert.AreEqual(3, page.WithheldCards.Count);
+                Assert.IsTrue(session.Timeline.Combat);
+                Assert.IsTrue(HasVisibleLaneHeader(page, "Available (2)"));
+                Assert.IsTrue(HasVisibleLaneHeader(page, "Withheld (3)"));
                 Assert.AreEqual("Leave combat", statsCombatBtn.Text);
                 Assert.AreEqual("Round 0 of combat", form.timelinePanel.Controls.OfType<LinkLabel>().First().Text);
 
-                var maneuversNextRoundBtn = page.TimelinePanel.Controls.OfType<Button>().First(b => b.Text == "Next Round");
+                var maneuversNextRoundBtn = pageTimeline.Controls.OfType<Button>().First(b => b.Text == "Next Round");
                 maneuversNextRoundBtn.PerformClick();
                 Application.DoEvents();
 
-                Assert.AreEqual(3, page.AvailableCards.Count);
-                Assert.AreEqual(2, page.WithheldCards.Count);
+                Assert.IsTrue(HasVisibleLaneHeader(page, "Available (3)"));
+                Assert.IsTrue(HasVisibleLaneHeader(page, "Withheld (2)"));
                 Assert.AreEqual("Round 1 of combat", form.timelinePanel.Controls.OfType<LinkLabel>().First().Text);
 
                 maneuversCombatBtn.PerformClick();
                 Application.DoEvents();
 
-                Assert.IsFalse(page.IsInCombat);
-                Assert.AreEqual(5, page.ReadiedCards.Count);
+                Assert.IsFalse(session.Timeline.Combat);
+                Assert.IsTrue(HasVisibleLaneHeader(page, "Readied (5/5)"));
                 Assert.AreEqual("Enter combat", statsCombatBtn.Text);
             }
         }

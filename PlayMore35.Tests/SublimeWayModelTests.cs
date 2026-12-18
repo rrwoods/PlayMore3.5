@@ -23,34 +23,65 @@ namespace PlayMore35.Tests {
             return session;
         }
 
+        // Source: Tome of Battle, pp. 22, 38
         [TestMethod]
         public void OutOfCombat_PartitionsReadiedAndKnown_AndFlagsOverCapacity() {
             var session = CreateSession("Warblade");
-
-            // Warblade 1 has 3 readied slots; assign 4 maneuvers in readied state and 1 unreadied
-            session.ExecuteSubsystemStep("martial_maneuvers", SubsystemStep.Assign("maneuvers", "readied"), new SubsystemTarget(slotIndex: 0, element: "Steel Wind", source: "Warblade"));
-            session.ExecuteSubsystemStep("martial_maneuvers", SubsystemStep.Assign("maneuvers", "readied"), new SubsystemTarget(slotIndex: 1, element: "Moment of Perfect Mind", source: "Warblade"));
-            session.ExecuteSubsystemStep("martial_maneuvers", SubsystemStep.Assign("maneuvers", "readied"), new SubsystemTarget(slotIndex: 2, element: "Sapphire Nightmare Blade", source: "Warblade"));
-            session.ExecuteSubsystemStep("martial_maneuvers", SubsystemStep.Assign("maneuvers", "unreadied"), new SubsystemTarget(slotIndex: 3, element: "Sudden Leap", source: "Warblade"));
-            session.ExecuteSubsystemStep("martial_maneuvers", SubsystemStep.Assign("maneuvers", "readied"), new SubsystemTarget(slotIndex: 4, element: "Wolf Fang Strike", source: "Warblade"));
+            var key1 = ProgressionSlotKey.Class("Warblade", 1);
+            session.SetProgressionSlot("martial_maneuvers", "maneuvers", key1, 0, "Steel Wind");
+            session.SetProgressionSlot("martial_maneuvers", "maneuvers", key1, 1, "Wolf Fang Strike");
+            session.SetProgressionSlot("martial_maneuvers", "maneuvers", key1, 2, "Moment of Perfect Mind");
+            session.SetProgressionSlot("martial_maneuvers", "maneuvers", key1, 3, "Sudden Leap");
 
             var model = new SublimeWayModel(session);
 
             Assert.IsFalse(model.IsInCombat);
             Assert.AreEqual("Warblade", model.SelectedSource);
             Assert.AreEqual(3, model.ReadiedCapacity);
-            Assert.AreEqual(4, model.ReadiedManeuvers.Count);
+            Assert.AreEqual(0, model.ReadiedManeuvers.Count);
+            Assert.AreEqual(4, model.KnownManeuvers.Count);
+            Assert.IsFalse(model.IsReadiedOverCapacity);
+
+            // Ready 3 maneuvers -> at capacity (3/3)
+            model.ExecuteManeuverVerb(model.KnownManeuvers.First(m => m.Element.Name == "Steel Wind"), "ready");
+            model.ExecuteManeuverVerb(model.KnownManeuvers.First(m => m.Element.Name == "Wolf Fang Strike"), "ready");
+            model.ExecuteManeuverVerb(model.KnownManeuvers.First(m => m.Element.Name == "Moment of Perfect Mind"), "ready");
+
+            Assert.AreEqual(3, model.ReadiedManeuvers.Count);
             Assert.AreEqual(1, model.KnownManeuvers.Count);
-            Assert.AreEqual("Sudden Leap", model.KnownManeuvers[0].Element.Name);
+            Assert.IsFalse(model.IsReadiedOverCapacity);
+            Assert.AreEqual(3, model.Sources[0].ReadiedCount);
+            Assert.AreEqual(3, model.Sources[0].ReadiedCapacity);
+
+            // Ready 4th maneuver -> engine swaps out oldest readied (Steel Wind), keeping 3/3
+            model.ExecuteManeuverVerb(model.KnownManeuvers.First(m => m.Element.Name == "Sudden Leap"), "ready");
+            Assert.AreEqual(3, model.ReadiedManeuvers.Count);
+            Assert.AreEqual(1, model.KnownManeuvers.Count);
+            Assert.AreEqual("Steel Wind", model.KnownManeuvers[0].Element.Name);
+            Assert.IsFalse(model.IsReadiedOverCapacity);
+
+            // Simulate over-capacity state (e.g., capacity reduced after readying) -> over-capacity flagged
+            session.ExecuteSubsystemStep("martial_maneuvers", SubsystemStep.Assign("maneuvers", "available"), new SubsystemTarget(slotIndex: 0, element: "Steel Wind", source: "Warblade"));
+            model.Refresh();
+            Assert.AreEqual(4, model.ReadiedManeuvers.Count);
+            Assert.AreEqual(0, model.KnownManeuvers.Count);
             Assert.IsTrue(model.IsReadiedOverCapacity);
+
+            // Unready Sudden Leap -> back to 3/3, warning cleared
+            model.ExecuteManeuverVerb(model.ReadiedManeuvers.First(m => m.Element.Name == "Sudden Leap"), "unready");
+            Assert.AreEqual(3, model.ReadiedManeuvers.Count);
+            Assert.AreEqual(1, model.KnownManeuvers.Count);
+            Assert.IsFalse(model.IsReadiedOverCapacity);
         }
 
+        // Source: Tome of Battle, pp. 23, 38, 43
         [TestMethod]
         public void Stances_TracksActiveCountCapacityOverCapacity_AndToggles() {
+            // Single-stance Warblade 1 with 2 stances
             var session = CreateSession("Warblade");
-
-            session.ExecuteSubsystemStep("martial_maneuvers", SubsystemStep.Assign("stances", "inactive"), new SubsystemTarget(slotIndex: 0, element: "Punishing Stance", source: "Warblade"));
-            session.ExecuteSubsystemStep("martial_maneuvers", SubsystemStep.Assign("stances", "inactive"), new SubsystemTarget(slotIndex: 1, element: "Blood in the Water", source: "Warblade"));
+            var key1 = ProgressionSlotKey.Class("Warblade", 1);
+            session.SetProgressionSlot("martial_maneuvers", "stances", key1, 0, "Punishing Stance");
+            session.SetProgressionSlot("martial_maneuvers", "stances", key1, 1, "Blood in the Water");
 
             var model = new SublimeWayModel(session);
             Assert.AreEqual(2, model.Stances.Count);
@@ -58,19 +89,43 @@ namespace PlayMore35.Tests {
             Assert.AreEqual(1, model.MaxActiveStances);
             Assert.IsFalse(model.IsStancesOverCapacity);
 
-            model.ToggleStance(model.Stances[0]);
+            model.ToggleStance(model.Stances.Single(s => s.Element.Name == "Punishing Stance"));
             Assert.AreEqual(1, model.ActiveStanceCount);
-            Assert.IsFalse(model.IsStancesOverCapacity);
+            CollectionAssert.AreEqual(new[] { "Punishing Stance" }, model.Stances.Where(s => s.IsActive).Select(s => s.Element.Name).ToArray());
 
-            // Force two active stances to verify over-capacity detection
-            session.ExecuteSubsystemStep("martial_maneuvers", SubsystemStep.Assign("stances", "active"), new SubsystemTarget(slotIndex: 1, element: "Blood in the Water", source: "Warblade"));
-            model.Refresh();
-            Assert.AreEqual(2, model.ActiveStanceCount);
-            Assert.IsTrue(model.IsStancesOverCapacity);
-
-            model.ToggleStance(model.Stances[0]);
+            // Switching stance deactivates previous stance
+            model.ToggleStance(model.Stances.Single(s => s.Element.Name == "Blood in the Water"));
             Assert.AreEqual(1, model.ActiveStanceCount);
-            Assert.IsFalse(model.IsStancesOverCapacity);
+            CollectionAssert.AreEqual(new[] { "Blood in the Water" }, model.Stances.Where(s => s.IsActive).Select(s => s.Element.Name).ToArray());
+
+            // Toggling active stance exits it
+            model.ToggleStance(model.Stances.Single(s => s.Element.Name == "Blood in the Water"));
+            Assert.AreEqual(0, model.ActiveStanceCount);
+            Assert.IsFalse(model.Stances.Any(s => s.IsActive));
+
+            // Warblade 20 (Stance Mastery: 2 active stances)
+            var session20 = CreateSession(Enumerable.Repeat("Warblade", 20).ToArray());
+            session20.SetProgressionSlot("martial_maneuvers", "stances", ProgressionSlotKey.Class("Warblade", 1), 0, "Punishing Stance");
+            session20.SetProgressionSlot("martial_maneuvers", "stances", ProgressionSlotKey.Class("Warblade", 4), 0, "Blood in the Water");
+            session20.SetProgressionSlot("martial_maneuvers", "stances", ProgressionSlotKey.Class("Warblade", 10), 0, "Hearing the Air");
+
+            var model20 = new SublimeWayModel(session20);
+            Assert.AreEqual(2, model20.MaxActiveStances);
+            Assert.AreEqual(0, model20.ActiveStanceCount);
+
+            model20.ToggleStance(model20.Stances.Single(s => s.Element.Name == "Punishing Stance"));
+            model20.ToggleStance(model20.Stances.Single(s => s.Element.Name == "Blood in the Water"));
+            Assert.AreEqual(2, model20.ActiveStanceCount);
+            CollectionAssert.AreEquivalent(
+                new[] { "Punishing Stance", "Blood in the Water" },
+                model20.Stances.Where(s => s.IsActive).Select(s => s.Element.Name).ToArray());
+            Assert.IsFalse(model20.IsStancesOverCapacity);
+
+            // Force 3rd active stance when max is 2 to verify over-capacity detection
+            session20.ExecuteSubsystemStep("martial_maneuvers", SubsystemStep.Assign("stances", "active"), new SubsystemTarget(slotIndex: 2, element: "Hearing the Air", source: "Warblade"));
+            model20.Refresh();
+            Assert.AreEqual(3, model20.ActiveStanceCount);
+            Assert.IsTrue(model20.IsStancesOverCapacity);
         }
 
         [TestMethod]
@@ -106,15 +161,17 @@ namespace PlayMore35.Tests {
             Assert.IsFalse(model.CanRecoverAll);
         }
 
+        // Source: Tome of Battle, pp. 9, 10
         [TestMethod]
         public void InCombat_Crusader_PartitionsWithheld_AndResolvesOnCombatRoundGrantVerb() {
             var session = CreateSession("Crusader");
             var key = ProgressionSlotKey.Class("Crusader", 1);
             session.SetProgressionSlot("martial_maneuvers", "maneuvers", key, 0, "Crusader's Strike");
             session.SetProgressionSlot("martial_maneuvers", "maneuvers", key, 1, "Vanguard Strike");
-            session.SetProgressionSlot("martial_maneuvers", "maneuvers", key, 2, "Douse the Flames");
-            session.SetProgressionSlot("martial_maneuvers", "maneuvers", key, 3, "Leading the Attack");
-            for (int i = 0; i < 4; i++) {
+            session.SetProgressionSlot("martial_maneuvers", "maneuvers", key, 2, "Charging Minotaur");
+            session.SetProgressionSlot("martial_maneuvers", "maneuvers", key, 3, "Douse the Flames");
+            session.SetProgressionSlot("martial_maneuvers", "maneuvers", key, 4, "Leading the Attack");
+            for (int i = 0; i < 5; i++) {
                 session.ExecuteSubsystemVerb("martial_maneuvers", "ready", new SubsystemTarget(slotGroup: "maneuvers", slotIndex: i, source: "Crusader"));
             }
 
@@ -127,14 +184,31 @@ namespace PlayMore35.Tests {
             Assert.IsTrue(model.CanGrantNext);
             Assert.AreEqual(SublimeWayRecoverMode.None, model.RecoverMode);
             Assert.IsFalse(model.CanRecoverAll);
-            Assert.IsTrue(model.AvailableManeuvers.Count > 0);
-            Assert.IsTrue(model.WithheldManeuvers.Count > 0);
+            Assert.AreEqual(2, model.AvailableManeuvers.Count);
+            Assert.AreEqual(3, model.WithheldManeuvers.Count);
+            Assert.AreEqual(0, model.ExpendedManeuvers.Count);
 
-            int beforeWithheld = model.WithheldManeuvers.Count;
-            int beforeAvailable = model.AvailableManeuvers.Count;
+            // Initiate 1 maneuver -> moves to Expended
+            model.ExecuteManeuverVerb(model.AvailableManeuvers[0], "expend");
+            Assert.AreEqual(1, model.AvailableManeuvers.Count);
+            Assert.AreEqual(1, model.ExpendedManeuvers.Count);
+
+            // GrantNext draws from Withheld -> Available
             model.GrantNext();
-            Assert.AreEqual(beforeWithheld - 1, model.WithheldManeuvers.Count);
-            Assert.AreEqual(beforeAvailable + 1, model.AvailableManeuvers.Count);
+            Assert.AreEqual(2, model.AvailableManeuvers.Count);
+            Assert.AreEqual(2, model.WithheldManeuvers.Count);
+
+            // Exhaust remaining Withheld, then GrantNext triggers Reshuffle (deal 2 granted, 3 withheld, 0 expended)
+            model.GrantNext();
+            model.GrantNext();
+            Assert.AreEqual(4, model.AvailableManeuvers.Count);
+            Assert.AreEqual(0, model.WithheldManeuvers.Count);
+            Assert.AreEqual(1, model.ExpendedManeuvers.Count);
+
+            model.GrantNext();
+            Assert.AreEqual(2, model.AvailableManeuvers.Count);
+            Assert.AreEqual(3, model.WithheldManeuvers.Count);
+            Assert.AreEqual(0, model.ExpendedManeuvers.Count);
         }
 
         [TestMethod]
@@ -204,6 +278,116 @@ namespace PlayMore35.Tests {
             Assert.IsNull(model.ActiveRoundGrantVerb);
             Assert.AreEqual(SublimeWayRecoverMode.None, model.RecoverMode);
             Assert.AreEqual(1, model.AvailableManeuvers.Count);
+
+            // Feats (Martial Study): Initiate moves to Expended with no recovery
+            model.ExecuteManeuverVerb(model.AvailableManeuvers[0], "expend");
+            Assert.AreEqual(0, model.AvailableManeuvers.Count);
+            Assert.AreEqual(1, model.ExpendedManeuvers.Count);
+        }
+
+        // Source: Tome of Battle, pp. 10, 22, 31, 39
+        [TestMethod]
+        public void Sources_PartitionsMulticlassAndFeatSources_WithInitiatorLevelAndCapacity() {
+            var catalog = new GameRulesCatalog();
+            var character = new Character { race = "human" };
+            character.classLevels.Clear();
+            for (int i = 0; i < 5; i++) character.classLevels.Add("Crusader");
+            for (int i = 0; i < 3; i++) character.classLevels.Add("Warblade");
+            character.feats.Add(new FeatAssignment(
+                ProgressionSlotKey.Advancement(1),
+                "Martial Study",
+                new Dictionary<string, string>(StringComparer.OrdinalIgnoreCase) {
+                    ["class"] = "Feats",
+                    ["maneuver"] = "Shadow Blade Technique"
+                }));
+
+            var session = new CharacterSession(character, catalog);
+            session.Recalculate();
+
+            var model = new SublimeWayModel(session);
+            Assert.AreEqual(3, model.Sources.Count);
+
+            var crusader = model.Sources.Single(s => s.Name == "Crusader");
+            Assert.AreEqual("Crusader", crusader.DisplayName);
+            Assert.AreEqual(6, crusader.InitiatorLevel);
+            Assert.AreEqual(0, crusader.ReadiedCount);
+            Assert.AreEqual(5, crusader.ReadiedCapacity);
+
+            var warblade = model.Sources.Single(s => s.Name == "Warblade");
+            Assert.AreEqual("Warblade", warblade.DisplayName);
+            Assert.AreEqual(5, warblade.InitiatorLevel);
+            Assert.AreEqual(0, warblade.ReadiedCount);
+            Assert.AreEqual(3, warblade.ReadiedCapacity);
+
+            var feats = model.Sources.Single(s => s.Name == "Feats");
+            Assert.IsTrue(feats.IsFeatSource);
+            Assert.AreEqual("Martial Study (Feat)", feats.DisplayName);
+
+            model.SelectSource("Warblade");
+            Assert.AreEqual("Warblade", model.SelectedSource);
+
+            model.SelectSource("Feats");
+            Assert.AreEqual("Feats", model.SelectedSource);
+        }
+
+        // Source: Tome of Battle, pp. 9, 10, 21, 22
+        [TestMethod]
+        public void CombatTransition_SwitchesLanesForCrusaderAndNonCrusader() {
+            var session = CreateSession("Crusader", "Warblade");
+
+            var crusaderKey = ProgressionSlotKey.Class("Crusader", 1);
+            session.SetProgressionSlot("martial_maneuvers", "maneuvers", crusaderKey, 0, "Crusader's Strike");
+            session.SetProgressionSlot("martial_maneuvers", "maneuvers", crusaderKey, 1, "Vanguard Strike");
+            session.SetProgressionSlot("martial_maneuvers", "maneuvers", crusaderKey, 2, "Charging Minotaur");
+            session.SetProgressionSlot("martial_maneuvers", "maneuvers", crusaderKey, 3, "Douse the Flames");
+            session.SetProgressionSlot("martial_maneuvers", "maneuvers", crusaderKey, 4, "Leading the Attack");
+
+            var warbladeKey = ProgressionSlotKey.Class("Warblade", 1);
+            session.SetProgressionSlot("martial_maneuvers", "maneuvers", warbladeKey, 0, "Steel Wind");
+            session.SetProgressionSlot("martial_maneuvers", "maneuvers", warbladeKey, 1, "Wolf Fang Strike");
+            session.SetProgressionSlot("martial_maneuvers", "maneuvers", warbladeKey, 2, "Moment of Perfect Mind");
+
+            for (int i = 0; i < 5; i++) session.ExecuteSubsystemVerb("martial_maneuvers", "ready", new SubsystemTarget(slotGroup: "maneuvers", slotIndex: i, source: "Crusader"));
+            for (int i = 0; i < 3; i++) session.ExecuteSubsystemVerb("martial_maneuvers", "ready", new SubsystemTarget(slotGroup: "maneuvers", slotIndex: i, source: "Warblade"));
+
+            var model = new SublimeWayModel(session);
+
+            // Out of combat -> Readied / Known
+            Assert.IsFalse(model.IsInCombat);
+            Assert.AreEqual(5, model.ReadiedManeuvers.Count);
+            Assert.AreEqual(0, model.AvailableManeuvers.Count);
+            Assert.IsFalse(model.HasWithheldLane);
+
+            // Enter combat -> Crusader deals 2 granted, 3 withheld
+            session.StartCombat();
+            model.Refresh();
+
+            Assert.IsTrue(model.IsInCombat);
+            Assert.AreEqual("Crusader", model.SelectedSource);
+            Assert.IsTrue(model.HasWithheldLane);
+            Assert.IsTrue(model.CanGrantNext);
+            Assert.AreEqual(SublimeWayRecoverMode.None, model.RecoverMode);
+            Assert.IsFalse(model.CanRecoverAll);
+            Assert.AreEqual(2, model.AvailableManeuvers.Count);
+            Assert.AreEqual(3, model.WithheldManeuvers.Count);
+            Assert.AreEqual(0, model.ExpendedManeuvers.Count);
+
+            // Switch to Warblade -> Available / Expended only, Recover All (BulkAll)
+            model.SelectSource("Warblade");
+            Assert.IsFalse(model.HasWithheldLane);
+            Assert.IsFalse(model.CanGrantNext);
+            Assert.AreEqual(SublimeWayRecoverMode.BulkAll, model.RecoverMode);
+            Assert.IsFalse(model.CanRecoverAll);
+            Assert.AreEqual(3, model.AvailableManeuvers.Count);
+            Assert.AreEqual(0, model.ExpendedManeuvers.Count);
+
+            // End combat -> returns to Readied / Known
+            session.EndCombat();
+            model.Refresh();
+            Assert.IsFalse(model.IsInCombat);
+            Assert.AreEqual(3, model.ReadiedManeuvers.Count);
+            Assert.AreEqual(0, model.AvailableManeuvers.Count);
+            Assert.IsFalse(model.HasWithheldLane);
         }
 
         [TestMethod]
