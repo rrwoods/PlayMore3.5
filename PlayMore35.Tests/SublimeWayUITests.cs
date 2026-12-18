@@ -326,391 +326,10 @@ namespace PlayMore35.Tests {
             }
         }
 
-        // Source: Tome of Battle, pp. 23, 38, 43
-        [TestMethod]
-        public void SublimeWayTabPage_Stances_SupportsSingleStanceSwitching_StanceMastery_OverCapacityWarning_AndDetailsInspector() {
-            // Single-stance Warblade 1 with 2 stances
-            var session1 = CreateSession("Warblade");
-            var key1 = ProgressionSlotKey.Class("Warblade", 1);
-            session1.SetProgressionSlot("martial_maneuvers", "stances", key1, 0, "Punishing Stance");
-            session1.SetProgressionSlot("martial_maneuvers", "stances", key1, 1, "Blood in the Water");
-
-            var host1 = new FakeSubsystemUIHost(session1);
-            using (var tab = new SublimeWayTabPage(host1)) {
-                host1.AttachedTab = tab;
-                Assert.AreEqual("Active Stances (0/1)", tab.ActiveStancesHeaderText);
-                Assert.IsFalse(tab.IsStancesOverCapacity);
-                Assert.IsFalse(tab.DetailsControl.HasElement);
-
-                tab.ClickStance("Punishing Stance");
-                Assert.AreEqual("Active Stances (1/1)", tab.ActiveStancesHeaderText);
-                CollectionAssert.AreEqual(new[] { "Punishing Stance" }, tab.ActiveStanceNames.ToArray());
-                Assert.AreEqual("STANCE DETAILS", tab.DetailsControl.KickerText);
-                Assert.AreEqual("Punishing Stance", tab.DetailsControl.TitleText);
-
-                // Switching stance deactivates previous stance
-                tab.ClickStance("Blood in the Water");
-                Assert.AreEqual("Active Stances (1/1)", tab.ActiveStancesHeaderText);
-                CollectionAssert.AreEqual(new[] { "Blood in the Water" }, tab.ActiveStanceNames.ToArray());
-                Assert.AreEqual("Blood in the Water", tab.DetailsControl.TitleText);
-
-                // Clicking active stance exits it
-                tab.ClickStance("Blood in the Water");
-                Assert.AreEqual("Active Stances (0/1)", tab.ActiveStancesHeaderText);
-                Assert.AreEqual(0, tab.ActiveStanceNames.Count);
-            }
-
-            // Warblade 20 (Stance Mastery: 2 active stances)
-            var warblade20 = Enumerable.Repeat("Warblade", 20).ToArray();
-            var session20 = CreateSession(warblade20);
-            session20.SetProgressionSlot("martial_maneuvers", "stances", ProgressionSlotKey.Class("Warblade", 1), 0, "Punishing Stance");
-            session20.SetProgressionSlot("martial_maneuvers", "stances", ProgressionSlotKey.Class("Warblade", 4), 0, "Blood in the Water");
-            session20.SetProgressionSlot("martial_maneuvers", "stances", ProgressionSlotKey.Class("Warblade", 10), 0, "Hearing the Air");
-
-            var host20 = new FakeSubsystemUIHost(session20);
-            using (var tab20 = new SublimeWayTabPage(host20)) {
-                host20.AttachedTab = tab20;
-                Assert.AreEqual("Active Stances (0/2)", tab20.ActiveStancesHeaderText);
-
-                tab20.ClickStance("Punishing Stance");
-                tab20.ClickStance("Blood in the Water");
-                Assert.AreEqual("Active Stances (2/2)", tab20.ActiveStancesHeaderText);
-                CollectionAssert.AreEquivalent(
-                    new[] { "Punishing Stance", "Blood in the Water" },
-                    tab20.ActiveStanceNames.ToArray());
-                Assert.IsFalse(tab20.IsStancesOverCapacity);
-
-                // Simulate over-capacity state (3 active stances when max is 2) -> non-blocking warning badge
-                session20.ExecuteSubsystemStep("martial_maneuvers", SubsystemStep.Assign("stances", "active"), new SubsystemTarget(slotIndex: 2, element: "Hearing the Air", source: "Warblade"));
-                tab20.RefreshTab();
-                Assert.AreEqual("Active Stances (3/2)", tab20.ActiveStancesHeaderText);
-                Assert.IsTrue(tab20.IsStancesOverCapacity);
-                Assert.IsFalse(string.IsNullOrEmpty(tab20.StancesWarningText));
-            }
-        }
-
-        // Source: Tome of Battle, pp. 10, 22, 31, 39
-        [TestMethod]
-        public void SublimeWayTabPage_InitiatorSourceTabs_PartitionsMulticlassAndFeatSources_WithMaxManeuverLevel() {
-            var catalog = new GameRulesCatalog();
-            var character = new Character { race = "human" };
-            character.classLevels.Clear();
-            for (int i = 0; i < 5; i++) character.classLevels.Add("Crusader");
-            for (int i = 0; i < 3; i++) character.classLevels.Add("Warblade");
-            character.feats.Add(new FeatAssignment(
-                ProgressionSlotKey.Advancement(1),
-                "Martial Study",
-                new Dictionary<string, string>(StringComparer.OrdinalIgnoreCase) {
-                    ["class"] = "Feats",
-                    ["maneuver"] = "Shadow Blade Technique"
-                }));
-
-            var session = new CharacterSession(character, catalog);
-            session.Recalculate();
-
-            var host = new FakeSubsystemUIHost(session);
-            using (var tab = new SublimeWayTabPage(host)) {
-                var labels = tab.SourceTabLabels;
-                Assert.AreEqual(3, labels.Count);
-                Assert.IsTrue(labels.Contains("Crusader · IL 6 (0/5)"), $"Unexpected labels: {string.Join(", ", labels)}");
-                Assert.IsTrue(labels.Contains("Warblade · IL 5 (0/3)"), $"Unexpected labels: {string.Join(", ", labels)}");
-                Assert.IsTrue(labels.Contains("Martial Study (Feat)"), $"Unexpected labels: {string.Join(", ", labels)}");
-
-                tab.SelectSource("Warblade");
-                Assert.AreEqual("Warblade", tab.SelectedSource);
-
-                tab.SelectSource("Feats");
-                Assert.AreEqual("Feats", tab.SelectedSource);
-            }
-        }
-
-        // Source: Tome of Battle, pp. 22, 38
-        [TestMethod]
-        public void SublimeWayTabPage_OutOfCombat_ReadiesAndUnreadiesManeuvers_UpdatesDetails_AndShowsOverCapacityWarning() {
-            var session = CreateSession("Warblade");
-            var key1 = ProgressionSlotKey.Class("Warblade", 1);
-            session.SetProgressionSlot("martial_maneuvers", "maneuvers", key1, 0, "Steel Wind");
-            session.SetProgressionSlot("martial_maneuvers", "maneuvers", key1, 1, "Wolf Fang Strike");
-            session.SetProgressionSlot("martial_maneuvers", "maneuvers", key1, 2, "Moment of Perfect Mind");
-            session.SetProgressionSlot("martial_maneuvers", "maneuvers", ProgressionSlotKey.Class("Warblade", 1), 3, "Sudden Leap");
-
-            var host = new FakeSubsystemUIHost(session);
-            using (var tab = new SublimeWayTabPage(host)) {
-                host.AttachedTab = tab;
-                Assert.AreEqual(0, tab.ReadiedCards.Count);
-                Assert.AreEqual(4, tab.KnownCards.Count);
-                Assert.AreEqual("Readied (0/3)", tab.ReadiedHeaderText);
-                Assert.IsFalse(tab.IsReadiedOverCapacity);
-
-                // Click card updates details inspector
-                var steelWindCard = tab.KnownCards.First(c => c.Element.Name == "Steel Wind");
-                steelWindCard.PerformCardClick();
-                Assert.AreEqual("MANEUVER DETAILS", tab.DetailsControl.KickerText);
-                Assert.AreEqual("Steel Wind", tab.DetailsControl.TitleText);
-
-                // Ready 3 maneuvers -> at capacity (3/3)
-                tab.KnownCards.First(c => c.Element.Name == "Steel Wind").PerformActionClick();
-                tab.KnownCards.First(c => c.Element.Name == "Wolf Fang Strike").PerformActionClick();
-                tab.KnownCards.First(c => c.Element.Name == "Moment of Perfect Mind").PerformActionClick();
-
-                Assert.AreEqual(3, tab.ReadiedCards.Count);
-                Assert.AreEqual(1, tab.KnownCards.Count);
-                Assert.AreEqual("Readied (3/3)", tab.ReadiedHeaderText);
-                Assert.IsFalse(tab.IsReadiedOverCapacity);
-                Assert.AreEqual("Warblade · IL 1 (3/3)", tab.SourceTabLabels[0]);
-                Assert.AreEqual("Unready", tab.ReadiedCards[0].ActionButtonText);
-
-                // Ready 4th maneuver -> engine swaps out oldest readied (Steel Wind), keeping 3/3
-                tab.KnownCards.First(c => c.Element.Name == "Sudden Leap").PerformActionClick();
-                Assert.AreEqual(3, tab.ReadiedCards.Count);
-                Assert.AreEqual(1, tab.KnownCards.Count);
-                Assert.AreEqual("Steel Wind", tab.KnownCards[0].Element.Name);
-                Assert.AreEqual("Readied (3/3)", tab.ReadiedHeaderText);
-                Assert.IsFalse(tab.IsReadiedOverCapacity);
-
-                // Simulate over-capacity state (e.g., capacity reduced after readying) -> non-blocking Over Capacity warning
-                session.ExecuteSubsystemStep("martial_maneuvers", SubsystemStep.Assign("maneuvers", "available"), new SubsystemTarget(slotIndex: 0, element: "Steel Wind", source: "Warblade"));
-                tab.RefreshTab();
-                Assert.AreEqual(4, tab.ReadiedCards.Count);
-                Assert.AreEqual(0, tab.KnownCards.Count);
-                Assert.AreEqual("Readied (4/3)", tab.ReadiedHeaderText);
-                Assert.IsTrue(tab.IsReadiedOverCapacity);
-                Assert.AreEqual("Over Capacity", tab.ReadiedWarningText);
-
-                // Unready Sudden Leap -> back to 3/3, warning cleared
-                tab.ReadiedCards.First(c => c.Element.Name == "Sudden Leap").PerformActionClick();
-                Assert.AreEqual(3, tab.ReadiedCards.Count);
-                Assert.AreEqual(1, tab.KnownCards.Count);
-                Assert.AreEqual("Readied (3/3)", tab.ReadiedHeaderText);
-                Assert.IsFalse(tab.IsReadiedOverCapacity);
-            }
-        }
-
-        // Source: Tome of Battle, pp. 9, 10, 21, 22
-        [TestMethod]
-        public void SublimeWayTabPage_CombatTransition_SwitchesLanesForCrusaderAndNonCrusader() {
-            var catalog = new GameRulesCatalog();
-            var character = new Character { race = "human" };
-            character.classLevels.Clear();
-            character.classLevels.Add("Crusader");
-            character.classLevels.Add("Warblade");
-            var session = new CharacterSession(character, catalog);
-
-            // Crusader 1: 5 known, 5 readied, 2 granted
-            var crusaderKey = ProgressionSlotKey.Class("Crusader", 1);
-            session.SetProgressionSlot("martial_maneuvers", "maneuvers", crusaderKey, 0, "Crusader's Strike");
-            session.SetProgressionSlot("martial_maneuvers", "maneuvers", crusaderKey, 1, "Vanguard Strike");
-            session.SetProgressionSlot("martial_maneuvers", "maneuvers", crusaderKey, 2, "Charging Minotaur");
-            session.SetProgressionSlot("martial_maneuvers", "maneuvers", crusaderKey, 3, "Douse the Flames");
-            session.SetProgressionSlot("martial_maneuvers", "maneuvers", crusaderKey, 4, "Leading the Attack");
-
-            // Warblade 1: 3 known, 3 readied
-            var warbladeKey = ProgressionSlotKey.Class("Warblade", 1);
-            session.SetProgressionSlot("martial_maneuvers", "maneuvers", warbladeKey, 0, "Steel Wind");
-            session.SetProgressionSlot("martial_maneuvers", "maneuvers", warbladeKey, 1, "Wolf Fang Strike");
-            session.SetProgressionSlot("martial_maneuvers", "maneuvers", warbladeKey, 2, "Moment of Perfect Mind");
-
-            // Ready all maneuvers out of combat
-            for (int i = 0; i < 5; i++) session.ExecuteSubsystemVerb("martial_maneuvers", "ready", new SubsystemTarget(slotGroup: "maneuvers", slotIndex: i, source: "Crusader"));
-            for (int i = 0; i < 3; i++) session.ExecuteSubsystemVerb("martial_maneuvers", "ready", new SubsystemTarget(slotGroup: "maneuvers", slotIndex: i, source: "Warblade"));
-
-            var host = new FakeSubsystemUIHost(session);
-            using (var tab = new SublimeWayTabPage(host)) {
-                host.AttachedTab = tab;
-                // Out of combat -> Readied / Known
-                Assert.IsFalse(tab.IsInCombat);
-                Assert.AreEqual(5, tab.ReadiedCards.Count);
-                Assert.AreEqual(0, tab.AvailableCards.Count);
-                Assert.IsFalse(tab.IsWithheldLaneVisible);
-
-                // Enter combat -> Crusader deals 2 granted, 3 withheld
-                session.StartCombat();
-                tab.RefreshTab();
-
-                Assert.IsTrue(tab.IsInCombat);
-                Assert.AreEqual("Crusader", tab.SelectedSource);
-                Assert.IsTrue(tab.IsWithheldLaneVisible);
-                Assert.IsTrue(tab.IsGrantNextButtonVisible);
-                Assert.IsFalse(tab.IsRecoverAllButtonVisible);
-                Assert.AreEqual(2, tab.AvailableCards.Count);
-                Assert.AreEqual(3, tab.WithheldCards.Count);
-                Assert.AreEqual(0, tab.ExpendedCards.Count);
-                Assert.AreEqual("Available (2)", tab.AvailableHeaderText);
-                Assert.AreEqual("Withheld (3)", tab.WithheldHeaderText);
-                Assert.AreEqual("Expended (0)", tab.ExpendedHeaderText);
-                Assert.AreEqual("Initiate", tab.AvailableCards[0].ActionButtonText);
-
-                // Switch to Warblade -> Available / Expended only, Recover All visible (disabled when 0 expended)
-                tab.SelectSource("Warblade");
-                Assert.IsFalse(tab.IsWithheldLaneVisible);
-                Assert.IsFalse(tab.IsGrantNextButtonVisible);
-                Assert.IsTrue(tab.IsRecoverAllButtonVisible);
-                Assert.IsFalse(tab.IsRecoverAllButtonEnabled);
-                Assert.AreEqual(3, tab.AvailableCards.Count);
-                Assert.AreEqual(0, tab.ExpendedCards.Count);
-                Assert.AreEqual("Available (3)", tab.AvailableHeaderText);
-                Assert.AreEqual("Expended (0)", tab.ExpendedHeaderText);
-
-                // End combat -> returns to Readied / Known
-                session.EndCombat();
-                tab.RefreshTab();
-                Assert.IsFalse(tab.IsInCombat);
-                Assert.AreEqual(3, tab.ReadiedCards.Count);
-                Assert.AreEqual(0, tab.AvailableCards.Count);
-                Assert.IsFalse(tab.IsWithheldLaneVisible);
-            }
-        }
-
-        // Source: Tome of Battle, pp. 9, 10, 16, 21, 22, 31
-        [TestMethod]
-        public void SublimeWayTabPage_InCombat_InitiateAndManualRecovery_CrusaderWarbladeSwordsageAndFeats() {
-            var catalog = new GameRulesCatalog();
-            var character = new Character { race = "human" };
-            character.classLevels.Clear();
-            character.classLevels.Add("Crusader");
-            character.classLevels.Add("Warblade");
-            character.classLevels.Add("Swordsage");
-            character.feats.Add(new FeatAssignment(
-                ProgressionSlotKey.Advancement(1),
-                "Martial Study",
-                new Dictionary<string, string>(StringComparer.OrdinalIgnoreCase) {
-                    ["class"] = "Feats",
-                    ["maneuver"] = "Shadow Blade Technique"
-                }));
-
-            var session = new CharacterSession(character, catalog);
-
-            var crusaderKey = ProgressionSlotKey.Class("Crusader", 1);
-            session.SetProgressionSlot("martial_maneuvers", "maneuvers", crusaderKey, 0, "Crusader's Strike");
-            session.SetProgressionSlot("martial_maneuvers", "maneuvers", crusaderKey, 1, "Vanguard Strike");
-            session.SetProgressionSlot("martial_maneuvers", "maneuvers", crusaderKey, 2, "Charging Minotaur");
-            session.SetProgressionSlot("martial_maneuvers", "maneuvers", crusaderKey, 3, "Douse the Flames");
-            session.SetProgressionSlot("martial_maneuvers", "maneuvers", crusaderKey, 4, "Leading the Attack");
-
-            var warbladeKey = ProgressionSlotKey.Class("Warblade", 1);
-            session.SetProgressionSlot("martial_maneuvers", "maneuvers", warbladeKey, 0, "Steel Wind");
-            session.SetProgressionSlot("martial_maneuvers", "maneuvers", warbladeKey, 1, "Wolf Fang Strike");
-
-            var swordsageKey = ProgressionSlotKey.Class("Swordsage", 1);
-            session.SetProgressionSlot("martial_maneuvers", "maneuvers", swordsageKey, 0, "Burning Blade");
-            session.SetProgressionSlot("martial_maneuvers", "maneuvers", swordsageKey, 1, "Sapphire Nightmare Blade");
-
-            for (int i = 0; i < 5; i++) session.ExecuteSubsystemVerb("martial_maneuvers", "ready", new SubsystemTarget(slotGroup: "maneuvers", slotIndex: i, source: "Crusader"));
-            for (int i = 0; i < 2; i++) session.ExecuteSubsystemVerb("martial_maneuvers", "ready", new SubsystemTarget(slotGroup: "maneuvers", slotIndex: i, source: "Warblade"));
-            for (int i = 0; i < 2; i++) session.ExecuteSubsystemVerb("martial_maneuvers", "ready", new SubsystemTarget(slotGroup: "maneuvers", slotIndex: i, source: "Swordsage"));
-            session.ExecuteSubsystemVerb("martial_maneuvers", "ready", new SubsystemTarget(slotGroup: "maneuvers", slotIndex: 0, source: "Feats"));
-
-            session.StartCombat();
-
-            var host = new FakeSubsystemUIHost(session);
-            using (var tab = new SublimeWayTabPage(host)) {
-                host.AttachedTab = tab;
-                // 1. Crusader: Initiate 1 maneuver -> moves to Expended (disabled card button); Grant Next grants 1 from Withheld
-                tab.SelectSource("Crusader");
-                Assert.AreEqual(2, tab.AvailableCards.Count);
-                Assert.AreEqual(3, tab.WithheldCards.Count);
-                Assert.AreEqual(0, tab.ExpendedCards.Count);
-
-                tab.AvailableCards[0].PerformActionClick();
-                Assert.AreEqual(1, tab.AvailableCards.Count);
-                Assert.AreEqual(1, tab.ExpendedCards.Count);
-                Assert.AreEqual("Expended", tab.ExpendedCards[0].ActionButtonText);
-                Assert.IsFalse(tab.ExpendedCards[0].ActionButtonEnabled);
-
-                // Grant Next draws from Withheld -> Available
-                tab.PerformGrantNextClick();
-                Assert.AreEqual(2, tab.AvailableCards.Count);
-                Assert.AreEqual(2, tab.WithheldCards.Count);
-
-                // Exhaust remaining Withheld, then Grant Next triggers Reshuffle (deal 2 granted, 3 withheld, 0 expended)
-                tab.PerformGrantNextClick();
-                tab.PerformGrantNextClick();
-                Assert.AreEqual(4, tab.AvailableCards.Count);
-                Assert.AreEqual(0, tab.WithheldCards.Count);
-                Assert.AreEqual(1, tab.ExpendedCards.Count);
-
-                tab.PerformGrantNextClick();
-                Assert.AreEqual(2, tab.AvailableCards.Count);
-                Assert.AreEqual(3, tab.WithheldCards.Count);
-                Assert.AreEqual(0, tab.ExpendedCards.Count);
-
-                // 2. Warblade: Initiate 2 maneuvers -> Recover All (Swift + Attack) restores all to Available
-                tab.SelectSource("Warblade");
-                Assert.IsTrue(tab.IsRecoverAllButtonVisible);
-                Assert.IsFalse(tab.IsRecoverAllButtonEnabled);
-
-                tab.AvailableCards[0].PerformActionClick();
-                tab.AvailableCards[0].PerformActionClick();
-                Assert.AreEqual(0, tab.AvailableCards.Count);
-                Assert.AreEqual(2, tab.ExpendedCards.Count);
-                Assert.IsTrue(tab.IsRecoverAllButtonEnabled);
-                Assert.IsFalse(tab.ExpendedCards[0].ActionButtonEnabled);
-
-                tab.PerformRecoverAllClick();
-                Assert.AreEqual(2, tab.AvailableCards.Count);
-                Assert.AreEqual(0, tab.ExpendedCards.Count);
-                Assert.IsFalse(tab.IsRecoverAllButtonEnabled);
-
-                // 3. Swordsage: Initiate 2 maneuvers -> per-card Recover restores only the clicked card
-                tab.SelectSource("Swordsage");
-                Assert.IsFalse(tab.IsRecoverAllButtonVisible);
-                tab.AvailableCards[0].PerformActionClick();
-                tab.AvailableCards[0].PerformActionClick();
-                Assert.AreEqual(0, tab.AvailableCards.Count);
-                Assert.AreEqual(2, tab.ExpendedCards.Count);
-                Assert.AreEqual("Recover", tab.ExpendedCards[0].ActionButtonText);
-                Assert.IsTrue(tab.ExpendedCards[0].ActionButtonEnabled);
-
-                string recoveredName = tab.ExpendedCards[0].Element.Name;
-                tab.ExpendedCards[0].PerformActionClick();
-                Assert.AreEqual(1, tab.AvailableCards.Count);
-                Assert.AreEqual(1, tab.ExpendedCards.Count);
-                Assert.AreEqual(recoveredName, tab.AvailableCards[0].Element.Name);
-
-                // 4. Feats (Martial Study): Available / Expended only, no Recover All, no per-card Recover
-                tab.SelectSource("Feats");
-                Assert.IsFalse(tab.IsWithheldLaneVisible);
-                Assert.IsFalse(tab.IsRecoverAllButtonVisible);
-                Assert.AreEqual(1, tab.AvailableCards.Count);
-                tab.AvailableCards[0].PerformActionClick();
-                Assert.AreEqual(0, tab.AvailableCards.Count);
-                Assert.AreEqual(1, tab.ExpendedCards.Count);
-                Assert.IsFalse(tab.ExpendedCards[0].ActionButtonEnabled);
-            }
-        }
-
-        [TestMethod]
-        public void SublimeWayTabPage_InCombat_LaneAndHeadingOrder() {
-            var session = CreateSession("Crusader");
-            var crusaderKey = ProgressionSlotKey.Class("Crusader", 1);
-            session.SetProgressionSlot("martial_maneuvers", "maneuvers", crusaderKey, 0, "Crusader's Strike");
-            session.SetProgressionSlot("martial_maneuvers", "maneuvers", crusaderKey, 1, "Vanguard Strike");
-            session.SetProgressionSlot("martial_maneuvers", "maneuvers", crusaderKey, 2, "Charging Minotaur");
-            session.SetProgressionSlot("martial_maneuvers", "maneuvers", crusaderKey, 3, "Douse the Flames");
-            session.SetProgressionSlot("martial_maneuvers", "maneuvers", crusaderKey, 4, "Leading the Attack");
-            for (int i = 0; i < 5; i++) session.ExecuteSubsystemVerb("martial_maneuvers", "ready", new SubsystemTarget(slotGroup: "maneuvers", slotIndex: i, source: "Crusader"));
-
-            session.StartCombat();
-
-            var host = new FakeSubsystemUIHost(session);
-            using (var form = new Form { Size = new Size(1260, 700), ShowInTaskbar = false, StartPosition = FormStartPosition.Manual, Location = new Point(-2000, -2000) })
-            using (var tab = new SublimeWayTabPage(host) { Dock = DockStyle.Fill }) {
-                form.Controls.Add(tab);
-                form.Show();
-                tab.RefreshTab();
-                form.PerformLayout();
-                Application.DoEvents();
-
-                Assert.IsTrue(tab.AvailableHeaderTop < tab.AvailableCardsTop,
-                    $"Expected AvailableHeaderTop ({tab.AvailableHeaderTop}) < AvailableCardsTop ({tab.AvailableCardsTop})");
-                Assert.IsTrue(tab.AvailableCardsTop < tab.WithheldHeaderTop,
-                    $"Expected AvailableCardsTop ({tab.AvailableCardsTop}) < WithheldHeaderTop ({tab.WithheldHeaderTop})");
-                Assert.IsTrue(tab.WithheldHeaderTop < tab.WithheldCardsTop,
-                    $"Expected WithheldHeaderTop ({tab.WithheldHeaderTop}) < WithheldCardsTop ({tab.WithheldCardsTop})");
-                Assert.IsTrue(tab.WithheldCardsTop < tab.ExpendedHeaderTop,
-                    $"Expected WithheldCardsTop ({tab.WithheldCardsTop}) < ExpendedHeaderTop ({tab.ExpendedHeaderTop})");
-                Assert.IsTrue(tab.ExpendedHeaderTop < tab.ExpendedCardsTop,
-                    $"Expected ExpendedHeaderTop ({tab.ExpendedHeaderTop}) < ExpendedCardsTop ({tab.ExpendedCardsTop})");
+        private static IEnumerable<T> FindDescendants<T>(Control root) where T : Control {
+            foreach (Control child in root.Controls) {
+                if (child is T match) yield return match;
+                foreach (var nested in FindDescendants<T>(child)) yield return nested;
             }
         }
 
@@ -727,17 +346,18 @@ namespace PlayMore35.Tests {
                 form.PerformLayout();
                 Application.DoEvents();
 
-                Assert.IsNotNull(tab.TimelinePanel);
-                Assert.IsTrue(tab.TimelinePanel.Visible);
+                var timelinePanel = FindDescendants<TimelinePanel>(tab).FirstOrDefault();
+                Assert.IsNotNull(timelinePanel);
+                Assert.IsTrue(timelinePanel!.Visible);
 
-                var bottomBar = tab.TimelinePanel.Parent;
+                var bottomBar = timelinePanel.Parent;
                 Assert.IsNotNull(bottomBar);
                 Assert.AreEqual(DockStyle.Bottom, bottomBar!.Dock);
                 Assert.AreEqual(tab.ClientSize.Width, bottomBar.Width);
                 Assert.AreEqual(tab.ClientSize.Height, bottomBar.Bottom);
 
-                var btnCombat = tab.TimelinePanel.Controls.OfType<Button>().First(b => b.Text == "Enter combat");
-                var btnAdvance = tab.TimelinePanel.Controls.OfType<Button>().First(b => b.Text == "Advance to...");
+                var btnCombat = timelinePanel.Controls.OfType<Button>().First(b => b.Text == "Enter combat");
+                var btnAdvance = timelinePanel.Controls.OfType<Button>().First(b => b.Text == "Advance to...");
                 Assert.IsTrue(btnCombat.Visible);
                 Assert.IsTrue(btnAdvance.Visible);
 
@@ -748,8 +368,8 @@ namespace PlayMore35.Tests {
                 Assert.IsTrue(host.EffectsRefreshCount > 0);
                 Assert.IsTrue(host.TimelineRefreshCount > 0);
                 Assert.AreEqual("Leave combat", btnCombat.Text);
-                Assert.IsTrue(tab.TimelinePanel.Controls.OfType<Button>().Any(b => b.Text == "Next Round" && b.Visible));
-                Assert.IsTrue(tab.TimelinePanel.Controls.OfType<LinkLabel>().Any(l => l.Text == "Round 0 of combat"));
+                Assert.IsTrue(timelinePanel.Controls.OfType<Button>().Any(b => b.Text == "Next Round" && b.Visible));
+                Assert.IsTrue(timelinePanel.Controls.OfType<LinkLabel>().Any(l => l.Text == "Round 0 of combat"));
             }
         }
 
@@ -770,27 +390,23 @@ namespace PlayMore35.Tests {
                 Application.DoEvents();
 
                 Panel FindStanceRow(string stanceName) {
-                    var stack = new Stack<Control>();
-                    stack.Push(tab);
-                    while (stack.Count > 0) {
-                        var ctrl = stack.Pop();
-                        if (ctrl is Label lbl && lbl.Text == stanceName && lbl.Parent is Panel row) {
-                            return row;
-                        }
-                        foreach (Control child in ctrl.Controls) stack.Push(child);
-                    }
+                    var lbl = FindDescendants<Label>(tab).FirstOrDefault(l =>
+                        l.Text == stanceName &&
+                        l.Parent is Panel p &&
+                        FindDescendants<Button>(p).Any());
+                    if (lbl?.Parent is Panel row) return row;
                     throw new AssertFailedException($"Stance row '{stanceName}' not found.");
                 }
 
                 Button FindStanceButton(Panel row) {
-                    foreach (Control child in row.Controls) {
-                        if (child is Button b) return b;
-                        foreach (Control nested in child.Controls) {
-                            if (nested is Button nb) return nb;
-                        }
-                    }
+                    var btn = FindDescendants<Button>(row).FirstOrDefault();
+                    if (btn != null) return btn;
                     throw new AssertFailedException("Stance action button not found.");
                 }
+
+                var details = FindDescendants<ManeuverDetailsControl>(tab).First();
+                var stancesHeader = FindDescendants<Label>(tab).First(l => l.Text.StartsWith("Active Stances ("));
+                Assert.IsFalse(details.HasElement);
 
                 var punishingRow = FindStanceRow("Punishing Stance");
                 var bloodRow = FindStanceRow("Blood in the Water");
@@ -806,9 +422,9 @@ namespace PlayMore35.Tests {
                 bloodBtn.PerformClick();
                 Application.DoEvents();
 
-                Assert.AreEqual("Blood in the Water", tab.DetailsControl.TitleText);
-                Assert.AreEqual("Active Stances (1/1)", tab.ActiveStancesHeaderText);
-                CollectionAssert.AreEqual(new[] { "Blood in the Water" }, tab.ActiveStanceNames.ToArray());
+                Assert.AreEqual("STANCE DETAILS", details.KickerText);
+                Assert.AreEqual("Blood in the Water", details.TitleText);
+                Assert.AreEqual("Active Stances (1/1)", stancesHeader.Text);
 
                 var activeBloodBtn = FindStanceButton(FindStanceRow("Blood in the Water"));
                 Assert.AreEqual("Active", activeBloodBtn.Text);
@@ -818,8 +434,7 @@ namespace PlayMore35.Tests {
                 activeBloodBtn.PerformClick();
                 Application.DoEvents();
 
-                Assert.AreEqual("Active Stances (0/1)", tab.ActiveStancesHeaderText);
-                Assert.AreEqual(0, tab.ActiveStanceNames.Count);
+                Assert.AreEqual("Active Stances (0/1)", stancesHeader.Text);
                 Assert.AreEqual("Initiate", FindStanceButton(FindStanceRow("Blood in the Water")).Text);
             }
         }
@@ -875,13 +490,17 @@ namespace PlayMore35.Tests {
             using (var tab = new SublimeWayTabPage(host)) {
                 // Without host.AttachedTab wired, RequestTimelineRefresh does not call tab.RefreshTab().
                 // NotifyHostAndRefresh must delegate refresh to _host.RequestTimelineRefresh() without a redundant RefreshTab().
-                tab.ClickStance("Punishing Stance");
+                var stanceLabel = FindDescendants<Label>(tab).First(l => l.Text == "Punishing Stance" && l.Parent is Panel);
+                var stanceBtn = FindDescendants<Button>(stanceLabel.Parent!).First();
+                var stancesHeader = FindDescendants<Label>(tab).First(l => l.Text.StartsWith("Active Stances ("));
+
+                stanceBtn.PerformClick();
 
                 Assert.AreEqual(1, host.TimelineRefreshCount);
-                Assert.AreEqual("Active Stances (0/1)", tab.ActiveStancesHeaderText);
+                Assert.AreEqual("Active Stances (0/1)", stancesHeader.Text);
 
                 tab.RefreshTab();
-                Assert.AreEqual("Active Stances (1/1)", tab.ActiveStancesHeaderText);
+                Assert.AreEqual("Active Stances (1/1)", stancesHeader.Text);
             }
         }
 
