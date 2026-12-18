@@ -337,6 +337,7 @@ namespace PlayMore35.Tests {
 
             var host1 = new FakeSubsystemUIHost(session1);
             using (var tab = new SublimeWayTabPage(host1)) {
+                host1.AttachedTab = tab;
                 Assert.AreEqual("Active Stances (0/1)", tab.ActiveStancesHeaderText);
                 Assert.IsFalse(tab.IsStancesOverCapacity);
                 Assert.IsFalse(tab.DetailsControl.HasElement);
@@ -368,6 +369,7 @@ namespace PlayMore35.Tests {
 
             var host20 = new FakeSubsystemUIHost(session20);
             using (var tab20 = new SublimeWayTabPage(host20)) {
+                host20.AttachedTab = tab20;
                 Assert.AreEqual("Active Stances (0/2)", tab20.ActiveStancesHeaderText);
 
                 tab20.ClickStance("Punishing Stance");
@@ -434,6 +436,7 @@ namespace PlayMore35.Tests {
 
             var host = new FakeSubsystemUIHost(session);
             using (var tab = new SublimeWayTabPage(host)) {
+                host.AttachedTab = tab;
                 Assert.AreEqual(0, tab.ReadiedCards.Count);
                 Assert.AreEqual(4, tab.KnownCards.Count);
                 Assert.AreEqual("Readied (0/3)", tab.ReadiedHeaderText);
@@ -513,6 +516,7 @@ namespace PlayMore35.Tests {
 
             var host = new FakeSubsystemUIHost(session);
             using (var tab = new SublimeWayTabPage(host)) {
+                host.AttachedTab = tab;
                 // Out of combat -> Readied / Known
                 Assert.IsFalse(tab.IsInCombat);
                 Assert.AreEqual(5, tab.ReadiedCards.Count);
@@ -600,6 +604,7 @@ namespace PlayMore35.Tests {
 
             var host = new FakeSubsystemUIHost(session);
             using (var tab = new SublimeWayTabPage(host)) {
+                host.AttachedTab = tab;
                 // 1. Crusader: Initiate 1 maneuver -> moves to Expended (disabled card button); Grant Next grants 1 from Withheld
                 tab.SelectSource("Crusader");
                 Assert.AreEqual(2, tab.AvailableCards.Count);
@@ -758,6 +763,7 @@ namespace PlayMore35.Tests {
             var host = new FakeSubsystemUIHost(session);
             using (var form = new Form { Size = new Size(1260, 800), ShowInTaskbar = false, StartPosition = FormStartPosition.Manual, Location = new Point(-2000, -2000) })
             using (var tab = new SublimeWayTabPage(host) { Dock = DockStyle.Fill }) {
+                host.AttachedTab = tab;
                 form.Controls.Add(tab);
                 form.Show();
                 tab.RefreshTab();
@@ -859,8 +865,29 @@ namespace PlayMore35.Tests {
             }
         }
 
+        [TestMethod]
+        public void SublimeWayTabPage_HostNotification_DelegatesRefreshToHostTimelineRefresh() {
+            var session = CreateSession("Warblade");
+            var key1 = ProgressionSlotKey.Class("Warblade", 1);
+            session.SetProgressionSlot("martial_maneuvers", "stances", key1, 0, "Punishing Stance");
+
+            var host = new FakeSubsystemUIHost(session);
+            using (var tab = new SublimeWayTabPage(host)) {
+                // Without host.AttachedTab wired, RequestTimelineRefresh does not call tab.RefreshTab().
+                // NotifyHostAndRefresh must delegate refresh to _host.RequestTimelineRefresh() without a redundant RefreshTab().
+                tab.ClickStance("Punishing Stance");
+
+                Assert.AreEqual(1, host.TimelineRefreshCount);
+                Assert.AreEqual("Active Stances (0/1)", tab.ActiveStancesHeaderText);
+
+                tab.RefreshTab();
+                Assert.AreEqual("Active Stances (1/1)", tab.ActiveStancesHeaderText);
+            }
+        }
+
         private sealed class FakeSubsystemUIHost : ISubsystemUIHost {
             public ICharacterSession Session { get; }
+            public ISubsystemTab? AttachedTab { get; set; }
             public int RecalculateCount { get; private set; }
             public int EffectsRefreshCount { get; private set; }
             public int TimelineRefreshCount { get; private set; }
@@ -868,7 +895,10 @@ namespace PlayMore35.Tests {
             public FakeSubsystemUIHost(ICharacterSession session) => Session = session;
             public void RequestRecalculate() { Session.Recalculate(); RecalculateCount++; }
             public void RequestEffectsRefresh() => EffectsRefreshCount++;
-            public void RequestTimelineRefresh() => TimelineRefreshCount++;
+            public void RequestTimelineRefresh() {
+                TimelineRefreshCount++;
+                AttachedTab?.RefreshTab();
+            }
         }
     }
 }

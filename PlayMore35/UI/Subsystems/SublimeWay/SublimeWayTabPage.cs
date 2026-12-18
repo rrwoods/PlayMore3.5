@@ -66,6 +66,7 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
         private readonly List<ManeuverCardControl> _availableCards = new List<ManeuverCardControl>();
         private readonly List<ManeuverCardControl> _withheldCards = new List<ManeuverCardControl>();
         private readonly List<ManeuverCardControl> _expendedCards = new List<ManeuverCardControl>();
+        private readonly ManeuverLaneDescriptor[] _lanes;
         private SubsystemElement? _selectedElement;
 
         public ManeuverDetailsControl DetailsControl => _detailsControl;
@@ -272,17 +273,66 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
 
             _expendedCardsPanel = CreateLaneCardsPanel(visible: false);
 
+            _lanes = new[] {
+                new ManeuverLaneDescriptor(
+                    _readiedHeaderRow,
+                    _lblReadiedHeader,
+                    _readiedCardsPanel,
+                    _readiedCards,
+                    emptyHeaderText: "Readied (0/0)",
+                    isVisible: (inCombat, _) => !inCombat,
+                    getHeaderText: () => $"Readied ({_model.ReadiedManeuvers.Count}/{_model.ReadiedCapacity})",
+                    getEntries: () => _model.ReadiedManeuvers,
+                    buildCard: entry => CreateManeuverCard(entry, "Unready", ReadiedGreen, "unready")),
+                new ManeuverLaneDescriptor(
+                    _knownHeaderRow,
+                    _lblKnownHeader,
+                    _knownCardsPanel,
+                    _knownCards,
+                    emptyHeaderText: "Known (0)",
+                    isVisible: (inCombat, _) => !inCombat,
+                    getHeaderText: () => $"Known ({_model.KnownManeuvers.Count})",
+                    getEntries: () => _model.KnownManeuvers,
+                    buildCard: entry => CreateManeuverCard(entry, "Ready", TextMuted, "ready")),
+                new ManeuverLaneDescriptor(
+                    _availableHeaderRow,
+                    _lblAvailableHeader,
+                    _availableCardsPanel,
+                    _availableCards,
+                    emptyHeaderText: "Available (0)",
+                    isVisible: (inCombat, _) => inCombat,
+                    getHeaderText: () => $"Available ({_model.AvailableManeuvers.Count})",
+                    getEntries: () => _model.AvailableManeuvers,
+                    buildCard: entry => CreateManeuverCard(entry, "Initiate", ReadiedGreen, "expend", BrandBlue, Color.White)),
+                new ManeuverLaneDescriptor(
+                    _withheldHeaderRow,
+                    _lblWithheldHeader,
+                    _withheldCardsPanel,
+                    _withheldCards,
+                    emptyHeaderText: "Withheld (0)",
+                    isVisible: (inCombat, hasSource) => inCombat && hasSource && _model.HasWithheldLane,
+                    getHeaderText: () => $"Withheld ({_model.WithheldManeuvers.Count})",
+                    getEntries: () => _model.WithheldManeuvers,
+                    buildCard: entry => CreateManeuverCard(entry, "Locked in deck", WithheldAmber, null, Color.White, TextMuted, buttonEnabled: false)),
+                new ManeuverLaneDescriptor(
+                    _expendedHeaderRow,
+                    _lblExpendedHeader,
+                    _expendedCardsPanel,
+                    _expendedCards,
+                    emptyHeaderText: "Expended (0)",
+                    isVisible: (inCombat, _) => inCombat,
+                    getHeaderText: () => $"Expended ({_model.ExpendedManeuvers.Count})",
+                    getEntries: () => _model.ExpendedManeuvers,
+                    buildCard: entry => _model.RecoverMode == SublimeWayRecoverMode.Select
+                        ? CreateManeuverCard(entry, "Recover", ExpendedRed, "recover", WarnBg, WarnText)
+                        : CreateManeuverCard(entry, "Expended", ExpendedRed, null, Color.White, TextMuted, buttonEnabled: false))
+            };
+
             // Top-to-bottom visual order
-            _lanesHost.Controls.Add(_readiedHeaderRow);
-            _lanesHost.Controls.Add(_readiedCardsPanel);
-            _lanesHost.Controls.Add(_knownHeaderRow);
-            _lanesHost.Controls.Add(_knownCardsPanel);
-            _lanesHost.Controls.Add(_availableHeaderRow);
-            _lanesHost.Controls.Add(_availableCardsPanel);
-            _lanesHost.Controls.Add(_withheldHeaderRow);
-            _lanesHost.Controls.Add(_withheldCardsPanel);
-            _lanesHost.Controls.Add(_expendedHeaderRow);
-            _lanesHost.Controls.Add(_expendedCardsPanel);
+            foreach (var lane in _lanes) {
+                _lanesHost.Controls.Add(lane.HeaderRow);
+                _lanesHost.Controls.Add(lane.CardsPanel);
+            }
 
             _timelineBar = new Panel {
                 Dock = DockStyle.Bottom,
@@ -456,143 +506,57 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
         }
 
         private void RefreshManeuverLanes() {
-            _readiedCards.Clear();
-            _knownCards.Clear();
-            _availableCards.Clear();
-            _withheldCards.Clear();
-            _expendedCards.Clear();
-
             bool inCombat = _model.IsInCombat;
+            bool hasSource = !string.IsNullOrEmpty(_model.SelectedSource);
 
             _lanesHost.SuspendLayout();
             _lanesHost.AutoScrollPosition = Point.Empty;
             _lanesHost.AutoScroll = false;
-            _readiedCardsPanel.SuspendLayout();
-            _knownCardsPanel.SuspendLayout();
-            _availableCardsPanel.SuspendLayout();
-            _withheldCardsPanel.SuspendLayout();
-            _expendedCardsPanel.SuspendLayout();
+            foreach (var lane in _lanes) {
+                lane.CardsPanel.SuspendLayout();
+            }
             try {
-                _readiedCardsPanel.Controls.Clear();
-                _knownCardsPanel.Controls.Clear();
-                _availableCardsPanel.Controls.Clear();
-                _withheldCardsPanel.Controls.Clear();
-                _expendedCardsPanel.Controls.Clear();
+                foreach (var lane in _lanes) {
+                    lane.Cards.Clear();
+                    lane.CardsPanel.Controls.Clear();
 
-                _readiedHeaderRow.Visible = !inCombat;
-                _readiedCardsPanel.Visible = !inCombat;
-                _knownHeaderRow.Visible = !inCombat;
-                _knownCardsPanel.Visible = !inCombat;
+                    bool visible = lane.IsVisible(inCombat, hasSource);
+                    lane.HeaderRow.Visible = visible;
+                    lane.CardsPanel.Visible = visible;
+                    lane.HeaderLabel.Text = hasSource ? lane.GetHeaderText() : lane.EmptyHeaderText;
 
-                _availableHeaderRow.Visible = inCombat;
-                _availableCardsPanel.Visible = inCombat;
-                _expendedHeaderRow.Visible = inCombat;
-                _expendedCardsPanel.Visible = inCombat;
-
-                if (string.IsNullOrEmpty(_model.SelectedSource)) {
-                    _lblReadiedHeader.Text = "Readied (0/0)";
-                    _lblReadiedWarning.Visible = false;
-                    _lblKnownHeader.Text = "Known (0)";
-                    _lblAvailableHeader.Text = "Available (0)";
-                    _lblWithheldHeader.Text = "Withheld (0)";
-                    _lblExpendedHeader.Text = "Expended (0)";
-                    _withheldHeaderRow.Visible = false;
-                    _withheldCardsPanel.Visible = false;
-                    _btnGrantNext.Visible = false;
-                    _btnRecoverAll.Visible = false;
-                    return;
-                }
-
-                if (!inCombat) {
-                    _withheldHeaderRow.Visible = false;
-                    _withheldCardsPanel.Visible = false;
-                    _btnGrantNext.Visible = false;
-                    _btnRecoverAll.Visible = false;
-
-                    _lblReadiedHeader.Text = $"Readied ({_model.ReadiedManeuvers.Count}/{_model.ReadiedCapacity})";
-                    _lblReadiedWarning.Visible = _model.IsReadiedOverCapacity;
-                    _lblKnownHeader.Text = $"Known ({_model.KnownManeuvers.Count})";
-
-                    foreach (var entry in _model.ReadiedManeuvers) {
-                        var card = CreateOutOfCombatCard(entry, isReadied: true);
-                        _readiedCards.Add(card);
-                        _readiedCardsPanel.Controls.Add(card);
+                    if (!hasSource || !visible) {
+                        continue;
                     }
 
-                    foreach (var entry in _model.KnownManeuvers) {
-                        var card = CreateOutOfCombatCard(entry, isReadied: false);
-                        _knownCards.Add(card);
-                        _knownCardsPanel.Controls.Add(card);
-                    }
-                    return;
-                }
-
-                _withheldHeaderRow.Visible = _model.HasWithheldLane;
-                _withheldCardsPanel.Visible = _model.HasWithheldLane;
-                _btnGrantNext.Visible = _model.CanGrantNext;
-
-                bool hasBulkRecover = _model.RecoverMode == SublimeWayRecoverMode.BulkAll;
-                bool hasSelectRecover = _model.RecoverMode == SublimeWayRecoverMode.Select;
-                _btnRecoverAll.Visible = hasBulkRecover;
-                _btnRecoverAll.Enabled = _model.CanRecoverAll;
-
-                _lblAvailableHeader.Text = $"Available ({_model.AvailableManeuvers.Count})";
-                _lblWithheldHeader.Text = $"Withheld ({_model.WithheldManeuvers.Count})";
-                _lblExpendedHeader.Text = $"Expended ({_model.ExpendedManeuvers.Count})";
-
-                foreach (var entry in _model.AvailableManeuvers) {
-                    var card = CreateCombatCard(entry, "Initiate", ReadiedGreen, BrandBlue, Color.White, true, "expend");
-                    _availableCards.Add(card);
-                    _availableCardsPanel.Controls.Add(card);
-                }
-
-                if (_model.HasWithheldLane) {
-                    foreach (var entry in _model.WithheldManeuvers) {
-                        var card = CreateCombatCard(entry, "Locked in deck", WithheldAmber, Color.White, TextMuted, false, null);
-                        _withheldCards.Add(card);
-                        _withheldCardsPanel.Controls.Add(card);
+                    foreach (var entry in lane.GetEntries()) {
+                        var card = lane.BuildCard(entry);
+                        lane.Cards.Add(card);
+                        lane.CardsPanel.Controls.Add(card);
                     }
                 }
 
-                foreach (var entry in _model.ExpendedManeuvers) {
-                    var card = hasSelectRecover
-                        ? CreateCombatCard(entry, "Recover", ExpendedRed, WarnBg, WarnText, true, "recover")
-                        : CreateCombatCard(entry, "Expended", ExpendedRed, Color.White, TextMuted, false, null);
-                    _expendedCards.Add(card);
-                    _expendedCardsPanel.Controls.Add(card);
-                }
+                _lblReadiedWarning.Visible = hasSource && !inCombat && _model.IsReadiedOverCapacity;
+                _btnGrantNext.Visible = hasSource && inCombat && _model.CanGrantNext;
+                _btnRecoverAll.Visible = hasSource && inCombat && _model.RecoverMode == SublimeWayRecoverMode.BulkAll;
+                _btnRecoverAll.Enabled = hasSource && inCombat && _model.CanRecoverAll;
             } finally {
-                _expendedCardsPanel.ResumeLayout();
-                _withheldCardsPanel.ResumeLayout();
-                _availableCardsPanel.ResumeLayout();
-                _knownCardsPanel.ResumeLayout();
-                _readiedCardsPanel.ResumeLayout();
+                for (int i = _lanes.Length - 1; i >= 0; i--) {
+                    _lanes[i].CardsPanel.ResumeLayout();
+                }
                 _lanesHost.ResumeLayout();
                 _lanesHost.AutoScroll = true;
             }
         }
 
-        private ManeuverCardControl CreateOutOfCombatCard(SublimeWayManeuverEntry entry, bool isReadied) {
-            var card = new ManeuverCardControl(entry.Element) {
-                IsSelected = IsElementSelected(entry.Element)
-            };
-            card.SetCustomAction(
-                buttonText: isReadied ? "Unready" : "Ready",
-                topAccentColor: isReadied ? ReadiedGreen : TextMuted);
-
-            card.CardClicked += (s, e) => SelectManeuverElement(entry.Element, card);
-            card.ActionClicked += (s, e) => ExecuteManeuverTransition(entry, isReadied ? "unready" : "ready");
-            return card;
-        }
-
-        private ManeuverCardControl CreateCombatCard(
+        private ManeuverCardControl CreateManeuverCard(
             SublimeWayManeuverEntry entry,
             string buttonText,
             Color topAccentColor,
-            Color buttonBackColor,
-            Color buttonForeColor,
-            bool buttonEnabled,
-            string? verb) {
+            string? verb,
+            Color? buttonBackColor = null,
+            Color? buttonForeColor = null,
+            bool buttonEnabled = true) {
             var card = new ManeuverCardControl(entry.Element) {
                 IsSelected = IsElementSelected(entry.Element)
             };
@@ -613,11 +577,11 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
         private void SelectManeuverElement(SubsystemElement element, ManeuverCardControl? clickedCard) {
             _selectedElement = element;
             _detailsControl.SetManeuver(element);
-            foreach (var c in _readiedCards) c.IsSelected = ReferenceEquals(c, clickedCard);
-            foreach (var c in _knownCards) c.IsSelected = ReferenceEquals(c, clickedCard);
-            foreach (var c in _availableCards) c.IsSelected = ReferenceEquals(c, clickedCard);
-            foreach (var c in _withheldCards) c.IsSelected = ReferenceEquals(c, clickedCard);
-            foreach (var c in _expendedCards) c.IsSelected = ReferenceEquals(c, clickedCard);
+            foreach (var lane in _lanes) {
+                foreach (var c in lane.Cards) {
+                    c.IsSelected = ReferenceEquals(c, clickedCard);
+                }
+            }
             UpdateStanceRowSelectionVisuals();
         }
 
@@ -771,7 +735,39 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
             _host.RequestRecalculate();
             _host.RequestEffectsRefresh();
             _host.RequestTimelineRefresh();
-            RefreshTab();
+        }
+
+        private sealed class ManeuverLaneDescriptor {
+            public Panel HeaderRow { get; }
+            public Label HeaderLabel { get; }
+            public FlowLayoutPanel CardsPanel { get; }
+            public List<ManeuverCardControl> Cards { get; }
+            public string EmptyHeaderText { get; }
+            public Func<bool, bool, bool> IsVisible { get; }
+            public Func<string> GetHeaderText { get; }
+            public Func<IReadOnlyList<SublimeWayManeuverEntry>> GetEntries { get; }
+            public Func<SublimeWayManeuverEntry, ManeuverCardControl> BuildCard { get; }
+
+            public ManeuverLaneDescriptor(
+                Panel headerRow,
+                Label headerLabel,
+                FlowLayoutPanel cardsPanel,
+                List<ManeuverCardControl> cards,
+                string emptyHeaderText,
+                Func<bool, bool, bool> isVisible,
+                Func<string> getHeaderText,
+                Func<IReadOnlyList<SublimeWayManeuverEntry>> getEntries,
+                Func<SublimeWayManeuverEntry, ManeuverCardControl> buildCard) {
+                HeaderRow = headerRow;
+                HeaderLabel = headerLabel;
+                CardsPanel = cardsPanel;
+                Cards = cards;
+                EmptyHeaderText = emptyHeaderText;
+                IsVisible = isVisible;
+                GetHeaderText = getHeaderText;
+                GetEntries = getEntries;
+                BuildCard = buildCard;
+            }
         }
 
         private sealed class StanceRowEntry {
