@@ -205,5 +205,44 @@ namespace PlayMore35.Tests {
             Assert.AreEqual(SublimeWayRecoverMode.None, model.RecoverMode);
             Assert.AreEqual(1, model.AvailableManeuvers.Count);
         }
+
+        [TestMethod]
+        public void Sources_ResolvesDisplayNameFromSubsystemDefinition_AndFallsBackToName() {
+            var catalog = new GameRulesCatalog();
+            var character = new Character { race = "human" };
+            character.classLevels.Clear();
+            character.classLevels.Add("Warblade");
+            character.feats.Add(new FeatAssignment(
+                ProgressionSlotKey.Advancement(1),
+                "Martial Study",
+                new Dictionary<string, string>(StringComparer.OrdinalIgnoreCase) {
+                    ["class"] = "Feats",
+                    ["maneuver"] = "Shadow Blade Technique"
+                }));
+
+            var session = new CharacterSession(character, catalog);
+            session.Recalculate();
+
+            var model = new SublimeWayModel(session);
+            var warblade = model.Sources.Single(s => s.Name == "Warblade");
+            var feats = model.Sources.Single(s => s.Name == "Feats");
+
+            Assert.AreEqual("Warblade", warblade.DisplayName);
+            Assert.AreEqual("Martial Study (Feat)", feats.DisplayName);
+        }
+
+        [TestMethod]
+        public void DetailsDisplay_ExposedFromSessionSubsystemDefinition() {
+            var activeSession = CreateSession("Warblade");
+            var activeModel = new SublimeWayModel(activeSession);
+
+            Assert.IsNotNull(activeModel.DetailsDisplay);
+            Assert.AreSame(activeSession.GetSubsystem("martial_maneuvers")!.Definition.DetailsDisplay, activeModel.DetailsDisplay);
+
+            var fighterSession = CreateSession("Fighter");
+            var fighterModel = new SublimeWayModel(fighterSession);
+
+            Assert.AreSame(fighterSession.GetSubsystem("martial_maneuvers")?.Definition?.DetailsDisplay, fighterModel.DetailsDisplay);
+        }
     }
 }
