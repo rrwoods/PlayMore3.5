@@ -512,6 +512,7 @@ namespace PlayMore35.Subsystems {
         public string? PrerequisiteUnit { get; set; } = null;
         public string? PrerequisiteProperty { get; set; } = null;
         public string? AcquisitionVerb { get; set; } = null;
+        public Dictionary<string, string> SourceDisplayNames { get; } = new Dictionary<string, string>(StringComparer.OrdinalIgnoreCase);
         public Dictionary<string, SlotGroupDefinition> SlotGroups { get; } = new Dictionary<string, SlotGroupDefinition>(StringComparer.OrdinalIgnoreCase);
         public Dictionary<string, List<SubsystemStep>> Verbs { get; } = new Dictionary<string, List<SubsystemStep>>(StringComparer.OrdinalIgnoreCase);
         public Dictionary<string, string> Lifecycle { get; } = new Dictionary<string, string>(StringComparer.OrdinalIgnoreCase);
@@ -545,6 +546,15 @@ namespace PlayMore35.Subsystems {
             PrerequisiteUnit = (string?)subJson["prerequisite_unit"];
             PrerequisiteProperty = (string?)subJson["prerequisite_property"];
             AcquisitionVerb = (string?)subJson["acquisition_verb"];
+
+            if (subJson["source_display_names"] is JObject sourceDisplayNamesObj) {
+                foreach (var prop in sourceDisplayNamesObj.Properties()) {
+                    var label = (string?)prop.Value;
+                    if (!string.IsNullOrEmpty(label)) {
+                        SourceDisplayNames[prop.Name] = label!;
+                    }
+                }
+            }
 
             if (subJson["level_gating"] is JObject lgObj) {
                 LevelGating = new LevelGatingDefinition(lgObj);
@@ -701,6 +711,14 @@ namespace PlayMore35.Subsystems {
 
             if (!string.IsNullOrEmpty(PrerequisiteProperty)) {
                 subJson["prerequisite_property"] = PrerequisiteProperty;
+            }
+
+            if (SourceDisplayNames.Count > 0) {
+                var displayNamesObj = new JObject();
+                foreach (var kvp in SourceDisplayNames) {
+                    displayNamesObj[kvp.Key] = kvp.Value;
+                }
+                subJson["source_display_names"] = displayNamesObj;
             }
 
             if (Taxonomies.Count > 0) {

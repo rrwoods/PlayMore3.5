@@ -995,12 +995,50 @@ namespace PlayMore35.Tests {
         }
 
         [TestMethod]
+        public void SubsystemDefinition_SourceDisplayNames_SerializationRoundTrip() {
+            var def = new SubsystemDefinition("martial_maneuvers", "Martial Maneuvers");
+            def.SourceDisplayNames["Feats"] = "Martial Study (Feat)";
+
+            var json = (JObject)def.ToJson();
+            var subJson = (JObject?)json["subsystem"];
+            Assert.IsNotNull(subJson);
+            var displayNamesJson = subJson!["source_display_names"] as JObject;
+            Assert.IsNotNull(displayNamesJson);
+            Assert.AreEqual("Martial Study (Feat)", (string?)displayNamesJson!["Feats"]);
+
+            var deserialized = new SubsystemDefinition(json);
+            Assert.AreEqual(1, deserialized.SourceDisplayNames.Count);
+            Assert.IsTrue(deserialized.SourceDisplayNames.TryGetValue("feats", out var caseInsensitiveLabel));
+            Assert.AreEqual("Martial Study (Feat)", caseInsensitiveLabel);
+
+            var defOmitted = new SubsystemDefinition("psionics", "Psionics");
+            var jsonOmitted = (JObject)defOmitted.ToJson();
+            var subJsonOmitted = (JObject?)jsonOmitted["subsystem"];
+            Assert.IsNotNull(subJsonOmitted);
+            Assert.IsNull(subJsonOmitted!["source_display_names"]);
+
+            var deserializedOmitted = new SubsystemDefinition(jsonOmitted);
+            Assert.AreEqual(0, deserializedOmitted.SourceDisplayNames.Count);
+        }
+
+        [TestMethod]
         public void ManeuversResource_DeclaresPrerequisiteProperty() {
             var catalog = new GameRulesCatalog();
             var def = catalog.GetSubsystem("martial_maneuvers");
             Assert.IsNotNull(def);
             Assert.AreEqual("discipline", def.PrerequisiteProperty);
             Assert.AreEqual("maneuver", def.PrerequisiteUnit);
+        }
+
+        [TestMethod]
+        public void ManeuversResource_DeclaresSourceDisplayNames() {
+            var catalog = new GameRulesCatalog();
+            var def = catalog.GetSubsystem("martial_maneuvers");
+            Assert.IsNotNull(def);
+            Assert.IsTrue(def!.SourceDisplayNames.TryGetValue("Feats", out var featLabel));
+            Assert.AreEqual("Martial Study (Feat)", featLabel);
+            Assert.IsTrue(def.SourceDisplayNames.TryGetValue("feats", out var caseInsensitiveLabel));
+            Assert.AreEqual("Martial Study (Feat)", caseInsensitiveLabel);
         }
 
         [TestMethod]

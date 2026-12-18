@@ -2,6 +2,9 @@
   "subsystem": {
     "id": "martial_maneuvers",
     "name": "Martial Maneuvers",
+    "source_display_names": {
+      "Feats": "Martial Study (Feat)"
+    },
     "details_display": {
       "subtitle_template": "{discipline}[ · Level {level}[ {type}]][ · {actionType:cap} action]",
       "omit_values": {

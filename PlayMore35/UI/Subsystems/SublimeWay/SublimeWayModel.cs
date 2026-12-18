@@ -14,6 +14,7 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
 
     public sealed class SublimeWaySourceSummary {
         public string Name { get; }
+        public string DisplayName { get; }
         public bool IsFeatSource => string.Equals(Name, "Feats", StringComparison.OrdinalIgnoreCase);
         public int InitiatorLevel { get; }
         public int ReadiedCount { get; }
@@ -25,8 +26,10 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
             int initiatorLevel,
             int readiedCount,
             int readiedCapacity,
-            bool isSelected) {
+            bool isSelected,
+            string? displayName = null) {
             Name = name;
+            DisplayName = string.IsNullOrEmpty(displayName) ? name : displayName!;
             InitiatorLevel = initiatorLevel;
             ReadiedCount = readiedCount;
             ReadiedCapacity = readiedCapacity;
@@ -92,6 +95,7 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
         public bool CanGrantNext => IsInCombat && HasWithheldLane && !string.IsNullOrEmpty(ActiveRoundGrantVerb);
         public SublimeWayRecoverMode RecoverMode { get; private set; }
         public bool CanRecoverAll => IsInCombat && RecoverMode == SublimeWayRecoverMode.BulkAll && _expendedManeuvers.Count > 0;
+        public ElementDetailsDisplayDefinition? DetailsDisplay { get; private set; }
 
         public SublimeWayModel(ICharacterSession session) {
             _session = session ?? throw new ArgumentNullException(nameof(session));
@@ -156,6 +160,7 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
 
         public void Refresh() {
             var engine = _session.GetSubsystem(SubsystemId);
+            DetailsDisplay = engine?.Definition?.DetailsDisplay;
             RefreshStances(engine);
             RefreshSources(engine);
             RefreshManeuverLanes(engine);
@@ -213,7 +218,9 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
                     !string.IsNullOrEmpty(s.Element) &&
                     !string.Equals(s.State, "unreadied", StringComparison.OrdinalIgnoreCase));
                 bool isSelected = string.Equals(src, _selectedSource, StringComparison.OrdinalIgnoreCase);
-                _sources.Add(new SublimeWaySourceSummary(src, il, readiedCount, readiedCapacity, isSelected));
+                string? displayName = null;
+                engine.Definition?.SourceDisplayNames.TryGetValue(src, out displayName);
+                _sources.Add(new SublimeWaySourceSummary(src, il, readiedCount, readiedCapacity, isSelected, displayName));
             }
         }
 

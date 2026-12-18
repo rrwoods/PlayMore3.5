@@ -189,10 +189,7 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
                 Padding = new Padding(2)
             };
 
-            var detailsDisplay = _host.Session.Catalog != null && _host.Session.Catalog.TryGetSubsystem(SublimeWayModel.SubsystemId, out var subDef)
-                ? subDef.DetailsDisplay
-                : _host.Session.GetSubsystem(SublimeWayModel.SubsystemId)?.Definition?.DetailsDisplay;
-            _detailsControl = new ManeuverDetailsControl(detailsDisplay) {
+            _detailsControl = new ManeuverDetailsControl(_model.DetailsDisplay) {
                 Dock = DockStyle.Fill
             };
             _detailsCardHost.Controls.Add(_detailsControl);
@@ -439,9 +436,9 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
 
         private static string FormatSourceTabLabel(SublimeWaySourceSummary src) {
             if (src.IsFeatSource) {
-                return "Martial Study (Feat)";
+                return src.DisplayName;
             }
-            return $"{src.Name} · IL {src.InitiatorLevel} ({src.ReadiedCount}/{src.ReadiedCapacity})";
+            return $"{src.DisplayName} · IL {src.InitiatorLevel} ({src.ReadiedCount}/{src.ReadiedCapacity})";
         }
 
         public void PerformGrantNextClick() {
