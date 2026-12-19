@@ -125,6 +125,45 @@ namespace PlayMore35.UI {
         public int ExperienceToNextLevel => _session?.ExperienceToNextLevel() ?? 0;
         public int CurrentLevelCount => _session?.Character.classLevels.Count ?? 0;
 
+        public IReadOnlyList<XpSessionEntry> XpSessions =>
+            _session == null
+                ? (IReadOnlyList<XpSessionEntry>)Array.Empty<XpSessionEntry>()
+                : _session.Character.sessions
+                    .OrderBy(s => s.GameRound)
+                    .ThenBy(s => s.RealDate)
+                    .ToList();
+
+        public DateTime CurrentGameTime =>
+            _session != null
+                ? _session.Timeline.GetTimeAtRound(_session.Timeline.CurrentRound)
+                : DateTime.Today;
+
+        public DateTime GetGameTimeAtRound(long round) =>
+            _session != null
+                ? _session.Timeline.GetTimeAtRound(round)
+                : DateTime.Today;
+
+        public bool TryAddXpSession(string? xpText, string? description, DateTime? realDate = null) {
+            var session = RequireSession();
+            if (!int.TryParse(xpText, out int xpValue)) {
+                return false;
+            }
+            DateTime resolvedDate = realDate ?? DateTime.Today;
+            long gameRound = session.Timeline.CurrentRound;
+            session.AddXpSession(new XpSessionEntry(xpValue, description ?? "", gameRound, resolvedDate));
+            NotifySessionChanged(RefreshScope.XpOnly);
+            return true;
+        }
+
+        public void RemoveXpSession(XpSessionEntry entry) {
+            var session = RequireSession();
+            if (entry == null) {
+                throw new ArgumentNullException(nameof(entry));
+            }
+            session.RemoveXpSession(entry);
+            NotifySessionChanged(RefreshScope.XpOnly);
+        }
+
         public string XpPillText {
             get {
                 int totalXp = TotalExperience;

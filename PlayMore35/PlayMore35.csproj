@@ -188,6 +188,9 @@
     <Compile Include="UI\CharacterTabControl.cs">
       <SubType>UserControl</SubType>
     </Compile>
+    <Compile Include="UI\XpOverlayControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
     <Compile Include="UI\TabularLedgerViewModel.cs" />
     <Compile Include="Global\IJsonable.cs" />
     <Compile Include="Effects\LargestAmount.cs" />

@@ -134,5 +134,38 @@ namespace PlayMore35.Tests {
             CollectionAssert.AreEqual(new[] { RefreshScope.CharacterState }, refreshScopes);
             Assert.AreEqual(0, stateChangedCount);
         }
+
+        [TestMethod]
+        public void XpSessionLog_AddAndRemove_UpdatesSessionAndFansOutXpOnlyWithoutCharacterStateChanged() {
+            var session = new CharacterSession(new Character(), catalog);
+            var coordinator = new CharacterTabCoordinator(session);
+            var refreshScopes = new List<RefreshScope>();
+            int stateChangedCount = 0;
+
+            coordinator.RefreshRequested += scope => refreshScopes.Add(scope);
+            coordinator.CharacterStateChanged += (s, e) => stateChangedCount++;
+
+            Assert.IsFalse(coordinator.TryAddXpSession("not-a-number", "Invalid", new DateTime(2026, 3, 1)));
+            Assert.AreEqual(0, coordinator.XpSessions.Count);
+            Assert.AreEqual(0, refreshScopes.Count);
+
+            Assert.IsTrue(coordinator.TryAddXpSession("600", "Goblin ambush", new DateTime(2026, 3, 1)));
+            Assert.IsTrue(coordinator.TryAddXpSession("500", "Bridge troll", new DateTime(2026, 3, 2)));
+
+            Assert.AreEqual(2, coordinator.XpSessions.Count);
+            Assert.AreEqual(1100, coordinator.TotalExperience);
+            Assert.AreEqual("1,100 XP · Level Up!", coordinator.XpPillText);
+            CollectionAssert.AreEqual(new[] { RefreshScope.XpOnly, RefreshScope.XpOnly }, refreshScopes);
+            Assert.AreEqual(0, stateChangedCount);
+
+            var firstEntry = coordinator.XpSessions[0];
+            coordinator.RemoveXpSession(firstEntry);
+
+            Assert.AreEqual(1, coordinator.XpSessions.Count);
+            Assert.AreEqual(500, coordinator.TotalExperience);
+            Assert.AreEqual("500 XP · 500 to Lv 2", coordinator.XpPillText);
+            CollectionAssert.AreEqual(new[] { RefreshScope.XpOnly, RefreshScope.XpOnly, RefreshScope.XpOnly }, refreshScopes);
+            Assert.AreEqual(0, stateChangedCount);
+        }
     }
 }

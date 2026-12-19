@@ -1,4 +1,5 @@
 using System;
+using System.Drawing;
 using System.Windows.Forms;
 using PlayMore35.Global;
 
@@ -7,12 +8,14 @@ namespace PlayMore35.UI {
         private readonly CharacterTabCoordinator _coordinator;
         private readonly CharacterHeaderControl _headerControl;
         private readonly Panel _mainSplitHost;
+        private readonly XpOverlayControl _xpOverlay;
 
         public event EventHandler? CharacterStateChanged;
 
         public CharacterTabCoordinator Coordinator => _coordinator;
         public CharacterHeaderControl HeaderControl => _headerControl;
         public Panel MainSplitHost => _mainSplitHost;
+        public XpOverlayControl XpOverlay => _xpOverlay;
 
         public CharacterTabControl() {
             SuspendLayout();
@@ -27,11 +30,20 @@ namespace PlayMore35.UI {
                 Dock = DockStyle.Top
             };
             _headerControl.BindCoordinator(_coordinator);
+            _headerControl.XpPillClicked += OnXpPillClicked;
 
             _mainSplitHost = new Panel {
                 Name = "pnlMainSplitHost",
                 Dock = DockStyle.Fill
             };
+
+            _xpOverlay = new XpOverlayControl {
+                Location = new Point(8, 6),
+                Visible = false
+            };
+            _xpOverlay.BindCoordinator(_coordinator);
+            _xpOverlay.SetToggleExclusionControl(_headerControl.XpPillControl);
+            _mainSplitHost.Controls.Add(_xpOverlay);
 
             // Add Fill host first so Top-docked header stays above it in WinForms Z-order.
             Controls.Add(_mainSplitHost);
@@ -52,8 +64,17 @@ namespace PlayMore35.UI {
         protected override void Dispose(bool disposing) {
             if (disposing) {
                 _coordinator.CharacterStateChanged -= OnCoordinatorCharacterStateChanged;
+                _headerControl.XpPillClicked -= OnXpPillClicked;
             }
             base.Dispose(disposing);
+        }
+
+        private void OnXpPillClicked(object? sender, EventArgs e) {
+            if (_xpOverlay.Visible) {
+                _xpOverlay.Dismiss();
+            } else {
+                _xpOverlay.ShowOverlay();
+            }
         }
 
         private void OnCoordinatorCharacterStateChanged(object? sender, EventArgs e) {
