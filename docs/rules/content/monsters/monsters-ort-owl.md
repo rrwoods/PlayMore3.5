@@ -81,33 +81,34 @@
 - **Possessions**: *Crown of Osiris* (constant *true seeing*, negates <= 4th-level spells targeting Osiris; nondivine living wearers are slain and transformed into a greater mummy under Osiris's control; CL 25th); *Scepter of Osiris* (unlimited *rod of cancellation*; CL 25th).
 - **Other Divine Powers**: Always rolls 20 on any check/attack/save and max damage; immortal. Portfolio sense (events affecting nature and deaths of living things, 18 wk. past/future). Automatic actions (any death-producing spell or domain power, DC <= 30, 20/rd.). Create magic items (necromantic/death effects or commanding/controlling plants).
 
-### Osquip
+### Osquip (CR 1)
+- Always N Small Magical Beast ([magical beast traits](../../mechanics/creature-types.md#magical-beast))
+- **Init** +1; **Senses** scent (30 ft., pinpoint 5 ft.); Listen +6, Spot –3
 
-Small Magical Beast
-| Hit Dice: | 1d10+4 (9 hp) |
-| :--- | :--- |
-| Initiative: | +1 (Dex) |
-| Speed: | 40 ft., burrow 5 ft. |
-| AC: | 15 (+1 size, +1 Dex, +3 natural) touch 12, flatfooted 14 |
-| Attacks: | Bite +5 melee |
-| Damage: | Bite 1d6+3 |
-| Face/Reach: | 5 ft. by 5 ft./5 ft. |
-| Special Qualities: | Scent |
-| Saves: | Fort +6, Ref +3, Will +1 |
-| Abilities: | Str 14, Dex 13, Con 19, Int 2, Wis 12, Cha 2 |
-| Skills: | Climb +3, Hide +10, Listen +6, Move Silently +6, Spot –3, Swim –2 |
-| Feats: | Weapon Focus (bite) |
+---
 
-| Climate/Terrain: | Any underground |
-| :--- | :--- |
-| Organization: | Solitary or pack (2–16) |
-| Challenge Rating: | 1 |
-| Treasure: | 1/2 standard (gems only) |
-| Alignment: | Always neutral |
-| Advancement: | 2 HD (Small), 3 HD (Medium-size) |
+- **AC** 15, touch 12, flat-footed 14 (+1 size, +1 Dex, +3 natural)
+- **hp** 9 (1d10+4 HD)
+- **Fort** +6, **Ref** +3, **Will** +1
 
-Osquips are hairless multilegged rodents with oversized jaws and teeth. Osquips are about the size of a dog, about two feet high at the shoulders. They are hairless, with large teeth mounted in an unusually large head. Most have six legs, but some have eight, and a few have ten. Some have normal ratlike tails, others have short tail stumps, and some have no tails at all. The creatures' leathery hides are pale yellow in color. Osquips build small, carefully hidden tunnels, and their teeth are sharp enough to dig through stone. Unlike rats, osquips are not afraid of fire but are poor swimmers. Osquips do not collect things for their value but sometimes keep shiny objects in their lair. They can be acquired as a familiar by means of the [Improved Familiar](../feats/feats-improveden-improvedfi.md#improved-familiar) feat, beginning at 5th level.
-- **Combat**: If someone enters an area in which there are osquip tunnels, the creatures can emerge quickly to surprise and attack the trespasser. The osquips are territorial and attack fearlessly and ferociously. **Scent**: Detect opponents within 30 feet. Exact location is not revealed, unless within 5 feet. **Skills**: Osquips receive a +4 racial bonus on Hide, Listen, and Move Silently checks and a –4 modifier to Spot and Swim checks.
+---
+
+- **Speed** 40 ft., burrow 5 ft. (teeth can dig through stone)
+- **Melee** bite +5 (1d6+3)
+- **Space** 5 ft.; **Reach** 5 ft.
+
+---
+
+- **Abilities** Str 14, Dex 13, Con 19, Int 2, Wis 12, Cha 2
+- **SQ** scent
+- **Feats** Weapon Focus (bite)
+- **Skills** Climb +3, Hide +10, Listen +6, Move Silently +6, Spot –3, Swim –2 (+4 racial Hide, Listen, Move Silently; –4 racial Spot, Swim)
+
+---
+
+- **Familiar**: Can be acquired as a familiar via [Improved Familiar](../feats/feats-improveden-improvedfi.md#improved-familiar) at 5th level.
+- **Advancement** 2 HD (Small); 3 HD (Medium)
+- **Level Adjustment** —
 
 ### Otter (CR 1/4)
 - **Source**: *Stormwrack*, p. 167
@@ -268,7 +269,7 @@ Osquips are hairless multilegged rodents with oversized jaws and teeth. Osquips 
 - **Feats** Alertness, Weapon Finesse(B)
 - **Skills** Listen +16, Move Silently +17, Spot +8*
 ---
-- **Skills**: Owls have a +8 racial bonus on Listen checks and a +14 racial bonus on Move Silently checks. *They have a +8 racial bonus on Spot checks in areas of shadowy illumination.
+- **Skills**: +8 racial Listen, +14 racial Move Silently; *+8 racial Spot in shadowy illumination.
 ---
 - **Advancement** 2 HD (Small)
 - **Level Adjustment** —

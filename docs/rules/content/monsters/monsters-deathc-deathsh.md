@@ -117,34 +117,25 @@
 
 - **Advancement** By character class (favored class: cleric; automatically qualifies for assassin)
 
-### Deathfang
-
-Small Undead
-| Hit Dice: | 1d12 (6 hp) |
-| :--- | :--- |
-| Initiative: | +3 (Dex) |
-| Speed: | 20 ft., climb 20 ft., fly 20 ft. (average) |
-| AC: | 17 (+1 size, +3 Dex, +3 natural) touch 14, flatfooted 14 |
-| Attacks: | Bite +4 melee |
-| Damage: | Bite 1d3–2 |
-| Face/Reach: | 5 ft. by 5 ft. (coiled)/5 ft. |
-| Special Attacks: | Chilling bite, improved grab, constrict |
-| Special Qualities: | Undead |
-| Saves: | Fort +0, Ref +3, Will +3 |
-| Abilities: | Str 6, Dex 17, Con —, Int 1, Wis 12, Cha 2 |
-| Skills: | Balance +11, Climb +12, Hide +12, Listen +8, Spot +8 |
-| Feats: | Alertness, Weapon Finesse (bite)B |
-
-| Climate/Terrain: | Any land and underground |
-| :--- | :--- |
-| Organization: | Solitary |
-| Challenge Rating: | 3 |
-| Treasure: | None |
-| Alignment: | Always neutral evil |
-| Advancement: | — |
-
-Flying snakes can be transformed into undead horrors known as deathfangs by means of a *create undead* spell if the caster is of 11th level or higher. Deathfangs are often found as guardians, utterly loyal to their creator. A deathfang can be acquired as a familiar with the Improved Familiar feat (see Chapter 1 of the *Forgotten Realms Campaign Setting*), beginning at 7th level if the character is of evil alignment and has the Spell Focus (Necromancy) feat.
-- **Combat**: Deathfangs bite with their needle-sharp fangs but lack the acid spittle of their living brethren. **Chilling Bite (Su)**: Living creatures bitten by a deathfang bite attack gain one negative level. The Fortitude save to remove the negative level has a DC of 11. **Improved Grab (Ex)**: To use this ability, the deathfang must hit with its bite attack. If it gets a hold, it can constrict. **Constrict (Ex)**: A deathfang deals 1d3–2 points of damage with a successful grapple check against Tiny or smaller creatures. **Skills**: Deathfangs receive a +4 racial bonus on Hide, Listen, and Spot checks, and a +8 racial bonus on Balance checks. They can use either their Strength or Dexterity modifier for Climb checks, whichever is better.
+### Deathfang (CR 3)
+- Always NE Small Undead ([undead traits](../../mechanics/creature-types.md#undead))
+- **Init** +3; **Senses** Listen +8, Spot +8
+- **AC** 17, touch 14, flat-footed 14 (+1 size, +3 Dex, +3 natural)
+- **hp** 6 (1d12 HD); **Immune** [undead traits](../../mechanics/creature-types.md#undead)
+- **Fort** +0, **Ref** +3, **Will** +3
+- **Speed** 20 ft., climb 20 ft., fly 20 ft. (average)
+- **Melee** bite +4 (1d3–2 plus chilling bite)
+- **Space** 5 ft. (coiled); **Reach** 5 ft.
+- **Atk Options** chilling bite, constrict, improved grab
+- **Abilities** Str 6, Dex 17, Con —, Int 1, Wis 12, Cha 2
+- **SQ** [undead traits](../../mechanics/creature-types.md#undead)
+- **Feats** Alertness, Weapon Finesse (bite)B
+- **Skills** Balance +11, Climb +12, Hide +12, Listen +8, Spot +8 (+4 racial Hide, Listen, Spot; +8 racial Balance; uses higher of Str or Dex for Climb)
+- **Chilling Bite (Su)**: Living creature bitten gains 1 negative level (Fort DC 11 to remove).
+- **Constrict (Ex)**: Deals 1d3–2 damage on a successful grapple check against a Tiny or smaller creature.
+- **Improved Grab (Ex)**: On bite hit, free grapple attempt; can constrict on hold.
+- **Creation & Familiar**: Created from a flying snake via *create undead* (CL 11th+); acquirable as a familiar via Improved Familiar (*Forgotten Realms Campaign Setting*, ch. 1) at 7th level if evil with Spell Focus (Necromancy).
+- **Advancement** —; **Level Adjustment** —
 
 ### Death Giant (CR 16)
 - **Source**: *Monster Manual III*, pp. 54–55; *Monster Manual III Errata*, p. 2

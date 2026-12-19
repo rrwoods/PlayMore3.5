@@ -61,9 +61,11 @@
 
 - **Advancement** By character class | **Level Adjustment** +3
 
-### Lynx
-
-The statistics presented here describe felines larger than a common housecat but smaller than a leopard, such as bobcats, leopard cats, ocelots, and sand cats. A lynx can be acquired with the Improved Familiar feat (see Chapter 1 of the *Forgotten Realms Campaign Setting*), beginning at 3rd level. A lynx familiar grants its master a +3 bonus on Move Silently checks. Pounce (Ex):If a lynx leaps upon a foe during the first round of combat, it can make a full attack even if it has already taken a move action. Scent: Detect opponents within 30 feet. Exact location is not revealed, unless within 5 feet. Skills: Lynxes receive a +4 racial bonus on Hide and Move Silently checks and a +8 racial bonus on Balance checks. They use their Dexterity modifier for Climb checks. Hound, ibis, lynx *In areas of tall grass or heavy undergrowth, the Hide bonus rises to +8.
+### Lynx (CR 1/2)
+- **Familiar**: Acquirable via Improved Familiar (*Forgotten Realms Campaign Setting*, ch. 1) at 3rd level; grants master +3 on Move Silently checks.
+- **Pounce (Ex)**: On a leap/charge in the first round of combat, makes a full attack even after a move action.
+- **Scent (Ex)**: Detects opponents within 30 ft. (pinpoints within 5 ft.).
+- **Skills**: +4 racial Hide (*+8 in tall grass or heavy undergrowth) and Move Silently; +8 racial Balance; uses Dex modifier for Climb checks.
 
 | | Hound, Mastiff | Ibis | Lynx |
 | :--- | :--- | :--- | :--- |
@@ -268,10 +270,10 @@ The statistics presented here describe felines larger than a common housecat but
 - **SQ** Outburst
 - **Feats** Weapon Focus (longsword)
 - **Skills** Climb +3, Jump +3
-- **Psi-Like Abilities:** 1/day—energy ray. A maenad can deal only sonic damage with this ability. Manifester level equal to 1/2 Hit Dice (minimum 1st). The save DC is Charisma-based.
-- **Outburst (Ex):** Once per day for up to 4 rounds a maenad can subjugate his mentality. He takes a –2 penalty to Intelligence and Wisdom but gains a +2 bonus to Strength.
+- **Psi-Like Abilities:** 1/day—*energy ray* (sonic damage only; ML = 1/2 HD, min 1st; Cha-based DC).
+- **Outburst (Ex):** 1/day for up to 4 rounds; –2 Int and Wis, +2 Str.
 - **Advancement** By character class
-- **Level Adjustment** +0 Tall and wiry, this person has long hair worn in tight braids. He seems almost human in appearance, but his skin is dusted with fine, sparkling motes.
+- **Level Adjustment** +0
 
 ### Magebred Heavy Horse (CR 1)
 - **Source**: *Eberron Campaign Setting*, p. 295

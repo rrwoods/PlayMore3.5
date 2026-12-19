@@ -239,9 +239,10 @@
 - **Advancement** 3 HD (Medium); 4–5 HD (Large)
 - **Level Adjustment** —
 
-### Ibis
-
-The statistics here describe small wading birds such as the smaller varieties of heron, spoonbill, and stork. Ibises are available as familiars. An ibis familiar grants its master a +3 bonus on Spot checks. Wading (Ex):Although it does not have a swim speed, an ibis suffers no movement penalty when walking through water less deep than the length of its legs. Skills: Ibises receive a +4 racial bonus on Spot checks.
+### Ibis (CR 1/4)
+- **Familiar**: Grants master +3 on Spot checks.
+- **Wading (Ex)**: No movement penalty when walking through water shallower than leg length (no swim speed).
+- **Skills**: +4 racial Spot.
 
 ### Ibrandlin (CR 5)
 - **Source**: *Monsters of Faerûn*, p. 62

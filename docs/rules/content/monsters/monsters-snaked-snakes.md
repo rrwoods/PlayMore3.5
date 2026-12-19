@@ -30,35 +30,39 @@
 - **Advancement** —
 - **Level Adjustment** —
 
-### Snake, Flying
+### Snake, Flying (CR 1/2)
+- Usually N Small Magical Beast ([magical beast traits](../../mechanics/creature-types.md#magical-beast))
+- **Init** +3; **Senses** scent (30 ft., pinpoint 5 ft.); Listen +8, Spot +8
 
-Small Magical Beast
-| Hit Dice: | 1d10 (5 hp) |
-| :--- | :--- |
-| Initiative: | +3 (Dex) |
-| Speed: | 20 ft., climb 20 ft., fly 20 ft. (average) |
-| AC: | 17 (+1 size, +3 Dex, +3 natural) |
-| Attacks: | Bite +5 melee |
-| Damage: | Bite 1d3–2 plus 1 acid |
-| Face/Reach: | 5 ft. by 5 ft. (coiled)/5 ft. |
-| Special Attacks: | Acid spit, improved grab, constrict |
-| Special Qualities: | Scent |
-| Saves: | Fort +2, Ref +5, Will +1 |
-| Abilities: | Str 6, Dex 17, Con 11, Int 1, Wis 12, Cha 2 |
-| Skills: | Balance +11, Climb +12, Hide +12, Listen +8, Spot +8 |
-| Feats: | Alertness, Weapon Finesse (bite)B |
-| Climate/Terrain: | Any forest or marsh |
-| Organization: | Solitary or flight (2–8) |
-| Challenge Rating: | 1/2 |
-| Treasure: | None |
-| Alignment: | Usually neutral |
-| Advancement: | — |
+---
 
-- Flying snakes are aggressive winged serpents that are unafraid of most creatures. They usually attack in numbers and are often responsible for many deaths in remote villages near their territory. Flying snakes, also known as "flying fangs," were once numerous in the warmer areas of Faerûn, but they are so dangerous that all intelligent races hunt them mercilessly.
-- Although some are solitary, most hunt in small bands, attacking fearlessly in a swooping, darting cloud around victims. These winged horrors are found in ruins, subterranean areas, and rock crags throughout Faerûn. They can tolerate a wide range of climates but seem to be more numerous in Calimshan and the Shining South than elsewhere.
-- Tales abound in the Black and Mhair Jungles of lizardfolk and yuan-ti who train flying snakes to hunt for them or learn to work the snakes as partners. These reptiles have a pair of flaring batlike leathery wings behind their heads. They can fly with acrobatic agility, hovering, flying upside down, and using their tails and body coils to hamper victims in midair.
-- Flying snakes may be of any color or appearance. Most have flat, pointed, viperlike heads, red or yellow eyes, needle-sharp fangs, and emerald green or bronze scales. Flying snakes can be acquired as familiars with the Improved Familiar feat (described in the *Forgotten Realms Campaign Setting*, page 35). A flying snake familiar grants its master a +2 bonus on saving throws against acid.
-- **Combat**: Flying snakes bite with their needle-sharp fangs or spit globs of acid at foes. They will attack any living thing they can slay and eat. **Acid Spit (Ex)**: Once per round, a flying fang can spit acid as a ranged touch attack. The acid spit deals 1 hit point of acid damage but is insufficient to count as a grenadelike weapon. A flying fang that bites an opponent automatically deals an additional 1 point of damage from acid. **Improved Grab (Ex)**: To use this ability, the flying snake must hit with its bite attack. If it gets a hold, it can constrict. **Constrict (Ex)**: A flying snake deals 1d3–2 points of damage with a successful grapple check against Tiny or smaller creatures. **Skills**: Flying snakes receive a +4 racial bonus on Hide, Listen, and Spot checks, and a +8 racial bonus on Balance checks. They can use either their Strength or Dexterity modifier for Climb checks, whichever is better.
+- **AC** 17, touch 14, flat-footed 14 (+1 size, +3 Dex, +3 natural)
+- **hp** 5 (1d10 HD)
+- **Fort** +2, **Ref** +5, **Will** +1
+
+---
+
+- **Speed** 20 ft., climb 20 ft., fly 20 ft. (average)
+- **Melee** bite +5 (1d3–2 plus 1 acid)
+- **Ranged** acid spit (ranged touch, 1 acid)
+- **Space** 5 ft. (coiled); **Reach** 5 ft.
+- **Atk Options** acid spit, constrict, improved grab
+
+---
+
+- **Abilities** Str 6, Dex 17, Con 11, Int 1, Wis 12, Cha 2
+- **SQ** scent
+- **Feats** Alertness, Weapon Finesse (bite)B
+- **Skills** Balance +11, Climb +12, Hide +12, Listen +8, Spot +8 (+4 racial Hide, Listen, Spot; +8 racial Balance; uses higher of Str or Dex for Climb)
+
+---
+
+- **Acid Spit (Ex)**: 1/round, ranged touch attack dealing 1 acid damage (not a grenadelike weapon); bite also deals +1 acid damage.
+- **Constrict (Ex)**: Deals 1d3–2 damage on a successful grapple check against a Tiny or smaller creature.
+- **Improved Grab (Ex)**: On bite hit, free grapple attempt; can constrict on hold.
+- **Familiar**: Acquirable via Improved Familiar (*Forgotten Realms Campaign Setting*, p. 35); grants master +2 on saves vs. acid.
+- **Advancement** —
+- **Level Adjustment** —
 
 ### Snake, Glacier (CR 2)
 - **Source**: *Serpent Kingdoms*, p. 84

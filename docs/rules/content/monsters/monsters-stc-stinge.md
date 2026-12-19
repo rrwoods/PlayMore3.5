@@ -54,43 +54,43 @@
 - **Feats** Dodge, Improved Initiative
 - **Skills** Bluff +8, Escape Artist +7, Hide +11, Listen +6, Diplomacy +4, Disguise +2 (+4 acting), Move Silently +7, Spot +6, Use Rope +1 (+3 with bindings)
 ---
-- **Breath Weapon (Su)**: 10-foot cone of steam, damage 1d4 fire, Reflex DC 12 half. Living creatures that fail their saves are tormented by burned skin and seared eyes unless they have immunity to fire or are otherwise protected. This effect imposes a –4 penalty to AC and a –2 penalty on attack rolls for 3 rounds. The save DC is Constitution-based and includes a +1 racial bonus.
-- **Fast Healing (Ex)**: A steam mephit heals only if it is touching boiling water or is in a hot, humid area.
-- **Summon Mephit (Sp)**: Once per day, a mephit can attempt to summon another mephit of the same variety, much as though casting a summon monster spell, but with only a 25% chance of success. Roll d%: On a failure, no creature answers the summons that day. A mephit that has just been summoned cannot use its own summon ability for 1 hour. This ability is the equivalent of a 2nd-level spell.
+- **Breath Weapon (Su)**: 10-ft. cone of steam, 1d4 fire (Reflex DC 12 half, Con-based +1 racial); living creatures failing the save (unless fire-immune or protected) take –4 AC and –2 attack for 3 rounds.
+- **Fast Healing (Ex)**: Heals only while touching boiling water or in a hot, humid area.
+- **Summon Mephit (Sp)**: 1/day, summon another mephit of the same variety (25% chance, equivalent to 2nd-level spell); a newly summoned mephit cannot use its summon ability for 1 hour.
 ---
 - **Advancement** 4–6 HD (Small); 7–9 HD (Medium)
 - **Level Adjustment** +3 (cohort)
 
-### Steeder
+### Steeder (CR 4)
+- Always N Large Magical Beast ([magical beast traits](../../mechanics/creature-types.md#magical-beast))
+- **Init** +1; **Senses** scent (30 ft., pinpoint 5 ft.); Listen +3, Spot +11
 
-Large Magical Beast
-| Hit Dice: | 6d10+18 (51 hp) |
-| :--- | :--- |
-| Initiative: | +1 (Dex) |
-| Speed: | 40 ft., climb 20 ft. |
-| AC: | 14 (–1 size, +1 Dex, +4 natural) |
-| Attacks: | Bite +9 melee |
-| Damage: | 1d8+6 plus poison |
-| Face/Reach: | 10 ft. by 10 ft./5 ft. |
+---
 
-| Special Attacks: | Poison |
-| :--- | :--- |
-| Special Qualities: | Invisibility, scent |
-| Saves: | Fort +8, Ref +6, Will +5 |
-| Abilities: | Str 18, Dex 12, Con 17, Int 5, Wis 13, Cha 6 |
-| Skills: | Hide +4, Listen +3, Move Silently +7, Spot +11 |
-| Feats: | Improved Bull Rush, Iron Will, Power Attack |
+- **AC** 14, touch 10, flat-footed 13 (–1 size, +1 Dex, +4 natural)
+- **hp** 51 (6d10+18 HD)
+- **Fort** +8, **Ref** +6, **Will** +5
 
-| Climate/Terrain: | Any underground |
-| :--- | :--- |
-| Organization: | Solitary or nest (2–5) |
-| Challenge Rating: | 4 |
-| Treasure: | None |
-| Alignment: | Always neutral |
-| Advancement: | 6–10 HD (Large) |
+---
 
-Created through centuries of eldritch cross-breeding, steeders strongly resemble monstrous spiders, but they are hardly mindless vermin. The gray dwarves originally created steeders from the monstrous hunting spiders of the Underdark to serve as steeds—a function they perform admirably. They climb well enough to bypass many underground obstacles, and their keen senses help the steeders warn their riders of approaching foes. They are, however, strictly riding beasts; they refuse to pull wagons or otherwise act as dray creatures. Physically, steeders still resemble the monstrous spiders they evolved from. Their eight legs are covered with a thick layer of dark gray chitin, and thick black hairs jut from every joint. Their carapace has small loops in various places, which a duergar rider uses to anchor a saddle and bridle. Their eight eyes glow a dull red when steeders exert themselves.
-- **Combat**: In a fight, steeders like to surprise their opponents and charge, injecting poison into big foes and bull-rushing smaller enemies against walls or off cliffs. They are equally at home on a cavern's floor, walls, or ceiling, so they can confound their opponents by climbing to a good tactical position. Steeders often fight with gray dwarves on their backs. Both the gray dwarf rider and the steeder can turn themselves invisible, so they often attack from surprise. **Invisibility (Su)**: Once per day, the steeder can make itself invisible, as the *invisibility* spell from a 12th-level caster. **Poison (Ex)**: Bite, Fortitude save (DC 16); initial and secondary damage 1d6 temporary Strength. **Scent**: Detect opponents within 30 feet. Exact location is not revealed, unless within 5 feet. **Skills**: Steeders receive a +4 racial bonus on Hide and Move Silently checks and a +8 racial bonus on Spot checks.
+- **Speed** 40 ft., climb 20 ft.
+- **Melee** bite +9 (1d8+6 plus poison)
+- **Space** 10 ft.; **Reach** 5 ft.
+- **Atk Options** Improved Bull Rush, Power Attack, poison
+
+---
+
+- **Abilities** Str 18, Dex 12, Con 17, Int 5, Wis 13, Cha 6
+- **SQ** invisibility, mount-only (refuses to pull wagons/dray), scent
+- **Feats** Improved Bull Rush, Iron Will, Power Attack
+- **Skills** Hide +4, Listen +3, Move Silently +7, Spot +11 (+4 racial Hide and Move Silently; +8 racial Spot)
+
+---
+
+- **Invisibility (Su)**: 1/day, as *invisibility* (CL 12th, self only).
+- **Poison (Ex)**: Bite, Fortitude DC 16, initial and secondary 1d6 temporary Str damage.
+- **Advancement** 6–10 HD (Large)
+- **Level Adjustment** —
 
 ### Steel Devil (Bueroza) (CR 6)
 - **Source**: *Fiendish Codex II: Tyrants of the Nine Hells*, pp. 137–138

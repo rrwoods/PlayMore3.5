@@ -18,12 +18,9 @@
 - **Feats** Awesome Blow, Cleave, Great Cleave, Improved Bull Rush, Iron Will, Power Attack
 - **Skills** Listen +10, Spot +9
 ---
-- **Air Mastery (Ex)**: Airborne creatures take a –1 penalty on attack and damage rolls against an air elemental.
-- **Whirlwind (Su)**: The elemental can transform itself into a whirlwind once every 10 minutes and remain in that form for up to 1 round for every 2 HD it has. In this form, the elemental can move through the air or along a surface at its fly speed. The whirlwind is 5 feet wide at the base, up to 30 feet wide at the top, and up to 50 feet tall, depending on the elemental's size. The elemental controls the exact height, but it must be at least 10 feet. The elemental's movement while in whirlwind form does not provoke attacks of opportunity, even if the elemental enters the space another creature occupies. Another creature might be caught in the whirlwind if it touches or enters the whirlwind, or if the elemental moves into or through the creature's space. Creatures one or more size categories smaller than the elemental might take damage when caught in the whirlwind (see the
-- **Earth Mastery (Ex)**: An earth elemental gains a +1 bonus on attack and damage rolls if both it and its foe are touching the ground. If an opponent is airborne or waterborne, the elemental takes a –4 penalty on attack and damage rolls. (These modifiers are not included in the statistics block.)
-- **Push (Ex)**: An earth elemental can start a bull rush maneuver without provoking an attack of opportunity. The combat modifiers given in Earth Mastery, above, also apply to the elemental's opposed Strength checks.
-- **Earth Glide (Ex)**: An earth elemental can glide through stone, dirt, or almost any other sort of earth except metal as easily as a fish swims through water. Its burrowing leaves behind no tunnel or hole, nor does it create any ripple or other signs of its presence. A move earth spell cast on an area containing a burrowing earth elemental flings the elemental back 30 feet, stun-
-- **Burn (Ex)**: A fire elemental's slam attack deals bludgeoning damage plus fire damage from the elemental's flaming body. Those hit by a fire elemental's slam attack also must succeed on a Reflex save or catch on fire. The flame burns for 1d4 rounds. The save DC varies with the elemental's size (see the table below). A burning creature can take a move action to put out the flame. The save DC is Constitution-based. Creatures hitting a fire elemental with natural weapons or unarmed attacks take fire damage as though hit by the elemental's attack, and also catch on fire unless they succeed on a Reflex save.
+- **Earth Mastery (Ex)**: +1 attack and damage when both elemental and foe touch the ground; –4 attack and damage against airborne or waterborne foes (not included in statblock).
+- **Push (Ex)**: Can start a bull rush without provoking AoOs; Earth Mastery modifiers apply to opposed Str checks.
+- **Earth Glide (Ex)**: Glides through stone or dirt (not metal) without leaving a tunnel or ripple; *move earth* flings it back 30 ft. and stuns 1 round (Fort DC 15 negates).
 ---
 - **Advancement** 17–20 HD (Huge)
 - **Level Adjustment** —
@@ -48,12 +45,9 @@
 - **Feats** Cleave, Great Cleave, Power Attack
 - **Skills** Listen +6, Spot +5
 ---
-- **Air Mastery (Ex)**: Airborne creatures take a –1 penalty on attack and damage rolls against an air elemental.
-- **Whirlwind (Su)**: The elemental can transform itself into a whirlwind once every 10 minutes and remain in that form for up to 1 round for every 2 HD it has. In this form, the elemental can move through the air or along a surface at its fly speed. The whirlwind is 5 feet wide at the base, up to 30 feet wide at the top, and up to 50 feet tall, depending on the elemental's size. The elemental controls the exact height, but it must be at least 10 feet. The elemental's movement while in whirlwind form does not provoke attacks of opportunity, even if the elemental enters the space another creature occupies. Another creature might be caught in the whirlwind if it touches or enters the whirlwind, or if the elemental moves into or through the creature's space. Creatures one or more size categories smaller than the elemental might take damage when caught in the whirlwind (see the
-- **Earth Mastery (Ex)**: An earth elemental gains a +1 bonus on attack and damage rolls if both it and its foe are touching the ground. If an opponent is airborne or waterborne, the elemental takes a –4 penalty on attack and damage rolls. (These modifiers are not included in the statistics block.)
-- **Push (Ex)**: An earth elemental can start a bull rush maneuver without provoking an attack of opportunity. The combat modifiers given in Earth Mastery, above, also apply to the elemental's opposed Strength checks.
-- **Earth Glide (Ex)**: An earth elemental can glide through stone, dirt, or almost any other sort of earth except metal as easily as a fish swims through water. Its burrowing leaves behind no tunnel or hole, nor does it create any ripple or other signs of its presence. A move earth spell cast on an area containing a burrowing earth elemental flings the elemental back 30 feet, stun-
-- **Burn (Ex)**: A fire elemental's slam attack deals bludgeoning damage plus fire damage from the elemental's flaming body. Those hit by a fire elemental's slam attack also must succeed on a Reflex save or catch on fire. The flame burns for 1d4 rounds. The save DC varies with the elemental's size (see the table below). A burning creature can take a move action to put out the flame. The save DC is Constitution-based. Creatures hitting a fire elemental with natural weapons or unarmed attacks take fire damage as though hit by the elemental's attack, and also catch on fire unless they succeed on a Reflex save.
+- **Earth Mastery (Ex)**: +1 attack and damage when both elemental and foe touch the ground; –4 attack and damage against airborne or waterborne foes (not included in statblock).
+- **Push (Ex)**: Can start a bull rush without provoking AoOs; Earth Mastery modifiers apply to opposed Str checks.
+- **Earth Glide (Ex)**: Glides through stone or dirt (not metal) without leaving a tunnel or ripple; *move earth* flings it back 30 ft. and stuns 1 round (Fort DC 15 negates).
 ---
 - **Advancement** 9–15 HD (Large)
 
@@ -77,12 +71,9 @@
 - **Feats** Cleave, Power Attack
 - **Skills** Listen +4, Spot +3
 ---
-- **Air Mastery (Ex)**: Airborne creatures take a –1 penalty on attack and damage rolls against an air elemental.
-- **Whirlwind (Su)**: The elemental can transform itself into a whirlwind once every 10 minutes and remain in that form for up to 1 round for every 2 HD it has. In this form, the elemental can move through the air or along a surface at its fly speed. The whirlwind is 5 feet wide at the base, up to 30 feet wide at the top, and up to 50 feet tall, depending on the elemental's size. The elemental controls the exact height, but it must be at least 10 feet. The elemental's movement while in whirlwind form does not provoke attacks of opportunity, even if the elemental enters the space another creature occupies. Another creature might be caught in the whirlwind if it touches or enters the whirlwind, or if the elemental moves into or through the creature's space. Creatures one or more size categories smaller than the elemental might take damage when caught in the whirlwind (see the
-- **Earth Mastery (Ex)**: An earth elemental gains a +1 bonus on attack and damage rolls if both it and its foe are touching the ground. If an opponent is airborne or waterborne, the elemental takes a –4 penalty on attack and damage rolls. (These modifiers are not included in the statistics block.)
-- **Push (Ex)**: An earth elemental can start a bull rush maneuver without provoking an attack of opportunity. The combat modifiers given in Earth Mastery, above, also apply to the elemental's opposed Strength checks.
-- **Earth Glide (Ex)**: An earth elemental can glide through stone, dirt, or almost any other sort of earth except metal as easily as a fish swims through water. Its burrowing leaves behind no tunnel or hole, nor does it create any ripple or other signs of its presence. A move earth spell cast on an area containing a burrowing earth elemental flings the elemental back 30 feet, stun-
-- **Burn (Ex)**: A fire elemental's slam attack deals bludgeoning damage plus fire damage from the elemental's flaming body. Those hit by a fire elemental's slam attack also must succeed on a Reflex save or catch on fire. The flame burns for 1d4 rounds. The save DC varies with the elemental's size (see the table below). A burning creature can take a move action to put out the flame. The save DC is Constitution-based. Creatures hitting a fire elemental with natural weapons or unarmed attacks take fire damage as though hit by the elemental's attack, and also catch on fire unless they succeed on a Reflex save.
+- **Earth Mastery (Ex)**: +1 attack and damage when both elemental and foe touch the ground; –4 attack and damage against airborne or waterborne foes (not included in statblock).
+- **Push (Ex)**: Can start a bull rush without provoking AoOs; Earth Mastery modifiers apply to opposed Str checks.
+- **Earth Glide (Ex)**: Glides through stone or dirt (not metal) without leaving a tunnel or ripple; *move earth* flings it back 30 ft. and stuns 1 round (Fort DC 15 negates).
 ---
 - **Advancement** 5–7 HD (Medium)
 
@@ -106,12 +97,9 @@
 - **Feats** Power Attack
 - **Skills** Listen +3, Spot +2
 ---
-- **Air Mastery (Ex)**: Airborne creatures take a –1 penalty on attack and damage rolls against an air elemental.
-- **Whirlwind (Su)**: The elemental can transform itself into a whirlwind once every 10 minutes and remain in that form for up to 1 round for every 2 HD it has. In this form, the elemental can move through the air or along a surface at its fly speed. The whirlwind is 5 feet wide at the base, up to 30 feet wide at the top, and up to 50 feet tall, depending on the elemental's size. The elemental controls the exact height, but it must be at least 10 feet. The elemental's movement while in whirlwind form does not provoke attacks of opportunity, even if the elemental enters the space another creature occupies. Another creature might be caught in the whirlwind if it touches or enters the whirlwind, or if the elemental moves into or through the creature's space. Creatures one or more size categories smaller than the elemental might take damage when caught in the whirlwind (see the
-- **Earth Mastery (Ex)**: An earth elemental gains a +1 bonus on attack and damage rolls if both it and its foe are touching the ground. If an opponent is airborne or waterborne, the elemental takes a –4 penalty on attack and damage rolls. (These modifiers are not included in the statistics block.)
-- **Push (Ex)**: An earth elemental can start a bull rush maneuver without provoking an attack of opportunity. The combat modifiers given in Earth Mastery, above, also apply to the elemental's opposed Strength checks.
-- **Earth Glide (Ex)**: An earth elemental can glide through stone, dirt, or almost any other sort of earth except metal as easily as a fish swims through water. Its burrowing leaves behind no tunnel or hole, nor does it create any ripple or other signs of its presence. A move earth spell cast on an area containing a burrowing earth elemental flings the elemental back 30 feet, stun-
-- **Burn (Ex)**: A fire elemental's slam attack deals bludgeoning damage plus fire damage from the elemental's flaming body. Those hit by a fire elemental's slam attack also must succeed on a Reflex save or catch on fire. The flame burns for 1d4 rounds. The save DC varies with the elemental's size (see the table below). A burning creature can take a move action to put out the flame. The save DC is Constitution-based. Creatures hitting a fire elemental with natural weapons or unarmed attacks take fire damage as though hit by the elemental's attack, and also catch on fire unless they succeed on a Reflex save.
+- **Earth Mastery (Ex)**: +1 attack and damage when both elemental and foe touch the ground; –4 attack and damage against airborne or waterborne foes (not included in statblock).
+- **Push (Ex)**: Can start a bull rush without provoking AoOs; Earth Mastery modifiers apply to opposed Str checks.
+- **Earth Glide (Ex)**: Glides through stone or dirt (not metal) without leaving a tunnel or ripple; *move earth* flings it back 30 ft. and stuns 1 round (Fort DC 15 negates).
 ---
 - **Advancement** 3 HD (Small)
 

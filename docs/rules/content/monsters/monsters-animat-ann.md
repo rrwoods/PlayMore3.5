@@ -16,11 +16,11 @@
 - **Abilities** Str 28, Dex 4, Con —, Int —, Wis 1, Cha 1
 - **SQ** [Construct traits](../../mechanics/creature-types.md#construct)
 ---
-- **Blind (Ex)**: A sheetlike animated object such as a carpet or tapestry can grapple an opponent up to three sizes larger than itself. The object makes a normal grapple check. If it wins, it wraps itself around the opponent's head, causing that creature to be blinded until removed.
-- **Constrict (Ex)**: A flexible animated object such as a rope, vine, or rug deals damage equal to its slam damage value plus 11/2 times its Strength bonus with a successful grapple check against a creature up to one size larger than itself. An object of at least Large size can make constriction attacks against multi-ple creatures at once, if they all are at least two sizes smaller than the object and can fit under it.
-- **Hardness (Ex)**: An animated object has the same hardness it had before it was animated (see Table 9–9 and Table 9–11, page 166 of the Player's Handbook, for the hardness of some common substances and objects).
-- **Improved Speed (Ex)**: The base land speed given in the statistics block assume that an animated object lurches, rocks, or slithers along. Objects with two legs (statues, ladders) or a similar shape that allows faster movement have a +10 foot bonus to speed. Objects with multi-ple legs (tables, chairs) have a +20 foot bonus to speed. Wheeled objects have a +40 foot bonus to speed. Objects might have additional modes of movement. A wooden object can float and has a swim speed equal to half its land speed. A rope or similar sinuous object has a climb speed equal to half its land speed. A sheetlike object can fly (clumsy maneuverability) at half its normal speed.
-- **Trample (Ex)**: An animated object of at least Large size and with a hardness of at least 10 can trample creatures two or more sizes smaller than itself, dealing damage equal to the object's slam damage + 1-1/2 times its Strength bonus. Opponents who do not
+- **Blind (Ex)**: Sheetlike object can grapple a foe up to 3 sizes larger; on a successful grapple check, wraps around head and blinds target until removed.
+- **Constrict (Ex)**: Flexible object deals `slam damage + 1.5 × Str bonus` on a successful grapple check vs. a creature up to 1 size larger; Large+ objects can constrict multiple creatures simultaneously if all are 2+ sizes smaller and fit underneath.
+- **Hardness (Ex)**: Retains the hardness of its base material (*PHB* p. 166, Tables 9–9 and 9–11).
+- **Improved Speed (Ex)**: Speed bonuses by form: two legs `+10 ft.`, multiple legs `+20 ft.`, wheels `+40 ft.`. Additional modes: wooden objects float (`swim = 1/2 land speed`); sinuous objects have `climb = 1/2 land speed`; sheetlike objects have `fly = 1/2 land speed (clumsy)`.
+- **Trample (Ex)**: Large+ object with hardness 10+ can trample creatures 2+ sizes smaller, dealing `slam damage + 1.5 × Str bonus` (AoO at –4, or Reflex DC `10 + 1/2 HD + Str mod` half).
 ---
 - **Advancement** —
 - **Level Adjustment** —
@@ -43,11 +43,11 @@
 - **Abilities** Str 24, Dex 6, Con —, Int —, Wis 1, Cha 1
 - **SQ** [Construct traits](../../mechanics/creature-types.md#construct)
 ---
-- **Blind (Ex)**: A sheetlike animated object such as a carpet or tapestry can grapple an opponent up to three sizes larger than itself. The object makes a normal grapple check. If it wins, it wraps itself around the opponent's head, causing that creature to be blinded until removed.
-- **Constrict (Ex)**: A flexible animated object such as a rope, vine, or rug deals damage equal to its slam damage value plus 11/2 times its Strength bonus with a successful grapple check against a creature up to one size larger than itself. An object of at least Large size can make constriction attacks against multi-ple creatures at once, if they all are at least two sizes smaller than the object and can fit under it.
-- **Hardness (Ex)**: An animated object has the same hardness it had before it was animated (see Table 9–9 and Table 9–11, page 166 of the Player's Handbook, for the hardness of some common substances and objects).
-- **Improved Speed (Ex)**: The base land speed given in the statistics block assume that an animated object lurches, rocks, or slithers along. Objects with two legs (statues, ladders) or a similar shape that allows faster movement have a +10 foot bonus to speed. Objects with multi-ple legs (tables, chairs) have a +20 foot bonus to speed. Wheeled objects have a +40 foot bonus to speed. Objects might have additional modes of movement. A wooden object can float and has a swim speed equal to half its land speed. A rope or similar sinuous object has a climb speed equal to half its land speed. A sheetlike object can fly (clumsy maneuverability) at half its normal speed.
-- **Trample (Ex)**: An animated object of at least Large size and with a hardness of at least 10 can trample creatures two or more sizes smaller than itself, dealing damage equal to the object's slam damage + 1-1/2 times its Strength bonus. Opponents who do not
+- **Blind (Ex)**: Sheetlike object can grapple a foe up to 3 sizes larger; on a successful grapple check, wraps around head and blinds target until removed.
+- **Constrict (Ex)**: Flexible object deals `slam damage + 1.5 × Str bonus` on a successful grapple check vs. a creature up to 1 size larger; Large+ objects can constrict multiple creatures simultaneously if all are 2+ sizes smaller and fit underneath.
+- **Hardness (Ex)**: Retains the hardness of its base material (*PHB* p. 166, Tables 9–9 and 9–11).
+- **Improved Speed (Ex)**: Speed bonuses by form: two legs `+10 ft.`, multiple legs `+20 ft.`, wheels `+40 ft.`. Additional modes: wooden objects float (`swim = 1/2 land speed`); sinuous objects have `climb = 1/2 land speed`; sheetlike objects have `fly = 1/2 land speed (clumsy)`.
+- **Trample (Ex)**: Large+ object with hardness 10+ can trample creatures 2+ sizes smaller, dealing `slam damage + 1.5 × Str bonus` (AoO at –4, or Reflex DC `10 + 1/2 HD + Str mod` half).
 ---
 - **Advancement** —
 
@@ -70,11 +70,11 @@
 - **SQ** [Construct traits](../../mechanics/creature-types.md#construct)
 - **Skills** ——
 ---
-- **Blind (Ex)**: A sheetlike animated object such as a carpet or tapestry can grapple an opponent up to three sizes larger than itself. The object makes a normal grapple check. If it wins, it wraps itself around the opponent's head, causing that creature to be blinded until removed.
-- **Constrict (Ex)**: A flexible animated object such as a rope, vine, or rug deals damage equal to its slam damage value plus 11/2 times its Strength bonus with a successful grapple check against a creature up to one size larger than itself. An object of at least Large size can make constriction attacks against multi-ple creatures at once, if they all are at least two sizes smaller than the object and can fit under it.
-- **Hardness (Ex)**: An animated object has the same hardness it had before it was animated (see Table 9–9 and Table 9–11, page 166 of the Player's Handbook, for the hardness of some common substances and objects).
-- **Improved Speed (Ex)**: The base land speed given in the statistics block assume that an animated object lurches, rocks, or slithers along. Objects with two legs (statues, ladders) or a similar shape that allows faster movement have a +10 foot bonus to speed. Objects with multi-ple legs (tables, chairs) have a +20 foot bonus to speed. Wheeled objects have a +40 foot bonus to speed. Objects might have additional modes of movement. A wooden object can float and has a swim speed equal to half its land speed. A rope or similar sinuous object has a climb speed equal to half its land speed. A sheetlike object can fly (clumsy maneuverability) at half its normal speed.
-- **Trample (Ex)**: An animated object of at least Large size and with a hardness of at least 10 can trample creatures two or more sizes smaller than itself, dealing damage equal to the object's slam damage + 1-1/2 times its Strength bonus. Opponents who do not
+- **Blind (Ex)**: Sheetlike object can grapple a foe up to 3 sizes larger; on a successful grapple check, wraps around head and blinds target until removed.
+- **Constrict (Ex)**: Flexible object deals `slam damage + 1.5 × Str bonus` on a successful grapple check vs. a creature up to 1 size larger; Large+ objects can constrict multiple creatures simultaneously if all are 2+ sizes smaller and fit underneath.
+- **Hardness (Ex)**: Retains the hardness of its base material (*PHB* p. 166, Tables 9–9 and 9–11).
+- **Improved Speed (Ex)**: Speed bonuses by form: two legs `+10 ft.`, multiple legs `+20 ft.`, wheels `+40 ft.`. Additional modes: wooden objects float (`swim = 1/2 land speed`); sinuous objects have `climb = 1/2 land speed`; sheetlike objects have `fly = 1/2 land speed (clumsy)`.
+- **Trample (Ex)**: Large+ object with hardness 10+ can trample creatures 2+ sizes smaller, dealing `slam damage + 1.5 × Str bonus` (AoO at –4, or Reflex DC `10 + 1/2 HD + Str mod` half).
 ---
 - **Advancement** —
 
@@ -96,11 +96,11 @@
 - **Abilities** Str 16, Dex 10, Con —, Int —, Wis 1, Cha 1
 - **SQ** [Construct traits](../../mechanics/creature-types.md#construct)
 ---
-- **Blind (Ex)**: A sheetlike animated object such as a carpet or tapestry can grapple an opponent up to three sizes larger than itself. The object makes a normal grapple check. If it wins, it wraps itself around the opponent's head, causing that creature to be blinded until removed.
-- **Constrict (Ex)**: A flexible animated object such as a rope, vine, or rug deals damage equal to its slam damage value plus 11/2 times its Strength bonus with a successful grapple check against a creature up to one size larger than itself. An object of at least Large size can make constriction attacks against multi-ple creatures at once, if they all are at least two sizes smaller than the object and can fit under it.
-- **Hardness (Ex)**: An animated object has the same hardness it had before it was animated (see Table 9–9 and Table 9–11, page 166 of the Player's Handbook, for the hardness of some common substances and objects).
-- **Improved Speed (Ex)**: The base land speed given in the statistics block assume that an animated object lurches, rocks, or slithers along. Objects with two legs (statues, ladders) or a similar shape that allows faster movement have a +10 foot bonus to speed. Objects with multi-ple legs (tables, chairs) have a +20 foot bonus to speed. Wheeled objects have a +40 foot bonus to speed. Objects might have additional modes of movement. A wooden object can float and has a swim speed equal to half its land speed. A rope or similar sinuous object has a climb speed equal to half its land speed. A sheetlike object can fly (clumsy maneuverability) at half its normal speed.
-- **Trample (Ex)**: An animated object of at least Large size and with a hardness of at least 10 can trample creatures two or more sizes smaller than itself, dealing damage equal to the object's slam damage + 1-1/2 times its Strength bonus. Opponents who do not
+- **Blind (Ex)**: Sheetlike object can grapple a foe up to 3 sizes larger; on a successful grapple check, wraps around head and blinds target until removed.
+- **Constrict (Ex)**: Flexible object deals `slam damage + 1.5 × Str bonus` on a successful grapple check vs. a creature up to 1 size larger; Large+ objects can constrict multiple creatures simultaneously if all are 2+ sizes smaller and fit underneath.
+- **Hardness (Ex)**: Retains the hardness of its base material (*PHB* p. 166, Tables 9–9 and 9–11).
+- **Improved Speed (Ex)**: Speed bonuses by form: two legs `+10 ft.`, multiple legs `+20 ft.`, wheels `+40 ft.`. Additional modes: wooden objects float (`swim = 1/2 land speed`); sinuous objects have `climb = 1/2 land speed`; sheetlike objects have `fly = 1/2 land speed (clumsy)`.
+- **Trample (Ex)**: Large+ object with hardness 10+ can trample creatures 2+ sizes smaller, dealing `slam damage + 1.5 × Str bonus` (AoO at –4, or Reflex DC `10 + 1/2 HD + Str mod` half).
 ---
 - **Advancement** —
 
@@ -122,11 +122,11 @@
 - **Abilities** Str 12, Dex 10, Con —, Int —, Wis 1, Cha 1
 - **SQ** [Construct traits](../../mechanics/creature-types.md#construct)
 ---
-- **Blind (Ex)**: A sheetlike animated object such as a carpet or tapestry can grapple an opponent up to three sizes larger than itself. The object makes a normal grapple check. If it wins, it wraps itself around the opponent's head, causing that creature to be blinded until removed.
-- **Constrict (Ex)**: A flexible animated object such as a rope, vine, or rug deals damage equal to its slam damage value plus 11/2 times its Strength bonus with a successful grapple check against a creature up to one size larger than itself. An object of at least Large size can make constriction attacks against multi-ple creatures at once, if they all are at least two sizes smaller than the object and can fit under it.
-- **Hardness (Ex)**: An animated object has the same hardness it had before it was animated (see Table 9–9 and Table 9–11, page 166 of the Player's Handbook, for the hardness of some common substances and objects).
-- **Improved Speed (Ex)**: The base land speed given in the statistics block assume that an animated object lurches, rocks, or slithers along. Objects with two legs (statues, ladders) or a similar shape that allows faster movement have a +10 foot bonus to speed. Objects with multi-ple legs (tables, chairs) have a +20 foot bonus to speed. Wheeled objects have a +40 foot bonus to speed. Objects might have additional modes of movement. A wooden object can float and has a swim speed equal to half its land speed. A rope or similar sinuous object has a climb speed equal to half its land speed. A sheetlike object can fly (clumsy maneuverability) at half its normal speed.
-- **Trample (Ex)**: An animated object of at least Large size and with a hardness of at least 10 can trample creatures two or more sizes smaller than itself, dealing damage equal to the object's slam damage + 1-1/2 times its Strength bonus. Opponents who do not
+- **Blind (Ex)**: Sheetlike object can grapple a foe up to 3 sizes larger; on a successful grapple check, wraps around head and blinds target until removed.
+- **Constrict (Ex)**: Flexible object deals `slam damage + 1.5 × Str bonus` on a successful grapple check vs. a creature up to 1 size larger; Large+ objects can constrict multiple creatures simultaneously if all are 2+ sizes smaller and fit underneath.
+- **Hardness (Ex)**: Retains the hardness of its base material (*PHB* p. 166, Tables 9–9 and 9–11).
+- **Improved Speed (Ex)**: Speed bonuses by form: two legs `+10 ft.`, multiple legs `+20 ft.`, wheels `+40 ft.`. Additional modes: wooden objects float (`swim = 1/2 land speed`); sinuous objects have `climb = 1/2 land speed`; sheetlike objects have `fly = 1/2 land speed (clumsy)`.
+- **Trample (Ex)**: Large+ object with hardness 10+ can trample creatures 2+ sizes smaller, dealing `slam damage + 1.5 × Str bonus` (AoO at –4, or Reflex DC `10 + 1/2 HD + Str mod` half).
 ---
 - **Advancement** —
 - **Level Adjustment** —
@@ -150,11 +150,11 @@
 - **SQ** [Construct traits](../../mechanics/creature-types.md#construct)
 - **Skills** ——
 ---
-- **Blind (Ex)**: A sheetlike animated object such as a carpet or tapestry can grapple an opponent up to three sizes larger than itself. The object makes a normal grapple check. If it wins, it wraps itself around the opponent's head, causing that creature to be blinded until removed.
-- **Constrict (Ex)**: A flexible animated object such as a rope, vine, or rug deals damage equal to its slam damage value plus 11/2 times its Strength bonus with a successful grapple check against a creature up to one size larger than itself. An object of at least Large size can make constriction attacks against multi-ple creatures at once, if they all are at least two sizes smaller than the object and can fit under it.
-- **Hardness (Ex)**: An animated object has the same hardness it had before it was animated (see Table 9–9 and Table 9–11, page 166 of the Player's Handbook, for the hardness of some common substances and objects).
-- **Improved Speed (Ex)**: The base land speed given in the statistics block assume that an animated object lurches, rocks, or slithers along. Objects with two legs (statues, ladders) or a similar shape that allows faster movement have a +10 foot bonus to speed. Objects with multi-ple legs (tables, chairs) have a +20 foot bonus to speed. Wheeled objects have a +40 foot bonus to speed. Objects might have additional modes of movement. A wooden object can float and has a swim speed equal to half its land speed. A rope or similar sinuous object has a climb speed equal to half its land speed. A sheetlike object can fly (clumsy maneuverability) at half its normal speed.
-- **Trample (Ex)**: An animated object of at least Large size and with a hardness of at least 10 can trample creatures two or more sizes smaller than itself, dealing damage equal to the object's slam damage + 1-1/2 times its Strength bonus. Opponents who do not
+- **Blind (Ex)**: Sheetlike object can grapple a foe up to 3 sizes larger; on a successful grapple check, wraps around head and blinds target until removed.
+- **Constrict (Ex)**: Flexible object deals `slam damage + 1.5 × Str bonus` on a successful grapple check vs. a creature up to 1 size larger; Large+ objects can constrict multiple creatures simultaneously if all are 2+ sizes smaller and fit underneath.
+- **Hardness (Ex)**: Retains the hardness of its base material (*PHB* p. 166, Tables 9–9 and 9–11).
+- **Improved Speed (Ex)**: Speed bonuses by form: two legs `+10 ft.`, multiple legs `+20 ft.`, wheels `+40 ft.`. Additional modes: wooden objects float (`swim = 1/2 land speed`); sinuous objects have `climb = 1/2 land speed`; sheetlike objects have `fly = 1/2 land speed (clumsy)`.
+- **Trample (Ex)**: Large+ object with hardness 10+ can trample creatures 2+ sizes smaller, dealing `slam damage + 1.5 × Str bonus` (AoO at –4, or Reflex DC `10 + 1/2 HD + Str mod` half).
 ---
 - **Advancement** —
 - **Level Adjustment** —
@@ -177,11 +177,11 @@
 - **Abilities** Str 8, Dex 14, Con —, Int —, Wis 1, Cha 1
 - **SQ** [Construct traits](../../mechanics/creature-types.md#construct)
 ---
-- **Blind (Ex)**: A sheetlike animated object such as a carpet or tapestry can grapple an opponent up to three sizes larger than itself. The object makes a normal grapple check. If it wins, it wraps itself around the opponent's head, causing that creature to be blinded until removed.
-- **Constrict (Ex)**: A flexible animated object such as a rope, vine, or rug deals damage equal to its slam damage value plus 11/2 times its Strength bonus with a successful grapple check against a creature up to one size larger than itself. An object of at least Large size can make constriction attacks against multi-ple creatures at once, if they all are at least two sizes smaller than the object and can fit under it.
-- **Hardness (Ex)**: An animated object has the same hardness it had before it was animated (see Table 9–9 and Table 9–11, page 166 of the Player's Handbook, for the hardness of some common substances and objects).
-- **Improved Speed (Ex)**: The base land speed given in the statistics block assume that an animated object lurches, rocks, or slithers along. Objects with two legs (statues, ladders) or a similar shape that allows faster movement have a +10 foot bonus to speed. Objects with multi-ple legs (tables, chairs) have a +20 foot bonus to speed. Wheeled objects have a +40 foot bonus to speed. Objects might have additional modes of movement. A wooden object can float and has a swim speed equal to half its land speed. A rope or similar sinuous object has a climb speed equal to half its land speed. A sheetlike object can fly (clumsy maneuverability) at half its normal speed.
-- **Trample (Ex)**: An animated object of at least Large size and with a hardness of at least 10 can trample creatures two or more sizes smaller than itself, dealing damage equal to the object's slam damage + 1-1/2 times its Strength bonus. Opponents who do not
+- **Blind (Ex)**: Sheetlike object can grapple a foe up to 3 sizes larger; on a successful grapple check, wraps around head and blinds target until removed.
+- **Constrict (Ex)**: Flexible object deals `slam damage + 1.5 × Str bonus` on a successful grapple check vs. a creature up to 1 size larger; Large+ objects can constrict multiple creatures simultaneously if all are 2+ sizes smaller and fit underneath.
+- **Hardness (Ex)**: Retains the hardness of its base material (*PHB* p. 166, Tables 9–9 and 9–11).
+- **Improved Speed (Ex)**: Speed bonuses by form: two legs `+10 ft.`, multiple legs `+20 ft.`, wheels `+40 ft.`. Additional modes: wooden objects float (`swim = 1/2 land speed`); sinuous objects have `climb = 1/2 land speed`; sheetlike objects have `fly = 1/2 land speed (clumsy)`.
+- **Trample (Ex)**: Large+ object with hardness 10+ can trample creatures 2+ sizes smaller, dealing `slam damage + 1.5 × Str bonus` (AoO at –4, or Reflex DC `10 + 1/2 HD + Str mod` half).
 ---
 - **Advancement** —
 - **Level Adjustment** —
@@ -259,9 +259,10 @@
 - **Feats** Alertness, Blind-Fight, Great Fortitude
 - **Skills** Bluff +8, Diplomacy +2, Disguise +0 (+2 acting), Hide +5, Intimidate +2, Listen +10, Spot +10
 ---
-- **Improved Grab (Ex)**: To use this ability, an annis must hit a Large or smaller opponent with a claw attack. It can then attempt to start a grapple as a free action without provoking an attack of opportunity.
-- **Rake (Ex)**: Attack bonus +13 melee, damage 1d6+7. An annis can attack a grappled foe with both claws at no penalty.
-- **Rend (Ex)**: An annis that hits with both claw attacks latches onto the opponent's body and tears the flesh. This attack automatically deals an extra 2d6+10 points of damage. Spell-LikeAbilities:3/day—disguise self, fog cloud.Caster level 8th.
+- **Improved Grab (Ex)**: On claw hit vs. Large or smaller foe, free grapple attempt without provoking AoO.
+- **Rake (Ex)**: Attack +13 melee, damage 1d6+7 (both claws at no penalty against a grappled foe).
+- **Rend (Ex)**: Hitting with both claws automatically deals an extra 2d6+10 damage.
+- **Spell-Like Abilities**: 3/day—*disguise self*, *fog cloud* (CL 8th).
 ---
 - **Advancement** By character class
 - **Level Adjustment** —

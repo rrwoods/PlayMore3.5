@@ -58,8 +58,8 @@
 - **Feats** Alertness, Blind-fight, Combat Reflexes, Flyby Attack, Improved InitiativeB, Iron Will, Mobility, Power Attack, Spring Attack, Weapon FinesseB
 - **Skills** Listen +29, Spot +29
 ---
-- **Air Mastery (Ex)**: Airborne creatures take a –1 penalty on attack and damage rolls against an air elemental.
-- **Whirlwind (Su)**: The elemental can transform itself into a whirlwind once every 10 minutes and remain in that form for up to 1 round for every 2 HD it has. In this form, the elemental can move through the air or along a surface at its fly speed. The whirlwind is 5 feet wide at the base, up to 30 feet wide at the top, and up to 50 feet tall, depending on the elemental's size. The elemental controls the exact height, but it must be at least 10 feet. The elemental's movement while in whirlwind form does not provoke attacks of opportunity, even if the elemental enters the space another creature occupies. Another creature might be caught in the whirlwind if it touches or enters the whirlwind, or if the elemental moves into or through the creature's space. Creatures one or more size categories smaller than the elemental might take damage when caught in the whirlwind (see the
+- **Air Mastery (Ex)**: Airborne creatures take –1 on attack and damage rolls against an air elemental.
+- **Whirlwind (Su)**: 1/10 minutes, transforms into a whirlwind for up to `1 round per 2 HD` (moves at fly speed without provoking AoOs even when entering occupied spaces). Funnel is 5 ft. wide at base, up to 30 ft. wide at top, and 10–50 ft. tall. Creatures smaller than the elemental touching or caught in the whirlwind take slam damage (Reflex negates; second Reflex save or lifted and held inside, taking damage each round; DC `10 + 1/2 HD + Str mod`).
 ---
 - **Advancement** 25–48 HD (Huge)
 - **Level Adjustment** —
@@ -84,8 +84,8 @@
 - **Feats** B
 - **Skills** Listen +14, Spot +14
 ---
-- **Air Mastery (Ex)**: Airborne creatures take a –1 penalty on attack and damage rolls against an air elemental.
-- **Whirlwind (Su)**: The elemental can transform itself into a whirlwind once every 10 minutes and remain in that form for up to 1 round for every 2 HD it has. In this form, the elemental can move through the air or along a surface at its fly speed. The whirlwind is 5 feet wide at the base, up to 30 feet wide at the top, and up to 50 feet tall, depending on the elemental's size. The elemental controls the exact height, but it must be at least 10 feet. The elemental's movement while in whirlwind form does not provoke attacks of opportunity, even if the elemental enters the space another creature occupies. Another creature might be caught in the whirlwind if it touches or enters the whirlwind, or if the elemental moves into or through the creature's space. Creatures one or more size categories smaller than the elemental might take damage when caught in the whirlwind (see the
+- **Air Mastery (Ex)**: Airborne creatures take –1 on attack and damage rolls against an air elemental.
+- **Whirlwind (Su)**: 1/10 minutes, transforms into a whirlwind for up to `1 round per 2 HD` (moves at fly speed without provoking AoOs even when entering occupied spaces). Funnel is 5 ft. wide at base, up to 30 ft. wide at top, and 10–50 ft. tall. Creatures smaller than the elemental touching or caught in the whirlwind take slam damage (Reflex negates; second Reflex save or lifted and held inside, taking damage each round; DC `10 + 1/2 HD + Str mod`).
 ---
 - **Advancement** 22–23 HD (Huge)
 - **Level Adjustment** —
@@ -110,8 +110,8 @@
 - **Feats** Alertness, Combat Reflexes, Dodge, Flyby Attack, Improved InitiativeB, Mobility, Spring Attack, Weapon Finesse
 - **Skills** Listen +11, Spot +12
 ---
-- **Air Mastery (Ex)**: Airborne creatures take a –1 penalty on attack and damage rolls against an air elemental.
-- **Whirlwind (Su)**: The elemental can transform itself into a whirlwind once every 10 minutes and remain in that form for up to 1 round for every 2 HD it has. In this form, the elemental can move through the air or along a surface at its fly speed. The whirlwind is 5 feet wide at the base, up to 30 feet wide at the top, and up to 50 feet tall, depending on the elemental's size. The elemental controls the exact height, but it must be at least 10 feet. The elemental's movement while in whirlwind form does not provoke attacks of opportunity, even if the elemental enters the space another creature occupies. Another creature might be caught in the whirlwind if it touches or enters the whirlwind, or if the elemental moves into or through the creature's space. Creatures one or more size categories smaller than the elemental might take damage when caught in the whirlwind (see the
+- **Air Mastery (Ex)**: Airborne creatures take –1 on attack and damage rolls against an air elemental.
+- **Whirlwind (Su)**: 1/10 minutes, transforms into a whirlwind for up to `1 round per 2 HD` (moves at fly speed without provoking AoOs even when entering occupied spaces). Funnel is 5 ft. wide at base, up to 30 ft. wide at top, and 10–50 ft. tall. Creatures smaller than the elemental touching or caught in the whirlwind take slam damage (Reflex negates; second Reflex save or lifted and held inside, taking damage each round; DC `10 + 1/2 HD + Str mod`).
 ---
 - **Advancement** 17–20 HD (Huge)
 - **Level Adjustment** —
@@ -136,8 +136,8 @@
 - **Feats** Dodge, Flyby Attack, Improved InitiativeB, Weapon Finesse
 - **Skills** Listen +5, Spot +6
 ---
-- **Air Mastery (Ex)**: Airborne creatures take a –1 penalty on attack and damage rolls against an air elemental.
-- **Whirlwind (Su)**: The elemental can transform itself into a whirlwind once every 10 minutes and remain in that form for up to 1 round for every 2 HD it has. In this form, the elemental can move through the air or along a surface at its fly speed. The whirlwind is 5 feet wide at the base, up to 30 feet wide at the top, and up to 50 feet tall, depending on the elemental's size. The elemental controls the exact height, but it must be at least 10 feet. The elemental's movement while in whirlwind form does not provoke attacks of opportunity, even if the elemental enters the space another creature occupies. Another creature might be caught in the whirlwind if it touches or enters the whirlwind, or if the elemental moves into or through the creature's space. Creatures one or more size categories smaller than the elemental might take damage when caught in the whirlwind (see the
+- **Air Mastery (Ex)**: Airborne creatures take –1 on attack and damage rolls against an air elemental.
+- **Whirlwind (Su)**: 1/10 minutes, transforms into a whirlwind for up to `1 round per 2 HD` (moves at fly speed without provoking AoOs even when entering occupied spaces). Funnel is 5 ft. wide at base, up to 30 ft. wide at top, and 10–50 ft. tall. Creatures smaller than the elemental touching or caught in the whirlwind take slam damage (Reflex negates; second Reflex save or lifted and held inside, taking damage each round; DC `10 + 1/2 HD + Str mod`).
 ---
 - **Advancement** 9–15 HD (Large)
 
@@ -161,8 +161,8 @@
 - **Feats** B, B
 - **Skills** Listen +3, Spot +4
 ---
-- **Air Mastery (Ex)**: Airborne creatures take a –1 penalty on attack and damage rolls against an air elemental.
-- **Whirlwind (Su)**: The elemental can transform itself into a whirlwind once every 10 minutes and remain in that form for up to 1 round for every 2 HD it has. In this form, the elemental can move through the air or along a surface at its fly speed. The whirlwind is 5 feet wide at the base, up to 30 feet wide at the top, and up to 50 feet tall, depending on the elemental's size. The elemental controls the exact height, but it must be at least 10 feet. The elemental's movement while in whirlwind form does not provoke attacks of opportunity, even if the elemental enters the space another creature occupies. Another creature might be caught in the whirlwind if it touches or enters the whirlwind, or if the elemental moves into or through the creature's space. Creatures one or more size categories smaller than the elemental might take damage when caught in the whirlwind (see the
+- **Air Mastery (Ex)**: Airborne creatures take –1 on attack and damage rolls against an air elemental.
+- **Whirlwind (Su)**: 1/10 minutes, transforms into a whirlwind for up to `1 round per 2 HD` (moves at fly speed without provoking AoOs even when entering occupied spaces). Funnel is 5 ft. wide at base, up to 30 ft. wide at top, and 10–50 ft. tall. Creatures smaller than the elemental touching or caught in the whirlwind take slam damage (Reflex negates; second Reflex save or lifted and held inside, taking damage each round; DC `10 + 1/2 HD + Str mod`).
 ---
 - **Advancement** 5–7 HD (Medium)
 
@@ -186,8 +186,8 @@
 - **Feats** Flyby Attack, Improved Initiative Weapon Finesse
 - **Skills** Listen +2, Spot +3
 ---
-- **Air Mastery (Ex)**: Airborne creatures take a –1 penalty on attack and damage rolls against an air elemental.
-- **Whirlwind (Su)**: The elemental can transform itself into a whirlwind once every 10 minutes and remain in that form for up to 1 round for every 2 HD it has. In this form, the elemental can move through the air or along a surface at its fly speed. The whirlwind is 5 feet wide at the base, up to 30 feet wide at the top, and up to 50 feet tall, depending on the elemental's size. The elemental controls the exact height, but it must be at least 10 feet. The elemental's movement while in whirlwind form does not provoke attacks of opportunity, even if the elemental enters the space another creature occupies. Another creature might be caught in the whirlwind if it touches or enters the whirlwind, or if the elemental moves into or through the creature's space. Creatures one or more size categories smaller than the elemental might take damage when caught in the whirlwind (see the
+- **Air Mastery (Ex)**: Airborne creatures take –1 on attack and damage rolls against an air elemental.
+- **Whirlwind (Su)**: 1/10 minutes, transforms into a whirlwind for up to `1 round per 2 HD` (moves at fly speed without provoking AoOs even when entering occupied spaces). Funnel is 5 ft. wide at base, up to 30 ft. wide at top, and 10–50 ft. tall. Creatures smaller than the elemental touching or caught in the whirlwind take slam damage (Reflex negates; second Reflex save or lifted and held inside, taking damage each round; DC `10 + 1/2 HD + Str mod`).
 ---
 - **Advancement** 3 HD (Small)
 

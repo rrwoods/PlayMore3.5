@@ -53,9 +53,9 @@
 - **Advancement** By character class
 - **Level Adjustment** +5
 
-### Hound, Mastiff
-
-The statistics here describe large, powerful hounds such as Moonshae moorhounds. Scent: Detect opponents within 30 feet. Exact location is not revealed, unless within 5 feet. Track by scent. Skills: Hounds receive a +8 racial bonus on Survival checks when tracking by scent.
+### Hound, Mastiff (CR 1)
+- **Scent (Ex)**: Detects opponents within 30 ft. (pinpoints within 5 ft.); tracks by scent.
+- **Skills**: +8 racial Survival when tracking by scent.
 
 ### Hound of the Gloom (CR 9)
 - **Source**: *Lords of Madness*, pp. 153–154

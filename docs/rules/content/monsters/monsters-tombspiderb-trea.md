@@ -237,8 +237,10 @@
 - **Level Adjustment** +4
 
 ### Training a Steeder
-
-Training a steeder to serve as a mount requires a successful Handle Animal check (DC 24 for a young creature, or DC 29 for an adult). A steeder matures in six months. Steeder eggs are worth 500 gp apiece among the gray dwarves, who have only recently begun selling them to other races. Professional duergar trainers charge 1,000 gp to rear or train a steeder. Riding a trained steeder requires an exotic saddle. A steeder can fight while carrying a rider, but the rider cannot also attack unless he or she succeeds at a Ride check (see the description of the Ride skill in the Player's Handbook). Carrying Capacity: A light load for a steeder is 300 pounds; a medium load, 301–600 pounds; and a heavy load, 601–900 pounds.
+- **Handle Animal**: DC 24 (young) or DC 29 (adult) to train as a mount; matures in 6 months.
+- **Cost**: Eggs 500 gp; rearing/training 1,000 gp; requires an exotic saddle.
+- **Mounted Combat**: Can fight while carrying a rider; rider must succeed on a Ride check to also attack.
+- **Carrying Capacity**: Light load up to 300 lb.; medium load 301–600 lb.; heavy load 601–900 lb.
 
 ### Trap Haunt 5th-Level Elf Rogue (CR 7)
 - **Source**: *Dragon Compendium*, pp. 217–218
