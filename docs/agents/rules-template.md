@@ -57,12 +57,12 @@ Do not bulk-load `docs/rules/` upfront. Query the filesystem for the specific fi
 
 ---
 
-## Authoring Standards (Agent-Verifiable & Player-Complete)
+## Authoring Standards (Engineering Specification & Non-Expressive Distillation)
 
-Every document in `docs/rules/` serves two audiences simultaneously: **(1) agents** verifying C# engine implementations and **(2) players** learning the full mechanics of a rule without opening a sourcebook.
+Every document in `docs/rules/` is an **engineering specification and provenance index** for implementing and verifying the rules engine (see [ADR-0029](../adr/0029-fair-use-and-non-expressive-rules-distillation.md)). While its terse mechanical summaries and `(Book, p. X)` pointers also let humans brush up on mechanics during play, `docs/rules/` is **not** a substitute for primary sourcebooks—direct players to primary sourcebooks for full rules and narrative context.
 
 - **Agent-verifiable mechanical precision**: State exact triggers/conditions, targets, prerequisites, numerical values/formulas, **rounding direction** (e.g., round down/up, minimum 1), **bonus types and stacking/override rules**, **boundary cases** (e.g., level 0, 0-rank, minimum/maximum caps), **action economy**, **durations**, and **failure/retry consequences**. Never use vague shorthand ("situational +2", "various effects", or unexpanded summaries). When an ability modifies a system mechanic via an explicit formula, state and execute the full formula—never substitute an informal pattern induced from sample cases.
-- **Player-complete tabletop language**: Write exclusively in sourcebook/tabletop vocabulary (in-game choices, action economy, eligibility, 3.5e bonus types). Never leak C# types, `rules.json` stat keys, or internal engine categories into `docs/rules/`. Include full progression tables inline and add **concise worked examples** whenever a formula, scaling rule, or interaction is non-obvious.
+- **Strict non-expressive distillation (`17 U.S.C. § 102(b)`)**: Express all mechanics in original, structured mechanical primitives (bulleted rules, formulas, and inline progression tables) using tabletop vocabulary without leaking C# types, `rules.json` stat keys, or internal engine categories. **Multi-sentence sourcebook prose (verbatim or lightly paraphrased) is prohibited** across all of `docs/rules/`. Short inline term-of-art or exact-clause quotes (a phrase or single short clause) are permitted *only* where exact wording resolves mechanical ambiguity. Include concise worked examples whenever a formula, scaling rule, or interaction is non-obvious.
 - **Pure mechanics, zero lore bloat**: Omit narrative flavor text and designer commentary so files stay crisp and within the 300-line cap. Document subsystem rules only where the subsystem defines or overrides baseline behavior.
 - **Structured Reference Entries & Rules Skeletons**: Format entries as positive structured reference blocks (`### <Name>`) citing sourcebook and page. Group multi-part or conditional mechanics as dedicated sub-bullets under `- **Benefit**:` (isolating prerequisites, conditions, and secondary outcomes). Never use task-list checkboxes (`- [ ]`).
 - **Escape literal square brackets**: Escape both brackets (`\[...\]`) in prose and headings whenever using literal square brackets (such as spell descriptors or `\[Sorcerer only\]`) outside inline code spans and markdown links.
@@ -137,9 +137,9 @@ Load only the schema matching your task from `docs/agents/schemas/`:
 | Stage | Check | Pass Criteria |
 | :--- | :--- | :--- |
 | **Lookup / Triage** | **Source Verified & Recorded** | Check `docs/rules/` first. If unarbitrated or missing, obtain exact sourcebook, page, and quote from `rules-md/`, PDF extraction, or human arbitration (`needs-info`), and record in `docs/rules/`. |
-| **Planning** | **Zero Extrapolation** | `implementation_plan.md` reproduces verified quotes in `Rules Provenance`. No mechanics assumed from memory; explicit formulas only. |
-| **Coding** | **Fidelity, Citations & Line Cap** | Code strictly models quoted text. Unit tests cite `// Source: <Book>, p. <Page>` (or `Implied Rule` anchor). `docs/rules/` passes `scripts/check-rules-library.ps1` ($\le 300$ lines) when modified. |
-| **Review** | **Spec Axis Review** | `/code-review` verifies diff adheres strictly to quoted text without feature creep and newly arbitrated citations are persisted in `docs/rules/`. |
+| **Planning** | **Zero Extrapolation** | `implementation_plan.md` (ephemeral, uncommitted) cites `docs/rules/` + `(Book, p. X)` provenance. No mechanics assumed from memory; explicit formulas only. |
+| **Coding** | **Fidelity, Citations & Line Cap** | Code strictly models verified mechanics. Unit tests cite `// Source: <Book>, p. <Page>` (or `Implied Rule` anchor). `docs/rules/` passes `scripts/check-rules-library.ps1` ($\le 300$ lines) when modified. |
+| **Review** | **Spec & Fair Use Axis Review** | `/code-review` verifies diff adheres strictly to verified mechanics without feature creep, newly arbitrated citations are persisted in `docs/rules/`, and `docs/rules/` diffs contain **no multi-sentence sourcebook prose** (only structured mechanical primitives and short term-of-art quotes where ambiguity requires). |
 
 Enforce provenance at phase boundaries:
 - **Spec Gate (`/to-spec`)**: Rules-bearing tasks require Section 2 (Rules Provenance) completed before `ready-for-agent`.
