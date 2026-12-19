@@ -128,38 +128,45 @@ Features required to support the other players in the active gaming group.
 - **Party Oversight Dashboard**: At-a-glance DM summary of party passive skills (Listen/Spot/Sense Motive/etc), saves, active ACs, current HP/conditions, and remaining daily resources.
   - This dashboard needs to let the DM just enter this information, since connectivity is very far future.
 
+### Combining Magic Items
+- The rules let you put two "items" on the same item.  There are pricing rules here too, which if we have already implemented purchasing, we will need to account for.
+
 ---
 
 ## Tier 3: Alth & High-Priority Usability
 
 Features tagged specifically for the character Alth, alongside high-priority custom authoring tools.
 
+### Item purchasing
+  - items.json needs to know the cost of each item
+  - Let the player "buy" an item to a specific location, which will both add it to that location, and register a gp transaction subtracting its cost
+  - UI considerations: Perhaps the character paid a different cost; it shouldn't be annoying to change it
 
-#### In-App Effect Authoring (High Priority)
+### In-App Effect Authoring (High Priority)
   - In-app UI system for defining new arbitrary effects (structured fields/dropdowns vs. natural language parser converting phrases like `"+1 morale to attack rolls"` into concrete effects).
   - Foundational effect generation layer that unblocks custom item, feat, class, and race authoring.
 
-#### Template text tooltips
+### Template text tooltips
   - When rendering a text effect, the system uses variable substitution to replace text in double curly braces with the corresponding statistic value.
     - Visually indicate such values in some way (we can iterate on possibilities; dotted underline, bold, alternative color, alternative font, some combination of these and others)
     - When hovering specifically that value, show a tooltip with the name of the stat, and the explanatory text of how that stat value was derived
 
-#### Searchable rules reference
+### Searchable rules reference
   - docs/rules is a big pile of organized markdown files containing pure distilled rules text for the game.  Let the player search this as a rules reference in some way.  UI to be determined (/wayfinder this)
 
-#### [ALTH] Class Feature Choices
+### [ALTH] Class Feature Choices
   - Selections tied to class features (e.g., Swordsage discipline focus).
 
-#### [ALTH] Skill Tricks
+### [ALTH] Skill Tricks
   - Dedicated "tricks" skill mechanism that creates a slot for skill tricks.
   - `tricks.json` catalog modeling skill trick prerequisites and effects.
 
-#### [ALTH] Augment Crystals
+### [ALTH] Augment Crystals
   - Enable-don't-enforce crystal attachment: warn the user if attaching a crystal to an ineligible weapon/armor, but do not block the action.
   - Model crystals as `WeaponProperty Crystal` on `AttackMode`.
   - UI for attaching (drag crystal onto weapon) and detaching (right-click).
 
-#### [ALTH] Weapon Tags in JSON Data
+### [ALTH] Weapon Tags in JSON Data
   - Introduce `tags.json` to categorize weapons (e.g. `special monk weapon`, *Tome of Battle* discipline weapons like `shadow hand`, pseudo-light like `rapier`, `tripping`, `disarming`).
 
 ---
@@ -228,7 +235,8 @@ Universal engine improvements, usability enhancements, sanity refactors, and lon
   - Global skill effects: Effects affecting all skills (sickened, vestige defiance) should not trigger relevance for every skill; display centrally.
   - Space statistic (lookup table on creature size category).
 
-#### Text-Appending Effects**: Support effects that append additional rules clauses or text to existing text effe
+#### Text-Appending Effects
+  - Support effects that append additional rules clauses or text to existing text effe
 
 #### Epic Base Attack & Save Bonus Mechanics
   - D&D 3.5 epic progression rules (level > 20): Track "non-epic class levels" to determine which levels contribute toward standard base attack bonus and base save bonus progressions versus epic attack bonus and epic save bonus progressions.
@@ -272,8 +280,8 @@ Universal engine improvements, usability enhancements, sanity refactors, and lon
 #### Magic Item Merging
   - Combine two same-slot items with official 1.5× surcharge (e.g., *Torc of Displacement* + *Torc of Constitution*).
 
-#### Weapon Properties Across Modes
-  - Report weapon modes (melee, second melee, thrown, projectile) and allow properties on specific modes.
+#### Weapon Properties Across Attack Modes
+  - Report weapon modes (melee, second melee, thrown, projectile) and allow properties on specific modes of attack.
   - Allow adding weapon properties to shield bashes and armor spikes.
 
 #### Item Usability & Descriptions
@@ -320,3 +328,11 @@ Universal engine improvements, usability enhancements, sanity refactors, and lon
 
 #### Unique Effect Identifiers
   - Remove effects by unique ID rather than name (avoiding accidental removal of unrelated same-named effects when swapping vestiges/items).
+
+### 5 All The Content.
+
+#### Preparation
+  - Determine a content configuration data scheme that won't be totally insane once we implement 200+ classes and 3000+ spells (a single spells.json is not going to cut it)
+
+#### The Stuff
+  - all the content.  (this roadmap item will get broken out as I decide what order to tackle stuff in)
