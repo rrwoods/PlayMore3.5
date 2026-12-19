@@ -9,6 +9,9 @@ namespace PlayMore35.UI {
         private readonly CharacterHeaderControl _headerControl;
         private readonly Panel _mainSplitHost;
         private readonly XpOverlayControl _xpOverlay;
+        private readonly RightPaneHeaderBar _rightPaneHeaderBar;
+        private readonly LevelsAndSkillsControl _levelsAndSkillsControl;
+        private readonly Panel _detailsHost;
 
         public event EventHandler? CharacterStateChanged;
 
@@ -16,6 +19,9 @@ namespace PlayMore35.UI {
         public CharacterHeaderControl HeaderControl => _headerControl;
         public Panel MainSplitHost => _mainSplitHost;
         public XpOverlayControl XpOverlay => _xpOverlay;
+        public RightPaneHeaderBar RightPaneHeaderBar => _rightPaneHeaderBar;
+        public LevelsAndSkillsControl LevelsAndSkillsControl => _levelsAndSkillsControl;
+        public Panel DetailsHost => _detailsHost;
 
         public CharacterTabControl() {
             SuspendLayout();
@@ -25,6 +31,7 @@ namespace PlayMore35.UI {
 
             _coordinator = new CharacterTabCoordinator();
             _coordinator.CharacterStateChanged += OnCoordinatorCharacterStateChanged;
+            _coordinator.RefreshRequested += OnCoordinatorRefreshRequested;
 
             _headerControl = new CharacterHeaderControl {
                 Dock = DockStyle.Top
@@ -37,17 +44,40 @@ namespace PlayMore35.UI {
                 Dock = DockStyle.Fill
             };
 
+            _rightPaneHeaderBar = new RightPaneHeaderBar {
+                Dock = DockStyle.Top
+            };
+            _rightPaneHeaderBar.BindCoordinator(_coordinator);
+
+            _levelsAndSkillsControl = new LevelsAndSkillsControl {
+                Dock = DockStyle.Left,
+                Width = LevelsAndSkillsControl.FrozenLevelColumnWidth + 2
+            };
+            _levelsAndSkillsControl.BindCoordinator(_coordinator);
+
+            _detailsHost = new Panel {
+                Name = "pnlDetailsHost",
+                Dock = DockStyle.Fill
+            };
+
             _xpOverlay = new XpOverlayControl {
                 Location = new Point(8, 6),
                 Visible = false
             };
             _xpOverlay.BindCoordinator(_coordinator);
             _xpOverlay.SetToggleExclusionControl(_headerControl.XpPillControl);
+
+            // Add Fill first, then Left, then Top so Top spans full width and Fill takes remaining right space; XpOverlay floats on top.
+            _mainSplitHost.Controls.Add(_detailsHost);
+            _mainSplitHost.Controls.Add(_levelsAndSkillsControl);
+            _mainSplitHost.Controls.Add(_rightPaneHeaderBar);
             _mainSplitHost.Controls.Add(_xpOverlay);
 
             // Add Fill host first so Top-docked header stays above it in WinForms Z-order.
             Controls.Add(_mainSplitHost);
             Controls.Add(_headerControl);
+
+            UpdateSplitLayout();
 
             ResumeLayout(false);
             PerformLayout();
@@ -65,6 +95,7 @@ namespace PlayMore35.UI {
             if (disposing) {
                 _coordinator.CharacterStateChanged -= OnCoordinatorCharacterStateChanged;
                 _headerControl.XpPillClicked -= OnXpPillClicked;
+                _coordinator.RefreshRequested -= OnCoordinatorRefreshRequested;
             }
             base.Dispose(disposing);
         }
@@ -74,6 +105,24 @@ namespace PlayMore35.UI {
                 _xpOverlay.Dismiss();
             } else {
                 _xpOverlay.ShowOverlay();
+            }
+        }
+
+        private void OnCoordinatorRefreshRequested(RefreshScope scope) {
+            if (scope == RefreshScope.CharacterState) {
+                UpdateSplitLayout();
+            }
+        }
+
+        private void UpdateSplitLayout() {
+            bool isSkills = _coordinator.RightPaneMode == RightPaneMode.Skills;
+            if (isSkills) {
+                _detailsHost.Visible = false;
+                _levelsAndSkillsControl.Dock = DockStyle.Fill;
+            } else {
+                _levelsAndSkillsControl.Dock = DockStyle.Left;
+                _levelsAndSkillsControl.Width = LevelsAndSkillsControl.FrozenLevelColumnWidth + 2;
+                _detailsHost.Visible = true;
             }
         }
 

@@ -11,11 +11,51 @@ namespace PlayMore35.UI {
         XpOnly
     }
 
+    public enum RightPaneMode {
+        Details,
+        Skills
+    }
+
+    public sealed class LevelRowSummary {
+        public int LevelIndex { get; }
+        public int LevelNumber { get; }
+        public string ClassName { get; }
+        public int ClassLevel { get; }
+        public string HitDieLabel { get; }
+        public int RolledHp { get; }
+        public bool IsAbilityIncrementEligible { get; }
+        public string AbilityIncrement { get; }
+        public int RemainingSkillPoints { get; }
+
+        public LevelRowSummary(
+            int levelIndex,
+            int levelNumber,
+            string className,
+            int classLevel,
+            string hitDieLabel,
+            int rolledHp,
+            bool isAbilityIncrementEligible,
+            string abilityIncrement,
+            int remainingSkillPoints) {
+            LevelIndex = levelIndex;
+            LevelNumber = levelNumber;
+            ClassName = className;
+            ClassLevel = classLevel;
+            HitDieLabel = hitDieLabel;
+            RolledHp = rolledHp;
+            IsAbilityIncrementEligible = isAbilityIncrementEligible;
+            AbilityIncrement = abilityIncrement;
+            RemainingSkillPoints = remainingSkillPoints;
+        }
+    }
+
     public sealed class CharacterTabCoordinator {
         private const string MODIFIER_FORMAT = "+#;–#;\"\"";
         private ICharacterSession? _session;
 
         public ICharacterSession? Session => _session;
+        public RightPaneMode RightPaneMode { get; private set; } = RightPaneMode.Details;
+        public int SelectedLevelIndex { get; private set; } = -1;
 
         public event Action<RefreshScope>? RefreshRequested;
         public event EventHandler? CharacterStateChanged;
@@ -28,6 +68,7 @@ namespace PlayMore35.UI {
 
         public void BindSession(ICharacterSession session) {
             _session = session ?? throw new ArgumentNullException(nameof(session));
+            ClampSelectedLevelIndex();
             RefreshFromSession();
         }
 
@@ -35,7 +76,39 @@ namespace PlayMore35.UI {
             if (_session == null) {
                 return;
             }
+            ClampSelectedLevelIndex();
             RefreshRequested?.Invoke(RefreshScope.CharacterState);
+        }
+
+        public void SetRightPaneMode(RightPaneMode mode) {
+            if (RightPaneMode == mode) {
+                return;
+            }
+            RightPaneMode = mode;
+            if (_session != null) {
+                RefreshRequested?.Invoke(RefreshScope.CharacterState);
+            }
+        }
+
+        public void SelectLevel(int levelIndex) {
+            int count = CurrentLevelCount;
+            int clamped = count == 0 ? -1 : Math.Max(0, Math.Min(levelIndex, count - 1));
+            if (SelectedLevelIndex == clamped) {
+                return;
+            }
+            SelectedLevelIndex = clamped;
+            if (_session != null) {
+                RefreshRequested?.Invoke(RefreshScope.CharacterState);
+            }
+        }
+
+        private void ClampSelectedLevelIndex() {
+            int count = CurrentLevelCount;
+            if (count == 0) {
+                SelectedLevelIndex = -1;
+            } else if (SelectedLevelIndex < 0 || SelectedLevelIndex >= count) {
+                SelectedLevelIndex = Math.Max(0, Math.Min(SelectedLevelIndex, count - 1));
+            }
         }
 
         public void NotifySessionChanged(RefreshScope scope = RefreshScope.CharacterState) {
@@ -162,6 +235,123 @@ namespace PlayMore35.UI {
             }
             session.RemoveXpSession(entry);
             NotifySessionChanged(RefreshScope.XpOnly);
+        }
+
+        public IReadOnlyList<string> AvailableClasses =>
+            _session?.Catalog.Classes.Keys.OrderBy(c => c).ToList()
+            ?? (IReadOnlyList<string>)Array.Empty<string>();
+
+        public LevelRowSummary GetLevelRow(int levelIndex) {
+            var session = RequireSession();
+            string className = session.Character.classLevels[levelIndex];
+            int classLevel = 0;
+            for (int i = 0; i <= levelIndex; i++) {
+                if (string.Equals(session.Character.classLevels[i], className, StringComparison.Ordinal)) {
+                    classLevel++;
+                }
+            }
+            string hitDieLabel = session.Catalog.TryGetClass(className, out var cls)
+                ? $"d{cls.HitDie}"
+                : "";
+            int rolledHp = levelIndex < session.Character.rolledHitDice.Count
+                ? session.Character.rolledHitDice[levelIndex]
+                : 0;
+            int levelNumber = levelIndex + 1;
+            bool isIncrementEligible = session.IsAbilityIncrementLevel(levelNumber);
+            string increment = session.Character.abilityScoreIncrements.TryGetValue(levelNumber, out string? inc)
+                ? inc
+                : "";
+            int remainingPoints = session.SkillPointsRemainingAtLevel(levelIndex);
+            return new LevelRowSummary(
+                levelIndex,
+                levelNumber,
+                className,
+                classLevel,
+                hitDieLabel,
+                rolledHp,
+                isIncrementEligible,
+                increment,
+                remainingPoints
+            );
+        }
+
+        public void AddLevel() {
+            var session = RequireSession();
+            session.AddLevel();
+            SelectedLevelIndex = CurrentLevelCount - 1;
+            NotifySessionChanged(RefreshScope.CharacterState);
+        }
+
+        public void SetClassLevel(int levelIndex, string className) {
+            var session = RequireSession();
+            session.SetClassLevel(levelIndex, className ?? "");
+            NotifySessionChanged(RefreshScope.CharacterState);
+        }
+
+        public bool SetRolledHp(int levelIndex, string rawText) {
+            var session = RequireSession();
+            bool parsed = int.TryParse(rawText, out int roll) && roll > 0;
+            session.SetRolledHp(levelIndex, parsed ? roll : 0);
+            NotifySessionChanged(RefreshScope.CharacterState);
+            return parsed;
+        }
+
+        public void SetAbilityIncrement(int levelIndex, string ability) {
+            var session = RequireSession();
+            session.SetAbilityIncrement(levelIndex + 1, ability ?? "");
+            NotifySessionChanged(RefreshScope.CharacterState);
+        }
+
+        public IReadOnlyList<string> ActiveSkills =>
+            _session?.Character.skillRanks.Keys.ToList()
+            ?? (IReadOnlyList<string>)Array.Empty<string>();
+
+        public IReadOnlyList<string> AvailableSkillsToAdd =>
+            _session == null
+                ? (IReadOnlyList<string>)Array.Empty<string>()
+                : SKILLS_LIST.Where(s => !_session.Character.skillRanks.ContainsKey(s)).ToList();
+
+        public bool AddSkill(string skill) {
+            var session = RequireSession();
+            if (!SKILLS_LIST.Contains(skill) || session.Character.skillRanks.ContainsKey(skill)) {
+                return false;
+            }
+            if (session.Character.classLevels.Count == 0) {
+                return false;
+            }
+            session.SetSkillRanks(skill, 0, 0);
+            NotifySessionChanged(RefreshScope.CharacterState);
+            return true;
+        }
+
+        public int GetSkillRanks(string skill, int levelIndex) {
+            if (_session == null) {
+                return 0;
+            }
+            if (_session.Character.skillRanks.TryGetValue(skill, out var list) && levelIndex >= 0 && levelIndex < list.Count) {
+                return list[levelIndex];
+            }
+            return 0;
+        }
+
+        public bool IsClassSkill(string skill, int levelIndex) {
+            return _session != null && _session.IsClassSkill(skill, levelIndex);
+        }
+
+        public bool TooManySkillRanks(string skill, int levelIndex) {
+            return _session != null && _session.TooManyRanks(skill, levelIndex);
+        }
+
+        public void SetSkillRanks(string skill, int levelIndex, int ranks) {
+            var session = RequireSession();
+            session.SetSkillRanks(skill, levelIndex, Math.Max(0, ranks));
+            NotifySessionChanged(RefreshScope.CharacterState);
+        }
+
+        public bool SetSkillRanks(string skill, int levelIndex, string rawText) {
+            bool parsed = int.TryParse(rawText, out int ranks) && ranks >= 0;
+            SetSkillRanks(skill, levelIndex, parsed ? ranks : 0);
+            return parsed;
         }
 
         public string XpPillText {

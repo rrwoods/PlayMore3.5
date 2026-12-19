@@ -167,5 +167,96 @@ namespace PlayMore35.Tests {
             CollectionAssert.AreEqual(new[] { RefreshScope.XpOnly, RefreshScope.XpOnly, RefreshScope.XpOnly }, refreshScopes);
             Assert.AreEqual(0, stateChangedCount);
         }
+
+        [TestMethod]
+        public void RightPaneModeAndSelectedLevel_ToggleAndSelectWithoutRaisingCharacterStateChanged() {
+            var session = new CharacterSession(new Character(), catalog);
+            session.AddLevel();
+            var coordinator = new CharacterTabCoordinator(session);
+            var refreshScopes = new List<RefreshScope>();
+            int stateChangedCount = 0;
+
+            coordinator.RefreshRequested += scope => refreshScopes.Add(scope);
+            coordinator.CharacterStateChanged += (s, e) => stateChangedCount++;
+
+            Assert.AreEqual(RightPaneMode.Details, coordinator.RightPaneMode);
+            Assert.AreEqual(0, coordinator.SelectedLevelIndex);
+
+            coordinator.SetRightPaneMode(RightPaneMode.Skills);
+            Assert.AreEqual(RightPaneMode.Skills, coordinator.RightPaneMode);
+
+            coordinator.SelectLevel(1);
+            Assert.AreEqual(1, coordinator.SelectedLevelIndex);
+
+            coordinator.SelectLevel(99);
+            Assert.AreEqual(1, coordinator.SelectedLevelIndex);
+
+            Assert.AreEqual(2, refreshScopes.Count);
+            Assert.AreEqual(0, stateChangedCount);
+        }
+
+        [TestMethod]
+        public void AddLevel_AutoAdvancesSelectedLevelIndexAndPreservesRightPaneMode() {
+            var session = new CharacterSession(new Character(), catalog);
+            var coordinator = new CharacterTabCoordinator(session);
+            coordinator.SetRightPaneMode(RightPaneMode.Skills);
+
+            int stateChangedCount = 0;
+            coordinator.CharacterStateChanged += (s, e) => stateChangedCount++;
+
+            Assert.AreEqual(1, coordinator.CurrentLevelCount);
+            Assert.AreEqual(0, coordinator.SelectedLevelIndex);
+
+            coordinator.AddLevel();
+
+            Assert.AreEqual(2, coordinator.CurrentLevelCount);
+            Assert.AreEqual(1, coordinator.SelectedLevelIndex);
+            Assert.AreEqual(RightPaneMode.Skills, coordinator.RightPaneMode);
+            Assert.AreEqual(1, stateChangedCount);
+        }
+
+        [TestMethod]
+        public void LevelHeaderEdits_RouteClassHpAndAbilityIncrementThroughSession() {
+            var session = new CharacterSession(new Character(), catalog);
+            session.AddLevel();
+            session.AddLevel();
+            session.AddLevel(); // 4 levels total; level 4 (index 3) is ability increment eligible
+            var coordinator = new CharacterTabCoordinator(session);
+
+            coordinator.SelectLevel(3);
+            coordinator.SetClassLevel(3, "Fighter");
+            coordinator.SetRolledHp(3, "9");
+            coordinator.SetAbilityIncrement(3, Constants.STR);
+
+            var projection = coordinator.GetLevelRow(3);
+            Assert.AreEqual(4, projection.LevelNumber);
+            Assert.AreEqual("Fighter", projection.ClassName);
+            Assert.AreEqual("d10", projection.HitDieLabel);
+            Assert.AreEqual(9, projection.RolledHp);
+            Assert.IsTrue(projection.IsAbilityIncrementEligible);
+            Assert.AreEqual(Constants.STR, projection.AbilityIncrement);
+            Assert.AreEqual("Fighter", session.Character.classLevels[3]);
+            Assert.AreEqual(9, session.Character.rolledHitDice[3]);
+            Assert.AreEqual(Constants.STR, session.Character.abilityScoreIncrements[4]);
+        }
+
+        [TestMethod]
+        public void SkillEdits_AddSkillAndUpdateRanksAndRemainingPoints() {
+            var session = new CharacterSession(new Character(), catalog);
+            session.SetAssignedAbilityScore(Constants.INT, 10);
+            session.SetClassLevel(0, "Fighter");
+            var coordinator = new CharacterTabCoordinator(session);
+
+            Assert.IsTrue(coordinator.AddSkill(Constants.CLIMB));
+            Assert.IsFalse(coordinator.AddSkill(Constants.CLIMB));
+            CollectionAssert.Contains(coordinator.ActiveSkills.ToList(), Constants.CLIMB);
+
+            int initialRemaining = coordinator.GetLevelRow(0).RemainingSkillPoints;
+            coordinator.SetSkillRanks(Constants.CLIMB, 0, 3);
+
+            Assert.AreEqual(3, coordinator.GetSkillRanks(Constants.CLIMB, 0));
+            Assert.IsTrue(coordinator.IsClassSkill(Constants.CLIMB, 0));
+            Assert.AreEqual(initialRemaining - 3, coordinator.GetLevelRow(0).RemainingSkillPoints);
+        }
     }
 }

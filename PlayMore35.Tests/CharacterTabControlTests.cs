@@ -316,5 +316,170 @@ namespace PlayMore35.Tests {
 
         [DllImport("user32.dll")]
         private static extern IntPtr SendMessage(IntPtr hWnd, int msg, IntPtr wParam, IntPtr lParam);
+
+        [TestMethod]
+        public void DetailsSkillsToggle_TogglesSkillColumnsAndHidesClassHpAbilityInSkillsMode() {
+            var character = new Character();
+            character.skillRanks[Constants.CLIMB] = new List<int> { 2 };
+            var session = new CharacterSession(character, catalog);
+            session.AddLevel();
+            session.AddLevel();
+            session.AddLevel(); // 4 levels; level 4 (index 3) is ability increment eligible
+
+            using var host = new Form { Size = new System.Drawing.Size(1100, 700) };
+            using var tabControl = new CharacterTabControl();
+            host.Controls.Add(tabControl);
+            host.Show();
+
+            tabControl.BindSession(session);
+            tabControl.Coordinator.SelectLevel(3);
+
+            var rightHeader = tabControl.RightPaneHeaderBar;
+            var grid = tabControl.LevelsAndSkillsControl.Grid;
+
+            Assert.AreEqual(RightPaneMode.Details, tabControl.Coordinator.RightPaneMode);
+            Assert.IsTrue(grid.Columns["__level"]!.Frozen);
+            Assert.IsTrue(grid.Columns["__level"]!.Visible);
+            Assert.IsFalse(grid.Columns[Constants.CLIMB]!.Visible);
+            Assert.IsFalse(grid.Columns["__addSkill"]!.Visible);
+            Assert.IsTrue(rightHeader.ClassSelector.Visible);
+            Assert.IsTrue(rightHeader.HpTextBox.Visible);
+            Assert.IsTrue(rightHeader.AbilityIncrementSelector.Visible);
+            Assert.IsTrue(rightHeader.DetailsModeButton.Visible);
+            Assert.IsTrue(rightHeader.SkillsModeButton.Visible);
+
+            rightHeader.SkillsModeButton.PerformClick();
+
+            Assert.AreEqual(RightPaneMode.Skills, tabControl.Coordinator.RightPaneMode);
+            Assert.IsTrue(grid.Columns["__level"]!.Visible);
+            Assert.IsTrue(grid.Columns[Constants.CLIMB]!.Visible);
+            Assert.IsTrue(grid.Columns["__addSkill"]!.Visible);
+            Assert.IsFalse(rightHeader.ClassSelector.Visible);
+            Assert.IsFalse(rightHeader.HpTextBox.Visible);
+            Assert.IsFalse(rightHeader.AbilityIncrementSelector.Visible);
+            Assert.IsTrue(rightHeader.DetailsModeButton.Visible);
+            Assert.IsTrue(rightHeader.SkillsModeButton.Visible);
+
+            rightHeader.DetailsModeButton.PerformClick();
+
+            Assert.AreEqual(RightPaneMode.Details, tabControl.Coordinator.RightPaneMode);
+            Assert.IsFalse(grid.Columns[Constants.CLIMB]!.Visible);
+            Assert.IsTrue(rightHeader.ClassSelector.Visible);
+            Assert.IsTrue(rightHeader.HpTextBox.Visible);
+        }
+
+        [TestMethod]
+        public void RightPaneHeaderBar_EditingClassHpAndAbilityIncrement_UpdatesSession() {
+            var session = new CharacterSession(new Character(), catalog);
+            session.AddLevel();
+            session.AddLevel();
+            session.AddLevel(); // 4 levels; level 4 (index 3) is ability increment eligible
+
+            using var host = new Form { Size = new System.Drawing.Size(1100, 700) };
+            using var tabControl = new CharacterTabControl();
+            host.Controls.Add(tabControl);
+            host.Show();
+
+            tabControl.BindSession(session);
+            tabControl.Coordinator.SelectLevel(3);
+
+            int stateChangedCount = 0;
+            tabControl.CharacterStateChanged += (s, e) => stateChangedCount++;
+
+            var rightHeader = tabControl.RightPaneHeaderBar;
+            rightHeader.ClassSelector.SelectedItem = "Fighter";
+            rightHeader.HpTextBox.Focus();
+            rightHeader.HpTextBox.Text = "8";
+            rightHeader.AbilityIncrementSelector.Focus();
+            rightHeader.AbilityIncrementSelector.SelectedItem = Constants.DEX;
+
+            Assert.AreEqual("Fighter", session.Character.classLevels[3]);
+            Assert.AreEqual(8, session.Character.rolledHitDice[3]);
+            Assert.AreEqual(Constants.DEX, session.Character.abilityScoreIncrements[4]);
+            Assert.IsTrue(stateChangedCount >= 3);
+        }
+
+        [TestMethod]
+        public void LevelsAndSkillsControl_StepperAndKeyboardEdit_UpdateRanksAndRemainingPoints() {
+            var session = new CharacterSession(new Character(), catalog);
+            session.SetAssignedAbilityScore(Constants.INT, 10);
+            session.SetClassLevel(0, "Fighter");
+            session.SetSkillRanks(Constants.CLIMB, 0, 0);
+
+            using var host = new Form { Size = new System.Drawing.Size(1100, 700) };
+            using var tabControl = new CharacterTabControl();
+            host.Controls.Add(tabControl);
+            host.Show();
+
+            tabControl.BindSession(session);
+            tabControl.RightPaneHeaderBar.SkillsModeButton.PerformClick();
+
+            var levelsControl = tabControl.LevelsAndSkillsControl;
+            var grid = levelsControl.Grid;
+            int colIdx = grid.Columns[Constants.CLIMB]!.Index;
+            var cell = (SkillRankCell)grid.Rows[0].Cells[colIdx];
+
+            int initialRemaining = tabControl.Coordinator.GetLevelRow(0).RemainingSkillPoints;
+            Assert.AreEqual($"{initialRemaining} remaining\nskill points", LevelsAndSkillsControl.FormatRemainingPointsText(initialRemaining));
+            Assert.AreEqual("", LevelsAndSkillsControl.FormatRemainingPointsText(0));
+            Assert.AreEqual("2 too many\nskill points", LevelsAndSkillsControl.FormatRemainingPointsText(-2));
+
+            // Simulate stepper click (+) on cell
+            var cellRect = grid.GetCellDisplayRectangle(colIdx, 0, false);
+            cell.TriggerMouseDownForTest(new DataGridViewCellMouseEventArgs(
+                colIdx, 0, cellRect.Width - 8, cellRect.Height / 4,
+                new MouseEventArgs(MouseButtons.Left, 1, cellRect.Width - 8, cellRect.Height / 4, 0)));
+
+            Assert.IsTrue(cell.SuppressBeginEditFromStepper);
+            Assert.AreEqual(1, session.Character.skillRanks[Constants.CLIMB][0]);
+            Assert.AreEqual(initialRemaining - 1, tabControl.Coordinator.GetLevelRow(0).RemainingSkillPoints);
+
+            // Simulate entering numeric edit mode and verifying steppers stay visible in Panel editing control
+            cell.TriggerMouseUpForTest(new DataGridViewCellMouseEventArgs(
+                colIdx, 0, 8, cellRect.Height / 2,
+                new MouseEventArgs(MouseButtons.Left, 1, 8, cellRect.Height / 2, 0)));
+            Assert.IsFalse(cell.SuppressBeginEditFromStepper);
+
+            grid.CurrentCell = cell;
+            Assert.IsTrue(grid.BeginEdit(true));
+            var editor = grid.EditingControl as SkillRankEditingControl;
+            Assert.IsNotNull(editor);
+            Assert.IsTrue(editor!.PlusButton.Visible);
+            Assert.IsTrue(editor.MinusButton.Visible);
+
+            editor.InputTextBox.Text = "3";
+            grid.CommitEdit(DataGridViewDataErrorContexts.Commit);
+            grid.EndEdit();
+
+            Assert.AreEqual(3, session.Character.skillRanks[Constants.CLIMB][0]);
+            Assert.AreEqual(initialRemaining - 3, tabControl.Coordinator.GetLevelRow(0).RemainingSkillPoints);
+        }
+
+        [TestMethod]
+        public void LevelsAndSkillsControl_AddLevelLastRow_AlwaysEnabledAndPreservesSkillsMode() {
+            var session = new CharacterSession(new Character(), catalog);
+            // 0 XP: ExperienceToNextLevel > 0, yet + Add Level N must still be enabled per Enable, Don't Enforce
+            using var host = new Form { Size = new System.Drawing.Size(1100, 700) };
+            using var tabControl = new CharacterTabControl();
+            host.Controls.Add(tabControl);
+            host.Show();
+
+            tabControl.BindSession(session);
+            tabControl.RightPaneHeaderBar.SkillsModeButton.PerformClick();
+
+            var levelsControl = tabControl.LevelsAndSkillsControl;
+            var grid = levelsControl.Grid;
+            int lastRowIndex = grid.Rows.Count - 1;
+
+            Assert.AreEqual("1,000 to level 2", levelsControl.GetAddLevelRowLabel());
+            Assert.AreEqual(1, tabControl.Coordinator.CurrentLevelCount);
+            Assert.AreEqual(0, tabControl.Coordinator.SelectedLevelIndex);
+
+            levelsControl.TriggerCellClickForTest(0, lastRowIndex);
+
+            Assert.AreEqual(2, tabControl.Coordinator.CurrentLevelCount);
+            Assert.AreEqual(1, tabControl.Coordinator.SelectedLevelIndex);
+            Assert.AreEqual(RightPaneMode.Skills, tabControl.Coordinator.RightPaneMode);
+        }
     }
 }
