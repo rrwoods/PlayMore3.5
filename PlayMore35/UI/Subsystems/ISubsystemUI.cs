@@ -7,6 +7,7 @@ namespace PlayMore35.UI.Subsystems {
         bool IsActive(ICharacterSession session);
         Control? CreateDedicatedTab(ISubsystemUIHost host);
         ISubsystemElementPicker CreateElementPicker(ICharacterSession session, ElementPickerContext context);
+        PickerSpec CreatePickerSpec(ICharacterSession session, PickerContext context);
     }
 
     public interface ISubsystemTab {

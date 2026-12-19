@@ -382,6 +382,7 @@ namespace PlayMore35.Tests {
             public bool IsActive(ICharacterSession session) => true;
             public Control? CreateDedicatedTab(ISubsystemUIHost host) => _tab;
             public ISubsystemElementPicker CreateElementPicker(ICharacterSession session, ElementPickerContext context) => null!;
+            public PickerSpec CreatePickerSpec(ICharacterSession session, PickerContext context) => new PickerSpec("Spy", Array.Empty<PickerOption>());
         }
 
         private static TabControl GetTabControl(MainForm form) {

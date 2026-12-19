@@ -197,6 +197,27 @@
     <Compile Include="UI\RightPaneHeaderBar.cs">
       <SubType>UserControl</SubType>
     </Compile>
+    <Compile Include="UI\CardChrome.cs" />
+    <Compile Include="UI\SimpleOptionCard.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UI\DetailedOptionCard.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UI\PickerDrawerControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UI\PickerCoordinator.cs" />
+    <Compile Include="UI\SlotCard.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UI\LevelDetailsControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UI\Subsystems\PickerSpec.cs" />
+    <Compile Include="UI\Subsystems\SublimeWay\ManeuverCard.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
     <Compile Include="UI\TabularLedgerViewModel.cs" />
     <Compile Include="Global\IJsonable.cs" />
     <Compile Include="Effects\LargestAmount.cs" />

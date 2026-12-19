@@ -958,7 +958,9 @@ namespace PlayMore35 {
                 BatchWarningProvider = batchWarningProvider
             };
 
-            activeProgressionPicker = provider.CreateElementPicker(session, context);
+            activeProgressionPicker = provider != null
+                ? provider.CreateElementPicker(session, context)
+                : new DefaultElementPicker(session, context);
             wirePickerDelivery(activeProgressionPicker);
 
             if (inlinePickerHost != null && inlineProgressionPanel != null) {

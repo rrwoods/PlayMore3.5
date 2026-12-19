@@ -2,6 +2,7 @@ using System;
 using System.Drawing;
 using System.Windows.Forms;
 using PlayMore35.Global;
+using PlayMore35.UI.Subsystems;
 
 namespace PlayMore35.UI {
     public class CharacterTabControl : UserControl {
@@ -12,6 +13,9 @@ namespace PlayMore35.UI {
         private readonly RightPaneHeaderBar _rightPaneHeaderBar;
         private readonly LevelsAndSkillsControl _levelsAndSkillsControl;
         private readonly Panel _detailsHost;
+        private readonly LevelDetailsControl _levelDetailsControl;
+        private readonly PickerDrawerControl _pickerDrawerControl;
+        private readonly PickerCoordinator _pickerCoordinator;
 
         public event EventHandler? CharacterStateChanged;
 
@@ -22,6 +26,9 @@ namespace PlayMore35.UI {
         public RightPaneHeaderBar RightPaneHeaderBar => _rightPaneHeaderBar;
         public LevelsAndSkillsControl LevelsAndSkillsControl => _levelsAndSkillsControl;
         public Panel DetailsHost => _detailsHost;
+        public LevelDetailsControl LevelDetailsControl => _levelDetailsControl;
+        public PickerDrawerControl PickerDrawerControl => _pickerDrawerControl;
+        public PickerCoordinator PickerCoordinator => _pickerCoordinator;
 
         public CharacterTabControl() {
             SuspendLayout();
@@ -60,6 +67,25 @@ namespace PlayMore35.UI {
                 Dock = DockStyle.Fill
             };
 
+            _pickerDrawerControl = new PickerDrawerControl {
+                Dock = DockStyle.Bottom
+            };
+            _pickerDrawerControl.BindCoordinator(_coordinator);
+
+            _pickerCoordinator = new PickerCoordinator(
+                _coordinator,
+                _pickerDrawerControl,
+                SubsystemUIRegistry.CreateDefault());
+
+            _levelDetailsControl = new LevelDetailsControl {
+                Dock = DockStyle.Fill
+            };
+            _levelDetailsControl.BindCoordinators(_coordinator, _pickerCoordinator);
+
+            // Add Fill first, then Bottom so PickerDrawerControl docks at bottom without occluding LevelDetailsControl.
+            _detailsHost.Controls.Add(_levelDetailsControl);
+            _detailsHost.Controls.Add(_pickerDrawerControl);
+
             _xpOverlay = new XpOverlayControl {
                 Location = new Point(8, 6),
                 Visible = false
@@ -93,6 +119,7 @@ namespace PlayMore35.UI {
 
         protected override void Dispose(bool disposing) {
             if (disposing) {
+                _pickerCoordinator.Dispose();
                 _coordinator.CharacterStateChanged -= OnCoordinatorCharacterStateChanged;
                 _headerControl.XpPillClicked -= OnXpPillClicked;
                 _coordinator.RefreshRequested -= OnCoordinatorRefreshRequested;

@@ -28,19 +28,9 @@ namespace PlayMore35.Tests {
         }
 
         [TestMethod]
-        public void SubsystemUIRegistry_GetByElementType_UnregisteredReturnsFallbackWithDefaultPicker() {
+        public void SubsystemUIRegistry_GetByElementType_UnregisteredReturnsNull() {
             var registry = new SubsystemUIRegistry();
-            var session = CreateTestSession();
-
-            var provider = registry.GetByElementType("unknown_element");
-            Assert.IsNotNull(provider);
-            Assert.IsFalse(provider.IsActive(session));
-            Assert.IsNull(provider.CreateDedicatedTab(new MockSubsystemUIHost(session)));
-
-            var context = new ElementPickerContext { ElementType = "unknown_element" };
-            var picker = provider.CreateElementPicker(session, context);
-            Assert.IsNotNull(picker);
-            Assert.IsInstanceOfType(picker, typeof(DefaultElementPicker));
+            Assert.IsNull(registry.GetByElementType("unknown_element"));
         }
 
         [TestMethod]
@@ -767,6 +757,9 @@ namespace PlayMore35.Tests {
             public Control? CreateDedicatedTab(ISubsystemUIHost host) => new TabPage("Mock");
             public ISubsystemElementPicker CreateElementPicker(ICharacterSession session, ElementPickerContext context) {
                 return new DefaultElementPicker(session, context, new List<SubsystemElement>());
+            }
+            public PickerSpec CreatePickerSpec(ICharacterSession session, PickerContext context) {
+                return new PickerSpec("Mock", Array.Empty<PickerOption>());
             }
         }
 
