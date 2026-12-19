@@ -29,7 +29,8 @@
 | 20th | *Speak with animals* 1/day | Damage reduction 5/cold iron |
 
 ## Giants (pp. 27–28)
-Intermediate giant bloodlines are restricted to Cloud, Fire, Frost, Stone, and Storm giants. Major giant bloodlines are restricted to Storm giants.
+- **Intermediate Giant Bloodlines**: Restricted to Cloud, Fire, Frost, Stone, and Storm giants.
+- **Major Giant Bloodlines**: Restricted to Storm giants.
 
 ### Giant, Cloud
 | Level | Minor | Intermediate |

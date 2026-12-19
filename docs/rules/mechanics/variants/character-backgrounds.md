@@ -107,7 +107,7 @@ Recognition modifier: Base attack bonus (Caravan Guard) or Diplomacy ranks (Guil
 | 84–100 | Guild Official | Rogue or Cleric | Leadership, Persuasive | Diplomacy, Sense Motive, Bluff, Know (local) | Item giving morale effect | Influence | `+1` | Rank, DC 26/30 |
 
 ### 7. Military Background
-Recognition modifier: Base attack bonus. Natural 20 gives a double promotion or more prestigious decoration.
+- **Recognition Modifier**: Base attack bonus; natural 20 gives a double promotion or more prestigious decoration.
 
 | d% | Activity | Class | Feats | Skills | Gear | Contacts | Rep | Recognition |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |

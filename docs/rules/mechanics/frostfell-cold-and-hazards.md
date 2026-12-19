@@ -41,7 +41,8 @@ Replaces the core [temperature ranges](weather.md#temperature-bands).
 - **Wind Chill**: [Strong or stronger winds](weather.md#3-wind) reduce the effective temperature band by 1 step.
 
 ## Protection Against Cold (p. 9)
-Total level of protection = Base Level of Protection + Equipment Modifier. Save bonuses from protective gear apply even if protection level is partial or ineffective.
+- **Formula**: `Total level of protection = Base Level of Protection + Equipment Modifier`.
+- **Save Bonuses**: Save bonuses from protective gear apply even if protection level is partial or ineffective.
 
 ### Base Level of Protection
 - **0**: No cold adaptations.

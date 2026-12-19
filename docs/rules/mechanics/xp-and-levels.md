@@ -10,7 +10,7 @@
   - **Single Level Advancement Limit**: A character can advance only one level at a time per advancement event.
   - **Excess XP Cap on Multi-Level Awards**: If an XP reward would advance a character two or more levels at once, the character advances exactly one level, and their XP total is capped at $1\text{ XP}$ short of the next level threshold:
     $$\text{Max XP} = \text{XP}_{\text{required}}(L_{\text{new}} + 1) - 1$$
-    where $L_{\text{new}}$ is the newly attained character level. Any excess experience points beyond this cap are not retained.
+    - Where $L_{\text{new}}$ is the newly attained character level; any excess experience points beyond this cap are not retained.
   - **Training and Practice**: Inability to train, study, or practice skills between adventures permits the Dungeon Master to reduce XP awards or impose XP loss.
 
 ---

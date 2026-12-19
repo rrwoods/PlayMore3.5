@@ -25,7 +25,9 @@ Every rank 1+ deity has at least `3` domains (more via *Extra Domain*).
 | 16–20 | 30 | 20 | No maximum (including artifacts) |
 
 ## Divine Aura (p. 28)
-Mind-affecting extraordinary emanation (rank 1+). Adjust radius or exempt worshipers/co-aligned beings (for 1 day or until dismissed) as a free action; setting radius to `0 ft.` disables it. Where auras overlap, only the highest-rank deity's aura functions (equal-rank auras coexist).
+- **Type**: Mind-affecting extraordinary emanation (rank 1+).
+- **Control**: Adjust radius or exempt worshipers/co-aligned beings (for 1 day or until dismissed) as a free action; setting radius to `0 ft.` disables it.
+- **Overlap**: Where auras overlap, only the highest-rank deity's aura functions (equal-rank auras coexist).
 - **Radius**: Rank 1–5: `10 ft./rank` | Rank 6–15: `100 ft./rank` | Rank 16–20: `1 mile/rank`.
 - **Save**: Will `DC 10 + divine rank + Cha modifier`. Deities of equal or higher rank are immune; a successful save grants immunity to that deity's aura for 1 day.
 - **Effects (choose 1/round as a free action)**:

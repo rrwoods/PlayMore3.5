@@ -16,7 +16,9 @@
 | Turn in place (1) | 180° | 90° | 45° |
 | Maximum turn (in one space) | 90° | 45° | 45° |
 
-(1) Normally available only to oared vessels (must start round at speed 0; moving in reverse requires 1 round at dead stop before moving forward again). Sailing ships can turn in place only at speed 0 with bow into the wind. In narrative combat (Ch. 1), ignore all maneuverability characteristics except maximum speed change.
+- **(1) Reverse & Turn in Place**: Normally available only to oared vessels (must start round at speed 0; moving in reverse requires 1 round at dead stop before moving forward again).
+- **Sailing Ships**: Can turn in place only at speed 0 with bow into the wind.
+- **Narrative Combat (Ch. 1)**: Ignore all maneuverability characteristics except maximum speed change.
 
 ## Vehicles in Frostfell Terrain
 - **Source**: *Frostburn*, pp. 81–82

@@ -58,7 +58,8 @@ Roll `1d20` plus the community size modifier (*DMG*, pp. 137–138):
 ## Community Populations and Demographics
 
 ### Highest-Level Locals by Class
-Add the community modifier to the class's die roll (*DMG*, pp. 138–139). A result of `0` or lower means no characters of that class live in the community; maximum level is `20th`. Special "on the fly" residents (e.g., a secluded high-level sorcerer or secret guild) do not count against these limits.
+- **Calculation**: Add the community modifier to the class's die roll (*DMG*, pp. 138–139); a result of `0` or lower means no characters of that class live in the community (maximum level `20th`).
+- **Exceptions**: Special "on the fly" residents (e.g., a secluded high-level sorcerer or secret guild) do not count against these limits.
 
 | Community Size | Community Modifier |
 | :--- | :--- |

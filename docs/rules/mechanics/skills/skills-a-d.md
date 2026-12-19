@@ -63,7 +63,7 @@
     | Lightly slippery (wet floor) | +2 |
     | Severely slippery (ice sheet) | +5 |
     | Sloped or angled | +2 |
-    `(1) Only if running or charging (fail by 4 or less prevents running/charging; otherwise act normally). (2) As (1), except sloped/angled modifier does not apply.`
+    - `(1)` Only if running or charging (fail by 4 or less prevents running/charging; otherwise act normally); `(2)` as (1), except sloped/angled modifier does not apply.
   - **Resist Trip** (*Complete Adventurer*, p. 97): With 10+ ranks in Balance, substitute a Balance check at a `–10` penalty in place of the Str or Dex check to avoid being tripped; if successful, you cannot attempt to trip the opponent in return.
   - **Moving through Trees** (*Races of the Wild*, p. 145): Horizontal movement along a branch or tree trunk leaning up to 60 degrees (> 60 degrees or vertical uses Climb): **DC 10\*** Dense forest; **DC 15** Medium forest; **DC 25** Sparse forest (moss/fungi/slightly wet `+2`; snow/ice `+5`; \*DC 10 required only when running/charging).
   - **Moving Along an Unstable Surface** (*Races of the Wild*, p. 145): **DC 10\*** Loose gravel or wobbly bricks/stones; **DC 15** Awning, dune face, or snowdrift; **DC 18 / 20 / 22** Top of vehicle on smooth / rough / poor road; **DC 25** Ship's deck in storm, galloping horse, or vehicle over rocks/potholes/logs/rubble (\*DC 10 required only when running/charging).
@@ -295,6 +295,6 @@
     | Friends or associates | +6 |
     | Close friends | +8 |
     | Intimate | +10 |
-    `(1) Stackable. (2) Per age step (young, adulthood, middle age, old, venerable). (3) E.g., alter self, disguise self, polymorph, shapechange.`
+    - `(1)` Stackable; `(2)` per age step (young, adulthood, middle age, old, venerable); `(3)` e.g., *alter self*, *disguise self*, *polymorph*, *shapechange*.
 - **Epic Usages**:
   - **Extreme Height/Weight Change** (*Epic Level Handbook*, p. 41): Change `11%–25%` (`-25` modifier); `26%–50%` (`-50` modifier). Negated by effects duplicating that change.

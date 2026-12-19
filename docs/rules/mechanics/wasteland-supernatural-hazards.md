@@ -4,7 +4,8 @@
 
 - **Source**: *Sandstorm*, p. 20
 
-Unless noted otherwise, a character approaching magical terrain at a normal pace may make a Survival check (DC varies by hazard) to notice the danger before entering. Charging, running, or moving faster than current vision range forfeits the check; characters complete their intended movement before becoming aware of the hazard.
+- **Detection**: At normal pace, make a Survival check (DC varies by hazard) to notice the danger before entering.
+- **Forfeit**: Charging, running, or moving faster than current vision range forfeits the check; intended movement completes before awareness of the hazard.
 
 ## Black Sand
 
@@ -39,7 +40,8 @@ Unless noted otherwise, a character approaching magical terrain at a normal pace
 
 - **Source**: *Sandstorm*, p. 21
 
-Appears at dusk and vanishes at dawn (inhabited by fey such as [mirage mullahs](../content/templates/templates-lycanthropew-necrom.md#mirage-mullah-inherited)). Any mortal remaining in the camp at dawn is abducted when it vanishes and returns when the oasis reappears, transformed into a mirage mullah bound to the oasis.
+- **Schedule**: Appears at dusk and vanishes at dawn (inhabited by fey such as [mirage mullahs](../content/templates/templates-lycanthropew-necrom.md#mirage-mullah-inherited)).
+- **Abduction**: Any mortal remaining in the camp at dawn is abducted when it vanishes and returns when the oasis reappears, transformed into a mirage mullah bound to the oasis.
 
 ## Flamestorms
 
@@ -85,19 +87,22 @@ Appears at dusk and vanishes at dawn (inhabited by fey such as [mirage mullahs](
 
 - **Source**: *Sandstorm*, p. 23
 
-Particles penetrate almost any fabric. Covering the nose and mouth with cloth offers no protection against [suffocation](wasteland-heat-and-hazards.md#storm-grades-and-whirlwinds). Only an impermeable barrier—such as a [*mask of sweet air*](../content/items/magic-items/wondrous-items/wondrous-items-map-medallionofa.md#mask-of-sweet-air), *Leomund's tiny hut*, or *avoid planar effects* (*Manual of the Planes*)—prevents suffocation.
+- **Penetration**: Particles penetrate almost any fabric; covering the nose and mouth with cloth offers no protection against [suffocation](wasteland-heat-and-hazards.md#storm-grades-and-whirlwinds).
+- **Protection**: Only an impermeable barrier—such as a [*mask of sweet air*](../content/items/magic-items/wondrous-items/wondrous-items-map-medallionofa.md#mask-of-sweet-air), *Leomund's tiny hut*, or *avoid planar effects* (*Manual of the Planes*)—prevents suffocation.
 
 ## Phantom Cities
 
 - **Source**: *Sandstorm*, pp. 23–24
 
-Only good-aligned creatures can perceive phantom cities. Visitors appear to vanish from outside observers, though visitors can still see and hear outside. Visitors who depart emerge well-fed and in good health.
+- **Visibility**: Only good-aligned creatures can perceive phantom cities.
+- **Visitor Effects**: Visitors appear to vanish from outside observers, though visitors can still see and hear outside; departing visitors emerge well-fed and in good health.
 
 ## Phantom Voices
 
 - **Source**: *Sandstorm*, p. 24
 
-Requires sacrificing 1 full waterskin (~1/3 daily Medium water) poured onto the ground. Once propitiated, answers direct non-future questions within its experience accurately (yes/no or vague terms). Afterward, voices clamor for water for several hours, making rest nearly impossible.
+- **Propitiation**: Pouring 1 full waterskin (~1/3 daily Medium water) onto the ground causes the voices to answer direct non-future questions within their experience accurately (yes/no or vague terms).
+- **Aftermath**: Afterward, voices clamor for water for several hours, making rest nearly impossible.
 
 ## Plains of Glass
 
@@ -151,7 +156,8 @@ Molded into objects by will; see [sand shaper prestige class](../content/prestig
 
 - **Source**: *Sandstorm*, p. 26
 
-Patches up to 1d3×100 ft. across. Survival DC 20 to identify from a safe distance. Walking or riding over it for 2d4 rounds kicks up dust affecting creatures as *sleep* (no HD limit; Fortitude DC 15 negates; lasts 8 hours minus 1/2 hour per point of Con, minimum 1 hour).
+- **Size & Detection**: Patches up to 1d3×100 ft. across; Survival DC 20 to identify from a safe distance.
+- **Effect**: Walking or riding over it for 2d4 rounds kicks up dust affecting creatures as *sleep* (no HD limit; Fortitude DC 15 negates; lasts `8 hours - 1/2 hour per point of Con`, minimum 1 hour).
 
 ## Softsand
 
@@ -165,4 +171,5 @@ Patches up to 1d3×100 ft. across. Survival DC 20 to identify from a safe distan
 
 - **Source**: *Sandstorm*, p. 26
 
-Creatures within earshot must succeed on a Will DC 15 save or suffer [*confusion*](../content/spells/spells-coneofd-constri.md#confusion) while able to hear the sound. Plugging ears (e.g., wax) grants a new save with a +4 bonus to end the effect. *Silence* cancels the wailing (affected creatures recover after 1d4 rounds). Bardic countersong helps allies resist.
+- **Effect**: Creatures within earshot must succeed on a Will DC 15 save or suffer [*confusion*](../content/spells/spells-coneofd-constri.md#confusion) while able to hear the sound.
+- **Counters**: Plugging ears (e.g., wax) grants a new save with a `+4` bonus to end the effect; *silence* cancels the wailing (affected creatures recover after 1d4 rounds); bardic countersong helps allies resist.

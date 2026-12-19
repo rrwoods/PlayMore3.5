@@ -52,7 +52,8 @@ Characters with racial Hit Dice can still select a region and take regional feat
 | Softpox | Contact | 28 | 1 day | –1 natural armor/day (or 10 hp/day if natural armor is +0) |
 
 ## Spelunking & Depth Survival (pp. 110–120)
-Every creature in a cramped space of any constriction loses its Dexterity bonus to AC. Piercing weapons that jab (dagger, short sword, rapier, spear, trident) count as one size category smaller.
+- **AC Penalty**: Every creature in a cramped space of any constriction loses its Dexterity bonus to AC.
+- **Piercing Weapons**: Piercing weapons that jab (dagger, short sword, rapier, spear, trident) count as one size category smaller.
 
 | Constriction (Table 7–3) | Move Penalty | Light Atk | 1H Atk | 2H Atk | Ranged |
 | :--- | :--- | :--- | :--- | :--- | :--- |

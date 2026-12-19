@@ -3,7 +3,8 @@
 - **Source**: *Frostburn*, pp. 13–17
 
 ## Dire Weather (pp. 13–14)
-Alternate precipitation/wind forms retain all natural weather effects plus the effects below. Detecting approaching dire weather 1 minute before it strikes requires a DC 20 Survival check.
+- **Base Effects**: Alternate precipitation/wind forms retain all natural weather effects plus the effects below.
+- **Detection**: Detecting approaching dire weather 1 minute before it strikes requires a DC 20 Survival check.
 
 - **Acid Sleet (p. 14)**: Lasts 1d6 rounds; deals 1d6 acid damage per round of exposure; usually leaves patches of acid slush.
 - **Blood Snow Blizzard (p. 14)**: Lasts 2d8 rounds; each round of exposure requires a Fortitude save (DC 10 + 1 per round of continuous exposure) or take 1d2 Con damage and be nauseated for 1 hour. Leaves a dusting of blood snow.

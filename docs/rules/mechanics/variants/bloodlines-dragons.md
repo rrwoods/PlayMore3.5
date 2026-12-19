@@ -3,7 +3,8 @@
 - **Source**: *Unearthed Arcana*, pp. 22–25
 
 ## Dragons with Minor & Intermediate Only (pp. 22–25)
-Each dragon below follows the Minor/Intermediate progression. **Water Breathing (Ex)**: Breathe underwater indefinitely and freely use special abilities while submerged.
+- **Progression**: Each dragon below follows the Minor/Intermediate progression.
+- **Water Breathing (Ex)**: Breathe underwater indefinitely and freely use special abilities while submerged.
 
 ### Dragon, Black
 | Level | Minor | Intermediate |

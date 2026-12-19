@@ -3,7 +3,8 @@
 - **Source**: *Stronghold Builder's Guidebook*, pp. 34–42
 
 ## Interior vs. Exterior Walls (Table 2–4, p. 34)
-Floors and ceilings count as interior walls. Total wall cost = `size (ss) × material cost/ss × interior %` + `size (ss) × material cost/ss × exterior %`:
+- **Floors & Ceilings**: Count as interior walls.
+- **Total Wall Cost**: `size (ss) × material cost/ss × interior %` + `size (ss) × material cost/ss × exterior %`:
 - **1–5 ss**: 20% int / 80% ext | **6–10 ss**: 30% / 70% | **11–20 ss**: 40% / 60% | **21–45 ss**: 50% / 50%
 - **46–120 ss**: 60% / 40% | **121–450 ss**: 70% / 30% | **451–3,800 ss**: 80% / 20% | **3,801+ ss**: 90% / 10%
 
@@ -31,7 +32,9 @@ Floors and ceilings count as interior walls. Total wall cost = `size (ss) × mat
 - **Specialized Wall Sections** (p. 37): Crenellation (free); Machicolation (min 15 ft. high, 2× section cost); Parapet/wall-walk (priced as freestanding wall or wooden wall).
 
 ## Wall Augmentations (Table 2–7, pp. 38–41)
-Cost is per stronghold space (or per 800 sq. ft. of freestanding wall). Search/Disable Device DC = `25 + highest spell level` (suppresses 5-ft. × 5-ft. section for 1d4 rounds, or 1d4 minutes if beat by 10+). Saving throw bonus = `2 + half CL`.
+- **Cost Unit**: Per stronghold space (or per 800 sq. ft. of freestanding wall).
+- **Bypass**: Search/Disable Device DC = `25 + highest spell level` (suppresses 5-ft. × 5-ft. section for 1d4 rounds, or 1d4 minutes if beaten by 10+).
+- **Saving Throws**: Saving throw bonus = `2 + half CL`.
 - **Airtight** (7,500 gp, CL 5th): Impervious to gases and water (not deep-sea pressure).
 - **Bladed** (33,000 gp, CL 11th, ext/freestanding): Touching deals 11d6 damage/round (Reflex DC 19 half).
 - **Chaotic / Holy / Lawful / Unholy Guarding** (50,000 gp, CL 15th, ext/freestanding): Chosen side grants +4 deflection AC, +4 resistance saves, SR 25 vs. opposing alignment, and *protection from \[alignment\]*.

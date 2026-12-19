@@ -66,7 +66,7 @@
     | Find a magic trap (1) | 25 + level of spell |
     | Notice a well-hidden secret door | 30 |
     | Find a footprint | Varies (2) |
-    `(1) Requires trapfinding. (2) Finds sign of passage only; cannot follow a trail without Survival/Track.`
+    - `(1)` Requires trapfinding; `(2)` finds sign of passage only (cannot follow a trail without Survival/Track).
 - **Epic Usages**:
   - **Sense Magic** (*Epic Level Handbook*, p. 43): `DC 60`; sense presence of active magical effects or magic items in searched area (no number, strength, or type).
 
@@ -152,7 +152,7 @@
     | *Read magic*: identify *glyph of warding* | — | No | 13 |
     | *Read magic*: identify *greater glyph of warding* | — | No | 16 |
     | *Read magic*: identify *symbol* | — | No | 10 + spell level |
-    `(1) Secret check. (2) Must hear/see V or S components. (3) Must see/detect effects. (4) No retry until gaining 1+ rank in Spellcraft.`
+    - `(1)` Secret check; `(2)` must hear/see V or S components; `(3)` must see/detect effects; `(4)` no retry until gaining 1+ rank in Spellcraft.
   - **Identify Rune Circle** (*Races of Stone*, p. 133): Requires *read magic* and knowing a rune circle is present; takes 1 minute, DC `10 + rune circle caster level`.
 - **Epic Usages**:
   - **Quick Identification (Alchemical/Potion)** (*Epic Level Handbook*, pp. 38, 44; *D&D v.3.5 Accessory Update*, p. 15): `DC 50`; full-round action to identify a substance or potion in the field without a lab or cost; no retry or take 20.

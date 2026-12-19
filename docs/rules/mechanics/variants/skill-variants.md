@@ -51,7 +51,8 @@ Perform both steps each time you gain 1st level in a new class:
 
 ## 2. Level-Based Skills (p. 81)
 
-Characters do not acquire skill ranks or track skill points. A character's known skills include all class skills from all of their classes.
+- **Skill Ranks**: Characters do not acquire skill ranks or track skill points.
+- **Known Skills**: Includes all class skills from all of the character's classes.
 
 - **Class skill check**: `1d20 + character level + modifiers`
 - **Cross-class skill check**: `1d20 + modifiers`
@@ -60,7 +61,9 @@ Characters do not acquire skill ranks or track skill points. A character's known
 
 ## 3. Complex Skill Checks (pp. 81–86)
 
-A complex skill check requires achieving a specified number of successful checks at a given DC before accumulating a maximum number of failed checks (default: 3 failures). Each die roll represents at least 1 round of effort (or longer, per the skill or task). Ability checks can also be complex; opposed checks rarely use complex checks.
+- **Core Mechanic**: Achieve a specified number of successful checks at a given DC before accumulating a maximum number of failed checks (default: 3 failures).
+- **Duration per Roll**: Each die roll represents at least 1 round of effort (or longer, per the skill or task).
+- **Scope**: Ability checks can also be complex; opposed checks rarely use complex checks.
 
 - **Cumulative failure penalty**: At DM option, each failed roll can impose a penalty (e.g., `-2`) on subsequent rolls in the same complex check.
 - **Interrupting**: Most complex checks can be interrupted without penalty, though the DM may rule an interruption counts as 1 failed roll or fails the entire check.

@@ -43,7 +43,8 @@
 
 - **Source**: *Sandstorm*, p. 14
 
-Protection levels (1 to 5+) do not grant fire resistance. Equipment save bonuses against heat dangers still apply even when the item's protection level is insufficient for the current temperature band.
+- **No Fire Resistance**: Protection levels (1 to 5+) do not grant fire resistance.
+- **Equipment Save Bonuses**: Apply against heat dangers even when the item's protection level is insufficient for the current temperature band.
 
 | Base Level | Creature Category |
 | :---: | :--- |

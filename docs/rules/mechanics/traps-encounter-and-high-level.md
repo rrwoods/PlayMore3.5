@@ -77,8 +77,8 @@
 | Wyvern poison, Huge | Injury DC 19 | 2d6 Con | 2d6 Con | +6 | 4,000 gp |
 | Wyvern poison, Gargantuan | Injury DC 21 | 2d6 Con | 2d6 Con | +7 | 5,000 gp |
 
-\* Creatures immune to poison still save vs. fire damage; creatures immune to fire still save vs. Con damage.
-\*\* Injury cannot be healed naturally or magically until *neutralize poison* or *heal* (*delay poison* allows magical healing while active).
+- `\*` Creatures immune to poison still save vs. fire damage; creatures immune to fire still save vs. Con damage.
+- `\*\*` Injury cannot be healed naturally or magically until *neutralize poison* or *heal* (*delay poison* allows magical healing while active).
 
 ### Tables 6–4, 6–5 & 6–6: Mechanical Trap Modifiers & Costs
 

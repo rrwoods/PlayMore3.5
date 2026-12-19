@@ -13,7 +13,9 @@
 - **Overdeity (Rank 21+)**: Beyond mortal ken; does not grant spells, answer prayers, or respond to queries.
 
 ## Divine Characteristics (pp. 26–27; 3.5e Update, pp. 9–10)
-Most deities are outsiders (typically 20 outsider HD) with 30–50 class levels. Unlike standard outsiders, deities lack darkvision unless noted. All outsider deities have alignment subtypes matching their alignment (*3.5e Update*, p. 9).
+- **Type & HD**: Most deities are outsiders (typically 20 outsider HD) with 30–50 class levels.
+- **Darkvision**: Unlike standard outsiders, deities lack darkvision unless noted.
+- **Alignment Subtypes**: All outsider deities have alignment subtypes matching their alignment (*3.5e Update*, p. 9).
 
 ### Hit Points, Speed & Armor Class
 - **Hit Points**: Maximum hit points for every Hit Die.

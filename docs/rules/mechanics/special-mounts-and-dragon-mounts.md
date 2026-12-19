@@ -47,7 +47,9 @@
 | 6th | Dire weasel | 14 | No | 262 lb. |
 | 6th | Lizard, giant | 17 | No | 390 lb. |
 
-\* First carrying capacity applies when flying; second when not flying. \*\* Aquatic paladins only. † Traditionally allows only female human or female elven riders.
+- `\*` First carrying capacity applies when flying; second when not flying.
+- `\*\*` Aquatic paladins only.
+- `†` Traditionally allows only female human or female elven riders.
 
 ### Table 1–3: Paladin Special Mount Abilities
 

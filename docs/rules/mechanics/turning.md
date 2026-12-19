@@ -19,7 +19,8 @@
 
 ### Turning Check
 
-Roll a Charisma check (`1d20 + Cha modifier`) to determine the Hit Dice of the most powerful creature you can affect, relative to your turning level. On a given turning attempt, you can turn no creature whose Hit Dice total exceeds the result on the table.
+- **Check**: Roll a Charisma check (`1d20 + Cha modifier`) to determine the maximum Hit Dice of a creature you can affect, relative to your turning level.
+- **Cap**: On a given turning attempt, you cannot turn any creature whose Hit Dice total exceeds the table result.
 
 | Turning Check Result | Most Powerful Creature Affected (Maximum HD)^1 |
 | :--- | :--- |
@@ -68,7 +69,7 @@ Roll a Charisma check (`1d20 + Cha modifier`) to determine the Hit Dice of the m
 
 ## 5. Rebuking
 
-Some creatures can rebuke or command other creatures rather than turning or destroying them. Rebuking requires a turning check as normal for turning, with different results.
+- **Overview**: Some creatures rebuke or command rather than turn or destroy; rebuking uses a normal turning check with altered outcomes.
 
 ### Rebuking Results
 

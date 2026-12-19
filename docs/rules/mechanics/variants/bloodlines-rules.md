@@ -3,7 +3,8 @@
 - **Source**: *Unearthed Arcana*, pp. 19–20, 30–31
 
 ## Bloodline Strength and Source (p. 19)
-Every bloodline has a **source** (the creature type/kind from which its traits derive) and a **strength** (**minor**, **intermediate**, or **major**). Every source has a minor bloodline; stronger creatures also have intermediate and/or major bloodlines.
+- **Components**: Every bloodline has a **source** (the creature type/kind from which its traits derive) and a **strength** (**minor**, **intermediate**, or **major**).
+- **Availability**: Every source has a minor bloodline; stronger creatures also have intermediate and/or major bloodlines.
 
 ## Bloodline Levels (pp. 19–20)
 A bloodline character must take class levels of "bloodline" before reaching the character level thresholds on Table 1–2:

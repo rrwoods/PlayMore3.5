@@ -44,7 +44,8 @@ Compare corruption against **Constitution** and depravity against **Wisdom**:
 - Good-aligned clerics with severe taint lose all spells and class features until atoning and reducing taint to moderate or lower (except Eberron). Paladins with moderate taint lose all paladin spells/abilities and cannot advance as paladins until atoning and reducing taint to mild or lower.
 
 ## Cleansing Taint (pp. 67–68)
-Taint cannot be removed unless the character is willing. Crossing a threshold locks taint at or above that threshold unless treated within 24 hours or via *atonement*, *miracle*, or *wish*.
+- **Consent**: Taint cannot be removed unless the character is willing.
+- **Threshold Lock**: Crossing a threshold locks taint at or above that threshold unless treated within 24 hours or via *atonement*, *miracle*, or *wish*.
 - **Spells (outside tainted areas; max 1 reduction per specific spell per day)**:
   - *Atonement*: Requires quest + 500 XP; reduces corruption and depravity by up to caster level (can cross thresholds).
   - *Heal*: Reduces corruption and depravity by `1 per 3 caster levels` (can cross mild/moderate within 24 hours).

@@ -39,8 +39,8 @@
 | *Tome of understanding +5* | 137,500 gp | 68,750 gp, 5,500 XP, 13,750 craft |
 | *Staff of power* | 200,000 gp | 100,000 gp, 8,000 XP, 20,000 craft |
 
-\* Does not require a Craft feat.
-\** Market prices and craft costs assume you already have the masterwork item to be enhanced.
+- `\*` Does not require a Craft feat.
+- `\**` Market prices and craft costs assume you already have the masterwork item to be enhanced.
 
 ## Assisting (p. 98)
 
@@ -74,7 +74,8 @@
 
 ## Item Creation Feats and Craft Points (p. 99)
 
-Each time you gain an item creation feat, you gain bonus craft points that can be spent on any item. See `docs/rules/content/feats/` for new feats.
+- **Bonus Craft Points**: Each time you gain an item creation feat, you gain bonus craft points spendable on any item.
+- **New Feats**: See `docs/rules/content/feats/`.
 
 ### Table 3-7: Item Creation Feats
 

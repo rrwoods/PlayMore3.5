@@ -4,7 +4,8 @@
 
 ## Faustian Pacts (pp. 23–25)
 
-A Faustian pact is a physical contract (scroll or leather-bound book) signed in the mortal's own blood between a devil and a mortal of any alignment other than lawful evil. Signatories of a Faustian pact generally cannot be raised, reincarnated, or resurrected unless freed via Adjudication.
+- **Contract**: Physical scroll or leather-bound book signed in the mortal's own blood between a devil and a mortal of any alignment other than lawful evil.
+- **Resurrection Block**: Signatories generally cannot be raised, reincarnated, or resurrected unless freed via Adjudication.
 
 ### Pact Certain
 - Explicitly pledges the mortal's soul to a Lord of Hell.

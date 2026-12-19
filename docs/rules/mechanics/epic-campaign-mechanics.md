@@ -26,7 +26,9 @@ Distilled pure mechanics from *Epic Level Handbook*, Chapter 3: Running an Epic 
 | Wall of iron | 1 in./4 lvls | 25 + 2/in. | 10 | 30 hp/in. | 25 |
 | Wall of stone | 1 in./4 lvls | 20 + 2/in. | 8 | 15 hp/in. | 22 |
 
-*Per 10-ft.-by-10-ft. section. **Modifiers apply to any other category/type. †Or 50, whichever is greater.
+- `*` Per 10-ft.-by-10-ft. section.
+- `**` Modifiers apply to any other category/type.
+- `†` Or 50, whichever is greater.
 
 ### Doors
 
@@ -48,7 +50,7 @@ Distilled pure mechanics from *Epic Level Handbook*, Chapter 3: Running an Epic 
 | Portcullis, adamantine | 2 in. | 20 | 80 hp | 40* | 40* |
 | Portcullis, force | 1 in. | 10 | n/a | n/a | 50* |
 
-*DC to lift. Use appropriate door figure for breaking.
+- `*` DC to lift; use appropriate door figure for breaking.
 
 ### Locks and Hinges
 

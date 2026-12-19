@@ -239,7 +239,7 @@
     | Listener distracted | +5 |
     | Listener sleeping (2) | +10 |
     | Land creature underwater (3) | +10 |
-    `(1) Pick the one that most applies. (2) Success awakens listener. (3) Nonaquatic creatures without natural swim speed.`
+    - `(1)` Pick the one that most applies; `(2)` success awakens listener; `(3)` nonaquatic creatures without natural swim speed.
   - **Echo Location** (*Races of Stone*, p. 132): Full-round action (no retry), DC `25` Listen check determines distance to individuals making echoing sounds underground within 10% of actual distance.
 - **Epic Usages**:
   - **Defeat Illusion with Auditory Component** (*Epic Level Handbook*, p. 42): `DC 80`; automatically detect illusion without Will save or interaction.

@@ -4,7 +4,8 @@
 
 ## Substituting for Class Weapon Proficiencies (pp. 94–95)
 
-Replace each class's starting weapon proficiencies with the Weapon Group Proficiency feats below (keeping normal starting armor proficiencies). For classes not listed, assign starting proficiencies using these classes as a guide.
+- **Substitution**: Replace each class's starting weapon proficiencies with the Weapon Group Proficiency feats below (keeping normal starting armor proficiencies).
+- **Unlisted Classes**: Assign starting proficiencies using these classes as a guide.
 
 | Class | Weapon Group Proficiencies at 1st Level |
 | :--- | :--- |
@@ -38,7 +39,8 @@ When designing a custom weapon group, limit each group to 3 or fewer simple weap
 
 ## Weapon Group Reference Summary (pp. 95–97)
 
-See [Weapong–Weapons feats](../../content/feats/feats-weapong-weapons.md) for full feat entries. Weapons marked `†` are from *Arms and Equipment Guide*; weapons marked `‡` are from *Complete Warrior*.
+- **Full Feat Entries**: See [Weapong–Weapons feats](../../content/feats/feats-weapong-weapons.md).
+- **Weapon Sources**: Weapons marked `†` are from *Arms and Equipment Guide*; weapons marked `‡` are from *Complete Warrior*.
 
 | Weapon Group | Normal Weapons | Exotic Weapons (`Weapon Group [Exotic Weapons]`) | Exotic Double Weapons (`Weapon Group [Exotic Double Weapons]`) |
 | :--- | :--- | :--- | :--- |
