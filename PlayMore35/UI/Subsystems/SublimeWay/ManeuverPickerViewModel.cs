@@ -18,6 +18,8 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
         private string? _selectedDisciplineFilter;
         private string? _selectedTypeFilter;
         private SubsystemElement? _focusedElement;
+        private bool _isDelivering;
+        private bool _syncedDuringDelivery;
 
         public event Action<SubsystemElement?>? ElementDelivered;
         public event Action<SubsystemElement>? ElementDeselected;
@@ -189,6 +191,9 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
             element != null && _pickedElements.Contains(element);
 
         public void SyncPickedElements(IEnumerable<SubsystemElement>? elements) {
+            if (_isDelivering) {
+                _syncedDuringDelivery = true;
+            }
             SeedPickedElements(elements);
             _core.RefreshWarnings();
             _core.RefreshFilter();
@@ -227,29 +232,37 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
             if (element == null) return;
 
             _focusedElement = element;
+            _isDelivering = true;
+            _syncedDuringDelivery = false;
+            try {
+                if (IsSwapMode) {
+                    if (_pickedElements.Contains(element)) {
+                        _pickedElements.Clear();
+                        _core.DeliverSelection(null, Array.Empty<SubsystemElement>());
+                        ElementDeselected?.Invoke(element);
+                    } else {
+                        _pickedElements.Clear();
+                        _pickedElements.Add(element);
+                        _core.DeliverSelection(element, _pickedElements.ToList().AsReadOnly());
+                    }
+                } else {
+                    if (_pickedElements.Contains(element)) {
+                        _pickedElements.Remove(element);
+                        _core.DeliverSelection(null, _pickedElements.ToList().AsReadOnly());
+                        ElementDeselected?.Invoke(element);
+                    } else {
+                        _pickedElements.Add(element);
+                        _core.DeliverSelection(element, _pickedElements.ToList().AsReadOnly());
+                    }
+                }
 
-            if (IsSwapMode) {
-                if (_pickedElements.Contains(element)) {
-                    _pickedElements.Clear();
-                    _core.DeliverSelection(null, Array.Empty<SubsystemElement>());
-                    ElementDeselected?.Invoke(element);
-                } else {
-                    _pickedElements.Clear();
-                    _pickedElements.Add(element);
-                    _core.DeliverSelection(element, _pickedElements.ToList().AsReadOnly());
+                if (!_syncedDuringDelivery) {
+                    _core.NotifyStateChanged();
                 }
-            } else {
-                if (_pickedElements.Contains(element)) {
-                    _pickedElements.Remove(element);
-                    _core.DeliverSelection(null, _pickedElements.ToList().AsReadOnly());
-                    ElementDeselected?.Invoke(element);
-                } else {
-                    _pickedElements.Add(element);
-                    _core.DeliverSelection(element, _pickedElements.ToList().AsReadOnly());
-                }
+            } finally {
+                _isDelivering = false;
+                _syncedDuringDelivery = false;
             }
-
-            _core.NotifyStateChanged();
         }
 
         private bool MatchesFacetFilters(SubsystemElement elem) {

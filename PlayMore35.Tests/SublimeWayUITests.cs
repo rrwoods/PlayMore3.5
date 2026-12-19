@@ -504,6 +504,61 @@ namespace PlayMore35.Tests {
             }
         }
 
+        [TestMethod]
+        public void ManeuverCardControl_HasZeroChildControls() {
+            var catalog = new GameRulesCatalog();
+            Assert.IsTrue(catalog.TryGetSubsystem("martial_maneuvers", out var def));
+            var steelWind = def.Elements["Steel Wind"];
+
+            using (var card = new ManeuverCardControl(steelWind)) {
+                Assert.AreEqual(0, card.Controls.Count);
+                card.IsSelected = true;
+                card.IsPicked = true;
+                card.ShowPrerequisites = true;
+                Assert.AreEqual("✓ Selected", card.ActionButtonText);
+            }
+        }
+
+        [TestMethod]
+        public void ManeuverPicker_UnchangedFilterOptions_ReusePillButtons() {
+            var session = CreateSession("Warblade");
+            var context = new ElementPickerContext { ElementType = "maneuver" };
+
+            using (var picker = new ManeuverPicker(session, context)) {
+                var initialButtons = FindDescendants<Button>(picker).ToList();
+                Assert.IsTrue(initialButtons.Count > 0);
+
+                picker.SelectLevelFilter(1);
+                picker.SelectDisciplineFilter("Iron Heart");
+                picker.SearchText = "wind";
+                picker.SelectManeuver("Steel Wind");
+
+                var currentButtons = FindDescendants<Button>(picker).ToList();
+                Assert.AreEqual(initialButtons.Count, currentButtons.Count);
+                for (int i = 0; i < initialButtons.Count; i++) {
+                    Assert.AreSame(initialButtons[i], currentButtons[i]);
+                }
+            }
+        }
+
+        [TestMethod]
+        public void ManeuverPickerViewModel_DeliverWithSync_FiresStateChangedOnce() {
+            var session = CreateSession("Warblade");
+            var context = new ElementPickerContext { ElementType = "maneuver" };
+            var vm = new ManeuverPickerViewModel(session, context);
+
+            int stateChangedCount = 0;
+            vm.StateChanged += (_, __) => stateChangedCount++;
+            vm.ElementDelivered += elem => {
+                if (elem != null) {
+                    vm.SyncPickedElements(new[] { elem });
+                }
+            };
+
+            vm.SelectElementByName("Steel Wind");
+            Assert.AreEqual(1, stateChangedCount);
+        }
+
         private sealed class FakeSubsystemUIHost : ISubsystemUIHost {
             public ICharacterSession Session { get; }
             public ISubsystemTab? AttachedTab { get; set; }

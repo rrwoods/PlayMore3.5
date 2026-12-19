@@ -283,24 +283,34 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
         };
 
         private Button CreateChipButton(string text, bool isActive, Action onClick, Color? activeColor = null) {
-            Color highlight = activeColor ?? BrandBlue;
             var btn = new Button {
                 Text = text,
+                Tag = onClick,
                 AutoSize = true,
                 AutoSizeMode = AutoSizeMode.GrowAndShrink,
                 MinimumSize = new Size(0, 22),
                 Height = 22,
                 FlatStyle = FlatStyle.Flat,
-                Font = AppFonts.Scala(7.5f, isActive ? FontStyle.Bold : FontStyle.Regular),
-                BackColor = isActive ? highlight : Color.White,
-                ForeColor = isActive ? Color.White : ChipText,
                 Margin = new Padding(0, 1, 4, 1),
                 Padding = new Padding(5, 0, 5, 0),
                 Cursor = Cursors.Hand
             };
-            btn.FlatAppearance.BorderColor = isActive ? highlight : ChipBorder;
-            btn.Click += (s, e) => onClick();
+            ApplyChipButtonStyle(btn, isActive, activeColor);
+            btn.Click += (s, e) => ((Action)btn.Tag!)();
             return btn;
+        }
+
+        private static void ApplyChipButtonStyle(Button btn, bool isActive, Color? activeColor = null) {
+            Color highlight = activeColor ?? BrandBlue;
+            Color targetBack = isActive ? highlight : Color.White;
+            Color targetFore = isActive ? Color.White : ChipText;
+            Color targetBorder = isActive ? highlight : ChipBorder;
+            Font targetFont = AppFonts.Scala(7.5f, isActive ? FontStyle.Bold : FontStyle.Regular);
+
+            if (btn.BackColor != targetBack) btn.BackColor = targetBack;
+            if (btn.ForeColor != targetFore) btn.ForeColor = targetFore;
+            if (btn.FlatAppearance.BorderColor != targetBorder) btn.FlatAppearance.BorderColor = targetBorder;
+            if (!ReferenceEquals(btn.Font, targetFont)) btn.Font = targetFont;
         }
 
         private void BuildCards() {
@@ -348,18 +358,34 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
 
                 var filtered = new HashSet<SubsystemElement>(ViewModel.GetFilteredElements());
                 int visibleCount = 0;
+                bool anyVisibilityChanged = false;
 
-                _cardsFlow.SuspendLayout();
                 foreach (var card in _cardControls) {
                     bool isVisible = filtered.Contains(card.Element);
-                    card.Visible = isVisible;
+                    if (card.Visible != isVisible) {
+                        if (!anyVisibilityChanged) {
+                            _cardsFlow.SuspendLayout();
+                            anyVisibilityChanged = true;
+                        }
+                        card.Visible = isVisible;
+                    }
                     card.IsSelected = Equals(ViewModel.FocusedElement, card.Element);
                     card.IsPicked = ViewModel.IsPicked(card.Element);
                     card.Warnings = ViewModel.GetWarnings(card.Element);
                     if (isVisible) visibleCount++;
                 }
-                _lblEmptyResults.Visible = visibleCount == 0;
-                _cardsFlow.ResumeLayout(true);
+
+                bool emptyVisible = visibleCount == 0;
+                if (_lblEmptyResults.Visible != emptyVisible) {
+                    if (!anyVisibilityChanged) {
+                        _cardsFlow.SuspendLayout();
+                        anyVisibilityChanged = true;
+                    }
+                    _lblEmptyResults.Visible = emptyVisible;
+                }
+                if (anyVisibilityChanged) {
+                    _cardsFlow.ResumeLayout(true);
+                }
 
                 var focused = ViewModel.FocusedElement;
                 _detailsControl.SetManeuver(
@@ -385,65 +411,72 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
         }
 
         private void RebuildLevelPills() {
-            _levelPillsPanel.SuspendLayout();
-            DisposeChildButtons(_levelPillsPanel);
-
-            _levelPillsPanel.Controls.Add(CreateChipButton(
-                "All",
-                !ViewModel.SelectedLevelFilter.HasValue,
-                () => ViewModel.SelectedLevelFilter = null));
-
+            var desired = new List<(string Text, bool IsActive, Action OnClick, Color? ActiveColor)> {
+                ("All", !ViewModel.SelectedLevelFilter.HasValue, () => ViewModel.SelectedLevelFilter = null, null)
+            };
             foreach (int lvl in ViewModel.GetVisibleLevels()) {
                 int captured = lvl;
-                _levelPillsPanel.Controls.Add(CreateChipButton(
-                    $"{lvl}",
-                    ViewModel.SelectedLevelFilter == lvl,
-                    () => ViewModel.SelectedLevelFilter = captured));
+                desired.Add(($"{lvl}", ViewModel.SelectedLevelFilter == lvl, () => ViewModel.SelectedLevelFilter = captured, null));
             }
-            _levelPillsPanel.ResumeLayout(true);
+            SyncPillButtons(_levelPillsPanel, desired);
         }
 
         private void RebuildDisciplinePills() {
-            _disciplinePillsPanel.SuspendLayout();
-            DisposeChildButtons(_disciplinePillsPanel);
-
-            _disciplinePillsPanel.Controls.Add(CreateChipButton(
-                "All",
-                string.IsNullOrEmpty(ViewModel.SelectedDisciplineFilter),
-                () => ViewModel.SelectedDisciplineFilter = null));
-
+            var desired = new List<(string Text, bool IsActive, Action OnClick, Color? ActiveColor)> {
+                ("All", string.IsNullOrEmpty(ViewModel.SelectedDisciplineFilter), () => ViewModel.SelectedDisciplineFilter = null, null)
+            };
             foreach (var disc in ViewModel.GetVisibleDisciplines()) {
                 string captured = disc;
-                _disciplinePillsPanel.Controls.Add(CreateChipButton(
-                    disc,
-                    string.Equals(ViewModel.SelectedDisciplineFilter, disc, StringComparison.OrdinalIgnoreCase),
-                    () => ViewModel.SelectedDisciplineFilter = captured));
+                desired.Add((disc, string.Equals(ViewModel.SelectedDisciplineFilter, disc, StringComparison.OrdinalIgnoreCase), () => ViewModel.SelectedDisciplineFilter = captured, null));
             }
-            _disciplinePillsPanel.ResumeLayout(true);
+            SyncPillButtons(_disciplinePillsPanel, desired);
         }
 
         private void RebuildTypePills() {
             _rowType.Visible = ViewModel.ShowTypeFilters;
             if (!ViewModel.ShowTypeFilters) return;
 
-            _typePillsPanel.SuspendLayout();
-            DisposeChildButtons(_typePillsPanel);
-
-            _typePillsPanel.Controls.Add(CreateChipButton(
-                "All",
-                string.IsNullOrEmpty(ViewModel.SelectedTypeFilter),
-                () => ViewModel.SelectedTypeFilter = null,
-                ManeuverDisplayHelper.GetTypeFilterButtonColor("All")));
-
+            var desired = new List<(string Text, bool IsActive, Action OnClick, Color? ActiveColor)> {
+                ("All", string.IsNullOrEmpty(ViewModel.SelectedTypeFilter), () => ViewModel.SelectedTypeFilter = null, ManeuverDisplayHelper.GetTypeFilterButtonColor("All"))
+            };
             foreach (var type in ViewModel.GetVisibleTypes()) {
                 string captured = type;
-                _typePillsPanel.Controls.Add(CreateChipButton(
-                    type,
-                    string.Equals(ViewModel.SelectedTypeFilter, type, StringComparison.OrdinalIgnoreCase),
-                    () => ViewModel.SelectedTypeFilter = captured,
-                    ManeuverDisplayHelper.GetTypeFilterButtonColor(type)));
+                desired.Add((type, string.Equals(ViewModel.SelectedTypeFilter, type, StringComparison.OrdinalIgnoreCase), () => ViewModel.SelectedTypeFilter = captured, ManeuverDisplayHelper.GetTypeFilterButtonColor(type)));
             }
-            _typePillsPanel.ResumeLayout(true);
+            SyncPillButtons(_typePillsPanel, desired);
+        }
+
+        private void SyncPillButtons(
+            FlowLayoutPanel panel,
+            IReadOnlyList<(string Text, bool IsActive, Action OnClick, Color? ActiveColor)> desired) {
+            if (panel.Controls.Count == desired.Count) {
+                bool matches = true;
+                for (int i = 0; i < desired.Count; i++) {
+                    if (!(panel.Controls[i] is Button btn) || !string.Equals(btn.Text, desired[i].Text, StringComparison.Ordinal)) {
+                        matches = false;
+                        break;
+                    }
+                }
+                if (matches) {
+                    for (int i = 0; i < desired.Count; i++) {
+                        var btn = (Button)panel.Controls[i];
+                        btn.Tag = desired[i].OnClick;
+                        ApplyChipButtonStyle(btn, desired[i].IsActive, desired[i].ActiveColor);
+                    }
+                    return;
+                }
+            }
+
+            panel.SuspendLayout();
+            DisposeChildButtons(panel);
+            for (int i = 0; i < desired.Count; i++) {
+                panel.Controls.Add(CreateChipButton(
+                    desired[i].Text,
+                    desired[i].IsActive,
+                    desired[i].OnClick,
+                    desired[i].ActiveColor));
+            }
+            panel.ResumeLayout(true);
         }
 
         private static void DisposeChildButtons(FlowLayoutPanel panel) {
