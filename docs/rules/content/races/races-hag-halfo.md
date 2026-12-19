@@ -14,8 +14,10 @@
 
 ### Half-Aquatic Elves
 - **Source**: *Races of Faerûn*, p. 61
-- **Racial Traits**:
-  - Half-aquatic elves have all the half-elven racial traits listed in the Player's Handbook, except as follows: •Swim speed 15 feet. An aquatic half-elf gains a +8 racial bonus on all Swim checks and can always choose to take 10 with Swim checks, even if rushed or threatened. Aquatic half-elves can use the run action while swimming, as long as they swim in a straight line. •Sea Longing: A half-aquatic elf who remains out of sight of the sea for more than a tenday longs for the sea, suffering a –1 penalty on Wisdom-based checks until she returns to the shore. •Favored Class: Any. •Automatic Languages: Elven, Common, Home Region. Bonus Languages: Any (except secret languages, such as Druidic).
+- **Favored Class**: Any | **Languages**: Automatic: Elven, Common, home region. Bonus: Any (except secret languages such as Druidic).
+- **Racial Traits** (as *Player's Handbook* half-elf, except as noted):
+  - **Swim Speed**: 15 ft. (`+8` racial bonus on Swim checks; can always take 10 even if rushed/threatened; can use run action while swimming in a straight line).
+  - **Sea Longing**: Out of sight of the sea for more than 1 tenday imposes a `–1` penalty on Wisdom-based checks until returning to the shore.
 
 ### Half-Black Dragon Human
 - **Source**: *Dragons of Faerûn*, p. 96
@@ -45,8 +47,8 @@
 
 ### Half-Drow
 - **Source**: *Races of Faerûn*, p. 63
-- **Racial Traits**:
-  - Half-drow have all the half-elven racial traits listed in the Player's Handbook, except as follows: •Darkvision up to 60 feet. •Drow Blood. For all special abilities and effects, a half-drow is considered a drow.
+- **Racial Traits** (as *Player's Handbook* half-elf, except as noted):
+  - **Darkvision**: 60 ft. | **Drow Blood**: Considered a drow for all race-related special abilities and effects.
 
 ### Half-Elf
 - **Source**: *Dragonlance Campaign Setting*, p. 21

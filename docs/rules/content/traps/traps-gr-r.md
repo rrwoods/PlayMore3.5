@@ -180,7 +180,7 @@
 - **Page**: p. 136
 - **Stat Block**: CR 9; magic; visual trigger (*read magic*, *true seeing*); automatic reset; magic effect (*mass cure critical wounds*, 15th-level cleric, heals 4d8+15, Will DC 22 half \[harmless\]); multiple selective targets (up to 15 *arcane mark*ed creatures within 30 ft.); Search DC 33; Disable Device DC 33. Cost: 107,750 gp, 6,620 XP.
 
-Unless noted, each psionic trap affects one target. "Mind-affecting damage" has no energy type, but creatures immune to mind-affecting effects take no damage.
+- **Psionic Traps Note**: Unless noted, each psionic trap affects one target; "mind-affecting damage" has no energy type, and creatures immune to mind-affecting effects take no damage.
 
 ### Maximized Meteor Swarm Trap
 - **Page**: p. 132

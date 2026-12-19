@@ -2,23 +2,48 @@
 
 - **Source**: *Faiths & Pantheons*, p. 194
 - **Hit Die**: d8
-- **Skill Points**: 4 + Int modifier
+- **Skill Points**: 4 + Int modifier per level
 
 ## Requirements (p. 194)
-- Alignment: Neutral. Skills: Appraise 4 ranks, Diplomacy 4 ranks, Innuendo 2 ranks, Profession (bookkeeper, innkeeper, scribe, or similar mercantilerelated profession) 4 ranks, Speak Language (Must know two human languages, each spoken in a region different from your home region \[see the *Forgotten Realms Campaign Setting*\]). Feats: Alertness, Exotic Weapon Proficiency (nunchaku), Skill Focus (Diplomacy). Spells: Ability to cast 3rd-level divine spells. Patron: Waukeen. Special: The character must have acquired at least 5,000 gp worth of coins, gems, jewelry, and/or business investments (borrowing does not count toward this total).
+- **Alignment**: Neutral | **Patron**: Waukeen.
+- **Skills**: Appraise 4 ranks, Diplomacy 4 ranks, Innuendo 2 ranks, Profession (bookkeeper, innkeeper, scribe, or mercantile) 4 ranks, Speak Language (2 human languages from different regions outside home region).
+- **Feats**: Alertness, Exotic Weapon Proficiency (nunchaku), Skill Focus (Diplomacy).
+- **Spells**: Ability to cast 3rd-level divine spells.
+- **Special**: Acquired `>= 5,000 gp` in coins, gems, jewelry, or business investments (excluding borrowed funds).
 
 ## Class Features
-- The following are class features of the goldeye prestige class. Weapon and Armor Proficiency: A goldeye gains no weapon or armor proficiencies. Spells per Day/Spells Known: At each goldeye level, the character gains new spells per day (and spells known, if applicable) as if he had also gained a level in a spellcasting class to which he belonged before adding the prestige class level.
-  - He does not, however, gain any other benefit a character of that class would have gained (improved chance of turning or destroying undead, metamagic or item creation feats, and so on). If the character had more than one spellcasting class before becoming a goldeye, the player must decide to which class to add each goldeye level for the purpose of determining spells per day.
-  - Bonus Language (Su): All goldeyes can speak Abyssal, a divine legacy of Waukeen's decade-long imprisonment by the demon prince Graz'zt. Goldeye Trade Pidgin (Su): Goldeyes don't let language barriers get in their way of doing business.
-  - By listening to an unfamiliar language for at least 1 minute and making a successful Wisdom check (DC 15), a goldeye can gain a basic (and temporary) understanding of that language.
-  - This familiarity with the language is enough to communicate simple concepts such as "attack," "danger," "friendship," "safe," "stop," "trade," and numbers up to 20, which usually suffices to allow the goldeye to bargain with the creature (if appropriate). Familiarity with the language lasts one day.
-  - The goldeye gets a +2 bonus to refamiliarize himself with a language he's learned in this manner in the past month. Sense Thoughts (Su): By engaging a creature in conversation, a goldeye can become aware of its thoughts as if using a detect thoughts spell. The goldeye can use this ability for 1 minute per class level per day. A use of this ability that lasts less than 1 minute counts as 1 minute.
-- Champions of Faith Hoard Defender (Ex):At 3rd level, a goldeye gains a +2 morale bonus on attacks, saves, and checks when he is defending a cache of his valuables (or a building or business he owns) worth at least 5,000 gp. This bonus also applies if the property is owned by the church of Waukeen.
-  - Items held or carried by the goldeye or another character do not count, the cache must be an unattended object or objects. Jack of All Trades (Ex): At 4th level, goldeyes get Jack of All Trades as a bonus feat. Secret Cache (Su): At 5th level, goldeyes can create a single extradimensional storage space that only they can access. The cache moves with the goldeye as if it were a belt pouch.
-  - Adding to or removing from the secret cache is a moveequivalent action. Like all extradimensional spaces, it cannot be accessed within an antimagic field, and a successful targeted dispel magic against the goldeye's clerical caster level causes it to be unreachable for 1d4 rounds. If the goldeye is killed, the items within the cache appear on his person.
-  - Dragon's Eye (Ex): The goldeye gains a +4 bonus on all Appraise checks at 6th level. Furthermore, by studying a magic item for a full 8 hours and making a Spellcraft check (DC 20) he is able to determine its single most basic function as if using an identify spell, although there is no cost to using this ability.
-  - Coinscry (Ex): At 7th level, a goldeye using the scrying spell doesn't need a divine focus for the spell, and can instead use any polished item made of precious metal, including plates, amulets, or even coins.
-  - Because it is more difficult to see when using a very small scrying device, using an amulet-sized item gives a –5 penalty on the Scry check and using a coin-sized item gives a –10 penalty on the Scry check. Splendorous Attire (Su): At 8th level, goldeyes can magically robe themselves in fancy attire once per day. Attire created in this fashion is equivalent to that created by a rod of splendor.
-  - Goldeyes can also create a palatial tent once per tenday. Such pavilions are also
-- Champions of Faith identical to those created by a rod of splendor. Neither power conveys the Charisma bonus of a rod of splendor, however. Coinshock (Sp): At 9th level, a goldeye may cast a maximized heat metal spell once per day. However, instead of dealing fire damage, the spell deals electricity damage. The goldeye can use this ability once per day and does not need to have the Maximize Spell feat to use it. Hoardfind(Sp):By concentrating, a goldeye can locate metals or minerals within 30 feet as if using a rod of metal and mineral detection. She may activate this ability at will as a full-round action.
+- **Weapon and Armor Proficiency**: None.
+- **Spells per Day / Spells Known**: At each level, advance spells per day (and spells known, if applicable) as if gaining a level in a prior spellcasting class (chosen per level if multiple); no other class features advance.
+
+### Bonus Language (Su)
+- Speak Abyssal.
+
+### Goldeye Trade Pidgin (Su)
+- Listen to an unfamiliar language for `>= 1 minute` and succeed on a `DC 15` Wisdom check (`+2` if learned within past month) to communicate basic trade/danger/number concepts (numbers up to 20) for 1 day.
+
+### Sense Thoughts (Su)
+- While conversing with a creature, perceive thoughts as *detect thoughts* for up to `1 minute/class level/day` (minimum 1 minute per use).
+
+### Hoard Defender (Ex)
+- **3rd level**: `+2` morale bonus on attacks, saves, and checks while defending an unattended cache of personal or church-of-Waukeen valuables/property worth `>= 5,000 gp`.
+
+### Jack of All Trades (Ex)
+- **4th level**: Gain Jack of All Trades as a bonus feat.
+
+### Secret Cache (Su)
+- **5th level**: Create an extradimensional storage space (accessed as a move-equivalent action; moves with goldeye; suppressed by *antimagic field*; targeted *dispel magic* vs. clerical CL blocks access for `1d4` rounds; contents appear on person if slain).
+
+### Dragon's Eye (Ex)
+- **6th level**: `+4` bonus on Appraise checks; study a magic item for 8 hours and succeed on a `DC 20` Spellcraft check to learn its primary function as *identify* at no material cost.
+
+### Coinscry (Ex)
+- **7th level**: Substitute any polished precious-metal item for *scrying* divine focus (`–5` Scry penalty for amulet-sized, `–10` for coin-sized).
+
+### Splendorous Attire (Su)
+- **8th level**: 1/day create attire and 1/tenday create a palatial tent as *rod of splendor* (no Charisma bonus).
+
+### Coinshock (Sp)
+- **9th level**: 1/day, cast maximized *heat metal* (no feat required), dealing electricity damage instead of fire damage.
+
+### Hoardfind (Sp)
+- **10th level**: At will (full-round action, concentration), detect metals/minerals within 30 ft. as a *rod of metal and mineral detection*.

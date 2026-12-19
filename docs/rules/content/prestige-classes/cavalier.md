@@ -27,8 +27,8 @@
 | 9th | +9 | +6 | +3 | +6 | Mounted weapon bonus (lance) +3, Ride bonus +8 |
 | 10th | +10 | +7 | +3 | +7 | Unstoppable charge 5/day, mounted weapon bonus (sword) +3 |
 
-`*` Cavalier levels stack with paladin levels for determining the characteristics of a paladin's mount.
-`†` Printed as `-4` in source table.
+- `*` Cavalier levels stack with paladin levels for determining the characteristics of a paladin's mount.
+- `†` Printed as `-4` in source table.
 
 ## Class Features
 ### Special Mount (Sp)

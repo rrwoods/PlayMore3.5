@@ -65,7 +65,7 @@
 | | Necrocarnum Shroud | +1 bonus on attack and damage rolls when adjacent creature takes damage |
 | | Planar Chasuble | Gain alignment subtype, resistance to energy based on alignment |
 
-(*) See full soulmeld descriptions for effects of essentia investment and chakra binds.
+- **Note**: See full soulmeld descriptions for effects of essentia investment and chakra binds.
 
 ## Soulborn Soulmelds (Table 4-2)
 
@@ -114,7 +114,8 @@
 | | Strongheart Vest | Reduce ability damage by 1 point |
 | Soul† | Necrocarnum Shroud | +1 bonus on attack and damage rolls when adjacent creature takes damage |
 
-(*) See full soulmeld descriptions for effects of essentia investment and chakra binds. † Chakra binds for these soulmelds accessible to soulborns with the Open Heart Chakra and Open Soul Chakra epic feats.
+- **Note (\*)**: See full soulmeld descriptions for effects of essentia investment and chakra binds.
+- **Note (†)**: Chakra binds for these soulmelds require the Open Heart Chakra or Open Soul Chakra epic feats.
 
 ## Totemist Soulmelds (Table 4-3)
 
@@ -170,4 +171,6 @@
 | | Totem Avatar | Bonus hit points equal to meldshaper level |
 | Soul† | Threefold Mask of the Chimera | Can't be flanked |
 
-(*) All totemist soulmelds can be bound to the totem chakra, but the soulmelds must occupy a different chakra, so they are not listed by totem chakra on the table. (**) See full soulmeld descriptions for effects of essentia investment and chakra binds. † Chakra bind for this meld accessible to totemists with the Open Soul Chakra epic feat.
+- **Note (\*)**: All totemist soulmelds can be bound to the totem chakra, but must occupy a different chakra (not listed by totem chakra on the table).
+- **Note (\*\*)**: See full soulmeld descriptions for effects of essentia investment and chakra binds.
+- **Note (†)**: Chakra bind for this meld requires the Open Soul Chakra epic feat.

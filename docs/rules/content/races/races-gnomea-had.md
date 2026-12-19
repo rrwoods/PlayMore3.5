@@ -43,10 +43,11 @@
 
 ### Gnome, Forest
 - **Source**: *Races of Faerûn*, p. 54
-- **Racial Traits**:
-  - A forest gnome avoids Big Folk Forest gnomes have all the gnome traits listed in the Player's Handbook, except as follows: •+4 racial bonus on Hide checks. This increases to +8 in forest settings. (This is in addition to the Hide bonus for their Small size.) •+1 racial bonus on attacks against kobolds, orcs, goblinoids, and reptilian humanoids. •Automatic Languages: Common, Gnome, Sylvan.
-    - Bonus Languages: Draconic, Elven, Goblin, Halfling, Treant, and Orc. •Spell-Like Abilities: At will—pass without traceand speak with animals. Treat these abilities as spells cast by a druid of the forest gnome's character level. These abilities are in addition to the standard gnome ability to cast certain cantrips.
-    - The gnome can only use these abilities on himself, not someone else. •Favored Class: Illusionist. •Level Adjustment: +1. Forest gnomes are significantly more stealthy than other characters and possess useful spell-like abilities. They are slightly more powerful and gain levels more slowly than the common races of Faerûn. See Table 1 in the Introduction.
+- **Favored Class**: Illusionist | **Level Adjustment**: `+1`
+- **Languages**: Automatic: Common, Gnome, Sylvan. Bonus: Draconic, Elven, Goblin, Halfling, Treant, Orc.
+- **Racial Traits** (as *Player's Handbook* gnome, except as noted):
+  - **Combat & Stealth**: `+4` racial bonus on Hide (`+8` in forest settings, stacks with Small size bonus); `+1` racial attack bonus vs. kobolds, orcs, goblinoids, and reptilian humanoids.
+  - **Spell-Like Abilities (Sp)**: At will (self only, CL = character level as druid)—*pass without trace*, *speak with animals* (in addition to standard gnome cantrips).
 
 ### Gnome, Ice
 - **Source**: *Frostburn*, p. 32, 35

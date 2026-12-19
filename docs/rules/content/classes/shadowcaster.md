@@ -32,7 +32,8 @@
 | 19th | +9/+4 | +11 | +6 | +11 | — | 3 | 3 | 3 | 2 | 2 | 2 | 1 | 1 | 1 |
 | 20th | +10/+5 | +12 | +6 | +12 | Bonus fundamental, sustaining shadow (no breathe/eat/sleep) | 3 | 3 | 3 | 2 | 2 | 2 | 1 | 1 | 1 |
 
-*Note (Errata)*: At 17th level, Table 2–2 grants **2** uses per day of each 6th-level mystery (not 3). Uses per mystery per day apply only to mystery levels the shadowcaster actually knows.
+- **Errata**: At 17th level, Table 2–2 grants **2** uses per day of each 6th-level mystery (not 3).
+- **Daily Uses Rule**: Uses per mystery per day apply only to mystery levels the shadowcaster actually knows.
 
 ## Class Features
 

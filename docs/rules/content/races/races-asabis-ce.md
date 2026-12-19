@@ -46,13 +46,13 @@
 
 ### Avariel
 - **Source**: *Races of Faerûn*, p. 32
-- **Racial Traits**:
-  - Avariels have all the elven racial traits listed in the Player's Handbook, except as follows: •+4 Dexterity, –2 Constitution, +2 Intelligence, +2 Wisdom. Avariels have hollow bones and, as a result, are more fragile than humans.
-    - At the same time, they are gifted with a keen intuition and intellect, and an almost otherworldly grace. •Keen Sight (Ex): Avariels gain a +4 racial bonus on all Spot checks; this replaces the standard +2 racial bonus that most elves gain. •Avariels gain a +4 racial bonus on Jump checks. They are strong for their weight. •Proficient with either rapier or longsword; proficient with lasso and bolas.
-    - This replaces the standard elven weapon proficiency with longswords or rapiers and proficiency with short-bow, longbow, composite longbow, and composite shortbows. •Flight (Ex): Avariels have a flying speed of 50 feet with average maneuverability, as long as they do not carry more than a Medium load, are not wearing Heavy armor, and are not fatigued or exhausted.
-    - Avariel wings have a span of 12 feet on average; they cannot fly in an area that does not allow them to fully extend their wings. An avariel may make a dive attack. A dive attack works just like a charge, but the avariel must descend a minimum of 30 feet and attack with a piercing weapon; if she hits, she deals double damage.
-    - An avariel can use the run action while flying, provided she flies in a straight line. For more information on flight, see the Tactical Aerial Movement section in Chapter 3 of the DUNGEON MASTER's Guide. •Automatic Languages: Common, Elven, home region. Bonus Languages: by region. •Favored Class: Cleric. •Level Adjustment: +3.
-    - Avariels are more powerful and gain levels more slowly than most of the other common races of Faerûn. See Table 1 in the Introduction.
+- **Size & Speed**: Medium; base land speed 30 ft., fly 50 ft. (average; requires Medium load or lighter, no heavy armor, not fatigued/exhausted, and room to extend 12-ft. wingspan; can run in a straight line while flying).
+- **Ability Adjustments**: `+4` Dex, `–2` Con, `+2` Int, `+2` Wis | **Favored Class**: Cleric | **Level Adjustment**: `+3`
+- **Languages**: Automatic: Common, Elven, home region. Bonus: By region.
+- **Racial Traits** (as *Player's Handbook* elf, except as noted):
+  - **Skills**: `+4` racial bonus on Spot (replaces standard `+2`) and `+4` racial bonus on Jump.
+  - **Weapon Proficiencies**: Proficient with rapier or longsword, plus lasso and bolas (replaces standard elf bow/sword proficiencies).
+  - **Dive Attack**: Charge while descending `>= 30 ft.` with a piercing weapon for double damage on a hit.
 
 ### Aventi
 - **Source**: *Stormwrack*, pp. 33–34

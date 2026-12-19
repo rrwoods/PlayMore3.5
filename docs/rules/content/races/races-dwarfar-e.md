@@ -99,19 +99,20 @@
 
 ### Dwarf, Urdunnir
 - **Source**: *Races of Faerûn*, p. 22
-- **Racial Traits**:
-  - Urdunnir dwarves have all the dwarven racial traits listed in the Player's Handbook, except as follows: •+4 racial bonus on saving throws against poison: Urdunnirs are even more resistant to toxins than other dwarves. •Stone Walk (Su): Urdunnirs can pass through stone and earth as if it were air. They can carry up to twice their own body weight with them in this manner.
-    - Urdunnirs (and anyone carried with them) cannot breathe while within stone or earth and must hold their breath while traveling in this manner. •Stone Shape (Sp): At will as an 8th-level sorcerer. •Shape Metal(Sp): At will as an 8th-level sorcerer once per round. This power works just like the shape metal spell (see the appendix), except that urdunnirs can only affect 5 cubic feet of metal.
-    - Using this ability is a full-round action. •Automatic Languages: Dwarven, Undercommon. Bonus Languages: By region. •Favored Class: Expert. •Level Adjustment: +4: Urdunnirs have the ability to walk through stone and earth and two unusual spell-like abilities. They are more powerful and gain levels more slowly than the common races of Faerûn. See Table 1 in the Introduction for more information.
+- **Favored Class**: Expert | **Level Adjustment**: `+4`
+- **Languages**: Automatic: Dwarven, Undercommon. Bonus: By region.
+- **Racial Traits** (as *Player's Handbook* dwarf, except as noted):
+  - **Poison Save**: `+4` racial bonus on saving throws against poison.
+  - **Stone Walk (Su)**: Pass through stone and earth as air carrying up to `2×` own body weight; must hold breath while inside.
+  - **Spell-Like Abilities (Sp)**: At will (CL 8th sorcerer)—*stone shape*, *shape metal* (once/round, full-round action, affects up to 5 cu. ft. of metal).
 
 ### Dwarf, Wild
 - **Source**: *Races of Faerûn*, p. 24
-- **Racial Traits**:
-  - Wild dwarves have all the dwarven racial traits listed in the Player's Handbook except as follows: •Small: As Small creatures, wild dwarves gain a +1 size bonus to Armor Class, a +1 size bonus on attack rolls, and a +4 size bonus on Hide checks, but they must use smaller weapons than humans use, and their lifting and carrying limits are three-quarters of those of Medium-size characters. •Wild dwarf land speed is 20 feet. •Proficient with the handaxe and blowgun (described on Table 6–2 in the DUNGEON MASTER's Guide).
-    - The blowgun is such an integral part of wild dwarf life that all wild dwarves learn to use the weapon. This replaces the normal weapon familiarity. •Poison Use. Wild dwarves work with poisons from an early age, and they never risk accidentally poisoning themselves when applying poison to a weapon. •Fire resistance 5.
-    - Wild dwarves are inured to the oppressive heat of Chult. •+3 racial bonus on saving throws against poison. This replaces the standard dwarven bonus against poison. Wild dwarves are immune to wild dwarf knockout poison. •+4 racial bonus on saving throws against disease.
-    - Wild dwarves have developed a strong resistance to disease of all types. •Wild dwarves are not nearly as capable or familiar with stone and metal as their more civilized kin. They do not receive the dwarven stonecunning trait or the bonus on Appraise and Craft checks related to stone or metal. •Automatic Languages: Dwarven, Common, home region.
-    - Bonus Languages: Chultan, Draconic, Goblin, Tashalan, Yuan-Ti. •Favored Class: Barbarian.
+- **Size & Speed**: Small (`+1` AC, `+1` attack, `+4` Hide, 3/4 carrying capacity); base land speed 20 ft.
+- **Favored Class**: Barbarian | **Languages**: Automatic: Dwarven, Common, home region. Bonus: Chultan, Draconic, Goblin, Tashalan, Yuan-Ti.
+- **Racial Traits** (as *Player's Handbook* dwarf, except loses stonecunning and stone/metal Appraise & Craft bonuses):
+  - **Weapon Proficiencies**: Handaxe and blowgun (replaces standard weapon familiarity).
+  - **Poison Use & Resistances**: Never accidentally poison self when applying poison; fire resistance 5; `+3` racial bonus on poison saves (replaces standard; immune to wild dwarf knockout poison); `+4` racial bonus on disease saves.
 
 ### Dwarf, Wild (Jungle Dwarf)
 - **Source**: *Monsters of Faerûn*, p. 47
@@ -256,8 +257,8 @@
 
 ### Elf, Wild
 - **Source**: *Races of Faerûn*, p. 44
-- **Racial Traits**:
-  - Wild elves have all the racial traits listed in the *Forgotten Realms Campaign Setting*, except as follows: •Proficient with halfspear, short bow, and long bow. Unlike the other elf subraces, wild elves favor weapons they can make without a source of metal and a smithy.
+- **Racial Traits** (as *Forgotten Realms Campaign Setting* wild elf, except as noted):
+  - **Weapon Proficiencies**: Proficient with halfspear, shortbow, and longbow.
 
 ### Empty Vessel
 - **Source**: *Eberron Campaign Setting*, p. 291

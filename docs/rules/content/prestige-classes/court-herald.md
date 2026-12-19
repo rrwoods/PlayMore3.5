@@ -44,7 +44,8 @@
 | 10th | 6 | 5 | 4 | 3 | 3 | 2 | — |
 | 11th | 6 | 5 | 4 | 4 | 3 | 2 | 1* |
 
-`*` Provided the court herald has sufficient Charisma to have a bonus spell of this level. (At 12th level, Spells Known is not printed separately in Table 6–2.)
+- `*` Provided the court herald has sufficient Charisma to have a bonus spell of this level.
+- **Note**: At 12th level, Spells Known is not printed separately in Table 6–2.
 
 ## Class Features
 ### Spells

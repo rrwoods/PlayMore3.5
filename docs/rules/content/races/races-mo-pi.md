@@ -32,8 +32,11 @@
 
 ### Mountain Orc
 - **Source**: *Races of Faerûn*, p. 70
+- **Size & Speed**: Medium; base land speed 30 ft. | **Ability Adjustments**: `+4` Str, `–2` Int, `–2` Wis, `–2` Cha
+- **Favored Class**: Barbarian | **Languages**: Automatic: Common, Orc. Bonus: Draconic, Dwarven, Giant, Goblin.
 - **Racial Traits**:
-  - Mountain orcs all possess the following racial traits: •+4 Strength, –2 Intelligence, –2 Wisdom, –2 Charisma: Mountain orcs are fantastically strong, but they react to situations with violence and poor planning. •Medium-size. •Mountain orc land speed is 30 feet. •Darkvision up to 60 feet. •Proficient with the greataxe and javelin. Mountain orcs train with weapons from childhood. •Light Sensitivity (Ex): Mountain orcs suffer a –1 penalty on attack rolls in bright sunlight or within the radius of a daylight spell. •Orc Blood: For all special abilities and effects, a mountain orc is considered an orc. Mountain orcs, for example, can use or create orc weapons and magic items with racially specific orc powers. •Automatic Languages: Common and Orc. Bonus Languages: Draconic, Dwarven, Giant, Goblin. •Favored Class: Barbarian.
+  - **Senses & Light Sensitivity (Ex)**: Darkvision 60 ft.; `–1` penalty on attack rolls in bright sunlight or within a *daylight* spell radius.
+  - **Weapon Proficiencies & Orc Blood**: Proficient with greataxe and javelin; treated as an orc for all race-specific effects, weapons, and magic items.
 
 ### Mountain Spirit Folk
 - **Source**: *Unapproachable East*, pp. 13, 17, 72
@@ -242,12 +245,13 @@
 
 ### Orog
 - **Source**: *Races of Faerûn*, p. 72
+- **Size & Speed**: Medium; base land speed 30 ft. | **Ability Adjustments**: `+6` Str, `–2` Dex, `–2` Wis, `+2` Cha
+- **Favored Class**: Fighter | **Level Adjustment**: `+2`
+- **Languages**: Automatic: Orc, Undercommon. Bonus: Common, Dwarven, Elven, Goblin, Giant.
 - **Racial Traits**:
-  - Orogs all possess the following racial traits: •+6 Strength, –2 Dexterity, –2 Wisdom, +2 Charisma: Orogs are incredibly strong, and they make natural leaders despite their ferocious appearance. •Medium-size. •Orog land speed is 30 feet. •Darkvision up to 120 feet.
-  - HALF-ORCSAND ORCS •Proficient with greatsword and throwing axe. All orogs train with some sort of martial weapon from a very young age. •+2 racial bonus on Craft (armorsmithing) and Craft (weaponsmithing) checks.
-    - Orogs train from an early age at their tribal forges. •+2 natural armor. •Light Blindness (Ex): Abrupt exposure to bright light (such as sunlight or a daylight spell) blinds an orog for 1 round. In addition, orogs suffer a –1 circumstance penalty on all attack rolls, saves, and checks while operating in bright light. •Resistances: Orogs have fire resistance 5 and cold resistance 5.
-    - They are inured to extremes of temperature. •Orc Blood: For all special abilities and effects, an orog is considered an orc. Orogs, for example, can use or create orc weapons and magic items with racially specific orc powers as if they were ordinary orcs. •Automatic Languages: Orc, Undercommon. Bonus Languages: Common, Dwarven, Elven, Goblin, Giant. •Favored Class: Fighter. •Level Adjustment: +2.
-    - Orogs are more powerful and gain levels more slowly than most of the other common races of Faerûn. See Table 1 in the Introduction for more information.
+  - **Senses & Light Blindness (Ex)**: Darkvision 120 ft.; abrupt exposure to bright light (sunlight or *daylight*) blinds for 1 round, and imposes a `–1` circumstance penalty on attack rolls, saves, and checks while in bright light.
+  - **Combat, Armor & Skills**: `+2` natural armor; proficient with greatsword and throwing axe; `+2` racial bonus on Craft (armorsmithing) and Craft (weaponsmithing) checks.
+  - **Resistances & Orc Blood**: Fire resistance 5, cold resistance 5; treated as an orc for all race-specific effects, weapons, and magic items.
 
 ### Painted Elf
 - **Source**: *Sandstorm*, p. 42

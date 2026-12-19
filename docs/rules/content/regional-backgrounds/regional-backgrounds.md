@@ -1,6 +1,8 @@
 # Regional Backgrounds (*Champions of Valor*)
 
-A regional background is chosen at character creation alongside an eligible actual region. It replaces the character's region for determining automatic languages, bonus languages, favored deities, regional feats, and bonus equipment. For all other prerequisites (including prestige classes and purchasing ranks in Knowledge \[local\]), use the character's actual region (*Champions of Valor*, p. 21).
+- **Rules** (*Champions of Valor*, p. 21): Chosen at character creation alongside an eligible actual region.
+- **Replaces Region For**: Automatic languages, bonus languages, favored deities, regional feats, and bonus equipment.
+- **Actual Region Used For**: All other prerequisites (including prestige classes and purchasing ranks in Knowledge \[local\]).
 
 ### Bardic Tutelage
 - **Source**: *Champions of Valor*, p. 21

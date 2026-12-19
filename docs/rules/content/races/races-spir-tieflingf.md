@@ -191,17 +191,15 @@
 
 ### Tanarukk
 - **Source**: *Races of Faerûn*, p. 124
+- **Type**: Native Outsider (orc blood: treated as an orc for race-specific effects, weapons, and magic items)
+- **Size & Speed**: Medium; base land speed 20 ft. | **Ability Adjustments**: `+4` Str, `+2` Dex, `–2` Wis, `–4` Cha
+- **Favored Class**: Barbarian | **Level Adjustment**: `+3` (ECL `8` + class levels)
+- **Languages**: Automatic: Abyssal, Orc, home region. Bonus: By region.
+- **Racial Hit Dice**: `5d8` outsider HD (max hp on 1st outsider HD only, not 1st class HD); `+5` BAB; Fort `+4`, Ref `+4`, Will `+4`; `(8 + Int mod) × 8` skill points (class skills: Hide, Intimidate, Listen, Search, Spot; no `×4` at 1st class level); 2 feats (typically Alertness, Weapon Focus \[battleaxe\]; future feats by total HD).
 - **Racial Traits**:
-  - Tanarukks have the following racial traits: •+4 Strength, +2 Dexterity, –2 Wisdom, –4 Charisma. Tanarukks are strong and agile, but have short attention spans and aggressive natures. •Medium-size.
-    - Tanarukks are squat, but broad, like a dwarf. •Tanarukk land speed is 20 feet. •Darkvision up to 60 feet. •Fire resistance 10. •Spell resistance of 14 + class level. •+4 natural armor. •Proficient with all martial weapons. •Outsider Hit Dice: A tanarukk has 5d8 racial Hit Dice from his demonic heritage.
-    - A tanarukk character receives maximum hit points for his first outsider Hit Die, and rolls his other outsider Hit Dice normally. He rolls all Hit Dice from class levels and does not automatically get maximum hit points on his first class level Hit Die. A tanarukk's racial Hit Dice also provide a +5 base attack bonus and saving throws of Fort +4, Ref +4, and Will +4.
-    - Tanarukks with class levels add their class attack bonus and save bonuses to their racial attack bonus and saves. •Outsider Skills: A tanarukk's outsider Hit Dice grant him skill points equal to (8 + Int modifier) ×8. Class skills for these skill points are Hide, Intimidate, Listen, Search, and Spot.
-    - A tanarukk does not get the ×4 multiplier for skill points acquired from his first class level. •Outsider Feats: A tanarukk's demonic Hit Dice grant him two feats. A typical tanarukk chooses Alertness and Weapon Focus (battleaxe).
-    - A tanarukk with class levels gains feats based on his total Hit Dice, as shown on Table 2 in the Introduction. •Natural Attack: A tanarukk may use his bite as a natural weapon, dealing 1d6 points of damage.
-    - A tanarukk can attack with a weapon at his normal attack bonus, and make a bite attack as a secondary attack (–5 penalty on the attack roll and half Strength bonus on the damage roll). •Control Flame (Sp): Tanarukks can cause a nonmagical fire within 10 feet of them to diminish to the level of coals or flare to the brightness of daylight and double the normal radius of illumination.
-    - This ability does not change the heat output or fuel consumption of the fire source, lasts 5 minutes, and may be done once per day. They use this ability as 5th-level sorcerers. •Orc Blood: Despite all their special abilities and effects, tanarukks are still basically orcs.
-    - Thus tanarukks can use or create orc weapons and magic items with racially specific orc powers as if they were orcs. •Outsider: Tanarukks are native outsiders. •Automatic Languages: Abyssal, Orc, home region. Bonus Languages: By region. •Favored Class: Barbarian. •Level Adjustment: +3.
-    - Due to his racial Hit Dice, plus his spell resistance, fire resistance, natural armor, and advantageous ability score modifiers, a tanarukk has an effective character level of 8 plus his class levels. Thus, a 2nd-level tanarukk barbarian would have an ECL of 10. See Table 1 in the Introduction for more information.
+  - **Senses & Defenses**: Darkvision 60 ft.; `+4` natural armor; fire resistance 10; SR `14 + class level`.
+  - **Weapon Proficiencies & Natural Attack**: Proficient with all martial weapons; bite (`1d6` damage; secondary attack at `–5` attack and `1/2` Str damage when used with a weapon).
+  - **Control Flame (Sp)**: 1/day (CL 5th sorcerer, 5 minutes)—diminish nonmagical fire within 10 ft. to coals or flare to daylight brightness (`2×` illumination radius; heat and fuel unchanged).
 
 ### Tasloi
 - **Source**: *Shining South*, p. 72
