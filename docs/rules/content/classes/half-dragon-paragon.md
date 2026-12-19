@@ -36,7 +36,7 @@
 - Affects only spells the character can already cast; does not grant access to higher-level spells or more spells per day.
 
 ### Natural Armor Increase (Ex)
-- At 2nd level, natural armor bonus improves by `1`.
+- **2nd level**: Natural armor bonus improves by `1`.
 
 ### Breath Weapon (Su)
-- At 3rd level, can use innate breath weapon `3/day`, but no more than once every `1d4` rounds.
+- **3rd level**: Can use innate breath weapon `3/day`, but no more than once every `1d4` rounds.

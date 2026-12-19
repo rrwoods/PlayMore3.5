@@ -29,7 +29,7 @@
 - **Distraction** (3rd level): When you flank an opponent with an allied spellcaster, that ally can cast spells without provoking attacks of opportunity from the flanked creature (other AoO-provoking actions provoke normally).
 
 ### Tactical Combat (Ex)
-- At 1st, 2nd, and 3rd level, choose one ability below for which you meet the Knowledge rank prerequisite. You cannot select the same ability twice in a row, and the minimum required Knowledge rank increases by 2 for each subsequent selection of the same ability:
+- **1st, 2nd, and 3rd level**: Choose one ability below for which you meet the Knowledge rank prerequisite. You cannot select the same ability twice in a row, and the minimum required Knowledge rank increases by 2 for each subsequent selection of the same ability:
   - **Avoid Energy** (*Knowledge \[the planes\] 4 ranks*): Choose acid, cold, electricity, or fire; gain a +2 bonus on saves against spells dealing damage of that energy type. Selectable multiple times (choose a different energy type each time).
   - **Break Point** (*Knowledge \[architecture and engineering\] 4 ranks*): Melee attacks deal +2 extra damage against inanimate objects and constructs.
   - **Deadly Strike** (*Knowledge \[nature\] 4 ranks*): Gain a +2 bonus on attack rolls to confirm critical hits.

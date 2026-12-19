@@ -45,16 +45,16 @@
 - **Beckon Gale (8th)**: Replaces *beckon winds*; shift wind force by up to 4 categories.
 
 ### Instant Supplication (Sp)
-- At 3rd level, as an immediate action, cast *feather fall* on a falling creature within sight (including yourself).
+- **3rd level**: As an immediate action, cast *feather fall* on a falling creature within sight (including yourself).
 
 ### Servant Supplication (Su)
-- At 6th level, 1/day as a full-round action, call a [15 HD Large air elemental](../monsters/monsters-adultt-airde.md#advanced-large-air-elemental-cr-7) to serve for 1 hour (lost if pledgebreaker).
+- **6th level**: 1/day as a full-round action, call a [15 HD Large air elemental](../monsters/monsters-adultt-airde.md#advanced-large-air-elemental-cr-7) to serve for 1 hour (lost if pledgebreaker).
 
 ### Assumptive Supplication (Su)
-- At 9th level, 1/day for 1 minute, assume the form of a Huge air elemental (as 20th-level druid [*wild shape*](../classes/druid.md#wild-shape-su)).
+- **9th level**: 1/day for 1 minute, assume the form of a Huge air elemental (as 20th-level druid [*wild shape*](../classes/druid.md#wild-shape-su)).
 
 ### Cyclonic Doom (Su)
-- At 10th level, usable 10 rounds/day (split as desired; activate/deactivate as free action, not both in same turn, though text also mentions standard action to ask for help).
+- **10th level**: Usable 10 rounds/day (split as desired; activate/deactivate as free action, not both in same turn, though text also mentions standard action to ask for help).
 - Magical cyclone fills all adjacent squares: creatures adjacent at start of their turn or moving adjacent take `15d6` bludgeoning damage; on the ground, Fort save (`DC 20 + Str modifier`) or knocked prone; while flying, Ref save (`DC 20 + Str modifier`) or pushed `2d6 × 10` ft. directly away (as bull rush).
 
 ## Pledgebreakers (p. 128)

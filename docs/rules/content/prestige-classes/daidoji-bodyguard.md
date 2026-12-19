@@ -38,13 +38,13 @@
 - 10th: +1 bonus on Reflex saves vs. traps. Stacks with uncanny dodge levels.
 
 ### Evasion (Ex)
-- At 3rd level, take no damage on successful Reflex save for half (light or no armor).
+- **3rd level**: Take no damage on successful Reflex save for half (light or no armor).
 
 ### Moving the Shadow (Ex)
-- At 4th level, gain a dodge bonus to AC equal to the armor check penalty of the opponent striking you.
+- **4th level**: Gain a dodge bonus to AC equal to the armor check penalty of the opponent striking you.
 
 ### Damage Reduction (Ex)
 - Subtract 3 from physical damage taken at 6th level, 6 at 9th level (minimum 0).
 
 ### Defensive Roll (Ex)
-- At 8th level, 1/day when reduced to 0 hp or less by a combat blow (not spell/special ability), Reflex save (DC = damage dealt) to take half damage (must not be denied Dex to AC).
+- **8th level**: 1/day when reduced to 0 hp or less by a combat blow (not spell/special ability), Reflex save (DC = damage dealt) to take half damage (must not be denied Dex to AC).

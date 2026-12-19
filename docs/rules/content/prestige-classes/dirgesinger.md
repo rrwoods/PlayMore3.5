@@ -32,19 +32,19 @@
 - A Will save (`DC 10 + dirgesinger's Perform ranks`) negates the effect and grants immunity to that dirgesinger's song of sorrow for 24 hours. Mind-affecting ability.
 
 ### Song of Bolstering (Su)
-- At 2nd level, undead within 30 feet gain a bonus on turn resistance equal to `dirgesinger level + bard level`, lasting while the dirgesinger performs and for 10 rounds thereafter.
+- **2nd level**: Undead within 30 feet gain a bonus on turn resistance equal to `dirgesinger level + bard level`, lasting while the dirgesinger performs and for 10 rounds thereafter.
 - An undead dirgesinger can bolster himself with this ability.
 
 ### Song of Grief (Su)
-- At 3rd level, a living creature within 60 feet able to hear the dirgesinger becomes confused for as long as the dirgesinger performs and for 5 rounds thereafter unless it succeeds on a Will save (`DC 10 + dirgesinger's Perform ranks`).
+- **3rd level**: A living creature within 60 feet able to hear the dirgesinger becomes confused for as long as the dirgesinger performs and for 5 rounds thereafter unless it succeeds on a Will save (`DC 10 + dirgesinger's Perform ranks`).
 - Enchantment (compulsion), mind-affecting ability.
 
 ### Song of Horror (Su)
-- At 4th level, any enemy within 60 feet able to hear the dirgesinger must succeed on a Will save (`DC 10 + dirgesinger's Perform ranks`) or take `1d6` Strength damage and `1d6` Dexterity damage.
+- **4th level**: Any enemy within 60 feet able to hear the dirgesinger must succeed on a Will save (`DC 10 + dirgesinger's Perform ranks`) or take `1d6` Strength damage and `1d6` Dexterity damage.
 - A creature affected by or successfully saving against this effect cannot be affected by the same dirgesinger's song of horror for 24 hours.
 
 ### Song of Awakening (Su)
-- At 5th level, animate the recently slain corpse (dead no more than 1 hour) of a creature within 30 feet with a Perform check (`DC 10 + target creature's HD`). Target's HD cannot exceed the dirgesinger's character level; on failure, the dirgesinger may retry in a later round.
+- **5th level**: Animate the recently slain corpse (dead no more than 1 hour) of a creature within 30 feet with a Perform check (`DC 10 + target creature's HD`). Target's HD cannot exceed the dirgesinger's character level; on failure, the dirgesinger may retry in a later round.
 - The awakened creature's type becomes undead (retaining subtypes) and it retains all class features and supernatural or spell-like (but not extraordinary) abilities possessed in life; spells cast or daily uses expended before death count against its limits.
 - It is completely loyal and obeys commands (or attacks foes if given none) as long as the dirgesinger continues to perform.
 - Maximum 1 awakened corpse active at a time; awakening a second causes the first to fall dead as if performance ceased.

@@ -29,7 +29,7 @@ Epic prestige class: uses epic attack bonus and epic save bonus progressions ins
 | 10th | Divine inspiration 4/day |
 
 ## Class Features
-### Spells per Day/Spells Known
+### Spellcasting
 - At each level, gain new spells per day (and spells known, if applicable) as if also gaining a level in one existing spellcasting class (if already an epic spellcaster, gain only the benefit noted under the Spells entry for that epic class; does not grant turning, metamagic/item creation feats, or other class features).
 
 ### Special Mount
@@ -48,10 +48,10 @@ Epic prestige class: uses epic attack bonus and epic save bonus progressions ins
 - Add divine emissary levels to the class levels that originally conferred smite to determine smite damage.
 
 ### Greater Planar Ally (Sp)
-- At 3rd level, call a *greater planar ally* (as the spell) 1/day, plus 1 additional time/day every ten levels thereafter (13th, 23rd, 33rd, and so on). The ally does not request a return favor.
+- **3rd level**: Call a *greater planar ally* (as the spell) 1/day, plus 1 additional time/day every ten levels thereafter (13th, 23rd, 33rd, and so on). The ally does not request a return favor.
 
 ### Bonus Feats
 - Gain a bonus feat at 6th level and every ten levels thereafter (16th, 26th, 36th, and so on), chosen from: Armor Skin, Devastating Critical, Epic Leadership, Epic Prowess, Epic Reputation, Epic Toughness, Epic Weapon Focus, Great Smiting, Holy Strike, Improved Aura of Courage, Improved Combat Casting, Improved Spell Capacity, Legendary Commander, Legendary Rider, Overwhelming Critical, Perfect Health, Permanent Emanation, Planar Turning, Positive Energy Aura, Spectral Strike, Spontaneous Spell, Widen Aura of Courage.
 
 ### Divine Hand (Su)
-- At 9th level, 1/day (plus 1 additional time/day every ten levels thereafter: 19th, 29th, and so on), as a free action, gain a `+20` sacred (or profane, if appropriate) bonus on the next melee or ranged attack roll made with the deity's favored weapon.
+- **9th level**: 1/day (plus 1 additional time/day every ten levels thereafter: 19th, 29th, and so on), as a free action, gain a `+20` sacred (or profane, if appropriate) bonus on the next melee or ranged attack roll made with the deity's favored weapon.

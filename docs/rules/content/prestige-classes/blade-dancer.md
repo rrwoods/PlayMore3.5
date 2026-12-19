@@ -51,7 +51,7 @@
   - **III (10th)**: *dancing*, *flying* (OA), *passage* (OA), *speed*, or three Enchanted Blade I abilities.
 
 ### Ride the Wind (Sp)
-- At 4th level, *air walk* 1/day as a spell-like ability.
+- **4th level**: *air walk* 1/day as a spell-like ability.
 
 ### Acrobatic Attack (Ex)
-- At 5th level, jumping at least 5 ft. toward or down onto a foe (via Jump check) or swinging into a foe grants +2 bonus on attack and damage rolls.
+- **5th level**: Jumping at least 5 ft. toward or down onto a foe (via Jump check) or swinging into a foe grants +2 bonus on attack and damage rolls.

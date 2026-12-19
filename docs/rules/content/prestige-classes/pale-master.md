@@ -30,26 +30,26 @@
 
 ## Class Features
 ### Spellcasting
-- Starting at 2nd level, advance spells per day and spells known (if applicable) of one existing arcane spellcasting class at each level (no other class benefits gained).
+- **2nd level**: Advance spells per day and spells known (if applicable) of one existing arcane spellcasting class at each level (no other class benefits gained).
 
 ### Animate Dead (Sp)
-- At 2nd level, use *animate dead* `1/day` without material components, using highest arcane caster level; normal HD creation and control limits apply.
+- **2nd level**: Use *animate dead* `1/day` without material components, using highest arcane caster level; normal HD creation and control limits apply.
 
 ### Darkvision (Ex)
-- At 3rd level, gain darkvision 60 feet (or increase existing darkvision by 60 feet).
+- **3rd level**: Gain darkvision 60 feet (or increase existing darkvision by 60 feet).
 
 ### Undead Armor Affinity (Ex)
-- At 4th level, reduce the arcane spell failure chance of undead armor by `10%` (`20%` at 8th level).
+- **4th level**: Reduce the arcane spell failure chance of undead armor by `10%` (`20%` at 8th level).
 
 ### Control Undead (Sp)
-- At 5th level, `1/day` gain control over an undead creature (`HD <= highest arcane caster level`) with a successful touch attack (no saving throw), lasting `1 round/class level`, after which it returns to its former allegiance.
+- **5th level**: `1/day` gain control over an undead creature (`HD <= highest arcane caster level`) with a successful touch attack (no saving throw), lasting `1 round/class level`, after which it returns to its former allegiance.
 - The controlled undead can still be turned or rebuked normally; otherwise identical to *control undead*. Does not count against the *animate dead* HD control limit.
 
 ### Deathless Vigor (Ex)
-- At 5th level, gain a `+4` bonus on Fortitude saves except against effects that also work on objects.
+- **5th level**: Gain a `+4` bonus on Fortitude saves except against effects that also work on objects.
 
 ### Undead Graft (Su)
-- At 6th level, replace an arm with an undead graft, granting a `+4` inherent bonus to Strength and touch attack uses (`1/day` at 6th, `2/day` at 8th, `3/day` at 10th).
+- **6th level**: Replace an arm with an undead graft, granting a `+4` inherent bonus to Strength and touch attack uses (`1/day` at 6th, `2/day` at 8th, `3/day` at 10th).
 - Must declare use before rolling the attack; a missed attack still expends the daily use. Save `DC = 10 + pale master class level + Cha modifier`:
   - **Paralyzing Touch (6th)**: Living foe (except an elf) hit must succeed on a Fortitude save or be paralyzed for `1d4+1` rounds.
   - **Weakening Touch (7th)**: Living foe hit takes `1d6` Strength damage (no save); Strength 0 dies.
@@ -58,10 +58,10 @@
   - **Deathless Master's Touch (10th)**: Living foe up to one size category larger than the pale master hit must succeed on a Fortitude save or die; slain creature automatically animates 1 round later as a [zombie](../templates/templates-y-z.md#zombie-acquired) under the pale master's control (does not count against HD control limit).
 
 ### Tough as Bone (Ex)
-- At 7th level, immune to disease, nonlethal damage, and stunning.
+- **7th level**: Immune to disease, nonlethal damage, and stunning.
 
 ### Undead Cohort (Ex)
-- At 9th level, gain a single loyal undead cohort following the rules of the [Undead Leadership](../feats/feats-two-underf.md#undead-leadership) feat; no followers are gained.
+- **9th level**: Gain a single loyal undead cohort following the rules of the [Undead Leadership](../feats/feats-two-underf.md#undead-leadership) feat; no followers are gained.
 
 ### Deathless Mastery (Ex)
-- At 10th level, immune to poison, sleep effects, paralysis, death effects, critical hits, ability drain, energy drain, and damage to physical ability scores (Str, Dex, Con). Still must breathe, eat, sleep, and ages normally.
+- **10th level**: Immune to poison, sleep effects, paralysis, death effects, critical hits, ability drain, energy drain, and damage to physical ability scores (Str, Dex, Con). Still must breathe, eat, sleep, and ages normally.

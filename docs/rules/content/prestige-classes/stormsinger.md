@@ -12,7 +12,7 @@
 - **Special**: Bardic music class ability.
 
 ## Class Progression (Table 3–10, p. 70)
-| Level | BAB | Fort | Ref | Will | Special | Spells per Day |
+| Level | BAB | Fort | Ref | Will | Special | Spellcasting |
 | :--- | :---: | :---: | :---: | :---: | :--- | :--- |
 | 1st | +0 | +0 | +2 | +2 | Bardic music, stormsong (gust of wind) | +1 level of existing class |
 | 2nd | +1 | +0 | +3 | +3 | Stormpower | +1 level of existing class |
@@ -26,7 +26,7 @@
 | 10th | +5 | +3 | +7 | +7 | Stormsong (storm of vengeance) | +1 level of existing class |
 
 ## Class Features
-### Spells per Day / Spells Known
+### Spellcasting
 - At each stormsinger level, gains spells per day (and spells known, if applicable) as if advancing a level in one previously held spellcasting class (no other class features gained).
 
 ### Bardic Music

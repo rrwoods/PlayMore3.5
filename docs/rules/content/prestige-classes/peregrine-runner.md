@@ -37,21 +37,21 @@
 - Stacks with another class that grants a peregrine falcon companion; if the character already has a different animal companion, levels do not stack and the falcon becomes a second animal companion.
 
 ### Skirmish (Ex)
-- At 2nd level and higher, deals `+1d6` extra damage (`+2d6` at 6th, `+3d6` at 10th) on all attacks made during his turn in any round in which he moves at least 10 feet. Ranged attacks apply only within 30 feet. Applies only to living creatures with discernible anatomy, not immune to critical hits.
-- At 4th level, also gains `+1` competence bonus to AC (`+2` at 8th) until the start of his next turn once he moves at least 10 feet.
+- **2nd level**: Deals `+1d6` extra damage (`+2d6` at 6th, `+3d6` at 10th) on all attacks made during his turn in any round in which he moves at least 10 feet. Ranged attacks apply only within 30 feet. Applies only to living creatures with discernible anatomy, not immune to critical hits.
+- **4th level**: Also gains `+1` competence bonus to AC (`+2` at 8th) until the start of his next turn once he moves at least 10 feet.
 - Lost when wearing medium/heavy armor or carrying a medium/heavy load. Stacks with skirmish from other classes.
 
 ### Great Stamina (Ex)
-- At 3rd level and higher, suffers no effects of fatigue; when exhausted, becomes fatigued instead.
+- **3rd level**: Suffers no effects of fatigue; when exhausted, becomes fatigued instead.
 
 ### Slow Fall (Ex)
-- At 3rd level and higher, when within arm's reach of a wall, reduces effective fall distance by 20 ft. (`30 ft.` at 5th, `40 ft.` at 7th, `50 ft.` at 9th).
+- **3rd level**: When within arm's reach of a wall, reduces effective fall distance by 20 ft. (`30 ft.` at 5th, `40 ft.` at 7th, `50 ft.` at 9th).
 
 ### Climb Speed
-- At 4th level, gains climb speed 20 ft. (`40 ft.` at 8th), `+8` racial bonus on Climb checks, and can always take 10 on Climb checks even when distracted or threatened.
+- **4th level**: Gains climb speed 20 ft. (`40 ft.` at 8th), `+8` racial bonus on Climb checks, and can always take 10 on Climb checks even when distracted or threatened.
 
 ### Fast Movement (Ex)
-- At 5th level and higher, `+10 ft.` bonus to land speed when wearing no armor or light armor and not carrying a medium or heavy load. Stacks with fast movement from other classes (such as barbarian or monk).
+- **5th level**: `+10 ft.` bonus to land speed when wearing no armor or light armor and not carrying a medium or heavy load. Stacks with fast movement from other classes (such as barbarian or monk).
 
 ### Inexhaustible Stamina (Ex)
-- At 9th level and higher, immune to all fatigue and exhaustion effects.
+- **9th level**: Immune to all fatigue and exhaustion effects.

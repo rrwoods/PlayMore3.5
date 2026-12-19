@@ -30,16 +30,16 @@
 - +1 bonus on Reflex saves vs. traps and +1 dodge bonus to AC against trap attacks (+2 at 3rd, +3 at 5th; stacks with other classes).
 
 ### Dodge Bonus (Ex)
-- At 2nd level, +1 dodge bonus to AC (+2 at 4th) when unencumbered and wearing light or no armor without a shield (lost if immobilized or helpless).
+- **2nd level**: +1 dodge bonus to AC (+2 at 4th) when unencumbered and wearing light or no armor without a shield (lost if immobilized or helpless).
 
 ### Evasion (Ex)
-- At 2nd level, take no damage on a successful Reflex save against attacks dealing half damage (light or no armor; not while helpless).
+- **2nd level**: Take no damage on a successful Reflex save against attacks dealing half damage (light or no armor; not while helpless).
 
 ### Extreme Hustle (Ex)
-- At 2nd level, free action once per round: spend 1 action point to gain an extra move action.
+- **2nd level**: Free action once per round: spend 1 action point to gain an extra move action.
 
 ### Bonus Feat
-- At 3rd and 5th level, gain a bonus feat from: Action Surge, Heroic Spirit, Pursue, Spontaneous Casting (must meet prerequisites).
+- **3rd and 5th level**: Gain a bonus feat from: Action Surge, Heroic Spirit, Pursue, Spontaneous Casting (must meet prerequisites).
 
 ### Extreme Action (Ex)
-- At 4th level, whenever spending 1 action point to improve a d20 roll, if the modified roll succeeds and the action point die rolled an 8, retain the action point.
+- **4th level**: Whenever spending 1 action point to improve a d20 roll, if the modified roll succeeds and the action point die rolled an 8, retain the action point.

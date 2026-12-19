@@ -40,18 +40,18 @@
 - Stacks with other classes granting inspire courage (compare total level to [bard progression](../classes/bard.md#class-progression-tables-34--35-pp-2728)).
 
 ### Infuse Figment (Su)
-- At 2nd level and higher, expend a turn/rebuke undead attempt to increase the Will save DC to disbelieve one illusion (figment) spell by `+10` for 1 hour or until the spell's duration expires, whichever comes first.
+- **2nd level**: Expend a turn/rebuke undead attempt to increase the Will save DC to disbelieve one illusion (figment) spell by `+10` for 1 hour or until the spell's duration expires, whichever comes first.
 
 ### Disguise Spell (Ex)
-- At 3rd level, disguises somatic components (`+5` to Spellcraft DC to identify; failing by 5+ misidentifies).
-- At 9th level, disguises verbal components (`+5` to Spellcraft DC; stacks with somatic disguise for `+10` total). Does not remove AoOs.
+- **3rd level**: Disguises somatic components (`+5` to Spellcraft DC to identify; failing by 5+ misidentifies).
+- **9th level**: Disguises verbal components (`+5` to Spellcraft DC; stacks with somatic disguise for `+10` total). Does not remove AoOs.
 
 ### Enrage Enemies (Su)
 - At 5th level with 13+ ranks in Perform (comedy), targets 1 creature per 3 class levels within 90 ft. (able to see/hear and pay attention; `+4` Will bonus if distracted by combat). Will save DC equals Perform (comedy) check result (immune for 24 hours on success).
 - On failure, target focuses melee attacks on the prankster (or closes to melee, or screams in place), gaining `+2` morale bonus on attack and damage rolls against him and `-4` AC penalty, lasting while he performs/concentrates (max `1 round/level`). Ends if attacked/injured by prankster or allies; ally can spend a standard action to grant a new save at `+2`. Enchantment (charm), mind-affecting.
 
 ### Zigzag (Ex)
-- At 7th level and higher, once per round when taking an action that provokes AoOs, can make a Bluff check as a free action and use the result as AC against those AoOs.
+- **7th level**: Once per round when taking an action that provokes AoOs, can make a Bluff check as a free action and use the result as AC against those AoOs.
 
 ### Killing Joke (Su)
 - At 10th level with 18+ ranks in Perform (comedy), concentrate and perform for 3 consecutive rounds against a target who can see, hear, and understand him. Round 2: target may make Sense Motive opposed by Perform (comedy) to notice danger; deafening/stopping ears (standard action, no AoO) grants immunity. After round 3, target dies unless succeeding on Will save (`DC 10 + class level + Cha modifier`). Enchantment (compulsion), language-dependent, mind-affecting.

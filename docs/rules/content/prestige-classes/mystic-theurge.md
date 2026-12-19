@@ -12,7 +12,7 @@
 
 ## Class Progression (Table 6–14, p. 192)
 
-| Level | BAB | Fort | Ref | Will | Spells per Day |
+| Level | BAB | Fort | Ref | Will | Spellcasting |
 | :---: | :---: | :---: | :---: | :---: | :--- |
 | 1st | +0 | +0 | +0 | +2 | +1 level of existing arcane spellcasting class / +1 level of existing divine spellcasting class |
 | 2nd | +1 | +0 | +0 | +3 | +1 level of existing arcane spellcasting class / +1 level of existing divine spellcasting class |
@@ -26,5 +26,5 @@
 | 10th | +5 | +3 | +3 | +7 | +1 level of existing arcane spellcasting class / +1 level of existing divine spellcasting class |
 
 ## Class Features
-### Spells per Day
+### Spellcasting
 - Each level grants spells per day and effective caster level as if gaining a level in one prior arcane spellcasting class and one prior divine spellcasting class (no other class benefits such as turning undead, familiar advancement, or bonus feats).

@@ -26,14 +26,14 @@
 - Heal lethal damage, nonlethal damage, and ability damage naturally by resting (including bed rest and Heal long-term care) as a normal living creature.
 
 ### Reforged Insight (Ex)
-- At 2nd level, +2 insight bonus on Wisdom checks and Wisdom-based skill checks.
+- **2nd level**: +2 insight bonus on Wisdom checks and Wisdom-based skill checks.
 
 ### Magical Healing (Ex)
-- At 2nd level, receive the full benefit of all magical healing (instead of half).
+- **2nd level**: Receive the full benefit of all magical healing (instead of half).
 
 ### Embrace Emotion (Ex)
-- At 3rd level, any morale bonus you receive increases by +1.
+- **3rd level**: Any morale bonus you receive increases by +1.
 
 ### Final Reforging
-- At 3rd level, lose all warforged feats (including composite plating, armor spikes, metal tracery, etc.) and the ability to use warforged components (any installed components detach automatically).
+- **3rd level**: Lose all warforged feats (including composite plating, armor spikes, metal tracery, etc.) and the ability to use warforged components (any installed components detach automatically).
 - Gain an equal number of bonus feats (any feat you qualify for) plus Unarmored Body as an additional bonus feat (ignoring its 1st-level-only prerequisite).

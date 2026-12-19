@@ -24,13 +24,13 @@
 
 ## Class Features
 ### Bonus Feats
-- At 1st and 5th levels, gain a bonus item creation feat (must meet prerequisites).
+- **1st and 5th levels**: Gain a bonus item creation feat (must meet prerequisites).
 
 ### Quick Crafting (Ex)
 - Craft magic items in half the normal time (`1 day per 2,000 gp` of the item's base price, minimum 1 day).
 
 ### Spellcasting
-- Starting at 2nd level, each level advances spells per day (and spells known, if applicable) and caster level of an existing spellcasting class (no other class features gained).
+- **2nd level**: Each level advances spells per day (and spells known, if applicable) and caster level of an existing spellcasting class (no other class features gained).
 
 ### Identification (Sp)
-- Starting at 3rd level, determine a magic item's properties by handling it for 1 minute and succeeding on a Spellcraft check (`DC 10 + item's caster level`). Cannot take 10, retry, or take 20. Otherwise functions as *identify*.
+- **3rd level**: Determine a magic item's properties by handling it for 1 minute and succeeding on a Spellcraft check (`DC 10 + item's caster level`). Cannot take 10, retry, or take 20. Otherwise functions as *identify*.

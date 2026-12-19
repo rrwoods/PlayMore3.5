@@ -38,30 +38,30 @@
 - Applies only against evil creatures. If used against a non-evil creature or if the attack misses, the point is still spent with no effect.
 
 ### Divine Succor (Su)
-- At 2nd level, swift action: spend 1 holy fury point to heal `10` points of damage (`20` at 5th, `30` at 8th) to yourself or any good-aligned creature within 20 ft.
+- **2nd level**: Swift action: spend 1 holy fury point to heal `10` points of damage (`20` at 5th, `30` at 8th) to yourself or any good-aligned creature within 20 ft.
 
 ### Divine Resolve (Su)
-- At 3rd level, immediate action: spend 1 holy fury point to gain a `+2` bonus on your next saving throw (can be used after rolling the save, before learning whether it succeeded or failed).
+- **3rd level**: Immediate action: spend 1 holy fury point to gain a `+2` bonus on your next saving throw (can be used after rolling the save, before learning whether it succeeded or failed).
 
 ### Divine Shield (Su)
-- At 3rd level, immediate action: spend 1 holy fury point to gain a `+2` bonus to AC against the next attack you face (can be used after a foe attacks you, before learning whether it hit or missed).
+- **3rd level**: Immediate action: spend 1 holy fury point to gain a `+2` bonus to AC against the next attack you face (can be used after a foe attacks you, before learning whether it hit or missed).
 
 ### Mettle (Ex)
-- At 4th level, on a successful Fortitude or Will save against an attack that normally has a partial/half effect on a successful save, you instead suffer no effect.
+- **4th level**: On a successful Fortitude or Will save against an attack that normally has a partial/half effect on a successful save, you instead suffer no effect.
 
 ### Heroic Sacrifice (Su)
-- At 5th level, swift action: voluntarily take 2 points of Constitution damage to fully replenish your holy fury points.
+- **5th level**: Swift action: voluntarily take 2 points of Constitution damage to fully replenish your holy fury points.
 
 ### Call to Judgment (Su)
-- At 6th level, swift action: spend 3 holy fury points to charge your weapon; if your next melee attack hits an evil outsider, the target suffers the effect of a *dimensional anchor* spell (caster level equal to your hellreaver level).
+- **6th level**: Swift action: spend 3 holy fury points to charge your weapon; if your next melee attack hits an evil outsider, the target suffers the effect of a *dimensional anchor* spell (caster level equal to your hellreaver level).
 
 ### Improved Divine Resolve (Su)
-- At 9th level, immediate action: spend 2 holy fury points to gain a `+4` bonus on a saving throw (otherwise functions as *divine resolve*).
+- **9th level**: Immediate action: spend 2 holy fury points to gain a `+4` bonus on a saving throw (otherwise functions as *divine resolve*).
 
 ### Improved Divine Shield (Su)
-- At 9th level, immediate action: spend 2 holy fury points to gain a `+4` bonus to AC (otherwise functions as *divine shield*).
+- **9th level**: Immediate action: spend 2 holy fury points to gain a `+4` bonus to AC (otherwise functions as *divine shield*).
 
 ### Divine Retribution (Su)
-- At 10th level, once per day as a swift action: spend 4 holy fury points to imbue your next attack.
+- **10th level**: Once per day as a swift action: spend 4 holy fury points to imbue your next attack.
 - If it hits an outsider with the `[Evil]` subtype, the target must succeed on a Fortitude save (`DC 10 + 1/2 your character level + your Cha modifier`) or explode and be slain, blinding all evil creatures in a 60-ft.-radius burst for 1 round (no save).
 - On a successful save, the target instead takes `10d6` extra damage (no blinding effect).

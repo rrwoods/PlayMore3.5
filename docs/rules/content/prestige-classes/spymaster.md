@@ -31,25 +31,25 @@
 - Alignment is concealed from all divinations, functioning as an always-active *undetectable alignment* spell.
 
 ### Quick Change (Ex)
-- At 2nd level, dons a disguise in 1/10 normal time (`1d3` minutes) and dons or removes armor in 1/2 normal time.
+- **2nd level**: Dons a disguise in 1/10 normal time (`1d3` minutes) and dons or removes armor in 1/2 normal time.
 
 ### Scrying Defense (Ex)
-- At 2nd level, adds class level to Will saves against divination (scrying) spells and to Spot checks to notice scrying sensors.
+- **2nd level**: Adds class level to Will saves against divination (scrying) spells and to Spot checks to notice scrying sensors.
 
 ### Magic Aura (Sp)
-- At 3rd level, *Nystul's magic aura* at will (caster level equals spymaster class level).
+- **3rd level**: *Nystul's magic aura* at will (caster level equals spymaster class level).
 
 ### Sneak Attack (Ex)
 - Deals `+1d6` extra damage at 3rd level and `+2d6` at 6th when flanking or when target is denied Dexterity bonus (ranged within 30 ft. only). Stacks with other sneak attack sources.
 
 ### Slippery Mind (Ex)
-- At 4th level, gains a second saving throw against enchantment spells and effects (as [rogue](../classes/rogue.md#special-abilities)).
+- **4th level**: Gains a second saving throw against enchantment spells and effects (as [rogue](../classes/rogue.md#special-abilities)).
 
 ### Dispel Scrying (Su)
-- At 5th level, can dispel a scrying sensor as a targeted *greater dispel magic* (caster level = `spymaster level + 10`), usable `3 + Int modifier` times per day.
+- **5th level**: Can dispel a scrying sensor as a targeted *greater dispel magic* (caster level = `spymaster level + 10`), usable `3 + Int modifier` times per day.
 
 ### Deep Cover (Ex)
-- At 7th level, while operating under deep cover, divination spells detect only information appropriate to the cover identity and reveal nothing about the spymaster persona.
+- **7th level**: While operating under deep cover, divination spells detect only information appropriate to the cover identity and reveal nothing about the spymaster persona.
 
 ## Epic Progression
 - **Source**: *Epic Level Handbook* (web supplement), p. 12 (3.0e *Song and Silence* ported to 3.5e)

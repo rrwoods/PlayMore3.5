@@ -36,35 +36,35 @@
 - 1/day, raise one ability score by `1d4 + 1` for `1 hour/level`.
 
 ### Bonus Feat
-- At 1st, 3rd, 5th, 7th, and 9th level, choose from: Defensive Throw, Deflect Arrows (Grappling Block), Eagle Claw Attack, Combat Expertise (Karmic Strike, Improved Disarm, Improved Trip, Defensive Strike, Superior Expertise, Whirlwind Attack), Fists of Iron, Great Throw, Improved Grapple (Choke Hold, Earth's Embrace), Stunning Fist (Falling Star Strike, Freezing the Lifeblood, Unbalancing Strike, Pain Touch).
+- **1st, 3rd, 5th, 7th, and 9th level**: Choose from: Defensive Throw, Deflect Arrows (Grappling Block), Eagle Claw Attack, Combat Expertise (Karmic Strike, Improved Disarm, Improved Trip, Defensive Strike, Superior Expertise, Whirlwind Attack), Fists of Iron, Great Throw, Improved Grapple (Choke Hold, Earth's Embrace), Stunning Fist (Falling Star Strike, Freezing the Lifeblood, Unbalancing Strike, Pain Touch).
 
 ### Detect Taint (Sp) & Smite Taint (Su)
-- At 2nd level, *detect Taint* at will (or *detect evil* outside Rokugan) and 1/day unarmed smite against a Shadowlands/Tainted foe (or evil foe outside Rokugan) with +4 attack and `+1/class level` damage.
+- **2nd level**: *detect Taint* at will (or *detect evil* outside Rokugan) and 1/day unarmed smite against a Shadowlands/Tainted foe (or evil foe outside Rokugan) with +4 attack and `+1/class level` damage.
 
 ### Speak to the Soul (Sp)
-- At 2nd level, *detect magic* 1/day (CL = Shintao monk level).
+- **2nd level**: *detect magic* 1/day (CL = Shintao monk level).
 
 ### Grasp the Earth Dragon (Ex)
-- At 3rd level, immune to stunning, *sleep*, and *slow* spells and effects.
+- **3rd level**: Immune to stunning, *sleep*, and *slow* spells and effects.
 
 ### Purity of Shinsei (Sp)
-- At 4th level, `1/level per day`, shed *light* from body (CL = Shintao monk level).
+- **4th level**: `1/level per day`, shed *light* from body (CL = Shintao monk level).
 
 ### Channel the Fire Dragon (Sp)
-- At 5th level, *protection from elements* (fire or cold only) 1/day (CL = character level).
+- **5th level**: *protection from elements* (fire or cold only) 1/day (CL = character level).
 
 ### Great Silence (Su)
-- At 6th level, 1/day gaze attack within 30 ft.; Will save (`DC 10 + class level + Cha mod`) or target is struck mute for `1 min./level` (cannot speak or cast verbal-component spells).
+- **6th level**: 1/day gaze attack within 30 ft.; Will save (`DC 10 + class level + Cha mod`) or target is struck mute for `1 min./level` (cannot speak or cast verbal-component spells).
 
 ### Steal the Air Dragon (Sp) & Ancestral Guidance (Sp)
 - 7th: *greater invisibility* (3.0e: *improved invisibility*) 1/day (CL = character level).
 - 8th: *commune with greater spirit* 1/week (CL = character level, no XP cost).
 
 ### Ride the Water Dragon (Ex)
-- At 9th level, heal `1 hp/level` per hour without resting.
+- **9th level**: Heal `1 hp/level` per hour without resting.
 
 ### Kukan-Do (Su)
-- At 10th level, 1/day gaze attack within 30 ft.; Will save (`DC 10 + class level + Cha mod`) or both target and monk cannot use spells, SLAs, or Su abilities (extraordinary abilities, skills, and attacks still work).
+- **10th level**: 1/day gaze attack within 30 ft.; Will save (`DC 10 + class level + Cha mod`) or both target and monk cannot use spells, SLAs, or Su abilities (extraordinary abilities, skills, and attacks still work).
 
 ## Code of Conduct (p. 47)
 - Must remain LG; forbidden to eat meat (fish allowed), commit murder/theft, marry, indulge in gluttony/drunkenness, accumulate wealth, or engage in politics. Violating prevents further Shintao monk advancement.

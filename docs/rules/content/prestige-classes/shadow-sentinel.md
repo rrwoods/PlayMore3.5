@@ -47,11 +47,11 @@
 - Spend 1 shadow point so your next attack with your umbral blade (before the start of your next turn) is treated as a touch attack and ignores AC bonuses from cover (except total cover).
 
 ### Shadowbane (Su)
-- At 2nd level and higher, spend 1 shadow point to grant your umbral blade the *bane* special ability against evil outsiders and creatures native to the Plane of Shadow for `1 round per class level`.
+- **2nd level**: Spend 1 shadow point to grant your umbral blade the *bane* special ability against evil outsiders and creatures native to the Plane of Shadow for `1 round per class level`.
 
 ### Shadowsharp (Su)
-- At 3rd level and higher, spend 1 shadow point to double the threat range of your umbral blade (equivalent to *keen*) for `1 minute per class level`.
+- **3rd level**: Spend 1 shadow point to double the threat range of your umbral blade (equivalent to *keen*) for `1 minute per class level`.
 
 ### Shadow Drain (Su)
-- At 7th level and higher, spend 1 or more shadow points when striking a living creature with your umbral blade to permanently drain `1 point of Strength per shadow point spent`.
+- **7th level**: Spend 1 or more shadow points when striking a living creature with your umbral blade to permanently drain `1 point of Strength per shadow point spent`.
 - Maximum shadow points spent per round on this ability equals `one-half your class level`.

@@ -36,13 +36,13 @@
 - **3rd level**: Greater Spell Focus (chosen school).
 
 ### Expanded Spellbook
-- At 2nd, 5th, and 8th level, add one wizard spell of your chosen school (any castable level) to your spellbook in addition to normal level-up spells.
+- **2nd, 5th, and 8th level**: Add one wizard spell of your chosen school (any castable level) to your spellbook in addition to normal level-up spells.
 
 ### Caster Level Increase (Ex)
 - Add `+1` to caster level when casting spells of your chosen school at 6th level, increasing to `+2` at 9th level.
 
 ### Minor School Esoterica (Ex)
-- At 4th level, gain one ability by chosen school:
+- **4th level**: Gain one ability by chosen school:
   - **Abjuration**: Competence bonus on dispel checks equal to `floor(class level / 2)`.
   - **Conjuration**: Summoned or called creatures appear with extra hp equal to your caster level.
   - **Divination**: Concentration-duration divinations persist for `floor(class level / 2)` rounds after concentration ends (you may act/cast normally).
@@ -53,7 +53,7 @@
   - **Transmutation**: A dispelled transmutation spell you cast remains in effect for `1` round before ending (dispeller knows it is dispelled but still active for 1 round).
 
 ### Moderate School Esoterica (Ex)
-- At 7th level, automatically triggers when casting a spell of your chosen school, lasting `spell level` rounds (unless otherwise noted):
+- **7th level**: Automatically triggers when casting a spell of your chosen school, lasting `spell level` rounds (unless otherwise noted):
   - **Abjuration**: Gain evasion-like protection against spells with partial/half effects on a successful save (suffer no adverse effect on a successful save).
   - **Conjuration**: Dispel checks against your conjuration spells treat your caster level as `+5` higher.
   - **Divination**: Gain [uncanny dodge](../classes/rogue.md#uncanny-dodge-ex--improved-uncanny-dodge-ex).
@@ -64,7 +64,7 @@
   - **Transmutation**: Immediately reroll any failed Fortitude save against a transmutation spell/ability (must accept second roll).
 
 ### Major School Esoterica (Ex)
-- At 10th level, usable `3/day` by chosen school:
+- **10th level**: Usable `3/day` by chosen school:
   - **Abjuration**: Cast a personal-range abjuration as a touch spell affecting one creature (or an emanation centered on you as a touch spell emanating from the touched creature).
   - **Conjuration**: Cast a `1-standard-action` conjuration spell as a swift action.
   - **Divination**: Casting a divination spell also grants *true seeing* for `5` rounds.

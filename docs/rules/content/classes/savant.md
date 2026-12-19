@@ -90,7 +90,7 @@
 - If the savant has ranks in a relevant Knowledge skill, both a Knowledge check and an academic lore check may be attempted for the same question; failing both prevents further attempts until gaining a savant level or a rank in the relevant Knowledge skill.
 
 ### Skill Assistance
-- At 1st level and every 4 levels thereafter (4th, 8th, 12th, 16th, 20th), select one skill with at least 1 rank from: Balance, Climb, Disguise, Hide, Listen, Move Silently, Ride, Spot, Swim.
+- **1st level and every 4 levels thereafter (4th**: 8th, 12th, 16th, 20th), select one skill with at least 1 rank from: Balance, Climb, Disguise, Hide, Listen, Move Silently, Ride, Spot, Swim.
 - Can replace the skill checks of up to `Int modifier` allies within range (5 feet at 1st level, +5 feet each time a new skill is chosen, up to 30 feet at 20th level).
 - Savant rolls 1d20 in secret (cannot take 10 or take 20). Each ally must choose before knowing the roll whether to use their own check or substitute the savant's ranks and d20 result (adding the ally's own ability modifier, armor check penalty, and other modifiers). Cannot be used with Aid Another.
 

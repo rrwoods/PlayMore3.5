@@ -43,20 +43,20 @@
   - 9th level: Cone of fire (`14d8` fire damage).
 
 ### Voice of the Dragon (Ex)
-- At 2nd level, gain a `+2` bonus on Bluff and Intimidate checks (`+4` at 6th level, `+6` at 10th level).
+- **2nd level**: Gain a `+2` bonus on Bluff and Intimidate checks (`+4` at 6th level, `+6` at 10th level).
 
 ### Keen Senses (Ex)
 - Gain low-light vision at 4th level and darkvision out to 60 feet at 8th level.
 
 ### Immunities (Ex)
-- At 6th level, gain immunity to magic sleep and paralysis effects, plus immunity to one energy type chosen from acid, cold, electricity, or fire (permanent choice).
+- **6th level**: Gain immunity to magic sleep and paralysis effects, plus immunity to one energy type chosen from acid, cold, electricity, or fire (permanent choice).
 
 ### Frightful Presence (Ex)
-- At 8th level, activate as a free action; affects creatures within `30 feet × Cha modifier` (minimum 30 feet) with fewer HD than the talon of Tiamat (dragons are immune).
+- **8th level**: Activate as a free action; affects creatures within `30 feet × Cha modifier` (minimum 30 feet) with fewer HD than the talon of Tiamat (dragons are immune).
 - Will save (DC `10 + class level + Cha modifier`):
   - Success: immune to this talon's frightful presence for 24 hours.
   - Failure: creatures with 4 or fewer HD are panicked for `2d6` rounds; creatures with 5 or more HD are shaken for `2d6` rounds.
 
 ### Dominate Dragon (Su)
-- At 10th level, once per day attempt to dominate any dragon (as *dominate monster*, but applies only to dragons).
+- **10th level**: Once per day attempt to dominate any dragon (as *dominate monster*, but applies only to dragons).
 - Will save (DC `10 + class level + Cha modifier`) negates.

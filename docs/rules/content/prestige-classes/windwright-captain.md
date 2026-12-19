@@ -33,16 +33,16 @@
 - Always take 10 on Balance and Climb checks even when threatened/distracted; retain Dex bonus to AC while balancing or climbing.
 
 ### Acquire Ship
-- At 2nd level, House Lyrandar lends you a standard airship or wind galleon with crew (1/5 gross income tithe; may buy outright for 92,000 gp).
+- **2nd level**: House Lyrandar lends you a standard airship or wind galleon with crew (1/5 gross income tithe; may buy outright for 92,000 gp).
 
 ### Uncanny Dodge (Ex)
-- At 2nd level, cannot be caught flat-footed (as barbarian).
+- **2nd level**: Cannot be caught flat-footed (as barbarian).
 
 ### Rebuke Elementals (Su)
-- At 3rd level, choose air or fire elementals; rebuke, command, or bolster them as an evil cleric using character level as cleric level (bonded ships do not count against HD limit).
+- **3rd level**: Choose air or fire elementals; rebuke, command, or bolster them as an evil cleric using character level as cleric level (bonded ships do not count against HD limit).
 
 ### Lesser Shipbond (Su)
-- At 4th level, bond 1 elemental vessel (cost 1/25 price, 1/10 price in XP, 1 day): telepathic control from anywhere aboard as move action without *wheel of wind and water*; +20 ft. enhancement bonus to ship's top speed (24 mph / 576 miles/day) while at helm; others take -8 Cha check to control without dragonmark (dragonmarked must also make Cha check) and elemental gets +4 circumstance bonus on saves vs. control spells. Revoking/destruction: Fort DC 15 or lose 200 XP/level (100 XP/level on success).
+- **4th level**: Bond 1 elemental vessel (cost 1/25 price, 1/10 price in XP, 1 day): telepathic control from anywhere aboard as move action without *wheel of wind and water*; +20 ft. enhancement bonus to ship's top speed (24 mph / 576 miles/day) while at helm; others take -8 Cha check to control without dragonmark (dragonmarked must also make Cha check) and elemental gets +4 circumstance bonus on saves vs. control spells. Revoking/destruction: Fort DC 15 or lose 200 XP/level (100 XP/level on success).
 
 ### Greater Shipbond (Su)
-- At 5th level, telepathic control up to 1 mile × Cha bonus; command ship to move while off-board (using elemental's +0 Profession \[sailor\]); command as free action while aboard.
+- **5th level**: Telepathic control up to 1 mile × Cha bonus; command ship to move while off-board (using elemental's +0 Profession \[sailor\]); command as free action while aboard.

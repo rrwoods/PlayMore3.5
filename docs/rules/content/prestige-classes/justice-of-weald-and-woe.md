@@ -36,7 +36,7 @@
   - `Justice of Weald and Woe (Table: Intelligence bonus spells)`: Uses Intelligence for bonus spells per Table 3–2 footnote `(1)` (Wisdom for save DCs).
 
 ### Bonus Feats
-- At 2nd and 8th levels, gain a bonus archery feat (must meet prerequisites; justice level counts toward fighter level prerequisites for longbow feats): Deflect Arrows, Far Shot, Improved Critical (longbow), Improved Precise Shot, Manyshot, Mounted Archery, Precise Shot, Rapid Shot, Shot on the Run, Snatch Arrows, Weapon Specialization (longbow), Greater Weapon Focus (longbow), Greater Weapon Specialization (longbow).
+- **2nd and 8th levels**: Gain a bonus archery feat (must meet prerequisites; justice level counts toward fighter level prerequisites for longbow feats): Deflect Arrows, Far Shot, Improved Critical (longbow), Improved Precise Shot, Manyshot, Mounted Archery, Precise Shot, Rapid Shot, Shot on the Run, Snatch Arrows, Weapon Specialization (longbow), Greater Weapon Focus (longbow), Greater Weapon Specialization (longbow).
 
 ### Woodland Stride (Ex)
 - Gained at 2nd level (as [druid ability](../classes/ranger.md#woodland-stride-ex)).
@@ -45,7 +45,7 @@
 - +1d6 at 3rd level and +2d6 at 7th level; stacks with sneak attack from other classes.
 
 ### Lucky Shot (Su)
-- At 4th level, 1/day as a free action (declared before rolling), gain a +10 insight bonus on one attack roll with a longbow.
+- **4th level**: 1/day as a free action (declared before rolling), gain a +10 insight bonus on one attack roll with a longbow.
 
 ### Trackless Step (Ex)
 - Gained at 4th level.
@@ -54,13 +54,13 @@
 - Gained at 5th level; no risk of poisoning yourself when applying natural poisons to weapons.
 
 ### Steady Hand (Ex)
-- At 6th level, fire your personal longbow in melee combat without provoking attacks of opportunity (light or no armor only).
+- **6th level**: Fire your personal longbow in melee combat without provoking attacks of opportunity (light or no armor only).
 
 ### Hide in Plain Sight (Ex)
 - Gained at 9th level (as [ranger ability](../classes/ranger.md#camouflage-ex--hide-in-plain-sight-ex)).
 
 ### Death Attack (Ex)
-- At 10th level, after studying a target for 3 rounds without being detected/recognized as an enemy, make a sneak attack with a longbow within the next 3 rounds to kill or paralyze (1d6+10 rounds) on a failed Fortitude save (DC 20 + Int modifier).
+- **10th level**: After studying a target for 3 rounds without being detected/recognized as an enemy, make a sneak attack with a longbow within the next 3 rounds to kill or paralyze (1d6+10 rounds) on a failed Fortitude save (DC 20 + Int modifier).
 
 ### Poison Immunity (Ex)
-- At 10th level, immune to natural plant/fungi poisons and animal/vermin venoms (not mineral, magical, or outsider/celestial poisons).
+- **10th level**: Immune to natural plant/fungi poisons and animal/vermin venoms (not mineral, magical, or outsider/celestial poisons).

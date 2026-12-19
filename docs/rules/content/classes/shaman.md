@@ -34,7 +34,7 @@
 
 ## Class Features
 
-### Spells
+### Spellcasting
 - Divine prepared spellcaster (Wis-based; minimum Wis `10 + spell level`; Save DC `10 + spell level + Wis mod`).
 - Spell list: [shaman spell list](../spell-lists/shaman.md).
 - Cannot cast spells of an alignment opposed to their own.
@@ -53,13 +53,13 @@
 - Begins play with animal companion(s) befriended via *animal friendship* totaling up to 2 HD at 1st level (normal limit: total HD up to shaman level).
 
 ### Spirit Sight
-- At 2nd level, can see ethereal creatures (including spirits) as easily as material creatures; ethereal creatures appear translucent and indistinct.
+- **2nd level**: Can see ethereal creatures (including spirits) as easily as material creatures; ethereal creatures appear translucent and indistinct.
 
 ### Turn or Rebuke Undead
-- At 3rd level, turn or rebuke undead `3 + Cha mod` times/day as a cleric of `shaman level - 2`. Eligible for Extra Turning.
+- **3rd level**: Turn or rebuke undead `3 + Cha mod` times/day as a cleric of `shaman level - 2`. Eligible for Extra Turning.
 
 ### Bonus Feat
-- At 4th, 8th, 12th, 16th, and 20th level, gain a bonus martial arts feat from: Defensive Throw, Deflect Arrows (Grappling Block), Dodge, Combat Expertise (Karmic Strike, Improved Trip, Defensive Strike, Superior Expertise), Great Throw, Improved Grapple (Choke Hold, Earth's Embrace), Stunning Fist (Falling Star Strike, Freezing the Lifeblood, Unbalancing Strike, Pain Touch).
+- **4th, 8th, 12th, 16th, and 20th level**: Gain a bonus martial arts feat from: Defensive Throw, Deflect Arrows (Grappling Block), Dodge, Combat Expertise (Karmic Strike, Improved Trip, Defensive Strike, Superior Expertise), Great Throw, Improved Grapple (Choke Hold, Earth's Embrace), Stunning Fist (Falling Star Strike, Freezing the Lifeblood, Unbalancing Strike, Pain Touch).
 
 ### Spirits' Favor
-- At 5th level, add positive Cha modifier as a bonus on all saving throws.
+- **5th level**: Add positive Cha modifier as a bonus on all saving throws.

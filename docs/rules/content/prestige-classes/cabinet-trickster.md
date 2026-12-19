@@ -28,7 +28,7 @@
 - While reading an opponent's mind, gain +4 circumstance bonus on Bluff and Disguise checks.
 
 ### Doppelganger Insights (Ex)
-- At 1st level, racial bonuses on Bluff, Intimidate, and Sense Motive checks increase by +2 (to +4 total).
+- **1st level**: Racial bonuses on Bluff, Intimidate, and Sense Motive checks increase by +2 (to +4 total).
 
 ### Thought Trick (Su)
 - Standard action (expending 1 daily use of *detect thoughts*), OR swift/immediate action without expending a use if currently reading the target's thoughts via *detect thoughts*.
@@ -39,7 +39,7 @@
   - **Stun** (5th level; swift action if reading thoughts): Target is stunned for 1 round (Will negates).
 
 ### Bonus Feat
-- At 2nd and 4th levels, choose a bonus feat from: Deceitful, Disturbing Visage, Master Linguist, Mutable Body, Negotiator, Persuasive, Quick Change, Racial Emulation, Recognize Imposter (must meet prerequisites).
+- **2nd and 4th levels**: Choose a bonus feat from: Deceitful, Disturbing Visage, Master Linguist, Mutable Body, Negotiator, Persuasive, Quick Change, Racial Emulation, Recognize Imposter (must meet prerequisites).
 
 ### Change Shape (Su)
-- At 5th level, standard action (move action with Quick Change) to assume the shape of any Small or Medium humanoid, gaining size, natural weapons, movement modes, and Ex special attacks of the new form (losing native ones). Cannot be dispelled; reverts on death; *true seeing* reveals natural form.
+- **5th level**: Standard action (move action with Quick Change) to assume the shape of any Small or Medium humanoid, gaining size, natural weapons, movement modes, and Ex special attacks of the new form (losing native ones). Cannot be dispelled; reverts on death; *true seeing* reveals natural form.

@@ -39,18 +39,18 @@
 - Gain [Two-Weapon Fighting](../feats/feats-two-underf.md#two-weapon-fighting) as a bonus feat (ignoring prerequisites). If you already have it, choose any feat for which Two-Weapon Fighting is a prerequisite and for which you qualify.
 
 ### Noble Familiarity
-- At 2nd level, gain a competence bonus equal to `floor(spinemeld warrior level / 2)` on Knowledge (nobility and royalty) checks.
+- **2nd level**: Gain a competence bonus equal to `floor(spinemeld warrior level / 2)` on Knowledge (nobility and royalty) checks.
 - Gain a competence bonus equal to `spinemeld warrior level` on Gather Information checks (`DC 15 + item caster level`) to locate a seller for equipment or magic items.
 
 ### Spine Enhancement (Su)
-- At 2nd level, as a swift action, invest essentia in your spines as if they were a soulmeld to gain an enhancement bonus equal to `invested essentia` on attack and damage rolls with your spines.
+- **2nd level**: As a swift action, invest essentia in your spines as if they were a soulmeld to gain an enhancement bonus equal to `invested essentia` on attack and damage rolls with your spines.
 - Special essentia capacity (and max enhancement bonus) for spines equals `floor(spinemeld warrior level / 2)`.
 
 ### Spine Rend (Ex)
-- At 5th level, when you hit a single opponent with a spine attack from each arm in the same round, deal an extra `2d6 + 1.5 × Str bonus` damage.
+- **5th level**: When you hit a single opponent with a spine attack from each arm in the same round, deal an extra `2d6 + 1.5 × Str bonus` damage.
 
 ### Chakra Bind (Arms)
-- At 7th level, gain the ability to bind one shaped soulmeld to your arms chakra.
+- **7th level**: Gain the ability to bind one shaped soulmeld to your arms chakra.
 
 ### Adamantine Spines (Ex)
-- At 9th level, spine attacks overcome damage reduction and hardness as if crafted from adamantine.
+- **9th level**: Spine attacks overcome damage reduction and hardness as if crafted from adamantine.

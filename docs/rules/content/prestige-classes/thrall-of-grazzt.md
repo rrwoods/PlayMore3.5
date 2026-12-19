@@ -14,7 +14,7 @@
 - **Special**: Initiation sacrifice in magical darkness within *desecrate* or *unhallow*.
 
 ## Class Progression (Table 5–13, p. 69)
-| Level | BAB | Fort | Ref | Will | Special | Spells per Day |
+| Level | BAB | Fort | Ref | Will | Special | Spellcasting |
 | :---: | :---: | :---: | :---: | :---: | :--- | :--- |
 | 1st | +0 | +0 | +0 | +2 | *Charm* | +1 level of existing class |
 | 2nd | +1 | +0 | +0 | +3 | Spell betrayal +1d6 | — |
@@ -28,17 +28,17 @@
 | 10th | +5 | +3 | +3 | +7 | Spell betrayal +5d6 | +1 level of existing class |
 
 ## Class Features
-### Charm (Sp, p. 68)
+### Charm (Sp)
 - *Charm person* at class level (uses/day not stated in source).
 
-### Spell Betrayal (Su, p. 68)
-- At 2nd level, damage-dealing spells against targets denied their Dexterity bonus to AC deal `+1d6` damage (`+2d6` at 4th, `+3d6` at 6th, `+4d6` at 8th, `+5d6` at 10th).
+### Spell Betrayal (Su)
+- **2nd level**: Damage-dealing spells against targets denied their Dexterity bonus to AC deal `+1d6` damage (`+2d6` at 4th, `+3d6` at 6th, `+4d6` at 8th, `+5d6` at 10th).
 
-### Dark Charisma (Ex, p. 69)
-- At 3rd level, +1 enhancement bonus (+2 at 5th, +3 at 7th) on Animal Empathy, Diplomacy, Bluff, Gather Information, Handle Animal, and Perform checks with evil creatures.
+### Dark Charisma (Ex)
+- **3rd level**: +1 enhancement bonus (+2 at 5th, +3 at 7th) on Animal Empathy, Diplomacy, Bluff, Gather Information, Handle Animal, and Perform checks with evil creatures.
 
-### Summon Demon (Sp, p. 69)
-- At 4th level, `1/day`, summons a demon of <= 5 HD (at 9th level, <= 10 HD) (CL 15th).
+### Summon Demon (Sp)
+- **4th level**: `1/day`, summons a demon of <= 5 HD (at 9th level, <= 10 HD) (CL 15th).
 
-### Spellstrike (Su, p. 69)
-- At 6th level, damaging spells cast on targets threatened in melee deal half of the spell betrayal bonus (`+1d6` at 6th, `+2d6` at 8th).
+### Spellstrike (Su)
+- **6th level**: Damaging spells cast on targets threatened in melee deal half of the spell betrayal bonus (`+1d6` at 6th, `+2d6` at 8th).

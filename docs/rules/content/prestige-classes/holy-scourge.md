@@ -39,7 +39,7 @@
 - At 2nd level (`1/day`, increasing to `2/day` at 4th): functions like [paladin smite evil](../classes/paladin.md#smite-evil-su), applied to an arcane spell requiring a melee or ranged attack roll; grants attack and damage bonuses and adds the `[Good]` descriptor to the spell.
 
 ### Devoted Arcanist (Ex)
-- At 3rd level, add holy scourge class level to caster level checks made to overcome the spell resistance of evil creatures with arcane spells.
+- **3rd level**: Add holy scourge class level to caster level checks made to overcome the spell resistance of evil creatures with arcane spells.
 
 ## Ex-Holy Scourges (p. 64)
 - Violating the code of conduct or leaving good alignment causes loss of all spells and class features and bars further advancement until receiving [*atonement*](../spells/spells-at-awakenm.md#atonement).

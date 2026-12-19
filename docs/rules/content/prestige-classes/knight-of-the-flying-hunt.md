@@ -30,19 +30,19 @@
 
 ## Class Features
 ### Flying Hunt Armor
-- At 1st level, receive a suit of [*flying hunt armor*](../items/magic-items/wondrous-items/wondrous-items-fireelementalp-fo.md#flying-hunt-armor) attuned to you (unusable by others; replacement costs creation gp).
+- **1st level**: Receive a suit of [*flying hunt armor*](../items/magic-items/wondrous-items/wondrous-items-fireelementalp-fo.md#flying-hunt-armor) attuned to you (unusable by others; replacement costs creation gp).
 
 ### Pegasus Mount
-- At 1st level, receive a trained pegasus mount; gain a competence bonus on Ride checks equal to class level while riding it. Replacement requires raising it or meditating among Knights' pegasi for 1 week.
+- **1st level**: Receive a trained pegasus mount; gain a competence bonus on Ride checks equal to class level while riding it. Replacement requires raising it or meditating among Knights' pegasi for 1 week.
 
 ### Armored Ease (Ex)
-- At 2nd level, reduce armor check penalty of proficient armor by 2 (min 0). At 7th level, reduction increases to 4 (min 0).
+- **2nd level**: Reduce armor check penalty of proficient armor by 2 (min 0). At 7th level, reduction increases to 4 (min 0).
 
 ### Bonus Feat
-- At 4th and 8th level, gain a bonus feat (prerequisites must be met) from: Animal Affinity, Greater Weapon Focus (lance), Greater Weapon Specialization (lance), Ride-By Attack, Skill Focus (Ride), Spirited Charge, Trample, Weapon Specialization (lance).
+- **4th and 8th level**: Gain a bonus feat (prerequisites must be met) from: Animal Affinity, Greater Weapon Focus (lance), Greater Weapon Specialization (lance), Ride-By Attack, Skill Focus (Ride), Spirited Charge, Trample, Weapon Specialization (lance).
 
 ### Storm Armor
-- At 5th level, your *flying hunt armor* is upgraded to [*storm armor*](../items/magic-items/wondrous-items/wondrous-items-ste-stria.md#storm-armor).
+- **5th level**: Your *flying hunt armor* is upgraded to [*storm armor*](../items/magic-items/wondrous-items/wondrous-items-ste-stria.md#storm-armor).
 
 ### Greater Storm Armor
-- At 10th level, add one of the following to your *storm armor* for free: *arrow deflection* (as shield ability), *fortification (light)*, *magic missile* (3/day, CL 7th), *mirror image* (1/day, CL 10th), *spell resistance 13*, or *water walk* (as ring). Alternatively, add another armor special ability (up to 30,000 gp or +3 modifier) at 75% market price.
+- **10th level**: Add one of the following to your *storm armor* for free: *arrow deflection* (as shield ability), *fortification (light)*, *magic missile* (3/day, CL 7th), *mirror image* (1/day, CL 10th), *spell resistance 13*, or *water walk* (as ring). Alternatively, add another armor special ability (up to 30,000 gp or +3 modifier) at 75% market price.

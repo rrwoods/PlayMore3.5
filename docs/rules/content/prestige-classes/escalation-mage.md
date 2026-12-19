@@ -13,7 +13,7 @@
 
 ## Class Progression (Table 2–1, p. 53)
 
-| Level | Base Attack Bonus | Fort | Ref | Will | Special | Spellcasting |
+| Level | BAB | Fort | Ref | Will | Special | Spellcasting |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | 1st | +0 | +2 | +0 | +0 | The shade within | +1 level of existing arcane spellcasting class |
 | 2nd | +1 | +3 | +0 | +0 | Escalation (shadow focus) | +1 level of existing arcane spellcasting class |
@@ -30,11 +30,11 @@
 - If the character had multiple arcane spellcasting classes, choose one class to advance at each level.
 
 ### The Shade Within (Ex)
-- At 1st level, permanently gain hit points equal to 1 + Cha modifier (minimum 1).
+- **1st level**: Permanently gain hit points equal to 1 + Cha modifier (minimum 1).
 - At each subsequent class level (2nd–6th), permanently gain +1 hit point (total extra hp at 5th level: 5 + Cha modifier, minimum 5; at 6th level: 6 + Cha modifier, minimum 6).
 
 ### Escalation (Su)
-- Starting at 2nd level, use a number of times per day equal to your escalation mage class level.
+- **2nd level**: Use a number of times per day equal to your escalation mage class level.
 - **Activation**: Swift action (unless noted otherwise); applies only to the next spell (or spell-like ability) you cast within 1 round. Maximum one escalation effect per spell.
 - **Metamagic interaction**: Does not change the spell's slot level or casting time (except Shadow Haste). Can be combined with metamagic feats, in which case the spell's adjusted level (including metamagic) sets the caster level check DC.
 - **Caster level check & backlash**: Each escalation requires a caster level check. On a failure, the escalation still functions (except Shadow Haste), but you suffer backlash damage/conditions; if you take damage from failing the check, you must succeed on a Concentration check (as taking damage while casting) or lose the spell.
@@ -44,5 +44,5 @@
   - **Shadow Haste (5th level)**: Mimics Quicken Spell (cast a spell with casting time of 1 full-round action or less as a swift action; activation is subsumed in the spell's casting time). Caster level check DC = 16 + (2 × spell level). Failure: take 5 points of damage per spell level, become *slowed* for a number of rounds equal to the spell's level, and the spell is not cast (though the spell slot is not expended, and you may cast it again normally if sufficient actions remain).
 
 ### Soul of Shadow (Ex)
-- At 6th level, use each of the four escalation effects (Shadow Focus, Shadow Power, Shadow Growth, Shadow Haste) once per day without making a caster level check (in addition to normal daily uses).
+- **6th level**: Use each of the four escalation effects (Shadow Focus, Shadow Power, Shadow Growth, Shadow Haste) once per day without making a caster level check (in addition to normal daily uses).
 - **Restriction**: Free escalations cannot be applied to the highest level of arcane spell you are capable of casting (normal daily escalation uses have no such restriction).

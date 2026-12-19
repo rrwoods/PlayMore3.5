@@ -32,7 +32,7 @@
 | 19th | +9/+4 | +6 | +6 | +11 | — |
 | 20th | +10/+5 | +6 | +6 | +12 | Bonus feat |
 
-### Spells per Day
+### Spellcasting
 
 | Level | 0 | 1st | 2nd | 3rd | 4th | 5th | 6th | 7th | 8th | 9th |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
@@ -59,7 +59,7 @@
 
 ## Class Features
 
-### Spells
+### Spellcasting
 - **Type & List**: Arcane prepared caster; draws from the sorcerer/wizard spell list ([Sorcerer/Wizard 0–4th spells](../spell-lists/sorcerer-wizard-0-4.md), [Sorcerer/Wizard 5th–9th spells](../spell-lists/sorcerer-wizard-5-9.md)). Prepares via a good night's sleep and 1 hour of studying her spellbook.
 - **Ability Requirement & Save DC**: Minimum Intelligence `10 + spell level` to learn, prepare, or cast; Save DC = `10 + spell level + Int modifier`.
 - **Bonus Spells**: Based on [Intelligence](../../mechanics/abilities.md#table-11-ability-modifiers-and-bonus-spells).
@@ -79,7 +79,7 @@
 - Choose a metamagic feat, an item creation feat, or Spell Mastery (must meet all prerequisites, including caster level minimums), in addition to [standard character-level feats](../../mechanics/xp-and-levels.md#6-level-dependent-progression-reference-table).
 
 ### School Specialization
-- At 1st level, may specialize in one of the eight schools (Abjuration, Conjuration, Divination, Enchantment, Evocation, Illusion, Necromancy, Transmutation; Universal cannot be selected as specialty or prohibited). Choice and prohibited schools cannot be changed later.
+- **1st level**: May specialize in one of the eight schools (Abjuration, Conjuration, Divination, Enchantment, Evocation, Illusion, Necromancy, Transmutation; Universal cannot be selected as specialty or prohibited). Choice and prohibited schools cannot be changed later.
 - **Benefits**: Prepare 1 additional spell of the specialty school per spell level each day; `+2` bonus on Spellcraft checks to [learn spells of the specialty school](../../mechanics/writings-magical.md#copied-spells).
 - **Prohibited Schools**: Must give up 2 other schools (only 1 if specializing in Divination); can never give up Divination. Cannot cast spells of prohibited schools, even from scrolls or wands.
 

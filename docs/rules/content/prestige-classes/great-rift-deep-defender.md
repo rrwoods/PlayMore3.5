@@ -31,14 +31,14 @@
 - Gain [Hold the Line](../feats/feats-hinderings-hurl.md#hold-the-line) as a bonus feat at 1st level.
 
 ### Uncanny Dodge (Ex)
-- At 2nd level, retain Dexterity bonus to AC when flat-footed or struck by an invisible attacker (still lost if immobilized). If uncanny dodge is already possessed from another class, gain improved uncanny dodge instead.
+- **2nd level**: Retain Dexterity bonus to AC when flat-footed or struck by an invisible attacker (still lost if immobilized). If uncanny dodge is already possessed from another class, gain improved uncanny dodge instead.
 
 ### Uncanny Stability (Ex)
-- At 3rd level, gain an additional +4 bonus on ability checks to resist bull rush or trip while standing in a narrow or low space (+8 total with dwarf stability).
+- **3rd level**: Gain an additional +4 bonus on ability checks to resist bull rush or trip while standing in a narrow or low space (+8 total with dwarf stability).
 
 ### Improved Uncanny Dodge (Ex)
-- At 4th level, cannot be flanked except by a rogue at least 4 levels higher than the deep defender (stacks with other classes granting uncanny dodge).
+- **4th level**: Cannot be flanked except by a rogue at least 4 levels higher than the deep defender (stacks with other classes granting uncanny dodge).
 
 ### Subterranean Bulwark (Ex)
-- At 5th level, in a narrow space (≤5 ft. wide) or low space (shorter than defender, at least half his height), gain DR 3/—, +1 attack bonus, and +2 damage bonus while stationary (moving ends the benefit).
+- **5th level**: In a narrow space (≤5 ft. wide) or low space (shorter than defender, at least half his height), gain DR 3/—, +1 attack bonus, and +2 damage bonus while stationary (moving ends the benefit).
 - Ignore hampered melee penalties in narrow or low spaces with light or one-handed melee weapons, take only a –4 circumstance penalty with two-handed weapons, treat spaces that are both narrow and low as if only one applied, and retain Dexterity bonus to AC in cramped quarters.

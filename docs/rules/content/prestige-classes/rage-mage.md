@@ -15,7 +15,7 @@
 
 ## Class Progression (Table 2–28, p. 72)
 
-| Level | BAB | Fort | Ref | Will | Special | Spells per Day |
+| Level | BAB | Fort | Ref | Will | Special | Spellcasting |
 | :---: | :---: | :---: | :---: | :---: | :--- | :--- |
 | 1st | +0 | +2 | +0 | +0 | Spell rage 1/day | — |
 | 2nd | +1 | +3 | +0 | +0 | Overcome spell failure | +1 level of existing arcane spellcasting class |
@@ -29,7 +29,7 @@
 | 10th | +7 | +7 | +3 | +3 | Warrior cry, spell rage 3/day, angry spell (+4) | +1 level of existing arcane spellcasting class |
 
 ## Class Features
-### Spells per Day
+### Spellcasting
 - At every even-numbered level (and 10th level per Table 2–28), gain new spells per day (and effective spellcasting level) as if having gained a level in an existing arcane spellcasting class.
 
 ### Spell Rage (Ex)
@@ -42,19 +42,19 @@
 - Lasts `3 + Con modifier` rounds (dismissible); afterward, fatigued (`–2` Str, `–2` Dex, cannot charge or run) for the rest of the encounter (unless 9th-level Tireless Rage).
 
 ### Overcome Spell Failure (Ex)
-- At 2nd level, arcane spell failure chance in light or medium armor decreases by `10%`.
+- **2nd level**: Arcane spell failure chance in light or medium armor decreases by `10%`.
 
 ### Rage (Ex)
 - Gain `+1` daily use of rage at 3rd level and `+1` daily use at 8th level.
 
 ### Angry Spell (Ex)
-- At 5th level, save DCs for abjuration, conjuration, evocation, necromancy, and transmutation spells cast while raging increase by `+2` (`+4` at 10th level).
+- **5th level**: Save DCs for abjuration, conjuration, evocation, necromancy, and transmutation spells cast while raging increase by `+2` (`+4` at 10th level).
 
 ### Spell Fury (Sp)
-- At 7th level, once per rage, quicken one spell of 4th level or lower (as Quicken Spell) without adjusting its spell level or casting time.
+- **7th level**: Once per rage, quicken one spell of 4th level or lower (as Quicken Spell) without adjusting its spell level or casting time.
 
 ### Tireless Rage (Ex)
-- At 9th level, no longer becomes fatigued at the end of a rage.
+- **9th level**: No longer becomes fatigued at the end of a rage.
 
 ### Warrior Cry (Sp)
-- At 10th level, `1/day` as a free action on her turn, gain *Tenser's transformation* (`CL = character level`) without losing spellcasting ability.
+- **10th level**: `1/day` as a free action on her turn, gain *Tenser's transformation* (`CL = character level`) without losing spellcasting ability.

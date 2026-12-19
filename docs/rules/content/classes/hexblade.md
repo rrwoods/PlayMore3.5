@@ -32,7 +32,7 @@
 | 19th | +19/+14/+9/+4 | +6 | +6 | +11 | Dire hexblade's curse |
 | 20th | +20/+15/+10/+5 | +6 | +6 | +12 | Aura of unluck 3/day, bonus feat |
 
-### Spells per Day
+### Spellcasting
 
 | Level | 1st | 2nd | 3rd | 4th |
 | :---: | :---: | :---: | :---: | :---: |
@@ -94,16 +94,16 @@
 - **Limits**: Can utter only one hexblade's curse per round, even if you have multiple curses per day. Multiple hexblade's curses do not stack. A foe that successfully saves cannot be affected again by the same hexblade's curse for 24 hours. Any effect that removes or dispels a curse eliminates the effect.
 
 ### Arcane Resistance (Su)
-- At 2nd level, gain a bonus equal to Charisma bonus (minimum `+1`) on saving throws against spells and spell-like effects.
+- **2nd level**: Gain a bonus equal to Charisma bonus (minimum `+1`) on saving throws against spells and spell-like effects.
 
 ### Mettle (Ex)
-- At 3rd level, if a Will or Fortitude save succeeds against an attack that normally has a lesser effect on a successful save (such as Will half or Fortitude partial), completely negate the effect instead. Does not apply while unconscious or sleeping.
+- **3rd level**: If a Will or Fortitude save succeeds against an attack that normally has a lesser effect on a successful save (such as Will half or Fortitude partial), completely negate the effect instead. Does not apply while unconscious or sleeping.
 
 ### Familiar
-- At 4th level, may obtain a familiar (24 hours, consumes magical materials worth 100 gp). Treat hexblade as a sorcerer of 3 levels lower for [familiar powers and abilities](wizard.md#familiar).
+- **4th level**: May obtain a familiar (24 hours, consumes magical materials worth 100 gp). Treat hexblade as a sorcerer of 3 levels lower for [familiar powers and abilities](wizard.md#familiar).
 - On familiar death or dismissal: DC 15 Fortitude save or lose `200 × hexblade level` XP (half on success; XP cannot drop below 0); cannot replace for a year and a day. A character with multiple familiar-granting classes may have only one familiar at a time.
 
-### Spells
+### Spellcasting
 - **Type & List**: Arcane spontaneous caster; draws from the [hexblade spell list](../spell-lists/hexblade.md).
 - **Caster Level**: None through 3rd level; `1/2 hexblade level` at 4th level and higher.
 - **Ability Requirement & Save DC**: Minimum Charisma `10 + spell level` to learn or cast; Save DC = `10 + spell level + Cha modifier`.
@@ -111,17 +111,17 @@
 - **Spell Swapping**: At 12th, 15th, and 18th level, may swap 1 known spell for another of the same level, provided it is at least 2 spell levels lower than the highest-level hexblade spell castable.
 
 ### Bonus Feat
-- At 5th, 10th, 15th, and 20th level, gain a bonus feat from: Combat Casting, Greater Spell Focus (enchantment, necromancy, or transmutation only), Greater Spell Penetration, Spell Focus (enchantment, necromancy, or transmutation only), Spell Penetration.
+- **5th, 10th, 15th, and 20th level**: Gain a bonus feat from: Combat Casting, Greater Spell Focus (enchantment, necromancy, or transmutation only), Greater Spell Penetration, Spell Focus (enchantment, necromancy, or transmutation only), Spell Penetration.
 
 ### Greater Hexblade's Curse (Su)
-- At 7th level, hexblade's curse penalty increases to `–4`.
+- **7th level**: Hexblade's curse penalty increases to `–4`.
 
 ### Aura of Unluck (Su)
-- At 12th level (`1/day`; `2/day` at 16th; `3/day` at 20th), activate as a free action for `3 + Cha bonus` rounds.
+- **12th level**: (`1/day`; `2/day` at 16th; `3/day` at 20th) activate as a free action for `3 + Cha bonus` rounds.
 - Melee and ranged attacks against the hexblade have a `20%` miss chance (similar to concealment).
 
 ### Dire Hexblade's Curse (Su)
-- At 19th level, hexblade's curse penalty increases to `–6`.
+- **19th level**: Hexblade's curse penalty increases to `–6`.
 
 ## Ex-Hexblades (p. 8)
 - A hexblade who becomes good-aligned loses all hexblade spells and supernatural class abilities, his familiar becomes a normal animal and leaves as soon as possible, and he may not advance further as a hexblade. Retains weapon/armor proficiencies and bonus feats.

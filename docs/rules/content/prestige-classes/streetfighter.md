@@ -29,11 +29,11 @@
 - Gains a `+2` competence bonus on Gather Information and Knowledge (local) checks.
 
 ### Stand Tough (Ex)
-- At 2nd level, once per day (twice per day at 4th), when damaged in combat by a weapon or other blow (not from a spell or special ability), may attempt a Fortitude save (`DC = damage dealt`).
+- **2nd level**: Once per day (twice per day at 4th), when damaged in combat by a weapon or other blow (not from a spell or special ability), may attempt a Fortitude save (`DC = damage dealt`).
 - On success, takes no lethal damage and instead takes nonlethal damage equal to half the damage the blow would have dealt; on failure, takes damage normally. Need not be aware of the impending attack.
 
 ### Sneak Attack (Ex)
-- At 3rd level, deals `+1d6` extra damage when flanking or when target is denied Dexterity bonus (ranged within 30 ft. only). Stacks with other sneak attack sources.
+- **3rd level**: Deals `+1d6` extra damage when flanking or when target is denied Dexterity bonus (ranged within 30 ft. only). Stacks with other sneak attack sources.
 
 ### Uncanny Dodge (Ex)
-- At 5th level, cannot be caught flat-footed and retains Dexterity bonus to AC against unseen attackers (as [barbarian uncanny dodge](../classes/warblade.md#uncanny-dodge-ex)). If the streetfighter already has uncanny dodge from another class, gains [improved uncanny dodge](../classes/warblade.md#improved-uncanny-dodge-ex) instead.
+- **5th level**: Cannot be caught flat-footed and retains Dexterity bonus to AC against unseen attackers (as [barbarian uncanny dodge](../classes/warblade.md#uncanny-dodge-ex)). If the streetfighter already has uncanny dodge from another class, gains [improved uncanny dodge](../classes/warblade.md#improved-uncanny-dodge-ex) instead.

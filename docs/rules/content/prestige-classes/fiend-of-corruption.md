@@ -32,30 +32,30 @@
 - When the effect expires, the creature takes a `-3` penalty to that same ability score for the next day; another application of fiend's favor negates the penalty and restores the full `+3` bonus.
 
 ### Suggestion (Sp)
-- At 2nd level, 3/day *suggestion* (CL = class level; Will DC `15 + Cha modifier`, as if with Spell Focus \[Enchantment\]; targets currently under *charm person* cast by the fiend take a `-2` penalty on the save).
+- **2nd level**: 3/day *suggestion* (CL = class level; Will DC `15 + Cha modifier`, as if with Spell Focus \[Enchantment\]; targets currently under *charm person* cast by the fiend take a `-2` penalty on the save).
 
 ### Mind Shielding (Su)
-- At 2nd level, complete immunity to *detect thoughts*, *discern lies*, and any magical attempt to discern alignment.
+- **2nd level**: Complete immunity to *detect thoughts*, *discern lies*, and any magical attempt to discern alignment.
 
 ### Mark of Justice (Sp)
-- At 3rd level, 1/day *mark of justice*.
+- **3rd level**: 1/day *mark of justice*.
 
 ### Fiendish Graft (Su)
-- At 4th level, 1/month bestow a [fiendish graft or symbiont](../../mechanics/grafts-and-symbionts.md#fiendish-grafts) on a willing mortal.
+- **4th level**: 1/month bestow a [fiendish graft or symbiont](../../mechanics/grafts-and-symbionts.md#fiendish-grafts) on a willing mortal.
 
 ### Major Creation (Sp)
-- At 4th level, 3/day *major creation* (CL = class level).
+- **4th level**: 3/day *major creation* (CL = class level).
 
 ### Geas (Sp)
-- At 5th level, 1/day *geas/quest*.
+- **5th level**: 1/day *geas/quest*.
 
 ### Temptation (Su)
-- At 5th level, offer good creatures the opportunity to change alignment to evil, functioning as the redemption/temptation function of *atonement* (usable whenever the opportunity arises).
+- **5th level**: Offer good creatures the opportunity to change alignment to evil, functioning as the redemption/temptation function of *atonement* (usable whenever the opportunity arises).
 
 ### Grant Wish (Sp)
-- At 6th level, 1/day grant a *wish* to a mortal (not an elemental, outsider, or nonliving creature); costs the fiend XP as if casting *wish*.
+- **6th level**: 1/day grant a *wish* to a mortal (not an elemental, outsider, or nonliving creature); costs the fiend XP as if casting *wish*.
 
 ### Soul Bargain (Su)
-- At 6th level, enter a binding agreement (1-hour ritual) with a willing mortal for ownership of the mortal's soul.
+- **6th level**: Enter a binding agreement (1-hour ritual) with a willing mortal for ownership of the mortal's soul.
 - Upon the mortal's death by any means, its soul transfers to a prepared gem (as *soul bind*, prepared when the bargain is forged), even across planes.
 - Escaping a soul bargain requires recovering and breaking the gem after the mortal's death, freeing the soul for normal restoration to life.

@@ -3,15 +3,32 @@
 - **Source**: *Faiths & Pantheons*, p. 201
 - **Hit Die**: d8
 - **Skill Points**: 2 + Int modifier per level
+- **Class Skills**: Concentration (Con), Craft (Int), Diplomacy (Cha), Heal (Wis), Intuit Direction (Wis), Knowledge (arcana) (Int), Knowledge (geography) (Int), Knowledge (local) (Int), Knowledge (nature) (Int), Knowledge (religion) (Int), Knowledge (the planes) (Int), Profession (Wis), Scry (Int), Sense Motive (Wis), Spellcraft (Int), Wilderness Lore (Wis)
+- **Weapon and Armor Proficiency**: None gained (Selûne's favored weapon is the heavy mace)
 
 ## Requirements (p. 201)
 - **Base Attack Bonus**: `+4` | **Skills**: Intuit Direction 2 ranks, Sense Motive 2 ranks.
 - **Feats**: Blind-Fight, Dodge, Mobility, Spring Attack.
 - **Spells**: Ability to cast 2nd-level divine spells (clerics must have the Moon domain) | **Patron**: Selûne.
 
+## Class Progression (Table 4–16, p. 202)
+
+| Level | BAB | Fort | Ref | Will | Special | Spellcasting |
+| :---: | :---: | :---: | :---: | :---: | :--- | :--- |
+| 1st | +0 | +2 | +0 | +2 | Moon spells | +1 level of divine spellcasting class |
+| 2nd | +1 | +3 | +0 | +3 | Lunar sight | +1 level of divine spellcasting class |
+| 3rd | +2 | +3 | +1 | +3 | Moon's hand +1 shock | +1 level of divine spellcasting class |
+| 4th | +3 | +4 | +1 | +4 | Tears of Selûne | +1 level of divine spellcasting class |
+| 5th | +3 | +4 | +1 | +4 | Prophet's sight 1/day | +1 level of divine spellcasting class |
+| 6th | +4 | +5 | +2 | +5 | Selûnite lycanthrope, moon's hand +2 shock | +1 level of divine spellcasting class |
+| 7th | +5 | +5 | +2 | +5 | Moonshield | +1 level of divine spellcasting class |
+| 8th | +6 | +6 | +2 | +6 | Prophet's sight 2/day | +1 level of divine spellcasting class |
+| 9th | +6 | +6 | +3 | +6 | Greater moon's hand | +1 level of divine spellcasting class |
+| 10th | +7 | +7 | +3 | +7 | Moonfire | +1 level of divine spellcasting class |
+
 ## Class Features
-- **Weapon and Armor Proficiency**: None (Selûne's favored weapon is the heavy mace).
-- **Spells per Day**: At each level, advance spells per day as if gaining a level in a prior divine spellcasting class (chosen per level if multiple); no other class features advance.
+### Spellcasting
+- At each level, advance spells per day as if gaining a level in a prior divine spellcasting class (chosen per level if multiple); no other class features advance.
 
 ### Moon Spells
 - Prepare any Moon domain spell as if on class divine spell list, using a spell slot equal to its Moon domain spell level.

@@ -26,7 +26,7 @@
 | 9th | +4 | +3 | +3 | +6 | — |
 | 10th | +5 | +3 | +3 | +7 | Song of cosmic fire |
 
-### Spells per Day
+### Spellcasting
 
 | Level | 4th | 5th | 6th | 7th | 8th | 9th |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
@@ -57,7 +57,7 @@
 | 10th | 4 | 4 | 4 | 4 | 3 | 2 |
 
 ## Class Features
-### Spells per Day / Spells Known
+### Spellcasting
 - Spontaneous Charisma-based arcane casting (4th–9th level spells; requires Cha `>= 10 + spell level`; save DC `10 + spell level + Cha modifier`).
 - Select spells from the sorcerer/wizard or bard spell list (using the bard spell level if a spell appears on both lists). May swap one known spell at every even-numbered class level starting at 4th.
 - **Caster Level**: Add sublime chord level to your level in one chosen prior arcane spellcasting class to determine caster level for both sublime chord spells and spells from other arcane spellcasting classes.

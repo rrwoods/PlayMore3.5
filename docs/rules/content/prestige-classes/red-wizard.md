@@ -15,7 +15,7 @@
 
 ## Class Progression (Table 6–15, p. 193)
 
-| Level | BAB | Fort | Ref | Will | Special | Spells per Day |
+| Level | BAB | Fort | Ref | Will | Special | Spellcasting |
 | :---: | :---: | :---: | :---: | :---: | :--- | :--- |
 | 1st | +0 | +0 | +0 | +2 | Enhanced specialization, specialist defense +1 | +1 level of existing arcane spellcasting class |
 | 2nd | +1 | +0 | +0 | +3 | Spell power +1 | +1 level of existing arcane spellcasting class |
@@ -29,11 +29,11 @@
 | 10th | +5 | +3 | +3 | +7 | Great circle leader, spell power +5 | +1 level of existing arcane spellcasting class |
 
 ## Class Features
-### Spells per Day
+### Spellcasting
 - Each level grants spells per day and effective caster level as if gaining a level in a prior arcane spellcasting class (no other class benefits).
 
 ### Enhanced Specialization
-- At 1st level, choose one additional prohibited school (cannot select a school already prohibited; retains use of previously known spells and spell completion/trigger items from the newly prohibited school, but cannot learn new ones).
+- **1st level**: Choose one additional prohibited school (cannot select a school already prohibited; retains use of previously known spells and spell completion/trigger items from the newly prohibited school, but cannot learn new ones).
 
 ### Specialist Defense
 - Bonus on saving throws against spells from specialist school: `+1` (1st), `+2` (3rd), `+3` (7th), `+4` (9th).
@@ -42,13 +42,13 @@
 - Effective caster level bonus for specialist school spells (level-dependent variables and caster level checks): `+1` (2nd), `+2` (4th), `+3` (6th), `+4` (8th), `+5` (10th). Stacks with other spell power bonuses.
 
 ### Bonus Feat
-- At 5th level, gain a bonus item creation feat, metamagic feat, or Spell Mastery.
+- **5th level**: Gain a bonus item creation feat, metamagic feat, or Spell Mastery.
 
 ### Circle Leader & Great Circle Leader
-- At 5th level, lead a circle of 2–5 Tattoo Focus participants within 10 ft.; at 10th level, lead a great circle of up to 9 participants.
+- **5th level**: Lead a circle of 2–5 Tattoo Focus participants within 10 ft.; at 10th level, lead a great circle of up to 9 participants.
 - **Circle Magic**: 1 full hour of uninterrupted concentration; each participant expends one prepared spell to grant circle bonus levels equal to its spell level. Leader spends bonus levels (lasting 24 hours or until used) to:
   - Increase caster level `+1` per bonus level (max CL 40th; affects variables and level checks).
   - Apply Empower Spell, Maximize Spell, or Heighten Spell to leader's currently prepared spells (1 bonus level per metamagic level increase; even without knowing the feat, max effective spell level 20th).
 
 ### Scribe Tattoo
-- At 7th level, place magic tattoos on willing, qualified novices, granting Tattoo Focus.
+- **7th level**: Place magic tattoos on willing, qualified novices, granting Tattoo Focus.

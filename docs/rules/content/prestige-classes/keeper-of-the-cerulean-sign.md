@@ -42,21 +42,21 @@
 - Functions as [*detect aberration*](../spells/spells-dep-detectgh.md#detect-aberration), and also detects mind-affecting spells or supernatural abilities placed on any creature by an aberration, as well as any creature that willingly belongs to a cult knowingly worshiping aberrations.
 
 ### Greater Banemagic (Su)
-- At 2nd level, `1/day` (increasing by `+1/day` at 4th, 6th, 8th, and 10th levels) triple the benefit of Aberration Banemagic: `+6d6` damage (instead of `+2d6`) and `+6` save DC (instead of `+2`).
+- **2nd level**: `1/day` (increasing by `+1/day` at 4th, 6th, 8th, and 10th levels) triple the benefit of Aberration Banemagic: `+6d6` damage (instead of `+2d6`) and `+6` save DC (instead of `+2`).
 
 ### Word of Revelation (Su)
-- At 3rd level, `1/day` as a standard action, emit a `30`-foot-radius burst centered on you functioning as an area *dispel magic* targeting all illusion spells or effects originally cast by an aberration or aberration cultist.
+- **3rd level**: `1/day` as a standard action, emit a `30`-foot-radius burst centered on you functioning as an area *dispel magic* targeting all illusion spells or effects originally cast by an aberration or aberration cultist.
 - Additionally, any aberration or aberration cultist in the area must make a Fortitude save (`DC 10 + keeper level + Cha modifier`) or take `1d4` points of Charisma damage.
 
 ### Portal Warding (Su)
-- At 5th level, `1/day` ward a doorway or magic portal indefinitely (maximum `1` warded portal active at a time).
+- **5th level**: `1/day` ward a doorway or magic portal indefinitely (maximum `1` warded portal active at a time).
 - An aberration attempting to pass through (or destroy) the warded doorway or portal must succeed on a Will save (`DC 10 + keeper level + Cha modifier`) or be unable to use it and take `3d6` points of damage.
 - You know whenever an aberration attempts to pass through and whether it succeeds, provided you are on the same plane.
 
 ### Mental Backlash (Su)
-- At 7th level, `1/day` reflexively lash out when you succeed on a saving throw against a mind-affecting spell or ability directed at you by an aberration or aberration cultist.
+- **7th level**: `1/day` reflexively lash out when you succeed on a saving throw against a mind-affecting spell or ability directed at you by an aberration or aberration cultist.
 - The attacker must make a Fortitude save (`DC 10 + keeper level + Cha modifier`) or take `1d6` damage per keeper level and be nauseated for `1d4` rounds (successful save halves damage and negates nausea).
 
 ### Cleanse Aberration (Sp)
-- At 10th level, `1/day` as a standard action, target one aberration within `30` feet.
+- **10th level**: `1/day` as a standard action, target one aberration within `30` feet.
 - The aberration must succeed on a Fortitude save (`DC 20 + Cha modifier`) or be killed; if destroyed, you heal hit points equal to the hit points the aberration had when it died.

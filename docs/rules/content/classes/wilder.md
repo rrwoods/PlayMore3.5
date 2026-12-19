@@ -42,10 +42,10 @@
 - **Psychic Enervation**: After each wild surge, `5% × ML boost` chance of becoming dazed until end of next turn and losing PP equal to wilder level.
 
 ### Elude Touch (Ex)
-- At 2nd level, add Cha bonus to touch AC (touch AC cannot exceed normal AC).
+- **2nd level**: Add Cha bonus to touch AC (touch AC cannot exceed normal AC).
 
 ### Surging Euphoria (Ex)
-- At 4th level, when using Wild Surge without suffering Psychic Enervation, gain `+1` morale bonus (`+2` at 12th, `+3` at 20th) on attack rolls, damage rolls, and saving throws for rounds equal to the ML boost used.
+- **4th level**: When using Wild Surge without suffering Psychic Enervation, gain `+1` morale bonus (`+2` at 12th, `+3` at 20th) on attack rolls, damage rolls, and saving throws for rounds equal to the ML boost used.
 
 ### Volatile Mind (Ex)
-- At 5th level, any telepathy power manifested on the wilder costs the manifester `+1` extra wasted PP (`+2` at 9th, `+3` at 13th, `+4` at 17th), which can exceed the manifester's PP limit (if insufficient PP remain, power fails and reserve is drained). Standard action to lower for 1 round.
+- **5th level**: Any telepathy power manifested on the wilder costs the manifester `+1` extra wasted PP (`+2` at 9th, `+3` at 13th, `+4` at 17th), which can exceed the manifester's PP limit (if insufficient PP remain, power fails and reserve is drained). Standard action to lower for 1 round.

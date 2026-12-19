@@ -36,26 +36,26 @@
 - Applies only to living creatures with discernible anatomies that are not immune to nonlethal damage and do not have concealment.
 
 ### Improved Grapple (Ex)
-- At 2nd level, gains Improved Grapple as a bonus feat even without meeting prerequisites.
+- **2nd level**: Gains Improved Grapple as a bonus feat even without meeting prerequisites.
 
 ### Crippling Strike (Ex)
-- At 2nd level and higher, whenever damaging an opponent with a nonlethal strike, the target also takes `1` point of Strength damage.
+- **2nd level**: Whenever damaging an opponent with a nonlethal strike, the target also takes `1` point of Strength damage.
 
 ### Exotic Weapon Proficiency (Manacles)
-- At 3rd level and higher, can wield a pair of metal manacles in one hand as a club without improvised weapon penalty; masterwork manacles can be wielded as a masterwork light flail.
+- **3rd level**: Can wield a pair of metal manacles in one hand as a club without improvised weapon penalty; masterwork manacles can be wielded as a masterwork light flail.
 
 ### Street Savvy (Ex)
 - Gains a circumstance bonus on Gather Information checks while in pursuit of a criminal: `+2` at 3rd level, `+4` at 6th, `+6` at 9th.
 
 ### Hog-Tie (Ex)
-- At 5th level and higher, when pinning a humanoid-shaped opponent up to one size category larger while holding a rope, chain, or manacles in one hand, may attempt to hog-tie via an opposed check: justiciar's Use Rope check vs. opponent's grapple or Escape Artist check.
+- **5th level**: When pinning a humanoid-shaped opponent up to one size category larger while holding a rope, chain, or manacles in one hand, may attempt to hog-tie via an opposed check: justiciar's Use Rope check vs. opponent's grapple or Escape Artist check.
 - On success, the opponent is bound and helpless; escaping requires an Escape Artist check opposed by the justiciar's Use Rope check (with `+10` bonus) or a Strength check (DC 23 for rope, DC 26 for chain or manacles, DC 28 for masterwork manacles).
 
 ### Improved Hog-Tie (Ex)
-- At 8th level and higher, whenever a grapple is established, may use an attack action to make a hog-tie attempt without first pinning; with Quick Draw, does not need to hold the rope, chain, or manacles before attempting.
+- **8th level**: Whenever a grapple is established, may use an attack action to make a hog-tie attempt without first pinning; with Quick Draw, does not need to hold the rope, chain, or manacles before attempting.
 
 ### Intuition (Su)
-- At 10th level, once per day per single target, may make a secret Survival check (`DC 15 + target's HD`) to determine the direction of a specific person or past combat foe within 1 mile.
+- **10th level**: Once per day per single target, may make a secret Survival check (`DC 15 + target's HD`) to determine the direction of a specific person or past combat foe within 1 mile.
 
 ### Multiclass Note
 - A paladin who becomes a justiciar may continue advancing as a paladin.

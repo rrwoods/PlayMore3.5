@@ -23,15 +23,15 @@
 ## Class Features
 
 ### Uncanny Dodge (Ex)
-- At 1st level, retains Dexterity bonus to AC (if any) even when caught flat-footed or struck by an invisible attacker (still loses Dexterity bonus if immobilized).
-- At 3rd level, can no longer be flanked, except by a rogue at least four levels higher than the survivor.
+- **1st level**: Retains Dexterity bonus to AC (if any) even when caught flat-footed or struck by an invisible attacker (still loses Dexterity bonus if immobilized).
+- **3rd level**: Can no longer be flanked, except by a rogue at least four levels higher than the survivor.
 
 ### Evasion (Ex)
-- At 2nd level, takes no damage on a successful Reflex save against any effect that normally allows a Reflex save for half damage (such as *fireball*). Usable only in light armor or no armor.
+- **2nd level**: Takes no damage on a successful Reflex save against any effect that normally allows a Reflex save for half damage (such as *fireball*). Usable only in light armor or no armor.
 
 ### Improved Evasion (Ex)
-- At 4th level, takes no damage on a successful Reflex save and only half damage on a failed Reflex save against effects allowing a Reflex save for half damage.
+- **4th level**: Takes no damage on a successful Reflex save and only half damage on a failed Reflex save against effects allowing a Reflex save for half damage.
 
 ### Damage Reduction (Ex)
-- At 5th level, gains DR 5/– (subtracts 5 from damage dealt by each blow or attack, minimum 0).
+- **5th level**: Gains DR 5/– (subtracts 5 from damage dealt by each blow or attack, minimum 0).
 - Stacks with any other DR of the `x/–` type (such as barbarian damage reduction).

@@ -34,16 +34,16 @@
 - *Detect evil* at will.
 
 ### Ancestral Favor (Ex), Leadership, & Smite Evil (Su)
-- At 2nd level:
+- **2nd level**:
   - **Ancestral Favor (Ex)**: Add positive Cha modifier as a bonus on all saving throws.
   - **Leadership**: Gain Leadership as a bonus feat.
   - **Smite Evil (Su)**: 1/day melee attack vs. evil foe with +Cha mod attack bonus and `+1/class level` damage.
 
 ### Aura of Courage (Ex/Su)
-- At 3rd level, immune to fear; allies within 10 ft. gain +4 morale bonus on saves against fear.
+- **3rd level**: Immune to fear; allies within 10 ft. gain +4 morale bonus on saves against fear.
 
 ### Great Leader
 - +1 bonus to Leadership score at 4th level (+2 at 7th, +3 at 10th), stacking with other Leadership bonuses.
 
 ### Inspire Greatness (Su)
-- At 5th level (1 ally; 2 allies at 7th; 3 allies at 9th), meet ally's gaze within 30 ft. while participating in the same battle (mind-affecting): grants +2 bonus Hit Dice (d10s granting temporary hp, plus target's Con mod per HD), +2 competence bonus on attacks, and +1 competence bonus on Fortitude saves.
+- **5th level**: (1 ally; 2 allies at 7th; 3 allies at 9th) meet ally's gaze within 30 ft. while participating in the same battle (mind-affecting): grants +2 bonus Hit Dice (d10s granting temporary hp, plus target's Con mod per HD), +2 competence bonus on attacks, and +1 competence bonus on Fortitude saves.

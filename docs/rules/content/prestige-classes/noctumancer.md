@@ -39,12 +39,12 @@
 - **Retain Power (7th level)**: When you successfully counter a mystery or spell with innate counterspell, gain 1 additional use of a mystery, regain an expended prepared spell slot, or gain 1 spontaneous spell use of level equal to one-half the countered effect's level (round down, minimum 1).
 
 ### Eldritch Disruption (Su)
-- At 6th level, usable 3/day as a standard action targeting 1 creature within 60 ft.
+- **6th level**: Usable 3/day as a standard action targeting 1 creature within 60 ft.
 - Target makes a Will save (DC 10 + noctumancer level + Cha modifier) or takes a –4 penalty to caster level for mysteries and spells for 1 minute.
 
 ### Eldritch Vortex (Su)
-- At 10th level, usable 1/day for 1 minute.
+- **10th level**: Usable 1/day for 1 minute.
 - Emit a 20-ft.-radius burst centered on yourself; all other creatures in the area take a –4 penalty to caster level for mysteries, spells, and spell-like abilities.
 
 ### Shadow's Persistence (Su)
-- At 10th level, gain immunity for 1 minute to any mystery or spell you capture or counter via capture magic's shadow or innate counterspell.
+- **10th level**: Gain immunity for 1 minute to any mystery or spell you capture or counter via capture magic's shadow or innate counterspell.

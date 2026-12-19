@@ -13,7 +13,7 @@
 
 ## Class Progression (Table 6–13, p. 191)
 
-| Level | BAB | Fort | Ref | Will | Special | Spells per Day / Spells Known |
+| Level | BAB | Fort | Ref | Will | Special | Spellcasting |
 | :---: | :---: | :---: | :---: | :---: | :--- | :--- |
 | 1st | +0 | +0 | +0 | +2 | Secret | +1 level of existing class |
 | 2nd | +1 | +0 | +0 | +3 | Lore | +1 level of existing class |
@@ -27,11 +27,11 @@
 | 10th | +5 | +3 | +3 | +7 | True lore | +1 level of existing class |
 
 ## Class Features
-### Spells per Day / Spells Known
+### Spellcasting
 - Each level grants spells per day, spells known (if applicable), and effective caster level as if gaining a level in a prior spellcasting class (no other class benefits).
 
 ### Secret
-- At 1st, 3rd, 5th, 7th, and 9th level, select one secret whose required `loremaster level + Int modifier` is met (cannot select the same secret twice):
+- **1st, 3rd, 5th, 7th, and 9th level**: Select one secret whose required `loremaster level + Int modifier` is met (cannot select the same secret twice):
   - `1`: Instant mastery (`4` ranks in a skill with 0 ranks)
   - `2`: Secret health (`+3` hp)
   - `3`: Secrets of inner strength (`+2` Will saves)
@@ -44,13 +44,13 @@
   - `10`: More newfound arcana (1 bonus 2nd-level spell/day, as from high ability score)
 
 ### Lore
-- At 2nd level, functions as bardic knowledge (`loremaster level + Int modifier`).
+- **2nd level**: Functions as bardic knowledge (`loremaster level + Int modifier`).
 
 ### Bonus Languages
 - Gain one bonus language at 4th and 8th level.
 
 ### Greater Lore (Ex)
-- At 6th level, identify magic items as *identify*.
+- **6th level**: Identify magic items as *identify*.
 
 ### True Lore (Ex)
-- At 10th level, 1/day gain the effect of *legend lore* or *analyze dweomer*.
+- **10th level**: 1/day gain the effect of *legend lore* or *analyze dweomer*.

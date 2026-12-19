@@ -42,13 +42,13 @@
 - 1/day (2/day at 4th, 3/day at 7th, 4/day at 10th), functions as [paladin's smite evil](../classes/paladin.md#smite-evil-su) against chaotic creatures; smite chaos attempts/day from multiple sources stack.
 
 ### Favored of the Eidolon (Ex)
-- At 2nd level, gain a `+4` sacred bonus on saving throws against chaotic and transmutation effects.
+- **2nd level**: Gain a `+4` sacred bonus on saving throws against chaotic and transmutation effects.
 
 ### Damage Reduction (Ex)
 - Gain DR `1/adamantine` at 3rd level, `2/adamantine` at 6th, and `3/adamantine` at 9th.
 
 ### Sapphire Body (Ex)
-- At 5th level, 25% chance to negate any critical hit or sneak attack scored against you (damage rolled normally); increases to 50% at 10th level.
+- **5th level**: 25% chance to negate any critical hit or sneak attack scored against you (damage rolled normally); increases to 50% at 10th level.
 
 ### Timeless Body (Ex)
-- At 8th level, no longer age (as [druid's timeless body](../classes/soulborn.md#timeless-body-ex)).
+- **8th level**: No longer age (as [druid's timeless body](../classes/soulborn.md#timeless-body-ex)).

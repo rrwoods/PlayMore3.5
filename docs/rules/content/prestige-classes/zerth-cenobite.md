@@ -43,19 +43,19 @@
 - 1/day, gain an additional move action during your turn (1st level), an additional standard or move action (5th level), or an additional full-round action (or move + standard action) (10th level).
 
 ### Backslip (Ps)
-- At 2nd level, 1/day (2/day at 6th level) as an immediate action, reroll one roll you made before the DM declares success or failure (must keep reroll).
+- **2nd level**: 1/day (2/day at 6th level) as an immediate action, reroll one roll you made before the DM declares success or failure (must keep reroll).
 
 ### Timeless Step (Ps)
-- At 3rd level, 1/day as a standard action, step forward in time up to `Wis modifier` rounds, disappearing and reappearing in the same orientation and condition (or closest unoccupied space if occupied); no time passes for you.
+- **3rd level**: 1/day as a standard action, step forward in time up to `Wis modifier` rounds, disappearing and reappearing in the same orientation and condition (or closest unoccupied space if occupied); no time passes for you.
 
 ### Precognition (Ps)
-- At 4th level, 1/day (2/day at 7th level), apply a +2 insight bonus to an attack roll, damage roll, saving throw, or skill check after seeing the unmodified roll.
+- **4th level**: 1/day (2/day at 7th level), apply a +2 insight bonus to an attack roll, damage roll, saving throw, or skill check after seeing the unmodified roll.
 
 ### Temporal Strike (Ps)
-- At 8th level, 1/day as a swift action after dealing damage with an unarmed strike, target must succeed on a Will save (DC `10 + 1/2 character level + Wis modifier`) or be hurled 10 rounds forward in time (reappears in same condition/orientation, or closest unoccupied space). Each round on its turn, target can attempt a DC 15 Wisdom check to return early.
+- **8th level**: 1/day as a swift action after dealing damage with an unarmed strike, target must succeed on a Will save (DC `10 + 1/2 character level + Wis modifier`) or be hurled 10 rounds forward in time (reappears in same condition/orientation, or closest unoccupied space). Each round on its turn, target can attempt a DC 15 Wisdom check to return early.
 
 ### Precognitive Surge (Ps)
-- At 9th level, 1/day as an immediate action (declared before rolling), gain an insight bonus equal to `monk level + zerth cenobite level` (max +25) on one attack roll, opposed ability/skill check, or saving throw, or to AC against one attack (even while flat-footed).
+- **9th level**: 1/day as an immediate action (declared before rolling), gain an insight bonus equal to `monk level + zerth cenobite level` (max +25) on one attack roll, opposed ability/skill check, or saving throw, or to AC against one attack (even while flat-footed).
 
 ### Timeless Body (Ps)
-- At 10th level, 1/day as a standard action, become invulnerable to all attacks and ignore all harmful and helpful effects until the end of your next turn.
+- **10th level**: 1/day as a standard action, become invulnerable to all attacks and ignore all harmful and helpful effects until the end of your next turn.

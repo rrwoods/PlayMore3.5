@@ -26,11 +26,11 @@
 | 10th | +7 | +7 | +7 | +7 | Blood revel |
 
 ## Class Features
-### Lifewell (Ex, p. 63)
+### Lifewell (Ex)
 - Stores stolen life energy (max `3 × lifedrinker level` points): 2 points per negative level bestowed via energy drain, 1 point per point of Con drained.
 - At 0 points, must make a Will save (DC 20) or go temporarily insane, attacking living creatures until holding `1 × lifedrinker level` points (success delays save by 1 week).
 
-### Invigorate (Ex, p. 63)
+### Invigorate (Ex)
 - Spend 1 lifewell point to gain `1d6` temporary hp for 24 hours (stacks with itself, max `lifedrinker level` points/day).
 
 ### Spell Boost (Ex, pp. 63–64)
@@ -46,17 +46,17 @@
   - *Heighten* (4th): Listed on Table 5-9 (2 points per +1 DC).
   - *Maximize* (7th): 6 lifewell points (maximizes variable numeric effects).
 
-### Blood Servant (Ex, p. 64)
-- At 5th level, spend 10 lifewell points to call an evil *lesser planar ally* for 24 hours.
+### Blood Servant (Ex)
+- **5th level**: Spend 10 lifewell points to call an evil *lesser planar ally* for 24 hours.
 
-### Boost Defenses (Ex, p. 64)
-- At 5th level, spend 8 lifewell points for 24 hours of +2 natural armor, +2 turn resistance, +10 cold/electricity resistance, and DR `20/+2` (3.5e: `10/magic and silver` or similar).
+### Boost Defenses (Ex)
+- **5th level**: Spend 8 lifewell points for 24 hours of +2 natural armor, +2 turn resistance, +10 cold/electricity resistance, and DR `20/+2` (3.5e: `10/magic and silver` or similar).
 
-### Greater Blood Drain (Ex, p. 64)
-- At 7th level, blood drain deals `1d6` Con drain.
+### Greater Blood Drain (Ex)
+- **7th level**: Blood drain deals `1d6` Con drain.
 
-### Greater Invigorate (Ex, p. 64)
-- At 9th level, each lifewell point spent on invigorate also grants +1 enhancement bonus to Str for 24 hours (only points spent simultaneously stack for Str).
+### Greater Invigorate (Ex)
+- **9th level**: Each lifewell point spent on invigorate also grants +1 enhancement bonus to Str for 24 hours (only points spent simultaneously stack for Str).
 
-### Blood Revel (Ex, p. 64)
-- At 10th level, after draining blood, free action at start of next turn for 10 rounds: +4 profane bonus to Str, DR `25/+3`, fast healing 10, ignores vampire weaknesses (garlic, mirrors, holy symbols, running water, sunlight). Must physically attack every round; afterward must reach coffin within 2 hours or be destroyed, resting for revel duration + travel time.
+### Blood Revel (Ex)
+- **10th level**: After draining blood, free action at start of next turn for 10 rounds: +4 profane bonus to Str, DR `25/+3`, fast healing 10, ignores vampire weaknesses (garlic, mirrors, holy symbols, running water, sunlight). Must physically attack every round; afterward must reach coffin within 2 hours or be destroyed, resting for revel duration + travel time.

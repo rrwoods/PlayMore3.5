@@ -35,22 +35,22 @@
 - Adds the listed bonus (`+1` at 1st, `+2` at 3rd, `+3` at 5th, `+4` at 7th, `+5` at 9th) to Leadership score.
 
 ### Battle Cry (Su)
-- Beginning at 2nd level (`1/day per class level`), functions as bard's inspire courage for `Cha modifier` rounds.
+- **2nd level**: (`1/day per class level`) functions as bard's inspire courage for `Cha modifier` rounds.
 
 ### Direct Troops (Su)
-- Beginning at 3rd level, as a full-round action, grants all allies within 30 feet a `+2` competence bonus on either attack rolls or skill checks for `Cha modifier` rounds.
+- **3rd level**: As a full-round action, grants all allies within 30 feet a `+2` competence bonus on either attack rolls or skill checks for `Cha modifier` rounds.
 
 ### Rally Troops (Su)
-- Beginning at 4th level, grants allies within 30 feet a second saving throw against active fear and charm effects; even on failure, fear severity drops one step (panicked -> frightened -> shaken -> unaffected).
+- **4th level**: Grants allies within 30 feet a second saving throw against active fear and charm effects; even on failure, fear severity drops one step (panicked -> frightened -> shaken -> unaffected).
 
 ### Hard March
-- Beginning at 5th level, companions traveling with the warmaster gain a `+4` morale bonus on Constitution checks for forced marches and extended exertion (animals excluded).
+- **5th level**: Companions traveling with the warmaster gain a `+4` morale bonus on Constitution checks for forced marches and extended exertion (animals excluded).
 
 ### Strongholds (Tower, Keep, Castle, Huge Castle)
 - Affiliated organization provides a stone tower (4th), keep (6th), castle (8th), or huge castle (10th) while upholding its ideals; warmaster pays upkeep.
 
 ### Battle Standard (Su)
-- Beginning at 7th level, allies within 30 feet of a held standard gain Battle Cry and Rally Troops continuously; if captured, allies suffer a `-1` morale penalty on attacks and damage until recovered.
+- **7th level**: Allies within 30 feet of a held standard gain Battle Cry and Rally Troops continuously; if captured, allies suffer a `-1` morale penalty on attacks and damage until recovered.
 
 ### Die for Your Country (Su)
-- Beginning at 9th level, allies within 30 feet may fight while disabled or dying without penalty until reaching `-10` hit points.
+- **9th level**: Allies within 30 feet may fight while disabled or dying without penalty until reaching `-10` hit points.

@@ -14,7 +14,7 @@
 
 ## Class Progression (Table 5–4, p. 55)
 
-| Level | BAB | Fort | Ref | Will | Special | Spells per Day |
+| Level | BAB | Fort | Ref | Will | Special | Spellcasting |
 | :---: | :---: | :---: | :---: | :---: | :--- | :--- |
 | 1st | +0 | +0 | +0 | +2 | Blessing of the Silver Heaven | — |
 | 2nd | +1 | +0 | +0 | +3 | Celestial spells | +1 level of existing class |
@@ -28,7 +28,7 @@
 | 10th | +5 | +3 | +3 | +7 | Blessing of the Illuminated Heaven | +1 level of existing class |
 
 ## Class Features
-### Spells per Day / Spells Known
+### Spellcasting
 - From 2nd level on, gain spells per day (and spells known, if applicable) as if gaining a level in a prior spellcasting class (no other class features advance). If multiple classes exist, choose which advances at each level.
 
 ### Blessing of the Silver Heaven (Su)
@@ -36,27 +36,27 @@
 - Constantly surrounded by a *magic circle against evil* effect (`CL = character level`).
 
 ### Celestial Spells
-- At 2nd level, cast any spell in *BoED* Chapter 6 with a Celestial or Archon component as if an archon (provided it is on the mystic's spell list, of a castable level, and the mystic has sufficient ability score). Grants no other celestial qualities.
+- **2nd level**: Cast any spell in *BoED* Chapter 6 with a Celestial or Archon component as if an archon (provided it is on the mystic's spell list, of a castable level, and the mystic has sufficient ability score). Grants no other celestial qualities.
 
 ### Blessing of the Golden Heaven (Su)
-- At 3rd level, immune to death spells and magical death effects.
+- **3rd level**: Immune to death spells and magical death effects.
 
 ### Blessing of the Pearly Heaven (Su)
-- At 5th level, retain Dexterity bonus to AC when caught flat-footed or struck by an invisible attacker.
+- **5th level**: Retain Dexterity bonus to AC when caught flat-footed or struck by an invisible attacker.
 - Also gain mystical knowledge (functions as bardic knowledge) with a bonus of `class level + Int modifier` (`+2` bonus if 5+ ranks in Knowledge (history)).
 
 ### Blessing of the Crystal Heaven (Su)
-- At 7th level, heal self up to `3 × class level` hit points per day (can be divided among multiple uses).
+- **7th level**: Heal self up to `3 × class level` hit points per day (can be divided among multiple uses).
 - Gain immunity to disease and poison, and a `+2` sacred bonus on saving throws against Enchantment spells and effects.
 
 ### Blessing of the Platinum Heaven (Su)
-- At 8th level, channel spell energy into a bolt of holy power: ranged touch attack, long range (`400 ft. + 40 ft./class level`), dealing `4d6 + 1d6 per spell level channeled` damage.
+- **8th level**: Channel spell energy into a bolt of holy power: ranged touch attack, long range (`400 ft. + 40 ft./class level`), dealing `4d6 + 1d6 per spell level channeled` damage.
 
 ### Blessing of the Glittering Heaven (Su)
-- At 9th level, gain spell resistance 20 and damage reduction 10/unholy.
+- **9th level**: Gain spell resistance 20 and damage reduction 10/unholy.
 
 ### Blessing of the Illuminated Heaven (Su)
-- At 10th level, emit a 10-ft.-radius positive energy aura: all living creatures within (including self) gain fast healing 2 (Ex).
+- **10th level**: Emit a 10-ft.-radius positive energy aura: all living creatures within (including self) gain fast healing 2 (Ex).
 - Undead with `< 10 HD` cannot enter the aura and act as if turned if brought into it; undead with `≥ 10 HD` can enter unharmed but do not gain fast healing.
 
 ## Ex-Celestial Mystics (p. 49)

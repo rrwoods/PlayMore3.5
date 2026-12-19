@@ -26,7 +26,7 @@
 
 ## Class Features
 
-### Spells per Day
+### Spellcasting
 - Prepares and casts arcane spells as a wizard from the Telflammar shadowlord spell list (see [classes ue spell list](../spell-lists/telflammar-shadowlord.md)).
 - Caster level equals Telflammar shadowlord level. Requires Int 10 + spell level; bonus spells and save DCs (`10 + spell level + Int modifier`) are Intelligence-based. A `0` entry grants only bonus spells.
 
@@ -37,16 +37,16 @@
 - Travel between shadows as *dimension door*, up to 20 ft. per class level per day (split in 10-ft. minimum increments). Confers no additional benefit if already possessing shadow jump from another class.
 
 ### Shadow Blur (Su)
-- At 2nd level, while not in daylight or the illuminated radius of a light source, gain the benefits of *blur* (activate/end as a free action).
+- **2nd level**: While not in daylight or the illuminated radius of a light source, gain the benefits of *blur* (activate/end as a free action).
 
 ### Shadow Walk (Sp)
-- At 3rd level, use *shadow walk* 1/day (CL = shadowlord level); if already possessing *shadow walk* as an SLA, gain a second daily use.
+- **3rd level**: Use *shadow walk* 1/day (CL = shadowlord level); if already possessing *shadow walk* as an SLA, gain a second daily use.
 
 ### Shadow Pounce (Ex)
-- At 4th level, whenever using any ability, spell, or effect with the teleportation descriptor, execute a full attack upon arrival (must have line of sight to target from origin and arrive within melee reach with weapon in hand).
+- **4th level**: Whenever using any ability, spell, or effect with the teleportation descriptor, execute a full attack upon arrival (must have line of sight to target from origin and arrive within melee reach with weapon in hand).
 
 ### Shadow Discorporation (Su)
-- At 5th level, while in shadow or darkness (not direct daylight or light-source radius), if damage would reduce him to 0 hp or below, attempt a Reflex save (DC `5 + damage dealt`) to discorporate with all held/carried gear and reappear at next sunset within 1 mile.
+- **5th level**: While in shadow or darkness (not direct daylight or light-source radius), if damage would reduce him to 0 hp or below, attempt a Reflex save (DC `5 + damage dealt`) to discorporate with all held/carried gear and reappear at next sunset within 1 mile.
 
 ### Death Attack (Ex)
-- At 6th level, as the assassin ability; stacks with assassin levels for death attack save DC.
+- **6th level**: As the assassin ability; stacks with assassin levels for death attack save DC.

@@ -27,7 +27,7 @@
 
 ## Class Features
 ### Spellcasting
-- At 2nd, 4th, 7th, and 9th level, gain spells per day, caster level, and spells known (if applicable) as if gaining a level in a prior spellcasting class (no other class benefits).
+- **2nd, 4th, 7th, and 9th level**: Gain spells per day, caster level, and spells known (if applicable) as if gaining a level in a prior spellcasting class (no other class benefits).
 
 ### Persona Masks (Su)
 - Learn 2 masks at 1st level, +1 at 2nd, 3rd, 5th, 7th, and 9th level (7 total). Crafting a mask takes 8 hours and costs 100 gp; only the creator can benefit from it.
@@ -47,10 +47,10 @@
 - **Savage** (appears Chaotic Neutral): Hands become two primary natural claw attacks dealing `1d4` damage (Medium; `1d6` at 4th, `1d8` at 7th, `2d6` at 10th) plus Str modifier; proficient with natural weapons; claws overcome DR as magic weapons.
 
 ### Mask Specialist (Su)
-- At 3rd level, enhance any magic mask worn (other than your persona masks): `+2` to save DCs, `+2` to skill bonuses, or `+2` caster level otherwise.
+- **3rd level**: Enhance any magic mask worn (other than your persona masks): `+2` to save DCs, `+2` to skill bonuses, or `+2` caster level otherwise.
 
 ### Many Faces (Ex)
 - Wear multiple persona masks simultaneously (only one active at a time): 2 masks at 5th level (switch as move action), 3 at 8th (swift action), 4 at 10th (immediate action). Donning a new mask replaces the active one; removing any worn mask is a move action.
 
 ### Hidden Mask (Su)
-- At 6th level, toggle visibility of any mask you wear as a swift action (benefits still apply while invisible).
+- **6th level**: Toggle visibility of any mask you wear as a swift action (benefits still apply while invisible).

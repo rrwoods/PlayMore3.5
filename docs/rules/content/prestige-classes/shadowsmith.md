@@ -36,10 +36,10 @@
 - Usable class level/day for 1 minute/class level. Grant a bonus on Climb checks equal to class level and prevent being tracked.
 
 ### Shroud of Shadow (Su)
-- At 2nd level, usable class level/day for 1 minute/class level. Grant a bonus on Hide and Move Silently checks equal to class level.
+- **2nd level**: Usable class level/day for 1 minute/class level. Grant a bonus on Hide and Move Silently checks equal to class level.
 
 ### Shadow Craft (Su)
-- At 3rd level, usable half class level/day as a standard action (duration 1 hour/class level; fades in 1d4 rounds if it leaves your possession).
+- **3rd level**: Usable half class level/day as a standard action (duration 1 hour/class level; fades in 1d4 rounds if it leaves your possession).
 - Create 1 item (or 2 items from 7th level) without moving/flexible parts, up to 2 lb. per class level total weight. Cannot serve as spell components or foci. Mimicking a specific seen item requires a DC 20 Craft check.
 - **Enchanted (6th level)**: As a full-round action, imbue a shadow-crafted weapon or shield with an enhancement bonus equal to class level – 5 (split total bonus if creating 2 items at 7th+ level), requiring a DC (20 + enhancement bonus) Craft check per item (failure produces a nonmagical item). Only 1 enhanced creation (or 2 created together) may exist at a time.
 - **Armor (8th level)**: Can shadow-craft light armor (may be enhanced), automatically gaining the [*improved shadow*](../items/magic-items/armor-and-shields/properties/properties-san-spiderboo.md#shadow-improved) special ability.
@@ -47,7 +47,7 @@
 - **Shadow Striking (10th level)**: Apply the [*shadow striking*](../items/magic-items/weapons/properties/properties-shadowst-su.md#shadow-striking-weapon-special-ability) ability to 1 shadow-crafted magic weapon without needing the Plane of Shadow.
 
 ### Armor of Shadow (Su)
-- At 4th level, usable half class level/day as a standard action (**swift action** at 10th level) for 10 minutes/class level. Grant a +2 deflection bonus to AC (+4 at 7th level).
+- **4th level**: Usable half class level/day as a standard action (**swift action** at 10th level) for 10 minutes/class level. Grant a +2 deflection bonus to AC (+4 at 7th level).
 
 ### Widen Shroud (Su)
-- At 5th level, extend touch of shadow to up to half class level companions within 10 ft. (expends 1 daily use of touch of shadow; ends for a companion if they move >10 ft. away).
+- **5th level**: Extend touch of shadow to up to half class level companions within 10 ft. (expends 1 daily use of touch of shadow; ends for a companion if they move >10 ft. away).

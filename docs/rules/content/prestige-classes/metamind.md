@@ -38,4 +38,4 @@
 - Psicrystal functions as a cognizance crystal storing up to 5 PP (2nd), 7 PP (4th), 9 PP (6th), or 11 PP (8th).
 
 ### Font of Power (Ps)
-- At 10th level, 1/day for up to 1 minute, manifest any known powers without drawing from PP reserve (except when contributing to *metaconcert*).
+- **10th level**: 1/day for up to 1 minute, manifest any known powers without drawing from PP reserve (except when contributing to *metaconcert*).

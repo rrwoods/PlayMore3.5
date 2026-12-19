@@ -14,7 +14,7 @@
 
 ## Class Progression (Table 5–3, p. 118)
 
-| Level | BAB | Fort | Ref | Will | Special | Spells per Day |
+| Level | BAB | Fort | Ref | Will | Special | Spellcasting |
 | :---: | :---: | :---: | :---: | :---: | :--- | :--- |
 | 1st | +0 | +0 | +2 | +2 | Bardic knowledge, magical insight | — |
 | 2nd | +1 | +0 | +3 | +3 | Detect magic | +1 level of existing arcane spellcasting class |
@@ -28,7 +28,7 @@
 | 10th | +5 | +3 | +7 | +7 | Spontaneous casting (*greater dispel magic*) | +1 level of existing arcane spellcasting class |
 
 ## Class Features
-### Spells per Day
+### Spellcasting
 - At each level after 1st, gain new spells per day (and spells known, if applicable) as if gaining a level in a prior arcane spellcasting class (no other benefits of that class). If you have multiple arcane spellcasting classes, choose which class gains each level.
 
 ### Bardic Knowledge (Ex)
@@ -38,10 +38,10 @@
 - Gain a `+5` insight bonus on Spellcraft checks made to determine the school of magic of magical auras.
 
 ### Detect Magic (Sp)
-- At 2nd level and higher, use [*detect magic*](../spells/spells-detectgo-devilseg.md#detect-magic) at will.
+- **2nd level**: Use [*detect magic*](../spells/spells-detectgo-devilseg.md#detect-magic) at will.
 
 ### Evasion (Ex)
-- At 3rd level and higher, take no damage on a successful Reflex saving throw against effects that normally allow a Reflex save for half damage.
+- **3rd level**: Take no damage on a successful Reflex saving throw against effects that normally allow a Reflex save for half damage.
 
 ### Spontaneous Casting (Su)
 - Sacrifice a prepared arcane spell or spell slot of the designated level or higher to cast a specific spell (using your highest arcane caster level):
@@ -50,13 +50,13 @@
   - **10th level**: Lose a 6th-level or higher spell/slot to cast [*greater dispel magic*](../spells/spells-dispelli-disto.md#dispel-magic-greater).
 
 ### Fearless (Ex)
-- At 5th level, gain immunity to fear, magical or otherwise.
+- **5th level**: Gain immunity to fear, magical or otherwise.
 
 ### Arcane Sight (Sp)
-- At 6th level and higher, use [*arcane sight*](../spells/spells-arc-arm.md#arcane-sight) at will.
+- **6th level**: Use [*arcane sight*](../spells/spells-arc-arm.md#arcane-sight) at will.
 
 ### Improved Evasion (Ex)
-- At 8th level, take no damage on a successful Reflex save and only half damage on a failed Reflex save (as the [monk class feature](../classes/monk.md#evasion-ex--improved-evasion-ex)).
+- **8th level**: Take no damage on a successful Reflex save and only half damage on a failed Reflex save (as the [monk class feature](../classes/monk.md#evasion-ex--improved-evasion-ex)).
 
 ### Greater Arcane Sight (Su)
-- At 9th level, use [*greater arcane sight*](../spells/spells-arc-arm.md#arcane-sight-greater) at will.
+- **9th level**: Use [*greater arcane sight*](../spells/spells-arc-arm.md#arcane-sight-greater) at will.

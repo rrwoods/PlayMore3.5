@@ -28,18 +28,18 @@
 | 10th | +7 | +7 | +7 | +3 | Disease form |
 
 ## Class Features
-### Sneak Attack (Ex, p. 52)
+### Sneak Attack (Ex)
 - Deals `+1d6` damage at 1st level (`+2d6` at 5th, `+3d6` at 9th) when target is denied Dex bonus to AC or flanked; stacks with other sneak attack sources.
 
-### Disease Host (Ex, p. 52)
+### Disease Host (Ex)
 - Carries every disease encountered and suffers no ill effects (except cosmetic ones).
 - Takes `1d6` damage per caster level from *cure disease* (Fort save negates) and loses cancerous companion abilities for `1d10` days if affected.
 
-### Contagion (Sp, p. 52)
-- At 2nd level, touch delivers *contagion* `1/day` per class level (`DC 13 + Wis modifier`).
+### Contagion (Sp)
+- **2nd level**: Touch delivers *contagion* `1/day` per class level (`DC 13 + Wis modifier`).
 
-### Cancerous Companion (Ex, p. 52)
-- At 2nd level, intelligent tumor with telepathic link; uses cancer mage's saves and non-Int ability scores:
+### Cancerous Companion (Ex)
+- **2nd level**: Intelligent tumor with telepathic link; uses cancer mage's saves and non-Int ability scores:
   - 2nd (Int 6): Blindsight 30 ft.
   - 3rd (Int 7): Uses a spell or SLA of the cancer mage `1/day` as a standard action (no action by cancer mage).
   - 4th (Int 8): Grants evasion.
@@ -49,29 +49,29 @@
   - 8th (Int 12): Grants uncanny dodge (cannot be flanked).
   - 10th (Int 14): Blindsight 60 ft.
 
-### Tatterdemalion (Ex, p. 52)
-- At 3rd level, crafts rags into masterwork light armor usable only by 3rd+ level cancer mages (+4 armor bonus, max Dex +5, ACP `-1`, ASF 15%, 30 ft./20 ft., 20 lb.).
+### Tatterdemalion (Ex)
+- **3rd level**: Crafts rags into masterwork light armor usable only by 3rd+ level cancer mages (+4 armor bonus, max Dex +5, ACP `-1`, ASF 15%, 30 ft./20 ft., 20 lb.).
 
-### Poison (Sp, p. 52)
-- At 3rd level, touch delivers *poison* `1/day` per class level (`DC 14 + Wis modifier`).
+### Poison (Sp)
+- **3rd level**: Touch delivers *poison* `1/day` per class level (`DC 14 + Wis modifier`).
 
-### Children of the Night (Su, p. 53)
-- At 4th level, `1/day` as a standard action calls `2d6` Small monstrous spiders, `4d8` dire rats, or `10d10` bats; arrive in `2d6` rounds and serve for 10 min/class level.
+### Children of the Night (Su)
+- **4th level**: `1/day` as a standard action calls `2d6` Small monstrous spiders, `4d8` dire rats, or `10d10` bats; arrive in `2d6` rounds and serve for 10 min/class level.
 
-### Viral Agent (Su, p. 53)
-- At 5th level, sacrifices 1 point of Int to imbue a disease with telepathic reporting (range 1 mile/level) and infects via *contagion*. Regains Int 24 hours after the disease is cured/dies.
+### Viral Agent (Su)
+- **5th level**: Sacrifices 1 point of Int to imbue a disease with telepathic reporting (range 1 mile/level) and infects via *contagion*. Regains Int 24 hours after the disease is cured/dies.
 
-### Infected Wound (Ex, p. 53)
-- At 6th level, `1/day` per class level after a melee hit: deals 1 Con damage, plus `1d6` Con damage 1 hour later (Fort `DC 10 + class level + Wis modifier` negates secondary).
+### Infected Wound (Ex)
+- **6th level**: `1/day` per class level after a melee hit: deals 1 Con damage, plus `1d6` Con damage 1 hour later (Fort `DC 10 + class level + Wis modifier` negates secondary).
 
-### Insect Plague (Sp, p. 53)
-- At 7th level, *insect plague* `1/day` (CL = class level).
+### Insect Plague (Sp)
+- **7th level**: *insect plague* `1/day` (CL = class level).
 
-### Insect Armor (Su, p. 53)
-- At 7th level, +4 natural armor bonus when wearing no armor or light armor.
+### Insect Armor (Su)
+- **7th level**: +4 natural armor bonus when wearing no armor or light armor.
 
-### Viral Ally (Su, p. 53)
-- At 8th level, sacrifices 3 points of Int to imbue a disease that controls a humanoid host as *dominate person* (no separate save) until cured. Regains Int 24 hours after it dies.
+### Viral Ally (Su)
+- **8th level**: Sacrifices 3 points of Int to imbue a disease that controls a humanoid host as *dominate person* (no separate save) until cured. Regains Int 24 hours after it dies.
 
-### Disease Form (Su, p. 53)
-- At 10th level, `1/day` as a standard action transforms into an intangible, invisible disease (with up to 100 lb. gear, armor, and companion) and attempts to infect a living creature within 100 ft. (Fort DC 20; also anyone within 10 ft.). Deals `1d3` Con damage/day after 24-hour incubation. `Cha bonus/day`, can force host to take 1 round of actions (Will `DC 18 + Wis modifier` negates). *Cure disease* forces material form (or kills if Fort save fails).
+### Disease Form (Su)
+- **10th level**: `1/day` as a standard action transforms into an intangible, invisible disease (with up to 100 lb. gear, armor, and companion) and attempts to infect a living creature within 100 ft. (Fort DC 20; also anyone within 10 ft.). Deals `1d3` Con damage/day after 24-hour incubation. `Cha bonus/day`, can force host to take 1 round of actions (Will `DC 18 + Wis modifier` negates). *Cure disease* forces material form (or kills if Fort save fails).

@@ -32,8 +32,8 @@
 - As the monk ability, using the damage shown on Table 2–10. A multiclassed monk may use the better of the two damage values or stack Shou disciple levels with monk levels for unarmed damage, and adds monk BAB + Shou disciple BAB to determine unarmed attack progression.
 
 ### Martial Flurry (Ex)
-- At 3rd level, use any light melee weapon for flurry of blows (in addition to special monk weapons).
-- At 5th level, use any melee weapon for flurry of blows.
+- **3rd level**: Use any light melee weapon for flurry of blows (in addition to special monk weapons).
+- **5th level**: Use any melee weapon for flurry of blows.
 
 ### Bonus Feat
-- At 2nd and 4th levels, gain a bonus feat (must meet prerequisites) from: Combat Reflexes, Deflect Arrows, Endurance, Combat Expertise, Improved Initiative, Improved Trip, Mobility, Power Attack, Spring Attack, Weapon Finesse, Weapon Specialization.
+- **2nd and 4th levels**: Gain a bonus feat (must meet prerequisites) from: Combat Reflexes, Deflect Arrows, Endurance, Combat Expertise, Improved Initiative, Improved Trip, Mobility, Power Attack, Spring Attack, Weapon Finesse, Weapon Specialization.

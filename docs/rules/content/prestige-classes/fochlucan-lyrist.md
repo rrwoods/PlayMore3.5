@@ -28,7 +28,7 @@
 | 10th | +10 | +3 | +7 | +7 | — | +1 level of existing arcane spellcasting class and +1 level of existing divine spellcasting class |
 
 ## Class Features
-### Spells per Day/Spells Known
+### Spellcasting
 - At each level, gain new spells per day (and spells known, if applicable) and overall caster level as if gaining a level in one existing arcane spellcasting class and one existing divine spellcasting class (no other class features gained).
 
 ### Bardic Knowledge (Ex)

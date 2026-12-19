@@ -43,4 +43,4 @@
 - Gain the ability to bind soulmelds or magic items to the following chakras: crown, feet, hands (3rd); arms, brow, shoulders (8th).
 
 ### Magical Distillation (Su)
-- At 10th level, 1/round as a free action, sacrifice one arcane spell slot (or prepared arcane spell) of the highest level you can cast to gain `spell level` essentia points until the start of your next turn.
+- **10th level**: 1/round as a free action, sacrifice one arcane spell slot (or prepared arcane spell) of the highest level you can cast to gain `spell level` essentia points until the start of your next turn.

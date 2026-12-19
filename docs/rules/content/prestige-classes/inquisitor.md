@@ -36,13 +36,13 @@
 - +1 bonus on Reflex saves against traps and +1 dodge/trap bonus to AC against trap attacks (+2 at 4th, +3 at 7th; stacks with rogue trap sense).
 
 ### Erudite Synergy (Ex)
-- At 2nd, 5th, and 8th level, select a Knowledge skill with 5+ ranks and gain an additional +2 synergy bonus on related skill checks (may pick the same Knowledge skill multiple times to stack +2, or different Knowledge skills).
+- **2nd, 5th, and 8th level**: Select a Knowledge skill with 5+ ranks and gain an additional +2 synergy bonus on related skill checks (may pick the same Knowledge skill multiple times to stack +2, or different Knowledge skills).
 
 ### Uncanny Dodge (Ex)
-- At 3rd level, retain Dexterity bonus to AC when flat-footed or struck by an invisible attacker (gains improved uncanny dodge instead if already possessing uncanny dodge).
+- **3rd level**: Retain Dexterity bonus to AC when flat-footed or struck by an invisible attacker (gains improved uncanny dodge instead if already possessing uncanny dodge).
 
 ### Improved Uncanny Dodge (Ex)
-- At 6th level, cannot be flanked except by a rogue at least 4 levels higher than inquisitor level.
+- **6th level**: Cannot be flanked except by a rogue at least 4 levels higher than inquisitor level.
 
 ### Intuitive Logic (Ex)
-- At 10th level, 1/day after 1 hour of uninterrupted concentration (Concentration check if interrupted), duplicate *divination* (base 80% chance) for a single question.
+- **10th level**: 1/day after 1 hour of uninterrupted concentration (Concentration check if interrupted), duplicate *divination* (base 80% chance) for a single question.

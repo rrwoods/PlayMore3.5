@@ -37,19 +37,19 @@
 - DR 1/silver at 1st level, increasing to 3/silver at 4th level and 5/silver at 9th level (stacks with DR from other sources; silvered weapons bypass the DR granted by this class).
 
 ### Improved Grapple
-- At 2nd level, gain Improved Grapple as a bonus feat even without meeting prerequisites.
+- **2nd level**: Gain Improved Grapple as a bonus feat even without meeting prerequisites.
 
 ### Scent (Ex)
 - Gained at 4th level.
 
 ### Stranglehold
-- At 5th level, administer a coup de grace with your bite attack as a move action.
+- **5th level**: Administer a coup de grace with your bite attack as a move action.
 
 ### Improved Natural Attacks
-- At 7th level, claw damage increases to 1d8 and bite damage increases to 1d6.
+- **7th level**: Claw damage increases to 1d8 and bite damage increases to 1d6.
 
 ### Savage Grapple
-- At 8th level, deal damage as if you had hit with all natural weapons (including rend if raging) on a successful grapple check.
+- **8th level**: Deal damage as if you had hit with all natural weapons (including rend if raging) on a successful grapple check.
 
 ### Feral Form
-- At 10th level, you can use your claw, bite, and rend attacks even when not raging.
+- **10th level**: You can use your claw, bite, and rend attacks even when not raging.

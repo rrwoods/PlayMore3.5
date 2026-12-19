@@ -33,7 +33,7 @@
 - At every level except 1st and 6th, gain new spells per day, caster level, and spells known (if applicable) as if gaining a level in one existing divine spellcasting class (no other class benefits).
 
 ### Favored Enemy (Ex)
-- At 1st level, gain a `+2` bonus on Bluff, Listen, Sense Motive, Spot, and Survival checks against aberrations, and a `+2` bonus on weapon damage rolls against aberrations.
+- **1st level**: Gain a `+2` bonus on Bluff, Listen, Sense Motive, Spot, and Survival checks against aberrations, and a `+2` bonus on weapon damage rolls against aberrations.
 - Increases to `+4` at 4th level and `+6` at 8th level; stacks with favored enemy (aberrations) from other sources.
 
 ### Wild Shape (Su)
@@ -45,7 +45,7 @@
 - Abolisher levels stack with previous class levels (such as druid or ranger) to determine animal companion abilities; does not grant an animal companion if you do not already have one.
 
 ### Winds of Nature's Grace (Ex)
-- At 2nd level, gain a `+1` bonus on all saving throws against attacks from aberrations.
+- **2nd level**: Gain a `+1` bonus on all saving throws against attacks from aberrations.
 - While in animal, elemental, or plant form via wild shape or other magic, this bonus increases to your Charisma bonus (minimum `+2`).
 
 ### Pierce Aberrant Defense (Ex)
@@ -54,13 +54,13 @@
 
 ### Crystals of Nature's Wrath (Su)
 - Note: Listed as "Crystals of nature's rage" in Table 9–4.
-- At 5th level, natural weapon attacks in wild shape inflict a Fortitude save (`DC 10 + abolisher level + Cha modifier`) on aberrations struck, or the target becomes sickened for `1` minute.
+- **5th level**: Natural weapon attacks in wild shape inflict a Fortitude save (`DC 10 + abolisher level + Cha modifier`) on aberrations struck, or the target becomes sickened for `1` minute.
 - An aberration that succeeds on the save is immune to this effect for the duration of that wild shape use.
 
 ### Waves of Nature's Purity (Su)
-- At 7th level, `1/day` as a standard action (does not provoke attacks of opportunity), emit a `20`-foot-radius aura for `Cha modifier` rounds (minimum `1` round).
+- **7th level**: `1/day` as a standard action (does not provoke attacks of opportunity), emit a `20`-foot-radius aura for `Cha modifier` rounds (minimum `1` round).
 - Does not obscure vision; aberrations in the area must succeed on a Fortitude save (`DC 10 + abolisher level + Cha modifier`) each round or be nauseated for that round.
 
 ### Fires of Nature's Rage (Su)
-- At 10th level, `3/day` as a free action while in wild shape (does not provoke attacks of opportunity), infuse your form with ghostly fire for `1` round.
+- **10th level**: `3/day` as a free action while in wild shape (does not provoke attacks of opportunity), infuse your form with ghostly fire for `1` round.
 - Natural attacks deal an extra `3d6` fire damage against aberrations, and any aberration that hits you (even with a weapon) takes `3d6` fire damage.

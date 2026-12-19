@@ -31,7 +31,7 @@
 ## Class Features
 
 ### Spellcasting
-- At 2nd, 3rd, 5th, 6th, 8th, and 9th level, gain new spells per day and caster level as if gaining a level in cleric or paladin (choose one per level if possessing both).
+- **2nd, 3rd, 5th, 6th, 8th, and 9th level**: Gain new spells per day and caster level as if gaining a level in cleric or paladin (choose one per level if possessing both).
 
 ### Flame of Censure (Su)
 - `3 + Cha modifier` times/day, turn/banish outsiders with the evil subtype. Roll Cha check using **character level** for [max HD affected](../../mechanics/turning.md#turning-check), and `2d6 + exorcist level + Cha modifier` for turning damage. Censured outsiders are stunned for 1 round (or banished to home plane if character level >= `2 × outsider HD`).
@@ -44,16 +44,16 @@
 - Darkvision 30 ft. at 3rd level; 60 ft. at 6th level (if not already possessed).
 
 ### Resist Possession (Su)
-- At 3rd level, +4 sacred bonus on saves vs. possession (*magic jar*, ghostly malevolence, fiendish possession) and +2 sacred bonus on saves vs. charms and compulsions from evil outsiders or undead.
+- **3rd level**: +4 sacred bonus on saves vs. possession (*magic jar*, ghostly malevolence, fiendish possession) and +2 sacred bonus on saves vs. charms and compulsions from evil outsiders or undead.
 
 ### Smite Evil (Su)
 - 1/day at 3rd level, 2/day at 7th level. Add Cha bonus to attack roll and +1 damage per exorcist level (uses and class levels stack with paladin/cleric smite evil).
 
 ### Detect Thoughts (Sp)
-- At 4th level, *detect thoughts* at will (save DC `10 + exorcist level + Cha modifier`).
+- **4th level**: *detect thoughts* at will (save DC `10 + exorcist level + Cha modifier`).
 
 ### Silver Exorcism (Su)
-- At 5th level, +2 bonus on Cha checks to force possessing spirits out of hosts, and on dispel checks and caster level checks to harm, banish, or overcome SR of evil outsiders (including dispelling *summon monster* evil outsiders); host body takes 1d6 sacred damage.
+- **5th level**: +2 bonus on Cha checks to force possessing spirits out of hosts, and on dispel checks and caster level checks to harm, banish, or overcome SR of evil outsiders (including dispelling *summon monster* evil outsiders); host body takes 1d6 sacred damage.
 
 ### Warding Flame (Su)
-- At 10th level, free action (dismissible): +2 sacred bonus to AC and saves, SR 25 vs. evil spells and spells cast by evil creatures, bright illumination 30 ft. (shadowy 60 ft.). Evil creatures hitting in melee must make Fort save (DC `20 + Cha modifier`) or be blinded.
+- **10th level**: Free action (dismissible): +2 sacred bonus to AC and saves, SR 25 vs. evil spells and spells cast by evil creatures, bright illumination 30 ft. (shadowy 60 ft.). Evil creatures hitting in melee must make Fort save (DC `20 + Cha modifier`) or be blinded.

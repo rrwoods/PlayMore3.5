@@ -31,7 +31,7 @@
 
 ## Class Features
 ### Spellcasting
-- Starting at 2nd level, advance spells per day and spells known (if applicable) of one existing divine spellcasting class at each level (no other class benefits gained, except Rebuke Undead).
+- **2nd level**: Advance spells per day and spells known (if applicable) of one existing divine spellcasting class at each level (no other class benefits gained, except Rebuke Undead).
 
 ### Extra Rebuking (Ex)
 - Gain 4 additional daily uses of rebuke undead.
@@ -40,7 +40,7 @@
 - Master of shrouds levels stack with all other classes granting rebuke undead to determine effective cleric level for [rebuking](../../mechanics/turning.md#5-rebuking).
 
 ### Summon Undead (Sp)
-- Starting at 2nd level, summon incorporeal undead `3 + Cha modifier` (minimum 1) times per day. Functions as *summon monster*, except add positive Cha modifier to duration:
+- **2nd level**: Summon incorporeal undead `3 + Cha modifier` (minimum 1) times per day. Functions as *summon monster*, except add positive Cha modifier to duration:
   - **2nd level**: 1 shadow
   - **4th level**: 1 wraith or 2 shadows
   - **6th level**: 1 spectre, 2 wraiths, or 4 shadows
@@ -48,7 +48,7 @@
   - **10th level**: 1 dread wraith, 2 greater shadows, 4 spectres, 4 wraiths, or 4 shadows
 
 ### Improved Summoning (Ex)
-- At 5th level, undead summoned by a *summon undead* spell or the summon undead class ability gain a `+2` enhancement bonus on attack rolls and damage rolls.
+- **5th level**: Undead summoned by a *summon undead* spell or the summon undead class ability gain a `+2` enhancement bonus on attack rolls and damage rolls.
 
 ---
 

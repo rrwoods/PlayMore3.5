@@ -28,7 +28,7 @@
 | 10th | +10 | +3 | +3 | +7 | Bonus spell, *hex* 6/day | +1 level of existing class |
 
 ## Class Features
-### Spells per Day/Spells Known
+### Spellcasting
 - Gains new spells per day (and spells known, if applicable) at each level as if gaining a level in a prior spellcasting class.
 
 ### Hex (Sp)
@@ -37,16 +37,16 @@
 - Failed Will save (DC `10 + class level + Wis modifier`) inflicts a permanent `–4 enhancement penalty` on attack rolls, saves, ability checks, and skill checks (enchantment; cannot be dispelled; removed by *break enchantment*, *limited wish*, *miracle*, *remove curse*, or *wish*).
 
 ### Bonus Spell
-- At 2nd level and every 2 levels thereafter, add one wizard/sorcerer spell of a castable level to your spell list at that same spell level.
+- **2nd level and every 2 levels thereafter**: Add one wizard/sorcerer spell of a castable level to your spell list at that same spell level.
 
 ### Sicken Hex (Sp)
-- At 3rd level, spend 1 *hex* use for a gaze (Fortitude save negates) inflicting half speed, loss of Dex bonus to AC, and `–2 circumstance penalty` on attack rolls permanently (necromancy; cannot be dispelled; removed as *hex*).
+- **3rd level**: Spend 1 *hex* use for a gaze (Fortitude save negates) inflicting half speed, loss of Dex bonus to AC, and `–2 circumstance penalty` on attack rolls permanently (necromancy; cannot be dispelled; removed as *hex*).
 
 ### Fear Hex (Sp)
-- At 5th level, spend 1 *hex* use for a gaze functioning as *fear* (mind-influencing, compulsion, enchantment).
+- **5th level**: Spend 1 *hex* use for a gaze functioning as *fear* (mind-influencing, compulsion, enchantment).
 
 ### Sleep Hex (Sp)
-- At 7th level, spend 1 *hex* use for a gaze functioning as *sleep* with duration `10 minutes × class level`.
+- **7th level**: Spend 1 *hex* use for a gaze functioning as *sleep* with duration `10 minutes × class level`.
 
 ### Charm Hex (Sp)
-- At 9th level, spend 1 *hex* use for a gaze functioning as *charm monster* with duration `1 day/class level` (reflected gaze acts as *hold monster*).
+- **9th level**: Spend 1 *hex* use for a gaze functioning as *charm monster* with duration `1 day/class level` (reflected gaze acts as *hold monster*).

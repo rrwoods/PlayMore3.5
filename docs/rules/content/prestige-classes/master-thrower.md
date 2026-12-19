@@ -23,10 +23,10 @@
 
 ## Class Features
 ### Quick Draw
-- At 1st level, gain Quick Draw as a bonus feat.
+- **1st level**: Gain Quick Draw as a bonus feat.
 
 ### Thrown Weapon Trick (Ex)
-- At 1st, 3rd, and 5th level, permanently choose one trick (cannot be chosen twice). Each trick works only with a thrown weapon for which the character has Weapon Focus:
+- **1st, 3rd, and 5th level**: Permanently choose one trick (cannot be chosen twice). Each trick works only with a thrown weapon for which the character has Weapon Focus:
   - **Deadeye Shot**: Critical multiplier increases by 1 (e.g., ×3 becomes ×4); does not stack with other effects that increase critical multipliers.
   - **Defensive Throw**: Succeed on a Concentration check (`DC 10 + number of threatening foes`) before attacking with a thrown weapon in a threatened square to avoid provoking attacks of opportunity for 1 round.
   - **Doubletoss**: As a standard action, throw two weapons at one or two targets within 30 feet, applying full Strength bonus to each (instead of 1/2 Str on off-hand); normal two-weapon fighting penalties apply.
@@ -38,10 +38,10 @@
   - **Weak Spot** (requires 5th level): Against a target of the master thrower's size or larger, make a ranged touch attack instead of a normal attack, but do not apply Strength bonus to damage.
 
 ### Evasion (Ex)
-- At 2nd level, gain evasion (usable in light or no armor, not while helpless). If the character already has evasion, gain improved evasion instead.
+- **2nd level**: Gain evasion (usable in light or no armor, not while helpless). If the character already has evasion, gain improved evasion instead.
 
 ### Snatch Arrows
-- At 4th level, gain Snatch Arrows as a bonus feat even without meeting prerequisites.
+- **4th level**: Gain Snatch Arrows as a bonus feat even without meeting prerequisites.
 
 ### Critical Throw (Ex)
-- At 5th level, gain Improved Critical for any thrown weapon with which the character has Weapon Focus.
+- **5th level**: Gain Improved Critical for any thrown weapon with which the character has Weapon Focus.

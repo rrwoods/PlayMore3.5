@@ -33,8 +33,8 @@
 - All allies within `30 feet` who can see you (including yourself) gain a competence bonus on initiative checks equal to your class level.
 
 ### Armored Ease (Ex)
-- Beginning at 2nd level, reduce the armor check penalty of any armor with which you are proficient by `2` (minimum `0`).
-- At 4th level, this reduction increases to `4` (minimum `0`).
+- **2nd level**: Reduce the armor check penalty of any armor with which you are proficient by `2` (minimum `0`).
+- **4th level**: This reduction increases to `4` (minimum `0`).
 
 ### Stealthy Movement (Ex)
-- Beginning at 4th level, take no penalty on Hide or Move Silently checks while moving at up to your normal speed, and take only a `-10` penalty on Hide and Move Silently checks when running or charging (instead of `-20`).
+- **4th level**: Take no penalty on Hide or Move Silently checks while moving at up to your normal speed, and take only a `-10` penalty on Hide and Move Silently checks when running or charging (instead of `-20`).

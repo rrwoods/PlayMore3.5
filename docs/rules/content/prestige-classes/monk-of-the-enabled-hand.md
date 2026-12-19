@@ -31,16 +31,16 @@
 - Against this unarmed attack, the target uses its touch AC.
 
 ### Ki Strike (Lawful) (Su)
-- At 2nd level, unarmed attacks are treated as lawful weapons for overcoming damage reduction.
+- **2nd level**: Unarmed attacks are treated as lawful weapons for overcoming damage reduction.
 
 ### Kol Soo, "Reverse Hand" (Su)
-- At 3rd level, make an immediate attack of opportunity at a `-5` attack penalty against any threatened opponent that hits you with a melee attack or melee touch attack (counts against your normal limit of attacks of opportunity per round).
+- **3rd level**: Make an immediate attack of opportunity at a `-5` attack penalty against any threatened opponent that hits you with a melee attack or melee touch attack (counts against your normal limit of attacks of opportunity per round).
 
 ### Kong Soo, "Empty Hand" (Su)
-- At 4th level, when making disarm attempts, your unarmed hands count as a Large weapon on opposed attack rolls.
+- **4th level**: When making disarm attempts, your unarmed hands count as a Large weapon on opposed attack rolls.
 
 ### Lung Soo, "Dragon's Tail Slap" (Su)
-- At 5th level, usable `1/round`, up to `class level/day`. Declare before the attack roll (a miss wastes the attempt).
+- **5th level**: Usable `1/round`, up to `class level/day`. Declare before the attack roll (a miss wastes the attempt).
 - On a hit, automatically initiate a [bull rush](../../mechanics/bull-rush.md#bull-rush) with the following modifications:
   - On the opposed Strength check, you count as one size category larger and gain a `+4` bonus.
   - You do not move with the target and do not provoke attacks of opportunity.

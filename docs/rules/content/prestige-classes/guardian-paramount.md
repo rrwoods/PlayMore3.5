@@ -41,12 +41,12 @@ Epic prestige class: uses epic attack bonus and epic save bonus progressions ins
 - Usable 1/day at 2nd level, plus 1 additional time/day every three levels thereafter (5th, 8th, 11th, and so on).
 
 ### Protective Aura (Sp)
-- At 3rd level, 1/day (plus 1 additional time/day every three levels thereafter: 6th, 9th, 12th, and so on), use a special form of *shield other* (CL 8th), except transferred wounds are dealt to the guardian paramount as subdual damage rather than normal damage.
+- **3rd level**: 1/day (plus 1 additional time/day every three levels thereafter: 6th, 9th, 12th, and so on), use a special form of *shield other* (CL 8th), except transferred wounds are dealt to the guardian paramount as subdual damage rather than normal damage.
 
 ### Adjust Probability (Ex)
-- At 5th level, 2/day (plus 1 additional time/day every three levels thereafter: 8th, 11th, 14th, and so on), force a reroll of one attack roll, check, or saving throw just made by another creature within 25 feet (friend or enemy).
+- **5th level**: 2/day (plus 1 additional time/day every three levels thereafter: 8th, 11th, 14th, and so on), force a reroll of one attack roll, check, or saving throw just made by another creature within 25 feet (friend or enemy).
 - May learn whether the original roll would have succeeded before deciding; recipient must take the second roll.
 - Acts outside normal initiative order; cannot be used if flat-footed or unable to see the situation causing the roll; must be used immediately when the result is known.
 
 ### Call Back (Sp)
-- At 6th level, 1/day (plus 1 additional time/day every six levels thereafter: 12th, 18th, 24th, and so on), return a dead creature previously affected by any of the guardian paramount's other class abilities to life as *true resurrection* (CL 20th).
+- **6th level**: 1/day (plus 1 additional time/day every six levels thereafter: 12th, 18th, 24th, and so on), return a dead creature previously affected by any of the guardian paramount's other class abilities to life as *true resurrection* (CL 20th).

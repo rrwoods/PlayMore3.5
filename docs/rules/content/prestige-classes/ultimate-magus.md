@@ -43,8 +43,8 @@
   - **10th level**: 5th-level or lower spell
 
 ### Augmented Casting (Su)
-- At 3rd level, `3 + floor(class level / 2)` times per day: sacrifice a spell or spell slot from one arcane class to apply a metamagic feat you know to a spell cast from another arcane class (cannot augment a spell already affected by a metamagic feat).
+- **3rd level**: `3 + floor(class level / 2)` times per day: sacrifice a spell or spell slot from one arcane class to apply a metamagic feat you know to a spell cast from another arcane class (cannot augment a spell already affected by a metamagic feat).
 - Target spell level `<= floor(class level / 2)`; sacrificed spell/slot level `>= metamagic level adjustment`.
 
 ### Bonus Feat
-- At 5th and 9th level, gain a bonus metamagic feat (must meet prerequisites).
+- **5th and 9th level**: Gain a bonus metamagic feat (must meet prerequisites).

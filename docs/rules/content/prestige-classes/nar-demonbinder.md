@@ -28,7 +28,7 @@ Note: Table 2–6 text (p. 26) lists 4th/5th-level slots at 1st level as `3 / 1`
 
 ## Class Features
 
-### Spells per Day
+### Spellcasting
 - Spontaneous arcane casting (as sorcerer) from the Nar demonbinder spell list (see [classes ue spell list](../spell-lists/nar-demonbinder.md)).
 - Caster level equals Nar demonbinder level + levels in one other spellcasting class of choice.
 - Casting requires Cha 10 + spell level; bonus spells and save DCs (`10 + spell level + Cha modifier`) are Charisma-based.
@@ -44,21 +44,21 @@ Note: Table 2–6 text (p. 26) lists 4th/5th-level slots at 1st level as `3 / 1`
 - Cast alignment-opposed spells with alternate alignment targets: *magic circle against good* (any alignment), *dispel good* (any alignment), *blasphemy* (as *dictum*, *holy word*, or *word of chaos*), *unholy aura* (as *holy aura*, *cloak of chaos*, or *shield of law*).
 
 ### Iron Sign
-- At 2nd level, craft an amulet-sized token (3 days, 1,000 gp). Functions in one of two ways (crumbles to powder when a trapped creature leaves):
+- **2nd level**: Craft an amulet-sized token (3 days, 1,000 gp). Functions in one of two ways (crumbles to powder when a trapped creature leaves):
   - **Calling Diagram**: Acts as a calling diagram (*magic circle* + *dimensional anchor*) with no Spellcraft check, holding a called creature within 5 ft. for up to 1 day/CL; cannot be disturbed unless physically moved.
   - **Demon Trap**: Full-round action to compel a free outsider within 30 ft. into the diagram (Will DC `10 + Nar demonbinder level + Cha mod` negates; SR applies).
 
 ### Master Summoner (Ex)
-- At 3rd level, +4 bonus on opposed Charisma checks to trap or compel creatures called via any *planar binding* spell.
+- **3rd level**: +4 bonus on opposed Charisma checks to trap or compel creatures called via any *planar binding* spell.
 
 ### Brazen Sign
-- At 4th level, craft a brazen sign (5 days, 2,000 gp): as iron sign, except the called creature cannot use its SR to break out or resist the demon trap.
+- **4th level**: Craft a brazen sign (5 days, 2,000 gp): as iron sign, except the called creature cannot use its SR to break out or resist the demon trap.
 
 ### Infernal Certitude (Ex)
-- At 5th level, +4 bonus on spell penetration checks against any outsider.
+- **5th level**: +4 bonus on spell penetration checks against any outsider.
 
 ### Silver Sign
-- At 6th level, craft a silver sign (7 days, 5,000 gp): as brazen sign, except escape Charisma check DC increases by +5 and none of the creature's attacks or abilities can exit the 5-ft. area.
+- **6th level**: Craft a silver sign (7 days, 5,000 gp): as brazen sign, except escape Charisma check DC increases by +5 and none of the creature's attacks or abilities can exit the 5-ft. area.
 
 ### Baleful Energy (Ex)
-- At 7th level, half the damage dealt by any damaging spell is infernal power and bypasses energy resistance (*flame strike* deals all of its damage as infernal power, bypassing fire resistance; saves and SR still apply).
+- **7th level**: Half the damage dealt by any damaging spell is infernal power and bypasses energy resistance (*flame strike* deals all of its damage as infernal power, bypassing fire resistance; saves and SR still apply).

@@ -15,7 +15,7 @@
 - **Special**: Must successfully create a minor or major *iceheart* (gains ability to craft it even if not an uldra). If lost or destroyed, must replace it within 1 week or lose all spellcasting and supernatural abilities granted by this class until obtaining a new *iceheart* and receiving an *atonement* spell.
 
 ## Class Progression (Table 3–11, p. 72)
-| Level | BAB | Fort | Ref | Will | Special | Spells per Day |
+| Level | BAB | Fort | Ref | Will | Special | Spellcasting |
 | :--- | :---: | :---: | :---: | :---: | :--- | :--- |
 | 1st | +0 | +2 | +0 | +2 | Cloak of winter's chill | +1 level of existing class |
 | 2nd | +1 | +3 | +0 | +3 | Resistance to cold 5 | +1 level of existing class |
@@ -29,7 +29,7 @@
 | 10th | +5 | +7 | +3 | +7 | Wintry apotheosis | +1 level of existing class |
 
 ## Class Features
-### Spells per Day / Spells Known
+### Spellcasting
 - At each winterhaunt level, gains spells per day (and spells known, if applicable) as if advancing a level in one previously held spellcasting class (no other class features gained).
 
 ### Cloak of Winter's Chill (Su)

@@ -39,25 +39,25 @@
 - Gains Diehard as a bonus feat even without meeting prerequisites.
 
 ### Supreme Cleave
-- At 2nd level and higher, may take a 5-foot step between attacks when using Cleave or Great Cleave (still limited to one 5-ft. step per round).
+- **2nd level**: May take a 5-foot step between attacks when using Cleave or Great Cleave (still limited to one 5-ft. step per round).
 
 ### Deathless Frenzy (Ex)
-- At 4th level and higher, while frenzied, is not treated as disabled at 0 hp or dying at `-1` to `-9` hp, and continues fighting normally even at `-10` hp or less until frenzy ends (wounds apply normally if unhealed when frenzy ends; does not prevent death from massive damage or spells such as *slay living* or *disintegrate*).
+- **4th level**: While frenzied, is not treated as disabled at 0 hp or dying at `-1` to `-9` hp, and continues fighting normally even at `-10` hp or less until frenzy ends (wounds apply normally if unhealed when frenzy ends; does not prevent death from massive damage or spells such as *slay living* or *disintegrate*).
 
 ### Improved Power Attack
-- At 5th level and higher, gains `+3` melee damage per `-2` attack penalty when using Power Attack (or `+3` per `-1` with a two-handed weapon other than a double weapon). Does not stack with normal Power Attack.
+- **5th level**: Gains `+3` melee damage per `-2` attack penalty when using Power Attack (or `+3` per `-1` with a two-handed weapon other than a double weapon). Does not stack with normal Power Attack.
 
 ### Inspire Frenzy (Su)
-- At 6th level (`1/day`, `2/day` at 8th, `3/day` at 10th; max 1/encounter), while frenzied, all willing allies within 10 feet gain the benefits and disadvantages of frenzy for `3 + frenzied berserker's Con modifier` rounds, even if they leave 10 feet.
+- **6th level**: (`1/day`, `2/day` at 8th, `3/day` at 10th; max 1/encounter) while frenzied, all willing allies within 10 feet gain the benefits and disadvantages of frenzy for `3 + frenzied berserker's Con modifier` rounds, even if they leave 10 feet.
 
 ### Greater Frenzy (Ex)
-- At 8th level and higher, the Strength bonus during frenzy increases from `+6` to `+10`.
+- **8th level**: The Strength bonus during frenzy increases from `+6` to `+10`.
 
 ### Supreme Power Attack
-- At 10th level, gains `+2` melee damage per `-1` attack penalty when using Power Attack (or `+4` per `-1` with a two-handed weapon other than a double weapon). Does not stack with Power Attack or Improved Power Attack.
+- **10th level**: Gains `+2` melee damage per `-1` attack penalty when using Power Attack (or `+4` per `-1` with a two-handed weapon other than a double weapon). Does not stack with Power Attack or Improved Power Attack.
 
 ### Tireless Frenzy
-- At 10th level, no longer becomes fatigued after a frenzy (still takes nonlethal damage each round).
+- **10th level**: No longer becomes fatigued after a frenzy (still takes nonlethal damage each round).
 
 ## Epic Progression
 - **Source**: *Epic Level Handbook* (web supplement), p. 8 (3.0e *Masters of the Wild* ported to 3.5e)

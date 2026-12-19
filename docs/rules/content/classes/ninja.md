@@ -58,38 +58,38 @@
 - **10th level**: May become ethereal instead of invisible.
 
 ### Poison Use (Ex)
-- At 3rd level, never risks accidentally poisoning self when applying poison to a weapon.
+- **3rd level**: Never risks accidentally poisoning self when applying poison to a weapon.
 
 ### Great Leap (Su)
-- At 4th level, always makes Jump checks as if running and having the Run feat (long jumps without a running start, `+4` bonus). Usable only when unarmored and carrying no more than a light load.
+- **4th level**: Always makes Jump checks as if running and having the Run feat (long jumps without a running start, `+4` bonus). Usable only when unarmored and carrying no more than a light load.
 
 ### Acrobatics (Ex)
 - Gains `+2` bonus on Climb, Jump, and Tumble checks at 6th level, increasing to `+4` at 12th and `+6` at 18th level.
 
 ### Ki Dodge (Su)
-- At 6th level, spend 1 daily ki power use as a swift action (no AoO) to gain concealment (20% miss chance) against all attacks for 1 round.
+- **6th level**: Spend 1 daily ki power use as a swift action (no AoO) to gain concealment (20% miss chance) against all attacks for 1 round.
 - *See invisibility* does not negate it; *true seeing* negates the miss chance. Does not stack with other concealment effects (e.g., *blink*, *displacement*).
 
 ### Speed Climb (Ex)
-- At 7th level, climb at her speed as a move action with no penalty, using only one free hand. Must begin and end the round on a horizontal surface or fall. Usable only when unarmored and carrying no more than a light load.
+- **7th level**: Climb at her speed as a move action with no penalty, using only one free hand. Must begin and end the round on a horizontal surface or fall. Usable only when unarmored and carrying no more than a light load.
 
 ### Ghost Strike (Su)
-- At 8th level, spend 1 daily ki power use as a move action (no AoO) to strike incorporeal and ethereal creatures as if corporeal, or to strike foes on the Material Plane normally while ethereal. Affects the next attack made before the end of her next turn.
+- **8th level**: Spend 1 daily ki power use as a move action (no AoO) to strike incorporeal and ethereal creatures as if corporeal, or to strike foes on the Material Plane normally while ethereal. Affects the next attack made before the end of her next turn.
 
 ### Improved Poison Use (Ex)
-- At 9th level, may apply poison to a weapon as a move action (instead of a standard action).
+- **9th level**: May apply poison to a weapon as a move action (instead of a standard action).
 
 ### Evasion (Ex)
-- At 12th level, functions as the [monk class feature](monk.md#evasion-ex--improved-evasion-ex), usable only when unarmored and carrying no more than a light load.
+- **12th level**: Functions as the [monk class feature](monk.md#evasion-ex--improved-evasion-ex), usable only when unarmored and carrying no more than a light load.
 
 ### Ghost Mind (Su)
-- At 14th level, casters using spells of the scrying subschool must succeed on a caster level check (`DC 20 + ninja level`) to detect or see the ninja. Area-scanning scrying spells fail to detect her on a failed check; targeted scrying spells fail completely.
+- **14th level**: Casters using spells of the scrying subschool must succeed on a caster level check (`DC 20 + ninja level`) to detect or see the ninja. Area-scanning scrying spells fail to detect her on a failed check; targeted scrying spells fail completely.
 
 ### Ghost Sight (Su)
-- At 16th level, sees invisible and ethereal creatures as easily as material creatures and objects.
+- **16th level**: Sees invisible and ethereal creatures as easily as material creatures and objects.
 
 ### Greater Ki Dodge (Su)
-- At 18th level, *ki dodge* grants total concealment (50% miss chance).
+- **18th level**: *ki dodge* grants total concealment (50% miss chance).
 
 ### Ghost Walk (Su)
-- At 20th level, spend 2 daily ki power uses to enter the Ethereal Plane as *ethereal jaunt* (`CL = ninja level`).
+- **20th level**: Spend 2 daily ki power uses to enter the Ethereal Plane as *ethereal jaunt* (`CL = ninja level`).

@@ -41,8 +41,8 @@
 - **Soul**: Choose one alignment component matching your own (chaos, evil, good, or law) when activated (fixed until a new blademeld is shaped); weapon counts as that alignment for overcoming DR and deals `+1d6` damage against creatures with the opposed alignment subtype (stacks with *bane* and alignment weapon qualities).
 
 ### Rebind Blademeld (Su)
-- At 3rd level, `1 + Con bonus` times per day (minimum 1/day) as a standard action (no AoO), change the chakra to which your blademeld is bound.
-- At 5th level, change one or both blademeld chakra binds simultaneously as a standard action.
+- **3rd level**: `1 + Con bonus` times per day (minimum 1/day) as a standard action (no AoO), change the chakra to which your blademeld is bound.
+- **5th level**: Change one or both blademeld chakra binds simultaneously as a standard action.
 
 ### Dual Chakra Binding
-- At 5th level, bind the blademeld to two chakras simultaneously; the second chakra must be one gained at a lower incarnum blade level than the first.
+- **5th level**: Bind the blademeld to two chakras simultaneously; the second chakra must be one gained at a lower incarnum blade level than the first.

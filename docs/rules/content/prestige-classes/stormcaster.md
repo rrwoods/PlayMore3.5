@@ -28,7 +28,7 @@
 
 ## Class Features
 ### Spellcasting
-- Starting at 2nd level, gain new spells per day, caster level, and spells known (if applicable) as if gaining a level in a prior spellcasting class (no other class features advance). If multiple spellcasting classes exist, choose which class gains each level.
+- **2nd level**: Gain new spells per day, caster level, and spells known (if applicable) as if gaining a level in a prior spellcasting class (no other class features advance). If multiple spellcasting classes exist, choose which class gains each level.
 
 ### Storm Spell Power (Ex)
 - Any spell cast with the air, electricity, sonic, or water descriptor is cast at `+2` caster level.
@@ -38,23 +38,23 @@
 - Fortitude save halves damage and negates stun; stormcaster is immune to own thunderclap. Functions like [cleric spontaneous casting](../classes/shaman.md#spontaneous-casting).
 
 ### Resistance to Electricity (Ex)
-- At 2nd level, gain resistance to electricity `10`.
+- **2nd level**: Gain resistance to electricity `10`.
 
 ### Shield of Winds (Sp)
-- Starting at 3rd level, `1/day` (`2/day` at 6th, `3/day` at 9th) as an immediate action surround your space with a [*wind wall*](../spells/spells-wind-wint.md#wind-wall) effect for 1 round.
+- **3rd level**: `1/day` (`2/day` at 6th, `3/day` at 9th) as an immediate action surround your space with a [*wind wall*](../spells/spells-wind-wint.md#wind-wall) effect for 1 round.
 
 ### Eye of the Storm (Ex)
-- At 4th level, ignore penalties on ranged attack rolls and Listen checks due to [high winds](../../mechanics/weather.md#3-wind); actions impossible in high winds (e.g., ranged attacks in winds above 50 mph) remain impossible.
-- At 8th level, share (or remove) this protection with any number of allies within 30 ft. as a free action.
+- **4th level**: Ignore penalties on ranged attack rolls and Listen checks due to [high winds](../../mechanics/weather.md#3-wind); actions impossible in high winds (e.g., ranged attacks in winds above 50 mph) remain impossible.
+- **8th level**: Share (or remove) this protection with any number of allies within 30 ft. as a free action.
 
 ### Thunderbolt (Ex)
-- Starting at 5th level, any spell cast that deals electricity damage also deals `+1` sonic damage per spell level and stuns any damaged creature for 1 round (Fortitude save negates; DC equals the spell's save DC, even if the spell normally allows no save).
+- **5th level**: Any spell cast that deals electricity damage also deals `+1` sonic damage per spell level and stuns any damaged creature for 1 round (Fortitude save negates; DC equals the spell's save DC, even if the spell normally allows no save).
 
 ### Resistance to Sonic (Ex)
-- At 7th level, gain resistance to sonic `10`.
+- **7th level**: Gain resistance to sonic `10`.
 
 ### Call Storm (Sp)
-- At 8th level, use *control weather* `1/week` (limited to windstorm, thunderstorm, or hurricane-force winds). Treated as a druid for duration and area when using this ability or casting *control weather*.
+- **8th level**: Use *control weather* `1/week` (limited to windstorm, thunderstorm, or hurricane-force winds). Treated as a druid for duration and area when using this ability or casting *control weather*.
 
 ### Lord of the Storm (Su)
-- At 10th level, gain resistance to electricity `30` and resistance to sonic `30`; immune to being blown away, knocked down, or checked by natural or magical high winds; `+2` competence bonus on saving throws against spells with the air or water descriptor.
+- **10th level**: Gain resistance to electricity `30` and resistance to sonic `30`; immune to being blown away, knocked down, or checked by natural or magical high winds; `+2` competence bonus on saving throws against spells with the air or water descriptor.

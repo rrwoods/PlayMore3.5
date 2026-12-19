@@ -36,16 +36,16 @@
 - Spend 1 full minute in direct physical contact with a living plant or fertile ground to affect yourself (self only) as *bear's endurance*, *cure moderate wounds*, or *lesser restoration* (caster level equals character level).
 
 ### Woodland Stride (Ex)
-- At 2nd level, move through natural overgrown areas at normal speed without damage (see [druid class feature](../classes/ranger.md#woodland-stride-ex)).
+- **2nd level**: Move through natural overgrown areas at normal speed without damage (see [druid class feature](../classes/ranger.md#woodland-stride-ex)).
 - If you already have woodland stride, gain a +10-foot bonus to land speed.
 
 ### Swift Tracker (Ex)
-- At 3rd level, move at normal speed while following tracks (see [ranger class feature](../classes/ranger.md#swift-tracker-ex)).
+- **3rd level**: Move at normal speed while following tracks (see [ranger class feature](../classes/ranger.md#swift-tracker-ex)).
 - If you already have swift tracker from another source, the penalties are lessened by an additional 5 feet.
 
 ### Camouflage (Ex)
-- At 4th level, use the Hide skill in any sort of natural terrain, even while being observed.
+- **4th level**: Use the Hide skill in any sort of natural terrain, even while being observed.
 
 ### Whispers of the Forest (Su)
-- At 5th level, 1/day ask a simple question about current events in any wilderness area on your land mass and receive a short answer.
+- **5th level**: 1/day ask a simple question about current events in any wilderness area on your land mass and receive a short answer.
 - Questions about distant lands require 1 minute per mile of distance to answer. At the DM's discretion, the whispers may bring particularly important news without a request.

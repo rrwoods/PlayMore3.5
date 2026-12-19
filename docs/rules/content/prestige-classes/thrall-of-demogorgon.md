@@ -28,32 +28,32 @@
 | 10th | +10 | +7 | +3 | +3 | Demogorgon's will, scaly flesh +4 | Bonus feat or +1 level |
 
 ## Class Features
-### Scaly Flesh (Ex, p. 67)
+### Scaly Flesh (Ex)
 - +1 natural armor bonus (+2 at 4th, +3 at 7th, +4 at 10th); stacks with racial natural armor, not magical sources.
 
-### Hypnosis (Sp, p. 68)
+### Hypnosis (Sp)
 - `1/day`, *hypnotism* as a 30-ft. gaze attack (`Will DC 10 + class level + Cha modifier`).
 
-### Touch of Fear (Sp, p. 68)
-- At 2nd level, `3/day`, *cause fear* (`Will DC 10 + class level + Cha modifier`).
+### Touch of Fear (Sp)
+- **2nd level**: `3/day`, *cause fear* (`Will DC 10 + class level + Cha modifier`).
 
-### Reaching Touch (Su, p. 68)
-- At 3rd level, `3/day`, +5 ft. reach for 1 round.
+### Reaching Touch (Su)
+- **3rd level**: `3/day`, +5 ft. reach for 1 round.
 
-### Dual Actions (Su, p. 68)
-- At 4th level, `2/day`, take two full rounds' worth of actions in the same round.
+### Dual Actions (Su)
+- **4th level**: `2/day`, take two full rounds' worth of actions in the same round.
 
-### Summon Demon (Sp, p. 68)
-- At 5th level, `1/day`, summons a demon of <= 5 HD (at 9th level, <= 10 HD) (CL 15th).
+### Summon Demon (Sp)
+- **5th level**: `1/day`, summons a demon of <= 5 HD (at 9th level, <= 10 HD) (CL 15th).
 
-### Rotting Touch (Sp, p. 68)
-- At 6th level, `3/day`, touch deals `1d6` Con damage.
+### Rotting Touch (Sp)
+- **6th level**: `3/day`, touch deals `1d6` Con damage.
 
-### Two Personas (Ex, p. 68)
-- At 8th level, can multiclass freely with no XP penalties.
+### Two Personas (Ex)
+- **8th level**: Can multiclass freely with no XP penalties.
 
-### Death Touch (Sp, p. 68)
-- At 8th level, `1/day`, *slay living* (`Fort DC 10 + class level + Cha modifier`).
+### Death Touch (Sp)
+- **8th level**: `1/day`, *slay living* (`Fort DC 10 + class level + Cha modifier`).
 
-### Demogorgon's Will (Sp, p. 68)
-- At 10th level, `1/day` (3 full rounds of prayer), *limited wish* (must pay XP and material costs).
+### Demogorgon's Will (Sp)
+- **10th level**: `1/day` (3 full rounds of prayer), *limited wish* (must pay XP and material costs).

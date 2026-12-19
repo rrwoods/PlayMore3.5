@@ -13,7 +13,7 @@
 
 ## Class Progression (Table 2–6, p. 31)
 
-| Level | BAB | Fort | Ref | Will | Special | Spells per Day |
+| Level | BAB | Fort | Ref | Will | Special | Spellcasting |
 | :---: | :---: | :---: | :---: | :---: | :--- | :--- |
 | 1st | +0 | +0 | +0 | +2 | Bonus domain, divine health | +1 level of existing divine spellcasting class |
 | 2nd | +1 | +0 | +0 | +3 | Slippery mind | +1 level of existing divine spellcasting class |
@@ -27,7 +27,7 @@
 | 10th | +5 | +3 | +3 | +7 | Mystic union | +1 level of existing divine spellcasting class |
 
 ## Class Features
-### Spells per Day/Spells Known
+### Spellcasting
 - Each level grants new divine spells per day (and spells known, if applicable) as if gaining a level in a prior spellcasting class (no other class benefits such as turning undead or *remove disease*). If the character had multiple divine spellcasting classes, choose one to advance at each level.
 - If the contemplative did not previously belong to a divine spellcasting class, she gains divine spellcasting with cleric spell progression as a cleric of her patron deity.
 
@@ -38,19 +38,19 @@
 - Immune to all diseases, including magical diseases such as mummy rot and lycanthropy.
 
 ### Slippery Mind (Ex)
-- At 2nd level, if affected by an enchantment and fails her saving throw, she can attempt the saving throw again 1 round later (one extra chance only).
+- **2nd level**: If affected by an enchantment and fails her saving throw, she can attempt the saving throw again 1 round later (one extra chance only).
 
 ### Divine Wholeness (Su)
-- At 3rd level, can heal her own wounds up to `4 × contemplative level` hit points per day, spread among several uses as desired.
+- **3rd level**: Can heal her own wounds up to `4 × contemplative level` hit points per day, spread among several uses as desired.
 
 ### Divine Body (Su)
-- At 5th level, immune to poisons of all kinds.
+- **5th level**: Immune to poisons of all kinds.
 
 ### Divine Soul (Su)
-- At 7th level, gains spell resistance equal to `contemplative level + 15`.
+- **7th level**: Gains spell resistance equal to `contemplative level + 15`.
 
 ### Eternal Body (Ex)
-- At 9th level, no longer suffers ability penalties for aging and cannot be magically aged (existing penalties remain). Ability bonuses still accrue, and she still dies of old age when her time is up.
+- **9th level**: No longer suffers ability penalties for aging and cannot be magically aged (existing penalties remain). Ability bonuses still accrue, and she still dies of old age when her time is up.
 
 ### Mystic Union (Su)
-- At 10th level, type changes to outsider (native) rather than humanoid for spells and magical effects, and she gains damage reduction `10/magic`.
+- **10th level**: Type changes to outsider (native) rather than humanoid for spells and magical effects, and she gains damage reduction `10/magic`.

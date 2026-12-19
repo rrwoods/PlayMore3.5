@@ -15,7 +15,7 @@
 
 ## Class Progression (Table 2–11, p. 35)
 
-| Level | BAB | Fort | Ref | Will | Special | Spells per Day |
+| Level | BAB | Fort | Ref | Will | Special | Spellcasting |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | 1st | +0 | +2 | +0 | +2 | Blightbringer prestige domain, blightblood | +1 level of existing divine spellcasting class |
 | 2nd | +1 | +3 | +0 | +3 | Illmaster | +1 level of existing divine spellcasting class |
@@ -30,7 +30,7 @@
 
 ## Class Features
 
-### Spells per Day
+### Spellcasting
 - At every level except 6th and 10th, advances spells per day and caster level in one existing divine spellcasting class.
 
 ### Blightbringer Prestige Domain
@@ -40,19 +40,19 @@
 - Immune to all disease, magical or otherwise. Blightspawned creatures do not attack her unless she attacks them.
 
 ### Illmaster
-- At 2nd level, any animal companions gain the blightspawned template.
+- **2nd level**: Any animal companions gain the blightspawned template.
 
 ### Blight Touch (Su)
-- Starting at 3rd level (1/day; +1/day at 5th, 7th, 9th), standard action melee touch attack to infect a victim with Talona's blight: supernatural disease, Fort DC `10 + Talontar blightlord level + Wis modifier`, incubation 1d6 days, damage 1d4 Con and 1d4 Cha. Continues until Con 0 (death), Cha 0 (possible blightspawned transformation), or *remove disease*.
+- **3rd level**: (1/day; +1/day at 5th, 7th, 9th) standard action melee touch attack to infect a victim with Talona's blight: supernatural disease, Fort DC `10 + Talontar blightlord level + Wis modifier`, incubation 1d6 days, damage 1d4 Con and 1d4 Cha. Continues until Con 0 (death), Cha 0 (possible blightspawned transformation), or *remove disease*.
 
 ### Blightmind (Su)
-- At 4th level, 1/day as a standard action, dominate (as *dominate monster*) a single blightspawned creature within 60 ft. (Will DC `10 + blightlord level + Wis modifier` negates). Lasts 1 min./blightlord level, range 1 mile.
+- **4th level**: 1/day as a standard action, dominate (as *dominate monster*) a single blightspawned creature within 60 ft. (Will DC `10 + blightlord level + Wis modifier` negates). Lasts 1 min./blightlord level, range 1 mile.
 
 ### Black Glaive (Su)
-- At 6th level, any glaive wielded gains the *icy burst* ability (+1d6 cold on hit, +2d10 on crit) and can deliver *blight touch* via a normal melee attack.
+- **6th level**: Any glaive wielded gains the *icy burst* ability (+1d6 cold on hit, +2d10 on crit) and can deliver *blight touch* via a normal melee attack.
 
 ### Corrupting Blows (Su)
-- At 8th level, the black glaive gains the *wounding* ability (victim loses 1 hp/round on the blightlord's action; does not stack; ends on DC 20 Heal check or magical healing).
+- **8th level**: The black glaive gains the *wounding* ability (victim loses 1 hp/round on the blightlord's action; does not stack; ends on DC 20 Heal check or magical healing).
 
 ### Winterheart (Ex)
-- At 10th level, creature type changes to Plant (immune to poison, *sleep*, mind-affecting effects, paralysis, polymorphing, critical hits, sneak attacks, and humanoid-only effects).
+- **10th level**: Creature type changes to Plant (immune to poison, *sleep*, mind-affecting effects, paralysis, polymorphing, critical hits, sneak attacks, and humanoid-only effects).

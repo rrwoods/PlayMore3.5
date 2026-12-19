@@ -36,25 +36,25 @@
 - Spend 1 daily use of turn undead to shed bright holy radiance centered on self in a radius of `20 ft. + 5 ft. per inquisitor level` (no shadowy illumination beyond border), lasting `10 minutes per inquisitor level`.
 
 ### Sacred Stealth (Su)
-- At 2nd level, as a swift action not provoking attacks of opportunity, expend a prepared divine spell (or spell slot if spontaneous) to gain a `+4` sacred bonus on Hide and Move Silently checks (`+8` at 7th level) for `Cha bonus (if any) + spell level` minutes.
+- **2nd level**: As a swift action not provoking attacks of opportunity, expend a prepared divine spell (or spell slot if spontaneous) to gain a `+4` sacred bonus on Hide and Move Silently checks (`+8` at 7th level) for `Cha bonus (if any) + spell level` minutes.
 
 ### Smite (Su)
-- At 2nd level, once per day (2/day at 6th, 3/day at 10th), attempt to smite a creature judged corrupt with one normal melee attack, adding Cha bonus (if any) to attack roll and `+1 damage per inquisitor level`. Relies solely on inquisitor's own judgment of corruption.
+- **2nd level**: Once per day (2/day at 6th, 3/day at 10th), attempt to smite a creature judged corrupt with one normal melee attack, adding Cha bonus (if any) to attack roll and `+1 damage per inquisitor level`. Relies solely on inquisitor's own judgment of corruption.
 
 ### Improved Sunder
-- At 3rd level, gains Improved Sunder as a bonus feat.
+- **3rd level**: Gains Improved Sunder as a bonus feat.
 
 ### Sneak Attack (Ex)
 - Deals `+1d6` extra damage at 4th level, `+2d6` at 7th, and `+3d6` at 10th when flanking or when target is denied Dexterity bonus (ranged within 30 ft. only). Stacks with other sneak attack sources.
 
 ### Merciless Purity (Su)
-- At 5th level, once per day, upon the death of a creature designated as corrupt (via Smite melee attack; inquisitor need not deliver the killing blow), gains a `+1` sacred bonus on Fortitude and Reflex saves for 24 hours.
+- **5th level**: Once per day, upon the death of a creature designated as corrupt (via Smite melee attack; inquisitor need not deliver the killing blow), gains a `+1` sacred bonus on Fortitude and Reflex saves for 24 hours.
 
 ### Righteous Fervor (Su)
-- At 8th level, after designating a creature as corrupt via Smite, gains a `+1` sacred bonus on attack and damage rolls against that creature for the rest of the encounter (does not apply to the smite attempt itself).
+- **8th level**: After designating a creature as corrupt via Smite, gains a `+1` sacred bonus on attack and damage rolls against that creature for the rest of the encounter (does not apply to the smite attempt itself).
 
 ### Burning Light (Su)
-- At 9th level, while Pierce Shadows is active, as a standard action, spend 1 daily use of turn undead to deal `4d6` divine damage (not reduced by energy resistance) to all creatures within the illuminated area (except self).
+- **9th level**: While Pierce Shadows is active, as a standard action, spend 1 daily use of turn undead to deal `4d6` divine damage (not reduced by energy resistance) to all creatures within the illuminated area (except self).
 
 ### Multiclassing Note
 - A paladin can multiclass as a shadowbane inquisitor and freely multiclass between paladin and rogue without losing the ability to take additional paladin levels (must remain lawful good to retain paladin abilities and take paladin levels).

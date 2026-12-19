@@ -15,7 +15,7 @@
 
 ## Class Progression (Table 2–32, p. 79)
 
-| Level | BAB | Fort | Ref | Will | Special | Spells per Day |
+| Level | BAB | Fort | Ref | Will | Special | Spellcasting |
 | :---: | :---: | :---: | :---: | :---: | :--- | :--- |
 | 1st | +1 | +2 | +0 | +2 | Ignore spell failure 10% | +1 level of existing arcane spellcasting class |
 | 2nd | +2 | +3 | +0 | +3 | Bonus feat | — |
@@ -29,18 +29,18 @@
 | 10th | +10 | +7 | +3 | +7 | Multiple channel spell | — |
 
 ## Class Features
-### Spells per Day
+### Spellcasting
 - At every odd-numbered level, gain new spells per day (and effective spellcasting level) as if having gained a level in an existing arcane spellcasting class.
 
 ### Ignore Spell Failure (Ex)
 - Subtract `10%` at 1st level (`15%` at 3rd, `20%` at 5th, `25%` at 7th, `30%` at 9th) from total arcane spell failure chance from armor and shields.
 
 ### Bonus Feat
-- At 2nd level, gain one metamagic feat or one fighter bonus feat.
+- **2nd level**: Gain one metamagic feat or one fighter bonus feat.
 
 ### Channel Spell (Sp)
-- At 4th level (`3/day`; `4/day` at 6th, `5/day` at 8th), as a move action, channel any castable spell into a melee weapon (expending the spell/slot).
+- **4th level**: (`3/day`; `4/day` at 6th, `5/day` at 8th) as a move action, channel any castable spell into a melee weapon (expending the spell/slot).
 - The next target successfully struck by the weapon is affected by the spell (saves and SR apply; area/ray spells affect only that target). Only one weapon can hold a channeled spell at a time; unused spells dissipate after 8 hours.
 
 ### Multiple Channel Spell (Sp)
-- At 10th level, channel two spells into a melee weapon (1 move action per spell, expending 2 daily uses of Channel Spell); both affect the next struck target in the order channeled.
+- **10th level**: Channel two spells into a melee weapon (1 move action per spell, expending 2 daily uses of Channel Spell); both affect the next struck target in the order channeled.

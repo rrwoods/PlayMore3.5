@@ -32,12 +32,12 @@
 - Spells cast in rune form have no somatic component (avoiding arcane spell failure from armor) and automatically have a material component (the rune itself, erased on casting; cannot be bypassed by Eschew Materials, though Eschew Materials can waive other material components).
 
 ### Stonecraft Expertise (Ex)
-- At 2nd level and higher, gains a bonus equal to runesmith class level on Appraise and Craft checks related to objects made of stone.
+- **2nd level**: Gains a bonus equal to runesmith class level on Appraise and Craft checks related to objects made of stone.
 
 ### Share Runes (Ex)
-- At 3rd level and higher, can prepare up to `Con modifier` (minimum 1) rune-form arcane spells per day that can be activated (cast) by any character using the spell's normal casting time and the runesmith's caster level/effectiveness.
+- **3rd level**: Can prepare up to `Con modifier` (minimum 1) rune-form arcane spells per day that can be activated (cast) by any character using the spell's normal casting time and the runesmith's caster level/effectiveness.
 - Preparing a shared rune increases the spell's effective level by +2 (occupying a slot 2 levels higher).
 
 ### Permanent Rune (Ex)
-- At 5th level, can inscribe a permanent rune of one chosen spell into his flesh (24 hours, permanently sacrificing an arcane spell slot 1 level higher than the chosen spell, plus `20 × gp` cost of any costly material component, full cost of any costly focus, and normal XP cost).
+- **5th level**: Can inscribe a permanent rune of one chosen spell into his flesh (24 hours, permanently sacrificing an arcane spell slot 1 level higher than the chosen spell, plus `20 × gp` cost of any costly material component, full cost of any costly focus, and normal XP cost).
 - Can activate the chosen spell as a spell-like ability `2/day` (caster level equals arcane caster level).

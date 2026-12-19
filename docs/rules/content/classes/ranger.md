@@ -32,7 +32,7 @@
 | 19th | +19/+14/+9/+4 | +11 | +11 | +6 | — |
 | 20th | +20/+15/+10/+5 | +12 | +12 | +6 | 5th favored enemy |
 
-### Spells per Day
+### Spellcasting
 
 | Level | 1st | 2nd | 3rd | 4th |
 | :---: | :---: | :---: | :---: | :---: |
@@ -63,7 +63,7 @@
 - **Level**: 1st, 5th, 10th, 15th, 20th.
 - Select a creature type from Table 3–14 (humanoids and outsiders require a specific subtype): Aberration, Animal, Construct, Dragon, Elemental, Fey, Giant, Humanoid (aquatic, dwarf, elf, goblinoid, gnoll, gnome, halfling, human, orc, reptilian), Magical beast, Monstrous humanoid, Ooze, Outsider (air, chaotic, earth, evil, fire, good, lawful, native, water), Plant, Undead, Vermin.
 - Grants `+2` bonus on Bluff, Listen, Sense Motive, Spot, and Survival checks and `+2` bonus on weapon damage rolls against that type.
-- At 5th, 10th, 15th, and 20th level, select an additional favored enemy (`+2`) and increase the bonus against any one favored enemy (including the new one) by `+2`. Bonuses against a creature matching multiple categories do not stack (use highest).
+- **5th, 10th, 15th, and 20th level**: Select an additional favored enemy (`+2`) and increase the bonus against any one favored enemy (including the new one) by `+2`. Bonuses against a creature matching multiple categories do not stack (use highest).
 
 ### Track & Endurance
 - **1st**: Gains [Track](../feats/feats-touchofhe-trap.md#track) as a bonus feat.
@@ -81,7 +81,7 @@
 ### Animal Companion (Ex)
 - **Level**: 4th. Functions as the [druid ability](ranger.md#animal-companion-ex), except effective druid level is `1/2 ranger level` (cannot select an alternative companion that would reduce effective druid level below 1st).
 
-### Spells
+### Spellcasting
 - **Level**: 4th+. Divine prepared caster; draws from the [ranger spell list](../spell-lists/ranger.md) via daily meditation (no domains or spontaneous *cure*).
 - **Caster Level**: None through 3rd level; `1/2 ranger level` at 4th level and higher.
 - **Ability Requirement & Save DC**: Minimum Wisdom `10 + spell level`; Save DC = `10 + spell level + Wis modifier`. [Bonus spells](../../mechanics/abilities.md#table-11-ability-modifiers-and-bonus-spells) based on Wisdom; `0` entry grants only Wisdom bonus spells.

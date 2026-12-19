@@ -17,7 +17,7 @@
 
 ## Class Progression (Table 2-7, p. 59)
 
-| Level | BAB | Fort | Ref | Will | Special | Spells per Day |
+| Level | BAB | Fort | Ref | Will | Special | Spellcasting |
 | :---: | :---: | :---: | :---: | :---: | :--- | :--- |
 | 1st | +1 | +2 | +0 | +2 | Rallying cry, detect evil, aura of good | +1 level of existing divine class |
 | 2nd | +2 | +3 | +0 | +3 | Inspire courage (+2, 2/day) | +1 level of existing divine class |
@@ -32,7 +32,7 @@
 
 ## Class Features
 
-### Spells per Day / Spells Known
+### Spellcasting
 - At every level, advances spells per day (and spells known, if applicable) and caster level of an existing divine spellcasting class. Divine powers are granted by Kiri-Jolith.
 
 ### Rallying Cry (Su)
@@ -45,29 +45,29 @@
 - Aura of good power equals `class level + cleric/mystic level + Knight of the Sword level`.
 
 ### Inspire Courage (Su)
-- At 2nd level, 2/day (+1/day at 5th, 8th; mind-affecting): Speak to grant allies (including self) who can hear a +2 morale bonus (+3 at 5th, +4 at 8th) on saves vs. charm/fear and on attack and weapon damage rolls. Lasts while speaking plus 5 rounds thereafter (cannot cast spells or activate spell-completion/word magic items while speaking).
+- **2nd level**: 2/day (+1/day at 5th, 8th; mind-affecting): Speak to grant allies (including self) who can hear a +2 morale bonus (+3 at 5th, +4 at 8th) on saves vs. charm/fear and on attack and weapon damage rolls. Lasts while speaking plus 5 rounds thereafter (cannot cast spells or activate spell-completion/word magic items while speaking).
 
 ### Leadership Bonus
 - +1 bonus to Leadership score at 3rd level (+2 at 7th), stacking with all other Leadership bonuses.
 
 ### Divine Grace (Su)
-- At 3rd level, apply Charisma modifier (if positive) as a bonus on all saving throws (does not stack with similar abilities).
+- **3rd level**: Apply Charisma modifier (if positive) as a bonus on all saving throws (does not stack with similar abilities).
 
 ### Inspire Greatness (Su)
-- At 4th level, expend an Inspire Courage use to affect 1 willing ally within 30 ft. (including self; +1 ally per 3 levels beyond 4th), lasting while speaking plus 5 rounds thereafter.
+- **4th level**: Expend an Inspire Courage use to affect 1 willing ally within 30 ft. (including self; +1 ally per 3 levels beyond 4th), lasting while speaking plus 5 rounds thereafter.
 - Grants 2d10 bonus HD (temporary hp, adding target's Con mod; counts as HD for spells like *sleep*), +2 competence bonus on attacks, and +1 competence bonus on Fortitude saves.
 
 ### Turn Undead (Su)
-- At 4th level, add `Knight of the Rose level - 3` to effective cleric level (including `Knight of the Sword level - 1` and cleric levels) for turning undead.
+- **4th level**: Add `Knight of the Rose level - 3` to effective cleric level (including `Knight of the Sword level - 1` and cleric levels) for turning undead.
 
 ### Wisdom of the Measure (Ex)
-- At 6th level, 2/day: DC 14 Knowledge (nobility and royalty) check grants guidance equivalent to *augury* (CL = class level).
+- **6th level**: 2/day: DC 14 Knowledge (nobility and royalty) check grants guidance equivalent to *augury* (CL = class level).
 
 ### Final Stand (Su)
-- At 9th level, 1/day: Up to `class level + Cha modifier` allies within 10 ft. gain 2d10 temporary hit points for `class level + Cha modifier` rounds.
+- **9th level**: 1/day: Up to `class level + Cha modifier` allies within 10 ft. gain 2d10 temporary hit points for `class level + Cha modifier` rounds.
 
 ### Knighthood's Flower (Su)
-- At 10th level, immune to compulsion effects (except harmless effects like *aid*).
+- **10th level**: Immune to compulsion effects (except harmless effects like *aid*).
 - 1/day, gain personal *foresight* for 100 minutes (cannot be surprised or flat-footed; +2 insight bonus to AC and Reflex saves).
 
 ## Ex-Knights of Solamnia (p. 55)

@@ -64,10 +64,10 @@
 | White | NE, CE, CN | Hide, Move Silently, Swim | Cone of cold |
 
 ### Skill Focus
-- At 2nd, 8th, and 16th level, gain Skill Focus as a bonus feat applied to one of the three class skills granted by your totem dragon (or any other dragon shaman class skill if all three are already taken).
+- **2nd, 8th, and 16th level**: Gain Skill Focus as a bonus feat applied to one of the three class skills granted by your totem dragon (or any other dragon shaman class skill if all three are already taken).
 
 ### Draconic Adaptation (Ex or Sp)
-- At 3rd level, gain a totem-specific ability (Sp abilities have CL = class level, Save DC = `10 + spell level + Cha modifier`):
+- **3rd level**: Gain a totem-specific ability (Sp abilities have CL = class level, Save DC = `10 + spell level + Cha modifier`):
   - **Black, Bronze, Gold, Green**: *Water Breathing (Ex)* — breathe underwater indefinitely; freely use spells/abilities underwater (always active).
   - **Blue**: *Ventriloquism (Sp)* — as spell, at will.
   - **Brass**: *Endure Elements (Sp)* — as spell (self only), at will.

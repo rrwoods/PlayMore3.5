@@ -15,7 +15,7 @@
 
 ## Class Progression (Table 2–3, p. 18)
 
-| Level | BAB | Fort | Ref | Will | Special | Spells per Day |
+| Level | BAB | Fort | Ref | Will | Special | Spellcasting |
 | :---: | :---: | :---: | :---: | :---: | :--- | :--- |
 | 1st | +1 | +0 | +2 | +2 | Bladesong style | +1 level of existing arcane spellcasting class |
 | 2nd | +2 | +0 | +3 | +3 | Lesser spellsong | — |
@@ -29,7 +29,7 @@
 | 10th | +10 | +3 | +7 | +7 | Song of fury | — |
 
 ## Class Features
-### Spells per Day
+### Spellcasting
 - At every odd-numbered bladesinger level (1st, 3rd, 5th, 7th, 9th), gains new spells per day (and effective caster level) as if gaining a level in one existing arcane spellcasting class; gains no other class features.
 
 ### Bladesong Style (Ex)
@@ -37,17 +37,17 @@
 - Loses all benefits of bladesong style while wearing medium or heavy armor.
 
 ### Lesser Spellsong (Ex)
-- At 2nd level and higher, while wielding a longsword or rapier in one hand (and nothing in the other), may take 10 on Concentration checks to cast defensively.
+- **2nd level**: While wielding a longsword or rapier in one hand (and nothing in the other), may take 10 on Concentration checks to cast defensively.
 
 ### Song of Celerity (Ex)
-- At 4th level and higher, once per day while wielding a longsword or rapier in one hand (and nothing in the other), may quicken a single spell of up to 2nd level as if using Quicken Spell, without adjusting the spell's effective level or casting time.
-- At 8th level and higher, may quicken a single spell of up to 4th level.
+- **4th level**: Once per day while wielding a longsword or rapier in one hand (and nothing in the other), may quicken a single spell of up to 2nd level as if using Quicken Spell, without adjusting the spell's effective level or casting time.
+- **8th level**: May quicken a single spell of up to 4th level.
 
 ### Greater Spellsong (Ex)
-- At 6th level and higher, ignores arcane spell failure chances when wearing light armor.
+- **6th level**: Ignores arcane spell failure chances when wearing light armor.
 
 ### Song of Fury (Ex)
-- At 10th level, when making a full attack with a longsword or rapier in one hand (and nothing in the other), may make one extra attack in the round at highest BAB, but this attack and every other attack made that round (and any attacks of opportunity before the bladesinger's next action) take a `-2` penalty for 1 round.
+- **10th level**: When making a full attack with a longsword or rapier in one hand (and nothing in the other), may make one extra attack in the round at highest BAB, but this attack and every other attack made that round (and any attacks of opportunity before the bladesinger's next action) take a `-2` penalty for 1 round.
 
 ## Epic Progression
 - **Source**: *Epic Level Handbook* (web supplement), p. 3 (3.0e *Tome and Blood* ported to 3.5e)

@@ -15,7 +15,7 @@
 
 ## Class Progression (Table 2–4, p. 23)
 
-| Level | BAB | Fort | Ref | Will | Special | Spells per Day / Spells Known |
+| Level | BAB | Fort | Ref | Will | Special | Spellcasting |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | 1st | +0 | +0 | +0 | +2 | Place magic | +1 level of existing spellcasting class |
 | 2nd | +1 | +0 | +0 | +3 | — | +1 level of existing spellcasting class |
@@ -39,12 +39,12 @@
 - While within Rashemen, cast any known arcane or divine spell (and durthan list spells as either arcane or divine) spontaneously using an unassigned slot or sacrificing a prepared spell of the same type and level; adds 1 full round to casting time (see [place magic](../../subsystems/spellcasting/place-magic.md)).
 
 ### Telthor Companion
-- At 3rd level, gain an animal with the telthor template as a loyal companion (as a familiar or special mount). Bound to the durthan rather than a location; remains healthy within 1 mile of her.
+- **3rd level**: Gain an animal with the telthor template as a loyal companion (as a familiar or special mount). Bound to the durthan rather than a location; remains healthy within 1 mile of her.
 - Maximum HD equals durthan class level (advances as base creature as she gains durthan levels). If dismissed or slain, another may be acquired after 1 month.
-- At 7th level, gain a second telthor companion (each up to durthan class level in HD).
+- **7th level**: Gain a second telthor companion (each up to durthan class level in HD).
 
 ### Cold Resistance & Cold Immunity (Ex)
 - Gain cold resistance 5 at 4th level, cold resistance 10 at 6th level, and complete immunity to cold damage at 9th level.
 
 ### Utter Cold (Su)
-- At 10th level, the save DC for any spell cast with the cold descriptor increases by +2 (stacks with Spell Focus and Greater Spell Focus).
+- **10th level**: The save DC for any spell cast with the cold descriptor increases by +2 (stacks with Spell Focus and Greater Spell Focus).

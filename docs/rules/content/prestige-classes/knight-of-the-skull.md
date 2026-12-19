@@ -16,7 +16,7 @@
 
 ## Class Progression (Table 2-9, p. 65)
 
-| Level | BAB | Fort | Ref | Will | Special | Spells per Day |
+| Level | BAB | Fort | Ref | Will | Special | Spellcasting |
 | :---: | :---: | :---: | :---: | :---: | :--- | :--- |
 | 1st | +0 | +2 | +0 | +2 | Detect good, smite good (1/day), aura of evil | — |
 | 2nd | +1 | +3 | +0 | +3 | Dark blessing | +1 level of existing divine class |
@@ -42,20 +42,20 @@
 ### Aura of Evil (Ex)
 - Aura of evil power equals `class level + cleric level`.
 
-### Spells per Day / Spells Known
-- Beginning at 2nd level, advances spells per day (and spells known, if applicable) and caster level of an existing divine spellcasting class at every level.
+### Spellcasting
+- **2nd level**: Advances spells per day (and spells known, if applicable) and caster level of an existing divine spellcasting class at every level.
 
 ### Dark Blessing (Su)
-- At 2nd level, apply Charisma modifier (if positive) as a bonus on all saving throws.
+- **2nd level**: Apply Charisma modifier (if positive) as a bonus on all saving throws.
 
 ### Discern Lies (Sp)
-- At 3rd level, use *discern lies* `Wis modifier` times/day.
+- **3rd level**: Use *discern lies* `Wis modifier` times/day.
 
 ### Rebuke Undead (Su)
-- At 3rd level, rebuke undead as an evil cleric of `class level - 2` (stacks with cleric levels as `cleric level + class level - 2`).
+- **3rd level**: Rebuke undead as an evil cleric of `class level - 2` (stacks with cleric levels as `cleric level + class level - 2`).
 
 ### Favor of Darkness (Su)
-- At 10th level, any melee weapon wielded is treated as an *unholy* weapon for bypassing DR of good outsiders and deals +1d6 unholy damage to good creatures (loses both properties when released).
+- **10th level**: Any melee weapon wielded is treated as an *unholy* weapon for bypassing DR of good outsiders and deals +1d6 unholy damage to good creatures (loses both properties when released).
 
 ## Ex-Knights of Neraka (p. 62)
 - See `Knight of the Lily`.

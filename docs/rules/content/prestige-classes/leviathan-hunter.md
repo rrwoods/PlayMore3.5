@@ -32,10 +32,10 @@
 - May benefit from at most `1 trophy per class level` simultaneously; wearing more negates the effects of all trophies.
 
 ### Fell the Leviathan (Ex)
-- Starting at 2nd level, deal `+1d6` extra damage (`+2d6` at 4th level) with any melee attack against an aberration, animal, dragon, or magical beast of Huge or larger size.
+- **2nd level**: Deal `+1d6` extra damage (`+2d6` at 4th level) with any melee attack against an aberration, animal, dragon, or magical beast of Huge or larger size.
 
 ### Clever Wrestling
-- At 3rd level, gain [Clever Wrestling](../feats/feats-chosenofi-cli.md#clever-wrestling) as a bonus feat, even without meeting its prerequisites.
+- **3rd level**: Gain [Clever Wrestling](../feats/feats-chosenofi-cli.md#clever-wrestling) as a bonus feat, even without meeting its prerequisites.
 
 ### Immunity to Fear (Ex)
-- At 5th level, become immune to fear.
+- **5th level**: Become immune to fear.

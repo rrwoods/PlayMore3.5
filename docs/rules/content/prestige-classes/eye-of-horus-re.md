@@ -15,7 +15,7 @@
 - **Domain**: Sun
 
 ## Class Progression
-| Class Level | Base Attack Bonus | Fort Save | Ref Save | Will Save | Special | Spells Per Day/Spells Known |
+| Level | BAB | Fort | Ref | Will | Special | Spellcasting |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | 1st | +0 | +0 | +0 | +2 | Greater turning, radiance, turn undead | — |
 | 2nd | +1 | +0 | +0 | +3 | Everlight | +1 level of cleric class |

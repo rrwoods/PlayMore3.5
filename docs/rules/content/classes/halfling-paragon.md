@@ -22,13 +22,13 @@
 ## Class Features
 
 ### Athletic Prowess (Ex)
-- At 1st level, racial bonus on Climb, Jump, and Move Silently checks improves to `+3`.
+- **1st level**: Racial bonus on Climb, Jump, and Move Silently checks improves to `+3`.
 
 ### Save Bonus (Ex)
-- At 1st level, racial bonus on all saving throws increases by `1`.
+- **1st level**: Racial bonus on all saving throws increases by `1`.
 
 ### Thrown Weapon Mastery (Ex)
-- At 2nd level, gains a `+2` bonus on damage rolls when using a thrown weapon or a sling.
+- **2nd level**: Gains a `+2` bonus on damage rolls when using a thrown weapon or a sling.
 
 ### Ability Boost (Ex)
-- At 3rd level, Dexterity increases by 2 points.
+- **3rd level**: Dexterity increases by 2 points.

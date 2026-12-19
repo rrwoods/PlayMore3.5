@@ -41,7 +41,7 @@
 - Must ready a maneuver before using it; maneuvers usable by swordsages are extraordinary abilities unless otherwise noted in the maneuver description.
 - Maneuvers are not affected by spell resistance and do not provoke attacks of opportunity when initiated.
 - Learn additional maneuvers at higher levels per Table 1–2; must meet a maneuver's prerequisites and cannot exceed the [maximum maneuver level for initiator level](../../subsystems/maneuvers.md#4-initiator-level-and-maneuver-access-formulas).
-- At 4th level and every even-numbered swordsage level thereafter (6th, 8th, 10th, etc.), may swap 1 known maneuver for a new maneuver of any level up to the highest level you can learn, provided you meet the new maneuver's prerequisites.
+- **4th level and every even-numbered swordsage level thereafter (6th**: 8th, 10th, etc.), may swap 1 known maneuver for a new maneuver of any level up to the highest level you can learn, provided you meet the new maneuver's prerequisites.
 
 ### Maneuvers Readied
 - Ready 4 of your 6 maneuvers known at 1st level; readied capacity increases per Table 1–2.
@@ -56,7 +56,7 @@
 - Stances are extraordinary abilities unless otherwise stated; known stances cannot be swapped out at higher levels.
 
 ### AC Bonus
-- Starting at 2nd level, add your Wisdom modifier as a bonus to Armor Class while wearing light armor or no armor, unencumbered, and not using a shield.
+- **2nd level**: Add your Wisdom modifier as a bonus to Armor Class while wearing light armor or no armor, unencumbered, and not using a shield.
 - Applies even against touch attacks or when flat-footed; lost when immobilized or helpless.
 - **Rules Dysfunction** (`dysfunction:swordsage-ac-bonus-unarmored`): *Tome of Battle*, p. 16 states `"so long as you wear light armor, are unencumbered, and do not use a shield"`, omitting unarmored characters by strict RAW (whereas Evasion on p. 17 specifies `"light armor or no armor"`).
 - **Human-Approved Correction**: The Wisdom bonus to AC applies when wearing light armor or no armor (while unencumbered and not using a shield).
@@ -72,15 +72,15 @@
 - Gain a +1 bonus on initiative checks at 1st level, increasing by +1 at 5th (+2), 10th (+3), 15th (+4), and 20th (+5) level.
 
 ### Sense Magic (Su)
-- Beginning at 7th level, spend 10 minutes focusing on a weapon or suit of armor and make a level check (DC 10 + caster level of the item) to identify its properties, including enhancement bonus and special abilities.
+- **7th level**: Spend 10 minutes focusing on a weapon or suit of armor and make a level check (DC 10 + caster level of the item) to identify its properties, including enhancement bonus and special abilities.
 - Does not reveal properties of artifacts or legacy weapons, though it indicates such items are significantly powerful.
 
 ### Evasion (Ex)
-- At 9th level, on a successful Reflex saving throw against an attack that normally deals half damage on a successful save, take no damage instead.
+- **9th level**: On a successful Reflex saving throw against an attack that normally deals half damage on a successful save, take no damage instead.
 - Applies only when wearing light armor or no armor; lost when helpless.
 
 ### Improved Evasion (Ex)
-- Beginning at 17th level, take no damage on a successful Reflex save and only half damage on a failed Reflex save; lost when helpless.
+- **17th level**: Take no damage on a successful Reflex save and only half damage on a failed Reflex save; lost when helpless.
 
 ### Dual Boost (Ex)
-- At 20th level, 3/day, whenever you initiate a boost maneuver, you may simultaneously initiate any other boost maneuver you know as a free action; both boosts are expended normally.
+- **20th level**: 3/day, whenever you initiate a boost maneuver, you may simultaneously initiate any other boost maneuver you know as a free action; both boosts are expended normally.

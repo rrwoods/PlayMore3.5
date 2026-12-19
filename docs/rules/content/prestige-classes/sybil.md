@@ -36,12 +36,12 @@
   3. Once per day, may add the insight score to Wisdom when making a check or save (must choose before rolling).
 
 ### Reclusive Insight (Su)
-- At 2nd level, after spending 24 hours in complete solitude, gains two additional effects of her insight score for the next 24 hours:
+- **2nd level**: After spending 24 hours in complete solitude, gains two additional effects of her insight score for the next 24 hours:
   1. Add the insight score to Intelligence for Intelligence-based checks (such as Scry or bardic knowledge).
   2. Subtract the insight score from Intelligence when determining bonus spells or save DCs for arcane spells or arcane spell-like abilities.
 
 ### Riddle (Sp)
-- Starting at 3rd level, grants accurate divinations with no XP or material component cost, provided the questioner answers the sybil's riddle. A correct answer grants the divination with no chance of failure; an incorrect answer inflicts a penalty:
+- **3rd level**: Grants accurate divinations with no XP or material component cost, provided the questioner answers the sybil's riddle. A correct answer grants the divination with no chance of failure; an incorrect answer inflicts a penalty:
   - **Conundrum (3rd level, 1/day per class level)**: Simple riddle. Correct: *augury*. Incorrect: 1 point of temporary ability damage to an ability score of the sybil's choice.
   - **Mystery (5th level, 1/day per class level)**: Moderately challenging riddle. Correct: *divination*. Incorrect: 2 points of temporary ability damage to an ability score of the sybil's choice.
   - **Koan (7th level, 1/day per 2 class levels, rounded down)**: Challenging riddle. Correct: *commune* (cast as a cleric of sybil's character level). Incorrect: 2 points of temporary damage to each ability score.
@@ -49,14 +49,14 @@
   - **Apocrypha (10th level, 1/week)**: Nearly impossible riddle. Correct: *discern location* (without needing prior contact with the person or thing sought). Incorrect: `2d6` negative levels.
 
 ### Lesser Geas (Sp)
-- At 4th level, uses *lesser geas* 1/day as a divine spell cast by a cleric of her sybil level (plus any cleric levels).
+- **4th level**: Uses *lesser geas* 1/day as a divine spell cast by a cleric of her sybil level (plus any cleric levels).
 
 ### Mysterious Lore (Ex)
-- At 4th level, gains a special lore check (like bardic knowledge/loremaster lore), adding her insight score (stacks with bard or loremaster levels).
+- **4th level**: Gains a special lore check (like bardic knowledge/loremaster lore), adding her insight score (stacks with bard or loremaster levels).
 - On a failed check, loses the benefit of *reclusive insight* until she spends another 24 hours in solitude.
 
 ### Geas/Quest (Sp)
-- At 6th level, uses *geas/quest* 1/day as a divine spell cast by a cleric of her sybil level (plus any cleric levels).
+- **6th level**: Uses *geas/quest* 1/day as a divine spell cast by a cleric of her sybil level (plus any cleric levels).
 
 ### Limited Wish (Sp)
-- At 9th level, uses *limited wish* 1/year as a divine spell cast by a cleric of her sybil level (plus any cleric levels).
+- **9th level**: Uses *limited wish* 1/year as a divine spell cast by a cleric of her sybil level (plus any cleric levels).

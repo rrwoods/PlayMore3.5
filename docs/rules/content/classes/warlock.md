@@ -46,22 +46,22 @@
 - Subject to SR (Spell Penetration applies); deals half damage to objects. Cannot use metamagic feats, but Ability Focus (*eldritch blast*) increases save DCs (when an essence/shape allows one) by +2.
 
 ### *Detect Magic* (Sp)
-- Beginning at 2nd level, use *detect magic* at will (caster level = warlock level).
+- **2nd level**: Use *detect magic* at will (caster level = warlock level).
 
 ### Damage Reduction (Su)
 - DR 1/cold iron at 3rd level, increasing by +1 every four levels (2 at 7th, 3 at 11th, 4 at 15th, 5 at 19th).
 
 ### Deceive Item (Ex)
-- At 4th level+, a warlock can take 10 on Use Magic Device checks even when distracted or threatened.
+- **4th level**: A warlock can take 10 on Use Magic Device checks even when distracted or threatened.
 
 ### Fiendish Resilience (Su)
-- Beginning at 8th level, once per day as a free action, gain fast healing 1 for 2 minutes. Improves to fast healing 2 at 13th level and fast healing 5 at 18th level.
+- **8th level**: Once per day as a free action, gain fast healing 1 for 2 minutes. Improves to fast healing 2 at 13th level and fast healing 5 at 18th level.
 
 ### Energy Resistance (Su)
-- At 10th level, gain resistance 5 against any two chosen energy types (acid, cold, electricity, fire, sonic); choice is permanent. Increases to resistance 10 at 20th level.
+- **10th level**: Gain resistance 5 against any two chosen energy types (acid, cold, electricity, fire, sonic); choice is permanent. Increases to resistance 10 at 20th level.
 
 ### Imbue Item (Su)
-- At 12th level+, when creating a magic item (must still possess the required item creation feat), substitute a Use Magic Device check (DC 15 + spell level for arcane spells, DC 25 + spell level for divine spells) for any required spell the warlock does not know or cannot cast.
+- **12th level**: When creating a magic item (must still possess the required item creation feat), substitute a Use Magic Device check (DC 15 + spell level for arcane spells, DC 25 + spell level for divine spells) for any required spell the warlock does not know or cannot cast.
 - On failure, progress is arrested without expending gp/XP; cannot retry that spell's UMD check until gaining a new level.
 
 ## Epic Warlock (p. 189)

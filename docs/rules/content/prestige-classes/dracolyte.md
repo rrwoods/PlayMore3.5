@@ -34,26 +34,26 @@
 - If the character had more than one divine spellcasting class, choose which class receives each dracolyte level for determining spells per day.
 
 ### Prestige Domain (Ex)
-- At 1st level, gain access to a prestige domain and its granted power based on alignment:
+- **1st level**: Gain access to a prestige domain and its granted power based on alignment:
   - Good-aligned dracolytes (and neutral clerics who channel positive energy): [Glory prestige domain](../domains/domains-en-mec.md#glory-prestige-domain).
   - Evil-aligned dracolytes (and neutral clerics who channel negative energy): [Domination prestige domain](../domains/domains-a-el.md#domination-prestige-domain).
   - Neutral dracolytes who channel neither positive nor negative energy: choose either Glory or Domination (permanent choice).
 - Domain spells can fill any available domain spell slots. If the prestige domain is the character's only domain, cast one domain spell of each accessible spell level per day in addition to normal spells.
 
 ### Alertness
-- At 3rd level, gain Alertness as a bonus feat.
+- **3rd level**: Gain Alertness as a bonus feat.
 
 ### Foster Dragon
-- At 5th level, entrusted with the care of a wyrmling dragon (kind determined by DM, alignment matches the dracolyte's).
+- **5th level**: Entrusted with the care of a wyrmling dragon (kind determined by DM, alignment matches the dracolyte's).
 - Follows the dracolyte loyally and accompanies them on adventures, but receives no XP and cannot attain new levels.
 - If the wyrmling dies, the dracolyte cannot gain additional dracolyte levels until receiving an *atonement* spell from another dracolyte or a cleric who worships a draconic deity.
 
 ### Immunities (Ex)
-- At 7th level, gain immunity to magic sleep and paralysis effects.
+- **7th level**: Gain immunity to magic sleep and paralysis effects.
 
 ### Keen Senses (Ex)
-- At 9th level, gain darkvision out to 60 feet and low-light vision.
+- **9th level**: Gain darkvision out to 60 feet and low-light vision.
 
 ### Summon Dragon (Sp)
-- At 10th level, once per day as a full-round action, summon an adult dragon of the same kind as the wyrmling entrusted via foster dragon.
+- **10th level**: Once per day as a full-round action, summon an adult dragon of the same kind as the wyrmling entrusted via foster dragon.
 - Functions like *summon monster*, except the dragon remains for 10 rounds and follows the dracolyte's commands.

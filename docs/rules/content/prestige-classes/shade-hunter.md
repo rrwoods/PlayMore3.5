@@ -42,28 +42,28 @@
 - Gained at 2nd level (doubles existing low-light vision distance to 4× human).
 
 ### Sense Ancient Magic (Su)
-- At 2nd level, continuously functions like *detect magic* (suppressible) for magic items that have been in the same location for at least 100 years.
+- **2nd level**: Continuously functions like *detect magic* (suppressible) for magic items that have been in the same location for at least 100 years.
 
 ### Expert Packer
-- At 3rd level, reduce gear weight by 10% for determining encumbrance load.
+- **3rd level**: Reduce gear weight by 10% for determining encumbrance load.
 
 ### Sneak Attack (Ex)
 - +1d6 at 4th level and +2d6 at 8th level; stacks with other sneak attack sources.
 
 ### Tools of the Trade
-- At 4th level, 1/day "find" any mundane non-weapon/non-armor equipment worth up to 10 gp × class level on your person by deducting its cost from your savings.
+- **4th level**: 1/day "find" any mundane non-weapon/non-armor equipment worth up to 10 gp × class level on your person by deducting its cost from your savings.
 
 ### Darkvision (Ex)
-- At 5th level, gain darkvision 60 ft. (or +60 ft. to existing darkvision).
+- **5th level**: Gain darkvision 60 ft. (or +60 ft. to existing darkvision).
 
 ### Special Ability (Ex)
-- At 6th level, choose [defensive roll, improved evasion, or skill mastery](../classes/rogue.md#special-abilities).
+- **6th level**: Choose [defensive roll, improved evasion, or skill mastery](../classes/rogue.md#special-abilities).
 
 ### Locate Ancient Magic (Su)
-- At 7th level, as a standard action, locate magic items stationary for ≥100 years as *locate object* (familiar).
+- **7th level**: As a standard action, locate magic items stationary for ≥100 years as *locate object* (familiar).
 
 ### Improved Favored Enemy (Ex)
-- At 8th level, favored enemy bonus against shades increases by +2.
+- **8th level**: Favored enemy bonus against shades increases by +2.
 
 ### Blindsight (Ex)
-- At 10th level, blindsight 30 ft.
+- **10th level**: Blindsight 30 ft.

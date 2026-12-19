@@ -33,6 +33,6 @@
   - **Frightful Dance** (5th level, Perform \[dance\] 14 ranks): Whenever you start or maintain, all enemies within 30 feet who can see you must succeed on a Will save or be shaken while you maintain the dance (shaken creatures become frightened; frightened creatures become panicked).
 
 ### Surprise Strike (Ex)
-- At 2nd level, as a full-round action, maintain your enchanting dance and make a melee attack with a light weapon, dealing `+1d6` extra damage (`+2d6` at 4th level).
+- **2nd level**: As a full-round action, maintain your enchanting dance and make a melee attack with a light weapon, dealing `+1d6` extra damage (`+2d6` at 4th level).
 - Stacks with sneak attack damage when both apply. A target under your enchanting dance is considered flat-footed against this attack.
 - Any creature immune to extra damage from sneak attacks is immune. Counts as sudden strike for meeting prerequisites or using [ambush feats](../feats/feats-agilet-anc.md#ambush-feats-complete-scoundrel-p-71).

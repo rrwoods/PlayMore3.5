@@ -27,7 +27,7 @@
 | 9th | +6 | +3 | +6 | +6 | — |
 | 10th | +7 | +3 | +7 | +7 | Dispelling strike 3/day, ignore spell failure chance 20% |
 
-### Spells per Day
+### Spellcasting
 
 | Level | 1st | 2nd | 3rd | 4th | 5th |
 | :---: | :---: | :---: | :---: | :---: | :---: |
@@ -60,7 +60,7 @@
 *\*Provided Charisma is high enough to grant a bonus spell of that level.*
 
 ## Class Features
-### Spells per Day / Spells Known
+### Spellcasting
 - Spontaneous Charisma-based arcane casting (requires Cha `>= 10 + spell level`; save DC `10 + spell level + Cha modifier`). A `0` entry grants only Charisma bonus spells of that level.
 - Access to abjuration, divination, illusion, and transmutation spells on the sorcerer/wizard spell list. May swap one known spell at every even-numbered class level starting at 4th.
 
@@ -71,7 +71,7 @@
 - Add `+6` to the DC required to dispel your Suel arcanamach spells.
 
 ### Dispelling Strike (Su)
-- At 2nd level, 1/day (2/day at 6th, 3/day at 10th), deliver a targeted *greater dispel magic* (dispel check `1d20 + class level + 6`) with a normal melee attack that hits (still deals normal damage; expends daily use even if target has no active spells/effects).
+- **2nd level**: 1/day (2/day at 6th, 3/day at 10th), deliver a targeted *greater dispel magic* (dispel check `1d20 + class level + 6`) with a normal melee attack that hits (still deals normal damage; expends daily use even if target has no active spells/effects).
 
 ### Extended Spellstrength (Ex)
-- At 3rd level, double the duration (as Extend Spell, without changing effective level or casting time) of Suel arcanamach spells with a Target entry that target yourself (on multi-target spells, only your own duration is doubled).
+- **3rd level**: Double the duration (as Extend Spell, without changing effective level or casting time) of Suel arcanamach spells with a Target entry that target yourself (on multi-target spells, only your own duration is doubled).

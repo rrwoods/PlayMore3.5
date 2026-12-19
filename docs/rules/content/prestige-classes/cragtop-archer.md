@@ -31,13 +31,13 @@
 - Suffers only half normal range increment penalty on ranged attacks (`-1 per range increment` instead of `-2`).
 
 ### Strike From Above (Ex)
-- At 2nd level and higher, gains a `+2` bonus on damage rolls when making a ranged attack from higher ground than her target.
+- **2nd level**: Gains a `+2` bonus on damage rolls when making a ranged attack from higher ground than her target.
 
 ### Arcing Shot (Ex)
-- At 3rd level and higher, when firing a projectile weapon in an area with at least 40 feet of clearance between her position and the ceiling (or overhead obstruction), maximum range is 15 range increments instead of 10.
+- **3rd level**: When firing a projectile weapon in an area with at least 40 feet of clearance between her position and the ceiling (or overhead obstruction), maximum range is 15 range increments instead of 10.
 
 ### Horizon Shot (Su)
-- At 4th level and higher, as a full-round action, can make a single attack with a projectile weapon with no penalty for range (up to her maximum range, including range-extending abilities such as Far Shot and arcing shot).
+- **4th level**: As a full-round action, can make a single attack with a projectile weapon with no penalty for range (up to her maximum range, including range-extending abilities such as Far Shot and arcing shot).
 
 ### Mountain Skin (Su)
-- At 5th level, 3/day as a free action (no AoO), gains DR `5/adamantine` for `5 + Con modifier` rounds.
+- **5th level**: 3/day as a free action (no AoO), gains DR `5/adamantine` for `5 + Con modifier` rounds.

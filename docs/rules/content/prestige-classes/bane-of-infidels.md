@@ -28,7 +28,7 @@
 | 10th | +7 | +7 | +3 | +7 | Mass sacrifice | +1 level of existing class |
 
 ## Class Features
-### Spells per Day/Spells Known
+### Spellcasting
 - Gains new spells per day (and spells known, if applicable) at each level as if gaining a level in a prior spellcasting class (no other class features gained).
 
 ### Energumen (Sp)

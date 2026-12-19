@@ -15,7 +15,7 @@
 - **Special**: Must pledge her soul to hell (upon permanent death, a powerful devil claims her soul).
 
 ## Class Progression (Table 5–3, p. 56)
-| Level | BAB | Fort | Ref | Will | Special | Spells per Day |
+| Level | BAB | Fort | Ref | Will | Special | Spellcasting |
 | :---: | :---: | :---: | :---: | :---: | :--- | :--- |
 | 1st | +0 | +0 | +0 | +2 | Diabolism +1d6 | +1 level of existing class |
 | 2nd | +1 | +0 | +0 | +3 | Imp familiar | +1 level of existing class |
@@ -29,11 +29,11 @@
 | 10th | +5 | +3 | +3 | +7 | Diabolism +3d6 | +1 level of existing class |
 
 ## Class Features
-### Diabolism (Ex, p. 56)
+### Diabolism (Ex)
 - `1/day` plus `1/3 class levels`, a spell affecting a target or area (not including the diabolist) gains the evil descriptor and deals `+1d6` unholy damage (`+2d6` at 5th, `+3d6` at 10th) to any good-aligned creature affected.
 
-### Imp Familiar (Ex, p. 57)
-- At 2nd level, gains an imp familiar (devours any existing familiar without XP loss), using diabolist level as wizard level.
+### Imp Familiar (Ex)
+- **2nd level**: Gains an imp familiar (devours any existing familiar without XP loss), using diabolist level as wizard level.
 
-### Vile Diabolism (Ex, p. 57)
-- At 8th level, may convert half (rounded down) of the extra unholy damage from diabolism into vile damage.
+### Vile Diabolism (Ex)
+- **8th level**: May convert half (rounded down) of the extra unholy damage from diabolism into vile damage.

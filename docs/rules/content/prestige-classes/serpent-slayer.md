@@ -14,7 +14,7 @@
 
 ## Class Progression (Table 12–5, p. 167)
 
-| Level | BAB | Fort | Ref | Will | Special | Spells per Day / Spells Known |
+| Level | BAB | Fort | Ref | Will | Special | Spellcasting |
 | :---: | :---: | :---: | :---: | :---: | :--- | :--- |
 | 1st | +0 | +2 | +0 | +2 | Venomguard | +1 level of existing spellcasting class |
 | 2nd | +1 | +3 | +0 | +3 | Detect poison | +1 level of existing spellcasting class |
@@ -28,32 +28,32 @@
 | 10th | +5 | +7 | +3 | +7 | Locate serpent 5/day, strike of the serpent 2/day, ward serpents 3/day | +1 level of existing spellcasting class |
 
 ## Class Features
-### Spells per Day / Spells Known
+### Spellcasting
 - Each level advances spells per day, spells known, and caster level in an existing spellcasting class (no other class features gained).
 
 ### Venomguard (Ex)
 - +4 bonus on saving throws against the venom of all Scaled Ones.
 
 ### Detect Poison (Sp)
-- At 2nd level, psionically use *detect poison* (CL = serpent slayer level) at will.
+- **2nd level**: Psionically use *detect poison* (CL = serpent slayer level) at will.
 
 ### Poison Immunity (Ex)
-- At 3rd level, immune to all poisons.
+- **3rd level**: Immune to all poisons.
 
 ### Locate Serpent (Sp)
-- At 4th level (2/day, +1/day per 2 levels), functions like *locate creature* (CL = serpent slayer level) detecting Scaled Ones only (identifies kind; specific individual only if previously touched).
+- **4th level**: (2/day, +1/day per 2 levels) functions like *locate creature* (CL = serpent slayer level) detecting Scaled Ones only (identifies kind; specific individual only if previously touched).
 
 ### Neutralize Poison (Sp)
-- At 5th level, use *neutralize poison* (CL = serpent slayer level) 3/day.
+- **5th level**: Use *neutralize poison* (CL = serpent slayer level) 3/day.
 
 ### Ward Serpents (Su)
-- At 6th level (1/day, +1/day per 2 levels), functions like *protection from evil* (CL = serpent slayer level) against serpents; summoned serpents cannot touch the serpent slayer.
+- **6th level**: (1/day, +1/day per 2 levels) functions like *protection from evil* (CL = serpent slayer level) against serpents; summoned serpents cannot touch the serpent slayer.
 
 ### Witherscales (Su)
-- At 7th level, deal 2d4 damage to any Scaled One with a melee touch attack.
+- **7th level**: Deal 2d4 damage to any Scaled One with a melee touch attack.
 
 ### Strike of the Serpent (Sp)
-- At 8th level (1/day; 2/day at 10th), use *true strike* (CL = serpent slayer level) to augment an attack against any Scaled One.
+- **8th level**: (1/day; 2/day at 10th) use *true strike* (CL = serpent slayer level) to augment an attack against any Scaled One.
 
 ### Smite Serpent (Su)
-- At 9th level (1/day), smite a Scaled One with one normal melee attack, adding Cha bonus (if any) to attack roll and +1 damage per serpent slayer level (expended without effect if used on a Scaleless One).
+- **9th level**: (1/day) smite a Scaled One with one normal melee attack, adding Cha bonus (if any) to attack roll and +1 damage per serpent slayer level (expended without effect if used on a Scaleless One).

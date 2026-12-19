@@ -14,7 +14,7 @@
 
 ## Class Progression (Table 2–9, p. 37)
 
-| Level | BAB | Fort | Ref | Will | Special | Spells per Day |
+| Level | BAB | Fort | Ref | Will | Special | Spellcasting |
 | :---: | :---: | :---: | :---: | :---: | :--- | :--- |
 | 1st | +0 | +2 | +0 | +2 | Shard of entropy 2/day | — |
 | 2nd | +1 | +3 | +0 | +3 | — | +1 level of existing divine spellcasting class |
@@ -28,7 +28,7 @@
 | 10th | +7 | +7 | +3 | +7 | Control sphere | +1 level of existing divine spellcasting class |
 
 ## Class Features
-### Spells per Day/Spells Known
+### Spellcasting
 - At each even-numbered level, gains new spells per day (and spells known, if applicable) as if gaining a level in a prior divine spellcasting class capable of casting 4th-level divine spells (no other class benefits). If multiple such classes exist, choose one to advance at each applicable level.
 
 ### Shard of Entropy (Su)
@@ -39,9 +39,9 @@
 - At 9th level: damage increases to `7d6` (Fortitude half, `DC 16 + Wis modifier`). At the end of the entropomancer's turn, attempts to bull rush all creatures within 15 ft. directly toward its square with a `+11` bonus (entropomancer is not immune).
 
 ### Entropic Field (Su)
-- At 3rd level, 2/day as a standard action (standard action to dismiss), surrounds self with an invisible field of radius `5 ft. × entropomancer level` lasting `1 round × entropomancer level`. All magical healing automatically fails inside the field.
+- **3rd level**: 2/day as a standard action (standard action to dismiss), surrounds self with an invisible field of radius `5 ft. × entropomancer level` lasting `1 round × entropomancer level`. All magical healing automatically fails inside the field.
 - At 5th level: 1/round as a free action, may force any creature within the field (including self) to reroll an attack, save, or check after knowing success/failure but before consequences are applied; the reroll stands even if worse.
 - At 7th level: wounds created within the field bleed for 1 damage per wound at the end of each of the entropomancer's turns while the victim remains in the field (DC 15 Heal check stops bleeding; entropomancer is subject to this effect).
 
 ### Control Sphere (Su)
-- At 10th level, can control a [*sphere of annihilation*](../items/magic-items/artifacts/minor/minor-p-staffofthed.md#sphere-of-annihilation) as if using a *talisman of the sphere*, and is unaffected by a *sphere of annihilation* (it passes through him harmlessly).
+- **10th level**: Can control a [*sphere of annihilation*](../items/magic-items/artifacts/minor/minor-p-staffofthed.md#sphere-of-annihilation) as if using a *talisman of the sphere*, and is unaffected by a *sphere of annihilation* (it passes through him harmlessly).

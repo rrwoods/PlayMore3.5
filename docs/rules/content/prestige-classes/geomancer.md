@@ -12,7 +12,7 @@
 
 ## Class Progression (Table 2–11, p. 42)
 
-| Level | BAB | Fort | Ref | Will | Special | Spells per Day |
+| Level | BAB | Fort | Ref | Will | Special | Spellcasting |
 | :---: | :---: | :---: | :---: | :---: | :--- | :--- |
 | 1st | +0 | +2 | +0 | +2 | Drift 1, spell versatility 0 | +1 level of existing class |
 | 2nd | +1 | +3 | +0 | +3 | Drift 1, ley lines +1, spell versatility 1 | +1 level of existing class |
@@ -26,7 +26,7 @@
 | 10th | +7 | +7 | +3 | +7 | Drift 5, ley lines +3, spell versatility 9 | +1 level of existing class |
 
 ## Class Features
-### Spells per Day/Spells Known
+### Spellcasting
 - Each level grants new spells per day (and spells known, if applicable) as if gaining a level in one prior spellcasting class (arcane or divine; no other class benefits such as wild shape or bonus feats). Choose which class to advance at each level.
 
 ### Spell Versatility
@@ -37,8 +37,8 @@
   - A cleric/geomancer with wizard, sorcerer, or bard levels may spontaneously convert any prepared arcane or divine spell (except domain spells) of an eligible level into a *cure* or *inflict* spell of equal or lower level (must be able to cast the latter as a cleric).
 
 ### Ley Lines
-- At 2nd level, choose one terrain: aquatic, desert, forest, hills, marsh, mountains, or plains. Effective caster level for all spells increases by `+1` in that terrain.
-- At 6th and 10th levels, either choose a new terrain at `+1` or increase the caster level bonus in an already-chosen terrain by `+1` (up to `+3` in one terrain).
+- **2nd level**: Choose one terrain: aquatic, desert, forest, hills, marsh, mountains, or plains. Effective caster level for all spells increases by `+1` in that terrain.
+- **6th and 10th levels**: Either choose a new terrain at `+1` or increase the caster level bonus in an already-chosen terrain by `+1` (up to `+3` in one terrain).
 
 ### Drift (Ex)
 - Gains one drift per geomancer level. First two drifts must be from Stage 1; thereafter, may choose from stage `N` only after acquiring at least two drifts from stage `N-1` (may always choose from lower stages).

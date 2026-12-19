@@ -49,8 +49,8 @@
 - Eldritch disciple levels stack with other class levels for turning/rebuking undead.
 
 ### Eldritch Spellweave (Su)
-- At 5th level, `max(1, 3 + Cha modifier)` times per day: apply a known eldritch essence invocation (excluding *greatreach blast* or *spellblast*) to a divine spell targeting a creature or requiring a melee/ranged touch attack (spell level must be `>= essence equivalent level`; essence modifying damage only applies to damaging spells; uses essence's normal save DC).
+- **5th level**: `max(1, 3 + Cha modifier)` times per day: apply a known eldritch essence invocation (excluding *greatreach blast* or *spellblast*) to a divine spell targeting a creature or requiring a melee/ranged touch attack (spell level must be `>= essence equivalent level`; essence modifying damage only applies to damaging spells; uses essence's normal save DC).
 - Casting time increases to `1` full-round action (or `+1` full-round action if already `1` full round or longer). For multi-target/multi-attack spells, only one chosen target is affected by the essence.
 
 ### Timeless Body (Ex)
-- At 10th level, you [no longer age](../classes/soulborn.md#timeless-body-ex).
+- **10th level**: You [no longer age](../classes/soulborn.md#timeless-body-ex).

@@ -13,7 +13,7 @@
 
 ## Class Progression (Table 2–8, p. 35)
 
-| Level | BAB | Fort | Ref | Will | Special | Spells per Day |
+| Level | BAB | Fort | Ref | Will | Special | Spellcasting |
 | :---: | :---: | :---: | :---: | :---: | :--- | :--- |
 | 1st | +0 | +0 | +0 | +2 | Oracle domain, scry bonus | +1 level of existing class |
 | 2nd | +1 | +0 | +0 | +3 | Prescient sense, trap sense +1 | +1 level of existing class |
@@ -27,7 +27,7 @@
 | 10th | +5 | +3 | +3 | +7 | Immune to surprise | +1 level of existing class |
 
 ## Class Features
-### Spells per Day/Spells Known
+### Spellcasting
 - Each level grants new spells per day (and spells known, if applicable) as if gaining a level in a prior spellcasting class (arcane or divine; no other class benefits such as turning undead or wild shape). If the character had multiple spellcasting classes, choose one to advance at each level.
 
 ### Oracle Domain
@@ -37,19 +37,19 @@
 - `+1` sacred bonus to the save DC of all divination (scrying) spells.
 
 ### Prescient Sense (Ex)
-- At 2nd level, on a successful Reflex save against an attack that normally deals half damage on a successful save, takes no damage instead. Functions regardless of armor worn.
+- **2nd level**: On a successful Reflex save against an attack that normally deals half damage on a successful save, takes no damage instead. Functions regardless of armor worn.
 
 ### Trap Sense (Ex)
-- At 2nd level, `+1` bonus on Reflex saves against traps and `+1` dodge bonus to AC against attacks by traps (`+2` at 5th level, `+3` at 8th level).
+- **2nd level**: `+1` bonus on Reflex saves against traps and `+1` dodge bonus to AC against attacks by traps (`+2` at 5th level, `+3` at 8th level).
 
 ### Divination Enhancement (Ex)
-- At 3rd level, roll twice and take the better result when using divination spells such as *augury* or *divination*.
+- **3rd level**: Roll twice and take the better result when using divination spells such as *augury* or *divination*.
 
 ### Uncanny Dodge (Ex)
-- At 4th level, retains Dexterity bonus to AC (if any) even when flat-footed or struck by an invisible attacker (still loses it if immobilized).
+- **4th level**: Retains Dexterity bonus to AC (if any) even when flat-footed or struck by an invisible attacker (still loses it if immobilized).
 
 ### Improved Uncanny Dodge (Ex)
-- At 6th level, can no longer be flanked except by a rogue with at least 4 more rogue levels than the character's divine oracle levels (levels from other classes granting uncanny dodge stack).
+- **6th level**: Can no longer be flanked except by a rogue with at least 4 more rogue levels than the character's divine oracle levels (levels from other classes granting uncanny dodge stack).
 
 ### Immune to Surprise (Ex)
-- At 10th level, never surprised; can always take a standard action during a surprise round unless physically restrained.
+- **10th level**: Never surprised; can always take a standard action during a surprise round unless physically restrained.

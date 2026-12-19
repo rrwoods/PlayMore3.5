@@ -28,7 +28,7 @@
 | 10th | +10 | +7 | +3 | +7 | Mount proficiency (all) | 2 | 2 | 2 | 1 |
 
 ## Class Features
-### Spells per Day
+### Spellcasting
 - Divine casting based on Wisdom (min Wis `10 + spell level`; DC `10 + spell level + Wis modifier`); prepared like a druid from [windrider spell list](../spell-lists/windrider.md).
 
 ### Appraise Mount (Ex)
@@ -44,19 +44,19 @@
 - `+2 competence bonus` on checks to avoid being unseated on chosen mount; ignore Ride penalties (`–2` similar / `–5` dissimilar) for mounts up to `4 HD` at 1st, `8 HD` at 4th, `12 HD` at 6th, `16 HD` at 8th, all at 10th.
 
 ### Mount Assistance (Ex)
-- At 2nd level, standard action 1/round to aid another for `+4` to mount's AC, single attack, or check, OR grant `+10 ft. competence bonus` to mount's speed for 1 round.
+- **2nd level**: Standard action 1/round to aid another for `+4` to mount's AC, single attack, or check, OR grant `+10 ft. competence bonus` to mount's speed for 1 round.
 
 ### Mount Feat
 - Grant chosen mount 1 bonus feat (1 month training each) at 2nd, 5th, and 9th level from the Mount Feats list.
 
 ### Bonus Feat
-- At 3rd and 7th level, gain a bonus feat from the Windrider Feats list.
+- **3rd and 7th level**: Gain a bonus feat from the Windrider Feats list.
 
 ### Mount Healing (Ex) & Mount Friendship
-- At 3rd level, `+4 competence` on Heal for mount's species (`+2` for other mounts). At 5th level, `+4 circumstance` on Wild Empathy and Diplomacy with mount's species (`+2` for other mounts).
+- **3rd level**: `+4 competence` on Heal for mount's species (`+2` for other mounts). At 5th level, `+4 circumstance` on Wild Empathy and Diplomacy with mount's species (`+2` for other mounts).
 
 ### Mount Link (Su) & Mount Luck (Su)
-- At 7th level, empathic link with any Int 1+ mount ridden >=1 hour. At 9th level, free action to grant Cha bonus as luck bonus on a saving throw of any linked mount within 60 ft.
+- **7th level**: Empathic link with any Int 1+ mount ridden >=1 hour. At 9th level, free action to grant Cha bonus as luck bonus on a saving throw of any linked mount within 60 ft.
 
 ### Training Non-Animal Mounts
 - Windriders can train Int <=2 non-animals to bear a rider (Handle Animal DC `25 + HD`, 2 months).

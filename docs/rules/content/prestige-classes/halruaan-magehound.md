@@ -15,7 +15,7 @@
 
 ## Class Progression (Table 2–4, p. 29)
 
-| Level | BAB | Fort | Ref | Will | Special | Spells per Day/Spells Known |
+| Level | BAB | Fort | Ref | Will | Special | Spellcasting |
 | :--- | :---: | :---: | :---: | :---: | :--- | :--- |
 | 1st | +0 | +0 | +0 | +2 | Improved spell saves (+1), arcane sensitivity | +1 level of existing spellcasting class |
 | 2nd | +1 | +0 | +0 | +3 | — | +1 level of existing spellcasting class |
@@ -29,7 +29,7 @@
 | 10th | +5 | +3 | +3 | +7 | Antimagic aura | +1 level of existing spellcasting class |
 
 ## Class Features
-### Spells per Day/Spells Known
+### Spellcasting
 - At each level except 4th and 8th, gain spells per day and spells known as if having gained a level in an existing spellcasting class.
 
 ### Improved Saves (Ex)
@@ -39,7 +39,7 @@
 - Use [*arcane sensitivity*](../spells/spells-arc-arm.md#arcane-sensitivity) at will (CL = magehound level + highest spellcaster level).
 
 ### Spell Resistance (Ex)
-- At 4th level, gain spell resistance equal to 15 + Halruaan magehound level.
+- **4th level**: Gain spell resistance equal to 15 + Halruaan magehound level.
 
 ### Antimagic Field (Sp)
-- At 10th level, use *antimagic field* 1/day (CL = magehound level + highest spellcaster level).
+- **10th level**: Use *antimagic field* 1/day (CL = magehound level + highest spellcaster level).

@@ -15,7 +15,7 @@
 
 ## Class Progression (Table 2–4, p. 26)
 
-| Level | BAB | Fort | Ref | Will | Special | Spells per Day |
+| Level | BAB | Fort | Ref | Will | Special | Spellcasting |
 | :---: | :---: | :---: | :---: | :---: | :--- | :--- |
 | 1st | +0 | +0 | +0 | +2 | Detect evil, Inquisition domain | +1 level of existing divine spellcasting class |
 | 2nd | +1 | +0 | +0 | +3 | Immune to charms | +1 level of existing divine spellcasting class |
@@ -29,7 +29,7 @@
 | 10th | +7 | +3 | +3 | +7 | Learn the truth | +1 level of existing divine spellcasting class |
 
 ## Class Features
-### Spells per Day/Spells Known
+### Spellcasting
 - Each level grants new divine spells per day (and spells known, if applicable) as if gaining a level in a prior divine spellcasting class (no other class benefits such as turning undead or *remove disease*). If the character had multiple divine spellcasting classes, choose one to advance at each level.
 
 ### Detect Evil (Sp)
@@ -39,26 +39,26 @@
 - Gains access to the [Inquisition domain](../domains/domains-en-mec.md#inquisition-domain): granted power is a `+4` bonus on dispel checks, and may choose Inquisition domain spells as daily domain spells (or per [Extra Domains](../../mechanics/deities-church-rules.md#extra-domains-p-20) rules for nonclerics).
 
 ### Immune to Charms (Ex)
-- At 2nd level, immune to all enchantment (charm) spells and effects.
+- **2nd level**: Immune to all enchantment (charm) spells and effects.
 
 ### Pierce Illusion (Su)
-- At 3rd level, at will, whenever seeing an illusion or disguise spell of any sort, immediately makes a Will save to see through it without needing to interact with or touch the illusion.
+- **3rd level**: At will, whenever seeing an illusion or disguise spell of any sort, immediately makes a Will save to see through it without needing to interact with or touch the illusion.
 
 ### Pierce Disguise (Ex)
-- At 4th level, gains a `+4` competence bonus on Spot checks against the Disguise skill.
+- **4th level**: Gains a `+4` competence bonus on Spot checks against the Disguise skill.
 
 ### Immune to Compulsions (Ex)
-- At 5th level, immune to all compulsion spells and effects.
+- **5th level**: Immune to all compulsion spells and effects.
 
 ### Force Shapechange (Su)
-- At 6th level, at will, make a melee touch attack against a creature; on a hit, make a caster level check as *dispel magic* (applying the Inquisition domain's `+4` bonus on dispel checks) against the shapechanging effect.
+- **6th level**: At will, make a melee touch attack against a creature; on a hit, make a caster level check as *dispel magic* (applying the Inquisition domain's `+4` bonus on dispel checks) against the shapechanging effect.
 - Undoes *alter self*, *polymorph*, *shapechange*, and alternate form abilities (Ex, Sp, or Su). Affected creature cannot change shape again for `1d6` rounds.
 
 ### Immunity to Possession (Ex)
-- At 8th level, immune to *magic jar*, *soul bind*, *trap the soul*, a ghost's malevolence ability, and all other spells or effects that displace or replace life force. Can still travel via *astral projection*.
+- **8th level**: Immune to *magic jar*, *soul bind*, *trap the soul*, a ghost's malevolence ability, and all other spells or effects that displace or replace life force. Can still travel via *astral projection*.
 
 ### Discern Lies (Sp)
-- At 9th level, *discern lies* 3/day as a spell-like ability.
+- **9th level**: *discern lies* 3/day as a spell-like ability.
 
 ### Learn the Truth (Su)
-- At 10th level, 3/day, by touching a creature that has lied to him, forces it to make a Will save (`DC 10 + church inquisitor level + Cha modifier`) or speak the true version of the lie it uttered (mind-affecting compulsion).
+- **10th level**: 3/day, by touching a creature that has lied to him, forces it to make a Will save (`DC 10 + church inquisitor level + Cha modifier`) or speak the true version of the lie it uttered (mind-affecting compulsion).

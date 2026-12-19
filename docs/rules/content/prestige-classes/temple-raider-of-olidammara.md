@@ -27,7 +27,7 @@
 | 9th | +6 | +3 | +6 | +6 | Skill mastery |
 | 10th | +7 | +3 | +7 | +7 | Luck domain, trap sense +4 |
 
-### Spells per Day
+### Spellcasting
 
 | Level | 1st | 2nd | 3rd | 4th |
 | :---: | :---: | :---: | :---: | :---: |
@@ -43,7 +43,7 @@
 | 10th | 2 | 2 | 2 | 1 |
 
 ## Class Features
-### Spells per Day
+### Spellcasting
 - Prepared divine spellcasting (as cleric; cannot spontaneously cast *cure*/*inflict*), Wisdom-based (min `10 + spell level`; Save DC = `10 + spell level + Wis modifier`). Requires 1 hour of nightly contemplation/supplication to Olidammara to regain daily spells (resting does not affect preparation).
 - At levels showing `0` spells per day for a spell level, gain only bonus spells from high Wisdom.
 - **Spell List**: Drawn from [temple raider of olidammara spell list](../spell-lists/temple-raider-of-olidammara.md).
@@ -58,16 +58,16 @@
 - As rogue: `+1d6` at 2nd level, `+2d6` at 5th level, `+3d6` at 8th level (stacks with other sneak attack sources).
 
 ### Uncanny Dodge (Ex)
-- At 3rd level, retain Dexterity bonus to AC when flat-footed or struck by an invisible attacker (still lost if immobilized). If already possessing uncanny dodge, gain Improved Uncanny Dodge instead.
+- **3rd level**: Retain Dexterity bonus to AC when flat-footed or struck by an invisible attacker (still lost if immobilized). If already possessing uncanny dodge, gain Improved Uncanny Dodge instead.
 
 ### Improved Uncanny Dodge (Ex)
-- At 6th level, cannot be flanked except by a rogue with at least `4` more rogue levels than the character's combined uncanny dodge class levels.
+- **6th level**: Cannot be flanked except by a rogue with at least `4` more rogue levels than the character's combined uncanny dodge class levels.
 
 ### Skill Mastery (Ex)
-- At 9th level, select `3 + Int modifier` skills; may take 10 on checks with those skills even under stress or distraction.
+- **9th level**: Select `3 + Int modifier` skills; may take 10 on checks with those skills even under stress or distraction.
 
 ### Luck Domain
-- At 10th level, gain access to the Luck domain (granted power and 1st–4th-level domain spells added to temple raider spell list only). If already possessing the Luck domain, use its granted power `+1/day`.
+- **10th level**: Gain access to the Luck domain (granted power and 1st–4th-level domain spells added to temple raider spell list only). If already possessing the Luck domain, use its granted power `+1/day`.
 
 ## Epic Progression
 - **Source**: *Epic Level Handbook* (web supplement), p. 13 (3.0e *Song and Silence* ported to 3.5e)

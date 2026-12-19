@@ -41,23 +41,23 @@
 - Gains a competence bonus equal to halfling outrider level on all Ride checks.
 
 ### Defensive Riding (Ex)
-- At 2nd level and higher, if doing nothing else while mounted (cannot attack), gains a `+2` bonus on Reflex saves and a `+4` dodge bonus to AC; her mount gains `+20 ft.` speed, `+2` on Will saves, and `+4` dodge bonus to AC.
+- **2nd level**: If doing nothing else while mounted (cannot attack), gains a `+2` bonus on Reflex saves and a `+4` dodge bonus to AC; her mount gains `+20 ft.` speed, `+2` on Will saves, and `+4` dodge bonus to AC.
 
 ### Unbroken Charge (Ex)
-- At 3rd level and higher, while mounted, may charge through difficult terrain or squares occupied by friendly creatures with a DC 15 Ride check.
+- **3rd level**: While mounted, may charge through difficult terrain or squares occupied by friendly creatures with a DC 15 Ride check.
 
 ### Stand on Mount (Ex)
-- At 4th level, may stand on her mount's back during movement or combat without penalties by making a DC 20 Ride check, and takes no penalty for using a ranged weapon while her mount takes a double move or runs.
+- **4th level**: May stand on her mount's back during movement or combat without penalties by making a DC 20 Ride check, and takes no penalty for using a ranged weapon while her mount takes a double move or runs.
 
 ### Leap from the Saddle (Ex)
-- At 5th level and higher, if the mount moves no faster than twice its speed, may dismount and land adjacent as a free action with a DC 20 Ride check; if an opponent is in a threatened square after dismounting, may make a melee attack against that opponent with `+2` attack and `-2` AC (as if charging).
+- **5th level**: If the mount moves no faster than twice its speed, may dismount and land adjacent as a free action with a DC 20 Ride check; if an opponent is in a threatened square after dismounting, may make a melee attack against that opponent with `+2` attack and `-2` AC (as if charging).
 
 ### Evasion (Ex)
-- At 7th level, gains evasion (light or no armor, not helpless); if already possessing evasion, gains improved evasion instead.
+- **7th level**: Gains evasion (light or no armor, not helpless); if already possessing evasion, gains improved evasion instead.
 - While mounted, confers evasion to her mount, which uses the halfling outrider's Reflex save bonus or its own, whichever is higher.
 
 ### Full Mounted Attack (Ex)
-- At 8th level and higher, may make a full attack when her mount moves more than 5 feet but no more than a single move action (cannot combine with a charge).
+- **8th level**: May make a full attack when her mount moves more than 5 feet but no more than a single move action (cannot combine with a charge).
 
 ### Quick Turn (Ex)
-- At 10th level, as a free action, may make a DC 25 Ride check to have her mount execute one turn of up to 90 degrees while running or charging (must still move at least 10 ft. in a straight line after the turn to charge; max 1 turn/round). On failure, the mount moves an extra 10 ft. in a straight line and loses the rest of its actions on that turn.
+- **10th level**: As a free action, may make a DC 25 Ride check to have her mount execute one turn of up to 90 degrees while running or charging (must still move at least 10 ft. in a straight line after the turn to charge; max 1 turn/round). On failure, the mount moves an extra 10 ft. in a straight line and loses the rest of its actions on that turn.

@@ -12,7 +12,7 @@
 
 ## Class Progression (Table 2–27, p. 90)
 
-| Level | BAB | Fort | Ref | Will | Special | Spells per Day/Spells Known |
+| Level | BAB | Fort | Ref | Will | Special | Spellcasting |
 | :---: | :---: | :---: | :---: | :---: | :--- | :--- |
 | 1st | +0 | +0 | +0 | +2 | Bardic music (fascinate), virtuoso performance (persuasive song) | — |
 | 2nd | +1 | +0 | +0 | +3 | — | +1 level of existing arcane spellcasting class |
@@ -26,7 +26,7 @@
 | 10th | +5 | +3 | +3 | +7 | Virtuoso performance (revealing melody) | +1 level of existing arcane spellcasting class |
 
 ## Class Features
-### Spells per Day/Spells Known
+### Spellcasting
 - At 2nd level and each level thereafter (2nd–10th), gains new spells per day (and spells known, if applicable) as if gaining a level in a previous arcane spellcasting class (choosing one if multiple).
 
 ### Bardic Music

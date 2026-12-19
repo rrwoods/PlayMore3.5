@@ -43,28 +43,28 @@
 - Gain access to another of Ehlonna's domains as a third clerical domain (use fleet runner level instead of cleric level for the granted power; still cast only one domain spell per spell level per day). Characters without cleric levels gain no benefit from this feature.
 
 ### Evasion (Ex)
-- At 2nd level, take no damage on a successful Reflex save against an attack that normally deals half damage on a successful save (usable only in light or no armor).
+- **2nd level**: Take no damage on a successful Reflex save against an attack that normally deals half damage on a successful save (usable only in light or no armor).
 
 ### Leap of the Hart (Ex)
-- At 3rd level, make all Jump checks as if making a running jump regardless of distance moved (if any) before leaping.
+- **3rd level**: Make all Jump checks as if making a running jump regardless of distance moved (if any) before leaping.
 
 ### Shot on the Run
-- At 4th level, gain Shot on the Run as a bonus feat even if you do not meet its prerequisites.
+- **4th level**: Gain Shot on the Run as a bonus feat even if you do not meet its prerequisites.
 
 ### Run Like the Huntress (Su)
-- At 5th level, run for `2 × Constitution score` rounds without making Constitution checks, and gain a `+8` bonus on Constitution checks to continue running thereafter.
+- **5th level**: Run for `2 × Constitution score` rounds without making Constitution checks, and gain a `+8` bonus on Constitution checks to continue running thereafter.
 
 ### Improved Evasion (Ex)
-- At 6th level, take no damage on a successful Reflex save and only half damage on a failed save (usable only in light or no armor).
+- **6th level**: Take no damage on a successful Reflex save and only half damage on a failed save (usable only in light or no armor).
 
 ### Run Like the Wind (Sp)
-- At 7th level, cast *dimension door* `1/day` as a spell-like ability (caster level = class level).
+- **7th level**: Cast *dimension door* `1/day` as a spell-like ability (caster level = class level).
 
 ### Leopard's Pounce (Ex)
-- At 8th level, make a full attack at the end of a charge.
+- **8th level**: Make a full attack at the end of a charge.
 
 ### Swiftness of the Tigress (Ex)
-- At 9th level, act as if under a *haste* spell for `1 round/class level/day` (rounds need not be consecutive).
+- **9th level**: Act as if under a *haste* spell for `1 round/class level/day` (rounds need not be consecutive).
 
 ### Cheetah's Sprint (Su)
-- At 10th level, `1/hour`, take a charge action to move `10 × normal speed`.
+- **10th level**: `1/hour`, take a charge action to move `10 × normal speed`.

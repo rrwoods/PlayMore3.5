@@ -42,7 +42,7 @@
   - **10th level**: +1 6th-level bard spell slot
 
 ### Captivating Melody
-- At 2nd level, gain [Captivating Melody](../feats/feats-bus-celestialsorcerera.md#captivating-melody) as a bonus feat.
+- **2nd level**: Gain [Captivating Melody](../feats/feats-bus-celestialsorcerera.md#captivating-melody) as a bonus feat.
 
 ### Spell Secret
 - Add sorcerer/wizard spells known to your class spell list (unlocked when you become able to cast that level):
@@ -51,4 +51,4 @@
   - **9th level**: one 5th-level and one 6th-level spell
 
 ### Sonic Might (Sp)
-- At 5th level, expend one use of bardic music to add `1d6` sonic damage per spell level to any spell with the `[Sonic]` descriptor.
+- **5th level**: Expend one use of bardic music to add `1d6` sonic damage per spell level to any spell with the `[Sonic]` descriptor.

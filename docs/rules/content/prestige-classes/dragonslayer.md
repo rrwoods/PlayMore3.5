@@ -32,27 +32,27 @@
 - If the character had no spellcasting class before taking a dragonslayer level, that level's spellcasting benefit is not gained (nor retroactively gained if a spellcasting class is taken later, though subsequent odd-numbered levels qualify).
 
 ### Aura of Courage (Su)
-- At 1st level, gain immunity to fear (magical or otherwise).
+- **1st level**: Gain immunity to fear (magical or otherwise).
 - Allies within 10 feet gain a `+4` morale bonus on saving throws against fear effects.
 
 ### Damage Bonus (Ex)
 - Gain a bonus on weapon damage rolls against dragons equal to dragonslayer class level.
 
 ### Overcome Draconic Spell Resistance (Ex)
-- Starting at 2nd level, add dragonslayer class level to caster level checks made to overcome a dragon's spell resistance.
+- **2nd level**: Add dragonslayer class level to caster level checks made to overcome a dragon's spell resistance.
 
 ### Damage Reduction (Ex)
 - Gain DR `1/—` at 3rd level, `2/—` at 6th level, and `3/—` at 9th level.
 
 ### Energy Resistance (Su)
-- At 5th level, gain resistance `5` to acid, cold, electricity, fire, and sonic; improves to `10` at 10th level.
+- **5th level**: Gain resistance `5` to acid, cold, electricity, fire, and sonic; improves to `10` at 10th level.
 - Does not stack with similar energy resistance effects.
 
 ### Lightning Reflexes
-- At 6th level, gain Lightning Reflexes as a bonus feat.
+- **6th level**: Gain Lightning Reflexes as a bonus feat.
 
 ### Improved Critical (Ex)
-- At 7th level, gain the effect of the Improved Critical feat for any weapon used against a dragon (does not stack with any other effect that increases threat range).
+- **7th level**: Gain the effect of the Improved Critical feat for any weapon used against a dragon (does not stack with any other effect that increases threat range).
 
 ### True Strike (Sp)
-- At 10th level, use *true strike* once per day as a move action.
+- **10th level**: Use *true strike* once per day as a move action.

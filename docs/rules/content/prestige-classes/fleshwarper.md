@@ -58,10 +58,10 @@
   - **Secret of the Umber Hulk**: `+2` racial bonus to natural armor.
 
 ### Graft Mastery (Ex)
-- At 3rd, 5th, 7th, and 9th levels, select an additional graft type to associate with Graft Flesh, ignoring any racial requirement to create that graft type (e.g., aboleth, illithid, fiendish, or yuan-ti grafts).
+- **3rd, 5th, 7th, and 9th levels**: Select an additional graft type to associate with Graft Flesh, ignoring any racial requirement to create that graft type (e.g., aboleth, illithid, fiendish, or yuan-ti grafts).
 
 ### Rapid Grafting (Ex)
-- At 6th level, creating a graft with Graft Flesh requires only `1` hour per `1,000 gp` of base price.
+- **6th level**: Creating a graft with Graft Flesh requires only `1` hour per `1,000 gp` of base price.
 
 ### Aberrant Apotheosis (Su)
-- At 10th level, type changes to aberration, gain darkvision `60` ft., and gain a `+2` racial bonus to Constitution.
+- **10th level**: Type changes to aberration, gain darkvision `60` ft., and gain a `+2` racial bonus to Constitution.

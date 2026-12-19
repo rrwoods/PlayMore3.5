@@ -42,10 +42,10 @@
 - Applies this bonus to initiative checks while mounted (3rd+), to AC while mounted (5th+), and to melee/ranged attack rolls while mounted (7th+).
 
 ### Burst of Speed (Ex)
-- At 2nd level, doubles mount's charge movement distance. Usable 1/day without penalty; each additional use/day requires the mount to make a Will save (DC 20) after the charge or take 2d6 damage.
+- **2nd level**: Doubles mount's charge movement distance. Usable 1/day without penalty; each additional use/day requires the mount to make a Will save (DC 20) after the charge or take 2d6 damage.
 
 ### Defensive Riding (Ex)
-- At 4th level, 1/day when mounted and reduced to 0 hp or less by a combat blow (not a spell/special ability), make a Ride check (DC = damage dealt) to take half damage (must not be denied Dex bonus to AC).
+- **4th level**: 1/day when mounted and reduced to 0 hp or less by a combat blow (not a spell/special ability), make a Ride check (DC = damage dealt) to take half damage (must not be denied Dex bonus to AC).
 
 ### Heal Mount (Sp)
-- At 8th level, *heal mount* 1/day as a spell-like ability.
+- **8th level**: *heal mount* 1/day as a spell-like ability.

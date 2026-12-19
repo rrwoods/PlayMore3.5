@@ -32,7 +32,7 @@
 | 19th | +9 | +6 | +6 | +11 | — |
 | 20th | +10 | +6 | +6 | +12 | — |
 
-### Spells per Day
+### Spellcasting
 
 | Level | 0 | 1st | 2nd | 3rd | 4th | 5th | 6th | 7th | 8th | 9th |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
@@ -86,7 +86,7 @@
 
 ## Class Features
 
-### Spells
+### Spellcasting
 - **Type & List**: Divine spontaneous caster; draws from the [shugenja spell list](../spell-lists/shugenja.md). Uses *ofudas* (nonmagical prayer scrolls) as divine focus items that must be read during casting. Can use Scribe Scroll.
 - **Ability Requirement & Save DC**: Minimum Charisma `10 + spell level` to learn or cast; Save DC = `10 + spell level + Cha modifier`.
 - **Bonus Spells**: Based on [Charisma](../../mechanics/abilities.md#table-11-ability-modifiers-and-bonus-spells).

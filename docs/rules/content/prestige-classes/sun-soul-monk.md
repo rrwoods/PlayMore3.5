@@ -33,35 +33,35 @@
 ### Monk Abilities
 - Sun Soul monk levels stack with monk levels for flurry of blows, unarmed damage, AC bonus, and unarmored speed bonus.
 
-### Sun Soul (Sp, p. 88)
+### Sun Soul (Sp)
 - Radiate magical light as *daylight* (1 minute/caster level) 1/day per Sun Soul monk level, centered on yourself and your clothing. Caster level equals combined monk, paladin, and Sun Soul monk levels.
 
-### Low-Light Vision (Ex, p. 88)
-- At 2nd level, gain low-light vision (if you do not already have it).
+### Low-Light Vision (Ex)
+- **2nd level**: Gain low-light vision (if you do not already have it).
 
-### Sun Soulray (Sp, p. 88)
-- At 2nd level, project a blast of light as *searing light* (1/day at 2nd, 2/day at 4th, 3/day at 6th, 4/day at 8th). Caster level equals combined monk, paladin, and Sun Soul monk levels.
+### Sun Soulray (Sp)
+- **2nd level**: Project a blast of light as *searing light* (1/day at 2nd, 2/day at 4th, 3/day at 6th, 4/day at 8th). Caster level equals combined monk, paladin, and Sun Soul monk levels.
 
-### Flaming Fists (Su, p. 88)
+### Flaming Fists (Su)
 - As a swift action, grant your unarmed attacks a weapon special ability for a number of rounds equal to your Wisdom bonus (minimum 1):
   - *3rd level* (1/day): *flaming*.
   - *6th level* (2/day): *flaming burst*.
   - *9th level* (3/day): *flaming burst* or *brilliant energy*.
 
-### Abundant Step (Su, p. 88)
-- At 5th level, use *dimension door* 1/day; caster level equals one-half combined monk and Sun Soul monk levels (rounded down).
+### Abundant Step (Su)
+- **5th level**: Use *dimension door* 1/day; caster level equals one-half combined monk and Sun Soul monk levels (rounded down).
 
-### Greater Sun Soul (Sp, p. 89)
-- At 7th level, wreathe yourself in flames as *fire shield* (warm version) 1/day; caster level equals combined monk, paladin, and Sun Soul monk levels.
+### Greater Sun Soul (Sp)
+- **7th level**: Wreathe yourself in flames as *fire shield* (warm version) 1/day; caster level equals combined monk, paladin, and Sun Soul monk levels.
 
-### Darkvision (Ex, p. 89)
-- At 8th level, gain darkvision 60 ft. (if you do not already have it).
+### Darkvision (Ex)
+- **8th level**: Gain darkvision 60 ft. (if you do not already have it).
 
-### Sun Soulbeam (Sp, p. 89)
-- At 10th level, use *sunbeam* 1/day; caster level equals combined monk, paladin, and Sun Soul monk levels.
+### Sun Soulbeam (Sp)
+- **10th level**: Use *sunbeam* 1/day; caster level equals combined monk, paladin, and Sun Soul monk levels.
 
-### Tongue of the Sun and Moon (Ex, p. 89)
-- At 10th level, speak with any living creature.
+### Tongue of the Sun and Moon (Ex)
+- **10th level**: Speak with any living creature.
 
 ## Ex-Sun Soul Monks (p. 89)
 - Becoming nonlawful prevents gaining new Sun Soul monk levels, though existing abilities are retained.

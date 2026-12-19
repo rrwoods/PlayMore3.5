@@ -28,7 +28,7 @@
 
 ## Class Features
 ### Powers Known
-- At 2nd, 3rd, 5th, 6th, 8th, and 9th levels, advances PP/day, powers known, and manifester level for one existing manifesting class.
+- **2nd, 3rd, 5th, 6th, 8th, and 9th levels**: Advances PP/day, powers known, and manifester level for one existing manifesting class.
 
 ### Incorporeal Touch (Su) & Uncarnate Armor (Su)
 - **Incorporeal Touch (1st)**: 3/day melee touch attack dealing `1d6` damage (`2d6` at 5th, `3d6` at 9th; no Str modifier; affects incorporeal creatures, and corporeal creatures while uncarnate). Usable at will while uncarnate.

@@ -30,18 +30,18 @@
 ## Class Features
 ### Ghost Step (Su)
 - As a swift action (no AoO), become invisible for 1 round: `1/day` at 1st level, `2/day` at 4th, `3/day` at 7th, `4/day` at 10th.
-- Starting at 6th level, may become ethereal instead of invisible when using ghost step.
+- **6th level**: May become ethereal instead of invisible when using ghost step.
 
 ### Sudden Strike (Ex)
-- Starting at 2nd level, deal `+1d6` extra damage when attacking a target denied its Dexterity bonus to AC; increases to `+2d6` at 5th level and `+3d6` at 8th level (functions as the [ninja ability](../classes/ninja.md#sudden-strike-ex)).
+- **2nd level**: Deal `+1d6` extra damage when attacking a target denied its Dexterity bonus to AC; increases to `+2d6` at 5th level and `+3d6` at 8th level (functions as the [ninja ability](../classes/ninja.md#sudden-strike-ex)).
 
 ### Frightful Attack (Su)
-- Starting at 3rd level, designate a melee sudden strike attack as a frightful attack `1/day` (`2/day` at 6th level, `3/day` at 9th level). Must use Power Attack with at least a `–1` attack penalty.
+- **3rd level**: Designate a melee sudden strike attack as a frightful attack `1/day` (`2/day` at 6th level, `3/day` at 9th level). Must use Power Attack with at least a `–1` attack penalty.
 - **Target**: If the attack deals damage, the victim must succeed on a Will save (`DC 10 + ghost-faced killer level + Cha modifier`) or die of fear immediately; on a successful save, the victim is shaken for `1 round/class level`. Creatures immune to mind-affecting effects, immune to fear, or with Hit Dice exceeding the ghost-faced killer's character level are immune.
 - **Onlookers**: All non-allied creatures within 30 ft. who see the frightful attack become panicked (if `HD < class level + Cha modifier`) or shaken (if `HD >= class level + Cha modifier`) for `1 round/class level`; a Will save (`DC 10 + ghost-faced killer level + Cha modifier + Power Attack damage bonus`) negates this effect.
 
 ### Ghost Sight (Su)
-- Starting at 7th level, see ethereal and invisible creatures and objects as easily as material ones.
+- **7th level**: See ethereal and invisible creatures and objects as easily as material ones.
 
 ### Frightful Cleave (Su)
-- At 10th level, when slaying a foe with a frightful attack (via damage or failed fear save), gain an immediate extra melee attack against another target within reach (as [Cleave](../feats/feats-chosenofi-cli.md#cleave)). If the new target is flat-footed, this extra attack is also a frightful attack without counting against the daily limit.
+- **10th level**: When slaying a foe with a frightful attack (via damage or failed fear save), gain an immediate extra melee attack against another target within reach (as [Cleave](../feats/feats-chosenofi-cli.md#cleave)). If the new target is flat-footed, this extra attack is also a frightful attack without counting against the daily limit.

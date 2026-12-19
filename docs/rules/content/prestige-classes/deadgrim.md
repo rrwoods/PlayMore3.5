@@ -26,25 +26,25 @@
 ### Spellcasting
 - At each level above 1st, gain new spells per day, caster level, and spells known (if applicable) as if gaining a level in an existing divine spellcasting class.
 
-### Deadened Flesh (Ex, p. 58)
+### Deadened Flesh (Ex)
 - Take a penalty on Disguise checks to pass as a living creature equal to `2 × deadgrim class level`.
-- At 2nd level, gain a **+2 bonus** on saves against poison, paralysis, stunning, disease, and death from massive damage (increases to **+4** at 4th level).
+- **2nd level**: Gain a **+2 bonus** on saves against poison, paralysis, stunning, disease, and death from massive damage (increases to **+4** at 4th level).
 
 ### Extra Spells
 - Add to the class spell list of any one divine spellcasting class: 0—*disrupt undead* (1st-level list if the class lacks 0-level spells); 1st—*chill touch*, *detect undead*, *hide from undead*; 2nd—*command undead*, *ghoul touch*; 3rd—*halt undead*, *vampiric touch*.
 
-### Improved Turning (Ex, p. 58)
+### Improved Turning (Ex)
 - Deadgrim levels stack with other class levels that grant turn undead.
 
-### Voice of the Damned (Ex, p. 58)
+### Voice of the Damned (Ex)
 - Gain a competence bonus on Intimidate checks equal to class level, and an equal penalty on Diplomacy checks against all non-undead creatures. Against undead, gain a competence bonus on both Diplomacy and Intimidate equal to class level.
 
-### Favored Enemy (Undead) (Ex, p. 58)
-- At 2nd level, gain undead as a favored enemy (+2 bonus, as ranger); increases by +2 (to +4) at 5th level. Stacks with other favored enemy bonuses.
+### Favored Enemy (Undead) (Ex)
+- **2nd level**: Gain undead as a favored enemy (+2 bonus, as ranger); increases by +2 (to +4) at 5th level. Stacks with other favored enemy bonuses.
 
-### Deadgrim Soul (Ex, p. 58)
-- At 3rd level, gain immunity to sleep effects, death effects, and energy drain.
-- At 5th level, you remain mortal, but can be turned or rebuked (not commanded or destroyed) as an undead of your HD (your own turn/rebuke attempts do not affect you). You are treated as undead for healing magic (harmed by *cure* spells, healed by *inflict* spells). If able to spontaneously cast *cure* spells, may permanently switch to spontaneously casting *inflict* spells instead.
+### Deadgrim Soul (Ex)
+- **3rd level**: Gain immunity to sleep effects, death effects, and energy drain.
+- **5th level**: You remain mortal, but can be turned or rebuked (not commanded or destroyed) as an undead of your HD (your own turn/rebuke attempts do not affect you). You are treated as undead for healing magic (harmed by *cure* spells, healed by *inflict* spells). If able to spontaneously cast *cure* spells, may permanently switch to spontaneously casting *inflict* spells instead.
 
-### Undead Slayer (Ex, p. 58)
-- At 5th level, as a free action in response to a critical threat roll against an undead creature, expend 1 daily turn undead attempt to allow the critical threat to be confirmed normally; if confirmed, deal critical hit damage to the undead.
+### Undead Slayer (Ex)
+- **5th level**: As a free action in response to a critical threat roll against an undead creature, expend 1 daily turn undead attempt to allow the critical threat to be confirmed normally; if confirmed, deal critical hit damage to the undead.

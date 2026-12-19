@@ -27,10 +27,10 @@
 - While within the protected tomb, graveyard, or similar resting place, immune to turning or rebuking attempts (can still be bolstered normally).
 
 ### Tomb Sense (Su)
-- At 2nd level+, while within the protected tomb, graveyard, or similar resting place, automatically knows the precise location of all intruders within that tomb (as blindsense, without regard to line of effect, extending to every portion of the tomb).
+- **2nd level**: While within the protected tomb, graveyard, or similar resting place, automatically knows the precise location of all intruders within that tomb (as blindsense, without regard to line of effect, extending to every portion of the tomb).
 
 ### Power of the Dead (Su)
-- At 3rd level, while within the protected tomb, graveyard, or similar resting place, `1/day` as a free action gain an insight bonus on attack rolls, damage rolls, and saving throws equal to Charisma modifier (minimum `+1`) for `10 minutes`.
+- **3rd level**: While within the protected tomb, graveyard, or similar resting place, `1/day` as a free action gain an insight bonus on attack rolls, damage rolls, and saving throws equal to Charisma modifier (minimum `+1`) for `10 minutes`.
 
 ## Ex-Tomb Wardens (p. 57)
 - Leaving the protected tomb for longer than 7 days or relinquishing guardianship loses all class features (except armor proficiencies); requires *atonement* to regain class features.

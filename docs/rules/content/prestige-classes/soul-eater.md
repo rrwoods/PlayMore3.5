@@ -28,20 +28,20 @@
 | 10th | +10 | +7 | +7 | +7 | Soul power |
 
 ## Class Features
-### Energy Drain (Su, p. 66)
+### Energy Drain (Su)
 - Touch bestows 1 negative level (2 negative levels at 7th level).
 
 ### Soul Strength / Enhancement / Endurance / Agility (Su, pp. 66–67)
 - After using energy drain, gains for 24 hours: +4 enhancement to Str (2nd), +2 enhancement on all saves, ability checks, and skill checks (4th), +4 enhancement to Con (5th), +4 enhancement to Dex (8th).
 
-### Soul Blast (Su, p. 66)
-- At 3rd level, `1/day` (only on a day when it has drained levels), 100-ft. ray of force dealing `1d6/class level` damage (Ref `DC 10 + class level + Cha modifier` negates).
+### Soul Blast (Su)
+- **3rd level**: `1/day` (only on a day when it has drained levels), 100-ft. ray of force dealing `1d6/class level` damage (Ref `DC 10 + class level + Cha modifier` negates).
 
-### Soul Radiance (Su, p. 67)
-- At 6th level, if it completely drains a creature of energy, can adopt its form and abilities (as *shapechange*) for 24 hours.
+### Soul Radiance (Su)
+- **6th level**: If it completely drains a creature of energy, can adopt its form and abilities (as *shapechange*) for 24 hours.
 
-### Soul Slave (Su, p. 67)
-- At 9th level, a creature completely drained of energy becomes a wight under the soul eater's command.
+### Soul Slave (Su)
+- **9th level**: A creature completely drained of energy becomes a wight under the soul eater's command.
 
-### Soul Power (Su, p. 67)
-- At 10th level, after draining energy, all SLAs and Su abilities gain +2 profane bonus to save DCs and can be used twice as often for 24 hours.
+### Soul Power (Su)
+- **10th level**: After draining energy, all SLAs and Su abilities gain +2 profane bonus to save DCs and can be used twice as often for 24 hours.

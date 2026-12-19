@@ -30,8 +30,8 @@
 - Does not grant Hit Dice, BAB, skill points, or saving throw progression of the previous class. If multiclassed, choose which previous class gains each level.
 
 ### Reduced Ritual Cost
-- At 1st level, after succeeding on the Knowledge (history) check to learn the lesser legacy ritual for your legacy item, you can perform the ritual and gain Lesser Legacy without paying its gp cost (must still complete all other ritual tasks and pay personal costs; if you have multiple legacy items, choose one).
-- At 7th level, the same applies to the greater legacy ritual for that item.
+- **1st level**: After succeeding on the Knowledge (history) check to learn the lesser legacy ritual for your legacy item, you can perform the ritual and gain Lesser Legacy without paying its gp cost (must still complete all other ritual tasks and pay personal costs; if you have multiple legacy items, choose one).
+- **7th level**: The same applies to the greater legacy ritual for that item.
 
 ### Bond of Lore (Ex)
 - Add your legacy champion class level as an insight bonus on Knowledge (history) checks made in relation to your legacy item.
@@ -50,4 +50,4 @@
 - If no eligible ability exists when gained, choose an eligible ability immediately upon later gaining access to one.
 
 ### Bonus Legacy Feat
-- At 4th and 8th level, gain a bonus `[Legacy]` feat from Chapter 2 for which you meet the prerequisites.
+- **4th and 8th level**: Gain a bonus `[Legacy]` feat from Chapter 2 for which you meet the prerequisites.

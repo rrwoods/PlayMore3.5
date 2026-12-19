@@ -29,32 +29,32 @@
 | 10th | +7 | +7 | +3 | +7 | Voice of ineffable evil | +1 level of existing spellcasting class |
 
 ## Class Features
-### Spells per Day/Spells Known
+### Spellcasting
 - Each level grants new spells per day (and spells known, if applicable) and caster level as if gaining a level in an existing spellcasting class (choose which if multiple). Grants no other class benefits.
 
 ### Might of Darkness (Ex)
-- At 1st level, casts any spell with the darkness descriptor at +2 caster level.
+- **1st level**: Casts any spell with the darkness descriptor at +2 caster level.
 
 ### Eyes of Night (Ex)
-- At 2nd level, gains darkvision 60 ft., can see through magical darkness to a range of 10 ft. (black-and-white), and cannot be blinded by magical effects.
+- **2nd level**: Gains darkvision 60 ft., can see through magical darkness to a range of 10 ft. (black-and-white), and cannot be blinded by magical effects.
 
 ### Shadow Talk (Su)
-- At 4th level, as a free action, can whisper short messages to other worshipers of her patron deity within 500 ft. (heard mentally).
+- **4th level**: As a free action, can whisper short messages to other worshipers of her patron deity within 500 ft. (heard mentally).
 - Listeners within 10 ft. can hear the physical whispers with a DC 15 Listen check (+1 DC per 5 ft. beyond 10 ft.). Sonic, language-dependent effect.
 
 ### True Lies (Sp)
-- At 5th level, 1/day use *modify memory* (as 4th-level bard spell; CL equals character level; save DC 10 + 1/2 character level + Cha modifier).
+- **5th level**: 1/day use *modify memory* (as 4th-level bard spell; CL equals character level; save DC 10 + 1/2 character level + Cha modifier).
 
 ### Grace of the Dark (Ex)
-- At 7th level, adds Intelligence bonus (if any) to all saving throws.
+- **7th level**: Adds Intelligence bonus (if any) to all saving throws.
 
 ### Minions of Night (Sp)
-- At 8th level, 1/week as a standard action, summon one shadow per nightcloak level for a number of rounds equal to nightcloak level.
+- **8th level**: 1/week as a standard action, summon one shadow per nightcloak level for a number of rounds equal to nightcloak level.
 - Any shadows created by their Strength drain are also under the nightcloak's control and vanish when the duration expires.
 - Can communicate verbally or via shadow talk with the summoned shadows.
 
 ### Voice of Ineffable Evil (Sp)
-- At 10th level, 1/day command a creature as *dominate monster* (CL equals character level, duration 24 hours unless ended earlier). Has a verbal component.
+- **10th level**: 1/day command a creature as *dominate monster* (CL equals character level, duration 24 hours unless ended earlier). Has a verbal component.
 
 ---
 

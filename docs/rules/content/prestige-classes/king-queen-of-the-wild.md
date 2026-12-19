@@ -36,25 +36,25 @@
 - Permanent *endure elements* against terrain element: ignores `5` damage at 2nd, `10` at 5th, `15` at 8th, `20` at 10th.
 
 ### Terrain Movement (Ex)
-- At 2nd level, move overland through chosen land terrain as plains; sea/marsh swims at `1/2 land speed` on surface.
+- **2nd level**: Move overland through chosen land terrain as plains; sea/marsh swims at `1/2 land speed` on surface.
 
 ### Attack Native Creatures (Ex)
 - `+1 competence bonus` on attack rolls at 3rd level (`+2` at 5th, `+3` at 7th, `+4` at 9th) against creatures with chosen terrain in Climate/Terrain (skies: naturally flying outdoor creatures; excludes "Any land").
 
 ### Terrain Camouflage (Ex)
-- At 3rd level, full-round action grants `+10 competence bonus` on Hide checks in chosen terrain.
+- **3rd level**: Full-round action grants `+10 competence bonus` on Hide checks in chosen terrain.
 
 ### Bonus Feat
-- At 4th and 8th level, gain a bonus feat from the chosen terrain's list (must meet prerequisites).
+- **4th and 8th level**: Gain a bonus feat from the chosen terrain's list (must meet prerequisites).
 
 ### Detect Animals or Plants (Sp)
-- At 6th level, 3/day within chosen terrain as a druid of class level.
+- **6th level**: 3/day within chosen terrain as a druid of class level.
 
 ### Adaptation (Su)
-- At 7th level, function as *necklace of adaptation* for up to 30 minutes/day.
+- **7th level**: Function as *necklace of adaptation* for up to 30 minutes/day.
 
 ### Freedom of Movement (Su)
-- At 10th level, 1/day for up to 30 minutes as *freedom of movement*.
+- **10th level**: 1/day for up to 30 minutes as *freedom of movement*.
 
 ## Terrain-Dependent Features (pp. 66–67)
 - **Desert**: Spot | Fire | Feats: Great Fortitude, Mounted Combat, Run, Skill Focus (Spot), Toughness

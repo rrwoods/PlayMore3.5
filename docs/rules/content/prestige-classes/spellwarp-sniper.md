@@ -37,10 +37,10 @@
 - Stacks with sneak attack or sudden strike from other sources when both apply. Creatures with concealment, without discernible anatomies, or immune to critical hits are immune.
 
 ### Precise Shot
-- At 3rd level, gain Precise Shot as a bonus feat (or any feat with Point Blank Shot as a prerequisite if you already have Precise Shot and meet prerequisites).
+- **3rd level**: Gain Precise Shot as a bonus feat (or any feat with Point Blank Shot as a prerequisite if you already have Precise Shot and meet prerequisites).
 
 ### Ray Mastery (Ex)
-- At 5th level:
+- **5th level**:
   - Apply sudden raystrike (and sneak attack or sudden strike from other sources) to ray attacks within 60 feet instead of 30 feet.
   - Deliver a coup de grace with a ray spell that deals hit point damage (must be adjacent to the target).
   - 1/day, empower a single ray spell (including warped rays) as Empower Spell without adjusting spell level or casting time.

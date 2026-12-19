@@ -40,7 +40,7 @@
 - From 3rd level, standard action (no AoO): expend one use of any dragonmark power to blast one creature within 25 ft. + 5 ft./class level, resolved as a bull rush by a Medium creature with effective Strength modifier: **Least +4**, **Lesser +8**, **Greater +16** (pushes 5 ft. + 5 ft. per 5 points by which check exceeds defender's).
 
 ### Storm Strike (Su)
-- At 4th level, swift action (no AoO): expend one use of any dragonmark power to grant your held melee or ranged weapon (not thrown weapons, ammunition, or natural weapons; monk unarmed strikes qualify) *shocking* (least mark) or *shocking burst* (lesser or greater mark) for 1 round/dragonmark caster level or until it leaves your hand.
+- **4th level**: Swift action (no AoO): expend one use of any dragonmark power to grant your held melee or ranged weapon (not thrown weapons, ammunition, or natural weapons; monk unarmed strikes qualify) *shocking* (least mark) or *shocking burst* (lesser or greater mark) for 1 round/dragonmark caster level or until it leaves your hand.
 
 ### Gale Force (Ex)
-- At 5th level, treat all targets in the path of your *gust of wind* power as one size category smaller.
+- **5th level**: Treat all targets in the path of your *gust of wind* power as one size category smaller.

@@ -33,14 +33,14 @@
 - Dismiss or resume as a free action. Does not function in daylight; treated as a 3rd-level darkness effect for interacting with light spells.
 
 ### Silent Illusion (Ex)
-- At 2nd level and higher, all illusion spells cast no longer require a verbal component (as Silent Spell, without increasing level or casting time). Does not apply to illusion spells that cannot be affected by Silent Spell (such as bard spells).
+- **2nd level**: All illusion spells cast no longer require a verbal component (as Silent Spell, without increasing level or casting time). Does not apply to illusion spells that cannot be affected by Silent Spell (such as bard spells).
 
 ### Shadow Illusion (Su)
-- At 3rd level and higher, can infuse *silent image*, *minor image*, *major image*, *persistent image*, or *programmed image* with shadow material (changing subschool from figment to shadow) to mimic any sorcerer/wizard conjuration (summoning), conjuration (creation), or evocation spell at least 1 level lower than the illusion spell used.
+- **3rd level**: Can infuse *silent image*, *minor image*, *major image*, *persistent image*, or *programmed image* with shadow material (changing subschool from figment to shadow) to mimic any sorcerer/wizard conjuration (summoning), conjuration (creation), or evocation spell at least 1 level lower than the illusion spell used.
 - Functions as *shadow conjuration* or *shadow evocation*, except its strength against a disbelieving creature equals `10% × level of the figment spell used`.
 
 ### Extended Illusion (Ex)
-- At 4th level and higher, duration of any illusion spell cast or illusion spell-like ability used is doubled (as Extend Spell, without increasing level or casting time). Stacks with Extend Spell (which still increases the spell's effective level).
+- **4th level**: Duration of any illusion spell cast or illusion spell-like ability used is doubled (as Extend Spell, without increasing level or casting time). Stacks with Extend Spell (which still increases the spell's effective level).
 
 ### Powerful Shadow Magic (Su)
-- At 5th level, the strength of *shadow conjuration*, *shadow evocation*, *greater shadow conjuration*, *greater shadow evocation*, *shades*, and figment spells altered by shadow illusion increases by `+20%` (20% more likely to affect disbelieving creatures and 20% more damage).
+- **5th level**: The strength of *shadow conjuration*, *shadow evocation*, *greater shadow conjuration*, *greater shadow evocation*, *shades*, and figment spells altered by shadow illusion increases by `+20%` (20% more likely to affect disbelieving creatures and 20% more damage).

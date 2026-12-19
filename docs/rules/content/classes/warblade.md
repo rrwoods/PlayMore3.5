@@ -39,7 +39,7 @@
 - Must ready a maneuver before using it; maneuvers usable by warblades are extraordinary abilities unless otherwise noted in the maneuver description.
 - Maneuvers are not affected by spell resistance and do not provoke attacks of opportunity when initiated.
 - Learn additional maneuvers at higher levels per Table 1–3; must meet a maneuver's prerequisites and cannot exceed the [maximum maneuver level for initiator level](../../subsystems/maneuvers.md#4-initiator-level-and-maneuver-access-formulas).
-- At 4th level and every even-numbered warblade level thereafter (6th, 8th, 10th, etc.), may swap 1 known maneuver for a new maneuver of any level up to the highest level you can learn, provided you meet the new maneuver's prerequisites.
+- **4th level and every even-numbered warblade level thereafter (6th**: 8th, 10th, etc.), may swap 1 known maneuver for a new maneuver of any level up to the highest level you can learn, provided you meet the new maneuver's prerequisites.
 
 ### Maneuvers Readied
 - Ready all 3 maneuvers known at 1st level; readied capacity increases per Table 1–3.
@@ -63,29 +63,29 @@
 - Cannot change weapon designations in a way that causes you to lose prerequisites for another feat you possess unless you also change the dependent feat's weapon in the same way.
 
 ### Uncanny Dodge (Ex)
-- At 2nd level, retain your Dexterity bonus to AC (if any) even when caught flat-footed or struck by an invisible attacker; still lose Dexterity bonus to AC if immobilized.
+- **2nd level**: Retain your Dexterity bonus to AC (if any) even when caught flat-footed or struck by an invisible attacker; still lose Dexterity bonus to AC if immobilized.
 - If you already have uncanny dodge from another class, you automatically gain improved uncanny dodge instead.
 
 ### Battle Ardor (Ex)
-- Starting at 3rd level, gain an insight bonus equal to your Intelligence bonus on rolls made to confirm critical hits.
+- **3rd level**: Gain an insight bonus equal to your Intelligence bonus on rolls made to confirm critical hits.
 
 ### Bonus Feat
-- At 5th, 9th, 13th, and 17th level, gain a bonus feat from the following list (must meet all prerequisites):
+- **5th, 9th, 13th, and 17th level**: Gain a bonus feat from the following list (must meet all prerequisites):
   - *PHB*: Acrobatic, Agile, Athletic, Blind-Fight, Combat Reflexes, Diehard, Endurance, Great Fortitude, Improved Initiative, Iron Will, Quick Draw, Run, Lightning Reflexes
   - *Tome of Battle* (Chapter 2): Blade Meditation, Ironheart Aura (printed as *Ironheart*), Stone Power, Tiger Blooded, Unnerving Calm, White Raven Defense
 
 ### Improved Uncanny Dodge (Ex)
-- At 6th level and higher, you can no longer be flanked (react to opponents on opposite sides as easily as a single attacker; see [barbarian class feature](warblade.md#improved-uncanny-dodge-ex)).
+- **6th level**: You can no longer be flanked (react to opponents on opposite sides as easily as a single attacker; see [barbarian class feature](warblade.md#improved-uncanny-dodge-ex)).
 
 ### Battle Cunning (Ex)
-- At 7th level, gain an insight bonus equal to your Intelligence bonus on melee damage rolls against flat-footed or flanked opponents.
+- **7th level**: Gain an insight bonus equal to your Intelligence bonus on melee damage rolls against flat-footed or flanked opponents.
 
 ### Battle Skill (Ex)
-- At 11th level, gain an insight bonus equal to your Intelligence bonus on any check made to oppose an enemy's bull rush, disarm, feint, overrun, sunder, or trip attempt.
+- **11th level**: Gain an insight bonus equal to your Intelligence bonus on any check made to oppose an enemy's bull rush, disarm, feint, overrun, sunder, or trip attempt.
 
 ### Battle Mastery (Ex)
-- At 15th level, gain an insight bonus equal to your Intelligence bonus on melee attack rolls and melee damage rolls made whenever you make an attack of opportunity.
+- **15th level**: Gain an insight bonus equal to your Intelligence bonus on melee attack rolls and melee damage rolls made whenever you make an attack of opportunity.
 
 ### Stance Mastery (Ex)
-- At 20th level, you can have two stances active simultaneously.
+- **20th level**: You can have two stances active simultaneously.
 - When you use a swift action to initiate or change your stance, you can initiate or change one or both stances.

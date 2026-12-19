@@ -15,7 +15,7 @@
 
 ## Class Progression (Table 2-11, p. 42)
 
-| Level | BAB | Fort | Ref | Will | Special | Spells per Day / Spells Known |
+| Level | BAB | Fort | Ref | Will | Special | Spellcasting |
 | :---: | :---: | :---: | :---: | :---: | :--- | :--- |
 | 1st | +0 | +0 | +0 | +2 | Damage reduction, improved caster level, starmetal dependency, starmetal rigor 1 | — |
 | 2nd | +1 | +0 | +0 | +3 | Natural attack, unnatural metabolism +2 | +1 level of existing arcane spellcasting class |
@@ -29,7 +29,7 @@
 | 10th | +7 | +3 | +3 | +7 | Emerald perfection, rapid repair, starmetal rigor 6 | +1 level of existing arcane spellcasting class |
 
 ## Class Features
-### Spells per Day / Spells Known
+### Spellcasting
 - At each even-numbered level, gain new spells per day (and spells known, if applicable) as if gaining a level in a prior arcane spellcasting class (no other class benefits).
 
 ### Damage Reduction (Ex)
@@ -49,22 +49,22 @@
   - **10th**: `+6` Str total, `-3` Dex total, `+6` natural armor total
 
 ### Natural Attack (Ex)
-- At 2nd level, gain a slam attack dealing bludgeoning damage (`1d4` Small, `1d6` Medium, `1d8` Large) `+ 1-1/2 × Str modifier`.
+- **2nd level**: Gain a slam attack dealing bludgeoning damage (`1d4` Small, `1d6` Medium, `1d8` Large) `+ 1-1/2 × Str modifier`.
 
 ### Unnatural Metabolism (Ex)
-- At 2nd level, gain a `+2` bonus (`+4` at 5th, `+6` at 8th) on saving throws against poison, sleep effects, paralysis, stunning, disease, death effects, and necromancy effects.
+- **2nd level**: Gain a `+2` bonus (`+4` at 5th, `+6` at 8th) on saving throws against poison, sleep effects, paralysis, stunning, disease, death effects, and necromancy effects.
 
 ### Fortification (Ex)
 - Gain a percentage chance to negate critical hits and sneak attacks: 25% at 3rd level, 50% at 6th level, 75% at 9th level.
 
 ### Otherworldly Vision (Ex)
-- At 4th level, gain darkvision out to 60 ft. and low-light vision.
+- **4th level**: Gain darkvision out to 60 ft. and low-light vision.
 
 ### Null Metabolism (Ex)
-- At 7th level, no longer need to breathe, eat, or sleep (still must rest 8 hours to regain spells); immune to inhaled poisons, drowning, suffocation, sleep effects, fatigue, and exhaustion.
+- **7th level**: No longer need to breathe, eat, or sleep (still must rest 8 hours to regain spells); immune to inhaled poisons, drowning, suffocation, sleep effects, fatigue, and exhaustion.
 
 ### Emerald Perfection (Ex)
-- At 10th level, type changes to construct:
+- **10th level**: Type changes to construct:
   - Lose Constitution score and Con hp adjustments; gain bonus hp by size (`+10` Small, `+20` Medium, `+30` Large).
   - Retain no immunity to mind-affecting effects.
   - Immune to poison, paralysis, stunning, disease, sneak attack extra damage, death effects, necromancy effects, critical hits, nonlethal damage, ability damage, ability drain, energy drain, and Fortitude-save effects (unless affecting objects or harmless).
@@ -73,4 +73,4 @@
   - No aging penalties, cannot be magically aged, and cannot die of old age.
 
 ### Rapid Repair (Ex)
-- At 10th level, repair 1 hp per hour of rest while at 1+ hp (does not regrow or reattach lost body parts).
+- **10th level**: Repair 1 hp per hour of rest while at 1+ hp (does not regrow or reattach lost body parts).

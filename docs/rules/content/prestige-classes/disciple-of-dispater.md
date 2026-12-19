@@ -27,26 +27,26 @@
 | 10th | +10 | +7 | +7 | +7 | *Iron body* |
 
 ## Class Features
-### Device Lore (Ex, p. 60)
+### Device Lore (Ex)
 - Can find traps made mostly of metal as a rogue, and gains +2 competence bonus on Disable Device checks against metal devices.
 
-### Iron Hews (Su, p. 60)
-- At 2nd level, `Con bonus/day`, add +3 divine bonus on damage from attacks made that round.
+### Iron Hews (Su)
+- **2nd level**: `Con bonus/day`, add +3 divine bonus on damage from attacks made that round.
 
-### Rusting Grasp (Sp, p. 60)
-- At 3rd level, `1/day`, *rusting grasp* (CL 15th).
+### Rusting Grasp (Sp)
+- **3rd level**: `1/day`, *rusting grasp* (CL 15th).
 
-### Iron Power (Ex, p. 60)
-- At 4th level, with an iron or steel weapon, gains +1 insight bonus on attack and damage rolls and threat range is doubled (as *keen*). At 8th level, +2 insight bonus and threat range triples. Does not stack with *keen*, but stacks with *Improved Critical*.
+### Iron Power (Ex)
+- **4th level**: With an iron or steel weapon, gains +1 insight bonus on attack and damage rolls and threat range is doubled (as *keen*). At 8th level, +2 insight bonus and threat range triples. Does not stack with *keen*, but stacks with *Improved Critical*.
 
-### Summon Erinyes (Sp, p. 60)
-- At 5th level, `1/day`, summons 1 erinyes (at 9th level, `1d4` erinyes) (CL 15th).
+### Summon Erinyes (Sp)
+- **5th level**: `1/day`, summons 1 erinyes (at 9th level, `1d4` erinyes) (CL 15th).
 
-### Greater Iron Hews (Su, p. 60)
-- At 6th level, `Con bonus/day` (separate pool from Iron Hews), add +6 divine bonus on damage from attacks made that round (does not stack with Iron Hews).
+### Greater Iron Hews (Su)
+- **6th level**: `Con bonus/day` (separate pool from Iron Hews), add +6 divine bonus on damage from attacks made that round (does not stack with Iron Hews).
 
-### Ironskin (Sp, p. 60)
-- At 7th level, `1/day`, *stoneskin* on self only (CL 15th).
+### Ironskin (Sp)
+- **7th level**: `1/day`, *stoneskin* on self only (CL 15th).
 
-### Iron Body (Sp, p. 60)
-- At 10th level, `1/day`, *iron body* (CL 18th).
+### Iron Body (Sp)
+- **10th level**: `1/day`, *iron body* (CL 18th).

@@ -14,7 +14,7 @@
 
 ## Class Progression (Table 2-2, p. 19)
 
-| Level | BAB | Fort | Ref | Will | Special | Spells per Day / Spells Known |
+| Level | BAB | Fort | Ref | Will | Special | Spellcasting |
 | :---: | :---: | :---: | :---: | :---: | :--- | :--- |
 | 1st | +0 | +2 | +0 | +2 | Wear fiend, *poison* 1/day | — |
 | 2nd | +1 | +3 | +0 | +3 | Flame resistant | +1 level of existing spellcasting class |
@@ -28,7 +28,7 @@
 | 10th | +7 | +7 | +3 | +7 | Fiendish symbiosis | +1 level of existing spellcasting class |
 
 ## Class Features
-### Spells per Day / Spells Known
+### Spellcasting
 - At each even-numbered level, gain new spells per day (and spells known, if applicable) as if gaining a level in a prior spellcasting class (no other class benefits).
 
 ### Wear Fiend (Su)
@@ -38,10 +38,10 @@
 - Use *poison* 1/day (2/day at 5th level) as an 8th-level caster; save DC `14 + primary spellcasting ability modifier` (Int for wizards, Cha for sorcerers and warlocks, Wis for clerics, etc.).
 
 ### Flame Resistant (Ex)
-- At 2nd level, gain resistance to fire 10.
+- **2nd level**: Gain resistance to fire 10.
 
 ### Fiendish Glare (Su)
-- At 3rd level, 1/day as a standard action, affect any creature seen within 100 ft. (requires line of effect; not a gaze attack, target need not meet eyes or see acolyte). Mind-affecting fear effect.
+- **3rd level**: 1/day as a standard action, affect any creature seen within 100 ft. (requires line of effect; not a gaze attack, target need not meet eyes or see acolyte). Mind-affecting fear effect.
 - Target is shaken for 10 minutes and must make a Will save (DC `10 + acolyte class level + Cha modifier`) or be stunned based on current hit points:
   - 50 hp or less: 10 rounds
   - 51 to 100 hp: 3 rounds
@@ -49,16 +49,16 @@
   - 151+ hp: 1 round
 
 ### Skin Adaptation (Su)
-- At 5th level, natural armor increase from Wear Fiend improves to `+2`, gain a `+2` inherent bonus to Constitution, and darkvision extends to 120 ft.
+- **5th level**: Natural armor increase from Wear Fiend improves to `+2`, gain a `+2` inherent bonus to Constitution, and darkvision extends to 120 ft.
 
 ### Cold Resistant (Ex)
-- At 6th level, gain resistance to cold 10.
+- **6th level**: Gain resistance to cold 10.
 
 ### Glare of the Pit (Su)
-- At 7th level, 1/day as a standard action, project two eye rays (range 100 ft.) requiring ranged touch attacks, each dealing `8d6` fire damage. Rays may target different creatures within range, designated simultaneously.
+- **7th level**: 1/day as a standard action, project two eye rays (range 100 ft.) requiring ranged touch attacks, each dealing `8d6` fire damage. Rays may target different creatures within range, designated simultaneously.
 
 ### Summon Fiend (Sp)
-- At 9th level, 1/day summon a babau (if demonic skin) or chain devil (if devilish skin) for 1 hour. Summoned creature cannot use innate summoning abilities. Caster level equals spellcaster level.
+- **9th level**: 1/day summon a babau (if demonic skin) or chain devil (if devilish skin) for 1 hour. Summoned creature cannot use innate summoning abilities. Caster level equals spellcaster level.
 
 ### Fiendish Symbiosis (Ex)
-- At 10th level, type changes to outsider and gain damage reduction `10/good`. Unlike other outsiders, can still be raised or resurrected.
+- **10th level**: Type changes to outsider and gain damage reduction `10/good`. Unlike other outsiders, can still be raised or resurrected.

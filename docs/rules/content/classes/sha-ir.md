@@ -32,7 +32,7 @@
 | 19th | +9/+4 | +6 | +6 | +11 | — |
 | 20th | +10/+5 | +6 | +6 | +12 | — |
 
-### Spells per Day
+### Spellcasting
 
 | Level | 0 | 1st | 2nd | 3rd | 4th | 5th | 6th | 7th | 8th | 9th |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
@@ -87,7 +87,7 @@
 ### Bonus Languages
 - May substitute Aquan, Auran, Ignan, or Terran for any racial bonus language.
 
-### Spells
+### Spellcasting
 - **Type & List**: Arcane spellcaster (with limited divine access); gen familiar can retrieve any spell on the [sorcerer/wizard spell list](../spell-lists/sorcerer-wizard-0-4.md) plus any spell from the Air, Chaos, Earth, Fire, Knowledge, Law, Luck, Sun, and Water domain spell lists (gains no cleric domain granted powers).
 - **Ability Requirement & Save DC**: Minimum Charisma `10 + spell level` to learn or cast; Save DC = `10 + spell level + Cha modifier`. Receives bonus spells per day (not spells known) for high Charisma.
 - **Spell Retrieval**: Summon gen and name a spell; gen plane shifts to elemental planes and cannot be recalled until search finishes:
@@ -102,7 +102,7 @@
 - **Metamagic Feats**: Gen fetches the spell with metamagic applied; casting does not require a full-round action.
 
 ### Summon Gen Familiar
-- At 1st level, summons a gen familiar (choose air, earth, fire, or water; alignment matches sha'ir's). Takes 12 hours and 100 gp in raw materials. See [Sha'ir Gen Familiars](sha-ir-familiars.md) for statblocks.
+- **1st level**: Summons a gen familiar (choose air, earth, fire, or water; alignment matches sha'ir's). Takes 12 hours and 100 gp in raw materials. See [Sha'ir Gen Familiars](sha-ir-familiars.md) for statblocks.
 - Advances as a [normal familiar](wizard.md#familiar), except Intelligence does not increase, it speaks its listed languages, and it retains the outsider type.
 - If killed or dismissed, DC 15 Fortitude save or lose `200 × sha'ir level` XP (half on success; XP cannot drop below 0). Can be replaced the next day (cannot be raised from the dead).
 

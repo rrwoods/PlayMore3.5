@@ -26,7 +26,7 @@
 | 9th | +9 | +6 | +3 | +3 | Unnerving fury |
 | 10th | +10 | +7 | +3 | +3 | Sworn foe +8, tainted strike 3/day |
 
-### Spells per Day
+### Spellcasting
 
 | Level | 1st | 2nd | 3rd | 4th |
 | :---: | :---: | :---: | :---: | :---: |

@@ -15,7 +15,7 @@
 
 ## Class Progression (Table 2–5, p. 31)
 
-| Level | BAB | Fort | Ref | Will | Special | Spells per Day/Spells Known |
+| Level | BAB | Fort | Ref | Will | Special | Spellcasting |
 | :--- | :---: | :---: | :---: | :---: | :--- | :--- |
 | 1st | +0 | +0 | +0 | +2 | Tongues, lay on hands | +1 level of existing divine spellcasting class |
 | 2nd | +1 | +0 | +0 | +3 | Discern lies, remove disease 1/week | +1 level of existing divine spellcasting class |
@@ -24,7 +24,7 @@
 | 5th | +3 | +1 | +1 | +4 | Learn the truth, remove disease 2/week | +1 level of existing divine spellcasting class |
 
 ## Class Features
-### Spells per Day/Spells Known
+### Spellcasting
 - At each level, gain spells per day and spells known as if having gained a level in an existing divine spellcasting class.
 
 ### Tongues (Sp)
@@ -34,16 +34,16 @@
 - Heal hit points per day by touch equal to class level × Cha bonus (if any). Stacks with paladin levels.
 
 ### Discern Lies (Sp)
-- At 2nd level, use *discern lies* 3/day (CL = class level + highest divine spellcaster level; DC 14 + Wis modifier).
+- **2nd level**: Use *discern lies* 3/day (CL = class level + highest divine spellcaster level; DC 14 + Wis modifier).
 
 ### Remove Disease (Sp)
 - Use *remove disease* 1/week at 2nd level, 2/week at 5th level.
 
 ### Divination Enhancement (Ex)
-- At 3rd level, add 2 × class level to percentage chance of success when using divination spells such as *augury* or *divination*.
+- **3rd level**: Add 2 × class level to percentage chance of success when using divination spells such as *augury* or *divination*.
 
 ### Pierce Illusion (Su)
-- At 4th level, automatically make a Will save to see through any illusion or disguise spell upon visual contact without needing to interact with or touch it.
+- **4th level**: Automatically make a Will save to see through any illusion or disguise spell upon visual contact without needing to interact with or touch it.
 
 ### Learn the Truth (Su)
-- At 5th level, at will, after using *discern lies* on a creature that lied to him, touch it to force it to speak the truth (Will DC 15 + Cha modifier negates; mind-affecting compulsion).
+- **5th level**: At will, after using *discern lies* on a creature that lied to him, touch it to force it to speak the truth (Will DC 15 + Cha modifier negates; mind-affecting compulsion).

@@ -34,7 +34,7 @@
 - Gain a +1 bonus on Knowledge (arcana), Knowledge (history), Use Magic Device, and bardic knowledge (if possessed) checks; increases to +2 at 4th level, +3 at 7th level, and +4 at 10th level.
 
 ### Secret (Ex)
-- At 1st, 4th, 7th, and 10th level, choose one distinct secret from Table 1–7 whose minimum `Olin Gisir level + Int modifier` is less than or equal to yours:
+- **1st, 4th, 7th, and 10th level**: Choose one distinct secret from Table 1–7 whose minimum `Olin Gisir level + Int modifier` is less than or equal to yours:
   - **1 — Lore of Tongues**: Learn 3 new languages (any except secret languages).
   - **2 — Secret of Health**: +3 hit points.
   - **3 — Secret of Inner Strength**: +2 bonus on Will saves.
@@ -47,10 +47,10 @@
   - **10+ — Focused Mind**: Spell resistance 20 against enchantment spells.
 
 ### Signs and Portents (Sp)
-- Starting at 2nd level, use *augury* 3/day (CL equals character level).
+- **2nd level**: Use *augury* 3/day (CL equals character level).
 
 ### Word of Dispel (Sp)
-- At 5th level, add *dispel chaos*, *dispel evil*, or *dispel law* (chosen once) to your 5th-level arcane spell list (added to spellbook for wizards or as a bonus spell known for sorcerers).
+- **5th level**: Add *dispel chaos*, *dispel evil*, or *dispel law* (chosen once) to your 5th-level arcane spell list (added to spellbook for wizards or as a bonus spell known for sorcerers).
 
 ### Word of Might (Sp)
-- At 8th level, add *dictum*, *holy word*, or *word of chaos* (chosen once) to your 7th-level arcane spell list (added to spellbook for wizards or as a bonus spell known for sorcerers).
+- **8th level**: Add *dictum*, *holy word*, or *word of chaos* (chosen once) to your 7th-level arcane spell list (added to spellbook for wizards or as a bonus spell known for sorcerers).

@@ -14,7 +14,7 @@
 
 ## Class Progression (Table 2-7, p. 32)
 
-| Level | BAB | Fort | Ref | Will | Special | Spells per Day / Spells Known |
+| Level | BAB | Fort | Ref | Will | Special | Spellcasting |
 | :---: | :---: | :---: | :---: | :---: | :--- | :--- |
 | 1st | +0 | +0 | +0 | +2 | Elemental specialty, resistance to energy 5 | +1 level of existing spellcasting class |
 | 2nd | +1 | +0 | +0 | +3 | Immunity to sleep | +1 level of existing spellcasting class |
@@ -28,7 +28,7 @@
 | 10th | +5 | +3 | +3 | +7 | Elemental perfection, energy focus +2, energy immunity | — |
 
 ## Class Features
-### Spells per Day / Spells Known
+### Spellcasting
 - At each level except 5th and 10th, gain new spells per day (and spells known, if applicable) as if gaining a level in a prior spellcasting class (no other class benefits).
 
 ### Elemental Specialty (Ex)
@@ -39,28 +39,28 @@
 - Gain energy resistance against your chosen energy type: 5 at 1st level, 10 at 4th level, and 20 at 7th level.
 
 ### Immunity to Sleep (Ex)
-- At 2nd level, gain immunity to sleep effects.
+- **2nd level**: Gain immunity to sleep effects.
 
 ### Energy Penetration (Ex)
-- At 3rd level, gain a `+2` competence bonus (`+4` at 8th level) on caster level checks to overcome spell resistance with spells of your chosen energy type. Stacks with Spell Penetration and Greater Spell Penetration.
+- **3rd level**: Gain a `+2` competence bonus (`+4` at 8th level) on caster level checks to overcome spell resistance with spells of your chosen energy type. Stacks with Spell Penetration and Greater Spell Penetration.
 
 ### Energy Focus (Ex)
-- At 5th level, increase the save DC of spells with your chosen energy descriptor by `+1` (`+2` at 10th level). Stacks with Spell Focus and Greater Spell Focus.
+- **5th level**: Increase the save DC of spells with your chosen energy descriptor by `+1` (`+2` at 10th level). Stacks with Spell Focus and Greater Spell Focus.
 
 ### Darkvision (Ex)
-- At 6th level, gain darkvision out to 60 ft.
+- **6th level**: Gain darkvision out to 60 ft.
 
 ### Immunity to Paralysis and Poison (Ex)
-- At 9th level, gain immunity to paralysis and poison.
+- **9th level**: Gain immunity to paralysis and poison.
 
 ### Elemental Perfection
-- At 10th level, type changes to elemental (no need to eat, sleep, or breathe, though rest is still needed to regain spells; immune to stunning, critical hits, and flanking).
+- **10th level**: Type changes to elemental (no need to eat, sleep, or breathe, though rest is still needed to regain spells; immune to stunning, critical hits, and flanking).
 - Gain the speed, movement modes, natural attacks, special attacks, and special qualities of a Medium elemental of your chosen type (*MM*), except the save DC for any elemental attack form (whirlwind, burn, or vortex) is `20 + Con modifier`.
 - Gain a `+2` circumstance bonus on Charisma-based skill and ability checks with creatures sharing your elemental subtype and other elemental savants of your element.
 - Retain a soul separate from your body and can be raised from the dead normally for your previous type.
 
 ### Energy Immunity (Ex)
-- At 10th level, gain immunity to your chosen energy type.
+- **10th level**: Gain immunity to your chosen energy type.
 
 ## Epic Progression
 - **Source**: *Epic Level Handbook* (web supplement), p. 7 (3.0e *Tome and Blood* ported to 3.5e)

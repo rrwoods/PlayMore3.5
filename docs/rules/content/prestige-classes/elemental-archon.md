@@ -4,6 +4,7 @@
 - **Hit Die**: d8
 - **Skill Points**: 2 + Int modifier per level
 - **Class Skills**: Animal Empathy (Cha), Concentration (Con), Handle Animal (Cha), Heal (Wis), Intuit Direction (Wis), Knowledge (nature) (Int), Knowledge (the planes) (Int), Scry (Int), Spellcraft (Int), Swim (Str), Wilderness Lore (Wis)
+- **Weapon and Armor Proficiency**: None gained
 
 ## Requirements (p. 190)
 - **Alignment**: Any neutral.
@@ -11,9 +12,24 @@
 - **Spells**: Ability to cast *protection from elements* as a divine spell.
 - **Patron**: Akadi (Air), Grumbar (Earth), Istishia (Water), or Kossuth (Fire).
 
+## Class Progression (Table 4–7, p. 191)
+
+| Level | BAB | Fort | Ref | Will | Special | Spellcasting |
+| :---: | :---: | :---: | :---: | :---: | :--- | :--- |
+| 1st | +0 | +2 | +0 | +2 | Mephit underlings | +1 level of existing class |
+| 2nd | +1 | +3 | +0 | +3 | Power of arrogance | +1 level of existing class |
+| 3rd | +2 | +3 | +1 | +3 | Elemental resilience 10 | — |
+| 4th | +3 | +4 | +1 | +4 | Elemental affinity | +1 level of existing class |
+| 5th | +3 | +4 | +1 | +4 | — | +1 level of existing class |
+| 6th | +4 | +5 | +2 | +5 | Elemental resilience 20 | — |
+| 7th | +5 | +5 | +2 | +5 | Elemental expertise | +1 level of existing class |
+| 8th | +6 | +6 | +2 | +6 | — | +1 level of existing class |
+| 9th | +6 | +6 | +3 | +6 | Elemental resilience 30 | — |
+| 10th | +7 | +7 | +3 | +7 | Elemental transcendence | +1 level of existing class |
+
 ## Class Features
-- **Weapon and Armor Proficiency**: None.
-- **Spells per Day / Spells Known**: At each indicated level, advance spells per day (and spells known, if applicable) as if gaining a level in a prior spellcasting class (chosen per level if multiple); no other class features advance.
+### Spellcasting
+- At each indicated level, advance spells per day (and spells known, if applicable) as if gaining a level in a prior spellcasting class (chosen per level if multiple); no other class features advance.
 
 ### Power of Arrogance
 - **2nd level**: `+2` competence bonus on attack rolls and `+2d6` damage against creatures with the opposite elemental subtype (Air ↔ Earth; Fire ↔ Water).

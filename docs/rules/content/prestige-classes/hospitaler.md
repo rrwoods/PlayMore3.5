@@ -15,7 +15,7 @@
 
 ## Class Progression (Table 2–13, p. 49)
 
-| Level | BAB | Fort | Ref | Will | Special | Spells per Day |
+| Level | BAB | Fort | Ref | Will | Special | Spellcasting |
 | :---: | :---: | :---: | :---: | :---: | :--- | :--- |
 | 1st | +1 | +2 | +0 | +0 | Bonus feat, lay on hands | — |
 | 2nd | +2 | +3 | +0 | +0 | — | +1 level of existing divine class |
@@ -29,7 +29,7 @@
 | 10th | +10 | +7 | +3 | +3 | — | +1 level of existing divine class |
 
 ## Class Features
-### Spells per Day/Spells Known
+### Spellcasting
 - At each level except 1st, 5th, and 9th, gains new divine spells per day (and spells known, if applicable) as if gaining a level in a prior divine spellcasting class (no other class benefits such as turning undead or smite evil damage). If multiple divine spellcasting classes exist, choose one to advance at each applicable level.
 
 ### Lay on Hands (Su)
@@ -37,10 +37,10 @@
 - Stacks with levels in other classes that grant lay on hands to determine total daily healing.
 
 ### Bonus Feat
-- At 1st, 5th, and 9th levels, gains a bonus feat drawn from the list of fighter bonus feats (*PHB* and elsewhere).
+- **1st, 5th, and 9th levels**: Gains a bonus feat drawn from the list of fighter bonus feats (*PHB* and elsewhere).
 
 ### Remove Disease (Sp)
-- At 3rd level, *remove disease* 1/week as a spell-like ability (2/week at 7th level).
+- **3rd level**: *remove disease* 1/week as a spell-like ability (2/week at 7th level).
 
 ### Code of Conduct & Multiclass Note
 - Oath of poverty, obedience, and defense of those in care: shares wealth among hospitalers and gives excess to the order; defers to the head of a facility while on its grounds; must be willing to lay down her life to protect pilgrims or hospitaler facilities under her care (not recklessly).

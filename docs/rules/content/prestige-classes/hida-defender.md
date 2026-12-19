@@ -36,7 +36,7 @@
 - Increase critical multiplier by +1 for one chosen weapon from battleaxe, warhammer, or greatclub for which you have Weapon Focus (e.g., ×3 becomes ×4, ×2 becomes ×3).
 
 ### Rage (Ex)
-- At 2nd level (1/day, +1/day every 2 levels; 1/encounter), free action on own turn: +4 Str, +4 Con, +2 morale bonus on Will saves, -2 AC.
+- **2nd level**: (1/day, +1/day every 2 levels; 1/encounter) free action on own turn: +4 Str, +4 Con, +2 morale bonus on Will saves, -2 AC.
 - Cannot use Combat Expertise, item creation, metamagic, Skill Focus (for patience/concentration skills), or skills requiring patience/concentration (Craft, Iaijutsu Focus, Sense Motive).
 - Lasts `3 + new Con mod` rounds (may end voluntarily); fatigued afterward for encounter. Stacks with barbarian rage daily uses.
 

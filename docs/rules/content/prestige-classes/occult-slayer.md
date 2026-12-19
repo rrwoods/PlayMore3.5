@@ -30,16 +30,16 @@
 - If lost or destroyed, bonding with a replacement weapon of the same kind requires practicing with it for `1 day per character level` (with no adventuring).
 
 ### Mind over Magic (Su)
-- At 2nd level, `1/day` (`2/day` at 4th) as a free action, reflect a targeted spell or spell-like ability back onto its originator as *spell turning* (`CL = occult slayer level + 5`).
+- **2nd level**: `1/day` (`2/day` at 4th) as a free action, reflect a targeted spell or spell-like ability back onto its originator as *spell turning* (`CL = occult slayer level + 5`).
 
 ### Vicious Strike (Ex)
-- At 2nd level, deal double damage on a hit when readying an attack action to disrupt a spellcaster.
+- **2nd level**: Deal double damage on a hit when readying an attack action to disrupt a spellcaster.
 
 ### Auravision (Su)
-- At 3rd level, as a free action, see magical auras within 60 feet as *detect magic*, determining only the number of magical auras present.
+- **3rd level**: As a free action, see magical auras within 60 feet as *detect magic*, determining only the number of magical auras present.
 
 ### Nondetection Cloak (Su)
-- At 4th level, gain protection from divinations as *nondetection* (`CL = occult slayer level`), affecting only the occult slayer and worn/carried gear.
+- **4th level**: Gain protection from divinations as *nondetection* (`CL = occult slayer level`), affecting only the occult slayer and worn/carried gear.
 
 ### Blank Thoughts (Ex)
-- At 5th level, gain immunity to mind-affecting effects (charms, compulsions, patterns, phantasms, morale effects); can suppress or resume as a free action.
+- **5th level**: Gain immunity to mind-affecting effects (charms, compulsions, patterns, phantasms, morale effects); can suppress or resume as a free action.

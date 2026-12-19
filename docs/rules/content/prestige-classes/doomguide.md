@@ -4,6 +4,7 @@
 - **Hit Die**: d6
 - **Skill Points**: 2 + Int modifier per level
 - **Class Skills**: Concentration (Con), Craft (Int), Diplomacy (Cha), Heal (Wis), Knowledge (arcana) (Int), Knowledge (nature) (Int), Knowledge (religion) (Int), Knowledge (the planes) (Int), Profession (Wis), Scry (Int), Spellcraft (Int)
+- **Weapon and Armor Proficiency**: None gained
 
 ## Requirements (p. 186)
 - **Alignment**: Lawful neutral | **Base Save Bonus**: Will `+4`.
@@ -12,9 +13,24 @@
 - **Spells**: Ability to cast *speak with dead* as a divine spell | **Patron**: Kelemvor.
 - **Special**: Must have destroyed an undead of at least 5 HD (solo or assisted).
 
+## Class Progression (Table 4–3, p. 187)
+
+| Level | BAB | Fort | Ref | Will | Special | Spellcasting |
+| :---: | :---: | :---: | :---: | :---: | :--- | :--- |
+| 1st | +0 | +2 | +0 | +2 | Kelemvor's boon, rite of the passing | +1 level of divine spellcasting class |
+| 2nd | +1 | +3 | +0 | +3 | Converse with dead | +1 level of divine spellcasting class |
+| 3rd | +2 | +3 | +1 | +3 | Bonus feat | +1 level of divine spellcasting class |
+| 4th | +3 | +4 | +1 | +4 | Save bonus | +1 level of divine spellcasting class |
+| 5th | +3 | +4 | +1 | +4 | Bond of Fatal Touch (ghost touch) | +1 level of divine spellcasting class |
+| 6th | +4 | +5 | +2 | +5 | Bonus feat | +1 level of divine spellcasting class |
+| 7th | +5 | +5 | +2 | +5 | Bond of Fatal Touch (undead bane) | +1 level of divine spellcasting class |
+| 8th | +6 | +6 | +2 | +6 | Save bonus, ethereal purge | +1 level of divine spellcasting class |
+| 9th | +6 | +6 | +3 | +6 | Bond of Fatal Touch (disruption) | +1 level of divine spellcasting class |
+| 10th | +7 | +7 | +3 | +7 | Bonus feat, Kelemvor's grace | +1 level of divine spellcasting class |
+
 ## Class Features
-- **Weapon and Armor Proficiency**: None.
-- **Spells per Day**: At each level, advance spells per day as if gaining a level in a prior divine spellcasting class (chosen per level if multiple); no other class features advance (except Kelemvor's Boon).
+### Spellcasting
+- At each level, advance spells per day as if gaining a level in a prior divine spellcasting class (chosen per level if multiple); no other class features advance (except Kelemvor's Boon).
 
 ### Kelemvor's Boon
 - Doomguide levels stack with cleric levels for turning or destroying undead (both turning check and turning damage roll).

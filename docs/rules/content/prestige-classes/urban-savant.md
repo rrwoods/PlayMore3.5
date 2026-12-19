@@ -43,15 +43,15 @@
 - **True Nature** (10th level): Grant self and all allies within 60 ft. a mystic barrier acting as *protection from chaos/evil/good/law* (caster level = urban savant level) against the target regardless of its alignment (even neutral), granting `+2` deflection bonus to AC and `+2` resistance bonus on saves against its abilities (`+3` if check succeeds by 10+, `+4` if by 20+). Does not stack with actual *protection* or *magic circle* spells.
 
 ### Urban Empathy (Ex)
-- At 2nd level, substitute Knowledge (local) for humanoids, Knowledge (nature) for animals and monstrous humanoids, or (at DM's discretion) Knowledge (dungeoneering) for aberrations in place of Diplomacy checks to influence starting attitudes in cities (or make Diplomacy normally for humanoids/monstrous humanoids).
+- **2nd level**: Substitute Knowledge (local) for humanoids, Knowledge (nature) for animals and monstrous humanoids, or (at DM's discretion) Knowledge (dungeoneering) for aberrations in place of Diplomacy checks to influence starting attitudes in cities (or make Diplomacy normally for humanoids/monstrous humanoids).
 - Against animals, also functions as [druid's wild empathy](../classes/totemist.md#wild-empathy-ex) adding urban savant level, or use Knowledge (nature).
 
 ### Continuing Education (Ex)
-- At 3rd level, `+1` insight bonus on Knowledge (dungeoneering), Knowledge (local), Knowledge (nature), and bardic knowledge checks; increases to `+2` at 6th level and `+3` at 9th level.
+- **3rd level**: `+1` insight bonus on Knowledge (dungeoneering), Knowledge (local), Knowledge (nature), and bardic knowledge checks; increases to `+2` at 6th level and `+3` at 9th level.
 
 ### Eyes of the City (Ex)
-- At 5th level, gain low-light vision (2× human distance in shadowy illumination; if already possessing low-light vision, improves to 3× human distance).
+- **5th level**: Gain low-light vision (2× human distance in shadowy illumination; if already possessing low-light vision, improves to 3× human distance).
 
 ### Pierce Deception
-- At 8th level, in an urban environment, make a DC 20 Knowledge (arcana) check to detect if an object or creature is disguising its true appearance.
+- **8th level**: In an urban environment, make a DC 20 Knowledge (arcana) check to detect if an object or creature is disguising its true appearance.
 - Success by 10+ reveals the method (Disguise skill, magic, natural shapechanging, etc.); if magical, a Spellcraft check (DC `20 + spell level`) determines the spell used.

@@ -33,7 +33,7 @@
 - Ranged weapon damage bonus applies only within 30 feet; damage bonus does not apply to creatures immune to critical hits. Stacks with ranger favored enemy bonuses.
 
 ### Uncanny Dodge (Ex)
-- At 2nd level, retains Dexterity bonus to AC when caught flat-footed or struck by an invisible attacker (still loses it if immobilized).
+- **2nd level**: Retains Dexterity bonus to AC when caught flat-footed or struck by an invisible attacker (still loses it if immobilized).
 - If already possessing uncanny dodge from another class, automatically gains improved uncanny dodge instead.
 
 ### Sneak Attack (Ex)
@@ -43,12 +43,12 @@
 - Gains darkvision out to 30 ft. at 4th level and 60 ft. at 7th level. Does not increase racial darkvision if already possessed.
 
 ### Improved Uncanny Dodge (Ex)
-- At 5th level and higher, cannot be flanked except by a rogue at least 4 levels higher. Levels from classes granting uncanny dodge stack to determine the minimum rogue level required to flank.
+- **5th level**: Cannot be flanked except by a rogue at least 4 levels higher. Levels from classes granting uncanny dodge stack to determine the minimum rogue level required to flank.
 
 ### Dodge Critical (Ex)
-- At 8th level and higher, once per day when aware of an attack and not flat-footed, may make a Reflex save (`DC 20 + weapon's enhancement bonus`, if any) to turn a critical hit into a normal hit. Must be declared before damage is rolled.
+- **8th level**: Once per day when aware of an attack and not flat-footed, may make a Reflex save (`DC 20 + weapon's enhancement bonus`, if any) to turn a critical hit into a normal hit. Must be declared before damage is rolled.
 
 ### Death Attack (Ex)
-- At 10th level, after studying a particular orc for 3 rounds (may take other actions while staying focused, provided the orc does not detect or recognize the darkwood stalker as an enemy), must make a melee sneak attack that deals damage within the next 3 rounds.
+- **10th level**: After studying a particular orc for 3 rounds (may take other actions while staying focused, provided the orc does not detect or recognize the darkwood stalker as an enemy), must make a melee sneak attack that deals damage within the next 3 rounds.
 - Target must succeed on a Fortitude save (`DC 10 + darkwood stalker level + Wis modifier`) or die.
 - If the save succeeds, the attack is a normal sneak attack. If the save succeeds or the attack is not launched within 3 rounds of completing study, 3 new rounds of study are required.

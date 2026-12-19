@@ -44,7 +44,7 @@
 - **Nimbus (5th)**: 1/day for `1 min/level`, move-equivalent action: +4 Cha, melee touch `2d6` fire (`4d6` at 8th), DR 5/magic, melee attackers take `2d6` fire damage.
 
 ### Firewalk (Su)
-- At 6th level, free action expending psionic focus: walk on air at normal speed (up to ×2 speed/round) for 1 PP/round.
+- **6th level**: Free action expending psionic focus: walk on air at normal speed (up to ×2 speed/round) for 1 PP/round.
 
 ### Heat Death (Ps) & Conflagration (Ps)
 - **Heat Death (9th)**: Expend psionic focus + full-attack action: one living creature within 30 ft. makes Fort save (`DC 14 + Cha mod`) or dies (takes `4d8` fire on success).

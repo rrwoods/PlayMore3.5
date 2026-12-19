@@ -34,17 +34,17 @@
 - `1/day` (`2/day` at 3rd level), functions like *bestow curse*, except the target can remove it automatically by spending 1 hour more than 1 mile from the nearest large body of water.
 
 ### Call Maelstrom (Su)
-- At 2nd level, `1/day` create a [maelstrom](../../mechanics/maritime-hazards.md#maelstrom) anywhere within 1 mile lasting `1 hour/class level` (no special exit).
-- At 6th level, `1/day` produce a major maelstrom (no special exit, but may empty into an underwater feature such as a cavern within the whirlpool's depth).
-- At 9th level, `1/day` produce a greater maelstrom opening directly into the Elemental Plane of Water (destination on that plane is uncontrolled).
+- **2nd level**: `1/day` create a [maelstrom](../../mechanics/maritime-hazards.md#maelstrom) anywhere within 1 mile lasting `1 hour/class level` (no special exit).
+- **6th level**: `1/day` produce a major maelstrom (no special exit, but may empty into an underwater feature such as a cavern within the whirlpool's depth).
+- **9th level**: `1/day` produce a greater maelstrom opening directly into the Elemental Plane of Water (destination on that plane is uncontrolled).
 
 ### Briny Deep Summoning (Sp)
-- At 4th level, `1/day` summon a dire shark, echinoloth, or elder tojanida for `1 round/arcane caster level` (otherwise functions like the highest-level *summon monster* spell castable).
-- At 8th level, usable `2/day`, and may summon a caller from the deeps, a scyllan, or `1d4+1` dire sharks, echinoloths, or elder tojanidas.
+- **4th level**: `1/day` summon a dire shark, echinoloth, or elder tojanida for `1 round/arcane caster level` (otherwise functions like the highest-level *summon monster* spell castable).
+- **8th level**: Usable `2/day`, and may summon a caller from the deeps, a scyllan, or `1d4+1` dire sharks, echinoloths, or elder tojanidas.
 
 ### Curse of the Albatross (Sp)
-- At 5th level, `1/day` (`2/day` at 7th level) curse a ship and its crew: the ship takes a `–10 ft.` speed penalty and its crew takes a `–4` penalty on Profession (sailor) and Swim checks.
+- **5th level**: `1/day` (`2/day` at 7th level) curse a ship and its crew: the ship takes a `–10 ft.` speed penalty and its crew takes a `–4` penalty on Profession (sailor) and Swim checks.
 - Otherwise functions like *bestow curse* and can be ended with *break enchantment*, *limited wish*, *miracle*, *remove curse*, or *wish* (moving away from water does not end it).
 
 ### Call Phantom Ship (Sp)
-- At 10th level, create a glowing longship with phantom rowers lasting `1 hour/arcane caster level`. Functions as a longship with an oar speed of `30 ft.`; rowers are phantoms (AC 15, `7 + 1/caster level` hp) that only silently row.
+- **10th level**: Create a glowing longship with phantom rowers lasting `1 hour/arcane caster level`. Functions as a longship with an oar speed of `30 ft.`; rowers are phantoms (AC 15, `7 + 1/caster level` hp) that only silently row.

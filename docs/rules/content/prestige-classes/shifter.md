@@ -34,8 +34,8 @@
 - Retains own creature type (until 10th level), mental scores, and gains the assumed form's average physical scores, natural abilities, and extraordinary abilities (no Su, Sp, type traits, or subtype traits; *FAQ*, p. 4). May assume incorporeal undead forms (table unlocks undead at 8th; text notes incorporeal at 5th).
 
 ### Supernatural Ease
-- At 6th level, *greater wild shape* becomes a supernatural ability (still a standard action and suppressed by *antimagic field*, but provokes no AoOs and requires no Concentration check).
+- **6th level**: *greater wild shape* becomes a supernatural ability (still a standard action and suppressed by *antimagic field*, but provokes no AoOs and requires no Concentration check).
 
 ### Evershifting Form
-- At 10th level, *greater wild shape* is usable at will (`1/round` as a move-equivalent action).
+- **10th level**: *greater wild shape* is usable at will (`1/round` as a move-equivalent action).
 - Type changes to shapechanger; gains darkvision 60 ft. in all forms; immune to magical aging and future aging ability penalties (existing penalties remain; bonuses still accrue; still dies of old age).

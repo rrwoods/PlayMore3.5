@@ -44,22 +44,22 @@ For all urban soul class features, "city" means any community with more than 5,0
 - Outside a city, you cannot heal naturally at all. If you remain outside a city for 24 hours, succeed on a `DC 20 Fortitude save` or take 1 point of Strength damage and 1 point of Constitution damage (`+1` to save DC each day after the first).
 
 ### Citybred Senses (Ex)
-- At 2nd level, gain a `+2` insight bonus on Listen, Search, and Spot checks made within a city (`+4` at 6th level, `+6` at 10th level).
+- **2nd level**: Gain a `+2` insight bonus on Listen, Search, and Spot checks made within a city (`+4` at 6th level, `+6` at 10th level).
 
 ### Meld Into City (Sp)
-- At 3rd level and higher, meld your body and possessions into the wall of a building, street, or other stone structure that is part of a city, functioning as *meld into stone* at will (caster level equals urban soul level).
+- **3rd level**: Meld your body and possessions into the wall of a building, street, or other stone structure that is part of a city, functioning as *meld into stone* at will (caster level equals urban soul level).
 
 ### See the City (Sp)
-- At 4th level and higher, create a magical sensor 3/day (as *clairaudience/clairvoyance*, sight only, caster level equals urban soul level) able to observe anyplace within the city you are in (unlimited range within that city).
+- **4th level**: Create a magical sensor 3/day (as *clairaudience/clairvoyance*, sight only, caster level equals urban soul level) able to observe anyplace within the city you are in (unlimited range within that city).
 
 ### Urban Skill Mastery (Ex)
-- At 6th level and higher, while in a city, you can take 10 even under stress on Balance, Climb, Jump, Move Silently, and Tumble checks.
+- **6th level**: While in a city, you can take 10 even under stress on Balance, Climb, Jump, Move Silently, and Tumble checks.
 
 ### Hear the City (Sp)
-- At 7th level, speak with a building, street, or other part of a city 1/day (2/day at 10th level), functioning as *stone tell* (caster level equals urban soul level) on any part of a city.
+- **7th level**: Speak with a building, street, or other part of a city 1/day (2/day at 10th level), functioning as *stone tell* (caster level equals urban soul level) on any part of a city.
 
 ### Mob Violence (Su)
-- At 8th level, activate or deactivate as a free action for a total of `class level` rounds per day (split up as desired). While active, your attacks deal extra damage based on city size:
+- **8th level**: Activate or deactivate as a free action for a total of `class level` rounds per day (split up as desired). While active, your attacks deal extra damage based on city size:
 
 | City Size | Extra Damage |
 | :--- | :--- |
@@ -68,7 +68,7 @@ For all urban soul class features, "city" means any community with more than 5,0
 | Metropolis or larger | `+3d6` points of damage |
 
 ### Citywalk (Sp)
-- At 10th level, travel between cities at will, functioning like *transport via plants* except you must begin within a city and arrive in a DM-determined safe location just outside a specified city on the same plane (cannot specify a particular endpoint; fails if the city does not exist or no safe exterior location exists).
+- **10th level**: Travel between cities at will, functioning like *transport via plants* except you must begin within a city and arrive in a DM-determined safe location just outside a specified city on the same plane (cannot specify a particular endpoint; fails if the city does not exist or no safe exterior location exists).
 - Concentration time depends on destination city size (if interrupted, must start again):
 
 | Destination City Size | Concentration Time |

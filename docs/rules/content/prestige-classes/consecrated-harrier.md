@@ -29,7 +29,7 @@
 | 10th | +10 | +3 | +3 | +7 | Blessing of scripture +6, faultless hunt | 2 | 2 | 2 | 1 |
 
 ## Class Features
-### Spells per Day
+### Spellcasting
 - Prepared divine spellcaster; Wisdom-based (minimum Wisdom `10 + spell level` to cast; save DC `10 + spell level + Wis modifier`).
 - When the table lists `0` spells per day for a spell level, the harrier gains only bonus spells from high Wisdom for that level.
 - Uses the ranger spell list plus class additions ([consecrated harrier spell list](../spell-lists/consecrated-harrier.md)).
@@ -41,22 +41,22 @@
 - At will as a cleric of equal level.
 
 ### Sanctified Sight (Su)
-- At 2nd level, `+4` bonus on all saves against illusions.
+- **2nd level**: `+4` bonus on all saves against illusions.
 
 ### Dispel Magic (Sp)
-- At 3rd level, *dispel magic* usable `Wis modifier` times/day (minimum 1). Adds blessing of scripture bonus on dispel checks.
+- **3rd level**: *dispel magic* usable `Wis modifier` times/day (minimum 1). Adds blessing of scripture bonus on dispel checks.
 
 ### Crushing Despair (Sp)
-- At 4th level, *crushing despair* usable `Wis modifier` times/day (minimum 1).
+- **4th level**: *crushing despair* usable `Wis modifier` times/day (minimum 1).
 
 ### False Vision (Sp)
-- At 6th level, *false vision* (centered on the harrier) usable `Wis modifier` times/day (minimum 1).
+- **6th level**: *false vision* (centered on the harrier) usable `Wis modifier` times/day (minimum 1).
 
 ### Implacable Hunt (Su)
-- At 8th level, if the harrier wounds a target and it escapes, she always knows its direction and approximate distance (within 10%), and can pinpoint its precise location within 50 ft., provided both are on the same plane. Can track multiple targets simultaneously if each belongs to the current mission's target group.
+- **8th level**: If the harrier wounds a target and it escapes, she always knows its direction and approximate distance (within 10%), and can pinpoint its precise location within 50 ft., provided both are on the same plane. Can track multiple targets simultaneously if each belongs to the current mission's target group.
 
 ### Faultless Hunt (Su)
-- At 10th level, can intensify an implacable hunt to track a single target across planar boundaries. Only one faultless hunt may be active at a time; starting a new one abandons any previous faultless hunt.
+- **10th level**: Can intensify an implacable hunt to track a single target across planar boundaries. Only one faultless hunt may be active at a time; starting a new one abandons any previous faultless hunt.
 
 ### Code of Conduct & Multiclass Note
 - Must make her identity and purpose known to her target at the time of confrontation; cannot sneak attack her target or slay the target on a battlefield without the target knowing who she is and why she is there.

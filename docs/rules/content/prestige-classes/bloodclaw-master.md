@@ -34,22 +34,22 @@
 - Add full Str bonus to off-hand damage rolls when attacking with two daggers or Tiger Claw preferred weapons (kukri, kama, handaxe, unarmed strike, claws).
 
 ### Superior Two-Weapon Fighting (Ex)
-- At 2nd level, take no –2 TWF attack penalty when attacking with two daggers or Tiger Claw preferred weapons.
+- **2nd level**: Take no –2 TWF attack penalty when attacking with two daggers or Tiger Claw preferred weapons.
 
 ### Tiger Claw Synergy (Ex)
-- At 2nd level, when entering a Tiger Claw stance, choose +1 dodge bonus to AC or +10-ft. bonus to base speed for the stance's duration.
-- At 4th level, +1 on attack rolls made as part of a Tiger Claw strike.
+- **2nd level**: When entering a Tiger Claw stance, choose +1 dodge bonus to AC or +10-ft. bonus to base speed for the stance's duration.
+- **4th level**: +1 on attack rolls made as part of a Tiger Claw strike.
 
 ### Pouncing Strike (Ex)
-- At 3rd level, when wielding two weapons, take a standard action (or at the end of a charge) to make one melee attack with each weapon at highest BAB.
+- **3rd level**: When wielding two weapons, take a standard action (or at the end of a charge) to make one melee attack with each weapon at highest BAB.
 - Expends one readied Tiger Claw strike (without gaining its normal effect; recoverable as normal).
 
 ### Low-Light Vision (Ex)
-- At 3rd level, gain low-light vision.
+- **3rd level**: Gain low-light vision.
 
 ### Rending Claws (Ex)
-- At 5th level, while shifting and hitting a foe with both weapons in the same round using two daggers or Tiger Claw preferred weapons, the second hit deals +2d6 damage.
+- **5th level**: While shifting and hitting a foe with both weapons in the same round using two daggers or Tiger Claw preferred weapons, the second hit deals +2d6 damage.
 - Counts as a Tiger Claw boost and expends one readied Tiger Claw boost (without gaining its normal effect; recoverable as normal).
 
 ### Scent (Ex)
-- At 5th level, gain the [scent](../../mechanics/senses.md#scent) special ability.
+- **5th level**: Gain the [scent](../../mechanics/senses.md#scent) special ability.

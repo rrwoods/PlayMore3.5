@@ -15,7 +15,7 @@
 
 ## Class Progression (Table 2–3, p. 27)
 
-| Level | BAB | Fort | Ref | Will | Special | Spells per Day/Spells Known |
+| Level | BAB | Fort | Ref | Will | Special | Spellcasting |
 | :--- | :---: | :---: | :---: | :---: | :--- | :--- |
 | 1st | +0 | +0 | +0 | +2 | Adroit casting 1, circle link | +1 level of existing arcane spellcasting class |
 | 2nd | +1 | +0 | +0 | +3 | Signature Spell | +1 level of existing arcane spellcasting class |
@@ -29,16 +29,16 @@
 | 10th | +5 | +3 | +3 | +7 | Adroit casting 4 | +1 level of existing arcane spellcasting class |
 
 ## Class Features
-### Spells per Day/Spells Known
+### Spellcasting
 - At each level, gain spells per day and spells known as if having gained a level in an existing arcane spellcasting class.
 
 ### Adroit Casting (Ex)
-- At 1st, 4th, 7th, and 10th level, choose a metamagic feat known; its spell slot level increase is permanently reduced by 1 level (minimum total modification of original spell level + 1).
+- **1st, 4th, 7th, and 10th level**: Choose a metamagic feat known; its spell slot level increase is permanently reduced by 1 level (minimum total modification of original spell level + 1).
 - Cannot select the same metamagic feat twice; multiple adroit-altered metamagic feats can be applied to the same spell. If no viable metamagic feat (+2 or higher cost) is known when gained, the slot applies automatically upon acquiring one.
 
 ### Circle Link (Ex)
 - Participate in Halruaan [circle magic](../../mechanics/settings/forgotten-realms/circle-magic.md).
-- At 5th level, can serve as a circle leader and is attuned to be contacted via Halruaa's *Crystal Orb*.
+- **5th level**: Can serve as a circle leader and is attuned to be contacted via Halruaa's *Crystal Orb*.
 
 ### Signature Spell
 - Gain [Signature Spell](../feats/feats-shriv-skyr.md#signature-spell) as a bonus feat at 2nd, 5th, and 8th levels without meeting prerequisites (may choose any spell known rather than one mastered with Spell Mastery).

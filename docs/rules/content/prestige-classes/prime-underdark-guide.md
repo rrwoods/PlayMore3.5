@@ -30,7 +30,7 @@
 *(Note: 4th-level Spells per Day row is blank in Table 3–9; Ref save at 6th is +2 as printed in Table 3–9.)*
 
 ## Class Features
-### Spells
+### Spellcasting
 - Arcane spellcasting prepared from a spellbook like a wizard, based on Intelligence (save DC = 10 + spell level + Int mod; min Int 10 + spell level). See [prime underdark guide spell list](../spell-lists/prime-underdark-guide.md).
 
 ### Aid Another Nearby (Ex)
@@ -40,16 +40,16 @@
 - Gain one non-secret bonus language at 1st, 3rd, 5th, 7th, and 9th level.
 
 ### Aid Group (Ex)
-- At 2nd level, assist up to 1 creature/class level within 30 ft. with a single aid another action on Balance, Climb, Jump, Survival, Swim, or Use Rope.
+- **2nd level**: Assist up to 1 creature/class level within 30 ft. with a single aid another action on Balance, Climb, Jump, Survival, Swim, or Use Rope.
 
 ### Danger Sense (Ex)
-- At 2nd level, +2 insight bonus on Reflex saves vs. traps/natural hazards, +2 dodge bonus to AC vs. traps/natural hazards, and +2 insight bonus on Spot checks to notice creatures at start of an encounter (+4 at 4th, +6 at 8th).
+- **2nd level**: +2 insight bonus on Reflex saves vs. traps/natural hazards, +2 dodge bonus to AC vs. traps/natural hazards, and +2 insight bonus on Spot checks to notice creatures at start of an encounter (+4 at 4th, +6 at 8th).
 
 ### Underdark Lore
-- At 2nd level, functions as bardic knowledge (bonus = character level + Int mod) for Underdark topics only.
+- **2nd level**: Functions as bardic knowledge (bonus = character level + Int mod) for Underdark topics only.
 
 ### Underdark Traveler (Ex)
-- At 2nd level, +2 bonus on Diplomacy, Disguise, Gather Information, and Sense Motive checks against Underdark races (+3 at 5th, +4 at 7th, +5 at 9th).
+- **2nd level**: +2 bonus on Diplomacy, Disguise, Gather Information, and Sense Motive checks against Underdark races (+3 at 5th, +4 at 7th, +5 at 9th).
 
 ### Danger Warning (Su)
-- At 3rd level, as a standard action, designate 1 ally/class level within 30 ft. to gain +1 insight bonus on Reflex saves vs. traps/natural hazards, +1 dodge bonus to AC vs. traps/natural hazards, and +1 insight bonus on encounter-start Spot checks (+2 at 6th, +3 at 10th).
+- **3rd level**: As a standard action, designate 1 ally/class level within 30 ft. to gain +1 insight bonus on Reflex saves vs. traps/natural hazards, +1 dodge bonus to AC vs. traps/natural hazards, and +1 insight bonus on encounter-start Spot checks (+2 at 6th, +3 at 10th).

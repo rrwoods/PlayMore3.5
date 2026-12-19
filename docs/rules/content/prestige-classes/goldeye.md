@@ -3,6 +3,8 @@
 - **Source**: *Faiths & Pantheons*, p. 194
 - **Hit Die**: d8
 - **Skill Points**: 4 + Int modifier per level
+- **Class Skills**: Appraise (Int), Bluff (Cha), Concentration (Con), Diplomacy (Cha), Forgery (Int), Gather Information (Cha), Innuendo (Wis), Intimidate (Cha), Knowledge (geography) (Int), Knowledge (history) (Int), Knowledge (local) (Int), Knowledge (nobility and royalty) (Int), Knowledge (religion) (Int), Listen (Wis), Open Lock (Dex), Profession (Wis), Read Lips (Int), Sense Motive (Wis)
+- **Weapon and Armor Proficiency**: None gained
 
 ## Requirements (p. 194)
 - **Alignment**: Neutral | **Patron**: Waukeen.
@@ -11,9 +13,24 @@
 - **Spells**: Ability to cast 3rd-level divine spells.
 - **Special**: Acquired `>= 5,000 gp` in coins, gems, jewelry, or business investments (excluding borrowed funds).
 
+## Class Progression (Table 4–11, p. 195)
+
+| Level | BAB | Fort | Ref | Will | Special | Spellcasting |
+| :---: | :---: | :---: | :---: | :---: | :--- | :--- |
+| 1st | +0 | +2 | +2 | +0 | Bonus language, trade pidgin | +1 level of existing class |
+| 2nd | +1 | +3 | +3 | +0 | Sense thoughts | +1 level of existing class |
+| 3rd | +2 | +3 | +3 | +1 | Hoard defender | +1 level of existing class |
+| 4th | +3 | +4 | +4 | +1 | Jack of all trades | +1 level of existing class |
+| 5th | +3 | +4 | +4 | +1 | Secret cache | +1 level of existing class |
+| 6th | +4 | +5 | +5 | +2 | Dragon's eye | +1 level of existing class |
+| 7th | +5 | +5 | +5 | +2 | Coinscry | +1 level of existing class |
+| 8th | +6 | +6 | +6 | +2 | Splendorous attire | +1 level of existing class |
+| 9th | +6 | +6 | +6 | +3 | Coinshock | +1 level of existing class |
+| 10th | +7 | +7 | +7 | +3 | Hoardfind | +1 level of existing class |
+
 ## Class Features
-- **Weapon and Armor Proficiency**: None.
-- **Spells per Day / Spells Known**: At each level, advance spells per day (and spells known, if applicable) as if gaining a level in a prior spellcasting class (chosen per level if multiple); no other class features advance.
+### Spellcasting
+- At each level, advance spells per day (and spells known, if applicable) as if gaining a level in a prior spellcasting class (chosen per level if multiple); no other class features advance.
 
 ### Bonus Language (Su)
 - Speak Abyssal.

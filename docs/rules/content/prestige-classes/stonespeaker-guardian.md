@@ -34,13 +34,13 @@
 - Class levels stack with all other wild shape classes for maximum HD and duration of forms. Gains `+1/day` wild shape at 2nd and 4th level (no new wild shape form categories gained).
 
 ### Stoneslam Attack (Ex)
-- At 3rd level and higher, slam attacks under the Stone Form feat deal damage as if one size category larger (e.g., `2d6` instead of `1d8` for Medium).
+- **3rd level**: Slam attacks under the Stone Form feat deal damage as if one size category larger (e.g., `2d6` instead of `1d8` for Medium).
 
 ### Fortification (Ex)
-- At 4th level and higher, 50% chance to negate any critical hit or sneak attack scored against her, rolling damage normally.
+- **4th level**: 50% chance to negate any critical hit or sneak attack scored against her, rolling damage normally.
 
 ### Earth Glide (Su)
-- At 5th level, while under the Stone Form feat, can glide through stone, dirt, or earth (except metal) at half speed (leaving no tunnel or ripple). A *move earth* spell cast on her area flings her back 30 ft. and stuns her for 1 round unless she succeeds on a DC 15 Fortitude save.
+- **5th level**: While under the Stone Form feat, can glide through stone, dirt, or earth (except metal) at half speed (leaving no tunnel or ripple). A *move earth* spell cast on her area flings her back 30 ft. and stuns her for 1 round unless she succeeds on a DC 15 Fortitude save.
 
 ### Earth Master
-- At 5th level, gains [Earth Master](../feats/feats-dus-ea.md#earth-master) as a bonus feat.
+- **5th level**: Gains [Earth Master](../feats/feats-dus-ea.md#earth-master) as a bonus feat.

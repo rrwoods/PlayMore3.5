@@ -34,43 +34,43 @@
 - Calling an ancestor spirit is a standard action. Until 10th level, only one ancestor spirit can be active at a time; calling a new one automatically dismisses the previous spirit.
 
 ### Rampaging Ancestor
-- At 1st level, while active:
+- **1st level**: While active:
   - Immunity to fear.
   - Insight bonus on attack rolls and damage rolls: `+1` at 1st level, `+2` at 5th level, `+3` at 9th level.
   - Unarmed strikes count as magic and chaotic-aligned for overcoming damage reduction.
 
 ### Ancestral Lore
-- At 2nd level, once per week by meditating, make a check functioning as [bardic knowledge](../classes/bard.md#bardic-knowledge), substituting a Concentration check for the bardic knowledge check.
+- **2nd level**: Once per week by meditating, make a check functioning as [bardic knowledge](../classes/bard.md#bardic-knowledge), substituting a Concentration check for the bardic knowledge check.
 
 ### Subtle Ancestor
-- At 3rd level, while active:
+- **3rd level**: While active:
   - Insight bonus on Hide and Move Silently checks equal to dragon descendant class level.
   - No `-5` penalty for moving quickly while hiding or moving silently.
   - Sneak attack as a rogue of your dragon descendant level, dealing `+2d6` extra damage (stacks with existing sneak attack or similar class features).
 
 ### Slippery Mind
-- At 4th level, functions as the [rogue class feature](../classes/rogue.md#special-abilities).
+- **4th level**: Functions as the [rogue class feature](../classes/rogue.md#special-abilities).
 
 ### Eldritch Ancestor
-- At 5th level, while active, gain a spell-like ability to emit a 60-ft. ray (ranged touch attack, single target, no saving throw, subject to spell resistance):
+- **5th level**: While active, gain a spell-like ability to emit a 60-ft. ray (ranged touch attack, single target, no saving throw, subject to spell resistance):
   - Deals `1d6` damage per 2 dragon descendant levels (half damage to objects).
   - Equivalent spell level equals `floor(class level / 2)`.
 
 ### Rapid Calling
-- At 6th level, calling an ancestor spirit becomes a swift action instead of a standard action.
+- **6th level**: Calling an ancestor spirit becomes a swift action instead of a standard action.
 
 ### Enduring Ancestor
-- At 7th level, while active:
+- **7th level**: While active:
   - Insight bonus on saving throws equal to `floor(class level / 2)`.
   - Damage reduction `X/cold iron`, where `X` equals your dragon descendant class level.
 
 ### Detect Dragonblood (Sp)
-- At 8th level, use [*detect dragonblood*](../spells/spells-dep-detectgh.md#detect-dragonblood) at will.
+- **8th level**: Use [*detect dragonblood*](../spells/spells-dep-detectgh.md#detect-dragonblood) at will.
 
 ### Ancient Ancestor
-- At 9th level, while active:
+- **9th level**: While active:
   - Make an attack of opportunity against any foe who attempts a melee attack against you (up to your limit from Dexterity and Combat Reflexes).
   - Insight bonus to AC equal to `floor(class level / 2)`.
 
 ### Double Synthesis
-- At 10th level, maintain two ancestor dragon spirits active simultaneously, gaining the full benefit of each. Calling a third dismisses the longest-active spirit.
+- **10th level**: Maintain two ancestor dragon spirits active simultaneously, gaining the full benefit of each. Calling a third dismisses the longest-active spirit.

@@ -33,14 +33,14 @@
 - While the tattoo is visible, gain a `+2` morale bonus on Intimidate checks (Ex).
 
 ### Zulkir's Defender (Ex)
-- At 2nd level, gain a `+2` morale bonus on attack rolls and damage rolls against any creature that attacks the knight or that the knight has seen attack a Red Wizard.
+- **2nd level**: Gain a `+2` morale bonus on attack rolls and damage rolls against any creature that attacks the knight or that the knight has seen attack a Red Wizard.
 
 ### Fighter Feat
-- At 3rd level, gain any one fighter bonus feat except Weapon Specialization.
+- **3rd level**: Gain any one fighter bonus feat except Weapon Specialization.
 
 ### Final Stand (Su)
-- At 4th level, `1/day` as a standard action, grant allies within 10 feet `2d10` temporary hit points, affecting up to `class level + Cha modifier` creatures for `class level + Cha modifier` rounds.
+- **4th level**: `1/day` as a standard action, grant allies within 10 feet `2d10` temporary hit points, affecting up to `class level + Cha modifier` creatures for `class level + Cha modifier` rounds.
 
 ### Zulkir's Champion (Su)
-- At 5th level, `1/day`, add a `+2` luck bonus on a single saving throw (may be applied after the die is rolled and other modifiers applied).
+- **5th level**: `1/day`, add a `+2` luck bonus on a single saving throw (may be applied after the die is rolled and other modifiers applied).
 - While this facial tattoo is visible, gain a `+4` morale bonus on Intimidate checks (Ex).

@@ -36,16 +36,16 @@
 - +10 ft. speed in no, light, or medium armor (and not carrying heavy load).
 
 ### Evasion (Ex)
-- At 2nd level, take no damage on successful Reflex save for half (light or no armor).
+- **2nd level**: Take no damage on successful Reflex save for half (light or no armor).
 
 ### Detect Enemy (Sp)
-- At 3rd level, detect presence of any favored enemy as *detect evil*.
+- **3rd level**: Detect presence of any favored enemy as *detect evil*.
 
 ### Memory
-- At 6th level, hold one seen image or up to 1 minute of speech in mind and repeat/describe it accurately.
+- **6th level**: Hold one seen image or up to 1 minute of speech in mind and repeat/describe it accurately.
 
 ### Freeze (Su)
-- At 8th level, 3/day gain +15 bonus on Hide check while keeping completely still.
+- **8th level**: 3/day gain +15 bonus on Hide check while keeping completely still.
 
 ### Smite Enemy (Su)
-- At 9th level, 1/day against a favored enemy, add positive Int modifier to attack roll and `+1/level` extra damage (stacks with favored enemy bonus).
+- **9th level**: 1/day against a favored enemy, add positive Int modifier to attack roll and `+1/level` extra damage (stacks with favored enemy bonus).

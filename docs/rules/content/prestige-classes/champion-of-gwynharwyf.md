@@ -28,7 +28,7 @@
 | 10th | +10 | +7 | +3 | +3 | Damage reduction 5/—, energy resistance 10 | 2 | 2 | 2 | 1 |
 
 ## Class Features
-### Spells
+### Spellcasting
 - Casts divine spells from the champion of Gwynharwyf spell list ([champion of gwynharwyf spell list](../spell-lists/champion-of-gwynharwyf.md)). Prepares and casts spells as a cleric (no spontaneous *cure* casting).
 - Requires Wisdom ≥ `10 + spell level`; bonus spells and save DCs (`10 + spell level + Wis modifier`) are Wisdom-based.
 - When the table grants `0` spells for a spell level, gains only bonus spells from a high Wisdom score.
@@ -43,25 +43,25 @@
 - 1/day at 1st level (`2/day` at 5th, `3/day` at 9th), add Cha bonus to attack roll and deal `+1` damage per class level on one melee attack against an evil foe (expended with no effect if used on a nonevil creature).
 
 ### Divine Grace (Su)
-- At 2nd level, add Cha bonus to all saving throws.
+- **2nd level**: Add Cha bonus to all saving throws.
 
 ### Furious Casting (Ex)
-- At 2nd level, cast champion of Gwynharwyf spells while raging (spells from other classes still cannot be cast while raging).
+- **2nd level**: Cast champion of Gwynharwyf spells while raging (spells from other classes still cannot be cast while raging).
 
 ### Damage Reduction (Ex)
 - Gain DR `2/—` at 3rd level, `3/—` at 6th, `4/—` at 8th, `5/—` at 10th against weapon and natural attacks.
 
 ### Resist Enchantment (Su)
-- At 3rd level, gain a `+2` morale bonus on saving throws against Enchantment spells or effects.
+- **3rd level**: Gain a `+2` morale bonus on saving throws against Enchantment spells or effects.
 
 ### Fearsome Fury (Su)
-- At 4th level, make an Intimidate check when entering a rage; any enemy coming within 30 feet while raging must succeed on a Will save (`DC = Intimidate check result`) or become shaken for `1d4+1` rounds or the rage's duration, whichever is longer.
+- **4th level**: Make an Intimidate check when entering a rage; any enemy coming within 30 feet while raging must succeed on a Will save (`DC = Intimidate check result`) or become shaken for `1d4+1` rounds or the rage's duration, whichever is longer.
 
 ### Energy Resistance (Su)
 - Gain acid, cold, and electricity resistance `5` at 5th level, increasing to `10` at 10th level.
 
 ### Immune to Charm and Compulsion (Ex)
-- At 7th level, completely immune to charm and compulsion spells.
+- **7th level**: Completely immune to charm and compulsion spells.
 
 ## Ex-Champions of Gwynharwyf (p. 49)
 - A character who ceases to be good-aligned or willfully commits an evil act loses all special abilities and spells from this class and cannot gain new levels in it until [atoning](../../mechanics/exalted-character-rules.md#exalted-status-and-class-restrictions-pp-89-1820).

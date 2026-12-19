@@ -37,22 +37,22 @@
 - Ranger favored enemy bonuses stack with half this bonus (rounded down) if the target is also a favored enemy.
 
 ### Poison Use
-- At 2nd level, never risks accidentally poisoning self when applying poison to a blade.
+- **2nd level**: Never risks accidentally poisoning self when applying poison to a blade.
 
 ### Sneak Attack (Ex)
 - +1d6 at 3rd level, +2d6 at 5th, +3d6 at 7th, +4d6 at 9th. Stacks with other sneak attack sources.
 
 ### Far Sense (Sp)
-- At 4th level, 1/day, use *clairaudience/clairvoyance* (CL = 1/2 character level) regarding target of vengeance.
+- **4th level**: 1/day, use *clairaudience/clairvoyance* (CL = 1/2 character level) regarding target of vengeance.
 
 ### Seeker (Sp)
-- At 6th level, 1/day, use *divination* (CL = 1/2 character level) regarding target of vengeance.
+- **6th level**: 1/day, use *divination* (CL = 1/2 character level) regarding target of vengeance.
 
 ### Scry Target (Sp)
-- At 8th level, 1/week, use *scrying* (CL = 1/2 character level) on target of vengeance without a reflective surface; target takes –5 Will save penalty (as if well known).
+- **8th level**: 1/week, use *scrying* (CL = 1/2 character level) on target of vengeance without a reflective surface; target takes –5 Will save penalty (as if well known).
 
 ### Death Attack (Ex)
-- At 10th level, study target of vengeance for 3 rounds while undetected, then make a melee sneak attack within 3 rounds: Fortitude save (DC 10 + vengeance taker level + Int mod) or die (no paralysis option). Stacks with assassin class levels for save DC.
+- **10th level**: Study target of vengeance for 3 rounds while undetected, then make a melee sneak attack within 3 rounds: Fortitude save (DC 10 + vengeance taker level + Int mod) or die (no paralysis option). Stacks with assassin class levels for save DC.
 
 ## Ex-Imaskari Vengeance Takers (p. 37)
 - Violating the code loses Target of Vengeance and prevents further class advancement until atoned via a quest for the Retributive Masters.

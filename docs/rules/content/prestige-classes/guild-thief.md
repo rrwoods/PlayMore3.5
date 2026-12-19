@@ -2,7 +2,7 @@
 
 - **Source**: *Forgotten Realms Campaign Setting*, p. 45
 - **Hit Die**: d6
-- **Skill Points**: 6 + Int modifier
+- **Skill Points**: 6 + Int modifier per level
 - **Class Skills**: Appraise (Int), Bluff (Cha), Climb (Str), Craft (Int), Diplomacy (Cha), Disable Device (Dex), Forgery (Int), Innuendo (Wis) \[3.0e; Bluff/Sense Motive in 3.5e\], Intimidate (Cha), Jump (Str), Knowledge (local) (Int), Listen (Wis), Move Silently (Dex), Open Lock (Dex), Pick Pocket (Dex) \[3.0e; Sleight of Hand in 3.5e\], Profession (Wis), Search (Int), Sense Motive (Wis), Spot (Wis), Use Rope (Dex)
 - **Weapon and Armor Proficiency**: Proficient with all simple weapons and light armor.
 
@@ -20,8 +20,22 @@
 | 5th | +3 | +1 | +4 | +1 | Sneak attack +3d6, uncanny dodge (can't be flanked), reputation +3 |
 
 ## Class Features
-- **Sneak Attack**: As rogue's ability (+1d6 at 1st, +2d6 at 3rd, +3d6 at 5th); stacks with sneak attack from other classes.
-- **Doublespeak**: +2 bonus on all Bluff, Diplomacy, and Innuendo \[3.0e; Bluff/Sense Motive in 3.5e\] checks.
-- **Bonus Feat**: At 2nd and 4th level, gain a bonus feat from: Alertness, Blind-Fight, Cosmopolitan, Education, Exotic Weapon Proficiency (hand crossbow), Leadership, Lightning Reflexes, Track, Skill Focus (any guild thief class skill), Still Spell, Street Smart, Weapon Finesse, Weapon Focus.
-- **Uncanny Dodge**: As rogue ability (retains Dex bonus to AC at 2nd, can't be flanked at 5th); stacks with other classes granting uncanny dodge.
-- **Reputation**: Add +1 (3rd), +2 (4th), or +3 (5th) to Leadership score.
+### Sneak Attack
+- **1st level**: +1d6 sneak attack damage (as the rogue ability); stacks with sneak attack from other classes.
+- **3rd level**: +2d6 sneak attack damage.
+- **5th level**: +3d6 sneak attack damage.
+
+### Doublespeak
+- **1st level**: +2 bonus on all Bluff, Diplomacy, and Innuendo \[3.0e; Bluff/Sense Motive in 3.5e\] checks.
+
+### Bonus Feat
+- **2nd level** (and **4th level**): Gain a bonus feat from: Alertness, Blind-Fight, Cosmopolitan, Education, Exotic Weapon Proficiency (hand crossbow), Leadership, Lightning Reflexes, Track, Skill Focus (any guild thief class skill), Still Spell, Street Smart, Weapon Finesse, Weapon Focus.
+
+### Uncanny Dodge
+- **2nd level**: Retains Dexterity bonus to AC (as the rogue ability); stacks with other classes granting uncanny dodge.
+- **5th level**: Can't be flanked.
+
+### Reputation
+- **3rd level**: Add +1 to Leadership score.
+- **4th level**: Add +2 to Leadership score.
+- **5th level**: Add +3 to Leadership score.

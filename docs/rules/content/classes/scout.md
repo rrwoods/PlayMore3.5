@@ -46,34 +46,34 @@
 - Competence bonus on Fortitude saves and initiative checks: `+1` at 2nd level, `+2` at 11th, `+3` at 20th. Lost when wearing medium or heavy armor or carrying a medium or heavy load.
 
 ### Uncanny Dodge (Ex)
-- At 2nd level, cannot be caught flat-footed; functions as the [barbarian class feature](warblade.md#uncanny-dodge-ex).
+- **2nd level**: Cannot be caught flat-footed; functions as the [barbarian class feature](warblade.md#uncanny-dodge-ex).
 
 ### Fast Movement (Ex)
 - Enhancement bonus to base land speed: `+10 ft.` at 3rd level, `+20 ft.` at 11th. Lost when wearing medium or heavy armor or carrying a medium or heavy load.
 
 ### Trackless Step (Ex)
-- At 3rd level, [cannot be tracked in natural surroundings](scout.md#trackless-step-ex).
+- **3rd level**: [cannot be tracked in natural surroundings](scout.md#trackless-step-ex).
 
 ### Bonus Feats
-- At 4th, 8th, 12th, 16th, and 20th level, gain a bonus feat (must meet prerequisites) from: Acrobatic, Agile, Alertness, Athletic, Blind-Fight, Brachiation, Combat Expertise, Danger Sense, Dodge, Endurance, Far Shot, Great Fortitude, Hear the Unseen, Improved Initiative, Improved Swimming, Iron Will, Lightning Reflexes, Mobility, Point Blank Shot, Precise Shot, Quick Draw, Quick Reconnoiter, Rapid Reload, Shot on the Run, Skill Focus, Spring Attack, Track.
+- **4th, 8th, 12th, 16th, and 20th level**: Gain a bonus feat (must meet prerequisites) from: Acrobatic, Agile, Alertness, Athletic, Blind-Fight, Brachiation, Combat Expertise, Danger Sense, Dodge, Endurance, Far Shot, Great Fortitude, Hear the Unseen, Improved Initiative, Improved Swimming, Iron Will, Lightning Reflexes, Mobility, Point Blank Shot, Precise Shot, Quick Draw, Quick Reconnoiter, Rapid Reload, Shot on the Run, Skill Focus, Spring Attack, Track.
 
 ### Evasion (Ex)
-- At 5th level, functions as the [monk class feature](monk.md#evasion-ex--improved-evasion-ex).
+- **5th level**: Functions as the [monk class feature](monk.md#evasion-ex--improved-evasion-ex).
 
 ### Flawless Stride (Ex)
-- At 6th level, move through terrain that slows movement (undergrowth, rubble, etc.) at normal speed without damage or impairment. Does not apply to terrain requiring Climb/Swim checks or magically impeded terrain. Lost in medium/heavy armor or medium/heavy load.
+- **6th level**: Move through terrain that slows movement (undergrowth, rubble, etc.) at normal speed without damage or impairment. Does not apply to terrain requiring Climb/Swim checks or magically impeded terrain. Lost in medium/heavy armor or medium/heavy load.
 
 ### Camouflage (Ex)
-- At 8th level, [use Hide in any natural terrain](ranger.md). Lost in medium/heavy armor or medium/heavy load.
+- **8th level**: [use Hide in any natural terrain](ranger.md). Lost in medium/heavy armor or medium/heavy load.
 
 ### Blindsense (Ex)
-- At 10th level, gains [blindsense](../../mechanics/senses.md#blindsense) out to 30 ft.
+- **10th level**: Gains [blindsense](../../mechanics/senses.md#blindsense) out to 30 ft.
 
 ### Hide in Plain Sight (Ex)
-- At 14th level, [use Hide in natural terrain even while being observed](ranger.md). Lost in medium/heavy armor or medium/heavy load.
+- **14th level**: [use Hide in natural terrain even while being observed](ranger.md). Lost in medium/heavy armor or medium/heavy load.
 
 ### Free Movement (Ex)
-- At 18th level, continuously duplicates *freedom of movement*. Lost in medium/heavy armor or medium/heavy load.
+- **18th level**: Continuously duplicates *freedom of movement*. Lost in medium/heavy armor or medium/heavy load.
 
 ### Blindsight (Ex)
-- At 20th level, gains blindsight out to 30 ft. (requires line of effect).
+- **20th level**: Gains blindsight out to 30 ft. (requires line of effect).

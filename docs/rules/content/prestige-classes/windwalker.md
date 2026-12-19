@@ -2,19 +2,57 @@
 
 - **Source**: *Faiths & Pantheons*, p. 212
 - **Hit Die**: d8
-- **Skill Points**: 4 + Int modifier
+- **Skill Points**: 4 + Int modifier per level
+- **Class Skills**: Climb (Str), Concentration (Con), Diplomacy (Cha), Heal (Wis), Hide (Dex), Intuit Direction (Wis), Jump (Str), Knowledge (nature) (Int), Knowledge (religion) (Int), Move Silently (Dex), Ride (Dex), Search (Int), Spot (Wis), Swim (Str), Wilderness Lore (Wis)
+- **Weapon and Armor Proficiency**: None gained
 
 ## Requirements (p. 212)
-- Race: Human, half-elf, or air genasi. Base Attack Bonus: +5. Skills: Hide 5 ranks, Intuit Direction 5 ranks, Move Silently 5 ranks, Wilderness Lore 3 ranks. Feats: Lightning Reflexes, Track, Weapon Focus (greatsword). Spells: Ability to cast divine spells. Clerics who wish to become windwalkers must have access to the Air or Travel domain. Patron: Shaundakul. Special: The character must have visited at least three different regions in her lifetime. The character must have flown at least once for an hour or more, whether by means of magic or an aerial mount.
+- **Race**: Human, half-elf, or air genasi
+- **Base Attack Bonus**: `+5`
+- **Skills**: Hide 5 ranks, Intuit Direction 5 ranks, Move Silently 5 ranks, Wilderness Lore 3 ranks
+- **Feats**: Lightning Reflexes, Track, Weapon Focus (greatsword)
+- **Spells**: Ability to cast divine spells (clerics must have Air or Travel domain)
+- **Special**: Patron: Shaundakul; visited at least 3 different regions; flown at least once for `>= 1 hour` (by magic or aerial mount)
+
+## Class Progression (Table 4–23, p. 212)
+
+| Level | BAB | Fort | Ref | Will | Special | Spellcasting |
+| :---: | :---: | :---: | :---: | :---: | :--- | :--- |
+| 1st | +1 | +0 | +0 | +2 | Air and Travel spells, soft fall | +1 level of divine spellcasting class |
+| 2nd | +2 | +0 | +0 | +3 | Cold resistance 5 | +1 level of divine spellcasting class |
+| 3rd | +3 | +1 | +1 | +3 | Portalsense, air walk | +1 level of divine spellcasting class |
+| 4th | +4 | +1 | +1 | +4 | Cold resistance 10 | +1 level of divine spellcasting class |
+| 5th | +5 | +1 | +1 | +4 | Smite fiend 1/day | +1 level of divine spellcasting class |
+| 6th | +6 | +2 | +2 | +5 | Cold resistance 15 | +1 level of divine spellcasting class |
+| 7th | +7 | +2 | +2 | +5 | Windsong | +1 level of divine spellcasting class |
+| 8th | +8 | +2 | +2 | +6 | Cold resistance 20 | +1 level of divine spellcasting class |
+| 9th | +9 | +3 | +3 | +6 | Smite fiend 2/day | +1 level of divine spellcasting class |
+| 10th | +10 | +3 | +3 | +7 | Ride the winds | +1 level of divine spellcasting class |
 
 ## Class Features
-- The following are class features of the windwalker prestige class. Weapon and Armor Proficiency:A windwalker gains no weapon or armor proficiencies. Spells per Day: At each windwalker level, the character gains new spells per day as if she had also gained a level in a divine spellcasting class to which she belonged before adding the prestige class level.
-  - She does not, however, gain any other benefit a character of that class would have gained (such as an improved chance of turning or rebuking undead). If the character had more than one divine spellcasting class before becoming a windwalker, the player must decide to which class to add each windwalker level for the purpose of determining spells per day and spells known.
-  - Air and Travel Spells: A windwalker can prepare any spell from the Air or Travel domains as if it were on her divine spell list. The spell uses a spell slot of a level equal to its level in the Air or Travel domain list. For instance, a ranger/windwalker could prepare obscuring mist as a 1st level ranger spell.
-  - Soft Fall (Su): A windwalker always receives some support from the winds, as if under the protection of a feather fall spell. Cold Resistance (Ex): As the windwalker gains levels in this prestige class, she becomes increasingly resistant to cold, gaining cold resistance in the amount listed on the table. Portalsense (Su): A 3rd-level windwalker can use the spell analyze portal at will.
-  - Air Walk (Su): A windwalker may air walk at will. Smite Fiend (Su):Once per day, beginning at 5th level, a windwalker may attempt to smite a fiend (evil outsider) with one normal melee attack. She adds her Charisma bonus to the attack roll and deals 1 extra point of damage per class level.
-  - If she accidentally smites a creature that isn't an evil outsider, the smite has no effect but is still used up for the day. If she has a smite ability from another class, she may use her smite abilities separately or combine them into a single attack, if appropriate. At 9th level, she can use this ability twice per day.
-  - Windsong (Su): A 7th-level windwalker can churn the air in a 30 foot radius from herself, creating a droning, roaring noise that disrupts concentration and drowns out normal noise.
-  - Creatures within the area of churning air (except the windwalker herself) must make Concentration checks (DC 10 + 1/2 windwalker's class level + windwalker's Charisma bonus) to cast spells or perform any activity that requires concentration. Creatures within 60 feet of the windwalker are effectively deafened, although this deafness ends as soon as they leave the area or the windsong stops.
-  - The windsong also acts as a wind wall spell throughout its entire area, and functions as a countersong (as the bard ability) for all creatures within the zone of churning air (the windwalker makes a class level check instead of a Perform check). Maintaining the windsong requires concentration and the windwalker can only use the ability a total number of rounds per day equal to her class level.
-  - Ride the Winds (Su): At 10th level, a windwalker gains a fly speed of 100 ft. (good).
+### Spellcasting
+- At each level, advance spells per day as if gaining a level in a prior divine spellcasting class (chosen per level if multiple); no other class features advance.
+
+### Air and Travel Spells
+- Prepare any Air or Travel domain spell as if on class divine spell list, using a spell slot equal to its domain spell level.
+
+### Soft Fall (Su)
+- Always under the effect of *feather fall*.
+
+### Cold Resistance (Ex)
+- **2nd level**: Gain cold resistance `5` (`10` at 4th level, `15` at 6th level, `20` at 8th level).
+
+### Portalsense (Su)
+- **3rd level**: Use *analyze portal* at will.
+
+### Air Walk (Su)
+- **3rd level**: Use *air walk* at will.
+
+### Smite Fiend (Su)
+- **5th level**: 1/day (`2/day` at 9th level), add Charisma bonus to one melee attack roll and deal `+1` damage per class level against an evil outsider (wasted if target is not an evil outsider; may combine with other smite abilities).
+
+### Windsong (Su)
+- **7th level**: `class level` rounds/day (requires concentration), churn air in `30-ft.` radius: other creatures inside must make Concentration checks (`DC 10 + 1/2 class level + Cha bonus`) to cast spells or concentrate; creatures within `60 ft.` are deafened while active; acts as *wind wall* throughout area and as bardic countersong using a class level check instead of Perform.
+
+### Ride the Winds (Su)
+- **10th level**: Gain fly speed `100 ft.` (good).

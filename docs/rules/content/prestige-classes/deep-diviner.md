@@ -37,16 +37,16 @@
 - Gains Node Spellcasting at 1st level, Node Store at 3rd level, and Metanode Spell at 8th level.
 
 ### Speak to Stone (Sp)
-- At 2nd level, 1/day, communicate with stone and earth (as *stone tell*) for 1 min./caster level.
+- **2nd level**: 1/day, communicate with stone and earth (as *stone tell*) for 1 min./caster level.
 
 ### Summon Earth Elemental (Sp)
-- At 5th level, 1/day, summon a Large earth elemental as *summon monster VI* (CL 12th).
+- **5th level**: 1/day, summon a Large earth elemental as *summon monster VI* (CL 12th).
 
 ### Node Charge (Su)
-- At 6th level, after spending 4+ hours in an earth node, retain a connection for 10 days. Once during those 10 days, activate the connection as a free action for 1 minute to use all node abilities as if inside it. Must spend 4+ hours in a node before recharging.
+- **6th level**: After spending 4+ hours in an earth node, retain a connection for 10 days. Once during those 10 days, activate the connection as a free action for 1 minute to use all node abilities as if inside it. Must spend 4+ hours in a node before recharging.
 
 ### Wall of Stone (Sp)
-- At 9th level, 1/day, use *wall of stone* (CL 16th).
+- **9th level**: 1/day, use *wall of stone* (CL 16th).
 
 ### Mantle of Earth (Su)
-- At 10th level, 1/day as a standard action (no AoO), transform into a greater earth elemental for up to 10 minutes. Functions like *polymorph*, except the deep diviner also gains all of the elemental's Ex abilities, Su abilities, and feats.
+- **10th level**: 1/day as a standard action (no AoO), transform into a greater earth elemental for up to 10 minutes. Functions like *polymorph*, except the deep diviner also gains all of the elemental's Ex abilities, Su abilities, and feats.

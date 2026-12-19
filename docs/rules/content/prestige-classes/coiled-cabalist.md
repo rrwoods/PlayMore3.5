@@ -15,7 +15,7 @@
 
 ## Class Progression (Table 12–2, p. 161)
 
-| Level | BAB | Fort | Ref | Will | Special | Spells per Day / Spells Known |
+| Level | BAB | Fort | Ref | Will | Special | Spellcasting |
 | :---: | :---: | :---: | :---: | :---: | :--- | :--- |
 | 1st | +0 | +0 | +0 | +2 | Handfang (venom) | +1 level of existing arcane spellcasting class |
 | 2nd | +1 | +0 | +0 | +3 | Spell turning (1d4) | +1 level of existing arcane spellcasting class |
@@ -29,11 +29,11 @@
 | 10th | +5 | +3 | +3 | +7 | Spell turning (1d4+4) | +1 level of existing arcane spellcasting class |
 
 ## Class Features
-### Spells per Day / Spells Known
+### Spellcasting
 - Each level advances spells per day, spells known, and caster level in an existing arcane spellcasting class that granted 3rd-level spells (no other class features gained).
 
 ### Handfang (Sp)
-- At 1st level, use *handfang* (CL = arcane caster level) 1/day.
+- **1st level**: Use *handfang* (CL = arcane caster level) 1/day.
 - Save DC for all effects is 10 + coiled cabalist level + Cha modifier:
   - **1st**: Venom (Fortitude negates initial and secondary).
   - **3rd**: 1d4+1 acid damage (no save).
@@ -42,4 +42,4 @@
   - **9th**: 4d4 damage (Fortitude half).
 
 ### Spell Turning (Sp)
-- At 2nd level, 3/day produce *spell turning* (CL = character level) turning back up to 1d4 spell levels per round (increases to 1d4+2 at 6th and 1d4+4 at 10th).
+- **2nd level**: 3/day produce *spell turning* (CL = character level) turning back up to 1d4 spell levels per round (increases to 1d4+2 at 6th and 1d4+4 at 10th).

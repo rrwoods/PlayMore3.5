@@ -26,13 +26,13 @@
 - +1 bonus on attack rolls when casting any spell from a wand (stacks with Weapon Focus).
 
 ### Wand Quick Draw (Ex)
-- At 2nd level, draw a wand from belt or bandolier as a free action.
+- **2nd level**: Draw a wand from belt or bandolier as a free action.
 
 ### Dual Wand Use (Su)
-- At 2nd level, activate two wands (one in each hand) as a full-round action; each wand expends 1d4 charges instead of 1 (if insufficient charges remain, the wand fails and loses all remaining charges).
+- **2nd level**: Activate two wands (one in each hand) as a full-round action; each wand expends 1d4 charges instead of 1 (if insufficient charges remain, the wand fails and loses all remaining charges).
 
 ### Siphon Charge (Su)
-- At 3rd level, 1/round as a free action, make a DC 25 Use Magic Device check to drain 1d6 charges from a held wand (must have >= 6 charges) to boost a single d20 roll (attack, skill, ability, level check, or save) as if spending an action point: roll dice equal to the wand's spell level (1d4 for 0-level) and add the highest die. Cannot replicate other action point uses.
+- **3rd level**: 1/round as a free action, make a DC 25 Use Magic Device check to drain 1d6 charges from a held wand (must have >= 6 charges) to boost a single d20 roll (attack, skill, ability, level check, or save) as if spending an action point: roll dice equal to the wand's spell level (1d4 for 0-level) and add the highest die. Cannot replicate other action point uses.
 
 ### Improved Dragonmark
-- At 3rd level, gain Least Dragonmark (Mark of Making) as a bonus feat, or +1 daily use of your least powerful dragonmark if you already have one.
+- **3rd level**: Gain Least Dragonmark (Mark of Making) as a bonus feat, or +1 daily use of your least powerful dragonmark if you already have one.

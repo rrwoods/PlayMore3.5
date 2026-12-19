@@ -28,8 +28,8 @@
 | 10th | +10 | +7 | +3 | +7 | Black magic oil |
 
 ## Class Features
-### Black Magic Oil (Su, p. 75)
-- At 1st, 4th, 7th, and 10th level, permanently imbues one ability (cannot pick the same twice) based on `Class Level + Cha Modifier` (or any lower tier):
+### Black Magic Oil (Su)
+- **1st, 4th, 7th, and 10th level**: Permanently imbues one ability (cannot pick the same twice) based on `Class Level + Cha Modifier` (or any lower tier):
   - *<= 2*: Dweller in darkness (Blind-Fight feat).
   - *3–4*: Demonic celerity (Combat Reflexes feat).
   - *5–6*: Ensorcelled flesh (+1 natural armor bonus).
@@ -38,19 +38,19 @@
   - *10*: Unholy strike (`+2d6` damage vs. good creatures `3/day`).
   - *11+*: Malign fury (full attack with a move/move-equivalent action, `3 rounds/day`).
 
-### Darkling Weapon (Su, p. 76)
-- At 2nd level, 3 rounds and 50 gp of alchemical substances imbue a weapon with +1 enhancement (or a +1-equivalent special quality) for `1 hr/level` (works only for the warrior).
+### Darkling Weapon (Su)
+- **2nd level**: 3 rounds and 50 gp of alchemical substances imbue a weapon with +1 enhancement (or a +1-equivalent special quality) for `1 hr/level` (works only for the warrior).
 
-### Black Magic Elixir (Su, p. 76)
-- At 3rd, 6th, and 9th level, permanently imbues one ability (only Violent Knowledge may be chosen more than once) based on `Class Level + Cha Modifier`:
+### Black Magic Elixir (Su)
+- **3rd, 6th, and 9th level**: Permanently imbues one ability (only Violent Knowledge may be chosen more than once) based on `Class Level + Cha Modifier`:
   - *<= 3*: Violent knowledge (bonus fighter feat, must meet prerequisites).
   - *4–6*: Aura of evil (+1 deflection bonus to AC).
   - *7–8*: Inner hellpower (+1 inherent bonus to Int, Wis, or Cha).
   - *9*: Dark senses (tremorsense 60 ft.).
   - *10+*: Demonic wings (*demon wings* `1/day`, CL = class level).
 
-### Scarred Flesh (Su, p. 76)
-- At 5th level, DR `5/+3` (3.5e: `5/magic` or similar; source states `5/+3`).
+### Scarred Flesh (Su)
+- **5th level**: DR `5/+3` (3.5e: `5/magic` or similar; source states `5/+3`).
 
-### Repellent Flesh (Su, p. 76)
-- At 8th level, SR 20.
+### Repellent Flesh (Su)
+- **8th level**: SR 20.

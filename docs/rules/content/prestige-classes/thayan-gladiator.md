@@ -28,29 +28,29 @@
 
 ## Class Features
 ### Improved Natural Attack
-- At 1st level, choose one natural weapon to gain the benefits of Improved Natural Attack; all subsequent class features apply to this chosen natural weapon.
+- **1st level**: Choose one natural weapon to gain the benefits of Improved Natural Attack; all subsequent class features apply to this chosen natural weapon.
 
 ### Study Opponent (Ex)
 - Study an opponent within 30 feet as a standard action for up to Wisdom modifier rounds (min 1); gain +1 per round studied on attack rolls and AC during the first round of melee combat against that opponent.
 
 ### Improved Critical
-- At 2nd level, chosen natural weapon gains Improved Critical.
+- **2nd level**: Chosen natural weapon gains Improved Critical.
 
 ### Natural Armor
 - Natural armor increases by +1 at 2nd level, +2 at 5th level, and +3 at 8th level.
 
 ### Stunning Critical (Ex)
-- At 3rd level, on a critical hit with your chosen natural weapon, target must succeed on a Fortitude save (DC 15 + Str modifier) or be stunned for 1 round.
+- **3rd level**: On a critical hit with your chosen natural weapon, target must succeed on a Fortitude save (DC 15 + Str modifier) or be stunned for 1 round.
 
 ### Silver Strike / Adamantine Strike / Magic Strike (Ex)
 - Chosen natural weapon overcomes DR as silver at 3rd level, adamantine at 6th level, and magic at 9th level.
 
 ### Natural Weapon Focus / Mastery (Ex)
-- At 4th level, make one extra strike at –5 penalty with your chosen natural weapon during a full attack. At 8th level, this extra attack is at your highest BAB.
+- **4th level**: Make one extra strike at –5 penalty with your chosen natural weapon during a full attack. At 8th level, this extra attack is at your highest BAB.
 
 ### Imbue Natural Weapon (Su)
 - **5th level**: Chosen natural weapon gains one magic weapon ability: *flaming*, *frost*, *ghost touch*, *shock*, or *thundering*.
 - **10th level**: Chosen natural weapon gains a second ability: *anarchic* (chaotic only), *axiomatic* (lawful only), *disruption*, *flaming burst*, *icy burst*, *shocking burst*, *speed* (stacks with natural weapon focus), *unholy*, or *wounding*.
 
 ### Savage Strike (Ex)
-- At 7th level, critical multiplier for your chosen natural weapon increases by 1 (e.g., ×2 becomes ×3).
+- **7th level**: Critical multiplier for your chosen natural weapon increases by 1 (e.g., ×2 becomes ×3).

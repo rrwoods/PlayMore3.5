@@ -52,7 +52,7 @@
 - Reroll a projectile attack roll (`1/day` at 5th, `2/day` at 7th, `3/day` at 9th; table lists 9th, text says 10th), keeping the new result even if worse.
 
 ### True Strike (Sp)
-- At 10th level, 1/day on projectile weapons only, as *true strike* cast by a cleric of class level.
+- **10th level**: 1/day on projectile weapons only, as *true strike* cast by a cleric of class level.
 
 ## Epic Progression
 - **Source**: *Epic Level Handbook* (web supplement), p. 5 (3.0e *Masters of the Wild* ported to 3.5e)

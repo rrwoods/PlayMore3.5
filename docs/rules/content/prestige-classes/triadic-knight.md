@@ -33,25 +33,25 @@
 - Triadic knight levels stack with other classes granting aura of good and special mount.
 
 ### Hands of Ilmater (Su)
-- At 2nd level, immune to becoming nauseated or sickened.
+- **2nd level**: Immune to becoming nauseated or sickened.
 
 ### Shield Other (Sp)
-- At 3rd level, *shield other* 1/day (CL = 2 × Triadic knight level).
+- **3rd level**: *shield other* 1/day (CL = 2 × Triadic knight level).
 
 ### Eyes of Tyr (Su)
-- At 4th level, immune to becoming dazzled or blinded (except by physical eye damage).
+- **4th level**: Immune to becoming dazzled or blinded (except by physical eye damage).
 
 ### Discern Lies (Sp)
-- At 5th level, *discern lies* 1/day (CL = 2 × Triadic knight level).
+- **5th level**: *discern lies* 1/day (CL = 2 × Triadic knight level).
 
 ### Smite Evil (Su)
-- At 5th level, *smite evil* 1/day (daily uses stack with other sources; Triadic knight levels stack with other *smite evil* classes for extra damage).
+- **5th level**: *smite evil* 1/day (daily uses stack with other sources; Triadic knight levels stack with other *smite evil* classes for extra damage).
 
 ### Heart of Torm (Su)
-- At 6th level, immune to fear.
+- **6th level**: Immune to fear.
 
 ### Shout (Sp)
-- At 7th level, *shout* 1/day (CL = 2 × Triadic knight level).
+- **7th level**: *shout* 1/day (CL = 2 × Triadic knight level).
 
 ### Threefold Smite (Su)
-- At 7th level, as a full-round action, expend 3 daily *smite evil* uses on one attack to triple the bonus on the damage roll (attack bonus is not tripled).
+- **7th level**: As a full-round action, expend 3 daily *smite evil* uses on one attack to triple the bonus on the damage roll (attack bonus is not tripled).

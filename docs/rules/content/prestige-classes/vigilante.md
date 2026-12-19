@@ -27,7 +27,7 @@
 | 9th | +6 | +3 | +6 | +6 | Mettle |
 | 10th | +7 | +3 | +7 | +7 | Smite the guilty 3/day |
 
-### Spells per Day
+### Spellcasting
 
 | Level | 1st | 2nd | 3rd | 4th |
 | :---: | :---: | :---: | :---: | :---: |
@@ -63,7 +63,7 @@
 ### Detect Evil (Sp)
 - [*Detect evil*](../spells/spells-dep-detectgh.md#detect-evil) at will.
 
-### Spells per Day
+### Spellcasting
 - Spontaneous arcane spellcasting (as bard), Charisma-based (min `10 + spell level`; Save DC = `10 + spell level + Cha modifier`). When gaining 0 spells/day of a level, gains only bonus spells from Charisma.
 - Begins knowing two 1st-level spells and gains spells known per Table 2–26 (not affected by Charisma). At 6th level and every even-numbered level thereafter, may swap 1 known spell for another (as [bard](../classes/wu-jen.md#spells)).
 - **Spell List**: Drawn from [vigilante spell list](../spell-lists/vigilante.md) (bard spells from abjuration, divination, illusion, necromancy, and transmutation; 0-level bard spells treated as 1st-level vigilante spells).
@@ -72,20 +72,20 @@
 - Gains a `+2` competence bonus on Gather Information and Knowledge (local) checks (`+4` at 7th level).
 
 ### Smite the Guilty (Su)
-- At 2nd level, once per day (2/day at 6th, 3/day at 10th), can smite someone personally witnessed committing a crime in the vigilante's home city within the past 3 days. Adds Cha bonus (if any) to melee attack roll and deals `+1 damage per vigilante level`.
+- **2nd level**: Once per day (2/day at 6th, 3/day at 10th), can smite someone personally witnessed committing a crime in the vigilante's home city within the past 3 days. Adds Cha bonus (if any) to melee attack roll and deals `+1 damage per vigilante level`.
 - Can be used multiple times against the same miscreant for the same incident within the 3-day window. If the target is not guilty of the witnessed crime, benefits do not apply and the daily use is expended.
 
 ### Quick Search (Ex)
-- At 3rd level, can search a 5-ft.-by-5-ft. area or a 5-ft. cube of goods as a move action rather than a full-round action.
+- **3rd level**: Can search a 5-ft.-by-5-ft. area or a 5-ft. cube of goods as a move action rather than a full-round action.
 
 ### Speak with Dead (Sp)
-- At 4th level, *speak with dead* 1/day (caster level equals vigilante class level).
+- **4th level**: *speak with dead* 1/day (caster level equals vigilante class level).
 
 ### Quick Hide (Ex)
-- At 5th level, can use Bluff to create a diversion to hide as a move action rather than a standard action, with a `+4` bonus on the Bluff check.
+- **5th level**: Can use Bluff to create a diversion to hide as a move action rather than a standard action, with a `+4` bonus on the Bluff check.
 
 ### Dimensional Anchor (Sp)
-- At 8th level, *dimensional anchor* 1/day (caster level equals vigilante class level).
+- **8th level**: *dimensional anchor* 1/day (caster level equals vigilante class level).
 
 ### Mettle (Ex)
-- At 9th level, on a successful Will or Fortitude save against an effect that would normally have a partial or half effect on a successful save (e.g., Will partial, Fortitude half), negates the effect entirely. Does not apply while unconscious or sleeping.
+- **9th level**: On a successful Will or Fortitude save against an effect that would normally have a partial or half effect on a successful save (e.g., Will partial, Fortitude half), negates the effect entirely. Does not apply while unconscious or sleeping.

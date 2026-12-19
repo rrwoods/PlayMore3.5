@@ -14,7 +14,7 @@
 
 ## Class Progression (Table 5–13, p. 67)
 
-| Level | BAB | Fort | Ref | Will | Special | Spells per Day |
+| Level | BAB | Fort | Ref | Will | Special | Spellcasting |
 | :---: | :---: | :---: | :---: | :---: | :--- | :--- |
 | 1st | +0 | +2 | +2 | +2 | Ecstasy | — |
 | 2nd | +1 | +3 | +3 | +3 | — | +1 level of existing class |
@@ -28,7 +28,7 @@
 | 10th | +5 | +7 | +7 | +7 | — | +1 level of existing class |
 
 ## Class Features
-### Spells per Day / Spells Known
+### Spellcasting
 - From 2nd level on, gain spells per day (and spells known, if applicable) as if gaining a level in a prior spellcasting class (no other class features advance). If multiple classes exist, choose which advances at each level.
 
 ### Ecstasy (Su)

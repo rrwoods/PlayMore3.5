@@ -39,46 +39,46 @@
 - Charisma increases by `+2` at 1st level and an additional `+2` at 5th level.
 
 ### Deflection Bonus (Su)
-- At 1st level, gain a deflection bonus to AC equal to Charisma bonus.
+- **1st level**: Gain a deflection bonus to AC equal to Charisma bonus.
 
 ### Holy Purpose (Ex)
-- At 1st level, gain a `+1` sacred bonus (`+2` at 3rd, `+3` at 6th, `+4` at 9th) on attack rolls, damage rolls, ability checks, and skill checks directly related to fulfilling the martyr's purpose.
+- **1st level**: Gain a `+1` sacred bonus (`+2` at 3rd, `+3` at 6th, `+4` at 9th) on attack rolls, damage rolls, ability checks, and skill checks directly related to fulfilling the martyr's purpose.
 
 ### Bless (Sp)
-- At 2nd level, 3/day, *bless*.
+- **2nd level**: 3/day, *bless*.
 
 ### Magic Circle Against Evil (Su)
-- At 2nd level, continually surrounded by *magic circle against evil* (replaced at 5th level by *protective aura*).
+- **2nd level**: Continually surrounded by *magic circle against evil* (replaced at 5th level by *protective aura*).
 
 ### Daylight (Su)
-- At 3rd level, at will as a free action, *daylight*.
+- **3rd level**: At will as a free action, *daylight*.
 
 ### Acid Immunity (Ex)
-- At 4th level, immune to acid.
+- **4th level**: Immune to acid.
 
 ### Detect Evil (Sp)
-- At 4th level, at will, *detect evil*.
+- **4th level**: At will, *detect evil*.
 
 ### Protective Aura (Su)
-- At 5th level, replaces *magic circle against evil* with a continual *protective aura* effect.
+- **5th level**: Replaces *magic circle against evil* with a continual *protective aura* effect.
 
 ### Shield Other (Sp)
-- At 6th level, 3/day, *shield other*.
+- **6th level**: 3/day, *shield other*.
 
 ### Celestial Brilliance (Sp)
-- At 7th level, 1/day, [*celestial brilliance*](../spells/spells-cate-chainofe.md#celestial-brilliance).
+- **7th level**: 1/day, [*celestial brilliance*](../spells/spells-cate-chainofe.md#celestial-brilliance).
 
 ### Cold Immunity (Ex)
-- At 7th level, immune to cold.
+- **7th level**: Immune to cold.
 
 ### Holy Aura (Su)
-- At 8th level, continual *holy aura* affecting only the risen martyr (while *protective aura* continues to protect allies within 10 feet as well as self).
+- **8th level**: Continual *holy aura* affecting only the risen martyr (while *protective aura* continues to protect allies within 10 feet as well as self).
 
 ### Electricity Immunity (Ex)
-- At 9th level, immune to electricity.
+- **9th level**: Immune to electricity.
 
 ### Perfection (Su)
-- At 10th level, treated as a celestial for spells/effects with special effects on celestials (and archon if lawful, eladrin if chaotic, guardinal if neutral). If a spellcaster, may cast spells with the Celestial, Archon, Guardinal, or Eladrin components as appropriate.
+- **10th level**: Treated as a celestial for spells/effects with special effects on celestials (and archon if lawful, eladrin if chaotic, guardinal if neutral). If a spellcaster, may cast spells with the Celestial, Archon, Guardinal, or Eladrin components as appropriate.
 
 ### Final Ascension
 - When a 10th-level risen martyr earns enough XP for the next level, his spiritual body is taken whole into the Upper Planes. Cannot take levels in any class other than risen martyr once rising.

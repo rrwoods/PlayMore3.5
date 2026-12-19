@@ -32,7 +32,7 @@
 | 19th | +14/+9/+4 | +11 | +6 | +11 | Favored of the spirits |
 | 20th | +15/+10/+5 | +12 | +6 | +12 | Spirit form 3/day, spirit who walks |
 
-### Spells per Day
+### Spellcasting
 
 | Level | 0 | 1st | 2nd | 3rd | 4th | 5th | 6th | 7th | 8th | 9th |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
@@ -84,7 +84,7 @@
 
 ## Class Features
 
-### Spells
+### Spellcasting
 - **Type & List**: Divine caster; draws from the [druid spell list](../spell-lists/druid.md).
 - **Ability Requirement & Save DC**: Minimum Wisdom `10 + spell level` to retrieve or cast; Save DC = `10 + spell level + Cha modifier`.
 - **Bonus Spells**: Based on [Wisdom](../../mechanics/abilities.md#table-11-ability-modifiers-and-bonus-spells).
@@ -98,43 +98,43 @@
 - **Wild Empathy (Ex)**: `1d20 + spirit shaman level + Cha modifier` to improve the attitude of an animal within 30 ft. (takes 1 minute; cannot affect magical beasts).
 
 ### Chastise Spirits (Su)
-- At 2nd level, usable `3 + Cha modifier` times/day as a standard action: deals `1d6/shaman level` damage to all spirits within 30 ft. (Will DC `10 + shaman level + Cha modifier` half). Bypasses the 50% miss chance against incorporeal creatures.
+- **2nd level**: Usable `3 + Cha modifier` times/day as a standard action: deals `1d6/shaman level` damage to all spirits within 30 ft. (Will DC `10 + shaman level + Cha modifier` half). Bypasses the 50% miss chance against incorporeal creatures.
 
 ### Detect Spirits (Sp)
-- At 3rd level, at will as *detect undead*, but detects spirits.
+- **3rd level**: At will as *detect undead*, but detects spirits.
 
 ### Blessing of the Spirits (Sp)
-- At 4th level, 10-minute rite wards self as *protection from evil* against spirits; lasts until dismissed or dispelled.
+- **4th level**: 10-minute rite wards self as *protection from evil* against spirits; lasts until dismissed or dispelled.
 
 ### Follow the Guide (Su)
-- At 5th level, if affected by an enchantment spell or effect and failing the save, may attempt a second save 1 round later at the same DC (once per effect).
+- **5th level**: If affected by an enchantment spell or effect and failing the save, may attempt a second save 1 round later at the same DC (once per effect).
 
 ### Ghost Warrior (Su)
-- At 6th level, any held weapon gains *ghost touch*, and uses normal AC (not touch AC) against touch attacks by incorporeal creatures.
+- **6th level**: Any held weapon gains *ghost touch*, and uses normal AC (not touch AC) against touch attacks by incorporeal creatures.
 
 ### Warding of the Spirits (Sp)
-- At 7th level, `1/day` (1-minute rite) wards self and companions as *magic circle against evil* against spirits (`10 min./level`).
+- **7th level**: `1/day` (1-minute rite) wards self and companions as *magic circle against evil* against spirits (`10 min./level`).
 
 ### Spirit Form (Su)
-- At 9th level (`1/day`, `2/day` at 15th, `3/day` at 20th), standard action to become incorporeal for up to 1 minute: loses armor/natural armor AC, gains deflection bonus equal to Cha modifier (minimum `+1`), and gains a Dex-based melee touch attack dealing `1d6` damage (treated as magic weapon for DR).
+- **9th level**: (`1/day`, `2/day` at 15th, `3/day` at 20th) standard action to become incorporeal for up to 1 minute: loses armor/natural armor AC, gains deflection bonus equal to Cha modifier (minimum `+1`), and gains a Dex-based melee touch attack dealing `1d6` damage (treated as magic weapon for DR).
 
 ### Guide Magic (Su)
-- At 10th level, as a free action, assign spirit guide to concentrate on one spell or SLA; uses shaman's Concentration modifier, takes no Concentration checks for shaman taking damage, and cannot be interrupted.
+- **10th level**: As a free action, assign spirit guide to concentrate on one spell or SLA; uses shaman's Concentration modifier, takes no Concentration checks for shaman taking damage, and cannot be interrupted.
 
 ### Recall Spirit (Sp)
-- At 11th level, `1/week` within 1 round of a creature's death: restores life as *raise dead* with no level, Con, or spell loss, restoring creature to `-1` hp (stabilized).
+- **11th level**: `1/week` within 1 round of a creature's death: restores life as *raise dead* with no level, Con, or spell loss, restoring creature to `-1` hp (stabilized).
 
 ### Exorcism (Su)
-- At 13th level, full-round action to force a possessing creature/spirit out of a host: `1d20 + spirit shaman level + Cha modifier` vs. DC `10 + possessor HD + possessor Cha modifier`. Exorcised spirit cannot re-possess same victim for 24 hours.
+- **13th level**: Full-round action to force a possessing creature/spirit out of a host: `1d20 + spirit shaman level + Cha modifier` vs. DC `10 + possessor HD + possessor Cha modifier`. Exorcised spirit cannot re-possess same victim for 24 hours.
 
 ### Weaken Spirits (Su)
-- At 16th level, when using chastise spirits, forego `3d6` damage per round to strip affected spirits (that fail their Will save) of SR, DR (except `—` or `/adamantine`), and incorporeal immunities/miss chance/object pass-through.
+- **16th level**: When using chastise spirits, forego `3d6` damage per round to strip affected spirits (that fail their Will save) of SR, DR (except `—` or `/adamantine`), and incorporeal immunities/miss chance/object pass-through.
 
 ### Spirit Journey (Sp)
-- At 17th level, `1/day` as *shadow walk* (self only, no shadow required, travels through Plane of Spirits).
+- **17th level**: `1/day` as *shadow walk* (self only, no shadow required, travels through Plane of Spirits).
 
 ### Favored of the Spirits (Sp)
-- At 19th level, 8-hour rite costing 1,000 XP lasts until dismissed/discharged: instantly triggers *heal* (CL = shaman level) if reduced to `<= 0` hp (even `<= -10` hp) or any ability score to 0.
+- **19th level**: 8-hour rite costing 1,000 XP lasts until dismissed/discharged: instantly triggers *heal* (CL = shaman level) if reduced to `<= 0` hp (even `<= -10` hp) or any ability score to 0.
 
 ### Spirit Who Walks (Ex)
-- At 20th level, treated as fey instead of humanoid for spells/magical effects, and gains DR `5/cold iron`.
+- **20th level**: Treated as fey instead of humanoid for spells/magical effects, and gains DR `5/cold iron`.

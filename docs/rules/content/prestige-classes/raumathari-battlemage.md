@@ -15,7 +15,7 @@
 
 ## Class Progression (Table 2–8, p. 29)
 
-| Level | BAB | Fort | Ref | Will | Special | Spells per Day / Spells Known |
+| Level | BAB | Fort | Ref | Will | Special | Spellcasting |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | 1st | +0 | +0 | +0 | +2 | Sword focus, channel spell I | +1 level of existing spellcasting class |
 | 2nd | +1 | +0 | +0 | +3 | Battle spell (silent) | +1 level of existing spellcasting class |
@@ -49,4 +49,4 @@
   - **10th**: +1/day Maximize Spell
 
 ### Sublime Sword (Su)
-- At 5th level, the save DC of any spell cast through the sword focus increases by +1.
+- **5th level**: The save DC of any spell cast through the sword focus increases by +1.

@@ -37,22 +37,22 @@
 - Can still extract brains as normal either way.
 
 ### Tentacle of Fate (Ex)
-- At 3rd level, base tentacle damage increases from 1d4 to 1d6.
+- **3rd level**: Base tentacle damage increases from 1d4 to 1d6.
 
 ### Improved Trip
 - Gains Improved Trip as a bonus feat at 4th level.
 
 ### Improved Disarm (Ex)
-- At 5th level, gains use of Improved Disarm with tentacles (treated as one-handed weapons for disarm), without needing prerequisites.
+- **5th level**: Gains use of Improved Disarm with tentacles (treated as one-handed weapons for disarm), without needing prerequisites.
 
 ### Reaching Tentacle (Ex)
-- At 6th level, tentacle reach increases by 5 ft. (stacks with *tentacle extensions*).
+- **6th level**: Tentacle reach increases by 5 ft. (stacks with *tentacle extensions*).
 
 ### Whirlwind Tentacle (Ex)
-- At 7th level, gains use of Whirlwind Attack with tentacles (against every creature in threatened area), without needing prerequisites.
+- **7th level**: Gains use of Whirlwind Attack with tentacles (against every creature in threatened area), without needing prerequisites.
 
 ### Tentacle of Destiny (Ex)
-- At 8th level, base tentacle damage increases from 1d6 to 1d8.
+- **8th level**: Base tentacle damage increases from 1d6 to 1d8.
 
 ### Death Whirlwind (Su)
-- At 10th level, 1/day, combine with whirlwind tentacle; every creature struck must succeed on a Fortitude save (DC 15 + Con mod) or die (as –10 hp). Constructs and undead are immune.
+- **10th level**: 1/day, combine with whirlwind tentacle; every creature struck must succeed on a Fortitude save (DC 15 + Con mod) or die (as –10 hp). Constructs and undead are immune.

@@ -29,14 +29,14 @@
 
 ## Class Features
 
-### Spells
+### Spellcasting
 - Divine spellcasting (Wisdom-based; minimum Wis 10 + spell level; save DC 10 + spell level + Wis modifier). Prepared as a cleric, without spontaneous *cure* or *inflict* casting.
 
 ### Sneak Attack (Ex)
 - +1d6 at 1st level, +2d6 at 4th, +3d6 at 7th, +4d6 at 10th; functions as rogue sneak attack (cannot be used to deal nonlethal/subdual damage); stacks with sneak attack from other sources.
 
 ### Combat Sense (Ex)
-- At 2nd level, designate a single opponent in combat to gain a +2 insight bonus to AC and attack rolls against that opponent (+4 at 5th level, +6 at 8th level).
+- **2nd level**: Designate a single opponent in combat to gain a +2 insight bonus to AC and attack rolls against that opponent (+4 at 5th level, +6 at 8th level).
 
 ### Augury (Sp)
 - Use *augury* as a spell-like ability (CL equal to justiciar level) 1/day at 3rd level, 2/day at 6th, 3/day at 9th.

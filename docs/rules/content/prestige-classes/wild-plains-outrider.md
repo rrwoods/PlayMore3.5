@@ -30,10 +30,10 @@
 - Mount uses the outrider's skill ranks (rather than its own) for Hide and Move Silently checks, while still using its own size, Dexterity, armor check penalty, and other applicable modifiers.
 
 ### Wild Plains Swiftness (Ex)
-- At 2nd level, while mounted, increases the mount's base speed by `10 ft.` across all movement modes (including fly, climb, and swim).
+- **2nd level**: While mounted, increases the mount's base speed by `10 ft.` across all movement modes (including fly, climb, and swim).
 
 ### Wild Plains Offensive (Ex)
-- At 3rd level, can make a full attack with a melee weapon as long as the mount takes only a single move.
+- **3rd level**: Can make a full attack with a melee weapon as long as the mount takes only a single move.
 
 ### Multiclassing Note
 - A paladin can multiclass as a wild plains outrider without losing the ability to take additional paladin levels.

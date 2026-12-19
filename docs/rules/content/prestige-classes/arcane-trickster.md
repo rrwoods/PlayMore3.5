@@ -14,7 +14,7 @@
 
 ## Class Progression (Table 6–2, p. 177)
 
-| Level | BAB | Fort | Ref | Will | Special | Spells per Day |
+| Level | BAB | Fort | Ref | Will | Special | Spellcasting |
 | :---: | :---: | :---: | :---: | :---: | :--- | :--- |
 | 1st | +0 | +0 | +2 | +2 | Ranged legerdemain 1/day | +1 level of existing class |
 | 2nd | +1 | +0 | +3 | +3 | Sneak attack +1d6 | +1 level of existing class |
@@ -28,7 +28,7 @@
 | 10th | +5 | +3 | +7 | +7 | Sneak attack +5d6 | +1 level of existing class |
 
 ## Class Features
-### Spells per Day
+### Spellcasting
 - Each level grants spells per day (and effective caster level) as if gaining a level in a prior spellcasting class (no other class benefits).
 
 ### Ranged Legerdemain
@@ -38,7 +38,7 @@
 - Functions as the rogue ability; `+1d6` at 2nd, 4th, 6th, 8th, and 10th level. Stacks with sneak attack from other sources.
 
 ### Impromptu Sneak Attack
-- At 3rd level (1/day; 2/day at 7th), declare one melee or ranged attack (within 30 ft. if ranged) a sneak attack; target loses Dexterity bonus to AC against that attack (creatures immune to critical hits still lose Dexterity bonus to AC, though they take no extra damage).
+- **3rd level**: (1/day; 2/day at 7th) declare one melee or ranged attack (within 30 ft. if ranged) a sneak attack; target loses Dexterity bonus to AC against that attack (creatures immune to critical hits still lose Dexterity bonus to AC, though they take no extra damage).
 
 ## Epic Progression
 - **Source**: *Epic Level Handbook* (web supplement), p. 3 (3.0e *Tome and Blood* ported to 3.5e)

@@ -26,7 +26,7 @@
 | 9th | +9 | +6 | +3 | +6 | Damage reduction 3/— |
 | 10th | +10 | +7 | +3 | +7 | — |
 
-### Spells per Day
+### Spellcasting
 
 | Level | 1st | 2nd | 3rd | 4th |
 | :---: | :---: | :---: | :---: | :---: |
@@ -48,20 +48,20 @@
 ### Weapon Specialization
 - Gain Weapon Specialization with the deity's favored weapon at 1st level.
 
-### Spells per Day
+### Spellcasting
 - Prepared divine spellcasting (as cleric; cannot spontaneously cast *cure*/*inflict*), Wisdom-based (min `10 + spell level`; Save DC = `10 + spell level + Wis modifier`).
 - At levels showing `0` spells per day for a spell level, gain only bonus spells from high Wisdom.
 - **Spell List**: [dotf templar spell list](../spell-lists/templar.md).
 
 ### Smite (Su)
-- At 2nd level (1/day; 2/day at 7th), declare before a single melee attack to gain `+4` attack bonus and `+templar level` damage bonus on a hit.
+- **2nd level**: (1/day; 2/day at 7th) declare before a single melee attack to gain `+4` attack bonus and `+templar level` damage bonus on a hit.
 - If the character already has a smite or smite evil ability (e.g., paladin or cleric with Destruction domain), gain `+1/day` (`+2/day` at 7th level); attack bonus does not increase, and damage bonus uses combined `templar + cleric/paladin` levels.
 
 ### Damage Reduction (Ex)
 - Subtract `1` from damage dealt by each blow or attack at 3rd level (`2` at 6th level, `3` at 9th level).
 
 ### Bonus Feat
-- At 4th and 8th levels, gain a bonus feat from: Blind-Fight, Combat Reflexes, Dodge (Mobility, Spring Attack), Exotic Weapon Proficiency\*, Combat Expertise \[3.0e: Expertise\] (Improved Disarm, Improved Trip, Whirlwind Attack), Improved Critical\*, Improved Initiative, Improved Unarmed Strike (Deflect Arrows, Stunning Fist), Mounted Combat (Mounted Archery, Trample, Ride-By Attack, Spirited Charge), Point Blank Shot (Far Shot, Precise Shot, Rapid Shot, Shot on the Run), Power Attack (Cleave, Improved Bull Rush, Improved Sunder \[3.0e: Sunder\], Great Cleave), Quick Draw, Two-Weapon Fighting (Improved Two-Weapon Fighting; 3.0e also listed Ambidexterity, removed in 3.5e), Weapon Finesse\*, Weapon Focus\*.
+- **4th and 8th levels**: Gain a bonus feat from: Blind-Fight, Combat Reflexes, Dodge (Mobility, Spring Attack), Exotic Weapon Proficiency\*, Combat Expertise \[3.0e: Expertise\] (Improved Disarm, Improved Trip, Whirlwind Attack), Improved Critical\*, Improved Initiative, Improved Unarmed Strike (Deflect Arrows, Stunning Fist), Mounted Combat (Mounted Archery, Trample, Ride-By Attack, Spirited Charge), Point Blank Shot (Far Shot, Precise Shot, Rapid Shot, Shot on the Run), Power Attack (Cleave, Improved Bull Rush, Improved Sunder \[3.0e: Sunder\], Great Cleave), Quick Draw, Two-Weapon Fighting (Improved Two-Weapon Fighting; 3.0e also listed Ambidexterity, removed in 3.5e), Weapon Finesse\*, Weapon Focus\*.
 - Feats marked with `*` may be selected multiple times for different weapons; must meet all feat prerequisites.
 
 ## Epic Progression

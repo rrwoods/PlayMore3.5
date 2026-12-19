@@ -43,13 +43,13 @@
 - Requires destroying magic items worth at least `100 gp × DR value` every 24 hours (excess cannot be banked beyond 24 hours; *FAQ*, p. 3).
 
 ### Tough Defense (Ex)
-- At 3rd level, gains natural armor bonus equal to Constitution bonus (if any).
+- **3rd level**: Gains natural armor bonus equal to Constitution bonus (if any).
 
 ### Natural Weapons (Ex)
-- At 3rd level, any weapon wielded counts as a natural weapon with enhancement equal to the forsaker's DR enhancement (`+1` to `+5`) for overcoming DR.
+- **3rd level**: Any weapon wielded counts as a natural weapon with enhancement equal to the forsaker's DR enhancement (`+1` to `+5`) for overcoming DR.
 
 ### Slippery Mind (Ex)
-- At 6th level, if a saving throw against an enchantment fails, attempt it again 1 round later (once per effect).
+- **6th level**: If a saving throw against an enchantment fails, attempt it again 1 round later (once per effect).
 
 ## Ex-Forsakers (p. 58)
 - Willingly using magic items or casting spells permanently removes all forsaker abilities and halts progression until remaining magic-free for a year and a day.

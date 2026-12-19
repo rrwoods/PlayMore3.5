@@ -46,24 +46,24 @@
 
 ## Class Features
 
-### Spells
+### Spellcasting
 - Spontaneous arcane spellcasting (as sorcerer) from the fatemaker spell list (see [plhb fatemaker spell list](../spell-lists/fatemaker.md)).
 - **Casting Ability**: Charisma (minimum `10 + spell level`; bonus spells and DCs based on Cha; save DC `10 + spell level + Cha modifier`).
 - A `0` in Spells per Day grants only Charisma bonus spells of that level.
-- At 6th, 8th, and 10th level, may swap one known spell for another of the same level, provided it is at least two levels lower than the highest fatemaker spell level she can cast.
+- **6th, 8th, and 10th level**: May swap one known spell for another of the same level, provided it is at least two levels lower than the highest fatemaker spell level she can cast.
 
 ### Take-Charge Appeal (Ex)
 - Increase Charisma score by `+1` at 1st, 5th, and 10th level.
 
 ### Confidence of the Fated (Su)
-- At 2nd level+, 1/day (2/day at 7th level+, max 1/round), add fatemaker class level as a morale bonus on any single attack roll, weapon damage roll, saving throw, or skill check.
+- **2nd level**: 1/day (2/day at 7th level+, max 1/round), add fatemaker class level as a morale bonus on any single attack roll, weapon damage roll, saving throw, or skill check.
 
 ### Sneak Attack (Ex)
-- At 3rd level, deal `+1d6` extra damage when flanking or when target is denied Dex bonus to AC (ranged up to 30 ft.); increases to `+2d6` at 6th level and `+3d6` at 9th level.
+- **3rd level**: Deal `+1d6` extra damage when flanking or when target is denied Dex bonus to AC (ranged up to 30 ft.); increases to `+2d6` at 6th level and `+3d6` at 9th level.
 - Nonlethal sneak attack requires a weapon designed for nonlethal damage (e.g., sap); does not affect creatures with concealment, without discernible anatomies, or immune to critical hits.
 
 ### Aura of Confidence (Su)
-- At 4th level+, while conscious, grant all adjacent allies (not self) a `+1` morale bonus on attack rolls, saving throws, and skill checks; increases to `+2` at 8th level.
+- **4th level**: While conscious, grant all adjacent allies (not self) a `+1` morale bonus on attack rolls, saving throws, and skill checks; increases to `+2` at 8th level.
 
 ### Ego Manifestation (Sp)
-- At 10th level, 1/day, gain the effect of *righteous might* (caster level equals fatemaker class level), except it grants a `+4` bonus on Intimidate checks instead of damage reduction.
+- **10th level**: 1/day, gain the effect of *righteous might* (caster level equals fatemaker class level), except it grants a `+4` bonus on Intimidate checks instead of damage reduction.

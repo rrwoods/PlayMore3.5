@@ -26,23 +26,23 @@
 ### Spellcasting
 - At each level, gain new spells per day, caster level, and spells known (if applicable) as if you had gained a level in an existing spellcasting class.
 
-### Lore (Ex, p. 85)
+### Lore (Ex)
 - Functions like bardic knowledge; Moonstar agent levels stack with bard, loremaster, Harper agent, or other classes granting this ability.
 
 ### Oghma’s Insight
 - Gain Skill Focus in any one Knowledge skill as a bonus feat.
 
-### Laeral’s Intuition (Sp, p. 85)
-- At 2nd level, use *detect thoughts* 3/day.
+### Laeral’s Intuition (Sp)
+- **2nd level**: Use *detect thoughts* 3/day.
 
-### Mystra’s Boon (Su, p. 85)
-- At 3rd level, gain a +2 sacred bonus on all saving throws against spells.
+### Mystra’s Boon (Su)
+- **3rd level**: Gain a +2 sacred bonus on all saving throws against spells.
 
-### Khelben’s Call (Sp, p. 85)
-- At 4th level, use *sending* as a standard action 1/day.
+### Khelben’s Call (Sp)
+- **4th level**: Use *sending* as a standard action 1/day.
 
-### Uncanny Dodge (Ex, p. 85)
-- At 5th level, retain Dexterity bonus to AC when flat-footed or struck by an invisible attacker (unless immobilized). Grants improved uncanny dodge if you already have uncanny dodge from another class.
+### Uncanny Dodge (Ex)
+- **5th level**: Retain Dexterity bonus to AC when flat-footed or struck by an invisible attacker (unless immobilized). Grants improved uncanny dodge if you already have uncanny dodge from another class.
 
 ## Ex-Moonstar Agents (p. 85)
 - Violating the Tel Teukiira code, endangering other Telkiir through negligence or deliberate action, or turning away from the organization halts progression and disables all supernatural and spell-like class abilities. Restoring standing requires petitioning Khelben Arunsun, completing a quest set by him, and receiving an *atonement* spell from a cleric he chooses.

@@ -29,27 +29,27 @@
 | 10th | +10 | +7 | +3 | +7 | Summon nightwing | Bonus feat or +1 level |
 
 ## Class Features
-### Carrion Stench (Ex, p. 71)
+### Carrion Stench (Ex)
 - 10-ft. radius stench when desired: living creatures make Fort save (`DC 10 + class level + Con modifier`) or take `-2` penalty on attacks, weapon damage, saves, skill checks, and ability checks for `1 round/class level`. Mindless undead within radius treat thrall as undead.
 
-### Touch of Fear (Sp, p. 71)
-- At 2nd level, `3/day`, *cause fear* (CL 10th).
+### Touch of Fear (Sp)
+- **2nd level**: `3/day`, *cause fear* (CL 10th).
 
-### Demon Wings (Su, p. 71)
-- At 3rd level, `1/day` up to 1 hour (at will at 7th level), fly at land speed (average maneuverability).
+### Demon Wings (Su)
+- **3rd level**: `1/day` up to 1 hour (at will at 7th level), fly at land speed (average maneuverability).
 
-### Massive Girth / Skeletal Visage (Su, p. 72)
-- At 4th level, gains *Deformity (Obese)* or *Deformity (Gaunt)* as a bonus feat.
+### Massive Girth / Skeletal Visage (Su)
+- **4th level**: Gains *Deformity (Obese)* or *Deformity (Gaunt)* as a bonus feat.
 
-### Summon Undead (Sp, p. 72)
-- At 5th level, `1/day`, summons `1d4` ghouls, `1d3` shadows, 1 wight, or 1 wraith (CL = class level).
-- At 9th level, `1/day`, summons `1d3` mummies, 1 spectre, 1 mohrg, 1 vampire (level = class level - 1), or 1 ghost (level = class level - 1).
+### Summon Undead (Sp)
+- **5th level**: `1/day`, summons `1d4` ghouls, `1d3` shadows, 1 wight, or 1 wraith (CL = class level).
+- **9th level**: `1/day`, summons `1d3` mummies, 1 spectre, 1 mohrg, 1 vampire (level = class level - 1), or 1 ghost (level = class level - 1).
 
-### Pallor of Death (Su, p. 72)
-- At 6th level, `1/day` for `1 min/class level`, *alter self* into humanoid undead with 25-ft. *fear* aura (CL 6th, living nonoutsiders only).
+### Pallor of Death (Su)
+- **6th level**: `1/day` for `1 min/class level`, *alter self* into humanoid undead with 25-ft. *fear* aura (CL 6th, living nonoutsiders only).
 
-### Death Touch (Sp, p. 72)
-- At 8th level, touch kills living creature (`Fort DC 10 + class level + Cha modifier` negates).
+### Death Touch (Sp)
+- **8th level**: Touch kills living creature (`Fort DC 10 + class level + Cha modifier` negates).
 
-### Summon Nightwing (Sp, p. 72)
-- At 10th level, `1/week`, summons 1 nightwing (CL 15th).
+### Summon Nightwing (Sp)
+- **10th level**: `1/week`, summons 1 nightwing (CL 15th).

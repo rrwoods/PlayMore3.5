@@ -47,7 +47,7 @@
 - Taint is internal and undetectable by appearance unless split open or entering the Shadowlands.
 - No longer applies Taint score as a penalty to Constitution, but still applies `1/2 Taint score` as a penalty to Wisdom.
 
-### Spells
+### Spellcasting
 - Spontaneous arcane spellcaster ([maho tsukai spell list](../spell-lists/maho-tsukai.md)).
 - Uses Taint score in place of key ability score: minimum Taint score `= spell level`; bonus spells per day based on `Taint score + 10`; Save DC `10 + spell level + Taint score`.
 - Accumulates Taint for casting maho spells normally (Fortitude DC `10 + spell level` or +1 Taint).

@@ -48,14 +48,14 @@
 - At 2nd level and 10th level, gain a pool of bonus skill points equal to dragon Hit Dice (not modified by Int).
 
 ### Ability Increase
-- At 3rd, 6th, 9th, and 12th level, Str, Dex, and Int each increase by `+1`.
-- At 6th and 12th level, Con and Cha also increase by `+1` (note: 6th level also restores the 1 point of Con lost during initiation).
+- **3rd, 6th, 9th, and 12th level**: Str, Dex, and Int each increase by `+1`.
+- **6th and 12th level**: Con and Cha also increase by `+1` (note: 6th level also restores the 1 point of Con lost during initiation).
 
 ### Poison Immunity (Ex)
-- At 6th level, immune to all forms of poison.
+- **6th level**: Immune to all forms of poison.
 
 ### Natural Armor Increase (Ex)
-- At 7th level, natural armor bonus increases by `+1`.
+- **7th level**: Natural armor bonus increases by `+1`.
 
 ### Fiendish Perfection (Ex)
-- At 12th level, gain the half-fiend template and change type from dragon to outsider.
+- **12th level**: Gain the half-fiend template and change type from dragon to outsider.

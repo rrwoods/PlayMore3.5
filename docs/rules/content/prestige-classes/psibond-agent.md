@@ -40,7 +40,7 @@
 - At 3rd (`+1d6`), 6th (`+2d6`), and 9th level (`+3d6`), functions as the [rogue ability](../classes/savant.md#sneak-attack). Stacks with sneak attack from other sources.
 
 ### Lingering Psibond (Su)
-- At 5th level, your psibond remains for 1 round after you cease concentrating; resuming concentration on the next round maintains it uninterrupted.
+- **5th level**: Your psibond remains for 1 round after you cease concentrating; resuming concentration on the next round maintains it uninterrupted.
 
 ### Double Psibond (Su)
-- At 7th level, maintain two psibonds simultaneously (each established separately against a different subject; single concentration maintains both). Special abilities must be activated separately for each link.
+- **7th level**: Maintain two psibonds simultaneously (each established separately against a different subject; single concentration maintains both). Special abilities must be activated separately for each link.

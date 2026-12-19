@@ -34,11 +34,11 @@
 - If you have ranger levels, revenant blade levels stack for determining the abilities of your animal companion and the caster level of your ranger spells (but not spells per day or other ranger class features).
 
 ### Shadow of the Past (Ex)
-- At 2nd level and higher, add your revenant blade class level as a competence bonus on Hide and Move Silently checks.
+- **2nd level**: Add your revenant blade class level as a competence bonus on Hide and Move Silently checks.
 
 ### Giant Slayer (Ex)
-- At 4th level, gain a +4 bonus on Bluff, Listen, Sense Motive, Spot, and Survival checks against giants, and a +4 bonus on weapon damage rolls against giants.
+- **4th level**: Gain a +4 bonus on Bluff, Listen, Sense Motive, Spot, and Survival checks against giants, and a +4 bonus on weapon damage rolls against giants.
 - Gain Giant as a bonus language (speak, read, and write if literate).
 
 ### Legendary Force (Ex)
-- At 5th level, treat both ends of the Valenar double scimitar as two-handed weapons, even when using it as a double weapon (e.g., add 1-1/2 times Strength bonus on damage rolls with each end, and double Power Attack damage bonus).
+- **5th level**: Treat both ends of the Valenar double scimitar as two-handed weapons, even when using it as a double weapon (e.g., add 1-1/2 times Strength bonus on damage rolls with each end, and double Power Attack damage bonus).

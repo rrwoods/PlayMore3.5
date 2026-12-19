@@ -39,31 +39,31 @@
 - Can use nonphysical abilities (SLAs, telepathy), but cannot cast spells or act physically.
 
 ### Curse (Su)
-- At 2nd level, make a possessed object curse anyone touching it (Will save negates, as *bestow curse*; lasts until removed even if the fiend leaves).
+- **2nd level**: Make a possessed object curse anyone touching it (Will save negates, as *bestow curse*; lasts until removed even if the fiend leaves).
 
 ### Magic Item (Su)
-- At 2nd level, grant a possessed weapon or armor enhancement bonuses/special abilities up to `class level` in total bonus value (stacks with existing magic properties; nonmagical items gain no *detect magic* aura, only *detect evil*; DC 25 Search detects something strange).
+- **2nd level**: Grant a possessed weapon or armor enhancement bonuses/special abilities up to `class level` in total bonus value (stacks with existing magic properties; nonmagical items gain no *detect magic* aura, only *detect evil*; DC 25 Search detects something strange).
 - A creature using or carrying a possessed item takes a cumulative `+1` increase to the save DC of the fiend's possession attempts per day carried/used (max `+10`).
 
 ### Control Object (Su)
-- At 3rd level, move a possessed vehicle/mobile object at up to the fiend's corporeal land speed (exerting control is a free action; moving requires a move action) and operate moving parts (e.g., cock/fire a crossbow, though not aim/load).
+- **3rd level**: Move a possessed vehicle/mobile object at up to the fiend's corporeal land speed (exerting control is a free action; moving requires a move action) and operate moving parts (e.g., cock/fire a crossbow, though not aim/load).
 
 ### Animate Object (Su)
-- At 4th level, animate a possessed object with no moving parts as *animate objects*; also increases maximum possessed object size to Gargantuan.
+- **4th level**: Animate a possessed object with no moving parts as *animate objects*; also increases maximum possessed object size to Gargantuan.
 
 ### Possess Creature (Su)
-- At 4th level, while ethereal and adjacent, spend a standard action to possess a creature (blocked by *protection from evil* or similar wards; Will save negates, `-2` penalty for evil targets or targets engaged in an evil act; successful save grants 1-day immunity to that fiend's possession).
+- **4th level**: While ethereal and adjacent, spend a standard action to possess a creature (blocked by *protection from evil* or similar wards; Will save negates, `-2` penalty for evil targets or targets engaged in an evil act; successful save grants 1-day immunity to that fiend's possession).
 - Becomes part of the host (no longer ethereal, cannot be targeted separately even by ethereal attacks, takes no damage from host's damage; host's death forces fiend into ethereal form).
 - Shares all host senses (including blindsight), can communicate telepathically in any language the host knows, constantly reads surface thoughts, and may probe memories (Will save negates; success grants 1-day immunity to probing).
 
 ### Ally or Enemy (Su)
-- At 5th level, as a free action, grant a willing aware host a `+4` profane bonus to any ability score, or inflict a `-4` profane penalty to any ability score on a host (retractable as a free action).
+- **5th level**: As a free action, grant a willing aware host a `+4` profane bonus to any ability score, or inflict a `-4` profane penalty to any ability score on a host (retractable as a free action).
 
 ### Possess Noncontinuous Object (Su)
-- At 5th level, possess noncontinuous objects (e.g., pool of water, cloud of dust, wall/floor section); also increases maximum possessed object size to Colossal.
+- **5th level**: Possess noncontinuous objects (e.g., pool of water, cloud of dust, wall/floor section); also increases maximum possessed object size to Colossal.
 
 ### Control Creature (Su)
-- At 6th level, spend a standard action to seize direct control of a possessed creature: target makes a Will save each round until it fails (fiend gains control) or succeeds 3 consecutive times (immune to control for 1 day); during each round of struggle, target can take only a single move or attack action.
+- **6th level**: Spend a standard action to seize direct control of a possessed creature: target makes a Will save each round until it fails (fiend gains control) or succeeds 3 consecutive times (immune to control for 1 day); during each round of struggle, target can take only a single move or attack action.
 - Control lasts `6 (class level) + Cha modifier + 1 per previous control of this host` rounds, then may be reasserted.
 - While in control, uses own Int, Wis, Cha and host's physical scores, abilities, skills, feats, and spells, plus own SLAs; retains host's creature type (affected as host type, but as fiend alignment). May allow host awareness or black out host.
 - **Ending Possession**: *Dismissal* and *banishment* target the fiend directly (resolved against fiend's normal corporeal stats) to expel it to its home plane; *holy word* and similar spells can expel it unless hidden via Hide Presence; Exorcism domain granted power forces it into ethereal form.

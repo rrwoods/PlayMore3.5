@@ -37,22 +37,22 @@
 - Use *detect evil* at will while inside the sanctified march.
 
 ### Share March Bonus (Ex)
-- At 2nd level, as a free action at will, share march bonus with one visible ally within 30 ft. until out of range or ended as a free action.
+- **2nd level**: As a free action at will, share march bonus with one visible ally within 30 ft. until out of range or ended as a free action.
 
 ### Easy Trail (Su)
-- At 2nd level, while inside the sanctified march, move through all terrain as if under [*easy trail*](../spells/spells-easyt-elementald.md#easy-trail).
+- **2nd level**: While inside the sanctified march, move through all terrain as if under [*easy trail*](../spells/spells-easyt-elementald.md#easy-trail).
 
 ### Safe Clearing (Sp)
-- At 3rd level, use widened [*safe clearing*](../spells/spells-rusti-scald.md#safe-clearing) 1/day while inside the sanctified march (CL = 2 × class level).
+- **3rd level**: Use widened [*safe clearing*](../spells/spells-rusti-scald.md#safe-clearing) 1/day while inside the sanctified march (CL = 2 × class level).
 
 ### Dispel Evil (Sp)
-- At 4th level, use *dispel evil* 1/day while inside the sanctified march (CL = 2 × class level).
+- **4th level**: Use *dispel evil* 1/day while inside the sanctified march (CL = 2 × class level).
 
 ### Land Womb (Sp)
-- At 4th level, use [*land womb*](../spells/spells-lan-leomundsh.md#land-womb) 1/day while inside the sanctified march (CL = 2 × class level).
+- **4th level**: Use [*land womb*](../spells/spells-lan-leomundsh.md#land-womb) 1/day while inside the sanctified march (CL = 2 × class level).
 
 ### Commune with March (Sp)
-- At 5th level, gather information about the entire march 1/day as *commune with nature*.
+- **5th level**: Gather information about the entire march 1/day as *commune with nature*.
 
 ### Hide in Plain Sight (Ex)
-- At 5th level, use Hide even while being observed within the sanctified march.
+- **5th level**: Use Hide even while being observed within the sanctified march.

@@ -35,7 +35,7 @@
 - Must choose a deity whose alignment matches the character's alignment exactly.
 - Chooses one domain offered by that deity to clerics and gains its granted power (if the granted power adds skills to the cleric class skill list, add them to the divine crusader class skill list instead).
 
-### Spells per Day
+### Spellcasting
 - Prepared divine spellcaster; Charisma-based (minimum Charisma `10 + spell level` to prepare or cast; save DC `10 + spell level + Cha modifier`; bonus spells based on Charisma).
 - Spell list consists solely of the nine spells (1st–9th level) of the chosen domain.
 - Prepares and casts spells as a cleric, except cannot spontaneously cast *cure* or *inflict* spells.
@@ -44,16 +44,16 @@
 - Resistance to electricity `5` at 3rd level, increasing to `10` at 9th level.
 
 ### Weapon Specialization
-- At 5th level, gains Weapon Specialization in her deity's favored weapon as a bonus feat.
+- **5th level**: Gains Weapon Specialization in her deity's favored weapon as a bonus feat.
 
 ### Acid Resistance (Ex)
 - Resistance to acid `5` at 6th level, increasing to `10` at 9th level.
 
 ### Darkvision (Ex)
-- At 7th level, gains darkvision 60 ft. (or increases existing darkvision radius by 30 ft.).
+- **7th level**: Gains darkvision 60 ft. (or increases existing darkvision radius by 30 ft.).
 
 ### Perfect Self
-- At 10th level, type changes to outsider (native) (can still be raised, reincarnated, or resurrected) and gains damage reduction `10/magic`.
+- **10th level**: Type changes to outsider (native) (can still be raised, reincarnated, or resurrected) and gains damage reduction `10/magic`.
 
 ## Ex-Divine Crusaders (p. 33–34)
 - A divine crusader whose alignment changes so it no longer matches her deity's alignment loses all divine crusader spells and abilities and cannot progress further in the class until she atones ([*atonement*](../spells/spells-at-awakenm.md#atonement)).

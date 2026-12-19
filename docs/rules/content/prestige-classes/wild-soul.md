@@ -33,7 +33,7 @@
 - At levels 2nd–10th, advance spells per day, caster level, and spells known (if applicable) of one existing arcane spellcasting class.
 
 ### Seelie Courtier (Ex)
-- At 1st level, choose either **seelie** (cannot be evil) or **unseelie** (cannot be good); if alignment changes to bar the chosen path, all seelie/unseelie features automatically swap to the opposite path.
+- **1st level**: Choose either **seelie** (cannot be evil) or **unseelie** (cannot be good); if alignment changes to bar the chosen path, all seelie/unseelie features automatically swap to the opposite path.
 - Gain `+class level` bonus on Bluff, Diplomacy, and Intimidate checks to influence fey and magical beasts.
 
 ### Spontaneous Spells
@@ -57,7 +57,7 @@
   - **10th**: `+1` to save DCs of enchantment spells you cast.
 
 ### Summon Seelie Ally (Sp)
-- At 2nd level, `3/day` (`CL = character level`): functions as *summon monster I* using your path's list (1 from highest available list, `1d3` from next highest, or `1d4+1` from any lower list). Also usable as alternate options for *summon monster IV–VIII*:
+- **2nd level**: `3/day` (`CL = character level`): functions as *summon monster I* using your path's list (1 from highest available list, `1d3` from next highest, or `1d4+1` from any lower list). Also usable as alternate options for *summon monster IV–VIII*:
   - **2nd (*SM IV*)**: Seelie: blink dog, pegasus, senmurv (*FF*), unicorn | Unseelie: aranea, howler, young redcap (*MM3*), shadar-kai (*FF*)
   - **4th (*SM V*)**: Seelie: nixie, satyr (with pipes) | Unseelie: joy stealer (*MM4*), shadow mastiff
   - **6th (*SM VI*)**: Seelie: pixie (no *Otto's irresistible dance*; sleep arrows only), shimmerling swarm (*MM3*) | Unseelie: displacer beast, winter wolf

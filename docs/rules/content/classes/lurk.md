@@ -64,13 +64,13 @@
 - +1d6 at 2nd level, +2d6 at 7th, +3d6 at 12th, +4d6 at 17th. Identical to [rogue sneak attack](savant.md#sneak-attack), except applies only while psionically focused. Stacks with standard sneak attack.
 
 ### Initiative Boost (Ex)
-- At 6th level and higher, add Intelligence bonus to initiative checks.
+- **6th level**: Add Intelligence bonus to initiative checks.
 
 ### Evasion (Ex)
-- At 9th level and higher, avoid damage on successful Reflex save against attacks that normally deal half damage (as rogue).
+- **9th level**: Avoid damage on successful Reflex save against attacks that normally deal half damage (as rogue).
 
 ### Slippery Mind (Ex)
-- At 15th level and higher, if affected by an enchantment spell/effect and failing the save, attempt a second save 1 round later at the same DC.
+- **15th level**: If affected by an enchantment spell/effect and failing the save, attempt a second save 1 round later at the same DC.
 
 ## Epic Lurk (*Complete Psionic*, p. 156)
 - **Manifester Level**: Equal to lurk level.

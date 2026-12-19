@@ -21,20 +21,20 @@
 
 ## Class Features
 ### Spellcasting
-- At 2nd and 3rd level, gain spells per day, caster level, and spells known (if applicable) as if gaining a level in a prior spellcasting class (no other class benefits).
+- **2nd and 3rd level**: Gain spells per day, caster level, and spells known (if applicable) as if gaining a level in a prior spellcasting class (no other class benefits).
 
 ### Bonus Trick
-- At 1st and 3rd level, gain a bonus skill trick for which you meet the prerequisites.
+- **1st and 3rd level**: Gain a bonus skill trick for which you meet the prerequisites.
 - Does not cost skill points and does not count against your maximum number of skill tricks available.
 
 ### Spontaneous Trickster (Su)
 - As a swift action, expend any spell slot or prepared spell of 1st level or higher to perform a skill trick that you have already used in the encounter.
 
 ### Bonus Metamagic Feat
-- At 2nd level, gain a bonus metamagic feat for which you meet the prerequisites.
+- **2nd level**: Gain a bonus metamagic feat for which you meet the prerequisites.
 
 ### Metamagic Trick (Ex)
-- At 3rd level, 1/day apply the effect of any one metamagic feat you know to a spell as you cast it without altering the spell's effective level (spell slot adjustment of the metamagic feat cannot exceed `+4`).
+- **3rd level**: 1/day apply the effect of any one metamagic feat you know to a spell as you cast it without altering the spell's effective level (spell slot adjustment of the metamagic feat cannot exceed `+4`).
 
 ### Tricky Magic (Ex)
-- At 3rd level, on any round that you perform a skill trick, the save DC of the next spell you cast that round increases by `+1`.
+- **3rd level**: On any round that you perform a skill trick, the save DC of the next spell you cast that round increases by `+1`.

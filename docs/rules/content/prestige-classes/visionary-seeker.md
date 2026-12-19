@@ -27,26 +27,26 @@
 
 ## Class Features
 
-### Spells per Day/Spells Known
+### Spellcasting
 - At each odd-numbered level (1st, 3rd, 5th, 7th, 9th), gain spells per day, spells known (if applicable), and caster level as if gaining a level in one existing spellcasting class (no other class features gained).
 
 ### Divination Expertise (Ex)
 - Add visionary seeker class level to caster level when casting divination spells (stacks with caster level increases gained from odd-numbered visionary seeker levels).
 
 ### Spell Mimic (Sp)
-- At 2nd level+, mimic any arcane or divine spell of level `<= visionary seeker class level` that you saw cast within the previous 24 hours.
+- **2nd level**: Mimic any arcane or divine spell of level `<= visionary seeker class level` that you saw cast within the previous 24 hours.
 - Usable 1/day at 2nd level, 2/day at 6th level, 3/day at 10th level.
 - Uses normal casting time and requires supplying any material components or focus; cannot apply metamagic effects (even if the original spell had them).
 - Caster level equals your highest caster level in any class.
 
 ### Intuition (Ex)
-- At 3rd level, gain a `+2` insight bonus on initiative checks and Will saves against illusions; increases to `+4` at 7th level.
+- **3rd level**: Gain a `+2` insight bonus on initiative checks and Will saves against illusions; increases to `+4` at 7th level.
 
 ### Bend Fate (Su)
-- At 4th level+, 1/day (declared before rolling), add `1d6` to any d20 roll you make.
+- **4th level**: 1/day (declared before rolling), add `1d6` to any d20 roll you make.
 
 ### Trick Fate (Su)
-- At 8th level+, 1/day, reroll one roll just made before the DM declares success or failure; must take the reroll result even if worse.
+- **8th level**: 1/day, reroll one roll just made before the DM declares success or failure; must take the reroll result even if worse.
 
 ### Moment of Prescience (Sp)
-- At 10th level, use *moment of prescience* 1/day (caster level equals your highest caster level in any class).
+- **10th level**: Use *moment of prescience* 1/day (caster level equals your highest caster level in any class).

@@ -27,11 +27,11 @@
 
 ## Class Features
 ### Spellcasting
-- At 2nd, 4th, 6th, and 8th level, advance spells per day, caster level, and spells known (if applicable) of one existing spellcasting class.
+- **2nd, 4th, 6th, and 8th level**: Advance spells per day, caster level, and spells known (if applicable) of one existing spellcasting class.
 - Followers of Imdastri or Ktolemagne also gain spellcasting advancement at 3rd, 5th, 7th, and 9th level via Archetype Advancement.
 
 ### Paragon's Path
-- At 1st level, choose one of the Six from Shadow (Dardallion, Imdastri, Ktolemagne, Orsos, Reikhardt, or Sunyartra). Choice cannot be changed.
+- **1st level**: Choose one of the Six from Shadow (Dardallion, Imdastri, Ktolemagne, Orsos, Reikhardt, or Sunyartra). Choice cannot be changed.
 
 ### Save Bonus (Ex)
 - Gain +1 bonus on one saving throw at 1st level, increasing by +1 at every odd-numbered level up to +4 at 7th level:
@@ -43,7 +43,7 @@
   - **Sunyartra**: Fortitude
 
 ### Paragon's Gift, Least (Su)
-- At 2nd level, 1/day as a swift action (abilities indicating "as the spell" require a swift action regardless of the spell's normal casting time); lasts `mythic exemplar level` rounds (unless otherwise noted):
+- **2nd level**: 1/day as a swift action (abilities indicating "as the spell" require a swift action regardless of the spell's normal casting time); lasts `mythic exemplar level` rounds (unless otherwise noted):
   - **Dardallion**: +5 insight bonus on Disable Device, Hide, Move Silently, and Open Lock checks.
   - **Imdastri**: Immediate action; reroll one attack roll, save, or check per day (as [Luck domain granted power](../domains/domains-en-mec.md#luck-domain); instantaneous).
   - **Ktolemagne**: +5 sacred bonus on Concentration, Decipher Script, Knowledge (arcana), and Spellcraft checks.
@@ -52,7 +52,7 @@
   - **Sunyartra**: Critical threat range of one weapon you wield increases by 1 (stacks with keen, Improved Critical, etc.).
 
 ### Archetype Advancement (Ex)
-- At 3rd, 5th, 7th, and 9th level, gain a paragon-specific feature (must meet normal prerequisites for any bonus feats):
+- **3rd, 5th, 7th, and 9th level**: Gain a paragon-specific feature (must meet normal prerequisites for any bonus feats):
   - **Dardallion**: +1d6 [sneak attack](../classes/savant.md#sneak-attack) at each of these levels.
   - **Imdastri**: +1 level of an existing divine spellcasting class.
   - **Ktolemagne**: +1 level of an existing arcane spellcasting class.
@@ -61,7 +61,7 @@
   - **Sunyartra**: +1 bonus on all opposed Strength checks (e.g., bull rush, trip) and all Strength-based skill checks.
 
 ### Paragon's Gift, Lesser (Su)
-- At 4th level, 1/day (same activation, duration, and CL rules as Least; may forgo for an extra use of Least):
+- **4th level**: 1/day (same activation, duration, and CL rules as Least; may forgo for an extra use of Least):
   - **Dardallion**: +4 insight bonus to Dexterity
   - **Imdastri**: +4 insight bonus to Wisdom
   - **Ktolemagne**: +4 insight bonus to Intelligence
@@ -70,7 +70,7 @@
   - **Sunyartra**: +4 insight bonus to Strength
 
 ### Paragon's Gift, Greater (Su)
-- At 6th level, 1/day (same rules as Least; may forgo for an extra use of Least or Lesser):
+- **6th level**: 1/day (same rules as Least; may forgo for an extra use of Least or Lesser):
   - **Dardallion**: *Blink*, as the spell.
   - **Imdastri**: Immediate action; temporary immunity to mind-affecting spells and abilities (does not protect against effects with CL >= `character level + 4`).
   - **Ktolemagne**: *Identify*, as the spell (1-minute casting time, no material component).
@@ -79,7 +79,7 @@
   - **Sunyartra**: *Haste*, as the spell (self only).
 
 ### Paragon's Gift, Supreme (Su)
-- At 8th level, 1/day (same rules as Least; may forgo for an extra use of Least, Lesser, or Greater):
+- **8th level**: 1/day (same rules as Least; may forgo for an extra use of Least, Lesser, or Greater):
   - **Dardallion**: *Greater invisibility*, as the spell (self only).
   - **Imdastri**: Immediate action; temporary immunity to necromantic and death effects (does not protect against effects with CL >= `character level + 4`).
   - **Ktolemagne**: Temporary spell resistance equal to `10 + arcane caster level`.
@@ -88,11 +88,11 @@
   - **Sunyartra**: *Divine power*, as the spell.
 
 ### Ability Boost (Ex)
-- At 10th level, permanently increase one ability score by +2:
+- **10th level**: Permanently increase one ability score by +2:
   - **Dardallion**: Dexterity | **Imdastri**: Wisdom | **Ktolemagne**: Intelligence | **Orsos**: Constitution | **Reikhardt**: Charisma | **Sunyartra**: Strength
 
 ### Embody Paragon (Su)
-- At 10th level, permanent and constant while conscious (if suppressed, raise again as a swift action), unless otherwise noted:
+- **10th level**: Permanent and constant while conscious (if suppressed, raise again as a swift action), unless otherwise noted:
   - **Dardallion**: Turn [incorporeal](../../mechanics/incorporeality.md#incorporeality) up to 1 minute/day (divisible into 1-round intervals; move action to shift to or from incorporeality).
   - **Imdastri**: Lose a prepared divine spell to spontaneously cast a lower-level spell from the Luck, Protection, or Strength domain (no domain power or domain spell slot).
   - **Ktolemagne**: Lose a prepared arcane spell to spontaneously cast any lower-level divination spell already in your spellbook.

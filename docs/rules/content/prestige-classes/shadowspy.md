@@ -39,28 +39,28 @@
 - Usable Wis modifier times per day (minimum 1) as a swift action: double the range of any or all light sources within 60 feet (including torches, lamps, lanterns, campfires, *light* spell targets, and glowing magic weapons) for a number of hours equal to your shadowspy level or until extinguished.
 
 ### Bonus Feat
-- At 2nd, 5th, and 8th level, select a bonus feat for which you meet the prerequisites from: Acrobatic, Alertness, Athletic, Combat Casting, Deceitful, Extra Turning, Improved Turning, Investigator, [Good Devotion](../feats/feats-githyankie-grac.md#good-devotion), Persuasive, Stealthy.
+- **2nd, 5th, and 8th level**: Select a bonus feat for which you meet the prerequisites from: Acrobatic, Alertness, Athletic, Combat Casting, Deceitful, Extra Turning, Improved Turning, Investigator, [Good Devotion](../feats/feats-githyankie-grac.md#good-devotion), Persuasive, Stealthy.
 
 ### Immunity to Blindness (Su)
-- At 2nd level, gain immunity to blindness from magical effects, spells, or bright light (physical barriers and eye destruction still blind you).
+- **2nd level**: Gain immunity to blindness from magical effects, spells, or bright light (physical barriers and eye destruction still blind you).
 
 ### Veil of Pelor (Sp)
-- At 3rd level, use *undetectable alignment* at will as an immediate action (caster level equals character level).
+- **3rd level**: Use *undetectable alignment* at will as an immediate action (caster level equals character level).
 
 ### Personal Eclipse (Su)
-- At 4th level, as a swift action, dim and redirect ambient light around you (effective only where light is present) to gain a circumstance bonus equal to one-half your shadowspy level on Hide checks.
+- **4th level**: As a swift action, dim and redirect ambient light around you (effective only where light is present) to gain a circumstance bonus equal to one-half your shadowspy level on Hide checks.
 
 ### Truth of the Light (Sp)
-- At 6th level, as a swift action, use *zone of truth* (caster level equals character level) a number of times per day equal to your shadowspy level.
+- **6th level**: As a swift action, use *zone of truth* (caster level equals character level) a number of times per day equal to your shadowspy level.
 
 ### Blinding Light (Su)
-- At 7th level, 2/day project a 15-foot cone-shaped burst of light from your palm; creatures in the area must succeed on a Reflex save (DC 10 + shadowspy level + Wis modifier) or be blinded for 1d6 rounds (sightless creatures unaffected).
+- **7th level**: 2/day project a 15-foot cone-shaped burst of light from your palm; creatures in the area must succeed on a Reflex save (DC 10 + shadowspy level + Wis modifier) or be blinded for 1d6 rounds (sightless creatures unaffected).
 
 ### Sun's Revelation (Sp)
-- At 8th level, at will as a swift action, use *discern lies* as the spell (caster level equals character level).
+- **8th level**: At will as a swift action, use *discern lies* as the spell (caster level equals character level).
 
 ### Hide in Plain Sight (Su)
-- At 9th level, use the Hide skill even while being observed, as long as you are in a sunlit location (see [ranger class feature](../classes/ranger.md#camouflage-ex--hide-in-plain-sight-ex)).
+- **9th level**: Use the Hide skill even while being observed, as long as you are in a sunlit location (see [ranger class feature](../classes/ranger.md#camouflage-ex--hide-in-plain-sight-ex)).
 
 ### Vision of Pelor (Su)
-- At 10th level, use *true seeing* 3/day (caster level equals character level).
+- **10th level**: Use *true seeing* 3/day (caster level equals character level).

@@ -15,7 +15,7 @@
 
 ## Class Progression (Table 3–1, p. 70)
 
-| Level | Base Attack Bonus | Fort | Ref | Will | Special |
+| Level | BAB | Fort | Ref | Will | Special |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | 1st | +0 | +2 | +0 | +2 | Ascetic knight, ki focus, stunning smite |
 | 2nd | +1 | +3 | +0 | +3 | Holy armor, ki strike (silver) |
@@ -42,7 +42,7 @@
 - When delivering a Stunning Fist attack in conjunction with smite evil, add your argent fist class level to the Stunning Fist save DC.
 
 ### Holy Armor (Ex)
-- Beginning at 2nd level, retain the AC bonus granted by your monk levels (including Wisdom bonus to AC) even while wearing armor or carrying a shield or a medium or heavy load.
+- **2nd level**: Retain the AC bonus granted by your monk levels (including Wisdom bonus to AC) even while wearing armor or carrying a shield or a medium or heavy load.
 - Does not preserve other monk class features lost in armor or heavy loads (such as fast movement and flurry of blows).
 
 ### Ki Strike (Su)
@@ -51,20 +51,20 @@
 - Both benefits extend to special monk weapons wielded via Ki Focus.
 
 ### Balm of the Silver Flame (Su)
-- Beginning at 3rd level, spend 1 daily turn undead attempt as a swift action. Until the end of your turn, any spell or supernatural ability you use that heals hit point damage restores double the normal amount of hit points.
+- **3rd level**: Spend 1 daily turn undead attempt as a swift action. Until the end of your turn, any spell or supernatural ability you use that heals hit point damage restores double the normal amount of hit points.
 
 ### Smite Evil (Su)
 - Gain +1 daily use of smite evil at 4th level and another +1 daily use at 9th level.
 
 ### Wrath of the Silver Flame (Su)
-- Starting at 5th level, spend 1 daily turn undead attempt as a swift action to wreathe your fists (or held special monk weapons) in silver flames for 5 + Cha modifier (minimum 5) rounds.
+- **5th level**: Spend 1 daily turn undead attempt as a swift action to wreathe your fists (or held special monk weapons) in silver flames for 5 + Cha modifier (minimum 5) rounds.
 - Sheds light as a torch (no heat) and adds +2d6 points of divine damage (not subject to fire resistance) on hits against lycanthropes, undead, or evil outsiders (touching without striking deals no damage).
 
 ### Mettle (Ex)
-- Beginning at 8th level, if you succeed on a Will or Fortitude save against an effect with a partial or half effect on a successful save, you suffer no effect at all.
+- **8th level**: If you succeed on a Will or Fortitude save against an effect with a partial or half effect on a successful save, you suffer no effect at all.
 
 ### Embrace of the Silver Flame (Su)
-- At 10th level, spend 1 daily turn undead attempt as a swift action to surround yourself in an aura of argent fire for 5 + Cha modifier (minimum 5) rounds, granting:
+- **10th level**: Spend 1 daily turn undead attempt as a swift action to surround yourself in an aura of argent fire for 5 + Cha modifier (minimum 5) rounds, granting:
   - Fast healing equal to your Wisdom bonus (minimum 1).
   - Ability to spend 1 action point to take an extra move action.
   - Radiate light as the center of a *daylight* spell.

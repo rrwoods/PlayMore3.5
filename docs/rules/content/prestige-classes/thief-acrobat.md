@@ -31,23 +31,23 @@
 - Not flat-footed while balancing or climbing, and adds class level as a bonus on Balance or Climb checks to remain balancing or climbing when taking damage.
 
 ### Agile Fighting (Ex)
-- At 2nd level, gains a `+1` dodge bonus to AC (`+2` when fighting defensively or using total defense). Increases to `+2` (`+3` when fighting defensively or using total defense) at 4th level.
+- **2nd level**: Gains a `+1` dodge bonus to AC (`+2` when fighting defensively or using total defense). Increases to `+2` (`+3` when fighting defensively or using total defense) at 4th level.
 - Takes no penalty to AC or melee attack rolls when kneeling, sitting, or prone. Works only in light or no armor and carrying no more than a light load.
 
 ### Slow Fall (Ex)
-- At 2nd level, reduces effective falling distance by 20 ft. (`30 ft.` at 4th level), as the [monk ability](../classes/monk.md#slow-fall-ex). Stacks with slow fall from other classes.
+- **2nd level**: Reduces effective falling distance by 20 ft. (`30 ft.` at 4th level), as the [monk ability](../classes/monk.md#slow-fall-ex). Stacks with slow fall from other classes.
 
 ### Acrobatic Charge (Ex)
-- At 3rd level, can charge over difficult terrain that normally slows movement or through allies blocking the path (may still require Jump, Tumble, or Use Rope checks as appropriate).
+- **3rd level**: Can charge over difficult terrain that normally slows movement or through allies blocking the path (may still require Jump, Tumble, or Use Rope checks as appropriate).
 
 ### Defensive Roll (Ex)
-- At 3rd level, once per day (twice per day at 5th), can roll with a potentially lethal blow to take less damage (as [rogue](../classes/rogue.md#special-abilities)).
+- **3rd level**: Once per day (twice per day at 5th), can roll with a potentially lethal blow to take less damage (as [rogue](../classes/rogue.md#special-abilities)).
 
 ### Skill Mastery (Ex)
-- At 4th level, can take 10 on Balance, Climb, Jump, and Tumble checks even under stress or distractions.
+- **4th level**: Can take 10 on Balance, Climb, Jump, and Tumble checks even under stress or distractions.
 
 ### Improved Evasion (Ex)
-- At 5th level, takes no damage on a successful Reflex save for half damage and half damage on a failed save (as [monk](../classes/monk.md#evasion-ex--improved-evasion-ex)).
+- **5th level**: Takes no damage on a successful Reflex save for half damage and half damage on a failed save (as [monk](../classes/monk.md#evasion-ex--improved-evasion-ex)).
 
 ## Epic Progression
 - **Source**: *Epic Level Handbook* (web supplement), p. 13 (3.0e *Song and Silence* ported to 3.5e)

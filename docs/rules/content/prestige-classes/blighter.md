@@ -27,7 +27,7 @@
 | 10th | +7 | +7 | +3 | +7 | Plague, undead wild shape 5/day | 6 | 5 | 5 | 4 | 4 | 4 | 4 | 3 | 2 | 1 |
 
 ## Class Features
-### Spells per Day
+### Spellcasting
 - Prepared divine spellcaster; Wisdom-based (minimum Wisdom `10 + spell level` to cast; save DC `10 + spell level + Wis modifier`).
 - Caster level equals blighter level + druid level.
 - When the table lists `0` spells per day for a spell level, the blighter receives only bonus spells from high Wisdom for that level.
@@ -42,31 +42,31 @@
 - Deforesting terrain with only sparse vegetation (sandy desert, ice floe, etc.) does not empower spellcasting.
 
 ### Blightfire (Su)
-- At 2nd level, as a standard action, deals `5d6` fire damage to all creatures within 10 ft. (Reflex half, `DC 10 + blighter level + Wis modifier`) and ignites flammable objects it touches.
+- **2nd level**: As a standard action, deals `5d6` fire damage to all creatures within 10 ft. (Reflex half, `DC 10 + blighter level + Wis modifier`) and ignites flammable objects it touches.
 
 ### Sustenance (Ex)
-- At 2nd level, no longer needs food or water to survive.
+- **2nd level**: No longer needs food or water to survive.
 
 ### Undead Wild Shape (Sp)
-- At 3rd level (1/day; +1/day at 4th, 6th, 8th, 10th), functions as druid *wild shape* except the skeleton template is applied to the chosen animal form:
+- **3rd level**: (1/day; +1/day at 4th, 6th, 8th, 10th) functions as druid *wild shape* except the skeleton template is applied to the chosen animal form:
   - Type changes to undead; `+2` Dexterity, no Constitution score.
   - Natural armor bonus: `+0` (Tiny), `+1` (Small), `+2` (Medium or Large), `+3` (Huge).
   - Immunity to cold; damage reduction `5/bludgeoning`.
 - Gains Large skeletal animal form at 5th level and Huge skeletal animal form at 9th level.
 
 ### Speak with Dead Animal (Sp)
-- At 4th level, 1/day, functions as *speak with dead* (caster level = druid level + blighter level), affecting only animal corpses.
+- **4th level**: 1/day, functions as *speak with dead* (caster level = druid level + blighter level), affecting only animal corpses.
 
 ### Contagious Touch (Su)
-- At 5th level, 1/day (2/day at 7th, 3/day at 9th), produces an effect like *contagious touch*.
+- **5th level**: 1/day (2/day at 7th, 3/day at 9th), produces an effect like *contagious touch*.
 
 ### Animate Dead Animal (Sp)
-- At 6th level, 1/day, functions as *animate dead* without a material component, affecting only animal corpses.
+- **6th level**: 1/day, functions as *animate dead* without a material component, affecting only animal corpses.
 
 ### Unbond (Sp)
-- At 8th level, 1/day, temporarily separates a bonded animal or magical beast (animal companion, familiar, or mount) from its master. Both target and master must be within 40 ft. of the blighter.
+- **8th level**: 1/day, temporarily separates a bonded animal or magical beast (animal companion, familiar, or mount) from its master. Both target and master must be within 40 ft. of the blighter.
 - Master makes a Will save (`DC 10 + blighter level + Wis modifier`); on a failure, the bond terminates as if the servitor died (no XP loss for a familiar). Normally hostile creatures attack their masters.
 - Bond returns after `1 minute × blighter level` (or the master can reacquire a servitor normally).
 
 ### Plague (Su)
-- At 10th level, 1/day, functions as *contagious touch* without an attack roll, affecting all designated targets within a 20-ft. radius.
+- **10th level**: 1/day, functions as *contagious touch* without an attack roll, affecting all designated targets within a 20-ft. radius.

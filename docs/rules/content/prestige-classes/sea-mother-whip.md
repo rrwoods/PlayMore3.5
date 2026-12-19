@@ -31,13 +31,13 @@
 - Gains the Watery Death prestige domain and its granted power (see [Watery Death domain](../domains/domains-str-w.md#watery-death-prestige-domain)). Clerics gain it as a third domain; noncleric divine casters gain one extra slot per spell level usable only for Watery Death domain spells.
 
 ### Punish the Infidels (Sp)
-- At 2nd level, every opponent within 30 ft. who can see and hear the whip suffers a *doom* effect (CL = whip level; Will DC 11 + Wis mod).
+- **2nd level**: Every opponent within 30 ft. who can see and hear the whip suffers a *doom* effect (CL = whip level; Will DC 11 + Wis mod).
 
 ### Independent Lightning Bolt (Su)
-- At 3rd level, generate a lightning bolt alone every 2d4 rounds as a standard action, dealing 1d6 damage per whip level (Reflex DC 10 + whip level + Wis mod halves).
+- **3rd level**: Generate a lightning bolt alone every 2d4 rounds as a standard action, dealing 1d6 damage per whip level (Reflex DC 10 + whip level + Wis mod halves).
 
 ### Inspire the Faithful (Sp)
-- At 4th level, every other kuo-toa worshiper of Blibdoolpoolp within 30 ft. who can see and hear the whip receives an *aid* effect (CL = whip level).
+- **4th level**: Every other kuo-toa worshiper of Blibdoolpoolp within 30 ft. who can see and hear the whip receives an *aid* effect (CL = whip level).
 
 ### Bolster Lightning Bolts (Su)
-- At 5th level, +2 to save DC of any supernatural lightning bolt she creates alone or with other whips.
+- **5th level**: +2 to save DC of any supernatural lightning bolt she creates alone or with other whips.

@@ -3,14 +3,29 @@
 - **Source**: *Faiths & Pantheons*, p. 197
 - **Hit Die**: d8
 - **Skill Points**: 2 + Int modifier per level
+- **Class Skills**: Concentration (Con), Craft (Int), Heal (Wis), Intimidate (Cha), Knowledge (arcana) (Int), Knowledge (religion) (Int), Profession (Wis), Spellcraft (Int)
+- **Weapon and Armor Proficiency**: None gained
 
 ## Requirements (p. 197)
 - **Alignment**: Any evil | **Skills**: Knowledge (the planes) 8 ranks | **Patron**: Myrkul.
 - **Special**: Must have touched the Crown of Horns at least once since the Time of Troubles.
 
-## Class Features
-- **Weapon and Armor Proficiency**: None.
+## Class Progression (Table 4–13, p. 198)
 
+| Level | BAB | Fort | Ref | Will | Special |
+| :---: | :---: | :---: | :---: | :---: | :--- |
+| 1st | +0 | +2 | +0 | +2 | Bone horns, rebuke undead, Death domain |
+| 2nd | +1 | +3 | +0 | +3 | Deathwatch, animate dead 1/day |
+| 3rd | +2 | +3 | +1 | +3 | Bonus feat |
+| 4th | +3 | +4 | +1 | +4 | Bonus feat, animate dead 2/day |
+| 5th | +3 | +4 | +1 | +4 | Captain of undeath |
+| 6th | +4 | +5 | +2 | +5 | Create undead |
+| 7th | +5 | +5 | +2 | +5 | Bonus feat, ranged animation |
+| 8th | +6 | +6 | +2 | +6 | Create greater undead |
+| 9th | +6 | +6 | +3 | +6 | Bonus feat |
+| 10th | +7 | +7 | +3 | +7 | General of undeath |
+
+## Class Features
 ### Bone Horns (Ex)
 - Grow 6 bone horns functioning as natural weapons (`1d6` piercing damage; double damage on a charge).
 

@@ -15,7 +15,7 @@
 
 ## Class Progression (Table 2–21, p. 65)
 
-| Level | BAB | Fort | Ref | Will | Special | Spells per Day |
+| Level | BAB | Fort | Ref | Will | Special | Spellcasting |
 | :---: | :---: | :---: | :---: | :---: | :--- | :--- |
 | 1st | +0 | +2 | +0 | +2 | Enhanced javelins +1, resistance to electricity 5 | +1 level of existing divine spellcasting class |
 | 2nd | +1 | +3 | +0 | +3 | Shock weapon | +1 level of existing divine spellcasting class |
@@ -29,7 +29,7 @@
 | 10th | +7 | +7 | +3 | +7 | Elemental conflagration (*storm of elemental fury*) | +1 level of existing divine spellcasting class |
 
 ## Class Features
-### Spells per Day / Spells Known
+### Spellcasting
 - At each level, gain spells per day (and spells known, if applicable) as if gaining a level in an existing divine spellcasting class (no other class features advance). If multiple divine spellcasting classes exist, choose which class to advance at each level.
 
 ### Enhanced Javelins
@@ -39,19 +39,19 @@
 - Gain electricity resistance `5` at 1st level, `10` at 4th level, `15` at 7th level, and immunity to electricity at 9th level.
 
 ### Shock Weapon (Su)
-- At 2nd level, any spear or javelin wielded is treated as a *shock* weapon (`+1d6` electricity damage); loses this property 1 round after leaving the stormlord's hand.
+- **2nd level**: Any spear or javelin wielded is treated as a *shock* weapon (`+1d6` electricity damage); loses this property 1 round after leaving the stormlord's hand.
 
 ### Storm Walk (Ex)
-- At 3rd level, stormlord and mount can walk or ride through natural or magical storms at normal speed, unaffected by high winds (including *gust of wind*), pounding precipitation or waves, wind-driven objects, thunder, or natural lightning.
+- **3rd level**: Stormlord and mount can walk or ride through natural or magical storms at normal speed, unaffected by high winds (including *gust of wind*), pounding precipitation or waves, wind-driven objects, thunder, or natural lightning.
 
 ### Thundering Weapon (Su)
-- At 5th level, any spear or javelin wielded is treated as a *thundering* weapon (stacks with Shock Weapon); loses this property 1 round after leaving the stormlord's hand.
+- **5th level**: Any spear or javelin wielded is treated as a *thundering* weapon (stacks with Shock Weapon); loses this property 1 round after leaving the stormlord's hand.
 
 ### Storm Ride (Sp)
-- At 6th level, fly as the *fly* spell during any storm, unaffected by adverse wind conditions (cannot be knocked down or blown away by hurricane-force winds).
+- **6th level**: Fly as the *fly* spell during any storm, unaffected by adverse wind conditions (cannot be knocked down or blown away by hurricane-force winds).
 
 ### Shocking Burst Weapon (Su)
-- At 8th level, any spear or javelin wielded is treated as a *shocking burst* weapon (stacks with Thundering Weapon); loses this property 1 round after leaving the stormlord's hand.
+- **8th level**: Any spear or javelin wielded is treated as a *shocking burst* weapon (stacks with Thundering Weapon); loses this property 1 round after leaving the stormlord's hand.
 
 ### Storm of Elemental Fury (Sp)
-- At 10th level (listed as "Elemental conflagration" in Table 2–21), cast *storm of elemental fury* 1/day as a 17th-level cleric.
+- **10th level**: (listed as "Elemental conflagration" in Table 2–21) cast *storm of elemental fury* 1/day as a 17th-level cleric.

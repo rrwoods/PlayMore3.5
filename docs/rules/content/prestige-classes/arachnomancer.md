@@ -27,7 +27,7 @@
 
 ## Class Features
 ### Spellcasting
-- At 1st, 3rd, 4th, 6th, and 7th level, gain new spells per day, caster level, and spells known (if applicable) as if gaining a level in an existing arcane spellcasting class (without other benefits of that class).
+- **1st, 3rd, 4th, 6th, and 7th level**: Gain new spells per day, caster level, and spells known (if applicable) as if gaining a level in an existing arcane spellcasting class (without other benefits of that class).
 
 ### Poison Save Bonus (Ex)
 - Gain a bonus on saving throws against poison equal to your arachnomancer class level.
@@ -40,16 +40,16 @@
 - If you already have one or more domains, you may choose spells from this domain as your daily domain spells; otherwise, prepare one [domain spell](../classes/cleric.md#deity-domains-and-domain-spells) for each spell level you can cast (1st and higher) each day.
 
 ### Spider Shape (Su)
-- At 2nd level, `3/day` change into a Small, Medium, or Large monstrous spider (hunting or web-spinning) and back again for `1 hour per arachnomancer level`.
+- **2nd level**: `3/day` change into a Small, Medium, or Large monstrous spider (hunting or web-spinning) and back again for `1 hour per arachnomancer level`.
 - Expands to Tiny or Huge monstrous spider forms at 5th level, and Gargantuan monstrous spider form at 8th level.
 - Functions as the [druid's wild shape class feature](../classes/druid.md#wild-shape-su), allowing you to select and use the Natural Spell feat.
 
 ### Tremorsense (Ex)
-- At 3rd level, `5/day` as a swift action: detect and pinpoint any creature or object within `20 ft.` (`60 ft.` at 6th level) for a number of rounds equal to your arachnomancer class level.
+- **3rd level**: `5/day` as a swift action: detect and pinpoint any creature or object within `20 ft.` (`60 ft.` at 6th level) for a number of rounds equal to your arachnomancer class level.
 
 ### Webwalking (Su)
-- At 4th level, ignore magical or nonmagical webs as if under *freedom of movement*.
+- **4th level**: Ignore magical or nonmagical webs as if under *freedom of movement*.
 - Climb webs at your normal land speed without Climb checks and walk along webs without Balance checks.
 
 ### Climb Speed (Ex)
-- At 7th level, gain a climb speed equal to your normal land speed, a `+8` bonus on Climb checks, and the ability to always take 10 on Climb checks even when rushed or threatened.
+- **7th level**: Gain a climb speed equal to your normal land speed, a `+8` bonus on Climb checks, and the ability to always take 10 on Climb checks even when rushed or threatened.

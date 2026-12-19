@@ -41,23 +41,23 @@
 - Allies gain a +1 bonus on attack rolls and damage rolls while you live and they are within your dungeon; increases to +2 at 5th level.
 
 ### Dungeon Step (Su)
-- At 2nd level, use [*dimension door*](../spells/spells-devilsey-dirge.md#dimension-door) to travel to any location in your dungeon, usable a number of times per day equal to your Intelligence modifier (minimum 1).
+- **2nd level**: Use [*dimension door*](../spells/spells-devilsey-dirge.md#dimension-door) to travel to any location in your dungeon, usable a number of times per day equal to your Intelligence modifier (minimum 1).
 - Cannot take others with you; caster level equals your Hit Dice.
 
 ### Complete Awareness (Su)
-- At 3rd level, use [*clairvoyance/clairaudience*](../spells/spells-citys-clon.md#clairaudienceclairvoyance) at will to view any chamber in your dungeon.
+- **3rd level**: Use [*clairvoyance/clairaudience*](../spells/spells-citys-clon.md#clairaudienceclairvoyance) at will to view any chamber in your dungeon.
 - Receive a mental alarm, as the [*alarm* spell](../spells/spells-airw-al.md#alarm), whenever anyone enters the dungeon, revealing the entry location (no other details).
 - Caster level for these effects equals your Hit Dice.
 
 ### Dungeon Minions (Ex)
-- At 3rd level, allies within your dungeon can open and close doors and secret doors as free actions, and ignore difficult terrain caused by persistent, enduring features (such as rubble or cracks in the floor, but not newly introduced obstacles).
+- **3rd level**: Allies within your dungeon can open and close doors and secret doors as free actions, and ignore difficult terrain caused by persistent, enduring features (such as rubble or cracks in the floor, but not newly introduced obstacles).
 
 ### Animate Objects (Sp)
-- At 4th level, once per day cast [*animate objects*](../spells/spells-animals-animatewi.md#animate-objects) on any object in your dungeon; caster level equals your Hit Dice.
+- **4th level**: Once per day cast [*animate objects*](../spells/spells-animals-animatewi.md#animate-objects) on any object in your dungeon; caster level equals your Hit Dice.
 
 ### Dungeon Defender (Ex)
-- At 5th level, when facing intruders within your dungeon, gain immunity to fear effects and a +2 morale bonus on attack rolls, damage rolls, saving throws, and checks.
+- **5th level**: When facing intruders within your dungeon, gain immunity to fear effects and a +2 morale bonus on attack rolls, damage rolls, saving throws, and checks.
 - Save DCs against any spell, spell-like ability, or supernatural ability you use increase by 1.
 
 ### Leadership
-- At 5th level, gain Leadership as a bonus feat; if you already have the feat, gain a +4 bonus to your Leadership score.
+- **5th level**: Gain Leadership as a bonus feat; if you already have the feat, gain a +4 bonus to your Leadership score.

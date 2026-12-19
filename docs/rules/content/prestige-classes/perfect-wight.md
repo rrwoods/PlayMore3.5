@@ -29,22 +29,22 @@ Epic prestige class: uses epic attack bonus and epic save bonus progressions ins
 
 ## Class Features
 ### Improved Invisibility (Su)
-- At 1st level, gain *improved invisibility* (CL 20th) 1/day, plus 1 additional time/day every five levels thereafter (6th, 11th, 16th, and so on).
+- **1st level**: Gain *improved invisibility* (CL 20th) 1/day, plus 1 additional time/day every five levels thereafter (6th, 11th, 16th, and so on).
 
 ### Improved Legerdemain (Su)
-- At 2nd level, 1/day (plus 1 additional time/day every five levels thereafter: 7th, 12th, 17th, and so on):
+- **2nd level**: 1/day (plus 1 additional time/day every five levels thereafter: 7th, 12th, 17th, and so on):
   - Perform Disable Device, Open Lock, Search, or Sleight of Hand at a range of 30 feet (may take 10; manipulated object must weigh 100 pounds or less); or
   - Make 1 melee sneak attack (or death attack, if applicable) against any creature within 30 feet as if flanking, without crossing the intervening distance.
 
 ### Incorporeal (Su)
-- At 3rd level, 1/day (plus 1 additional time/day every five levels thereafter: 8th, 13th, 18th, and so on), become incorporeal for `20 + class level` rounds.
+- **3rd level**: 1/day (plus 1 additional time/day every five levels thereafter: 8th, 13th, 18th, and so on), become incorporeal for `20 + class level` rounds.
 - Immune to nonmagical attacks; harmed only by incorporeal creatures, `+1` or better magic weapons, spells, spell-like abilities, and supernatural abilities; `50%` chance to ignore damage from corporeal sources (except force effects and *ghost touch* weapons).
 - Loses natural armor; gains deflection bonus to AC equal to Charisma modifier (minimum `+1`).
 - Can pass through solid objects at will (not force effects); attacks ignore natural armor, armor, and shields (deflection bonuses and force effects apply normally); moves silently unless choosing to be heard.
 - Has no Strength score while incorporeal; Dexterity modifier applies to both melee and ranged attacks.
 
 ### Shadow Form (Su)
-- At 4th level, 1/day (plus 1 additional time/day every five levels thereafter: 9th, 14th, 19th, and so on), take shadow form for `1` minute per class level.
+- **4th level**: 1/day (plus 1 additional time/day every five levels thereafter: 9th, 14th, 19th, and so on), take shadow form for `1` minute per class level.
 - Grants incorporeality (as above), immunity to critical hits, and fly speed `100` feet (good).
 - Can draw power from shadow form to gain a `+1` bonus on a single attack roll, check, or saving throw, or `+1` effective level for any other single use, at a cost of `7` points of damage per `+1` bonus.
 

@@ -33,7 +33,7 @@
 | 19th | +9/+4 | +6 | +6 | +11 | — |
 | 20th | +10/+5 | +6 | +6 | +12 | — |
 
-### Spells per Day
+### Spellcasting
 
 | Level | 0 | 1st | 2nd | 3rd | 4th | 5th |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
@@ -59,11 +59,11 @@
 | 20th | 3 | 3 | 3 | 3 | 3 | 2 |
 
 ## Class Features
-### Spells
+### Spellcasting
 - Divine spellcasting prepared in advance through 1 hour of daily meditation/prayer (resting does not affect preparation). Cannot spontaneously cast *cure* or *inflict* spells.
 - **Spell List**: Drawn from [adept spell list](../spell-lists/adept.md).
 - **Key Ability**: Wisdom (minimum `10 + spell level` to prepare/cast; bonus spells per day from Wisdom; Save DC = `10 + spell level + Wis modifier`).
 - **Focus**: Uses a holy symbol (divine focus).
 
 ### Summon Familiar
-- At 2nd level, can call a [familiar](wizard.md#familiar) as a sorcerer or wizard.
+- **2nd level**: Can call a [familiar](wizard.md#familiar) as a sorcerer or wizard.

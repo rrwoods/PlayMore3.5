@@ -36,16 +36,16 @@
 - Bonus feat at 1st level (ignoring Int prerequisite).
 
 ### Deadly Charge (Ex)
-- At 2nd level (1/day, +1/day every 2 levels), on a mounted charge, deal triple damage with a melee weapon (or quadruple damage with a lance), superseding Spirited Charge.
+- **2nd level**: (1/day, +1/day every 2 levels) on a mounted charge, deal triple damage with a melee weapon (or quadruple damage with a lance), superseding Spirited Charge.
 
 ### Burst of Speed (Ex)
-- At 3rd level, doubles mount's charge movement distance (1/day free; additional uses/day require mount Will save DC 20 or take 2d6 damage).
+- **3rd level**: Doubles mount's charge movement distance (1/day free; additional uses/day require mount Will save DC 20 or take 2d6 damage).
 
 ### One Spirit (Su)
-- At 5th level, 1/day while mounted, substitute Ride skill modifier for all other modifiers on one attack roll, saving throw, or skill check.
+- **5th level**: 1/day while mounted, substitute Ride skill modifier for all other modifiers on one attack roll, saving throw, or skill check.
 
 ### Full Mounted Attack (Ex)
-- At 6th level, make a full attack from horseback even if mount moved more than 5 ft. in the round.
+- **6th level**: Make a full attack from horseback even if mount moved more than 5 ft. in the round.
 
 ### Dancing with the Fortunes (Su)
-- At 9th level, 1/day reroll one roll just made (must keep reroll).
+- **9th level**: 1/day reroll one roll just made (must keep reroll).

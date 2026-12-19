@@ -28,7 +28,7 @@
 | 9th | +9 | +6 | +3 | +3 | — |
 | 10th | +10 | +7 | +3 | +3 | Sneak attack +3d6, smite good 3/day |
 
-### Spells per Day
+### Spellcasting
 
 | Level | 1st | 2nd | 3rd | 4th |
 | :---: | :---: | :---: | :---: | :---: |
@@ -54,26 +54,26 @@
 - Never risks accidentally poisoning self when applying poison to a blade.
 
 ### Dark Blessing (Su)
-- At 2nd level, add Charisma modifier (if positive) as a bonus on all saving throws.
+- **2nd level**: Add Charisma modifier (if positive) as a bonus on all saving throws.
 
-### Spells
+### Spellcasting
 - Prepared divine spellcasting (as cleric; cannot spontaneously cast *cure*/*inflict*), Wisdom-based (min `10 + spell level`; Save DC = `10 + spell level + Wis modifier`).
 - **Spell List**: Drawn from [blackguard spell list](../spell-lists/blackguard.md).
 
 ### Smite Good (Su)
-- At 2nd level (1/day; 2/day at 5th, 3/day at 10th), add Charisma modifier (if positive) to one melee attack roll and deal `+1` damage per blackguard level against a good creature (wasted if target is not good).
+- **2nd level**: (1/day; 2/day at 5th, 3/day at 10th) add Charisma modifier (if positive) to one melee attack roll and deal `+1` damage per blackguard level against a good creature (wasted if target is not good).
 
 ### Aura of Despair (Su)
-- At 3rd level, enemies within 10 ft. take a `-2` penalty on all saving throws.
+- **3rd level**: Enemies within 10 ft. take a `-2` penalty on all saving throws.
 
 ### Command Undead (Su)
-- At 3rd level, command/rebuke undead as a cleric of `blackguard level - 2`.
+- **3rd level**: Command/rebuke undead as a cleric of `blackguard level - 2`.
 
 ### Sneak Attack
 - `+1d6` at 4th, `+2d6` at 7th, `+3d6` at 10th (stacks with other sneak attack sources).
 
 ### Fiendish Servant
-- At 5th level, call a fiendish bat, cat, dire rat, horse, pony, raven, or toad (replace after 1 year and 1 day if slain). Gains benefits by blackguard **character level**:
+- **5th level**: Call a fiendish bat, cat, dire rat, horse, pony, raven, or toad (replace after 1 year and 1 day if slain). Gains benefits by blackguard **character level**:
   - `<= 12th`: `+2` d8 HD, `+1` natural armor, `+1` Str, Int `6`, empathic link (1 mi.), improved evasion, share saving throws, share spells (5 ft.).
   - `13th–15th`: `+4` HD, `+3` natural armor, `+2` Str, Int `7`, speak with blackguard.
   - `16th–18th`: `+6` HD, `+5` natural armor, `+3` Str, Int `8`, blood bond (`+2` on attacks, checks, saves when blackguard threatened).

@@ -30,15 +30,15 @@
 - Gains an additional +2 turn resistance per class level (+2 at 1st, +4 at 2nd, +6 at 3rd). Stacks with any inherent turn resistance of the base undead creature.
 
 ### Recall Feats (Ex)
-- At 1st level, regains all feats possessed as a living character, provided the emancipated spawn still meets their prerequisites.
+- **1st level**: Regains all feats possessed as a living character, provided the emancipated spawn still meets their prerequisites.
 - These remembered feats are in addition to any feats gained for advancing a level.
 
 ### Recall Class Features (Ex)
-- At 2nd level, regains the use of all class features of one former class, functioning as a character of that former class's level.
+- **2nd level**: Regains the use of all class features of one former class, functioning as a character of that former class's level.
 - If that former class was a spellcasting class, the emancipated spawn can cast one spell of each spell level available to the former character (a former wizard must still consult her spellbook or learn from scrolls if the spellbook was lost).
 - If the former character had a familiar, the empathic link with the familiar is reestablished.
 
 ### Rediscovery (Ex)
-- At 3rd level, recalls all remaining former class features and abilities, and regains her former base attack bonus, base saving throw bonuses gained from class levels, hit points, and all other class benefits.
+- **3rd level**: Recalls all remaining former class features and abilities, and regains her former base attack bonus, base saving throw bonuses gained from class levels, hit points, and all other class benefits.
 - May now advance again in any former class, even if that class normally restricts multiclassing (provided she had not left that path prior to becoming an undead spawn; e.g., a former paladin who did not fall before transformation may advance as a paladin).
 - **ECL Adjustment**: Upon taking 3rd level, the character's ECL becomes: monster ECL + 3 (emancipated spawn levels) + all former class levels.

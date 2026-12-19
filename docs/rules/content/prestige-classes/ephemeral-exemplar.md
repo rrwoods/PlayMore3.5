@@ -28,8 +28,8 @@
 - Add ephemeral exemplar class level to turn resistance.
 
 ### Enhanced Spawn (Su)
-- At 2nd level+, any spawn created by the ephemeral exemplar gains a `+4` enhancement bonus to Dexterity.
+- **2nd level**: Any spawn created by the ephemeral exemplar gains a `+4` enhancement bonus to Dexterity.
 - If the ephemeral exemplar is destroyed, the spawn loses this bonus.
 
 ### Ghostly Grasp
-- At 3rd level, gain [Ghostly Grasp](../feats/feats-ghostf-githyankid.md#ghostly-grasp) as a bonus feat, even if prerequisites are not met.
+- **3rd level**: Gain [Ghostly Grasp](../feats/feats-ghostf-githyankid.md#ghostly-grasp) as a bonus feat, even if prerequisites are not met.

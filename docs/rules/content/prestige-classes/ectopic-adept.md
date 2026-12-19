@@ -28,12 +28,12 @@
 - **Requirement**: Requires ranks in Craft (sculpting) $\ge$ your manifester level.
 
 ### Ectopic Form
-- At 2nd and 4th levels, gain [Ectopic Form](../feats/feats-ec-eldritche.md#ectopic-form) as a bonus feat.
+- **2nd and 4th levels**: Gain [Ectopic Form](../feats/feats-ec-eldritche.md#ectopic-form) as a bonus feat.
 
 ### Rapid Creation (Ex)
-- At 3rd level, manifest *astral construct* as a standard action a number of times per day equal to your ectopic adept class level.
+- **3rd level**: Manifest *astral construct* as a standard action a number of times per day equal to your ectopic adept class level.
 - **Requirement**: Requires ranks in Craft (sculpting) $\ge$ your manifester level.
 
 ### Double Creation (Su)
-- At 5th level, once per day, manifest *astral construct* a second time while an astral construct you created still exists.
+- **5th level**: Once per day, manifest *astral construct* a second time while an astral construct you created still exists.
 - **Requirement**: Requires ranks in Craft (sculpting) $\ge$ your manifester level.

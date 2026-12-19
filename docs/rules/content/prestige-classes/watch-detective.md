@@ -32,43 +32,43 @@
 - `+2 insight bonus` on Listen, Search, Sense Motive, and Spot checks.
 
 ### Combat Expertise
-- At 2nd level, gains the Combat Expertise feat regardless of Intelligence score.
+- **2nd level**: Gains the Combat Expertise feat regardless of Intelligence score.
 
 ### Obsessive Specialty
-- At 2nd level, choose one Knowledge skill; gain `+class level` bonus on all checks with that skill.
+- **2nd level**: Choose one Knowledge skill; gain `+class level` bonus on all checks with that skill.
 
 ### Profile (Ex)
-- At 2nd level, Gather Information (DC 15) with a witness produces an accurate verbal or Craft (painting) depiction, granting `+2 insight bonus` on further Gather Information checks with witnesses or acquaintances.
+- **2nd level**: Gather Information (DC 15) with a witness produces an accurate verbal or Craft (painting) depiction, granting `+2 insight bonus` on further Gather Information checks with witnesses or acquaintances.
 
 ### Cooperative Interrogation
-- At 3rd level, succeeding on Bluff grants one ally `+4 circumstance bonus` on Intimidate against that target for 1 round (and vice versa).
+- **3rd level**: Succeeding on Bluff grants one ally `+4 circumstance bonus` on Intimidate against that target for 1 round (and vice versa).
 
 ### Superior Disarming
-- At 3rd level, always counts as armed when disarming and gains `+4` on disarm attack rolls.
+- **3rd level**: Always counts as armed when disarming and gains `+4` on disarm attack rolls.
 
 ### Deductive Augury (Sp)
-- Starting at 4th level (`1/day`, `2/day` at 7th, `3/day` at 10th), standard action to state a true/false assertion; `70% + class level%` chance of receiving a correct true/untrue answer (unused if DM rules insufficient information).
+- **4th level**: (`1/day`, `2/day` at 7th, `3/day` at 10th) standard action to state a true/false assertion; `70% + class level%` chance of receiving a correct true/untrue answer (unused if DM rules insufficient information).
 
 ### Skill Synergy
-- At 4th level, choose one listed skill pair (e.g., Bluff–Gather Information, Spot–Search); having 5+ ranks in both grants a `+2 synergy bonus` on checks with both.
+- **4th level**: Choose one listed skill pair (e.g., Bluff–Gather Information, Spot–Search); having 5+ ranks in both grants a `+2 synergy bonus` on checks with both.
 
 ### No Subdual Penalty (Ex)
-- At 5th level, deal subdual damage with lethal weapons at no `–4` attack penalty.
+- **5th level**: Deal subdual damage with lethal weapons at no `–4` attack penalty.
 
 ### Sense Secret Doors (Ex)
-- At 5th level, automatic Search check when passing within 5 ft. of a secret/concealed door (elves gain `+2 insight bonus`).
+- **5th level**: Automatic Search check when passing within 5 ft. of a secret/concealed door (elves gain `+2 insight bonus`).
 
 ### Locate Object (Sp)
-- At 6th level, as *locate object* cast by a sorcerer of class level.
+- **6th level**: As *locate object* cast by a sorcerer of class level.
 
 ### Improved Subdual (Ex)
-- At 7th level, add Intelligence bonus to damage on attacks that deal subdual damage only.
+- **7th level**: Add Intelligence bonus to damage on attacks that deal subdual damage only.
 
 ### Forensics (Su)
-- At 8th level, Search (DC 20; may take 20) determines cause of death and attacker's approximate size/strength.
+- **8th level**: Search (DC 20; may take 20) determines cause of death and attacker's approximate size/strength.
 
 ### Discern Lies / Locate Creature (Sp)
-- At 9th level, each usable 1/day as cast by a sorcerer of class level.
+- **9th level**: Each usable 1/day as cast by a sorcerer of class level.
 
 ### Instant Knowledge (Su)
-- At 10th level, 1/day Intelligence check (DC 20; no taking 10 or 20) grants `+10 insight bonus` on one Knowledge check (usable untrained).
+- **10th level**: 1/day Intelligence check (DC 20; no taking 10 or 20) grants `+10 insight bonus` on one Knowledge check (usable untrained).

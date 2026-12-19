@@ -17,7 +17,7 @@
 
 ## Class Progression (Table 2-10, p. 67)
 
-| Level | BAB | Fort | Ref | Will | Special | Spells per Day/Spells Known |
+| Level | BAB | Fort | Ref | Will | Special | Spellcasting |
 | :---: | :---: | :---: | :---: | :---: | :--- | :--- |
 | 1st | +0 | +0 | +0 | +2 | Diviner, read omens | +1 level of existing arcane class |
 | 2nd | +1 | +0 | +0 | +3 | Armored spellcasting (–5%) | +1 level of existing arcane class |
@@ -32,7 +32,7 @@
 
 ## Class Features
 
-### Spells per Day / Spells Known
+### Spellcasting
 - At every level, advances spells per day (and spells known, if applicable) and caster level of an existing arcane spellcasting class.
 
 ### Diviner (Ex)
@@ -46,16 +46,16 @@
 - Reduces arcane spell failure chance for any armor worn by 5% at 2nd level, 10% at 5th level, and 20% at 8th level.
 
 ### Aura of Terror (Su)
-- At 3rd level, creatures within 10 ft. must succeed on a Will save (`DC 10 + class level + Cha modifier`) or become shaken (a successful save grants immunity for 1 day).
+- **3rd level**: Creatures within 10 ft. must succeed on a Will save (`DC 10 + class level + Cha modifier`) or become shaken (a successful save grants immunity for 1 day).
 
 ### Weapon Touch (Su)
-- At 4th level, may channel touch spells through a normal melee attack instead of a melee touch attack, dealing normal weapon damage plus the spell effect on a hit (miss wastes the spell unless it allows multiple touches). Casting and attacking in the same round is a full-round action (at most a 5-ft. step between).
+- **4th level**: May channel touch spells through a normal melee attack instead of a melee touch attack, dealing normal weapon damage plus the spell effect on a hit (miss wastes the spell unless it allows multiple touches). Casting and attacking in the same round is a full-round action (at most a 5-ft. step between).
 
 ### Read Portents
-- At 6th level, adds *divination* as a 4th-level spell to spellbook or spells known (does not count against sorcerer spells known).
+- **6th level**: Adds *divination* as a 4th-level spell to spellbook or spells known (does not count against sorcerer spells known).
 
 ### Cosmic Understanding (Sp)
-- At 10th level, adds *commune* as a 5th-level spell to spellbook or spells known (does not count against sorcerer spells known).
+- **10th level**: Adds *commune* as a 5th-level spell to spellbook or spells known (does not count against sorcerer spells known).
 - 1/day, claim an insight bonus equal to wizard/sorcerer caster level on any single attack roll, opposed ability/skill check, saving throw, or to AC against a single attack (as *moment of prescience*, usable at any time).
 
 ## Ex-Knights of Neraka (p. 62)

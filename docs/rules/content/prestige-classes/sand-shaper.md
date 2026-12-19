@@ -55,13 +55,13 @@
 - May maintain up to class level objects simultaneously (creating another reverts the oldest to sand); items created from [*shapesand*](../items/mundane/items-quickfr-si.md#shapesand-jug) do not count against this limit.
 
 ### Sandform (Sp)
-- At 2nd level and higher, `1/day` transforms body and gear into animated sand for up to `1 minute + 1 round per class level`, as [*sandform*](../spells/spells-rusti-scald.md#sandform).
+- **2nd level**: `1/day` transforms body and gear into animated sand for up to `1 minute + 1 round per class level`, as [*sandform*](../spells/spells-rusti-scald.md#sandform).
 
 ### Sand Stride (Sp)
-- At 3rd level and higher, `1/day` flies as *overland flight*. Must begin and end flight on a square of waste terrain; crossing nonwaste terrain ends the flight immediately, dropping the caster safely to the ground.
+- **3rd level**: `1/day` flies as *overland flight*. Must begin and end flight on a square of waste terrain; crossing nonwaste terrain ends the flight immediately, dropping the caster safely to the ground.
 
 ### Improved Sand Shape (Sp)
-- At 4th level and higher, sculpts waste soil (`3 cu. ft.` unless noted) into an animate creature via a caster level check (may take 10); casting time is `DC minutes`. Duration is `1 minute + 1 round per class level` (unless noted), regardless of distance.
+- **4th level**: Sculpts waste soil (`3 cu. ft.` unless noted) into an animate creature via a caster level check (may take 10); casting time is `DC minutes`. Duration is `1 minute + 1 round per class level` (unless noted), regardless of distance.
 - Created creatures have `DR 5/—`, are destroyed at `0 hp`, and share the maintained limit (class level) with *sand shape*.
   - **Desert Eagle (DC 20)**: Identical to [normal eagle](../monsters/monsters-dwarfn-earthelementalg.md#eagle-cr-12); responds to mental commands; as a full-round action, see from its perspective using its Spot modifier.
   - **Dust Jackal (DC 15)**: Identical to [small dog](../monsters/monsters-displacers-dol.md#dog-cr-13).
@@ -71,13 +71,13 @@
   - **Sun Steed (DC 15)**: Requires `10 cu. ft.` of soil; identical to [light warhorse](../monsters/monsters-warforgedscou-was.md#warhorse-light-cr-1) equipped with saddle, tack, and harness.
 
 ### Improved Dust Magic (Ex)
-- At 5th level, `3/day` (`4/day` at 7th, `5/day` at 9th shared with greater dust magic) when casting an arcane spell in waste terrain, may apply Empower, Enlarge, Extend, Silence, or Still Spell without using a higher-level spell slot (prepared casters decide on the fly; [spontaneous casters increase casting time](../../mechanics/spontaneous-casting.md#4-spontaneous-metamagic-spells)). Does not stack with the metamagic feat of the same name.
+- **5th level**: `3/day` (`4/day` at 7th, `5/day` at 9th shared with greater dust magic) when casting an arcane spell in waste terrain, may apply Empower, Enlarge, Extend, Silence, or Still Spell without using a higher-level spell slot (prepared casters decide on the fly; [spontaneous casters increase casting time](../../mechanics/spontaneous-casting.md#4-spontaneous-metamagic-spells)). Does not stack with the metamagic feat of the same name.
 
 ### Desert Slumber (Ex)
-- At 7th level and higher, `1/day` while lying in waste soil deep and wide enough to cover all but the face, regrows severed body members, mends broken bones, and restores ruined organs as *regenerate*.
+- **7th level**: `1/day` while lying in waste soil deep and wide enough to cover all but the face, regrows severed body members, mends broken bones, and restores ruined organs as *regenerate*.
 
 ### Greater Dust Magic (Ex)
-- At 9th level, `5/day` (shared pool with improved dust magic) when casting arcane spells in waste terrain, may apply Maximize or Widen Spell without using a higher-level spell slot (spontaneous casting time rule applies). Does not stack with the same metamagic feat, but may combine with a different metamagic feat or improved dust magic.
+- **9th level**: `5/day` (shared pool with improved dust magic) when casting arcane spells in waste terrain, may apply Maximize or Widen Spell without using a higher-level spell slot (spontaneous casting time rule applies). Does not stack with the same metamagic feat, but may combine with a different metamagic feat or improved dust magic.
 
 ### Desert Shroud (Ex)
-- At 10th level, if deceased remains lie completely covered in waste soil (based on size when restored) for `10 minutes` within `100 years` of death, restored to life as *resurrection*.
+- **10th level**: If deceased remains lie completely covered in waste soil (based on size when restored) for `10 minutes` within `100 years` of death, restored to life as *resurrection*.

@@ -28,9 +28,9 @@
 - Gains a `+4` racial bonus on Intimidate checks.
 
 ### Rage (Ex)
-- At 2nd level, gains the ability to enter a rage `1/day` (or `+1` additional use per day if he already has a rage ability).
+- **2nd level**: Gains the ability to enter a rage `1/day` (or `+1` additional use per day if he already has a rage ability).
 - Identical in effect to a [barbarian's rage](half-orc-paragon.md#rage-ex).
 - If the half-orc paragon has improved rage abilities (such as the barbarian class features Greater Rage, Indomitable Will, Tireless Rage, or Mighty Rage), those improvements apply to the rage granted by this class as well.
 
 ### Ability Boost (Ex)
-- At 3rd level, Strength increases by 2 points.
+- **3rd level**: Strength increases by 2 points.

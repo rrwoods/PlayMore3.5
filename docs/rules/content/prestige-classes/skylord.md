@@ -30,7 +30,7 @@
 | 10th | +10 | +7 | +7 | +3 | Summon tempest | +1 level of existing class |
 
 ## Class Features
-### Spells per Day / Spells Known
+### Spellcasting
 - At every second level (2nd, 4th, 6th, 8th, 10th), gain spells per day (and spells known, if applicable) as if gaining a level in a prior spellcasting class (no other class features advance). If multiple classes exist, choose which advances at each level.
 
 ### Call Flying Mount (Su)
@@ -59,20 +59,20 @@
 - While airborne, gain a `+4` insight bonus on Spot checks.
 
 ### Ride the Wind (Ex)
-- At 2nd level, while riding a flying mount: ranged attack penalties in wind reduced by 2 (none in strong winds, `-2` in severe winds, `-4` in windstorms, `-8` in hurricanes).
+- **2nd level**: While riding a flying mount: ranged attack penalties in wind reduced by 2 (none in strong winds, `-2` in severe winds, `-4` in windstorms, `-8` in hurricanes).
 - Neither skylord nor mount takes Listen penalties in windstorms/hurricanes, both move normally in severe winds and windstorms (not checked), and hurricane winds halve mount's fly speed.
 
 ### Improved Mounted Combat (Ex)
-- At 3rd level, functions as Mounted Combat with a `+2` bonus on the Ride check (`+4` at 5th, `+6` at 7th, `+8` at 9th).
+- **3rd level**: Functions as Mounted Combat with a `+2` bonus on the Ride check (`+4` at 5th, `+6` at 7th, `+8` at 9th).
 
 ### Deadly Charge (Ex)
-- At 4th level, deal `+2d6` extra damage on a successful charge attack while riding a flying mount.
+- **4th level**: Deal `+2d6` extra damage on a successful charge attack while riding a flying mount.
 
 ### Storm Kinship (Su)
-- At 6th level, retain full visibility during rains and storms and take no Search, Spot, or Listen penalties (not shared with mount).
+- **6th level**: Retain full visibility during rains and storms and take no Search, Spot, or Listen penalties (not shared with mount).
 
 ### Summon Tempest (Sp)
-- At 10th level, 1/week summon a [tempest](../monsters/monsters-tay-ten.md#tempest-cr-16) as *summon monster I* (`range/duration CL = character level`).
+- **10th level**: 1/week summon a [tempest](../monsters/monsters-tay-ten.md#tempest-cr-16) as *summon monster I* (`range/duration CL = character level`).
 
 ## Ex-Skylords (p. 49)
 - A character who ceases to be good-aligned or willfully commits an evil act loses all special abilities and spells from this class and cannot gain new levels in it until [atoning](../../mechanics/exalted-character-rules.md#exalted-status-and-class-restrictions-pp-89-1820).

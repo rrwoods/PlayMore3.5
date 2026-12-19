@@ -51,13 +51,13 @@
 - Animals summoned via *summon nature's ally I* (2nd), *II* (4th), *III* (7th), and *IV* (10th) gain the [magebred](../templates/templates-lycanthropew-necrom.md#magebred-animal-inherited) template.
 
 ### Bonus Feat
-- At 3rd, 6th, and 9th levels, choose from: Animal Affinity, Endurance, Mounted Archery, Ride-By Attack, Self-Sufficient, Skill Focus, Spirited Charge, Trample (must meet prerequisites).
+- **3rd, 6th, and 9th levels**: Choose from: Animal Affinity, Endurance, Mounted Archery, Ride-By Attack, Self-Sufficient, Skill Focus, Spirited Charge, Trample (must meet prerequisites).
 
 ### Magebred Companion (Su)
-- At 5th level, your animal companion or special mount gains the magebred template without reducing its Intelligence.
+- **5th level**: Your animal companion or special mount gains the magebred template without reducing its Intelligence.
 
 ### Bestial Empathy (Ex)
-- At 8th level, no penalty when using wild empathy on magical beasts.
+- **8th level**: No penalty when using wild empathy on magical beasts.
 
 ### Magebred Transformation (Ex)
-- At 10th level, permanently gain +2 to one physical ability score (Str, Dex, or Con), +10 ft. base speed, and +2 natural armor bonus.
+- **10th level**: Permanently gain +2 to one physical ability score (Str, Dex, or Con), +10 ft. base speed, and +2 natural armor bonus.

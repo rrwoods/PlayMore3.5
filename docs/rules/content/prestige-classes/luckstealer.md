@@ -42,16 +42,16 @@
 - Divinations attempted against your spells require the divination caster to succeed on a caster level check (`DC 15 + your caster level`). Does not protect magic items.
 
 ### Lucky Magic (Su)
-- At 4th level, when casting a spell with a variable, numeric effect, reroll 1 die out of every 5 (minimum 1 reroll); must keep the new result.
+- **4th level**: When casting a spell with a variable, numeric effect, reroll 1 die out of every 5 (minimum 1 reroll); must keep the new result.
 
 ### Desperate Recall (Su)
-- At 4th level, 1/day (2/day at 7th, 3/day at 10th) as a move action, recall one cast prepared spell or expended spell slot.
+- **4th level**: 1/day (2/day at 7th, 3/day at 10th) as a move action, recall one cast prepared spell or expended spell slot.
 - Costs luck pool points: 1 point (1st–3rd level spell), 2 points (4th–6th), or 3 points (7th–9th).
 - If unable to pay, lose all remaining luck pool points and take a –1 penalty on attack rolls, saves, ability checks, skill checks, and AC for 1 minute (stacks with itself, *fate's proof*, and Dallah Thaun's Luck).
 
 ### Curse of the Black Cloud (Sp)
-- At 7th level, 1/day (2/day at 10th), functions like *curse of the fatespurned* over a 20-ft. spread (does not obscure vision; disperses after 1 round). Gain 2 luck pool points per living creature cursed (up to pool maximum).
+- **7th level**: 1/day (2/day at 10th), functions like *curse of the fatespurned* over a 20-ft. spread (does not obscure vision; disperses after 1 round). Gain 2 luck pool points per living creature cursed (up to pool maximum).
 
 ### Fate's Proof (Su)
-- At 10th level, 3/day (max once per roll), after learning the full effects of an attack or failed save, force an opponent to reroll an attack roll or reroll a failed save (must accept new result).
+- **10th level**: 3/day (max once per roll), after learning the full effects of an attack or failed save, force an opponent to reroll an attack roll or reroll a failed save (must accept new result).
 - Costs 5 luck pool points; if unable to pay, lose all remaining luck pool points and take a –2 penalty on attack rolls, saves, ability checks, skill checks, and AC for 1 minute (stacks with itself, *desperate recall*, and Dallah Thaun's Luck).

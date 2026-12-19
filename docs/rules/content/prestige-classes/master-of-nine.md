@@ -27,13 +27,13 @@
 - Gain +1 maneuver readied at every level, and +1 stance known from any discipline at 2nd and 4th level.
 
 ### Dual Stance (Ex)
-- At 2nd level, retain your current stance when entering a stance from a different discipline for up to `2 × class level` rounds per day (usable in split increments).
+- **2nd level**: Retain your current stance when entering a stance from a different discipline for up to `2 × class level` rounds per day (usable in split increments).
 
 ### Perfect Form (Ex)
-- At 3rd level, +1 to save DCs (if any) of all maneuvers you initiate.
+- **3rd level**: +1 to save DCs (if any) of all maneuvers you initiate.
 
 ### Counter Stance (Ex)
-- At 4th level, whenever you initiate a counter maneuver, you may change your stance as part of the counter's action (even off-turn).
+- **4th level**: Whenever you initiate a counter maneuver, you may change your stance as part of the counter's action (even off-turn).
 
 ### Mastery of Nine (Ex)
-- At 5th level, gain +2 on attack rolls when initiating any strike maneuver, and your strikes deal extra damage equal to the number of different disciplines from which you readied maneuvers at the start of the day.
+- **5th level**: Gain +2 on attack rolls when initiating any strike maneuver, and your strikes deal extra damage equal to the number of different disciplines from which you readied maneuvers at the start of the day.

@@ -32,7 +32,7 @@
 | 19th | +14/+9/+4 | +11 | +6 | +11 | — |
 | 20th | +15/+10/+5 | +12 | +6 | +12 | Favored city 6, urban shape (animated object 3/day, Gargantuan) |
 
-### Spells per Day
+### Spellcasting
 
 | Level | 0 | 1st | 2nd | 3rd | 4th | 5th | 6th | 7th | 8th | 9th |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
@@ -59,7 +59,7 @@
 
 ## Class Features
 
-### Spells
+### Spellcasting
 - **Type & List**: Prepared divine spellcaster; draws from the [urban druid spell list](../spell-lists/urban-druid.md). No domain spells or granted powers.
 - **Ability Requirement & Save DC**: Minimum Charisma `10 + spell level` to prepare or cast; Save DC = `10 + spell level + Cha modifier`. Receives bonus spells for high Charisma.
 - **Spontaneous Casting**: Can lose any prepared spell to cast any *repair* spell of the same level or lower.
@@ -69,7 +69,7 @@
 - Gains a +2 bonus on Gather Information and Knowledge (local) checks.
 
 ### Favored City (Ex)
-- At 1st level (and 4th, 8th, 12th, 16th, 20th), select a visited settlement of at least small town size.
+- **1st level**: (and 4th, 8th, 12th, 16th, 20th) select a visited settlement of at least small town size.
 - While within a favored city's limits, gains a sacred bonus equal to Wisdom modifier on Bluff, Diplomacy, Gather Information, and Intimidate checks, plus a +2 morale bonus on Will saves.
 
 ### Urban Companion (Ex)

@@ -45,13 +45,13 @@
   - **Summon Earth Elemental (Sp)**: `1/day`, summon an earth elemental as *summon monster* (size by stonelord level: 1st–3rd Small, 4th–6th Medium, 7th–9th Large, 10th Huge).
 
 ### Stone Shape (Sp)
-- At 3rd level, `1/day`, use *stone shape* (`CL = stonelord level`).
+- **3rd level**: `1/day`, use *stone shape* (`CL = stonelord level`).
 
 ### Meld into Stone (Sp)
-- At 5th level, `1/day per class level`, use *meld into stone* (`CL = stonelord level`).
+- **5th level**: `1/day per class level`, use *meld into stone* (`CL = stonelord level`).
 
 ### Stone Tell (Sp)
-- At 7th level, `1/day`, use *stone tell* (`CL = stonelord level`).
+- **7th level**: `1/day`, use *stone tell* (`CL = stonelord level`).
 
 ### Earthquake (Sp)
-- At 9th level, `1/day`, use *earthquake* (`CL = stonelord level`).
+- **9th level**: `1/day`, use *earthquake* (`CL = stonelord level`).

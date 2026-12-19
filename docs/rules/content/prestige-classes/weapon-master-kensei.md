@@ -36,16 +36,16 @@
 - `1/day per class level`, after hitting (not on a critical hit), deal maximum normal weapon damage instead of rolling dice (bonus dice from Power Attack, sneak attack, or weapon properties are rolled normally).
 
 ### Increased Multiplier (Ex)
-- At 2nd level (1/day, +1/day every 2 levels), declare before rolling damage to increase critical multiplier of weapon of choice by `+1` (e.g., ×2 becomes ×3).
+- **2nd level**: (1/day, +1/day every 2 levels) declare before rolling damage to increase critical multiplier of weapon of choice by `+1` (e.g., ×2 becomes ×3).
 
 ### Superior Weapon Focus (Ex)
-- At 3rd level, +1 attack roll with weapon of choice (stacks with Weapon Focus).
+- **3rd level**: +1 attack roll with weapon of choice (stacks with Weapon Focus).
 
 ### Superior Combat Reflexes (Ex)
-- At 5th level, number of attacks of opportunity per round equals `Dex mod + Wis mod`.
+- **5th level**: Number of attacks of opportunity per round equals `Dex mod + Wis mod`.
 
 ### Ki Critical
-- At 7th level, gain Improved Critical for weapon of choice (or +2 to threat range if already possessed, applied last after multipliers).
+- **7th level**: Gain Improved Critical for weapon of choice (or +2 to threat range if already possessed, applied last after multipliers).
 
 ### Ki Whirlwind Attack (Ex)
-- At 9th level, perform Whirlwind Attack as a standard action rather than a full-round action (max 1/round).
+- **9th level**: Perform Whirlwind Attack as a standard action rather than a full-round action (max 1/round).

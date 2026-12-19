@@ -28,7 +28,7 @@
 | 10th | +10 | +3 | +3 | +7 | Immunity to fire | 4 | 4 | 3 | 3 | 2 |
 
 ## Class Features
-### Spells per Day
+### Spellcasting
 - Casts divine spells from the Disciple of Thrym spell list, prepared as a cleric (cannot spontaneously convert prepared spells to *cure* or *inflict* spells).
 - Requires Wisdom score of at least `10 + spell level`; save DC is `10 + spell level + Wis mod`.
 

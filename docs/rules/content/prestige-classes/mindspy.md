@@ -35,11 +35,11 @@
 - Widen *detect thoughts* into a sphere centered on the mindspy rather than a cone, with radius equal to the cone's length.
 
 ### Faster Mindscan (Su)
-- At 2nd level, on the round *detect thoughts* is activated, detect presence/absence of thoughts and Intelligence scores of thinking minds in the area; on the next round, detect the surface thoughts of one mind in the area.
+- **2nd level**: On the round *detect thoughts* is activated, detect presence/absence of thoughts and Intelligence scores of thinking minds in the area; on the next round, detect the surface thoughts of one mind in the area.
 
 ### Multiple Surface Thoughts (Su)
-- At 3rd level, simultaneously detect the surface thoughts of `2` creatures (`4` creatures at 5th level) that fail their Will saves, gaining Anticipate bonuses against all of them.
+- **3rd level**: Simultaneously detect the surface thoughts of `2` creatures (`4` creatures at 5th level) that fail their Will saves, gaining Anticipate bonuses against all of them.
 - Once per round as a free action, switch which minds are being read.
 
 ### Instant Mindscan (Su)
-- At 4th level, gain all *detect thoughts* information (presence/absence, Intelligence scores, and surface thoughts) in the same round the spell or ability is activated (targets still receive Will saves).
+- **4th level**: Gain all *detect thoughts* information (presence/absence, Intelligence scores, and surface thoughts) in the same round the spell or ability is activated (targets still receive Will saves).

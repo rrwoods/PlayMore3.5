@@ -35,41 +35,41 @@
 - Deals `+1d6` extra damage (`+2d6` at 3rd, `+3d6` at 5th, `+4d6` at 7th, `+5d6` at 9th) against targets denied Dexterity bonus to AC (within 30 ft. for ranged attacks); stacks with other sneak attack sources.
 
 ### Improved Evasion
-- At 2nd level, takes no damage on a successful Reflex save and half damage on a failed save.
+- **2nd level**: Takes no damage on a successful Reflex save and half damage on a failed save.
 
 ### Kuji-Kiri (Sp)
-- At 2nd level (`1/day per class level`), standard action to replicate *hypnotic pattern* affecting `2d4 + 1/ninja level` HD (`Will DC 12 + Cha modifier`) while gesturing plus 1 round.
+- **2nd level**: (`1/day per class level`) standard action to replicate *hypnotic pattern* affecting `2d4 + 1/ninja level` HD (`Will DC 12 + Cha modifier`) while gesturing plus 1 round.
 - At 8th level (**Improved Kuji-Kiri (Sp)**), affects `3d6 + 1/ninja level` HD (`Will DC 15 + Cha modifier`).
 
 ### Poison Use
-- At 3rd level, never risks accidentally poisoning self when applying poison.
+- **3rd level**: Never risks accidentally poisoning self when applying poison.
 
 ### Fast Climb
-- At 4th level, climbs half speed as a move action *(3.0e: move-equivalent action)* or full speed as a full-round action; retains Dexterity bonus to AC while climbing.
+- **4th level**: Climbs half speed as a move action *(3.0e: move-equivalent action)* or full speed as a full-round action; retains Dexterity bonus to AC while climbing.
 
 ### Silencing Attack (Su)
-- At 4th level, hitting a flat-footed opponent in melee prevents them from speaking or casting spells with verbal components for 1 round.
+- **4th level**: Hitting a flat-footed opponent in melee prevents them from speaking or casting spells with verbal components for 1 round.
 
 ### Fast Sneak
-- At 5th level, moves at full normal speed without penalty on Hide and Move Silently checks.
+- **5th level**: Moves at full normal speed without penalty on Hide and Move Silently checks.
 
 ### Invisibility (Sp)
-- At 6th level (`1/day per class level`), casts *invisibility* on self only.
+- **6th level**: (`1/day per class level`) casts *invisibility* on self only.
 
 ### Opportunist
-- At 6th level, `1/round` (even with Combat Reflexes), makes an attack of opportunity against an opponent just struck for melee damage by another character.
+- **6th level**: `1/round` (even with Combat Reflexes), makes an attack of opportunity against an opponent just struck for melee damage by another character.
 
 ### Gaseous Form (Sp)
-- At 7th level (`1/day`), full-round action to assume *gaseous form* for `1 round per class level`.
+- **7th level**: (`1/day`) full-round action to assume *gaseous form* for `1 round per class level`.
 
 ### Blindsight (Ex)
-- At 9th level, gains blindsight out to 60 feet.
+- **9th level**: Gains blindsight out to 60 feet.
 
 ### Always Sneaky
-- At 10th level, always takes 10 on Hide and Move Silently checks.
+- **10th level**: Always takes 10 on Hide and Move Silently checks.
 
 ### Ethereal Jaunt (Sp)
-- At 10th level (`3/day`), free action to become ethereal as *ethereal jaunt* for 1 round.
+- **10th level**: (`3/day`) free action to become ethereal as *ethereal jaunt* for 1 round.
 
 ## Epic Progression
 - **Source**: *Epic Level Handbook* (web supplement), p. 11 (3.0e *Sword and Fist* ported to 3.5e)

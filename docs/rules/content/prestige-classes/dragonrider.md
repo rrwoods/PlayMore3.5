@@ -31,14 +31,14 @@
 - While mounted on or within 10 feet of his dragon mount, immune to the frightful presence of dragons.
 
 ### Mounted Spellcasting (Ex)
-- At 2nd level, gain a `+5` bonus on Concentration checks made to cast a spell while riding a mount.
+- **2nd level**: Gain a `+5` bonus on Concentration checks made to cast a spell while riding a mount.
 
 ### Bonus Feat
-- At 3rd level, gain a bonus feat from the following list (must meet all prerequisites): Mounted Archery, Ride-By Attack, Spirited Charge, Trample, Weapon Focus (lance), Weapon Specialization (lance).
+- **3rd level**: Gain a bonus feat from the following list (must meet all prerequisites): Mounted Archery, Ride-By Attack, Spirited Charge, Trample, Weapon Focus (lance), Weapon Specialization (lance).
 
 ### Flyby Attack (Ex)
-- At 4th level, any dragon mount ridden by the dragonrider is treated as having the Flyby Attack feat.
+- **4th level**: Any dragon mount ridden by the dragonrider is treated as having the Flyby Attack feat.
 
 ### Spur Mount (Ex)
-- At 5th level, make a DC 20 Ride check to spur the dragon mount to greater speed.
+- **5th level**: Make a DC 20 Ride check to spur the dragon mount to greater speed.
 - On a success, the dragon's speed (flying and otherwise) increases by 50% (round down to the nearest 5-foot increment) for 5 rounds.

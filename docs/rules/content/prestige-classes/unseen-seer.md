@@ -33,13 +33,13 @@
 - Increase sneak attack, skirmish, or sudden strike damage by `+1d6` at 1st, 4th, 7th, and 10th level (`+4d6` total; if you have more than one, choose one ability each time).
 
 ### Advanced Learning (Ex)
-- At 2nd, 5th, and 8th level, add any divination spell (from any arcane or divine class spell list) of level `<= highest arcane spell level you already know` to your spellbook or spells known and class spell list.
+- **2nd, 5th, and 8th level**: Add any divination spell (from any arcane or divine class spell list) of level `<= highest arcane spell level you already know` to your spellbook or spells known and class spell list.
 
 ### Silent Spell
-- At 2nd level, gain Silent Spell as a bonus feat.
+- **2nd level**: Gain Silent Spell as a bonus feat.
 
 ### Divination Spell Power (Ex)
-- At 3rd level, gain `+1` caster level for arcane divination spells and `-1` caster level for all other arcane spells; changes to `+2 / -2` at 6th level and `+3 / -3` at 9th level.
+- **3rd level**: Gain `+1` caster level for arcane divination spells and `-1` caster level for all other arcane spells; changes to `+2 / -2` at 6th level and `+3 / -3` at 9th level.
 
 ### Guarded Mind (Su)
-- At 5th level, permanent *nondetection* effect; caster level against divinations attempted on you equals your character level.
+- **5th level**: Permanent *nondetection* effect; caster level against divinations attempted on you equals your character level.

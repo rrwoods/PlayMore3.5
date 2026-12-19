@@ -39,10 +39,10 @@
 - If you do not already have bonus domain spells, you gain [bonus spells](../classes/cleric.md#deity-domains-and-domain-spells) from the [Plant domain](../domains/domains-med-sto.md#plant-domain) as a cleric; existing domain spells are unaffected.
 
 ### Rebuke Plants (Su)
-- At 2nd level, channel faith through your holy symbol to [rebuke or command plant creatures](../domains/domains-med-sto.md#plant-domain) as a cleric of your holt warden level [rebuking undead](../classes/cleric.md#turn-or-rebuke-undead-su).
+- **2nd level**: Channel faith through your holy symbol to [rebuke or command plant creatures](../domains/domains-med-sto.md#plant-domain) as a cleric of your holt warden level [rebuking undead](../classes/cleric.md#turn-or-rebuke-undead-su).
 
 ### Woodland Stride (Ex)
-- At 2nd level, [move through natural overgrown areas at normal speed without damage](../classes/ranger.md#woodland-stride-ex).
+- **2nd level**: [move through natural overgrown areas at normal speed without damage](../classes/ranger.md#woodland-stride-ex).
 - If you already have woodland stride, gain a +10-foot bonus to land speed.
 
 ### Earth's Communion (Sp)
@@ -51,19 +51,19 @@
 - You may allow others to sit with you in a circle holding hands and divide the hit points healed (as [lay on hands](../classes/paladin.md#lay-on-hands-su)) and other benefits of *heal* among them (each other benefit affects only one person; you do not gain any benefits you distribute to others).
 
 ### Trackless Step (Ex)
-- At 3rd level, you [cannot be tracked in natural surroundings](../classes/scout.md#trackless-step-ex).
+- **3rd level**: You [cannot be tracked in natural surroundings](../classes/scout.md#trackless-step-ex).
 - If you already have trackless step, gain a +4 bonus on Hide and Move Silently checks in natural surroundings instead.
 
 ### Venom Immunity (Ex)
-- At 5th level, gain immunity to all poisons.
+- **5th level**: Gain immunity to all poisons.
 
 ### Whispers of the Forest (Su)
-- At 6th level, 1/day per 3 holt warden levels, ask a simple question about current events in any wilderness area on your land mass and receive a short answer (distant lands require 1 minute per mile; DM may volunteer important news).
-- At 10th level, 1/day ask about a single creature to gain a +8 insight bonus on all Bluff, Diplomacy, Intimidate, and Sense Motive checks pertaining to that creature for the rest of the day (DM may volunteer info on remarkable beings).
+- **6th level**: 1/day per 3 holt warden levels, ask a simple question about current events in any wilderness area on your land mass and receive a short answer (distant lands require 1 minute per mile; DM may volunteer important news).
+- **10th level**: 1/day ask about a single creature to gain a +8 insight bonus on all Bluff, Diplomacy, Intimidate, and Sense Motive checks pertaining to that creature for the rest of the day (DM may volunteer info on remarkable beings).
 
 ### Web of Life (Su)
-- At 7th level, 1/day sing, chant, or speak inspiringly for at least 1 full minute; every living creature that hears you gains a +2 sacred bonus to Wisdom for 1d4 hours.
+- **7th level**: 1/day sing, chant, or speak inspiringly for at least 1 full minute; every living creature that hears you gains a +2 sacred bonus to Wisdom for 1d4 hours.
 - Each divine spellcaster who hears you (including yourself) regains 1d4 levels of spells cast since last preparing spells (e.g., up to four 1st-level, two 2nd-level, one 3rd- and one 1st-level, or one 4th-level spell). A spellcaster can benefit from this spell-regaining effect only once per day.
 
 ### Timeless Body (Ex)
-- At 9th level, you [no longer age](../classes/soulborn.md#timeless-body-ex). If you already have timeless body, choose an extra feat instead.
+- **9th level**: You [no longer age](../classes/soulborn.md#timeless-body-ex). If you already have timeless body, choose an extra feat instead.

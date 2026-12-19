@@ -32,25 +32,25 @@
 - Gain `+1` bonus (per tier) on Bluff, Listen, Sense Motive, Spot, Survival, Diplomacy, Gather Information checks and weapon damage rolls (within `30 ft.` for ranged; not vs. crit-immune creatures) against natives of that plane, and `+1` on Intuit Direction \[Survival\] checks on that plane. Stacks with ranger's favored enemy.
 
 ### See Invisibility (Su)
-- At 2nd level+, *see invisibility* at will (CL 5th; allows seeing but not affecting ethereal creatures).
+- **2nd level**: *see invisibility* at will (CL 5th; allows seeing but not affecting ethereal creatures).
 
 ### Attack Ethereal (Su)
-- At 3rd level+, transform a melee weapon in which she has Weapon Specialization into a material force effect at will (free action to begin/end), allowing attacks against ethereal creatures. If the weapon is magic, also eliminates the `50%` miss chance vs. incorporeal foes.
+- **3rd level**: Transform a melee weapon in which she has Weapon Specialization into a material force effect at will (free action to begin/end), allowing attacks against ethereal creatures. If the weapon is magic, also eliminates the `50%` miss chance vs. incorporeal foes.
 
 ### Planar Survival (Ex)
-- At 4th level+, immune to natural planar effects negated by *avoid planar effects* on the plane currently visited.
+- **4th level**: Immune to natural planar effects negated by *avoid planar effects* on the plane currently visited.
 
 ### Ethereal Jaunt (Sp)
-- At 6th level+, *ethereal jaunt* `3/day` (CL 13th).
+- **6th level**: *ethereal jaunt* `3/day` (CL 13th).
 
 ### Rip Portal (Sp)
-- At 7th level+, `1/day` tear an adjacent portal to the Astral Plane or any Astral-connected plane previously visited (imprecise destination as *plane shift*); lasts `1d4+1` rounds.
+- **7th level**: `1/day` tear an adjacent portal to the Astral Plane or any Astral-connected plane previously visited (imprecise destination as *plane shift*); lasts `1d4+1` rounds.
 
 ### Sunder Portal (Sp)
-- At 8th level+, `1/day` seal a gate or portal via caster level check (`DC 5 + CL`). Destroys *gate* as if dispelled, or suppresses portals for `1d6` days.
+- **8th level**: `1/day` seal a gate or portal via caster level check (`DC 5 + CL`). Destroys *gate* as if dispelled, or suppresses portals for `1d6` days.
 
 ### Damage Reduction (Su)
-- At 9th level+, gain DR `10/magic` (does not stack with other DR).
+- **9th level**: Gain DR `10/magic` (does not stack with other DR).
 
 ## Epic Progression
 - **Source**: *Epic Level Handbook* (web supplement), p. 10 (3.0e *Manual of the Planes* ported to 3.5e)

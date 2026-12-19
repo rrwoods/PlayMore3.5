@@ -37,21 +37,21 @@
 - Counts as a wild surge for feats modifying psychic enervation.
 
 ### Anarchic Grace (Su)
-- At 2nd level, 1/day as a free action, gain a 20% miss chance on all incoming attacks (not bypassed by *true seeing* or similar) for a number of rounds equal to class level. When it ends, you are automatically treated as enervated.
+- **2nd level**: 1/day as a free action, gain a 20% miss chance on all incoming attacks (not bypassed by *true seeing* or similar) for a number of rounds equal to class level. When it ends, you are automatically treated as enervated.
 
 ### Wild Surge (Su) & Psychic Enervation (Ex)
-- At 3rd level, gain [wild surge and psychic enervation](../classes/wilder.md#wild-surge-su--psychic-enervation-ex) if not already possessed; wild surge bonus increases by +1 at 3rd level and +2 at 7th level (stacks with existing wild surge).
+- **3rd level**: Gain [wild surge and psychic enervation](../classes/wilder.md#wild-surge-su--psychic-enervation-ex) if not already possessed; wild surge bonus increases by +1 at 3rd level and +2 at 7th level (stacks with existing wild surge).
 
 ### Clarity of Confusion (Su)
-- At 4th level, gain a +2 insight bonus on saves against compulsion effects and effects with the lawful descriptor.
+- **4th level**: Gain a +2 insight bonus on saves against compulsion effects and effects with the lawful descriptor.
 
 ### Chaotic Breach, Minor (Su)
-- At 6th level, class level/day as a standard action, create a 20-ft.-radius spread within 100 ft. (takes 1d4 rounds to form; lasts 1 round/class level; dismissible as free action).
+- **6th level**: Class level/day as a standard action, create a 20-ft.-radius spread within 100 ft. (takes 1d4 rounds to form; lasts 1 round/class level; dismissible as free action).
 - All other manifesters and casters in the area must succeed on a ML/CL check (DC `10 + 1/2 class level + power/spell level`) or trigger a [Wild Magic](../../mechanics/planes.md#4-magic-traits-pp-149150) effect (unexpended spells mean unexpended PP, ignore material component references). Your powers/PLAs are unimpeded.
 
 ### Postpone Enervation
-- At 8th level, gain [Postpone Enervation](../feats/feats-portals-powers.md#postpone-enervation) as a bonus feat.
+- **8th level**: Gain [Postpone Enervation](../feats/feats-portals-powers.md#postpone-enervation) as a bonus feat.
 
 ### Chaotic Breach, Complete (Su)
-- At 10th level, 1/day as a standard action (takes 1d4 rounds to form; lasts 1 round/class level; dismissible as free action), open a 10-ft.-radius portal to Limbo inside a 50-ft.-radius spread existing on both planes.
+- **10th level**: 1/day as a standard action (takes 1d4 rounds to form; lasts 1 round/class level; dismissible as free action), open a 10-ft.-radius portal to Limbo inside a 50-ft.-radius spread existing on both planes.
 - If formed directly on a creature, it gets a Will save (DC `10 + 1/2 class level + Cha modifier`); on a failed save, the breach does not form and the target is pushed into Limbo.

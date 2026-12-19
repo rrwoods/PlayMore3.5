@@ -34,19 +34,19 @@
 - +2 bonus on Disguise and Hide checks.
 
 ### Enhanced Shadow Conjurations (Su)
-- At 2nd level, shadow conjurations increase in realness by +10% (*shadow conjuration* 30%, *greater shadow conjuration* 70%); at 6th level, +20% total (40% / 80%).
+- **2nd level**: Shadow conjurations increase in realness by +10% (*shadow conjuration* 30%, *greater shadow conjuration* 70%); at 6th level, +20% total (40% / 80%).
 
 ### Enhanced Shadow Evocations (Su)
-- At 3rd level, shadow evocations increase in realness by +10% (*shadow evocation* 30%, *greater shadow evocation* 70%); at 7th level, +20% total (40% / 80%).
+- **3rd level**: Shadow evocations increase in realness by +10% (*shadow evocation* 30%, *greater shadow evocation* 70%); at 7th level, +20% total (40% / 80%).
 
 ### Shadow Spell Penetration (Ex)
-- At 4th level, +2 bonus on caster level checks to overcome SR with illusion (shadow) spells (+4 at 8th level). Stacks with Spell Penetration and Greater Spell Penetration.
+- **4th level**: +2 bonus on caster level checks to overcome SR with illusion (shadow) spells (+4 at 8th level). Stacks with Spell Penetration and Greater Spell Penetration.
 
 ### Resistance to Illusions (Ex)
-- At 5th level, +2 bonus on saving throws against all illusion spells and effects.
+- **5th level**: +2 bonus on saving throws against all illusion spells and effects.
 
 ### No Delusions (Ex)
-- At 9th level, automatically entitled to a saving throw against any illusion spell or effect upon seeing or witnessing it, without needing to interact with it.
+- **9th level**: Automatically entitled to a saving throw against any illusion spell or effect upon seeing or witnessing it, without needing to interact with it.
 
 ### Shadow Self (Ex)
-- At 10th level, creature type becomes native outsider, and gains DR 10/magic.
+- **10th level**: Creature type becomes native outsider, and gains DR 10/magic.

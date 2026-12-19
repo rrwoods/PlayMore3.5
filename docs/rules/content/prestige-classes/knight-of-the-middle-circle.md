@@ -27,7 +27,7 @@
 | 9th | +9 | +3 | +3 | +6 | *True strike* 3/day |
 | 10th | +10 | +3 | +3 | +7 | Combat sense +6 |
 
-### Spells per Day
+### Spellcasting
 
 | Level | 1st | 2nd | 3rd |
 | :---: | :---: | :---: | :---: |
@@ -43,7 +43,7 @@
 | 10th | 1 | 1 | 1 |
 
 ## Class Features
-### Spells per Day
+### Spellcasting
 - Prepared divine spellcasting (as cleric; cannot spontaneously cast *cure*/*inflict*), Wisdom-based (min `10 + spell level`; Save DC = `10 + spell level + Wis modifier`).
 - Caster level equals one-half knight of the Middle Circle class level.
 - At levels showing `0` spells per day for a spell level, gain only bonus spells from high Wisdom.
@@ -56,10 +56,10 @@
 - Designate a single opponent in combat to gain a `+2` insight bonus to AC and `+2` insight bonus on attack rolls against that opponent (`+4` at 5th level; `+6` at 10th level).
 
 ### *Tongues* (Sp)
-- Starting at 2nd level, use *tongues* (as the spell) `class level + Cha bonus` times/day.
+- **2nd level**: Use *tongues* (as the spell) `class level + Cha bonus` times/day.
 
 ### *True Strike* (Sp)
-- Starting at 3rd level, use *true strike* (as the spell) 1/day (2/day at 6th level, 3/day at 9th level).
+- **3rd level**: Use *true strike* (as the spell) 1/day (2/day at 6th level, 3/day at 9th level).
 
 ### Multiclass Note
 - A paladin who becomes a knight of the Middle Circle may continue advancing as a paladin.

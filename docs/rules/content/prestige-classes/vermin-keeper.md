@@ -37,10 +37,10 @@
 - Use wild shape to assume vermin forms: Small (1st), Tiny (2nd), Medium (4th), Diminutive (5th), Large (7th), Fine (8th), Huge (9th).
 
 ### Venom Immunity (Ex)
-- At 3rd level, immune to all organic poisons (including monster poisons, but not mineral poisons or poison gas).
+- **3rd level**: Immune to all organic poisons (including monster poisons, but not mineral poisons or poison gas).
 
 ### Vermin Companion (Ex) (Table 3–12, pp. 45–46)
-- At 3rd level, replace previous animal companion with a Small, Medium, or Large vermin from the *Monster Manual*. Does not stack with other animal companion classes. Companion has Int 2 (loses mindless trait, gains feats for HD, skill points = HD + 3, class skills Listen/Spot), druid BAB, good Fort saves:
+- **3rd level**: Replace previous animal companion with a Small, Medium, or Large vermin from the *Monster Manual*. Does not stack with other animal companion classes. Companion has Int 2 (loses mindless trait, gains feats for HD, skill points = HD + 3, class skills Listen/Spot), druid BAB, good Fort saves:
   - **3rd–4th**: +2 Bonus HD, +2 Natural Armor, +1 Str/Dex, 2 bonus tricks; Link (free handle, move push, +4 circumstance on wild empathy/Handle Animal), Share Spells.
   - **5th–6th**: +4 Bonus HD, +4 Natural Armor, +2 Str/Dex, 3 bonus tricks; Evasion.
   - **7th–8th**: +6 Bonus HD, +6 Natural Armor, +3 Str/Dex, 4 bonus tricks; Devotion (+4 morale on Will saves vs. enchantment).
@@ -50,4 +50,4 @@
 - Gains Extra Wild Shape as a bonus feat at 4th and 6th levels.
 
 ### Swarm Form (Su)
-- At 10th level, use wild shape to assume the form of any vermin swarm.
+- **10th level**: Use wild shape to assume the form of any vermin swarm.

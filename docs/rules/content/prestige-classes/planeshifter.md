@@ -13,7 +13,7 @@
 - **Special**: Must have visited an Inner or Outer Plane.
 
 ## Class Progression (Table 3–6, p. 31)
-| Level | BAB | Fort | Ref | Will | Special | Spells per Day |
+| Level | BAB | Fort | Ref | Will | Special | Spellcasting |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | 1st | +0 | +2 | +0 | +0 | *Plane shift* 1/day | — |
 | 2nd | +1 | +3 | +0 | +0 | *Analyze portal* | +1 level of existing class |
@@ -30,32 +30,32 @@
 ### Plane Shift (Sp)
 - *Plane shift* `1/day` (CL = character level); at 8th level, at will.
 
-### Spells per Day
-- At 2nd, 3rd, 4th, 6th, 7th, 8th, and 10th levels, gain new spells per day as if gaining a level in a previous arcane spellcasting class.
+### Spellcasting
+- **2nd, 3rd, 4th, 6th, 7th, 8th, and 10th levels**: Gain new spells per day as if gaining a level in a previous arcane spellcasting class.
 
 ### Analyze Portal (Sp)
-- At 2nd level+, *analyze portal* `1/day` per planeshifter level (CL = highest caster level).
+- **2nd level**: *analyze portal* `1/day` per planeshifter level (CL = highest caster level).
 
 ### Planar Survival (Ex)
-- At 3rd level+, immune to natural planar effects negated by *avoid planar effects* on the plane currently visited.
+- **3rd level**: Immune to natural planar effects negated by *avoid planar effects* on the plane currently visited.
 
 ### Morphic Stability (Ex)
-- At 4th level+, on highly morphic planes (e.g., Limbo) or magically morphic planes, earth-, air-, water-, and fire-dominant areas remain stationary if within `40 ft.` of any part of them; beyond this range they drift normally.
+- **4th level**: On highly morphic planes (e.g., Limbo) or magically morphic planes, earth-, air-, water-, and fire-dominant areas remain stationary if within `40 ft.` of any part of them; beyond this range they drift normally.
 
 ### Grant Planar Survival (Su)
-- At 5th level+, touch up to planeshifter level creatures to grant planar survival for `24 hours` (fades immediately if separated onto a different plane).
+- **5th level**: Touch up to planeshifter level creatures to grant planar survival for `24 hours` (fades immediately if separated onto a different plane).
 
 ### Control Planar Flux (Su)
-- At 6th level+, `+4` caster level when casting *dimensional anchor* and *dismissal*.
+- **6th level**: `+4` caster level when casting *dimensional anchor* and *dismissal*.
 
 ### Telepathy (Su)
-- At 7th level+, communicate telepathically with any language-using creature within `100 ft.`.
+- **7th level**: Communicate telepathically with any language-using creature within `100 ft.`.
 
 ### Planar Area Swap (Sp)
-- At 9th level+, swap a spherical area up to `100-ft.` radius per planeshifter level centered on self with an equal area of another plane (unwilling creatures get Will `DC 20` negates). New plane traits apply in `1d4` rounds; areas swap back after `10 × planeshifter level` days.
+- **9th level**: Swap a spherical area up to `100-ft.` radius per planeshifter level centered on self with an equal area of another plane (unwilling creatures get Will `DC 20` negates). New plane traits apply in `1d4` rounds; areas swap back after `10 × planeshifter level` days.
 
 ### Demiplane Seed
-- At 10th level, spend `100` consecutive days (`8 hr/day`) and a `1,000+ gp` flawless gemstone to grow a personal spherical demiplane (`1 ft.` initial radius, `+1 ft./day` up to `10 ft. × highest CL`, then `+2 ft./year`; stops if creator dies). Traits: normal time, alterable, normal magic, single controlled portal; creator sets gravity, elemental, alignment, and finite/self-contained traits. Limit one active demiplane at a time.
+- **10th level**: Spend `100` consecutive days (`8 hr/day`) and a `1,000+ gp` flawless gemstone to grow a personal spherical demiplane (`1 ft.` initial radius, `+1 ft./day` up to `10 ft. × highest CL`, then `+2 ft./year`; stops if creator dies). Traits: normal time, alterable, normal magic, single controlled portal; creator sets gravity, elemental, alignment, and finite/self-contained traits. Limit one active demiplane at a time.
 
 ## Epic Progression
 - **Source**: *Epic Level Handbook* (web supplement), p. 11 (3.0e *Manual of the Planes* ported to 3.5e)

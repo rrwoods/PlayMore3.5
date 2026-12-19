@@ -29,13 +29,13 @@
 ## Class Features
 
 ### Wild Shape (Sp)
-- At 1st level, wild shape 3/day into Small or Medium animal (as druid). Gains 4/day at 4th, 5/day at 8th; Large at 3rd, Tiny at 5th, dire animal at 7th, Huge at 9th; Small/Medium/Large elemental 1/day at 10th (gaining elemental's special abilities).
+- **1st level**: Wild shape 3/day into Small or Medium animal (as druid). Gains 4/day at 4th, 5/day at 8th; Large at 3rd, Tiny at 5th, dire animal at 7th, Huge at 9th; Small/Medium/Large elemental 1/day at 10th (gaining elemental's special abilities).
 
 ### Extra Shifting (Ex)
 - Characters with a natural shapechange ability (such as hengeyokai alternate form) add shapeshifter level to daily uses.
 
 ### Thousand Faces (Su)
-- At 6th level, *alter self* at will.
+- **6th level**: *alter self* at will.
 
 ### Natural Shapechanger
-- At 10th level, type changes to Shapechanger (immune to humanoid-targeting spells such as *charm person*).
+- **10th level**: Type changes to Shapechanger (immune to humanoid-targeting spells such as *charm person*).

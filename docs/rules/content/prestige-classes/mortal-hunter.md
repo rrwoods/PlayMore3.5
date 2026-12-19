@@ -31,29 +31,29 @@
 ### Spellcasting
 - Spontaneous arcane spellcasting (like a sorcerer) using Charisma (`DC 10 + spell level + Cha modifier`). See [mortal hunter spell list](../spell-lists/mortal-hunter.md).
 
-### Mortal Hunting (Ex, p. 65)
+### Mortal Hunting (Ex)
 - Gains +1 bonus (+2 at 3rd, +3 at 6th, +4 at 9th) on attack and damage rolls (within 30 ft. for ranged; not vs. crit-immune) and on Bluff, Listen, Sense Motive, Spot, and Survival checks against mortals (any creature not outsider, undead, construct, or fey). Stacks with favored enemy.
 
-### Mortal Skin (Su, p. 65)
+### Mortal Skin (Su)
 - `1/day`, transforms (as *polymorph self*, dismissible) into a mortal form: humanoid (1st), nondragon (5th), any mortal (8th/10th). Duration: permanent (exact individual's flesh), 1 hour (same type), 10 minutes (different type).
 
-### Detect Mortals (Su, p. 65)
-- At 2nd level, at will, as *detect undead* (CL 15th) detecting mortals.
+### Detect Mortals (Su)
+- **2nd level**: At will, as *detect undead* (CL 15th) detecting mortals.
 
 ### Bonus Feat
-- At 2nd level, gains *Boost Spell-Like Ability*.
+- **2nd level**: Gains *Boost Spell-Like Ability*.
 
-### Smite Mortals (Su, p. 65)
-- At 4th level, `1/day`, adds positive Wis modifier to melee attack roll and `+2 × class level` damage against a mortal.
+### Smite Mortals (Su)
+- **4th level**: `1/day`, adds positive Wis modifier to melee attack roll and `+2 × class level` damage against a mortal.
 
-### Spurn Mortal Magic (Su, p. 65)
-- At 5th level, adds positive Wis modifier as an additional bonus on saves against mortal spells and SLAs.
+### Spurn Mortal Magic (Su)
+- **5th level**: Adds positive Wis modifier as an additional bonus on saves against mortal spells and SLAs.
 
-### Claws of the Overfiend (Ex, p. 65)
-- At 7th level, all natural attacks increase damage die by one step.
+### Claws of the Overfiend (Ex)
+- **7th level**: All natural attacks increase damage die by one step.
 
-### Mortalbane Shout (Su, p. 65)
-- At 8th level, `1/day`, stuns all mortals within 50 ft. for 1 round (Fort `DC 10 + class level + Cha modifier` negates).
+### Mortalbane Shout (Su)
+- **8th level**: `1/day`, stuns all mortals within 50 ft. for 1 round (Fort `DC 10 + class level + Cha modifier` negates).
 
-### Slay Mortal (Su, p. 65)
-- At 10th level, `1/day`, melee touch attack kills mortal (Fort `DC 10 + class level + Cha modifier` negates).
+### Slay Mortal (Su)
+- **10th level**: `1/day`, melee touch attack kills mortal (Fort `DC 10 + class level + Cha modifier` negates).

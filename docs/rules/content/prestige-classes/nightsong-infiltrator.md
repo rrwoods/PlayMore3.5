@@ -35,40 +35,40 @@
 - Can find, disarm, or bypass traps with DC 20 or higher; can use Search to find and Disable Device to disarm magic traps (DC `25 + spell level`). Beating the Disable Device DC by 10+ bypasses the trap without triggering or disarming it.
 
 ### Steady Stance (Ex)
-- At 2nd level, not flat-footed while balancing or climbing, and adds class level as a bonus on Balance or Climb checks to remain balancing or climbing when taking damage.
+- **2nd level**: Not flat-footed while balancing or climbing, and adds class level as a bonus on Balance or Climb checks to remain balancing or climbing when taking damage.
 
 ### Teamwork Infiltration (Ex)
-- At 2nd level, after spending 1 hour studying a small area (typically up to 10 ft. square) from within 60 ft., gains a `+2` competence bonus on Balance, Climb, Disable Device, Hide, Move Silently, Open Lock, Search, and Tumble checks in that area for 24 hours. All allies within 30 ft. gain the same bonus in that area (need not be present during study).
+- **2nd level**: After spending 1 hour studying a small area (typically up to 10 ft. square) from within 60 ft., gains a `+2` competence bonus on Balance, Climb, Disable Device, Hide, Move Silently, Open Lock, Search, and Tumble checks in that area for 24 hours. All allies within 30 ft. gain the same bonus in that area (need not be present during study).
 - Increases to `+4` at 8th level.
 
 ### Break Away (Ex)
-- At 3rd level, gains a `+4` dodge bonus to AC in any round during which she does nothing but move. May grant this ability to an ally within 30 ft. as a swift action for 1 round.
+- **3rd level**: Gains a `+4` dodge bonus to AC in any round during which she does nothing but move. May grant this ability to an ally within 30 ft. as a swift action for 1 round.
 
 ### Trackless Step (Ex)
-- At 3rd level, cannot be tracked in natural surroundings (as [druid](../classes/scout.md#trackless-step-ex)).
-- At 7th level, can share this ability with up to 1 ally per class level (standard action to designate; lasts 24 hours or until dismissed as a standard action).
+- **3rd level**: Cannot be tracked in natural surroundings (as [druid](../classes/scout.md#trackless-step-ex)).
+- **7th level**: Can share this ability with up to 1 ally per class level (standard action to designate; lasts 24 hours or until dismissed as a standard action).
 
 ### Detect Magic (Sp)
-- At 4th level, *detect magic* at will.
+- **4th level**: *detect magic* at will.
 
 ### Teamwork Sneak Attack (Ex)
-- At 4th level, deals `+1d6` extra damage when flanking or when target is denied Dexterity bonus (ranged within 30 ft. only); any ally also flanking the infiltrator's opponent deals this extra damage as well. Stacks with other sneak attack sources for both infiltrator and allies.
+- **4th level**: Deals `+1d6` extra damage when flanking or when target is denied Dexterity bonus (ranged within 30 ft. only); any ally also flanking the infiltrator's opponent deals this extra damage as well. Stacks with other sneak attack sources for both infiltrator and allies.
 - Increases to `+2d6` at 8th level.
 
 ### Defensive Roll (Ex)
-- At 5th level, can roll with a potentially lethal blow to take less damage (as [rogue](../classes/rogue.md#special-abilities)).
+- **5th level**: Can roll with a potentially lethal blow to take less damage (as [rogue](../classes/rogue.md#special-abilities)).
 
 ### Grant Move Action (Ex)
-- At 5th level, once per day (twice per day at 9th), as a standard action, grants an extra move action to any or all allies within 30 ft. (not self). Affected allies take the move action immediately without changing their initiative count.
+- **5th level**: Once per day (twice per day at 9th), as a standard action, grants an extra move action to any or all allies within 30 ft. (not self). Affected allies take the move action immediately without changing their initiative count.
 
 ### Improved Evasion (Ex)
-- At 6th level, takes no damage on a successful Reflex save for half damage, and half damage on a failed save.
+- **6th level**: Takes no damage on a successful Reflex save for half damage, and half damage on a failed save.
 
 ### Skill Mastery (Ex)
-- At 6th level, can take 10 on Climb, Disable Device, Open Lock, and Search checks even under stress or distractions.
+- **6th level**: Can take 10 on Climb, Disable Device, Open Lock, and Search checks even under stress or distractions.
 
 ### Specialized Tools (Ex)
-- At 6th level, after studying an area (see Teamwork Infiltration), can spend 1 hour with artisan's tools and a DC 15 Craft check to prepare a special tool granting a `+4` circumstance bonus on checks with one chosen skill (Climb, Disable Device, Disguise, Escape Artist, Hide, Move Silently, Open Lock, Search, or Sleight of Hand). Does not stack with other tool circumstance bonuses; works only in the studied area for 24 hours.
+- **6th level**: After studying an area (see Teamwork Infiltration), can spend 1 hour with artisan's tools and a DC 15 Craft check to prepare a special tool granting a `+4` circumstance bonus on checks with one chosen skill (Climb, Disable Device, Disguise, Escape Artist, Hide, Move Silently, Open Lock, Search, or Sleight of Hand). Does not stack with other tool circumstance bonuses; works only in the studied area for 24 hours.
 
 ### Hide in Plain Sight (Ex)
-- At 10th level, can use Hide in natural terrain even while being observed (as [ranger](../classes/ranger.md#camouflage-ex--hide-in-plain-sight-ex)).
+- **10th level**: Can use Hide in natural terrain even while being observed (as [ranger](../classes/ranger.md#camouflage-ex--hide-in-plain-sight-ex)).

@@ -12,7 +12,7 @@
 
 ## Class Progression (Table 6–10, p. 187)
 
-| Level | BAB | Fort | Ref | Will | Special | Spells per Day |
+| Level | BAB | Fort | Ref | Will | Special | Spellcasting |
 | :---: | :---: | :---: | :---: | :---: | :--- | :--- |
 | 1st | +1 | +2 | +0 | +0 | Bonus feat | — |
 | 2nd | +2 | +3 | +0 | +0 | — | +1 level of existing arcane spellcasting class |
@@ -27,7 +27,7 @@
 
 ## Class Features
 ### Bonus Feat
-- At 1st level, gain a bonus fighter feat (must meet all prerequisites, including fighter level 4 for Weapon Specialization).
+- **1st level**: Gain a bonus fighter feat (must meet all prerequisites, including fighter level 4 for Weapon Specialization).
 
-### Spells per Day
+### Spellcasting
 - From 2nd through 10th level, gain spells per day and effective caster level as if gaining a level in a prior arcane spellcasting class (no other class benefits).

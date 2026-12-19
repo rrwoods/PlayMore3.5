@@ -34,22 +34,22 @@
 - `+2` initiative at 2nd level (`+4` at 8th); stacks with Improved Initiative.
 
 ### Enhanced Mobility (Ex)
-- At 3rd level, when unarmored and no shield, `+4` AC against attacks of opportunity provoked by moving out of a threatened square.
+- **3rd level**: When unarmored and no shield, `+4` AC against attacks of opportunity provoked by moving out of a threatened square.
 
 ### Grace (Ex)
-- At 4th level, when unarmored and no shield, `+2` competence bonus on Reflex saves.
+- **4th level**: When unarmored and no shield, `+2` competence bonus on Reflex saves.
 
 ### Precise Strike (Ex)
-- At 5th level (`+1d6`; `+2d6` at 10th), extra damage with a light or one-handed piercing weapon when not attacking with off-hand or using a shield. Fails against creatures immune to critical hits.
+- **5th level**: (`+1d6`; `+2d6` at 10th) extra damage with a light or one-handed piercing weapon when not attacking with off-hand or using a shield. Fails against creatures immune to critical hits.
 
 ### Acrobatic Charge (Ex)
-- At 6th level, charge over difficult terrain (still requires Jump/Tumble checks where applicable).
+- **6th level**: Charge over difficult terrain (still requires Jump/Tumble checks where applicable).
 
 ### Elaborate Parry (Ex)
-- At 7th level, when fighting defensively or using total defense in melee, gain `+1` dodge bonus to AC per duelist level.
+- **7th level**: When fighting defensively or using total defense in melee, gain `+1` dodge bonus to AC per duelist level.
 
 ### Deflect Arrows
-- At 9th level, gain Deflect Arrows when using a light or one-handed piercing weapon.
+- **9th level**: Gain Deflect Arrows when using a light or one-handed piercing weapon.
 
 ## Epic Progression
 - **Source**: *Epic Level Handbook* (web supplement), p. 6 (3.0e *Sword and Fist* ported to 3.5e)

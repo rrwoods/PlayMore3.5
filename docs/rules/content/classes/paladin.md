@@ -32,7 +32,7 @@
 | 19th | +19/+14/+9/+4 | +11 | +6 | +6 | — |
 | 20th | +20/+15/+10/+5 | +12 | +6 | +6 | Smite evil 5/day |
 
-### Spells per Day
+### Spellcasting
 
 | Level | 1st | 2nd | 3rd | 4th |
 | :---: | :---: | :---: | :---: | :---: |
@@ -81,7 +81,7 @@
 ### Turn Undead (Su)
 - **Level**: 4th. `3 + Cha modifier` times per day, [turns undead](../../mechanics/turning.md) as a cleric of `paladin level – 3`.
 
-### Spells
+### Spellcasting
 - **Level**: 4th+. Divine prepared caster; draws from the [paladin spell list](../spell-lists/paladin.md) via daily meditation (no domains or spontaneous *cure*).
 - **Caster Level**: None through 3rd level; `1/2 paladin level` at 4th level and higher.
 - **Ability Requirement & Save DC**: Minimum Wisdom `10 + spell level`; Save DC = `10 + spell level + Wis modifier`. [Bonus spells](../../mechanics/abilities.md#table-11-ability-modifiers-and-bonus-spells) based on Wisdom; `0` entry grants only Wisdom bonus spells.

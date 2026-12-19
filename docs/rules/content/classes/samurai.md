@@ -38,34 +38,34 @@
 - Gains Exotic Weapon Proficiency (bastard sword) as a bonus feat (katana = masterwork bastard sword; wakizashi = masterwork short sword).
 
 ### Two Swords as One (Ex)
-- At 2nd level, treated as having Two-Weapon Fighting when wielding a katana and wakizashi, even without meeting prerequisites.
+- **2nd level**: Treated as having Two-Weapon Fighting when wielding a katana and wakizashi, even without meeting prerequisites.
 
 ### Kiai Smite (Ex)
-- At 3rd level (`1/day`; `2/day` at 7th; `3/day` at 12th; `4/day` at 17th), shout as a free action; next attack gains a bonus on both the attack roll and damage roll equal to Charisma bonus (minimum `+1`). Cannot make more than one kiai smite during any given round.
+- **3rd level**: (`1/day`; `2/day` at 7th; `3/day` at 12th; `4/day` at 17th) shout as a free action; next attack gains a bonus on both the attack roll and damage roll equal to Charisma bonus (minimum `+1`). Cannot make more than one kiai smite during any given round.
 
 ### Iaijutsu Master (Ex)
-- At 5th level, treated as having Quick Draw only when drawing a katana or wakizashi.
+- **5th level**: Treated as having Quick Draw only when drawing a katana or wakizashi.
 
 ### Staredown (Ex)
-- At 6th level, gain a `+4` bonus on Intimidate checks and can [demoralize an opponent](../../mechanics/skills/skills-e-pr.md#intimidate).
+- **6th level**: Gain a `+4` bonus on Intimidate checks and can [demoralize an opponent](../../mechanics/skills/skills-e-pr.md#intimidate).
 
 ### Improved Initiative (Ex)
-- At 8th level, gains Improved Initiative as a bonus feat.
+- **8th level**: Gains Improved Initiative as a bonus feat.
 
 ### Mass Staredown (Ex)
-- At 10th level, demoralize all opponents within 30 feet using a single Intimidate check as a standard action.
+- **10th level**: Demoralize all opponents within 30 feet using a single Intimidate check as a standard action.
 
 ### Improved Two Swords as One (Ex)
-- At 11th level, treated as having Improved Two-Weapon Fighting when wielding a katana and wakizashi, even without meeting prerequisites.
+- **11th level**: Treated as having Improved Two-Weapon Fighting when wielding a katana and wakizashi, even without meeting prerequisites.
 
 ### Improved Staredown (Ex)
-- At 14th level, demoralize opponents within 30 feet as a move action instead of a standard action.
+- **14th level**: Demoralize opponents within 30 feet as a move action instead of a standard action.
 
 ### Greater Two Swords as One (Ex)
-- At 16th level, treated as having Greater Two-Weapon Fighting when wielding a katana and wakizashi, even without meeting prerequisites.
+- **16th level**: Treated as having Greater Two-Weapon Fighting when wielding a katana and wakizashi, even without meeting prerequisites.
 
 ### Frightful Presence (Ex)
-- At 20th level, when drawing his blade, opponents within 30 feet must make a Will save (`DC 20 + Cha modifier`) or be affected for `4d6` rounds:
+- **20th level**: When drawing his blade, opponents within 30 feet must make a Will save (`DC 20 + Cha modifier`) or be affected for `4d6` rounds:
   - `4 or fewer HD`: Panicked.
   - `5–19 HD`: Shaken.
   - `20+ HD`: Unaffected.

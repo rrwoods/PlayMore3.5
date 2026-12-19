@@ -16,7 +16,7 @@
 
 ## Class Progression (Table 2–15, p. 52)
 
-| Level | BAB | Fort | Ref | Will | Special | Spells per Day |
+| Level | BAB | Fort | Ref | Will | Special | Spellcasting |
 | :---: | :---: | :---: | :---: | :---: | :--- | :--- |
 | 1st | +0 | +2 | +0 | +2 | Extra greater turning, radiance, turn undead | +1 level of existing divine spellcasting class |
 | 2nd | +1 | +3 | +0 | +3 | Divine health, empower healing | +1 level of existing divine spellcasting class |
@@ -30,7 +30,7 @@
 | 10th | +7 | +7 | +3 | +7 | Supreme healing | +1 level of existing divine spellcasting class |
 
 ## Class Features
-### Spells per Day / Spells Known
+### Spellcasting
 - At each level, gain spells per day (and spells known, if applicable) as if gaining a level in an existing divine spellcasting class (no other class features advance). If multiple divine spellcasting classes can cast 1st-level divine spells, choose which class to advance at each level.
 
 ### Radiance
@@ -43,22 +43,22 @@
 - Radiant servant of Pelor levels stack with cleric levels for all purposes related to turning undead.
 
 ### Divine Health (Ex)
-- At 2nd level, immune to all diseases, including magical diseases (e.g., mummy rot, lycanthropy).
+- **2nd level**: Immune to all diseases, including magical diseases (e.g., mummy rot, lycanthropy).
 
 ### Empower Healing (Ex)
-- At 2nd level, Healing domain spells are cast as though affected by Empower Spell without using a higher-level spell slot.
+- **2nd level**: Healing domain spells are cast as though affected by Empower Spell without using a higher-level spell slot.
 
 ### Aura of Warding (Su)
-- At 3rd level, self and allies within 10 ft. gain a `+2` morale bonus on Will saving throws.
+- **3rd level**: Self and allies within 10 ft. gain a `+2` morale bonus on Will saving throws.
 
 ### Bonus Domain
-- At 5th level, gain another of Pelor's domains, or the Glory or Purification domain, as a third cleric domain (including granted power and domain spell list).
+- **5th level**: Gain another of Pelor's domains, or the Glory or Purification domain, as a third cleric domain (including granted power and domain spell list).
 
 ### Maximize Healing (Ex)
-- At 6th level, Healing domain spells are cast as though affected by Maximize Spell without using a higher-level spell slot (supersedes Empower Healing until 10th level).
+- **6th level**: Healing domain spells are cast as though affected by Maximize Spell without using a higher-level spell slot (supersedes Empower Healing until 10th level).
 
 ### Positive Energy Burst (Su)
-- At 8th level, as a standard action, spend 2 turning attempts (cannot use if fewer than 2 remain) to deal `1d6` damage per class level to all undead within 100 ft. (Reflex save DC `10 + radiant servant class level` for half).
+- **8th level**: As a standard action, spend 2 turning attempts (cannot use if fewer than 2 remain) to deal `1d6` damage per class level to all undead within 100 ft. (Reflex save DC `10 + radiant servant class level` for half).
 
 ### Supreme Healing (Ex)
-- At 10th level, Healing domain spells are cast as though affected by both Empower Spell and Maximize Spell without using a higher-level spell slot.
+- **10th level**: Healing domain spells are cast as though affected by both Empower Spell and Maximize Spell without using a higher-level spell slot.

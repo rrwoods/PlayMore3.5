@@ -15,7 +15,7 @@
 
 ## Class Progression (Table 5–10, p. 63)
 
-| Level | BAB | Fort | Ref | Will | Special | Spells per Day |
+| Level | BAB | Fort | Ref | Will | Special | Spellcasting |
 | :---: | :---: | :---: | :---: | :---: | :--- | :--- |
 | 1st | +1 | +2 | +0 | +0 | Magic circle, smite evil 1/day (good-aligned) | — |
 | 2nd | +2 | +3 | +0 | +0 | — | +1 level of existing class |
@@ -29,7 +29,7 @@
 | 10th | +10 | +7 | +3 | +3 | Holy martial strike | +1 level of existing class |
 
 ## Class Features
-### Spells per Day
+### Spellcasting
 - From 2nd level on, gain spells per day as if gaining a level in a prior divine spellcasting class (no other class features advance). If multiple divine classes exist, choose which advances at each level.
 
 ### Magic Circle (Su)
@@ -46,13 +46,13 @@
   - **9th level (Chain)**: Bolts of holy power strike up to 5 additional chosen evil targets within 30 feet of the struck target for `2d6` damage (`2d8` to evil outsiders or evil undead); Reflex save (`DC 15 + Cha modifier`) halves.
 
 ### Sanctify Martial Strike
-- At 4th level, gain Sanctify Martial Strike as a bonus feat.
+- **4th level**: Gain Sanctify Martial Strike as a bonus feat.
 
 ### Sunder Evil Item (Su)
-- At 6th level, deal double damage when attacking evil objects (e.g., *unholy* sword, *darkskull*) or evil constructs (e.g., retriever). Does not stack with Great Sunder.
+- **6th level**: Deal double damage when attacking evil objects (e.g., *unholy* sword, *darkskull*) or evil constructs (e.g., retriever). Does not stack with Great Sunder.
 
 ### Holy Martial Strike (Su)
-- At 10th level, any wielded weapon is treated as a *holy* weapon (`+2d6` damage to evil creatures) even when not smiting evil. Does not stack with Sanctify Martial Strike or the *holy* weapon property.
+- **10th level**: Any wielded weapon is treated as a *holy* weapon (`+2d6` damage to evil creatures) even when not smiting evil. Does not stack with Sanctify Martial Strike or the *holy* weapon property.
 
 ## Ex-Fists of Raziel (p. 49)
 - A character who ceases to be good-aligned or willfully commits an evil act loses all special abilities and spells from this class and cannot gain new levels in it until [atoning](../../mechanics/exalted-character-rules.md#exalted-status-and-class-restrictions-pp-89-1820).

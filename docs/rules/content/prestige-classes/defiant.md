@@ -33,39 +33,39 @@
 - Does not stack with other SR sources; use the highest applicable SR value.
 
 ### Divine Resistance (Su)
-- At 2nd level+, add Charisma modifier (if positive) to saving throws against divine spells.
+- **2nd level**: Add Charisma modifier (if positive) to saving throws against divine spells.
 
 ### Divine Damage Immunity (Su)
-- At 3rd level, gain immunity to damage from divine power (such as that dealt by a *flame strike* spell).
+- **3rd level**: Gain immunity to damage from divine power (such as that dealt by a *flame strike* spell).
 
 ### Divine Cancellation (Ex)
-- At 4th level, counterspell divine spells without casting a spell by readying an action to counterspell (no Spellcraft check required to identify the spell).
+- **4th level**: Counterspell divine spells without casting a spell by readying an action to counterspell (no Spellcraft check required to identify the spell).
 - Functions as using *dispel magic* to counterspell at caster level `5 + defiant class level`.
 - Usable `1 + Cha bonus` times per day (minimum 1).
 
 ### Aligned Strike (Su)
-- At 5th level+, touch a weapon or natural weapon to treat it as a chosen alignment (chaotic, evil, good, or lawful, even if opposing your own) for overcoming damage reduction.
+- **5th level**: Touch a weapon or natural weapon to treat it as a chosen alignment (chaotic, evil, good, or lawful, even if opposing your own) for overcoming damage reduction.
 - Cannot be used on a weapon that already has an alignment.
 - Usable 1/day at 5th level, 2/day at 10th level; lasts `class level` minutes per use.
 
 ### Divine Prevention (Su)
-- At 6th level+, 1/day as a standard action, bestow temporary SR `15 + class level` on a single target against only the next divine spell targeting it (including beneficial spells); fades after 24 hours if unused.
+- **6th level**: 1/day as a standard action, bestow temporary SR `15 + class level` on a single target against only the next divine spell targeting it (including beneficial spells); fades after 24 hours if unused.
 - Unwilling targets require a melee touch attack (standard action) and receive a Will save (DC `10 + defiant class level + Cha modifier`) to negate.
 
 ### Nondetection (Su)
-- At 7th level, gain continuous *nondetection* (caster level equals defiant class level; break DC `15 + defiant class level`).
+- **7th level**: Gain continuous *nondetection* (caster level equals defiant class level; break DC `15 + defiant class level`).
 - Suppressing or reestablishing this ability is a free action.
 
 ### Divine Retribution (Su)
-- At 8th level, when successfully countering a divine spell with divine cancellation, may cause it to rebound at the original caster instead of failing.
+- **8th level**: When successfully countering a divine spell with divine cancellation, may cause it to rebound at the original caster instead of failing.
 - Applies only to divine spells targeting the defiant (not area spells or spells targeting another creature).
 
 ### Divine Interference (Su)
-- At 9th level, generate a continuous 30-foot aura (cannot be suppressed) that interferes with divine spellcasting.
+- **9th level**: Generate a continuous 30-foot aura (cannot be suppressed) that interferes with divine spellcasting.
 - Any spellcaster within 30 feet must succeed on a Concentration check (DC `15 + defiant class level + spell level`) to cast a divine spell, or the spell fails and is lost.
 
 ### Divine Disavowal (Su)
-- At 10th level, spell resistance (`15 + class level`) extends to all divine spells; cannot voluntarily lower it, does not stack with other SR sources (use highest value).
+- **10th level**: Spell resistance (`15 + class level`) extends to all divine spells; cannot voluntarily lower it, does not stack with other SR sources (use highest value).
 
 ### Fallen Clerics
 - A cleric who worshiped a specific deity before taking defiant levels may immediately exchange up to 9 cleric levels for an equal number of defiant levels (skill ranks remain unchanged; future skill points use current class skill lists).

@@ -34,7 +34,7 @@
 - While mounted on your dire hawk steed, both you and your mount gain a +1 bonus on saves vs. spells and spell-like abilities (+2 at 4th, +3 at 7th, +4 at 10th).
 
 ### Shield (Sp)
-- At 2nd level, use *shield* 1/day (+1/day at 5th and 8th; CL = class level). While mounted on your dire hawk, affects both you and your mount (dismounting ends the effect on the mount).
+- **2nd level**: Use *shield* 1/day (+1/day at 5th and 8th; CL = class level). While mounted on your dire hawk, affects both you and your mount (dismounting ends the effect on the mount).
 
 ### Spell Turning (Sp)
-- At 3rd level, use *spell turning* 1/day (+1/day at 6th and 9th) as an immediate action for 1 round or until expended. While mounted on your dire hawk, affects both you and your mount (sharing one spell-level pool; dismounting ends the effect on the mount).
+- **3rd level**: Use *spell turning* 1/day (+1/day at 6th and 9th) as an immediate action for 1 round or until expended. While mounted on your dire hawk, affects both you and your mount (sharing one spell-level pool; dismounting ends the effect on the mount).

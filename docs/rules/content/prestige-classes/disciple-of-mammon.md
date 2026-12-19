@@ -28,35 +28,35 @@
 | 10th | +8 | +3 | +7 | +7 | Summon gelugon |
 
 ## Class Features
-### Lie (Su, p. 61)
+### Lie (Su)
 - +4 competence bonus on Bluff checks, and SR `11 + disciple level` against spells that reveal falsehood (e.g., *zone of truth*, *discern lies*), even when SR is normally not allowed.
 
-### Cheat (Sp, p. 61)
-- At 2nd level, `1/day` per class level, *cheat* (CL 15th).
+### Cheat (Sp)
+- **2nd level**: `1/day` per class level, *cheat* (CL 15th).
 
-### Thief (Ex, p. 61)
-- At 3rd level, +4 competence bonus on Pick Pocket and Open Lock checks.
+### Thief (Ex)
+- **3rd level**: +4 competence bonus on Pick Pocket and Open Lock checks.
 
-### Steal (Sp, p. 61)
-- At 3rd level, calls a single unattended object weighing <= 5 lb. as *telekinesis* (CL 15th).
+### Steal (Sp)
+- **3rd level**: Calls a single unattended object weighing <= 5 lb. as *telekinesis* (CL 15th).
 
-### Divert Attack (Ex, p. 61)
-- At 4th level, `3/day`, redirects a melee attack meant for her to another foe of the attacker within the attacker's reach.
+### Divert Attack (Ex)
+- **4th level**: `3/day`, redirects a melee attack meant for her to another foe of the attacker within the attacker's reach.
 
-### Summon Osyluth (Sp, p. 61)
-- At 5th level, `1/day`, summons 1 osyluth (CL 15th).
+### Summon Osyluth (Sp)
+- **5th level**: `1/day`, summons 1 osyluth (CL 15th).
 
-### Take Object (Ex, p. 61)
-- At 6th level, +4 competence bonus on disarm attempts and provokes no AoOs for unarmed disarm attempts.
+### Take Object (Ex)
+- **6th level**: +4 competence bonus on disarm attempts and provokes no AoOs for unarmed disarm attempts.
 
-### Enhance Value (Ex, p. 61)
-- At 7th level, spends 1 hour modifying a nonmagical item of value (not coins) and makes an Appraise check, increasing its value by `1% × check result` (once per item).
+### Enhance Value (Ex)
+- **7th level**: Spends 1 hour modifying a nonmagical item of value (not coins) and makes an Appraise check, increasing its value by `1% × check result` (once per item).
 
-### Divert Spell (Ex, p. 61)
-- At 8th level, `1/day`, redirects a spell targeted on her to another foe of the caster within range.
+### Divert Spell (Ex)
+- **8th level**: `1/day`, redirects a spell targeted on her to another foe of the caster within range.
 
-### Nondetection (Sp, p. 61)
-- At 9th level, constant *nondetection* (CL 18th; cannot be dispelled, can be suppressed).
+### Nondetection (Sp)
+- **9th level**: Constant *nondetection* (CL 18th; cannot be dispelled, can be suppressed).
 
-### Summon Gelugon (Sp, p. 61)
-- At 10th level, `1/day`, summons 1 gelugon (CL 18th).
+### Summon Gelugon (Sp)
+- **10th level**: `1/day`, summons 1 gelugon (CL 18th).

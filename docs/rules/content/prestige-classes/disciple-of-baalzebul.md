@@ -27,26 +27,26 @@
 | 10th | +8 | +3 | +7 | +7 | King of lies |
 
 ## Class Features
-### Tongue of the Devil (Ex, p. 58)
+### Tongue of the Devil (Ex)
 - Adds Intelligence modifier in addition to Charisma modifier on Bluff checks.
 
-### Sneak Attack (Ex, p. 58)
+### Sneak Attack (Ex)
 - Deals `+1d6` damage at 2nd level (`+2d6` at 5th, `+3d6` at 8th); stacks with other sneak attack sources.
 
-### Suggestion (Sp, p. 59)
-- At 3rd level, `1/day`, *suggestion* (`Will DC 10 + class level + Cha modifier`).
+### Suggestion (Sp)
+- **3rd level**: `1/day`, *suggestion* (`Will DC 10 + class level + Cha modifier`).
 
-### Summon Osyluth (Sp, p. 59)
-- At 4th level, `1/day`, summons 1 osyluth (CL 15th).
+### Summon Osyluth (Sp)
+- **4th level**: `1/day`, summons 1 osyluth (CL 15th).
 
-### Insect Plague (Sp, p. 59)
-- At 6th level, `1/day`, *insect plague* of biting flies (CL 15th).
+### Insect Plague (Sp)
+- **6th level**: `1/day`, *insect plague* of biting flies (CL 15th).
 
-### Beguiling Nature (Sp, p. 59)
-- At 7th level, `1/2 days`, *mass charm* (`Will DC 10 + class level + Cha modifier`).
+### Beguiling Nature (Sp)
+- **7th level**: `1/2 days`, *mass charm* (`Will DC 10 + class level + Cha modifier`).
 
-### Summon Cornugon (Sp, p. 59)
-- At 9th level, `1/day`, summons 1 cornugon (CL 15th).
+### Summon Cornugon (Sp)
+- **9th level**: `1/day`, summons 1 cornugon (CL 15th).
 
-### King of Lies (Ex, p. 59)
-- At 10th level, +4 inherent bonus to Charisma.
+### King of Lies (Ex)
+- **10th level**: +4 inherent bonus to Charisma.

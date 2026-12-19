@@ -43,7 +43,7 @@
 - See invocations ([A–F](../invocations/invocations-a-f.md), [G–R](../invocations/invocations-g-r.md), [S–W](../invocations/invocations-s-w.md)) for the full list and descriptions of Draconic Invocations.
 
 ### Breath Weapon (Su)
-- At 1st level, gain a breath weapon usable at will as a standard action. Choose each use: `15-ft.` cone or `30-ft.` line (doubles at 10th level to `30-ft.` cone or `60-ft.` line).
+- **1st level**: Gain a breath weapon usable at will as a standard action. Choose each use: `15-ft.` cone or `30-ft.` line (doubles at 10th level to `30-ft.` cone or `60-ft.` line).
 - Deals `1d6` fire damage at 1st level (`+1d6` every two levels thereafter, to `9d6` at 20th level); Reflex save (`DC 10 + 1/2 class level + Con modifier`) halves damage.
 - Immune to your own breath weapon (not to other breath weapons, even from other dragonfire adepts).
 
@@ -51,7 +51,7 @@
 - Gain [Dragontouched](../feats/feats-draconict-dragonwi.md#dragontouched) as a bonus feat at 1st level.
 
 ### Breath Effect
-- At 2nd, 5th, 10th, 12th, 15th, and 20th level, select one breath effect from Table 2–2 for which you meet the minimum level prerequisite.
+- **2nd, 5th, 10th, 12th, 15th, and 20th level**: Select one breath effect from Table 2–2 for which you meet the minimum level prerequisite.
 - Apply at most one breath effect per breath weapon use unless an effect states otherwise; cannot apply the same breath effect in two consecutive rounds (normal fire breath remains usable every round).
 - **2nd Level**:
   - *Frost Breath* (p. 77): Cone only; deals cold damage instead of fire.
@@ -74,13 +74,13 @@
   - *Paralyzing Breath* (p. 77): Cone only; no damage; paralyzes creatures for `1` round (Fort negates).
 
 ### Scales (Ex)
-- At 2nd level, gain `+2` natural armor bonus (`+3` at 8th, `+4` at 13th, `+5` at 18th). Uses the higher value if you already have a natural armor bonus.
+- **2nd level**: Gain `+2` natural armor bonus (`+3` at 8th, `+4` at 13th, `+5` at 18th). Uses the higher value if you already have a natural armor bonus.
 
 ### Dragonkin (Ex)
-- At 4th level, gain `+4` competence bonus on Diplomacy checks to influence dragons or dragonblood creatures; treated as a dragon for determining whether frightful presence can affect you.
+- **4th level**: Gain `+4` competence bonus on Diplomacy checks to influence dragons or dragonblood creatures; treated as a dragon for determining whether frightful presence can affect you.
 
 ### Damage Reduction (Ex)
 - Gain DR `2/magic` at 6th level, improving to DR `5/magic` at 16th level.
 
 ### Immunities (Ex)
-- At 19th level, gain immunity to paralysis and sleep.
+- **19th level**: Gain immunity to paralysis and sleep.

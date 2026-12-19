@@ -13,7 +13,7 @@
 
 ## Class Progression (Table 1–1, p. 33)
 
-| Level | Base Attack Bonus | Fort | Ref | Will | Special | Spellcasting |
+| Level | BAB | Fort | Ref | Will | Special | Spellcasting |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | 1st | +0 | +0 | +0 | +2 | Bonus domain | — |
 | 2nd | +1 | +0 | +0 | +3 | Bonus domain | +1 level of existing divine spellcasting class |

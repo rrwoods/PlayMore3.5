@@ -47,21 +47,21 @@
 - Enhancement bonus to speed: `+5 ft.` at 2nd, `+10 ft.` at 5th, `+15 ft.` at 8th. Lost in armor heavier than light or when carrying a medium or heavy load.
 
 ### Spring Attack
-- At 3rd level, gains Spring Attack as a bonus feat even without meeting prerequisites.
+- **3rd level**: Gains Spring Attack as a bonus feat even without meeting prerequisites.
 
 ### Dance of Death
-- At 4th level, gains the benefit of Cleave while performing a dervish dance, even without meeting prerequisites; does not need to move 5 feet before making the extra attack.
+- **4th level**: Gains the benefit of Cleave while performing a dervish dance, even without meeting prerequisites; does not need to move 5 feet before making the extra attack.
 
 ### Improved Reaction (Ex)
-- At 6th level, gains a `+2` bonus on initiative rolls.
+- **6th level**: Gains a `+2` bonus on initiative rolls.
 
 ### Elaborate Parry (Ex)
-- At 7th level, gains an extra `+4` bonus to AC when fighting defensively or using total (all-out) defense in melee combat.
+- **7th level**: Gains an extra `+4` bonus to AC when fighting defensively or using total (all-out) defense in melee combat.
 
 ### Tireless Dance
-- At 9th level, no longer becomes fatigued at the end of a dervish dance.
+- **9th level**: No longer becomes fatigued at the end of a dervish dance.
 
 ### A Thousand Cuts (Ex)
-- At 10th level, once per day may double the number of melee attacks made during a full attack action (in or out of a dervish dance). When combined with dervish dance, may make up to two attacks between moves.
+- **10th level**: Once per day may double the number of melee attacks made during a full attack action (in or out of a dervish dance). When combined with dervish dance, may make up to two attacks between moves.
 - Also gains the benefit of Great Cleave with slashing weapons during a thousand cuts (without meeting prerequisites; no 5-ft. move needed before extra attacks).
 - May receive an extra attack from *haste*, but *haste* bonuses do not stack with dervish class bonuses.

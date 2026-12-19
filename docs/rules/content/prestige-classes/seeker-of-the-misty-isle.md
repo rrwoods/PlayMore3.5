@@ -14,7 +14,7 @@
 
 ## Class Progression (Table 2–19, p. 61)
 
-| Level | BAB | Fort | Ref | Will | Special | Spells per Day |
+| Level | BAB | Fort | Ref | Will | Special | Spellcasting |
 | :---: | :---: | :---: | :---: | :---: | :--- | :--- |
 | 1st | +0 | +2 | +2 | +0 | Extra domain (Travel) | +1 level of existing class |
 | 2nd | +1 | +3 | +3 | +0 | — | +1 level of existing class |
@@ -31,7 +31,7 @@
 ### Extra Domain
 - Gain granted power and spell access of the Travel domain at 1st level and the Magic domain at 7th level (see [Extra Domains](../../mechanics/deities-church-rules.md#extra-domains-p-20) for nonclerics).
 
-### Spells per Day / Spells Known
+### Spellcasting
 - **Text (RAW)**: When a new seeker of the Misty Isle level is gained (levels 1–10), gain spells per day (and spells known, if applicable) as if gaining a level in a divine spellcasting class capable of casting 2nd-level divine spells (no other class features advance). If multiple qualify, choose which class to advance at each level.
 - **Rules Dysfunction** (`text-vs-table-spellcasting`): Table 2–19 (p. 61) lists `+1 level of existing class` only at 1st–4th and 6th–9th levels (8/10, skipping 5th and 10th), whereas the class feature text (p. 62) omits any level restriction and grants advancement at every level (10/10). Under the Primary Source Rule, text trumps table (10/10).
 - **Table Ruling Options**:
@@ -39,20 +39,20 @@
   - `Seeker of the Misty Isle (Table: 8/10 spellcasting)`: Advances divine spellcasting at 1st–4th and 6th–9th levels per Table 2–19.
 
 ### Swiftfooted (Ex)
-- At 4th level, ignore the normal `-5` penalty for accelerated movement on Balance, Climb, Hide, Move Silently, and Survival (tracking) checks; accelerated Tumble penalty is reduced from `-10` to `-5`.
+- **4th level**: Ignore the normal `-5` penalty for accelerated movement on Balance, Climb, Hide, Move Silently, and Survival (tracking) checks; accelerated Tumble penalty is reduced from `-10` to `-5`.
 
 ### Corellon's Perception (Ex)
-- At 5th level, gain a `+5` racial bonus on Listen, Search, and Spot checks.
+- **5th level**: Gain a `+5` racial bonus on Listen, Search, and Spot checks.
 - May retry a failed Spot or Listen check once per round per skill as a free action (instead of a move action).
 
 ### Surefooted (Ex)
-- At 5th level, ignore DC modifiers on Balance, Move Silently, and Tumble checks caused by surface or terrain.
+- **5th level**: Ignore DC modifiers on Balance, Move Silently, and Tumble checks caused by surface or terrain.
 
 ### Find the Path (Sp)
-- At 6th level, *find the path* on self 1/day as a spell-like ability (CL = seeker of the Misty Isle level).
+- **6th level**: *find the path* on self 1/day as a spell-like ability (CL = seeker of the Misty Isle level).
 
 ### Arcane Sight (Su)
-- At 9th level, *arcane sight* 3/day as the spell (CL = highest divine caster level).
+- **9th level**: *arcane sight* 3/day as the spell (CL = highest divine caster level).
 
 ### Discern Location (Sp)
-- At 10th level, *discern location* 1/week as a spell-like ability (CL = seeker of the Misty Isle level).
+- **10th level**: *discern location* 1/week as a spell-like ability (CL = seeker of the Misty Isle level).

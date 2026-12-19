@@ -36,8 +36,8 @@
 - At 2nd level (+1d6) and 4th level (+2d6), deals extra damage as the [rogue ability](../classes/savant.md#sneak-attack), stacking with existing sneak attack dice.
 
 ### Smite Mage (Su)
-- Starting at 3rd level, 1/day as part of a normal melee attack against an arcane spellcaster, add your Cha bonus (if any) to the attack roll and deal extra damage equal to your cultist level.
+- **3rd level**: 1/day as part of a normal melee attack against an arcane spellcaster, add your Cha bonus (if any) to the attack roll and deal extra damage equal to your cultist level.
 - If used against a creature that is not an arcane spellcaster, the smite has no effect and the daily use is expended.
 
 ### Death Attack (Ex)
-- At 5th level, functions like the [assassin ability](assassin.md#death-attack), except the Fortitude save DC to avoid death or paralysis is `15 + Int modifier`.
+- **5th level**: Functions like the [assassin ability](assassin.md#death-attack), except the Fortitude save DC to avoid death or paralysis is `15 + Int modifier`.

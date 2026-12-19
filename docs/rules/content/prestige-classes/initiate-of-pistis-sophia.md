@@ -35,28 +35,28 @@
 - Class levels stack with monk levels for AC bonus, unarmed strike damage, flurry of blows penalty, speed, and *ki* strike (no other monk abilities advance).
 
 ### Detect Evil (Sp)
-- At 2nd level, *detect evil* at will.
+- **2nd level**: *detect evil* at will.
 
 ### Smite Evil (Su)
-- At 2nd level, 1/day (`2/day` at 5th, `3/day` at 8th), make one unarmed strike against an evil foe with a `+4` attack bonus and `+1` damage per class level (expended with no effect if used on a nonevil creature).
+- **2nd level**: 1/day (`2/day` at 5th, `3/day` at 8th), make one unarmed strike against an evil foe with a `+4` attack bonus and `+1` damage per class level (expended with no effect if used on a nonevil creature).
 
 ### Uncanny Dodge (Ex)
-- At 3rd level, retain Dexterity bonus to AC when flat-footed.
+- **3rd level**: Retain Dexterity bonus to AC when flat-footed.
 
 ### Electricity Resistance (Ex)
 - Gain electricity resistance `5` at 4th level and `10` at 7th level.
 
 ### Sacred Vow
-- At 4th, 7th, and 10th level, gain a bonus feat from: Vow of Abstinence, Vow of Chastity, Vow of Nonviolence, Vow of Obedience, Vow of Poverty, or Vow of Purity.
+- **4th, 7th, and 10th level**: Gain a bonus feat from: Vow of Abstinence, Vow of Chastity, Vow of Nonviolence, Vow of Obedience, Vow of Poverty, or Vow of Purity.
 
 ### Improved Uncanny Dodge (Ex)
-- At 6th level, cannot be flanked except by a rogue at least 4 levels higher than character level.
+- **6th level**: Cannot be flanked except by a rogue at least 4 levels higher than character level.
 
 ### Improved Evasion (Ex)
-- At 9th level, take no damage on a successful Reflex save against attacks allowing half damage, and half damage on a failed save.
+- **9th level**: Take no damage on a successful Reflex save against attacks allowing half damage, and half damage on a failed save.
 
 ### Celestial Transformation (Ex)
-- At 10th level, type changes to outsider (native) and gain damage reduction 10/unholy.
+- **10th level**: Type changes to outsider (native) and gain damage reduction 10/unholy.
 
 ## Ex-Initiates of Pistis Sophia (p. 49)
 - A character who ceases to be good-aligned or willfully commits an evil act loses all special abilities and spells from this class and cannot gain new levels in it until atoning (*BoED* Ch. 1).

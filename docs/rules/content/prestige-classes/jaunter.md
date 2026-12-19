@@ -29,22 +29,22 @@
 - Spend 1 travel power use: two willing creatures of up to Large size within 100 ft. (including self) instantaneously swap positions (does not provoke AoOs; carried objects up to max load go with them, other creatures do not).
 
 ### Baleful Transposition (Sp)
-- At 2nd level, spend 1 travel power use: two creatures of up to Large size within 100 ft. connected by a solid object (ground, bridge, rope) instantaneously swap positions (Will DC 10 + jaunter level + Int mod negates for unwilling targets).
+- **2nd level**: Spend 1 travel power use: two creatures of up to Large size within 100 ft. connected by a solid object (ground, bridge, rope) instantaneously swap positions (Will DC 10 + jaunter level + Int mod negates for unwilling targets).
 
 ### Fast Movement (Ex)
-- At 2nd level, +10 ft. land speed when wearing no, light, or medium armor and not carrying a heavy load.
+- **2nd level**: +10 ft. land speed when wearing no, light, or medium armor and not carrying a heavy load.
 
 ### Dimension Door (Sp)
-- At 3rd level, can use *dimension door* up to 30 ft./day per jaunter level, in 10-ft. increments.
+- **3rd level**: Can use *dimension door* up to 30 ft./day per jaunter level, in 10-ft. increments.
 
 ### Teleport (Sp)
-- At 3rd level, spend 2 travel power uses to cast *teleport*.
+- **3rd level**: Spend 2 travel power uses to cast *teleport*.
 
 ### Freedom of Movement (Su)
-- At 4th level, gains *freedom of movement* for 2 rounds/day per jaunter level (non-consecutive; swift action to activate/end).
+- **4th level**: Gains *freedom of movement* for 2 rounds/day per jaunter level (non-consecutive; swift action to activate/end).
 
 ### Plane Shift (Sp)
-- At 4th level, spend 2 travel power uses to cast *plane shift*.
+- **4th level**: Spend 2 travel power uses to cast *plane shift*.
 
 ## Spellcaster Adaptation (p. 174)
 - Poor/average BAB, one good save (Ref or Will), full spellcasting progression; removes *travel power* (and its subordinate powers), adds *benign transposition* (1st), *baleful transposition* (2nd), *dimension door* (4th), *freedom of movement* (4th), *teleport* (5th), *plane shift* (6th) to spell list; retains *fast movement*, *dimension door*, and *freedom of movement*.

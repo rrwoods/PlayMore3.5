@@ -13,7 +13,7 @@
 
 ## Class Progression (Table 1–10, p. 35)
 
-| Level | BAB | Fort | Ref | Will | Special | Spells per Day |
+| Level | BAB | Fort | Ref | Will | Special | Spellcasting |
 | :---: | :---: | :---: | :---: | :---: | :--- | :--- |
 | 1st | +0 | +0 | +2 | +0 | Elfsight, resist enchantments | — |
 | 2nd | +1 | +0 | +3 | +0 | Weapon Focus | +1 level of wizard |
@@ -21,19 +21,19 @@
 
 ## Class Features
 
-### Spells per Day
-- At 2nd and 3rd level, gains new spells per day as if she had also gained a level in wizard.
+### Spellcasting
+- **2nd and 3rd level**: Gains new spells per day as if she had also gained a level in wizard.
 - Adds elf paragon levels to wizard level to determine spells per day and caster level only; gains no other wizard class benefits (such as bonus metamagic feats). Has no effect if the elf paragon has no wizard levels.
 
 ### Elfsight (Ex)
-- At 1st level, racial bonus on Search and Spot checks increases to `+4`.
+- **1st level**: Racial bonus on Search and Spot checks increases to `+4`.
 - Low-light vision range increases to three times as far as a human in starlight, moonlight, torchlight, and similar conditions of poor illumination.
 
 ### Resist Enchantments (Ex)
-- At 1st level, racial bonus on saves against enchantment spells or effects increases by `2`.
+- **1st level**: Racial bonus on saves against enchantment spells or effects increases by `2`.
 
 ### Weapon Focus (Ex)
-- At 2nd level, gains Weapon Focus as a bonus feat for one of the following: rapier, longsword, shortsword, shortbow, longbow, composite shortbow, or composite longbow.
+- **2nd level**: Gains Weapon Focus as a bonus feat for one of the following: rapier, longsword, shortsword, shortbow, longbow, composite shortbow, or composite longbow.
 
 ### Ability Boost (Ex)
-- At 3rd level, Intelligence increases by 2 points.
+- **3rd level**: Intelligence increases by 2 points.

@@ -24,11 +24,11 @@
 | 5th | +5 | +4 | +1 | +1 | Nature's armament | — |
 
 ## Class Features
-### Spells per Day
-- At 2nd and 4th level, gain new spells per day (and effective spellcasting level) as if having gained a level in an existing divine spellcasting class (if none before 2nd level, gain a druid spellcasting level).
+### Spellcasting
+- **2nd and 4th level**: Gain new spells per day (and effective spellcasting level) as if having gained a level in an existing divine spellcasting class (if none before 2nd level, gain a druid spellcasting level).
 
 ### Nature's Armament (Su)
-- At 1st, 3rd, and 5th level, choose one ability below. Unless noted otherwise, each functions only while in wild shape form:
+- **1st, 3rd, and 5th level**: Choose one ability below. Unless noted otherwise, each functions only while in wild shape form:
   - **Armor of the Crocodile**: Natural armor bonus improves by `+1` per class level (actual improvement, not an enhancement bonus).
   - **Blaze of Power**: While in fire elemental form, covered in a *fire shield* (warm) at CL = druid level + nature's warrior level.
   - **Claws of the Grizzly**: `+3` bonus on damage rolls with natural weapons.

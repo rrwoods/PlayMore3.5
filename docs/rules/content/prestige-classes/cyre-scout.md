@@ -61,7 +61,7 @@
   - **4th**: *lesser globe of invulnerability*, *minor creation*, *rusting grasp*, *legion's shield of faith* (*ECS*)
 
 ### Shadow Fighter (Ex)
-- At 2nd level, gain Blind-Fight as a bonus feat (if you already have it, reduce miss chance from concealment by 20%, min 0%).
+- **2nd level**: Gain Blind-Fight as a bonus feat (if you already have it, reduce miss chance from concealment by 20%, min 0%).
 
 ### Detect Magic (Sp)
 - From 3rd level, [*detect magic*](../spells/spells-detectgo-devilseg.md#detect-magic) as a SLA a number of times/day equal to class level (dragonmark caster level).
@@ -73,7 +73,7 @@
 - From 6th level, gain Endurance as a bonus feat (doubles bonus if already possessed). Immune to fatigue; effects that would exhaust you only fatigue you.
 
 ### Blindsense Mark (Su)
-- At 7th level, expend one use of a dragonmark power to gain blindsense: **Least** 10 ft. (1 hr.), **Lesser** 20 ft. (2 hr.), **Greater** 40 ft. (4 hr.), **Siberys** 80 ft. (8 hr.).
+- **7th level**: Expend one use of a dragonmark power to gain blindsense: **Least** 10 ft. (1 hr.), **Lesser** 20 ft. (2 hr.), **Greater** 40 ft. (4 hr.), **Siberys** 80 ft. (8 hr.).
 
 ### Innate Detect Magic (Su)
 - From 7th level, automatically sense presence (not location, type, or strength) of magical auras within 15 ft./class level (blocked by 1 ft. stone, 1 in. common metal, thin lead, or 3 ft. wood/dirt).

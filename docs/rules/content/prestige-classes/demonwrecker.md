@@ -32,16 +32,16 @@
 - Any weapon wielded (and natural attacks) is treated as good-aligned for overcoming the DR of chaotic evil outsiders.
 
 ### Demonwreck Weapon of Cold Iron (Su)
-- At 2nd level, any weapon wielded (and natural attacks) is treated as cold iron for overcoming the DR of chaotic evil outsiders.
+- **2nd level**: Any weapon wielded (and natural attacks) is treated as cold iron for overcoming the DR of chaotic evil outsiders.
 
 ### Demonwreck Spell Damage (Su)
-- At 3rd level, half of all typed damage dealt by your spells against demons is converted to untyped damage (not subject to energy resistance or immunity).
+- **3rd level**: Half of all typed damage dealt by your spells against demons is converted to untyped damage (not subject to energy resistance or immunity).
 
 ### Demonwreck Weapon Aura (Su)
-- At 4th level, all weapons wielded by allies within 30 ft. (and their natural attacks) are treated as good-aligned and cold iron for overcoming the DR of chaotic evil outsiders.
+- **4th level**: All weapons wielded by allies within 30 ft. (and their natural attacks) are treated as good-aligned and cold iron for overcoming the DR of chaotic evil outsiders.
 
 ### Perfect Breach (Ex)
-- At 5th level, automatically overcomes a chaotic evil outsider's spell resistance.
+- **5th level**: Automatically overcomes a chaotic evil outsider's spell resistance.
 
 ## Arcane & Devilwrecker Adaptations (Table A–2, pp. 170–171)
 - **Demonwrecker Arcane**: d6 HD, 1/2 BAB (+0/+0/+1/+1/+2), +1 arcane spellcasting/level. Replaces *demonwreck weapon of good/cold iron/aura* with *spell smite* (Su: 1/day at 1st, 2/day at 2nd, 3/day at 4th): add primary spellcasting ability modifier (Int or Cha) to attack and damage rolls of one arcane spell requiring an attack roll and dealing damage (applies to one ray only; applies each round for multi-round spells).

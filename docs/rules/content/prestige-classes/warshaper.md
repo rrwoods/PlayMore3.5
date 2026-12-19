@@ -37,16 +37,16 @@
 - Can change morphic weapons as often as desired, even during *polymorph* or wild shape.
 
 ### Morphic Body (Su)
-- At 2nd level, gain `+4` Strength and `+4` Constitution.
+- **2nd level**: Gain `+4` Strength and `+4` Constitution.
 
 ### Morphic Reach (Su)
-- At 3rd level, gain `+5 feet` of reach beyond the emulated form's normal reach (unapparent until used).
+- **3rd level**: Gain `+5 feet` of reach beyond the emulated form's normal reach (unapparent until used).
 
 ### Morphic Healing (Su)
-- At 4th level, gain fast healing `2`.
+- **4th level**: Gain fast healing `2`.
 - As a full-round action with a successful Concentration check (`DC = total damage sustained`), heal `10` points of damage.
 
 ### Flashmorph/Multimorph (Su)
-- At 5th level, gain one of the following based on shapechanging source:
+- **5th level**: Gain one of the following based on shapechanging source:
   - **Flashmorph** (if able to change form at will via change shape, shapechanger subtype, or at-will *polymorph* SLA): Change form as a move action.
   - **Multimorph** (if casting *polymorph*, limited-use *polymorph* SLA, or wild shape): Change forms multiple times during a single effect's duration (each change is a standard action; only the first transformation heals; reverting to natural form ends the effect).

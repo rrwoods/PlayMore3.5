@@ -13,7 +13,7 @@
 
 ## Class Progression (Table 2-15, p. 55)
 
-| Level | BAB | Fort | Ref | Will | Special | Spells per Day / Spells Known |
+| Level | BAB | Fort | Ref | Will | Special | Spellcasting |
 | :---: | :---: | :---: | :---: | :---: | :--- | :--- |
 | 1st | +0 | +2 | +0 | +2 | Telepathy | +1 level of existing arcane spellcasting class |
 | 2nd | +1 | +3 | +0 | +3 | Push the weak mind 1/day, skill boost | — |
@@ -27,30 +27,30 @@
 | 10th | +5 | +7 | +3 | +7 | Enchantment spell power +4, eternal charm (4), thrall | — |
 
 ## Class Features
-### Spells per Day / Spells Known
+### Spellcasting
 - At each odd-numbered level, gain new spells per day (and spells known, if applicable) as if gaining a level in a prior arcane spellcasting class (no other class benefits).
 
 ### Telepathy (Su)
 - Communicate telepathically with any creature within 100 ft. that has a language.
 
 ### Skill Boost (Ex)
-- At 2nd level, add `1/2` mindbender class level as a competence bonus on Bluff, Diplomacy, Intimidate, and Sense Motive checks.
+- **2nd level**: Add `1/2` mindbender class level as a competence bonus on Bluff, Diplomacy, Intimidate, and Sense Motive checks.
 
 ### Push the Weak Mind (Sp)
-- At 2nd level, 1/day (2/day at 5th, 3/day at 8th), affect a Large or smaller living creature within 100 ft. as *suggestion* (duration `5 hours + 1 hour/class level`; suggestion may be communicated telepathically regardless of language). Will save DC `13 + primary spellcasting ability modifier` negates.
+- **2nd level**: 1/day (2/day at 5th, 3/day at 8th), affect a Large or smaller living creature within 100 ft. as *suggestion* (duration `5 hours + 1 hour/class level`; suggestion may be communicated telepathically regardless of language). Will save DC `13 + primary spellcasting ability modifier` negates.
 
 ### Mindread (Sp)
-- At 3rd level, 2/day (4/day at 7th) as a standard action, read surface thoughts of a visible living creature within 100 ft. (mind-affecting; Will DC `12 + primary spellcasting ability modifier` negates; concentration up to 10 minutes; blocked by 1 ft. stone, 1 in. common metal, thin sheet of lead, or 3 ft. wood/dirt; 2nd-level spell equivalent).
+- **3rd level**: 2/day (4/day at 7th) as a standard action, read surface thoughts of a visible living creature within 100 ft. (mind-affecting; Will DC `12 + primary spellcasting ability modifier` negates; concentration up to 10 minutes; blocked by 1 ft. stone, 1 in. common metal, thin sheet of lead, or 3 ft. wood/dirt; 2nd-level spell equivalent).
 
 ### Eternal Charm (Sp)
-- At 4th level, 1/day charm a Large or smaller living creature within 100 ft. as *charm monster* (Will DC `14 + primary spellcasting ability modifier` negates; permanent duration, broken if you or allies injure the target).
+- **4th level**: 1/day charm a Large or smaller living creature within 100 ft. as *charm monster* (Will DC `14 + primary spellcasting ability modifier` negates; permanent duration, broken if you or allies injure the target).
 - Maximum simultaneous charmed creatures: 1 (4th), 2 (6th), 3 (8th), 4 (10th); exceeding the cap frees the longest-charmed target. Immune to *dispel magic*; *break enchantment* treats caster level as `5 + mindbender class level`.
 
 ### Enchantment Spell Power (Ex)
-- At 6th level, gain `+2` (`+4` at 10th level) to caster level when casting enchantment spells.
+- **6th level**: Gain `+2` (`+4` at 10th level) to caster level when casting enchantment spells.
 
 ### Dominate (Sp)
-- At 7th level, 1/day dominate a Large or smaller living creature within 100 ft. as *dominate monster* for 24 hours (Will DC `19 + primary spellcasting ability modifier` negates).
+- **7th level**: 1/day dominate a Large or smaller living creature within 100 ft. as *dominate monster* for 24 hours (Will DC `19 + primary spellcasting ability modifier` negates).
 
 ### Thrall (Su)
-- At 10th level, make one Dominate effect permanent (dominating a second permanent thrall frees the previous one).
+- **10th level**: Make one Dominate effect permanent (dominating a second permanent thrall frees the previous one).

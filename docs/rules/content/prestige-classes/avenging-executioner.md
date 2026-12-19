@@ -35,13 +35,13 @@
 - Stacks with sneak attack damage when both apply; counts as sneak attack for qualifying for feats, prestige classes, and similar options.
 
 ### Rapid Intimidation (Ex)
-- At 2nd level, attempt to [demoralize an opponent](../../mechanics/skills/skills-e-pr.md#intimidate) as a move action instead of a standard action.
+- **2nd level**: Attempt to [demoralize an opponent](../../mechanics/skills/skills-e-pr.md#intimidate) as a move action instead of a standard action.
 - If you have the favored enemy class feature, add your favored enemy bonus to Intimidate checks to demoralize foes of the chosen type (and subtype, if applicable).
 
 ### Dread Blade (Ex)
-- At 4th level, treat shaken, frightened, or panicked creatures as flat-footed for the purpose of dealing sudden strike damage.
+- **4th level**: Treat shaken, frightened, or panicked creatures as flat-footed for the purpose of dealing sudden strike damage.
 
 ### Bloody Murder (Ex)
-- At 5th level, if you deal enough damage with a melee attack to drop a creature (reducing it below 0 hp or killing it), all enemies within 30 feet of you who can see the target become frightened for 1 round.
+- **5th level**: If you deal enough damage with a melee attack to drop a creature (reducing it below 0 hp or killing it), all enemies within 30 feet of you who can see the target become frightened for 1 round.
 - **Save**: Will DC `10 + avenging executioner level + Cha modifier` lessens the effect to shaken.
 - Creatures whose HD exceed your character level are unaffected. Mind-affecting fear ability.

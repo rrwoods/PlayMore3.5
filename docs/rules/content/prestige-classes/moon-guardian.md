@@ -23,18 +23,18 @@
 
 ## Class Features
 ### Natural Spell
-- At 1st level, gains Natural Spell as a bonus feat if he does not already have it.
+- **1st level**: Gains Natural Spell as a bonus feat if he does not already have it.
 
-### Spells per Day/Spells Known
-- At 2nd and 4th levels, gains new spells per day (and spells known, if applicable) and caster level as if gaining a level in the divine spellcasting class that granted access to 3rd-level spells (choose which if multiple). Grants no other class benefits.
+### Spellcasting
+- **2nd and 4th levels**: Gains new spells per day (and spells known, if applicable) and caster level as if gaining a level in the divine spellcasting class that granted access to 3rd-level spells (choose which if multiple). Grants no other class benefits.
 
 ### Voluntary Change (Ex)
-- At 1st level, can voluntarily change into animal or hybrid form without immediately and permanently changing alignment to that of his lycanthrope kind.
+- **1st level**: Can voluntarily change into animal or hybrid form without immediately and permanently changing alignment to that of his lycanthrope kind.
 - Still subject to involuntary transformation under the full moon and when taking damage in combat, but a failed Control Shape check under those circumstances does not change alignment.
 - When failing a Control Shape check to resume humanoid form, may attempt again each subsequent round rather than waiting until dawn.
 
 ### Rapid Change (Ex)
-- At 3rd level, can make a Control Shape check as a move action rather than a standard action (still limited to changing form once per round).
+- **3rd level**: Can make a Control Shape check as a move action rather than a standard action (still limited to changing form once per round).
 
 ### Instantaneous Change (Ex)
-- At 5th level, can make a Control Shape check as a free action, even in response to another's action when it is not his turn (still limited to changing form once per round).
+- **5th level**: Can make a Control Shape check as a free action, even in response to another's action when it is not his turn (still limited to changing form once per round).

@@ -33,10 +33,10 @@
 - Add your solar channeler level to your effective level for turning undead granted by any other class.
 
 ### Spellcasting
-- At 2nd, 3rd, 4th, 6th, 7th, 8th, and 9th levels, gain new spells per day, caster level, and spells known (if applicable) as if you had gained a level in an existing divine spellcasting class.
+- **2nd, 3rd, 4th, 6th, 7th, 8th, and 9th levels**: Gain new spells per day, caster level, and spells known (if applicable) as if you had gained a level in an existing divine spellcasting class.
 
 ### Lesser Channel Solar (Su)
-- At 5th level, expend one daily use of turn undead as an immediate action to transform into a creature resembling a solar.
+- **5th level**: Expend one daily use of turn undead as an immediate action to transform into a creature resembling a solar.
 - At the start of each subsequent turn, expend one additional daily use of turn undead as a swift action to maintain the form, or return to normal form.
 - While in solar form:
   - Your body and gear are replaced by a solar's body and magic greatsword; you become Medium (if of a different size).
@@ -52,4 +52,4 @@
   - All other aspects of your character remain the same.
 
 ### Greater Channel Solar (Su)
-- At 10th level, you can remain in solar form for 1 minute per daily use of turn undead expended.
+- **10th level**: You can remain in solar form for 1 minute per daily use of turn undead expended.

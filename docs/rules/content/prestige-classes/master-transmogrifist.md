@@ -14,7 +14,7 @@
 
 ## Class Progression (Table 2-14, p. 51)
 
-| Level | BAB | Fort | Ref | Will | Special | Spells per Day / Spells Known |
+| Level | BAB | Fort | Ref | Will | Special | Spellcasting |
 | :---: | :---: | :---: | :---: | :---: | :--- | :--- |
 | 1st | +0 | +0 | +0 | +2 | Extended change, favored shape | — |
 | 2nd | +1 | +0 | +0 | +3 | Manifest senses | +1 level of existing arcane spellcasting class |
@@ -28,8 +28,8 @@
 | 10th | +5 | +3 | +3 | +7 | Infinite variety | — |
 
 ## Class Features
-### Spells per Day / Spells Known
-- At 2nd, 3rd, 5th, 6th, 8th, and 9th levels, gain new spells per day (and spells known, if applicable) as if gaining a level in a prior arcane spellcasting class (no other class benefits).
+### Spellcasting
+- **2nd, 3rd, 5th, 6th, 8th, and 9th levels**: Gain new spells per day (and spells known, if applicable) as if gaining a level in a prior arcane spellcasting class (no other class benefits).
 
 ### Extended Change (Ex)
 - Apply Extend Spell to any transmutation spell cast to assume one of your favored shapes (*alter self*, *polymorph*, *polymorph any object*, *shapechange*, etc.) without increasing spell level, casting time, or preparation.
@@ -39,26 +39,26 @@
 - Once per master transmogrifist level beyond 1st, you may replace one previously chosen favored shape.
 
 ### Manifest Senses (Su)
-- At 2nd level, gain the extraordinary senses (blindsense, blindsight, darkvision, low-light vision, scent, tremorsense) of any favored shape you assume.
+- **2nd level**: Gain the extraordinary senses (blindsense, blindsight, darkvision, low-light vision, scent, tremorsense) of any favored shape you assume.
 
 ### Battle Mastery (Ex)
-- At 3rd level, gain a `+2` competence bonus on all attack rolls while in a favored shape (`+4` at 6th level, `+6` at 9th level).
+- **3rd level**: Gain a `+2` competence bonus on all attack rolls while in a favored shape (`+4` at 6th level, `+6` at 9th level).
 
 ### Effortless Change (Ex)
-- At 4th level, apply Still Spell and Silent Spell (without possessing the feats) to any transmutation spell cast to assume a favored shape without increasing spell level, casting time, or preparation.
+- **4th level**: Apply Still Spell and Silent Spell (without possessing the feats) to any transmutation spell cast to assume a favored shape without increasing spell level, casting time, or preparation.
 
 ### Shapechanger (Ex)
-- At 5th level, gain the shapechanger subtype; *alter self* cast by you has a permanent duration (until dismissed or dispelled).
+- **5th level**: Gain the shapechanger subtype; *alter self* cast by you has a permanent duration (until dismissed or dispelled).
 
 ### Reflexive Change (Ex)
-- At 7th level, 1/day as an [immediate action](../../mechanics/action-types.md#immediate-action) in response to another creature's action, cast a prepared/available transmutation spell to assume a favored shape (expends the spell and forfeits your next action).
+- **7th level**: 1/day as an [immediate action](../../mechanics/action-types.md#immediate-action) in response to another creature's action, cast a prepared/available transmutation spell to assume a favored shape (expends the spell and forfeits your next action).
 - While under your own *shapechange* spell, use Reflexive Change at will (up to 1/round; still forfeits next action each time).
 
 ### Manifest Qualities (Ex)
-- At 8th level, gain all extraordinary special qualities of any favored shape you assume.
+- **8th level**: Gain all extraordinary special qualities of any favored shape you assume.
 
 ### Infinite Variety (Su)
-- At 10th level, when casting *polymorph*, *polymorph any object*, or *shapechange* on yourself, combine one favored shape (base form) with one aspect of a second assumable monster:
+- **10th level**: When casting *polymorph*, *polymorph any object*, or *shapechange* on yourself, combine one favored shape (base form) with one aspect of a second assumable monster:
   - Replace base natural armor bonus with the second form's.
   - Add the second form's movement modes.
   - Add one natural attack type (with appropriate reach) not already possessed.

@@ -48,7 +48,7 @@
 - **Violation**: Lose 1 daily use of knight's challenge (or if unavailable, take a `-2` penalty on attack rolls and saves for the rest of that day). You do not force your views on others.
 
 ### Mounted Combat
-- At 2nd level, gain Mounted Combat as a bonus feat.
+- **2nd level**: Gain Mounted Combat as a bonus feat.
 
 ### Shield Block (Ex)
 - During your action, designate a single opponent as the target of this ability; your shield bonus to AC against that foe increases by `+1` at 2nd level, `+2` at 11th level, and `+3` at 20th level.
@@ -60,7 +60,7 @@
 - Ignore standard speed reduction for medium armor at 4th level and heavy armor at 9th level.
 
 ### Bonus Feat
-- At 5th, 10th, and 15th level, gain a bonus feat (meeting prerequisites) from: Animal Affinity, Diehard, Endurance, Great Fortitude, Iron Will, Quick Draw, Ride-By Attack, Spirited Charge, Trample, Weapon Focus (lance).
+- **5th, 10th, and 15th level**: Gain a bonus feat (meeting prerequisites) from: Animal Affinity, Diehard, Endurance, Great Fortitude, Iron Will, Quick Draw, Ride-By Attack, Spirited Charge, Trample, Weapon Focus (lance).
 
 ### Vigilant Defender (Ex)
 - **5th level**: Tumble DC to move through your threatened area or space without provoking attacks of opportunity increases by your knight class level.

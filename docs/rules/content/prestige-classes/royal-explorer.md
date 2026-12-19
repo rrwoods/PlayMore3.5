@@ -28,7 +28,7 @@
 
 ## Class Features
 ### Bonus Language (Ex)
-- At 1st level and every odd-numbered level thereafter, gains one [bonus language](../../mechanics/language.md#languages--alphabets) of choice.
+- **1st level and every odd-numbered level thereafter**: Gains one [bonus language](../../mechanics/language.md#languages--alphabets) of choice.
 
 ### Explorer Lore (Ex)
 - Functions like [bardic knowledge](../classes/bard.md#bardic-knowledge), except check modifier equals `royal explorer level + Int modifier`. Bard levels stack with royal explorer levels for determining this modifier.
@@ -42,19 +42,19 @@
   - 10th level: Use Magic Device
 
 ### Track (Ex)
-- At 2nd level, gains Track as a bonus feat.
+- **2nd level**: Gains Track as a bonus feat.
 
 ### Brave (Ex)
-- At 3rd level, gains a `+4` morale bonus on Will saves against fear effects.
+- **3rd level**: Gains a `+4` morale bonus on Will saves against fear effects.
 
 ### Search Bonus (Ex)
-- At 5th level, gains a `+2` competence bonus on Search and Survival checks made to find a path (including secret doors and following tracks).
+- **5th level**: Gains a `+2` competence bonus on Search and Survival checks made to find a path (including secret doors and following tracks).
 
 ### Never Lost (Ex)
-- At 6th level, automatically succeeds at Survival checks to avoid being lost, and is immune to *maze* spells.
+- **6th level**: Automatically succeeds at Survival checks to avoid being lost, and is immune to *maze* spells.
 
 ### Skill Mastery (Ex)
-- At 7th level, selects `3 + Int modifier` skills; can take 10 on checks with those skills even when stress and distractions would normally prevent it.
+- **7th level**: Selects `3 + Int modifier` skills; can take 10 on checks with those skills even when stress and distractions would normally prevent it.
 
 ### Fearless (Ex)
-- At 9th level, becomes immune to fear effects.
+- **9th level**: Becomes immune to fear effects.

@@ -32,7 +32,7 @@
 - You know your own personal truename. Speaking it requires a Truespeak check (`DC 15 + 2 × your HD + 2`) with a `+4` bonus on the check.
 
 ### Morphic Cadence (Sp)
-- At 2nd, 4th, 6th, 8th, and 10th level, learn one morphic cadence.
+- **2nd, 4th, 6th, 8th, and 10th level**: Learn one morphic cadence.
 - **Activation**: Standard action; requires a successful Truespeak check for your own personal truename.
 - **Law of Resistance**: Applies to each cadence individually (`+2` DC per prior successful use of that cadence in the same day).
 - **Concurrent Use**: Any number of cadences can be active simultaneously.
@@ -51,13 +51,13 @@
   - *Cadence of the Ursine Heart*: Gain an insight bonus to Constitution equal to `morphic cadences known` for `1 minute`.
 
 ### Resonant Voice (Su)
-- Starting at 3rd level, you may increase the Truespeak DC by `+5` when speaking your personal truename; if successful, treat your class level as `3` higher for the effect and duration of any morphic cadence used that round.
+- **3rd level**: You may increase the Truespeak DC by `+5` when speaking your personal truename; if successful, treat your class level as `3` higher for the effect and duration of any morphic cadence used that round.
 
 ### Cadence Mastery (Su)
-- Starting at 5th level, activate multiple morphic cadences simultaneously with a single Truespeak check; increase the Truespeak DC by `+5` for each additional cadence beyond the first.
+- **5th level**: Activate multiple morphic cadences simultaneously with a single Truespeak check; increase the Truespeak DC by `+5` for each additional cadence beyond the first.
 
 ### Alter Personal Truename (Su)
-- At 7th level, other creatures take a `–4` penalty on Truespeak checks to speak your personal truename. At 9th level, this penalty increases to `–8`.
+- **7th level**: Other creatures take a `–4` penalty on Truespeak checks to speak your personal truename. At 9th level, this penalty increases to `–8`.
 
 ### Recitation Feat
-- At 7th level, gain a recitation feat as a bonus feat.
+- **7th level**: Gain a recitation feat as a bonus feat.

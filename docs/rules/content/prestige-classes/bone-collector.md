@@ -23,7 +23,7 @@
 | 6th | +4 | +2 | +2 | +5 | Undead channel | 2 | 2 | 2 |
 
 ## Class Features
-### Spells
+### Spellcasting
 - Divine spellcaster; prepares and casts spells as a cleric using Wisdom (minimum Wis 10 + spell level; save DC 10 + spell level + Wis modifier). Zero spells/day yields only bonus spells from high Wisdom. See [bone-collector-gw.md](../spell-lists/bone-collector.md).
 
 ### Recognize Undead (Ex)
@@ -34,18 +34,18 @@
 - If she has another spellcasting class and Craft Magic Arms and Armor, bone collector levels stack with that class's caster level for determining maximum enhancement bonus.
 
 ### Lesser Bone Weapon
-- At 2nd level+, can craft magic weapons with a +1 enhancement bonus or imbue *flaming*, *ghost touch*, or *truesilver* as if she had Craft Magic Arms and Armor and all prerequisites.
+- **2nd level**: Can craft magic weapons with a +1 enhancement bonus or imbue *flaming*, *ghost touch*, or *truesilver* as if she had Craft Magic Arms and Armor and all prerequisites.
 
 ### Negative Energy Shroud (Su)
-- At 3rd level+, once per day for up to 10 minutes/class level, is perceived as undead by undead creatures and spells (*detect undead*, *deathwatch*); mindless undead ignore her unless ordered to attack undead.
+- **3rd level**: Once per day for up to 10 minutes/class level, is perceived as undead by undead creatures and spells (*detect undead*, *deathwatch*); mindless undead ignore her unless ordered to attack undead.
 - Grants a +2 bonus on saves against negative energy attacks, but healing spells cure only half normal damage. Ends immediately if she attacks an undead creature.
 
 ### Greater Bone Armor
-- At 4th level+, can craft armor/shields up to +3 enhancement or imbue *absorbing*, *cold resistance*, *etherealness*, or *ghost touch*.
+- **4th level**: Can craft armor/shields up to +3 enhancement or imbue *absorbing*, *cold resistance*, *etherealness*, or *ghost touch*.
 
 ### Greater Bone Weapon
-- At 5th level+, can craft weapons up to +3 enhancement or imbue *disruption*, *flaming burst*, *ghost bane*, *undead bane*, or *vampiric*.
+- **5th level**: Can craft weapons up to +3 enhancement or imbue *disruption*, *flaming burst*, *ghost bane*, *undead bane*, or *vampiric*.
 
 ### Undead Channel (Su)
-- At 6th level, once per day in response to an undead's attack (no readied action required), may absorb one magical attack effect (ability damage/drain, negative level, corrupting/paralyzing touch).
+- **6th level**: Once per day in response to an undead's attack (no readied action required), may absorb one magical attack effect (ability damage/drain, negative level, corrupting/paralyzing touch).
 - Negates the effect on herself and stores it for up to 24 hours. Activating it is a free action, discharging via a touch attack as if the original undead made the attack.

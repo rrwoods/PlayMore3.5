@@ -35,7 +35,7 @@ Unless noted, each may be selected only once:
 - **Class Skills**: Choose any twelve skills as class skills, plus Craft (Int) and Profession (Wis).
 - **Weapon and Armor Proficiency**: All simple weapons, one martial weapon; light armor.
 
-### Class Progression (Table 2–7, p. 77)
+### Class Progression (Table 2–7)
 
 | Level | BAB | Good Saves | Poor Save | Special |
 | :--- | :--- | :--- | :--- | :--- |
@@ -72,7 +72,7 @@ Unless noted, each may be selected only once:
 - **Class Skills**: Choose any four skills as class skills, plus Craft (Int), Knowledge (all) (Int), and Profession (Wis).
 - **Weapon and Armor Proficiency**: One simple weapon; no armor.
 
-### Class Progression (Table 2–8, p. 78)
+### Class Progression (Table 2–8)
 
 | Level | BAB | Good Save | Poor Saves | Special |
 | :--- | :--- | :--- | :--- | :--- |
@@ -97,7 +97,7 @@ Unless noted, each may be selected only once:
 | 19th | +9/+4 | +11 | +6 | — |
 | 20th | +10/+5 | +12 | +6 | Bonus feat |
 
-### Spells per Day
+### Spellcasting
 
 | Level | 0 | 1st | 2nd | 3rd | 4th | 5th | 6th | 7th | 8th | 9th |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
@@ -122,7 +122,7 @@ Unless noted, each may be selected only once:
 | 19th | 6 | 6 | 6 | 6 | 6 | 6 | 6 | 6 | 5 | 3 |
 | 20th | 6 | 6 | 6 | 6 | 6 | 6 | 6 | 6 | 6 | 5 |
 
-### Spells Known (Table 2–9, p. 78)
+### Spells Known (Table 2–9)
 
 | Level |
 | :--- |
@@ -147,7 +147,7 @@ Unless noted, each may be selected only once:
 | 19th |
 | 20th |
 
-### Spells per Day
+### Spellcasting
 
 | Level | 0 | 1st | 2nd | 3rd | 4th | 5th | 6th | 7th | 8th | 9th |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
@@ -190,7 +190,7 @@ Unless noted, each may be selected only once:
 - **Class Skills**: Choose any six skills as class skills, plus Craft (Int).
 - **Weapon and Armor Proficiency**: All simple and martial weapons; light and medium armor; shields (but not tower shields). Heavy armor proficiency requires selecting the Armor Proficiency (heavy) feat.
 
-### Class Progression (Table 2–10, p. 78)
+### Class Progression (Table 2–10)
 
 | Level | BAB | Good Save | Poor Saves | Special |
 | :--- | :--- | :--- | :--- | :--- |

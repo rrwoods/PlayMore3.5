@@ -31,7 +31,7 @@
 - In light or no armor (or when using a double weapon such as kusari-gama in any armor), fight with two weapons as if possessing Two-Weapon Fighting *(3.0e: Ambidexterity and Two-Weapon Fighting)*.
 
 ### Voice of the Storm (Su)
-- At 3rd level, 1/day as a free action, add class level as an enhancement bonus to Strength for 1 round.
+- **3rd level**: 1/day as a free action, add class level as an enhancement bonus to Strength for 1 round.
 
 ### Yoritomo's Rolling Wave (Ex)
-- At 5th level, when using the Dodge feat, add Int or Wis bonus (whichever is higher) to the dodge bonus to AC granted by Dodge.
+- **5th level**: When using the Dodge feat, add Int or Wis bonus (whichever is higher) to the dodge bonus to AC granted by Dodge.

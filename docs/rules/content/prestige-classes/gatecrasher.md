@@ -31,34 +31,34 @@
 - Use *analyze portal* `1/day` per gatecrasher level (as sorcerer of character level).
 
 ### Bonus Language
-- At 1st, 4th, 7th, and 10th levels, gain a bonus planar language (Abyssal, Aquan, Auran, Celestial, Ignan, Infernal, Terran, etc.).
+- **1st, 4th, 7th, and 10th levels**: Gain a bonus planar language (Abyssal, Aquan, Auran, Celestial, Ignan, Infernal, Terran, etc.).
 
 ### Comprehension (Ex)
-- At 2nd level, `+2` insight bonus on Decipher Script, Use Magic Device, and Search/Disable Device checks for magic traps.
+- **2nd level**: `+2` insight bonus on Decipher Script, Use Magic Device, and Search/Disable Device checks for magic traps.
 
 ### Open Portal (Su)
-- At 3rd level, force open magic portals without key/spell/device via Open Lock using Int modifier instead of Dex modifier (`1` round full-round action; portal stays open `1d4+1` rounds). Typical DCs: keyed portal `30`, *seal portal* `20 + CL`, deity-created `50`.
+- **3rd level**: Force open magic portals without key/spell/device via Open Lock using Int modifier instead of Dex modifier (`1` round full-round action; portal stays open `1d4+1` rounds). Typical DCs: keyed portal `30`, *seal portal* `20 + CL`, deity-created `50`.
 
 ### Summon Spell Dampening (Su)
-- At 4th level+, `3/day` create a `100-ft.` radius field for `10` rounds suppressing summoning and calling spells/SLAs (previously summoned creatures unaffected; creatures summoned outside can enter).
+- **4th level**: `3/day` create a `100-ft.` radius field for `10` rounds suppressing summoning and calling spells/SLAs (previously summoned creatures unaffected; creatures summoned outside can enter).
 
 ### Silver Tongue (Ex)
-- At 5th level+, `+2` insight bonus on Bluff, Diplomacy, Gather Information, Intimidate, and Sense Motive checks.
+- **5th level**: `+2` insight bonus on Bluff, Diplomacy, Gather Information, Intimidate, and Sense Motive checks.
 
 ### Planar Survival (Ex)
-- At 6th level+, immune to natural planar effects negated by *avoid planar effects* on the plane currently visited (does not protect against attacks, unusual hazards, or effects on other planes).
+- **6th level**: Immune to natural planar effects negated by *avoid planar effects* on the plane currently visited (does not protect against attacks, unusual hazards, or effects on other planes).
 
 ### Damage Reduction (Ex/Su)
-- At 7th level+, gain DR `5/magic` (does not stack with other DR).
+- **7th level**: Gain DR `5/magic` (does not stack with other DR).
 
 ### Scramble Portal (Sp)
-- At 8th level+, cast *scramble portal* `3/day` (CL = gatecrasher level).
+- **8th level**: Cast *scramble portal* `3/day` (CL = gatecrasher level).
 
 ### Plane Shift (Sp)
-- At 9th level+, cast *plane shift* `1/day` (CL 15th).
+- **9th level**: Cast *plane shift* `1/day` (CL 15th).
 
 ### Planar Dampening (Sp)
-- At 10th level, `3/day` create a `30-ft.` radius field for `10` rounds suppressing spells/SLAs cast inside that access other planes (*astral projection*, *banishment*, *blink*, *commune*, *contact other plane*, *dimension door*, *dismissal*, *ethereal jaunt*, *etherealness*, *gate*, *interplanar message*, *Leomund's secret chest*, *make manifest*, *mass manifest*, *maze*, *Mordenkainen's magnificent mansion*, *plane shift*, *reality maelstrom*, *rope trick*, *teleport*, *teleportation circle*, *greater teleport*, *vanish*). Summoning/calling reaches only same-plane creatures; `[Shadow]` subschool works only on Plane of Shadow; banishment effects of *blasphemy*/*dictum*/*holy word*/*word of chaos* are suppressed.
+- **10th level**: `3/day` create a `30-ft.` radius field for `10` rounds suppressing spells/SLAs cast inside that access other planes (*astral projection*, *banishment*, *blink*, *commune*, *contact other plane*, *dimension door*, *dismissal*, *ethereal jaunt*, *etherealness*, *gate*, *interplanar message*, *Leomund's secret chest*, *make manifest*, *mass manifest*, *maze*, *Mordenkainen's magnificent mansion*, *plane shift*, *reality maelstrom*, *rope trick*, *teleport*, *teleportation circle*, *greater teleport*, *vanish*). Summoning/calling reaches only same-plane creatures; `[Shadow]` subschool works only on Plane of Shadow; banishment effects of *blasphemy*/*dictum*/*holy word*/*word of chaos* are suppressed.
 
 ## Epic Progression
 - **Source**: *Epic Level Handbook* (web supplement), p. 8 (3.0e *Manual of the Planes* ported to 3.5e)

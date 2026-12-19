@@ -43,8 +43,8 @@
 - From 3rd level, expand *plague bearer* to use any disease (including magical diseases like *devil chills* or *mummy rot*) that you have personally diagnosed and successfully treated with a Heal check. Always take 10 on Heal checks to diagnose or treat disease.
 
 ### Nosomatic Touch (Su)
-- At 4th level, combine *pestilential touch* and *plague bearer* in a single melee touch attack (expending both spell/SLA and dragonmark power as normal; cannot use *mass inflict* spells).
+- **4th level**: Combine *pestilential touch* and *plague bearer* in a single melee touch attack (expending both spell/SLA and dragonmark power as normal; cannot use *mass inflict* spells).
 
 ### Ascendant Carrier (Ex)
-- At 5th level, immune to all diseases (including supernatural/magical diseases like lycanthropy and *mummy rot*; existing diseases are cured) and immune to nauseated and sickened conditions.
+- **5th level**: Immune to all diseases (including supernatural/magical diseases like lycanthropy and *mummy rot*; existing diseases are cured) and immune to nauseated and sickened conditions.
 - Use *remove disease* 1/day as a SLA at dragonmark caster level.

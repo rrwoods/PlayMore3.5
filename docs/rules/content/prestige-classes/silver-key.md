@@ -44,22 +44,22 @@
 - Use Spellcraft to identify magic traps/wards within 60 ft. as *detect magic* or *read magic* at DC +2 (e.g., *glyph of warding* DC 15, *symbol* DC 21, school of magic DC 17 + spell level).
 
 ### Crafty Hands (Su)
-- At 2nd level, move action to manipulate mechanical devices (up to 5 lb., including *warder's keys*) at up to 60 ft. range for Open Lock and Disable Device checks (requires Concentration if distracted).
+- **2nd level**: Move action to manipulate mechanical devices (up to 5 lb., including *warder's keys*) at up to 60 ft. range for Open Lock and Disable Device checks (requires Concentration if distracted).
 
 ### Invisibility (Sp)
-- At 3rd level, *invisibility* 1/day (CL = character level); with a Mark of Warding, expend one dragonmark power use for an extra daily use.
+- **3rd level**: *invisibility* 1/day (CL = character level); with a Mark of Warding, expend one dragonmark power use for an extra daily use.
 
 ### Sly Soul (Ex)
-- At 5th level, gain spell resistance 15 + silver key level.
+- **5th level**: Gain spell resistance 15 + silver key level.
 
 ### Cunning Body (Su)
-- At 6th level, automatically activate *water breathing* (when submerged), *feather fall* (falling > 5 ft.), and *remove paralysis* (when paralyzed), each 1/day (CL = silver key level; personal only). With a lesser or greater Mark of Warding, expend a lesser/greater dragonmark use as an immediate action for an extra use.
+- **6th level**: Automatically activate *water breathing* (when submerged), *feather fall* (falling > 5 ft.), and *remove paralysis* (when paralyzed), each 1/day (CL = silver key level; personal only). With a lesser or greater Mark of Warding, expend a lesser/greater dragonmark use as an immediate action for an extra use.
 
 ### Slippery Mind (Ex)
-- At 8th level, if you fail a save against a mind-affecting effect, retry 1 round later at the same DC. With a greater Mark of Warding, expend a greater dragonmark use for a third save 1 round later.
+- **8th level**: If you fail a save against a mind-affecting effect, retry 1 round later at the same DC. With a greater Mark of Warding, expend a greater dragonmark use for a third save 1 round later.
 
 ### Veiled Spirit (Su)
-- At 9th level, +2 bonus on Hide checks and +4 bonus on Will saves to resist divination effects.
+- **9th level**: +2 bonus on Hide checks and +4 bonus on Will saves to resist divination effects.
 
 ### Master of Doors (Su)
-- At 10th level, bypass *arcane lock* as caster, ignore *glyphs of warding* as if knowing password, bypass *hold portal* as *knock* at will, follow through *phase door*, and enter *Mordenkainen's magnificent mansion* or *dragonmark demesne* regardless of designation.
+- **10th level**: Bypass *arcane lock* as caster, ignore *glyphs of warding* as if knowing password, bypass *hold portal* as *knock* at will, follow through *phase door*, and enter *Mordenkainen's magnificent mansion* or *dragonmark demesne* regardless of designation.

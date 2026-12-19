@@ -28,30 +28,30 @@
 ### Spellcasting
 - At each level, gain new spells per day, caster level, and spells known (if applicable) as if you had gained a level in a spellcasting class you belonged to before entering this prestige class.
 
-### Moon Blessing (Su, p. 81)
+### Moon Blessing (Su)
 - During waning or new moon: spend 1 turn undead attempt as an immediate action to gain a sacred bonus equal to your class level on a single saving throw against a spell or spell-like ability.
 - During waxing or full moon: spend 1 turn undead attempt as a swift action to increase the save DC of a single spell or spell-like ability you use by your class level.
 
 ### Special Mount
-- At 1st level, call a special mount as a paladin, always matching your alignment. Paladin and Knight of the Blue Moon levels stack for special mount abilities; if you do not have a familiar, sorcerer or wizard levels also stack.
+- **1st level**: Call a special mount as a paladin, always matching your alignment. Paladin and Knight of the Blue Moon levels stack for special mount abilities; if you do not have a familiar, sorcerer or wizard levels also stack.
 
-### Faerie Fire (Sp, p. 81)
-- At 2nd level, use *faerie fire* 3/day.
+### Faerie Fire (Sp)
+- **2nd level**: Use *faerie fire* 3/day.
 
-### Lunar Sight (Ex, p. 81)
-- At 2nd level, gain low-light vision; if you already have low-light vision, gain improved low-light vision (see 4× as far as a human in poor illumination).
+### Lunar Sight (Ex)
+- **2nd level**: Gain low-light vision; if you already have low-light vision, gain improved low-light vision (see 4× as far as a human in poor illumination).
 
-### Divine Moonlight (Su, p. 81)
-- At 3rd level, any spell you cast with the light descriptor is heightened by 1 level as if by Heighten Spell without requiring a higher-level slot or advance preparation.
+### Divine Moonlight (Su)
+- **3rd level**: Any spell you cast with the light descriptor is heightened by 1 level as if by Heighten Spell without requiring a higher-level slot or advance preparation.
 
-### Selûne’s Foresight (Su, p. 81)
-- At 3rd level, gain a +2 insight bonus on initiative rolls.
+### Selûne’s Foresight (Su)
+- **3rd level**: Gain a +2 insight bonus on initiative rolls.
 
-### Weavesight (Sp, p. 81)
-- At 4th level, use *arcane sight* 3/day.
+### Weavesight (Sp)
+- **4th level**: Use *arcane sight* 3/day.
 
-### Moon Kiss (Su, p. 81)
-- At 5th level, spend 1 turn undead attempt:
+### Moon Kiss (Su)
+- **5th level**: Spend 1 turn undead attempt:
   - *Waxing or full moon* (swift action): a magic weapon you wield gains the *brilliant energy* property for 1 round.
   - *Waning or new moon* (immediate action): armor you wear gains spell resistance equal to 10 + your character level for 1 round.
 

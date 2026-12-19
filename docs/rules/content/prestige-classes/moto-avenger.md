@@ -39,10 +39,10 @@
 - Lasts `3 + new Con mod` rounds; fatigued afterward for encounter. Does not stack with barbarian rage, but uses higher daily uses and adds +2 Str, +2 Con, +1 Will when raging against Shadowlands foes.
 
 ### Mettle (Ex)
-- At 2nd level, on a successful Will or Fortitude save against an effect with "Will partial", "Fortitude half", or similar, suffer no effect.
+- **2nd level**: On a successful Will or Fortitude save against an effect with "Will partial", "Fortitude half", or similar, suffer no effect.
 
 ### Smite Shadowlands (Su)
-- At 3rd level (1/day, +1/day every 3 levels), melee attack vs. Shadowlands/Tainted foe with +4 attack bonus and `+2/class level` damage.
+- **3rd level**: (1/day, +1/day every 3 levels) melee attack vs. Shadowlands/Tainted foe with +4 attack bonus and `+2/class level` damage.
 
 ### Bloodied but Unbowed (Su)
-- At 10th level, upon dying, may will spirit to shred corpse: prevents spontaneous Shadowlands animation, prevents *animate dead* from creating a zombie (skeleton only), and blocks *raise dead* (requires *true resurrection*).
+- **10th level**: Upon dying, may will spirit to shred corpse: prevents spontaneous Shadowlands animation, prevents *animate dead* from creating a zombie (skeleton only), and blocks *raise dead* (requires *true resurrection*).

@@ -36,24 +36,24 @@
 - While essentia is invested in incandescent strike, hands glow with bright light equivalent to a *light* spell.
 
 ### Fast Healing (Su)
-- At 2nd level, gain fast healing equal to the points of essentia invested in this ability for up to `incandescent champion level` rounds per day (no action to activate; swift action to invest essentia).
-- At 9th level, each adjacent ally when activated also gains fast healing at the same rate and duration.
+- **2nd level**: Gain fast healing equal to the points of essentia invested in this ability for up to `incandescent champion level` rounds per day (no action to activate; swift action to invest essentia).
+- **9th level**: Each adjacent ally when activated also gains fast healing at the same rate and duration.
 
 ### Unbearable Countenance (Su)
-- At 3rd level, always active; as a move action, glance at one foe within 30 ft. to render it shaken for 1 round (Will negates, DC `10 + invested essentia + Cha modifier`; mind-affecting fear effect).
+- **3rd level**: Always active; as a move action, glance at one foe within 30 ft. to render it shaken for 1 round (Will negates, DC `10 + invested essentia + Cha modifier`; mind-affecting fear effect).
 - A foe that successfully saves is immune to your unbearable countenance for 1 hour.
 
 ### Incarnum Overload (Ex)
-- At 4th level, 1/day (2/day at 7th, 3/day at 10th) as a free action, boost the maximum essentia capacity of one soulmeld, incarnum feat, or special ability that allows essentia investment by `Cha bonus` (minimum `+1`) for 1 round.
+- **4th level**: 1/day (2/day at 7th, 3/day at 10th) as a free action, boost the maximum essentia capacity of one soulmeld, incarnum feat, or special ability that allows essentia investment by `Cha bonus` (minimum `+1`) for 1 round.
 
 ### Incandescent Ray (Su)
-- At 5th level, at will as a standard action, make a ranged touch attack (range 60 ft.) dealing `1d8` damage per point of essentia invested in this ability.
+- **5th level**: At will as a standard action, make a ranged touch attack (range 60 ft.) dealing `1d8` damage per point of essentia invested in this ability.
 
 ### Incandescent Aura (Su)
-- At 8th level, always active; at the start of your turn, each adjacent creature you designate as a foe takes `1d6` damage per point of essentia invested in this ability (Will half, DC `10 + invested essentia + Cha modifier`).
+- **8th level**: Always active; at the start of your turn, each adjacent creature you designate as a foe takes `1d6` damage per point of essentia invested in this ability (Will half, DC `10 + invested essentia + Cha modifier`).
 - While essentia is invested in incandescent aura, shine with bright light equivalent to a *daylight* spell (CL equals incandescent champion level).
 
 ### Incandescent Transcendence
-- At 10th level, type changes to outsider with the native and good subtypes.
+- **10th level**: Type changes to outsider with the native and good subtypes.
 - Natural weapons and wielded weapons count as good-aligned for overcoming damage reduction.
 - 1/day as a standard action, transform into pure luminous energy for `Cha modifier` rounds (minimum 1): become incorporeal, gain a 60 ft. fly speed (perfect), cannot make attacks, cast spells, or activate special abilities (can still invest essentia and incandescent aura functions normally); cannot end prematurely.

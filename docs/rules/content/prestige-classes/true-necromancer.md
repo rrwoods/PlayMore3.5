@@ -40,27 +40,27 @@
 - True necromancer levels stack with all other classes granting rebuke undead to determine effective cleric level for [rebuking](../../mechanics/turning.md#5-rebuking); Necromantic Prowess also applies once gained.
 
 ### Create Undead (Sp)
-- At 2nd level, cast *create undead* `1/day` (`2/day` at 5th+); must still supply requisite material components.
+- **2nd level**: Cast *create undead* `1/day` (`2/day` at 5th+); must still supply requisite material components.
 - Caster level equals `character level + necromantic prowess bonus`.
 
 ### Necromantic Prowess (Ex)
 - Increases effective caster level when rebuking undead, casting a necromancy spell, or using a spell-like ability that mimics a necromancy spell: `+1` at 3rd, `+2` at 6th, `+3` at 9th, `+4` at 12th+.
 
 ### Zone of Desecration (Su)
-- At 4th level, aura identical to [*desecrate*](../spells/spells-dep-detectgh.md#desecrate), except that it affects only allied undead.
+- **4th level**: Aura identical to [*desecrate*](../spells/spells-dep-detectgh.md#desecrate), except that it affects only allied undead.
 
 ### Major Desecration (Su)
-- At 7th level, Zone of Desecration extends to a radius of `10 ft. × true necromancer class level`.
+- **7th level**: Zone of Desecration extends to a radius of `10 ft. × true necromancer class level`.
 
 ### Create Greater Undead (Sp)
-- At 8th level, cast *create greater undead* `1/day` (`2/day` at 11th+); must still supply requisite material component.
+- **8th level**: Cast *create greater undead* `1/day` (`2/day` at 11th+); must still supply requisite material component.
 - Caster level equals `character level + necromantic prowess bonus`.
 
 ### Horrid Wilting (Sp)
-- At 10th level, use *horrid wilting* `1/day`; caster level equals `character level + necromantic prowess bonus`.
+- **10th level**: Use *horrid wilting* `1/day`; caster level equals `character level + necromantic prowess bonus`.
 
 ### Energy Drain (Sp)
-- At 13th level, use *energy drain* `1/day`; caster level equals `character level + necromantic prowess bonus`.
+- **13th level**: Use *energy drain* `1/day`; caster level equals `character level + necromantic prowess bonus`.
 
 ### Wail of the Banshee (Sp)
-- At 14th level, use *wail of the banshee* `1/day`; caster level equals `character level + necromantic prowess bonus`.
+- **14th level**: Use *wail of the banshee* `1/day`; caster level equals `character level + necromantic prowess bonus`.

@@ -12,7 +12,7 @@
 - **Special**: Ability to fly naturally, via shapechanging, or by casting a flight-granting spell (magic items do not qualify).
 
 ## Class Progression (Table 6–8, pp. 165–166)
-| Level | BAB | Fort | Ref | Will | Special | Spells per Day |
+| Level | BAB | Fort | Ref | Will | Special | Spellcasting |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | 1st | +0 | +0 | +0 | +2 | Natural flyer, improved flight | — |
 | 2nd | +1 | +0 | +0 | +3 | Flyby Attack, extend flight | +1 level of existing class |
@@ -28,22 +28,22 @@
 - Add class level to caster level for spells that grant flight (*air walk*, *alter self*\* , *baleful polymorph*\* , *feather fall*, *fly*, *gaseous form*, *jump*, *levitate*, *overland flight*, *polymorph*\* , *polymorph any object*\* , *reverse gravity*, *shapechange*\* , *wind walk*; \* when assuming a winged form).
 
 ### Flyby Attack (Ex)
-- At 2nd level, gain Flyby Attack as a bonus feat.
+- **2nd level**: Gain Flyby Attack as a bonus feat.
 
 ### Extend Flight (Su)
-- At 2nd level, spells you cast that grant flight have their duration doubled as if by Extend Spell.
+- **2nd level**: Spells you cast that grant flight have their duration doubled as if by Extend Spell.
 
 ### Improved Maneuverability (Ex)
-- At 3rd level, flight you gain or grant (including via magic items) has maneuverability improved by one step.
+- **3rd level**: Flight you gain or grant (including via magic items) has maneuverability improved by one step.
 
 ### Tenacious Flight (Su)
-- At 3rd level, dispel DC against flight-granting spells you cast is 15 + caster level.
+- **3rd level**: Dispel DC against flight-granting spells you cast is 15 + caster level.
 
 ### Quicken Flight (Su)
-- At 4th level, cast flight-granting spells on yourself as a free action (as Quicken Spell).
+- **4th level**: Cast flight-granting spells on yourself as a free action (as Quicken Spell).
 
 ### Fast Flight (Ex)
-- At 5th level, flight you gain or grant (including via magic items) gains +10 ft. fly speed.
+- **5th level**: Flight you gain or grant (including via magic items) gains +10 ft. fly speed.
 
 ### Reflexive Flight (Su)
-- At 5th level, cast a flight-granting spell on yourself as a free action even when it is not your turn, if you are falling.
+- **5th level**: Cast a flight-granting spell on yourself as a free action even when it is not your turn, if you are falling.

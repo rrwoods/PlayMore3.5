@@ -45,12 +45,12 @@
 - If your unarmed attack already deals this amount of damage, increase the base damage to the next step on the monk class table.
 
 ### Uncanny Dodge (Ex)
-- At 2nd level, you cannot be caught flat-footed and react to danger before senses normally allow (see [barbarian class feature](../classes/warblade.md#uncanny-dodge-ex)).
+- **2nd level**: You cannot be caught flat-footed and react to danger before senses normally allow (see [barbarian class feature](../classes/warblade.md#uncanny-dodge-ex)).
 - If you already have uncanny dodge from another class, gain improved uncanny dodge instead.
 
 ### Untamed Strike (Su)
-- At 2nd level, unarmed strikes are treated as magic weapons (see [monk's ki strike](../classes/monk.md#ki-strike-su)).
+- **2nd level**: Unarmed strikes are treated as magic weapons (see [monk's ki strike](../classes/monk.md#ki-strike-su)).
 - If your unarmed strikes are already magical, they are instead treated as lesser ghost touch weapons (deal full damage against incorporeal creatures 50% of the time and half damage the rest of the time).
 
 ### Scent (Su)
-- At 3rd level, gain the supernatural ability to detect approaching enemies, sniff out hidden foes, and track by sense of smell (otherwise functions like the extraordinary [Scent](../../mechanics/senses.md#scent) ability).
+- **3rd level**: Gain the supernatural ability to detect approaching enemies, sniff out hidden foes, and track by sense of smell (otherwise functions like the extraordinary [Scent](../../mechanics/senses.md#scent) ability).

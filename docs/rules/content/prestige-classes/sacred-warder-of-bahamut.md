@@ -33,26 +33,26 @@
 
 ## Class Features
 ### Divine Conversion
-- At 1st level, lose all effective sorcerer levels gained from age and draconic variety; add that many effective levels to an existing divine spellcasting class.
+- **1st level**: Lose all effective sorcerer levels gained from age and draconic variety; add that many effective levels to an existing divine spellcasting class.
 - Applies only to spellcasting (spells per day and caster level), not to other class features (such as turning undead or wild shape).
 - If the dragon advances an age category after taking levels in this class, additional sorcerer caster levels gained from aging are added to its effective divine spellcasting level.
 
 ### Smite Evil Dragons (Su)
-- At 2nd level (1/day; 2/day at 6th; 3/day at 10th), make one normal melee attack against an evil creature of the dragon type, adding Cha bonus to attack roll and `+1` damage per class level.
+- **2nd level**: (1/day; 2/day at 6th; 3/day at 10th) make one normal melee attack against an evil creature of the dragon type, adding Cha bonus to attack roll and `+1` damage per class level.
 - Expended with no effect if used on a non-evil dragon or a non-dragon.
 
 ### Spellcasting
 - From 2nd level on, each level grants `+1 level` of an existing divine spellcasting class (spells per day and caster level only).
 
 ### Aura of Courage (Ex)
-- At 3rd level, immune to fear effects.
+- **3rd level**: Immune to fear effects.
 - Allies within frightful presence radius (`30 ft × age category`) are unaffected by the dragon's frightful presence, cannot be panicked by an evil dragon's frightful presence regardless of HD, and gain a morale bonus on saves against fear equal to `class level + Cha modifier`.
 - Enemies within the aura are affected normally by frightful presence.
 
 ### Sacred Shield (Su)
-- At 7th level, 3/day surround self and equipment with a protective aura lasting 10 minutes that absorbs `10 × class level` points of damage from any source before collapsing.
+- **7th level**: 3/day surround self and equipment with a protective aura lasting 10 minutes that absorbs `10 × class level` points of damage from any source before collapsing.
 - Damage the dragon would not take anyway (immunities, damage reduction, etc.) does not count against the shield's capacity.
 
 ### Area Sacred Shield (Su)
-- At 12th level, extend sacred shield to protect a 30-foot-radius area anywhere within line of sight (can be mobile with respect to an unattended object or willing creature, including the dragon itself).
+- **12th level**: Extend sacred shield to protect a 30-foot-radius area anywhere within line of sight (can be mobile with respect to an unattended object or willing creature, including the dragon itself).
 - Blocks incoming attacks, but creatures inside can attack out through the shield.

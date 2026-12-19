@@ -12,7 +12,7 @@
 
 ## Class Progression (Table 6–17, p. 196)
 
-| Level | BAB | Fort | Ref | Will | Special | Spells per Day |
+| Level | BAB | Fort | Ref | Will | Special | Spellcasting |
 | :---: | :---: | :---: | :---: | :---: | :--- | :--- |
 | 1st | +0 | +0 | +0 | +2 | Improved ally | +1 level of existing spellcasting class |
 | 2nd | +1 | +0 | +0 | +3 | Augment Summoning | +1 level of existing spellcasting class |
@@ -21,20 +21,20 @@
 | 5th | +2 | +1 | +1 | +4 | Planar cohort | +1 level of existing spellcasting class |
 
 ## Class Features
-### Spells per Day
+### Spellcasting
 - Each level grants spells per day and effective caster level as if gaining a level in a prior spellcasting class (no other class benefits).
 
 ### Improved Ally
 - When casting *planar ally* (lesser, standard, or greater) on a creature sharing at least one alignment component, adjusting its attitude to helpful via Diplomacy reduces its standard fee by 50% (max 1 improved ally at a time).
 
 ### Augment Summoning
-- At 2nd level, gain Augment Summoning as a bonus feat.
+- **2nd level**: Gain Augment Summoning as a bonus feat.
 
 ### Extended Summoning
-- At 3rd level, all `[Summoning]` spells have doubled duration (stacks with Extend Spell).
+- **3rd level**: All `[Summoning]` spells have doubled duration (stacks with Extend Spell).
 
 ### Contingent Conjuration
-- At 4th level, prepare one summoning or calling spell ahead of time to trigger as *contingency* (max 1 active at a time).
+- **4th level**: Prepare one summoning or calling spell ahead of time to trigger as *contingency* (max 1 active at a time).
 
 ### Planar Cohort
-- At 5th level, call a planar cohort via *planar ally* (costs `1,000 gp × HD`, not reduced by improved ally, plus spell XP cost; cohort HD <= thaumaturgist HD; cohort ECL <= `character level - 2`; max 1 planar cohort, replaces Leadership cohort).
+- **5th level**: Call a planar cohort via *planar ally* (costs `1,000 gp × HD`, not reduced by improved ally, plus spell XP cost; cohort HD <= thaumaturgist HD; cohort ECL <= `character level - 2`; max 1 planar cohort, replaces Leadership cohort).

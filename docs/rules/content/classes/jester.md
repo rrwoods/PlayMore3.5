@@ -32,7 +32,7 @@
 | 19th | +14/+9/+4 | +6 | +11 | +11 | — |
 | 20th | +15/+10/+5 | +6 | +12 | +12 | Jester's audacity +5 |
 
-### Spells per Day
+### Spellcasting
 
 | Level | 0 | 1st | 2nd | 3rd | 4th | 5th | 6th |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
@@ -84,7 +84,7 @@
 
 ## Class Features
 
-### Spells
+### Spellcasting
 - **Type & List**: Spontaneous arcane spellcaster; draws from the [jester spell list](../spell-lists/jester.md).
 - **Ability Requirement & Save DC**: Minimum Charisma `10 + spell level` to learn or cast; Save DC = `10 + spell level + Cha modifier`. Receives bonus spells for high Charisma (if table lists `0` spells per day, gains only bonus spells).
 - **Spell Swapping**: At 5th level and every 3 jester levels thereafter (8th, 11th, 14th, 17th, 20th), may replace one known spell with a new spell of the same level from the jester spell list.

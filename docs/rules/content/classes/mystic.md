@@ -32,7 +32,7 @@
 | 19th | +14/+9/+4 | +11 | +6 | +11 | — |
 | 20th | +15/+10/+5 | +12 | +6 | +12 | — |
 
-### Spells per Day
+### Spellcasting
 
 | Level | 0 | 1st | 2nd | 3rd | 4th | 5th | 6th | 7th | 8th | 9th |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
@@ -86,7 +86,7 @@
 
 ## Class Features
 
-### Spells
+### Spellcasting
 - **Type & List**: Spontaneous divine spellcaster; draws spells from the cleric spell list (including new cleric/mystic spells in *Dragonlance Campaign Setting*).
 - **Key Ability & Save DC**: Wisdom determines highest spell level castable (10 + spell level), bonus spells per day, and save DC (10 + spell level + Wis modifier). Number of spells known is fixed by Table 2-3 (not increased by Wisdom).
 - **Spell Swapping**: At 4th level and every even-numbered level thereafter, may exchange one known spell for another of the same level, provided the swapped spell is at least two levels lower than the highest spell level the mystic can cast. Cannot swap a domain spell.

@@ -32,19 +32,19 @@
 - Class levels stack with other wild empathy classes; treat vermin as magical beasts for wild empathy.
 
 ### Darkness (Sp)
-- At 2nd level, *darkness* 3/day (4/day if you already have *darkness* SLA), CL = character level.
+- **2nd level**: *darkness* 3/day (4/day if you already have *darkness* SLA), CL = character level.
 
 ### Unexpected Assault (Ex)
-- At 2nd level, +4 bonus on initiative checks if allowed to act during the surprise round.
+- **2nd level**: +4 bonus on initiative checks if allowed to act during the surprise round.
 
 ### Veil of Shadow (Su)
-- At 3rd level, bonus on Hide and Move Silently checks equal to class level in shadowy illumination or darkness.
+- **3rd level**: Bonus on Hide and Move Silently checks equal to class level in shadowy illumination or darkness.
 
 ### Perfect Sight (Su)
-- At 4th level, 1/day as a free action gain blindsight 60 ft. and +10 insight bonus on Listen and Spot for 5 + Wis modifier rounds.
+- **4th level**: 1/day as a free action gain blindsight 60 ft. and +10 insight bonus on Listen and Spot for 5 + Wis modifier rounds.
 
 ### Sculpt Shadow (Su)
-- At 4th level, *darkness* spell/SLA can instead create eight contiguous 5-ft. squares of shadowy illumination (first adjacent to you).
+- **4th level**: *darkness* spell/SLA can instead create eight contiguous 5-ft. squares of shadowy illumination (first adjacent to you).
 
 ### Deadly Sting (Su)
-- At 5th level, 1 + Wis modifier times/day (min 1/day) as a standard action coat a slashing/piercing weapon in shadow poison (Fort DC 15 + Wis mod, 1d10 Con/1d10 Con; lasts 1 hr or until delivered; usable only by you).
+- **5th level**: 1 + Wis modifier times/day (min 1/day) as a standard action coat a slashing/piercing weapon in shadow poison (Fort DC 15 + Wis mod, 1d10 Con/1d10 Con; lasts 1 hr or until delivered; usable only by you).

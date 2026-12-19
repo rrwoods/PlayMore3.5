@@ -13,7 +13,7 @@
 
 ## Class Progression (Table 5–18, p. 75)
 
-| Level | BAB | Fort | Ref | Will | Special | Spells per Day |
+| Level | BAB | Fort | Ref | Will | Special | Spellcasting |
 | :---: | :---: | :---: | :---: | :---: | :--- | :--- |
 | 1st | +1 | +0 | +2 | +0 | Scent of evil | +1 level of ranger |
 | 2nd | +2 | +0 | +3 | +0 | Favored enemy—evil | +1 level of ranger |
@@ -27,7 +27,7 @@
 | 10th | +10 | +3 | +7 | +3 | Smite evil 3/day | +1 level of ranger |
 
 ## Class Features
-### Spells per Day
+### Spellcasting
 - At each level, gain spells per day as if gaining a level in ranger (no other ranger features advance). Without prior ranger levels, gains spellcasting at 4th level (as a 4th-level ranger, if Wisdom grants a bonus 1st-level spell).
 - **Caster Level**: `floor((ranger levels + stalker of Kharash levels) / 2)`.
 
@@ -37,17 +37,17 @@
 - Move action to note direction; exact location known within 5 feet.
 
 ### Favored Enemy—Evil (Ex)
-- At 2nd level, gain evil creatures of all kinds as a favored enemy: `+1` bonus on Bluff, Listen, Sense Motive, Spot, and Survival checks and `+1` on weapon damage rolls against evil creatures (stacks with other favored enemy bonuses).
+- **2nd level**: Gain evil creatures of all kinds as a favored enemy: `+1` bonus on Bluff, Listen, Sense Motive, Spot, and Survival checks and `+1` on weapon damage rolls against evil creatures (stacks with other favored enemy bonuses).
 
 ### Hide in Plain Sight (Ex)
-- At 4th level, use Hide even while being observed, provided at least one-quarter cover or one-quarter concealment is available.
+- **4th level**: Use Hide even while being observed, provided at least one-quarter cover or one-quarter concealment is available.
 
 ### Track Evil (Su)
-- At 5th level, use Track to follow an evil creature's lingering evil aura via Wisdom or Survival check (ignores surface conditions and poor visibility).
+- **5th level**: Use Track to follow an evil creature's lingering evil aura via Wisdom or Survival check (ignores surface conditions and poor visibility).
 - Base DC for fresh trail is 10; DC increases by `+2` per 10 minutes (normal aura), `+2` per hour (strong aura), or `+2` per day (overwhelming aura).
 
 ### Smite Evil (Su)
-- At 6th level, 1/day (`2/day` at 8th, `3/day` at 10th), make one unarmed strike against an evil foe with a `+4` attack bonus and `+1` damage per class level (stacks with favored enemy bonuses; expended with no effect if used on a nonevil creature).
+- **6th level**: 1/day (`2/day` at 8th, `3/day` at 10th), make one unarmed strike against an evil foe with a `+4` attack bonus and `+1` damage per class level (stacks with favored enemy bonuses; expended with no effect if used on a nonevil creature).
 
 ## Ex-Stalkers of Kharash (p. 49)
 - A character who ceases to be good-aligned or willfully commits an evil act loses all special abilities and spells from this class and cannot gain new levels in it until [atoning](../../mechanics/exalted-character-rules.md#exalted-status-and-class-restrictions-pp-89-1820).

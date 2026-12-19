@@ -16,7 +16,7 @@
 
 ## Class Progression (Table 2–5, p. 71)
 
-| Level | BAB | Fort | Ref | Will | Special | Spells per Day |
+| Level | BAB | Fort | Ref | Will | Special | Spellcasting |
 | :---: | :---: | :---: | :---: | :---: | :--- | :--- |
 | 1st | +1 | +2 | +0 | +0 | Detect evil, smite evil 1/day, turn undead | +1 level of existing divine spellcasting class |
 | 2nd | +2 | +3 | +0 | +0 | Divine grace, lay on hands, special mount | — |
@@ -35,7 +35,7 @@
 | 15th | +15 | +9 | +5 | +5 | Smite evil 4/day | +1 level of existing divine spellcasting class |
 
 ## Class Features
-### Spells per Day
+### Spellcasting
 - At every odd-numbered level, gain new spells per day as if gaining a level in an existing divine spellcasting class.
 
 ### Unique Spells

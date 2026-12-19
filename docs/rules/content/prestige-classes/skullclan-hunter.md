@@ -32,7 +32,7 @@
 - Track undead (only) as if using the Track feat, substituting Knowledge (religion) for Survival.
 
 ### Divine Strike (Ex)
-- At 2nd level, deal extra positive-energy damage to undead as though making a sneak attack, applying both existing sneak attack dice and dice gained from this class.
+- **2nd level**: Deal extra positive-energy damage to undead as though making a sneak attack, applying both existing sneak attack dice and dice gained from this class.
 
 ### Immunities (Ex)
 - 3rd level: Immunity to all fear-based effects and spells from undead.
@@ -45,10 +45,10 @@
 - +1d6 at 3rd level, +2d6 at 6th level, +3d6 at 9th level (stacks with existing sneak attack).
 
 ### Protection from Evil (Su)
-- At 4th level, permanent *protection from evil* effect upon self.
+- **4th level**: Permanent *protection from evil* effect upon self.
 
 ### Sword of Light (Su)
-- At 5th level, any weapon wielded (melee or ranged, manufactured or natural) overcomes the damage reduction of any undead creature.
+- **5th level**: Any weapon wielded (melee or ranged, manufactured or natural) overcomes the damage reduction of any undead creature.
 
 ### Sword of Darkness (Su)
-- At 9th level, any weapon wielded (melee or ranged, manufactured or natural) counts as a *ghost touch* weapon (no 50% incorporeal miss chance).
+- **9th level**: Any weapon wielded (melee or ranged, manufactured or natural) counts as a *ghost touch* weapon (no 50% incorporeal miss chance).

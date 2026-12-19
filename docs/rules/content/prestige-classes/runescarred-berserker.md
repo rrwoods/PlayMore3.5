@@ -41,10 +41,10 @@
 - Gain a +1 natural armor bonus to AC at 3rd level (+2 at 6th, +3 at 9th).
 
 ### Spawn of the Frost (Su)
-- At 4th level, gain cold resistance 5.
+- **4th level**: Gain cold resistance 5.
 
 ### Damage Reduction (Ex)
 - Gain DR 1/— at 4th level, DR 2/— at 7th, and DR 3/— at 10th (overlaps, does not stack with DR from other class features).
 
 ### Greater Rage
-- At 8th level, rage bonuses become +6 Str, +6 Con, +3 morale bonus on Will saves, and –2 AC penalty.
+- **8th level**: Rage bonuses become +6 Str, +6 Con, +3 morale bonus on Will saves, and –2 AC penalty.

@@ -25,14 +25,14 @@
 
 ## Class Features
 ### Spellcasting
-- At 2nd, 3rd, and 5th level, advance spells per day, caster level, and spells known (if applicable) of one existing divine spellcasting class.
+- **2nd, 3rd, and 5th level**: Advance spells per day, caster level, and spells known (if applicable) of one existing divine spellcasting class.
 
 ### Bonus Domain
 - Clerics gain the War domain as a third domain (or another domain granted by your deity if you already have War).
 - Non-clerics add War domain spells to their class spell list without gaining its domain ability or extra domain spell slots.
 
 ### Combat Feats
-- At 1st level, permanently sacrifice one or two domain granted powers (excluding the War domain ability) to gain an equal number of fighter bonus feats for which you meet the prerequisites. Choice cannot be changed.
+- **1st level**: Permanently sacrifice one or two domain granted powers (excluding the War domain ability) to gain an equal number of fighter bonus feats for which you meet the prerequisites. Choice cannot be changed.
 
 ### Continued Advancement
 - Ordained champion levels stack with appropriate class levels for turning/rebuking undead and all level-dependent domain granted powers.
@@ -41,30 +41,30 @@
 - Clerics lose spontaneous *cure*/*inflict* casting and instead spontaneously swap prepared cleric spells for War domain spells of equal or lower level (applies to future cleric levels too). Non-clerics are unaffected.
 
 ### Diehard
-- At 2nd level, gain Diehard as a bonus feat (ignoring prerequisites); if you already have Diehard, choose any feat for which you meet the prerequisites.
+- **2nd level**: Gain Diehard as a bonus feat (ignoring prerequisites); if you already have Diehard, choose any feat for which you meet the prerequisites.
 
 ### Smite (Su)
-- At 2nd level, swift action: spend one daily use of turn/rebuke undead to turn your next melee attack into a smite (+Cha modifier on attack roll, `+total effective turning/rebuking level` extra damage).
+- **2nd level**: Swift action: spend one daily use of turn/rebuke undead to turn your next melee attack into a smite (+Cha modifier on attack roll, `+total effective turning/rebuking level` extra damage).
 - Not limited by alignment or race; otherwise functions like paladin's [smite evil](../classes/paladin.md#smite-evil-su).
 
 ### Channel Spell (Su)
-- At 3rd level, move action: channel any spell available to you that has one or more creatures as its target into your melee weapon (expends a prepared spell or slot of casting time no greater than one standard action).
+- **3rd level**: Move action: channel any spell available to you that has one or more creatures as its target into your melee weapon (expends a prepared spell or slot of casting time no greater than one standard action).
 - Affects the next target you hit with that weapon (saves and SR apply normally; area/ray spells affect only the target). Discharges on hit; only one weapon at a time; lost if unused after 8 hours.
 
 ### Divine Bulwark (Su)
-- At 3rd level, swift action: sacrifice a prepared spell or slot to gain DR `(1 + spell level)/chaotic` for `ordained champion level` rounds (non-stacking).
+- **3rd level**: Swift action: sacrifice a prepared spell or slot to gain DR `(1 + spell level)/chaotic` for `ordained champion level` rounds (non-stacking).
 
 ### Fist of the Gods (Su)
-- At 4th level, swift action: sacrifice a prepared spell or slot to gain a bonus on melee damage rolls equal to `1 + spell level` for `ordained champion level` rounds.
+- **4th level**: Swift action: sacrifice a prepared spell or slot to gain a bonus on melee damage rolls equal to `1 + spell level` for `ordained champion level` rounds.
 
 ### Rapid Spontaneous Casting (Ex)
-- At 4th level, spontaneously cast War domain spells require a swift action (if normal casting time <= 1 standard action) or a standard action (if normal casting time is 1 full-round action). Metamagic-modified spontaneous spells use their normal casting time rather than extra time.
+- **4th level**: Spontaneously cast War domain spells require a swift action (if normal casting time <= 1 standard action) or a standard action (if normal casting time is 1 full-round action). Metamagic-modified spontaneous spells use their normal casting time rather than extra time.
 
 ### Holy Warrior (Su)
-- At 5th level, swift action: spend one daily use of turn/rebuke undead to use Wisdom modifier in place of Strength modifier on attack and damage rolls for 5 rounds.
+- **5th level**: Swift action: spend one daily use of turn/rebuke undead to use Wisdom modifier in place of Strength modifier on attack and damage rolls for 5 rounds.
 
 ### War Caster (Ex)
-- At 5th level, +2 bonus to effective caster level when casting spells on the War domain spell list.
+- **5th level**: +2 bonus to effective caster level when casting spells on the War domain spell list.
 
 ## Affiliation Specifics (Hextor; model for Heironeous) (p. 92)
 - **One-Time Modifiers**: Character level (`1/2` levels); actively battled any other church except Heironeous (`+2`); actively battled church of Heironeous (`+4`); holds officer rank in a military unit/org in addition to Church of Hextor (`+1`); holds priestly rank in Church of Hextor in addition to ordained champion (`+2`); Lawful evil (`+1`); Nonlawful (`-1`).

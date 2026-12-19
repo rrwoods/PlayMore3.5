@@ -42,29 +42,29 @@
 - May make attacks of opportunity with a whip or whip dagger against foes within 5 feet as if it were a melee weapon.
 
 ### Improved Trip
-- At 2nd level, gains Improved Trip when using a whip or whip dagger (ignores Combat Expertise prerequisite).
+- **2nd level**: Gains Improved Trip when using a whip or whip dagger (ignores Combat Expertise prerequisite).
 
 ### Third Hand
-- At 2nd level, uses a whip or whip dagger as a flexible 15-foot arm (standard action to activate; move action to deposit a lashed object into hand):
+- **2nd level**: Uses a whip or whip dagger as a flexible 15-foot arm (standard action to activate; move action to deposit a lashed object into hand):
   - **Fine manipulation** (move action, range 15 ft., attack roll vs. DC 15): push a button, snuff a candle, flick a coin.
   - **Retrieve unattended object** up to 20 lb. into off-hand (move action, range 15 ft., attack roll vs. DC 20).
   - **Wrap projection** up to 15 ft. away (move action, attack roll vs. DC 22): reduces Climb DC by 5 or allows swinging across a 25-ft. chasm; unwrap as a free action.
   - **Arrest fall**: Forgo Reflex save to snag a projection within 15 ft. (unattached item must weigh at least twice the lasher's weight) or snag a creature with a ranged touch attack (target must succeed at Strength check DC 20 to arrest both).
 
 ### Crack of Fate
-- At 3rd level, with a full attack action, makes one extra attack at highest BAB with a whip or whip dagger; all attacks that round suffer a `-2` penalty.
+- **3rd level**: With a full attack action, makes one extra attack at highest BAB with a whip or whip dagger; all attacks that round suffer a `-2` penalty.
 
 ### Lashing Whip
-- At 4th level, gains a `+2` damage bonus with a whip or whip dagger (stacks with Weapon Specialization).
+- **4th level**: Gains a `+2` damage bonus with a whip or whip dagger (stacks with Weapon Specialization).
 
 ### Improved Disarm
-- At 6th level, gains Improved Disarm when using a whip or whip dagger (ignores Combat Expertise prerequisite); treats whip as Medium weapon for disarm checks and may retrieve disarmed weapons up to 20 lb. via Third Hand as a move action.
+- **6th level**: Gains Improved Disarm when using a whip or whip dagger (ignores Combat Expertise prerequisite); treats whip as Medium weapon for disarm checks and may retrieve disarmed weapons up to 20 lb. via Third Hand as a move action.
 
 ### Stunning Snap
-- At 7th level, once per round (`1/day per class level`), declare before rolling to stun a struck creature (`Fortitude DC 10 + lasher level + Str modifier`) for 1 round in addition to normal damage. Creatures immune to critical hits are immune.
+- **7th level**: Once per round (`1/day per class level`), declare before rolling to stun a struck creature (`Fortitude DC 10 + lasher level + Str modifier`) for 1 round in addition to normal damage. Creatures immune to critical hits are immune.
 
 ### Crack of Doom
-- At 8th level, supersedes Crack of Fate: with a full attack action, makes two extra attacks at highest BAB with a whip or whip dagger; all attacks that round suffer a `-4` penalty.
+- **8th level**: Supersedes Crack of Fate: with a full attack action, makes two extra attacks at highest BAB with a whip or whip dagger; all attacks that round suffer a `-4` penalty.
 
 ### Death Spiral (Su)
-- At 10th level, `1/day`, all chosen foes within 15 feet must make a Reflex save (`DC = lasher's attack roll`) or be stunned for `1d4+1` rounds; stunned foes must succeed at a Fortitude save (`DC 18`) or be helpless for `1d4-1` rounds (minimum 1 round).
+- **10th level**: `1/day`, all chosen foes within 15 feet must make a Reflex save (`DC = lasher's attack roll`) or be stunned for `1d4+1` rounds; stunned foes must succeed at a Fortitude save (`DC 18`) or be helpless for `1d4-1` rounds (minimum 1 round).

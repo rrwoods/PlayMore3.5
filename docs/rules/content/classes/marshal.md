@@ -59,7 +59,7 @@
   - **Watchful Eye**: Reflex saves.
 
 ### Major Auras (Ex)
-- Starting at 2nd level, grants a +1 bonus (+2 at 7th, +3 at 14th, +4 at 20th):
+- **2nd level**: Grants a +1 bonus (+2 at 7th, +3 at 14th, +4 at 20th):
   - **Hardy Soldiers**: Grants DR equal to the aura bonus (`DR <bonus>/–`).
   - **Motivate Ardor**: Damage rolls.
   - **Motivate Attack**: Melee attack rolls.
@@ -72,6 +72,6 @@
 - Bonus feat at 1st level. If the marshal already has Skill Focus (Diplomacy), he may choose a different feat.
 
 ### Grant Move Action (Ex)
-- Starting at 4th level, 1/day as a standard action (2/day at 8th, 3/day at 12th, 4/day at 16th, 5/day at 20th), grant an extra move action to any or all allies within 30 feet (not to himself).
+- **4th level**: 1/day as a standard action (2/day at 8th, 3/day at 12th, 4/day at 16th, 5/day at 20th), grant an extra move action to any or all allies within 30 feet (not to himself).
 - Affected allies take the extra move action immediately in their current initiative order without changing their initiative count.
 - A character can take only one extra move action per round (two marshals cannot grant it to the same ally in the same round). Unused actions are lost.

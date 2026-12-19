@@ -42,10 +42,10 @@
 - **Wild Focus**: Gain [wild empathy](../classes/totemist.md#wild-empathy-ex) (effective druid level equals class level), [woodland stride](../classes/ranger.md#woodland-stride-ex), a `+2` competence bonus on Climb, Handle Animal, Jump, Knowledge (nature), and Survival checks, and a `+2` bonus on Fortitude saves (`+4` at 5th level).
 
 ### Bonus Feat (Ex)
-- At 2nd level, gain a bonus feat (must meet prerequisites). At the start of each day, you may change this bonus feat to any other feat for which you meet the prerequisites.
+- **2nd level**: Gain a bonus feat (must meet prerequisites). At the start of each day, you may change this bonus feat to any other feat for which you meet the prerequisites.
 
 ### Mimic Class Feature
-- At 3rd level, use any one of the following class features 1/day (2/day at 6th level, 3/day at 9th level, either the same feature multiple times or different features):
+- **3rd level**: Use any one of the following class features 1/day (2/day at 6th level, 3/day at 9th level, either the same feature multiple times or different features):
   - **Evasion (Ex)**: As an immediate action (after rolling a successful Reflex save, before taking damage), avoid damage as the [monk class feature](../classes/monk.md#evasion-ex--improved-evasion-ex); lasts 1 minute.
   - **Rage (Ex)**: As the [barbarian class feature](../classes/half-orc-paragon.md#rage-ex), except duration is `1 round + 1 round per point of newly improved Constitution modifier`.
   - **Smite (Ex)**: Make a normal melee attack adding Charisma bonus (if any) to the attack roll and dealing `+1` extra point of damage per class level (as [paladin smite evil](../classes/paladin.md#smite-evil-su), without alignment restriction).
@@ -53,10 +53,10 @@
   - **Turn/Rebuke Undead (Su)**: [Turn or rebuke undead](../../mechanics/turning.md#turning) (chosen on activation) through a holy symbol; effective cleric level equals class level.
 
 ### Ability Boon (Ex)
-- At 4th level, when choosing an aptitude focus, gain a `+2` competence bonus to one ability score of your choice until you change your aptitude focus (`+4` at 7th level, `+6` at 10th level).
+- **4th level**: When choosing an aptitude focus, gain a `+2` competence bonus to one ability score of your choice until you change your aptitude focus (`+4` at 7th level, `+6` at 10th level).
 
 ### Double Aptitude (Ex)
-- At 7th level, adopt two different aptitude focuses in the same time required to adopt one. You cannot adopt the same focus twice simultaneously, and total focuses adopted per day remain limited by aptitude focus uses per day.
+- **7th level**: Adopt two different aptitude focuses in the same time required to adopt one. You cannot adopt the same focus twice simultaneously, and total focuses adopted per day remain limited by aptitude focus uses per day.
 
 ### Rapid Refocus (Ex)
-- At 8th level, changing your aptitude focus takes only 10 minutes.
+- **8th level**: Changing your aptitude focus takes only 10 minutes.

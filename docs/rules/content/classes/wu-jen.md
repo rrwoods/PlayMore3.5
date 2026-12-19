@@ -32,7 +32,7 @@
 | 19th | +9/+4 | +6 | +6 | +11 | — |
 | 20th | +10/+5 | +6 | +6 | +12 | — |
 
-### Spells per Day
+### Spellcasting
 
 | Level | 0 | 1st | 2nd | 3rd | 4th | 5th | 6th | 7th | 8th | 9th |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
@@ -59,7 +59,7 @@
 
 ## Class Features
 
-### Spells
+### Spellcasting
 - Prepared arcane spellcasting from spellbooks, drawn from the wu jen spell list ([wu jen spell list](../spell-lists/wu-jen.md)).
 - Minimum Intelligence to learn, prepare, or cast: 10 + spell level. Save DC: 10 + spell level + Int modifier. Bonus spells per day based on Intelligence.
 - **Spellbooks**: Starts with all 0-level wu jen spells plus 3 + Int modifier 1st-level spells. Gains 2 new spells of any castable level per wu jen level. Can copy spells from other wu jen spellbooks (like a wizard).
@@ -74,10 +74,10 @@
 - Begins play at 1st level with a bonus metamagic feat.
 
 ### Spell Secret
-- At 3rd, 9th, 12th, 15th, and 18th level, permanently modify one known spell with Enlarge Spell, Extend Spell, Still Spell, or Silent Spell without increasing its spell level. Does not need to possess the feat; choices are permanent. Multiple spell secrets can apply different modifications to the same spell.
+- **3rd, 9th, 12th, 15th, and 18th level**: Permanently modify one known spell with Enlarge Spell, Extend Spell, Still Spell, or Silent Spell without increasing its spell level. Does not need to possess the feat; choices are permanent. Multiple spell secrets can apply different modifications to the same spell.
 
 ### Elemental Mastery
-- At 6th level, choose one of the five elemental groups (earth, fire, metal, water, or wood).
+- **6th level**: Choose one of the five elemental groups (earth, fire, metal, water, or wood).
 - Effective caster level increases by +2 for spells of that element (for level-dependent variables and caster level checks), and gain a +2 competence bonus on saving throws against spells of that element. Spells designated "All" on the wu jen list belong to all five elemental groups.
 
 ### Taboos

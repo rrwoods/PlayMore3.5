@@ -29,7 +29,7 @@
 ## Class Features
 
 ### Spellcasting
-- At 2nd, 4th, 5th, 7th, 8th, and 10th level, gain new spells per day, caster level, and spells known (if applicable) as if you had gained a level in an existing divine spellcasting class.
+- **2nd, 4th, 5th, 7th, 8th, and 10th level**: Gain new spells per day, caster level, and spells known (if applicable) as if you had gained a level in an existing divine spellcasting class.
 
 ### Tongue of Fire (Su)
 - Gain a fiery breath weapon (`20-ft. line`); Reflex half `DC 10 + class level + Con modifier`.
@@ -40,15 +40,15 @@
 - **Law of Resistance**: Applies (`+2` DC per prior successful use of *tongue of fire* in the same day).
 
 ### Lesser Heavenly Entreaty (Sp)
-- Beginning at 3rd level, succeed on a `DC 27` Truespeak check to summon one [**bralani eladrin**](../monsters/monsters-bonespu-bran.md#bralani-cr-6) as *summon monster* for `1 minute`.
+- **3rd level**: Succeed on a `DC 27` Truespeak check to summon one [**bralani eladrin**](../monsters/monsters-bonespu-bran.md#bralani-cr-6) as *summon monster* for `1 minute`.
 - **Uses**: Shared pool equal to `class level/day` across all heavenly entreaty abilities.
 - **Limit**: Only one heavenly envoy active at a time; summoning a new one dismisses the previous one.
 - **Law of Resistance**: Applies (`+2` DC per prior successful use in the same day).
 
 ### Heavenly Entreaty (Sp)
-- Beginning at 6th level, succeed on a `DC 33` Truespeak check to summon one [**word archon**](../monsters/monsters-archo-armand.md#archon-word-cr-9) as *summon monster* for `1 minute`.
+- **6th level**: Succeed on a `DC 33` Truespeak check to summon one [**word archon**](../monsters/monsters-archo-armand.md#archon-word-cr-9) as *summon monster* for `1 minute`.
 - Shares the daily pool, 1-envoy limit, and Law of Resistance with *lesser heavenly entreaty*.
 
 ### Greater Heavenly Entreaty (Sp)
-- Beginning at 9th level, succeed on a `DC 43` Truespeak check to summon one [**astral deva**](../monsters/monsters-amphis-animal.md#angel-astral-deva-cr-14) as *summon monster* for `1 minute`.
+- **9th level**: Succeed on a `DC 43` Truespeak check to summon one [**astral deva**](../monsters/monsters-amphis-animal.md#angel-astral-deva-cr-14) as *summon monster* for `1 minute`.
 - Shares the daily pool, 1-envoy limit, and Law of Resistance with *lesser* and *heavenly entreaty*.

@@ -36,16 +36,16 @@
 - *Passwall* `1/day per class level` (CL = deepstone sentinel level).
 
 ### Crashing Mountain Juggernaut (Su)
-- At 2nd level, if starting your turn in mountain fortress stance, full-round action: end the stance to collapse the pillar (all creatures in the adjacent difficult terrain must make DC 15 Balance checks without stability/extra-leg bonuses or fall prone) and make a charge attack dealing +2d6 damage. Cannot reactivate mountain fortress stance that turn.
+- **2nd level**: If starting your turn in mountain fortress stance, full-round action: end the stance to collapse the pillar (all creatures in the adjacent difficult terrain must make DC 15 Balance checks without stability/extra-leg bonuses or fall prone) and make a charge attack dealing +2d6 damage. Cannot reactivate mountain fortress stance that turn.
 
 ### Indomitable Redoubt (Ex)
-- At 3rd level, while in mountain fortress stance, you may also initiate and benefit from one additional Stone Dragon stance.
+- **3rd level**: While in mountain fortress stance, you may also initiate and benefit from one additional Stone Dragon stance.
 
 ### Stone Curse (Su)
-- At 4th level, immediate action after hitting with a melee attack (before rolling damage): target must succeed on a Will save (`DC 10 + floor(character level / 2) + Str modifier`) or have all non-fly speeds reduced to 0 ft. for 1 round.
+- **4th level**: Immediate action after hitting with a melee attack (before rolling damage): target must succeed on a Will save (`DC 10 + floor(character level / 2) + Str modifier`) or have all non-fly speeds reduced to 0 ft. for 1 round.
 
 ### Dragon's Tooth (Su)
-- At 4th level, standard action: raise a 5-ft. or 10-ft.-tall stone pillar in one square of unworked earth/stone within 60 ft.; any creature in that square must succeed on a Reflex save (`DC 10 + floor(character level / 2) + Str modifier`) or fall prone. Dismiss as a standard action.
+- **4th level**: Standard action: raise a 5-ft. or 10-ft.-tall stone pillar in one square of unworked earth/stone within 60 ft.; any creature in that square must succeed on a Reflex save (`DC 10 + floor(character level / 2) + Str modifier`) or fall prone. Dismiss as a standard action.
 
 ### Awaken the Stone Dragon (Su)
-- At 5th level, once per encounter as a swift action: all enemies within 60 ft. take 12d6 damage and fall prone (Reflex half and remain standing, `DC 10 + floor(character level / 2) + Str modifier`; stability does not apply).
+- **5th level**: Once per encounter as a swift action: all enemies within 60 ft. take 12d6 damage and fall prone (Reflex half and remain standing, `DC 10 + floor(character level / 2) + Str modifier`; stability does not apply).

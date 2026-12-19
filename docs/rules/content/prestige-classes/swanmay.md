@@ -16,7 +16,7 @@
 
 ## Class Progression (Table 5–19, p. 76)
 
-| Level | BAB | Fort | Ref | Will | Special | Spells per Day |
+| Level | BAB | Fort | Ref | Will | Special | Spellcasting |
 | :---: | :---: | :---: | :---: | :---: | :--- | :--- |
 | 1st | +1 | +2 | +0 | +0 | Shifting 1/day, spell resistance, wild empathy | — |
 | 2nd | +2 | +3 | +0 | +0 | Shifting 2/day, favored enemy | +1 level of existing class |
@@ -30,7 +30,7 @@
 | 10th | +10 | +7 | +3 | +3 | Shifting 5/day, wild empathy +6, fey transformation | +1 level of existing class |
 
 ## Class Features
-### Spells per Day
+### Spellcasting
 - From 2nd level on, gain spells per day as if gaining a level in druid or ranger (no other class features advance). If possessing both classes, choose which advances at each level.
 
 ### Shifting (Su)
@@ -45,25 +45,25 @@
 - Class levels stack with druid or ranger levels for wild empathy checks. Gain an additional `+2` bonus at 4th level, `+4` at 8th, and `+6` at 10th.
 
 ### Favored Enemy (Ex)
-- At 2nd level, gain a favored enemy as the ranger ability (order-specific enemy; if already possessing favored enemies, increase the bonus against one existing favored enemy as if gaining another ranger favored enemy).
+- **2nd level**: Gain a favored enemy as the ranger ability (order-specific enemy; if already possessing favored enemies, increase the bonus against one existing favored enemy as if gaining another ranger favored enemy).
 
 ### Low-Light Vision (Su)
-- At 3rd level, gain low-light vision.
+- **3rd level**: Gain low-light vision.
 
 ### Charm Person (Sp)
-- At 4th level, 3/day, *charm person* (`CL = class level`, `DC 13 + Cha modifier`).
+- **4th level**: 3/day, *charm person* (`CL = class level`, `DC 13 + Cha modifier`).
 
 ### Speak with Animals (Sp)
-- At 5th level, at will, *speak with animals* (`CL = class level`).
+- **5th level**: At will, *speak with animals* (`CL = class level`).
 
 ### Speak with Plants (Sp)
-- At 6th level, at will, *speak with plants* (`CL = class level`).
+- **6th level**: At will, *speak with plants* (`CL = class level`).
 
 ### Charm Monster (Sp)
-- At 7th level, 2/day, *charm monster* (`CL = class level`, `DC 15 + Cha modifier`).
+- **7th level**: 2/day, *charm monster* (`CL = class level`, `DC 15 + Cha modifier`).
 
 ### Fey Transformation (Ex)
-- At 10th level, creature type changes to fey and gain damage reduction 10/cold iron in both humanoid and swan forms.
+- **10th level**: Creature type changes to fey and gain damage reduction 10/cold iron in both humanoid and swan forms.
 
 ## Ex-Swanmays (p. 49)
 - A character who ceases to be good-aligned or willfully commits an evil act loses all special abilities and spells from this class and cannot gain new levels in it until [atoning](../../mechanics/exalted-character-rules.md#exalted-status-and-class-restrictions-pp-89-1820).

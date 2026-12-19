@@ -46,18 +46,18 @@
 - Adds cavalier class level as a competence bonus on Knowledge (nobility and royalty) checks.
 
 ### Deadly Charge (Ex)
-- At 2nd level and higher, when mounted and using the charge action, may declare a deadly charge before making the attack roll (a failed attack ruins the attempt). Usable `1/day` at 2nd, `2/day` at 4th, `3/day` at 6th, `4/day` at 8th, `5/day` at 10th.
+- **2nd level**: When mounted and using the charge action, may declare a deadly charge before making the attack roll (a failed attack ruins the attempt). Usable `1/day` at 2nd, `2/day` at 4th, `3/day` at 6th, `4/day` at 8th, `5/day` at 10th.
 - On a hit, deals triple damage with a melee weapon, or quadruple damage with a lance. Does not stack with Spirited Charge.
 
 ### Burst of Speed (Ex)
-- At 3rd level and higher, doubles the maximum distance the mount can travel when charging, up to 4× its speed.
+- **3rd level**: Doubles the maximum distance the mount can travel when charging, up to 4× its speed.
 - Usable 1/day without penalty; each additional use in the same day requires the mount to make a DC 20 Will save immediately after the charge or take `2d6` points of damage.
 
 ### Full Mounted Attack (Ex)
-- At 6th level and higher, while mounted, may make a full attack when the mount moves more than 5 feet but no farther than a single move action. Cannot be combined with a charge.
+- **6th level**: While mounted, may make a full attack when the mount moves more than 5 feet but no farther than a single move action. Cannot be combined with a charge.
 
 ### Unstoppable Charge (Ex)
-- At 10th level, when making a deadly charge, deals quadruple damage with a melee weapon, or quintuple damage with a lance.
+- **10th level**: When making a deadly charge, deals quadruple damage with a melee weapon, or quintuple damage with a lance.
 
 ### Multiclass Note
 - A paladin who becomes a cavalier may continue advancing as a paladin.

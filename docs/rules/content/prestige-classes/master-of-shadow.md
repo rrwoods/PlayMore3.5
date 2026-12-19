@@ -29,10 +29,10 @@
 ## Class Features
 
 ### Mysteries/Spellcasting
-- At 2nd level and every level thereafter, gain mysteries or spells per day, caster level, and mysteries or spells known as if gaining a level in a previous casting class (no other class features gained).
+- **2nd level and every level thereafter**: Gain mysteries or spells per day, caster level, and mysteries or spells known as if gaining a level in a previous casting class (no other class features gained).
 
 ### Shadow Servant (Su)
-- At 1st level, your shadow familiar permanently transforms into a Medium [shadow elemental](../monsters/monsters-shada-shadowf.md#shadow-elemental-cr-2--4--7--9--11--13), losing familiar traits and gaining shadow servant advancement.
+- **1st level**: Your shadow familiar permanently transforms into a Medium [shadow elemental](../monsters/monsters-shada-shadowf.md#shadow-elemental-cr-2--4--7--9--11--13), losing familiar traits and gaining shadow servant advancement.
 - Maximum range from you: 30 ft. + 10 ft. per master of shadow level (40 ft. at 1st to 130 ft. at 10th). If forcibly separated beyond this distance, it dissipates instantly.
 - If destroyed or dissipated, summon a replacement after 24 hours (reduced to 10 minutes at 10th level via **Rapid Shadow (Su)**).
 

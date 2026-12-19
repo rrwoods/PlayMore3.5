@@ -33,10 +33,10 @@
 - Double the duration of abjuration spells you cast (as Extend Spell, without increasing spell level or casting time).
 
 ### Swift Abjuration (Su)
-- At 2nd level, cast abjuration spells of level `<= ceil(class level / 2)` as a swift action (as Quicken Spell, without increasing spell level).
+- **2nd level**: Cast abjuration spells of level `<= ceil(class level / 2)` as a swift action (as Quicken Spell, without increasing spell level).
 
 ### Arcane Boost (Su)
-- At 4th level, swift action: expend one uncast spell or spell slot to gain one of the following insight bonuses for `1` round:
+- **4th level**: Swift action: expend one uncast spell or spell slot to gain one of the following insight bonuses for `1` round:
   - Attack rolls: `+spell level`
   - Weapon damage rolls: `+2 × spell level`
   - AC: `+spell level`
@@ -44,4 +44,4 @@
   - Energy resistance (acid, cold, electricity, fire, and sonic): `5 × spell level`
 
 ### Martial Arcanist (Ex)
-- At 5th level, your caster level in one chosen arcane spellcasting class (to which you added abjurant champion levels) equals your base attack bonus (unless it would otherwise be higher).
+- **5th level**: Your caster level in one chosen arcane spellcasting class (to which you added abjurant champion levels) equals your base attack bonus (unless it would otherwise be higher).

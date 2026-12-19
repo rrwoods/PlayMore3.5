@@ -33,37 +33,37 @@
 - Gain a circumstance bonus equal to your cerebrex level on Intelligence checks and Intelligence-based skill checks made to solve a puzzle, enigma, code, or riddle.
 
 ### Scent (Su)
-- At 2nd level, gain the [scent](../../mechanics/senses.md#scent) ability.
+- **2nd level**: Gain the [scent](../../mechanics/senses.md#scent) ability.
 
 ### Aggression Mastery (Su)
-- At 3rd level, `1/day` as a standard action, touch a creature (provokes attacks of opportunity) to cause it (or yourself) to enter a barbarian rage (non-barbarians rage as a 1st-level barbarian; barbarians rage as normal) or to force a barbarian out of a rage.
+- **3rd level**: `1/day` as a standard action, touch a creature (provokes attacks of opportunity) to cause it (or yourself) to enter a barbarian rage (non-barbarians rage as a 1st-level barbarian; barbarians rage as normal) or to force a barbarian out of a rage.
 - An unwilling target may negate the effect with a Will save (`DC 10 + floor(class level / 2) + Cha modifier`).
 
 ### Symphony of Nerves (Su)
-- At 4th level, `1/day` as a free action, gain an enhancement bonus to Dexterity equal to `floor(class level / 2)` for `1 round/class level`.
+- **4th level**: `1/day` as a free action, gain an enhancement bonus to Dexterity equal to `floor(class level / 2)` for `1 round/class level`.
 
 ### Blindsense (Ex)
-- At 5th level, gain blindsense out to `30` feet.
+- **5th level**: Gain blindsense out to `30` feet.
 
 ### Telepathic Immunity (Su)
-- At 5th level, gain immunity to all forms of telepathy and mind reading. You may suppress and reactivate this immunity at will as a free action.
+- **5th level**: Gain immunity to all forms of telepathy and mind reading. You may suppress and reactivate this immunity at will as a free action.
 
 ### Eidetic Memory (Ex)
-- At 6th level, gain a competence bonus equal to `floor(class level / 2)` on all Intelligence checks and Intelligence-based skill checks.
+- **6th level**: Gain a competence bonus equal to `floor(class level / 2)` on all Intelligence checks and Intelligence-based skill checks.
 
 ### Clairaudience/Clairvoyance (Sp)
-- At 7th level, by concentrating for `1` minute, perceive an unseen area as per *clairaudience/clairvoyance* (caster level = class level).
+- **7th level**: By concentrating for `1` minute, perceive an unseen area as per *clairaudience/clairvoyance* (caster level = class level).
 
 ### Blindsight (Ex)
-- At 8th level, gain [blindsight](../../mechanics/senses.md#blindsight) out to `60` feet.
+- **8th level**: Gain [blindsight](../../mechanics/senses.md#blindsight) out to `60` feet.
 
 ### Twist the Neural Skein (Su)
-- At 9th level, `2/day` as a standard action, watch a known spellcaster and make a Spellcraft check (`DC 15 + spell level + opponent's Int modifier`) to uncover one randomly determined prepared spell of the chosen level or lower (the amount by which your check exceeds the DC determines the highest spell level you can find; you choose the spell level to investigate after making the check).
+- **9th level**: `2/day` as a standard action, watch a known spellcaster and make a Spellcraft check (`DC 15 + spell level + opponent's Int modifier`) to uncover one randomly determined prepared spell of the chosen level or lower (the amount by which your check exceeds the DC determines the highest spell level you can find; you choose the spell level to investigate after making the check).
 - You may then make a touch attack against that opponent and an opposed Will save. If you succeed on both, the target loses the discerned spell as if it had been cast. If the opponent wins the opposed Will save, the spell is retained, and you may try again (including another attempt in the same round if you have multiple attacks).
 - Has no effect on spellcasters who do not prepare spells (such as bards and sorcerers).
 
 ### Neural Glimpse (Su)
-- At 10th level, `1/day` for `1 round/class level`, gain an insight bonus to AC equal to your Intelligence modifier in combat, and an insight bonus equal to your Intelligence modifier (minimum `+1`) on Bluff, Diplomacy, Intimidate, and Sense Motive checks outside of combat.
+- **10th level**: `1/day` for `1 round/class level`, gain an insight bonus to AC equal to your Intelligence modifier in combat, and an insight bonus equal to your Intelligence modifier (minimum `+1`) on Bluff, Diplomacy, Intimidate, and Sense Motive checks outside of combat.
 
 ### Inscrutable Mind (Su)
-- At 10th level, gain a `+4` bonus on all saves against mind-affecting, fear, and sleep effects, plus a circumstance bonus equal to your Intelligence bonus on saving throws against illusions.
+- **10th level**: Gain a `+4` bonus on all saves against mind-affecting, fear, and sleep effects, plus a circumstance bonus equal to your Intelligence bonus on saving throws against illusions.

@@ -13,8 +13,24 @@
 - **Patron**: Gond.
 - **Special**: Must visit the High Holy Crafthouse of Inspiration in Illul (Lantan).
 
+## Class Progression (Table 4–20, p. 208)
+
+| Level | BAB | Fort | Ref | Will | Special | Spellcasting |
+| :---: | :---: | :---: | :---: | :---: | :--- | :--- |
+| 1st | +0 | +2 | +0 | +2 | Gondsman | +1 level of existing class |
+| 2nd | +1 | +3 | +0 | +3 | Technical knack +2 | +1 level of existing class |
+| 3rd | +1 | +3 | +1 | +3 | New domain | +1 level of existing class |
+| 4th | +2 | +4 | +1 | +4 | Construct sense | +1 level of existing class |
+| 5th | +2 | +4 | +1 | +4 | Technical knack +4 | +1 level of existing class |
+| 6th | +3 | +5 | +2 | +5 | Golembane | +1 level of existing class |
+| 7th | +3 | +5 | +2 | +5 | Improved critical | +1 level of existing class |
+| 8th | +4 | +6 | +2 | +6 | Technical knack +6 | +1 level of existing class |
+| 9th | +4 | +6 | +3 | +6 | Explosive obsession | +1 level of existing class |
+| 10th | +5 | +7 | +3 | +7 | Golemsmite | +1 level of existing class |
+
 ## Class Features
-- **Spells per Day / Spells Known**: At each techsmith level, advance spells per day (and spells known, if applicable) as if gaining a level in a prior spellcasting class (chosen per level if multiple); no other class features advance.
+### Spellcasting
+- At each techsmith level, advance spells per day (and spells known, if applicable) as if gaining a level in a prior spellcasting class (chosen per level if multiple); no other class features advance.
 
 ### Gondsman (Ex)
 - Construct companion gained at 1st level at no cost; made of metal and wood (vulnerable to *warp wood* and *rusting grasp*).

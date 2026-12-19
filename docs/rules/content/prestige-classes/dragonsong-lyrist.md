@@ -34,21 +34,21 @@
 - A deaf dragonsong lyrist has a 20% chance to fail when using greater dragonsong (failed attempts still count against the daily limit).
 
 ### Song of Strength
-- At 1st level, the lyrist and all allies within 30 feet who can hear her gain a `+4` morale bonus to Strength for the duration of the performance and 5 rounds thereafter (mind-affecting).
+- **1st level**: The lyrist and all allies within 30 feet who can hear her gain a `+4` morale bonus to Strength for the duration of the performance and 5 rounds thereafter (mind-affecting).
 
 ### Song of Compulsion
-- At 2nd level, make a *suggestion* to a single creature within 30 feet who can hear the lyrist (Will negates; dragons take a `-2` penalty on this save).
+- **2nd level**: Make a *suggestion* to a single creature within 30 feet who can hear the lyrist (Will negates; dragons take a `-2` penalty on this save).
 - Enchantment (compulsion), mind-affecting, language-dependent effect.
 
 ### Song of Flight
-- At 3rd level, grant the lyrist and a number of allies equal to her Cha modifier (all able to hear her) the ability to fly as the *fly* spell for `1 minute/level` (transmutation).
+- **3rd level**: Grant the lyrist and a number of allies equal to her Cha modifier (all able to hear her) the ability to fly as the *fly* spell for `1 minute/level` (transmutation).
 
 ### Song of Fear
-- At 4th level, all enemies within `30 feet × class level` with fewer HD than the dragonsong lyrist must make a Will save:
+- **4th level**: All enemies within `30 feet × class level` with fewer HD than the dragonsong lyrist must make a Will save:
   - Success: immune to this lyrist's frightful presence ability for 24 hours.
   - Failure: creatures with fewer than half the lyrist's HD become panicked for `2d6` rounds; creatures with HD equal to or greater than half the lyrist's HD become shaken for `2d6` rounds.
 - Dragons and creatures immune to fear are immune. Mind-affecting effect.
 
 ### Song of Healing
-- At 5th level, each ally within 30 feet who can hear the lyrist (and the lyrist herself) regains hit points and ability points as if having rested for a full day.
+- **5th level**: Each ally within 30 feet who can hear the lyrist (and the lyrist herself) regains hit points and ability points as if having rested for a full day.
 - No character can benefit from this ability more than once per hour. Conjuration (healing) effect.

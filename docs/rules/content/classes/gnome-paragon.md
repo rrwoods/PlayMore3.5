@@ -13,7 +13,7 @@
 
 ## Class Progression (Table 1–11, p. 37)
 
-| Level | BAB | Fort | Ref | Will | Special | Spells per Day |
+| Level | BAB | Fort | Ref | Will | Special | Spellcasting |
 | :---: | :---: | :---: | :---: | :---: | :--- | :--- |
 | 1st | +0 | +2 | +0 | +2 | Illusion aptitude, keen senses | — |
 | 2nd | +1 | +3 | +0 | +3 | Mirror image | +1 level of bard |
@@ -21,8 +21,8 @@
 
 ## Class Features
 
-### Spells per Day
-- At 2nd and 3rd level, gains new spells per day and spells known as if he had also gained a level in bard.
+### Spellcasting
+- **2nd and 3rd level**: Gains new spells per day and spells known as if he had also gained a level in bard.
 - Adds gnome paragon levels to bard level to determine spells per day, spells known, and caster level only; gains no other bard class features. Has no effect if the gnome paragon has no bard levels.
 
 ### Illusion Aptitude (Ex)
@@ -30,10 +30,10 @@
 - Stacks with the extra spellcasting levels gained from the Spells per Day class feature. Affects only spells the character can already cast; does not grant higher-level spells or more spells per day.
 
 ### Keen Senses (Ex)
-- At 1st level, racial bonus on Listen and Craft (alchemy) checks increases to `+4`.
+- **1st level**: Racial bonus on Listen and Craft (alchemy) checks increases to `+4`.
 
 ### Mirror Image (Sp)
-- At 2nd level, can use *mirror image* 1/day as a spell-like ability with a caster level equal to his gnome paragon level.
+- **2nd level**: Can use *mirror image* 1/day as a spell-like ability with a caster level equal to his gnome paragon level.
 
 ### Ability Boost (Ex)
-- At 3rd level, Charisma increases by 2 points.
+- **3rd level**: Charisma increases by 2 points.

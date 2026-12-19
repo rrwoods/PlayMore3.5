@@ -42,4 +42,4 @@
 - **Sweeping Strike (5th)**: On any melee attack (including AoO or Cleave, if moved ≤ 10 ft. since end of last turn), apply attack to creatures in two adjacent threatened squares equally (max 1 Cleave attempt per sweeping strike).
 
 ### Chain of Overwhelming Force (Su)
-- At 10th level, 1/day as a free action, add `+10d6` damage to a single attack (wasted on miss).
+- **10th level**: 1/day as a free action, add `+10d6` damage to a single attack (wasted on miss).

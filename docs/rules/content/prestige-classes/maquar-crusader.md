@@ -48,10 +48,10 @@
 - Gain [Allied Defense](../feats/feats-agilet-anc.md#allied-defense) as a bonus feat at 3rd level.
 
 ### Defensive Strike (Ex)
-- At 4th level, make an AoO against an adjacent opponent who attacks your charge in melee (+1 attack bonus per 3 levels above 4th: +1 at 7th, +2 at 10th).
+- **4th level**: Make an AoO against an adjacent opponent who attacks your charge in melee (+1 attack bonus per 3 levels above 4th: +1 at 7th, +2 at 10th).
 
 ### Deflect Attack (Ex)
-- At 5th level, once per round when your charge within 5 ft. would be hit by a melee weapon (while aware, not flat-footed, holding a melee weapon or shield), make a Reflex save (DC 20 + weapon's enhancement bonus) to deflect the blow harmlessly as a free action (+1 competence bonus on this save at 8th level).
+- **5th level**: Once per round when your charge within 5 ft. would be hit by a melee weapon (while aware, not flat-footed, holding a melee weapon or shield), make a Reflex save (DC 20 + weapon's enhancement bonus) to deflect the blow harmlessly as a free action (+1 competence bonus on this save at 8th level).
 
 ## Code of Conduct & Multiclassing (p. 38)
 - **Code**: Own only clothes, armor, sword, and portable personal effects (plus paladin mount/gear); cannot accept payment; must obey the rajah.

@@ -36,10 +36,10 @@
 - 1/day as a swift action, add your class level as a luck bonus on all skill checks made until the start of your next turn.
 
 ### Bonus Luck Feat
-- At 2nd and 4th level, gain a bonus [luck feat](../feats/feats-lionspy-luckyc.md#luck-feats--the-mechanics-of-luck-complete-scoundrel-pp-7273) for which you meet the prerequisites.
+- **2nd and 4th level**: Gain a bonus [luck feat](../feats/feats-lionspy-luckyc.md#luck-feats--the-mechanics-of-luck-complete-scoundrel-pp-7273) for which you meet the prerequisites.
 
 ### Fortune's Favorite (Ex)
-- At 3rd level, 1/day as an immediate action, add your class level as a luck bonus on all saving throws made until the start of your next turn.
+- **3rd level**: 1/day as an immediate action, add your class level as a luck bonus on all saving throws made until the start of your next turn.
 
 ### Lucky Strike (Ex)
-- At 5th level, 1/day as a swift action, add your class level as a luck bonus on all attack rolls made until the start of your next turn.
+- **5th level**: 1/day as a swift action, add your class level as a luck bonus on all attack rolls made until the start of your next turn.

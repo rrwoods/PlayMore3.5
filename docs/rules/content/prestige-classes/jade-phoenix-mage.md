@@ -42,22 +42,22 @@
 - Gain +2 on all Knowledge checks (usable untrained) and +2 on saves against death effects and fear effects.
 
 ### Mystic Phoenix Stance (Su)
-- At 2nd level, swift action while in any stance: forgo the stance's normal benefit (resume as a swift action) to gain +1 caster level on arcane spells and +2 dodge bonus to AC.
+- **2nd level**: Swift action while in any stance: forgo the stance's normal benefit (resume as a swift action) to gain +1 caster level on arcane spells and +2 dodge bonus to AC.
 - Upon activation, may expend an arcane spell slot to also gain `DR (2 × spell level)/evil` (max 10/evil) for the stance's duration.
 
 ### Empowering Strike (Su)
-- At 4th level, once per encounter: after hitting an enemy with a martial strike, an arcane spell cast before the end of your next turn is empowered (as Empower Spell) without increasing spell level or requiring the feat.
+- **4th level**: Once per encounter: after hitting an enemy with a martial strike, an arcane spell cast before the end of your next turn is empowered (as Empower Spell) without increasing spell level or requiring the feat.
 
 ### Firebird Stance (Su)
-- At 6th level, swift action while in any stance: forgo the stance's normal benefit (resume as a swift action) to gain resistance to fire 10 and +3 caster level on fire spells.
+- **6th level**: Swift action while in any stance: forgo the stance's normal benefit (resume as a swift action) to gain resistance to fire 10 and +3 caster level on fire spells.
 - Upon activation, may expend an arcane spell slot to emit a 10-ft. aura for 1 minute dealing `1d6 × spell level` damage (half fire, half untyped arcane; Reflex half, `DC 14 + key spellcasting ability modifier`) at the start of your turn (after 1 minute, stance reverts to normal).
 
 ### Jade Phoenix Master (Su)
-- At 6th level, perform Rite of Waking for candidates and sense direction/distance to nearest Jade Phoenix mage, master, or candidate after 1 minute of uninterrupted meditation.
+- **6th level**: Perform Rite of Waking for candidates and sense direction/distance to nearest Jade Phoenix mage, master, or candidate after 1 minute of uninterrupted meditation.
 
 ### Quickening Strike (Su)
-- At 8th level, once per encounter: after hitting an enemy with a martial strike, an arcane spell of 5th level or lower cast before the end of your next turn is quickened (as Quicken Spell) without increasing spell level or requiring the feat.
+- **8th level**: Once per encounter: after hitting an enemy with a martial strike, an arcane spell of 5th level or lower cast before the end of your next turn is quickened (as Quicken Spell) without increasing spell level or requiring the feat.
 
 ### Emerald Immolation (Sp)
-- At 10th level, once per week (9th-level spell equivalent): explode in a 20-ft. radius for 20d6 damage (half fire, half untyped; Reflex half, `DC 19 + key spellcasting ability modifier`); extraplanar creatures failing the Reflex save must succeed on a Will save (same DC) or be dismissed to their native planes.
+- **10th level**: Once per week (9th-level spell equivalent): explode in a 20-ft. radius for 20d6 damage (half fire, half untyped; Reflex half, `DC 19 + key spellcasting ability modifier`); extraplanar creatures failing the Reflex save must succeed on a Will save (same DC) or be dismissed to their native planes.
 - You are utterly destroyed, reforming in the same spot `1d6` rounds later (dazed 1 round) with all gear intact and healed of all damage, ability drain/damage, blindness, deafness, disease, paralysis, and poison.

@@ -26,7 +26,7 @@
 
 ## Class Features
 ### Spellcasting
-- At 2nd and 4th level, advance spells per day and caster level of an existing divine spellcasting class. Spell-like abilities use the entropist's divine caster level.
+- **2nd and 4th level**: Advance spells per day and caster level of an existing divine spellcasting class. Spell-like abilities use the entropist's divine caster level.
 
 ### Control Sphere (Su)
 - Control a *sphere of annihilation* as if using a *talisman of the sphere*.
@@ -35,13 +35,13 @@
 - Immune to spells/effects that destroy or radically transform body shape (e.g., *disintegrate*, *implosion*, petrification, *polymorph*) unless willing. Unaffected by *sphere of annihilation*, *hand of entropy*, and *eye of entropy*.
 
 ### Arcane Resistance (Su)
-- At 2nd level, gain a `+2` bonus on all saving throws against arcane spells (Weave or Shadow Weave).
+- **2nd level**: Gain a `+2` bonus on all saving throws against arcane spells (Weave or Shadow Weave).
 
 ### Hand of Entropy (Sp)
-- At 3rd level, expend a divine spell slot to surround one hand in black haze for `1 round/divine caster level`. Make a melee touch attack as a standard action dealing `1d6 + expended spell level` damage (functions like a touch spell).
+- **3rd level**: Expend a divine spell slot to surround one hand in black haze for `1 round/divine caster level`. Make a melee touch attack as a standard action dealing `1d6 + expended spell level` damage (functions like a touch spell).
 
 ### Arcane Disruption (Sp)
-- At 4th level, `1/day`, create a 30-ft. emanation centered on the entropist for `1 round/divine caster level`. Casting arcane spells within the field requires a Concentration check as if casting defensively (`DC 15 + spell level`) or the spell is lost.
+- **4th level**: `1/day`, create a 30-ft. emanation centered on the entropist for `1 round/divine caster level`. Casting arcane spells within the field requires a Concentration check as if casting defensively (`DC 15 + spell level`) or the spell is lost.
 
 ### Eye of Entropy (Su)
-- At 5th level, `1/day` for up to 5 rounds (concentration), create a 2-inch-diameter black sphere in your square. As a standard action, move it up to 30 ft. and attack: deals `3d6` damage to objects (bypassing hardness) or `3d6` damage on a ranged touch attack against creatures (Fortitude half, `DC 12 + Wis modifier`; bypasses DR).
+- **5th level**: `1/day` for up to 5 rounds (concentration), create a 2-inch-diameter black sphere in your square. As a standard action, move it up to 30 ft. and attack: deals `3d6` damage to objects (bypassing hardness) or `3d6` damage on a ranged touch attack against creatures (Fortitude half, `DC 12 + Wis modifier`; bypasses DR).

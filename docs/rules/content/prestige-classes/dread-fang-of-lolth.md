@@ -40,30 +40,30 @@
 - Applies to ranged attacks only within `30 ft.`, cannot deal nonlethal damage (and weapons that deal only nonlethal damage deal no extra damage), and otherwise functions as and stacks with [rogue sneak attack](../classes/savant.md#sneak-attack) (identical to [ninja sudden strike](../classes/ninja.md#sudden-strike-ex)).
 
 ### Poison Use (Ex)
-- At 2nd level, never risk accidentally poisoning yourself when applying poison to a weapon.
+- **2nd level**: Never risk accidentally poisoning yourself when applying poison to a weapon.
 
 ### Team Maneuverability (Ex)
-- At 2nd level, gain an insight bonus on Climb and Jump checks equal to `floor(class level / 2)`.
+- **2nd level**: Gain an insight bonus on Climb and Jump checks equal to `floor(class level / 2)`.
 - All allies within `30 ft.` who can see you gain a `+2` competence bonus on Climb and Jump checks.
 
 ### Uncanny Dodge (Ex)
-- At 3rd level, [cannot be caught flat-footed](../classes/warblade.md#uncanny-dodge-ex); if you already have uncanny dodge, gain [improved uncanny dodge](../classes/warblade.md#improved-uncanny-dodge-ex) instead.
+- **3rd level**: [cannot be caught flat-footed](../classes/warblade.md#uncanny-dodge-ex); if you already have uncanny dodge, gain [improved uncanny dodge](../classes/warblade.md#improved-uncanny-dodge-ex) instead.
 
 ### Improved Evasion (Ex)
-- At 4th level, [take no damage on a successful Reflex save and half damage on a failed save](../classes/monk.md#evasion-ex--improved-evasion-ex).
+- **4th level**: [take no damage on a successful Reflex save and half damage on a failed save](../classes/monk.md#evasion-ex--improved-evasion-ex).
 
 ### Team Defense (Ex)
-- At 4th level, gain a `+1` dodge bonus to AC (`+2` at 8th level).
+- **4th level**: Gain a `+1` dodge bonus to AC (`+2` at 8th level).
 - Swift action: give up this bonus and bestow it on a clearly seen ally within `30 ft.` for `1 round`.
 
 ### Spider Bite (Ex)
-- At 6th level, increase the initial save DC of any poison delivered by your weapon attacks by `+2`.
+- **6th level**: Increase the initial save DC of any poison delivered by your weapon attacks by `+2`.
 
 ### Opportunist (Ex)
-- At 7th level, `1/round` [make an attack of opportunity against an opponent just injured in melee by another character](../classes/rogue.md#special-abilities).
+- **7th level**: `1/round` [make an attack of opportunity against an opponent just injured in melee by another character](../classes/rogue.md#special-abilities).
 
 ### Improved Uncanny Dodge (Ex)
-- At 9th level, you [can no longer be flanked](../classes/warblade.md#improved-uncanny-dodge-ex).
+- **9th level**: You [can no longer be flanked](../classes/warblade.md#improved-uncanny-dodge-ex).
 
 ### Ambush (Ex)
-- At 10th level, act normally during a surprise round if aware of opponents (not limited to a single standard action); if surprised, you may still take a standard action.
+- **10th level**: Act normally during a surprise round if aware of opponents (not limited to a single standard action); if surprised, you may still take a standard action.

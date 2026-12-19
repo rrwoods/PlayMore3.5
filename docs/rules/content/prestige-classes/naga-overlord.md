@@ -15,7 +15,7 @@
 
 ## Class Progression (Table 12–5, p. 165)
 
-| Level | BAB | Fort | Ref | Will | Special | Spells per Day / Spells Known |
+| Level | BAB | Fort | Ref | Will | Special | Spellcasting |
 | :---: | :---: | :---: | :---: | :---: | :--- | :--- |
 | 1st | +0 | +0 | +0 | +2 | Enslave 1/day | +1 level of existing arcane spellcasting class |
 | 2nd | +1 | +0 | +0 | +3 | Augment followers I | +1 level of existing arcane spellcasting class |
@@ -29,7 +29,7 @@
 | 10th | +7 | +3 | +3 | +7 | Enslave monster | +1 level of existing arcane spellcasting class |
 
 ## Class Features
-### Spells per Day / Spells Known
+### Spellcasting
 - Each level advances spells per day, spells known, and caster level in an existing arcane spellcasting class (no other class features gained).
 
 ### Enslave (Su)
@@ -43,7 +43,7 @@
   - **III (8th)**: Printed text repeats the Extend Spell effect from Augment Followers I.
 
 ### Tap Slave (Su)
-- At 3rd level (1/day; 2/day at 6th; 3/day at 9th), affect any 1 enslaved follower within 1 mile as *vampiric touch* (CL = arcane caster level) without needing to touch the target.
+- **3rd level**: (1/day; 2/day at 6th; 3/day at 9th) affect any 1 enslaved follower within 1 mile as *vampiric touch* (CL = arcane caster level) without needing to touch the target.
 
 ### Enslave Monster (Su)
-- At 10th level, *enslave* functions like *dominate monster* instead of *dominate person*.
+- **10th level**: *enslave* functions like *dominate monster* instead of *dominate person*.

@@ -26,23 +26,23 @@
 ### Spellcasting
 - At each level, gain new spells per day (or infusions per day for artificers) and an increase in caster level (and spells known, if applicable) as if gaining a level in a spellcasting (or infusion-imbuing) class belonged to before adding the prestige class.
 
-### Efficient Alchemy (Ex, p. 54)
+### Efficient Alchemy (Ex)
 - Craft (alchemy) progress per day equals normal weekly progress (check result × DC in sp); hourly progress equals normal daily progress (check result × DC in cp).
-- At 3rd level, brew up to 2 potions (including spellvials) per day if combined market price does not exceed 1,000 gp.
-- At 5th level, brew up to 3 potions per day within the same 1,000 gp combined market price limit.
+- **3rd level**: Brew up to 2 potions (including spellvials) per day if combined market price does not exceed 1,000 gp.
+- **5th level**: Brew up to 3 potions per day within the same 1,000 gp combined market price limit.
 
-### Poison Use (Ex, p. 54)
+### Poison Use (Ex)
 - Never risk accidentally poisoning yourself when applying or handling poison.
 
-### Brew Spellvial (Ex, p. 54)
+### Brew Spellvial (Ex)
 - Brew potionlike thrown weapons storing a spell of 3rd level or lower capable of targeting a creature other than the caster (even if it also has nontargeted effects, such as *dispel magic*, in which case only the targeted effect functions).
 - Market price is 150% of a normal potion (e.g., *hold person* costs 1,125 gp).
 - Thrown as a ranged touch attack with a 10-ft. range increment (no splash effect). Drinking a spellvial has no effect. On a hit, the target is affected as if the spell were cast on it (saves and SR apply normally).
 
-### Create Alchemical Mixture (Su, p. 54)
+### Create Alchemical Mixture (Su)
 - As a full-round action (provokes attacks of opportunity), combine an alchemical splash weapon (e.g., acid, alchemist's fire) with a spellvial into a single thrown weapon; they cannot be separated. A direct hit exposes the target to both effects simultaneously.
 - With 4+ ranks in Craft (poisonmaking), may substitute a contact or injury poison for the spellvial (injury poison takes effect only if the splash weapon deals damage to the target).
 
-### Brew Universal Potion (Su, p. 55)
+### Brew Universal Potion (Su)
 - Brew an uncharged universal potion of 1st (100 gp, 8 XP), 2nd (600 gp, 48 XP), or 3rd (1,500 gp, 120 XP) maximum spell/infusion level (no market price; only usable by the creator).
 - As a move action, place any arcane spell you know (including from your spellbook) or infusion of up to that level (casting time 1 minute or less, otherwise potion-legal) into the flask without expending a slot (must still pay costly material components, foci, or XP costs). Becomes a standard potion or oil at minimum caster level, usable by any character.

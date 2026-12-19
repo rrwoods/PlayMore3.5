@@ -39,23 +39,23 @@
 - Gains Heat Endurance as a bonus feat (or Improved Heat Endurance if Heat Endurance is already possessed).
 
 ### Release the Water Within (Sp)
-- Starting at 2nd level (`1/day`, `2/day` at 4th, `3/day` at 7th, `4/day` at 10th), targets one living creature within 30 feet.
+- **2nd level**: (`1/day`, `2/day` at 4th, `3/day` at 7th, `4/day` at 10th) targets one living creature within 30 feet.
 - Fortitude save (`DC 10 + lord of tides level + Wis modifier`) negates. On a failed save, the target takes `1d8` desiccation damage per lord of tides level and is fatigued. Neither the damage nor the fatigue can be healed (even with *cure* magic) until the creature drinks at least 1 quart of water.
 - If this ability kills a living creature, the puddle around the body animates 1 round later into a water mephit under the lord of tides's control for up to `1 minute per class level`, then collapses into inanimate water.
 
 ### Burrow (Ex)
-- At 3rd level, gains a burrow speed of `5 feet` through relatively soft materials (earth and sand; cannot pass through stone). Grants no special ability to avoid suffocation.
+- **3rd level**: Gains a burrow speed of `5 feet` through relatively soft materials (earth and sand; cannot pass through stone). Grants no special ability to avoid suffocation.
 
 ### Summon Elemental (Sp)
-- At 6th level, may summon a Large water elemental `1/day` (otherwise identical to [*summon monster VI*](../spells/spells-summong-summonmonster7.md#summon-monster-vi)).
-- At 8th level, may summon either an elder elemental `1/day` or a Large elemental (water or fire subtype) `3/day` (otherwise identical to [*summon monster IX*](../spells/spells-summonmonster8-summonnaturesally2.md#summon-monster-ix)).
+- **6th level**: May summon a Large water elemental `1/day` (otherwise identical to [*summon monster VI*](../spells/spells-summong-summonmonster7.md#summon-monster-vi)).
+- **8th level**: May summon either an elder elemental `1/day` or a Large elemental (water or fire subtype) `3/day` (otherwise identical to [*summon monster IX*](../spells/spells-summonmonster8-summonnaturesally2.md#summon-monster-ix)).
 - Effective caster level = `10 + lord of tides class level`.
 
 ### Elemental Jaunt (Su)
-- At 9th level, `1/day` as a standard action, shifts to an elemental plane with up to eight willing creatures for up to `1 minute per class level` (similar to [*plane shift*](../spells/spells-planarbindingl-polymorpho.md#plane-shift)). Grants no protection against planar environmental hazards.
+- **9th level**: `1/day` as a standard action, shifts to an elemental plane with up to eight willing creatures for up to `1 minute per class level` (similar to [*plane shift*](../spells/spells-planarbindingl-polymorpho.md#plane-shift)). Grants no protection against planar environmental hazards.
 
 ### Elemental Portal (Su)
-- At 10th level, may create a permanent, limited-use portal between the Material Plane and a visited location on any elemental plane.
+- **10th level**: May create a permanent, limited-use portal between the Material Plane and a visited location on any elemental plane.
 - Appears as a two-dimensional vertical circular eddy of colored water with a `10-foot` radius (pale blue for Air, green for Earth, red for Fire, deep blue for Water).
 - Usable `2/day`, keyed to a special object (portal key, such as the initiation fetish) created during the process. Possessor of the portal key activates and passes through as a standard action; other creatures must pass through within `1 round` after it is opened.
 - Grants no protection against planar environmental hazards. A solid object at the destination prevents operation; a creature at the destination causes the traveler to appear in the closest possible space. Unattended objects cannot pass through, though a traveler can carry up to `850 lb.` of equipment.

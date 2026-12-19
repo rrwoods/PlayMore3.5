@@ -35,16 +35,16 @@
 - +1d6 sneak attack at 1st level and every 2 levels thereafter (+5d6 at 9th); stacks with other sneak attack sources. Never risks self-poisoning when applying poison.
 
 ### Strike First, Strike Last (Ex)
-- At 2nd level, add Int modifier to initiative checks.
+- **2nd level**: Add Int modifier to initiative checks.
 
 ### Scorpion Feint (Ex)
-- At 4th level, when feinting in combat with Bluff against a humanoid, gain +2 competence bonus on the Bluff check and +2 circumstance bonus on the next attack roll if successful.
+- **4th level**: When feinting in combat with Bluff against a humanoid, gain +2 competence bonus on the Bluff check and +2 circumstance bonus on the next attack roll if successful.
 
 ### Improved Disarm
 - Bonus feat at 6th level (ignoring Combat Expertise prerequisite).
 
 ### Opportunist (Ex)
-- At 8th level, 1/round make an attack of opportunity against an opponent just struck for melee damage by another character (counts against AoOs/round; max 1/round even with Combat Reflexes).
+- **8th level**: 1/round make an attack of opportunity against an opponent just struck for melee damage by another character (counts against AoOs/round; max 1/round even with Combat Reflexes).
 
 ### Improved Critical
 - Bonus feat at 10th level with any one weapon.

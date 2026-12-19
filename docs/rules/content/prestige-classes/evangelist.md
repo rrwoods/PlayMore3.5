@@ -33,7 +33,7 @@
   - On a failed save: target is charmed (similar to *charm monster*) and temporarily assumes the evangelist's alignment (potentially losing alignment-dependent class abilities/spells). When the duration ends, the target may permanently adopt the new alignment (acting as if *atonement* were cast by an appropriate cleric) or attempt to shift back by making another Will save at the same DC (failing shifts alignment back, but lost abilities require *atonement* to restore).
 
 ### Fast Talk (Ex)
-- At 2nd level, may make a rushed Diplomacy check as a full-round action at only a `–5` penalty.
+- **2nd level**: May make a rushed Diplomacy check as a full-round action at only a `–5` penalty.
 
 ### Skill Mastery (Ex)
-- At 4th level, selects `1 + Int modifier` skills (minimum 1) from Bluff, Diplomacy, Disguise, Intimidate, and Sense Motive. May take 10 on checks with selected skills even under stress or distraction.
+- **4th level**: Selects `1 + Int modifier` skills (minimum 1) from Bluff, Diplomacy, Disguise, Intimidate, and Sense Motive. May take 10 on checks with selected skills even under stress or distraction.

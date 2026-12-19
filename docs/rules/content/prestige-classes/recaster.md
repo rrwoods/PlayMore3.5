@@ -39,8 +39,8 @@
   - For multi-target spells with a max separation between targets, instead require each target to be within half that distance of at least one other affected target.
 
 ### Expanded Knowledge
-- At 2nd and 4th levels, add one spell (up to 1 level lower than highest spell level you can cast) from any class's spell list to the spell list of the arcane class advanced at that level.
+- **2nd and 4th levels**: Add one spell (up to 1 level lower than highest spell level you can cast) from any class's spell list to the spell list of the arcane class advanced at that level.
 
 ### Sudden Metamagic (Su)
-- At 2nd level (and again at 4th level), choose one metamagic feat you know from: Empower Spell, Enlarge Spell, Extend Spell, Maximize Spell, Widen Spell.
+- **2nd level**: (and again at 4th level) choose one metamagic feat you know from: Empower Spell, Enlarge Spell, Extend Spell, Maximize Spell, Widen Spell.
 - 1/day per class level, apply one of your chosen feats to a spell as cast without increasing slot, preparation, or casting time (max 1 feat per spell via this ability).

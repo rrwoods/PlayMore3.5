@@ -30,26 +30,26 @@
 ### Spellcasting
 - Spontaneous arcane spellcasting (like a sorcerer) using Charisma (`DC 10 + spell level + Cha modifier`; requires Cha `10 + spell level`). See [demonologist spell list](../spell-lists/demonologist.md).
 
-### Charm Demon (Sp, p. 55)
+### Charm Demon (Sp)
 - `1/day`, *charm person* on a chaotic evil outsider (`DC 11 + Cha modifier`, ignores SR).
 
-### Quasit Familiar (Ex, p. 55)
-- At 2nd level, gains a quasit familiar (devours any existing familiar without XP loss), using demonologist level as master's level.
+### Quasit Familiar (Ex)
+- **2nd level**: Gains a quasit familiar (devours any existing familiar without XP loss), using demonologist level as master's level.
 
-### Summoning Mastery (Su, p. 55)
-- At 3rd level, *summon monster* spells treat chaotic evil outsiders as if cast 2 levels higher (+3 at 6th, +4 at 9th).
+### Summoning Mastery (Su)
+- **3rd level**: *summon monster* spells treat chaotic evil outsiders as if cast 2 levels higher (+3 at 6th, +4 at 9th).
 
-### Resistances (Su, p. 55)
-- At 4th level, gains acid 10, cold 10, fire 10, and electricity 20 resistance.
+### Resistances (Su)
+- **4th level**: Gains acid 10, cold 10, fire 10, and electricity 20 resistance.
 
-### Poison Immunity (Ex, p. 55)
-- At 5th level, immune to poison.
+### Poison Immunity (Ex)
+- **5th level**: Immune to poison.
 
-### Hold Demon (Sp, p. 55)
-- At 7th level, `1/day`, *hold person* on a chaotic evil outsider (`DC 12 + Cha modifier`, ignores SR).
+### Hold Demon (Sp)
+- **7th level**: `1/day`, *hold person* on a chaotic evil outsider (`DC 12 + Cha modifier`, ignores SR).
 
-### Telepathy (Su, p. 55)
-- At 8th level, telepathy 100 ft. with any creature that has a language.
+### Telepathy (Su)
+- **8th level**: Telepathy 100 ft. with any creature that has a language.
 
-### Dominate Demon (Sp, p. 55)
-- At 10th level, `1/day`, *dominate person* on a chaotic evil outsider (`DC 15 + Cha modifier`, ignores SR).
+### Dominate Demon (Sp)
+- **10th level**: `1/day`, *dominate person* on a chaotic evil outsider (`DC 15 + Cha modifier`, ignores SR).

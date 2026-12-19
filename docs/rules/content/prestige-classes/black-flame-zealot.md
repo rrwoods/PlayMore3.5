@@ -15,7 +15,7 @@
 
 ## Class Progression (Table 2–2, p. 21)
 
-| Level | BAB | Fort | Ref | Will | Special | Spells per Day |
+| Level | BAB | Fort | Ref | Will | Special | Spellcasting |
 | :---: | :---: | :---: | :---: | :---: | :--- | :--- |
 | 1st | +0 | +0 | +2 | +2 | Death attack, zealous heart | — |
 | 2nd | +1 | +0 | +3 | +3 | Poison use | +1 level of existing divine spellcasting class |
@@ -29,7 +29,7 @@
 | 10th | +7 | +3 | +7 | +7 | Unholy immolation | +1 level of existing divine spellcasting class |
 
 ## Class Features
-### Spells per Day/Spells Known
+### Spellcasting
 - At each even-numbered level, gains new spells per day (and spells known, if applicable) as if gaining a level in a prior divine spellcasting class (no other class benefits such as turning undead or bonus feats). If the character had multiple divine spellcasting classes, choose one to advance at each applicable level.
 
 ### Death Attack (Ex)
@@ -40,13 +40,13 @@
 - Immune to fear, magical or otherwise. Confers no benefit on companions.
 
 ### Poison Use (Ex)
-- At 2nd level, can use poison safely without risking accidental self-poisoning, as the assassin ability.
+- **2nd level**: Can use poison safely without risking accidental self-poisoning, as the assassin ability.
 
 ### Sneak Attack (Ex)
 - Deals `+1d6` sneak attack damage at 3rd level, `+2d6` at 6th level, and `+3d6` at 9th level, as the rogue ability. Stacks with sneak attack from other sources.
 
 ### Fateful Stride (Sp)
-- At 5th level, 1/day, can take a single step and pass through obstacles or distance as *dimension door*. Caster level equals half character level.
+- **5th level**: 1/day, can take a single step and pass through obstacles or distance as *dimension door*. Caster level equals half character level.
 
 ### Sacred Flame (Su)
 - At will, can command a single melee weapon in possession to burn with black fire, granting the *flaming* ability (`+1d6` fire damage per successful attack).
@@ -54,5 +54,5 @@
 - *Note*: Primary rules text states 6th level; Table 2–2 lists 7th level.
 
 ### Unholy Immolation (Su)
-- At 10th level, any creature killed by the zealot's death attack or sneak attack is immediately consumed by unholy fire.
+- **10th level**: Any creature killed by the zealot's death attack or sneak attack is immediately consumed by unholy fire.
 - Restoring life to a creature slain this way requires *true resurrection*, a carefully worded *wish* followed by *resurrection*, or *miracle*.

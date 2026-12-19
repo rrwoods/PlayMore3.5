@@ -25,14 +25,14 @@
 - Adds class level as a racial bonus on all Craft checks related to stone or metal items.
 
 ### Improved Stonecunning (Ex)
-- At 1st level, racial bonus on Search checks to notice unusual stonework increases to `+4`, and the automatic Search check range increases to 20 ft.
+- **1st level**: Racial bonus on Search checks to notice unusual stonework increases to `+4`, and the automatic Search check range increases to 20 ft.
 - Can intuit where true north lies in relation to himself (as if having 5 ranks in Survival) whenever underground.
 
 ### Improved Darkvision (Ex)
-- At 2nd level, darkvision range increases by 30 ft.
+- **2nd level**: Darkvision range increases by 30 ft.
 
 ### Save Bonus (Ex)
-- At 2nd level, racial bonus on saves against poison and against spells and spell-like effects increases by `1`.
+- **2nd level**: Racial bonus on saves against poison and against spells and spell-like effects increases by `1`.
 
 ### Ability Boost (Ex)
-- At 3rd level, Constitution increases by 2 points.
+- **3rd level**: Constitution increases by 2 points.

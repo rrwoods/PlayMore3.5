@@ -32,23 +32,23 @@
 - Gains `+2` at 1st level (`+4` at 4th, `+6` at 7th, `+8` at 10th) on Bluff, Listen, Sense Motive, Spot, and Survival checks against giants, and on weapon damage rolls against giants. Stacks with ranger favored enemy (giant).
 
 ### Crafty Fighter (Ex)
-- At 2nd level, gains a `+4` dodge bonus to AC against giants, or `+2` against any other creature at least two size categories larger than himself. Lost when denied Dexterity bonus to AC or wearing heavy armor.
+- **2nd level**: Gains a `+4` dodge bonus to AC against giants, or `+2` against any other creature at least two size categories larger than himself. Lost when denied Dexterity bonus to AC or wearing heavy armor.
 
 ### Slippery (Ex)
-- At 3rd level and higher, adds gnome giant-slayer level to grapple or Escape Artist checks made to escape a grapple by a creature at least two size categories larger.
+- **3rd level**: Adds gnome giant-slayer level to grapple or Escape Artist checks made to escape a grapple by a creature at least two size categories larger.
 - Can move through an area occupied by a creature two size categories larger (unless it completely fills its area, such as a gelatinous cube).
 
 ### Close Shot (Ex)
-- At 5th level and higher, does not provoke attacks of opportunity from giants for using a ranged weapon while threatened by them.
+- **5th level**: Does not provoke attacks of opportunity from giants for using a ranged weapon while threatened by them.
 
 ### Fast Movement (Ex)
-- At 6th level and higher, base land speed increases by `+10 ft.` while wearing no, light, or medium armor and not carrying a heavy load (applied before load/armor speed modifiers).
+- **6th level**: Base land speed increases by `+10 ft.` while wearing no, light, or medium armor and not carrying a heavy load (applied before load/armor speed modifiers).
 
 ### Improved Mobility (Ex)
-- At 8th level and higher, gains a `+4` dodge bonus to AC when moving out of or within a giant's threatened area (stacks with Mobility).
+- **8th level**: Gains a `+4` dodge bonus to AC when moving out of or within a giant's threatened area (stacks with Mobility).
 
 ### Annoying Strike (Ex)
-- At 9th level and higher, whenever damaging a giant in melee, the giant is shaken for 1 round.
+- **9th level**: Whenever damaging a giant in melee, the giant is shaken for 1 round.
 
 ### Defensive Roll (Ex)
-- At 10th level, once per day when aware and not denied Dexterity bonus to AC, if reduced to 0 or fewer hit points by a giant's weapon or blow (not a spell or special ability), may make a Reflex save (`DC = damage dealt`, adding gnome giant-slayer level as a bonus) to take half damage instead. Evasion and improved evasion do not apply.
+- **10th level**: Once per day when aware and not denied Dexterity bonus to AC, if reduced to 0 or fewer hit points by a giant's weapon or blow (not a spell or special ability), may make a Reflex save (`DC = damage dealt`, adding gnome giant-slayer level as a bonus) to take half damage instead. Evasion and improved evasion do not apply.

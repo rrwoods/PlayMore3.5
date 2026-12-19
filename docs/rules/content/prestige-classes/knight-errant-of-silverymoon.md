@@ -32,9 +32,9 @@
 - Obligated to wear the silver cloak clasp (longsword piercing a crescent moon), which functions as a *brooch of resistance +1*. If lost, must purchase a replacement in Silverymoon (1,000 gp) as soon as possible.
 
 ### Sworn Enemy (Ex)
-- At 1st level, declares a specific organization, tribe, nationality, or creature type+location posing a threat to the Silver Marches (narrower than ranger favored enemy).
+- **1st level**: Declares a specific organization, tribe, nationality, or creature type+location posing a threat to the Silver Marches (narrower than ranger favored enemy).
 - Gains +1 bonus on Bluff, Listen, Sense Motive, Spot, and Survival checks against the sworn enemy, and +1 bonus on weapon damage rolls (not against creatures immune to critical hits; ranged attacks must be within 30 feet). Stacks with ranger favored enemy if sworn enemy is a subset of favored enemy.
-- At 7th level, selects a second sworn enemy (+1), and the first sworn enemy bonus increases to +2.
+- **7th level**: Selects a second sworn enemy (+1), and the first sworn enemy bonus increases to +2.
 
 ### Fighter Feat
 - Gains a bonus fighter feat at 2nd, 5th, and 9th levels.
@@ -43,16 +43,16 @@
 - Make a special knowledge check (`knight-errant level + Int modifier`) for Silver Marches people, places, items, or politics (cannot take 10 or 20; DCs 10/15/20/25 as bardic/horde knowledge).
 
 ### Homeland (Ex)
-- At 3rd level, gains +2 bonus on Diplomacy, Hide, Move Silently, Sense Motive, and Survival checks while in Silverymoon or within 50 miles of its walls (does not apply in the Underdark or underwater).
+- **3rd level**: Gains +2 bonus on Diplomacy, Hide, Move Silently, Sense Motive, and Survival checks while in Silverymoon or within 50 miles of its walls (does not apply in the Underdark or underwater).
 
 ### Fast March (Ex)
-- At 4th level, overland speed in the Silver Marches is `1.5 ×` normal speed for his (or his mount's) base movement and terrain type. Can confer this advantage on `knight-errant level × Cha modifier` additional travelers (minimum 1 per class level).
+- **4th level**: Overland speed in the Silver Marches is `1.5 ×` normal speed for his (or his mount's) base movement and terrain type. Can confer this advantage on `knight-errant level × Cha modifier` additional travelers (minimum 1 per class level).
 
 ### Faultless Navigation (Ex)
-- At 6th level, gains a +10 bonus on Survival checks to avoid getting lost/navigate in the Silver Marches and immediately bordering lands.
+- **6th level**: Gains a +10 bonus on Survival checks to avoid getting lost/navigate in the Silver Marches and immediately bordering lands.
 
 ### Expert Rider (Ex)
-- At 8th level, incurs no penalties for riding unfamiliar or different types of mounts with the Ride skill.
+- **8th level**: Incurs no penalties for riding unfamiliar or different types of mounts with the Ride skill.
 
 ### Loyal Heart (Ex)
-- At 10th level, gains a +3 morale bonus on all saving throws while in Silverymoon or within 50 miles of its walls (excluding Underdark or similar strange environments).
+- **10th level**: Gains a +3 morale bonus on all saving throws while in Silverymoon or within 50 miles of its walls (excluding Underdark or similar strange environments).

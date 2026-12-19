@@ -38,30 +38,30 @@
 - Fortitude save (`DC 10 + walker in the waste level + Wis modifier`) for half damage.
 
 ### The Wasting (Su)
-- At 2nd level and higher, `1/day` as a standard action (provokes attacks of opportunity), blows sand or dust at a living opponent within 20 feet (picking up dust from the ground is a move action; taking it from a pouch is a free action).
+- **2nd level**: `1/day` as a standard action (provokes attacks of opportunity), blows sand or dust at a living opponent within 20 feet (picking up dust from the ground is a move action; taking it from a pouch is a free action).
 - Reflex save (`DC 10 + walker in the waste level + Wis modifier`) negates; failure inflicts [*the wasting*](../../mechanics/wasteland-supernatural-hazards.md#waste-diseases), a supernatural disease that gradually mummifies its victims.
 
 ### Local Drought (Su)
-- At 3rd level and higher, radiates a `20-foot-radius` emanation that raises the [temperature band](../../mechanics/wasteland-heat-and-hazards.md#table-11-temperature-bands) by one step or to hot, whichever produces the hotter result.
+- **3rd level**: Radiates a `20-foot-radius` emanation that raises the [temperature band](../../mechanics/wasteland-heat-and-hazards.md#table-11-temperature-bands) by one step or to hot, whichever produces the hotter result.
 - May suppress this effect for `1 round` as a free action; renews automatically on the next turn unless suppressed again.
 
 ### Withered Toughness (Ex)
-- At 4th level and higher, natural armor bonus improves by `+2`.
+- **4th level**: Natural armor bonus improves by `+2`.
 - Gains immunity to the effects of dehydration (not magical desiccation damage), heat dangers (such as heat exhaustion and sunstroke), sun glare, and sunburn (fire damage affects normally).
 
 ### Pillar of Salt (Sp)
-- At 5th level and higher, may use [*flesh to salt*](../spells/spells-flamew-float.md#flesh-to-salt) `1/day` (caster level = class level).
+- **5th level**: May use [*flesh to salt*](../spells/spells-flamew-float.md#flesh-to-salt) `1/day` (caster level = class level).
 
 ### Create Sand Golem (Ex)
-- At 6th level and higher, may create a [sand golem](../monsters/monsters-san-sar.md#sand-golem-cr-12) without the Craft Golem feat (cannot use this ability to create any other type of golem).
+- **6th level**: May create a [sand golem](../monsters/monsters-san-sar.md#sand-golem-cr-12) without the Craft Golem feat (cannot use this ability to create any other type of golem).
 
 ### Create Salt Mummy (Su)
-- At 8th level and higher, may preserve and animate a corpse into a [salt mummy](../monsters/monsters-sal-samplehalfc.md#salt-mummy-cr-8).
+- **8th level**: May preserve and animate a corpse into a [salt mummy](../monsters/monsters-sal-samplehalfc.md#salt-mummy-cr-8).
 
 ### Greater Drought (Su)
-- At 9th level and higher, supersedes *local drought*: radiates a `100-foot-radius` emanation that raises the [temperature band](../../mechanics/wasteland-heat-and-hazards.md#table-11-temperature-bands) by two steps or to severe heat, whichever produces the hotter result.
+- **9th level**: Supersedes *local drought*: radiates a `100-foot-radius` emanation that raises the [temperature band](../../mechanics/wasteland-heat-and-hazards.md#table-11-temperature-bands) by two steps or to severe heat, whichever produces the hotter result.
 - May suppress for `1 round` as a free action; renews automatically on the next turn unless suppressed again.
 
 ### Dry Lich
-- At 10th level, undergoes the Sere Rite (overseen by another dry lich, removing and preserving organs in five special canopic jars) to gain the [dry lich template](../templates/templates-de-ea.md#dry-lich-acquired).
+- **10th level**: Undergoes the Sere Rite (overseen by another dry lich, removing and preserving organs in five special canopic jars) to gain the [dry lich template](../templates/templates-de-ea.md#dry-lich-acquired).
 - Cannot be permanently killed unless the canopic jars containing the dry lich's life essence are destroyed.

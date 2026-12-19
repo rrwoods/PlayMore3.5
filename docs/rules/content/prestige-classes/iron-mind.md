@@ -37,17 +37,17 @@
 - Usable 1/day at 1st, 2/day at 4th, 3/day at 7th, and 4/day at 10th level.
 
 ### Damage Reduction (Ex)
-- At 2nd level and higher, while psionically focused and wearing heavy armor, gains DR `1/—` (`2/—` at 5th, `3/—` at 8th). Stacks with DR of the same sort (such as barbarian DR), not other types.
+- **2nd level**: While psionically focused and wearing heavy armor, gains DR `1/—` (`2/—` at 5th, `3/—` at 8th). Stacks with DR of the same sort (such as barbarian DR), not other types.
 
 ### Mind Over Body (Ex)
-- At 3rd level and higher, as an immediate action (before rolling), can use Will save modifier in place of Fortitude or Reflex save modifier (save still counts as Fortitude or Reflex for evasion and similar abilities).
+- **3rd level**: As an immediate action (before rolling), can use Will save modifier in place of Fortitude or Reflex save modifier (save still counts as Fortitude or Reflex for evasion and similar abilities).
 - Usable 1/day at 3rd, 2/day at 6th, and 3/day at 9th level.
 
 ### Mettle of Will (Ex)
-- At 5th level and higher, while wearing heavy armor, on a successful Will save against any spell or special ability with a reduced effect on a successful save ("Will half", "Will partial", etc.), suffers no effect.
+- **5th level**: While wearing heavy armor, on a successful Will save against any spell or special ability with a reduced effect on a successful save ("Will half", "Will partial", etc.), suffers no effect.
 
 ### Lend Resolve (Ex)
-- At 8th level and higher, as an immediate action (before the ally rolls), can expend psionic focus to grant an ally within 30 feet whom she can see a bonus on a Will save equal to her iron mind class level.
+- **8th level**: As an immediate action (before the ally rolls), can expend psionic focus to grant an ally within 30 feet whom she can see a bonus on a Will save equal to her iron mind class level.
 
 ### Barbed Mind (Su)
-- At 10th level, while wearing heavy armor, whenever she succeeds on a Will save against a mind-affecting effect, the creature that caused the save takes `1d6` nonlethal damage and `1` point of Wisdom damage.
+- **10th level**: While wearing heavy armor, whenever she succeeds on a Will save against a mind-affecting effect, the creature that caused the save takes `1d6` nonlethal damage and `1` point of Wisdom damage.

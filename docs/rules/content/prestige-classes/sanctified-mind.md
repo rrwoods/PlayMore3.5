@@ -35,17 +35,17 @@
 - Effects with a duration are held in abeyance; if partition mind expires while the effect's duration remains, you suffer the normal effect for the remaining rounds.
 
 ### Cleansing Strike (Su)
-- At 2nd level, expend psionic focus to smite a psionics-using creature with one melee attack (including melee touch attacks).
+- **2nd level**: Expend psionic focus to smite a psionics-using creature with one melee attack (including melee touch attacks).
 - Add Wisdom bonus (if any) to the attack roll and deal an extra `1d6` damage per sanctified mind class level.
 - If used against a creature that does not use psionics, the smite has no effect and the ability is still expended.
 
 ### Disrupting Blow (Su)
-- At 3rd level (`1/day`, increasing to `2/day` at 5th level), declare prior to a melee attack roll against a psionics-using creature.
+- **3rd level**: (`1/day`, increasing to `2/day` at 5th level) declare prior to a melee attack roll against a psionics-using creature.
 - On a hit, the target must succeed on a Fortitude save (`DC 10 + sanctified mind level + Wis modifier`) or lose access to all psionic and psi-like abilities for `1d4` rounds.
 - If the attack misses, the daily use is still expended.
 
 ### Hard to Hold (Ex)
-- At 4th level, gain a bonus equal to your sanctified mind class level on all grapple checks to resist or escape a grapple.
+- **4th level**: Gain a bonus equal to your sanctified mind class level on all grapple checks to resist or escape a grapple.
 
 ### Power Resistance
-- At 6th level, gain power resistance equal to `5 + character level`.
+- **6th level**: Gain power resistance equal to `5 + character level`.

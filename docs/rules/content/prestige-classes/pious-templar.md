@@ -26,7 +26,7 @@
 | 9th | +9 | +6 | +3 | +6 | — |
 | 10th | +10 | +7 | +3 | +7 | Smite 3/day |
 
-### Spells per Day
+### Spellcasting
 
 | Level | 1st | 2nd | 3rd | 4th |
 | :---: | :---: | :---: | :---: | :---: |
@@ -45,20 +45,20 @@
 ### Mettle (Su)
 - On a successful Will or Fortitude saving throw against a spell with a Saving Throw entry of "Will partial", "Fortitude half", or similar, suffer no effect at all.
 
-### Spells per Day
+### Spellcasting
 - Prepared divine spellcasting (as cleric; cannot spontaneously cast *cure*/*inflict*), Wisdom-based (min `10 + spell level`; Save DC = `10 + spell level + Wis modifier`).
 - At levels showing `0` spells per day for a spell level, gain only bonus spells from high Wisdom.
 - **Spell List**: Good pious templar (or neutral of a good deity) uses [paladin spell list](../spell-lists/paladin.md); evil (or neutral of an evil deity) uses [blackguard spell list](../spell-lists/blackguard.md); neutral of a neutral deity chooses paladin or blackguard list permanently upon entering the class.
 
 ### Smite (Su)
-- At 2nd level (1/day; 2/day at 6th, 3/day at 10th), declare before a single melee attack to gain `+4` attack bonus and `+pious templar level` damage bonus on a hit.
+- **2nd level**: (1/day; 2/day at 6th, 3/day at 10th) declare before a single melee attack to gain `+4` attack bonus and `+pious templar level` damage bonus on a hit.
 - If the character already has a smite or smite evil ability (e.g. paladin or cleric with Destruction domain), gain `+1/day` (`+2/day` at 7th level); attack bonus does not increase, but damage bonus uses combined `pious templar + cleric/paladin` levels.
 
 ### Damage Reduction (Ex)
 - DR `1/—` at 3rd level; DR `2/—` at 7th level.
 
 ### Weapon Specialization
-- At 3rd level, gain Weapon Specialization with deity's favored weapon.
+- **3rd level**: Gain Weapon Specialization with deity's favored weapon.
 
 ### Bonus Feat
-- At 4th and 8th levels, gain a bonus feat from the fighter bonus feat list. Weapon-specific feats selected this way may apply only to the deity's favored weapon.
+- **4th and 8th levels**: Gain a bonus feat from the fighter bonus feat list. Weapon-specific feats selected this way may apply only to the deity's favored weapon.

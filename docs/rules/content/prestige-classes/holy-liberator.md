@@ -28,7 +28,7 @@
 | 10th | +10 | +7 | +3 | +3 | Smite evil 3/day | 2 | 2 | 2 | 1 |
 
 ## Class Features
-### Spells per Day
+### Spellcasting
 - Prepared divine spellcaster; Wisdom-based (minimum Wisdom `10 + spell level` to cast; save DC `10 + spell level + Wis modifier`; bonus spells based on Wisdom).
 - When the table lists `0` spells per day for a spell level, gains only bonus spells from high Wisdom for that level.
 - Uses the paladin spell list minus `[Lawful]` spells, plus class additions ([holy liberator spell list](../spell-lists/holy-liberator.md)).
@@ -44,19 +44,19 @@
 - 1/day (2/day at 5th, 3/day at 10th), add Charisma modifier (if positive) to one melee attack roll and deal `+1` damage per class level. Wasted if used on a non-evil target.
 
 ### Remove Fatigue (Su)
-- At 2nd level, `3 + Cha modifier` times/day as a standard action, eliminate fatigue in any creature touched.
+- **2nd level**: `3 + Cha modifier` times/day as a standard action, eliminate fatigue in any creature touched.
 
 ### Aura of Resolve (Ex)
-- At 3rd level, immune to all charm and compulsion effects. Allies within 10 ft. gain a `+4` morale bonus on saves against charm and compulsion effects while the liberator is conscious.
+- **3rd level**: Immune to all charm and compulsion effects. Allies within 10 ft. gain a `+4` morale bonus on saves against charm and compulsion effects while the liberator is conscious.
 
 ### Divine Grace (Su)
-- At 4th level, adds Charisma modifier (if positive) as a bonus on all saving throws.
+- **4th level**: Adds Charisma modifier (if positive) as a bonus on all saving throws.
 
 ### Break Enchantment (Sp)
-- At 4th level, *break enchantment* 1/week (2/week at 8th level).
+- **4th level**: *break enchantment* 1/week (2/week at 8th level).
 
 ### Celestial Companion (Sp)
-- At 6th level, gains a celestial companion (cat, eagle, hawk, warhorse, owl, pony, riding dog, or wolf) with the [celestial template](../templates/templates-bonen-cr.md#celestial-creature-inherited).
+- **6th level**: Gains a celestial companion (cat, eagle, hawk, warhorse, owl, pony, riding dog, or wolf) with the [celestial template](../templates/templates-bonen-cr.md#celestial-creature-inherited).
 - 1/day as a full-round action, calls the companion (conjuration \[calling\]) for `2 hours × holy liberator level` (dismissible as a free action). Appears at full health with previously carried gear.
 - If the companion dies, cannot call another for 30 days or until gaining a liberator level (whichever comes first), and takes a `–1` penalty on attack and weapon damage rolls during that period.
 - Treated as a paladin's special mount for spells affecting special mounts (e.g., *heal mount*), and gains scaling benefits by character level:

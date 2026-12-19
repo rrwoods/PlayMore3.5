@@ -13,7 +13,7 @@
 
 ## Class Progression (Table 1–9, p. 20)
 
-| Level | BAB | Fort | Ref | Will | Special | Spells per Day |
+| Level | BAB | Fort | Ref | Will | Special | Spellcasting |
 | :---: | :---: | :---: | :---: | :---: | :--- | :--- |
 | 1st | +0 | +2 | +0 | +2 | Battlecast 2nd | — |
 | 2nd | +1 | +3 | +0 | +3 | — | +1 level of existing arcane spellcasting class |
@@ -23,8 +23,8 @@
 
 ## Class Features
 
-### Spells per Day
-- At 2nd, 4th, and 5th level, gain new spells per day (and effective caster level) as if gaining a level in an existing arcane spellcasting class (chosen at entry if multiple). Does not grant other class benefits (metamagic, item creation feats, etc.).
+### Spellcasting
+- **2nd, 4th, and 5th level**: Gain new spells per day (and effective caster level) as if gaining a level in an existing arcane spellcasting class (chosen at entry if multiple). Does not grant other class benefits (metamagic, item creation feats, etc.).
 
 ### Battlecast (Ex)
 - Take a full-round action to make a weapon attack and cast a known arcane spell with a casting time of 1 standard action or less.

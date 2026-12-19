@@ -25,7 +25,7 @@
 - Does not affect spells, spell-like abilities, or special abilities gained from nonundead kind, feats, or class features.
 
 ### Improved Darkvision (Ex)
-- At 2nd level, darkvision improves to 90 feet (or gain darkvision 60 feet if not already possessed).
+- **2nd level**: Darkvision improves to 90 feet (or gain darkvision 60 feet if not already possessed).
 
 ### Hide in Plain Sight (Ex)
-- At 3rd level, can use the Hide skill even while being observed, as long as it has cover or concealment.
+- **3rd level**: Can use the Hide skill even while being observed, as long as it has cover or concealment.

@@ -37,4 +37,4 @@
   - `8+` *Mystery of Xen'drik*: Choose 1 known spell (level <= class level); spend 2 action points to cast it without expending a daily slot/preparation.
 
 ### Power of Xen'drik (Ex)
-- At 5th level, spend 1 action point (before result is known) to reroll 1 attack roll, damage roll, or CL check of a spell just cast (must take second roll).
+- **5th level**: Spend 1 action point (before result is known) to reroll 1 attack roll, damage roll, or CL check of a spell just cast (must take second roll).

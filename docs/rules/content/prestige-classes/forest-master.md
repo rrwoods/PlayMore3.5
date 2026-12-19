@@ -3,6 +3,8 @@
 - **Source**: *Faiths & Pantheons*, p. 193
 - **Hit Die**: d8
 - **Skill Points**: 2 + Int modifier per level
+- **Class Skills**: Concentration (Con), Heal (Wis), Hide (Dex), Intimidate (Cha), Intuit Direction (Wis), Knowledge (geography) (Int), Knowledge (nature) (Int), Listen (Wis), Move Silently (Dex), Spot (Wis), Swim (Str), Wilderness Lore (Wis)
+- **Weapon and Armor Proficiency**: None gained
 
 ## Requirements (p. 193)
 - **Skills**: Intuit Direction 4 ranks, Knowledge (nature) 8 ranks, Wilderness Lore 13 ranks.
@@ -10,9 +12,24 @@
 - **Spells**: Ability to cast *entangle*, *plant growth*, and *control plants* | **Patron**: Silvanus.
 - **Special**: Peaceful contact with a treant.
 
+## Class Progression (Table 4–10, p. 194)
+
+| Level | BAB | Fort | Ref | Will | Special | Spellcasting |
+| :---: | :---: | :---: | :---: | :---: | :--- | :--- |
+| 1st | +0 | +2 | +0 | +2 | Tree brother, nature sense | +1 level of divine spellcasting class |
+| 2nd | +1 | +3 | +0 | +3 | Forest dominion, great mallet | +1 level of divine spellcasting class |
+| 3rd | +2 | +3 | +1 | +3 | Natural armor +3 | +1 level of divine spellcasting class |
+| 4th | +3 | +4 | +1 | +4 | Oak strength | — |
+| 5th | +3 | +4 | +1 | +4 | Spruce growth, natural armor +5 | +1 level of divine spellcasting class |
+| 6th | +4 | +5 | +2 | +5 | Great mallet (+2 burst) | +1 level of divine spellcasting class |
+| 7th | +5 | +5 | +2 | +5 | Oakheart, natural armor +7 | +1 level of divine spellcasting class |
+| 8th | +6 | +6 | +2 | +6 | Deep roots, forest longevity | — |
+| 9th | +6 | +6 | +3 | +6 | Great mallet (+3 mighty cleaving) | +1 level of divine spellcasting class |
+| 10th | +7 | +7 | +3 | +7 | Forest might | +1 level of divine spellcasting class |
+
 ## Class Features
-- **Weapon and Armor Proficiency**: None.
-- **Spells per Day**: At each indicated level, advance spells per day as if gaining a level in a prior divine spellcasting class (chosen per level if multiple); no other class features advance.
+### Spellcasting
+- At each indicated level, advance spells per day as if gaining a level in a prior divine spellcasting class (chosen per level if multiple); no other class features advance.
 
 ### Tree Brother (Sp)
 - Assume *tree shape* 1/day.

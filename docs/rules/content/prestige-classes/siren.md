@@ -28,10 +28,10 @@
 ## Class Features
 
 ### Reverberation (Su)
-- At 1st level, gains [Reverberation](../feats/feats-reso-roc.md#reverberation) as a bonus feat.
+- **1st level**: Gains [Reverberation](../feats/feats-reso-roc.md#reverberation) as a bonus feat.
 
 ### Song of Despair (Su)
-- At 2nd level, 1/day can overlay a despair effect (identical to *emotion* — despair) on her sonic attack.
+- **2nd level**: 1/day can overlay a despair effect (identical to *emotion* — despair) on her sonic attack.
 - Targets resolve the base sonic attack's saving throw before resolving the despair effect.
 - Will save DC 12 + siren class level + Cha modifier; lasts 1 round per siren class level.
 
@@ -39,20 +39,20 @@
 - Gains an inherent bonus to Charisma: +2 at 3rd level, +4 at 6th level, +5 at 8th level (total, not cumulative).
 
 ### Song of Nightmare (Su)
-- At 4th level, 1/day per siren class level, can overlay a *phantasmal killer* effect on her sonic attack, affecting all creatures in range of the sonic attack with instantaneous duration.
+- **4th level**: 1/day per siren class level, can overlay a *phantasmal killer* effect on her sonic attack, affecting all creatures in range of the sonic attack with instantaneous duration.
 - Will and Fortitude save DCs 12 + siren class level + Cha modifier.
 
 ### Song of Idiocy (Su)
-- At 5th level, 1/day per siren class level, can overlay a *feeblemind* effect on her sonic attack, affecting all creatures in range of the sonic attack with instantaneous duration.
+- **5th level**: 1/day per siren class level, can overlay a *feeblemind* effect on her sonic attack, affecting all creatures in range of the sonic attack with instantaneous duration.
 - Will save DC 12 + siren class level + Cha modifier; arcane spellcasters and creatures with arcane spell-like abilities take a –4 penalty on the save.
 
 ### Song of Weakness (Su)
-- At 7th level, 1/day per siren class level, can overlay an *enervation* effect on her sonic attack with instantaneous duration.
+- **7th level**: 1/day per siren class level, can overlay an *enervation* effect on her sonic attack with instantaneous duration.
 - All creatures in range are entitled to a Fortitude save (DC 12 + siren class level + Cha modifier) to resist the effect and to remove negative levels.
 
 ### Song of Stone (Su)
-- At 9th level, 1/day per siren class level, can overlay a *flesh to stone* effect on her sonic attack, affecting all creatures in range with instantaneous duration.
+- **9th level**: 1/day per siren class level, can overlay a *flesh to stone* effect on her sonic attack, affecting all creatures in range with instantaneous duration.
 - Fortitude save DC 12 + siren class level + Cha modifier.
 
 ### Song of Death (Su)
-- At 10th level, once per day can overlay a *power word, kill* effect (cast as an area spell, instantaneous duration) on her sonic attack.
+- **10th level**: Once per day can overlay a *power word, kill* effect (cast as an area spell, instantaneous duration) on her sonic attack.

@@ -41,7 +41,7 @@ Ardent dilettante has tiered entry and advancement requirements:
 
 ## Class Features
 
-### Spells per Day/Spells Known
+### Spellcasting
 - At each level after 1st (2nd–10th), gain spells per day, spells known (if applicable), and caster level as if gaining a level in one existing spellcasting class (no other class features gained).
 
 ### Heightened Senses (Su)
@@ -51,29 +51,29 @@ Ardent dilettante has tiered entry and advancement requirements:
 - Make a lore check (`1d20 + ardent dilettante level + Int modifier`) as bardic knowledge; stacks with bardic knowledge or similar class abilities (such as loremaster).
 
 ### Enthrall (Sp)
-- At 2nd level+, use *enthrall* `floor(class level / 2)` times/day (caster level equals character level; save DC `12 + Cha modifier`).
+- **2nd level**: Use *enthrall* `floor(class level / 2)` times/day (caster level equals character level; save DC `12 + Cha modifier`).
 
 ### Joie de Vivre (Sp)
-- At 3rd level+, use *good hope* `floor(class level / 3)` times/day (caster level equals character level; save DC `12 + Cha modifier`).
+- **3rd level**: Use *good hope* `floor(class level / 3)` times/day (caster level equals character level; save DC `12 + Cha modifier`).
 
 ### Bonus Feat
-- At 4th, 7th, and 10th level, gain a bonus feat (must meet all prerequisites).
+- **4th, 7th, and 10th level**: Gain a bonus feat (must meet all prerequisites).
 
 ### Sense Link (Sp)
-- At 4th level+, establish a link with a creature within 30 feet, gaining *clairaudience/clairvoyance* centered on its position (caster level equals ardent dilettante level; save DC `13 + Cha modifier`).
+- **4th level**: Establish a link with a creature within 30 feet, gaining *clairaudience/clairvoyance* centered on its position (caster level equals ardent dilettante level; save DC `13 + Cha modifier`).
 - Once established, distance is not a factor, though it works only while both occupy the same plane.
 
 ### Scent (Ex)
-- At 5th level, gain the scent special quality.
+- **5th level**: Gain the scent special quality.
 
 ### Seen It Before (Su)
-- At 6th level+, gain a secret Will save to identify an illusion upon perceiving it with any sense, even if the illusion provides sensory input for that sense; if failed, no further save until interacting with the illusion.
+- **6th level**: Gain a secret Will save to identify an illusion upon perceiving it with any sense, even if the illusion provides sensory input for that sense; if failed, no further save until interacting with the illusion.
 
 ### See It Again (Su)
-- At 8th level+, 1/day, when targeted by or in the area of a spell effect, use your next action (within 1 round of the casting) to duplicate the spell with identical parameters (same save DC, range, duration, and caster level as the original); you automatically know all relevant information about the spell.
+- **8th level**: 1/day, when targeted by or in the area of a spell effect, use your next action (within 1 round of the casting) to duplicate the spell with identical parameters (same save DC, range, duration, and caster level as the original); you automatically know all relevant information about the spell.
 
 ### Blindsense (Ex)
-- At 9th level, gain blindsense out to 10 feet.
+- **9th level**: Gain blindsense out to 10 feet.
 
 ### Death Holds No Mysteries (Su)
-- At 10th level, lose no level when returned from the dead by magic such as *raise dead* or *resurrection*.
+- **10th level**: Lose no level when returned from the dead by magic such as *raise dead* or *resurrection*.

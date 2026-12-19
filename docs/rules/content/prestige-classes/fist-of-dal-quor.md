@@ -32,7 +32,7 @@
 - If you already have Stunning Fist, you may use it with weapons and gain +1 use/day per class level (monk levels stack if Stunning Fist was a monk bonus feat).
 
 ### Resilient Mind (Ex)
-- At 2nd level, gain a +2 bonus on saves against mind-affecting spells, powers, and abilities.
+- **2nd level**: Gain a +2 bonus on saves against mind-affecting spells, powers, and abilities.
 
 ### Resilient Soul (Ex)
-- At 4th level, gain a +2 bonus on saves against psionic powers and psi-like abilities (stacks with resilient mind).
+- **4th level**: Gain a +2 bonus on saves against psionic powers and psi-like abilities (stacks with resilient mind).

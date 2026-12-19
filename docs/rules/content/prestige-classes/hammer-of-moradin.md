@@ -2,9 +2,9 @@
 
 - **Source**: *Player's Guide to Faerûn*, p. 56; *Player's Guide to Faerûn Errata*, p. 4
 - **Hit Die**: d10
-- **Skill Points**: 2 + Int modifier
+- **Skill Points**: 2 + Int modifier per level
 - **Class Skills**: Concentration (Con), Craft (Int), Heal (Wis), Knowledge (arcana) (Int), Knowledge (history) (Int), Knowledge (religion) (Int), Knowledge (Silver Marches local) (Int), Knowledge (the planes) (Int), Profession (Wis), and Spellcraft (Int)
-- **Weapon and Armor Proficiency**: Hammers of Moradin are proficient with all simple and martial weapons, with all types of armor, and with shields. Armor check penalties for armor heavier than leather apply to the skills Balance, Climb, Escape Artist, Hide, Jump, Move Silently, Sleight of Hand, and Tumble, and double the normal armor check penalty applies to Swim checks. Aura of
+- **Weapon and Armor Proficiency**: Hammers of Moradin are proficient with all simple and martial weapons, with all types of armor, and with shields. Armor check penalties for armor heavier than leather apply to the skills Balance, Climb, Escape Artist, Hide, Jump, Move Silently, Sleight of Hand, and Tumble, and double the normal armor check penalty applies to Swim checks.
 
 ## Requirements (p. 56)
 - **Race**: Dwarf
@@ -17,7 +17,7 @@
 - **Special**: The candidate must be a member of the hammers of Moradin
 
 ## Class Progression
-| Class Level | Base Attack Bonus | Fort Save | Ref Save | Will Save | Special |
+| Level | BAB | Fort | Ref | Will | Special |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | 1st | +1 | +2 | +0 | +2 | Aura of courage, hammer throw |
 | 2nd | +2 | +3 | +0 | +3 | Goblinkiller, hammer return |
@@ -26,31 +26,66 @@
 | 5th | +5 | +4 | +1 | +4 | Drowbasher, power strike 2/day |
 | 6th | +6 | +5 | +2 | +5 | Damage reduction 4/— |
 | 7th | +7 | +5 | +2 | +5 | Chaos crusher, stalwart |
-| 8th | +8 | +6 | +2 | +6 | Giantslayer, thunder |
-| | TTTT | | | strike | — |
+| 8th | +8 | +6 | +2 | +6 | Giantslayer, thunder strike |
 | 9th | +9 | +6 | +3 | +6 | Damage reduction 6/—, power throw |
 | 10th | +10 | +7 | +3 | +7 | Bones of the earth, power strike 4/day |
 
 ## Class Features
-- All the following are class features of the hammer of Moradin prestige class. Weapon and Armor Proficiency: Hammers of Moradin are proficient with all simple and martial weapons, with all types of armor, and with shields.
-  - Armor check penalties for armor heavier than leather apply to the skills Balance, Climb, Escape Artist, Hide, Jump, Move Silently, Sleight of Hand, and Tumble, and double the normal armor check penalty applies to Swim checks. Aura of Courage (Su): Beginning at 1st level, the hammer of Moradin gains an aura of courage that functions like the paladin ability of the same name.
-  - Hammer Throw (Ex): A hammer of Moradin may use his warhammer as a thrown weapon with a range increment of 20 feet. He takes no additional penalties for using the weapon in this fashion. Goblinkiller (Su): Beginning at 2nd level, the hammer of Moradin may imbue any warhammer with the goblinoid bane property as a move action.
-  - This ability may be used once per day, and the effect lasts a number of rounds equal to the hammer of Moradin's Charisma modifier. Hammer Return (Su): When the hammer of Moradin reaches 2nd level, any warhammer he throws gains the returning special ability.
-  - A returning warhammer flies through the air back to the hammer of Moradin, returning just before his next turn, so that it is ready to use again in that turn. Catching the warhammer when it comes back is a free action. If the hammer of Moradin can't catch it, or if he has moved since throwing it, the warhammer drops to the ground in the square from which it was thrown.
-  - Damage Reduction (Ex): At 3rd level, the hammer of Moradin gains damage reduction 2/—. His damage reduction increases to 4/— at 6th level, and to 6/— at 9th level. Powerful Grip (Ex): At 3rd level, the hammer of Moradin gains a bonus equal to one-half his Strength bonus (rounded down) on damage rolls when wielding a warhammer in melee.
-  - Thus, his bonus on damage rolls with this weapon equals 1-1/2 times his Strength bonus when he wields it in one hand and twice his Strength bonus when he wields it in two hands. Far Shot (Ex): At 4th level, the hammer of Moradin gains the benefit of the Far Shot feat when throwing his warhammer. This benefit increases the range increment for his thrown hammer to 30 feet.
-  - Quake (Su): By striking his warhammer violently against the ground (a standard action), a 4th-level or higher hammer of Moradin creates a shock wave that violently shakes the earth in front of him. Each creature touching the ground in a 60-foot cone from the point of impact must make a successful Reflex save (DC 10 + hammer of Moradin level + hammer of Moradin's Str modifier) or be knocked prone.
-  - Drowbasher (Su): When a 5th-level or higher hammer of Moradin uses the goblinkiller ability to imbue his warhammer with the goblinoid bane property, it also gains the drow bane property. This ability does not confer any additional uses per day of the goblinkiller ability and it does not extend the duration of the effect; it merely makes each use more versatile.
-  - Power Strike (Su): At 5th level, the hammer of Moradin can strike his foe so hard that his blow leaves the opponent dazed. To use this ability, the hammer of Moradin makes a normal attack roll. (The player must declare that he is using this power before making the attack roll; thus, a miss ruins the attempt.) The attack deals normal damage if successful.
-  - In addition, any foe damaged by this attack must make a successful Fortitude saving throw (DC 10 + hammer of Moradin level + hammer of Moradin's Str modifier) or be dazed for 1 round. Constructs, oozes, plants, undead, incorporeal creatures, and creatures immune to critical hits cannot be dazed. This ability is usable twice per day at 5th level and four times per day at 10th level.
-  - Chaos Crusher (Su): At 7th level, the hammer of Moradin may imbue any warhammer with the axiomatic special ability as a move action. This ability may be used once per day, and the effect lasts a number of rounds equal to the hammer of Moradin's Charisma modifier.
-  - Stalwart (Su): Hammers of Moradin are renowned for their ability to stand strong in the face of a hail of arrows, or wade into a throng of shrieking goblins and emerge untouched. At 7th level, the hammer of Moradin may add his base Will save modifier to his AC once per day as a free action. This benefit lasts for 1 round per hammer of Moradin level.
-  - Giantslayer (Su): When an 8th-level or higher hammer of Moradin uses his goblinkiller ability, his warhammer gains the giant bane property in addition to the goblinoid bane and drow bane properties. This ability does not confer any additional uses per day of the goblinkiller ability and it does not extend the duration of the effect; it merely makes each use more versatile.
-  - Thunder Strike (Ex): When the hammer of Moradin reaches 8th level, his blows are so mighty that armor not only offers little protection from them, but it also acts as a conduit for the force of the blow, causing his opponent even more pain. When wielding his warhammer, the hammer of Moradin gains a bonus on melee damage rolls equal to his foe's armor bonus (not including shield bonus or enhancement bonus).
-  - Thus, a hammer of Moradin striking a creature wearing a breastplate gains a +5 bonus on his damage roll. Power Throw (Su): At 9th level, the hammer of Moradin can hurl his warhammer with such force that it plows on past creatures struck by it.
-  - When throwing his hammer, the hammer of Moradin makes a single ranged attack roll and checks the result against the AC of all creatures in a 60-foot straight line from his position. He then rolls damage against each creature that the weapon hits. Hammer of Moradin Bones of the Earth (Sp): When the hammer of Moradin reaches 10th level, he gains a powerful blessing from Moradin himself.
-  - This benefit functions like the shadow walk spell (caster level equals hammer of Moradin's divine caster level), except that rather than traveling along the edge of the Shadow Plane, the character travels along the edge of the Elemental Plane of Earth. Both the origin and destination points must be within 5 feet of solid, natural stone. This ability is usable once per day.
-- ## Ex-Hammers of Moradin (p. 58)
+### Aura of Courage (Su)
+- **1st level**: The hammer of Moradin gains an aura of courage that functions like the paladin ability of the same name.
+
+### Hammer Throw (Ex)
+- **1st level**: A hammer of Moradin may use his warhammer as a thrown weapon with a range increment of 20 feet. He takes no additional penalties for using the weapon in this fashion.
+
+### Goblinkiller (Su)
+- **2nd level**: The hammer of Moradin may imbue any warhammer with the goblinoid bane property as a move action.
+- This ability may be used once per day, and the effect lasts a number of rounds equal to the hammer of Moradin's Charisma modifier.
+
+### Hammer Return (Su)
+- **2nd level**: Any warhammer he throws gains the returning special ability.
+- A returning warhammer flies through the air back to the hammer of Moradin, returning just before his next turn, so that it is ready to use again in that turn. Catching the warhammer when it comes back is a free action. If the hammer of Moradin can't catch it, or if he has moved since throwing it, the warhammer drops to the ground in the square from which it was thrown.
+
+### Damage Reduction (Ex)
+- **3rd level**: The hammer of Moradin gains damage reduction 2/—.
+- **6th level**: Damage reduction increases to 4/—.
+- **9th level**: Damage reduction increases to 6/—.
+
+### Powerful Grip (Ex)
+- **3rd level**: The hammer of Moradin gains a bonus equal to one-half his Strength bonus (rounded down) on damage rolls when wielding a warhammer in melee. Thus, his bonus on damage rolls with this weapon equals 1-1/2 times his Strength bonus when he wields it in one hand and twice his Strength bonus when he wields it in two hands.
+
+### Far Shot (Ex)
+- **4th level**: The hammer of Moradin gains the benefit of the Far Shot feat when throwing his warhammer. This benefit increases the range increment for his thrown hammer to 30 feet.
+
+### Quake (Su)
+- **4th level**: By striking his warhammer violently against the ground (a standard action), a hammer of Moradin creates a shock wave that violently shakes the earth in front of him. Each creature touching the ground in a 60-foot cone from the point of impact must make a successful Reflex save (DC 10 + hammer of Moradin level + hammer of Moradin's Str modifier) or be knocked prone.
+
+### Drowbasher (Su)
+- **5th level**: When a hammer of Moradin uses the goblinkiller ability to imbue his warhammer with the goblinoid bane property, it also gains the drow bane property. This ability does not confer any additional uses per day of the goblinkiller ability and it does not extend the duration of the effect; it merely makes each use more versatile.
+
+### Power Strike (Su)
+- **5th level**: The hammer of Moradin can strike his foe so hard that his blow leaves the opponent dazed. To use this ability, the hammer of Moradin makes a normal attack roll. (The player must declare that he is using this power before making the attack roll; thus, a miss ruins the attempt.) The attack deals normal damage if successful. Usable twice per day.
+- In addition, any foe damaged by this attack must make a successful Fortitude saving throw (DC 10 + hammer of Moradin level + hammer of Moradin's Str modifier) or be dazed for 1 round. Constructs, oozes, plants, undead, incorporeal creatures, and creatures immune to critical hits cannot be dazed.
+- **10th level**: Usable four times per day.
+
+### Chaos Crusher (Su)
+- **7th level**: The hammer of Moradin may imbue any warhammer with the axiomatic special ability as a move action. This ability may be used once per day, and the effect lasts a number of rounds equal to the hammer of Moradin's Charisma modifier.
+
+### Stalwart (Su)
+- **7th level**: Hammers of Moradin are renowned for their ability to stand strong in the face of a hail of arrows, or wade into a throng of shrieking goblins and emerge untouched. The hammer of Moradin may add his base Will save modifier to his AC once per day as a free action. This benefit lasts for 1 round per hammer of Moradin level.
+
+### Giantslayer (Su)
+- **8th level**: When a hammer of Moradin uses his goblinkiller ability, his warhammer gains the giant bane property in addition to the goblinoid bane and drow bane properties. This ability does not confer any additional uses per day of the goblinkiller ability and it does not extend the duration of the effect; it merely makes each use more versatile.
+
+### Thunder Strike (Ex)
+- **8th level**: When wielding his warhammer, the hammer of Moradin gains a bonus on melee damage rolls equal to his foe's armor bonus (not including shield bonus or enhancement bonus). Thus, a hammer of Moradin striking a creature wearing a breastplate gains a +5 bonus on his damage roll.
+
+### Power Throw (Su)
+- **9th level**: The hammer of Moradin can hurl his warhammer with such force that it plows on past creatures struck by it. When throwing his hammer, the hammer of Moradin makes a single ranged attack roll and checks the result against the AC of all creatures in a 60-foot straight line from his position. He then rolls damage against each creature that the weapon hits.
+
+### Bones of the Earth (Sp)
+- **10th level**: Functions like the *shadow walk* spell (caster level equals hammer of Moradin's divine caster level), except that rather than traveling along the edge of the Shadow Plane, the character travels along the edge of the Elemental Plane of Earth. Both the origin and destination points must be within 5 feet of solid, natural stone. This ability is usable once per day.
+
+## Ex-Hammers of Moradin (p. 58)
 - A hammer of Moradin who violates his alignment or betrays either Citadel Adbar or the Hammers of Moradin as a whole loses all spell-like and supernatural abilities gained from this prestige class. He regains his abilities and advancement potential if he atones for his actions (see the [atonement](../spells/spells-at-awakenm.md#atonement) spell).
 
 ## Epic Progression

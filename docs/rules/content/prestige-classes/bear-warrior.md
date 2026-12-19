@@ -38,7 +38,7 @@
 - Does not gain the bear's Str, Dex, and Con scores or regain hit points on transformation; current hit points increase due to the new Con score as normal for rage.
 
 ### Scent (Ex)
-- At 3rd level, gains the scent special ability while in bear or nonbear form.
+- **3rd level**: Gains the scent special ability while in bear or nonbear form.
 
 ### Rage +1/Day (Ex)
-- At 7th level, daily uses of rage or frenzy increase by 1 (stacks with other classes).
+- **7th level**: Daily uses of rage or frenzy increase by 1 (stacks with other classes).

@@ -50,7 +50,7 @@
 - Cast arcane spells without arcane spell failure in light armor at 2nd level, and in light or medium armor at 8th level (shields and heavy armor still incur normal ASF).
 
 ### Fast Metamagic (Ex)
-- At 4th level, when spontaneously casting an arcane spell with metamagic, expend an extra spell slot (of any class, >= the metamagic spell's slot level) to cast without increasing casting time.
+- **4th level**: When spontaneously casting an arcane spell with metamagic, expend an extra spell slot (of any class, >= the metamagic spell's slot level) to cast without increasing casting time.
 
 ### Spellfire (Su)
 - **Healing** (6th): As a standard action, convert an arcane spell slot or prepared arcane spell (any class) into touch healing restoring 2 hp per spell level expended.

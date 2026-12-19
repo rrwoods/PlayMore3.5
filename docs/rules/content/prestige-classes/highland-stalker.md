@@ -32,15 +32,15 @@
 - Move through [scree](../../mechanics/wilderness-and-urban.md#2-wilderness-terrain-features-pp-8792) and [dense rubble](../../mechanics/dungeon-terrain.md#2-floors-p-60), and up [steep slopes](../../mechanics/wilderness-and-urban.md#2-wilderness-terrain-features-pp-8792) and [stairs](../../mechanics/dungeon-terrain.md#4-miscellaneous-features-pp-6365), at normal speed.
 
 ### Skirmish (Ex)
-- Starting at 2nd level, deal `+1d6` extra damage on all attacks during any round in which the highland stalker moves at least 10 ft. (applies only to attacks during her turn; ranged attacks within 30 ft.; living creatures with discernible anatomy only, must see and reach a vital spot). Increases to `+2d6` at 6th level and `+3d6` at 10th level.
-- Starting at 4th level, gain a `+1` competence bonus to AC upon moving at least 10 ft., lasting until the start of her next turn; improves to `+2` at 8th level.
+- **2nd level**: Deal `+1d6` extra damage on all attacks during any round in which the highland stalker moves at least 10 ft. (applies only to attacks during her turn; ranged attacks within 30 ft.; living creatures with discernible anatomy only, must see and reach a vital spot). Increases to `+2d6` at 6th level and `+3d6` at 10th level.
+- **4th level**: Gain a `+1` competence bonus to AC upon moving at least 10 ft., lasting until the start of her next turn; improves to `+2` at 8th level.
 - Lost when wearing medium or heavy armor or carrying a medium or heavy load. Stacks with skirmish from other classes.
 
 ### Swift Tracker (Ex)
-- Starting at 3rd level, [move at normal speed while following tracks](../classes/ranger.md#swift-tracker-ex).
+- **3rd level**: [move at normal speed while following tracks](../classes/ranger.md#swift-tracker-ex).
 
 ### Surefooted (Ex)
-- Starting at 5th level, ignore DC modifiers on Balance, Move Silently, and Tumble checks from [scree](../../mechanics/wilderness-and-urban.md#2-wilderness-terrain-features-pp-8792), [light rubble, dense rubble](../../mechanics/dungeon-terrain.md#2-floors-p-60), [steep slopes](../../mechanics/wilderness-and-urban.md#2-wilderness-terrain-features-pp-8792), or [stairs](../../mechanics/dungeon-terrain.md#4-miscellaneous-features-pp-6365), and need not make a DC 10 Balance check when running or charging down a steep slope.
+- **5th level**: Ignore DC modifiers on Balance, Move Silently, and Tumble checks from [scree](../../mechanics/wilderness-and-urban.md#2-wilderness-terrain-features-pp-8792), [light rubble, dense rubble](../../mechanics/dungeon-terrain.md#2-floors-p-60), [steep slopes](../../mechanics/wilderness-and-urban.md#2-wilderness-terrain-features-pp-8792), or [stairs](../../mechanics/dungeon-terrain.md#4-miscellaneous-features-pp-6365), and need not make a DC 10 Balance check when running or charging down a steep slope.
 
 ### Camouflage (Ex)
-- Starting at 7th level, use the Hide skill in any natural terrain.
+- **7th level**: Use the Hide skill in any natural terrain.

@@ -36,4 +36,4 @@
 - Charisma increases by +2 at 2nd, 6th, and 10th level (stacking).
 
 ### Devoted Bodyguards (Ex)
-- At 8th level, 1/round when hit by an attack, make a DC 15 Reflex save to redirect the hit to an adjacent tribe member (treated as hitting that bodyguard regardless of its AC or other defensive effects; cannot use a bodyguard that is dazed, stunned, paralyzed, or otherwise unable to act).
+- **8th level**: 1/round when hit by an attack, make a DC 15 Reflex save to redirect the hit to an adjacent tribe member (treated as hitting that bodyguard regardless of its AC or other defensive effects; cannot use a bodyguard that is dazed, stunned, paralyzed, or otherwise unable to act).

@@ -40,39 +40,39 @@
 - *Darkrunner Emblem* (Faint evocation; CL 3rd; Craft Wondrous Item; Price `1,200 gp`): Grants a `+2` competence bonus on Survival checks underground when worn openly. For a darkrunner, it can produce *light* (as the spell) at will and glows softly with pale blue fire (*continual flame*). An exiled darkrunner cannot use *light* and the emblem glows pale red instead.
 
 ### Aberration Lore (Ex)
-- At 2nd level, gain a `+2` competence bonus on skill checks, attack rolls, and saving throws made against aberrations.
+- **2nd level**: Gain a `+2` competence bonus on skill checks, attack rolls, and saving throws made against aberrations.
 
 ### Darkvision (Ex)
 - Darkvision range increases by `+10` ft. at 2nd, 4th, 6th, 8th, and 10th levels (`+50` ft. total at 10th).
 
 ### Cavefighting (Ex)
-- At 3rd level, while underground: gain a bonus on initiative checks equal to your Intelligence bonus, move through [difficult terrain](../../mechanics/movement/tactical-movement.md#4-hampered-movement) at normal speed, and gain a `+2` circumstance bonus to AC while standing in a square of difficult terrain.
+- **3rd level**: While underground: gain a bonus on initiative checks equal to your Intelligence bonus, move through [difficult terrain](../../mechanics/movement/tactical-movement.md#4-hampered-movement) at normal speed, and gain a `+2` circumstance bonus to AC while standing in a square of difficult terrain.
 
 ### Tunnelport (Sp)
-- At 3rd level, `1/day` use an enlarged *dimension door* effect (caster level `2 × darkrunner level`).
+- **3rd level**: `1/day` use an enlarged *dimension door* effect (caster level `2 × darkrunner level`).
 - Cannot pass through solid barriers, and the route must follow an opening no more than `10` feet wide.
 
 ### Tremorsense (Ex)
-- At 4th level, gain tremorsense out to `30` feet.
+- **4th level**: Gain tremorsense out to `30` feet.
 
 ### Lore of the Stones (Sp)
-- At 5th level, treat unworked stone as very soft ground for Survival checks to track, and use *stone tell* `1/day` (caster level equals darkrunner level).
+- **5th level**: Treat unworked stone as very soft ground for Survival checks to track, and use *stone tell* `1/day` (caster level equals darkrunner level).
 
 ### Aberration Specialist (Ex)
-- At 6th level, choose one specific kind of underground-dwelling aberration (e.g., gibbering mouther, mind flayer, umber hulk); your Aberration Lore bonus against that kind increases to `+4`.
+- **6th level**: Choose one specific kind of underground-dwelling aberration (e.g., gibbering mouther, mind flayer, umber hulk); your Aberration Lore bonus against that kind increases to `+4`.
 
 ### Deepsong (Su)
-- At 7th level, gain a `+2` morale bonus on Will saving throws while underground.
+- **7th level**: Gain a `+2` morale bonus on Will saving throws while underground.
 - Your *stone tell* spell-like ability also yields up to three facts per use from: layout of caverns/tunnels; presence of plants/fungi, minerals, bodies of water, or people; local animal population; and presence of elemental creatures, powerful abominations, or undead.
 
 ### Improved Cavefighting (Ex)
-- At 8th level, while underground, you can take 10 at any time on Balance, Climb, Escape Artist, Jump, and Swim checks even when threatened or distracted.
+- **8th level**: While underground, you can take 10 at any time on Balance, Climb, Escape Artist, Jump, and Swim checks even when threatened or distracted.
 - While standing in difficult terrain, add a circumstance bonus equal to your Intelligence bonus (minimum `+1`) to damage rolls with all melee weapons and ranged weapon attacks within `30` feet.
 
 ### Greater Tunnelport (Sp)
-- At 9th level, `tunnelport` functions like *greater teleport* (caster level `2 × darkrunner level`), retaining the `10`-foot passage-width restriction.
+- **9th level**: `tunnelport` functions like *greater teleport* (caster level `2 × darkrunner level`), retaining the `10`-foot passage-width restriction.
 
 ### Stonewalking (Su)
-- At 10th level, glide through stone, dirt, or earth (except metal) with a burrow speed equal to base land speed for `10 + Int modifier` rounds per day (noncontinuous; activate/deactivate as a free action), leaving no tunnel, hole, or ripple.
+- **10th level**: Glide through stone, dirt, or earth (except metal) with a burrow speed equal to base land speed for `10 + Int modifier` rounds per day (noncontinuous; activate/deactivate as a free action), leaving no tunnel, hole, or ripple.
 - *Move earth* cast on your area flings you back `30` feet and stuns you for `1` round on a failed DC `15` Fortitude save.
 - Running out of rounds while burrowing ejects you to the nearest open surface large enough to contain you and forces a Fortitude save (`DC 10 + 1 per 5 ft. traveled`) or be stunned for `1d4` rounds.

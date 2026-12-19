@@ -42,9 +42,9 @@
 - Unlocks chakra binds by tier: totem (2nd), crown/feet/hands (5th), arms/brow/shoulders (9th), throat/waist (14th), heart (17th). Never gains soul chakra bind.
 
 ### Totem Chakra Bind
-- At 2nd level, gain the **totem chakra** (corresponds to no body slot; does not block magic items). Soulmelds bound to the totem chakra occupy another chakra and gain +1 essentia capacity (+2 at 15th level).
-- At 6th level, effective meldshaper level of a soulmeld bound to the totem chakra is $+1$.
-- At 11th level, can bind a single soulmeld to both the totem chakra and another chakra simultaneously, gaining both bind benefits.
+- **2nd level**: Gain the **totem chakra** (corresponds to no body slot; does not block magic items). Soulmelds bound to the totem chakra occupy another chakra and gain +1 essentia capacity (+2 at 15th level).
+- **6th level**: Effective meldshaper level of a soulmeld bound to the totem chakra is $+1$.
+- **11th level**: Can bind a single soulmeld to both the totem chakra and another chakra simultaneously, gaining both bind benefits.
 
 ### Wild Empathy (Ex)
 - As druid class feature, plus +4 bonus on wild empathy checks to influence magical beasts of the same kind as the beast associated with the soulmeld bound to your totem chakra.
@@ -53,13 +53,13 @@
 - Cannot read or write unless spending 2 skill points or gaining a level in any class other than barbarian.
 
 ### Totem's Protection (Ex)
-- At 3rd level, +4 bonus on saving throws against supernatural abilities of magical beasts.
+- **3rd level**: +4 bonus on saving throws against supernatural abilities of magical beasts.
 
 ### Rebind Totem Soulmeld (Su)
 - Full-round action (provokes AoOs) to unbind a soulmeld from the totem chakra and bind another already-shaped soulmeld to it. Uses/day: 1 (8th), 2 (12th), 3 (16th), 4 (20th).
 
 ### Totem Embodiment (Su)
-- At 20th level, 1/day as a free action (no AoO), double the normal essentia capacity of any soulmeld bound to the totem chakra and each point of invested essentia counts as 2 points; lasts $\text{Con modifier}$ minutes (minimum 1).
+- **20th level**: 1/day as a free action (no AoO), double the normal essentia capacity of any soulmeld bound to the totem chakra and each point of invested essentia counts as 2 points; lasts $\text{Con modifier}$ minutes (minimum 1).
 
 ## Epic Totemist (*Magic of Incarnum*, p. 213)
 - **Hit Die**: d8 | **Skill Points**: $4 + \text{Int modifier}$.

@@ -46,7 +46,7 @@
 - If you already have sustaining shadow from another class, automatically advance to the next sustaining shadow tier.
 
 ### Dancing Shadows (Su)
-- At 3rd level, use *dancing shadows* as a supernatural ability 1/day (2/day at 7th level) with caster level equal to child of night level + levels in any other mystery-casting class.
+- **3rd level**: Use *dancing shadows* as a supernatural ability 1/day (2/day at 7th level) with caster level equal to child of night level + levels in any other mystery-casting class.
 
 ### Night Form (Ex)
-- At 10th level, for 1 minute per day, become incorporeal (gaining all benefits of the incorporeal subtype) and gain a fly speed of 40 feet (perfect).
+- **10th level**: For 1 minute per day, become incorporeal (gaining all benefits of the incorporeal subtype) and gain a fly speed of 40 feet (perfect).

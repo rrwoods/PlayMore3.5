@@ -26,7 +26,7 @@
 | 10th | +5 | +3 | +3 | +7 | Book mastery | +1 level of existing arcane spellcasting class |
 
 ## Class Features
-### Spells Per Day
+### Spellcasting
 - At every level beyond 1st, gain new spells per day, caster level, and spells known (if applicable) as if you had gained a level in an existing arcane spellcasting class.
 
 ### Book Mastery (Ex)
@@ -45,7 +45,7 @@
   - *Among the Dragons* (Knowledge \[history\] 18 ranks): Age one year for every two years that pass.
 
 ### Scholarly Lore
-- At 2nd level, recall lore about local notable people, legendary items, or noteworthy places as bardic knowledge, adding your dark scholar level + Intelligence modifier to the check.
+- **2nd level**: Recall lore about local notable people, legendary items, or noteworthy places as bardic knowledge, adding your dark scholar level + Intelligence modifier to the check.
 
 ### Tongues (Su)
-- At 7th level and higher, you are continually under the effects of *tongues* (as the spell).
+- **7th level**: You are continually under the effects of *tongues* (as the spell).

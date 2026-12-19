@@ -36,5 +36,5 @@
 - Taking levels in eidolon does not incur experience point penalties for multiclassing (though it does not negate existing penalties from standard classes).
 
 ### Ghost Feats
-- At 1st level, 2nd level, and every even level thereafter, an eidolon gains a bonus feat with the `[Ghost]` descriptor.
+- **1st level**: 2nd level, and every even level thereafter, an eidolon gains a bonus feat with the `[Ghost]` descriptor.
 - Must still meet all prerequisites for the feat, including ability score minimums.

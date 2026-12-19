@@ -43,22 +43,22 @@
 - Gain an inherent bonus to Strength in both normal and bestial form: +1 at 2nd level, +2 at 4th level, and +3 at 6th level.
 
 ### Divine Voice (Ex)
-- Starting at 3rd level, speak any known languages with your normal voice in bestial form, allowing spells with verbal components (somatic components still require Still Spell or Natural Spell).
+- **3rd level**: Speak any known languages with your normal voice in bestial form, allowing spells with verbal components (somatic components still require Still Spell or Natural Spell).
 
 ### True Seeing (Sp)
-- Starting at 3rd level, use *true seeing* 1/day (CL equals character level).
+- **3rd level**: Use *true seeing* 1/day (CL equals character level).
 
 ### Greater Command (Sp)
-- Starting at 5th level, use *greater command* 1/day (CL equals character level).
+- **5th level**: Use *greater command* 1/day (CL equals character level).
 
 ### Immunity to Poison (Ex)
-- Starting at 5th level, immunity to poison.
+- **5th level**: Immunity to poison.
 
 ### Divine Transformation (Su)
-- At 7th level, your type changes to outsider (native).
+- **7th level**: Your type changes to outsider (native).
 
 ### Mass Cure Serious Wounds (Sp)
-- At 7th level, use *mass cure serious wounds* (or *mass inflict serious wounds* if patron is Set or Sebek) 1/day (CL equals character level). *(Note: Table 1–3 lists `mass cure light wounds`, while the text specifies `mass cure serious wounds`.)*
+- **7th level**: Use *mass cure serious wounds* (or *mass inflict serious wounds* if patron is Set or Sebek) 1/day (CL equals character level). *(Note: Table 1–3 lists `mass cure light wounds`, while the text specifies `mass cure serious wounds`.)*
 
 ## Ex-Glorious Servitors (p. 15)
 - Willfully violating your deity's orders costs all Su and Sp class features and halts progression until you *atone* or switch allegiance to a rival Mulhorandi deity.

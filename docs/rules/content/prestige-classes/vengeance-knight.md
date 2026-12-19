@@ -37,13 +37,13 @@
 - Against a specific assigned target, gain +1 (+2 at 5th, +3 at 9th) on Intimidate, Search, Sense Motive, and Spot checks, and on all attack rolls and damage rolls.
 
 ### Counterstrike (Ex)
-- At 2nd level, gain +1 (+2 at 8th) on melee attack rolls and damage rolls against any creature that damaged you in the previous round (stacks with bringer of vengeance).
+- **2nd level**: Gain +1 (+2 at 8th) on melee attack rolls and damage rolls against any creature that damaged you in the previous round (stacks with bringer of vengeance).
 
 ### Improved Shield Bash
-- At 2nd level, gain Improved Shield Bash as a bonus feat even without meeting prerequisites.
+- **2nd level**: Gain Improved Shield Bash as a bonus feat even without meeting prerequisites.
 
 ### Bonus Feat
-- At 3rd and 9th levels, choose a fighter bonus feat (must meet prerequisites).
+- **3rd and 9th levels**: Choose a fighter bonus feat (must meet prerequisites).
 
 ### Arcane Backlash (Su)
-- At 4th level, whenever you succeed on a saving throw against an arcane spell of which you are the only target, the caster takes 1d6 nonlethal damage (2d6 at 7th, 3d6 at 10th).
+- **4th level**: Whenever you succeed on a saving throw against an arcane spell of which you are the only target, the caster takes 1d6 nonlethal damage (2d6 at 7th, 3d6 at 10th).

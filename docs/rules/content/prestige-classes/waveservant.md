@@ -3,6 +3,8 @@
 - **Source**: *Faiths & Pantheons*, p. 209
 - **Hit Die**: d8
 - **Skill Points**: 2 + Int modifier per level
+- **Class Skills**: Animal Empathy (Cha), Concentration (Con), Craft (Int), Heal (Wis), Intuit Direction (Wis), Jump (Str), Knowledge (nature) (Int), Knowledge (religion) (Int), Profession (Wis), Swim (Str), Wilderness Lore (Wis)
+- **Weapon and Armor Proficiency**: None gained
 
 ## Requirements (p. 209)
 - **Base Attack Bonus**: `+5` | **Skills**: Intimidate 4 ranks, Intuit Direction 3 ranks, Knowledge (nature) 4 ranks, Speak Language (Aquan), Swim 4 ranks.
@@ -10,9 +12,24 @@
 - **Spells**: Ability to cast 2nd-level divine spells (clerics must have the Ocean domain).
 - **Special**: Peaceful contact (via language or magic) with a water elemental, evil outsider (water), or evil aquatic creature of `>= 6 HD`.
 
+## Class Progression (Table 4–21, p. 210)
+
+| Level | BAB | Fort | Ref | Will | Special | Spellcasting |
+| :---: | :---: | :---: | :---: | :---: | :--- | :--- |
+| 1st | +0 | +2 | +0 | +2 | Ocean spells, water breathing, drowned legion | +1 level of divine spellcasting class |
+| 2nd | +1 | +3 | +0 | +3 | Freedom of movement | +1 level of divine spellcasting class |
+| 3rd | +2 | +3 | +1 | +3 | Aquatic servants, sahuagin rage | +1 level of divine spellcasting class |
+| 4th | +3 | +4 | +1 | +4 | Deep sight, nose of the shark | +1 level of divine spellcasting class |
+| 5th | +3 | +4 | +1 | +4 | Jellyfish poison | +1 level of divine spellcasting class |
+| 6th | +4 | +5 | +2 | +5 | Tremorsense | +1 level of divine spellcasting class |
+| 7th | +5 | +5 | +2 | +5 | — | +1 level of divine spellcasting class |
+| 8th | +6 | +6 | +2 | +6 | Jellyfish tentacles | +1 level of divine spellcasting class |
+| 9th | +6 | +6 | +3 | +6 | Arms of the octopus | +1 level of divine spellcasting class |
+| 10th | +7 | +7 | +3 | +7 | Jellyfish body | +1 level of divine spellcasting class |
+
 ## Class Features
-- **Weapon and Armor Proficiency**: None.
-- **Spells per Day / Spells Known**: At each level, advance spells per day (and spells known, if applicable) as if gaining a level in a prior spellcasting class (chosen per level if multiple); no other class features advance.
+### Spellcasting
+- At each level, advance spells per day (and spells known, if applicable) as if gaining a level in a prior spellcasting class (chosen per level if multiple); no other class features advance.
 
 ### Ocean Spells
 - Prepare any Ocean domain spell as if on class divine spell list, using a spell slot equal to its Ocean domain spell level.

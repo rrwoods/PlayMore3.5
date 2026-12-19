@@ -34,10 +34,10 @@
 - Functions as the [druid class feature](../classes/totemist.md#wild-empathy-ex); stacks with wild empathy levels from other classes.
 
 ### Alertness
-- At 2nd level, gain Alertness as a bonus feat.
+- **2nd level**: Gain Alertness as a bonus feat.
 
 ### Speak with Animals (Sp)
-- Starting at 3rd level, cast *speak with animals* `1/day` (CL = beastmaster level); increases to `2/day` at 6th level and `3/day` at 9th level.
+- **3rd level**: Cast *speak with animals* `1/day` (CL = beastmaster level); increases to `2/day` at 6th level and `3/day` at 9th level.
 
 ### Extra Animal Companion (Ex)
 - Gain additional animal companions chosen from the 1st-level druid list (eligible for alternative lists as effective druid level increases):
@@ -47,7 +47,7 @@
 - Levels in other classes that grant an animal companion do **not** stack for these additional companions.
 
 ### Low-Light Vision (Ex)
-- At 5th level, gain low-light vision (2× human range in shadowy illumination, retaining color and detail). If already possessed, improves to 3× human range.
+- **5th level**: Gain low-light vision (2× human range in shadowy illumination, retaining color and detail). If already possessed, improves to 3× human range.
 
 ### Scent (Ex)
-- At 8th level, gain the [scent](../../mechanics/senses.md#scent) ability.
+- **8th level**: Gain the [scent](../../mechanics/senses.md#scent) ability.

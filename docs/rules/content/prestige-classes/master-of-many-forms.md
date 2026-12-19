@@ -36,11 +36,11 @@
 - **Additional Size Categories**: Large (2nd), Tiny (4th), Huge (6th), Diminutive (8th), Gargantuan (10th).
 
 ### Fast Wild Shape (Ex)
-- Starting at 3rd level, use wild shape as a move action rather than a standard action.
+- **3rd level**: Use wild shape as a move action rather than a standard action.
 
 ### Extraordinary Wild Shape (Ex)
-- Starting at 7th level, gain the extraordinary special qualities of any form assumed with wild shape.
+- **7th level**: Gain the extraordinary special qualities of any form assumed with wild shape.
 
 ### Evershifting Form
-- At 10th level, gain the shapechanger subtype and immunity to any transmutation effect unless willing to accept it.
+- **10th level**: Gain the shapechanger subtype and immunity to any transmutation effect unless willing to accept it.
 - No longer take ability penalties for aging and not subject to magical aging (existing penalties remain; bonuses still accrue; still dies of old age).

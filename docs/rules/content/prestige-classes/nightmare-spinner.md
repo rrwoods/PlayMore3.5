@@ -34,10 +34,10 @@
 - Standard action, `3 + Cha modifier` times per day: mind-affecting fear effect within `30 ft.` renders a living creature **shaken** for `class level` rounds (Will `DC 10 + class level + Cha modifier` halves duration). Multiple uses on the same creature do not stack.
 
 ### Nightmare Phantasm (Su)
-- At 2nd level, free action when casting a figment or glamer spell (`3 + Cha modifier` times per day): add the `[Phantasm]` descriptor. Any enemy attempting a Will save to disbelieve becomes **shaken** for `1` round (no save; mind-affecting fear effect; max once per creature per `24` hours).
+- **2nd level**: Free action when casting a figment or glamer spell (`3 + Cha modifier` times per day): add the `[Phantasm]` descriptor. Any enemy attempting a Will save to disbelieve becomes **shaken** for `1` round (no save; mind-affecting fear effect; max once per creature per `24` hours).
 
 ### Spirit Chill (Su)
-- At 3rd level, creatures affected by your fear effects also take nonlethal damage: `1d6` if **shaken**, `2d6` if **frightened**, `3d6` if **panicked**.
+- **3rd level**: Creatures affected by your fear effects also take nonlethal damage: `1d6` if **shaken**, `2d6` if **frightened**, `3d6` if **panicked**.
 
 ### Deadly Nightmare (Su)
-- At 5th level, `3/day`: mind-affecting fear death effect targeting one living creature within `30 ft.` (creatures with `HD > 2 × character level` are unaffected). Target must succeed on Will save (`DC 10 + class level + Cha modifier`) or die of fright; on a successful save, target is **panicked** for `1` round.
+- **5th level**: `3/day`: mind-affecting fear death effect targeting one living creature within `30 ft.` (creatures with `HD > 2 × character level` are unaffected). Target must succeed on Will save (`DC 10 + class level + Cha modifier`) or die of fright; on a successful save, target is **panicked** for `1` round.

@@ -39,14 +39,14 @@
 - Melee attack adding Cha bonus to attack roll and +1 damage per soulborn level against a creature whose alignment opposes at least one component of yours. Wrong target wastes the use. Uses/day: 1 (1st), 2 (5th), 3 (10th), 4 (15th), 5 (20th).
 
 ### Incarnum Defense (Su)
-- At 2nd level, gain an alignment-based immunity:
+- **2nd level**: Gain an alignment-based immunity:
   - **Lawful Good**: Immunity to fear.
   - **Chaotic Good**: Immunity to paralysis.
   - **Lawful Evil**: Immunity to exhaustion (exhaustion effects render you fatigued instead).
   - **Chaotic Evil**: Immunity to Strength penalties, damage, or drain.
 
 ### Bonus Feat
-- At 3rd, 7th, and 11th levels, gain a bonus incarnum feat for which you meet the prerequisites.
+- **3rd, 7th, and 11th levels**: Gain a bonus incarnum feat for which you meet the prerequisites.
 
 ### Meldshaping
 - Begins at 4th level; shapes soulmelds from the soulborn soulmeld list ([soulmeld lists](../soulmeld-lists/soulmeld-lists.md)).
@@ -59,10 +59,10 @@
 - Unlocks chakra binds by tier: crown/feet/hands (8th), arms/brow/shoulders (14th), throat/waist (18th). Never gains heart or soul chakra binds.
 
 ### Share Incarnum Defense (Su)
-- Starting at 9th level, standard action touch grants one ally (with no alignment component opposed to yours) your *incarnum defense* immunity for $3 + \text{Cha modifier}$ rounds. Uses/day: 1 (9th), 2 (13th), 3 (17th). Sharing with a second ally ends the effect on the first.
+- **9th level**: Standard action touch grants one ally (with no alignment component opposed to yours) your *incarnum defense* immunity for $3 + \text{Cha modifier}$ rounds. Uses/day: 1 (9th), 2 (13th), 3 (17th). Sharing with a second ally ends the effect on the first.
 
 ### Timeless Body (Ex)
-- At 19th level, no longer take ability penalties from aging and cannot be magically aged (existing penalties remain; bonuses still accrue; still dies of old age).
+- **19th level**: No longer take ability penalties from aging and cannot be magically aged (existing penalties remain; bonuses still accrue; still dies of old age).
 
 ## Ex-Soulborns (p. 27)
 - Shifting to an incompatible alignment loses aura, smite opposition, incarnum defense, and meldshaping, and prevents further soulborn levels until returning to a valid alignment and receiving *atonement*. Shifting to another valid soulborn alignment updates class features accordingly.

@@ -32,7 +32,7 @@
 | 19th | +14/+9/+4 | +6 | +11 | +11 | — |
 | 20th | +15/+10/+5 | +6 | +12 | +12 | Inspire courage +4 |
 
-### Spells per Day
+### Spellcasting
 
 | Level | 0 | 1st | 2nd | 3rd | 4th | 5th | 6th |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
@@ -86,7 +86,7 @@
 
 ## Class Features
 
-### Spells
+### Spellcasting
 - **Type & List**: Arcane spontaneous caster; draws from the [bard spell list](../spell-lists/bard.md). Every bard spell has a verbal component.
 - **Ability Requirement & Save DC**: Minimum Charisma `10 + spell level` to learn or cast; Save DC = `10 + spell level + Cha modifier`.
 - **Bonus Spells**: Based on [Charisma](../../mechanics/abilities.md#table-11-ability-modifiers-and-bonus-spells). A `0` entry grants only bonus spells from high Charisma.

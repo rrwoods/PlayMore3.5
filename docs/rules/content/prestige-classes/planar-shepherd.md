@@ -12,7 +12,7 @@
 
 ## Class Progression (Table 5–1, p. 107)
 
-| Level | Base Attack Bonus | Fort | Ref | Will | Special | Spellcasting |
+| Level | BAB | Fort | Ref | Will | Special | Spellcasting |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | 1st | +0 | +2 | +0 | +2 | Animal companion, planar attunement, wild shape | +1 level of existing divine spellcasting class |
 | 2nd | +1 | +3 | +0 | +3 | Detect manifest zone | +1 level of existing divine spellcasting class |
@@ -36,13 +36,13 @@
 - Planar shepherd levels stack with druid levels to determine animal companion abilities.
 
 ### Planar Attunement (Ex)
-- At 1st level, choose a single plane of existence other than the Material Plane. This choice is permanent.
+- **1st level**: Choose a single plane of existence other than the Material Plane. This choice is permanent.
 - **Restriction**: Cannot choose a plane with an alignment trait opposed to any component of your alignment.
 - You and your animal companion ignore harmful effects of the chosen plane's elemental/energy traits, natural environmental effects, and entrapping effects (such as Dolurrh). Does not protect against physical traits (gravity, time), alignment traits, or magic traits.
 - You may share this protection with a number of allies equal to your planar shepherd class level who remain within 100 feet of you.
 
 ### Detect Manifest Zone (Sp)
-- Starting at 2nd level, use [*detect manifest zone*](../spells/spells-detectgo-devilseg.md#detect-manifest-zone) at will.
+- **2nd level**: Use [*detect manifest zone*](../spells/spells-detectgo-devilseg.md#detect-manifest-zone) at will.
 
 ### Wild Shape (Su)
 - Druid levels stack with planar shepherd levels for determining daily uses, maximum HD, size (not creature type), and duration of wild shape.
@@ -50,17 +50,17 @@
 - **9th level**: Wild shape into an elemental or outsider native to your chosen plane by expending 2 daily uses of wild shape; gain all of the form's extraordinary, supernatural, and spell-like abilities.
 
 ### Plane Shift (Sp)
-- At 4th level, use *plane shift* between your chosen plane and the Material Plane 1/day (up to 8 linked creatures). Increases to 2/day at 8th level.
+- **4th level**: Use *plane shift* between your chosen plane and the Material Plane 1/day (up to 8 linked creatures). Increases to 2/day at 8th level.
 
 ### Planar Bubble (Su)
-- At 5th level, 1/day (3/day at 10th level) create a 20-foot-radius aura around yourself that mimics all traits of your chosen plane (physical, elemental/energy, alignment, and magic traits).
+- **5th level**: 1/day (3/day at 10th level) create a 20-foot-radius aura around yourself that mimics all traits of your chosen plane (physical, elemental/energy, alignment, and magic traits).
 - **Duration**: Concentration, up to 1 hour per class level, plus 1d10 rounds.
 
 ### Intensify Manifest Zone (Sp)
-- At 7th level, use [*intensify manifest zone*](../spells/spells-inh-inten.md#intensify-manifest-zone) 1/day using your divine caster level (only on manifest zones of your chosen plane).
+- **7th level**: Use [*intensify manifest zone*](../spells/spells-inh-inten.md#intensify-manifest-zone) 1/day using your divine caster level (only on manifest zones of your chosen plane).
 
 ### Planar Self
-- At 10th level, your type becomes outsider (native to your chosen plane) and you gain DR 10/magic.
+- **10th level**: Your type becomes outsider (native to your chosen plane) and you gain DR 10/magic.
 - While in a manifest zone of your chosen plane, gain a +1 bonus to caster level for all divine spells.
 
 ## Ex-Planar Shepherds (p. 106)

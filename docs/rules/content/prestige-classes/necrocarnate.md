@@ -33,13 +33,13 @@
 ## Class Features
 ### Harvest Soul (Su)
 - Perform a 1-minute uninterrupted concentration ritual on the corpse of a living creature dead no longer than `1 hour × necrocarnate level` (each corpse usable once) to gain `ceil(necrocarnate level / 2)` essentia points for 24 hours.
-- At 10th level, the ritual requires a full-round action (provokes AoOs).
+- **10th level**: The ritual requires a full-round action (provokes AoOs).
 
 ### Improved Meldshaper Level
 - Each level increases meldshaper level as if gaining a level in an existing meldshaping class (does not grant additional melds, chakra binds, essentia, or chakra bind tiers).
 
 ### Necrocarnum Soulshield (Su)
-- At 2nd level, `floor(necrocarnate level / 2)` times per day, gain a profane bonus on all saving throws equal to the number of necrocarnum soulmelds currently shaped.
+- **2nd level**: `floor(necrocarnate level / 2)` times per day, gain a profane bonus on all saving throws equal to the number of necrocarnum soulmelds currently shaped.
 
 ### Chakra Binds
 - Gain the ability to bind soulmelds or magic items to the following chakras: arms, brow, shoulders (3rd); throat, waist (8th); heart (11th); soul (13th).
@@ -51,11 +51,11 @@
 - Gain `+1` soulmeld shaped at 4th, 7th, 10th, and 13th levels.
 
 ### Essentia Trap (Su)
-- At 5th level, 1/round as an immediate action within 1 round of the death of a creature within 100 ft. (with line of sight), gain `floor(creature's character level / 2)` essentia points until the end of your next turn (can be invested as part of the same action).
+- **5th level**: 1/round as an immediate action within 1 round of the death of a creature within 100 ft. (with line of sight), gain `floor(creature's character level / 2)` essentia points until the end of your next turn (can be invested as part of the same action).
 
 ### Necrocarnum Zombie Master (Ex)
-- At 6th level, take half normal damage (`1/2 × zombie's HD`, minimum 1) when using the [*necrocarnum circlet*](../soulmelds/soulmelds-mantl-thef.md#necrocarnum-circlet) crown chakra bind.
-- At 13th level, animate up to 2 necrocarnum zombies simultaneously (max HD of each equals necrocarnate level), and each zombie's essentia pool increases by the essentia invested in your *necrocarnum circlet*.
+- **6th level**: Take half normal damage (`1/2 × zombie's HD`, minimum 1) when using the [*necrocarnum circlet*](../soulmelds/soulmelds-mantl-thef.md#necrocarnum-circlet) crown chakra bind.
+- **13th level**: Animate up to 2 necrocarnum zombies simultaneously (max HD of each equals necrocarnate level), and each zombie's essentia pool increases by the essentia invested in your *necrocarnum circlet*.
 
 ### Expanded Necrocarnum Meld Capacity (Ex)
-- At 9th level, the essentia capacity of each necrocarnum meld you shape increases by `+1` (stacks with incarnate's expanded soulmeld capacity).
+- **9th level**: The essentia capacity of each necrocarnum meld you shape increases by `+1` (stacks with incarnate's expanded soulmeld capacity).

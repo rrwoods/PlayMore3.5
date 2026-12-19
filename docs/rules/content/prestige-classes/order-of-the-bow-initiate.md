@@ -32,13 +32,13 @@
 - Applies only to living creatures with discernible anatomies; creatures or items immune to critical hits are immune. Target need not be flat-footed or denied Dexterity; stacks with sneak attack if applicable, and is treated as sneak attack in all other ways.
 
 ### Close Combat Shot (Ex)
-- At 2nd level, attacking with a ranged weapon while in a threatened square does not provoke attacks of opportunity.
+- **2nd level**: Attacking with a ranged weapon while in a threatened square does not provoke attacks of opportunity.
 
 ### Greater Weapon Focus (Ex)
-- At 4th level, gain Greater Weapon Focus for one ranged weapon for which the initiate has Weapon Focus (bypassing the 8th-level fighter requirement).
+- **4th level**: Gain Greater Weapon Focus for one ranged weapon for which the initiate has Weapon Focus (bypassing the 8th-level fighter requirement).
 
 ### Sharp-Shooting
-- At 6th level, gain [Sharp-Shooting](../feats/feats-shar-shieldsl.md#sharp-shooting) as a bonus feat even without meeting prerequisites.
+- **6th level**: Gain [Sharp-Shooting](../feats/feats-shar-shieldsl.md#sharp-shooting) as a bonus feat even without meeting prerequisites.
 
 ### Extended Precision (Su)
-- At 10th level, make ranged precision attacks (and sneak attacks, if any) at a range of up to 60 feet.
+- **10th level**: Make ranged precision attacks (and sneak attacks, if any) at a range of up to 60 feet.

@@ -46,16 +46,16 @@
 - Resistance to the breath weapon's energy type: 5 at 1st, 10 at 5th, 15 at 7th, and 20 at 10th level.
 
 ### Dragon Friend (Ex)
-- At 2nd level, +4 circumstance bonus on all Charisma-based checks when dealing with dragons of the clan's color.
+- **2nd level**: +4 circumstance bonus on all Charisma-based checks when dealing with dragons of the clan's color.
 
 ### Immune to Dragon Fear (Ex)
-- At 3rd level, immune to fear effects from dragons of the clan's color.
+- **3rd level**: Immune to fear effects from dragons of the clan's color.
 
 ### Elemental Weapon (Su)
-- At 4th level, as a free action, endow wielded melee weapon(s) with +1d6 energy damage of the breath weapon's type (+2d6 at 9th level). Stacks with any energy damage the weapon already deals.
+- **4th level**: As a free action, endow wielded melee weapon(s) with +1d6 energy damage of the breath weapon's type (+2d6 at 9th level). Stacks with any energy damage the weapon already deals.
 
 ### Dragon Ride (Ex)
-- At 6th level, +4 bonus on all Ride checks while riding a dragon.
+- **6th level**: +4 bonus on all Ride checks while riding a dragon.
 
 ### Blind-Fight
 - Bonus feat at 8th level (may choose a different feat if already possessed).

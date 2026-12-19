@@ -56,13 +56,13 @@
   - **Balor (`9` pts)**: `45` temporary hp; fly speed equal to land speed (good maneuverability). Swift (`1` pt): make a melee touch attack dealing fire damage equal to your normal *eldritch blast* damage.
 
 ### Damage Reduction (Su)
-- At 2nd level, gain DR `2/good`, improving to `4/good` at 6th level and `6/good` at 10th level.
+- **2nd level**: Gain DR `2/good`, improving to `4/good` at 6th level and `6/good` at 10th level.
 
 ### Resistance to Electricity (Su)
-- At 3rd level, gain electricity resistance `5` (`10` at 5th level); stacks with [warlock energy resistance](../classes/warlock.md#energy-resistance-su).
+- **3rd level**: Gain electricity resistance `5` (`10` at 5th level); stacks with [warlock energy resistance](../classes/warlock.md#energy-resistance-su).
 
 ### Immunity to Poison (Su)
-- At 7th level, gain immunity to all poisons (including magical poison).
+- **7th level**: Gain immunity to all poisons (including magical poison).
 
 ### Immunity to Electricity (Su)
-- At 9th level, immunity to electricity replaces resistance to electricity.
+- **9th level**: Immunity to electricity replaces resistance to electricity.

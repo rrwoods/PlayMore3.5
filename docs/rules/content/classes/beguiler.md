@@ -32,7 +32,7 @@
 | 19th | +9/+4 | +6 | +6 | +11 | Advanced learning |
 | 20th | +10/+5 | +6 | +6 | +12 | Cloaked casting (overcomes SR) |
 
-### Spells per Day
+### Spellcasting
 
 | Level | 0 | 1st | 2nd | 3rd | 4th | 5th | 6th | 7th | 8th | 9th |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
@@ -59,7 +59,7 @@
 
 ## Class Features
 
-### Spells
+### Spellcasting
 - **Type & List**: Arcane spontaneous caster; draws from the [beguiler spell list](../spell-lists/beguiler.md). Automatically knows all spells for each spell level on the beguiler spell list upon gaining access to that level, plus spells added via advanced learning. Caster level is equivalent to class level.
 - **Ability Requirement & Save DC**: Minimum Intelligence `10 + spell level` to cast; Save DC = `10 + spell level + Int modifier`.
 - **Bonus Spells**: Based on [Intelligence](../../mechanics/abilities.md#table-11-ability-modifiers-and-bonus-spells).
@@ -84,10 +84,10 @@
 - **6th level**: Can feint in combat as a move action instead of a standard action; with Improved Feint, can feint as a swift action.
 
 ### Advanced Learning (Ex)
-- At 3rd, 7th, 11th, 15th, and 19th level, permanently add one sorcerer/wizard spell of the enchantment or illusion school (of a level no higher than the highest-level beguiler spell already known) to the beguiler spell list and spells known.
+- **3rd, 7th, 11th, 15th, and 19th level**: Permanently add one sorcerer/wizard spell of the enchantment or illusion school (of a level no higher than the highest-level beguiler spell already known) to the beguiler spell list and spells known.
 
 ### Silent Spell
-- At 5th level, gain Silent Spell as a bonus feat.
+- **5th level**: Gain Silent Spell as a bonus feat.
 
 ### Still Spell
-- At 10th level, gain Still Spell as a bonus feat.
+- **10th level**: Gain Still Spell as a bonus feat.

@@ -42,7 +42,7 @@
 - Gain DR 1/— at 2nd level, 2/— at 4th level, 3/— at 6th level, and 4/— at 8th level.
 
 ### Beast Shape (Su)
-- At 3rd level, select a totem animal: bear (brown), boar, eagle, raven, whale (cachalot), or wolf.
+- **3rd level**: Select a totem animal: bear (brown), boar, eagle, raven, whale (cachalot), or wolf.
 - 1/day at 3rd level (2/day at 6th, 3/day at 9th), shift into a hybrid form or the animal itself (returning to human form is always allowed; equipment does not transform).
 - **Hybrid form**: Retains human arms, hands, and Intelligence, but loses speech and is subject to the same skill/feat restrictions as Battle Fury. Gains +2 Str and +2 Con (+1 hp/level, lost upon reverting).
 - **Animal form**: Gains the abilities and movement speeds of the chosen animal while retaining human Intelligence.

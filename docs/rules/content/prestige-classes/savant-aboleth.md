@@ -35,20 +35,20 @@
 - Natural armor bonus improves by `+2` at 1st level, `+4` at 3rd level, and `+6` at 5th level (total increase).
 
 ### Enlarged Enslave (Su)
-- At 2nd level, the range of the aboleth's enslave special attack doubles from `30` feet to `60` feet.
+- **2nd level**: The range of the aboleth's enslave special attack doubles from `30` feet to `60` feet.
 
 ### Recrudescent Memories (Ex)
 - At 2nd level and again at 4th level, gain a permanent, untyped `+2` bonus to Intelligence, Wisdom, or Charisma (similar to ability increases from advancing four character levels).
 
 ### Greater Glyph (Sp)
-- At 3rd level, the *glyph of warding* spell-like ability improves to *greater glyph of warding*, costing `400 gp` in raw materials (or `16 XP`) per use.
+- **3rd level**: The *glyph of warding* spell-like ability improves to *greater glyph of warding*, costing `400 gp` in raw materials (or `16 XP`) per use.
 - May voluntarily underpower the ability to cast *glyph of warding* instead.
 
 ### True Enslave (Su)
-- At 4th level, creatures enslaved by the aboleth's enslave ability no longer receive a new Will saving throw each day to break free; the enslavement is permanent until successfully dispelled.
+- **4th level**: Creatures enslaved by the aboleth's enslave ability no longer receive a new Will saving throw each day to break free; the enslavement is permanent until successfully dispelled.
 - Enslavement persists regardless of distance or planar separation, though telepathic communication does not function while on different planes.
 
 ### Elder Glyph (Sp)
-- At 5th level, the *greater glyph of warding* spell-like ability improves to *elder glyph of warding*, costing `1,000 gp` in raw materials (or `40 XP`) per use.
+- **5th level**: The *greater glyph of warding* spell-like ability improves to *elder glyph of warding*, costing `1,000 gp` in raw materials (or `40 XP`) per use.
 - May voluntarily underpower the ability to duplicate *glyph of warding* or *greater glyph of warding* instead.
 - *Elder Glyph of Warding* (Abjuration, Cleric 9, p. 21): Functions like *glyph of warding*, except an elder blast glyph deals `1d8` damage per caster level (maximum `30d8`), and an elder spell glyph can store a spell of 9th level or lower (normal material component: incense sprinkled with `1,000 gp` of powdered diamond).

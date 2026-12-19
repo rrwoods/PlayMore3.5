@@ -14,7 +14,7 @@
 
 ## Class Progression (Table 2-13, p. 48)
 
-| Level | BAB | Fort | Ref | Will | Special | Spells per Day / Spells Known |
+| Level | BAB | Fort | Ref | Will | Special | Spellcasting |
 | :---: | :---: | :---: | :---: | :---: | :--- | :--- |
 | 1st | +0 | +0 | +0 | +2 | Guild member, Spellpool I | +1 level of existing arcane spellcasting class |
 | 2nd | +1 | +0 | +0 | +3 | Free metamagic feat | +1 level of existing arcane spellcasting class |
@@ -28,7 +28,7 @@
 | 10th | +5 | +3 | +3 | +7 | Regent | +1 level of existing arcane spellcasting class |
 
 ## Class Features
-### Spells per Day / Spells Known
+### Spellcasting
 - At each level, gain new spells per day (and spells known, if applicable) as if gaining a level in a prior arcane spellcasting class (no other class benefits).
 
 ### Guild Member
@@ -44,13 +44,13 @@
 - **Spellpool Debt**: Repay each called spell by returning prepared spell(s) of equal total spell level as a full-round action (depleting the slot(s)). Must repay within `class level` days or Spellpool access is suspended until repaid (expulsion after 1 year unpaid). Cannot carry a positive balance.
 
 ### Bonus Metamagic Feat
-- At 2nd and 9th level, gain any metamagic feat as a bonus feat (must meet prerequisites).
+- **2nd and 9th level**: Gain any metamagic feat as a bonus feat (must meet prerequisites).
 
 ### Bonus Language
-- At 3rd and 6th level, learn one new language.
+- **3rd and 6th level**: Learn one new language.
 
 ### New Spell
-- At 5th and 8th level, copy one spell into your spellbook (subject to DM approval and prohibited schools) without a Spellcraft check. No benefit if you do not use spellbooks.
+- **5th and 8th level**: Copy one spell into your spellbook (subject to DM approval and prohibited schools) without a Spellcraft check. No benefit if you do not use spellbooks.
 
 ### Regent
-- At 10th level, gain a `+2` competence bonus on Charisma-based interaction checks with lower-level Order members. Must attend 6 monthly Council of Regents meetings per year or lose regent status (retaining all other guild and class benefits).
+- **10th level**: Gain a `+2` competence bonus on Charisma-based interaction checks with lower-level Order members. Must attend 6 monthly Council of Regents meetings per year or lose regent status (retaining all other guild and class benefits).

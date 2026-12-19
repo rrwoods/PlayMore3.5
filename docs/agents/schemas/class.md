@@ -24,9 +24,11 @@ Base and NPC classes in `docs/rules/content/classes/<class>.md` and prestige cla
 <Progression table (1–20 for base/NPC; 1–10/1–5/etc. for prestige): Level, BAB, Fort, Ref, Will, Special, and Spells per Day / Spells Known / Spellcasting (+1 level of existing class) where applicable>
 
 ## Class Features
-### <Feature Name> (p. <Page>)
-- <Operative mechanics, formulas, action costs, DCs, scaling, limits>
-- <For spellcasting classes, include casting type, ability, DC formula, and a pointer to `docs/rules/content/spell-lists/<class>.md`>
+### <Feature Name>
+- <Operative mechanics, formulas, action costs, DCs, scaling, limits; prefix level-gated bullets with `- **Nth level**:`>
+
+### Spellcasting
+- <For spellcasting classes, include casting type, ability, DC formula, and a pointer to `docs/rules/content/spell-lists/<class>.md`, or advancement rules for prestige classes>
 
 ## Ex-<Class>s (p. <Page>)
 - <Alignment/code violation and multiclassing restrictions, if applicable>

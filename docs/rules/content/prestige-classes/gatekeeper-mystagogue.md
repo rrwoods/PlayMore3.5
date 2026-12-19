@@ -47,14 +47,14 @@
 - **Effect**: Charges a byeshk weapon for 1 round so it overcomes any form of damage reduction possessed by an aberration. Any aberration struck by the weapon is dazed for 1 round unless it succeeds on a Fortitude save (DC 10 + mystagogue level + Cha modifier).
 
 ### Aberration Banemagic
-- At 2nd level, gain Aberration Banemagic as a bonus feat.
+- **2nd level**: Gain Aberration Banemagic as a bonus feat.
 
 ### Purifying Arc (Su)
 - **Action**: Swift action, expending one daily use of *repel aberration*.
 - **Effect**: Creates a line of purifying energy between you and your animal companion (must be within 20 feet). Any aberration along this line takes a -1 penalty on attack rolls and saving throws for 1 round (no save).
 
 ### Venom Immunity (Ex)
-- At 3rd level, gain immunity to poison.
+- **3rd level**: Gain immunity to poison.
 
 ### Torturing Arc (Su)
 - **Action**: Swift action, expending one daily use of *repel aberration*.
@@ -65,7 +65,7 @@
 - **Effect**: Deals 5d6 + 1d6/class level points of damage to all aberrations within a 30-foot burst. Will save (DC 10 + mystagogue level + Cha modifier) halves the damage.
 
 ### Slippery Mind (Ex)
-- At 6th level, gain the slippery mind class feature.
+- **6th level**: Gain the slippery mind class feature.
 
 ### Disrupting Arc (Su)
 - **Action**: Swift action, expending one daily use of *repel aberration*.

@@ -13,7 +13,7 @@
 - **Special**: Must spend 24 hours unprotected in a blizzard.
 
 ## Class Progression (Table 3–5, p. 58)
-| Level | BAB | Fort | Ref | Will | Special | Spells per Day |
+| Level | BAB | Fort | Ref | Will | Special | Spellcasting |
 | :--- | :---: | :---: | :---: | :---: | :--- | :--- |
 | 1st | +0 | +0 | +0 | +2 | Natural armor increase (+1) | +1 level of existing class |
 | 2nd | +1 | +0 | +0 | +3 | Resistance to cold 10 | +1 level of existing class |
@@ -27,7 +27,7 @@
 | 10th | +5 | +3 | +3 | +7 | Natural armor increase (+4), one with cold | +1 level of existing class |
 
 ## Class Features
-### Spells per Day / Spells Known
+### Spellcasting
 - At each frost mage level, gains spells per day (and spells known, if applicable) as if advancing a level in one previously held spellcasting class (no other class features gained).
 
 ### Natural Armor Increase (Ex)

@@ -62,13 +62,13 @@
 - Full-round action (provokes AoOs) to unshape one existing soulmeld and immediately shape another (cannot be bound to a chakra). Uses/day: 1 (5th), 2 (11th), 3 (17th).
 
 ### Share Incarnum Radiance (Su)
-- At 7th level, when activating *incarnum radiance*, may share its benefit with allies within 30 ft. who share your alignment cause; causes 10 minutes of fatigue at end of duration. At 17th level, no fatigue.
+- **7th level**: When activating *incarnum radiance*, may share its benefit with allies within 30 ft. who share your alignment cause; causes 10 minutes of fatigue at end of duration. At 17th level, no fatigue.
 
 ### Perfect Meldshaper (Su)
-- At 20th level, 1/day as a free action (no AoO), raise essentia invested in every shaped incarnate soulmeld to its maximum capacity for $3 + \text{Wis modifier}$ rounds; cannot reallocate essentia from incarnate soulmelds during this time.
+- **20th level**: 1/day as a free action (no AoO), raise essentia invested in every shaped incarnate soulmeld to its maximum capacity for $3 + \text{Wis modifier}$ rounds; cannot reallocate essentia from incarnate soulmelds during this time.
 
 ### True Incarnation (Su)
-- At 20th level, type changes to outsider with alignment subtype matching your incarnate cause; natural and weapon attacks count as that alignment for overcoming DR.
+- **20th level**: Type changes to outsider with alignment subtype matching your incarnate cause; natural and weapon attacks count as that alignment for overcoming DR.
 
 ## Ex-Incarnates (p. 22)
 - Shifting to an incompatible alignment loses aura, detect opposition, incarnate radiance, and meldshaping, and prevents further incarnate levels until returning to a valid alignment and receiving *atonement*. Shifting to another valid incarnate alignment updates class features accordingly.

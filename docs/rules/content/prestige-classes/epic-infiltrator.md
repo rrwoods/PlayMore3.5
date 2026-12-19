@@ -30,7 +30,7 @@ Epic prestige class: uses epic attack bonus and epic save bonus progressions ins
 
 ## Class Features
 ### Improved Cover Identity (Ex/Su)
-- At 1st level, establish 3 specific cover identities, plus 1 additional cover identity every four levels thereafter (5th, 9th, 13th, and so on).
+- **1st level**: Establish 3 specific cover identities, plus 1 additional cover identity every four levels thereafter (5th, 9th, 13th, and so on).
 - While operating in a cover identity: `+4` circumstance bonus on Disguise checks and `+2` circumstance bonus on Bluff and Gather Information checks.
 - Instead of adding a new cover identity, may further perfect an existing one (`+6` Disguise, `+4` Bluff and Gather Information); each subsequent improvement adds `+2` to these bonuses.
 - Alignment cannot be detected by any form of divination (always active as a supernatural ability, functioning as *undetectable alignment*; spells that affect specific alignments such as *protection from evil* and *holy smite* still affect the infiltrator normally).
@@ -44,19 +44,19 @@ Epic prestige class: uses epic attack bonus and epic save bonus progressions ins
 - Cannot sneak attack creatures immune to critical hits, creatures lacking discernible anatomies (undead, constructs, oozes, plants, incorporeal), or targets with concealment or out of reach; stacks with sneak attack from other sources.
 
 ### Specialist Training (Ex)
-- At 2nd level and every three levels thereafter (5th, 8th, 11th, and so on), select one category for a `+3` bonus on all checks with its listed skills (may select the same category multiple times):
+- **2nd level and every three levels thereafter (5th**: 8th, 11th, and so on), select one category for a `+3` bonus on all checks with its listed skills (may select the same category multiple times):
   - **Concealment**: Bluff, Disguise, Forgery
   - **Subterfuge**: Hide, Move Silently, Open Lock, Sleight of Hand
   - **Espionage**: Listen, Search, Spot
   - **Interaction**: Diplomacy, Gather Information, Intimidate, Sense Motive
 
 ### Read Thoughts (Su)
-- At 3rd level, 1/day (plus 1 additional time/day every four levels thereafter: 7th, 11th, 15th, and so on), hear surface thoughts of a single target as *detect thoughts* (CL 15th).
+- **3rd level**: 1/day (plus 1 additional time/day every four levels thereafter: 7th, 11th, 15th, and so on), hear surface thoughts of a single target as *detect thoughts* (CL 15th).
 
 ### Mind Blank (Sp)
-- At 3rd level, 1/day (plus 1 additional time/day every eight levels thereafter: 11th, 19th, 27th, and so on), become immune to all mind-affecting spells and divinations as *mind blank* (CL 15th).
+- **3rd level**: 1/day (plus 1 additional time/day every eight levels thereafter: 11th, 19th, 27th, and so on), become immune to all mind-affecting spells and divinations as *mind blank* (CL 15th).
 
 ### Far Senses (Su)
-- At 4th level, 1/day (plus 1 additional time/day every two levels thereafter: 6th, 8th, 10th, and so on), extend vision or hearing into a previously visited physical location at a range of `20 + 20 × class level` feet.
+- **4th level**: 1/day (plus 1 additional time/day every two levels thereafter: 6th, 8th, 10th, and so on), extend vision or hearing into a previously visited physical location at a range of `20 + 20 × class level` feet.
 - Unimpeded by barriers; low-light vision and darkvision apply normally; *read thoughts* can be used through *far senses*.
 - Functions as *clairaudience/clairvoyance* (CL 15th), except for range limit, prior-visit requirement, and *read thoughts* compatibility.

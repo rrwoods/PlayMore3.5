@@ -29,7 +29,7 @@
 | 10th | +10 | +7 | +3 | +3 | Dragonwrack (+4d6/2d6) | 2 | 2 | 2 | 1 |
 
 ## Class Features
-### Spells
+### Spellcasting
 - From 2nd level on, casts divine spells from the vassal of Bahamut spell list ([vassal of bahamut spell list](../spell-lists/vassal-of-bahamut.md)). Prepares and casts spells as a cleric (no spontaneous *cure* casting).
 - Requires Wisdom ≥ `10 + spell level`; bonus spells and save DCs (`10 + spell level + Wis modifier`) are Wisdom-based.
 - When the table grants `0` spells for a spell level, gains only bonus spells from a high Wisdom score.
@@ -43,16 +43,16 @@
 - Corrodes to powder if donned by another creature. Can replace a lost suit with new red dragon scales (max 1 suit at a time); can be enhanced with item creation feats.
 
 ### Dragon Senses (Ex)
-- At 2nd level, see 4× as well as a human in low-light conditions and 2× as well as a human in normal light, plus darkvision 120 ft.
+- **2nd level**: See 4× as well as a human in low-light conditions and 2× as well as a human in normal light, plus darkvision 120 ft.
 
 ### Shared Trove
-- At 2nd, 5th, and 8th level, receive `100 × character level` platinum pieces (must be spent on good/righteous causes or personal equipment; frivolous spending prompts a representative to demand repayment).
+- **2nd, 5th, and 8th level**: Receive `100 × character level` platinum pieces (must be spent on good/righteous causes or personal equipment; frivolous spending prompts a representative to demand repayment).
 
 ### Bonus Feat
-- At 3rd, 6th, and 9th level, gain a bonus feat (must meet prerequisites) from: Blind-Fight, Cleave, Combat Reflexes, Exalted Smite, Gift of Faith, Gift of Grace, Great Cleave, Great Fortitude, Hands of a Healer, Holy Radiance, Improved Bull Rush, Improved Overrun, Improved Sunder, Iron Will, Lightning Reflexes, Negotiator, Nemesis, Nimbus of Light, Persuasive, Power Attack, Righteous Wrath, Sanctify Weapon, Weapon Focus.
+- **3rd, 6th, and 9th level**: Gain a bonus feat (must meet prerequisites) from: Blind-Fight, Cleave, Combat Reflexes, Exalted Smite, Gift of Faith, Gift of Grace, Great Cleave, Great Fortitude, Hands of a Healer, Holy Radiance, Improved Bull Rush, Improved Overrun, Improved Sunder, Iron Will, Lightning Reflexes, Negotiator, Nemesis, Nimbus of Light, Persuasive, Power Attack, Righteous Wrath, Sanctify Weapon, Weapon Focus.
 
 ### Dragonwrack (Su)
-- At 4th level, deal `+2d6` extra damage on melee attacks against evil dragons (`+3d6` at 7th, `+4d6` at 10th), and any evil dragon striking the vassal with a natural or melee weapon takes `1d6` damage (`2d6` at 10th).
+- **4th level**: Deal `+2d6` extra damage on melee attacks against evil dragons (`+3d6` at 7th, `+4d6` at 10th), and any evil dragon striking the vassal with a natural or melee weapon takes `1d6` damage (`2d6` at 10th).
 - In both cases, half the extra damage is permanent hit point drain (restorable only by *wish* or *miracle*).
 
 ## Ex-Vassals of Bahamut (p. 49)

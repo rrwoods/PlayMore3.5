@@ -35,13 +35,13 @@
 - Never risk harming yourself when applying poison to a weapon.
 
 ### Shadow Sense (Sp)
-- At 2nd level, expend one use of any dragonmark power to sense the location and mark level of any character with the Mark of Shadow within 30 ft. (pinpoints invisible creatures, though 20% concealment miss chance still applies; *misdirection* applies, but gain insight bonus on save equal to class level). Duration: **Least** 10 min./class level, **Lesser** 1 hr./class level, **Greater** 24 hours.
+- **2nd level**: Expend one use of any dragonmark power to sense the location and mark level of any character with the Mark of Shadow within 30 ft. (pinpoints invisible creatures, though 20% concealment miss chance still applies; *misdirection* applies, but gain insight bonus on save equal to class level). Duration: **Least** 10 min./class level, **Lesser** 1 hr./class level, **Greater** 24 hours.
 
 ### Shadowblind (Sp)
-- At 3rd level, standard action (provokes AoOs): expend one use of *darkness* to target one creature within 50 ft. (Will negates, DC 10 + class level + Cha modifier) or be blinded for 1 minute.
+- **3rd level**: Standard action (provokes AoOs): expend one use of *darkness* to target one creature within 50 ft. (Will negates, DC 10 + class level + Cha modifier) or be blinded for 1 minute.
 
 ### Shadowsight (Sp)
-- At 4th level, expend one use of any dragonmark power to gain darkvision 60 ft. and ignore *darkness* and *deeper darkness*. Duration: **Least** 10 min./class level, **Lesser** 1 hr./class level, **Greater** 24 hours.
+- **4th level**: Expend one use of any dragonmark power to gain darkvision 60 ft. and ignore *darkness* and *deeper darkness*. Duration: **Least** 10 min./class level, **Lesser** 1 hr./class level, **Greater** 24 hours.
 
 ### Cloak of Shadows (Sp)
-- At 5th level, swift action (no AoO): expend one use of *darkness* to gain concealment (20% miss chance) for 1 min./level (dragonmark caster level) and use Hide even while observed.
+- **5th level**: Swift action (no AoO): expend one use of *darkness* to gain concealment (20% miss chance) for 1 min./level (dragonmark caster level) and use Hide even while observed.

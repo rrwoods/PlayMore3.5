@@ -37,31 +37,31 @@
 - As the [barbarian class feature](../classes/rogue.md#trap-sense-ex): `+1` at 1st level, `+2` at 4th, `+3` at 7th, `+4` at 10th (stacks with other classes).
 
 ### Reduce (Sp)
-- Starting at 2nd level, use *reduce person* on self `3/day` regardless of creature type (CL = dungeon delver level).
+- **2nd level**: Use *reduce person* on self `3/day` regardless of creature type (CL = dungeon delver level).
 
 ### Stonecunning (Ex)
-- At 2nd level, functions as the [dwarf racial trait](../races/races-di-dwarfaq.md#dwarf), except check modifiers are competence bonuses rather than racial bonuses (stacks with racial stonecunning).
+- **2nd level**: Functions as the [dwarf racial trait](../races/races-di-dwarfaq.md#dwarf), except check modifiers are competence bonuses rather than racial bonuses (stacks with racial stonecunning).
 
 ### Augury (Sp)
-- Starting at 3rd level, use *augury* as a free action (CL = dungeon delver level): `1/day` at 3rd level, `2/day` at 6th, `3/day` at 9th.
+- **3rd level**: Use *augury* as a free action (CL = dungeon delver level): `1/day` at 3rd level, `2/day` at 6th, `3/day` at 9th.
 
 ### Skill Mastery (Ex)
-- At 3rd level, select `3 + Int modifier` skills; [may take 10 with them even under adverse conditions](../classes/rogue.md#special-abilities).
+- **3rd level**: Select `3 + Int modifier` skills; [may take 10 with them even under adverse conditions](../classes/rogue.md#special-abilities).
 
 ### Evasion (Ex)
-- At 4th level, gain [evasion](../classes/monk.md#evasion-ex--improved-evasion-ex); if evasion is already possessed, gain [improved evasion](../classes/monk.md#evasion-ex--improved-evasion-ex) instead.
+- **4th level**: Gain [evasion](../classes/monk.md#evasion-ex--improved-evasion-ex); if evasion is already possessed, gain [improved evasion](../classes/monk.md#evasion-ex--improved-evasion-ex) instead.
 
 ### Blindsense (Ex)
-- Starting at 5th level, activate [blindsense](../../mechanics/senses.md#blindsense) out to 30 ft. for `1 minute/class level`: `1/day` at 5th level, `2/day` at 10th level.
+- **5th level**: Activate [blindsense](../../mechanics/senses.md#blindsense) out to 30 ft. for `1 minute/class level`: `1/day` at 5th level, `2/day` at 10th level.
 
 ### Passwall (Sp)
-- Starting at 6th level, use *passwall* `1/day` (CL = dungeon delver level).
+- **6th level**: Use *passwall* `1/day` (CL = dungeon delver level).
 
 ### Find the Path (Sp)
-- Starting at 8th level, use *find the path* `2/day` on self only (CL = dungeon delver level).
+- **8th level**: Use *find the path* `2/day` on self only (CL = dungeon delver level).
 
 ### Phase Door (Sp)
-- Starting at 9th level, use *phase door* `1/day` (CL 18th).
+- **9th level**: Use *phase door* `1/day` (CL 18th).
 
 ## Epic Progression
 - **Source**: *Epic Level Handbook* (web supplement), p. 7 (3.0e *Song and Silence* ported to 3.5e)

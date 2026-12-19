@@ -24,17 +24,17 @@
 
 ## Class Features
 ### Spellcasting
-- At 2nd and 4th level, gain new spells per day, caster level, and spells known (if applicable) as if you had gained a level in an existing spellcasting class (choose which class if you have more than one); no other class benefits are gained.
+- **2nd and 4th level**: Gain new spells per day, caster level, and spells known (if applicable) as if you had gained a level in an existing spellcasting class (choose which class if you have more than one); no other class benefits are gained.
 
 ### Additional Class Skills (Ex)
 - Gain the additional class skills specified for your deity in the table below.
 
 ### Sanctified Ability
-- At 1st, 3rd, and 5th level, choose a sanctified ability corresponding to your deity from the table below (Ex, Sp, or Su as noted in each description).
+- **1st, 3rd, and 5th level**: Choose a sanctified ability corresponding to your deity from the table below (Ex, Sp, or Su as noted in each description).
 - Abilities marked with `*` can be selected any number of times; each selection increases the number of uses per day by 1.
 
 ### Sanctified Blessing
-- At 5th level, gain the sanctified blessing corresponding to your deity.
+- **5th level**: Gain the sanctified blessing corresponding to your deity.
 
 ## Sanctified One Abilities and Blessings (p. 100)
 

@@ -44,14 +44,14 @@
 - Gain a +1 insight bonus on attack rolls and +1 dodge bonus to AC at 2nd level (+2 at 4th level).
 
 ### Counterspell (Su)
-- At 3rd level, ready an action to counterspell an opponent's arcane spell: Spellcraft check (DC 15 + spell level) as a free action to identify, then class level check (1d20 + class level) vs. 5 + spell's caster level to negate it.
+- **3rd level**: Ready an action to counterspell an opponent's arcane spell: Spellcraft check (DC 15 + spell level) as a free action to identify, then class level check (1d20 + class level) vs. 5 + spell's caster level to negate it.
 - Max spell level countered and uses per day each equal class level + Cha modifier. Weave-based (affected by Shadow Weave feats/magic). Does not stack with spellcaster counterspelling.
 
 ### Aide-de-Camp (Ex)
-- At 5th level, double Intelligence and Wisdom bonuses (if any) for eidetic memory and all appropriate class skill checks.
+- **5th level**: Double Intelligence and Wisdom bonuses (if any) for eidetic memory and all appropriate class skill checks.
 
 ### Grace (Ex)
-- At 5th level, apply Cha bonus (if any) on saving throws against supernatural abilities, spells, and spell-like abilities.
+- **5th level**: Apply Cha bonus (if any) on saving throws against supernatural abilities, spells, and spell-like abilities.
 
 ## Code of Conduct & Multiclassing (p. 34)
 - **Code**: Never lie, never utilize spells (or magic items producing spell-like effects), and obey Halruaan wizards, authorities, and laws.

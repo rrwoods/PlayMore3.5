@@ -30,19 +30,19 @@
 
 ## Class Features
 ### Draconic Senses
-- At 1st level, gain [Draconic Senses](../feats/feats-draconick-draconics.md#draconic-senses) as a bonus feat even if you do not meet its prerequisite (if you already have it, choose any other draconic feat for which you meet the prerequisite).
+- **1st level**: Gain [Draconic Senses](../feats/feats-draconick-draconics.md#draconic-senses) as a bonus feat even if you do not meet its prerequisite (if you already have it, choose any other draconic feat for which you meet the prerequisite).
 
 ### Special Attack (Ex)
-- At 2nd, 5th, and 8th levels, increase your sneak attack, skirmish, or sudden strike damage by `+1d6` (total `+3d6` at 8th level). If you have more than one of these abilities, choose which one to improve each time you gain this benefit.
+- **2nd, 5th, and 8th levels**: Increase your sneak attack, skirmish, or sudden strike damage by `+1d6` (total `+3d6` at 8th level). If you have more than one of these abilities, choose which one to improve each time you gain this benefit.
 
 ### Dragonfire Strike
-- At 3rd level, gain [Dragonfire Strike](../feats/feats-draconict-dragonwi.md#dragonfire-strike) as a bonus feat even if you do not meet its prerequisite (if you already have it, choose any other draconic feat for which you meet the prerequisite).
+- **3rd level**: Gain [Dragonfire Strike](../feats/feats-draconict-dragonwi.md#dragonfire-strike) as a bonus feat even if you do not meet its prerequisite (if you already have it, choose any other draconic feat for which you meet the prerequisite).
 
 ### Master's Gift (Su)
-- At 7th level, any arcane spell that is harmless (contains "harmless" in its saving throw entry) has twice its standard duration when cast on you (only for you if cast on multiple targets).
+- **7th level**: Any arcane spell that is harmless (contains "harmless" in its saving throw entry) has twice its standard duration when cast on you (only for you if cast on multiple targets).
 
 ### Improved Dragonfire Strike (Su)
-- At 9th level, whenever you convert sneak attack, skirmish, or sudden strike damage to energy damage with Dragonfire Strike, add `+1` point of damage per die rolled.
+- **9th level**: Whenever you convert sneak attack, skirmish, or sudden strike damage to energy damage with Dragonfire Strike, add `+1` point of damage per die rolled.
 
 ### True Stealth (Ex)
-- At 10th level, take a `-10` penalty on Hide or Move Silently checks (as appropriate) to conceal yourself from scent, tremorsense, blindsense, and blindsight; creatures using those senses must make an opposed Listen or Spot check to notice you.
+- **10th level**: Take a `-10` penalty on Hide or Move Silently checks (as appropriate) to conceal yourself from scent, tremorsense, blindsense, and blindsight; creatures using those senses must make an opposed Listen or Spot check to notice you.

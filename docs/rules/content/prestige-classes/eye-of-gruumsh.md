@@ -39,7 +39,7 @@
 - Can enter a rage as a barbarian; eye of Gruumsh levels stack with barbarian levels for determining daily uses of rage.
 
 ### Swing Blindly (Ex)
-- At 2nd level and higher, gains an extra `+4` bonus to Strength while raging, but the AC penalty during rage worsens from `-2` to `-4`.
+- **2nd level**: Gains an extra `+4` bonus to Strength while raging, but the AC penalty during rage worsens from `-2` to `-4`.
 
 ### Ritual Scarring (Ex)
 - Natural armor bonus improves by `+1` at 3rd level (or to `+1` if none), `+2` at 6th level, and `+3` at 9th level.
@@ -52,5 +52,5 @@
 - Gains blindsight out to 5 feet at 5th level, increasing to 10 feet at 8th level.
 
 ### Sight of Gruumsh (Ex)
-- At 10th level, gains a `+2` morale bonus on all saving throws and to AC.
+- **10th level**: Gains a `+2` morale bonus on all saving throws and to AC.
 - Does not go unconscious when reduced to negative hit points, though still dies at `-10` hit points.

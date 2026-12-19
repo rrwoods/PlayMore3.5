@@ -28,10 +28,10 @@
 - Turn resistance increases by `+1` for each of its spawn within 60 feet.
 
 ### Enhanced Spawn (Su)
-- At 2nd level+, any vampire or vampire spawn created by the master vampire gains a `+2` enhancement bonus to Strength and Dexterity.
+- **2nd level**: Any vampire or vampire spawn created by the master vampire gains a `+2` enhancement bonus to Strength and Dexterity.
 - If the master vampire is destroyed or releases the spawn from service, the spawn loses this bonus.
 
 ### Master's Chosen (Su)
-- At 3rd level, designate a single vampire or vampire spawn created with its create spawn ability as its chosen (1-hour ritual during which the chosen consumes a small portion of the master's flesh).
+- **3rd level**: Designate a single vampire or vampire spawn created with its create spawn ability as its chosen (1-hour ritual during which the chosen consumes a small portion of the master's flesh).
 - The chosen gains a `+6` enhancement bonus to Strength and Dexterity.
 - The master vampire can remove this designation as a standard action; the bonus is lost if the master vampire is destroyed or releases the chosen from service.

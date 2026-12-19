@@ -32,7 +32,7 @@
 
 ## Class Features
 ### Element Mastery (Ex)
-- At 1st level, gain an attunement bonus based on subtype:
+- **1st level**: Gain an attunement bonus based on subtype:
   - **Air or Electricity**: Airborne creatures take `-1` penalty on attack and damage rolls against the dragon.
   - **Earth**: `+1` bonus on attack and damage rolls if both dragon and foe are touching the ground.
   - **Fire**: `+1` bonus on attack and damage rolls if both dragon and foe are touching fire or using *flaming* / *flaming burst* weapons.
@@ -40,14 +40,14 @@
   - **Cold**: `+1` bonus on attack and damage rolls if both dragon and foe are touching ice or using *frost* / *icy burst* weapons.
 
 ### Elemental Command (Su)
-- At 1st level, turn/destroy creatures of the opposed elemental subtype (as a good cleric turns undead) and rebuke/command creatures of its own subtype (as an evil cleric rebukes undead), usable `3 + Cha modifier` times/day total.
+- **1st level**: Turn/destroy creatures of the opposed elemental subtype (as a good cleric turns undead) and rebuke/command creatures of its own subtype (as an evil cleric rebukes undead), usable `3 + Cha modifier` times/day total.
 - Opposed pairs: Air vs. Earth; Fire vs. Water. Cold subtype rebukes cold creatures and turns fire creatures.
 
 ### Energy Attunement (Ex)
-- At 1st level, attune to the energy type of its breath weapon (if multiple energy breath weapons, choose one). Determines energy type for energy substitution, energy focus, energy burst, and energy storm.
+- **1st level**: Attune to the energy type of its breath weapon (if multiple energy breath weapons, choose one). Determines energy type for energy substitution, energy focus, energy burst, and energy storm.
 
 ### Energy Substitution (Ex)
-- At 2nd level, modify cast spells with an energy descriptor to deal the attuned energy type instead (all other spell parameters unchanged).
+- **2nd level**: Modify cast spells with an energy descriptor to deal the attuned energy type instead (all other spell parameters unchanged).
 
 ### Summon Elemental (Sp)
 - Usable 1/day as part of breathing (summoned creature appears in wake of breath and attacks on the next round); caster level equals class level.
@@ -60,17 +60,17 @@
 - Add `+1` at 3rd level (`+2` at 6th, `+3` at 9th, `+4` at 12th) to save DCs of cast spells with the attuned energy descriptor; stacks with Spell Focus.
 
 ### Energy Burst (Su)
-- At 4th level, emit a burst of attuned energy in a radius of `5 ft × class level`, dealing `1d8 × class level` damage (Reflex half, DC `10 + class level + Con modifier`).
+- **4th level**: Emit a burst of attuned energy in a radius of `5 ft × class level`, dealing `1d8 × class level` damage (Reflex half, DC `10 + class level + Con modifier`).
 - Counts as a use of breath weapon; cannot breathe or create another burst for `1d4` rounds.
 
 ### Energy Storm (Su)
-- At 7th level, surround self with a vortex of attuned energy in an emanation of radius `5 ft × class level` for `1 round/class level` (dismiss as a move action).
+- **7th level**: Surround self with a vortex of attuned energy in an emanation of radius `5 ft × class level` for `1 round/class level` (dismiss as a move action).
 - Stops thrown weapons and projectiles (entering, leaving, or passing through the area).
 - Deals `2 × class level` damage per round to unprotected creatures inside.
 - Counts as two uses of breath weapon; cannot use breath weapon or energy burst while active and for `2d4` rounds after it subsides.
 
 ### Spell-Like Ability (Sp)
-- At 10th level, use 3/day (CL 20th) based on subtype: *whirlwind* (air), *earthquake* (earth), *incendiary cloud* (fire), *horrid wilting* (water), or *polar ray* (cold).
+- **10th level**: Use 3/day (CL 20th) based on subtype: *whirlwind* (air), *earthquake* (earth), *incendiary cloud* (fire), *horrid wilting* (water), or *polar ray* (cold).
 
 ### Elemental Qualities (Ex)
-- At 12th level, immune to poison, sleep effects, paralysis, stunning, critical hits, and flanking.
+- **12th level**: Immune to poison, sleep effects, paralysis, stunning, critical hits, and flanking.

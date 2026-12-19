@@ -16,7 +16,7 @@
 
 ## Class Progression (Table 5–12, p. 65)
 
-| Level | BAB | Fort | Ref | Will | Special | Spells per Day |
+| Level | BAB | Fort | Ref | Will | Special | Spellcasting |
 | :---: | :---: | :---: | :---: | :---: | :--- | :--- |
 | 1st | +0 | +2 | +0 | +2 | Animal companion, lion's courage | +1 level of existing class |
 | 2nd | +1 | +3 | +0 | +3 | Scent | +1 level of existing class |
@@ -30,7 +30,7 @@
 | 10th | +7 | +7 | +3 | +7 | Leonal's roar | +1 level of existing class |
 
 ## Class Features
-### Spells per Day
+### Spellcasting
 - At each level, gain spells per day as if gaining a level in a prior divine spellcasting class (no other class features advance). If multiple divine classes exist, choose which advances at each level.
 
 ### Animal Companion (Ex)
@@ -40,23 +40,23 @@
 - Immune to fear (magical or otherwise) and `+4` sacred bonus on Will saves against other mind-affecting spells and effects.
 
 ### Scent (Ex)
-- At 2nd level, gain the scent special quality.
+- **2nd level**: Gain the scent special quality.
 
 ### Wild Shape (Su)
-- At 3rd level, wild shape into any Small or Medium animal 1/day (as druid; `2/day` at 4th, `3/day` at 5th, `4/day` at 8th), plus Large animals at 6th level and Tiny animals at 9th level.
+- **3rd level**: Wild shape into any Small or Medium animal 1/day (as druid; `2/day` at 4th, `3/day` at 5th, `4/day` at 8th), plus Large animals at 6th level and Tiny animals at 9th level.
 - If also a druid, add `lion of Talisid level - 2` to druid level to determine wild shape ability (including plant forms, size limits, and daily uses).
 
 ### Exalted Companion
-- At 4th level, gain Exalted Companion as a bonus feat.
+- **4th level**: Gain Exalted Companion as a bonus feat.
 
 ### Lion's Pounce (Ex)
-- At 5th level, make a full attack at the end of a charge.
+- **5th level**: Make a full attack at the end of a charge.
 
 ### Lion's Swiftness (Ex)
-- At 7th level, act as if under *haste* for `1 round per class level` per day (rounds need not be consecutive).
+- **7th level**: Act as if under *haste* for `1 round per class level` per day (rounds need not be consecutive).
 
 ### Leonal's Roar (Su)
-- At 10th level, 3/day duplicate [*leonal's roar*](../spells/spells-leomundss-lightoff.md#leonals-roar); save `DC 20 + Cha modifier`.
+- **10th level**: 3/day duplicate [*leonal's roar*](../spells/spells-leomundss-lightoff.md#leonals-roar); save `DC 20 + Cha modifier`.
 
 ## Ex-Lions of Talisid (p. 49)
 - A character who ceases to be good-aligned or willfully commits an evil act loses all special abilities and spells from this class and cannot gain new levels in it until [atoning](../../mechanics/exalted-character-rules.md#exalted-status-and-class-restrictions-pp-89-1820).

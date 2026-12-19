@@ -28,32 +28,32 @@
 | 10th | +10 | +7 | +7 | +7 | No discernible anatomy |
 
 ## Class Features
-### Sickening Slime (Ex, p. 70)
+### Sickening Slime (Ex)
 - Anyone within 5 ft. must make a Fort save (`DC 10 + class level + Con modifier`) or take a `-1` circumstance penalty on attack rolls and skill checks.
 
-### Corrosive Touch (Ex, p. 70)
-- At 2nd level, `3/day`, coat hand in caustic slime dealing `2d6` damage in addition to unarmed damage (does not provoke AoO).
+### Corrosive Touch (Ex)
+- **2nd level**: `3/day`, coat hand in caustic slime dealing `2d6` damage in addition to unarmed damage (does not provoke AoO).
 
-### Summon Ooze (Sp, p. 70)
-- At 3rd level, summons green slime, gray ooze, ochre jelly, or gelatinous cube as *summon monster* (CL = thrall level).
+### Summon Ooze (Sp)
+- **3rd level**: Summons green slime, gray ooze, ochre jelly, or gelatinous cube as *summon monster* (CL = thrall level).
 
-### Contagion (Su, p. 70)
-- At 4th level, `1/day`, *contagion* (CL 10th).
+### Contagion (Su)
+- **4th level**: `1/day`, *contagion* (CL 10th).
 
-### Alter Self (Su, p. 70)
-- At 4th level, at will, *alter self* (CL 4th).
+### Alter Self (Su)
+- **4th level**: At will, *alter self* (CL 4th).
 
-### Summon Demon (Sp, p. 70)
-- At 5th level, `1/day`, summons a demon of <= 5 HD (at 9th level, <= 10 HD) (CL 15th).
+### Summon Demon (Sp)
+- **5th level**: `1/day`, summons a demon of <= 5 HD (at 9th level, <= 10 HD) (CL 15th).
 
-### Corrosive Spew (Ex, p. 70)
-- At 6th level, `1/day`, 5-ft. × 30-ft. line dealing `8d6` acid damage (Ref `DC 10 + class level + Con modifier` half).
+### Corrosive Spew (Ex)
+- **6th level**: `1/day`, 5-ft. × 30-ft. line dealing `8d6` acid damage (Ref `DC 10 + class level + Con modifier` half).
 
-### Summon Pudding (Sp, p. 70)
-- At 7th level, summons a black pudding as *summon monster* (CL = thrall level).
+### Summon Pudding (Sp)
+- **7th level**: Summons a black pudding as *summon monster* (CL = thrall level).
 
-### Polymorph Self (Su, p. 70)
-- At 8th level, at will, *polymorph self* (CL 8th).
+### Polymorph Self (Su)
+- **8th level**: At will, *polymorph self* (CL 8th).
 
-### No Discernible Anatomy (Ex, p. 70)
-- At 10th level, immune to critical hits, sneak attacks, poison, paralysis, and stunning; potions no longer affect the thrall.
+### No Discernible Anatomy (Ex)
+- **10th level**: Immune to critical hits, sneak attacks, poison, paralysis, and stunning; potions no longer affect the thrall.

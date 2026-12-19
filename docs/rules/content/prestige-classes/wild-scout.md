@@ -30,20 +30,20 @@
 - Functions as the Track feat, except the wild scout incurs no movement penalty while tracking (can move at normal speed or faster without penalty).
 
 ### Home Turf (Ex)
-- At 1st level, designates an area up to 100 square miles (10 × 10 miles). While in this area, gains a +4 bonus on Handle Animal, Hide, Move Silently, and Survival checks.
+- **1st level**: Designates an area up to 100 square miles (10 × 10 miles). While in this area, gains a +4 bonus on Handle Animal, Hide, Move Silently, and Survival checks.
 - Expands to 2,500 square miles (50 × 50 miles) at 4th level, and to the entire region (as defined in *Forgotten Realms Campaign Setting*) at 8th level.
 
 ### Wild Feat
-- At 1st and 10th levels, gains a bonus feat from: Forester, Resist Poison, Stealthy, Survivor, Toughness, Treetopper.
+- **1st and 10th levels**: Gains a bonus feat from: Forester, Resist Poison, Stealthy, Survivor, Toughness, Treetopper.
 
 ### Fast March (Ex)
-- At 2nd level, overland speed within his home turf is `1.5 ×` normal base movement (or mount's base movement) for the terrain type. Can confer this advantage on `wild scout level × Cha modifier` additional travelers (minimum 1 per class level).
+- **2nd level**: Overland speed within his home turf is `1.5 ×` normal base movement (or mount's base movement) for the terrain type. Can confer this advantage on `wild scout level × Cha modifier` additional travelers (minimum 1 per class level).
 
 ### Nondetection (Sp)
-- At 2nd level, functions continuously as *nondetection* while within his home turf and outside urban areas.
+- **2nd level**: Functions continuously as *nondetection* while within his home turf and outside urban areas.
 
 ### Camouflage (Ex)
-- At 3rd level, when using natural elements (foliage, trees, boulders, sand dunes, shrubbery) for cover or concealment, improves the cover or concealment by one step (two steps at 6th level, three steps at 9th level; requires at least one-quarter cover or concealment to apply).
+- **3rd level**: When using natural elements (foliage, trees, boulders, sand dunes, shrubbery) for cover or concealment, improves the cover or concealment by one step (two steps at 6th level, three steps at 9th level; requires at least one-quarter cover or concealment to apply).
 
 ### Commune with Nature (Sp)
-- At 5th level, usable 1/day (2/day at 7th, 3/day at 10th) as *commune with nature* at a caster level equal to wild scout level, only while within his home turf.
+- **5th level**: Usable 1/day (2/day at 7th, 3/day at 10th) as *commune with nature* at a caster level equal to wild scout level, only while within his home turf.

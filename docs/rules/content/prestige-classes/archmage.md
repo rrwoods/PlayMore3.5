@@ -13,7 +13,7 @@
 
 ## Class Progression (Table 6–3, p. 179)
 
-| Level | BAB | Fort | Ref | Will | Special | Spells per Day / Spells Known |
+| Level | BAB | Fort | Ref | Will | Special | Spellcasting |
 | :---: | :---: | :---: | :---: | :---: | :--- | :--- |
 | 1st | +0 | +0 | +0 | +2 | High arcana | +1 level of existing arcane spellcasting class |
 | 2nd | +1 | +0 | +0 | +3 | High arcana | +1 level of existing arcane spellcasting class |
@@ -22,7 +22,7 @@
 | 5th | +2 | +1 | +1 | +4 | High arcana | +1 level of existing arcane spellcasting class |
 
 ## Class Features
-### Spells per Day / Spells Known
+### Spellcasting
 - Each level grants spells per day, spells known (if applicable), and effective caster level as if gaining a level in a prior arcane spellcasting class capable of 7th-level spells.
 
 ### High Arcana

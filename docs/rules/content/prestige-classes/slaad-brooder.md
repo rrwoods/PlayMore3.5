@@ -41,36 +41,36 @@
 - May conduct the grapple normally or use natural weapons to hold; each successful grapple check in successive rounds automatically deals bite damage.
 
 ### Imbue Pellet (Su)
-- At 2nd level, imbues each implanted egg pellet with a random feature (roll 1d4 separately per implant attack; save DC 10 + character level + Con modifier):
+- **2nd level**: Imbues each implanted egg pellet with a random feature (roll 1d4 separately per implant attack; save DC 10 + character level + Con modifier):
   1. **Burn**: 1d6 fire/heat damage on the round of implantation (Fortitude half), plus 1d6 on the following round (Fortitude negates).
   2. **Caustic**: As Burn, but acid damage.
   3. **Chill**: As Burn, but cold damage.
   4. **Shock**: As Burn, but electricity damage.
 
 ### Deep Implant (Ex)
-- At 3rd level, adds +2 to the Fortitude save DC to resist implantation; repeated Heal checks after the first to remove the pellet deal 1d6 damage instead of 1d4.
+- **3rd level**: Adds +2 to the Fortitude save DC to resist implantation; repeated Heal checks after the first to remove the pellet deal 1d6 damage instead of 1d4.
 
 ### Rapid Hatching (Ex)
-- At 4th level, the egg hatches in 24 hours instead of 1 week; the host's –10 penalty to all ability scores occurs 6 hours before hatching.
+- **4th level**: The egg hatches in 24 hours instead of 1 week; the host's –10 penalty to all ability scores occurs 6 hours before hatching.
 
 ### Chaos Focus (Su)
-- At 5th level, increases the save DC of *imbue pellet* by +2.
+- **5th level**: Increases the save DC of *imbue pellet* by +2.
 
 ### Multiple Implant (Ex)
-- At 6th level, every natural attack that hits can implant an egg pellet.
+- **6th level**: Every natural attack that hits can implant an egg pellet.
 
 ### Color Choice (Ex)
-- At 7th level, chooses the color of each implanted pellet's spawn (including green slaad even if the host is not an arcane spellcaster).
+- **7th level**: Chooses the color of each implanted pellet's spawn (including green slaad even if the host is not an arcane spellcaster).
 
 ### Heighten Chaos (Su)
-- At 8th level, increases the save DC of *imbue pellet* by an additional +2 (stacks with *chaos focus*).
+- **8th level**: Increases the save DC of *imbue pellet* by an additional +2 (stacks with *chaos focus*).
 
 ### Corporeal Instability (Su)
-- At 9th level, an implanted host must succeed on a Fortitude save (DC 10 + slaad brooder class level + Con modifier) or melt into a formless mass: cannot hold/use items or wear clothing/armor; speed drops to 10 ft. or one-quarter normal (whichever is lower); cannot cast spells or use magic items; attacks blindly (–4 attack, 50% miss chance); takes 1 point of permanent Wisdom drain per round (catatonic at Wis 0).
+- **9th level**: An implanted host must succeed on a Fortitude save (DC 10 + slaad brooder class level + Con modifier) or melt into a formless mass: cannot hold/use items or wear clothing/armor; speed drops to 10 ft. or one-quarter normal (whichever is lower); cannot cast spells or use magic items; attacks blindly (–4 attack, 50% miss chance); takes 1 point of permanent Wisdom drain per round (catatonic at Wis 0).
 - A Charisma check (DC 15, retryable each round) restores normal shape for 1 minute. *Shapechange* or *stoneskin* fixes form for the spell's duration without curing the affliction. *Restoration*, *greater restoration*, or *heal* removes corporeal instability; a separate *restoration* is needed for Wisdom drain.
 
 ### Death Spawn (Ex)
-- At 9th level, egg pellets can hatch even from a dead host. *Remove disease* and Heal checks cannot destroy pellets in a dead host, though destroying the body (e.g., via fire, acid, or *disintegrate*) does.
+- **9th level**: Egg pellets can hatch even from a dead host. *Remove disease* and Heal checks cannot destroy pellets in a dead host, though destroying the body (e.g., via fire, acid, or *disintegrate*) does.
 
 ### Dominate Spawn (Sp)
-- At 10th level, if present when a red, blue, or green slaad hatches, can control the newborn as *dominate monster* for 1 day per character level (Will DC 10 + slaad brooder class level + Con modifier negates).
+- **10th level**: If present when a red, blue, or green slaad hatches, can control the newborn as *dominate monster* for 1 day per character level (Will DC 10 + slaad brooder class level + Con modifier negates).

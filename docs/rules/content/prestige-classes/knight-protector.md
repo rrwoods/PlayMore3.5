@@ -38,19 +38,19 @@
 - Receives room, board, and a mount with appropriate gear from the order while adhering to its code of conduct.
 
 ### Best Effort (Ex)
-- At 2nd level, 1/day gain a `+2` bonus on any one skill check (declared before rolling). Increases by `+1` every 3 levels beyond 2nd (`+3` at 5th, `+4` at 8th).
+- **2nd level**: 1/day gain a `+2` bonus on any one skill check (declared before rolling). Increases by `+1` every 3 levels beyond 2nd (`+3` at 5th, `+4` at 8th).
 
 ### Iron Will (Ex)
-- At 2nd level, gain Iron Will as a bonus feat.
+- **2nd level**: Gain Iron Will as a bonus feat.
 
 ### Supreme Cleave (Ex)
-- At 3rd level, can take a 5-foot step between attacks when using Cleave or Great Cleave.
+- **3rd level**: Can take a 5-foot step between attacks when using Cleave or Great Cleave.
 
 ### No Mercy (Ex)
-- At 6th level, make `1` extra attack of opportunity per round (`2` extra at 9th level), as Combat Reflexes. Stacks with Combat Reflexes.
+- **6th level**: Make `1` extra attack of opportunity per round (`2` extra at 9th level), as Combat Reflexes. Stacks with Combat Reflexes.
 
 ### Retributive Attack (Su)
-- At 10th level, if an ally is rendered helpless or unconscious, make a retributive attack against the creature that felled the ally, adding Cha bonus (if any) to the attack roll and dealing `+10` damage on a hit.
+- **10th level**: If an ally is rendered helpless or unconscious, make a retributive attack against the creature that felled the ally, adding Cha bonus (if any) to the attack roll and dealing `+10` damage on a hit.
 - Usable a number of times per day equal to Cha bonus (minimum 1), max 1/round; may target the same foe multiple times.
 
 ### Multiclass Note

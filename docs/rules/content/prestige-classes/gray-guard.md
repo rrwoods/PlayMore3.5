@@ -37,26 +37,26 @@
 - Identical to the [paladin ability](../classes/paladin.md#lay-on-hands-su). Gray guard levels stack with other classes granting lay on hands to determine total daily healing capacity.
 
 ### Debilitating Touch (Su)
-- At 2nd level, channel lay on hands into a touch attack (does not provoke AoOs) costing 5 points of your daily healing allotment.
+- **2nd level**: Channel lay on hands into a touch attack (does not provoke AoOs) costing 5 points of your daily healing allotment.
 - Target is sickened for 5 rounds; **Save**: Fortitude DC `10 + gray guard level + Cha modifier` negates.
 
 ### Smite Evil (Su)
-- At 3rd level (1/day; 2/day at 8th level), functions as the [paladin ability](../classes/paladin.md#smite-evil-su).
+- **3rd level**: (1/day; 2/day at 8th level) functions as the [paladin ability](../classes/paladin.md#smite-evil-su).
 - Stacks with other classes granting smite evil to determine extra damage dealt.
 
 ### Justice Blade (Su)
-- At 4th level, expend a daily use of smite evil to smite chaotic creatures instead (must declare evil or chaos before the attack; smiting a creature of another alignment wastes the use).
-- At 9th level, smite creatures of any alignment without declaring alignment beforehand (a missed attack still expends the daily use).
+- **4th level**: Expend a daily use of smite evil to smite chaotic creatures instead (must declare evil or chaos before the attack; smiting a creature of another alignment wastes the use).
+- **9th level**: Smite creatures of any alignment without declaring alignment beforehand (a missed attack still expends the daily use).
 
 ### Devastating Touch (Su)
-- At 5th level, make a touch attack (does not provoke AoOs) using lay on hands to deal 1 point of damage per point of your daily healing allotment expended (chosen after hitting).
+- **5th level**: Make a touch attack (does not provoke AoOs) using lay on hands to deal 1 point of damage per point of your daily healing allotment expended (chosen after hitting).
 - Non-evil creatures get a Will save (DC `10 + gray guard level + Cha modifier`) for half damage.
 
 ### Unbound Justice (Ex)
-- At 7th level, add half your gray guard level (round down) as a competence bonus on Bluff, Disguise, and Intimidate checks.
+- **7th level**: Add half your gray guard level (round down) as a competence bonus on Bluff, Disguise, and Intimidate checks.
 
 ### Sacrament of the True Faith
-- At 10th level, you never risk losing class abilities in the pursuit of a just cause and never need to atone for violating your code of conduct (gross abuse can still result in permanent expulsion; see Ex-Gray Guards).
+- **10th level**: You never risk losing class abilities in the pursuit of a just cause and never need to atone for violating your code of conduct (gross abuse can still result in permanent expulsion; see Ex-Gray Guards).
 
 ### Code of Conduct
 - Held to the paladin code of conduct (must be lawful good, never willingly commit an evil act, respect legitimate authority, act with honor, aid the needy, punish those who harm the innocent), though it becomes more flexible as you advance. May freely multiclass between paladin and gray guard.

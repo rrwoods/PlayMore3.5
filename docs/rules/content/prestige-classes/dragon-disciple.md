@@ -36,23 +36,23 @@
 - Total natural armor increase of `+1` (1st), `+2` (4th), and `+3` (7th).
 
 ### Claws and Bite (Ex)
-- At 2nd level, gain natural bite and 2 claw attacks (or keep base if greater): Small `1d4` bite / `1d3` claw; Medium `1d6` bite / `1d4` claw; Large `1d8` bite / `1d6` claw. Proficient; claws take `-5` on full attack (`-2` with Multiattack).
+- **2nd level**: Gain natural bite and 2 claw attacks (or keep base if greater): Small `1d4` bite / `1d3` claw; Medium `1d6` bite / `1d4` claw; Large `1d8` bite / `1d6` claw. Proficient; claws take `-5` on full attack (`-2` with Multiattack).
 
 ### Ability Boost (Ex)
 - Cumulative permanent ability increases: Str `+2` (2nd), Str `+2` (4th), Con `+2` (6th), Int `+2` (8th).
 
 ### Breath Weapon (Su)
-- At 3rd level (`2d8`), 7th (`4d8`), 10th (`6d8`), 1/day, Save DC `10 + class level + Con modifier`. Line is `5 × 5 × 60` ft.; cone is `30` ft.
+- **3rd level**: (`2d8`) 7th (`4d8`), 10th (`6d8`), 1/day, Save DC `10 + class level + Con modifier`. Line is `5 × 5 × 60` ft.; cone is `30` ft.
   - Black / Copper: Line of acid | Blue / Bronze: Line of lightning | Brass: Line of fire | Green: Cone of acid | Red / Gold: Cone of fire | White / Silver: Cone of cold.
 
 ### Blindsense (Ex)
 - 30 ft. at 5th level, 60 ft. at 10th level.
 
 ### Wings (Ex)
-- At 9th level, gain fly speed equal to land speed (average maneuverability).
+- **9th level**: Gain fly speed equal to land speed (average maneuverability).
 
 ### Dragon Apotheosis
-- At 10th level, gain half-dragon template: Str `+4`, Cha `+2` (in addition to Ability Boosts), natural armor `+4`, low-light vision, 60-ft. darkvision, immunity to sleep, paralysis, and breath weapon's energy type.
+- **10th level**: Gain half-dragon template: Str `+4`, Cha `+2` (in addition to Ability Boosts), natural armor `+4`, low-light vision, 60-ft. darkvision, immunity to sleep, paralysis, and breath weapon's energy type.
 
 ## Epic Progression
 - **Source**: *Epic Level Handbook* (web supplement), p. 6 (3.0e *Tome and Blood* ported to 3.5e)

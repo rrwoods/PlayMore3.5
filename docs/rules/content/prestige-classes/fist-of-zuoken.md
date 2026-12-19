@@ -35,4 +35,4 @@
 - **Power List**: Chooses powers from [psychic warrior power list](../power-lists/psychic-warrior.md).
 
 ### Bonus Psionic Feat
-- At 5th and 10th level, gain any psionic feat (must meet prerequisites).
+- **5th and 10th level**: Gain any psionic feat (must meet prerequisites).

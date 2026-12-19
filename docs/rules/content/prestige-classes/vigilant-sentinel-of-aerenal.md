@@ -24,20 +24,20 @@
 ### Code of Conduct
 - Must obey directives of commanders and act honorably to protect Aerenal. Violating a directive in a way that endangers Aerenal or the order results in expulsion and being hunted on sight.
 
-### Master of Disguise (Ex, p. 86)
+### Master of Disguise (Ex)
 - Gain a bonus on Disguise checks equal to your class level.
 
-### Nondetection (Su, p. 86)
+### Nondetection (Su)
 - Constantly protected by *nondetection* (CL equal to character level); may raise or lower as a standard action.
 
-### Sneak Attack (Ex, p. 86)
+### Sneak Attack (Ex)
 - Gain +1d6 sneak attack at 2nd level, increasing to +2d6 at 4th level (as rogue).
 
-### Thought Theft (Su, p. 86)
-- At 3rd level, as a standard action, make a Sense Motive check (`DC 10 + target's HD + target's Cha mod`) to read vague surface thoughts of a creature you can communicate with. Success grants a **+4 insight bonus** on Bluff, Diplomacy, Disguise, and Gather Information checks against that creature and in social situations with it. Failure by 5 or more alerts the target. Mind-affecting, language-dependent; creatures protected by *nondetection* or similar are immune.
+### Thought Theft (Su)
+- **3rd level**: As a standard action, make a Sense Motive check (`DC 10 + target's HD + target's Cha mod`) to read vague surface thoughts of a creature you can communicate with. Success grants a **+4 insight bonus** on Bluff, Diplomacy, Disguise, and Gather Information checks against that creature and in social situations with it. Failure by 5 or more alerts the target. Mind-affecting, language-dependent; creatures protected by *nondetection* or similar are immune.
 
-### Dimension Leap (Sp, p. 86)
-- At 5th level, use [*dimension leap*](../spells/spells-devilsey-dirge.md#dimension-leap) once per minute (CL equal to class level).
+### Dimension Leap (Sp)
+- **5th level**: Use [*dimension leap*](../spells/spells-devilsey-dirge.md#dimension-leap) once per minute (CL equal to class level).
 
 ## Ex-Vigilant Sentinels of Aerenal (p. 86)
 - Betraying the order retains all gained class features, but prevents further advancement in the class and marks the character as hunted by the order.

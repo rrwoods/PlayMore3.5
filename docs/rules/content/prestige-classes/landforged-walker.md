@@ -30,13 +30,13 @@
   - *5th*: Immune to polymorph; fortification improves to 50%.
 
 ### Green Mind (Ex)
-- At 2nd level, +4 bonus on saves against mind-affecting spells and abilities.
+- **2nd level**: +4 bonus on saves against mind-affecting spells and abilities.
 
 ### Speak with Plants (Sp)
-- At 3rd level, *speak with plants* 1/day (CL = character level).
+- **3rd level**: *speak with plants* 1/day (CL = character level).
 
 ### Plant Shape (Su)
-- At 5th level, wild shape into Small–Huge plant creatures 3/day (effective druid level = character level).
+- **5th level**: Wild shape into Small–Huge plant creatures 3/day (effective druid level = character level).
 
 ### Voice of Nature (Sp)
-- At 5th level, *commune with nature* 1/day (CL = character level).
+- **5th level**: *commune with nature* 1/day (CL = character level).

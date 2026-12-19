@@ -13,7 +13,7 @@
 
 ## Class Progression (Table 1–13, p. 40)
 
-| Level | BAB | Fort | Ref | Will | Special | Spells per Day |
+| Level | BAB | Fort | Ref | Will | Special | Spellcasting |
 | :---: | :---: | :---: | :---: | :---: | :--- | :--- |
 | 1st | +0 | +0 | +2 | +0 | Bonus feat, divided ancestry, elven vision | — |
 | 2nd | +1 | +0 | +3 | +0 | Persuasion | +1 level of existing class |
@@ -21,22 +21,22 @@
 
 ## Class Features
 
-### Spells per Day
-- At 2nd level, gains new spells per day (and spells known, if applicable) as if she had also gained a level in a spellcasting class she belonged to before adding the level.
+### Spellcasting
+- **2nd level**: Gains new spells per day (and spells known, if applicable) as if she had also gained a level in a spellcasting class she belonged to before adding the level.
 - Adds half-elf paragon level to that spellcasting class level to determine spells per day, spells known, and caster level only; gains no other class benefits (such as bonus metamagic or item creation feats, bard or assassin abilities, etc.).
 - If the character had more than one spellcasting class before becoming a half-elf paragon, she must choose which class receives the level. Has no effect if she has no levels in a spellcasting class.
 
 ### Bonus Feat (Ex)
-- At 1st level, gains a bonus feat; must meet the feat's prerequisites normally.
+- **1st level**: Gains a bonus feat; must meet the feat's prerequisites normally.
 
 ### Divided Ancestry (Ex)
 - After gaining at least 1 level as a half-elf paragon, the character may take levels in **either** Elf Paragon **or** Human Paragon (but not both).
 
 ### Elven Vision (Ex)
-- At 1st level, racial bonus on Search and Spot checks increases to `+2`.
+- **1st level**: Racial bonus on Search and Spot checks increases to `+2`.
 
 ### Persuasion (Ex)
-- At 2nd level, racial bonus on Diplomacy and Gather Information checks increases to `+3`, and gains a `+2` racial bonus on all other Charisma-based skills.
+- **2nd level**: Racial bonus on Diplomacy and Gather Information checks increases to `+3`, and gains a `+2` racial bonus on all other Charisma-based skills.
 
 ### Ability Boost (Ex)
-- At 3rd level, increases any one ability score of her choice by 2 points.
+- **3rd level**: Increases any one ability score of her choice by 2 points.

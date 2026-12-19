@@ -61,7 +61,7 @@
   - See [shadow magic overview](../../subsystems/shadow-magic.md) and mysteries ([A–Fa](../mysteries/mysteries-a-fa.md), [Fe–Shadowp](../mysteries/mysteries-fe-shadowp.md), [Shadows–U](../mysteries/mysteries-shadows-u.md), [V–W](../mysteries/mysteries-v-w.md)).
 
 ### Bonus Feats
-- Starting at 2nd level, gain bonus feats equal to half the total number of paths accessed (rounded down).
+- **2nd level**: Gain bonus feats equal to half the total number of paths accessed (rounded down).
 - Relearning a path or learning fundamentals does not count toward bonus feats.
 - Eligible feats (must meet prerequisites): any metamagic feat (*Player's Handbook*), Favored Mystery, Greater Path Focus, Nocturnal Caster, Path Focus, Shadow Vision, and any metashadow feat.
 

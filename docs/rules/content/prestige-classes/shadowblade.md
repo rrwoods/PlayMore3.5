@@ -39,15 +39,15 @@
   - **Far Shadow (9th level)**: Melee reach increases by 10 ft. for 1 round.
 
 ### Shadow and Stealth (Su)
-- Starting at 2nd level, gain a circumstance bonus equal to half your shadowblade level (round down) on Hide and Move Silently checks while unseen weapon is active.
+- **2nd level**: Gain a circumstance bonus equal to half your shadowblade level (round down) on Hide and Move Silently checks while unseen weapon is active.
 
 ### Sudden Strike (Ex)
-- Starting at 2nd level, deal +1d6 extra damage (+1d6 every 2 levels thereafter, to +5d6 at 10th) whenever the target is denied its Dexterity bonus to AC (whether or not it has a Dexterity bonus).
+- **2nd level**: Deal +1d6 extra damage (+1d6 every 2 levels thereafter, to +5d6 at 10th) whenever the target is denied its Dexterity bonus to AC (whether or not it has a Dexterity bonus).
 - Does not apply when flanking unless the target is denied Dexterity to AC; ranged attacks qualify only within 30 ft.
 - Functions as sneak attack in all other respects and stacks with sneak attack and ephemeral weapon.
 
 ### Shadow Vision (Su)
-- Starting at 3rd level, see clearly in shadowy illumination (40 ft. from a torch, or twice that with low-light vision).
+- **3rd level**: See clearly in shadowy illumination (40 ft. from a torch, or twice that with low-light vision).
 
 ### See in Darkness (Su)
-- Starting at 7th level, see perfectly in darkness of any kind, including magical darkness (*deeper darkness*).
+- **7th level**: See perfectly in darkness of any kind, including magical darkness (*deeper darkness*).

@@ -32,7 +32,7 @@
 | 19th | +19/+14/+9/+4 | +11 | +6 | +11 | — |
 | 20th | +20/+15/+10/+5 | +12 | +6 | +12 | Quick cast 4/day |
 
-### Spells per Day
+### Spellcasting
 
 | Level | 0 | 1st | 2nd | 3rd | 4th | 5th |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
@@ -59,7 +59,7 @@
 
 ## Class Features
 
-### Spells
+### Spellcasting
 - **Type & List**: Arcane spontaneous caster; draws from the [duskblade spell list](../spell-lists/duskblade.md). Caster level is equivalent to class level.
 - **Ability Requirement & Save DC**: Minimum Intelligence `10 + spell level` to learn or cast; Save DC = `10 + spell level + Int modifier`.
 - **Bonus Spells**: Based on [Intelligence](../../mechanics/abilities.md#table-11-ability-modifiers-and-bonus-spells).
@@ -74,7 +74,7 @@
 - **7th level**: Extends to heavy shields.
 
 ### Combat Casting
-- At 2nd level, gain Combat Casting as a bonus feat.
+- **2nd level**: Gain Combat Casting as a bonus feat.
 
 ### Arcane Channeling (Su)
 - **3rd level**: As a standard action, cast any touch spell known (casting time 1 standard action or less) and deliver it through a melee weapon attack without provoking attacks of opportunity. On hit, weapon deals normal damage and the spell resolves.

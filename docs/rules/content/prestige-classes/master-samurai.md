@@ -33,28 +33,28 @@
 - Must adhere to a strict martial code of honor; egregious violations require atonement or ritual suicide. Feudal retainers receive room, board, transportation, and normal/masterwork arms and armor (ronin do not).
 
 ### Tumble Bonus
-- At 1st level, gains a `+2` competence bonus on Tumble checks.
+- **1st level**: Gains a `+2` competence bonus on Tumble checks.
 
 ### Great Cleave
-- At 1st level, gains Great Cleave as a bonus feat.
+- **1st level**: Gains Great Cleave as a bonus feat.
 
 ### Supreme Cleave
-- At 2nd level, may take a 5-foot step before making a Cleave or Great Cleave attack.
+- **2nd level**: May take a 5-foot step before making a Cleave or Great Cleave attack.
 
 ### Blades of Fury
-- At 2nd level, when delaying an attack with a katana until after being attacked in melee during the round, gains a `+2` bonus on attack and damage rolls.
+- **2nd level**: When delaying an attack with a katana until after being attacked in melee during the round, gains a `+2` bonus on attack and damage rolls.
 
 ### Supreme Mobility
-- At 3rd level, gains a `+6` dodge bonus to AC against attacks of opportunity provoked by moving into or out of a threatened area (supersedes Mobility; lost when denied Dexterity bonus to AC).
+- **3rd level**: Gains a `+6` dodge bonus to AC against attacks of opportunity provoked by moving into or out of a threatened area (supersedes Mobility; lost when denied Dexterity bonus to AC).
 
 ### Blades of Death
-- At 4th level, when wielding a katana two-handed, adds `2×` Strength modifier to damage rolls.
+- **4th level**: When wielding a katana two-handed, adds `2×` Strength modifier to damage rolls.
 
 ### Ki Strength (Ex)
-- Beginning at 5th level (`1/day` at 5th, `2/day` at 7th, `3/day` at 9th), adds `+2` to Strength for a number of rounds equal to Wisdom bonus.
+- **5th level**: (`1/day` at 5th, `2/day` at 7th, `3/day` at 9th) adds `+2` to Strength for a number of rounds equal to Wisdom bonus.
 
 ### Ki Attack (Ex)
-- Beginning at 6th level (`1/day` at 6th, `2/day` at 8th, `3/day` at 10th), as a free action, treats a melee weapon as having a magic enhancement bonus equal to Wisdom modifier for bypassing damage reduction until the next hit lands.
+- **6th level**: (`1/day` at 6th, `2/day` at 8th, `3/day` at 10th) as a free action, treats a melee weapon as having a magic enhancement bonus equal to Wisdom modifier for bypassing damage reduction until the next hit lands.
 
 ## Epic Progression
 - **Source**: *Epic Level Handbook* (web supplement), p. 10 (3.0e *Sword and Fist* ported to 3.5e)

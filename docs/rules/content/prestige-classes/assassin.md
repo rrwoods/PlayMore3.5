@@ -26,7 +26,7 @@
 | 9th | +6 | +3 | +6 | +3 | Sneak attack +5d6 |
 | 10th | +7 | +3 | +7 | +3 | +5 save vs. poison |
 
-### Spells per Day
+### Spellcasting
 
 | Level | 1st | 2nd | 3rd | 4th |
 | :---: | :---: | :---: | :---: | :---: |
@@ -68,7 +68,7 @@
 ### Poison Use
 - Never risks accidentally poisoning self when applying poison to a blade.
 
-### Spells
+### Spellcasting
 - Spontaneous arcane spellcasting (as bard), Intelligence-based (min `10 + spell level`; Save DC = `10 + spell level + Int modifier`). At 6th, 8th, and 10th level, may swap 1 known spell at least 2 levels below max castable level.
 - **Spell List**: Drawn from [assassin spell list](../spell-lists/assassin.md).
 
@@ -76,7 +76,7 @@
 - `+1` natural bonus on saves vs. poison at 2nd, `+2` at 4th, `+3` at 6th, `+4` at 8th, `+5` at 10th.
 
 ### Uncanny Dodge & Improved Uncanny Dodge (Ex)
-- At 2nd level, retains Dexterity bonus to AC while flat-footed or against invisible attackers. At 5th level, cannot be flanked except by a rogue at least 4 levels higher (stacks with other uncanny dodge classes).
+- **2nd level**: Retains Dexterity bonus to AC while flat-footed or against invisible attackers. At 5th level, cannot be flanked except by a rogue at least 4 levels higher (stacks with other uncanny dodge classes).
 
 ### Hide in Plain Sight (Su)
-- At 8th level, use Hide while observed if within 10 ft. of a shadow (cannot hide in own shadow).
+- **8th level**: Use Hide while observed if within 10 ft. of a shadow (cannot hide in own shadow).

@@ -83,7 +83,7 @@
   - **Time**: Allies gain +2 bonus on initiative checks (stacks with Time mantle granted ability) and +1 bonus on Reflex saves.
 
 ### Divine Grace (Su)
-- Beginning at 4th level, add Charisma bonus (if any) to all saving throws.
+- **4th level**: Add Charisma bonus (if any) to all saving throws.
 
 ### Change Aura (Ex)
 - Change active aura as a standard action at 8th level, move action at 14th level, and swift action at 18th level.

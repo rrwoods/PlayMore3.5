@@ -37,11 +37,11 @@
 - **Restrictions**: Any decision required by the spell (such as energy type) must be the same for all targets. Cannot affect illegal targets or objects (even if held by allies).
 
 ### Quiescent Weaving (Su)
-- Starting at 2nd level, weave `1` spell into your eldritch tapestry for later use; gain `+1` additional stored spell per class level beyond 2nd (`2` at 3rd, `3` at 4th, `4` at 5th).
+- **2nd level**: Weave `1` spell into your eldritch tapestry for later use; gain `+1` additional stored spell per class level beyond 2nd (`2` at 3rd, `3` at 4th, `4` at 5th).
 - Maximum stored spell level equals your war weaver class level.
 - Designate the eldritch tapestry as the spell's target when casting; the spell remains dormant without using up its duration or affecting targets.
 - As a **move action**, release all stored spells in your quiescent weaving; they immediately and instantaneously take effect in the order they were cast. Normal eldritch tapestry restrictions (including touching targets during the move action) still apply at release.
 
 ### Enlarged Tapestry (Su)
-- At 5th level, spells cast through an eldritch tapestry have their range category increased: `touch` becomes `close` range, `close` becomes `medium` range, and `medium` becomes `long` range.
+- **5th level**: Spells cast through an eldritch tapestry have their range category increased: `touch` becomes `close` range, `close` becomes `medium` range, and `medium` becomes `long` range.
 - `Long`-range spells and spells with fixed ranges are unaffected.

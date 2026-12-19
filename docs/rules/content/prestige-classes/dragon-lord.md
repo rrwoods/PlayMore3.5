@@ -27,19 +27,19 @@
 
 ## Class Features
 ### Draconic Aura
-- At 1st level, learn to project one [draconic aura](../../mechanics/draconic-auras-and-companion-spirits.md#draconic-auras). Learn an additional draconic aura at 4th, 7th, and 10th levels.
+- **1st level**: Learn to project one [draconic aura](../../mechanics/draconic-auras-and-companion-spirits.md#draconic-auras). Learn an additional draconic aura at 4th, 7th, and 10th levels.
 - Aura bonus is `+1` at 1st level, `+2` at 5th level, and `+3` at 9th level.
 
 ### Reckless Devotion (Su)
-- At 2nd level, 1/day (2/day at 6th, 3/day at 10th), select a number of allies equal to your Charisma modifier (minimum 1) to gain the following benefits for a number of rounds equal to your class level:
+- **2nd level**: 1/day (2/day at 6th, 3/day at 10th), select a number of allies equal to your Charisma modifier (minimum 1) to gain the following benefits for a number of rounds equal to your class level:
   - Standard allies: 5 temporary hit points, `+1` morale bonus on melee attack rolls, melee damage rolls, and saving throws.
   - Your cohort or followers (as per Leadership): double benefit (10 temporary hit points, `+2` morale bonus on melee attack rolls, melee damage rolls, and saving throws).
 
 ### Divide and Conquer (Ex)
-- At 3rd level, whenever you are flanked by two or more creatures (or opponents occupy flanking positions around you, even if you cannot be flanked such as via improved uncanny dodge), gain a bonus on melee damage rolls against each flanker equal to `ceil(class level / 2)`.
+- **3rd level**: Whenever you are flanked by two or more creatures (or opponents occupy flanking positions around you, even if you cannot be flanked such as via improved uncanny dodge), gain a bonus on melee damage rolls against each flanker equal to `ceil(class level / 2)`.
 
 ### Dragon Leadership (Ex)
-- At 4th level, add `+2` to your Leadership score for attracting a cohort with the dragonblood subtype (applies to Leadership, Dragon Cohort from *Draconomicon*, or any other feat/benefit granting a cohort).
+- **4th level**: Add `+2` to your Leadership score for attracting a cohort with the dragonblood subtype (applies to Leadership, Dragon Cohort from *Draconomicon*, or any other feat/benefit granting a cohort).
 
 ### Crushing Defeat (Ex)
-- At 8th level, whenever you slay or incapacitate an opponent (reducing it to `-1` or fewer hit points), make an [Intimidate](../../mechanics/skills/skills-e-pr.md#intimidate) check as a free action to demoralize a number of foes equal to your Charisma modifier (minimum 1) within 60 feet. Mind-affecting fear effect.
+- **8th level**: Whenever you slay or incapacitate an opponent (reducing it to `-1` or fewer hit points), make an [Intimidate](../../mechanics/skills/skills-e-pr.md#intimidate) check as a free action to demoralize a number of foes equal to your Charisma modifier (minimum 1) within 60 feet. Mind-affecting fear effect.

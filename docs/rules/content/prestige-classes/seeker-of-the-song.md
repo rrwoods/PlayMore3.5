@@ -73,10 +73,10 @@
 - Instantaneous; extraplanar creatures within 60 ft. must make a Will save (DC `10 + Perform ranks`, with a bonus equal to their HD) or be sent to their home plane. *(Note: Listed as "Hymn of revealing" on Table 2-16.)*
 
 ### Combine Songs (Ex)
-- At 2nd level, activate two bardic/seeker music abilities with one standard action, and maintain both with one standard action per round (normal bonus stacking rules apply).
+- **2nd level**: Activate two bardic/seeker music abilities with one standard action, and maintain both with one standard action per round (normal bonus stacking rules apply).
 
 ### Subvocalize (Ex)
-- At 5th level, start a new bardic/seeker music ability as a [swift action](../../mechanics/action-types.md#swift-action) while exactly one music ability is already active; can combine with Combine Songs.
+- **5th level**: Start a new bardic/seeker music ability as a [swift action](../../mechanics/action-types.md#swift-action) while exactly one music ability is already active; can combine with Combine Songs.
 
 ## Ex-Seekers of the Song (p. 59)
 - A seeker of the song who gains a level in any other class after taking her first seeker level can never again gain seeker of the song levels, though she retains all seeker abilities already earned.

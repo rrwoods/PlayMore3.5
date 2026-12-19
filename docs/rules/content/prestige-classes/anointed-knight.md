@@ -29,7 +29,7 @@
 
 ## Class Features
 ### Anoint Self (Su)
-- At 1st, 4th, 7th, and 10th level, concoct 1 dose of magic oil (100 gp alchemical components, 1 hour to create).
+- **1st, 4th, 7th, and 10th level**: Concoct 1 dose of magic oil (100 gp alchemical components, 1 hour to create).
 - Applying the oil requires an 8-hour ceremony and permanently grants 1 supernatural ability from the table below, chosen up to `class level + Cha modifier` (or any lower entry).
 - Each ability can be chosen only once and cannot be replaced once selected.
 
@@ -44,7 +44,7 @@
 | 11+ | **Inspired Strike**: 3/day, take a single extra attack at highest attack bonus as a free action. |
 
 ### Anoint Ancestral Weapon (Su)
-- At 2nd, 5th, and 8th level, concoct 1 dose of magic oil (100 gp alchemical components, 1 hour to create).
+- **2nd, 5th, and 8th level**: Concoct 1 dose of magic oil (100 gp alchemical components, 1 hour to create).
 - Applying the oil requires an 8-hour ceremony and only affects the knight's ancestral weapon (wasted if applied to any other weapon).
 - Permanently grants 1 supernatural ability to the ancestral weapon from the table below, chosen up to `class level + Cha modifier` (or any lower entry). Each ability can be chosen only once and cannot be replaced.
 
@@ -57,7 +57,7 @@
 | 10+ | **Sentience**: Weapon becomes an intelligent item of the knight's alignment with mental scores 14, 14, 10 (assigned as chosen), speech, 120-ft. vision and hearing, and two randomly rolled lesser powers (*DMG*). |
 
 ### Bonus Feat
-- At 3rd, 6th, and 9th level, gain a bonus feat (must meet prerequisites) from: Blind-Fight, Cleave, Combat Expertise, Combat Reflexes, Diehard, Dodge, Endurance, Exalted Smite, Great Cleave, Holy Subdual, Improved Bull Rush, Improved Disarm, Improved Feint, Improved Overrun, Improved Sunder, Improved Trip, Mobility, Power Attack, Sanctify Martial Strike, Sanctify Weapon, Spring Attack, Subduing Strike, Whirlwind Attack.
+- **3rd, 6th, and 9th level**: Gain a bonus feat (must meet prerequisites) from: Blind-Fight, Cleave, Combat Expertise, Combat Reflexes, Diehard, Dodge, Endurance, Exalted Smite, Great Cleave, Holy Subdual, Improved Bull Rush, Improved Disarm, Improved Feint, Improved Overrun, Improved Sunder, Improved Trip, Mobility, Power Attack, Sanctify Martial Strike, Sanctify Weapon, Spring Attack, Subduing Strike, Whirlwind Attack.
 
 ## Ex-Anointed Knights (p. 49)
 - A character who ceases to be good-aligned or willfully commits an evil act loses all special abilities and spells from this class and cannot gain new levels in it until [atoning](../../mechanics/exalted-character-rules.md#exalted-status-and-class-restrictions-pp-89-1820).

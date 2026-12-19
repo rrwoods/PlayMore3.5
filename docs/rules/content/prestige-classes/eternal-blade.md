@@ -40,19 +40,19 @@
 - 1/day at 1st (2/day at 3rd, 3/day at 5th, 4/day at 7th, 5/day at 9th; max 1/encounter; requires blade guide): for one encounter, gain either an insight bonus equal to Int bonus on attack and damage against one creature type (with subtype for humanoid/outsider), or temporary knowledge/use of one Diamond Mind or Devoted Spirit maneuver whose prerequisites you meet (immediately granted to crusaders; recoverable during the encounter).
 
 ### Guided Strike (Ex)
-- At 2nd level, swift action (requires blade guide): overcome a single foe's DR for the rest of your turn.
+- **2nd level**: Swift action (requires blade guide): overcome a single foe's DR for the rest of your turn.
 
 ### Armored Uncanny Dodge (Ex)
 - At 3rd level (requires blade guide): gain uncanny dodge (or improved uncanny dodge if already possessed), usable even in medium or heavy armor.
 
 ### Eternal Knowledge (Ex)
-- At 4th level, blade guide can make Knowledge checks with bonus `eternal blade level + Int modifier` in two chosen Knowledge skills (+1 area at 6th, 8th, and 10th level).
+- **4th level**: Blade guide can make Knowledge checks with bonus `eternal blade level + Int modifier` in two chosen Knowledge skills (+1 area at 6th, 8th, and 10th level).
 
 ### Defensive Insight (Ex)
-- At 6th level, swift action (requires blade guide): gain dodge bonus to AC equal to Int bonus against one foe until start of next turn.
+- **6th level**: Swift action (requires blade guide): gain dodge bonus to AC equal to Int bonus against one foe until start of next turn.
 
 ### Tactical Insight (Ex)
-- At 8th level, swift action (requires blade guide): foes you hit in melee this turn take an AC penalty equal to your Int bonus for 1 round against allies' attacks.
+- **8th level**: Swift action (requires blade guide): foes you hit in melee this turn take an AC penalty equal to your Int bonus for 1 round against allies' attacks.
 
 ### Island in Time (Ex)
-- At 10th level, once per encounter as an immediate action (requires blade guide): take a full turn without changing your initiative count.
+- **10th level**: Once per encounter as an immediate action (requires blade guide): take a full turn without changing your initiative count.

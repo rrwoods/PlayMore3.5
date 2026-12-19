@@ -14,7 +14,7 @@
 
 ## Class Progression (Table 2–4, p. 69)
 
-| Level | BAB | Fort | Ref | Will | Special | Spells per Day |
+| Level | BAB | Fort | Ref | Will | Special | Spellcasting |
 | :---: | :---: | :---: | :---: | :---: | :--- | :--- |
 | 1st | +0 | +0 | +2 | +2 | Bardic knowledge, bardic music (countersong, fascinate, inspire courage +1) | — |
 | 2nd | +1 | +0 | +3 | +3 | — | +1 level of existing arcane spellcasting class |

@@ -30,11 +30,11 @@
 - Moving at all immediately ends the benefit, requiring normal Hide checks thereafter.
 
 ### Bonus Feat
-- At 2nd and 4th levels, gains a bonus feat from: Blooded, Forester, Resist Poison, Survivor, Toughness, Treetopper.
+- **2nd and 4th levels**: Gains a bonus feat from: Blooded, Forester, Resist Poison, Survivor, Toughness, Treetopper.
 
 ### Fast Movement (Ex)
 - Base land speed becomes 40 feet at 2nd level and 50 feet at 5th level (lost in medium/heavy armor or medium/heavy load).
 - Stacks with barbarian fast movement (+10 ft. bonus added to orc scout base speed).
 
 ### Sneak Attack (Ex)
-- At 3rd level, deals +1d6 sneak attack damage against foes denied Dexterity bonus to AC (or flanked, per standard sneak attack rules; ranged within 30 ft.; stacks with sneak attack from other sources such as rogue).
+- **3rd level**: Deals +1d6 sneak attack damage against foes denied Dexterity bonus to AC (or flanked, per standard sneak attack rules; ranged within 30 ft.; stacks with sneak attack from other sources such as rogue).

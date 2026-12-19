@@ -35,19 +35,19 @@
 - Receive cryptic DM-driven visions of past/future; if a vision strikes while awake, DC 15 Will save or stunned for 1d4 rounds.
 
 ### Improved Dragonmark (Ex)
-- At 2nd and 4th levels, gain 1 additional daily use of your least and lesser dragonmark powers.
+- **2nd and 4th levels**: Gain 1 additional daily use of your least and lesser dragonmark powers.
 
 ### Blood Augury (Sp)
 - From 2nd level, expend one use of a least dragonmark power to use [*augury*](../spells/spells-at-awakenm.md#augury) as a SLA at dragonmark caster level.
 
 ### Dragon's Shield (Su)
-- At 3rd level, swift action: expend one use of any dragonmark power to gain an insight bonus to AC for 1 minute/dragonmark caster level: **Least +1**, **Lesser +2**, **Greater +4**.
+- **3rd level**: Swift action: expend one use of any dragonmark power to gain an insight bonus to AC for 1 minute/dragonmark caster level: **Least +1**, **Lesser +2**, **Greater +4**.
 
 ### Medani Guidance (Sp)
 - From 4th level, expend one use of a lesser dragonmark power to use [*divination*](../spells/spells-distr-div.md#divination) as a SLA at dragonmark caster level.
 
 ### Visions of the Past (Sp)
-- At 5th level, expend one use of a dragonmark power and concentrate for 6 minutes (2 min/question) to ask three questions about the past of your current area (within line of sight; blocked by *nondetection* or anti-scrying effects). Lookback period by mark expended: **Least 5 hours**, **Lesser 5 days**, **Greater 1 month**.
+- **5th level**: Expend one use of a dragonmark power and concentrate for 6 minutes (2 min/question) to ask three questions about the past of your current area (within line of sight; blocked by *nondetection* or anti-scrying effects). Lookback period by mark expended: **Least 5 hours**, **Lesser 5 days**, **Greater 1 month**.
 
 ### House / Order Resources
 - Free divine spellcasting at the Wroat shrine (when available); **+1 bonus** on Favored in House favor checks as a known Medani prophet in good standing.

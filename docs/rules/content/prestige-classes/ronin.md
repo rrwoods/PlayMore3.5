@@ -35,10 +35,10 @@
 - Deals `+1d6` extra damage at 1st level (`+2d6` at 4th, `+3d6` at 7th, `+4d6` at 10th) when the target is denied Dexterity bonus to AC or flanked (functions as rogue sneak attack).
 
 ### Banzai Charge (Ex)
-- At 2nd level, when charging, take an AC penalty between `–2` and `–BAB` (inclusive of the normal `–2` charge penalty) to gain an equal bonus on the damage roll.
+- **2nd level**: When charging, take an AC penalty between `–2` and `–BAB` (inclusive of the normal `–2` charge penalty) to gain an equal bonus on the damage roll.
 
 ### Bonus Feat
-- At 5th and 9th level, choose one feat from: Far Shot, Improved Precise Shot, Manyshot, Mounted Archery, Mounted Combat, Point Blank Shot, Precise Shot, Rapid Shot, Ride-By Attack, Shot on the Run, Spirited Charge, Trample (must meet prerequisites).
+- **5th and 9th level**: Choose one feat from: Far Shot, Improved Precise Shot, Manyshot, Mounted Archery, Mounted Combat, Point Blank Shot, Precise Shot, Rapid Shot, Ride-By Attack, Shot on the Run, Spirited Charge, Trample (must meet prerequisites).
 
 ### Former Samurai
 - Ex-samurai who become ronin regain lost samurai class features based on samurai level:

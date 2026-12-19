@@ -34,16 +34,16 @@
 - Gain +1 maneuver readied at 5th and 9th level, and +1 stance known from those disciplines at 1st and 6th level.
 
 ### Divine Recovery (Su)
-- At 2nd level, swift action: expend a turn/rebuke undead attempt to recover one expended maneuver (if a crusader, it is immediately granted).
+- **2nd level**: Swift action: expend a turn/rebuke undead attempt to recover one expended maneuver (if a crusader, it is immediately granted).
 
 ### Armored Stealth (Ex)
-- At 5th level, ignore armor check penalty on Hide checks.
+- **5th level**: Ignore armor check penalty on Hide checks.
 
 ### Divine Impetus (Su)
-- At 7th level, expend a turn/rebuke undead attempt to gain one additional swift action this round.
+- **7th level**: Expend a turn/rebuke undead attempt to gain one additional swift action this round.
 
 ### Divine Fury (Su)
-- At 9th level, free action: expend a turn/rebuke undead attempt to gain a +4 sacred (or profane, if evil) bonus on the attack roll and +1d10 damage on one martial strike this turn.
+- **9th level**: Free action: expend a turn/rebuke undead attempt to gain a +4 sacred (or profane, if evil) bonus on the attack roll and +1d10 damage on one martial strike this turn.
 
 ### Multiclass Note
 - A paladin who becomes a Ruby Knight vindicator may continue advancing as a paladin.

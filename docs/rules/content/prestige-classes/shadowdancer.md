@@ -33,22 +33,22 @@
 - Evasion at 2nd level (light or no armor); improved evasion at 10th level.
 
 ### Darkvision (Su)
-- At 2nd level, permanent *darkvision*.
+- **2nd level**: Permanent *darkvision*.
 
 ### Uncanny Dodge & Improved Uncanny Dodge (Ex)
 - Uncanny dodge at 2nd level; improved uncanny dodge at 5th level (flanked only by rogue 4+ levels higher; stacks with other uncanny dodge classes).
 
 ### Shadow Illusion (Sp)
-- At 3rd level, 1/day *silent image*.
+- **3rd level**: 1/day *silent image*.
 
 ### Summon Shadow (Su)
-- At 3rd level, summon a shadow companion (matches shadowdancer's alignment, cannot create spawn, cannot be turned/rebuked/commanded by third parties). Gains `+2` HD every 3 shadowdancer levels (`+2` at 6th, `+4` at 9th). If destroyed or dismissed, DC 15 Fortitude save or lose `200 XP × shadowdancer level` (`100 XP × level` on success; min 0 XP); cannot replace for 30 days.
+- **3rd level**: Summon a shadow companion (matches shadowdancer's alignment, cannot create spawn, cannot be turned/rebuked/commanded by third parties). Gains `+2` HD every 3 shadowdancer levels (`+2` at 6th, `+4` at 9th). If destroyed or dismissed, DC 15 Fortitude save or lose `200 XP × shadowdancer level` (`100 XP × level` on success; min 0 XP); cannot replace for 30 days.
 
 ### Shadow Jump (Su)
-- At 4th level, teleport between shadows as *dimension door* up to `20` ft./day (`40` ft. at 6th, `80` ft. at 8th, `160` ft. at 10th); each jump counts in 10-ft. increments.
+- **4th level**: Teleport between shadows as *dimension door* up to `20` ft./day (`40` ft. at 6th, `80` ft. at 8th, `160` ft. at 10th); each jump counts in 10-ft. increments.
 
 ### Defensive Roll (Ex)
-- At 5th level, 1/day when reduced to 0 or fewer hp by weapon/blow (not spell/special ability) while not denied Dexterity to AC, make Reflex save (`DC = damage dealt`) to take half damage.
+- **5th level**: 1/day when reduced to 0 or fewer hp by weapon/blow (not spell/special ability) while not denied Dexterity to AC, make Reflex save (`DC = damage dealt`) to take half damage.
 
 ### Slippery Mind (Ex)
-- At 7th level, 1 round after failing a save against an enchantment, attempt a second saving throw.
+- **7th level**: 1 round after failing a save against an enchantment, attempt a second saving throw.

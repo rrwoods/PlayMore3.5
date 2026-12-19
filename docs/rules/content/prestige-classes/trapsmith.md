@@ -20,7 +20,7 @@
 | 4th | +3 | +1 | +4 | +1 | Dance through danger, spell proof | 3 | 2 | — |
 | 5th | +3 | +1 | +4 | +1 | Avoid disaster, trap sense +3 | 3 | 2 | 1 |
 
-### Spells Known (Table 3–4, p. 54)
+### Spells Known (Table 3–4)
 
 | Level | 1st | 2nd | 3rd |
 | :--- | :--- | :--- | :--- |
@@ -47,25 +47,25 @@
 ### Trap Sense (Ex)
 - Gain [+1 at 1st level, +2 at 3rd level, and +3 at 5th level](../classes/rogue.md#trap-sense-ex); stacks with trap sense from other sources.
 
-### Spells
+### Spellcasting
 - Spontaneous arcane spellcasting (casts as a bard does). Requires Intelligence >= 10 + spell level; bonus spells and save DCs (10 + spell level + Int modifier) are based on Intelligence.
 - See [trapsmith spell list](../spell-lists/trapsmith.md) for the trapsmith spell list.
 
 ### Arrow Proof (Su)
-- At 2nd level, gain DR 5/— against physical trap effects (arrows, crushing blocks, pits; not spells or magical effects). Stacks with damage reduction from other sources for trap damage only.
+- **2nd level**: Gain DR 5/— against physical trap effects (arrows, crushing blocks, pits; not spells or magical effects). Stacks with damage reduction from other sources for trap damage only.
 
 ### Quick Fingers (Ex)
-- At 2nd level, Disable Device times for traps are reduced: Simple (DC 10) = 1 standard action; Tricky (DC 15) = 1 full-round action; Difficult (DC 20) = 1d4 rounds; Wicked (DC 25+) = 1d4 rounds.
+- **2nd level**: Disable Device times for traps are reduced: Simple (DC 10) = 1 standard action; Tricky (DC 15) = 1 full-round action; Difficult (DC 20) = 1d4 rounds; Wicked (DC 25+) = 1d4 rounds.
 - If you also have the [quick fingers rogue alternative class feature](../alternate-class-features/acfs-i-spellb.md#quick-fingers), difficult and wicked traps take 1d3 rounds.
 
 ### Unweave (Su)
-- At 3rd level, 3/day, target a magic trap as [*dispel magic*](../spells/spells-dispelli-disto.md#dispel-magic) with caster level = 5 + trapsmith level (valid targets include *alarm*, *glyph of warding*, and *symbol* spells).
+- **3rd level**: 3/day, target a magic trap as [*dispel magic*](../spells/spells-dispelli-disto.md#dispel-magic) with caster level = 5 + trapsmith level (valid targets include *alarm*, *glyph of warding*, and *symbol* spells).
 
 ### Dance through Danger (Ex)
-- At 4th level, when your Search check to find a trap exceeds the DC by 5 or more, you (and only you) can move past the trap without setting it off.
+- **4th level**: When your Search check to find a trap exceeds the DC by 5 or more, you (and only you) can move past the trap without setting it off.
 
 ### Spell Proof (Su)
-- At 4th level, gain spell resistance equal to 15 + trapsmith level against magic traps only (such as *fire trap*, *explosive runes*, *glyph of warding*, and *symbol* spells).
+- **4th level**: Gain spell resistance equal to 15 + trapsmith level against magic traps only (such as *fire trap*, *explosive runes*, *glyph of warding*, and *symbol* spells).
 
 ### Avoid Disaster (Su)
-- At 5th level, once per day as an immediate action when a trap is sprung, make a Disable Device check; on success, disable the trap and avoid its effects; on failure, the trap activates normally.
+- **5th level**: Once per day as an immediate action when a trap is sprung, make a Disable Device check; on success, disable the trap and avoid its effects; on failure, the trap activates normally.

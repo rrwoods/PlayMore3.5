@@ -42,24 +42,24 @@
 - Ignore alignment restrictions when casting conjuration spells; regular use of conjuration spells with the evil descriptor does not threaten to change your alignment.
 
 ### Planar Binding
-- At 2nd level, add the following spells to your class spell list and spells known (or spellbook) at the indicated levels (if already on your class list at a different level, treat as the lower level):
+- **2nd level**: Add the following spells to your class spell list and spells known (or spellbook) at the indicated levels (if already on your class list at a different level, treat as the lower level):
   - 5th: *lesser planar binding*
   - 6th: *planar binding*
   - 8th: *greater planar binding*
 
 ### Skill Focus (Bluff)
-- At 3rd level, gain Skill Focus (Bluff) as a bonus feat (or any feat for which you meet the prerequisites if you already have it).
+- **3rd level**: Gain Skill Focus (Bluff) as a bonus feat (or any feat for which you meet the prerequisites if you already have it).
 
 ### Fiendish Legion (Ex)
-- At 5th level, whenever you use a *summon monster* spell to summon one or more evil-aligned creatures, summon one extra creature of the same kind.
+- **5th level**: Whenever you use a *summon monster* spell to summon one or more evil-aligned creatures, summon one extra creature of the same kind.
 
 ### Deceitful Bargaining (Ex)
-- At 6th level, upon calling an evil outsider using a *planar binding* spell, make a Bluff check opposed by its Sense Motive check.
+- **6th level**: Upon calling an evil outsider using a *planar binding* spell, make a Bluff check opposed by its Sense Motive check.
 - **Success**: The creature takes a `–5` penalty on the opposed Charisma check made to refuse serving you.
 - **Failure**: The creature immediately makes a new Will saving throw against your spell; if it succeeds, it breaks free and can flee or attack you.
 
 ### Improved Calling (Su)
-- At 8th level, the normal HD limit for your *planar ally* and *planar binding* spells (including *lesser* and *greater* versions) increases by `+2`.
+- **8th level**: The normal HD limit for your *planar ally* and *planar binding* spells (including *lesser* and *greater* versions) increases by `+2`.
 
 ### Safe Summoning (Ex)
-- At 9th level, dismiss any evil creature you have summoned as an immediate action rather than a standard action.
+- **9th level**: Dismiss any evil creature you have summoned as an immediate action rather than a standard action.

@@ -32,7 +32,7 @@
 | 19th | +9/+4 | +6 | +6 | +11 | — |
 | 20th | +10/+5 | +6 | +6 | +12 | Spell mastery |
 
-### Spells per Day
+### Spellcasting
 
 | Level | 0 | 1st | 2nd | 3rd | 4th | 5th |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
@@ -59,7 +59,7 @@
 
 ## Class Features
 
-### Spells
+### Spellcasting
 - Arcane prepared spellcaster using the magewright spell list ([magewright spell list](../spell-lists/magewright.md)).
 - Does not keep spellbooks and cannot learn spells from spellbooks or scrolls.
 - Save DC = `10 + spell level + Int modifier`.

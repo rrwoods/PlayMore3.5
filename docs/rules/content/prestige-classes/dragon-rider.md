@@ -45,19 +45,19 @@ All class features function only when riding the dragon rider's preferred dragon
 - May always attack on the same round as the dragon cohort without making a Ride check.
 
 ### Dragon Feat
-- At 2nd, 5th, and 9th level, after 1 week of training, grant the dragon cohort a bonus feat (does not count against feat cap; must meet prerequisites) from: Cleave, Flyby Attack, Hover, Improved Initiative, Improved Sunder, Power Attack, Quicken Spell-Like Ability, Snatch, Strafing Breath, Weapon Focus, or Wingover.
+- **2nd, 5th, and 9th level**: After 1 week of training, grant the dragon cohort a bonus feat (does not count against feat cap; must meet prerequisites) from: Cleave, Flyby Attack, Hover, Improved Initiative, Improved Sunder, Power Attack, Quicken Spell-Like Ability, Snatch, Strafing Breath, Weapon Focus, or Wingover.
 
 ### Empathic Communication (Ex)
-- At 3rd level, nonverbal communication with the mount while within line of sight.
+- **3rd level**: Nonverbal communication with the mount while within line of sight.
 
 ### Inspire Fear
-- At 6th level, add dragon rider levels to dragon cohort's HD for frightful presence DC, and calculate range as one age category higher.
+- **6th level**: Add dragon rider levels to dragon cohort's HD for frightful presence DC, and calculate range as one age category higher.
 
 ### Directed Attacks
-- At 7th level, full-round action (no AoO) to grant the dragon cohort a +4 circumstance bonus on attack rolls.
+- **7th level**: Full-round action (no AoO) to grant the dragon cohort a +4 circumstance bonus on attack rolls.
 
 ### Defensive Tactics
-- At 8th level, neither rider nor dragon cohort can be flanked while mounted.
+- **8th level**: Neither rider nor dragon cohort can be flanked while mounted.
 
 ### Defensive Teamwork
-- At 10th level, both rider and dragon cohort gain +2 circumstance bonus to AC and +1 circumstance bonus on Reflex saves while mounted.
+- **10th level**: Both rider and dragon cohort gain +2 circumstance bonus to AC and +1 circumstance bonus on Reflex saves while mounted.

@@ -30,12 +30,12 @@
 - Each use inflicts 1 point of Constitution damage on you. If you lack a Constitution score or are immune to Constitution damage, you cannot use this ability.
 
 ### Resistance to Fire 10 (Ex)
-- At 2nd level, gain resistance to fire 10. Stacks with fire resistance gained from warlock class levels.
+- **2nd level**: Gain resistance to fire 10. Stacks with fire resistance gained from warlock class levels.
 
 ### Hellfire Infusion (Su)
-- At 2nd level, `Cha modifier` times per day (minimum 1) as a swift action, infuse a charged magic item you wield (such as a wand or staff) to apply one metamagic effect to your next use of the item: Empower, Enlarge, Widen, or Energy Substitution (works like the corresponding metamagic feats).
+- **2nd level**: `Cha modifier` times per day (minimum 1) as a swift action, infuse a charged magic item you wield (such as a wand or staff) to apply one metamagic effect to your next use of the item: Empower, Enlarge, Widen, or Energy Substitution (works like the corresponding metamagic feats).
 
 ### Hellfire Shield (Sp)
-- At 3rd level, whenever a creature directs a melee attack against you, you can spend an immediate action to aim a blast of hellfire at that creature.
+- **3rd level**: Whenever a creature directs a melee attack against you, you can spend an immediate action to aim a blast of hellfire at that creature.
 - Automatically strikes the target, dealing damage equal to your *eldritch blast* (including bonus damage from *hellfire blast*), Reflex half (`DC 10 + 1/2 your character level + your Cha modifier`).
 - Each use inflicts 1 point of Constitution damage on you. If you lack a Constitution score or are immune to Constitution damage, you cannot use this ability.

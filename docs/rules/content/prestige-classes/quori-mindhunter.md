@@ -32,29 +32,29 @@
 ### Manifesting
 - At each level above 1st, gain additional power points per day, access to new powers, and an increase in manifester level as if gaining a level in an existing manifesting class.
 
-### Immunity to Possession (Ex, p. 78)
+### Immunity to Possession (Ex)
 - Complete immunity to possession by quori spirits, fiends, or spells/powers (such as *magic jar*).
 
-### Psychic Seep (Ex, p. 78)
+### Psychic Seep (Ex)
 - Power point reserve increases by **+1 power point per class level**.
 
-### Sleepless Mind (Ex, p. 78)
+### Sleepless Mind (Ex)
 - No longer need to sleep and gain immunity to sleep effects (not unconsciousness). Must still rest 4 hours nightly via meditation.
 
 ### Extra Power
 - Add *psionic dismissal* (2nd), *psionic dimensional anchor* (5th), and *psionic ethereal jaunt* (8th) to powers known (must know at least one other power of that level to use; if already known, choose another power of the same level from your class list).
 
-### Improved *Thought Shield* (Ex, p. 78)
-- At 3rd level, *thought shield* grants base power resistance **15** (instead of 13); still augmentable normally.
+### Improved *Thought Shield* (Ex)
+- **3rd level**: *thought shield* grants base power resistance **15** (instead of 13); still augmentable normally.
 
-### Forcible Ejection (Ex, p. 78)
-- At 4th level, save DC of *psionic dismissal* increases by **+2** against a possessed host (increases to **+4** at 9th level).
+### Forcible Ejection (Ex)
+- **4th level**: Save DC of *psionic dismissal* increases by **+2** against a possessed host (increases to **+4** at 9th level).
 
-### Nightmare Knowledge (Ex, p. 78)
-- At 6th level, save DC of any power you manifest with the \[fear\] descriptor increases by **+1**, but you take a **–2 penalty** on saves against fear effects.
+### Nightmare Knowledge (Ex)
+- **6th level**: Save DC of any power you manifest with the \[fear\] descriptor increases by **+1**, but you take a **–2 penalty** on saves against fear effects.
 
-### Dual Mind (Ex, p. 78)
-- At 7th level, reroll any failed save against a mind-affecting spell or ability (must keep the second result).
+### Dual Mind (Ex)
+- **7th level**: Reroll any failed save against a mind-affecting spell or ability (must keep the second result).
 
-### Dream Travel (Ps, p. 78)
-- At 10th level, 1/day use a special version of [*dream travel*](../powers/powers-disso-eg.md#dream-travel) to travel physically with touched creatures to Dal Quor (creating an undetected pocket dreamscape unless you broadcast your presence), or via ritual send a willing creature alone into the dreamscape.
+### Dream Travel (Ps)
+- **10th level**: 1/day use a special version of [*dream travel*](../powers/powers-disso-eg.md#dream-travel) to travel physically with touched creatures to Dal Quor (creating an undetected pocket dreamscape unless you broadcast your presence), or via ritual send a willing creature alone into the dreamscape.

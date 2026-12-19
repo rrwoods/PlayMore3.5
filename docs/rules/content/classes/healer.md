@@ -32,7 +32,7 @@
 | 19th | +9/+4 | +11 | +6 | +11 | — |
 | 20th | +10/+5 | +12 | +6 | +12 | New life |
 
-### Spells per Day
+### Spellcasting
 
 | Level | 0 | 1st | 2nd | 3rd | 4th | 5th | 6th | 7th | 8th | 9th |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
@@ -59,7 +59,7 @@
 
 ## Class Features
 
-### Spells
+### Spellcasting
 - Prepared divine spellcaster; requires Wisdom 10 + spell level to prepare or cast, and gains bonus spells per day from high Wisdom.
 - Save DC: 10 + spell level + Charisma modifier.
 - Prepared via 1 hour of daily quiet contemplation or supplication at a chosen time (resting is not required).
@@ -72,22 +72,22 @@
 - Bonus feat at 2nd level. If the healer already has Skill Focus (Heal), she may choose a different feat.
 
 ### Cleanse Paralysis (Su)
-- At 3rd level, 1/day as *remove paralysis*.
+- **3rd level**: 1/day as *remove paralysis*.
 
 ### Cleanse Disease (Su)
-- At 4th level, 1/day as *remove disease*.
+- **4th level**: 1/day as *remove disease*.
 
 ### Cleanse Fear (Su)
-- At 5th level, 1/day as *remove fear*.
+- **5th level**: 1/day as *remove fear*.
 
 ### Cleanse Poison (Su)
-- At 6th level, 1/day as *neutralize poison*.
+- **6th level**: 1/day as *neutralize poison*.
 
 ### Effortless Healing (Ex)
-- At 7th level, casting healer spells of the healing subschool does not provoke attacks of opportunity (does not apply to spells from other classes).
+- **7th level**: Casting healer spells of the healing subschool does not provoke attacks of opportunity (does not apply to spells from other classes).
 
 ### Unicorn Companion (Ex)
-- At 8th level, 1/day as a full-round action, call a celestial [unicorn](../monsters/monsters-umberhulkz-unr.md#unicorn-cr-3) companion (conjuration \[calling\]); appears adjacent and remains for 2 hours per healer level (dismissible as a free action). Appears at full health with any gear it had when last dismissed.
+- **8th level**: 1/day as a full-round action, call a celestial [unicorn](../monsters/monsters-umberhulkz-unr.md#unicorn-cr-3) companion (conjuration \[calling\]); appears adjacent and remains for 2 hours per healer level (dismissible as a free action). Appears at full health with any gear it had when last dismissed.
 - **Alternative Celestial Companions (p. 10)**: At 12th level or higher, may select from alternative lists with an effective healer level adjustment (minimum effective level 1):
   - *12th Level or Higher (Level –4)*: Lammasu, [Gynosphinx](../monsters/monsters-gw-hags.md#gynosphinx-cr-8), [Water naga](../monsters/monsters-waterm-web.md#water-naga-cr-7) (aquatic environments only).
   - *16th Level or Higher (Level –8)*: [Androsphinx](../monsters/monsters-amphis-animal.md#androsphinx-cr-9), [Couatl](../monsters/monsters-corpser-coua.md#couatl-cr-10).
@@ -99,19 +99,19 @@
   - *18th–20th*: +6 Bonus HD, +6 Natural Armor Adj., +2 Str/Dex/Int Adj., Improved Speed (Ex: +10 ft. base land speed), Spell Resistance (Su: healer level + 5).
 
 ### Cleanse Blindness (Su)
-- At 9th level, 1/day as *remove blindness/deafness*.
+- **9th level**: 1/day as *remove blindness/deafness*.
 
 ### Cleanse Spirit (Su)
-- At 10th level, 1/day as *greater restoration*.
+- **10th level**: 1/day as *greater restoration*.
 
 ### Cleanse Petrification (Su)
-- At 13th level, 1/day as *stone to flesh*.
+- **13th level**: 1/day as *stone to flesh*.
 
 ### New Limb (Su)
-- At 15th level, 1/day as *regenerate*.
+- **15th level**: 1/day as *regenerate*.
 
 ### New Life (Su)
-- At 20th level, 1/week as *true resurrection*.
+- **20th level**: 1/week as *true resurrection*.
 
 ## Ex-Healers (p. 11)
 - Grossly violating her ethos (such as refusing to heal an ally or a good-aligned creature) removes all spells and class features (except simple weapon and light armor proficiencies) and prevents further healer advancement until she receives *atonement*.

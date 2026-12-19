@@ -59,25 +59,25 @@
 - Gains +2 (2nd), +4 (5th), +6 (7th), +8 (9th) bonus on Ride checks.
 
 ### Breach (Ex)
-- At 3rd level, can make a leaping mounted charge to attack opponents out of the water. Mount makes a running high jump (using its own or the waverider's Jump ranks, max height 2× mount's length). Gains +2 attack bonus on contact; ends submerged without the –2 AC penalty against out-of-water foes (underwater foes still exploit the temporary off-balance state). Cannot be used in consecutive rounds (until 9th level).
+- **3rd level**: Can make a leaping mounted charge to attack opponents out of the water. Mount makes a running high jump (using its own or the waverider's Jump ranks, max height 2× mount's length). Gains +2 attack bonus on contact; ends submerged without the –2 AC penalty against out-of-water foes (underwater foes still exploit the temporary off-balance state). Cannot be used in consecutive rounds (until 9th level).
 
 ### Sound (Ex)
-- At 4th level, can dive at high speed as part of a mounted charge against underwater foes. Mount makes a running long jump (using its own or the waverider's Jump ranks, max distance 6× mount's length). On contact, gains +4 attack bonus and increases mounted weapon damage multiplier by one step (double to triple, triple to quadruple), but takes –4 AC for the next round. Cannot be used in consecutive rounds (until 9th level).
+- **4th level**: Can dive at high speed as part of a mounted charge against underwater foes. Mount makes a running long jump (using its own or the waverider's Jump ranks, max distance 6× mount's length). On contact, gains +4 attack bonus and increases mounted weapon damage multiplier by one step (double to triple, triple to quadruple), but takes –4 AC for the next round. Cannot be used in consecutive rounds (until 9th level).
 
 ### Improved Mounted Archery (Ex)
-- At 5th level, reduces mounted ranged attack penalties with crossbows, harpoons, javelins, tridents, and shortspears to –1 on a double move and –2 when running.
+- **5th level**: Reduces mounted ranged attack penalties with crossbows, harpoons, javelins, tridents, and shortspears to –1 on a double move and –2 when running.
 
 ### Full Mounted Attack (Ex)
-- At 6th level, may attack as a standard action (rather than a partial action) when the mount moves more than 5 feet.
+- **6th level**: May attack as a standard action (rather than a partial action) when the mount moves more than 5 feet.
 
 ### Skim (Ex)
-- At 7th level, can make a leaping charge skimming over the water surface against out-of-water foes (max length 4× mount's length, max height 2× mount's length, single Jump check). Same attack/AC rules as *breach*; cannot be used in consecutive rounds (until 9th level).
+- **7th level**: Can make a leaping charge skimming over the water surface against out-of-water foes (max length 4× mount's length, max height 2× mount's length, single Jump check). Same attack/AC rules as *breach*; cannot be used in consecutive rounds (until 9th level).
 
 ### Superior Mounted Archery (Ex)
-- At 8th level, takes no mounted ranged attack penalties with crossbows, harpoons, javelins, tridents, or shortspears.
+- **8th level**: Takes no mounted ranged attack penalties with crossbows, harpoons, javelins, tridents, or shortspears.
 
 ### Wavedancing (Ex)
-- At 9th level, rider and mount can move up to 4× the mount's swim speed out of water and make charges (including Ride-By Attack). Can use *breach*, *sound*, and *skim* in consecutive rounds.
+- **9th level**: Rider and mount can move up to 4× the mount's swim speed out of water and make charges (including Ride-By Attack). Can use *breach*, *sound*, and *skim* in consecutive rounds.
 
 ### Call of the Deeps (Su)
-- At 10th level, once per day can summon one or more water elementals as *planar ally*.
+- **10th level**: Once per day can summon one or more water elementals as *planar ally*.

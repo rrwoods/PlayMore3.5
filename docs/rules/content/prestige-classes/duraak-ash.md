@@ -41,13 +41,13 @@
 - From 2nd level, expend one use of any dragonmark power to gain an insight bonus on a Survival check (with Track) or Gather Information check (with Urban Tracking): **Least +3**, **Lesser +6**, **Greater +10**.
 
 ### Sharpened Senses (Ex)
-- At 2nd level, double the range of all divination abilities associated with your Mark of Finding. Add your class level to CL checks to overcome [*nondetection*](../spells/spells-neu-ny.md#nondetection) and to Will saves to overcome [*mislead*](../spells/spells-mir-moonbl.md#mislead) when using your dragonmark.
+- **2nd level**: Double the range of all divination abilities associated with your Mark of Finding. Add your class level to CL checks to overcome [*nondetection*](../spells/spells-neu-ny.md#nondetection) and to Will saves to overcome [*mislead*](../spells/spells-mir-moonbl.md#mislead) when using your dragonmark.
 
 ### Improved Dragonmark (Ex)
-- At 3rd and 8th levels, gain 1 additional daily use of your least and lesser dragonmark powers.
+- **3rd and 8th levels**: Gain 1 additional daily use of your least and lesser dragonmark powers.
 
 ### Favored Enemy (Ex)
-- At 4th and 9th levels, gain a [favored enemy](../classes/ranger.md#favored-enemy-ex) and increase any one favored enemy bonus by +2.
+- **4th and 9th levels**: Gain a [favored enemy](../classes/ranger.md#favored-enemy-ex) and increase any one favored enemy bonus by +2.
 
 ### Trackless Step (Ex)
 - From 5th level, [cannot be tracked in natural surroundings](../classes/scout.md#trackless-step-ex).
@@ -56,4 +56,4 @@
 - From 6th level, cannot be flanked by the current target of your *locate creature* ability, and suffer no miss chance from any concealment protecting it (including invisibility and darkness).
 
 ### Track the Trackless (Ex)
-- At 7th level, track creatures under *pass without trace*, *trackless step*, or similar effects at a -20 penalty on Survival checks.
+- **7th level**: Track creatures under *pass without trace*, *trackless step*, or similar effects at a -20 penalty on Survival checks.

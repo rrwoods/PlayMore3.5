@@ -35,17 +35,17 @@
 - Prepare any Sun domain spell as if it were on your divine spell list, using a spell slot equal to its Sun domain level.
 
 ### Glaring Eyes (Sp)
-- Starting at 2nd level, use *searing light* from your eyes 1/day (2/day at 5th, 3/day at 8th; CL equals character level).
+- **2nd level**: Use *searing light* from your eyes 1/day (2/day at 5th, 3/day at 8th; CL equals character level).
 - Immunity to being blinded or dazed by `[Light]` spells/effects or natural light.
 
 ### Resistance to Fire (Ex)
 - Gain fire resistance 5 at 3rd level, 10 at 6th level, and 15 at 9th level.
 
 ### Law Spells
-- Starting at 4th level, prepare any Law domain spell as if it were on your divine spell list, using a spell slot equal to its Law domain level.
+- **4th level**: Prepare any Law domain spell as if it were on your divine spell list, using a spell slot equal to its Law domain level.
 
 ### Planning Domain
-- At 7th level, gain the Planning domain and its granted power (*Player's Guide to Faerûn*); prepare domain spells from Planning or your 1st-level cleric domains without gaining extra domain slots.
+- **7th level**: Gain the Planning domain and its granted power (*Player's Guide to Faerûn*); prepare domain spells from Planning or your 1st-level cleric domains without gaining extra domain slots.
 
 ### Sunform (Sp)
-- At 10th level, 1/day for up to 10 rounds (8th-level spell equivalent), become a Medium ball of glowing light functioning like *gaseous form*, except you radiate *daylight*, gain fly speed 120 ft. (perfect), gain immunity to fire, light, and air effects, and gain a melee touch attack dealing 6d6 fire damage.
+- **10th level**: 1/day for up to 10 rounds (8th-level spell equivalent), become a Medium ball of glowing light functioning like *gaseous form*, except you radiate *daylight*, gain fly speed 120 ft. (perfect), gain immunity to fire, light, and air effects, and gain a melee touch attack dealing 6d6 fire damage.

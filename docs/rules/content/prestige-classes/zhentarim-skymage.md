@@ -34,10 +34,10 @@
 - Suitable mounts (HD): chimera (9), criosphinx (10), dire bat (4), dragonne (9), dragons (varies), giant eagle (4), giant owl (4), griffon (7), hieracosphinx (9), hippogriff (3), manticore (6), nightmare (6), peryton (5), roc (18), sinister (4), spider eater (4), wyvern (7), yrthak (12).
 
 ### Flying Feat (Ex)
-- At 2nd and 4th level, gain one bonus feat (meeting prerequisites): Flyby Attack (applies to mount, not unmounted skymage), Mounted Archery, Ride-By Attack, Spirited Charge, or Trample.
+- **2nd and 4th level**: Gain one bonus feat (meeting prerequisites): Flyby Attack (applies to mount, not unmounted skymage), Mounted Archery, Ride-By Attack, Spirited Charge, or Trample.
 
 ### Bonus Feats (Ex)
 - Gain Craft Wand (2nd), Spell Focus (3rd), Skill Focus in a skymage class skill (4th), and Enlarge Spell (5th).
 
 ### Share Spells (Su)
-- At 3rd level, share spells with the flying mount as if it were a familiar while riding it; a shared spell ends for the mount immediately upon dismounting.
+- **3rd level**: Share spells with the flying mount as if it were a familiar while riding it; a shared spell ends for the mount immediately upon dismounting.

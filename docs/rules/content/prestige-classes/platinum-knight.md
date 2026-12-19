@@ -34,7 +34,7 @@
 - If the character had no spellcasting class before taking an even-numbered platinum knight level, that level's spellcasting benefit is not gained (nor retroactively gained if a spellcasting class is taken later, though subsequent even-numbered levels qualify).
 
 ### Smite Evil Dragon (Su)
-- At 1st level, once per day (`2/day` at 4th, `3/day` at 7th, `4/day` at 10th) attempt to smite an evil dragon with one normal melee attack.
+- **1st level**: Once per day (`2/day` at 4th, `3/day` at 7th, `4/day` at 10th) attempt to smite an evil dragon with one normal melee attack.
 - Add Cha modifier (if positive) to the attack roll and deal `+2` extra damage per platinum knight level.
 - If used on a creature that is not an evil dragon, the smite has no effect and the daily use is expended.
 - Does not stack with other smite abilities (such as paladin's smite evil).
@@ -46,11 +46,11 @@
 - Gain a `+1` increase to natural armor bonus at 3rd level, improving to `+2` at 7th level.
 
 ### Bahamut's Grace (Su)
-- At 5th level, add Cha modifier (if positive) as a bonus on all saving throws against the attacks, special abilities, and spells cast by evil dragons.
+- **5th level**: Add Cha modifier (if positive) as a bonus on all saving throws against the attacks, special abilities, and spells cast by evil dragons.
 - Stacks with the paladin's divine grace and similar abilities.
 
 ### Charisma Bonus (Ex)
-- At 9th level, Charisma increases permanently by `2` points.
+- **9th level**: Charisma increases permanently by `2` points.
 
 ### True Seeing (Su)
-- At 10th level, use *true seeing* once per day for 1 hour.
+- **10th level**: Use *true seeing* once per day for 1 hour.

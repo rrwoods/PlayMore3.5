@@ -23,7 +23,7 @@
 
 ## Class Features
 ### Spellcasting
-- Starting at 2nd level, advance spells per day and spells known (if applicable) of one existing divine spellcasting class at each level (no other class benefits gained, except Turn Undead).
+- **2nd level**: Advance spells per day and spells known (if applicable) of one existing divine spellcasting class at each level (no other class benefits gained, except Turn Undead).
 
 ### Turn Undead (Su)
 - Master of radiance levels stack with all other classes granting turn undead to determine effective cleric level for [turning](../../mechanics/turning.md#turning).
@@ -36,9 +36,9 @@
 - Counts as a 5th-level `[Light]` spell for interacting with `[Darkness]` spells and effects.
 
 ### Searing Light (Sp)
-- At 2nd level, use *searing light* once per round as a standard action while radiant aura is active.
+- **2nd level**: Use *searing light* once per round as a standard action while radiant aura is active.
 - Caster level equals the character's highest divine caster level (including the `+2` bonus from radiant aura).
 
 ### Beam of Sunlight (Sp)
-- At 5th level, evoke a dazzling beam (equivalent to a beam from *sunbeam*) once per round as a full-round action while radiant aura is active.
+- **5th level**: Evoke a dazzling beam (equivalent to a beam from *sunbeam*) once per round as a full-round action while radiant aura is active.
 - Caster level equals the character's highest divine caster level (including the `+2` bonus from radiant aura).

@@ -43,21 +43,21 @@
 - If an oath is fulfilled or no longer applies, has a grace period of `1 week per class level` to swear a new oath before being treated as having broken it.
 
 ### Power Surge (Ex)
-- At 2nd level, as a move action, may make a DC 15 Concentration check to gain `+8` Strength for `1/2 kensai level` rounds. Each additional successful use in a 24-hour period increases the DC by `+5`.
+- **2nd level**: As a move action, may make a DC 15 Concentration check to gain `+8` Strength for `1/2 kensai level` rounds. Each additional successful use in a 24-hour period increases the DC by `+5`.
 
 ### Ki Projection
-- At 4th level and higher, adds `1/2 kensai level` (rounded down) to Bluff, Diplomacy, Gather Information, and Intimidate checks; at 8th level and higher, adds full kensai level.
+- **4th level**: Adds `1/2 kensai level` (rounded down) to Bluff, Diplomacy, Gather Information, and Intimidate checks; at 8th level and higher, adds full kensai level.
 - A target that realizes it was fooled by a successful Bluff check gains a `+10` bonus on future checks or saves involving these four skills from the kensai until its attitude is changed from unfriendly to friendly.
 
 ### Withstand (Ex)
-- At 5th level and higher, may make a Concentration check instead of a Reflex save to avoid damage from an area effect spell; evasion and improved evasion apply to this Concentration check.
+- **5th level**: May make a Concentration check instead of a Reflex save to avoid damage from an area effect spell; evasion and improved evasion apply to this Concentration check.
 
 ### Instill (Ex)
-- At 8th level and higher, once per day as a full-round action, may touch a willing ally and make a Concentration check (`DC 10 + target's HD or level`) to transfer up to `1 point per kensai level` from his BAB and/or any base save bonuses to the ally for 1 hour.
+- **8th level**: Once per day as a full-round action, may touch a willing ally and make a Concentration check (`DC 10 + target's HD or level`) to transfer up to `1 point per kensai level` from his BAB and/or any base save bonuses to the ally for 1 hour.
 - If the ally dies before the power returns, the kensai must succeed on a Fortitude save (`DC 5 + target's HD or level`) or die as well (on success, immediately regains instilled powers).
 
 ### Ki Warlord
-- At 10th level, may petition lower-level kensai for reasonable assistance in adventures or oath fulfillment (unless violating their oaths/alignment).
+- **10th level**: May petition lower-level kensai for reasonable assistance in adventures or oath fulfillment (unless violating their oaths/alignment).
 - Allies fighting within 30 feet gain a `+1` morale bonus on Will saves, Concentration checks, and attack rolls (`+2` morale bonus for lawful allies).
 
 ### Multiclass Note

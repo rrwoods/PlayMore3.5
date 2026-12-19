@@ -26,7 +26,7 @@
 ## Class Features
 
 ### Sect Ability I (Ex)
-- At 1st level, gain the chosen sect's first ability:
+- **1st level**: Gain the chosen sect's first ability:
   - **Ashbound — Resist the Arcane**: +2 bonus on saves vs. arcane spells (not Sp or Su abilities).
   - **Children of Winter — Resist Poison**: +2 bonus on saves vs. poison.
   - **Gatekeepers — Resist Corruption**: +2 bonus on saves vs. aberration Sp, Su, and Ps abilities.
@@ -34,10 +34,10 @@
   - **Wardens of the Wood — Nature Sense**: +2 bonus on Knowledge (nature) and Survival checks.
 
 ### Hated Foe (Ex)
-- At 2nd level, spend 1 action point (no die added to attack roll) when attacking a favored enemy to make a mighty attack; if it hits, it deals double damage.
+- **2nd level**: Spend 1 action point (no die added to attack roll) when attacking a favored enemy to make a mighty attack; if it hits, it deals double damage.
 
 ### Sect Ability II
-- At 3rd level, gain the chosen sect's second ability:
+- **3rd level**: Gain the chosen sect's second ability:
   - **Ashbound — Ferocity (Ex)**: Fight without penalty while disabled or dying.
   - **Children of Winter — Resist Corruption (Ex)**: Immunity to disease; +2 bonus on saves vs. mind-affecting spells and abilities.
   - **Gatekeepers — Darkvision (Ex)**: Darkvision 60 ft. (or +30 ft. to existing darkvision).
@@ -45,10 +45,10 @@
   - **Wardens of the Wood — Improved Critical (Ex)**: Gain Improved Critical as a bonus feat for a chosen thrown or ranged weapon.
 
 ### Favored Enemy (Ex)
-- At 4th level, gain a new favored enemy and increase one favored enemy bonus as a ranger.
+- **4th level**: Gain a new favored enemy and increase one favored enemy bonus as a ranger.
 
 ### Sect Ability III
-- At 5th level, gain the chosen sect's third ability:
+- **5th level**: Gain the chosen sect's third ability:
   - **Ashbound — Spell Resistance (Ex)**: Gain SR 20.
   - **Children of Winter — Touch of Contagion (Su)**: Use *contagion* 3/day.
   - **Gatekeepers — Slippery Mind (Ex)**: If failed save vs. enchantment, make an extra save 1 round later at the same DC.

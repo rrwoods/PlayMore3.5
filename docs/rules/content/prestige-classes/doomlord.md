@@ -28,7 +28,7 @@
 
 ## Class Features
 
-### Spells per Day/Spells Known
+### Spellcasting
 - At each even-numbered level (2nd, 4th, 6th, 8th, 10th), gain spells per day, spells known (if applicable), and caster level as if gaining a level in one existing spellcasting class (no other class features gained).
 
 ### Entropic Blow (Su)
@@ -40,20 +40,20 @@
 - Conjuration (healing) spells and effects heal only half the normal amount of damage.
 
 ### Bonus Feat
-- At 2nd, 6th, and 10th level, gain a bonus feat from: Cleave, Diehard, Endurance, Great Cleave, Improved Critical, Toughness (must meet all prerequisites).
+- **2nd, 6th, and 10th level**: Gain a bonus feat from: Cleave, Diehard, Endurance, Great Cleave, Improved Critical, Toughness (must meet all prerequisites).
 
 ### Destructive Expertise (Ex)
-- At 2nd level+, add half doomlord class level to Disable Device and Knowledge (architecture and engineering) checks when attempting to take apart or disable traps and other objects.
+- **2nd level**: Add half doomlord class level to Disable Device and Knowledge (architecture and engineering) checks when attempting to take apart or disable traps and other objects.
 
 ### Negative Adaptation (Ex)
-- At 3rd level+, do not lose hit points or need to make Fortitude saves due to being in a negative-dominant environment.
+- **3rd level**: Do not lose hit points or need to make Fortitude saves due to being in a negative-dominant environment.
 
 ### Body or Soul (Ex)
 - At 4th level and 8th level, increase either Constitution or Charisma by `+1` (need not choose the same score each time).
 
 ### Unmaking Magic (Sp)
-- At 7th level, use *dispel magic* 3/day (caster level equals doomlord class level).
+- **7th level**: Use *dispel magic* 3/day (caster level equals doomlord class level).
 - Add Cha bonus (if any) to dispel checks, plus an additional `+5` bonus when attempting to dispel *permanency*.
 
 ### Disintegrate (Sp)
-- At 9th level+, 1/day as a full-round action, use *disintegrate* (caster level equals character level; save DC `16 + Cha modifier`).
+- **9th level**: 1/day as a full-round action, use *disintegrate* (caster level equals character level; save DC `16 + Cha modifier`).

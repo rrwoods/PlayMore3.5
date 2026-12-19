@@ -30,10 +30,10 @@
 - Stacks with favored enemy (giants) from other classes (such as ranger), without increasing other favored enemy bonuses.
 
 ### Avoid Thrown Weapons (Ex)
-- At 2nd level and higher, gains a `+2` dodge bonus to AC against thrown weapons.
+- **2nd level**: Gains a `+2` dodge bonus to AC against thrown weapons.
 
 ### Equal Footing (Ex)
-- At 3rd level, gains Improved Trip as a bonus feat (even without meeting prerequisites), and an additional `+4` bonus on Strength checks to trip opponents at least one size category larger than she is.
+- **3rd level**: Gains Improved Trip as a bonus feat (even without meeting prerequisites), and an additional `+4` bonus on Strength checks to trip opponents at least one size category larger than she is.
 
 ### Avoid Reach (Ex)
-- At 4th level and higher, gains a `+2` dodge bonus to AC against melee attacks made by creatures not adjacent to her.
+- **4th level**: Gains a `+2` dodge bonus to AC against melee attacks made by creatures not adjacent to her.

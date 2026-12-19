@@ -36,26 +36,26 @@
 - No effect on creatures immune to extra damage from critical hits.
 
 ### Damaging Release (Su)
-- At 2nd level, as a swift action, release resonance in a target to deal 1d6 points of damage per resonance point released. This damage does not count toward creating resonance again.
+- **2nd level**: As a swift action, release resonance in a target to deal 1d6 points of damage per resonance point released. This damage does not count toward creating resonance again.
 
 ### Monk Advancement or Bonus Feat
-- At 3rd level, if you have monk levels, count half your serene guardian levels as monk levels for flurry of blows attack bonus, AC bonus, and unarmed damage.
+- **3rd level**: If you have monk levels, count half your serene guardian levels as monk levels for flurry of blows attack bonus, AC bonus, and unarmed damage.
 - Otherwise, gain any bonus feat for which you meet the prerequisites from the fighter bonus feat list.
 
 ### Staggering Release (Su)
-- At 4th level, as a swift action, release resonance in a target to reduce its speed in all modes by 10 feet per resonance point released, for a number of rounds equal to the resonance points released.
+- **4th level**: As a swift action, release resonance in a target to reduce its speed in all modes by 10 feet per resonance point released, for a number of rounds equal to the resonance points released.
 
 ### Traumatic Release (Su)
-- At 6th level, as a swift action, release resonance in a target to deal 2d6 points of damage per resonance point released. This damage does not count toward creating resonance again.
+- **6th level**: As a swift action, release resonance in a target to deal 2d6 points of damage per resonance point released. This damage does not count toward creating resonance again.
 
 ### Immune to Fear (Ex)
-- At 7th level, you are immune to fear, magical or otherwise.
+- **7th level**: You are immune to fear, magical or otherwise.
 
 ### Confounding Release (Su)
-- At 8th level, as a swift action, release resonance in a target to affect it with *confusion* (as the spell) for a number of rounds equal to the resonance points released.
+- **8th level**: As a swift action, release resonance in a target to affect it with *confusion* (as the spell) for a number of rounds equal to the resonance points released.
 
 ### Unclouded Mind (Ex)
-- At 9th level, if you fail a Will save, you can make a Concentration check and use that check's result as your save result.
+- **9th level**: If you fail a Will save, you can make a Concentration check and use that check's result as your save result.
 
 ### Soul Release (Su)
-- At 10th level, if you have created 1 point of resonance in a target for every 2 Hit Dice that enemy has, you can release it as a swift action to force a Fortitude save (DC $10 + \text{serene guardian level} + \text{Wis modifier}$) or die (death effect).
+- **10th level**: If you have created 1 point of resonance in a target for every 2 Hit Dice that enemy has, you can release it as a swift action to force a Fortitude save (DC $10 + \text{serene guardian level} + \text{Wis modifier}$) or die (death effect).

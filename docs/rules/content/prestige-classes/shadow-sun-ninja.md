@@ -41,20 +41,20 @@
 - On the next round, touch a creature as a standard action (or swift action if willing) to heal that exact amount of damage; cannot use negative touch again until the positive charge is discharged.
 
 ### Flame of the Shadow Sun (Su)
-- At 2nd level, immediate action: gain resistance to cold 10 until start of next turn. If this reduces cold damage taken, on your next turn hurl a 60-ft. ranged touch fire bolt as a swift action dealing 2d6 fire damage.
+- **2nd level**: Immediate action: gain resistance to cold 10 until start of next turn. If this reduces cold damage taken, on your next turn hurl a 60-ft. ranged touch fire bolt as a swift action dealing 2d6 fire damage.
 
 ### Light within Darkness (Su)
-- At 4th level, making a melee attack on the round after a successful Hide check releases a 60-ft. burst of light; opponents who failed to detect you must succeed on a Fortitude save (`DC 10 + floor(character level / 2) + Wis modifier`) or be blinded for 1 round.
+- **4th level**: Making a melee attack on the round after a successful Hide check releases a 60-ft. burst of light; opponents who failed to detect you must succeed on a Fortitude save (`DC 10 + floor(character level / 2) + Wis modifier`) or be blinded for 1 round.
 
 ### Darkness within Light (Su)
-- At 5th level, willingly close eyes (or while blinded) and suppress pinpoint senses (blindsense, blindsight, scent) until start of next turn (suffer blinded/deafened penalties, unnegatable): against blinded/effectively blinded foes, ignore blindness drawbacks, gain +4 melee attack and +4 melee damage, and impose –2 on their Stunning Fist saves.
+- **5th level**: Willingly close eyes (or while blinded) and suppress pinpoint senses (blindsense, blindsight, scent) until start of next turn (suffer blinded/deafened penalties, unnegatable): against blinded/effectively blinded foes, ignore blindness drawbacks, gain +4 melee attack and +4 melee damage, and impose –2 on their Stunning Fist saves.
 
 ### Void of the Shadow Sun (Su)
-- At 7th level, swift action: gain +2 deflection bonus to AC until start of next turn. If hit despite the bonus, lose the bonus and cannot use it next turn, but may release a 30-ft. burst as a standard action next turn dealing 8d6 cold damage to enemies (Fortitude half, `DC 10 + floor(character level / 2) + Wis modifier`).
+- **7th level**: Swift action: gain +2 deflection bonus to AC until start of next turn. If hit despite the bonus, lose the bonus and cannot use it next turn, but may release a 30-ft. burst as a standard action next turn dealing 8d6 cold damage to enemies (Fortitude half, `DC 10 + floor(character level / 2) + Wis modifier`).
 
 ### Child of Shadow and Light (Su)
-- At 8th level, swift action while in a Setting Sun or Shadow Hand stance: forgo its normal benefit (resume as a swift action; cannot reactivate same round) to alternate each round at turn start between 60-ft. burst of light (dazzles enemies 1 round; 9th-level light effect) and 60-ft. burst of total darkness (1 round; 9th-level darkness effect).
+- **8th level**: Swift action while in a Setting Sun or Shadow Hand stance: forgo its normal benefit (resume as a swift action; cannot reactivate same round) to alternate each round at turn start between 60-ft. burst of light (dazzles enemies 1 round; 9th-level light effect) and 60-ft. burst of total darkness (1 round; 9th-level darkness effect).
 
 ### Balance of Light and Dark (Su)
-- At 10th level, 1/day as a swift action for 1 minute: gain immunity to critical hits, mind-affecting, death attacks, energy drain, and poison; +8 Hide; negative energy heals you; +4 attack vs. foes in darkness/shadowy illumination; each unarmed hit can bestow 1 negative level (lasts 1 hour; heals you 5 hp).
+- **10th level**: 1/day as a swift action for 1 minute: gain immunity to critical hits, mind-affecting, death attacks, energy drain, and poison; +8 Hide; negative energy heals you; +4 attack vs. foes in darkness/shadowy illumination; each unarmed hit can bestow 1 negative level (lasts 1 hour; heals you 5 hp).
 - At transformation's end, take 1 Con damage per negative level bestowed; if Con drops to 0 or lower, die and rise in `1d4` days as an evil NPC vampire (no sunlight vulnerability; only *true resurrection* restores before rising).

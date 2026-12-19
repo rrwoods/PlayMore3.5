@@ -22,9 +22,9 @@
 
 ## Class Features
 ### Horde Enemy (Ex)
-- At 1st level, selects a horde enemy from: bugbears, gnolls, goblins, hobgoblins, kobolds, or orcs (or another DM-approved creature type that gathers in tribes/hordes). Functions as the ranger favored enemy ability; stacks with ranger favored enemy bonuses if the same creature type is chosen.
-- At 3rd level, bonus against first horde enemy increases to +2, and gains a second horde enemy at +1.
-- At 5th level, bonus against first increases to +3, second increases to +2, and gains a third horde enemy at +1.
+- **1st level**: Selects a horde enemy from: bugbears, gnolls, goblins, hobgoblins, kobolds, or orcs (or another DM-approved creature type that gathers in tribes/hordes). Functions as the ranger favored enemy ability; stacks with ranger favored enemy bonuses if the same creature type is chosen.
+- **3rd level**: Bonus against first horde enemy increases to +2, and gains a second horde enemy at +1.
+- **5th level**: Bonus against first increases to +3, second increases to +2, and gains a third horde enemy at +1.
 
 ### Horde Knowledge (Ex)
 - Make a special knowledge check (`hordebreaker level + Int modifier`) to recall relevant information about local notable humanoid tribes/hordes, legendary places/items, or regional politics (cannot take 10 or 20; does not reveal magic item powers, though may hint at general function):
@@ -34,13 +34,13 @@
   - DC 25: Extremely obscure, known by very few or forgotten.
 
 ### Hold the Line (Ex)
-- At 2nd level, charging into an area threatened by the hordebreaker provokes an attack of opportunity from her, resolved immediately before the charge attack is resolved.
+- **2nd level**: Charging into an area threatened by the hordebreaker provokes an attack of opportunity from her, resolved immediately before the charge attack is resolved.
 
 ### Tough to Kill (Ex)
-- At 4th level, when reduced to -1 through -9 hp, remains conscious and can take a single move or standard action each round; still loses 1 hp/round unless stabilized, dies at -10 hp, and is disabled if stabilized.
+- **4th level**: When reduced to -1 through -9 hp, remains conscious and can take a single move or standard action each round; still loses 1 hp/round unless stabilized, dies at -10 hp, and is disabled if stabilized.
 
 ### Anvil of Doom (Ex)
-- At 5th level, once per day during her action (free action), enters a defensive stance for `3 + newly improved Con modifier` rounds (may end voluntarily earlier):
+- **5th level**: Once per day during her action (free action), enters a defensive stance for `3 + newly improved Con modifier` rounds (may end voluntarily earlier):
   - Gains +2 Strength, +4 Constitution (+2 hp per character level, lost when Con drops at the end—not lost first like temporary hp), +2 resistance bonus on all saves, and +4 dodge bonus to AC.
   - Cannot move from the spot she is defending or use skills/abilities requiring shifting position (such as Move Silently or Jump).
   - Afterward, is winded and takes a -2 penalty to Strength for the duration of the encounter.

@@ -32,23 +32,23 @@
 - Gains [Scorpion's Instincts](../feats/feats-sap-scribes.md#scorpions-instincts) as a bonus feat at 1st level.
 
 ### Sneak Attack (Ex)
-- At 2nd level and every two levels thereafter (`+1d6` at 2nd, `+2d6` at 4th, `+3d6` at 6th, `+4d6` at 8th, `+5d6` at 10th), deals extra damage when flanking or when target is denied Dexterity bonus to AC (ranged attacks only within 30 feet; per [rogue class feature](../classes/savant.md#sneak-attack)).
+- **2nd level and every two levels thereafter (`+1d6` at 2nd**: `+2d6` at 4th, `+3d6` at 6th, `+4d6` at 8th, `+5d6` at 10th), deals extra damage when flanking or when target is denied Dexterity bonus to AC (ranged attacks only within 30 feet; per [rogue class feature](../classes/savant.md#sneak-attack)).
 
 ### Scorpion Form (Su)
-- At 3rd level and higher, `1/day` may assume the form of a Tiny monstrous scorpion for up to `1 minute`, as *polymorph*.
+- **3rd level**: `1/day` may assume the form of a Tiny monstrous scorpion for up to `1 minute`, as *polymorph*.
 
 ### Envenom Blade (Ex)
-- At 5th level and higher, `3/day` as a free action (does not provoke attacks of opportunity), may envenom a melee weapon, thrown weapon, piece of ammunition for a ranged weapon, or existing natural bite attack.
+- **5th level**: `3/day` as a free action (does not provoke attacks of opportunity), may envenom a melee weapon, thrown weapon, piece of ammunition for a ranged weapon, or existing natural bite attack.
 - Fortitude save DC = `15 + Wis modifier`; initial and secondary damage `1d4 Con`.
 
 ### Immunity to Scorpion Venom (Ex)
-- At 5th level and higher, gains immunity to all scorpion poisons (not to poisons of other creatures).
+- **5th level**: Gains immunity to all scorpion poisons (not to poisons of other creatures).
 
 ### Scorpion's Sense
-- At 7th level, gains [Scorpion's Sense](../feats/feats-sap-scribes.md#scorpions-sense) as a bonus feat.
+- **7th level**: Gains [Scorpion's Sense](../feats/feats-sap-scribes.md#scorpions-sense) as a bonus feat.
 
 ### Tail of the Scorpion (Su)
-- At 9th level, `1/day` as a standard action, may grow a translucent scorpion's tail emerging through clothing or armor; lasts `1 hour` or until dismissed (dismissing is a standard action).
+- **9th level**: `1/day` as a standard action, may grow a translucent scorpion's tail emerging through clothing or armor; lasts `1 hour` or until dismissed (dismissing is a standard action).
 - May wield a weapon in one or both hands at normal attack bonus and make a secondary natural attack with the tail at a `-5` penalty.
 - Stinger deals damage by scorpion heritor size `+ 1/2 Str bonus` (if any), and delivers poison (Fortitude DC `10 + 1/2 Hit Dice + Con modifier`, initial and secondary Con damage):
   - **Small**: `1d3` damage, `1d2 Con` poison

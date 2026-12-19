@@ -44,22 +44,22 @@
 - From 3rd level, gain +2 bonus (+4 at 6th, +6 at 9th) on Bluff, Listen, Sense Motive, Spot, and Survival checks and on weapon damage rolls against known criminals (witnessed crime, reported by legitimate law enforcement, or Sense Motive verified from victim; minor offenses within class level months, major offenses within class level years; ends if full punishment served).
 
 ### Uncanny Dodge (Ex)
-- At 4th level, [cannot be caught flat-footed](../classes/warblade.md#uncanny-dodge-ex).
+- **4th level**: [cannot be caught flat-footed](../classes/warblade.md#uncanny-dodge-ex).
 
 ### Mettle (Ex)
-- At 5th level, on a successful Will or Fortitude save against a spell or SLA with partial/reduced effects, suffer no effect.
+- **5th level**: On a successful Will or Fortitude save against a spell or SLA with partial/reduced effects, suffer no effect.
 
 ### Improved Subduing Strike (Ex)
-- At 6th level, dealing 15+ nonlethal damage with a single attack forces a Fortitude save (DC 9 + damage dealt) or target is shaken for 1 round.
+- **6th level**: Dealing 15+ nonlethal damage with a single attack forces a Fortitude save (DC 9 + damage dealt) or target is shaken for 1 round.
 
 ### Improved Uncanny Dodge (Ex)
 - From 7th level, [cannot be flanked](../classes/warblade.md#improved-uncanny-dodge-ex).
 
 ### Lie Detector (Ex)
-- At 8th level, take 10 on any Sense Motive check even when threatened or distracted.
+- **8th level**: Take 10 on any Sense Motive check even when threatened or distracted.
 
 ### Greater Subduing Strike (Ex)
-- At 10th level, declare before rolling (uses/day = class level, max 1/round): on a hit dealing nonlethal damage, target makes a Fortitude save (DC 10 + Deneith warden level + Str modifier) or is stunned 1 round, then shaken 1d4 rounds. Improved subduing strike DC increases to 10 + damage dealt.
+- **10th level**: Declare before rolling (uses/day = class level, max 1/round): on a hit dealing nonlethal damage, target makes a Fortitude save (DC 10 + Deneith warden level + Str modifier) or is stunned 1 round, then shaken 1d4 rounds. Improved subduing strike DC increases to 10 + damage dealt.
 
 ### Implacable (Su)
-- At 10th level, gain a +6 morale bonus on Will saves while you have line of sight to a known lawbreaker.
+- **10th level**: Gain a +6 morale bonus on Will saves while you have line of sight to a known lawbreaker.

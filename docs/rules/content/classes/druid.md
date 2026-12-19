@@ -32,7 +32,7 @@
 | 19th | +14/+9/+4 | +11 | +6 | +11 | — |
 | 20th | +15/+10/+5 | +12 | +6 | +12 | Wild shape (elemental 3/day, Huge elemental) |
 
-### Spells per Day
+### Spellcasting
 
 | Level | 0 | 1st | 2nd | 3rd | 4th | 5th | 6th | 7th | 8th | 9th |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
@@ -59,7 +59,7 @@
 
 ## Class Features
 
-### Spells
+### Spellcasting
 - **Type & List**: Divine prepared caster; draws from the [druid spell list](../spell-lists/druid.md). Prepares via 1 hour of daily meditation/prayer (same as cleric, without domains).
 - **Ability Requirement & Save DC**: Minimum Wisdom `10 + spell level`; Save DC = `10 + spell level + Wis modifier`.
 - **Bonus Spells**: Based on [Wisdom](../../mechanics/abilities.md#table-11-ability-modifiers-and-bonus-spells).

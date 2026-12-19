@@ -37,5 +37,5 @@
 - **Syllable of Enervation (5th, 8th-level spell equiv.)**: Target gains `2` negative levels (no initial save). After `24 hours`, target makes a Fortitude save (`DC 15 + Cha modifier`) for each negative level; success removes it, failure permanently drains 1 character level.
 
 ### Word of Unmaking (Sp)
-- At 5th level, as a full-round action provoking attacks of opportunity, touch a corpse and succeed on a Truespeak check (`100 XP` cost).
+- **5th level**: As a full-round action provoking attacks of opportunity, touch a corpse and succeed on a Truespeak check (`100 XP` cost).
 - The creature cannot be raised from the dead or animated by any means unless *ritual of renaming* and *true resurrection* are cast together. Cannot target an active undead creature (only its remains).

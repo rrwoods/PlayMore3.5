@@ -42,16 +42,16 @@
 - Never risk accidentally poisoning self when applying poison to a blade.
 
 ### Bonus Feat
-- At 2nd level, gain Snatch Arrows (or Shot on the Run if already possessed, or Manyshot if both possessed; no prerequisites required; no benefit if all three possessed).
+- **2nd level**: Gain Snatch Arrows (or Shot on the Run if already possessed, or Manyshot if both possessed; no prerequisites required; no benefit if all three possessed).
 
 ### Serpent Shape (Su)
-- At 3rd level, psionically change into a Medium viper at will as a full-round action (or completely human form if already able to assume viper form, e.g., yuan-ti). Functions like *polymorph* (CL 19th) except no hp regained; uses own or viper venom, whichever is more potent.
+- **3rd level**: Psionically change into a Medium viper at will as a full-round action (or completely human form if already able to assume viper form, e.g., yuan-ti). Functions like *polymorph* (CL 19th) except no hp regained; uses own or viper venom, whichever is more potent.
 
 ### Spider Climb (Su)
-- At 5th level, use *spider climb* (CL = fang of Sseth level) at will.
+- **5th level**: Use *spider climb* (CL = fang of Sseth level) at will.
 
 ### Favor of Sseth (Sp)
-- At 8th level, functions like *greater invisibility* (CL = fang of Sseth level) for 8 hours (dismiss as free action), plus radiates *silence* in a 5-ft. radius, leaves no scent, and cannot be detected by scent. 6th-level spell equivalent.
+- **8th level**: Functions like *greater invisibility* (CL = fang of Sseth level) for 8 hours (dismiss as free action), plus radiates *silence* in a 5-ft. radius, leaves no scent, and cannot be detected by scent. 6th-level spell equivalent.
 
 ## Ex-Fangs of Sseth (p. 163)
 - Ceasing to be evil or betraying Sseth or the Coiled Cabal loses all special abilities and prevents further progression until *atonement*.

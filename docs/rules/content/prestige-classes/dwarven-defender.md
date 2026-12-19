@@ -44,4 +44,4 @@
 - DR `3/—` at 6th level, `6/—` at 10th level.
 
 ### Mobile Defense (Ex)
-- At 8th level, may take one 5-ft. step per round during defensive stance without ending it.
+- **8th level**: May take one 5-ft. step per round during defensive stance without ending it.

@@ -15,7 +15,7 @@
 
 ## Class Progression (Table 2–5, p. 24)
 
-| Level | BAB | Fort | Ref | Will | Special | Spells per Day / Spells Known |
+| Level | BAB | Fort | Ref | Will | Special | Spellcasting |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | 1st | +0 | +2 | +0 | +0 | Work menhir circle (Yuirwood) | +1 level of existing spellcasting class |
 | 2nd | +1 | +3 | +0 | +0 | Uncanny dodge | +1 level of existing spellcasting class |
@@ -41,14 +41,14 @@
   - **10th level**: Transport to and return from standing-stone circles in wooded regions on other worlds (destination must be known when departing).
 
 ### Uncanny Dodge (Ex)
-- At 2nd level, retain Dexterity bonus to AC when flat-footed (or gain improved uncanny dodge if already possessing uncanny dodge).
-- At 5th level, gain improved uncanny dodge (cannot be flanked except by a rogue at least 4 levels higher).
+- **2nd level**: Retain Dexterity bonus to AC when flat-footed (or gain improved uncanny dodge if already possessing uncanny dodge).
+- **5th level**: Gain improved uncanny dodge (cannot be flanked except by a rogue at least 4 levels higher).
 
 ### Pass without Trace (Sp)
-- At 3rd level, use *pass without trace* 1/day affecting up to 1 creature per class level.
+- **3rd level**: Use *pass without trace* 1/day affecting up to 1 creature per class level.
 
 ### Speak with Animals (Sp)
-- At 6th level, use *speak with animals* at will.
+- **6th level**: Use *speak with animals* at will.
 
 ### Forest's Grace (Ex)
-- At 9th level, apply Charisma modifier (if positive) as a bonus on all saving throws.
+- **9th level**: Apply Charisma modifier (if positive) as a bonus on all saving throws.

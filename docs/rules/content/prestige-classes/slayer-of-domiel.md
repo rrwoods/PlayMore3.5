@@ -28,7 +28,7 @@
 | 10th | +7 | +3 | +7 | +3 | Death touch 4/day | 2 | 2 | 2 | 1 |
 
 ## Class Features
-### Spells
+### Spellcasting
 - Casts divine spells from the slayer of Domiel spell list ([slayer of domiel spell list](../spell-lists/slayer-of-domiel.md)). Prepares and casts spells as a cleric (no spontaneous *cure* casting).
 - Requires Wisdom ≥ `10 + spell level`; bonus spells and save DCs (`10 + spell level + Wis modifier`) are Wisdom-based.
 - When the table grants `0` spells for a spell level, gains only bonus spells from a high Wisdom score.
@@ -44,10 +44,10 @@
 - Ranged sneak attacks work only within 30 feet. Nonlethal sneak attack damage is possible only with a sap or unarmed strike (cannot take `-4` penalty with a lethal weapon).
 
 ### Divine Grace (Su)
-- At 2nd level, add Charisma bonus to all saving throws.
+- **2nd level**: Add Charisma bonus to all saving throws.
 
 ### Improved Evasion (Ex)
-- At 6th level, take no damage on a successful Reflex save against attacks allowing half damage, and half damage on a failed save.
+- **6th level**: Take no damage on a successful Reflex save against attacks allowing half damage, and half damage on a failed save.
 
 ## Ex-Slayers of Domiel (p. 49)
 - A character who ceases to be good-aligned or willfully commits an evil act loses all special abilities and spells from this class and cannot gain new levels in it until atoning (*BoED* Ch. 1).

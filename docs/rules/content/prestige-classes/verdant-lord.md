@@ -28,32 +28,32 @@
 | 10th | +10 | +7 | +3 | +7 | Gaea's embrace | +1 level of existing class |
 
 ## Class Features
-### Spells per Day/Spells Known
+### Spellcasting
 - At each level, gains new spells per day (and spells known, if applicable) as if gaining a level in a prior spellcasting class.
 
 ### Create Infusion
-- At 1st level, gains Create Infusion as a bonus feat.
+- **1st level**: Gains Create Infusion as a bonus feat.
 
 ### Expert Infusion
-- At 2nd level, automatically identify the spell and caster level of any infusion. Gains `+class level` bonus on Profession (herbalist) checks and plant-related Survival checks (including foraging for herbs).
+- **2nd level**: Automatically identify the spell and caster level of any infusion. Gains `+class level` bonus on Profession (herbalist) checks and plant-related Survival checks (including foraging for herbs).
 
 ### Sun Sustenance (Ex)
-- At 2nd level, spending at least 4 hours outdoors eliminates the need for food that day (still requires water).
+- **2nd level**: Spending at least 4 hours outdoors eliminates the need for food that day (still requires water).
 
 ### Spontaneity
-- At 3rd level, spontaneously convert any prepared non-domain spell into any *regenerate* spell (a spell with "regenerate" in its name) of the same or lower level.
+- **3rd level**: Spontaneously convert any prepared non-domain spell into any *regenerate* spell (a spell with "regenerate" in its name) of the same or lower level.
 
 ### Plant Facility
-- At 4th level, rebuke or command plants with Plant Control at `+3` effective caster level (allowing `3` additional HD of commanded plant creatures).
+- **4th level**: Rebuke or command plants with Plant Control at `+3` effective caster level (allowing `3` additional HD of commanded plant creatures).
 
 ### Fast Healing
-- At 5th level, gains Faster Healing (listed as "Fast Healing" in text) as a bonus feat.
+- **5th level**: Gains Faster Healing (listed as "Fast Healing" in text) as a bonus feat.
 
 ### Treant Wild Shape (Sp)
-- At 6th level, 1/day use *wild shape* to assume treant form (can speak and cast spells normally).
+- **6th level**: 1/day use *wild shape* to assume treant form (can speak and cast spells normally).
 
 ### Animate Tree (Sp)
-- At 8th level, 1/day animate a tree within 180 ft. (takes 1 full round to uproot; 30-ft. speed; fights as a treant with `+class level` bonus HD; Int 2, obeys commands). Ends if dismissed, killed, incapacitated, or out of range (24-hour cooldown after ending).
+- **8th level**: 1/day animate a tree within 180 ft. (takes 1 full round to uproot; 30-ft. speed; fights as a treant with `+class level` bonus HD; Int 2, obeys commands). Ends if dismissed, killed, incapacitated, or out of range (24-hour cooldown after ending).
 
 ### Gaea's Embrace
-- At 10th level, type permanently changes to plant (retaining all *wild shape* forms): gains low-light vision and immunity to poison, sleep, paralysis, stunning, polymorphing, critical hits, and mind-influencing effects; immune to magical aging and future aging penalties (existing penalties remain; bonuses accrue; still dies of old age).
+- **10th level**: Type permanently changes to plant (retaining all *wild shape* forms): gains low-light vision and immunity to poison, sleep, paralysis, stunning, polymorphing, critical hits, and mind-influencing effects; immune to magical aging and future aging penalties (existing penalties remain; bonuses accrue; still dies of old age).

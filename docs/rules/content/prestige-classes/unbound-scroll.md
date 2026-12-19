@@ -44,10 +44,10 @@
 - From 3rd level, swift action: expend one use of any dragonmark power to apply one metamagic feat you know to a scroll you activate (does not stack with [*metamagic scroll*](../spells/spells-mel-meteori.md#metamagic-scroll) infusion). Max level modifier: **Least +2**, **Lesser +3**, **Greater +4**.
 
 ### Charged Words (Su)
-- At 4th level, swift action: expend one use of any dragonmark power to increase the save DC of a scroll you activate: **Least +2**, **Lesser +3**, **Greater +4**.
+- **4th level**: Swift action: expend one use of any dragonmark power to increase the save DC of a scroll you activate: **Least +2**, **Lesser +3**, **Greater +4**.
 
 ### Ghost Writing (Su)
-- At 5th level, swift action: expend one use of any dragonmark power to duplicate a spell on a scroll (no XP cost or material component > 1 gp); activating the ghostly copy leaves the original spell intact. Max spell level: **Least 0–2nd**, **Lesser 3rd–4th**, **Greater 5th–6th**.
+- **5th level**: Swift action: expend one use of any dragonmark power to duplicate a spell on a scroll (no XP cost or material component > 1 gp); activating the ghostly copy leaves the original spell intact. Max spell level: **Least 0–2nd**, **Lesser 3rd–4th**, **Greater 5th–6th**.
 
 ### Order Resources
 - 10% discount on scrolls and legal spell components; 10% reduction in scroll creation XP/gp costs at the Ninth College (stacks with Master Scribe, Legendary Artisan, Extraordinary Artisan); copy spells from library by donating half scroll cost; sell scrolls for 65% value at Sivis enclaves; free room and board at Sivis enclaves.

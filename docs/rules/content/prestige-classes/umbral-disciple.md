@@ -36,20 +36,20 @@
 - Gain a `+2` enhancement bonus on Balance, Climb, Jump, and Tumble checks per point of essentia invested in this ability.
 
 ### Sneak Attack (Ex)
-- At 2nd level, deal `+1d6` sneak attack damage (`+2d6` at 5th, `+3d6` at 8th), as the [rogue class feature](../classes/savant.md#sneak-attack).
+- **2nd level**: Deal `+1d6` sneak attack damage (`+2d6` at 5th, `+3d6` at 8th), as the [rogue class feature](../classes/savant.md#sneak-attack).
 
 ### Embrace of Shadow (Su)
-- At 3rd level, at will, attacks against you suffer a `10% × invested essentia` miss chance (does not stack with other miss chances).
+- **3rd level**: At will, attacks against you suffer a `10% × invested essentia` miss chance (does not stack with other miss chances).
 - When the miss chance is 20% or higher, gain hide in plain sight (use Hide even while observed, as the [ranger class feature](../classes/ranger.md#camouflage-ex--hide-in-plain-sight-ex)).
 
 ### Sight of the Eyeless (Su)
-- At 7th level, at will, gain blindsight out to `10 ft. × invested essentia`.
+- **7th level**: At will, gain blindsight out to `10 ft. × invested essentia`.
 
 ### Soulchilling Strike (Su)
-- At 9th level, your first successful melee attack each round (natural or manufactured weapon) deals `1 × invested essentia` Strength damage in addition to normal damage (Fortitude negates, DC `10 + invested essentia + Con modifier`).
+- **9th level**: Your first successful melee attack each round (natural or manufactured weapon) deals `1 × invested essentia` Strength damage in addition to normal damage (Fortitude negates, DC `10 + invested essentia + Con modifier`).
 
 ### Kiss of the Shadows (Su)
-- At 10th level, on your turn only, your reach increases by `5 ft. × invested essentia`; while active, you are treated as standing in the adjacent square closest to your target for flanking, higher ground, and similar situations.
+- **10th level**: On your turn only, your reach increases by `5 ft. × invested essentia`; while active, you are treated as standing in the adjacent square closest to your target for flanking, higher ground, and similar situations.
 
 ### Multiclass Note
 - Monks who take levels in umbral disciple can continue to advance as monks.

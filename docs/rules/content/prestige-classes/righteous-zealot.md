@@ -38,10 +38,10 @@
 - 1/day (2/day at 4th, 3/day at 7th): Add Charisma modifier to any one saving throw.
 
 ### Resist Enchantment (Ex)
-- At 2nd level, `+1 per 2 class levels` bonus on saving throws against Enchantment spells and effects.
+- **2nd level**: `+1 per 2 class levels` bonus on saving throws against Enchantment spells and effects.
 
 ### Gather Followers (Ex)
-- At 3rd level, gain Leadership as a bonus feat; gain +1 Leadership score at 5th (+2 at 7th, +3 at 9th).
+- **3rd level**: Gain Leadership as a bonus feat; gain +1 Leadership score at 5th (+2 at 7th, +3 at 9th).
 
 ### Martyr's Luck
-- At 10th level, `1 + Cha modifier` times/day, reroll a failed attack roll, saving throw, skill check, ability check, or level check.
+- **10th level**: `1 + Cha modifier` times/day, reroll a failed attack roll, saving throw, skill check, ability check, or level check.

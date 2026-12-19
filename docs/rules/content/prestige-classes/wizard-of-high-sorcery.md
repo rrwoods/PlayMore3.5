@@ -16,7 +16,7 @@
 
 ## Class Progression (Table 2-13, p. 72)
 
-| Level | BAB | Fort | Ref | Will | Special | Spells per Day |
+| Level | BAB | Fort | Ref | Will | Special | Spellcasting |
 | :---: | :---: | :---: | :---: | :---: | :--- | :--- |
 | 1st | +0 | +0 | +0 | +2 | Enhanced specialization, item of power, moon magic, tower resources | +1 level of existing arcane class |
 | 2nd | +1 | +0 | +0 | +3 | Arcane research +1 | +1 level of existing arcane class |
@@ -31,7 +31,7 @@
 
 ## Class Features
 
-### Spells per Day
+### Spellcasting
 - Advances spells per day and caster level of an existing arcane spellcasting class at every level.
 
 ### Enhanced Specialization

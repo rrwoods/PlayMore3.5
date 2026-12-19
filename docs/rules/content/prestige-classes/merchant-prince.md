@@ -26,7 +26,7 @@
 ### Spellcasting
 - Arcane spells prepared and cast like a wizard, using a spellbook (often disguised as a business ledger).
 - **Key Ability**: Intelligence (minimum 10 + spell level to cast; save DC = 10 + spell level + Int modifier; bonus spells based on Int).
-- At 1st level, the spellbook contains two 1st-level merchant prince spells; learn two new merchant prince spells of any castable level at each subsequent level. Can also add spells from other spellbooks or scrolls, and can prepare *read magic* from memory.
+- **1st level**: The spellbook contains two 1st-level merchant prince spells; learn two new merchant prince spells of any castable level at each subsequent level. Can also add spells from other spellbooks or scrolls, and can prepare *read magic* from memory.
 - When the table lists `0` spells per day for a spell level, the character gains only bonus spells from a high Intelligence score for that level.
 - See [merchant-prince-pof.md](../spell-lists/merchant-prince.md) for the spell list.
 
@@ -37,16 +37,16 @@
 - Functions like the bardic knowledge class feature. Merchant prince levels stack with bard levels for bardic knowledge checks.
 
 ### Lliira's Heart (Su)
-- At 2nd level, gain a +2 sacred bonus on saving throws against compulsion and fear effects.
+- **2nd level**: Gain a +2 sacred bonus on saving throws against compulsion and fear effects.
 
 ### Gond's Forge (Su)
-- At 3rd level, gain a +2 competence bonus on Craft checks.
+- **3rd level**: Gain a +2 competence bonus on Craft checks.
 
 ### Shaundakul's Cloak (Su)
-- At 4th level, gain a +2 resistance bonus on saving throws against cold effects and a +1 competence bonus on Survival checks.
+- **4th level**: Gain a +2 resistance bonus on saving throws against cold effects and a +1 competence bonus on Survival checks.
 
 ### Waukeen's Coin (Su)
-- At 5th level, gain a +1 insight bonus and a +1 luck bonus on all class skill checks (total +2).
+- **5th level**: Gain a +1 insight bonus and a +1 luck bonus on all class skill checks (total +2).
 
 ### Resources
 - In a region where you own one or more successful businesses, you can purchase any nonmagical item at 75% of the normal cost.

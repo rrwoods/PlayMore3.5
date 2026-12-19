@@ -31,17 +31,17 @@
 - Maximum action points per level increases by +1.
 
 ### Combat Sense (Ex)
-- At 2nd level, gain a +1 insight bonus to AC (*Errata*, p. 200; replaces class-level scaling).
-- At 4th level, gain a +1 insight bonus on attack rolls (*Errata*, p. 200; replaces Dex/dodge AC negation).
+- **2nd level**: Gain a +1 insight bonus to AC (*Errata*, p. 200; replaces class-level scaling).
+- **4th level**: Gain a +1 insight bonus on attack rolls (*Errata*, p. 200; replaces Dex/dodge AC negation).
 
 ### Diplomatic Protection
-- At 3rd level, royal signet grants legal protection in Breland and treaty protection in Aundair, Thrane, Karrnath, and Zilargo.
+- **3rd level**: Royal signet grants legal protection in Breland and treaty protection in Aundair, Thrane, Karrnath, and Zilargo.
 
 ### Royal Contact
-- At 3rd level, 1/adventure call upon a royal contact for Gather Information, bardic knowledge, Knowledge, Profession, or Craft assistance.
+- **3rd level**: 1/adventure call upon a royal contact for Gather Information, bardic knowledge, Knowledge, Profession, or Craft assistance.
 
 ### Disciplined Mind (Ex)
-- At 5th level, immunity to fear effects and add Wisdom bonus (if any) to Fortitude saves in addition to Constitution modifier.
+- **5th level**: Immunity to fear effects and add Wisdom bonus (if any) to Fortitude saves in addition to Constitution modifier.
 
 ### Focused Smite (Su)
-- At 5th level, 1/day add Wisdom bonus (if any) to one melee attack roll and deal +1 damage per character level (declared before rolling).
+- **5th level**: 1/day add Wisdom bonus (if any) to one melee attack roll and deal +1 damage per character level (declared before rolling).

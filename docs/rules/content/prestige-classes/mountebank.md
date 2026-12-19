@@ -34,14 +34,14 @@
 - At 2nd (`+1d6`), 5th (`+2d6`), and 8th level (`+3d6`), functions as the [rogue ability](../classes/savant.md#sneak-attack). Stacks with sneak attack from other sources.
 
 ### Alter Ego (Sp)
-- At 3rd level (1 alter ego), 6th (2), and 9th (3), establish a distinct alternate identity.
+- **3rd level**: (1 alter ego) 6th (2), and 9th (3), establish a distinct alternate identity.
 - Switch at will between your normal identity and any alter ego as *alter self* (restricted to that alter ego's appearance; CL equals mountebank level).
 
 ### Sideslip (Su)
-- At 4th level (1/day; 2/day at 6th, 3/day at 8th, 4/day at 10th), as an immediate action, teleport up to 20 feet as *dimension door* (cannot transport other creatures).
+- **4th level**: (1/day; 2/day at 6th, 3/day at 8th, 4/day at 10th) as an immediate action, teleport up to 20 feet as *dimension door* (cannot transport other creatures).
 
 ### Slippery Mind (Ex)
-- At 7th level, if affected by an enchantment spell or effect after failing a saving throw, attempt the save again 1 round later at the same DC (one extra attempt only).
+- **7th level**: If affected by an enchantment spell or effect after failing a saving throw, attempt the save again 1 round later at the same DC (one extra attempt only).
 
 ### Sudden Escape (Sp)
-- At 10th level, expend two daily uses of sideslip as a swift action to use *dimension door* (CL equals character level).
+- **10th level**: Expend two daily uses of sideslip as a swift action to use *dimension door* (CL equals character level).

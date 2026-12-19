@@ -39,19 +39,19 @@
 - 3/day, *shield of faith* (`CL = class level`).
 
 ### Magic Circle (Su)
-- At 2nd level, constantly surrounded by *magic circle against evil* (`CL = class level`).
+- **2nd level**: Constantly surrounded by *magic circle against evil* (`CL = class level`).
 
 ### Shield Other (Sp)
-- At 2nd level, 1/day, *shield other* (`CL = class level`).
+- **2nd level**: 1/day, *shield other* (`CL = class level`).
 
 ### Blood of the Martyr (Sp)
-- At 4th level, 1/day, [*blood of the martyr*](../spells/spells-blinds-bluntn.md#blood-of-the-martyr) (`CL = class level`).
+- **4th level**: 1/day, [*blood of the martyr*](../spells/spells-blinds-bluntn.md#blood-of-the-martyr) (`CL = class level`).
 
 ### Protective Aura (Sp)
-- At 6th level, 1/day, *protective aura* (`CL = class level`; `3/day` at 10th level). Overlaps (does not stack with) constant *magic circle against evil*.
+- **6th level**: 1/day, *protective aura* (`CL = class level`; `3/day` at 10th level). Overlaps (does not stack with) constant *magic circle against evil*.
 
 ### Glory of the Martyr (Sp)
-- At 8th level, 1/day, [*glory of the martyr*](../spells/spells-giantsw-glyphoft.md#glory-of-the-martyr) (`CL = class level`).
+- **8th level**: 1/day, [*glory of the martyr*](../spells/spells-giantsw-glyphoft.md#glory-of-the-martyr) (`CL = class level`).
 
 ## Ex-Defenders of Sealtiel (p. 49)
 - A character who ceases to be good-aligned or willfully commits an evil act loses all special abilities and spells from this class and cannot gain new levels in it until [atoning](../../mechanics/exalted-character-rules.md#exalted-status-and-class-restrictions-pp-89-1820).

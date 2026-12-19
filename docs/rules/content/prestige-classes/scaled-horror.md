@@ -35,17 +35,17 @@
 ### Keen Scent (Ex)
 - Notices creatures by scent in a 180-ft. radius when both are in the same body of water, and detects blood in the water at a range of up to 1 mile.
 
-### Spells
+### Spellcasting
 - Casts divine spells prepared from the ranger spell list ([ranger spell list](../spell-lists/ranger.md)).
 - Requires Wisdom 10 + spell level to cast; bonus spells are Wisdom-based; save DC = 10 + spell level + Wis modifier.
 - When the table lists `0` spells of a level, the scaled horror receives only bonus spells for that level (cannot cast that level without a bonus spell).
 - Prepares and casts spells as a ranger, with caster level equal to scaled horror class level.
 
 ### Freedom of Movement (Ex)
-- At 2nd level, moves and fights underwater as if under *freedom of movement*.
+- **2nd level**: Moves and fights underwater as if under *freedom of movement*.
 
 ### Damage Reduction (Ex)
-- At 4th level, gains DR 2/– (increases to DR 4/– at 10th level). Cannot reduce damage below 0.
+- **4th level**: Gains DR 2/– (increases to DR 4/– at 10th level). Cannot reduce damage below 0.
 
 ### Bonus Feats
 - Gains Spring Attack (Ex) at 5th level, Silent Spell at 7th level, and Still Spell at 8th level.

@@ -47,11 +47,11 @@
 - No XP loss if killed or dismissed; summon a new companion familiar via a 24-hour uninterrupted prayer ceremony.
 
 ### Channel Animal (Sp)
-- At 4th level, 2/day (4/day at 8th level), establish a magical conduit with a touched animal (including companion familiar).
+- **4th level**: 2/day (4/day at 8th level), establish a magical conduit with a touched animal (including companion familiar).
 - A spell cast with range touch or greater can originate from the animal instead of the caster, provided the caster has line of sight and line of effect to the animal; line of effect from the animal to the target uses the animal's senses.
 - Can deliver touch spells through the animal (animal [holds the charge](../../mechanics/spell-descriptions.md#6-range)).
 
 ### Channel Plant (Sp)
-- At 6th level, 1/day (2/day at 10th level), establish a magical conduit with a touched natural, nonanimated plant (not a plant creature).
+- **6th level**: 1/day (2/day at 10th level), establish a magical conduit with a touched natural, nonanimated plant (not a plant creature).
 - Functions like *channel animal*, except line of effect from the plant to the target uses the caster's senses.
 - For touch spells, the plant holds the charge and delivers the spell to the first eligible creature or object that touches the plant.

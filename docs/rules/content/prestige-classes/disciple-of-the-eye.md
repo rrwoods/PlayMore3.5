@@ -40,19 +40,19 @@
 - Gain a `+1` bonus to natural armor at 2nd level, increasing to `+2` at 4th level.
 
 ### Frightful Attack (Ex)
-- At 2nd level, takes effect automatically whenever making an attack roll against an opponent with fewer Hit Dice than your character level.
+- **2nd level**: Takes effect automatically whenever making an attack roll against an opponent with fewer Hit Dice than your character level.
 - Target must succeed on a Will save (DC `10 + 1/2 character level + Cha modifier`) or be shaken for `1d4` rounds.
 - Dragons and creatures with the dragonblood subtype are immune.
 - Targets that succeed on the save cannot be affected again by your frightful attack for 24 hours.
 
 ### Keen Senses (Ex)
-- At 3rd level, see four times as well as a human in shadowy illumination and twice as well as a human in normal light (extends shorter vision to this distance; no improvement if already equal or greater).
+- **3rd level**: See four times as well as a human in shadowy illumination and twice as well as a human in normal light (extends shorter vision to this distance; no improvement if already equal or greater).
 - Gain darkvision out to 120 feet (extends shorter darkvision to 120 feet; no improvement if already 120 feet or more).
 
 ### Glare of the Enraged Dragon (Su)
-- At 4th level, use a [swift action](../../mechanics/action-types.md#swift-action) to glare at any creature within 30 feet, usable a number of times per day equal to disciple level.
+- **4th level**: Use a [swift action](../../mechanics/action-types.md#swift-action) to glare at any creature within 30 feet, usable a number of times per day equal to disciple level.
 - Target must succeed on a Will save (DC `10 + 1/2 character level + Cha modifier`) or be shaken for `1d4` rounds.
 - Affected foes that are already shaken become frightened instead.
 
 ### Blindsense (Ex)
-- At 5th level, gain blindsense out to 30 feet (no improvement if already 30 feet or more).
+- **5th level**: Gain blindsense out to 30 feet (no improvement if already 30 feet or more).

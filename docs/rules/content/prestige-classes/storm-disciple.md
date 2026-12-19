@@ -22,7 +22,7 @@
 
 ## Class Features
 ### Manifesting
-- At 2nd, 3rd, and 4th levels, gain additional PP/day, manifester level, and powers known as if gaining a level in a previous manifesting class.
+- **2nd, 3rd, and 4th levels**: Gain additional PP/day, manifester level, and powers known as if gaining a level in a previous manifesting class.
 
 ### Shocking Aura (Ex)
 - Always-active aura (5 ft. at 1st, 10 ft. at 3rd, 15 ft. at 5th): you and allies within the aura deal +1 electricity damage on weapon damage rolls.
@@ -31,7 +31,7 @@
 - Gain electricity resistance 5 at 2nd level and 15 at 4th level.
 
 ### Stormwalker (Ex)
-- At 3rd level, you and your mount move at normal speed through natural or magical storms, unaffected by high winds (including magical/psionic), pounding precipitation/waves, wind-driven objects (miss automatically), thunderclaps, natural lightning, or other natural storm phenomena.
+- **3rd level**: You and your mount move at normal speed through natural or magical storms, unaffected by high winds (including magical/psionic), pounding precipitation/waves, wind-driven objects (miss automatically), thunderclaps, natural lightning, or other natural storm phenomena.
 
 ### Thunderblade (Su)
-- At 5th level, your weapon gains the [*thundering*](../items/magic-items/weapons/properties/properties-sw-w.md#thundering) special ability.
+- **5th level**: Your weapon gains the [*thundering*](../items/magic-items/weapons/properties/properties-sw-w.md#thundering) special ability.

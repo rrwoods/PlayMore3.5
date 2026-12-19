@@ -15,7 +15,7 @@
 
 ## Class Progression (Table 2–24, p. 74)
 
-| Level | BAB | Fort | Ref | Will | Special | Spells per Day |
+| Level | BAB | Fort | Ref | Will | Special | Spellcasting |
 | :---: | :---: | :---: | :---: | :---: | :--- | :--- |
 | 1st | +1 | +2 | +0 | +0 | Bonus domain, rally, turn or rebuke undead | — |
 | 2nd | +2 | +3 | +0 | +0 | Inflame +2 | +1 level of existing divine spellcasting class |
@@ -29,11 +29,11 @@
 | 10th | +10 | +7 | +3 | +3 | Implacable foe, inflame +8 | +1 level of existing divine spellcasting class |
 
 ## Class Features
-### Spells per Day / Spells Known
+### Spellcasting
 - At even-numbered levels (2nd, 4th, 6th, 8th, 10th), gain divine spells per day (and spells known, if applicable) as if gaining a level in an existing divine spellcasting class (no other class features advance). If multiple divine spellcasting classes exist, choose which class to advance at each even level.
 
 ### Bonus Domain
-- At 1st level, gain the Glory domain (if turning undead) or Domination domain (if rebuking undead).
+- **1st level**: Gain the Glory domain (if turning undead) or Domination domain (if rebuking undead).
 
 ### Rally (Ex)
 - While not suffering from a fear effect, as a standard action grant all allies within 60 ft. who can hear the warpriest and are suffering from a fear effect another saving throw against it with a `+1 per warpriest level` morale bonus.
@@ -42,25 +42,25 @@
 - Warpriest levels stack with cleric or paladin levels for turning or rebuking undead.
 
 ### Inflame (Ex)
-- At 2nd level, as a full-round action grant self and all allies who can hear the warpriest a `+2` morale bonus (`+4` at 4th, `+6` at 6th, `+8` at 10th) on saving throws against charm and fear effects for `5 minutes + 1 minute per warpriest level` after the speech ends.
+- **2nd level**: As a full-round action grant self and all allies who can hear the warpriest a `+2` morale bonus (`+4` at 4th, `+6` at 6th, `+8` at 10th) on saving throws against charm and fear effects for `5 minutes + 1 minute per warpriest level` after the speech ends.
 
 ### Mass Cure Light Wounds (Sp)
-- At 3rd level, *mass cure light wounds* 1/day as a spell-like ability (CL = highest divine caster level).
+- **3rd level**: *mass cure light wounds* 1/day as a spell-like ability (CL = highest divine caster level).
 
 ### Fear Aura (Su)
-- At 5th level, 1/day, emit a 20-ft.-radius fear aura for `1 round per warpriest level`; foes must succeed on a Will save (DC `10 + warpriest class level + Cha modifier`) or be affected as by *fear*.
+- **5th level**: 1/day, emit a 20-ft.-radius fear aura for `1 round per warpriest level`; foes must succeed on a Will save (DC `10 + warpriest class level + Cha modifier`) or be affected as by *fear*.
 
 ### Heroes' Feast (Sp)
-- At 6th level, *heroes' feast* 1/day as a spell-like ability.
+- **6th level**: *heroes' feast* 1/day as a spell-like ability.
 
 ### Haste (Sp)
-- At 7th level, *haste* 3/day as a spell-like ability.
+- **7th level**: *haste* 3/day as a spell-like ability.
 
 ### Mass Heal (Sp)
-- At 9th level, *mass heal* 1/day as a spell-like ability (CL = highest divine caster level).
+- **9th level**: *mass heal* 1/day as a spell-like ability (CL = highest divine caster level).
 
 ### Implacable Foe (Su)
-- At 10th level, activate as a move action and maintain via concentration each round to emit a 100-ft.-radius aura: allies inside (living allies if turning undead; undead allies if rebuking undead) ignore the effects of being reduced to 0 or fewer hp, though any creature reduced to `-20` hp dies immediately. Normal damage effects apply immediately when the effect ends or a creature leaves the 100-ft. radius.
+- **10th level**: Activate as a move action and maintain via concentration each round to emit a 100-ft.-radius aura: allies inside (living allies if turning undead; undead allies if rebuking undead) ignore the effects of being reduced to 0 or fewer hp, though any creature reduced to `-20` hp dies immediately. Normal damage effects apply immediately when the effect ends or a creature leaves the 100-ft. radius.
 
 ## Epic Progression
 - **Source**: *Epic Level Handbook* (web supplement), p. 14 (3.0e *Defenders of the Faith* ported to 3.5e)

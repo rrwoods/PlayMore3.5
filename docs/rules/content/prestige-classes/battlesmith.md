@@ -34,10 +34,10 @@
 - Must still meet all other creation prerequisites (which may require assistance).
 
 ### Flesh of My Flesh (Ex)
-- At 2nd level, when wearing heavy armor she has crafted herself, gains a `+1` sacred bonus to AC; increases to `+2` at 4th level.
+- **2nd level**: When wearing heavy armor she has crafted herself, gains a `+1` sacred bonus to AC; increases to `+2` at 4th level.
 
 ### Forged in Fire (Ex)
-- At 3rd level, can ignore the effects of fatigue and exhaustion for a number of hours equal to her class level. At the end of that time, if the condition remains, she succumbs to the effects.
+- **3rd level**: Can ignore the effects of fatigue and exhaustion for a number of hours equal to her class level. At the end of that time, if the condition remains, she succumbs to the effects.
 
 ### Tempered in Blood (Ex)
-- At 5th level, once per day when struck and damaged by a melee attack with a weapon or natural attack (not a spell or other effect), can attempt a Fortitude save (`DC 10 + damage dealt`) to take only half damage. Must be aware of the attack and able to react; cannot use if denied Dexterity bonus to AC.
+- **5th level**: Once per day when struck and damaged by a melee attack with a weapon or natural attack (not a spell or other effect), can attempt a Fortitude save (`DC 10 + damage dealt`) to take only half damage. Must be aware of the attack and able to react; cannot use if denied Dexterity bonus to AC.

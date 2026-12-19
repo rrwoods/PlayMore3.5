@@ -36,17 +36,17 @@
 - **5th level (*aid*)**: Imbue the spell with a maximized *aid* effect (as the spell, except temporary hit points equal `8 + class level`). Lasts `1 minute` or until the temporary hit points are depleted, whichever comes first.
 
 ### Defensive Casting (Ex)
-- Starting at 2nd level, gain a competence bonus equal to your class level on Concentration checks made to cast spells defensively.
+- **2nd level**: Gain a competence bonus equal to your class level on Concentration checks made to cast spells defensively.
 
 ### Field Healer (Ex)
-- At 2nd level, make a Heal check to provide first aid as a move action (rather than a standard action), and you may take 10 on such checks even when stress or distraction would normally prevent doing so.
+- **2nd level**: Make a Heal check to provide first aid as a move action (rather than a standard action), and you may take 10 on such checks even when stress or distraction would normally prevent doing so.
 
 ### Mobility
 - Gain Mobility as a bonus feat at 3rd level.
 
 ### Evasion (Ex)
-- Beginning at 4th level, avoid damage from certain attacks with a successful Reflex save (as the [monk class feature](../classes/monk.md#evasion-ex--improved-evasion-ex)).
+- **4th level**: Avoid damage from certain attacks with a successful Reflex save (as the [monk class feature](../classes/monk.md#evasion-ex--improved-evasion-ex)).
 
 ### Spontaneous Heal
-- At 5th level, lose any prepared spell or spell slot of 6th level or higher to cast *heal*, even if *heal* is not normally on your spell list.
+- **5th level**: Lose any prepared spell or spell slot of 6th level or higher to cast *heal*, even if *heal* is not normally on your spell list.
 - Cannot be used if you cannot cast 6th-level spells. Otherwise functions identically to the [cleric's spontaneous casting](../classes/shaman.md#spontaneous-casting) class feature.

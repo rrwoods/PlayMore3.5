@@ -30,26 +30,26 @@
 ### Spellcasting
 - At each level except 1st and 7th, gain new spells per day (or infusions per day), caster level, and spells known (if applicable) as if gaining a level in an existing spellcasting (or infusion-imbuing) class.
 
-### Battlefist (Ex, p. 82)
+### Battlefist (Ex)
 - Replace one hand with a mechanical battlefist (1 full day of construction/surgery); functions as a normal hand.
 - Proficient with battlefist; makes a natural slam attack dealing **1d6 + Str modifier** damage (iterative attacks allowed if BAB is +6 or higher). Treated as both a natural and manufactured weapon for spells/infusions.
 - Gains **+1 enhancement bonus** on attack and damage rolls at 2nd level, improving to **+2** at 5th level and **+3** at 9th level (may be further enhanced with Craft Magic Arms and Armor).
 
-### Craft Master (Ex, p. 82)
+### Craft Master (Ex)
 - Add renegade mastermaker level to all Craft checks.
 
-### Self-Repair (Su, p. 82)
-- At 2nd level, as a full-round action, expend a spell or infusion slot to heal yourself **1d6 hp per level** of the expended spell or infusion.
+### Self-Repair (Su)
+- **2nd level**: As a full-round action, expend a spell or infusion slot to heal yourself **1d6 hp per level** of the expended spell or infusion.
 
-### Supporting Construction (Ex, p. 82)
-- At 3rd level, you can be targeted by *repair damage* spells/infusions, healing half the normal amount.
-- At 6th level, receive full healing from *repair damage* effects, but also become vulnerable to spells/infusions that damage constructs (such as *inflict damage* and *disable construct*).
+### Supporting Construction (Ex)
+- **3rd level**: You can be targeted by *repair damage* spells/infusions, healing half the normal amount.
+- **6th level**: Receive full healing from *repair damage* effects, but also become vulnerable to spells/infusions that damage constructs (such as *inflict damage* and *disable construct*).
 
-### Damage Reduction (Ex, p. 82)
+### Damage Reduction (Ex)
 - Gain **DR 1/adamantine** at 4th level, increasing to **DR 2/adamantine** at 8th level.
 
-### Embed Component (Ex, p. 82)
-- At 7th level, embed or attach warforged components (including docents and artifacts) as long as they do not affect your battlefist. Each embedded/attached component grants **+1 bonus hit point**.
+### Embed Component (Ex)
+- **7th level**: Embed or attach warforged components (including docents and artifacts) as long as they do not affect your battlefist. Each embedded/attached component grants **+1 bonus hit point**.
 
 ### Construct Exemplar
-- At 10th level, type changes to [**living construct**](../../mechanics/creature-subtypes.md#living-construct) with all traits of that type. Treated as a warforged for meeting prerequisites, and gain a bonus warforged feat (including 1st-level-only feats such as Mithral Body).
+- **10th level**: Type changes to [**living construct**](../../mechanics/creature-subtypes.md#living-construct) with all traits of that type. Treated as a warforged for meeting prerequisites, and gain a bonus warforged feat (including 1st-level-only feats such as Mithral Body).

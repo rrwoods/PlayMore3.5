@@ -40,7 +40,7 @@
 - Improve the attitude of an animal as the [druid class feature](../classes/totemist.md#wild-empathy-ex); totem rager levels stack with other classes granting wild empathy.
 
 ### Extra Rage
-- At 2nd and 8th levels, gain `+1` daily use of rage.
+- **2nd and 8th levels**: Gain `+1` daily use of rage.
 
 ### Damage Reduction (Ex)
 - Gain DR `1/—` at 3rd level (`2/—` at 7th); stacks with other untyped DR (such as barbarian DR), but not DR specific to a damage type.
@@ -49,7 +49,7 @@
 - Gain the ability to bind soulmelds or magic items to the following chakras: crown, feet, hands (4th); arms, brow, shoulders (9th).
 
 ### Extended Rage (Ex)
-- At 5th level, rage duration increases by `essentia invested in Cobalt Rage` rounds (does not stack with Extend Rage).
+- **5th level**: Rage duration increases by `essentia invested in Cobalt Rage` rounds (does not stack with Extend Rage).
 
 ### Totem Chakra Bind
-- At 10th level, the essentia capacity for any soulmeld bound to your totem chakra increases by an additional `+1` (stacking with totemist levels for `+2` total).
+- **10th level**: The essentia capacity for any soulmeld bound to your totem chakra increases by an additional `+1` (stacking with totemist levels for `+2` total).

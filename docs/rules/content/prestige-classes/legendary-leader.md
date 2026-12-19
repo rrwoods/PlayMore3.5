@@ -34,22 +34,22 @@
 - Add your class level to any Diplomacy check made to influence the attitude of any NPC who is not already unfriendly or hostile.
 
 ### Greater Command (Sp)
-- Beginning at 2nd level, use *greater command* (as the spell) `1/day` (save DC `16 + Cha modifier`).
+- **2nd level**: Use *greater command* (as the spell) `1/day` (save DC `16 + Cha modifier`).
 - Increases to `2/day` at 4th level.
 
 ### Quick Rally (Ex)
-- Starting at 2nd level, perform a [rally check](../../mechanics/battlefield-morale-and-strategy.md#the-rally-check) as a free action once per round.
+- **2nd level**: Perform a [rally check](../../mechanics/battlefield-morale-and-strategy.md#the-rally-check) as a free action once per round.
 
 ### Bonus Feat
-- At 3rd level, gain a bonus feat from among the [feats with the leader type](../../mechanics/feats.md#6-leader-feats) (*Heroes of Battle*, p. 96). You must meet the normal prerequisites for the feat.
+- **3rd level**: Gain a bonus feat from among the [feats with the leader type](../../mechanics/feats.md#6-leader-feats) (*Heroes of Battle*, p. 96). You must meet the normal prerequisites for the feat.
 
 ### Heroic Success (Ex)
-- At 4th level, once per day, choose to automatically succeed on a single saving throw instead of rolling the dice.
+- **4th level**: Once per day, choose to automatically succeed on a single saving throw instead of rolling the dice.
 
 ### Additional Commander Aura (Ex)
-- At 5th level, select a secondary [commander aura](../../mechanics/battlefield-commanders.md#commander-auras) for which you qualify.
+- **5th level**: Select a secondary [commander aura](../../mechanics/battlefield-commanders.md#commander-auras) for which you qualify.
 - Your followers benefit from both commander aura effects, though any bonuses granted follow normal stacking rules.
 - If your commander rating later increases and you choose to gain a new commander aura, you can replace either of your existing commander auras.
 
 ### To Hell and Back (Ex)
-- At 5th level, any followers or cohorts gained from your Leadership feat are immune to fear effects (including morale checks) when they have line of sight to you.
+- **5th level**: Any followers or cohorts gained from your Leadership feat are immune to fear effects (including morale checks) when they have line of sight to you.

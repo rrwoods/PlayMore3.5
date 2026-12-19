@@ -13,7 +13,7 @@
 
 ## Class Progression (Table 2–19, p. 72)
 
-| Level | BAB | Fort | Ref | Will | Special | Spells per Day/Spells Known |
+| Level | BAB | Fort | Ref | Will | Special | Spellcasting |
 | :---: | :---: | :---: | :---: | :---: | :--- | :--- |
 | 1st | +0 | +0 | +2 | +2 | Detect evil, sacred stealth +4 | +1 level of existing divine spellcasting class |
 | 2nd | +1 | +0 | +3 | +3 | Discover subterfuge +2 | +1 level of existing divine spellcasting class |
@@ -27,7 +27,7 @@
 | 10th | +7 | +3 | +7 | +7 | Sacred strike | +1 level of existing divine spellcasting class |
 
 ## Class Features
-### Spells per Day/Spells Known
+### Spellcasting
 - At each level except 4th and 9th, gains new spells per day (and spells known, if applicable) as if gaining a level in a previous divine spellcasting class (choosing one if multiple).
 
 ### Detect Evil (Sp)
@@ -37,13 +37,13 @@
 - As a swift action not provoking attacks of opportunity, expend a prepared divine spell (or spell slot if spontaneous) to gain a `+4` sacred bonus on Hide and Move Silently checks (`+8` at 7th level) for `Cha bonus (if any) + spell level` minutes.
 
 ### Discover Subterfuge (Ex)
-- At 2nd level, gains a `+2` competence bonus on Search and Sense Motive checks (`+4` at 5th, `+6` at 8th).
+- **2nd level**: Gains a `+2` competence bonus on Search and Sense Motive checks (`+4` at 5th, `+6` at 8th).
 
 ### Sneak Attack (Ex)
 - Deals `+1d6` extra damage at 3rd level, `+2d6` at 6th, and `+3d6` at 9th when flanking or when target is denied Dexterity bonus (ranged within 30 ft. only). Stacks with other sneak attack sources.
 
 ### Sacred Defense (Su)
-- At 4th level, as a swift action not provoking attacks of opportunity, expend a prepared divine spell (or spell slot if spontaneous) to gain a `+4` sacred bonus to AC for `spell level` rounds.
+- **4th level**: As a swift action not provoking attacks of opportunity, expend a prepared divine spell (or spell slot if spontaneous) to gain a `+4` sacred bonus to AC for `spell level` rounds.
 
 ### Sacred Strike (Su)
-- At 10th level, as a swift action not provoking attacks of opportunity, expend a prepared divine spell (or spell slot if spontaneous) to add `+1d6` extra damage per spell level (capped at the stalker's sneak attack damage dice) to the next attack made in the same round. Creatures immune to sneak attack are immune; wasted on a miss.
+- **10th level**: As a swift action not provoking attacks of opportunity, expend a prepared divine spell (or spell slot if spontaneous) to add `+1d6` extra damage per spell level (capped at the stalker's sneak attack damage dice) to the next attack made in the same round. Creatures immune to sneak attack are immune; wasted on a miss.

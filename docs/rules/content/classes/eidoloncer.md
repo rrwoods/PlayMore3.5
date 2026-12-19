@@ -36,7 +36,7 @@
 - Taking levels in eidoloncer does not incur experience point penalties for multiclassing (though it does not negate existing penalties from standard classes).
 
 ### Ghost Feats
-- At 1st level, 5th level, and every five levels thereafter (10th, 15th, 20th), an eidoloncer gains a bonus feat with the `[Ghost]` descriptor.
+- **1st level**: 5th level, and every five levels thereafter (10th, 15th, 20th), an eidoloncer gains a bonus feat with the `[Ghost]` descriptor.
 - Must still meet all prerequisites for the feat, including ability score minimums.
 
 ### Spellcasting

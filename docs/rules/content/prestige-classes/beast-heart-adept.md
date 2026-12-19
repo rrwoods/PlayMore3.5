@@ -62,19 +62,19 @@
 - Make Handle Animal checks with regard to magical beasts and aberrations with Intelligence 1 or 2 without penalty. Magical beasts and aberrations with higher Intelligence scores cannot be controlled by Handle Animal.
 
 ### Monster Lore (Ex)
-- At 2nd level, make a monster lore check (functioning as a [Knowledge check](../../mechanics/skills/skills-e-pr.md#knowledge)) to identify any living creature or its special abilities/vulnerabilities, in addition to making the relevant Knowledge check.
+- **2nd level**: Make a monster lore check (functioning as a [Knowledge check](../../mechanics/skills/skills-e-pr.md#knowledge)) to identify any living creature or its special abilities/vulnerabilities, in addition to making the relevant Knowledge check.
 - Bonus equals beast heart adept level + Int modifier; bard and loremaster levels stack with beast heart adept levels for this check.
 
 ### Monstrous Flank (Ex)
-- At 4th level, when you flank an opponent with a monstrous companion, both you and the companion gain an additional +2 bonus on attack rolls and damage rolls against that flanked opponent.
+- **4th level**: When you flank an opponent with a monstrous companion, both you and the companion gain an additional +2 bonus on attack rolls and damage rolls against that flanked opponent.
 
 ### Extra Monstrous Companion (Ex)
-- At 5th level, gain a second monstrous companion chosen from the 1st-level list, treating your beast heart adept level as 4 levels lower for its abilities (or for selecting an alternative companion).
-- At 9th level, gain a third monstrous companion chosen from the 1st-level list, treating your beast heart adept level as 8 levels lower for its abilities (or for selecting an alternative companion).
+- **5th level**: Gain a second monstrous companion chosen from the 1st-level list, treating your beast heart adept level as 4 levels lower for its abilities (or for selecting an alternative companion).
+- **9th level**: Gain a third monstrous companion chosen from the 1st-level list, treating your beast heart adept level as 8 levels lower for its abilities (or for selecting an alternative companion).
 
 ### Monstrous Tactics (Ex)
-- Starting at 7th level, when one of your monstrous companions strikes an opponent with a melee attack, that target provokes an attack of opportunity from you (at most once per round against a particular target via this ability).
+- **7th level**: When one of your monstrous companions strikes an opponent with a melee attack, that target provokes an attack of opportunity from you (at most once per round against a particular target via this ability).
 - Your monstrous companions do not grant cover to enemies against your ranged attacks or spells.
 
 ### Monstrous Team-Up (Ex)
-- At 10th level, all members of your adventuring party gain the benefits of your monstrous flank and monstrous tactics abilities (any reference to "you" in those abilities includes your allies).
+- **10th level**: All members of your adventuring party gain the benefits of your monstrous flank and monstrous tactics abilities (any reference to "you" in those abilities includes your allies).

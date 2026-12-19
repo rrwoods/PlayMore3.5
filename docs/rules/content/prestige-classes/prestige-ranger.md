@@ -14,7 +14,7 @@
 
 ## Class Progression (Table 2–6, p. 72)
 
-| Level | BAB | Fort | Ref | Will | Special | Spells per Day |
+| Level | BAB | Fort | Ref | Will | Special | Spellcasting |
 | :---: | :---: | :---: | :---: | :---: | :--- | :--- |
 | 1st | +1 | +2 | +2 | +0 | 1st favored enemy, animal companion, wild empathy | — |
 | 2nd | +2 | +3 | +3 | +0 | Bonus feat, woodland stride | +1 level of existing divine spellcasting class |
@@ -33,14 +33,14 @@
 | 15th | +15 | +9 | +9 | +5 | 4th favored enemy | — |
 
 ## Class Features
-### Spells per Day
+### Spellcasting
 - At every even-numbered level, gain new spells per day as if gaining a level in an existing divine spellcasting class.
 
 ### Unique Spells
 - Gain access to spells unique to the standard ranger spell list in the *Player's Handbook*, at the same levels indicated for the standard ranger. (Unique ranger spells from other books may be available at the DM's discretion.)
 
 ### Animal Companion (Ex)
-- At 1st level, gain an animal companion identical to the standard druid ability of the same name.
+- **1st level**: Gain an animal companion identical to the standard druid ability of the same name.
 - If you already have an animal companion from another class, prestige ranger levels stack with those class levels to determine the companion's abilities.
 
 ### Favored Enemy (Ex)
@@ -51,8 +51,8 @@
 - If you already have wild empathy from another class, prestige ranger levels stack with those class levels for wild empathy checks.
 
 ### Bonus Feat
-- At 2nd level, gain either Manyshot (requires Rapid Shot) or Improved Two-Weapon Fighting (requires Two-Weapon Fighting) as a bonus feat, ignoring all other normal prerequisites.
-- At 7th level, gain either Improved Precise Shot (requires Manyshot and Rapid Shot) or Greater Two-Weapon Fighting (requires Two-Weapon Fighting and Improved Two-Weapon Fighting) as a bonus feat, ignoring all other normal prerequisites.
+- **2nd level**: Gain either Manyshot (requires Rapid Shot) or Improved Two-Weapon Fighting (requires Two-Weapon Fighting) as a bonus feat, ignoring all other normal prerequisites.
+- **7th level**: Gain either Improved Precise Shot (requires Manyshot and Rapid Shot) or Greater Two-Weapon Fighting (requires Two-Weapon Fighting and Improved Two-Weapon Fighting) as a bonus feat, ignoring all other normal prerequisites.
 
 ### Woodland Stride (Ex)
 - Functions as the standard ranger ability of the same name.

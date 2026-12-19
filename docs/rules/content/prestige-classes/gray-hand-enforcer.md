@@ -26,19 +26,19 @@
 ### Spellcasting
 - At every level beyond 1st, gain new spells per day, caster level, and spells known (if applicable) as if you had gained a level in a spellcasting class you belonged to before entering this prestige class (chosen upon entry if you have more than one).
 
-### Damage Reduction (Ex, p. 78)
+### Damage Reduction (Ex)
 - Subtract 1 from damage taken from each weapon or natural attack at 1st level, 2 at 3rd level, and 3 at 5th level (cannot reduce damage below 0).
 
 ### Gray Hand Token
 - Grants a +5 bonus on Charisma-based skill checks against any officer or official of Waterdeep when shown.
 - The bearer may not be arrested or hindered in Waterdeep unless the arresting official is a Lord, magistrate, or civilar of the Guard or Watch.
 
-### Dragonward Strike (Su, p. 79)
+### Dragonward Strike (Su)
 - Usable 1/day at 2nd level and 2/day at 4th level, only within 10 miles of Waterdeep.
 - Either make a single melee attack (declared before rolling) with a +4 bonus on the attack roll and a damage bonus equal to your Gray Hand enforcer level, OR empower a single spell as if with Empower Spell without preparing it ahead of time or increasing the spell slot level.
 
-### Spell Resistance (Ex, p. 79)
-- At 4th level, gain spell resistance equal to 5 + your character level.
+### Spell Resistance (Ex)
+- **4th level**: Gain spell resistance equal to 5 + your character level.
 
-### Lords’ Boon (Su, p. 79)
-- At 5th level, heal up to 20 hit points of your own wounds per day (all at once or spread across multiple uses).
+### Lords’ Boon (Su)
+- **5th level**: Heal up to 20 hit points of your own wounds per day (all at once or spread across multiple uses).

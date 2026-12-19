@@ -30,12 +30,12 @@
 - Functions only when wearing no armor and armed only with one or more daggers, kukris, or punching daggers; lost whenever flat-footed or otherwise denied Dexterity modifier to AC.
 
 ### Bleeding Wound (Ex)
-- At 2nd level and higher, on a successful dagger sneak attack, may sacrifice `1d6` points of dagger sneak attack damage to inflict a bleeding wound that deals `1` point of damage per round thereafter.
+- **2nd level**: On a successful dagger sneak attack, may sacrifice `1d6` points of dagger sneak attack damage to inflict a bleeding wound that deals `1` point of damage per round thereafter.
 - Multiple bleeding wounds are cumulative (`2` wounds = `2` damage/round, etc.). Stopped only by a DC 15 Heal check or any *cure* or other healing spell. Creatures immune to sneak attack are immune to bleeding wounds.
 
 ### Uncanny Feint (Ex)
-- At 3rd level, can feint in combat as a move action rather than a standard action; at 5th level, can feint in combat as a free action. Usable once per round.
+- **3rd level**: Can feint in combat as a move action rather than a standard action; at 5th level, can feint in combat as a free action. Usable once per round.
 - Usable only when armed with a dagger, kukri, or punching dagger.
 
 ### Feint Mastery (Ex)
-- At 4th level, when armed with a dagger, kukri, or punching dagger, can take 10 on all Bluff checks when feinting in combat, even when stress and distractions would normally prevent doing so.
+- **4th level**: When armed with a dagger, kukri, or punching dagger, can take 10 on all Bluff checks when feinting in combat, even when stress and distractions would normally prevent doing so.

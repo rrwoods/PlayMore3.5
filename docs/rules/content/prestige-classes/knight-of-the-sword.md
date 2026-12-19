@@ -17,7 +17,7 @@
 
 ## Class Progression (Table 2-6, p. 58)
 
-| Level | BAB | Fort | Ref | Will | Special | Spells per Day |
+| Level | BAB | Fort | Ref | Will | Special | Spellcasting |
 | :---: | :---: | :---: | :---: | :---: | :--- | :--- |
 | 1st | +0 | +2 | +0 | +2 | Smite evil (1/day), aura of good | +1 level of existing divine class |
 | 2nd | +1 | +3 | +0 | +3 | Turn undead | +1 level of existing divine class |
@@ -32,7 +32,7 @@
 
 ## Class Features
 
-### Spells per Day / Spells Known
+### Spellcasting
 - At every level, advances spells per day (and spells known, if applicable) and caster level of an existing divine spellcasting class (no other class features gained). Divine powers are granted by Kiri-Jolith.
 
 ### Smite Evil (Su)
@@ -42,13 +42,13 @@
 - Aura of good power equals `class level + cleric/mystic level`.
 
 ### Turn Undead (Su)
-- At 2nd level, turn undead `3 + Cha modifier` times/day as a cleric of `class level - 1`. If also a cleric, add `Knight of the Sword level - 1` to cleric level (no extra daily uses).
+- **2nd level**: Turn undead `3 + Cha modifier` times/day as a cleric of `class level - 1`. If also a cleric, add `Knight of the Sword level - 1` to cleric level (no extra daily uses).
 
 ### Aura of Courage (Su)
-- At 3rd level, +4 morale bonus on saves against fear; allies within 10 ft. also gain a +4 morale bonus against fear.
+- **3rd level**: +4 morale bonus on saves against fear; allies within 10 ft. also gain a +4 morale bonus against fear.
 
 ### Soul of Knighthood (Su)
-- At 10th level, any weapon wielded is treated as a *holy* weapon for overcoming DR of evil outsiders.
+- **10th level**: Any weapon wielded is treated as a *holy* weapon for overcoming DR of evil outsiders.
 - 1/day, cloak self in *holy aura* for 10 rounds (self only, does not extend to allies).
 
 ## Ex-Knights of Solamnia (p. 55)

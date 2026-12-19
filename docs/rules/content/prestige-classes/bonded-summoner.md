@@ -13,7 +13,7 @@
 
 ## Class Progression (Table 1–7, p. 16)
 
-| Level | BAB | Fort | Ref | Will | Special | Spells per Day |
+| Level | BAB | Fort | Ref | Will | Special | Spellcasting |
 | :---: | :---: | :---: | :---: | :---: | :--- | :--- |
 | 1st | +0 | +0 | +0 | +2 | Elemental companion (Medium), resistance to energy 5 | — |
 | 2nd | +1 | +0 | +0 | +3 | — | +1 level of existing arcane spellcasting class |
@@ -28,11 +28,11 @@
 
 ## Class Features
 
-### Spells per Day
+### Spellcasting
 - At every even-numbered level (and 10th level per Table 1–7), gain new spells per day (and effective caster level) as if gaining a level in an existing arcane spellcasting class (chosen at entry if multiple). Does not grant other class benefits (metamagic, item creation feats, etc.).
 
 ### Elemental Companion (Ex)
-- At 1st level, choose air, earth, fire, or water (permanent choice). Calls a Medium elemental of that type, replacing the familiar.
+- **1st level**: Choose air, earth, fire, or water (permanent choice). Calls a Medium elemental of that type, replacing the familiar.
 - Size progression: Large at 3rd, Huge at 5th, greater elemental at 7th, elder elemental at 9th.
 - If the elemental dies, the bonded summoner takes damage equal to the elemental's HD and 1d4 points of damage to each ability score; may summon a new elemental of the same kind 24 hours later. Dismissing it deals no damage, but requires waiting 24 hours before summoning another.
 - **Arcane Level** (bonded summoner levels + other arcane spellcasting levels):
@@ -48,10 +48,10 @@
 - Immune to sleep effects at 3rd, poison at 5th, paralysis and stunning at 7th, and critical hits at 10th level.
 
 ### Cannot Be Flanked (Ex)
-- At 9th level, cannot be flanked.
+- **9th level**: Cannot be flanked.
 
 ### Elemental Form (Su)
-- At 10th level, 1/day transform into an elder elemental of the chosen element and back as a standard action that does not provoke attacks of opportunity. Functions like *polymorph*, lasting 10 hours or until changing back.
+- **10th level**: 1/day transform into an elder elemental of the chosen element and back as a standard action that does not provoke attacks of opportunity. Functions like *polymorph*, lasting 10 hours or until changing back.
 
 ### Elemental Type
-- At 10th level, type changes to elemental with the subtype of the chosen element (losing any other elemental subtypes).
+- **10th level**: Type changes to elemental with the subtype of the chosen element (losing any other elemental subtypes).

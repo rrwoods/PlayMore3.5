@@ -49,13 +49,13 @@
 - Functions as the [druid class feature](../classes/totemist.md#wild-empathy-ex); stacks with wild empathy levels from other classes.
 
 ### First Totem
-- At 2nd level, gain a `+4` bonus on checks with the group-specific skill: Apelord (Climb), Bearlord (Intimidate), Birdlord (Spot), Catlord (Move Silently), Horselord (Jump), Sharklord (Swim), Snakelord (Escape Artist), Wolflord (Survival).
+- **2nd level**: Gain a `+4` bonus on checks with the group-specific skill: Apelord (Climb), Bearlord (Intimidate), Birdlord (Spot), Catlord (Move Silently), Horselord (Jump), Sharklord (Swim), Snakelord (Escape Artist), Wolflord (Survival).
 
 ### Low-Light Vision (Ex)
-- At 2nd level, gain low-light vision (2× human range in shadowy illumination, retaining color and detail). If already possessed, improves to 3× human range.
+- **2nd level**: Gain low-light vision (2× human range in shadowy illumination, retaining color and detail). If already possessed, improves to 3× human range.
 
 ### Wild Aspect (Su)
-- Starting at 3rd level, assume an aspect of the selected group as a swift action (no AoO), lasting `1 minute/level` unless otherwise noted. Usable `1/day` at 3rd level, `2/day` at 6th, and `3/day` at 9th; upgrades at 7th level.
+- **3rd level**: Assume an aspect of the selected group as a swift action (no AoO), lasting `1 minute/level` unless otherwise noted. Usable `1/day` at 3rd level, `2/day` at 6th, and `3/day` at 9th; upgrades at 7th level.
 - If the animal lord has wild shape, may spend one daily use of wild shape to assume wild aspect instead (uses wild aspect duration).
 - If the character already has a natural attack of the same type, use the superior damage. When wielding a weapon, gained natural attacks can be used as secondary natural weapons if the corresponding limbs are free.
 - **Group Effects**:
@@ -69,10 +69,10 @@
   - **Wolflord**: Gain [scent](../../mechanics/senses.md#scent) for `10 minutes/level`. At 7th level: duration increases to `1 hour/level`.
 
 ### Speak with Animals (Sp)
-- Starting at 4th level, use *speak with animals* `1/day` to converse with animals of the selected group.
+- **4th level**: Use *speak with animals* `1/day` to converse with animals of the selected group.
 
 ### Summon Animal (Sp)
-- Starting at 5th level, `1/day`, functions as *summon nature's ally V* (duration `1 minute/class level`), restricted to the selected group:
+- **5th level**: `1/day`, functions as *summon nature's ally V* (duration `1 minute/class level`), restricted to the selected group:
   - **Apelord**: `1d3` dire apes or `1d4+1` apes.
   - **Bearlord**: `1` polar bear, `1d3` brown bears, or `1d4+1` black bears.
   - **Birdlord**: `1d4+1` eagles, giant eagles*, giant owls*, hawks, ravens, or owls (*nonevil birdlords only).
@@ -83,16 +83,16 @@
   - **Wolflord**: `1d4+1` dire wolves or wolves.
 
 ### Second Totem
-- At 6th level, gain a group-specific bonus feat without needing to meet prerequisites (if already possessed, choose any feat for which prerequisites are met): Apelord (Brachiation), Bearlord (Improved Grapple), Birdlord (Flyby Attack), Catlord (Lightning Reflexes), Horselord (Trample), Sharklord (Improved Critical \[bite\]), Snakelord (Improved Initiative), Wolflord (Improved Trip).
+- **6th level**: Gain a group-specific bonus feat without needing to meet prerequisites (if already possessed, choose any feat for which prerequisites are met): Apelord (Brachiation), Bearlord (Improved Grapple), Birdlord (Flyby Attack), Catlord (Lightning Reflexes), Horselord (Trample), Sharklord (Improved Critical \[bite\]), Snakelord (Improved Initiative), Wolflord (Improved Trip).
 
 ### Animal Growth (Sp)
-- Starting at 7th level, `1/day`, use *animal growth* on a single animal of the selected group as a swift action (CL = animal lord level).
+- **7th level**: `1/day`, use *animal growth* on a single animal of the selected group as a swift action (CL = animal lord level).
 
 ### Animal Telepathy (Su)
-- Starting at 8th level, converse telepathically with any animal of the selected group visible within 100 ft.
+- **8th level**: Converse telepathically with any animal of the selected group visible within 100 ft.
 
 ### Third Totem
-- At 10th level, gain a permanent `+2` increase to a group-specific ability score: Apelord (+2 Str), Bearlord (+2 Con), Birdlord (+2 Wis), Catlord (+2 Dex), Horselord (+2 Con), Sharklord (+2 Str), Snakelord (+2 Cha), Wolflord (+2 Str).
+- **10th level**: Gain a permanent `+2` increase to a group-specific ability score: Apelord (+2 Str), Bearlord (+2 Con), Birdlord (+2 Wis), Catlord (+2 Dex), Horselord (+2 Con), Sharklord (+2 Str), Snakelord (+2 Cha), Wolflord (+2 Str).
 
 ## Epic Progression
 - **Source**: *Epic Level Handbook* (web supplement), p. 2 (3.0e *Masters of the Wild* ported to 3.5e)

@@ -33,11 +33,11 @@
 - Gains a `+4` bonus on Fortitude saves to resist disease.
 
 ### Will of the Chosen (Ex)
-- At 2nd level, gains a `+2` morale bonus on Will saves while within 60 feet of the master.
+- **2nd level**: Gains a `+2` morale bonus on Will saves while within 60 feet of the master.
 
 ### Bravery of the Chosen (Ex)
-- At 3rd level, while within 30 feet of the master, gains a `+1` morale bonus on melee attack rolls and melee damage rolls (`+2` if the master is reduced to half or less of its full normal hit points).
+- **3rd level**: While within 30 feet of the master, gains a `+1` morale bonus on melee attack rolls and melee damage rolls (`+2` if the master is reduced to half or less of its full normal hit points).
 - The bonus disappears if the master is destroyed.
 
 ### Unnatural Aura (Su)
-- At 3rd level, wild or domesticated animals sense the death's chosen's unnatural presence out to 30 feet. They do not willingly approach nearer and become panicked if forced to do so, remaining panicked while within 30 feet.
+- **3rd level**: Wild or domesticated animals sense the death's chosen's unnatural presence out to 30 feet. They do not willingly approach nearer and become panicked if forced to do so, remaining panicked while within 30 feet.

@@ -32,7 +32,7 @@
 | 19th | +9/+4 | +6 | +6 | +11 | Craft Wondrous Item |
 | 20th | +10/+5 | +6 | +6 | +12 | Advanced learning, lich transformation |
 
-### Spells per Day
+### Spellcasting
 
 | Level | 1st | 2nd | 3rd | 4th | 5th | 6th | 7th | 8th | 9th |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |

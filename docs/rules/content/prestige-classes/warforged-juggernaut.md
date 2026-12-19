@@ -24,7 +24,7 @@
 ## Class Features
 
 ### Armor Spikes (Ex)
-- At 1st level, grows permanent adamantine armor spikes dealing 1d6 piercing damage on a successful grapple (1d8 at 4th level).
+- **1st level**: Grows permanent adamantine armor spikes dealing 1d6 piercing damage on a successful grapple (1d8 at 4th level).
 
 ### Expert Bull Rush (Ex)
 - Add warforged juggernaut class level to Str checks for bull rush attempts, defending against bull rush, and breaking down doors.
@@ -45,10 +45,10 @@
 - **IV (5th)**: Immune to ability damage and ability drain.
 
 ### Extended Charge (Ex)
-- At 2nd level, +5 ft. to speed when making a charge.
+- **2nd level**: +5 ft. to speed when making a charge.
 
 ### Healing Immunity
-- At 3rd level, immune to the effects of spells from the healing subschool that heal hit point damage, and cannot benefit from consumable spells/magic items (such as *heroes' feast* and potions). At 5th level, becomes immune to the effects of all spells from the healing subschool.
+- **3rd level**: Immune to the effects of spells from the healing subschool that heal hit point damage, and cannot benefit from consumable spells/magic items (such as *heroes' feast* and potions). At 5th level, becomes immune to the effects of all spells from the healing subschool.
 
 ### Superior Bull Rush (Ex)
-- At 3rd level, on a successful bull rush, may deal `armor spikes damage + Str modifier` (plus Powerful Charge / Greater Powerful Charge damage if charging) in addition to normal bull rush effects.
+- **3rd level**: On a successful bull rush, may deal `armor spikes damage + Str modifier` (plus Powerful Charge / Greater Powerful Charge damage if charging) in addition to normal bull rush effects.

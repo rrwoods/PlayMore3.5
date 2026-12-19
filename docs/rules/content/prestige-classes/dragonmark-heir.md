@@ -24,7 +24,7 @@
 ## Class Features
 
 ### Lesser Dragonmark
-- At 1st level, gains Lesser Dragonmark as a bonus feat without meeting skill rank prerequisites.
+- **1st level**: Gains Lesser Dragonmark as a bonus feat without meeting skill rank prerequisites.
 
 ### House Status
 - Adds dragonmark heir class level as a bonus on all Charisma-related checks when dealing with members of her own house.
@@ -33,13 +33,13 @@
 - At 2nd level and beyond, maximum action points per level increases by 2.
 
 ### Improved Least Dragonmark
-- At 2nd level, select a second SLA from the house's least dragonmark list, or gain +1 daily use of an existing least dragonmark SLA.
+- **2nd level**: Select a second SLA from the house's least dragonmark list, or gain +1 daily use of an existing least dragonmark SLA.
 
 ### Improved Lesser Dragonmark
-- At 3rd level, select a second SLA from the house's lesser dragonmark list, or gain +1 daily use of an existing lesser dragonmark SLA.
+- **3rd level**: Select a second SLA from the house's lesser dragonmark list, or gain +1 daily use of an existing lesser dragonmark SLA.
 
 ### Greater Dragonmark
-- At 4th level, gains Greater Dragonmark as a bonus feat without meeting skill rank prerequisites.
+- **4th level**: Gains Greater Dragonmark as a bonus feat without meeting skill rank prerequisites.
 
 ### Improved Greater Dragonmark
-- At 5th level, gain +1 daily use of the greater dragonmark SLA.
+- **5th level**: Gain +1 daily use of the greater dragonmark SLA.

@@ -43,23 +43,23 @@
 - While on her bonded mount, both the griffonrider and her griffon have access to the Flyby Attack feat.
 
 ### Aerial Evasion (Ex)
-- Starting at 2nd level, while airborne on her bonded mount (unless the griffon carries a medium load), both rider and mount gain evasion: make a single Reflex save using the better of their two bonuses; on a success, both take no damage.
-- At 8th level, **Superior Aerial Evasion (Ex)** reduces damage to half on a failed save.
+- **2nd level**: While airborne on her bonded mount (unless the griffon carries a medium load), both rider and mount gain evasion: make a single Reflex save using the better of their two bonuses; on a success, both take no damage.
+- **8th level**: **Superior Aerial Evasion (Ex)** reduces damage to half on a failed save.
 
 ### Improved Mounted Combat (Ex)
-- At 3rd, 5th, and 7th level, increase by 1 the number of Ride checks attempted per round to negate a hit against the mount (2/round at 3rd, 3/round at 5th, 4/round at 7th).
+- **3rd, 5th, and 7th level**: Increase by 1 the number of Ride checks attempted per round to negate a hit against the mount (2/round at 3rd, 3/round at 5th, 4/round at 7th).
 
 ### Hover (Ex)
-- Starting at 4th level, while ridden, the bonded mount can halt forward motion and hover in place, fly straight down, or fly straight up regardless of maneuverability. While hovering, the griffon can perform a full attack action but cannot rake.
+- **4th level**: While ridden, the bonded mount can halt forward motion and hover in place, fly straight down, or fly straight up regardless of maneuverability. While hovering, the griffon can perform a full attack action but cannot rake.
 
 ### Power Dive (Ex)
-- At 6th level, while riding her mount, the griffonrider can direct it to start at least 50 ft. above a target and charge with both foreclaws simultaneously, making a single attack dealing `2d4 + 1.5 × Str bonus` damage, and may fly past and alter course after the attack.
+- **6th level**: While riding her mount, the griffonrider can direct it to start at least 50 ft. above a target and charge with both foreclaws simultaneously, making a single attack dealing `2d4 + 1.5 × Str bonus` damage, and may fly past and alter course after the attack.
 
 ### Superior Flight (Ex)
-- Starting at 9th level, while airborne and ridden, the bonded mount's fly speed increases to 100 ft. (good).
+- **9th level**: While airborne and ridden, the bonded mount's fly speed increases to 100 ft. (good).
 
 ### Fell Swoop (Ex)
-- At 10th level, the bonded mount deals double damage in a power dive attack (as if with Spirited Charge).
+- **10th level**: The bonded mount deals double damage in a power dive attack (as if with Spirited Charge).
 
 ## Ex-Griffonriders (p. 20)
 - Sworn to defend Aglarond, obey the Simbul or her proxy, and uphold the law.

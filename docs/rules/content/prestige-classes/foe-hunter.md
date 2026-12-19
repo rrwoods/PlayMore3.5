@@ -37,10 +37,10 @@
 - Not multiplied on a critical hit; applies even to creatures immune to critical hits. Subdual damage only with sap or unarmed strike.
 
 ### Hated Enemy Damage Reduction (Ex)
-- At 2nd level, DR `3/–` against attacks from hated enemy, increasing by `+2/–` every two levels (up to `11/–` at 10th). Does not stack with other DR.
+- **2nd level**: DR `3/–` against attacks from hated enemy, increasing by `+2/–` every two levels (up to `11/–` at 10th). Does not stack with other DR.
 
 ### Hated Enemy Spell Resistance (Ex)
-- At 4th level, SR `15 + class level` against spells and SLAs from hated enemy. Stacks with other applicable SR (do not count character level twice or stack two non-stacking SRs with each other; *FAQ*, p. 3).
+- **4th level**: SR `15 + class level` against spells and SLAs from hated enemy. Stacks with other applicable SR (do not count character level twice or stack two non-stacking SRs with each other; *FAQ*, p. 3).
 
 ### Death Attack (Ex)
-- At 10th level, death attack against a hated enemy denied its Dexterity bonus to AC; functions like assassin's death attack except any damaging melee attack qualifies (sneak attack not required).
+- **10th level**: Death attack against a hated enemy denied its Dexterity bonus to AC; functions like assassin's death attack except any damaging melee attack qualifies (sneak attack not required).

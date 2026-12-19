@@ -33,16 +33,16 @@
 - Add reachrunner level as a bonus on Spot and Listen checks.
 
 ### Nature's Stride (Ex)
-- At 2nd level, in natural outdoor terrain, squares costing 2 squares of movement cost 1 square, and squares costing 4 squares cost 2 squares.
+- **2nd level**: In natural outdoor terrain, squares costing 2 squares of movement cost 1 square, and squares costing 4 squares cost 2 squares.
 
 ### Swift Tracker (Ex)
-- At 3rd level, move at normal speed while following tracks (as ranger ability).
+- **3rd level**: Move at normal speed while following tracks (as ranger ability).
 
 ### Shifter Endurance (Ex)
-- At 3rd level, while shifting, gain +2 bonus on Con checks, Con-based skill checks, and Fortitude saves, and +2 rounds to shifting duration.
+- **3rd level**: While shifting, gain +2 bonus on Con checks, Con-based skill checks, and Fortitude saves, and +2 rounds to shifting duration.
 
 ### Run
-- At 4th level, gain Run as a bonus feat.
+- **4th level**: Gain Run as a bonus feat.
 
 ### Pouncing Ambush (Ex)
-- At 5th level, while shifting, make a full attack at the end of a charge against a flat-footed opponent.
+- **5th level**: While shifting, make a full attack at the end of a charge against a flat-footed opponent.

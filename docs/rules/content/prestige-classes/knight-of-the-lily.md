@@ -34,19 +34,19 @@
 - +1d6 at 1st level (+2d6 at 4th, +3d6 at 7th, +4d6 at 10th), functioning as rogue sneak attack and stacking with sneak attack from other sources.
 
 ### Demoralize (Ex)
-- At 2nd level, +2 profane bonus on Intimidate checks to demoralize in combat; demoralized target is shaken for 1 round per class level.
+- **2nd level**: +2 profane bonus on Intimidate checks to demoralize in combat; demoralized target is shaken for 1 round per class level.
 
 ### Fight to the Death (Ex)
-- At 3rd level, gain Diehard as a bonus feat (without needing prerequisites).
+- **3rd level**: Gain Diehard as a bonus feat (without needing prerequisites).
 
 ### Unbreakable Will (Su)
-- At 4th level, immune to fear effects and gain a +2 morale bonus on saves against mind-affecting magic (+4 at 8th level).
+- **4th level**: Immune to fear effects and gain a +2 morale bonus on saves against mind-affecting magic (+4 at 8th level).
 
 ### Armored Mobility (Ex)
-- At 6th level, treat heavy armor as medium armor for all purposes (including running speed) and reduce heavy armor check penalty by 1 (stacks with masterwork and dragonmetal).
+- **6th level**: Treat heavy armor as medium armor for all purposes (including running speed) and reduce heavy armor check penalty by 1 (stacks with masterwork and dragonmetal).
 
 ### One Thought (Su)
-- At 10th level, not surprised or flat-footed if any other Knight of the Lily within 100 ft. is not surprised or flat-footed; cannot be flanked unless every other Knight of the Lily within 100 ft. is also flanked (benefit applies only to 10th-level knights).
+- **10th level**: Not surprised or flat-footed if any other Knight of the Lily within 100 ft. is not surprised or flat-footed; cannot be flanked unless every other Knight of the Lily within 100 ft. is also flanked (benefit applies only to 10th-level knights).
 
 ## Ex-Knights of Neraka (p. 62)
 - Ceasing to be lawful evil or grossly violating the Code results in stripping of title and inability to advance further in any of the three Knights of Neraka orders.

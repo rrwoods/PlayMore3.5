@@ -36,16 +36,16 @@
 - When unarmored and wielding a katana, add Int bonus to Dex bonus for AC (lost when flat-footed).
 
 ### Lightning Blade (Ex)
-- At 2nd level, add Cha modifier to initiative checks (in addition to Dex modifier).
+- **2nd level**: Add Cha modifier to initiative checks (in addition to Dex modifier).
 
 ### Bonus Feats
-- At 4th and 9th level, choose from: Dodge (Mobility, Spring Attack), Combat Expertise (Improved Disarm, Improved Trip, Whirlwind Attack), Skill Focus (Iaijutsu Focus), Toughness.
+- **4th and 9th level**: Choose from: Dodge (Mobility, Spring Attack), Combat Expertise (Improved Disarm, Improved Trip, Whirlwind Attack), Skill Focus (Iaijutsu Focus), Toughness.
 
 ### Strike from the Void (Ex)
-- At 5th level, add Cha modifier to each extra damage die gained from Iaijutsu Focus.
+- **5th level**: Add Cha modifier to each extra damage die gained from Iaijutsu Focus.
 
 ### One Strike, Two Cuts (Ex)
-- At 8th level, make two attacks with a katana as a standard action (including during the strike phase of an iaijutsu duel).
+- **8th level**: Make two attacks with a katana as a standard action (including during the strike phase of an iaijutsu duel).
 
 ### Strike with No Thought (Ex)
-- At 10th level, when beginning normal combat (not an iaijutsu duel) within melee reach of an opponent, gain a free surprise round (even if foes are aware) to make a single attack action with a katana.
+- **10th level**: When beginning normal combat (not an iaijutsu duel) within melee reach of an opponent, gain a free surprise round (even if foes are aware) to make a single attack action with a katana.

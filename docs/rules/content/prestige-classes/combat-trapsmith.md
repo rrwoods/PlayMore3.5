@@ -62,13 +62,13 @@
   - **Stinkburst**: Duplicates *stinking cloud* in the trapped square only (Fortitude negates; new save each round remaining in the cloud).
 
 ### Trap Sense (Ex)
-- At 1st level (`+1`), 3rd (`+2`), and 5th (`+3`), functions as the [barbarian ability](../classes/rogue.md#trap-sense-ex). If you already have trap sense, this class feature stacks for the purpose of determining the total bonus.
+- **1st level**: (`+1`) 3rd (`+2`), and 5th (`+3`), functions as the [barbarian ability](../classes/rogue.md#trap-sense-ex). If you already have trap sense, this class feature stacks for the purpose of determining the total bonus.
 
 ### Skill Focus
-- At 2nd level, gain Skill Focus (Craft \[trapmaking\]) as a bonus feat (or any feat for which you meet the prerequisites if you already have it).
+- **2nd level**: Gain Skill Focus (Craft \[trapmaking\]) as a bonus feat (or any feat for which you meet the prerequisites if you already have it).
 
 ### Improvised Materials (Ex)
-- At 4th level, craft combat traps from raw materials at hand without a combat trapsmith's kit by increasing the Craft (trapmaking) DC by `+5`.
+- **4th level**: Craft combat traps from raw materials at hand without a combat trapsmith's kit by increasing the Craft (trapmaking) DC by `+5`.
 
 ### Expert Trapsetter (Ex)
-- At 5th level, set a combat trap as a standard action without provoking attacks of opportunity.
+- **5th level**: Set a combat trap as a standard action without provoking attacks of opportunity.

@@ -14,7 +14,7 @@
 - **Special**: Upon meeting the above requirements, receives a dream showing the route to a rimefire eidolon's iceberg (as *discern location*); must travel to the iceberg and accept the bond of the rimefire eidolon within.
 
 ## Class Progression (Table 3–9, p. 67)
-| Level | BAB | Fort | Ref | Will | Special | Spells per Day |
+| Level | BAB | Fort | Ref | Will | Special | Spellcasting |
 | :--- | :---: | :---: | :---: | :---: | :--- | :--- |
 | 1st | +0 | +2 | +0 | +2 | Rimefire bond, detect minion of Iborighu | +1 level of existing class |
 | 2nd | +1 | +3 | +0 | +3 | — | +1 level of existing class |
@@ -28,7 +28,7 @@
 | 10th | +5 | +7 | +3 | +7 | Iceberg, rimefire apotheosis | +1 level of existing class |
 
 ## Class Features
-### Spells per Day / Spells Known
+### Spellcasting
 - At each rimefire witch level, gains spells per day (and spells known, if applicable) as if advancing a level in one previously held spellcasting class (no other class features gained).
 
 ### Rimefire Bond (Su)

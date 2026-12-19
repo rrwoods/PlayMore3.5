@@ -90,20 +90,20 @@
 
 ### Bonus Feats
 - Gains item creation feats at listed levels: Scribe Scroll (1st), Brew Potion (2nd), Craft Wondrous Item (3rd), Craft Magic Arms and Armor (5th), Craft Wand (6th), Craft Rod (9th), Craft Staff (12th), Forge Ring (14th).
-- At 4th, 8th, 12th, 16th, and 20th level, gains a bonus feat from: any metamagic feat, Attune Magic Weapon, Craft Construct, Exceptional Artisan, Extra Rings, Extraordinary Artisan, Legendary Artisan, or Wand Mastery.
+- **4th, 8th, 12th, 16th, and 20th level**: Gains a bonus feat from: any metamagic feat, Attune Magic Weapon, Craft Construct, Exceptional Artisan, Extra Rings, Extraordinary Artisan, Legendary Artisan, or Wand Mastery.
 
 ### Craft Homunculus (Ex)
-- At 4th level, can create a homunculus (including other homunculus types such as ECS pp. 284–287) as if possessing Craft Construct (emulating *arcane eye*, *mending*, *mirror image*; paying gp/XP or craft reserve).
+- **4th level**: Can create a homunculus (including other homunculus types such as ECS pp. 284–287) as if possessing Craft Construct (emulating *arcane eye*, *mending*, *mirror image*; paying gp/XP or craft reserve).
 - Can upgrade an existing homunculus by adding 1 HD for 2,000 gp and 160 XP (max HD = `master's HD - 2`). At >6 HD, homunculus becomes Small (+4 Str, -2 Dex, damage 1d6, +10 hp; never grows larger than Small).
 
 ### Retain Essence (Su)
-- At 5th level, spend 1 day with a magic item (must have its item creation feat) to destroy it and add its creation XP (pro-rated for remaining charges on charged items) to the craft reserve; lost if not spent before next level.
+- **5th level**: Spend 1 day with a magic item (must have its item creation feat) to destroy it and add its creation XP (pro-rated for remaining charges on charged items) to the craft reserve; lost if not spent before next level.
 
 ### Metamagic Spell Trigger (Su)
-- At 7th level, apply a known metamagic feat to a charged spell trigger item (must have its item creation feat) by expending additional charges equal to the metamagic level adjustment. Still Spell confers no benefit; unusable on chargeless items.
+- **7th level**: Apply a known metamagic feat to a charged spell trigger item (must have its item creation feat) by expending additional charges equal to the metamagic level adjustment. Still Spell confers no benefit; unusable on chargeless items.
 
 ### Metamagic Spell Completion (Su)
-- At 11th level, apply a known metamagic feat to a spell completion item (must have its item creation feat) `3 + Int modifier` times/day. UMD DC = `20 + (3 × modified spell level)`.
+- **11th level**: Apply a known metamagic feat to a spell completion item (must have its item creation feat) `3 + Int modifier` times/day. UMD DC = `20 + (3 × modified spell level)`.
 
 ### Skill Mastery
-- At 13th level, can take 10 on Spellcraft and Use Magic Device checks even under stress or distraction.
+- **13th level**: Can take 10 on Spellcraft and Use Magic Device checks even under stress or distraction.

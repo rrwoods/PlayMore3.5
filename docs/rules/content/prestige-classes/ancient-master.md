@@ -46,16 +46,16 @@
 - Use *dimension door* (CL = ancient master level) 1/day at 5th, 2/day at 8th.
 
 ### Shadow Concealment (Su)
-- At 6th level (1/day; 2/day at 9th), become incorporeal shadow form for 1 min./ancient master level; gain +10 circumstance bonus on Hide checks.
+- **6th level**: (1/day; 2/day at 9th) become incorporeal shadow form for 1 min./ancient master level; gain +10 circumstance bonus on Hide checks.
 
 ### Baleful Teleport (Sp)
-- At 7th level (1/day; 2/day at 10th), deal 9d6 damage to target creature or object (max 300 lb.); Will half (DC 10 + ancient master level + Cha mod). *Dimensional anchor* grants immunity. 5th-level spell equivalent.
+- **7th level**: (1/day; 2/day at 10th) deal 9d6 damage to target creature or object (max 300 lb.); Will half (DC 10 + ancient master level + Cha mod). *Dimensional anchor* grants immunity. 5th-level spell equivalent.
 
 ### Claws of the Vampire (Sp)
-- At 8th level (1/day, 1 hour/ancient master level), grow claws (1d8 base damage, no AoO) and heal half the base damage dealt. Works with extra-attack feats/spells. 4th-level spell equivalent.
+- **8th level**: (1/day, 1 hour/ancient master level) grow claws (1d8 base damage, no AoO) and heal half the base damage dealt. Works with extra-attack feats/spells. 4th-level spell equivalent.
 
 ### Mind Probe (Sp)
-- At 9th level (1/day, 1 min./ancient master level), read thoughts of 1 living creature within 30 ft. (Fort negates DC 10 + ancient master level + Cha mod; *mind blank* grants immunity). Learn 1 answer/round telepathically (sleeping target gets Will save to wake after each question). 5th-level spell equivalent.
+- **9th level**: (1/day, 1 min./ancient master level) read thoughts of 1 living creature within 30 ft. (Fort negates DC 10 + ancient master level + Cha mod; *mind blank* grants immunity). Learn 1 answer/round telepathically (sleeping target gets Will save to wake after each question). 5th-level spell equivalent.
 
 ### Disintegrate (Sp)
-- At 10th level, use *disintegrate* (CL 10th) 1/day.
+- **10th level**: Use *disintegrate* (CL 10th) 1/day.

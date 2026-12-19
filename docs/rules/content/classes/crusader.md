@@ -39,7 +39,7 @@
 - Must ready a maneuver before using it; maneuvers usable by crusaders are extraordinary abilities unless otherwise noted in the maneuver description.
 - Maneuvers are not affected by spell resistance and do not provoke attacks of opportunity when initiated.
 - Learn additional maneuvers at higher levels per Table 1–1; must meet a maneuver's prerequisites and cannot exceed the [maximum maneuver level for initiator level](../../subsystems/maneuvers.md#4-initiator-level-and-maneuver-access-formulas).
-- At 4th level and every even-numbered crusader level thereafter (6th, 8th, 10th, etc.), may swap 1 known maneuver for a new maneuver of any level up to the highest level you can learn, provided you meet the new maneuver's prerequisites.
+- **4th level and every even-numbered crusader level thereafter (6th**: 8th, 10th, etc.), may swap 1 known maneuver for a new maneuver of any level up to the highest level you can learn, provided you meet the new maneuver's prerequisites.
 
 ### Maneuvers Readied
 - Ready 5 maneuvers at 1st level; readied count increases at 10th (6) and 20th (7) level.
@@ -77,18 +77,18 @@
 | 30+ | +6 |
 
 ### Indomitable Soul (Ex)
-- Beginning at 2nd level, add your Charisma bonus (if any) as a bonus on Will saves; does not stack with a paladin's divine grace ability.
+- **2nd level**: Add your Charisma bonus (if any) as a bonus on Will saves; does not stack with a paladin's divine grace ability.
 
 ### Zealous Surge (Ex)
-- Beginning at 3rd level, once per day, you may reroll a single saving throw (not an action).
+- **3rd level**: Once per day, you may reroll a single saving throw (not an action).
 - Decide after seeing the die result but before the DM declares success or failure; must abide by the second result even if lower.
 
 ### Smite (Ex)
-- Beginning at 6th level, 1/day (2/day at 18th level), on your next melee attack gain a bonus on the attack roll equal to your Charisma bonus (if any) and a bonus on damage equal to your crusader level.
+- **6th level**: 1/day (2/day at 18th level), on your next melee attack gain a bonus on the attack roll equal to your Charisma bonus (if any) and a bonus on damage equal to your crusader level.
 
 ### Diehard (Ex)
-- At 10th level, gain Diehard as a bonus feat.
+- **10th level**: Gain Diehard as a bonus feat.
 
 ### Mettle (Ex)
-- Beginning at 13th level, on a successful Fortitude or Will save against an attack that normally produces a lesser effect on a successful save (such as Will half or Fortitude partial), you instead negate the effect entirely.
+- **13th level**: On a successful Fortitude or Will save against an attack that normally produces a lesser effect on a successful save (such as Will half or Fortitude partial), you instead negate the effect entirely.
 - Does not apply when unconscious or sleeping.

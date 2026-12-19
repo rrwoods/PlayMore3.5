@@ -26,7 +26,7 @@
 | 9th | +6 | +6 | +3 | +6 | Death ward 3/day |
 | 10th | +7 | +7 | +3 | +7 | Nine lives |
 
-### Spells per Day
+### Spellcasting
 
 | Level | 1st | 2nd | 3rd | 4th |
 | :---: | :---: | :---: | :---: | :---: |

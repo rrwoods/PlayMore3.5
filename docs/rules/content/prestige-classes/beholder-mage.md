@@ -26,9 +26,9 @@
 | 10th | +5 | +3 | +3 | +7 | Ocular transformation | 6 | 6 | 6 | 6 | 6 | 6 | 6 | 6 | 6 | 5 |
 
 ## Class Features
-### Spells
+### Spellcasting
 - Casts arcane spells drawn from the sorcerer/wizard spell list spontaneously (like a sorcerer), with no upper limit on spells known.
-- At 1st level, knows all *PHB* cantrips and two 1st-level spells; learns two additional spells of any castable level at each class level gained.
+- **1st level**: Knows all *PHB* cantrips and two 1st-level spells; learns two additional spells of any castable level at each class level gained.
 - Casting ability is Intelligence: minimum Intelligence `10 + spell level` to learn or cast a spell; save DC is `10 + spell level + Int modifier`; receives bonus spells per day for high Intelligence.
 - Caster level equals `2 × beholder mage level`.
 - **Spell-stalks**: Whenever a beholder mage gains the ability to cast a new spell level, it permanently sacrifices the eye ray of one of its ten small eyestalks to convert that stalk into a spell-stalk for that spell level (all ten eyestalks are spell-stalks at 10th level).
@@ -44,6 +44,6 @@
 - Can perform any attack or defensive action a regular hand can; unarmed strikes with an arcane hand provoke attacks of opportunity unless the beholder mage has Improved Unarmed Strike (and can be used for monk unarmed attacks).
 
 ### Ocular Transformation (Su)
-- At 10th level, the ruined central eye grants spell resistance equal to `Hit Dice + 5` (maximum SR `30`).
+- **10th level**: The ruined central eye grants spell resistance equal to `Hit Dice + 5` (maximum SR `30`).
 - When this SR prevents a spell, the central eye glows red (torch-equivalent light) and stops granting SR until the beholder spends a full-round action (does not provoke attacks of opportunity) to absorb the stored energy.
 - Absorbing the energy ends the glow, restores SR, and heals `5` hit points per spell level absorbed (excess healing above normal maximum HP is lost).

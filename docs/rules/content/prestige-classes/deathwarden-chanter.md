@@ -41,10 +41,10 @@
 - Class level stacks with cleric and paladin levels for turning undead.
 
 ### Iron Soul (Ex)
-- At 2nd level+, gains a +4 bonus on saves against death effects and saves to remove a negative level.
+- **2nd level**: Gains a +4 bonus on saves against death effects and saves to remove a negative level.
 
 ### Great Rune (Sp)
-- At 3rd, 6th, and 9th levels, chooses one rune from Table 1–6 (cannot choose the same rune twice); class level + Wis modifier must equal or exceed the rune's table value:
+- **3rd, 6th, and 9th levels**: Chooses one rune from Table 1–6 (cannot choose the same rune twice); class level + Wis modifier must equal or exceed the rune's table value:
   - **1**: *Spell rune* (Passive; sacrifices spell slot of stored spell's level; functions as *glyph of warding* spell glyph using rune DC).
   - **2**: *Ward rune* (Passive, requires *deep chant*; max 1 active; Fort save or stunned 1d6 rounds, plus *deep chant* 1-mile alert).
   - **3**: *Turning rune* (Passive; sacrifices 1 turn undead use; triggers turn undead at rune location).
@@ -61,4 +61,4 @@
 - At 5th level (1/day) and 10th level (2/day), as a full-round action: either send a 10-word telepathic message to all Deathwarden dwarves within 1 mile, or make a boosted turn undead attempt as if with *Divine Energy Focus* (no daily turn use spent; does not stack with *Divine Energy Focus*).
 
 ### Shepherd Soul (Su)
-- At 7th level+, once per day, forces a ghost within 50 feet to enter the True Afterlife as *dismissal* (uses caster level for save DC; works even within the Manifest Ward).
+- **7th level**: Once per day, forces a ghost within 50 feet to enter the True Afterlife as *dismissal* (uses caster level for save DC; works even within the Manifest Ward).

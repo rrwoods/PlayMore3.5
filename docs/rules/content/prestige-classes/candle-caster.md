@@ -14,7 +14,7 @@
 
 ## Class Progression (Table 3-7, p. 53)
 
-| Level | BAB | Fort | Ref | Will | Special | Spells per Day |
+| Level | BAB | Fort | Ref | Will | Special | Spellcasting |
 | :---: | :---: | :---: | :---: | :---: | :--- | :--- |
 | 1st | +0 | +0 | +0 | +2 | Scribe candle | +1 level of existing class |
 | 2nd | +1 | +0 | +0 | +3 | Extend candle | +1 level of existing class |
@@ -29,7 +29,7 @@
 
 ## Class Features
 
-### Spells per Day
+### Spellcasting
 - At each level, gains new spells per day (and increased effective spellcaster level) as if she had also gained a level in a spellcasting class she belonged to before adding the prestige class.
 - Gains no other benefits of that class (improved undead control/rebuking, metamagic or item creation feats, hit points).
 - Multiclassed spellcasters choose which class receives the progression.
@@ -48,32 +48,32 @@
 - A scribed candle may incorporate any number of the metamagic candle enhancements below, provided their combined slot adjustment does not exceed the caster's normal maximum spell level.
 
 ### Extend Candle
-- At 2nd level, functions as Extend Spell when scribing candles (spell takes up a slot 1 level higher).
+- **2nd level**: Functions as Extend Spell when scribing candles (spell takes up a slot 1 level higher).
 
 ### Unfettered Candle
-- At 3rd level, functions as Brew Potion using candles as an alternative medium (all rules, XP costs, and expenses of Brew Potion apply; max 3rd-level spell).
+- **3rd level**: Functions as Brew Potion using candles as an alternative medium (all rules, XP costs, and expenses of Brew Potion apply; max 3rd-level spell).
 - Any creature that lights an unfettered candle is targeted by its stored spell at the beginning of that creature's next turn.
 
 ### Enlarge Candle
-- At 4th level, functions as Enlarge Spell when scribing candles (spell takes up a slot 1 level higher).
+- **4th level**: Functions as Enlarge Spell when scribing candles (spell takes up a slot 1 level higher).
 
 ### Dipped Candle
-- At 5th level, can store two spells in one candle (scribe each separately, paying full XP and gp costs for both, specifying activation order).
+- **5th level**: Can store two spells in one candle (scribe each separately, paying full XP and gp costs for both, specifying activation order).
 - Lighting triggers the first spell; when its duration ends, the second spell automatically triggers.
 - If the first spell is suppressed by *dispel magic* or ended voluntarily, the second does not trigger (nor is it lost) and can be triggered by relighting the candle.
 - If the second spell requires a target, the candle caster chooses it upon activation if within `30 ft.` of the lit candle; otherwise the candle is the default center of effect.
 
 ### Empower Candle
-- At 6th level, functions as Empower Spell when scribing candles (spell takes up a slot 2 levels higher).
+- **6th level**: Functions as Empower Spell when scribing candles (spell takes up a slot 2 levels higher).
 
 ### Quick Light
-- At 7th level, stored spells take effect immediately as soon as the candle is lit (rather than on the next turn); lighting time is unchanged.
+- **7th level**: Stored spells take effect immediately as soon as the candle is lit (rather than on the next turn); lighting time is unchanged.
 
 ### Heighten Candle
-- At 8th level, functions as Heighten Spell when scribing candles (spell takes up a slot at the new effective level).
+- **8th level**: Functions as Heighten Spell when scribing candles (spell takes up a slot at the new effective level).
 
 ### Striped Candle
-- At 9th level, can store two spells in one candle (scribe each separately, paying full XP and gp costs for both) that trigger simultaneously when lit; the candle caster chooses targets for both effects.
+- **9th level**: Can store two spells in one candle (scribe each separately, paying full XP and gp costs for both) that trigger simultaneously when lit; the candle caster chooses targets for both effects.
 
 ### Maximize Candle
-- At 10th level, functions as Maximize Spell when scribing candles (spell takes up a slot 3 levels higher).
+- **10th level**: Functions as Maximize Spell when scribing candles (spell takes up a slot 3 levels higher).

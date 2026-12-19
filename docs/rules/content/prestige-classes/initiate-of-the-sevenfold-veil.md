@@ -13,7 +13,7 @@
 
 ## Class Progression (Table 2-12, p. 45)
 
-| Level | BAB | Fort | Ref | Will | Special | Spells per Day / Spells Known |
+| Level | BAB | Fort | Ref | Will | Special | Spellcasting |
 | :---: | :---: | :---: | :---: | :---: | :--- | :--- |
 | 1st | +0 | +0 | +0 | +2 | Warding 1/day, unimpeachable abjuration, red veil | +1 level of existing arcane spellcasting class |
 | 2nd | +1 | +0 | +0 | +3 | Unanswerable strike +2, orange veil | +1 level of existing arcane spellcasting class |
@@ -24,7 +24,7 @@
 | 7th | +3 | +2 | +2 | +5 | Kaleidoscopic doom, violet veil, warding 4/day | +1 level of existing arcane spellcasting class |
 
 ## Class Features
-### Spells per Day / Spells Known
+### Spellcasting
 - At each level, gain new spells per day (and spells known, if applicable) as if gaining a level in a prior arcane spellcasting class (no other class benefits).
 
 ### Warding (Sp)
@@ -46,13 +46,13 @@
 - Add initiate class level to the DC to dispel any abjuration spell or effect you create.
 
 ### Unanswerable Strike (Ex)
-- At 2nd level, gain a `+2` bonus (`+4` at 6th level) on caster level checks to counter or dispel abjuration spells.
+- **2nd level**: Gain a `+2` bonus (`+4` at 6th level) on caster level checks to counter or dispel abjuration spells.
 
 ### Reactive Warding (Sp)
-- At 4th level, raise a *warding* as an [immediate action](../../mechanics/action-types.md#immediate-action) in response to an attack after an opponent begins an action.
+- **4th level**: Raise a *warding* as an [immediate action](../../mechanics/action-types.md#immediate-action) in response to an attack after an opponent begins an action.
 
 ### Double Warding
-- At 6th level, imbue two veils into a single *warding* (counts as one use). The lower-spectrum veil (red toward violet) is outermost and must be crossed/negated before the inner veil.
+- **6th level**: Imbue two veils into a single *warding* (counts as one use). The lower-spectrum veil (red toward violet) is outermost and must be crossed/negated before the inner veil.
 
 ### Kaleidoscopic Doom (Sp)
-- At 7th level, 1/day as a standard action, target one creature within 60 ft. as targeted *greater dispel magic*; each negated spell/effect subjects the target to one veil in order from red to violet (normal saves apply). Equivalent to a 9th-level spell.
+- **7th level**: 1/day as a standard action, target one creature within 60 ft. as targeted *greater dispel magic*; each negated spell/effect subjects the target to one veil in order from red to violet (normal saves apply). Equivalent to a 9th-level spell.

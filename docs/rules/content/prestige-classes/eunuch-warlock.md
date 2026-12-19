@@ -37,11 +37,11 @@
 - Save DC bonus for schools with Spell Focus becomes +4 (instead of +2), plus +2 bonus on caster level checks to overcome spell resistance with those schools (stacks with Spell Penetration).
 
 ### Mighty Spells (Ex)
-- At 2nd, 4th, 6th, 8th, and 10th level, permanently designate one known spell to be Empowered at no slot-level increase.
-- At 8th and 10th level, also upgrade one previously chosen mighty spell to be permanently Maximized (replaces Empowered).
+- **2nd, 4th, 6th, 8th, and 10th level**: Permanently designate one known spell to be Empowered at no slot-level increase.
+- **8th and 10th level**: Also upgrade one previously chosen mighty spell to be permanently Maximized (replaces Empowered).
 
 ### Leadership
 - Bonus feat at 3rd level (or +2 to Leadership score for followers only if already possessed).
 
 ### New Spell Level
-- At 5th and 10th level, gain the ability to cast spells of one level higher (base 0 spells/day, usable via high ability bonus spells or Eunuch Warlock bonus spells).
+- **5th and 10th level**: Gain the ability to cast spells of one level higher (base 0 spells/day, usable via high ability bonus spells or Eunuch Warlock bonus spells).
