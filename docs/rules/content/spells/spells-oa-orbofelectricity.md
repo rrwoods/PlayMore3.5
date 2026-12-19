@@ -20,13 +20,9 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: Reflex half or Reflex negates; see text | **Spell Resistance**: No
 - **Mechanics**:
-  - You summon an avalanche of snow out of a rift in midair, burying your foes and sending them to a frosty death.
-  - An obedient avalanche spell affects creatures differently, depending on where they are in relation to the avalanche. Within 20 feet of the Center Point: Creatures take 1d8 points of damage per two caster levels (maximum 10d8) and an additional 1d6 points of cold damage per two caster levels. A successful Reflex save halves the damage.
-    - Creatures who fail their saves are also [buried](../../mechanics/natural-hazards.md#buried). All squares within 20 feet of the center point are covered in [heavy snow](../../mechanics/weather.md#4-precipitation), which persists as long as ordinary snow would.
-    - A buried creature can free itself with a DC 20 Strength check as a full-round action, and can be dug free by others (a single creature working alone requires 1 minute to free a trapped creature). A trapped creature is unable to move, and cannot cast spells with somatic components, and any material components must be in hand.
-    - Between 20 feet and 40 feet of the Center Point: Creatures take half as much damage from the impact of the avalanche as the creatures nearer the center point took (Reflex negates). Creatures who fail their saves must also resist the force of the snow moving past them as if they were being bull rushed.
-    - The snow has a +13 attack bonus (+5 for effective Strength of 20 and +8 for effectively being Huge) on the bull rush check, and it pushes characters away from the center point of the spell. All squares in the 20-foot to 40-foot ring are covered in [snow](../../mechanics/weather.md#4-precipitation), which persists as long as ordinary snow would.
-    - Terrain and Structures: The avalanche uproots small trees and other vegetation automatically, and it leaves a trail of [light rubble](../../mechanics/dungeon-terrain.md#2-floors-p-60) even after the snow melts. Structures struck by an obedient avalanche take 1d6×10 points of damage. An obedient avalanche extinguishes all flames it touches, whether they are normal or magical.
+  - **Center (Within 20 ft.)**: Creatures take `1d8` impact damage per 2 caster levels (max `10d8`) plus `1d6` cold damage per 2 caster levels (Reflex half). Creatures failing the save are [buried](../../mechanics/natural-hazards.md#buried) (free self with DC `20` Strength check as a full-round action, or dug out by 1 creature in `1` minute; buried creatures cannot move or cast somatic spells, and material components must be in hand). All squares covered in [heavy snow](../../mechanics/weather.md#4-precipitation).
+  - **Outer Ring (20–40 ft.)**: Creatures take half the impact damage of the center (Reflex negates). Failing the save also subjects them to a bull rush away from the center with a `+13` bonus (`+5` Str 20, `+8` Huge). All squares covered in [snow](../../mechanics/weather.md#4-precipitation).
+  - **Terrain/Structures**: Uproots small trees/vegetation and leaves [light rubble](../../mechanics/dungeon-terrain.md#2-floors-p-60) after snow melts; deals `1d6×10` damage to struck structures; extinguishes all normal and magical flames touched.
 
 ### Obscure Object
 - **Source**: *Player's Handbook*, p. 258
@@ -66,8 +62,8 @@
 - **Duration**: 1 hour/level
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - Follows you; obscures sight (including darkvision) beyond 5 ft. (20% miss chance at 5 ft., 50% miss chance farther away). Does not function underwater; creatures with *snowsight* are immune.
-  - Strong wind (21+ mph) disperses in 4 rounds; very strong wind (31+ mph) in 1 round; *fireball*/*flame strike*/*wall of fire* burns away snow in its area.
+  - **Effect**: Follows caster; obscures all sight (including darkvision) beyond `5 ft.` (`20%` miss chance at `5 ft.`, `50%` miss chance farther away). Does not function underwater; creatures with *snowsight* are immune.
+  - **Dispersal**: Strong wind (`21+ mph`) disperses in `4` rounds; very strong wind (`31+ mph`) in `1` round; *fireball*, *flame strike*, or *wall of fire* burns away snow in its area.
 
 ### Omen of Peril
 - **Source**: *Spell Compendium*, p. 149
@@ -78,28 +74,23 @@
 - **Target**: You
 - **Duration**: Instantaneous
 - **Mechanics**:
-  - Based on an assessment of your immediate surroundings and chosen path of travel, you receive one of three visions that reflect the next hour’s journey: safety, peril, or great danger. The base chance for receiving an accurate reply is 70% +1% per caster level, to a maximum of 90%; the DM makes the roll secretly. If the omen of peril is successful, you get one of three visions, which lasts just a second or two.
-  - * Safety: You aren’t in any immediate danger. If you continue on your present course (or remain where you are if you have been stationary for some time before casting the spell), you will face no significant monsters, traps, or other challenges for the next hour or so.
-  - * Peril: You will face challenges typical of an adventure: challenging but not overwhelming monsters, dangerous traps, and other hazards for the next hour or so.
-  - * Great Danger: Your very life is at grave risk. You will likely face powerful NPCs or deadly traps in the next hour. If the roll fails, you get one of the two incorrect results, determined randomly by the DM, and you don’t necessarily know that you failed because the DM rolls secretly.
-    - Choosing which vision is “correct” takes some educated guesswork on the part of the DM, who should assess the characters’ likely courses of action and what dangers they’re likely to face. The exact form that an omen of peril takes depends on whether you worship a specific deity, venerate nature as a druid, or simply uphold abstract principles.
-    - A druid might see a white dove for safety, a dark cloud obscuring the sun for peril, and a forest fire for great danger. A cleric of Fharlanghn might get a vision of a straight road for safety, a crossroads for peril, and a washed-out bridge for great danger. Unlike the more powerful [augury](spells-at-awakenm.md#augury) spell, an omen of peril doesn’t respond to a specific question.
-    - It indicates only the level of danger likely for the next hour, not what form the danger will take.
-  - **Focus**: A set of marked sticks, bones, or similar tokens worth at least 25 gp.
+  - **Accuracy**: Caster receives one of three visions (`1–2` seconds) reflecting the next hour's journey; base accuracy chance is `70% + 1%/caster level` (max `90%`, rolled secretly by DM; failure gives one of the two incorrect results randomly).
+  - **Visions**: *Safety* (no significant monsters, traps, or challenges on present course or while stationary), *Peril* (typical adventure challenges: challenging but not overwhelming monsters, dangerous traps, hazards), *Great Danger* (grave risk to life: powerful NPCs or deadly traps). Does not answer specific questions (unlike [*augury*](spells-at-awakenm.md#augury)).
+  - **Focus**: A set of marked sticks, bones, or similar tokens worth at least `25 gp`.
 
 ### One Mind
 - **Source**: *Spell Compendium*, p. 149
 - **School**: Divination
 - **Level**: Paladin 2
 - **Mechanics**:
-  - This spell functions like lesser one mind, except as noted here, and in addition it allows you and your special mount to predict each other’s movements, giving you a significant edge in combat. You and your mount both gain a +2 bonus on attack rolls as long as you are mounted.
+  - **Effect**: Functions like *lesser one mind*, except caster and special mount both gain a `+2` bonus on attack rolls while mounted.
 
 ### One Mind, Greater
 - **Source**: *Spell Compendium*, p. 149
 - **School**: Divination
 - **Level**: Paladin 3
 - **Mechanics**:
-  - This spell functions like one mind, except as noted here, and in addition you and your mount gain a +2 bonus on melee damage rolls as long as you are mounted.
+  - **Effect**: Functions like *one mind*, except caster and special mount also gain a `+2` bonus on melee damage rolls while mounted.
 
 ### One Mind, Lesser
 - **Source**: *Spell Compendium*, p. 149
@@ -110,7 +101,8 @@
 - **Target**: You
 - **Duration**: 1 hour/level
 - **Mechanics**:
-  - You temporarily strengthen the mental bond with your special mount when you cast this spell. When you are mounted on your special mount, the link with your mount sharpens your senses, giving you a +4 insight bonus on Spot and Listen checks and the scent ability (MM 314) for the duration of the spell. If your mount ever moves more than 10 feet from you, the spell ends.
+  - **Effect**: While mounted on special mount, caster gains a `+4` insight bonus on Spot and Listen checks and the scent ability (*MM* 314).
+  - **Condition**: Ends if special mount moves more than `10 ft.` from caster.
 
 ### One with the Land
 - **Source**: *Spell Compendium*, p. 149
@@ -121,7 +113,7 @@
 - **Target**: You
 - **Duration**: 1 hour/level
 - **Mechanics**:
-  - You forge a strong link with nature that gives you greater insight into your environment. You gain a +2 competence bonus on Handle Animal, Hide, Move Silently, Search, Survival, and wild empathy checks.
+  - **Effect**: Grants a `+2` competence bonus on Handle Animal, Hide, Move Silently, Search, Survival, and wild empathy checks.
 
 ### Ooze Puppet
 - **Source**: *Spell Compendium*, p. 150
@@ -133,7 +125,8 @@
 - **Duration**: 24 hours/level
 - **Saving Throw**: Fortitude negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You telekinetically take control of the targeted ooze, manipulating it and forcing it to move and attack as you see fit. You can force the ooze to perform as you desire, within the limits of its abilities. Controlling the ooze’s actions for an entire round is a move action for you. When the ooze is not directed to move, attack, or undertake any actions by you, telekinetic force holds it immobile. Once control is established, you must have line of sight to the ooze to manipulate it, but distance is not otherwise a factor, unless you and the ooze are on different planes (at which point the spell ends). If a controlled ooze splits, such as a black pudding (MM 201) struck by a slashing weapon, you retain control of only one of the resultant oozes (choose randomly).
+  - **Effect**: Telekinetically controls target ooze (requires line of sight and same plane; spell ends if on different planes). Directing the ooze for an entire round is a move action; when not directed, telekinetic force holds it immobile.
+  - **Split**: If a controlled ooze splits (e.g., black pudding struck by a slashing weapon), caster retains control of only one resultant ooze (chosen randomly).
 
 ### Oozepuppet
 - **Source**: *Fiendish Codex I: Hordes of the Abyss*, p. 95
@@ -159,7 +152,9 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: Will partial; see text | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Inspired by the deadly gaze of the noble ghaele eladrin, you gain a gaze attack usable against creatures within 60 feet. If an evil creature with 5 or fewer Hit Dice meets your gaze (DMG 294), it dies unless it succeeds on a Will save. Even if the save succeeds, the creature is affected as though by a fear spell (PH 229) for 2d10 rounds. Non-evil creatures and evil creatures with more than 5 Hit Dice are not slain by the gaze, and they suffer the fear effect only if they fail the Will save.
+  - **Effect**: Grants a gaze attack usable against creatures within `60 ft.` (*DMG* 294).
+  - **Evil (<=5 HD)**: Must succeed on a Will save or die; even on a success, affected as by *fear* (*PH* 229) for `2d10` rounds.
+  - **Other Creatures**: Non-evil creatures and evil creatures with `>5 HD` are not slain, and suffer the *fear* effect only if they fail the Will save.
 
 ### Open/Close
 - **Source**: *Player's Handbook*, p. 258
@@ -185,7 +180,7 @@
 - **Duration**: 24 hours
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - As [*open least chakra*](spells-oa-orbofelectricity.md#open-least-chakra), except you can open the subject's arms, brow, crown, feet, hands, shoulders, throat, or waist chakra.
+  - **Effect**: As [*open least chakra*](spells-oa-orbofelectricity.md#open-least-chakra), except it can open the subject's arms, brow, crown, feet, hands, shoulders, throat, or waist chakra.
 
 ### Open Least Chakra
 - **Source**: *Magic of Incarnum*, p. 103
@@ -210,7 +205,7 @@
 - **Duration**: 24 hours
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - As [*open least chakra*](spells-oa-orbofelectricity.md#open-least-chakra), except you can open the subject's arms, brow, crown, feet, hands, or shoulders chakra.
+  - **Effect**: As [*open least chakra*](spells-oa-orbofelectricity.md#open-least-chakra), except it can open the subject's arms, brow, crown, feet, hands, or shoulders chakra.
 
 ### Opportune Dodge
 - **Source**: *Complete Scoundrel*, p. 101
@@ -235,7 +230,8 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: Fortitude partial; see text | **Spell Resistance**: No
 - **Mechanics**:
-  - An orb of acid about 3 inches across shoots from your palm at its target, dealing 1d6 points of acid damage per caster level (maximum 15d6). You must succeed on a ranged touch attack to hit your target. A creature struck by the orb takes damage and becomes sickened by the acid’s noxious fumes for 1 round. A successful Fortitude save negates the sickened effect but does not reduce the damage.
+  - **Attack/Damage**: Ranged touch attack dealing `1d6` acid damage per caster level (max `15d6`).
+  - **Condition**: Target is sickened for `1` round (Fortitude save negates sickened condition only; does not reduce damage).
 
 ### Orb of Acid, Lesser
 - **Source**: *Spell Compendium*, p. 150
@@ -247,7 +243,7 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - An orb of acid about 2 inches across shoots from your palm at its target, dealing 1d8 points of acid damage. You must succeed on a ranged touch attack to hit your target. For every two caster levels beyond 1st, your orb deals an additional 1d8 points of damage: 2d8 at 3rd level, 3d8 at 5th level, 4d8 at 7th level, and the maximum of 5d8 at 9th level or higher.
+  - **Attack/Damage**: Ranged touch attack dealing `1d8` acid damage at 1st level, plus `1d8` per 2 caster levels beyond 1st (`2d8` at 3rd, `3d8` at 5th, `4d8` at 7th, max `5d8` at 9th+).
 
 ### Orb of Cold
 - **Source**: *Spell Compendium*, p. 151
@@ -255,7 +251,7 @@
 - **Level**: Sorcerer/Wizard 4, Warmage 4
 - **Effect**: One orb of cold
 - **Mechanics**:
-  - This spell functions like orb of acid, except that it deals cold damage. In addition, a creature struck by an orb of cold must make a Fortitude save or be blinded for 1 round instead of being sickened.
+  - **Effect**: Functions like *orb of acid*, except it deals cold damage and target must succeed on a Fortitude save or be blinded for `1` round instead of sickened.
 
 ### Orb of Cold, Lesser
 - **Source**: *Spell Compendium*, p. 151
@@ -283,4 +279,4 @@
 - **Level**: Sorcerer/Wizard 4, Warmage 4
 - **Effect**: One orb of electricity
 - **Mechanics**:
-  - This spell functions like orb of acid, except that it deals electricity damage. In addition, a creature wearing metal armor struck by an orb of electricity must make a Fortitude save or be entangled for 1 round instead of being sickened.
+  - **Effect**: Functions like *orb of acid*, except it deals electricity damage and a target wearing metal armor must succeed on a Fortitude save or be entangled for `1` round instead of sickened.

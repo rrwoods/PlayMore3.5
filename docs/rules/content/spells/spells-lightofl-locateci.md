@@ -8,15 +8,15 @@
 - **Duration**: 10 minutes/level (D) or until discharged; see text
 - **Saving Throw**: None | **Spell Resistance**: Yes; see text
 - **Mechanics**:
-  - The silvery radiance created by this spell emanates from you in a 30-foot radius, and dim light extends for an additional 30 feet.
-  - Beginning one turn after you cast this spell, you can choose to expend some or all of the light of Lunia as a ray of light. You must succeed on a ranged touch attack with the ray to strike a target. You can make a single ranged touch attack that deals 1d6 points of damage, or 2d6 points of damage against undead or evil outsiders, with a range of 30 feet. Spell resistance applies to this attack. This dims your silvery radiance to half (15-foot light, with dim light for an additional 15 feet). You can choose to fire one additional ray with the same characteristics either on the same round or on a subsequent round. Firing the second ray quenches your radiance and ends the spell.
+  - **Light**: Silvery radiance emanates 30 ft. (bright) plus 30 ft. (dim).
+  - **Rays**: Beginning 1 turn after casting, caster may fire up to 2 rays (30-ft. range, ranged touch attack, SR applies) on the same or separate rounds, each dealing `1d6` damage (`2d6` vs. undead or evil outsiders). Firing the first ray halves radiance (15 ft. bright, 15 ft. dim); firing the second quenches radiance and ends the spell.
 
 ### Light of Mercuria
 - **Source**: *Spell Compendium*, p. 132
 - **School**: Evocation \[Good, Light\]
 - **Level**: Cleric 2, Sorcerer/Wizard 2
 - **Mechanics**:
-  - This spell functions like light of Lunia, except that the radiance created is golden. Your light rays deal 2d6 points of damage, or 4d6 points of damage against undead and evil outsiders.
+  - **Effect**: Functions like *light of Lunia*, except golden radiance and each ray deals `2d6` damage (`4d6` vs. undead or evil outsiders).
 
 ### Light of Purity
 - **Source**: *Complete Champion*, p. 123
@@ -28,14 +28,14 @@
 - **Duration**: 1 round/level, or until discharged
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - Your turning damage increases by 1d6 per four divine caster levels (max +5d6) on your next successful turning check.
+  - **Effect**: Turning damage increases by `+1d6` per 4 divine caster levels (max `+5d6`) on the caster's next successful turning check.
 
 ### Light of Venya
 - **Source**: *Spell Compendium*, p. 132
 - **School**: Evocation \[Good, Light\]
 - **Level**: Cleric 3, Sorcerer/Wizard 3
 - **Mechanics**:
-  - This spell functions like light of Lunia, except that a softy pearly radiance is created. Your light rays deal 3d6 points of damage, or 6d6 points of damage against undead and evil outsiders. Alternatively, you can choose for the ray to heal 1d6 points of damage + your divine spellcaster level (maximum 1d6+10) to a living, non-evil creature.
+  - **Effect**: Functions like *light of Lunia*, except pearly radiance; each ray deals `3d6` damage (`6d6` vs. undead or evil outsiders) or heals a living, nonevil creature for `1d6 + divine caster level` (max `1d6+10`).
 
 ### Light of Wisdom
 - **Source**: *Complete Champion*, p. 124; *Complete Champion Errata*, p. 7
@@ -47,7 +47,7 @@
 - **Duration**: 1 round/level, or until discharged
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - Your effective turning level increases by 1 per three caster levels (max +5 levels) for determining the most powerful undead your turning check can affect and whether undead are destroyed outright (does not affect turning damage).
+  - **Effect**: Effective turning level increases by `+1` per 3 caster levels (max `+5`) for determining maximum HD affected and outright destruction (does not affect turning damage).
 
 ### Light of Xymor
 - **Source**: *Dragons of Faerûn*, p. 116
@@ -100,8 +100,8 @@
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - This spell continues any one bardic music effect you are currently maintaining or on which you are concentrating. It functions only on bardic music effects that can be maintained for longer than 1 round. This allows you to cast spells, make use of a second bardic music ability, or otherwise concentrate on other matters.
-  - You can cast lingering chorus even while maintaining a bardic music effect. If you cast a second lingering chorus while the first is still in effect, the duration of the first spell ends.
+  - **Effect**: Continues one bardic music effect the caster is currently maintaining/concentrating on (must be maintainable for longer than 1 round), freeing the caster to cast spells, use a second bardic music ability, or concentrate elsewhere.
+  - **Limitation**: Can be cast while maintaining bardic music; casting a second *lingering chorus* ends the first.
 
 ### Lingering Flames
 - **Source**: *Complete Mage*, p. 110
@@ -113,8 +113,8 @@
 - **Duration**: 3 rounds
 - **Saving Throw**: Reflex half | **Spell Resistance**: Yes
 - **Mechanics**:
-  - This spell functions like fireball, except that the area remains filled with fire for the spell's entire duration. Any creature within or entering the area takes 1d6 points of fire damage per caster level (maximum 15d6); a successful Reflex save halves this damage.
-  - Material Component: A pinch of sulfur and a length of copper wire.
+  - **Effect**: Functions like *fireball*, except fire fills the area for the full duration; any creature within or entering takes `1d6` fire damage per caster level (max `15d6`; Reflex half).
+  - **Material Component**: A pinch of sulfur and a length of copper wire.
 
 ### Linked Perception
 - **Source**: *Player's Handbook II*, p. 117
@@ -126,7 +126,7 @@
 - **Duration**: 1 minute/level (D)
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - Each ally in the area (including yourself) gains a +2 bonus on Spot and Listen checks per ally in the area (e.g., you + 3 allies = +6 bonus).
+  - Each ally in the area (including the caster) gains a `+2` bonus on Spot and Listen checks per ally in the area (e.g., caster + 3 allies = `+6` bonus).
 
 ### Lionheart
 - **Source**: *Spell Compendium*, p. 132
@@ -150,7 +150,7 @@
 - **Target**: You
 - **Duration**: 1 round
 - **Mechanics**:
-  - This spell grants you the pounce special ability (MM 313), allowing you to make a full attack at the end of a charge.
+  - Grants the caster the pounce special ability (*MM* 313), allowing a full attack at the end of a charge.
 
 ### Lion's Roar
 - **Source**: *Spell Compendium*, p. 133
@@ -162,7 +162,8 @@
 - **Duration**: Instantaneous or 1 minute/level
 - **Saving Throw**: Fortitude partial or Will negates (harmless); see text | **Spell Resistance**: Yes or Yes (harmless); see text
 - **Mechanics**:
-  - All enemies within the spell’s area take 1d8 points of sonic damage per two caster levels (maximum 10d8) and are stunned for 1 round. A successful Fortitude save halves the damage and negates the stunning effect. In addition, all allies within the spell’s area gain a +1 morale bonus on attack rolls and saves against fear effects, plus temporary hit points equal to 1d8 + caster level (to a maximum of 1d8+20 temporary hit points at caster level 20th).
+  - **Enemies**: Deals `1d8` sonic damage per 2 caster levels (max `10d8`) and stuns for 1 round (Fortitude half damage and negates stun).
+  - **Allies**: Gain a `+1` morale bonus on attack rolls and saves against fear, plus temporary hp equal to `1d8 + caster level` (max `1d8+20` at CL 20th).
 
 ### Liquid Pain
 - **Source**: *Book of Vile Darkness*, p. 98
@@ -186,7 +187,8 @@
 - **Duration**: 1 hour/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - You turn two ordinary coins into magic listening devices—one a sensor and the other a receiver. After casting the spell, you simply give the sensor coin away, either surreptitiously or overtly. By holding the receiver coin up to your ear, you can hear whatever transpires near the sensor as if you were there (much like a clairaudience effect). If the sensor coin is in a pocket, pouch, or sack, the DC of the Listen check increases by 5. The coins continue to function no matter how far apart they are, although they fall silent if they’re on different planes.
+  - **Effect**: Enchanted pair of coins (one sensor, one receiver). Holding the receiver to an ear lets the listener hear near the sensor as *clairaudience* (Listen DC `+5` if sensor is inside a pocket, pouch, or sack).
+  - **Range**: Functions at any distance on the same plane; falls silent on different planes.
   - **Focus**: The pair of coins.
 
 ### Listening Lorecall
@@ -198,7 +200,7 @@
 - **Target**: You
 - **Duration**: 10 minutes/level
 - **Mechanics**:
-  - You gain a +4 insight bonus on Listen checks. In addition, if you have 5 or more ranks in Listen, you gain blindsense out to 30 feet. If you have 12 or more ranks in Listen, you gain blindsight out to 15 feet. A silence spell or effect negates the blindsense or blindsight granted by a listening lorecall spell.
+  - **Effect**: Grants a `+4` insight bonus on Listen checks; with 5+ Listen ranks, grants blindsense 30 ft.; with 12+ Listen ranks, grants blindsight 15 ft. (*silence* negates the blindsense and blindsight).
 
 ### Lively Step
 - **Source**: *Spell Compendium*, p. 133
@@ -210,7 +212,7 @@
 - **Duration**: Up to 12 hours
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - Once you cast this spell, the speed of you and all allies within 30 feet of you increases by 10 feet. You and other affected creatures can only benefit from this spell by refraining from taking any actions other than move actions. When one of the affected creatures takes any other kind of action, this spell ends.
+  - **Effect**: Speed of caster and allies within 30 ft. increases by `+10 ft.`; benefit applies only while taking no actions other than move actions (taking any other action by an affected creature ends the spell).
   - **Focus**: A small drum.
 
 ### Liveoak
@@ -236,7 +238,7 @@
 - **Target**: You
 - **Duration**: 1 hour/level
 - **Mechanics**:
-  - You perceive tracks as if they had just been made. You must notice the prints normally with a successful Search or Survival check, but this eliminates any penalties to your tracking due to the passage of time or any rainfall since the making of the trail. This spell has no effect on tracks more than thirty days old.
+  - **Effect**: Eliminates tracking penalties due to passage of time or rainfall (still requires normal Search/Survival check to notice prints); no effect on tracks more than 30 days old.
 
 ### Living Undeath
 - **Source**: *Spell Compendium*, p. 134
@@ -248,7 +250,7 @@
 - **Duration**: 1 minute/level
 - **Saving Throw**: Fortitude negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - This spell imparts a physical transformation upon the subject, not unlike the process that produces a zombie. While the subject does not actually become undead, its vital processes are temporarily bypassed with no seeming ill effect. The subject is not subject to sneak attacks and critical hits for the duration of the spell, as if it were undead. While the spell is in effect, the subject takes a –4 penalty to its Charisma score (to a minimum of 1).
+  - **Effect**: Subject is immune to sneak attacks and critical hits as if undead (does not actually become undead), but takes a `-4` penalty to Charisma (minimum 1).
 
 ### Local Tremor
 - **Source**: *Races of the Dragon*, p. 114
@@ -260,7 +262,7 @@
 - **Duration**: 1 minute/level or until expended; see text
 - **Saving Throw**: Reflex negates | **Spell Resistance**: No
 - **Mechanics**:
-  - Immediately upon casting and as often as once per round thereafter (using a standard action on subsequent rounds), you can produce a tremor along a 30-ft. line starting at your location, up to a number of tremors equal to your caster level (max 5).
+  - Immediately upon casting and as often as once per round thereafter (using a standard action on subsequent rounds), the caster can produce a tremor along a 30-ft. line starting at the caster's location, up to a number of tremors equal to caster level (max 5).
   - Any creature standing in the line must succeed on a Reflex save or fall prone.
   - Any spellcaster standing on an affected square must succeed on a Concentration check (DC 20 + spell level) or lose any spell being attempted.
 
@@ -273,5 +275,5 @@
 - **Area**: 10 miles/level radius circle, centered on you
 - **Duration**: Instantaneous
 - **Mechanics**:
-  - Sense the distance and direction to the nearest community of a minimum size designated by you at casting (e.g., at least village or metropolis).
+  - Sense the distance and direction to the nearest community of a minimum size designated by the caster at casting (e.g., at least village or metropolis).
   - Measures distance as the minimum travel distance without moving through solid objects (a surface caster does not locate a subterranean city beneath their feet if a closer overland route exists).

@@ -8,10 +8,9 @@
 - **Duration**: 10 minutes/level
 - **Saving Throw**: Fortitude negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - You cause a creature’s multiple arms or tentacles to fuse together into a single pair of stronger limbs. Only limbs that the creature can use as arms or grasping limbs are affected by the spell (so basilisks and monstrous centipedes, neither of which use their limbs to attack or manipulate objects, are unaffected).
-    - For every set of limbs fused into the primary set of limbs, the creature gains +4 to Strength when using those fused limbs (affecting activities that would use those limbs, but not activities relying on its bite, legs, and so on).
-    - For example, a girallon under the effect of this spell would have one pair of arms and Strength 26 for the purpose of using those arms. A behir, which has three pairs of limbs that it can use as arms, would end up with one pair of arm-limbs with a +8 bonus to Strength for those arms (its six legs would be unaffected). The loss of limbs might reduce the number of attacks available to the subject.
-    - If the subject has only two arms or tentacles, they are fused into a single limb, and the creature gains a +4 bonus to Strength on attack rolls made with that limb.
+  - **Target Limbs**: Fuses multiple arms or tentacles used for attacking or manipulating objects into a single pair of limbs (legs/non-grasping limbs are unaffected).
+  - **Strength Bonus**: Grants `+4` Strength per extra set of limbs fused into the primary pair when using those fused limbs (does not apply to bite, legs, etc.); loss of limbs may reduce available attacks.
+  - **Two-Limb Target**: If the target has only 2 arms or tentacles, fuses them into a single limb and grants `+4` Strength on attack rolls made with that limb.
 
 ### Fuse Sand
 - **Source**: *Sandstorm*, p. 116
@@ -152,8 +151,9 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You teleport a target to a random, safe location up to 100 feet distant and visible to you.
-  - To randomly determine the subject’s destination, roll 1d8 to determine the direction, then roll 1d10×10 to determine the distance from the subject’s previous location. Roll direction and distance again if this new destination is outside your line of sight, within a solid object, or more than 5 feet above the ground. If your target is being held (whether an object held by a character or a character being grappled by a creature), the holding or grappling creature also receives a Will saving throw to resist.
+  - **Effect**: Teleports target to a random, safe location up to 100 ft. away and visible to the caster.
+  - **Destination**: Roll `1d8` for direction and `1d10 × 10` ft. for distance from the target's prior location; reroll both if outside caster's line of sight, inside a solid object, or >5 ft. above ground.
+  - **Held/Grappled Target**: If the target is held or grappled, the holding/grappling creature also receives a Will save to resist.
 
 ### Gembomb
 - **Source**: *Spell Compendium*, p. 101
@@ -164,10 +164,9 @@
 - **Target**: Gem Touched
 - **Duration**: 10 Minutes/
 - **Mechanics**:
-  - Saving Throw: Reflex half
-  - Spell Resistance: Yes
-  - You place a small spark of energy in the heart of a valuable gem.
-  - You turn a gem into a bomb that you (and only you) can lob at enemies. You must hold the gem in your hand when casting the spell. You can toss the bomb with perfect accuracy anywhere within 60 feet. The gembomb explodes in a 5-footradius burst dealing 1d8 points of force damage per two caster levels (maximum 5d8). Tossing a gembomb is a standard action.
+  - **Save / SR**: Reflex half; Spell Resistance applies.
+  - **Effect**: Caster must hold the gem when casting; turns it into a bomb that only the caster can throw (standard action, automatic hit anywhere within 60 ft.).
+  - **Damage**: Explodes in a 5-ft.-radius burst dealing `1d8` force damage per 2 caster levels (max `5d8`).
   - **Material Component**: A gem worth at least 1 gp.
 
 ### Gemjump
@@ -180,10 +179,8 @@
 - **Duration**: Until triggered
 - **Saving Throw**: None; see text | **Spell Resistance**: No; see text
 - **Mechanics**:
-  - The general of undeath spell makes an evil cleric into a true leader of those beyond fear and death This spell teleports you to the location of a specially prepared gem. You initially cast gemjump upon the focus, which you must touch.
-    - As a standard action any time after you prepare the stone, you can utter a command word and instantly teleport to the location of the gem, provided you and the stone are on the same plane. The teleport is always on target (as though you are using a greater teleport spell). If the area containing the gem is too small for you, you appear in the nearest sufficiently large space.
-    - You can transport, in addition to yourself, one Medium or smaller creature per three caster levels, and can bring along objects as long as their weight does not exceed your maximum load. An unwilling creature can’t be teleported by gemjump. Likewise, a creature’s Will save (or spell resistance) prevents items in its possession from being teleported.
-    - Unattended, nonmagical objects receive no saving throw.
+  - **Trigger**: Cast upon the focus gem while touching it. As a standard action any time thereafter, the caster can speak a command word to teleport to the gem's location (same plane required; always on target as *greater teleport*; if space is too small, appears in nearest sufficiently large space).
+  - **Passengers & Gear**: Transports the caster plus up to 1 willing Medium or smaller creature per 3 caster levels, and objects up to the caster's maximum load. Unwilling creatures cannot be teleported; a creature's Will save or SR prevents items in its possession from being teleported. Unattended nonmagical objects get no save.
   - **Focus**: A gem worth 500 gp.
 
 ### Gem Tracer
@@ -207,7 +204,8 @@
 - **Target**: You
 - **Duration**: 24 hours
 - **Mechanics**:
-  - This spell increases the number of Hit Dice of undead that you can control by an amount equal to your caster level. When the duration expires, you lose control of the extra undead as if you had voluntarily relinquished control of them.
+  - Increases the HD of undead the caster can control by an amount equal to caster level.
+  - When the duration expires, control of the extra undead is lost as if voluntarily relinquished.
 
 ### Genesis
 - **Source**: *Deities and Demigods*, pp. 216–217
@@ -235,14 +233,12 @@
 - **Duration**: Permanent
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - At your final word, the air around you hums and the region glows with a sudden flash of light. It fades swiftly, but you can now feel a presence, as though the environment itself watched you. With this spell, you grant the particular building or location a permanent "guardian spirit." You must task the spirit with a specific purpose, and that purpose must in some manner involve protecting the building or region to which it is attached. The task can be very general ("Slay any creature who attempts to enter!") or far more specific ("Kill any goblin who tries to take the red sword down off the wall.") The task can't be so specific as to mention the names of individual creatures, or to require unseen knowledge such as alignments or allegiances. Finally, it must be simple enough to clearly convey in one or two sentences.
-  - If the triggering event occurs, the genius loci manifests exactly where you cast the spell, taking the form of an elder elemental (choose air, earth, fire, or water when you cast the spell). It immediately attempts to carry out the designated task.
-  - Once the spell is complete, you have no special control over the spirit's actions, and if you trigger the manifestation, it attacks you just as it would anyone else. The manifested spirit behaves in all ways as a normal elemental of its kind, within the parameters of the task assigned.
-  - If the spirit's manifested form is slain, it is not destroyed and the spell is not broken.
-  - However, it can't manifest for 24 hours after being destroyed. The only way to permanently break a genius loci spell is with a miracle, Mordenkainen's disjunction, or wish, or else to permanently defeat the guardian spirit's purpose. If, for instance, the spirit was commanded to prevent a particular item from being destroyed, the destruction of that item renders its existence moot.
-  - When not actively involved in protecting its territory or following its task, the spirit shows no sign of its existence. When it manifests, the creature appears to come out of nowhere. Anyone viewing the building or area with detect magic sees an overwhelming aura of conjuration; true seeing reveals the spirit wandering its territory, appearing as a vague, hazy silhouette of the creature it manifests as.
-  - Genius loci becomes a spell of the same type as the elemental manifestation specified (air, earth, fire, or water).
-  - Material Component: A paste made up of silver, mithral, and holy water, worth a total of 3,000 gp.
+  - **Descriptor**: Gains the subtype matching the chosen elemental (air, earth, fire, or water).
+  - **Guardian Task**: Binds a permanent guardian spirit to the building or area with a 1–2 sentence protective purpose; cannot name specific individuals or require unseen knowledge (such as alignments or allegiances).
+  - **Manifestation**: When triggered, manifests at the casting point as an elder elemental (air, earth, fire, or water, chosen at casting) to perform its task. Caster has no special control over it and is attacked if triggering it.
+  - **Destruction & Dispelling**: If slain, it cannot manifest for 24 hours, but the spell is not broken. Permanently ended only by *miracle*, *Mordenkainen's disjunction*, *wish*, or permanently defeating its purpose.
+  - **Detection**: Undetectable until manifested; *detect magic* shows an overwhelming conjuration aura on the area, and *true seeing* reveals the spirit's hazy silhouette wandering its territory.
+  - **Material Component**: A paste of silver, mithral, and holy water worth 3,000 gp.
 
 ### Gentle Repose
 - **Source**: *Player's Handbook*, p. 235

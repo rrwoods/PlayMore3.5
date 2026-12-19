@@ -8,11 +8,11 @@
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: See text | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - A radiance of shimmering jade color surrounds the subjects, protecting them from attacks, granting them resistance to maho and other evil magic, and blinding Tainted and Shadowlands creatures when they strike the subjects. This abjuration has four effects. First, the warded creatures gain a +4 deflection bonus to AC and a +4 resistance bonus on saves.
-    - Unlike *protection from Taint*, this benefit applies against all attacks, not just against attacks by Tainted creatures. Second, the warded creatures gain SR 25 against evil spells and spells cast by maho-tsukai, oni, or other Tainted or Shadowlands creatures.
-    - Third, the abjuration blocks possession and mental influence, just as [*protection from Taint*](spells-protectionfromar-ps.md#protection-from-taint) does.
-    - Finally, if a creature with a Taint score or the Shadowlands subtype succeeds at a melee attack against a warded creature, the offending attacker is blinded (Fortitude save negates, as [*blindness/deafness*](spells-blastoffo-blindn.md#blindnessdeafness), but against *jade aura*'s save DC). *Focus:* A tiny statue carved from jade, representing one of the Seven Fortunes.
-    - The statue costs at least 500 gp.
+  - **Defense**: Warded creatures gain a `+4` deflection bonus to AC and a `+4` resistance bonus on saves against all attacks (unlike *protection from Taint*).
+  - **Spell Resistance**: Warded creatures gain SR 25 against evil spells and spells cast by maho-tsukai, oni, or other Tainted or Shadowlands creatures.
+  - **Mind Control**: Blocks possession and mental influence as [*protection from Taint*](spells-protectionfromar-ps.md#protection-from-taint).
+  - **Retaliation**: A creature with a Taint score or the Shadowlands subtype that hits a warded creature with a melee attack is blinded (Fortitude negates, as [*blindness/deafness*](spells-blastoffo-blindn.md#blindnessdeafness), using *jade aura*'s save DC).
+  - **Focus**: Tiny jade statue of one of the Seven Fortunes (at least 500 gp).
 
 ### Jade Strike
 - **Source**: *Oriental Adventures*, p. 107
@@ -24,9 +24,10 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: Reflex half | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You call up holy jade power to smite your enemies. Only Tainted creatures, undead, and creatures with the Shadowlands subtype are harmed by the spell; other creatures are unaffected. The spell deals 1d8 points of damage per two caster levels (maximum 5d8) to undead and creatures with the Shadowlands subtype, and blinds them for 1 round.
-    - A successful Reflex save reduces damage to half and negates the blinding effect. The spell deals only half damage against creatures with a Taint score (and without the Shadowlands subtype), and they are not blinded. They can reduce the damage in half again (down to one-quarter of the roll) with a successful Reflex save.
-    - In addition to the obvious effects, a blinded creature suffers a 50% miss chance in combat (all opponents have full concealment), loses any Dexterity bonus to AC, grants a +2 bonus on attackers' attack rolls (they are effectively invisible), moves at half speed, and suffers a -4 penalty on most Strength and Dexterity-based skill checks.
+  - **Targets**: Affects only Tainted creatures, undead, and Shadowlands subtype creatures; other creatures are unaffected.
+  - **Undead & Shadowlands**: Deals `1d8` damage per 2 caster levels (max `5d8`) and blinds for 1 round (Reflex half damage and negates blindness).
+  - **Tainted (Non-Shadowlands)**: Deals half damage (1/4 on successful Reflex save) and does not blind.
+  - **Blinded**: 50% miss chance, loses Dexterity bonus to AC, `+2` bonus on attackers' attack rolls, half speed, `-4` penalty on most Str- and Dex-based skill checks.
 
 ### Jagged Tooth
 - **Source**: *Spell Compendium*, p. 126
@@ -38,7 +39,7 @@
 - **Duration**: 10 minutes/level
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - This spell doubles the critical threat range of one natural weapon that deals either slashing or piercing damage. Multiple effects that increase a weapon’s threat range don’t stack.
+  - **Effect**: Doubles the critical threat range of one natural slashing or piercing weapon (does not stack with other threat-range increases).
 
 ### Jaws of the Moray
 - **Source**: *Stormwrack*, p. 117
@@ -65,9 +66,9 @@
 - **Mechanics**:
   - Saving Throw: None
   - Spell Resistance: No
-  - You cast small wooden statuettes on the ground and they immediately grow into adult worgs. The worgs growl at your foes, their jaws slathered with spittle.
-  - You turn small wooden carvings into a number of worgs (MM 256) equal to one for every two caster levels. These worgs appear between you and your opponents. They act on their own but obey your mental commands. If the worgs move beyond the range of the spell, or at the end of the spell, the worgs become carvings again. Killing a worg destroys its focus item.
-  - **Focus**: One carving of a worg for each that you create (25 gp each).
+  - **Effect**: Transforms wooden carvings into `1 worg / 2 caster levels` (*MM* 256) placed between the caster and opponents; worgs act independently and obey the caster's mental commands.
+  - **Termination**: Moving beyond spell range or spell expiration reverts worgs to carvings; killing a worg destroys its focus.
+  - **Focus**: One worg carving per worg created (25 gp each).
 
 ### Jet of Steam
 - **Source**: *Complete Mage*, p. 108
@@ -79,8 +80,8 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: Reflex half | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You release a powerful jet of superheated steam that deals 1d4 points of fire damage per caster level (maximum 5d4) to each creature within its area. The jet begins at your fingertips.
-  - The jet of steam deals no damage to objects in its path, nor can it set fire to combustibles.
+  - **Damage**: Deals `1d4` fire damage per caster level (max `5d4`) to each creature in the line (originating from the caster's fingertips).
+  - **Limitation**: Deals no damage to objects and cannot ignite combustibles.
 
 ### Jhanifer's Deliquescence
 - **Source**: *City of Splendors: Waterdeep*, p. 155
@@ -115,7 +116,7 @@
 - **Duration**: Concentration; see text
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - You create sonic vibrations that negate any magical silence effect in the area. This zone of negation moves with you and lasts as long as you continue to concentrate. The silence effect is not dispelled but simply held in abeyance; it remains in effect outside the area of the joyful noise effect.
+  - **Effect**: Negates any magical *silence* effect within the area (zone moves with the caster while concentrating); *silence* is suppressed rather than dispelled and remains active outside the area.
 
 ### Jump
 - **Source**: *Player's Handbook*, p. 246
@@ -141,7 +142,7 @@
 - **Saving Throw**: Reflex half | **Spell Resistance**: Yes
 - **Mechanics**:
   - Round 1: Deals 1d6 fire damage/caster level (max 15d6) in the pillar (Reflex half).
-  - Round 2: Pillar vanishes and reappears up to 60 ft. away (chosen if you concentrate as a standard action; otherwise 1d6×10 ft. in a random direction), dealing 1d6 fire damage/2 caster levels (Reflex half) before dissipating.
+  - Round 2: Pillar vanishes and reappears up to 60 ft. away (chosen if the caster concentrates as a standard action; otherwise 1d6×10 ft. in a random direction), dealing 1d6 fire damage/2 caster levels (Reflex half) before dissipating.
 
 ### Jump, Mass
 - **Source**: *Shining South*, p. 47
@@ -178,8 +179,9 @@
 - **Duration**: Permanent (D)
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - The creature targeted by this spell immediately takes 1d6 points of Dexterity drain. This drain manifests as a hardening of the limbs and skin as the victim’s flesh slowly turns to wood. Each day that passes, the victim takes an additional 1d6 points of Dexterity drain. Even if drained points are restored (through restoration, for example), the target creature still takes Dexterity drain each day until the spell is lifted. Once a victim of jungle’s rapture is drained to 0 Dexterity, it immediately transforms into a normal plant of the same size as its original body. Aside from radiating an aura of transmutation magic, the plant is a normal plant with no Intelligence, Wisdom, or Charisma scores.
-  - Jungle’s rapture is a curse, and as such it cannot be dispelled. It can be removed with a break enchantment, limited wish, miracle, or wish spell. Remove curse works only if the caster level of that spell is equal to or higher than your caster level at the time you cast jungle’s rapture.
+  - **Drain**: Target immediately takes `1d6` Dexterity drain, plus an additional `1d6` Dexterity drain each day (continues even if drained points are restored, until the spell is removed).
+  - **Transformation**: At 0 Dexterity, target transforms into a normal plant of the same size (radiates transmutation magic; no Int, Wis, or Cha scores).
+  - **Removal**: Curse; cannot be dispelled. Removed by *break enchantment*, *limited wish*, *miracle*, *wish*, or *remove curse* (only if *remove curse* CL >= caster's CL at casting).
 
 ### Justice of the Wyrm King
 - **Source**: *Dragon Magic*, p. 68
@@ -191,7 +193,7 @@
 - **Duration**: 5 rounds
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - Any creature striking you with a nonreach melee weapon takes `4d6` points of force damage.
+  - Any creature striking the caster with a nonreach melee weapon takes `4d6` points of force damage.
   - **Augment**: If a sorcerer, sacrifice one additional sorcerer spell slot up to 9th level to increase damage dealt by `+2` points per level of the sacrificed slot.
 
 ### Karmic Aura
@@ -204,8 +206,9 @@
 - **Duration**: 1 round/level
 - **Saving Throw**: Will partial | **Spell Resistance**: Yes
 - **Mechanics**:
-  - While this spell is in effect, any creature within range that deals damage to you with an attack, spell, or other effect becomes fatigued for 3 rounds. A successful Will save indicates that the attacker is unaffected and immune to the spell's effect until the start of your next turn, but must save again if he damages you after that point. An attacker already fatigued suffers no additional effect from this spell.
-  - Karmic aura, karmic backlash, and karmic retribution interact in an unusual fashion. If you have more than one of these spells active at once, the subject must save against each spell in descending order of spell level. If he fails any of these saves, he is automatically fails any save against any lower-level spell of the set that you have active. (Spell resistance still applies to each effect separately.) For example, suppose you have all three spells active when a foe strikes you. He first attempts to save against karmic retribution. If that save fails, he is treated as if he had failed his saving throws against all three spells. If the first save succeeds, but the save against karmic backlash fails, he is treated as if he had failed his saves against both that spell and karmic aura. Only if he succeeds on both of the first two saves is he entitled to a save against karmic aura.
+  - **Effect**: Any creature within range that damages the caster with an attack, spell, or other effect becomes fatigued for 3 rounds (no effect if already fatigued).
+  - **Save**: Successful Will save negates and grants immunity to this spell until the start of the caster's next turn (must save again if it damages the caster afterward).
+  - **Stacking**: If multiple *karmic* spells (*karmic aura*, *karmic backlash*, *karmic retribution*) are active, attacker saves in descending spell-level order (checking SR separately for each); failing any save causes automatic failure on all lower-level active *karmic* spells.
 
 ### Karmick Backlash
 - **Source**: *Complete Mage*, p. 109
@@ -214,7 +217,7 @@
 - **Casting Time**: — | **Range**: —
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - This spell functions like karmic aura, except that any creature that damages you and fails its Will save becomes exhausted for 2 rounds. The proper use of lightning leap ensures that you're in an optimal position to pick off survivors—if any
+  - **Effect**: Functions like *karmic aura*, except any creature that damages the caster and fails its Will save becomes exhausted for 2 rounds.
 
 ### Karmic Retribution
 - **Source**: *Complete Mage*, p. 109
@@ -223,7 +226,7 @@
 - **Casting Time**: — | **Range**: —
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - This spell functions like karmic aura, except that any creature that damages you and fails its Will save becomes stunned for 1 round.
+  - **Effect**: Functions like *karmic aura*, except any creature that damages the caster and fails its Will save becomes stunned for 1 round.
 
 ### Kaupaer's Skittish
 - **Source**: *Magic of Faerûn*, p. 103
@@ -254,7 +257,7 @@
 - **Saving Throw**: Reflex half | **Spell Resistance**: See text
 - **Mechanics**:
   - Conjures a small orb of rock sheathed in arcane energy, dealing `1d6` points of fire damage per caster level (maximum `5d6`).
-  - If you fail to overcome the target's spell resistance, the spell still deals `1d6` points of fire damage from the heat and force of the conjured orb's impact.
+  - If the caster fails to overcome the target's spell resistance, the spell still deals `1d6` points of fire damage from the heat and force of the conjured orb's impact.
   - **Material Component**: A handful of ashes.
 
 ### Kelgore's Grave Mist
@@ -283,8 +286,7 @@
   - Duration: 1 round/level
   - Saving Throw: None
   - Spell Resistance: No
-  - You stretch out your hand and long strands of wet kelp streak out to envelop your foes.
-  - Make a ranged touch attack at each target. If you hit a creature, you immediately make an opposed grapple check against the creature as a free action without provoking attacks of opportunity. You add your caster level and your Wisdom bonus to the result of your grapple check rather than your Strength bonus and size bonus.
-    - If you succeed, the target becomes entangled in the thick strands of kelp and is grappled. Each round, the target can attempt to escape the kelpstrand by making a successful grapple or Escape Artist check against the kelpstrand’s grapple check. You are not considered grappling yourself while using this spell. Once you shoot your strands of kelp, you need not take any action to maintain the effect.
-    - A creature targeted with multiple kelpstrands has to make separate grapple or Escape Artist checks against each kelpstrand currently grappling it to escape. If you cast this spell while you are within 300 feet of the ocean shore, you gain a +4 bonus on any grapple checks made to determine the outcome of a kelpstrand grapple.
+  - **Attack**: Ranged touch attack against each target; on a hit, immediately make an opposed grapple check as a free action without provoking attacks of opportunity, using `caster level + Wis modifier` instead of Str and size modifiers.
+  - **Grapple**: On success, target is entangled and grappled; caster is not considered grappling and needs no action to maintain. Target may attempt a grapple or Escape Artist check each round against the kelpstrand's grapple check to escape (must escape each grappling strand separately).
+  - **Bonus**: `+4` bonus on *kelpstrand* grapple checks if cast within 300 ft. of the ocean shore.
   - **Material Component**: A piece of dried seaweed.

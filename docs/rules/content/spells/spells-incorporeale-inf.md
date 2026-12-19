@@ -8,7 +8,7 @@
 - **Duration**: 24 hours
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - The undead affected by this spell gain a +1 deflection bonus to Armor Class, +1d8 bonus hit points, a +1 enhancement bonus on attack rolls, and a +2 bonus to turn resistance. Each of these enhancements improves by the base amount for every five caster levels beyond 5th, so that a 20th-level caster grants undead +4 to AC, +4d8 bonus hit points, +4 on attack rolls, and +8 to turn resistance.
+  - **Effect**: Grants targeted incorporeal undead `+1` deflection bonus to AC, `+1d8` bonus hp, `+1` enhancement bonus on attack rolls, and `+2` turn resistance; each bonus increases by its base amount per 5 CL beyond 5th (e.g., at 20th level: `+4` AC, `+4d8` hp, `+4` attack, `+8` turn resistance).
 
 ### Incorporeal Nova
 - **Source**: *Spell Compendium*, p. 121; *Spell Compendium Errata*, p. 1
@@ -20,7 +20,7 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - The spell destroys 1d4 HD worth of creatures per caster level (maximum 20d4) in the area. Usually, creatures such as shadows, wraiths, spectres, ghosts, and similar creatures are destroyed, though vampires and living creatures in gaseous form are also affected, as are other incorporeal creatures. Creatures with the fewest HD are affected first; among creatures with equal HD, those that are closest to the point of origin of the burst are affected first. No creature with 9 or more HD is affected, and HD that are not sufficient to affect a creature are wasted.
+  - **Effect**: Destroys `1d4` HD per CL (max `20d4`) of incorporeal and gaseous creatures (including vampires and living creatures in gaseous form) with 8 HD or fewer; affects fewest-HD creatures first, then closest to burst origin (excess HD insufficient to affect a creature are wasted).
 
 ### Increase Virulence
 - **Source**: *Player's Handbook II*, p. 115
@@ -59,7 +59,7 @@
 - **Duration**: 10 minutes/level
 - **Saving Throw**: None (object) | **Spell Resistance**: No (object)
 - **Mechanics**:
-  - Call the bonded object back to your hand as a move action (creature holding/wearing it gets a Will save to retain grasp). Bond breaks if out of your possession for more than 1 minute/artificer level.
+  - **Effect**: Recalls the bonded object to the caster's hand as a move action (holder/wearer gets a Will save to retain grasp); bond breaks if out of the caster's possession for more than `1 minute/artificer level`.
 
 ### Indomitability
 - **Source**: *Spell Compendium*, p. 121
@@ -71,7 +71,7 @@
 - **Duration**: 1 minute/level or until discharged
 - **Saving Throw**: None (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - The indomitability spell protects its recipient from the first incapacitating attack the creature suffers during the spell’s duration. An incapacitating attack is one that would reduce the recipient to fewer than 1 hit point. The attack must be one that deals damage; the indomitability spell offers no protection from nondamaging effects or attacks that kill or destroy without dealing any damage, such as death effects. Regardless of how much damage the attack deals, the recipient of the indomitability spell takes only enough damage to be reduced to 1 hp. The remaining damage from the attack is ignored. Once the spell protects the subject in this manner, the spell is discharged.
+  - **Effect**: Protects target from the first damage-dealing attack that would reduce it below `1` hp: reduces damage so target remains at `1` hp (excess damage ignored), then discharges. Does not protect against non-damaging effects or death effects.
 
 ### Inevitable Defeat
 - **Source**: *Player's Handbook II*, p. 115
@@ -109,17 +109,17 @@
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You can strike up a pulsing, powerful rhythm that temporarily boosts by 2 the effective caster level of each evil-aligned divine spellcaster within range. This increase does not grant access to additional spells, but it does improve all spell effects that are dependent on caster level. Within the spell’s area, each evil-aligned divine spellcaster gains a +4 profane bonus on Charisma checks to rebuke undead, and each good-aligned divine spellcaster takes a –4 profane penalty on Charisma checks to turn undead.
+  - **Effect**: Evil-aligned divine spellcasters within range gain `+2` effective CL (improves CL-dependent effects; grants no extra spells) and a `+4` profane bonus on Charisma checks to rebuke undead.
+  - **Penalty**: Good-aligned divine spellcasters in the area take a `-4` profane penalty on Charisma checks to turn undead.
 
 ### Infernal Transformation
 - **Source**: *Spell Compendium*, p. 122
 - **School**: Transmutation \[Evil\]
 - **Level**: Cleric 7
 - **Mechanics**:
-  - This spell functions like lesser infernal transformation, except when you cast this spell, you assume the physical appearance and many of the qualities and abilities of a bone devil (MM 52). While under the effect of the spell, your creature type changes to outsider (baatezu, evil, lawful), and your size changes to Large. You have the space and reach of a bone devil (10 feet/10 feet).
-    - You gain a +4 profane bonus to Strength and Constitution and darkvision out to 60 feet. You gain damage reduction 5/good. You also grow a tail like that of a scorpion. Whenever you take a full Indominability makes a deadly blow merely dangerous attack action, you can use the tail to make an additional attack each round at your highest attack bonus.
-    - A successful attack deals 3d4 points of damage + your Str modifier. This attack overcomes damage reduction as if it were an evil weapon. Creatures hit by the tail attack must make a Fortitude saving throw (DC 10 + 1/2 character level + Con modifier) or be subjected to poison (injury, initial damage 1d6 Str, secondary damage 2d6 Str).
-    - Your equipment grows to match your new size and form, allowing the tail attack to function even if you are wearing heavy armor or other restrictive clothing. You gain the ability to speak and understand Infernal.
+  - **Base Effect**: Functions like *lesser infernal transformation*, except the caster assumes the form of a bone devil (*MM* 52): type changes to outsider (baatezu, evil, lawful), size Large (10 ft. space/reach); equipment resizes to fit.
+  - **Bonuses & Traits**: `+4` profane bonus to Str and Con; darkvision 60 ft.; DR `5/good`; Infernal language.
+  - **Tail Attack**: On a full attack, makes an additional tail attack at highest BAB dealing `3d4 + Str mod` (overcomes DR as evil) plus poison (Fortitude `DC 10 + 1/2 character level + Con mod`, injury, `1d6` Str / `2d6` Str).
 
 ### Infernal Transformation, Lesser
 - **Source**: *Spell Compendium*, p. 122
@@ -130,8 +130,8 @@
 - **Target**: You
 - **Duration**: 1 round/level (D)
 - **Mechanics**:
-  - When you cast this spell, you assume the physical appearance and many of the qualities and abilities of a bearded devil (MM 52). While under the effect of the spell, your creature type changes to outsider (baatezu, evil, lawful), and your size changes to Medium. You have the space and reach of a bearded devil (5 feet/5 feet). You gain a +2 profane bonus to Strength and Constitution and darkvision out to 60 feet.
-  - You grow a snaky beard. Whenever you take a full attack action, you can use the beard to make an additional attack each round at your highest attack bonus plus all appropriate modifiers. A successful attack deals 1d8 points of damage + your Str modifier. This attack overcomes damage reduction as if it were an evil weapon. Creatures hit by the beard attack must make a Fortitude saving throw (DC 10 + 1/2 character level + Con modifier) or be affected by the devil chills disease (DMG 292). You gain the ability to speak and understand Infernal.
+  - **Effect**: Caster assumes the form of a bearded devil (*MM* 52): type changes to outsider (baatezu, evil, lawful), size Medium (5 ft. space/reach); gains `+2` profane bonus to Str and Con, darkvision 60 ft., and Infernal language.
+  - **Beard Attack**: On a full attack, makes an additional beard attack at highest BAB dealing `1d8 + Str mod` (overcomes DR as evil) plus devil chills disease (*DMG* 292; Fortitude `DC 10 + 1/2 character level + Con mod`).
 
 ### Infernal Wound
 - **Source**: *Spell Compendium*, p. 122
@@ -143,7 +143,7 @@
 - **Duration**: 1 round/level
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - A creature injured by a weapon with infernal wound cast upon it loses 2 additional hit points each round for the duration of the spell (regardless of how many times it is struck during that time). The continuing hit point loss can be stopped by a Heal check (DC 10 + spell level + your relevant ability modifier), a cure spell, or a heal spell.
+  - **Effect**: Any creature injured by the enchanted weapon loses `2` hp/round for the spell's duration (does not stack with multiple hits); stopped by a Heal check (`DC 10 + spell level + caster's relevant ability mod`), a *cure* spell, or *heal*.
 
 ### Inferno
 - **Source**: *Spell Compendium*, p. 123
@@ -155,7 +155,8 @@
 - **Duration**: 6 rounds; see text
 - **Saving Throw**: Fortitude negates and Reflex partial; see text | **Spell Resistance**: Yes
 - **Mechanics**:
-  - The target of the inferno takes 6d6 points of fire damage unless it makes a Fortitude save. In each round thereafter, the fire deals 1d6 fewer points of damage (minimum 1d6) until the spell ends or the subject manages to extinguish the flames. Thus, the fire deals 5d6 points of damage in the second round, 4d6 points in the third round, and so forth. Flammable, nonmagical items carried by the target automatically fail their saves to resist this damage. After the first round, the subject can attempt a DC 15 Reflex save as a full-round action to extinguish the flames before taking additional damage. Rolling on the ground (the subject becomes prone) allows the target a +2 bonus on this save. Leaping into a large body of water or magically extinguishing the flames automatically ends the effect.
+  - **Damage**: Deals `6d6` fire damage on round 1 (Fortitude negates), then `5d6`, `4d6`, `3d6`, `2d6`, `1d6` on subsequent rounds (carried nonmagical flammables auto-fail saves).
+  - **Extinguishing**: After round 1, target may attempt a DC 15 Reflex save as a full-round action (`+2` if dropping prone to roll) before taking damage; immersing in water or magical extinguishing ends the spell.
   - **Material Component**: A gob of beeswax.
 
 ### Inferno Spiral
@@ -177,7 +178,8 @@
 - **Duration**: 1 round/2 levels
 - **Saving Throw**: Fortitude negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - With a successful melee touch attack, you infest a creature with maggotlike creatures. If the touched creature fails a Fortitude saving throw, the magical maggots deal 1d4 points of Constitution damage each round at the beginning of your turn. The subject makes a new Fortitude save each round to negate the damage in that round and end the effect. The infestation can be removed with a remove disease or heal spell.
+  - **Effect**: Melee touch attack infests target with maggots dealing `1d4` Con damage/round at the start of the caster's turn (initial Fortitude negates); target attempts a new Fortitude save each round to negate that round's damage and end the spell.
+  - **Removal**: Removed by *remove disease* or *heal*.
   - **Material Component**: A handful of dead, dried flies.
 
 ### Inflict Critical Wounds

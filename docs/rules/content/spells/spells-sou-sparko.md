@@ -38,8 +38,8 @@
 - **Saving Throw**: None (object) or Fortitude negates; see text | **Spell Resistance**: No (object) or yes; see text
 - **Mechanics**:
   - Each hit against a living creature with the affected weapon drains 1 point of essentia unless the target succeeds on a Fortitude save (SR applies). Lost essentia is not gained by the wielder.
-  - Any round of the spell's duration in which no living creature is affected (no hit or all saves succeed) deals 1d6 damage to you (no save, no SR).
-  - Works only while you wield the affected weapon.
+  - Any round of the spell's duration in which no living creature is affected (no hit or all saves succeed) deals 1d6 damage to the caster (no save, no SR).
+  - Works only while the caster wields the affected weapon.
 
 ### Soul Blight
 - **Source**: *Magic of Incarnum*, p. 104
@@ -76,10 +76,10 @@
 - **Duration**: 1 hour/level
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Monitor subject as [*status*](spells-spy-steed.md#status), communicate telepathically (same plane), *scrying* by concentrating (no save), and subject takes –4 penalty on saves against your mind-affecting spells/abilities.
+  - Monitor subject as [*status*](spells-spy-steed.md#status), communicate telepathically (same plane), *scrying* by concentrating (no save), and subject takes –4 penalty on saves against caster's mind-affecting spells/abilities.
   - Optional: Take –2 penalty to one ability score to grant subject +2 enhancement bonus to that ability score (subject chooses which ability score and takes –4 on save to resist *soul link*).
   - Only one *soul link* active at a time.
-  - Material component: Parchment with target's name/description written in your blood.
+  - Material component: Parchment with target's name/description written in caster's blood.
 
 ### Soulmeld Blessing
 - **Source**: *Magic of Incarnum*, p. 105
@@ -131,7 +131,7 @@
 - **Duration**: 1 hour
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - Conjuration (healing) spells you cast or receive can heal extra hp equal to `2 ×` the spell's level; if such a spell heals at least `10` hp, it also removes fatigue (or reduces exhaustion to fatigue).
+  - Conjuration (healing) spells caster casts or receives can heal extra hp equal to `2 ×` the spell's level; if such a spell heals at least `10` hp, it also removes fatigue (or reduces exhaustion to fatigue).
   - Active with *soul of anarchy*: DR `3/evil or lawful`; with *soul of order*: DR `3/chaotic or evil`. Counters and dispels *soul of shadow* (and vice versa).
   - **Special**: A good-aligned dragon capable of casting 5th-level sorcerer spells can cast this spell as a swift action.
 
@@ -159,7 +159,7 @@
 - **Duration**: 1 hour
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - *Inflict* spells you cast or receive can deal extra damage equal to `2 ×` the spell's level; if you cast such a spell dealing at least `10` damage to any one target, it removes fatigue from you (or reduces exhaustion to fatigue).
+  - *Inflict* spells caster casts or receives can deal extra damage equal to `2 ×` the spell's level; if caster casts such a spell dealing at least `10` damage to any one target, it removes fatigue from caster (or reduces exhaustion to fatigue).
   - Active with *soul of anarchy*: DR `3/good or lawful`; with *soul of order*: DR `3/chaotic or good`. Counters and dispels *soul of light* (and vice versa).
   - **Special**: An evil-aligned dragon capable of casting 5th-level sorcerer spells can cast this spell as a swift action.
 
@@ -173,9 +173,9 @@
 - **Duration**: 10 min./level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - Meld body and up to 100 lb. of nonliving gear into sand, dust, ash, or loose earth large enough to fit you; aware of time, can hear surface and cast spells on self, cannot see or communicate.
-  - Exiting voluntarily is safe; if duration expires, dispelled, or insufficient sand remains, you are expelled and take `5d6` damage.
-  - *Control sand* and *move earth* move you along; *transmute sand to glass* or *transmute sand to stone* expels and slays you instantly unless you succeed on a DC 18 Fortitude save (expelled and `5d6` damage).
+  - Meld body and up to 100 lb. of nonliving gear into sand, dust, ash, or loose earth large enough to fit caster; aware of time, can hear surface and cast spells on self, cannot see or communicate.
+  - Exiting voluntarily is safe; if duration expires, dispelled, or insufficient sand remains, caster is expelled and takes `5d6` damage.
+  - *Control sand* and *move earth* move caster along; *transmute sand to glass* or *transmute sand to stone* expels and slays caster instantly unless caster succeeds on a DC 18 Fortitude save (expelled and takes `5d6` damage).
 
 ### Soul Scour
 - **Source**: *Unapproachable East*, p. 52
@@ -251,7 +251,7 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: Fortitude half | **Spell Resistance**: Yes
 - **Mechanics**:
-  - This spell causes a projectile of intense sonic energy to leap from you to a target within range. The sound deals 1d8 points of sonic damage per caster level (maximum 10d8). A sound lance cannot penetrate the area of a silence spell.
+  - **Effect**: Sonic projectile deals `1d8` sonic damage per CL (max `10d8`). Cannot penetrate a *silence* spell's area.
 
 ### Sparkles
 - **Source**: *Shining South*, p. 49
@@ -275,7 +275,6 @@
 - **Duration**: 1 round/level
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - For the duration of the spell, the undead creature is subject to extra damage from critical hits (and thus sneak attacks), nonlethal damage, ability drain, energy drain, fatigue, exhaustion, and damage to its physical ability scores (though it still lacks a Constitution score and thus can’t take Constitution damage) as if it were alive.
-    - It loses its immunity to effects that require a Fortitude save, as well as its invulnerability to poison, sleep effects, paralysis, stunning, disease, and death effects.
-    - However, an undead affected by this spell gains a bonus on its Fortitude saves equal to its Charisma bonus (if any). (The bonus doesn’t apply to Fortitude saves against effects that also affect objects.) It must breathe, eat, and sleep just like a normal living creature (though the last two aren’t likely to come into play thanks to the spell’s short duration).
-    - While it is under the effect of this spell, both negative energy (such as inflict spells) and positive energy (such as cure spells) heal damage to the undead creature, rather than damaging it. An undead creature affected by this spell retains all of its other traits.
+  - **Vulnerabilities**: Undead target becomes subject to critical hits (and sneak attacks), nonlethal damage, ability drain, energy drain, fatigue, exhaustion, and physical ability damage (still lacks Con, so immune to Con damage) as if alive. Loses immunity to Fortitude-save effects, poison, sleep, paralysis, stunning, disease, and death effects.
+  - **Saves & Physiology**: Gains bonus on Fortitude saves equal to Cha bonus (if any; does not apply to effects that also affect objects). Must breathe, eat, and sleep like a living creature.
+  - **Energy Healing**: Both negative energy (e.g., *inflict* spells) and positive energy (e.g., *cure* spells) heal the undead target rather than damaging it. Retains all other undead traits.

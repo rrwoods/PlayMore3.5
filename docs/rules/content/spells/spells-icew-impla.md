@@ -34,8 +34,8 @@
 - **Target**: You
 - **Duration**: 10 minutes/level, then 1 minute/level (D); see text
 - **Mechanics**:
-  - Descriptor matches a non-neutral component of your alignment (e.g., lawful neutral casts as lawful; chaotic good casts as good or chaotic, not both; neutral with no non-neutral component has no effect).
-  - Within 10 minutes/level, as a swift action you can expend one daily use of wild shape to acquire the celestial (good), fiendish (evil), anarchic (chaotic), or axiomatic (lawful) template for 1 minute/level. You can still use wild shape for other forms without negating this spell.
+  - **Descriptor**: Matches a non-neutral component of the caster's alignment (e.g., lawful neutral casts as lawful; chaotic good casts as good or chaotic, not both; true neutral has no effect).
+  - **Effect**: Within `10 minutes/level`, as a swift action the caster can expend one daily use of wild shape to gain the celestial (good), fiendish (evil), anarchic (chaotic), or axiomatic (lawful) template for `1 minute/level`; using wild shape for other forms does not negate this spell.
 
 ### Icy Claw
 - **Source**: *Dragons of Faerûn*, p. 116
@@ -59,10 +59,10 @@
 - **Duration**: 1 minute/level
 - **Saving Throw**: Reflex partial | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Zajimarn's ice claw prison Razor-sharp ice crystals fill the area. Creatures standing in the area at the time the spell is cast take 2d4 points of damage plus 1d6 points of cold damage +1 point/level. Any creature moving on foot into or through the spell's area takes this damage for each 5 feet of movement through the razored area.
-    - Any creature that sustains normal damage from this spell must also succeed at a Reflex save or suffer injuries to its feet and legs that slow its speed by one-third. This speed penalty lasts for 24 hours or until the injured creature receives a cure spell (which also restores lost hit points).
-    - Another character can remove the penalty by taking 10 minutes to dress the injuries and succeeding at a Heal check against the spell's save DC. Each 5-foot square section has effectively 20 hit points. Even when all the ice has been destroyed, frigid air remains in the area and deals 1d6 points of cold damage +1 point/level to creatures that pass through it.
-    - Focus: A silver shuriken worth 50 gp that looks like a snowflake.
+  - **Damage**: Creatures in the area on casting, or moving on foot into/through each 5-ft. square, take `2d4` normal damage plus `1d6 + 1/CL` cold damage.
+  - **Crippling Injury**: Creatures taking normal damage must succeed on a Reflex save or have speed reduced by one-third for 24 hours (removed by any *cure* spell or a 10-minute Heal check vs. the spell's save DC).
+  - **Destruction**: Each 5-ft. square has `20` hp; even if all ice is destroyed, frigid air remains and deals `1d6 + 1/CL` cold damage to creatures passing through.
+  - **Focus**: A snowflake-shaped silver shuriken worth `50` gp.
 
 ### Identify
 - **Source**: *Player's Handbook*, p. 243
@@ -125,7 +125,8 @@
 - **Duration**: 1 round/level
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Tantalizing food and drink appears, causing creatures in the area to stop what they are doing and eat. A creature in the area that fails its save stops its current activities, drops held or carried items, and begins consuming the illusory food and drink. The food looks, feels, smells, tastes, and even sounds real to the affected creature, and it appears to be whatever kind of food the creature prefers. The creature is considered dazed. An attack on an affected creature frees it from the spell immediately. Sightless creatures are affected by this spell due to its effect on all the senses. Creatures that do not eat are unaffected by this spell.
+  - **Effect**: Creatures failing their Will save drop held/carried items, stop current activities, and are dazed while consuming illusory food (affects all senses, so sightless creatures are affected; creatures that do not eat are unaffected).
+  - **Termination**: Any attack on an affected creature frees it immediately.
   - **Material Component**: A piece of trail rations.
 
 ### Illusory Pit
@@ -138,7 +139,8 @@
 - **Duration**: Concentration + 1 round/level
 - **Saving Throw**: Will disbelief | **Spell Resistance**: No
 - **Mechanics**:
-  - You create the illusion of a pit, and each creature entering or within the area is forced to make a Will save or believe the floor on which it stands has become a bottomless chasm. Those that fail their saves fall prone and are unable to take any action except clawing desperately at the floor in the hopes of stopping their apparent fall. An attack on an affected creature frees it from the effect of the illusion but leaves it stunned for 1 round. Likewise, when the spell ends, creatures that believed they were falling are stunned for 1 round. Flying creatures passing over an illusory pit are unaffected by the spell.
+  - **Effect**: Creatures entering or within the area that fail a Will save fall prone and can take no action except clawing at the floor (flying creatures passing over are unaffected).
+  - **Aftermath**: Attacking an affected creature frees it but leaves it stunned for 1 round; when the spell ends, affected creatures are likewise stunned for 1 round.
 
 ### Illusory Script
 - **Source**: *Player's Handbook*, p. 243
@@ -190,10 +192,9 @@
 - **Duration**: 1 hour/level
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - This spell allows you to transfer a number of your spells and the ability to cast them into your familiar. Spontaneous spellcasters, such as sorcerers, can imbue a familiar with any spells they know how to cast, subject to the restrictions below. Arcanists who prepare spells, such as wizards, can imbue a familiar with any spell they have currently prepared.
-    - In either case, you can imbue one spell per three caster levels, with a maximum spell level of one-third your caster level, rounded down (maximum 5th level). Multiple castings of imbue familiar with spell ability have no effect on these limits. The transferred spell’s variable characteristics (range, duration, area, and so on) function according to your level.
-    - Once you cast imbue familiar with spell ability on your familiar, both the spell slot from which you cast the spell and the spell slots of the transferred spells remain unavailable for the preparation or casting of new spells until the familiar uses the transferred spells or imbue familiar with spell ability expires.
-  - The spell can be dispelled; if this happens, the spells transferred are lost as if the familiar had cast them. In an antimagic field, the familiar loses the ability to cast the imbued spells, but regains it again if it leaves the field (as long as the spell’s duration hasn’t expired). If any transferred spell requires a focus or material component, you must have it on your person when the spells are cast (components are consumed as normal without requiring you to bring them to hand). Any XP costs from a transferred spell are deducted from your total when the familiar casts the spell.
+  - **Effect**: Transfers `1` spell per 3 CL (max spell level `floor(CL / 3)`, cap 5th level) to the caster's familiar (prepared spells for prepared casters; known spells for spontaneous casters). Multiple castings do not raise these limits; transferred spells use the caster's CL for variable effects.
+  - **Slot Lock & Components**: Both this spell's slot and the transferred spell slots remain unavailable until cast by the familiar or the spell expires. Caster must have required foci/materials on person (consumed normally) and pays any XP costs when the familiar casts.
+  - **Dispel / Antimagic**: Dispelling this spell loses all remaining transferred spells; an *antimagic field* suppresses the familiar's ability to cast them until it leaves the field.
 
 ### Imbue with Spell Ability
 - **Source**: *Player's Handbook*, p. 243
@@ -220,7 +221,7 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You grant the subject the chance to reroll a skill check. You must cast this spell after the skill check has been rolled, but before success or failure has been determined. The subject makes the new check immediately and must abide by the results of the second roll. The subject can't take 10 or 20 on this reroll.
+  - **Effect**: Cast after a target rolls a skill check but before success or failure is determined; target immediately rerolls the check and must use the second result (cannot take 10 or 20).
 
 ### Impede
 - **Source**: *Complete Champion*, pp. 122–123; *Complete Champion Errata*, p. 7
@@ -260,7 +261,7 @@
 - **Saving Throw**: Reflex partial (see text) | **Spell Resistance**: No
 - **Mechanics**:
   - Any creature in the area that fails its Reflex save is knocked prone; standing creatures move at half normal speed.
-  - Each round on your turn, standing creatures must make a new Reflex save or Balance check (their choice) to remain upright.
+  - Each round on the caster's turn, standing creatures must make a new Reflex save or Balance check (their choice) to remain upright.
   - Spellcasting inside the area requires a Concentration check (DC `15` + spell level). Attacks made from within the area take a `-2` penalty (does not stack with the prone attack penalty).
 
 ### Imperious Glare
@@ -273,7 +274,8 @@
 - **Duration**: 1 round/level
 - **Saving Throw**: Will negates; see text | **Spell Resistance**: Yes
 - **Mechanics**:
-  - The targets must make successful Will saves or cower. The saving throw DC to resist this effect is either the normal save DC for the spell or the save DC for your natural frightful presence ability, whichever is higher. You cannot cast this spell if you do not have a frightful presence ability, either natural or magically bestowed (such as from the aura of terror spell, for example).
+  - **Prerequisite**: Caster must possess a frightful presence ability (natural or magically bestowed, e.g., *aura of terror*).
+  - **Effect**: Targets must succeed on a Will save (using the spell's DC or the caster's frightful presence DC, whichever is higher) or cower.
 
 ### Implacable Pursuer
 - **Source**: *Spell Compendium*, p. 120
@@ -285,4 +287,5 @@
 - **Duration**: 1 hour/level (D)
 - **Saving Throw**: Will negates; see text | **Spell Resistance**: Yes
 - **Mechanics**:
-  - The implacable pursuer spell gives you the direction and distance to the target creature whenever it finishes a turn more than 10 feet away from where it started. If you are a ranger, you apply your favored enemy bonus to the DC of the Will save. Once you successfully target a creature with implacable pursuer, you know its location as long as the subject is moving, no matter where it goes on the same plane. Even if it leaves the plane, implacable pursuer tells you what plane the subject creature went to. The spell then provides no further information until you and the subject creature are on the same plane, in which case the spell resumes functioning normally.
+  - **Effect**: Reveals direction and distance to the target whenever it ends a turn more than 10 ft. from where it started on the same plane. If the target leaves the plane, reveals the destination plane and pauses until both are on the same plane again.
+  - **Special**: A ranger caster adds their favored enemy bonus to the Will save DC.

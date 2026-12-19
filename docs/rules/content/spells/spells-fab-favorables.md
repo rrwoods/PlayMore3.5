@@ -47,7 +47,8 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: Will half (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - When laying your hand upon a living creature, you channel positive energy that cures 8 points of damage +1 point per caster level (up to +5). The spell works only on a creature that worships the same deity as you. A target with no deity or a different deity from yours is unaffected by the spell, even if the target would normally be harmed by positive energy.
+  - **Healing**: Cures `8 + 1/caster level` damage (max `+5`), affecting only living creatures that worship the same deity as the caster.
+  - **Restriction**: Creatures with no deity or a different deity are unaffected, even if normally harmed by positive energy.
 
 ### Faith Healing Wand
 - **Source**: *Champions of Valor*, p. 55
@@ -79,7 +80,8 @@
 - **Duration**: 1 minute/level
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - The subject of this spell can travel on any solid surface as though that surface possessed its own gravity. For example, the subject could walk or even run up a wall as though the wall were a perfectly level floor. The subject can switch “down” as often as it likes during the spell’s duration, though only once per round, as a free action. Unattended objects fall, as normal. The subject of false gravity can fly by choosing a solid surface and letting itself fall through the air toward it. A character “flying” in this fashion moves at 30 feet per round and can make one turn, in any direction, once per round, by redefining its personal gravity. A creature falling in this fashion loses all “downward” momentum when it changes its gravity.
+  - **Effect**: Subject can walk or run on any solid surface as if it had its own gravity, switching "down" once per round as a free action (unattended objects fall normally).
+  - **Flight**: Subject can "fly" at 30 ft./round by falling toward a chosen solid surface, making one turn in any direction once per round by redefining personal gravity (loses all downward momentum on change).
   - **Material Component**: A pair of magnets.
 
 ### False Lie
@@ -92,8 +94,9 @@
 - **Duration**: 1 hour/level
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - False lie causes the subject to appear dishonest and deceptive. Sense Motive checks made against the subject take a –10 penalty, and any failure convinces the observer that the subject is lying, even if she is not. Anyone who casts a spell that reveals lies (such as discern lie) can attempt a caster level check (DC 11 + your caster level); if this fails, the spell registers the individual as lying even when she is not.
-  - Material Component: A serpent's tongue.
+  - **Effect**: Sense Motive checks against the subject take a `-10` penalty; any failure convinces the observer the subject is lying, even when truthful.
+  - **Divination**: Spells revealing lies (e.g., *discern lies*) require a caster level check (DC `11 + caster's CL`); on a failure, the spell registers the subject as lying even when truthful.
+  - **Material Component**: A serpent's tongue.
 
 ### False Life
 - **Source**: *Player's Handbook*, p. 229
@@ -118,8 +121,8 @@
 - **Duration**: 10 min./level (D)
 - **Saving Throw**: Will negates (harmless, object) | **Spell Resistance**: Yes (harmless, object)
 - **Mechanics**:
-  - Functions as [*peacebond*](spells-pact-pen.md#peacebond), except you designate `1` individual present at casting (yourself or another) who can draw the weapon freely.
-  - Once that individual draws the weapon, *false peacebond* ends (resheathing does not reactivate it).
+  - **Effect**: Functions as [*peacebond*](spells-pact-pen.md#peacebond), except the caster designates `1` individual present at casting (caster or another) who can draw the weapon freely.
+  - **Termination**: Once that individual draws the weapon, *false peacebond* ends (resheathing does not reactivate it).
 
 ### False Sending
 - **Source**: *Book of Vile Darkness*, p. 95
@@ -168,11 +171,11 @@
 - **Duration**: 1 hour/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - When you cast this spell, a garment or container becomes a safe haven for a Tiny or smaller familiar. The spell turns the target pocket into a comfortable extradimensional space (about 1 cubic foot). The familiar can fit inside the space without creating any noticeable bulge in the item.
-    - Whenever the familiar is touching you, you can whisk it inside the space as a free action by speaking a command word chosen by you when the spell is cast. If the familiar can speak, it can command itself inside. As a free action, you can call the familiar forth or it can leave the space on its own.
-    - Once inside, the familiar has total cover and total concealment, and as a free action, you or the familiar can further seal the space to make it airtight and Fangs of the vampire king turns a spellcaster into a bloodsucking horror waterproof. The air supply inside the sealed space lasts for 1 hour, but with the pocket unsealed, the familiar can remain inside indefinitely.
-    - The familiar cannot attack or cast spells from within the space, but can use supernatural or spell-like abilities as normal (provided they don’t require line of sight, which the pocket blocks). You continue to gain the special ability granted by your familiar. While inside the pocket, the familiar continues to benefit from the share spells ability as if it were adjacent to you.
-    - The spell ends if the familiar pocket is placed within or taken into another extradimensional space (such as a portable hole). If your familiar is within the pocket when the spell duration expires or if the spell ends abnormally (as above), the familiar appears in your space unharmed.
+  - **Extradimensional Space**: Turns a garment or container pocket into a 1-cu.-ft. extradimensional space for a Tiny or smaller familiar (no noticeable bulge).
+  - **Entry/Exit**: While touching the caster, caster can whisk the familiar inside as a free action via a command word chosen at casting (speaking familiars can command themselves inside); either can end/leave as a free action.
+  - **Protection**: Inside, familiar has total cover and total concealment; caster or familiar can seal it airtight and waterproof as a free action (1-hour air supply; unsealed lasts indefinitely).
+  - **Abilities**: Familiar cannot attack or cast spells from inside, but can use Su/SLA abilities not requiring line of sight (blocked). Caster retains familiar's special ability, and familiar benefits from share spells as if adjacent.
+  - **Termination**: Ends if placed inside another extradimensional space (e.g., *portable hole*); if inside when duration expires or spell ends abnormally, familiar appears in caster's space unharmed.
   - **Material Component**: A tiny golden needle and a strip of fine cloth given a half twist and fastened at the ends.
 
 ### Familiar Refuge
@@ -185,7 +188,7 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - You instantly transport yourself to your familiar, or your familiar to you, as greater teleport. You can't bring any other living creatures with you.
+  - **Effect**: Instantly transports the caster to the caster's familiar, or the familiar to the caster, as *greater teleport*; no other living creatures may be brought along.
 
 ### Fanfare
 - **Source**: *Song and Silence*, p. 90
@@ -209,7 +212,7 @@
 - **Target**: You
 - **Duration**: 1 minute/level
 - **Mechanics**:
-  - You grow vampirelike fangs that allow you to make bite attacks as a natural attack. Your bite attack deals 1d6 points of damage + your Str modifier, and 1 point of Constitution damage. If you make a full attack with other weapons, you can make a bite attack as a natural secondary attack (–5 penalty on the attack roll).
+  - **Effect**: Grants a bite natural attack dealing `1d6 + Str modifier` damage plus `1` Constitution damage; may be used as a secondary natural attack (`-5` attack penalty) during a full attack with other weapons.
 
 ### Fang Trap
 - **Source**: *Serpent Kingdoms*, pp. 155–156
@@ -235,22 +238,18 @@
 - **Duration**: 1 minute/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - This spell creates a bizarre, but useful, machine that you can command to perform any simple, physical task that can be described in twenty-five words or less. You can order the machine to perform the same task over and over, but you can’t change the task. You must specify the task when you cast the spell.
-    - The machine always acts on your turn in the initiative order. (It can act during the turn you cast the spell.) The machine functions as a [Large animated object](../monsters/monsters-animat-ann.md#animated-object-large-cr-3). It trundles over the ground at a speed of 40 feet. It can swim or fly at a speed of 10 feet (clumsy). It has 22 hit points, AC 14 (–1 size, +5 natural), and hardness 10.
-    - Its saving throw modifiers are Fortitude +1, Reflex +1, Will –4. The machine has a Strength of 16. A light load for the machine is up to 172 pounds; a medium load is 173–346 pounds; and a heavy load is 347–520 pounds. The machine can fly or swim only when lightly loaded. The machine can lift a weight of up to 1,040 pounds to a height of 15 feet. It can push or drag 2,600 pounds.
-    - It can excavate 7,000 pounds of loose rock each minute (which is sufficient to clear a 5-by-5-by-5-foot space in 3 rounds). It can excavate sand or loose soil at twice that rate. The machine has an attack bonus of +5 and can make one slam attack each round that deals 1d8+4 points of damage. It deals triple slam damage (3d8+12) against stone or metal.
-    - The machine can hurl Small rocks (if any are at hand) with an attack bonus of +3. Its range increment is 150 feet, and it can throw a rock up to 10 range increments. A thrown rock deals 2d6+4 points of damage.
+  - **Control**: Performs one simple physical task (<=25 words, specified at casting) repeatedly; task cannot be changed. Acts on caster's turn (including the turn cast).
+  - **Stats**: Functions as a [Large animated object](../monsters/monsters-animat-ann.md#animated-object-large-cr-3): speed 40 ft. (swim/fly 10 ft. clumsy, light load only), 22 hp, AC 14 (-1 size, +5 natural), hardness 10, Fort +1, Ref +1, Will -4, Str 16 (light <=172 lb., medium 173–346 lb., heavy 347–520 lb.; lift 1,040 lb. to 15 ft.; push/drag 2,600 lb.).
+  - **Excavation & Attacks**: Excavates 7,000 lb. loose rock/min (5-ft. cube in 3 rounds) or twice that in sand/loose soil. Slam `+5` (`1d8+4`, or `3d8+12` vs. stone/metal); hurls Small rocks `+3` (`2d6+4`, 150-ft. range increment, max 10 increments).
 
 ### Fantastic Machine, Greater
 - **Source**: *Spell Compendium*, p. 89
 - **School**: Conjuration \[Creation\]
 - **Level**: Craft 9
 - **Mechanics**:
-  - This spell functions like fantastic machine, but you can concentrate on controlling the machine’s every action or specify a simple program, such as to collect all the logs in an area and stack them in a neat pile, plow a field, drive piles, or the like. The machine can perform only fairly simple physical tasks.
-    - Directing the machine’s actions or changing its programmed movement is a standard action for you. The machine always acts on your turn in the initiative order. (It can act during the turn you cast the spell.) Except where noted below, the machine functions as a [Large animated object](../monsters/monsters-animat-ann.md#animated-object-large-cr-3) constructed from adamantine.
-    - It trundles over the ground at a speed of 60 feet. It can swim or fly at a speed of 20 feet (poor). It has 16 HD, 88 hit points, AC 20 (–1 size, +11 natural), and hardness 20. Its saving throw modifiers are Fortitude +5, Reflex +5, and Will +0. The machine has a Strength of 22. A light load for the machine is up to 346 pounds, a medium load is 347–692 pounds, and a heavy load is 693–1,040 pounds.
-    - The machine can fly or swim only when lightly loaded. The machine can lift a weight of up to 2,080 pounds to a height of 15 feet. It can push or drag 5,200 pounds. It can excavate 20,000 pounds of loose rock each minute (which is sufficient to clear a 5-by-5-by-5-foot space in 1 round). It can excavate sand or loose soil at twice that rate.
-    - The machine makes slam attacks with an attack bonus of +17/+12 for 1d8+9 points of damage. It deals triple slam damage (3d8+27) against stone or metal. The machine can hurl Small rocks (if any are at hand) with an attack bonus of +12/+7. Its range increment is 150 feet, and it can throw a rock up to 10 range increments. A thrown rock deals 2d6+9 points of damage.
+  - **Control**: Functions like *fantastic machine*, except caster can concentrate to control every action or specify a simple program; directing or changing the program is a standard action. Acts on caster's turn (including the turn cast).
+  - **Stats**: Functions as an adamantine [Large animated object](../monsters/monsters-animat-ann.md#animated-object-large-cr-3): speed 60 ft. (swim/fly 20 ft. poor, light load only), 16 HD, 88 hp, AC 20 (-1 size, +11 natural), hardness 20, Fort +5, Ref +5, Will +0, Str 22 (light <=346 lb., medium 347–692 lb., heavy 693–1,040 lb.; lift 2,080 lb. to 15 ft.; push/drag 5,200 lb.).
+  - **Excavation & Attacks**: Excavates 20,000 lb. loose rock/min (5-ft. cube in 1 round) or twice that in sand/loose soil. Slam `+17/+12` (`1d8+9`, or `3d8+27` vs. stone/metal); hurls Small rocks `+12/+7` (`2d6+9`, 150-ft. range increment, max 10 increments).
 
 ### Fatal Flame
 - **Source**: *Complete Scoundrel*, p. 99
@@ -275,7 +274,9 @@
 - **Duration**: See text
 - **Saving Throw**: Fortitude negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - The subject becomes fatigued, suffering an effective penalty of -2 to Strength and Dexterity. A fatigued character cannot run or charge and becomes exhausted by doing something that would normally cause fatigue. If the subject is already fatigued when you cast the spell, it becomes exhausted, moving at half normal speed and suffering an effective penalty of -6 to Strength and Dexterity. The subject can negate the effects of the spell through normal rest. The creature must rest for 8 hours to remove the fatigue.
+  - **Effect**: Target becomes fatigued (`-2` Str, `-2` Dex, cannot run or charge; becomes exhausted if doing something that would normally cause fatigue).
+  - **Stacking**: If already fatigued, target becomes exhausted (half speed, `-6` Str, `-6` Dex).
+  - **Recovery**: Normal rest negates the effect (8 hours of rest removes the fatigue).
 
 ### Favorable Sacrifice
 - **Source**: *Spell Compendium*, p. 89
@@ -287,5 +288,5 @@
 - **Duration**: 1 hour/level
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - The subject receives the protection of a divine power commensurate with the value of the expended material component. Only one of the benefits described below applies per casting of this spell; they do not stack. By expending 250 gp, you grant the subject damage reduction 5/magic; resistance to acid, cold, electricity, fire, and sonic 10; and spell resistance equal to your caster level. By expending 1,000 gp, you grant the subject damage reduction 10/magic; resistance to acid, cold, electricity, fire, and sonic 15; and spell resistance equal to your caster level +5. By expending 10,000 gp, you grant the subject damage reduction 20/magic; resistance to acid, cold, electricity, fire, and sonic 20; and spell resistance equal to your caster level +10.
-  - **Material Component**: Gems worth a total of 250 gp, 1,000 gp, or 10,000 gp.
+  - **Effect**: Grants one tier of protection based on material component value (tiers do not stack): 250 gp -> DR `5/magic`, energy resistance 10 (acid, cold, electricity, fire, sonic), SR `CL`; 1,000 gp -> DR `10/magic`, energy resistance 15, SR `CL + 5`; 10,000 gp -> DR `20/magic`, energy resistance 20, SR `CL + 10`.
+  - **Material Component**: Gems worth 250 gp, 1,000 gp, or 10,000 gp.

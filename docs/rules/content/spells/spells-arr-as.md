@@ -7,7 +7,7 @@
 - **Target**: You
 - **Duration**: 1 minute/level (D)
 - **Mechanics**:
-  - While this spell is in effect and you are wielding a projectile weapon that fires arrows, such as a longbow or shortbow, you threaten all squares within your normal melee reach (5 feet if Small or Medium, 10 feet if Large) with your bow, allowing you to make attacks of opportunity with arrows shot from the bow. In addition, you do not provoke attacks of opportunity when you shoot a bow while you are in another creature’s threatened square.
+  - **Effect**: While wielding a bow that fires arrows, caster threatens all squares within normal melee reach (5 ft. if Small/Medium, 10 ft. if Large) and can make attacks of opportunity with arrows; firing a bow in a threatened square does not provoke attacks of opportunity.
   - **Material Component**: A flint arrowhead.
 
 ### Arrow of Bone
@@ -20,7 +20,8 @@
 - **Duration**: 1 hour/level or until discharged
 - **Saving Throw**: Fortitude partial | **Spell Resistance**: Yes
 - **Mechanics**:
-  - When thrown or fired at a creature as a normal ranged attack, the weapon gains a +4 enhancement bonus on attack rolls and damage rolls. In addition, any living creature struck by an arrow of bone must succeed on a Fortitude save or be instantly slain. A creature that makes its save instead takes 3d6 points of damage +1 point per caster level (maximum +20). Regardless of whether the attack hits, the magic of the arrow of bone is discharged by the attack, and the missile is destroyed.
+  - **Effect**: Projectile or thrown weapon gains a `+4` enhancement bonus on attack and damage rolls; magic discharges and missile is destroyed after the attack (hit or miss).
+  - **Death/Damage**: Living creature struck must succeed on a Fortitude save or die instantly; on a successful save, takes `3d6 + 1/caster level` damage (max `+20`).
   - **Material Component**: A tiny sliver of bone and an oil of magic weapon (50 gp).
 
 ### Arrowsplit
@@ -45,7 +46,8 @@
 - **Target**: You
 - **Duration**: 1 round
 - **Mechanics**:
-  - You can cast this spell only at the beginning of your turn, before you take any other actions. After casting arrow storm, you can use a full-round action to make one ranged attack with a bow with which you are proficient against every foe within a distance equal to the weapon’s range increment. You can attack a maximum number of individual targets equal to your character level. If you choose not to spend a full-round action in this fashion after casting the spell, the spell has no effect.
+  - **Timing**: Castable only at the start of the caster's turn before taking any other actions; has no effect unless the caster spends a full-round action immediately afterward.
+  - **Effect**: Using a full-round action, caster makes one ranged attack with a proficient bow against every foe within the weapon's range increment (max targets equal to caster's character level).
 
 ### Ashen Union
 - **Source**: *Sandstorm*, p. 110
@@ -130,11 +132,10 @@
 - **Target**: You
 - **Duration**: 10 minutes/level (D)
 - **Mechanics**:
-  - When you cast this spell, you assume the physical appearance and many of the qualities and abilities of a [bulette](../monsters/monsters-broodsw-bul.md#bulette-cr-7). While under the effect of the spell, your creature type changes to magical beast, and your size changes to Huge. You have the space and reach of a bulette (15 feet/10 feet).
-    - You gain the Strength, Dexterity, and Constitution of an average bulette (Str 27, Dex 15, Con 20), but you retain your own mental ability scores. Your base land speed becomes 40 feet, and you gain a burrow speed of 10 feet. You gain darkvision out to 60 feet. You also gain low-light vision, scent, and tremorsense out to 60 feet.
-    - Your class and level, hit points, alignment, base attack bonus, and base saving throw bonuses all remain the same. You lose any extraordinary special abilities of your own form, as well as spell-like and supernatural abilities.
-    - You keep all extraordinary special attacks derived from class levels (such as a barbarian’s rage or a rogue’s sneak attack), but you lose any from your normal form that are not derived from class levels. You cannot speak or cast spells while in bulette form. However, if you have the Natural Spell feat, you can cast spells normally.
-    - Your natural armor bonus becomes +12, regardless of any natural armor bonus from your normal form. You can make two claw attacks, which are natural weapons that deal 2d8+8 points of damage. While in bulette form, you gain the bulette’s leap extraordinary attack form, allowing you to make four claw attacks instead of two. Your equipment melds into your new form and becomes nonfunctional.
+  - **Form & Size**: Caster assumes the form of a [bulette](../monsters/monsters-broodsw-bul.md#bulette-cr-7) (type changes to magical beast, size Huge, space/reach `15 ft./10 ft.`); equipment melds and becomes nonfunctional.
+  - **Physical Stats & Speed**: Str 27, Dex 15, Con 20 (retains mental scores); natural armor becomes `+12`; land speed `40 ft.`, burrow speed `10 ft.`; gains darkvision 60 ft., low-light vision, scent, and tremorsense 60 ft.
+  - **Combat**: Gains two claw attacks (`2d8+8` each) and bulette's leap extraordinary attack (4 claw attacks instead of 2).
+  - **Retained/Lost Traits**: Retains class, level, HP, alignment, BAB, base saves, and class-derived Ex attacks (e.g., rage, sneak attack); loses own Ex, Su, and SLA abilities, and cannot speak or cast spells (unless possessing Natural Spell).
   - **Material Component**: A small piece of a bulette’s armored shell.
 
 ### Aspect of the Icy Hunter
@@ -147,7 +148,7 @@
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - You take the form of a [winter wolf](../monsters/monsters-windr-witchknife.md#winter-wolf-cr-5). You gain 20 temporary hit points, which disappear at the end of the spell's duration. See the [Polymorph Subschool](../../mechanics/spell-descriptions.md#transmutation) rules for more details.
+  - **Effect**: Caster takes the form of a [winter wolf](../monsters/monsters-windr-witchknife.md#winter-wolf-cr-5) and gains `20` temporary hit points (disappear at end of duration); follows [Polymorph Subschool](../../mechanics/spell-descriptions.md#transmutation) rules.
 
 ### Aspect of the Platinum Dragon
 - **Source**: *Dragon Magic*, p. 64
@@ -172,9 +173,9 @@
 - **Duration**: 1 round/level
 - **Mechanics**:
   - Choose one animal form (does not stack with itself):
-    - **Bear**: +4 enhancement bonus to Str and Con; if you have a natural claw attack, gain improved grab (free grapple vs. foe at least 1 size smaller).
+    - **Bear**: +4 enhancement bonus to Str and Con; if the caster has a natural claw attack, gain improved grab (free grapple vs. foe at least 1 size smaller).
     - **Tiger**: +4 enhancement bonus to Str and Dex; gain pounce (full attack on charge, including rake attacks).
-    - **Wolf**: +4 enhancement bonus to Dex and Con, +10 ft. enhancement bonus to land speed; if you have a natural bite attack, free trip attempt on hit without touch attack or AoO (target cannot react to trip on failure).
+    - **Wolf**: +4 enhancement bonus to Dex and Con, +10 ft. enhancement bonus to land speed; if the caster has a natural bite attack, free trip attempt on hit without touch attack or AoO (target cannot react to trip on failure).
   - **Mindset**: While prepared, shifting duration increases by +1 round.
 
 ### Aspect of the Wolf
@@ -186,13 +187,11 @@
 - **Target**: You
 - **Duration**: 10 minutes/level (D)
 - **Mechanics**:
-  - When you cast this spell, you assume the physical appearance and many of the qualities and abilities of a [wolf](../monsters/monsters-witchknifec-woo.md#wolf-cr-1). While under the effect of the spell, your creature type changes to animal, and your size changes to Medium. You have the space and reach of a wolf (5 ft./5 ft.).
-    - You gain the Strength, Dexterity, and Constitution of an average wolf (Str 13, Dex 15, Con 15), but you retain your own mental ability scores. Your base land speed becomes 50 feet. You gain low-light vision and scent. You gain a bite attack, which is a primary natural attack that deals 1d6+1 points of damage with each successful hit.
-    - Your class and level, hit points, alignment, base attack bonus, and base saving throw bonuses all remain the same. You lose any extraordinary special abilities of your own form, as well as spell-like and supernatural abilities.
-    - You keep all extraordinary special attacks derived from class levels (such as a barbarian’s rage or a rogue’s sneak attack), but you lose any from your normal form that are not derived from class levels. You cannot speak or cast spells while in wolf form. However, if you have the Natural Spell feat, you can cast spells normally.
-    - Your natural armor bonus becomes +2, regardless of any natural armor bonus from your normal form. While in wolf form, you gain the wolf’s trip extraordinary attack form, allowing you to make a free trip attempt against any opponent that you hit with your bite attack. Your equipment melds into your new form and becomes nonfunctional.
-  - Arcane
-  - **Material Component**: A whisker from a wolf.
+  - **Form & Size**: Caster assumes the form of a [wolf](../monsters/monsters-witchknifec-woo.md#wolf-cr-1) (type changes to animal, size Medium, space/reach `5 ft./5 ft.`); equipment melds and becomes nonfunctional.
+  - **Physical Stats & Speed**: Str 13, Dex 15, Con 15 (retains mental scores); natural armor becomes `+2`; land speed `50 ft.`; gains low-light vision and scent.
+  - **Combat**: Gains a primary bite attack (`1d6+1`) and the wolf's trip extraordinary attack (free trip attempt on a successful bite).
+  - **Retained/Lost Traits**: Retains class, level, HP, alignment, BAB, base saves, and class-derived Ex attacks; loses own Ex, Su, and SLA abilities, and cannot speak or cast spells (unless possessing Natural Spell).
+  - **Arcane Material Component**: A whisker from a wolf.
 
 ### Assassin's Darkness
 - **Source**: *Complete Scoundrel*, p. 95
@@ -204,9 +203,9 @@
 - **Duration**: 1 minute/level (D)
 - **Saving Throw**: No | **Spell Resistance**: No
 - **Mechanics**:
-  - Creates a globe of absolute darkness that only you can see through.
+  - Creates a globe of absolute darkness that only the caster can see through.
   - All other creatures within or entering the area are blinded while inside (darkvision cannot pierce it; creatures able to see in magical darkness, such as devils, are unaffected).
-  - Outside the sphere, you cannot see inside and creatures within have total concealment. Upon entering the area, you see as if it were illuminated by bright light.
+  - Outside the sphere, the caster cannot see inside and creatures within have total concealment. Upon entering the area, the caster sees as if it were illuminated by bright light.
 
 ### Assay Resistance
 - **Source**: *Complete Arcane*, p. 98
@@ -218,7 +217,7 @@
 - **Duration**: 1 round/level
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - Grants a +10 bonus on caster level checks to overcome the spell resistance of one specific creature you can see at the time of casting.
+  - Grants a +10 bonus on caster level checks to overcome the spell resistance of one specific creature the caster can see at the time of casting.
 
 ### Assay Spell Resistance
 - **Source**: *Spell Compendium*, p. 17
@@ -229,7 +228,7 @@
 - **Target**: You
 - **Duration**: 1 round/level
 - **Mechanics**:
-  - This spell gives you a +10 bonus on caster level checks to overcome the spell resistance of a specific creature. Assay resistance is effective against only one specific creature per casting, and you must be able to see the creature when you cast the spell.
+  - **Effect**: Grants a `+10` bonus on caster level checks to overcome the spell resistance of one specific creature visible to the caster at the time of casting.
 
 ### As the Frost
 - **Source**: *Player's Handbook II*, p. 101
@@ -241,9 +240,8 @@
 - **Duration**: 1 round/level
 - **Saving Throw**: None (see text) | **Spell Resistance**: No (see text)
 - **Mechanics**:
-  - Your equipment melds into your new form, and your creature type changes to outsider (unlike other outsiders, you can be brought back to life if you die in this form).
-  - You gain immunity to cold and damage reduction 10/magic and piercing.
-  - At the beginning of your action, creatures within 15 feet of you take 2d6 points of cold damage per round; a creature damaged by this effect must make a Fortitude save (DC 17 + your key ability modifier) or be slowed (as [*slow*](spells-slo-snowshoes.md#slow)) for the remaining duration of *as the frost* (SR applies).
+  - **Form & Defenses**: Equipment melds into form; caster's type changes to outsider (can still be raised/resurrected if slain), gaining cold immunity and DR `10/magic and piercing`.
+  - **Cold Aura**: At the start of the caster's turn, creatures within 15 ft. take `2d6` cold damage/round and must succeed on a Fortitude save (DC `17 + caster's key ability modifier`) or be *slowed* (as [*slow*](spells-slo-snowshoes.md#slow)) for the remaining duration (SR applies).
   - **Material Component**: A chunk of ice or crystal.
 
 ### Astral Hospice
@@ -256,8 +254,8 @@
 - **Duration**: 24 hours/level
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - Augment familiar makes a familiar more threatening than it appears This spell can be cast only upon the [Astral Plane](../../mechanics/great-wheel.md#1-transitive-planes-pp-151154). It opens up a small planar portal to a demiplane where natural healing can occur (unlike on the Astral Plane itself). The firm surface of the demiplane is roughly 50 feet square, and the demiplane extends 50 feet above the surface. The demiplane’s traits (including time, gravity, and magic) match those of the Material Plane, and the demiplane is self-contained; walking to one end returns a character to the point from which he began. The demiplane has no unusual planar traits.
-  - The only way in or out of the demiplane is through the entrance created by you, and only those named or described by you upon the casting of the spell can enter. The portal continues to exist and remains visible on the Astral Plane only while the hospice demiplane exists. When you leave the demiplane, the portal seals shut and vanishes. Anyone still in the hospice demiplane at that time appears on the Astral Plane at the location of the hospice’s entrance.
+  - **Restriction**: Castable only on the [Astral Plane](../../mechanics/great-wheel.md#1-transitive-planes-pp-151154); opens a portal to a 50-ft.-square, 50-ft.-high self-contained demiplane (walking off one edge wraps to the opposite edge) with Material Plane traits (allowing natural healing).
+  - **Access**: Only creatures named or described by the caster at casting can enter via the visible Astral portal; when the caster leaves the demiplane, the portal seals and vanishes, returning any remaining occupants to the Astral Plane at the entrance location.
   - **Material Component**: A single flawless gemstone of at least 250 gp value.
 
 ### Astral Projection

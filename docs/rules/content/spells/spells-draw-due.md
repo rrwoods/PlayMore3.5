@@ -35,7 +35,8 @@
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - together as a single orb in your forehead, and ten writhing eyestalks sprout from your skull. You take the form of a [beholder](../monsters/monsters-behirh-bel.md#beholder-cr-13). You gain 30 temporary hit points, which disappear at the end of the spell's duration. You can use only one eye ray each round, and each of your ten eye rays can be used only once during the spell's duration. For example, once you use your disintegrate eye ray, you can't use that eye ray again during this casting of the spell. See the [Polymorph Subschool](../../mechanics/draconic-spellcasting.md#the-polymorph-subschool) for more details.
+  - **Form & Temp HP**: Caster assumes [beholder](../monsters/monsters-behirh-bel.md#beholder-cr-13) form (per [Polymorph Subschool](../../mechanics/draconic-spellcasting.md#the-polymorph-subschool)) and gains 30 temporary hp (disappear when spell ends).
+  - **Eye Rays**: May use only 1 eye ray per round; each of the 10 eye rays may be used only once during the spell's duration.
 
 ### Dread Word
 - **Source**: *Expedition to the Demonweb Pits*, p. 177
@@ -75,11 +76,11 @@
 - **Duration**: 24 hours/level; see text
 - **Saving Throw**: Will negates; see text
 - **Mechanics**:
-  - This spell functions like [dream](#dream), except as noted above and that you can alter the sleeping person’s dreams to produce a specific desired effect. The dreamer gets a Will saving throw to resist the additional effects of this spell; if the save succeeds, the dream casting spell can send only a message, in the manner of the dream spell.
-    - If the saving throw fails, you decide what additional effect the message carries. Fear: Your image in the dream is surrounded by intimidating imagery and an aura of power. For the duration of the spell, any time the dreamer can see you or knows you are present, he is shaken. This is a compulsion and fear effect. Charm: Your image in the dream appears particularly helpful and kind.
-    - For the duration of the spell, the dreamer is under the effect of a charm monster spell. This is a charm effect. Rage: Your image in the dream taunts and harasses the dreamer. For the duration of the spell, any time the dreamer can see you or knows you are present, he preferentially attacks you if in a combat situation.
-    - The dreamer gains a +2 morale bonus on saving throws, attack rolls, ability checks, skill checks, and weapon damage rolls when attacking you while under this effect. This is a compulsion effect. Harrow: Your image in the dream behaves in a bizarre and irrational manner.
-    - For the duration of the spell, the dreamer behaves in an unusual manner, gaining two random traits, rerolling any results not pertinent to behavior. If the dreamer can see you or knows you are present, he is confused for 1 round/level.
+  - **Base Effect**: Functions as [dream](#dream), except caster alters the target's dreams to carry one chosen effect (Will negates additional effect; on success, delivers only a normal *dream* message):
+    - **Fear** (*compulsion, fear*): Whenever dreamer sees or knows caster is present, dreamer is shaken for the duration.
+    - **Charm** (*charm*): Dreamer is under *charm monster* for the duration.
+    - **Rage** (*compulsion*): Whenever dreamer sees or knows caster is present in combat, dreamer preferentially attacks caster with a `+2` morale bonus on saves, attack rolls, ability checks, skill checks, and weapon damage rolls against caster.
+    - **Harrow**: Dreamer gains two random traits (rerolling results not pertinent to behavior) and is confused for `1 round/level` whenever seeing or knowing caster is present.
 
 ### Dream Image
 - **Source**: *Bastion of Broken Souls*, p. 45
@@ -108,7 +109,7 @@
 - **Duration**: 1 min./level (D)
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Enter a trance (defenseless, always fail saves; ends if disturbed) to enter the named/identified target's dream and control its body as [*dominate monster*](spells-dol-doublesp.md#dominate-monster). Wait until target sleeps if awake. Target remembers dreamlike gist afterward; if it succeeds on a save by 10+ or rolls a natural 20, your soul is lost in the dreamscape. Sleep-less/dreamless creatures (e.g., elves) and mind-affecting-immune creatures are immune.
+  - Enter a trance (defenseless, always fail saves; ends if disturbed) to enter the named/identified target's dream and control its body as [*dominate monster*](spells-dol-doublesp.md#dominate-monster). Wait until target sleeps if awake. Target remembers dreamlike gist afterward; if it succeeds on a save by 10+ or rolls a natural 20, the caster's soul is lost in the dreamscape. Sleep-less/dreamless creatures (e.g., elves) and mind-affecting-immune creatures are immune.
 
 ### Dream Lock
 - **Source**: *Secrets of Sarlona*, p. 127
@@ -121,7 +122,7 @@
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
   - Target is dazed for 1 round, then shaken and all opponents gain concealment against it for the duration. Affects non-dreaming creatures unless immune to enchantments or mind-affecting effects.
-  - If cast while in a dreamtouched state, you may direct the target as if with *suggestion* for the entire duration.
+  - If cast while in a dreamtouched state, the caster may direct the target as if with *suggestion* for the entire duration.
 
 ### Dream Lock, Mass
 - **Source**: *Secrets of Sarlona*, p. 127
@@ -140,7 +141,8 @@
 - **Target**: You
 - **Duration**: 1 minute/level (D)
 - **Mechanics**:
-  - You fall into a deep sleep while your spirit leaves your body invisibly in incorporeal form and travels to distant locations. Your spirit can move 100 feet per round, and can see and hear anything you could if you were in the same location. The spirit can be blocked by any spell that wards incorporeal creatures, and it can be detected and attacked in the same way as incorpo-Dream sight gives a sleeping character the ability to pass through the world like a ghost real creatures can. Your spirit can do nothing but move and observe—it cannot speak, attack, cast spells, or perform any other action. At the end of the spell, your spirit instantaneously returns to your body and you wake up. If your body is disturbed or attacked while your spirit is wandering, the spell ends immediately.
+  - **Effect**: Caster enters deep sleep while spirit leaves body invisibly in incorporeal form (speed 100 ft./round); can see and hear as if physically present, but cannot speak, attack, cast spells, or take other actions.
+  - **Interaction & End**: Blocked by wards against incorporeal creatures and detected/attacked as an incorporeal creature. At duration's end, spirit returns and caster wakes; disturbing or attacking the caster's body ends the spell immediately.
 
 ### Dream Spirit
 - **Source**: *Secrets of Sarlona*, pp. 127–128
@@ -152,8 +154,8 @@
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - Creates an incorporeal manifestation with your hp and your incorporeal AC (no armor/natural armor; deflection bonus = Cha modifier or +1, whichever is greater).
-  - Acts immediately on your turn (direct as a free action). Makes one incorporeal touch attack using your BAB + Dex modifier dealing 1d6 + 1 per 2 caster levels (max 1d6+10) damage.
+  - Creates an incorporeal manifestation with the caster's hp and incorporeal AC (no armor/natural armor; deflection bonus = Cha modifier or +1, whichever is greater).
+  - Acts immediately on the caster's turn (direct as a free action). Makes one incorporeal touch attack using the caster's BAB + Dex modifier dealing 1d6 + 1 per 2 caster levels (max 1d6+10) damage.
   - Ends if reduced to 0 hp or exceeds spell range. Not an outsider and immune to *dismissal*.
 
 ### Dream Travel
@@ -167,8 +169,8 @@
 - **Duration**: 1 hour/level (D)
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Physically transports you and touched creatures (must all be touching each other) into the Region of Dreams.
-  - Moving `1 minute` in Dream (`1 round` on Material Plane) lets you "wake" displaced `5 miles` in a known direction on the waking plane.
+  - Physically transports the caster and touched creatures (must all be touching each other) into the Region of Dreams.
+  - Moving `1 minute` in Dream (`1 round` on Material Plane) lets the caster "wake" displaced `5 miles` in a known direction on the waking plane.
   - Reaching another plane with dreaming creatures requires entering the Dreamheart and `1d4 hours` in Dream (`1d4×6 minutes` on most planes).
   - Unwilling targets get a Will save; lost/abandoned companions have a `50%` chance to wander into another dreamscape or stumble back to the waking world.
   - Unlike normal dreaming, consumables used, spells cast, items gained, and XP earned persist upon return.
@@ -197,7 +199,7 @@
 - **Mechanics**:
   - Assume the form and abilities of a [drider](../monsters/monsters-dreadr-dri.md#drider-cr-7) per the polymorph subschool.
   - Gain 20 temporary hit points that disappear at the end of the spell's duration.
-  - Do not gain the drider's spellcasting ability, but retain your own (subject to the drider's ability scores, e.g., Int 15 caps wizard spells at 5th level).
+  - Do not gain the drider's spellcasting ability, but retain the caster's own (subject to the drider's ability scores, e.g., Int 15 caps wizard spells at 5th level).
   - Held objects remain held in the new form; other gear melds into the new form as normal.
 
 ### Drifts of the Shalm
@@ -225,7 +227,8 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: Fortitude negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You create water in the lungs of the subject, causing it to begin drowning (DMG 304) as if it had failed to continue holding its breath. The subject’s hit points immediately drop to 0, and it falls unconscious. In the next round, it loses another hit point (bringing its hit points to –1) and is dying. In the following round, it dies. Coughing and other attempts by the subject to physically expel the water from its lungs are useless. However, another creature can stabilize the subject by making a DC 15 Heal check on the creature before it dies. Undead, constructs, creatures that do not need to breathe, and creatures that can breathe water are unaffected by this spell.
+  - **Effect**: Target begins drowning (DMG 304) as if failing to hold its breath: drops immediately to 0 hp (unconscious), `-1` hp (dying) on the next round, and dies on the following round.
+  - **Counter & Immunities**: Physical attempts to expel water fail, but a DC 15 Heal check by another creature stabilizes the target before death. Undead, constructs, creatures that do not breathe, and water-breathing creatures are unaffected.
 
 ### Drown, Mass
 - **Source**: *Spell Compendium*, p. 74
@@ -283,5 +286,6 @@
 - **Target**: You
 - **Duration**: 1 round/level or until discharged (D)
 - **Mechanics**:
-  - While a duelward spell is in effect, counterspelling is an immediate action for you, allowing you to counterspell even when it is not your turn without having previously readied an action. You also gain a +4 competence bonus on Spellcraft checks made to identify spells being cast. The first time you successfully counterspell while the spell is in effect (whether you counterspell as an immediate action or not), duelward is discharged.
+  - **Effect**: Caster may counterspell as an immediate action (even off-turn without readying an action) and gains a `+4` competence bonus on Spellcraft checks to identify spells being cast.
+  - **Discharge**: Discharged upon first successful counterspell (whether as an immediate action or not).
   - **Material Component**: A miniature silk glove.

@@ -8,7 +8,7 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - This ray interferes with magical animation, degenerating the magic bound within constructs and effectively causing damage. You must succeed on a ranged touch attack with the ray to strike a target. The ray deals 1d6 points of damage per caster level to the subject (maximum 15d6).
+  - **Effect**: Ranged touch attack; deals `1d6` damage per caster level (max `15d6`) to target construct.
 
 ### Ray of Dizziness
 - **Source**: *Spell Compendium*, p. 166
@@ -20,7 +20,7 @@
 - **Duration**: 1 round/level
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You strike out at your enemy with a ray that causes intense feelings of vertigo. You must succeed on a ranged touch attack with the ray to strike a target. A struck subject experiences strong feelings of vertigo and can take only a move action or a standard action each round (but not both, and it cannot take a full-round action).
+  - **Effect**: Ranged touch attack; target can take only a move action or a standard action each round (not both, and no full-round action).
   - **Focus**: A small top.
 
 ### Ray of Enfeeblement
@@ -46,7 +46,7 @@
 - **Duration**: 1 minute/level
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
-  - When you cast this spell, you unleash a ray of negative energy that consumes the life energy of the subject. You must succeed on a ranged touch attack with the ray to strike a target. If your attack is successful against a living creature, the ray makes the subject weaker, slower, and less healthy. The subject takes a –4 penalty to Strength, Constitution, and Dexterity for the duration of the spell.
+  - **Effect**: Ranged touch attack against a living creature; target takes a `-4` penalty to Strength, Constitution, and Dexterity for the duration.
 
 ### Ray of Exhaustion
 - **Source**: *Player's Handbook*, p. 269
@@ -73,7 +73,7 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: See text | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You must succeed on a ranged touch attack with the ray to strike a target. If your attack is successful, the ray deals 1d6 points of fire damage per two caster levels (maximum 5d6). The target must also make a Reflex save or catch fire, taking 1d6 points of fire damage each round until the flames are put out (requiring a DC 15 Reflex save; see [Catching on Fire](../../mechanics/natural-hazards.md#catching-on-fire)).
+  - **Effect**: Ranged touch attack; deals `1d6` fire damage per 2 caster levels (max `5d6`), and target must succeed on a Reflex save or catch fire (`1d6` fire damage/round until extinguished via `DC 15` Reflex save; see [Catching on Fire](../../mechanics/natural-hazards.md#catching-on-fire)).
   - **Focus**: A small, polished glass lens.
 
 ### Ray of Frost
@@ -110,7 +110,7 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: See text | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You launch a ray of numbing cold at your enemy. You must succeed on a ranged touch attack with the ray to strike a target. If successful, the ray deals 1d6 points of cold damage per two caster levels (maximum 5d6). The target must also make a Reflex save or be frozen to the ground with its feet encased in ice. A frozen creature cannot move, receives no Dexterity bonus to AC, and incurs a –2 penalty on attack rolls. A frozen creature can free itself with a DC 18 Strength check or by dealing 15 points of damage to the ice.
+  - **Effect**: Ranged touch attack; deals `1d6` cold damage per 2 caster levels (max `5d6`), and target must succeed on a Reflex save or be frozen to the ground (cannot move, loses Dex bonus to AC, `-2` penalty on attack rolls; freed via `DC 18` Strength check or `15` damage to ice).
   - **Material Component**: Ice or a vial of melted mountain snow.
 
 ### Ray of Light
@@ -123,7 +123,7 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You direct a short ray at the eyes of a target. You must succeed on a ranged touch attack with the ray to strike a target. With a successful ranged touch attack, the subject is blinded for 1d4 rounds.
+  - **Effect**: Ranged touch attack; target is blinded for `1d4` rounds.
 
 ### Ray of Resurgence
 - **Source**: *Lost Empires of Faerûn*, p. 33
@@ -160,7 +160,7 @@
 - **Duration**: 1 round/level
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You must succeed on a ranged touch attack with the ray to strike a target. If your ranged touch attack hits, the subject becomes sickened.
+  - **Effect**: Ranged touch attack; target becomes sickened for the duration.
 
 ### Ray of Stupidity
 - **Source**: *Spell Compendium*, p. 167
@@ -172,7 +172,7 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
-  - This ray clouds the mind of your enemy, damaging its intellect. You must succeed on a ranged touch attack with the ray to strike a target. A subject struck by the ray takes 1d4+1 points of Intelligence damage. If the target is a wizard, she might temporarily lose the ability to cast some or all of her spells if her Intelligence drops too low.
+  - **Effect**: Ranged touch attack; deals `1d4+1` Intelligence damage (wizards may temporarily lose ability to cast spells if Intelligence drops too low).
   - **Material Component**: A miniature cone-shaped hat.
 
 ### Ray of the Python
@@ -198,7 +198,7 @@
 - **Duration**: 1 minute/level
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You must succeed on a ranged touch attack with the ray to strike a target. The target of this ray feels weaker and takes a –2 penalty on attack rolls. Its speed is reduced by 10 feet.
+  - **Effect**: Ranged touch attack; target takes `-2` penalty on attack rolls and `-10 ft.` speed reduction.
 
 ### Razorfangs
 - **Source**: *Spell Compendium*, p. 168
@@ -209,7 +209,7 @@
 - **Target**: You
 - **Duration**: 1 round/level
 - **Mechanics**:
-  - Choose one of your natural weapons that deals slashing or piercing damage (such as a bite or a single claw). That natural weapon’s threat range doubles (in most cases, becoming 19–20). The effect of this spell does not stack with any other effects that increase a weapon’s threat range.
+  - **Effect**: Doubles the threat range of one chosen slashing or piercing natural weapon of caster (does not stack with other threat-range-increasing effects).
 
 ### Razorscales
 - **Source**: *Serpent Kingdoms*, p. 157
@@ -271,6 +271,6 @@
 - **Duration**: 1 round
 - **Saving Throw**: Will negates, Reflex negates; see text | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You tear a temporary hole in reality itself that sucks all loose material and living creatures into it, sending them to a random plane (see sidebar). Everything sucked into the reality maelstrom goes to the same plane. Reality maelstrom has a primary area and a secondary area. The primary area is the hole itself: a sphere with a 20-foot radius centered on the spell’s point of origin. Within that area, all unattended objects weighing 100 pounds or less are sucked into the maelstrom, as are all individuals who fail a Will saving throw.
-  - The rip also creates a windstorm of air that affects objects and creatures in the secondary area of the spell. The secondary area is all the space farther than 20 feet from the spell’s point of origin but not farther than 40 feet away. All unattended objects within the secondary area that weigh 50 pounds or less are drawn into the primary area of the maelstrom. Individuals within the secondary area must make a Reflex saving throw. Those who fail are sucked into the primary area and must then make a Will saving throw to avoid being drawn into the maelstrom. Individuals who succeed on either saving throw can move and attack as normal. A reality maelstrom is a one-way portal, so nothing ever emerges from the hole the spell makes.
+  - **Primary Area (20-ft. radius)**: Unattended objects `<= 100 lb.` and creatures failing a Will save are sucked into a one-way portal to a random plane (all sent to the same plane).
+  - **Secondary Area (20–40 ft. radius)**: Unattended objects `<= 50 lb.` are drawn into primary area. Creatures failing a Reflex save are sucked into primary area and must then make the Will save (succeeding on either save allows normal movement and attacks).
   - **Material Component**: A golden hoop no less than 1 inch across.

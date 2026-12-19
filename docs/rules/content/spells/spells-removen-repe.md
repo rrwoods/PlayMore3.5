@@ -33,7 +33,7 @@
 - **Duration**: 10 minutes/level
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - This spells hides the scent of the creature or object touched for the duration of the spell. The scent ability (MM 314) cannot detect a creature under the effect of a remove scent spell. It also negates the harmful effects of the noxious stench exuded by certain creatures, such as ghasts, for the duration of the spell.
+  - **Effect**: Hides the touched creature or object's scent; cannot be detected by the scent ability (*MM* 314), and negates harmful effects of noxious stenches exuded by creatures (such as ghasts) for the duration.
   - **Material Component**: A pinch of unscented candle wax.
 
 ### Rend Essentia
@@ -47,7 +47,7 @@
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
   - Deals 1d4 + 1 per three caster levels (max 1d4+5 at CL 15th) Charisma damage. If the target has an essentia pool, it instead loses essentia equal to the Charisma damage that would be dealt (excess beyond its essentia pool is dealt as Charisma damage; cannot reduce Charisma below 1).
-  - You gain 1 point of temporary essentia for every point of essentia or Charisma damage dealt, lasting 1 minute.
+  - Caster gains 1 point of temporary essentia for every point of essentia or Charisma damage dealt, lasting 1 minute.
   - **Material Component**: An empty insect cocoon.
 
 ### Rend Shadow Weave
@@ -81,8 +81,8 @@
 - **Duration**: Permanent until triggered
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - This spell remains dormant until the subject is subjected to one or more of the following adverse conditions:
-  - ability damage, blinded, confused, dazed, dazzled, deafened, diseased, exhausted, fatigued, feebleminded, insanity, nauseated, sickened, stunned, or poisoned. One round after the subject is affected by a condition that triggers the renewal pact, the subject receives a panacea spell (page 152) at a caster level equal to that of the caster of the renewal pact. A creature can be subject to only one renewal pact at a time. Casting renewal pact on a subject who already has an untriggered renewal pact voids the earlier pact.
+  - **Trigger**: Remains dormant until subject suffers ability damage, blinded, confused, dazed, dazzled, deafened, diseased, exhausted, fatigued, feebleminded, insanity, nauseated, sickened, stunned, or poisoned; 1 round later, subject receives *panacea* (*SpC* 152) at the *renewal pact* caster's CL.
+  - **Stacking**: Subject can have only one *renewal pact* at a time; casting a new one voids any untriggered earlier pact.
   - **Material Component**: A topaz worth at least 500 gp.
 
 ### Renewed Vigor
@@ -121,7 +121,7 @@
 - **School**: Transmutation
 - **Level**: Artificer 4, Sorcerer/Wizard 4
 - **Mechanics**:
-  - This spell functions like repair light damage, except that you repair 4d8 points of damage +1 point per caster level (maximum +20).
+  - Functions like *repair light damage*, except repairs `4d8 + 1/caster level` damage (max `+20`).
 
 ### Repair Critical Damage, Mass
 - **Source**: *Dragon Compendium*, p. 62
@@ -145,7 +145,7 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - When laying your hand upon a construct that has at least 1 hit point remaining, you transmute its structure to repair the damage it has taken. The spell repairs 1d8 points of damage +1 point per caster level (maximum +5).
+  - Repairs `1d8 + 1/caster level` damage (max `+5`) to a construct with at least 1 hp remaining.
 
 ### Repair Light Damage, Mass
 - **Source**: *Dragon Compendium*, p. 62
@@ -173,14 +173,14 @@
 - **School**: Transmutation
 - **Level**: Sorcerer/Wizard 0
 - **Mechanics**:
-  - This spell functions like repair light damage, except that you repair 1 point of damage to a construct.
+  - Functions like *repair light damage*, except repairs 1 point of damage to a construct.
 
 ### Repair Moderate Damage
 - **Source**: *Spell Compendium*, p. 173
 - **School**: Transmutation
 - **Level**: Artificer 2, Sorcerer/Wizard 2
 - **Mechanics**:
-  - This spell functions like repair light damage, except that you repair 2d8 points of damage +1 point per caster level (maximum +10) to a construct.
+  - Functions like *repair light damage*, except repairs `2d8 + 1/caster level` damage (max `+10`) to a construct.
 
 ### Repair Moderate Damage, Mass
 - **Source**: *Dragon Compendium*, p. 62
@@ -199,7 +199,7 @@
 - **School**: Transmutation
 - **Level**: Artificer 3, Sorcerer/Wizard 3
 - **Mechanics**:
-  - This spell functions like repair light damage, except that you repair 3d8 points of damage +1 point per caster level (maximum +15) to a construct.
+  - Functions like *repair light damage*, except repairs `3d8 + 1/caster level` damage (max `+15`) to a construct.
 
 ### Repair Serious Damage, Mass
 - **Source**: *Dragon Compendium*, p. 62
@@ -230,7 +230,8 @@
 - **Duration**: 1 minute/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - This spell functions like the shield spell, except that any adjacent creature that makes a melee attack against you is also pushed 5 feet away from you after the attack is resolved. A successful Reflex save negates this effect, and spell resistance applies. You can choose the direction of the creature's movement, as long as it ends up farther away from you than it began. You can't push a creature into a space that it couldn't legally occupy (such as a wall). If no legal space exists to push the creature, it is unaffected.
+  - **Effect**: Functions like *shield*, except any adjacent creature making a melee attack against the caster is pushed 5 ft. away after the attack resolves (Reflex negates; SR applies).
+  - **Direction**: Caster chooses direction as long as the creature ends farther away than it began; cannot push into an illegal space (e.g., wall), and if no legal space exists, the creature is unaffected.
 
 ### Repel Metal or Stone
 - **Source**: *Player's Handbook*, p. 271

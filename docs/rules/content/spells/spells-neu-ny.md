@@ -80,7 +80,7 @@
 - **Duration**: 1 round/level
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - This spell can put a target into a surreal, sleepwalking state. The target must make a Will saving throw or become confused, thinking it has entered a nightmare.
+  - **Effect**: Will save or target becomes confused.
 
 ### Nightmare Terrain
 - **Source**: *Complete Mage*, p. 111
@@ -92,10 +92,9 @@
 - **Duration**: 1 round/level
 - **Saving Throw**: Will disbelief (if interacted with) | **Spell Resistance**: No
 - **Mechanics**:
-  - You make any terrain look, sound, and smell like something out of a nightmare. Writhing vegetation, disembodied limbs, animated corpses, and smoking pits cover every surface. Miasmic vapors fill the air, along with various foul stenches.
-  - The nightmare terrain you create is mostly illusory, but the obstacles are partially real. Creatures within, entering, or viewing the area are entitled to Will saves to discern the illusion. Creatures that fail their saves become entangled.
-  - Regardless of the outcome of the save, creatures within 5 feet have concealment, while those 10 feet or farther away have total concealment.
-  - Furthermore, as long as you are within the area of this spell, you can attempt Hide checks even while being observed. (Other creatures don't gain this benefit.)
+  - **Entangle**: Creatures within, entering, or viewing the area receive a Will save to discern the illusion; those that fail become entangled.
+  - **Concealment**: Regardless of save, creatures within `5 ft.` have concealment, and those `10 ft.` or farther away have total concealment.
+  - **Hide**: While within the area, the caster (and no other creature) can attempt Hide checks even while being observed.
 
 ### Night's Caress
 - **Source**: *Spell Compendium*, p. 147
@@ -107,7 +106,8 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: Fortitude partial; see text | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Your touch deals 1d6 points of damage per caster level (maximum 15d6) and 1d6+2 points of Constitution damage. (A successful Fortitude saving throw negates the Constitution damage.) The spell has a special effect on an undead creature. An undead touched by you takes no damage or Constitution loss, but it must make a successful Will saving throw or flee as if panicked for 1d4 rounds +1 round per caster level.
+  - **Living Target**: Touch deals `1d6` damage per caster level (max `15d6`) and `1d6+2` Constitution damage (Fortitude save negates Constitution damage only).
+  - **Undead Target**: Takes no damage or Constitution loss, but must succeed on a Will save or flee as if panicked for `1d4 + 1/caster level` rounds.
 
 ### Nightshield
 - **Source**: *Spell Compendium*, p. 148
@@ -118,7 +118,7 @@
 - **Target**: You
 - **Duration**: 1 minute/level (D)
 - **Mechanics**:
-  - This spell provides a +1 resistance bonus on saving throws; this resistance bonus increases to +2 at caster level 6th and +3 at caster level 9th. In addition, the spell negates magic missile attacks directed at you.
+  - **Effect**: Grants a `+1` resistance bonus on saving throws (`+2` at CL 6th, `+3` at CL 9th+) and negates *magic missile* attacks directed at the caster.
 
 ### Night's Mantle
 - **Source**: *Lords of Darkness*, p. 187
@@ -143,9 +143,10 @@
 - **Target**: You
 - **Duration**: 1 round/level (D)
 - **Mechanics**:
-  - You gain a +4 enhancement bonus to Dexterity, a +3 luck bonus to Armor Class, a +5 luck bonus on Reflex saving throws, a +5 competence bonus on Spot, Listen, Hide, and Move Silently checks, and proficiency with all simple weapons plus the hand crossbow, rapier, sap, shortbow, and short sword. You also gain the Weapon Finesse feat and the evasion ability (PH 50). You deal an extra 3d6 points of damage whenever you attack an opponent that you flank or an opponent denied its Dexterity bonus to Armor Class. This extra damage works like the rogue’s sneak attack ability.
-  - You lose your spellcasting ability for the duration of the spell, including your ability to use spell trigger or spell completion magic items, just as if the spells were no longer on your class list.
-  - **Material Component**: A potion of cat’s grace, which you drink (and whose effect is subsumed by this spell’s effect).
+  - **Bonuses**: `+4` enhancement bonus to Dexterity, `+3` luck bonus to AC, `+5` luck bonus on Reflex saves, `+5` competence bonus on Spot, Listen, Hide, and Move Silently checks, proficiency with all simple weapons plus hand crossbow, rapier, sap, shortbow, and short sword, Weapon Finesse feat, and evasion (*PH* 50).
+  - **Sneak Attack**: Deals an extra `3d6` damage when flanking or against an opponent denied its Dexterity bonus to AC (works like rogue's sneak attack).
+  - **Restriction**: Caster loses spellcasting ability and ability to use spell-trigger or spell-completion magic items for the duration (as if spells were no longer on class list).
+  - **Material Component**: A potion of *cat's grace*, drunk during casting (subsumed by this spell).
 
 ### Nimbus of Light
 - **Source**: *Spell Compendium*, p. 148
@@ -156,7 +157,8 @@
 - **Target**: You
 - **Duration**: 1 minute/level or until discharged (D)
 - **Mechanics**:
-  - The nimbus of light around you glows like a lantern, providing bright illumination in a 30-foot radius (and shadowy illumination for an additional 30 feet) from you. As a move action, you can coalesce the energy from a nimbus of light around your outstretched arm, and then as a standard action fling it toward a foe within 30 feet. You must succeed on a ranged touch attack with the energy to strike a target. A nimbus of light deals 1d8 points of damage +1 point per round that has elapsed since you cast the spell (maximum 1d8 + caster level). Attacking with a nimbus of light ends the spell, whether your ranged touch attack is successful or not.
+  - **Illumination**: Glows like a lantern, providing bright illumination in a `30-ft.` radius and shadowy illumination for an additional `30 ft.` from the caster.
+  - **Attack**: As a move action, coalesce the energy around an arm; as a standard action, fling it at a foe within `30 ft.` (ranged touch attack) for `1d8` damage + `1` per elapsed round since casting (max `1d8 + caster level`). Attacking ends the spell whether the attack hits or misses.
 
 ### Nixie's Grace
 - **Source**: *Spell Compendium*, p. 148
@@ -168,8 +170,8 @@
 - **Duration**: 10 minutes/level
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - This potent spell infuses you with powerful fey magic, granting you many of the traits and abilities of a [nixie](../monsters/monsters-nis-nu.md#nixie-cr-1). Upon casting this spell, you gain a swim speed of 30 feet. You can breathe underwater, and you gain low-light vision and damage reduction 5/cold iron. You also gain a +6 enhancement bonus to Dexterity, a +2 enhancement bonus to Wisdom, and a +8 enhancement bonus to Charisma.
-  - **Focus**: A lock of nixie’s hair, freely given to you by a nixie.
+  - **Bonuses**: Grants `30 ft.` swim speed, underwater breathing, low-light vision, DR `5/cold iron`, and enhancement bonuses of `+6` Dexterity, `+2` Wisdom, and `+8` Charisma.
+  - **Focus**: A lock of nixie's hair, freely given to the caster by a nixie.
 
 ### Node Door
 - **Source**: *Champions of Ruin*, p. 32
@@ -181,8 +183,9 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: None and Will negates (object) | **Spell Resistance**: No and Yes (object)
 - **Mechanics**:
-  - Requires Node Spellcasting feat. Teleports you from your current node to any previously visited node of the same type; cannot take other actions until your next turn.
-  - If destination node is completely filled or destroyed, you bounce to the next closest node of the same type, taking 2d6 damage per bounce.
+  - **Prerequisite**: Node Spellcasting feat.
+  - **Effect**: Teleports caster from current node to any previously visited node of the same type; caster cannot take other actions until next turn.
+  - **Bounce**: If destination node is completely filled or destroyed, caster bounces to the next closest node of the same type, taking `2d6` damage per bounce.
 
 ### Node Genesis
 - **Source**: *Champions of Ruin*, p. 33
@@ -194,8 +197,9 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - Requires Node Spellcasting feat. Creates a Class 1 node of chosen type, automatically *node locked* by you.
-  - Remains Class 1 for 1 year, then diameter grows 20 ft./year up to 20 ft. × caster level, increasing in class as diameter reaches Table 5–1 thresholds.
+  - **Prerequisite**: Node Spellcasting feat.
+  - **Effect**: Creates a Class 1 node of chosen type, automatically *node locked* by the caster.
+  - **Growth**: Remains Class 1 for `1` year, then diameter grows `20 ft./year` up to `20 ft. × caster level`, increasing in class as diameter reaches Table 5–1 thresholds.
 
 ### No Light
 - **Source**: *Book of Vile Darkness*, p. 100
@@ -253,7 +257,8 @@
 - **Target**: One living creature
 - **Duration**: 2 rounds | **Saving Throw**: Fortitude negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - This spell was quite popular with slave overseers and those wishing to make their servants work a little faster. The Red Wizards now employ it mainly as a combat spell. The subject receives a sharp, agonizing pain, which makes him dazed (no actions, but can defend against attacks normally) for 1 round. The subject suffers a –1 penalty on attacks, saving throws, and most checks while the spell lasts; however, the subject also receives a +2 circumstance bonus to Strength. Focus: A stick at least 1 foot long.
+  - **Effect**: Target is dazed for `1` round, then takes a `-1` penalty on attack rolls, saving throws, and most checks while gaining a `+2` circumstance bonus to Strength for the duration.
+  - **Focus**: A stick at least `1 ft.` long.
 
 ### Nybor's Mild
 - **Source**: *Player's Guide to Faerûn*, p. 107
@@ -267,7 +272,8 @@
 - **Target**: One living creature
 - **Duration**: 1 round/level (D) | **Saving Throw**: Fortitude negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - This improvement on Nybor's gentle remindercauses intense pain in the subject. The subject is dazed for 1d4 rounds and suffers a –2 penalty on attacks, saving throws, and most checks while the spell lasts; however, the subject also receives a +2 circumstance bonus to Strength. Focus: A pointed stick at least 1 foot long.
+  - **Effect**: Target is dazed for `1d4` rounds and takes a `-2` penalty on attack rolls, saving throws, and most checks while gaining a `+2` circumstance bonus to Strength for the duration.
+  - **Focus**: A pointed stick at least `1 ft.` long.
 
 ### Nystul's Magic Aura
 - **Source**: *Player's Handbook*, p. 257

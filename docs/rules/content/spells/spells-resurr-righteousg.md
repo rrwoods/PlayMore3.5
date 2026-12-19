@@ -19,10 +19,9 @@
 - **Duration**: 1 round/level or until expended
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - This spell bestows a negative level upon any non-undead creature that makes a successful melee attack against you (regardless of whether the attack deals damage). There is no save, but spell resistance applies.
-  - Retributive enervation can bestow a number of negative levels equal to 1/2 your caster level (maximum 10). Once this limit is reached, the spell ends, even if the duration has not yet expired.
-  - Assuming a creature that gains negative levels survives, it regains lost levels after a number of hours equal to your caster level (maximum 20 hours). Usually, negative levels have a chance of permanently draining the victim's levels, but the negative levels from retributive enervation don't last long enough to do so.
-  - An undead creature that makes a successful melee attack against you while this spell is active gains 5 temporary hit points that last for up to 1 hour.
+  - **Effect**: Any non-undead creature that hits the caster with a melee attack (even if dealing 0 damage) gains 1 negative level (no save; SR applies). Lost levels are regained after `CL` hours (max 20 hours; never last long enough to become permanent level drain).
+  - **Cap**: Bestows up to `1/2 caster level` negative levels (max 10); spell ends immediately once this limit is reached.
+  - **Undead**: An undead creature that hits the caster with a melee attack gains 5 temporary hp lasting up to 1 hour.
 
 ### Retributive Image
 - **Source**: *Complete Mage*, p. 116
@@ -34,7 +33,8 @@
 - **Duration**: Concentration + 3 rounds
 - **Saving Throw**: Will disbelief (if interacted with), then Will partial | **Spell Resistance**: Yes As though drawn straight from your imagi-
 - **Mechanics**:
-  - You create an image or scene, which can incorporate not only sight but sound, smell, and thermal effects. This effect functions in all respects like major image, except that the illusion is a pattern rather than a figment, and thus has a mind-affecting element to it. Anyone who successfully disbelieves the illusion endures a mental backlash that deals 1d6 points of damage +1 point of damage per caster level (maximum +15) and is dazed for 1 round. A successful Will save halves the damage and negates the dazed effect.
+  - **Effect**: Functions like *major image* (incorporating sight, sound, smell, and thermal effects), except it is an illusion (pattern) `[Mind-Affecting]`.
+  - **Backlash**: Anyone who successfully disbelieves takes `1d6 + 1/caster level` damage (max `+15`) and is dazed for 1 round (Will save halves damage and negates dazed).
 
 ### Returning Weapon
 - **Source**: *Races of the Wild*, p. 175
@@ -67,7 +67,7 @@
 - **Duration**: 5 rounds
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - You cause a creature that has been dead for up to three days to reveal information about events that led up to its death. The corpse speaks tersely in its native language, using no more than a dozen words or so in a round. In the first round, it describes the last thing it saw. In the second, it describes its dying wish. In the third, it describes the attack that killed it. In the fourth, it tells who killed it. In the fifth, it tells why it believes it was killed.
+  - Causes a creature dead up to 3 days to speak tersely in its native language (≤ ~12 words/round) for 5 rounds: (1) last thing seen, (2) dying wish, (3) attack that killed it, (4) who killed it, (5) why it believes it was killed.
 
 ### Revelation
 - **Source**: *Dragons of Faerûn*, p. 117
@@ -91,7 +91,8 @@
 - **Duration**: 1 minute/level
 - **Saving Throw**: None; see text | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - This spell brings a dead ally temporarily back to life. The subject can have been dead for up to 1 round per level. Your target functions as if a [raise dead](spells-rainofe-rayofc.md#raise-dead) spell had been cast upon her, except that she does not lose a level and has half of her full normal hit points. She is alive (not undead) for the duration of the spell and can be healed normally, but dies as soon as the spell ends. While under the effect of this spell, the subject is not affected by spells that raise the dead. The subject gains a +1 morale bonus on attack rolls, damage rolls, saves, and checks against the creature that killed her.
+  - **Effect**: Temporarily restores an ally dead for up to `1 round/level` as *raise dead*, except without level loss and at half full normal hp. Target is alive (not undead), can be healed normally, cannot be affected by raise-dead spells while active, and dies when the spell ends.
+  - **Bonus**: Target gains a `+1` morale bonus on attack rolls, damage rolls, saves, and checks against the creature that killed it.
 
 ### Reverse Arrows
 - **Source**: *Spell Compendium*, p. 175
@@ -102,8 +103,9 @@
 - **Target**: You
 - **Duration**: 10 minutes/level or until discharged
 - **Mechanics**:
-  - This spell functions like [protection from arrows](spells-protectionfromar-ps.md#protection-from-arrows), except as noted here. If any projectile fired from a ranged weapon that strikes you has all its damage negated by your damage reduction (10/magic), the projectile is turned back upon the creature that fired it. The attacker’s attack roll is used to determine if the reversed projectile strikes the attacker, but the damage is rerolled. If the attacker is also protected by a reverse arrows spell, it is possible for the projectile to bounce between both individuals until one of the spells is discharged from accumulated damage. Once this spell has prevented a total of 10 points of damage per caster level (maximum 100 points), it is discharged.
-  - **Focus**: A piece of shell from a tortoise and a ball of tree sap.
+  - **Effect**: Functions like *protection from arrows*, except any ranged projectile whose damage is completely negated by the spell's `DR 10/magic` is turned back on the attacker (using the attacker's attack roll to hit; damage rerolled). If the attacker also has *reverse arrows*, the projectile can bounce until one spell discharges.
+  - **Cap**: Discharged after preventing `10 × caster level` points of damage (max 100).
+  - **Focus**: A piece of tortoise shell and a ball of tree sap.
 
 ### Reverse Gravity
 - **Source**: *Player's Handbook*, p. 273
@@ -129,7 +131,7 @@
 - **Duration**: 1 hour/level or until expended
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - Functions like *least revitalize legacy*, except you regain 1 daily use of a chosen greater legacy ability.
+  - Functions like *least revitalize legacy*, except caster regains 1 daily use of a chosen greater legacy ability.
 
 ### Revitalize Legacy, Least
 - **Source**: *Weapons of Legacy*, p. 17
@@ -141,7 +143,7 @@
 - **Duration**: 1 hour/level or until expended
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - Choose one of your legacy item's least legacy abilities with a daily use limit; regain 1 daily use of that ability.
+  - Choose one of the caster's legacy item's least legacy abilities with a daily use limit; regains 1 daily use of that ability.
   - The regained use must be expended within the spell's duration or it is lost.
   - Cannot increase available daily uses above the normal maximum; no effect if all least daily uses are already available.
   - A legacy item cannot be affected by this spell more than once in any 24-hour period.
@@ -156,7 +158,7 @@
 - **Duration**: 1 hour/level or until expended
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - Functions like *least revitalize legacy*, except you regain 1 daily use of a chosen lesser legacy ability.
+  - Functions like *least revitalize legacy*, except caster regains 1 daily use of a chosen lesser legacy ability.
 
 ### Revive Outsider
 - **Source**: *Spell Compendium*, p. 175
@@ -168,7 +170,8 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: None; see text | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - You restore life to a dead outsider, as with the [raise dead](spells-rainofe-rayofc.md#raise-dead) spell. You can restore to life any creature of the outsider type of up to your level in Hit Dice, and the creature can have been dead for any length of time. Material Components: A bit of soil, water, or other unworked, natural material from the outsider’s native plane, and a diamond worth at least 5,000 gp.
+  - **Effect**: Restores life to a dead outsider (up to `CL` Hit Dice, dead any length of time) as *raise dead* ([*raise dead*](spells-rainofe-rayofc.md#raise-dead)).
+  - **Material Components**: Unworked natural material from the outsider's native plane and a diamond worth at least 5,000 gp.
 
 ### Revive Undead
 - **Source**: *Spell Compendium*, p. 175
@@ -180,10 +183,9 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - Your restore animation to an undead creature destroyed by hit point loss (even a zombie or skeleton, which can’t normally be reanimated once destroyed). You can revive a destroyed undead creature that has been inactive for up to one day per caster level. In addition, the subject’s animating spirit must be free and willing to return. If the subject’s animating spirit is not willing to return, the spell does not work; therefore, subjects that want to revive receive no saving throw.
-  - Revive undead restores hit points to the subject up to a total of 1 hit point per Hit Die. The body of the undead to be revived must be whole. Otherwise, missing parts are still missing when the creature is reanimated. None of the dead creature’s equipment or possessions are affected in any way by this spell. An undead that has been destroyed by a turning effect can’t be revived by this spell.
-    - The subject of the spell loses one level or Hit Die (if it doesn’t have a character class level, it loses a HD) when it is revived. This level loss cannot be repaired by any spell. If the subject is 1st level, it loses 2 points of Charisma instead.
-    - An undead that was destroyed with spells prepared has a 50% chance of losing any given spell upon being revived, in addition to losing spells for losing a level. A spellcasting undead creature that doesn’t prepare spells (such as a sorcerer) has a 50% chance of losing any given unused spell slot as if it had been used to cast a spell, in addition to losing spell slots for losing a level.
+  - **Effect**: Reanimates an undead creature destroyed by hp loss (even a zombie or skeleton) inactive for up to `1 day/caster level` (animating spirit must be free and willing; no save). Body must be whole (missing parts remain missing); equipment/possessions unaffected. Cannot revive undead destroyed by turning.
+  - **Hit Points & Loss**: Restores up to `1 hp/HD`. Subject loses 1 level or 1 HD (unrepairable; 1st-level subjects lose 2 Cha instead).
+  - **Spell Loss**: Prepared casters have a 50% chance to lose each prepared spell (in addition to level-loss losses); spontaneous casters have a 50% chance to lose each unused spell slot as if cast (in addition to level-loss losses).
   - **Material Component**: A black pearl worth at least 5,000 gp.
 
 ### Revivify
@@ -196,7 +198,7 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: None; see text | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - Revivify miraculously restores life to a recently deceased creature. However, the spell must be cast within 1 round of the victim’s death. Before the soul of the deceased has completely left the body, this spell halts its journey while repairing somewhat the damage to the body. This spell functions like [raise dead](spells-rainofe-rayofc.md#raise-dead), except that the raised creature receives no level loss, no Constitution loss, and no loss of spells. The creature has –1 hit points (but is stable).
+  - **Effect**: Must be cast within 1 round of the victim's death; functions like [*raise dead*](spells-rainofe-rayofc.md#raise-dead), except no level loss, no Constitution loss, and no spell loss. Subject is restored at `–1` hp (stable).
   - **Material Component**: Diamonds worth at least 1,000 gp.
 
 ### Rhino's Rush
@@ -208,7 +210,7 @@
 - **Target**: You
 - **Duration**: 1 round
 - **Mechanics**:
-  - This spell allows you to propel yourself in a single deadly charge. The first charge attack you make before the end of the round deals double damage on a successful hit.
+  - The first charge attack the caster makes before the end of the round deals double damage on a successful hit.
 
 ### Ride of the Valenar
 - **Source**: *Races of Eberron*, p. 189
@@ -219,7 +221,7 @@
 - **Target**: You
 - **Duration**: 10 minutes/level
 - **Mechanics**:
-  - +5 competence bonus on Ride checks (+10 if mount is your animal companion).
+  - `+5` competence bonus on Ride checks (`+10` if mount is the caster's animal companion).
   - **Special**: Valenar elf casters cast at +1 caster level.
 
 ### Righteous Aura
@@ -231,7 +233,8 @@
 - **Target**: You
 - **Duration**: 1 hour/level
 - **Mechanics**:
-  - You are bathed in an unearthly glow for the duration of the spell, as if a [daylight](spells-darkv-deatha.md#daylight) spell had been cast on you. You get a +4 sacred bonus to Charisma. If you die, your body is converted into an explosive blast of energy in a 20-foot-radius burst centered where you fell, dealing 2d6 points of damage per caster level (maximum 20d6) to all evil creatures in the burst’s area. Good creatures in the area are healed by the same amount, and undead take double this damage. Spell resistance cannot prevent this damage, but a successful Reflex save reduces it to half. Your body is disintegrated, so you cannot be raised with a raise dead spell. Spells that do not require an intact body, such as true resurrection, can be used to bring you back to life as normal.
+  - **Aura & Bonus**: Caster glows as [*daylight*](spells-darkv-deatha.md#daylight) and gains a `+4` sacred bonus to Charisma.
+  - **Death Burst**: If the caster dies, body disintegrates into a 20-ft.-radius burst dealing `2d6/caster level` damage (max `20d6`) to evil creatures, healing good creatures by the same amount, and dealing double damage to undead (Reflex half; no SR). Because body is disintegrated, *raise dead* cannot restore the caster (requires *true resurrection* or similar).
 
 ### Righteous Burst
 - **Source**: *Player's Handbook II*, p. 123
@@ -258,7 +261,7 @@
 - **Saving Throw**: Will partial | **Spell Resistance**: Yes
 - **Mechanics**:
   - Deals `20d6` points of damage to all evil creatures in the area.
-  - Evil outsiders in the area must succeed on a Will save (`DC = spell's save DC - creature's HD + your caster level`) or be instantly transported back to their home planes.
+  - Evil outsiders in the area must succeed on a Will save (`DC = spell's save DC - creature's HD + caster level`) or be instantly transported back to their home planes.
 
 ### Righteous Fury
 - **Source**: *Spell Compendium*, p. 177
@@ -269,7 +272,7 @@
 - **Target**: You
 - **Duration**: 1 minute/level
 - **Mechanics**:
-  - Summoning the power of your deity, you charge yourself with positive energy. This gives you 5 temporary hit points per caster level (maximum 50) and a +4 sacred bonus to Strength. These temporary hit points last for up to 1 hour.
+  - Grants `5 × caster level` temporary hp (max 50, lasting up to 1 hour) and a `+4` sacred bonus to Strength.
 
 ### Righteous Glare
 - **Source**: *Book of Exalted Deeds*, p. 105

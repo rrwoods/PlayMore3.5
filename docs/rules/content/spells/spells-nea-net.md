@@ -8,7 +8,7 @@
 - **Duration**: 3 rounds
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - You gain a mystical insight into targets most people can barely see. For the duration of the spell, you take no range penalties when using ranged weapons, though they are still limited to their normal maximum distance.
+  - **Effect**: Caster takes no range penalties when using ranged weapons (still limited to normal maximum range).
 
 ### Necrotic Awareness
 - **Source**: *Libris Mortis*, p. 67
@@ -62,10 +62,10 @@
 - **Duration**: 1 hour/level
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You imbue the area with negative energy so powerful it transforms positive energy into its opposite. Anyone in the area who casts a healing spell must succeed on a caster level check (DC 11 + your caster level); if the check fails, the healing spell deals damage to each of its subjects equal to the caster's caster level instead of its normal effect.
-  - Living creatures that rest in this area do not regain hit points or lost ability score points. Undead in the area heal damage at the rate of 1 point per Hit Die every 24 hours.
-  - In addition to the normal means of ending a spell's duration, this effect can be ended by a remove curse (or similar spell) cast within its area for that purpose.
-  - Material Component: Grave dust.
+  - **Healing Inversion**: Casters of healing spells in the area must succeed on a caster level check (DC `11` + caster level) or the healing spell instead deals damage equal to its caster's caster level to each subject.
+  - **Rest/Undead**: Living creatures resting in the area regain no hit points or lost ability score points; undead in the area heal `1` hp per HD every `24` hours.
+  - **Removal**: Can also be ended by *remove curse* (or similar spell) cast within the area for that purpose.
+  - **Material Component**: Grave dust.
 
 ### Necrotic Cyst
 - **Source**: *Libris Mortis*, p. 68
@@ -89,7 +89,7 @@
 - **Components**: V, S, F
 - **Target**: Living creature with necrotic cyst
 - **Mechanics**:
-  - Functions like [*dominate person*](spells-dol-doublesp.md#dominate-person), except you can dominate any humanoid that harbors a *necrotic cyst*.
+  - **Effect**: Functions like [*dominate person*](spells-dol-doublesp.md#dominate-person), except it can dominate any humanoid harboring a *necrotic cyst*.
   - **Focus**: Caster must possess a [mother cyst](../feats/feats-monk-multil.md#mother-cyst).
 
 ### Necrotic Empowerment
@@ -101,8 +101,8 @@
 - **Target**: You
 - **Duration**: 1 round/level
 - **Mechanics**:
-  - Gain `+8` enhancement bonus to Dexterity, Intelligence, and Wisdom; `+8` natural armor bonus to AC; `+5` competence bonus on Fortitude saves; and 100 temporary hp.
-  - While active, you cannot cast any other Mother Cyst feat-enabled spell.
+  - **Bonuses**: `+8` enhancement bonus to Dexterity, Intelligence, and Wisdom; `+8` natural armor bonus to AC; `+5` competence bonus on Fortitude saves; and `100` temporary hp.
+  - **Restriction**: While active, caster cannot cast any other Mother Cyst feat-enabled spell.
   - **Focus**: Caster must possess a [mother cyst](../feats/feats-monk-multil.md#mother-cyst).
 
 ### Necrotic Eruption
@@ -129,9 +129,9 @@
 - **Duration**: 1 min./level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - Hear or see (your choice) through a specific individual bearing a *necrotic cyst* on the same plane of existence (fails if target no longer bears the cyst or is on another plane).
-  - Sees 10-ft. radius in natural pitch darkness; sees nothing in magical darkness. Blocked by lead sheeting, *antimagic field*, *mind blank*, or *nondetection* (you sense when blocked).
-  - You may cast *comprehend languages*, *magic mouth*, *message*, *read magic*, *tongues*, and *darkvision* through the sensor.
+  - **Effect**: Hear or see (caster's choice) through a specific individual bearing a *necrotic cyst* on the same plane of existence (fails if target no longer bears the cyst or is on another plane).
+  - **Vision/Blocks**: Sees `10-ft.` radius in natural pitch darkness; sees nothing in magical darkness. Blocked by lead sheeting, *antimagic field*, *mind blank*, or *nondetection* (caster senses when blocked).
+  - **Spells Through Sensor**: Caster may cast *comprehend languages*, *magic mouth*, *message*, *read magic*, *tongues*, and *darkvision* through the sensor.
   - **Focus**: Caster must possess a [mother cyst](../feats/feats-monk-multil.md#mother-cyst).
 
 ### Necrotic Skull Bomb
@@ -172,9 +172,9 @@
 - **Duration**: 1 day/level or permanent
 - **Saving Throw**: Fortitude partial | **Spell Resistance**: No
 - **Mechanics**:
-  - Target harboring a *necrotic cyst* takes `-2` cyst penalty on its Fortitude save.
-  - On a successful save, you can influence the target with a reasonable 1–2 sentence *suggestion* (obviously harmful acts automatically negate it) lasting up to `1 day/level` or until completed.
-  - On a failed save, you gain permanent, complete control of the target's actions (no sensory link; full control if sharing a language, basic commands otherwise). *Protection from evil* and similar spells do not block commands.
+  - **Save**: Target harboring a *necrotic cyst* takes `-2` cyst penalty on its Fortitude save.
+  - **Success**: Caster can influence target with a reasonable 1–2 sentence *suggestion* (obviously harmful acts automatically negate it) lasting up to `1 day/level` or until completed.
+  - **Failure**: Caster gains permanent, complete control of target's actions (no sensory link; full control if sharing a language, basic commands otherwise). *Protection from evil* and similar spells do not block commands.
   - **Focus**: Caster must possess a [mother cyst](../feats/feats-monk-multil.md#mother-cyst).
 
 ### Negative Energy Aura
@@ -186,7 +186,7 @@
 - **Area**: 10-ft.-radius emanation centered on you
 - **Duration**: 1 round/level
 - **Mechanics**:
-  - Each round on your turn, every living creature within 10 feet of you loses 1 hit point per three caster levels (maximum 5). Undead creatures instead gain 2 hit points per round (though they can’t exceed their full normal hit point total from this effect). Characters with immunity to negative energy effects are not affected by this aura. The aura does not affect you.
+  - **Effect**: Each round on the caster's turn, living creatures within `10 ft.` lose `1` hp per 3 caster levels (max `5`), and undead gain `2` hp per round (cannot exceed full normal hp). Creatures immune to negative energy and the caster are unaffected.
 
 ### Negative Energy Burst
 - **Source**: *Tome and Blood*, p. 93
@@ -222,10 +222,10 @@
 - **Duration**: Instantaneous (see text)
 - **Saving Throw**: Will negates (see text) | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Affects undead creatures up to 1d6 HD per caster level (maximum 15d6). Those closest to you are affected first; among equidistant undead creatures, weaker ones are affected first.
-  - Choose one of two effects when cast:
-    - **Rebuked**: The undead creatures cower as if in awe (treat them as stunned) for 10 rounds.
-    - **Bolstered**: Undead creatures gain turn resistance of `1d4 + Cha modifier` (minimum +1) for 10 rounds.
+  - **Targets**: Affects undead creatures up to `1d6` HD per caster level (max `15d6`), closest to caster first (among equidistant undead, weaker ones first).
+  - **Choice**: Choose one effect when cast:
+    - **Rebuked**: Undead cower as if in awe (treat as stunned) for `10` rounds.
+    - **Bolstered**: Undead gain turn resistance of `1d4 + Cha modifier` (minimum `+1`) for `10` rounds.
 
 ### Nerves
 - **Source**: *Magic of Faerûn*, p. 103
@@ -236,7 +236,7 @@
 - **Duration**: 1 minute/level
 - **Saving Throw**: None (harmless) | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You enhance the target's reactions in combat, granting him a +5 bonus on initiative checks.
+  - **Effect**: Grants target a `+5` bonus on initiative checks.
 
 ### Nerveskitter
 - **Source**: *Spell Compendium*, p. 146; *Spell Compendium Errata*, p. 1
@@ -248,7 +248,8 @@
 - **Duration**: 1 round
 - **Saving Throw**: None (harmless) | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You cast this spell when you and your party roll for initiative. Unlike other immediate actions, you can cast this spell while flat-footed. You enhance the subject’s reactions in combat, granting it a +5 bonus on its initiative check for the current encounter. If the subject does not make an initiative check within 1 round, this spell has no effect.
+  - **Timing**: Cast when rolling for initiative (can be cast while flat-footed, unlike other immediate actions).
+  - **Effect**: Grants target a `+5` bonus on its initiative check for the current encounter (no effect if target does not make an initiative check within `1` round).
 
 ### Nether Trail
 - **Source**: *Book of Vile Darkness*, p. 99
@@ -273,4 +274,4 @@
 - **Duration**: 1d6 rounds
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - This spell gives the subjects concealment, but the shifting magic shadows also inhibit the subjects’ ability to ascer-The nauseating breath spell can effectively incapacitate foes tain their surroundings. The subjects can see only 5 feet through the shadows that coat them, and foes within that range have concealment from the subjects. Darkvision does not penetrate a net of shadows.
+  - **Effect**: Grants targets concealment, but limits their vision to `5 ft.` through the shadows; foes within `5 ft.` have concealment from the targets. Darkvision does not penetrate.

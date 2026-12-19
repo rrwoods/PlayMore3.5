@@ -20,7 +20,7 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: None or Fortitude half; see text | **Spell Resistance**: No
 - **Mechanics**:
-  - You aim a single note of perfect pitch toward an unattended stone object weighing no more than 2 pounds per caster level, or toward a stone creature, causing it to shatter. A stone object is destroyed, whereas a stone creature (of any weight) takes 1d6 points of damage per caster level (maximum 15d6), with a Fortitude save for half damage.
+  - Destroys an unattended stone object weighing up to `2 lb./CL`, or deals `1d6/CL` damage (max `15d6`, Fortitude half) to a stone creature of any weight.
 
 ### Stoneskin
 - **Source**: *Player's Handbook*, p. 285
@@ -45,8 +45,9 @@
 - **Duration**: 1 round/level
 - **Saving Throw**: Reflex negates; see text | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You create a smoothly polished, 5-footdiameter sphere of stone that moves under your control at a speed of 30 feet. A stone sphere has AC 5, hardness 8, and 500 hit points. In the round when you cast the spell, the stone sphere appears at the spot you designate within the spell’s range, and you can direct its movement as a free action. In subsequent rounds, you must actively direct the stone sphere in order to move it; otherwise, it remains motionless. Directing the movement of a stone sphere in any round after its initial appearance requires a move action. If you move a stone sphere into a square occupied by an enemy, it stops moving and deals 1d6 points of damage per two caster levels (maximum 5d6) to every creature in that square. A successful Reflex save negates the damage.
-  - **Material Component**: A smooth sphere of marble 1 inch in diameter.
+  - **Sphere**: 5-ft.-diameter stone sphere (AC `5`, hardness `8`, `500` hp); moves at `30 ft./round` (free action to direct on casting round, move action on subsequent rounds; otherwise motionless).
+  - **Attack**: Moving into an enemy's square stops the sphere and deals `1d6` damage per `2` caster levels (max `5d6`, Reflex negates) to every creature in that square.
+  - **Material Component**: A smooth marble sphere `1` inch in diameter.
 
 ### Stone Spiders
 - **Source**: *Spell Compendium*, p. 209
@@ -58,10 +59,8 @@
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - This spell transforms three pebbles into stone constructs that resemble monstrous spiders. The constructs can be any size from Tiny to Huge as you decide, but all the constructs you create must be the same size. The constructs have the same statistics as monstrous spiders (MM 288) of the appropriate size, except as noted here.
-  - * Their natural armor bonus increases by 6.
-  - * They have damage reduction 10/magic.
-  - * Their poison has a Fortitude save DC of 10 + 1/2 your caster level + your Wis modifier. Initial and secondary damage is 1d3 points of Strength damage. If the constructs can hear your commands, you can direct them not to attack, to attack particular enemies, or to perform other actions. Otherwise, they simply attack your enemies to the best of their ability.
+  - **Effect**: Transforms 3 pebbles into stone constructs resembling [monstrous spiders](../monsters/monsters-monstrousspidert-mork.md#monstrous-spider-tiny-cr-14) of the same caster-chosen size (Tiny to Huge; *MM* 288), except natural armor increases by `+6`, DR `10/magic`, and poison Fortitude save DC is `10 + 1/2 CL + caster's Wis modifier` (`1d3` Str initial/secondary).
+  - **Control**: Follows spoken commands if able to hear; otherwise attacks caster's enemies.
 
 ### Stone Storm
 - **Source**: *Secrets of Sarlona*, p. 130
@@ -126,14 +125,11 @@
 - **Duration**: Permanent until discharged
 - **Saving Throw**: Will negates (object) | **Spell Resistance**: Yes
 - **Mechanics**:
-  - (object) You magically link one location to another so that you or someone else may speak a command word at one end and be teleported to the other end. Before casting this spell, you must prepare the ends of the link, both of which must be areas of stone 5 feet square. This preparation takes 1 hour, and they serve for repeated castings of the spell as long as the stones are not damaged.
-    - When you cast stone walk, you designate a command word and touch one of the stones. Both stones then become attuned to the command word you designate. Thereafter, any creature that speaks the command word while standing upon one of the stones is teleported (as though by greater teleport) to the other stone instantaneously.
-    - The stones function once for every four caster levels you possess, and each usage can transport one willing Medium or smaller creature plus one additional willing Medium or smaller creature (each carrying gear or objects up to its maximum load) or its equivalent per three caster levels. A Large creature counts as two Medium creatures, a Huge creature counts as two Large creatures, and so forth.
-    - All creatures to be transported must be in contact with each other. Because of the special link between the stones, travel by means of this spell is not impeded by abjurations such as dimensional lock or forbiddance. A gate seal spell cast upon either stone suppresses the stone walk effect.
-    - Material Component: Preparation of each end of the link requires a paste made from rubies and amber worth 2,500 gp. Casting the spell requires a 2,500-gp diamond. Activating one of the linked stones once the spell is cast requires no material components.
-    - The subject gains a +3 resistance bonus on saving throws against spells and spelllike abilities, but not against supernatural or extraordinary abilities. At 11th level, you can cast this spell on yourself as a free action. This spell functions like iron body, except as indicated here.
-    - You gain damage reduction 10/adamantine and a +4 enhancement bonus to Strength, but you take a –4 penalty to Dexterity (minimum Dexterity 1). You are vulnerable to all special attacks that affect stone golems. Your speed is reduced to one-half normal, and your weight increases by a factor of three.
-    - Arcane Material Component: A small piece of stone that was once part of a stone golem, a greater earth elemental, or a castle's outer wall.
+  - **Preparation**: Both endpoints must be prepared 5-ft.-square stone areas (`1` hour each, using paste of rubies and amber worth `2,500 gp` per stone); prepared stones remain usable for repeated castings unless damaged.
+  - **Activation & Teleportation**: Caster designates a command word and touches one stone; speaking the command word while standing on either stone instantaneously teleports (`as greater teleport`) to the other stone.
+  - **Capacity & Uses**: Functions `1` time per `4` caster levels; each use transports `1` willing Medium or smaller creature plus `1` additional Medium or smaller creature (with gear up to max load) per `3` caster levels (Large = `2` Medium, Huge = `2` Large, etc.; all must be in contact).
+  - **Bypass & Suppression**: Not impeded by *dimensional lock* or *forbiddance*; suppressed by *gate seal* on either stone.
+  - **Material Component**: `2,500 gp` diamond (plus `2,500 gp` ruby/amber paste per stone during preparation; activation requires no components).
 
 ### Stony Grasp
 - **Source**: *Spell Compendium*, p. 209
@@ -142,7 +138,7 @@
 - **Effect**: Animated stone arm
 - **Duration**: 1 round/level
 - **Mechanics**:
-  - This spell functions like earthen grasp (page 76), except as noted here. The stony arm can appear from any natural surface, including unworked rock, earth, mud, grass, or sand. The stone arm has AC 18, hardness 8, and 4 hit points per caster level.
+  - **Effect**: Functions like *earthen grasp* (p. 76), except the arm can emerge from any natural surface (unworked rock, earth, mud, grass, sand) and has AC `18`, hardness `8`, and `4` hp/CL.
   - **Material Component**: A miniature hand sculpted from stone.
 
 ### Stop Heart
@@ -197,11 +193,10 @@
 - **Duration**: 4 rounds
 - **Saving Throw**: See text | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Each round, the storm generates one of the following effects, starting with the first effect, then progressing to the second, until it has run its 4-round course. 1st Round: A storm of elemental fury buffets the area immediately beneath it with a whirling windstorm (DMG 94–95).
-    - Ranged attacks within the area of the storm are impossible, and Small or smaller creatures must succeed on a Fortitude save or be blown away. Medium creatures must make their Fortitude save or be knocked prone, and Large or larger creatures must succeed on a Fortitude save to move that round.
-    - Flying creatures that fail their saves are instead blown in a random direction, traveling 1d6×5 feet if Large or larger, 1d6×10 feet if Medium, and 2d6×10 feet if Small or smaller.
-    - Spells cast within the area are disrupted unless the caster succeeds on a Concentration check against a DC equal to the storm of elemental fury’s save DC + the level of the spell the caster is trying to cast. 2nd Round: Chunks of rock fall from the sky, dealing 5d6 points of damage (no save) to all creatures in the storm. 3rd Round: A deluge of rain extinguishes unprotected flames and perhaps protected ones as well (50% chance).
-    - The torrential downpour reduces visibility to 5 feet and cuts movement in half. 4th Round: Flame pelts the area beneath the storm cloud, dealing 1d6 points of fire damage per caster level (maximum 15d6) (Reflex half).
+  - **Round 1 (Air)**: Whirling windstorm (*DMG* 94–95) beneath cloud: ranged attacks impossible; Small or smaller creatures blown away (Fort negates); Medium knocked prone (Fort negates); Large or larger must make Fort save to move. Flying creatures failing saves are blown randomly (`1d6×5 ft.` Large+, `1d6×10 ft.` Medium, `2d6×10 ft.` Small-). Spellcasting requires Concentration (DC `spell save DC + cast spell level`).
+  - **Round 2 (Earth)**: Falling rock chunks deal `5d6` damage (no save) to all creatures in area.
+  - **Round 3 (Water)**: Torrential rain extinguishes unprotected flames (`50%` chance for protected flames), reduces visibility to `5 ft.`, and halves movement.
+  - **Round 4 (Fire)**: Flame deals `1d6/CL` fire damage (max `15d6`, Reflex half).
 
 ### Storm of Fire and Ice
 - **Source**: *Complete Mage*, p. 118
@@ -213,9 +208,8 @@
 - **Duration**: 1 round
 - **Saving Throw**: Reflex half | **Spell Resistance**: Yes
 - **Mechanics**:
-  - A shower of lava globs and hailstones rains down for 1 round, dealing 6d6 points of cold damage and 6d6 points of fire damage to everything in the area.
-  - A hill giant has a lough time with storm of fire and ice The cylinder provides concealment similar to fog cloud and also applies a –4 penalty on Listen checks made within the area. Movement costs within the area of the spell are doubled.
-  - At the end of the duration, the lava and ice disappear, leaving no lingering effects (other than the damage dealt).
+  - **Damage**: Deals `6d6` cold damage and `6d6` fire damage to everything in the cylinder.
+  - **Area Effects**: Grants concealment (as *fog cloud*), imposes `-4` penalty on Listen checks, and doubles movement costs within the area; no lingering effects after duration ends.
 
 ### Storm of Needles
 - **Source**: *Complete Mage*, p. 118
@@ -271,7 +265,8 @@
 - **Target**: You
 - **Duration**: 1 minute/level (D)
 - **Mechanics**:
-  - You can fly at a speed of 40 feet, and you gain immunity to thrown weapons and projectile ranged attacks. You are completely unaffected by natural or magical wind, easily able to hold your position and not subject to other adverse effects of extreme wind. Finally, you can discharge a bolt of electricity from your eyes once per round. You enemies’ spell resistance applies to these lightning attacks. Doing this is a standard action that does not provoke attacks of opportunity, has a range of 100 feet, and requires a ranged touch attack. You gain a +3 bonus on the attack roll if the opponent is wearing metal armor, made out of metal, or carrying a lot of metal. If you hit, the bolt deals 1d6 points of electricity damage per two caster levels (maximum 10d6), with no saving throw allowed.
+  - **Flight & Protection**: Grants `40 ft.` fly speed, immunity to thrown weapons and projectile ranged attacks, and complete immunity to natural and magical wind effects.
+  - **Eye Bolts**: Once per round as a standard action (no AoO), fires a `100-ft.` ranged touch attack (`+3` attack bonus if target wears metal armor, is made of metal, or carries substantial metal) dealing `1d6` electricity damage per `2` caster levels (max `10d6`, no save; SR applies).
 
 ### Stormrunner's Ward
 - **Source**: *Stormwrack*, p. 122

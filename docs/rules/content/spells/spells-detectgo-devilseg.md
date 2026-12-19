@@ -75,12 +75,10 @@
 - **Duration**: Concentration, up to 10 minutes/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - You can detect large accumulations of metals and other minerals, whether worked or unworked. The spell will detect everything from a vein of iron ore to a pile of gold coins, even through solid stone or other barriers. When you cast this spell, you must concentrate on at least 10 pounds of the metal or mineral you're searching for.
-    - If an accumulation of that metal 10 pounds or larger is within the spell area, you will unerringly sense it (most coins are 50 to the pound).
-    - The amount of information revealed depends on how long you study a particular area: 1st Round: Presence or absence of the particular metal or mineral. 2nd Round: Approximate weight of the metal or mineral. 3rd Round: Distance and direction (measured in a straight line) to the metal or mineral.
-    - As long as the spell is active, you can change the metal or mineral you're trying to detect by simply concentrating on a different sample (it takes a standard action to refocus on the new sample). Thus you could search for gold, then switch to adamantine, then seek out sources of iron. If you stop concentrating on a sample, the spell ends.
-    - If your sample is unworked, you will detect only unworked accumulations of the metal, such as ore deposits and mineral veins. You will only detect worked metal, such as gold coins or mithral armor, if your sample is likewise refined. Note: Each round you can turn to detect things in a new area. The spell can penetrate any nonmagical solid barrier.
-    - Material Component: A 10-pound sample of the metal or mineral to be detected.
+  - **Effect**: Detects accumulations of at least 10 lb of a chosen metal or mineral (most coins are 50/lb), whether worked or unworked (sample type must match: unworked detects ore/veins, refined detects worked items such as coins or armor).
+  - **Study Rounds**: 1st Round: Presence or absence; 2nd Round: Approximate weight; 3rd Round: Straight-line distance and direction.
+  - **Focus & Barriers**: Caster can refocus on a different 10-lb sample as a standard action (stopping concentration ends the spell) and turn to a new area each round; penetrates any nonmagical solid barrier.
+  - **Material Component**: A 10-pound sample of the metal or mineral to be detected.
 
 ### Detect Poison
 - **Source**: *Player's Handbook*, p. 219
@@ -136,7 +134,7 @@
 - **Duration**: 24 hours (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - Alerts you to ships within `1 mile/caster level` regardless of visibility or horizon, even while below decks or asleep. Does not penetrate illusions.
+  - Alerts the caster to ships within `1 mile/caster level` regardless of visibility or horizon, even while below decks or asleep. Does not penetrate illusions.
   - **Not visible**: Sense presence; DC 15 Profession (sailor) check determines number, direction, and range to each new ship (maintained until out of range).
   - **Within sight**: Study vessel for 1 round and make a Profession (sailor) check: DC 10 (type of ship), DC 12 (course, speed, time to intercept), DC 15 (weaponry), DC 18 (ship's name), DC 20 (signs of allegiance), DC 25 (port of call).
   - Focus: A small disk of ground glass hung on a golden chain worn about the neck (50 gp).
@@ -271,7 +269,8 @@
 - **Duration**: 1d6 rounds
 - **Saving Throw**: None or Fortitude partial; see text | **Spell Resistance**: Yes
 - **Mechanics**:
-  - This spell deals 2d6 points of damage per round for the duration of the spell to creatures that have both the lawful and evil subtypes (such as a barghest or a devil). No saving throw is allowed against this damage. If the target creature also possesses the baatezu subtype (MM 306), it must succeed on a Fortitude save or be stunned for the duration of the spell.
+  - **Damage**: Deals `2d6` damage/round for the duration to creatures with both the lawful and evil subtypes (no save).
+  - **Baatezu**: Creatures with the baatezu subtype (MM 306) must also succeed on a Fortitude save or be stunned for the duration.
 
 ### Devil's Ego
 - **Source**: *Fiendish Codex II: Tyrants of the Nine Hells*, p. 101
@@ -284,4 +283,4 @@
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
   - Gain a `+4` profane bonus to Charisma (increases Charisma-based skill checks and spell save DCs for Charisma-based noncleric spellcasting classes, but does not grant additional bonus spells).
-  - Your creature type changes to outsider for the duration (granting immunity to spells and effects that specifically target humanoids, such as [*charm person*](spells-chainofs-charmperson.md#charm-person) and *hold person*).
+  - Caster's creature type changes to outsider for the duration (granting immunity to spells and effects that specifically target humanoids, such as [*charm person*](spells-chainofs-charmperson.md#charm-person) and *hold person*).

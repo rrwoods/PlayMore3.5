@@ -26,23 +26,24 @@
 - **Duration**: 10 minutes/level
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: No; see text
 - **Mechanics**:
-  - This spell creates an area around the subject creature that emulates its native planar environment. Thus, a character hailing from the Material Plane would have normal gravity, temperature, magic, and so on. This spell cast on a native of the Plane of Shadow (DMG 152) would make the area around the creature mimic its home plane’s normal gravity, a mild neutral alignment, enhanced shadow spells, and impeded light or fire spells.
-  - Arcane
-  - **Material Component**: A sprinkling of silver dust.
+  - **Effect**: Area around target emulates target's native planar environment (gravity, temperature, alignment, magic traits; e.g., Plane of Shadow grants normal gravity, mild neutral alignment, enhanced shadow spells, impeded light/fire spells).
+  - **Arcane Material Component**: A sprinkling of silver dust.
 
 ### Planar Exchange
 - **Source**: *Spell Compendium*, p. 159
 - **School**: Conjuration (Calling) \[see text for lesser planar exchange\]
 - **Level**: Cleric 6
 - **Mechanics**:
-  - This spell functions like lesser planar exchange, except as noted here. You trade places with an [avoral guardinal](../monsters/monsters-aver-baal.md#avoral-cr-9), [bone devil](../monsters/monsters-bogu-bonespi.md#bone-devil-osyluth-cr-9), or [babau demon](../monsters/monsters-baaz-bale.md#babau-cr-6). The called creature has full access to all its abilities, with one exception: A demon or devil you conjure can’t summon other creatures. If the creature is slain, you take 3d6 points of damage and the spell ends.
+  - Functions like *lesser planar exchange*, except caster trades places with an [avoral guardinal](../monsters/monsters-aver-baal.md#avoral-cr-9), [bone devil](../monsters/monsters-bogu-bonespi.md#bone-devil-osyluth-cr-9), or [babau demon](../monsters/monsters-baaz-bale.md#babau-cr-6).
+  - Demon/devil cannot summon other creatures; if called creature is slain, caster takes `3d6` damage and spell ends.
 
 ### Planar Exchange, Greater
 - **Source**: *Spell Compendium*, p. 159
 - **School**: Conjuration (Calling) \[see text for lesser planar exchange\]
 - **Level**: Cleric 8
 - **Mechanics**:
-  - This spell functions like lesser planar exchange, except as noted here. You trade places with a [leonal guardinal](../monsters/monsters-legi-lesserb.md#leonal-cr-12), [barbed devil](../monsters/monsters-bap-bari.md#barbed-devil-hamatula-cr-11), or [hezrou demon](../monsters/monsters-herc-hie.md#hezrou-cr-11). The called creature has full access to all its abilities, with one exception: A demon or devil you conjure can’t summon other creatures. If the creature is slain, you take 4d6 points of damage and the spell ends.
+  - Functions like *lesser planar exchange*, except caster trades places with a [leonal guardinal](../monsters/monsters-legi-lesserb.md#leonal-cr-12), [barbed devil](../monsters/monsters-bap-bari.md#barbed-devil-hamatula-cr-11), or [hezrou demon](../monsters/monsters-herc-hie.md#hezrou-cr-11).
+  - Demon/devil cannot summon other creatures; if called creature is slain, caster takes `4d6` damage and spell ends.
 
 ### Planar Exchange, Lesser
 - **Source**: *Spell Compendium*, p. 159
@@ -54,13 +55,9 @@
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - When you cast this spell, you call a celestial [brown bear](../monsters/monsters-bearbr-behir.md#bear-brown-cr-4), celestial [griffon](../monsters/monsters-greenw-griml.md#griffon-cr-4), fiendish [dire ape](../monsters/monsters-dio-direee.md#dire-ape-cr-3), or fiendish [tiger](../monsters/monsters-thun-tirbanae.md#tiger-cr-4), at your option, to your precise location.
-    - At the same instant, you are transported to that creature’s home plane, where you exist in stasis for the duration of the spell. To a casual observer, it appears that you have transformed into the called creature (though an onlooker who makes a DC 25 Spot check notices the slight gap in time between your disappearance and the creature’s appearance).
-    - If the called creature would not fit in the place you occupied when you cast the spell, the spell fails. If the called creature is slain, you take 2d6 points of damage, the spell ends, and you are returned to your origin plane in the space last occupied by the called creature.
-    - A [celestial creature](../templates/templates-bonen-cr.md#celestial-creature-inherited) called by this spell gains damage reduction 5/magic; resistance to acid 5, cold 5, and electricity 5; spell resistance equal to its HD +5; and a smite evil attack that provides a bonus equal to its HD on one damage roll.
-    - A [fiendish creature](../templates/templates-ef-ghos.md#fiendish-creature-inherited) called by this spell gains damage reduction 5/magic; resistance to acid 5 and fire 5; spell resistance equal to its HD +5; and a smite good attack that provides a bonus equal to its HD on one damage roll.
-    - You have full control over the creature’s actions and can perceive the environment around the called creature as if you were seeing through its eyes, hearing through its ears, and so on. While in stasis, you can’t take any actions other than to control the called creature or to dismiss the spell, nor can anything on the creature’s home plane affect you in any way.
-    - You also can’t perceive anything around your body’s location. When you dismiss the spell, or when the creature is slain, you appear in the creature’s location, and it is returned to its home plane. When you use a calling spell that calls a chaotic, evil, good, or lawful creature, it is a spell of that type.
+  - **Effect**: Calls a celestial [brown bear](../monsters/monsters-bearbr-behir.md#bear-brown-cr-4), celestial [griffon](../monsters/monsters-greenw-griml.md#griffon-cr-4), fiendish [dire ape](../monsters/monsters-dio-direee.md#dire-ape-cr-3), or fiendish [tiger](../monsters/monsters-thun-tirbanae.md#tiger-cr-4) to caster's space while transporting caster to its home plane in stasis (fails if creature does not fit; DC 25 Spot check notices slight gap).
+  - **Stasis & Control**: Caster perceives through creature's senses and fully controls its actions, but cannot take other actions (except dismissing) or perceive/be affected at stasis location. When dismissed or slain, caster returns to creature's last space (taking `2d6` damage if slain).
+  - **Templates**: Celestial gains DR `5/magic`, acid/cold/electricity resistance `5`, SR `HD + 5`, smite evil (`+HD` damage 1/day). Fiendish gains DR `5/magic`, acid/fire resistance `5`, SR `HD + 5`, smite good (`+HD` damage 1/day). Spell gains alignment descriptor of called creature.
 
 ### Planar Navigation
 - **Source**: *Stormwrack*, p. 119
@@ -72,7 +69,7 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Transports you and an entire ship to another plane, appearing on a sufficiently large body of water (an ocean if the plane has one, or upright on ground if no sufficient water exists). Does not grant survival capability on the destination plane.
+  - Transports caster and an entire ship to another plane, appearing on a sufficiently large body of water (an ocean if the plane has one, or upright on ground if no sufficient water exists). Does not grant survival capability on the destination plane.
   - Unwilling creatures aboard get a Will save to resist and remain behind in the water.
   - Arcane Focus: A [sextant](../items/mundane/items-quickfr-si.md#sextant).
 
@@ -104,7 +101,7 @@
 - **School**: Conjuration (Teleportation)
 - **Level**: Cleric 7, Sorcerer/Wizard 8
 - **Mechanics**:
-  - This spell functions like [plane shift](#plane-shift), except that if you have visited the desired location, the spell takes you to the precise location (rather than 5 to 500 miles distant).
+  - Functions like [plane shift](#plane-shift), except if caster has visited the destination, arrives at the precise location (rather than 5–500 miles distant).
 
 ### Plant Body
 - **Source**: *Spell Compendium*, p. 159
@@ -115,7 +112,7 @@
 - **Target**: You
 - **Duration**: 10 minutes/level
 - **Mechanics**:
-  - You imbue yourself with powerful transformative magic, gaining some of the characteristics of the plant type. Any spell or effect that would affect plant creatures also affects you, for the duration of plant body. When subject to this spell, you are immune to extra damage from critical hits, mind-affecting spells and abilities, poison, sleep, paralysis, stunning, and polymorphing. Your ability scores, skills, and feats are unaffected (although your new form might make it difficult or impossible for you to use certain skills or feats).
+  - **Effect**: Caster gains plant type characteristics: affected by spells/effects targeting plant creatures; immune to critical hit extra damage, mind-affecting effects, poison, sleep, paralysis, stunning, and polymorphing. Ability scores, skills, and feats are unchanged (form may prevent use of some skills/feats).
 
 ### Plant Growth
 - **Source**: *Player's Handbook*, p. 262
@@ -171,7 +168,7 @@
 - **Duration**: 1 hour/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - Cast on rock or earth; creates a 4-ft. × 8-ft. entrance to an extradimensional cavern with breathable air, edible fungus, and fresh water for designated creatures (portal shuts and turns invisible behind you).
+  - Cast on rock or earth; creates a 4-ft. × 8-ft. entrance to an extradimensional cavern with breathable air, edible fungus, and fresh water for designated creatures (portal shuts and turns invisible behind caster).
 
 ### Poison
 - **Source**: *Player's Handbook*, p. 262
@@ -195,7 +192,7 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: None and Fortitude negates (see text) | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Normal ranged attack deals 1d4 damage per caster level (max 5d4) plus your choice of one poison effect (Fortitude save negates):
+  - Normal ranged attack deals `1d4` damage per caster level (max `5d4`) plus caster's choice of one poison effect (Fortitude save negates):
   - **Constitution**: 1d8 Con damage immediately + 1d8 Con damage 1 minute later (separate Fortitude save for each).
   - **Paralysis**: Paralyzed for 2d6 minutes (Fortitude negates).
   - **Dexterity**: 1d10 Dex damage immediately + 1d10 Dex damage 1 minute later (separate Fortitude save for each).
@@ -206,8 +203,8 @@
 - **School**: Transmutation
 - **Level**: Druid 5
 - **Mechanics**:
-  - Black, glistening thorns emerge from your skin, causing you no damage but endangering those who attack you in melee.
-  - Poison thorns protect a druid from a naga’s coils This spell functions like [thornskin](spells-ten-th.md#thornskin), except as noted above, and a scratch from the thorns is sufficient to deliver a dose of poison to your attacker. Any creature grappling you is exposed to the poison each round at the start of your turn. The poison from the thorns deals 1d4 points of Strength damage immediately and another 1d4 points of Strength damage 1 minute later. Each instance of damage can be negated by a successful Fortitude save (DC 10 + 1/2 your caster level + your Wis modifier).
+  - **Effect**: Functions like [thornskin](spells-ten-th.md#thornskin), except thorns deliver poison on a scratch (or each round at start of caster's turn to a grappling creature).
+  - **Poison**: `1d4` Str damage immediately + `1d4` Str damage 1 minute later; Fortitude save (`DC 10 + 1/2 caster level + Wis mod`) negates each instance.
   - **Material Component**: A dried black rose.
 
 ### Poison Vines
@@ -216,7 +213,8 @@
 - **Level**: Druid 4
 - **Saving Throw**: Fortitude negates; see text | **Spell Resistance**: Yes
 - **Mechanics**:
-  - This spell functions like [vine mine](spells-veno-visc.md#vine-mine), except that the vines you create are poisonous (contact, 1d6 Dex/2d6 Dex). A successful Fortitude save is required only upon the first entry into the spell’s area (and again 1 minute later); creatures don’t have to save each time they enter (or each round they remain within). You are immune to the poison of the vines you create, and you can select a number of other targets equal to your caster level to share this immunity.
+  - **Effect**: Functions like [vine mine](spells-veno-visc.md#vine-mine), except vines are poisonous (contact, `1d6` Dex / `2d6` Dex; Fortitude save required only on first entry and 1 minute later, not each entry or round).
+  - **Immunity**: Caster and up to `caster level` selected targets are immune to the poison.
 
 ### Polar Ray
 - **Source**: *Player's Handbook*, p. 262

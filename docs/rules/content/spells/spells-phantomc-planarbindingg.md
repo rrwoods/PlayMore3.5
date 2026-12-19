@@ -7,7 +7,7 @@
 - **Target**: You and your special mount or fiendish companion
 - **Duration**: Instantaneous
 - **Mechanics**:
-  - While mounted on your special mount or mount-sized fiendish companion, teleport directly forward up to 5 ft. per two caster levels. Can be cast mid-movement so the mount moves part of its speed before and after.
+  - While mounted on caster's special mount or mount-sized fiendish companion, teleports directly forward up to 5 ft./2 caster levels. Can be cast mid-movement so the mount moves part of its speed before and after.
   - Synergy with *master cavalier* and *war-mount* (see *master cavalier*).
 
 ### Phantom Foe
@@ -20,9 +20,9 @@
 - **Duration**: 1 round/level
 - **Saving Throw**: Will disbelief | **Spell Resistance**: No
 - **Mechanics**:
-  - If the target creature fails its saving throw, this spell creates in the subject’s mind an illusory double of whichever creature currently threatens it that it deems most dangerous. The form of this phantom foe changes as appropriate whenever the target perceives a different threatening creature more dangerous than the last. This illusory double provides two effects.
-  - First, the subject believes it is being flanked by the phantom foe and the real creature the foe duplicates. Thus, the duplicated creature is always considered to be flanking the subject in melee. A creature that can’t be flanked is immune to this aspect of the spell. Second, the subject of the spell is unable to determine that the phantom foe is not a real threat, and whenever the subject attempts to attack the creature duplicated by the phantom foe, that creature benefits from a 50% miss chance against attacks from the subject of the spell. Because this miss chance comes from the subject’s inability to tell the phantom foe from the original, it is rolled separately from any miss chance that applies due to displacement or concealment. Creatures other than the subject cannot see the phantom foe, although they can attempt to guess its location by how the target acts. If the subject is not threatened by any creature at the start of its turn, the spell ends.
-  - **Focus**: A tiny pewter figure of a warrior that is worth 10 gp.
+  - **Effect**: On failed Will save, creates an illusory double of whichever threatening creature the target deems most dangerous (updates dynamically if another threat is perceived as more dangerous; invisible to others). Ends if target is not threatened at the start of its turn.
+  - **Flanking & Miss Chance**: Duplicated creature is always considered flanking the target in melee (creatures immune to flanking are immune to this effect) and gains a `50%` miss chance against target's attacks (rolled separately from concealment/displacement).
+  - **Focus**: A tiny pewter figure of a warrior (10 gp).
 
 ### Phantom Guardians
 - **Source**: *Races of Destiny*, p. 167
@@ -34,7 +34,7 @@
 - **Duration**: 1 hour/level
 - **Saving Throw**: Will disbelief (if interacted with) | **Spell Resistance**: No
 - **Mechanics**:
-  - Creates the illusion of one or more Small or Medium figures of a chosen humanoid race (each effectively a *minor image*, dressed as you choose).
+  - Creates the illusion of one or more Small or Medium figures of a chosen humanoid race (each effectively a *minor image*, dressed as caster chooses).
   - Upon casting, each figure is given a brief set of orders for the duration (can differ per figure; cannot be changed later).
   - Illusory figures cannot speak or react to their surroundings.
   - **Material Component**: A piece of charcoal.
@@ -63,13 +63,13 @@
 - **Duration**: 1 hour/level (D)
 - **Saving Throw**: None; see text | **Spell Resistance**: No
 - **Mechanics**:
-  - You conjure a Large, corporeal staglike creature that bears you or a person you designate into combat or overland at great speed. A phantom stag has a black body and head with sharp, silvery antlers, and smoke-colored, insubstantial hooves that make no sound. It has no saddle, bridle, or bit, but it is exceptionally alert to the nudges and balance changes of its rider.
-    - The phantom stag has an AC of 20 (–1 size, +6 natural armor, +5 Dex) and 40 hit points +5 hit points per caster level. It attacks with its antlers at a +10 bonus, dealing 1d8+9 points of damage (doubled on a successful charge).
-    - It can also trample Medium or smaller foes, who must succeed on a Reflex save (18 + 1/2 your caster level) or take 1d6+9 points of damage as the stag moves through their space. A phantom stag has a speed of 20 feet per caster level, to a maximum of 300 feet. It can bear its rider’s weight plus up to 10 pounds per caster level in other gear.
-    - It ignores terrain elements such as undergrowth, rubble, or mud that would slow its movement. Phantom stags gain certain powers according to caster level.
-    - A mount’s abilities include those associated with any lower caster levels. 12th Level: The phantom stag can use air walk at will (as the spell, PH 196, no action required to activate this ability) for up to 1 round at a time, after which it falls to the ground. The phantom stag gains a +2 deflection bonus to AC. 14th Level: The phantom stag can fly at its speed (average maneuverability).
-    - The phantom stag gains a +4 deflection bonus to AC.
-  - 16th Level: The phantom stag’s antlers have the ghost touch (DMG 224) and wounding (DMG 226) weapon special abilities. The phantom stag gains a +6 deflection bonus to AC. 18th Level: The phantom stag can use etherealness on behalf of its rider (as the spell, PH 228, caster level 18th). The phantom stag gains a +8 deflection bonus to AC.
+  - **Mount**: Large corporeal stag bearing caster or one designated rider; speed `20 ft./caster level` (max `300 ft.`); carries rider plus `10 lb./caster level` gear; ignores terrain slowing movement (undergrowth, rubble, mud).
+  - **Stats & Combat**: AC `20` (`-1` size, `+6` natural, `+5` Dex); `40 + 5/caster level` hp. Antler attack `+10` (`1d8+9`, doubled on charge). Tramples Medium or smaller foes (`1d6+9`, Reflex DC `18 + 1/2 caster level` negates).
+  - **Level Scaling** (cumulative):
+    - **12th**: *Air walk* at will (no action, up to 1 round at a time, then falls); `+2` deflection bonus to AC.
+    - **14th**: Fly at speed (average); `+4` deflection bonus to AC.
+    - **16th**: Antlers gain *ghost touch* and *wounding*; `+6` deflection bonus to AC.
+    - **18th**: *Etherealness* on rider's behalf (CL 18th); `+8` deflection bonus to AC.
 
 ### Phantom Steed
 - **Source**: *Player's Handbook*, p. 260
@@ -101,7 +101,7 @@
 - **Duration**: 1 round/level
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You create the sensation in the subject’s mind that it is threatened by more foes than it actually faces. Though the subject doesn’t actually perceive any additional enemies (and thus doesn’t waste any attacks on the phantasm), a creature affected by this spell is considered flanked, even if not threatened by other creatures. No amount of convincing by others can help the subject of this spell avoid its effect—only a successful saving throw against the spell when initially cast can help the target. A creature that can’t be flanked is immune to this spell.
+  - **Effect**: Target is considered flanked even if not threatened by other creatures (does not waste attacks on phantasms; only initial save prevents effect). Creatures immune to flanking are immune.
 
 ### Phantom Wolf
 - **Source**: *Spell Compendium*, p. 157
@@ -114,7 +114,7 @@
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
   - Phantom Wolf CR 12 N Large magical beast (incorporeal) Init +9; Senses darkvision 60 ft.; Listen +20, Spot +20 Aura frightful presence AC 25, touch 25, flat-footed 16; Dodge, Mobility hp 113 (12 HD) Fort +12, Ref +17, Will +7 Speed fly 60 ft. (good) Melee bite +22 incorporeal touch (2d6 plus 3d6 cold) Space 15 ft.; Reach 15 ft. Base Atk +14; Grp — Atk Options Combat Reflexes Abilities Str —, Dex 29, Con 18, Int 11, Wis 17, Cha 26 SQ incorporeal traits Feats Alertness, Combat Reflexes, Dodge, Mobility, Weapon Focus (bite) Skills Listen +20, Spot +20 Frightful Presence (Su) 30-ft. radius, Will DC 24 negates. Creatures with less than 12 HD become frightened for 3d6 rounds if they fail their saves. An opponent that succeeds on the save is immune to that same phantom wolf’s frightful presence for 24 hours.
-  - You conjure forth an incorporeal white wolf with abnormally large, frosty jaws. This phantom wolf follows your mental commands, acting on your behalf as long as it remains within range and you continue to concentrate on it. A phantom wolf appears where you designate and acts as you direct on your turn. You don’t need to maintain line of effect once the spell is cast, but the spell ends if the phantom wolf is ever outside the spell’s range.
+  - Conjures an incorporeal wolf following caster's mental commands on caster's turn. Line of effect not required after casting, but spell ends if wolf leaves spell range.
 
 ### Phase Door
 - **Source**: *Player's Handbook*, p. 261
@@ -156,8 +156,8 @@
 - **Duration**: Instantaneous (see text)
 - **Saving Throw**: Reflex half (see text) | **Spell Resistance**: Yes (see text)
 - **Mechanics**:
-  - You die (no save, no SR) and rise 10 minutes later as if by *resurrection*. Evil creatures in area take `2d6/level` damage (max `40d6`, Reflex half; half fire, half divine); neutral creatures take half that (Reflex further halves); good creatures take no damage.
-  - **Focus**: Phoenix tail feather (40 gp). **Sacrifice**: Your death and 1 lost level upon rising.
+  - Caster dies (no save, no SR) and rises 10 minutes later as if by *resurrection*. Evil creatures in area take `2d6/level` damage (max `40d6`, Reflex half; half fire, half divine); neutral creatures take half that (Reflex further halves); good creatures take no damage.
+  - **Focus**: Phoenix tail feather (40 gp). **Sacrifice**: Caster's death and 1 lost level upon rising.
 
 ### Plague
 - **Source**: *Player's Handbook II*, p. 121
@@ -181,7 +181,8 @@
 ### Plague Carrier
 - **Source**: *Races of Faerûn*, p. 190
 - **Mechanics**:
-  - Necromancy Level: Clr 3, Drd 3, Sor/Wiz 4 Duration: See text As contagion, except that the target is not stricken immediately: there is an incubation period. During the incubation period the target can transmit the disease to others but shows no symptoms until his incubation period has ended.
+  - **School/Level/Duration**: Necromancy; Cleric 3, Druid 3, Sorcerer/Wizard 4; Duration: See text.
+  - **Effect**: Functions like *contagion*, except target has an incubation period during which target shows no symptoms but can transmit the disease to others.
 
 ### Plague of Nightmares
 - **Source**: *Book of Vile Darkness*, p. 100
@@ -207,7 +208,8 @@
 - **Duration**: 1 round/level
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - You summon a number of rat swarms (MM 239)—one per two caster levels—to a maximum of six swarms at 12th level. The swarms must be summoned so that each one is adjacent to at least one other swarm (that is, the swarms must fill one contiguous area). You can summon the rat swarms so that they share the spaces of other creatures. Each swarm attacks any creatures occupying its space. If no living creatures are within its space, a swarm attacks or pursues the nearest creature as best it can. You have no control over its target or direction of travel.
+  - **Effect**: Summons `1` rat swarm per `2` caster levels (max `6` swarms at 12th level); swarms must form one contiguous area (each adjacent to at least one other) and may share spaces with creatures.
+  - **Behavior**: Swarms attack any creatures in their space or pursue/attack the nearest creature; caster has no control over target or direction.
 
 ### Plague of Undead
 - **Source**: *Spell Compendium*, p. 158
@@ -219,12 +221,9 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - This spell turns the bones or bodies of dead creatures into undead skeletons (MM 225) or zombies (MM 265) with maximum hit points for their Hit Dice. If you can control them, these undead follow your spoken commands. The undead remain animated until destroyed (a destroyed skeleton or zombie can’t be animated again).
-    - Regardless of the specific numbers or kinds of undead created with this spell, you can’t create more HD of undead with this spell than four times Clerics who follow gods of pestilence can summon a plague of rats your caster level with a single casting of plague of undead. The undead you create remain under your control indefinitely.
-    - No matter how many times you use this spell or animate dead (PH 198), however, you can control only 4 HD worth of undead creatures per caster level. The limit imposed by this spell and the animate dead spell are the same, meaning that creatures you animate with either spell count against this limit.
-    - If you exceed this number, all the newly created creatures fall under your control and any excess undead from previous castings of this spell or animate dead become uncontrolled. Any time you must release part of the undead that you control because of this spell or animate dead, you choose which undead are released until the total HD of undead you control is equal to four times your caster level.
-    - The bones and bodies required for this spell follow the same restrictions as animate dead.
-  - **Material Component**: A black sapphire worth 100 gp or several black sapphires with a total value of 100 gp.
+  - **Effect**: Animates corpses/bones into skeletons or zombies with maximum hp for their HD; destroyed undead cannot be reanimated. Follow caster's spoken commands if controlled.
+  - **HD Caps**: Single casting creates at most `4 × caster level` HD of undead (same corpse/bone restrictions as *animate dead*). Shares *animate dead*'s `4 HD/caster level` total control pool; exceeding it releases caster's choice of previously controlled undead.
+  - **Material Component**: Black sapphire(s) worth 100 gp total.
 
 ### Planar Ally
 - **Source**: *Player's Handbook*, p. 261

@@ -25,9 +25,9 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: None or Fortitude negates (object); see text | **Spell Resistance**: No
 - **Mechanics**:
-  - This russet ray corrodes metal that it touches. You must succeed on a ranged touch attack with the ray to strike a target.
-  - It can effectively destroy any nonmagical iron or iron alloy object. Such objects struck by a rust ray take 2d6 points of damage +1 per two caster levels (maximum +10), ignoring hardness. You can also target a weapon being wielded or metal armor being worn. Metal armor affected by this ray takes normal damage from the spell and loses 1d4 points of Armor Class through corrosion. If an item is reduced to 0 hit points, it is destroyed. Ferrous creatures struck by the ray take the same damage as objects.
-  - Magic items can negate the effect with a successful Fortitude saving throw.
+  - **Attack & Damage**: Ranged touch attack; deals `2d6 + 1/2 caster levels` damage (max `+10`, ignoring hardness) to any nonmagical iron/iron-alloy object (including wielded weapons or worn metal armor) or ferrous creature.
+  - **Armor & Destruction**: Affected metal armor also loses `1d4` AC through corrosion; items reduced to 0 hp are destroyed.
+  - **Magic Items**: Magic items may negate the effect with a Fortitude save.
   - **Material Component**: Rust particles or a piece of a rust monster.
 
 ### Sacred Guardian
@@ -40,7 +40,7 @@
 - **Duration**: 1 day/level
 - **Saving Throw**: None (see text) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - As [*status*](spells-spy-steed.md#status) across any distance or plane (also tracks object condition). You can *teleport* to subject without familiarity, and *scrying*/*greater scrying* on subject succeeds automatically with no save (unless warded).
+  - As [*status*](spells-spy-steed.md#status) across any distance or plane (also tracks object condition). Caster can *teleport* to subject without familiarity, and *scrying*/*greater scrying* on subject succeeds automatically with no save (unless warded).
 
 ### Sacred Haven
 - **Source**: *Spell Compendium*, p. 178
@@ -52,8 +52,8 @@
 - **Duration**: 1 minute/level
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - You and affected allies gain a +2 sacred bonus to Armor Class. In addition, while protected by this spell, an affected creature retains its Dexterity bonus to Armor Class when flat-footed or when struck by an invisible attacker.
-  - For the duration of the spell, you gain awareness of the health of all affected creatures, as with the status spell (PH 284), and you need not be able to touch the affected creatures to heal them with your lay on hands ability. Use of the lay on hands ability still requires a standard action, but it can be done at any range, as long as you and your target are on the same plane.
+  - **Defense**: Caster and affected allies gain a `+2` sacred bonus to AC and retain Dex bonus to AC when flat-footed or struck by an invisible attacker.
+  - **Status & Healing**: Caster tracks health of affected creatures as *status* (*PH* 284) and can use *lay on hands* on them at any range on the same plane (still requires a standard action).
 
 ### Sacred Item
 - **Source**: *Complete Champion*, p. 126; *Complete Champion Errata*, p. 8
@@ -104,7 +104,8 @@
 - **Duration**: 1 hour/level
 - **Saving Throw**: Will negates; see text | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You make an area safe from attacks. This spell’s benefit functions much like that of the [sanctuary](spells-rusti-scald.md#sanctuary) spell. The area of a safe clearing spell is immobile. Any creature attempting to strike or otherwise directly attack anyone within the safe clearing, or any creature attempting to enter the area, must make a Will save. Success means the creature can act normally and is not affected by this casting of the spell. Failure means it can’t attack anyone in the area or even enter the area for the duration of the spell. Those not attempting to attack creatures in the warded area remain unaffected. This spell does not prevent creatures in the warded area from being attacked or affected by area spells. A creature within the area that makes an attack is no longer protected by the spell, and can be targeted normally.
+  - **Ward**: Creates an immobile area functioning like [*sanctuary*](spells-rusti-scald.md#sanctuary); any creature attempting to directly attack someone inside or enter the area must make a Will save (failure bars attacking anyone inside or entering for the duration).
+  - **Exceptions**: Does not prevent area spells or protect creatures that make an attack (attacking ends protection for that creature).
 
 ### Safety
 - **Source**: *Spell Compendium*, p. 179
@@ -116,12 +117,8 @@
 - **Duration**: 10 minutes/level
 - **Saving Throw**: None or Will negates (harmless) | **Spell Resistance**: No or Yes (harmless)
 - **Mechanics**:
-  - The recipient of this spell can find the shortest, most direct direction to a place of safety, with safety being defined as a location where the individual is not taking immediate damage from the environment, and immediate damage is not imminent. It does not provide the means for the subject to move in that direction.
-    - A safety spell points out the shortest distance out of a poisonous cloud, or the direction one should dig to reach the surface if entombed in earth. It does not function against the maze spell, because that spell deals no physical damage. Nor does the spell provide knowledge of or protection against the creatures that inhabit those safe places.
-    - In the [D&D cosmology](../../mechanics/planes.md#planar-traits-and-cosmology), safety has the following effects when cast on specific planes. Plane of Shadow: Shortest route out of darklands. Elemental Plane of Air: Nearest windproof shelter, shortest route out of smoke bank. Elemental Plane of Earth: Nearest air pocket or open cavern.
-    - Elemental Plane of Fire: Shortest route out of magma pools or other unusually hot places. Elemental Plane of Water: Nearest pocket of breathable air; shortest route out of hot spot, ice pocket, or red tide. Negative Energy Plane: Nearest doldrum area with the minor negative-dominant trait. Positive Energy Plane: Nearest edge zone with the minor positive-dominant trait.
-    - Limbo: Nearest area of stabilized limbo. Pandemonium: Nearest shelter from a windstorm. Carceri: Shortest route out of a Minethys sandstorm. Gehenna: Nearest flat ledge, nearest shelter from Mungoth’s acidic snow.
-  - Nine Hells: Nearest shelter from fireballs on Avernus, rockslides on Malbolge, or cold on Cania. Acheron: Nearest shelter from Ocanthus bladestorms. On planes you create yourself, safety might provide other information. This spell is mostly used in hostile environments, such as one of the Inner Planes, to locate the nearest pocket of habitable space. If safety is cast and then followed by a [plane shift](spells-planarbindingl-polymorpho.md#plane-shift) spell, the plane shift sends the subject of safety to a place of relative safety on that plane. It is transported to a pocket of air on the Elemental Plane of Water, for example, or a cool spot on the Elemental Plane of Fire.
+  - **Effect**: Indicates the shortest, most direct path to a location where immediate environmental damage is neither occurring nor imminent (does not provide movement, counter *maze*, or protect against inhabitants). If followed by [*plane shift*](spells-planarbindingl-polymorpho.md#plane-shift), sends the subject to a place of relative safety on that plane.
+  - **Planar Locations** ([D&D cosmology](../../mechanics/planes.md#planar-traits-and-cosmology)): Plane of Shadow (out of darklands); Air (windproof shelter / out of smoke bank); Earth (air pocket / open cavern); Fire (out of magma/hot places); Water (breathable air / out of hot spot, ice pocket, or red tide); Negative Energy (doldrum minor negative-dominant zone); Positive Energy (edge minor positive-dominant zone); Limbo (stabilized area); Pandemonium (shelter from windstorm); Carceri (out of Minethys sandstorm); Gehenna (flat ledge / shelter from Mungoth's acidic snow); Nine Hells (shelter from fireballs on Avernus, rockslides on Malbolge, or cold on Cania); Acheron (shelter from Ocanthus bladestorms).
 
 ### Sakkratar's Triple Strike
 - **Source**: *Lost Empires of Faerûn*, p. 33
@@ -146,7 +143,7 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: Fortitude partial | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You must succeed on a ranged touch attack with the ray to strike a target. A creature struck by a saltray takes 1d6 points of damage per two caster levels (maximum 5d6) and must make a Fortitude save or be stunned for 1 round.
+  - Ranged touch attack deals `1d6/2 caster levels` damage (max `5d6`) and stuns target for 1 round (Fortitude negates stun).
 
 ### Sanctify the Wicked
 - **Source**: *Book of Exalted Deeds*, p. 106
@@ -192,7 +189,7 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: Reflex half | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Creatures in the area take 1d6 points of nonlethal damage. Any creature that fails its Reflex save is also stunned for 1 round. You are not harmed by the spell.
+  - Creatures in the area (excluding the caster) take `1d6` nonlethal damage and are stunned for 1 round (Reflex save halves damage and negates stun).
 
 ### Sandform
 - **Source**: *Sandstorm*, p. 119
@@ -221,7 +218,7 @@
 - **Saving Throw**: Fortitude negates | **Spell Resistance**: No
 - **Mechanics**:
   - Uses [*control winds*](spells-controls-cracki.md#control-winds) parameters, conjuring both sand and wind (no exposed sandy soil needed); increase/decrease wind strength by 1 level per 3 caster levels.
-  - Creatures in area must make Fortitude saves each round on your turn or suffer wind and grit effects:
+  - Creatures in area must make Fortitude saves each round on the caster's turn or suffer wind and grit effects:
     - **Severe (31+ mph)**: Duststorm; reduces visibility, smothers unprotected flames, chokes protected flames.
     - **Windstorm (51+ mph)**: Sandstorm; badly reduces visibility, `1d3` nonlethal damage/round in the open.
     - **Hurricane (75+ mph)**: Flensing sandstorm; severely reduces visibility, `1d3` lethal damage/round in the open.
@@ -250,7 +247,8 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: Reflex negates | **Spell Resistance**: No
 - **Mechanics**:
-  - This spell creates an airtight stone coffin that forms around the target. The stone is 1 inch thick, has hardness 8, and requires 15 points of damage to break through. Decreasing its size does not change the thickness of the walls; the coffin is always just large enough to hold the subject. This coffin is sealed upon formation and completely impervious to air and gas. A creature trapped within a sarcophagus of stone has 1 hour worth of air, and after that time must hold its breath or begin to [suffocate](../../mechanics/suffocation.md#suffocation). A creature that has no need to breathe (such as a construct, elemental, or undead) needs not fear suffocation, but it remains trapped within the sarcophagus until it breaks free or is freed. A creature within the coffin can attack the stone with a natural weapon or light melee weapon. A creature can attempt a DC 26 Strength check to break free of the stone, and allies can also help to break the trapped creature free.
+  - **Effect**: Encases target in an airtight, sealed 1-in.-thick stone coffin (hardness 8, 15 hp to break through, impervious to air/gas). Target has 1 hour of air before holding breath / [suffocating](../../mechanics/suffocation.md#suffocation) (creatures that do not breathe are still trapped).
+  - **Escape**: Trapped creature may attack with a natural or light melee weapon, or attempt a `DC 26` Strength check to break free (allies can also break it open).
   - **Material Component**: A fragment of a sarcophagus.
 
 ### Scalding Mud

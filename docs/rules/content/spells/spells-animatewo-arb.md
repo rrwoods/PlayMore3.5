@@ -8,7 +8,7 @@
 - **Duration**: Concentration, up to 1 round/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - This spell imbues a Small or smaller wooden object with mobility and a semblance of life, then causes it to immediately attack whomever or whatever you initially designate. Statistics for the animated wood are as for a Small animated object (MM 13). Wooden objects animated by this spell have hardness 5. The spell cannot animate objects carried or worn by a creature.
+  - **Effect**: Animates a Small or smaller wooden object (not carried or worn) as a Small animated object (*MM* 13) with hardness 5 to immediately attack a target designated by the caster.
   - **Material Component**: A mixture of powdered cinnabar and ground peach pit.
 
 ### Annihilation
@@ -34,21 +34,17 @@
 - **Duration**: 24 hours
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - The subject of the spell is surrounded with an invisible aura that anticipates and delays the teleportation of any creature into the spell’s area.
-    - Any teleportation spell or effect (including all spells with the teleportation descriptor) can be anticipated, making the spell’s recipient instantly aware of the exact location where the teleporting creature will arrive (subject to the restrictions below), the creature’s size, and how many other creatures (and their sizes) are arriving with the teleporting creature.
-    - The spell also delays the arrival of the teleporting creature by 1 round (so that it arrives on its initiative count immediately before its next turn), generally giving the recipient of the spell and anyone else made aware of the information 1 round to act or ready actions. The teleporting creature does not perceive this delay.
-    - Since a teleporting creature doesn’t necessarily arrive at the precise location it intends, the spell also functions against a creature that arrives in range even though its intended destination was elsewhere.
-    - For a creature that intends to teleport into range but inadvertently arrives outside the spell’s area, the spell gives the recipient awareness that a creature has attempted to teleport into range and delays the creature as normal, but doesn’t give any awareness as to the actual location of its imminent arrival.
-    - The spell has no effect on creatures attempting to teleport away from the spell’s area, although if their destination is within the area, the spell will affect their reentry as normal.
-  - **Focus**: A tiny hourglass of platinum and crystal costing at least 500 gp, which must be carried or worn by the spell’s recipient while the spell is in effect.
+  - **Detection**: Invisible aura alerts recipient to any teleportation spell/effect entering the area, revealing exact arrival location, creature size, and count/sizes of accompanying creatures. (If intended destination is inside the area but arrival scatters outside, alerts to the attempt and delays arrival without revealing actual location.)
+  - **Delay**: Delays arriving creatures by 1 round (arriving on their initiative count immediately before their next turn; arriving creatures do not perceive the delay). Affects creatures scattering into the area even if intending to arrive elsewhere; does not affect teleporting out (unless destination is inside).
+  - **Focus**: Tiny hourglass of platinum and crystal (at least 500 gp), carried or worn by recipient.
 
 ### Anticipate Teleportation, Greater
 - **Source**: *Spell Compendium*, p. 13
 - **School**: Abjuration
 - **Level**: Sorcerer/Wizard 6
 - **Mechanics**:
-  - This spell functions like anticipate tele-portation, except that greater anticipate teleportation identifies the type of the arriving creature (and any companions accompanying it) and creates a delay of 3 rounds, providing the recipient with even more warning and preparation time.
-  - **Focus**: A tiny hourglass of platinum and crystal filled with diamond dust, costing at least 1,000 gp. The hourglass must be carried or worn by the spell’s recipient while the spell is in effect.
+  - **Effect**: As *anticipate teleportation*, except identifies the creature type of arriving creature(s) and delays arrival by 3 rounds.
+  - **Focus**: Tiny hourglass of platinum and crystal filled with diamond dust (at least 1,000 gp), carried or worn by recipient.
 
 ### Anticold Sphere
 - **Source**: *Spell Compendium*, p. 13
@@ -115,7 +111,7 @@
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: No (see text)
 - **Mechanics**:
   - Creatures within the area gain immunity to fire damage.
-  - Prevents entrance of any creature with the fire subtype and hedges out such creatures in the area when cast; you must overcome a creature's SR to keep it at bay.
+  - Prevents entrance of any creature with the fire subtype and hedges out such creatures in the area when cast; the caster must overcome a creature's SR to keep it at bay.
 
 ### Antilife Shell
 - **Source**: *Player's Handbook*, p. 199
@@ -139,7 +135,8 @@
 - **Target**: One creature
 - **Duration**: 1 round/level | **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - An invisible barrier surrounds a single creature and its equipment. The target creature is impervious to most magical effects including spells, spell-like abilities, and supernatural abilities. Likewise, it prevents the functioning of any magic items or spells within its confines, thus preventing the target from casting spells or using spelllike abilities or magic items for the duration. An antimagic aura suppresses any spell or magical effect used on or by, or cast onto, the target, but does not dispel it. A charmed creature, for example, is not charmed while affected by the aura, but the spell resumes functioning when antimagic aura ends. Time spent within anantimagic aura counts against the suppressed spell's duration. Material Component: A pinch of powdered iron or iron filings.
+  - **Effect**: Invisible barrier surrounds target and its equipment, suppressing all spells, SLAs, supernatural abilities, and magic items used on, by, or cast onto the target (does not dispel; suppressed duration still elapses).
+  - **Material Component**: A pinch of powdered iron or iron filings.
 
 ### Antimagic Field
 - **Source**: *Player's Handbook*, p. 200
@@ -172,11 +169,10 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: Will negates (object) | **Spell Resistance**: Yes minutes
 - **Mechanics**:
-  - As you cast this spell, an invisible ray projects from your fingers. Where it strikes your foe, it ripples across his body, like water spreading across a calm pond.
-  - You must succeed on a ranged touch attack with the ray to strike a target. The target, if struck, functions as if it were inside an antimagic field (PH 200) if it fails its Will save.
-  - If this spell is used against a creature, the subject can’t cast spells or use supernatural or spell-like abilities, nor do such abilities have any effect on the creature.
-  - However, the creature can still use spell completion items (such as scrolls) or spell trigger items (such as wands), even though it can’t cast the spells required. If this spell is used against an object, that object’s magical powers are suppressed—including any spells previously cast and currently in effect on the item, as well as any spells or magical effects targeted on the object during the antimagic ray’s duration. The spell doesn’t affect any objects other than the subject itself, even if those objects are worn, carried by, or in contact with the subject. For instance, if a creature is the target, its equipment remains unaffected.
-  - **Material Component**: A pinch of iron filings mixed with ruby dust worth 100 gp.
+  - **Attack**: Ranged touch attack; on hit (Will negates), target functions as if inside an *antimagic field* (*PH* 200).
+  - **On Creature**: Target cannot cast spells or use Su/SLA abilities, nor do such abilities affect it; target can still use spell completion (scrolls) and spell trigger (wands) items. Worn, carried, or contacted objects (e.g., equipment) are unaffected.
+  - **On Object**: Suppresses object's magical powers and any active or newly targeted spells/magical effects on it for the duration.
+  - **Material Component**: Pinch of iron filings mixed with ruby dust (100 gp).
 
 ### Antipathy
 - **Source**: *Player's Handbook*, p. 200
@@ -214,17 +210,15 @@
 - **Components**: V, S, DF (and possibly M, F, and XP)
 - **Casting Time**: 15
 - **Mechanics**:
-  - Anyspell allows you to read and prepare any arcane spell of up to 2nd level. You must have an arcane magical writing (a scroll or spellbook) on hand to cast anyspell. During the spell’s 15-minute casting time, you can scan the spells available and choose one to read and prepare. Once you choose and prepare an arcane spell, you retain it in your mind.
-    - The prepared spell occupies your 3rd-level domain spell slot. If you read the spell from a spellbook, the book is unharmed, but reading a spell from a scroll erases the spell from the scroll. When you cast the arcane spell, it works just as though cast by a wizard of your cleric level except that your Wisdom score sets the save DC (if applicable).
-    - You must have a Wisdom of at least 10 + the arcane spell’s level to prepare and cast it. Your holy symbol substitutes for any noncostly material component. If the spell has a costly material component (one to which a gold piece value is assigned), you must provide it. If the spell has another focus, you must provide the focus.
-    - If the spell has an XP component, you must pay the experience point cost.
+  - **Effect**: Reads and prepares any arcane spell up to 2nd level from an arcane scroll (erasing it) or spellbook (unharmed) into the caster's 3rd-level domain spell slot; requires Wis >= `10 + spell level`. Casts at caster's cleric level with Wisdom setting save DCs.
+  - **Components**: Caster's holy symbol substitutes for noncostly material components; caster must provide costly material components, focuses, and XP costs.
 
 ### Anyspell, Greater
 - **Source**: *Spell Compendium*, p. 15
 - **School**: Transmutation
 - **Level**: Spell 6
 - **Mechanics**:
-  - This spell functions like anyspell, except you can read and prepare any arcane spell of up to 5th level, and the prepared spell occupies your 6th-level domain spell slot.
+  - **Effect**: Functions like *anyspell*, except the caster can read and prepare any arcane spell of up to 5th level into a 6th-level domain spell slot.
 
 ### Apocalypse from the Sky
 - **Source**: *Book of Vile Darkness*, p. 84
@@ -250,7 +244,7 @@
 - **Duration**: 1 round/level
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Subject's face takes on terrifying features (cannot duplicate a specific creature/person); any creature other than you and your allies that views the subject and fails its Will save becomes shaken.
+  - Subject's face takes on terrifying features (cannot duplicate a specific creature/person); any creature other than the caster and caster's allies that views the subject and fails its Will save becomes shaken.
   - **Material Component**: A miniature palette dotted with paints of assorted colors.
 
 ### Appraising Touch
@@ -262,7 +256,7 @@
 - **Target**: You
 - **Duration**: 1 hour/level
 - **Mechanics**:
-  - You gain an intuitive insight into the value of objects you come into contact with. You gain a +10 insight bonus on Appraise checks to determine the value of items you touch while this spell is in effect. Using the Appraise skill in this fashion requires 2 minutes instead of the normal 1 minute. Even if you fail an Appraise check while this spell is in effect, you never mistakenly estimate the worth of an item by more than 50%.
+  - **Effect**: Grants a `+10` insight bonus on Appraise checks for touched items (takes 2 minutes instead of 1 minute); even on a failed check, estimate is never off by more than 50%.
 
 ### Aquatic Escape
 - **Source**: *Complete Scoundrel*, p. 95
@@ -274,7 +268,7 @@
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - You take the form of a Diminutive fish. Use toad statistics (*MM* 282) with the following changes: add aquatic subtype; replace land speed with swim speed 30 ft.; remove amphibious special quality; replace skills with Listen +4, Spot +4, Swim +13.
+  - Caster takes the form of a Diminutive fish. Use toad statistics (*MM* 282) with the following changes: add aquatic subtype; replace land speed with swim speed 30 ft.; remove amphibious special quality; replace skills with Listen +4, Spot +4, Swim +13.
   - Uses Dexterity modifier instead of Strength modifier for Swim checks, and gains a +8 racial bonus on Swim checks from its swim speed.
   - Follows polymorph subschool rules (*CS* 91).
 
@@ -288,5 +282,5 @@
 - **Duration**: 1 day/level and permanent; see text
 - **Saving Throw**: Fortitude partial | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You transform the subject of the spell into a Huge oak tree. For a number of days equal to your caster level, that oak tree animates as a treant (though it can't animate trees) and serves as you command. You can either command it to follow you, or you can leave it somewhere with a triggering phrase as described in the liveoak spell (PH 248). When the spell's duration expires, the subject becomes in all respects a normal tree, taking root where it stands if capable.
-  - A creature that succeeds on its saving throw is instead slowed (as the spell) as his body fights off the transformation from within. When the spell's duration expires, the subject returns to normal.
+  - **Failed Save**: Transforms target into a Huge oak tree that animates as a treant (cannot animate trees) under the caster's command for `1 day/caster level` (can follow or guard with a triggering phrase as *liveoak*, *PH* 248); afterward becomes a normal tree, taking root if capable.
+  - **Successful Save**: Target is *slowed* (as the spell) for `1 day/caster level`, then returns to normal.

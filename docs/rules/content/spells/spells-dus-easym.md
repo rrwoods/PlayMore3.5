@@ -33,8 +33,8 @@
 - **Target**: You (and other; see text)
 - **Duration**: 10 min./level or until discharged
 - **Mechanics**:
-  - Automatically counters any spell or spell-like ability of 3rd level or lower that targets you or has you within its area.
-  - As a swift action, you can direct the cone to reach a single target creature or 5-foot square within 60 feet and line of sight, dispelling any spell or spell-like ability currently affecting the target without an attack roll or dispel check.
+  - Automatically counters any spell or spell-like ability of 3rd level or lower that targets the caster or has the caster within its area.
+  - As a swift action, the caster can direct the cone to reach a single target creature or 5-foot square within 60 feet and line of sight, dispelling any spell or spell-like ability currently affecting the target without an attack roll or dispel check.
   - If multiple spells or SLAs affect the target, *dweomer vortex* dispels the lowest-level spell first (random among ties) and continues upward until it reaches its limit.
   - Discharged once it negates 6 levels of spells (0-level spells count as 1st-level for this purpose).
 
@@ -85,8 +85,8 @@
 - **Duration**: 1 minute/level (D)
 - **Saving Throw**: Fortitude negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You hinder the subject creature’s ability to fly (whether through natural or magical means) for the duration of the spell. If the target fails its saving throw, its fly speed (if any) becomes 0 feet. An airborne creature subjected to this spell falls to the ground as if under the effect of a feather fall spell. Even if a new effect would grant the creature the ability to fly, that effect is suppressed for the duration of the earthbind spell.
-  - Earthbind has no effect on other forms of movement, or even on effects that might grant airborne movement without granting a fly speed (such as jumping or levitate or air walk spells).
+  - **Effect**: Target's fly speed (natural or magical) becomes 0 ft. for the duration, and any new effect granting a fly speed is suppressed; airborne targets fall as if under *feather fall*.
+  - **Exceptions**: Does not affect other movement modes or effects granting airborne movement without a fly speed (e.g., jumping, *levitate*, *air walk*).
 
 ### Earthbolt
 - **Source**: *Complete Arcane*, p. 104
@@ -111,7 +111,8 @@
 - **Duration**: 1 minute/level
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - You grant the subject an affinity for earth and stone. Any damage the subject takes from a stone or earthen source counts as nonlethal damage for the duration of the spell. Natural attacks by creatures made of earth or stone (such as stone golems), natural attacks by creatures of the earth subtype, and attacks by stone weapons (such as a stone hammer or a sling stone) instead deal nonlethal damage, as does falling damage when the subject lands on rock or earth. When the nonlethal damage the subject has taken (from any source) equals the subject’s current hit points, the spell ends, and any further damage from a stone or earthen source causes damage normally.
+  - **Effect**: All damage the target takes from stone or earthen sources (e.g., earth/stone creature natural attacks, earth-subtype natural attacks, stone weapons, falling onto rock or earth) counts as nonlethal damage.
+  - **Termination**: When the target's total nonlethal damage (from any source) equals its current hp, the spell ends and subsequent stone/earthen damage deals normal lethal damage.
   - **Material Component**: A chunk of granite.
 
 ### Earthen Grasp
@@ -124,10 +125,9 @@
 - **Duration**: 2 rounds/level
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You bring forth from the ground an arm made of dense, compacted earth or soil that can grapple your foes. You can cause the arm to rise only out of earth, mud, grass, or sand, and the spell fails if you attempt to cast it in an area with the wrong materials (including stone).
-    - Treat the arm as a Medium creature, with a base attack bonus equal to your caster level and a Strength of 14 +2 per three caster levels (16 at 3rd level, 18 at 6th level, and so on). The arm doesn’t move from the square it appears in, but can make one grapple attempt per round against any creature in its square or any adjacent square. Doing so does not provoke attacks of opportunity.
-    - If the arm can target multiple creatures, you choose one. If you are unable to choose a target, the arm attacks a random creature within reach (possibly including your allies). Each round when it successfully pins a target, the hand deals lethal damage equal to 1d6 points + its Str modifier. The earthen arm has AC 15, hardness 4, and 3 hit points per caster level.
-    - If reduced to 0 or fewer hit points, it crumbles to dust.
+  - **Placement**: Rises only out of earth, mud, grass, or sand (fails on other surfaces including stone); immobile once created.
+  - **Stats**: Medium creature; BAB = caster level; Str `14 + 2 per 3 caster levels` (16 at 3rd, 18 at 6th, etc.); AC 15, hardness 4, `3 hp/caster level` (crumbles to dust at 0 or fewer hp).
+  - **Grapple & Damage**: Makes 1 grapple attempt per round against a creature in its square or an adjacent square (does not provoke AoOs). Caster chooses target if multiple are in reach (otherwise attacks a random creature within reach, possibly allies). Deals `1d6 + Str mod` lethal damage each round it successfully pins a target.
   - **Material Component**: A miniature hand sculpted from clay.
 
 ### Earthen Shield
@@ -153,7 +153,8 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: Yes (object)
 - **Mechanics**:
-  - You reinforce a rock formation or stone structure. The earthfast spell doubles the structure’s hit points and increases its hardness to 10. This spell does not function on constructs.
+  - **Effect**: Doubles target stone structure or rock formation's hit points and increases its hardness to 10.
+  - **Exception**: Does not function on constructs.
 
 ### Earth Glide
 - **Source**: *Races of Stone*, p. 162
@@ -191,9 +192,10 @@
 - **Duration**: Permanent
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - You cause a 1-foot length of subterranean tunnel to constrict, “locking” it against others who might wish to traverse its length. This spell affects only naturally occurring tunnels or worked tunnels that are surrounded on all sides by unworked, natural, subterranean earth. You can affect any tunnel whose diameter does not exceed 10 feet. A square-sided or rough tunnel can also be affected, as long as its diameter at the point where the spell is cast does not exceed 10 feet.
-  - An earth lock spell causes a tunnel to constrict seconds before charging minotaurs reach the gap The constriction takes 1 round to complete. Any Large or smaller object or creature that partially blocks the constriction point is pushed, unharmed, to one side or the other. (A creature can decide which way to move; an object moves randomly.) A Huge or larger object or creature that blocks the constriction point prevents the spell from working until moved. You can freely pass through tunnels that you have secured with this spell. (The constriction opens and closes on your command, taking 1 round for either process). A tunnel secured with earth lock can be bypassed by others in several ways. A DC 20 Escape Artist check allows the creature making the check to squeeze through the constriction but leaves it intact.
-  - A DC 25 Strength check breaks the constriction and ends the spell. A successful dispel magic or knock spell opens the constriction—the former by ending the spell and the latter by suppressing it for 10 minutes. If a creature burrows through the earth lock, the spell ends. The constricted tunnel can also be dug out normally. Identifying a tunnel secured with earth lock (as opposed to a tunnel that just ends) requires a DC 20 Search check.
+  - **Target**: Affects a 1-ft. length of natural tunnel or worked tunnel surrounded on all sides by unworked natural subterranean earth, up to 10 ft. in diameter (including square-sided or rough tunnels).
+  - **Constriction**: Takes 1 round to complete. Large or smaller creatures/objects partially blocking the point are pushed unharmed to either side (creatures choose side; objects move randomly); Huge or larger creatures/objects prevent the spell from working until moved.
+  - **Bypass & Removal**: Caster can pass freely (opens/closes on command, 1 round each). Others may squeeze through with a DC 20 Escape Artist check (leaves constriction intact), break it with a DC 25 Strength check (ends spell), burrow through (ends spell), dig it out normally, or open it via *dispel magic* (ends spell) or *knock* (suppresses for 10 min.).
+  - **Detection**: Identifying a tunnel secured with *earth lock* (vs. a dead end) requires a DC 20 Search check.
   - **Material Component**: A diamond chip worth at least 50 gp, embedded in a piece of charcoal.
 
 ### Earthquake
@@ -226,7 +228,8 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: Reflex partial | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Creatures and objects within the area take 4d6 points of damage from the impact of the rock shards, as well as 3d6 points of fire damage; no saving throw applies to the damage. Creatures in the area must also succeed on a Reflex saving throw or be knocked prone.
+  - **Damage**: `4d6` rock-shard damage + `3d6` fire damage to creatures and objects in the area (no saving throw for damage).
+  - **Condition**: Creatures in the area must succeed on a Reflex save or be knocked prone.
 
 ### Ease of Breath
 - **Source**: *Frostburn*, p. 93
@@ -262,7 +265,7 @@
 - **Duration**: 10 minutes/level (D)
 - **Saving Throw**: None (object) | **Spell Resistance**: Yes (object)
 - **Mechanics**:
-  - You create a path of handholds and footholds up the surface of a cliff face, tree trunk, wall, or other vertical obstacle. This effect changes the surface to the equivalent of a very rough wall (Climb DC 10).
+  - **Effect**: Creates handholds and footholds on a vertical surface (cliff, tree trunk, wall, etc.), reducing it to the equivalent of a very rough wall (Climb DC 10).
 
 ### Easy Math
 - **Source**: *Song and Silence*, p. 90

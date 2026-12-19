@@ -31,7 +31,7 @@
 - **Target**: You
 - **Duration**: 1 round/level
 - **Mechanics**:
-  - Superior magic fang gives every natural weapon you possess an enhancement bonus on attack rolls and damage rolls equal to +1 per four caster levels (maximum +5 at 20th level).
+  - Grants every natural weapon possessed by the caster an enhancement bonus on attack and damage rolls equal to `+1` per 4 caster levels (max `+5` at 20th level).
 
 ### Magic Jar
 - **Source**: *Player's Handbook*, p. 250
@@ -63,8 +63,9 @@
 - **Duration**: 1 round/level
 - **Saving Throw**: None; see text | **Spell Resistance**: No
 - **Mechanics**:
-  - This potent spell conjures a cloud of mist that functions as a solid fog spell (PH 281). In addition, any spells cast within the fog have a –4 penalty to the spellcaster’s caster level, and the save DC of any such spell is reduced by 2. Creatures within the fog, or that enter the fog, must succeed on a Will save or suffer the reduction in caster level and DC even after they leave the fog, for the duration of the spell.
-  - **Material Component**: A small piece of quilted cloth, which must be soaked in water while the spell is cast.
+  - **Effect**: Conjures a cloud functioning as *solid fog* (*PH* 281); spells cast within take a `-4` penalty to caster level and `-2` to save DC.
+  - **Save**: Creatures within or entering must succeed on a Will save or retain the caster level and save DC penalties even after leaving the fog (for the spell's duration).
+  - **Material Component**: A small piece of quilted cloth soaked in water during casting.
 
 ### Magic Missile
 - **Source**: *Player's Handbook*, p. 251
@@ -108,10 +109,10 @@
 - **Duration**: 1 hour/level
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - Has no effect if you have no draconic feats.
-  - Count as having `2` more draconic feats than normal for determining benefits of your draconic feats.
-  - Treat *magic of the dragonheart* as having a spell level equal to `1/2` your caster level for determining draconic feat benefits.
-  - Gain a competence bonus equal to `1/2` your caster level (max `+10`) on skill checks with the class skill granted by Draconic Heritage (if possessed).
+  - Has no effect if the caster has no draconic feats.
+  - Count as having `2` more draconic feats than normal for determining draconic feat benefits.
+  - Treat *magic of the dragonheart* as having a spell level equal to `1/2 CL` for determining draconic feat benefits.
+  - Gain a competence bonus equal to `1/2 CL` (max `+10`) on skill checks with the class skill granted by Draconic Heritage (if possessed).
 
 ### Magic Savant
 - **Source**: *Complete Mage*, p. 110
@@ -123,7 +124,7 @@
 - **Duration**: 1 round/level
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - You align your own energy with that of the magic items around you. You gain a +4 insight bonus on Use Magic Device checks. If you have 10 or more ranks in Use Magic Device, you can take 10 on Use Magic Device checks, even if the situation wouldn't normally allow you to do so.
+  - **Effect**: Grants a `+4` insight bonus on Use Magic Device checks; with 10+ ranks in Use Magic Device, allows taking 10 even when normally disallowed.
 
 ### Magic Stone
 - **Source**: *Player's Handbook*, p. 251
@@ -225,7 +226,7 @@
 - **Duration**: 1 round/level
 - **Saving Throw**: See text | **Spell Resistance**: No
 - **Mechanics**:
-  - Once per round, a ranged touch attack pulls an iron or steel object (up to 8,000 lb.) toward you with effective Strength 30 (+10 modifier): unattended objects fly to your hand/space; held items require a disarm attempt using +10 (no AoO); attended non-held items allow a Reflex save to hold on (else disarm); secured items allow a Strength check (+10) to break/burst.
+  - Once per round, a ranged touch attack pulls an iron or steel object (up to 8,000 lb.) toward the caster with effective Strength 30 (`+10` modifier): unattended objects fly to the caster's hand/space; held items require a disarm attempt using `+10` (no AoO); attended non-held items allow a Reflex save to hold on (else disarm); secured items allow a Strength check (`+10`) to break/burst.
   - **Material Component**: A piece of lodestone.
 
 ### Maho-Tsukai Summon Monster Table

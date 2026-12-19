@@ -95,7 +95,7 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: Will disbelief | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Implants a believable false memory in the target's mind that it spoke or interacted with you within the last 24 hours; the target's mind fills in logical gaps.
+  - Implants a believable false memory in the target's mind that it spoke or interacted with the caster within the last 24 hours; the target's mind fills in logical gaps.
 
 ### Alicorn Lance
 - **Source**: *More Marches* (web supplement), p. 3
@@ -107,8 +107,8 @@
 - **Duration**: 1 round/level
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Creates a horn of force on your forehead; at any time before the spell expires, you may launch it at a single target as a free action using a ranged touch attack.
-  - On a hit, the horn is destroyed, deals 3d6 force damage, and outlines the target in silver *faerie fire* for the remaining duration. If it misses, the spell dissipates.
+  - **Effect**: Creates a horn of force on the caster's forehead; at any time before expiration, the caster may launch it at a single target as a free action via a ranged touch attack.
+  - **Hit/Miss**: On a hit, the horn is destroyed, deals `3d6` force damage, and outlines the target in silver *faerie fire* for the remaining duration; on a miss, the spell dissipates.
 
 ### Aligned Aura
 - **Source**: *Complete Champion*, p. 116; *Complete Champion Errata*, p. 7
@@ -120,13 +120,13 @@
 - **Duration**: 1 round/level or until discharged
 - **Saving Throw**: See text | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Choose one non-neutral aspect of your alignment (chaos, evil, good, or law); neutral casters may choose any alignment component each time.
-  - Surrounds you in a 20-ft.-radius emanation; creatures sharing the chosen alignment component gain a bonus, while creatures with the opposed alignment component must succeed on a Fortitude save or take a penalty (modifiers end upon leaving the area):
+  - Choose one non-neutral aspect of the caster's alignment (chaos, evil, good, or law); neutral casters may choose any alignment component each time.
+  - Surrounds the caster in a 20-ft.-radius emanation; creatures sharing the chosen alignment component gain a bonus, while creatures with the opposed alignment component must succeed on a Fortitude save or take a penalty (modifiers end upon leaving the area):
     - **Chaos**: +1 on attack rolls / -1 on saving throws.
     - **Evil**: +1 on damage rolls / -1 to Armor Class.
     - **Good**: +1 on saving throws / -1 on attack rolls.
     - **Law**: +1 to Armor Class / -1 on damage rolls.
-  - Before duration expires, you can discharge the spell in a 60-ft.-radius burst dealing 1d4 points of damage per round of duration remaining (max 15d4) to each creature of the opposed alignment (Fortitude save for half), and healing 1 point of damage per round of duration remaining (max 15 points) to each creature of the same alignment; ends spell immediately.
+  - Before duration expires, the caster can discharge the spell in a 60-ft.-radius burst dealing 1d4 points of damage per round of duration remaining (max 15d4) to each creature of the opposed alignment (Fortitude save for half), and healing 1 point of damage per round of duration remaining (max 15 points) to each creature of the same alignment; ends spell immediately.
 
 ### Align Fang
 - **Source**: *Spell Compendium*, p. 9
@@ -138,7 +138,8 @@
 - **Duration**: 1 minute/level
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - Align fang makes a creature’s natural weapons good-, evil-, lawful-, or chaotic-aligned, as you choose. A natural weapon that is aligned can overcome the damage reduction of certain creatures, usually outsiders of the opposite alignment. This spell has no effect on a natural weapon that is already treated as being aligned, such as the claw or bite attack of most demons. You can’t cast this spell on a manufactured weapon, such as a sword. When you cast this spell to make a natural weapon good-, evil-, lawful-, or chaotic-aligned, align fang is a good, evil, lawful, or chaotic spell, respectively.
+  - **Effect**: Makes a creature's natural weapons good-, evil-, lawful-, or chaotic-aligned (caster's choice) to overcome matching DR; no effect on natural weapons already treated as aligned or on manufactured weapons.
+  - **Descriptor**: Gains the `[Good]`, `[Evil]`, `[Lawful]`, or `[Chaotic]` descriptor matching the chosen alignment.
 
 ### Align Fang, Legion's
 - **Source**: *Miniatures Handbook*, p. 33
@@ -225,7 +226,8 @@
 - **Duration**: 1 day/level (D)
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - The subject of the spell knows the direction and approximate (within 10%) distance he must travel to reach you, enabling him to find you under almost any circumstances. He might not know the best route, however, since the spell does not account for obstacles. The spell works at any distance and continues even if you die. If you travel to a different plane, or if either you or the target enters an antimagic field or similar area, the spell is temporarily suppressed.
+  - **Effect**: Subject knows the direction and approximate distance (within 10%) to reach the caster (does not account for obstacles); works at any distance and persists even if the caster dies.
+  - **Suppression**: Temporarily suppressed if the caster travels to another plane or if either the caster or target enters an *antimagic field* or similar area.
 
 ### Alter Fortune
 - **Source**: *Player's Handbook II*, p. 101

@@ -26,8 +26,8 @@
 - **Duration**: 1 round/level
 - **Saving Throw**: Will negates; see text | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You cause the target’s shadow to become a temporary gateway to a pocket realm within the Plane of Shadow. The target must make a Will save or be pulled into the gateway. Inside the pocket realm, the creature sees a deserted, gloomy duplicate of the real world, while shadowy phantasms stalk and taunt it without causing actual harm. Each round, the creature can attempt another Will save to return from the shadow well. Otherwise, the subject returns to the real world when the spell’s duration expires. Being trapped in a shadow well can be terrifying; upon returning to the real world, the subject must succeed on another Will save or be frightened for 1d4 rounds.
-  - Upon leaving the pocket realm, the subject reappears in the spot it had been in when the shadow well spell was cast. If this spot is filled with a solid object, the subject appears in the nearest adjacent empty space. Spells and abilities that move a creature within a plane, such as teleport and dimension door, do not help a creature escape a shadow well spell, although a plane shift spell allows it to flee to another plane as normal. The target might still become frightened upon leaving.
+  - **Effect**: Pulls target through its shadow into a Plane of Shadow pocket realm (deserted, gloomy duplicate of the real world; harmlessly stalked by shadowy phantasms). Each round, target may attempt a new Will save to return; otherwise returns when duration expires.
+  - **Fear & Return**: Upon leaving, target must succeed on a Will save or be frightened for `1d4` rounds. Target reappears in its original spot (or nearest adjacent empty space if occupied by a solid object). Intraplanar teleportation (*teleport*, *dimension door*) cannot escape; *plane shift* can (fear save still applies).
 
 ### Shadowy Grappler
 - **Source**: *Spell Compendium*, p. 186
@@ -39,9 +39,8 @@
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: Will partial; see text | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Upon casting this spell, you create a shadowy force that automatically [grabs the target](../../mechanics/grappling.md#initiating-a-grapple). The shadowy force immediately attempts to establish a hold on the target with a grapple check bonus equal to the DC of this spell. If the target succeeds on its saving throw, the grapple check bonus of the shadowy grappler is cut in half.
-    - For example, a sorcerer with a 16 Charisma who casts this spell creates a shadowy grappler with a grapple check bonus of +19 if the target fails its save and +9 if the target makes its save. Every round on your turn, the shadowy grappler makes a grapple check against the target. Once it has a hold, the shadowy force attempts to pin the target on the following round.
-    - If the grappler establishes a pin, it uses the option to prevent the target from speaking. The grappler always attempts to maintain a grapple or work toward a pin. A shadowy grappler occupies the same square as the target and moves with the target for as long as the spell lasts. Other creatures cannot join the grapple, either to assist the target or the grappler.
+  - **Effect**: Automatically [grabs the target](../../mechanics/grappling.md#initiating-a-grapple) and attempts to establish a hold with a grapple check bonus equal to the spell's DC (halved if target succeeds on Will save). Occupies and moves with target's square; no other creature can join the grapple (to assist either side).
+  - **Progression**: Makes a grapple check every round on caster's turn; once holding, attempts to pin on the following round, using the pin option to prevent speaking.
   - **Material Component**: A dried squid tentacle.
 
 ### Shalantha's Delicate Disk
@@ -95,9 +94,11 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: Fortitude negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - As stone shape, except as noted above and that you affect metal instead of stone. You may employ this spell in combat with a successful melee touch attack. Shape metal successfully used in this way against a target's armor reduces the armor's protection by 1d6 points of Armor Class (armor such as studded leather that mostly made of nonmetal materials take half damage from this spell).
-    - If used against a shield, weapon, or metallic creature, the spell deals 1d6 points of damage per 2 caster levels, bypassing the target's hard-ness (or damage reduction in the case of a creature). Touching an unwilling creature or an item held by an unwilling creature requires a melee touch attack and provokes an attack of opportunity from the defender.
-    - You may ready an action to touch a creature, its armor, its shield, or its weapon when it attempts to strike you; this does not provoke an attack of opportunity (you are using the creature's movement to come into contact with it). Arcane Material Component:A piece of wire, bent approximately into the desired shape and touched to the metal while the verbal component is uttered. Handfang
+  - **Effect**: Functions as *stone shape*, except affects metal instead of stone.
+  - **Combat Use**: Requires melee touch attack (provokes AoO from defender unless readied against an attacker's strike, which does not provoke).
+    - *Armor*: Reduces armor's AC bonus by `1d6` (mostly nonmetal armor such as studded leather takes half damage).
+    - *Shield, weapon, or metallic creature*: Deals `1d6` damage per 2 CL, bypassing hardness or DR.
+  - **Arcane Material Component**: A piece of wire bent approximately into the desired shape and touched to the metal while the verbal component is uttered.
 
 ### Shape of the Hellspawned Stalker
 - **Source**: *Complete Mage*, p. 117
@@ -109,7 +110,7 @@
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - You take the form of a [hell hound](../monsters/monsters-hellfirew-hera.md#hell-hound-cr-3). You gain 10 temporary hit points, which disappear at the end of the spell's duration. See the [Polymorph Subschool sidebar](../../mechanics/spell-descriptions.md#transmutation) for more details.
+  - **Effect**: Caster assumes the form of a [hell hound](../monsters/monsters-hellfirew-hera.md#hell-hound-cr-3) (per [Polymorph Subschool](../../mechanics/spell-descriptions.md#transmutation)) and gains `10` temporary hp (disappear when duration ends).
 
 ### Shard Blessing Aura
 - **Source**: *Champions of Valor*, p. 57
@@ -132,9 +133,8 @@
 - **Duration**: 1 round/level
 - **Saving Throw**: Reflex half | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Immediately upon completion of this spell, and once per round thereafter, you can cause minuscule shards of magical force to explode out in a 20- foot-radius burst from the point of origin. The storm deals 3d6 points of force damage to all creatures within the radius. A successful Reflex save halves the damage. Each round at the beginning of your turn, creatures in the area take an additional 3d6 points of force damage. You can use a free action to suppress the storm for that round.
+  - **Effect**: Immediately on completion and once per round at the start of caster's turn, deals `3d6` force damage in a 20-ft.-radius burst (Reflex half); harms corporeal and incorporeal foes alike. Caster may suppress the storm for a round as a free action.
   - **Material Component**: A small shard of clear glass or crystal.
-  - Shard storm harms corporeal and incorporeal foes alike
 
 ### Share Animal's Mind
 - **Source**: *Dragonlance Campaign Setting*, p. 110
@@ -171,8 +171,8 @@
 - **Duration**: 1 minute/level
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You sense through an animal’s senses, seeing through its eyes and hearing through its ears. While doing so, you use either your Listen or Spot modifiers or the animal’s, whichever is better. This spell gives you no special ability to understand what you sense. You can switch your perceptions between the animal’s and your own on your turn as a free action. You and the animal must be on the same plane for the spell to function.
-  - **Material Component**: An edible treat that would appeal to the animal (vegetable or meat).
+  - **Effect**: Caster sees and hears through the touched animal's senses, using the better of caster's or animal's Listen and Spot modifiers (no special ability to understand what is sensed). Caster may switch perceptions between own and animal's as a free action on caster's turn. Both must be on the same plane.
+  - **Material Component**: An edible treat appealing to the animal (vegetable or meat).
 
 ### Share Talents
 - **Source**: *Player's Handbook II*, p. 124
@@ -197,7 +197,7 @@
 - **Target**: You
 - **Duration**: 1 round/level
 - **Mechanics**:
-  - Choose one of your natural weapons (or your unarmed strike if you have no natural weapons). For the duration of the spell, that method of attack deals damage as though you were one size category larger than your actual size. This spell does not stack with itself.
+  - **Effect**: One chosen natural weapon of the caster (or unarmed strike if none) deals damage as though the caster were one size category larger. Does not stack with itself.
 
 ### Shatter
 - **Source**: *Player's Handbook*, p. 278
@@ -225,7 +225,8 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: Reflex half | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Creatures and objects in the area take 1d4 points of sonic damage per caster level (maximum 10d4), and can make a saving throw to take half damage. If the floor of the area is made of stone, wood, ice, or material with hardness less than those, the floor is pulverized, resulting in an area of difficult terrain composed of soft dust, wood fragments, or loose crushed ice, as appropriate.
+  - **Damage**: Deals `1d4` sonic damage per CL (max `10d4`) to creatures and objects in the area (Reflex half).
+  - **Terrain**: Pulverizes floors of stone, wood, ice, or lesser hardness into difficult terrain (soft dust, wood fragments, or loose crushed ice).
   - **Focus**: A miniature hammer and bell worth at least 10 gp.
 
 ### Sheltered Vitality
@@ -275,4 +276,5 @@
 - **Duration**: 1 round/level
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - A shieldbearer spell allows you to enchant one shield so that it hovers near and attempts to protect one creature of your choice. The spell’s recipient is chosen at the time of casting and cannot be changed. The enchanted shield remains within 1 foot of the creature for the duration of the spell. The shield’s subject is then granted a shield bonus to AC as if it was wearing the shield. The spell permits the enchanted shield’s subject to use a two-handed weapon or a weapon in each hand and still benefit from the shield’s effect. Shield bonuses from multiple sources, including multiple castings of this spell, do not stack.
+  - **Effect**: Enchants touched shield to hover within 1 ft. of one chosen creature (selected at casting; cannot be changed), granting its shield bonus to AC as if worn while leaving both hands free (for two-handed weapons or two-weapon fighting).
+  - **Stacking**: Shield bonuses from multiple sources (including multiple castings) do not stack.

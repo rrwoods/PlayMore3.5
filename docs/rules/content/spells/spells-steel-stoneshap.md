@@ -8,8 +8,9 @@
 - **Duration**: 1 round/level
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - The two daggers hover about you, attacking foes that come near. On your turn, each blade can make an attack at an adjacent opponent, with an attack bonus equal to your caster level + your relevant ability modifier. The damage they deal is equal to the normal weapon damage (1d4 for daggers) + your ability modifier (Intelligence for wizards and Charisma for sorcerers). The weapons are treated as magic for the purpose of overcoming damage reduction. Your blades can be attacked with sunder or disarm attempts as if you were wielding them, and they use the above attack bonus to resolve such situations. Disarming a weapon under the effect of steeldance ends the spell for that weapon.
-  - **Focus**: Two bladed weapons, such as daggers or longswords.
+  - **Effect**: Two daggers hover near the caster; on caster's turn, each attacks an adjacent foe using `CL + caster's spellcasting ability modifier` (Int for wizards, Cha for sorcerers) for `weapon damage (1d4 for daggers) + ability modifier`, treated as magic for overcoming DR.
+  - **Countermeasures**: Blades can be sundered or disarmed as if wielded by the caster (using the same attack bonus); disarming a weapon ends the spell for that weapon.
+  - **Focus**: Two bladed weapons (e.g., daggers or longswords).
 
 ### Steelsting
 - **Source**: *Dragons of Faerûn*, p. 119
@@ -26,7 +27,8 @@
 ### Stern Reproof
 - **Source**: *Player's Guide to Faerûn*, p. 107
 - **Mechanics**:
-  - Enchantment (Compulsion) \[Mind-Affecting\] Level: Sorcerer/wizard 7 Duration: 1 round/level Saving Throw: See text This spell functions like Nybor's gentle reminder, except that the target must make a successful Fortitude save or die instantly. A creature that survives this effect must immediately make a Will save to avoid further effects. Failure leaves the subject dazed for 1d4 rounds.
+  - **Metadata**: Enchantment (Compulsion) \[Mind-Affecting\]; Level: Sorcerer/Wizard 7; Duration: `1 round/level`; Saving Throw: See text.
+  - **Effect**: Functions like *Nybor's gentle reminder*, except target must succeed on a Fortitude save or die instantly; a target that survives must immediately make a Will save or be dazed for `1d4` rounds.
 
 ### Stick
 - **Source**: *Spell Compendium*, p. 206
@@ -38,7 +40,7 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: Will negates (object) | **Spell Resistance**: Yes (object)
 - **Mechanics**:
-  - Stick affixes one object weighing up to 5 pounds to another object. The two items can be separated with even a small amount of force, such as a wind stronger than 10 mph, a mage hand or unseen servant spell, or a move action by any corporeal creature (which provokes attacks of opportunity).
+  - **Effect**: Affixes an unattended nonmagical object (up to `5 lb.`) to another object; separated by wind `> 10 mph`, *mage hand*, *unseen servant*, or a corporeal creature's move action (which provokes attacks of opportunity).
   - **Material Component**: A bit of dried glue.
 
 ### Sticks and Stones
@@ -62,7 +64,7 @@
 - **Target**: You
 - **Duration**: 1 round
 - **Mechanics**:
-  - This spell grants you a +10 bonus on Sleight of Hand checks.
+  - Grants a `+10` bonus on Sleight of Hand checks.
 
 ### Sticky Floor
 - **Source**: *Races of the Dragon*, p. 117
@@ -74,9 +76,8 @@
 - **Duration**: 1 hour/level
 - **Saving Throw**: Reflex partial | **Spell Resistance**: No
 - **Mechanics**:
-  - Creatures within or entering the area are immediately stuck in place and entangled; a successful Reflex save allows movement from the space, but the creature remains entangled while in the area.
-  - Stuck creatures can break loose as a standard action with a DC 15 Strength check or Escape Artist check; removing footwear does not free the creature.
-  - At the start of your turn each round, any creature in the area must succeed on another Reflex save or become stuck in place again. Creatures not in contact with the ground (flying, burrowing, incorporeal) are unaffected.
+  - **Effect**: Creatures within or entering the area are stuck in place and entangled; a successful Reflex save allows movement from the space, but the creature remains entangled while in the area. Ground-contacting creatures only (flying, burrowing, and incorporeal creatures are unaffected).
+  - **Escape & Re-check**: Stuck creatures can break free as a standard action (DC `15` Strength or Escape Artist check; removing footwear does not help). At the start of the caster's turn each round, creatures in the area must save again or become stuck.
 
 ### Sticky Saddle
 - **Source**: *Spell Compendium*, p. 206
@@ -87,7 +88,8 @@
 - **Target**: You
 - **Duration**: 1 minute/level (D)
 - **Mechanics**:
-  - This spell “glues” you to your mount. It becomes impossible for you to fall or be thrown off your mount. Prying you from the saddle requires a DC 20 Strength check, and you gain a +10 bonus on Ride checks related to staying in the saddle. The spell must be cast after you are seated on your mount. If you are not seated on your mount when the spell is cast, the spell fails. If the spell is cast while you are riding bareback, you are “stuck” to the mount’s back. Otherwise, you are merely stuck to the saddle, but the saddle is attached to the mount normally. If you are knocked unconscious while this spell is in effect, you automatically remain in the saddle. The spell can be dismissed as an immediate action, and it does not impede the rider from making a soft fall if the mount is dropped in battle.
+  - **Effect**: Prevents caster from falling or being thrown off mount (even if knocked unconscious); grants `+10` bonus on Ride checks to stay in the saddle, and prying caster loose requires a DC `20` Strength check.
+  - **Conditions**: Fails if caster is not seated on mount when cast; if riding bareback, sticks to mount's back, otherwise sticks to saddle. Can be dismissed as an immediate action and does not impede a soft fall if mount is dropped.
 
 ### Stiffen
 - **Source**: *Exemplars of Evil*, p. 28
@@ -113,7 +115,7 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: See text | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Distract target as it attempts to cast a spell; it must succeed on a Concentration check (DC 4 + your key ability modifier + level of spell being cast) `[or the spell fails — truncated in source scan, p. 126]`.
+  - Distracts target as it casts a spell; target must succeed on a Concentration check (DC `4 + caster's key ability modifier + level of spell being cast`) `[or the spell fails — truncated in source scan, p. 126]`.
 
 ### Sting Ray
 - **Source**: *Spell Compendium*, p. 206
@@ -125,11 +127,9 @@
 - **Duration**: 1 round/level
 - **Saving Throw**: Will partial | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You must succeed on a ranged touch attack with the ray to strike a target. When this ray successfully strikes, it creates a sensation of many tiny insects biting and crawling on the victim’s body. The target can attempt a Will save each round to shake off the effect.
-    - Until the spell is shrugged off, the victim is hampered by the unsettling feeling of all the stinging and biting, and is able to perform only a single move or standard action each round. The victim also takes a –2 penalty to AC.
-    - In addition, if the victim attempts to cast a spell, it must succeed on a Concentration check with a DC equal to the sting ray’s DC + the level of the spell the subject is attempting to cast. For example, if a 6th-level sorcerer with a Charisma score of 16 casts sting ray on a wizard casting a fireball, the Sticky saddle gives a caster the ability to stay in the saddle, no matter how her mount moves Concentration check DC is 19 (16 \[sting ray DC\] + 3 \[fireball spell level\]).
-    - A successful Will save negates the effect restricting the subject’s action to one move or one standard action each round, nor does the subject need to make a Concentration check each time it wishes to cast a spell. However, the subject still takes the penalty to AC for the duration of the spell with a successful save.
-  - **Material Component**: Four dried stinging insects (bees, wasps, and so on).
+  - **Effect**: Ranged touch attack; struck target takes a `-2` penalty to AC for the duration and is restricted to a single move or standard action per round.
+  - **Spellcasting & Save**: While restricted, casting a spell requires a Concentration check (DC `sting ray save DC + level of spell being cast`). Target may attempt a Will save each round to negate the action restriction and Concentration check requirement (the `-2` AC penalty persists).
+  - **Material Component**: Four dried stinging insects (bees, wasps, etc.).
 
 ### Stinking Cloud
 - **Source**: *Player's Handbook*, p. 284
@@ -156,7 +156,7 @@
 - **Duration**: Instantaneous; see text
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
-  - With this spell, you steal all the air from the subject’s lungs, causing it to suffer a momentary respiratory crisis. It can take shallow breaths and act normally but is considered sickened for 1 minute. At any time during this minute, the subject can take a full-round action to get its wind back, ending the condition.
+  - **Effect**: Target is sickened for `1` minute; can take a full-round action at any time during that minute to end the condition.
   - **Focus**: A stoppered glass vial.
 
 ### Stone Body
@@ -168,9 +168,10 @@
 - **Target**: You
 - **Duration**: 1 minute/level (D)
 - **Mechanics**:
-  - This spell transforms your body into living stone, which grants you several powerful resistances and abilities. You gain damage reduction 10/adamantine. You are immune to blindness, extra damage from critical hits, ability score damage, deafness, disease, drowning, poison, stunning, and all spells or attacks that affect your physiology or respiration, because you have no physiology or respiration while this spell is in effect. You gain a +4 enhancement bonus to Strength, but you take a –4 penalty to Dexterity (minimum Dexterity 1). Your speed is reduced to one-half normal, and your weight increases by a factor of three. If you are targeted with transmute rock to mud, you are slowed for 2d6 rounds with no saving throw. A transmute mud to rock heals you of all your lost hit points. A stone to flesh spell cast on you automatically ends this spell.
-  - Arcane
-  - **Material Component**: A small piece of stone that was once part of a stone golem, a greater earth elemental, or a castle’s outer wall.
+  - **Defenses & Immunities**: Grants DR `10/adamantine` and immunity to blindness, critical hit extra damage, ability score damage, deafness, disease, drowning, poison, stunning, and spells/attacks affecting physiology or respiration.
+  - **Physical Changes**: `+4` enhancement bonus to Str, `-4` penalty to Dex (min `1`), speed reduced to half normal, weight tripled (`×3`).
+  - **Spell Interactions**: *Transmute rock to mud* slows caster for `2d6` rounds (no save); *transmute mud to rock* heals all lost hp; *stone to flesh* automatically ends the spell.
+  - **Material Component**: A small piece of stone from a stone golem, greater earth elemental, or castle's outer wall.
 
 ### Stone Bones
 - **Source**: *Spell Compendium*, p. 208
@@ -182,8 +183,7 @@
 - **Duration**: 10 minutes/level
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - You cause the skeleton of the target corporeal undead to become thicker and as strong as stone. This gives the subject a +3 enhancement bonus to its existing natural armor.
-  - Arcane
+  - **Effect**: Grants target corporeal undead a `+3` enhancement bonus to its existing natural armor.
   - **Focus**: A miniature skull carved of granite.
 
 ### Stone Construct
@@ -231,8 +231,8 @@
 - **Duration**: 24 hours/level
 - **Saving Throw**: See text | **Spell Resistance**: Yes (object)
 - **Mechanics**:
-  - This spell conjures thick stony arms that spring forth from any rock or stone formation whenever anyone passes near it. Each 10-foot square in the spell’s area contains one stone arm. Any creature that enters the area of the spell is immobilized by the arms unless it succeeds on a Reflex save.
-  - Such a creature is rooted in place and unable to move. It can take actions normally; it just can’t move from the space it currently occupies. Held creatures take 1d6+5 points of damage each round, at the beginning of your turn. Creatures that succeed on the Reflex save can move through the area normally. Creatures that start their turn in the affected area must attempt another Reflex save or be affected by the spell. A held creature can attempt a DC 20 Strength check or a DC 25 Escape Artist check to break free, and can also break free by dealing enough damage to destroy the arm. An arm has AC 15, hardness 8, and 15 hit points. Before they attack, the arms remain beneath the surface of the stone. They can be discovered (but not disarmed) as a magic trap can be.
+  - **Effect**: One stone arm per 10-ft. square springs from rock/stone; creatures entering or starting their turn in the area must make a Reflex save or be immobilized (can take actions, cannot leave space) and take `1d6+5` damage each round at the start of the caster's turn.
+  - **Countermeasures**: Break free with DC `20` Strength or DC `25` Escape Artist check, or destroy the arm (AC `15`, hardness `8`, `15` hp). Arms remain hidden beneath stone until triggered and can be detected (but not disarmed) as a magic trap.
 
 ### Stone Metamorphosis
 - **Source**: *Underdark*, p. 61

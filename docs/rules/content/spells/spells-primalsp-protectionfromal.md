@@ -10,7 +10,7 @@
 - **Mechanics**:
   - Gain a `+5` resistance bonus on Reflex saves and a `+10-ft.` enhancement bonus to all speeds.
   - Shares the uncanny dodge / improved uncanny dodge synergy with *primal hunter*, *primal instinct*, and *primal senses*.
-  - **Special**: If of the [dragonblood subtype](../../mechanics/creature-subtypes.md#dragonblood), you can cast this spell as an immediate action.
+  - **Special**: If of the [dragonblood subtype](../../mechanics/creature-subtypes.md#dragonblood), caster can cast this spell as an immediate action.
 
 ### Prismatic Aura
 - **Source**: *Complete Mage*, p. 113
@@ -22,7 +22,8 @@
 - **Duration**: 1 round/level or until discharged (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - The prismatic aura spell obscures your image, offering you concealment. In addition, any creature that hits you with a nonreach melee weapon is subject to a random prismatic effect. Roll 1d8 and consult the table under [prismatic spray](#prismatic-spray); reroll any result of 8, since a prismatic aura can't generate two effects at once. Each time an effect is expended, that color disappears from the aura (reroll if it comes up again on the table). Thus a prismatic aura can affect a maximum of seven attackers before it disappears, and the spell ends. An attacker is entitled to any applicable saves, and spell resistance applies to this effect.
+  - **Concealment & Retaliation**: Grants concealment to caster. Any creature hitting caster with a nonreach melee weapon suffers a random effect from [prismatic spray](#prismatic-spray) (`1d8`, rerolling `8` and any previously expended color; saves and SR apply).
+  - **Discharge**: Max 7 attackers affected (each color expended once); spell ends when all 7 colors are used.
 
 ### Prismatic Bow
 - **Source**: *Complete Mage*, p. 113
@@ -34,10 +35,8 @@
 - **Duration**: 1 minute/level or until discharged
 - **Saving Throw**: See text | **Spell Resistance**: Yes
 - **Mechanics**:
-  - A prismatic bow functions as a +1 long-bow; in addition, once per round you can choose to imbue an arrow shot from it with one of the seven colors of the bow, chosen from the list of colors created by [prismatic spray](#prismatic-spray). In addition to its normal effect, the arrow has the same effect as the corresponding beam from prismatic spray (including blindness for 2d4 rounds if the target has 8 HD or fewer). Saves and spell resistance apply to this effect as normal for prismatic spray.
-  - Once you fire an arrow, the corresponding color disappears from the bow, and you can't select that color again during this particular casting of the spell. When the duration ends or when you have used the effects of all seven colors, the bow vanishes.
-  - You are automatically considered proficient with a prismatic bow.
-  - No one else can use your prismatic bow, though you need not carry it at all times (you can stow it, drop it, or even hand it to another character to hold). If you cast this spell a second time while a previous version is still in effect, the first prismatic bows duration ends.
+  - **Weapon**: Functions as a `+1` longbow with which caster is automatically proficient; only caster can use it (though others can hold it; casting again ends previous *prismatic bow*).
+  - **Prismatic Arrows**: Once per round, caster can imbue a shot arrow with one of the 7 [prismatic spray](#prismatic-spray) colors (expending that color for the casting; target also blinded `2d4` rounds if `<= 8 HD`; saves and SR apply). Bow vanishes when all 7 colors are used or duration ends.
 
 ### Prismatic Deluge
 - **Source**: *Complete Mage*, p. 114
@@ -49,7 +48,7 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: See text | **Spell Resistance**: Yes
 - **Mechanics**:
-  - This spell produces a column of colors resembling the end of a rainbow. Every creature in the area is affected as though by the [prismatic spray](#prismatic-spray) spell: blinded for 2d4 rounds if 8 HD or fewer, and you roll 1d8 on the prismatic spray table to see what color affects which target.
+  - **Effect**: Every creature in the cylinder is affected as by [prismatic spray](#prismatic-spray) (blinded `2d4` rounds if `<= 8 HD`; roll `1d8` per target on the *prismatic spray* table).
 
 ### Prismatic Eye
 - **Source**: *Spell Compendium*, p. 161
@@ -61,9 +60,8 @@
 - **Duration**: 1 round/level
 - **Saving Throw**: See text | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You create a visible orb that can produce ray effects duplicating the beams of a [prismatic spray](#prismatic-spray) spell. You can move the eye up to your speed as a move action, but it cannot go beyond the spell’s range. Starting in the round the eye appears, you can command it to fire a ray (50-foot range) as a free action once per round.
-    - You must succeed on a ranged touch attack with a ray to strike a target, but each ray uses a +6 bonus on attack rolls instead of your ranged attack bonus. A target struck by a ray suffers the effect of one beam of a prismatic spray spell (roll 1d8 to determine the effect, rerolling any result of 8), except that the save DC (if applicable) is 19.
-    - After a particular color of ray has been used, it is no longer available to the eye, and die rolls that indicate the same color are rerolled. Once all seven rays have been fired, the eye remains until the spell’s duration expires. You can still move it, but it can fire no more rays. The eye is a Fine object with AC 18 (+8 size) and 9 hit points. It uses your save bonuses for saving throws.
+  - **Effect**: Creates a visible Fine magical orb (AC `18` (`+8` size), `9` hp, uses caster's save bonuses) that moves up to caster's speed as a move action (within spell range).
+  - **Rays**: Starting on the casting round, fires one ray (`50-ft.` range) per round as a free action using a `+6` ranged touch attack bonus (not caster's). Hit applies a random [prismatic spray](#prismatic-spray) beam (`1d8`, rerolling `8` and expended colors; save `DC 19`). Eye remains until duration ends after all 7 colors are fired (can still move).
   - **Focus**: A polished, rainbow-hued abalone shell.
 
 ### Prismatic Mist
@@ -96,8 +94,8 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: See text | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You must succeed on a ranged touch attack with the ray to strike a target. On a successful attack, a creature with 6 Hit Dice or fewer is blinded for 2d4 rounds by the prismatic ray in addition to suffering a randomly determined effect:
-  - Color of 1d8 Beam Effect$ 1 Red 20 points fire damage (Reflex half) 2 Orange 40 points acid damage (Reflex half) 3 Yellow 80 points electricity damage (Reflex half) 4 Green Poison (Kills; Fortitude partial, take 1d6 Con damage instead) 5 Blue Turned to stone (Fortitude negates) 6 Indigo Insane, as insanity spell (Will negates) 7 Violet Sent to another plane (Will negates) 8 — Two effects; roll twice more, ignoring any “8” results
+  - **Effect**: Ranged touch attack; on hit, creatures with `<= 6 HD` are blinded for `2d4` rounds, plus random effect (`1d8`):
+  - **Table**: `1` Red (`20` fire, Reflex half); `2` Orange (`40` acid, Reflex half); `3` Yellow (`80` electricity, Reflex half); `4` Green (Poison, kills; Fortitude partial `1d6` Con); `5` Blue (Petrified, Fortitude negates); `6` Indigo (*Insanity*, Will negates); `7` Violet (Sent to another plane, Will negates); `8` — (Two effects; roll twice, ignoring `8`).
 
 ### Prismatic Sphere
 - **Source**: *Player's Handbook*, p. 264
@@ -166,7 +164,8 @@
 - **Duration**: Concentration, up to 1 round/level
 - **Saving Throw**: Will negates; see text | **Spell Resistance**: Yes
 - **Mechanics**:
-  - All of the subject’s memories and knowledge are accessible to you, ranging from memories deep below the surface to those still easily called to mind. You can learn the answer to one question per round, to the best of the subject’s knowledge. You pose the questions telepathically, and the answers to those questions are imparted directly to your mind. You and the subject do not need to speak the same language, though less intelligent creatures might yield up only appropriate visual images in answer to your questions. The subject is not aware that its mind is being probed, unless you wish to make it aware. If the subject moves beyond the range of the spell, the effect ends.
+  - **Effect**: Accesses all target's memories and knowledge; telepathically poses and receives answers to 1 question per round (no shared language required; low-Int creatures yield visual images).
+  - **Awareness & Range**: Target is unaware unless caster chooses to make it aware; spell ends if target moves out of range.
 
 ### Produce Flame
 - **Source**: *Player's Handbook*, p. 265
@@ -207,14 +206,14 @@
 - **Duration**: Permanent
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You can selectively destroy, alter, or implant memories in the subject creature as you see fit. Casting the spell gives you access to all of the subject’s thoughts and memories, allowing you to implement as many of the following specific effects as you like. Memory Erasure: Memories possessed by the subject can be erased, including knowledge of specific events, people, or places.
-    - You can erase up to one full week of memories from the subject’s mind. Memory Implant: You can create false memories in the subject’s mind as you see fit. You can implant memories of being friends with a hated enemy, events that didn’t really take place, or betrayals by people the subject regards as friends.
-    - Negative Levels: You can bestow a number of negative levels equal to 1/2 the subject’s character level (rounding down, minimum 1st level) or less. This effect represents erasure of class knowledge and training. These negative levels never become permanent level loss, but they cannot be removed by spells such as restoration, instead returning at a rate of one level per day.
-    - Persona Rebuilding: By erasing the subject’s previous personality and implanting a false set of memories, you can build a new persona for the creature, altering its alignment, beliefs, values, and personality traits. (Some class abilities might be affected by alignment changes.) Programmed Trigger: You can program the subject to delay the onset of any of the above effects until a specific event takes place, such as the receipt of a coded message, capture by enemies, or arrival at some destination.
-    - Similarly, you could specify some or all of the alterations you create in a subject to be removed by a specific event. The nature of programmed amnesia is such that a subject given new memories (whether willing or not) might be given cause to suspect that those memories are false, based on how complete your programming is.
-    - For example, a paladin subject to a persona rebuilding effect that changes her alignment to neutral loses her paladin abilities. Unless you impart a specific believable memory of why she changed alignment, the character will perceive this unexplained gap in her memory and might take steps (such as seeking a magical cure for her “amnesia”) that could negate the spell’s effect (see below).
-    - Generally, your subject must be either willing to undergo the spell or restrained in some way so that it cannot leave or interfere with the casting. Programmed amnesia cannot be dispelled, and so is normally permanent unless you care to specify events that will end the effect. Its effect can also be removed by a greater restoration, miracle, or wish spell.
-  - **Material Component**: A set of small crystal lenses set in gold loops worth 500 gp.
+  - **Effect**: Grants access to all target's thoughts/memories (target must generally be willing or restrained). Allows any combination of:
+  - **Memory Erasure**: Erase memories of specific events, people, or places (up to 1 full week).
+  - **Memory Implant**: Implant false memories (e.g., friendships, events, betrayals); implausible gaps may prompt target to suspect amnesia and seek a cure.
+  - **Negative Levels**: Bestow up to `1/2 target's character level` (round down, min `1`) negative levels (never permanent level loss; cannot be removed by *restoration*, recover at 1/day).
+  - **Persona Rebuilding**: Erase prior personality and implant false memories to alter alignment, beliefs, values, and personality traits (may affect class abilities).
+  - **Programmed Trigger**: Delay onset of effects or trigger their removal upon a specific event.
+  - **Removal**: Cannot be dispelled; removed only by caster-specified trigger event, *greater restoration*, *miracle*, or *wish*.
+  - **Material Component**: A set of small crystal lenses set in gold loops (500 gp).
 
 ### Programmed Image
 - **Source**: *Player's Handbook*, p. 265
@@ -269,7 +268,7 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - Transforms a willing vaguely humanoid incorporeal undead into a ghost. If its prior race/class/level were known, it returns as a ghost of its former self (capped at its undead HD; lost levels treated as energy drain); otherwise it becomes a warrior of your race with levels equal to its undead HD. Retains undead alignment initially.
+  - Transforms a willing vaguely humanoid incorporeal undead into a ghost. If its prior race/class/level were known, it returns as a ghost of its former self (capped at its undead HD; lost levels treated as energy drain); otherwise it becomes a warrior of caster's race with levels equal to its undead HD. Retains undead alignment initially.
 
 ### Protection from All Elements
 - **Source**: *Masters of the Wild*, p. 92

@@ -7,7 +7,9 @@
 - **Target**: You
 - **Duration**: 10 minutes/level (D)
 - **Mechanics**:
-  - You shroud yourself with invisible negative energy so that nonintelligent undead creatures perceive you as a fellow undead, ignoring you. Your appearance does not change, and while intelligent undead do not immediately recognize you as alive, they are likely to question whether you are actually undead. If used in conjunction with a disguise or illusion to appear undead, this spell gives you a +5 bonus on your Disguise check. When you are affected by this spell, inflict spells heal you and cure spells hurt you. You are treated as if you were undead for the purpose of all spells and effects that specifically affect undead creatures. A successful turning or rebuking attempt against you (treating you as an undead of your Hit Dice) ends this spell but does not otherwise affect you. If you attack an undead creature while this spell is in effect, the spell immediately ends.
+  - **Undead Perception**: Nonintelligent undead perceive caster as undead and ignore caster; intelligent undead do not immediately recognize caster as alive but may question it. Grants `+5` bonus on Disguise checks when combined with a disguise or illusion to appear undead.
+  - **Undead Trait Interaction**: *Inflict* spells heal and *cure* spells harm caster; treated as undead for all spells/effects specifically affecting undead.
+  - **Termination**: Successful turn or rebuke attempt against caster (using caster's HD) ends the spell without other effect; attacking an undead creature immediately ends the spell.
   - **Material Component**: Dust or bone fragments from any destroyed undead creature.
 
 ### Shuffle
@@ -46,7 +48,7 @@
 - **Duration**: 1 minute/level (D)
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Evil creatures within 20 ft. of you are sickened.
+  - Evil creatures within 20 ft. of the caster are sickened.
   - **Sacrifice**: `1d4` Str damage.
 
 ### Sign
@@ -58,7 +60,7 @@
 - **Target**: You
 - **Duration**: 10 minutes/level or until discharged
 - **Mechanics**:
-  - You get a +4 bonus on your next initiative check.
+  - **Effect**: Grants `+4` bonus on the caster's next initiative check.
   - **Material Component**: A small piece of dried goat intestine or some tea leaves.
 
 ### Sign of Sealing
@@ -71,7 +73,8 @@
 - **Duration**: Permanent
 - **Saving Throw**: Reflex half; see text | **Spell Resistance**: No
 - **Mechanics**:
-  - You seal a door, chest, or similar closure with a prominent magical sigil that bars entry and prevents opening. A door or object protected by this spell can be opened only by breaking (add 10 to the normal break DC) or by the use of knock or dispel magic. If the door or object is forced open by any means (magical or physical), the sign of sealing deals 1d4 points of damage per caster level (maximum 10d4) in a 30-foot radius (Reflex half). A knock spell doesn’t negate or automatically bypass a sign of sealing, but will suppress the sign for 10 minutes on a successful caster level check (DC 11 + the caster level of the sign’s creator). A sign of sealing is a magic trap that can be disarmed with a DC 28 Disable Device check. You can pass your own sign safely, and it remains set behind you.
+  - **Seal**: Bars a door, chest, or similar closure (`+10` to break DC); can be opened only by breaking, *knock* (suppresses for 10 min on CL check `DC 11 + creator's CL`), or *dispel magic*. Caster can pass own sign safely and it remains set behind caster.
+  - **Trap & Damage**: Forcing open by any means (magical or physical) deals `1d4` damage per CL (max `10d4`) in a 30-ft. radius (Reflex half). Magic trap disarmable with `DC 28` Disable Device.
   - **Material Component**: A crushed emerald worth 100 gp.
 
 ### Sign of Sealing, Greater
@@ -81,7 +84,8 @@
 - **Casting Time**: 10 minutes
 - **Target**: One door, chest, or other opening or open space up to 30 sq. ft./level
 - **Mechanics**:
-  - This spell functions like sign of sealing, except that it can also be used to seal an open space (such as a corridor or an archway), creating a magical barrier of force that repels any creature attempting to pass. In addition, doors and objects protected by a greater sign of sealing are strengthened, increasing their hardness by 10 and granting them an extra 5 hit points per caster level. Any object protected by a greater sign of sealing is treated as a magic item for the purpose of making saving throws and gains a +4 resistance bonus on saving throws. If its seal is broken, a greater sign of sealing deals 1d6 points of damage per caster level (maximum 20d6) in a 40-foot radius (Reflex half). A greater sign of sealing cannot be passed with a knock spell, but it can be dispelled (DC 15 + the caster level of the sign’s creator). It can be disarmed with a DC 31 Disable Device check.
+  - **Seal & Barrier**: Functions as *sign of sealing*, except can also seal an open space (e.g., corridor or archway) with a magical barrier of force that repels creatures attempting to pass. Cannot be bypassed with *knock*; dispellable (`DC 15 + creator's CL`); disarmable with `DC 31` Disable Device.
+  - **Reinforcement & Damage**: Protected objects gain `+10` hardness, `+5` hp/CL, and are treated as magic items for saves with a `+4` resistance bonus on saves. Breaking the seal deals `1d6` damage per CL (max `20d6`) in a 40-ft. radius (Reflex half).
   - **Material Component**: A crushed emerald worth at least 500 gp.
 
 ### Silence
@@ -120,9 +124,8 @@
   - Duration: 1 minute/level (D)
   - Saving Throw: Will negates (object)
   - Spell Resistance: Yes (object)
-  - The door squeaks slightly as you force it. You pause and wave your finger in a pattern along the opening and it silences.
-  - This simple cantrip negates the sound of opening and closing a single portal (door, window, gate, drawer, chest lid, or the like). Even the squeakiest door opens without a sound when under the effect of this spell. Silent portal covers only the normal means of opening and closing the targeted portal. Breaking a window or kicking in a door still makes noise, but opening a door that is loosely hanging by its hinges does not (since this is the normal way a door would be opened). Portals composed of magical energy are not affected by this spell.
-  - In the case of magic or even intelligent portals, spell resistance and a Will save (DC 10 + caster’s ability modifier + other modifiers as appropriate) apply.
+  - **Effect**: Negates sound of normal opening/closing for one portal (door, window, gate, drawer, chest lid, etc.; even hanging doors). Breaking/kicking in still makes noise; portals of magical energy are unaffected.
+  - **Magic/Intelligent Portals**: Receive SR and Will save (`DC 10 + caster's ability modifier + other modifiers`).
 
 ### Silverbeard
 - **Source**: *Spell Compendium*, p. 190
@@ -133,7 +136,7 @@
 - **Target**: You
 - **Duration**: 1 minute/level
 - **Mechanics**:
-  - Your beard grows and turns to pure and magically hardened silver, providing you with a +2 sacred bonus to AC. If you do not have a beard, you grow one for the duration of this spell (even if you are a creature that cannot normally grow a beard, such as an elf or a female human). You get a +2 circumstance bonus on Diplomacy checks against dwarves.
+  - **Effect**: Grants `+2` sacred bonus to AC and `+2` circumstance bonus on Diplomacy checks against dwarves (grows a beard if caster lacks one, even if normally unable).
 
 ### Silver Dragonmail
 - **Source**: *Champions of Valor*, p. 57
@@ -189,7 +192,8 @@
 - **Target**: Matrix that holds one of your spells
 - **Duration**: 10 min./level (D)
 - **Mechanics**:
-  - In the round after casting, you may cast one spell of up to 3rd level (must be eligible for Quicken Spell) to store in the matrix; the matrix closes after 1 round whether or not a spell is stored. Stored spells count as prepared. Casting deals 1d6 damage to you (cannot be healed by any means while the matrix exists). While active, you may cast the stored spell as a free action (consumed on use). *Dispel magic* dispelling the matrix also dispels the stored spell; an *antimagic field* suspends the duration without activating it; if you die, both dissipate harmlessly.
+  - **Storage**: In the round after casting, caster may cast one spell of up to 3rd level (eligible for Quicken Spell) to store in the matrix; closes after 1 round whether filled or not. Stored spell counts as prepared.
+  - **Cost & Discharge**: Casting deals `1d6` damage to caster (cannot be healed by any means while matrix exists). Stored spell can be cast as a free action (consumed on use). *Dispel magic* on matrix also dispels stored spell; *antimagic field* suspends duration without activating; caster death dissipates both harmlessly.
 
 ### Simbul's Spell Sequencer
 - **Source**: *Player's Guide to Faerûn*, p. 111 (updates *Magic of Faerûn*, p. 118)
@@ -199,7 +203,7 @@
 - **Target**: Matrix that holds two of your spells
 - **Duration**: 10 min./level (D)
 - **Mechanics**:
-  - Functions like [*Simbul's spell matrix*](spells-shroudofu-si.md#simbuls-spell-matrix), except stores up to two spells of up to 3rd level (2d6 damage on casting; closes after 2 rounds). You may link the two stored spells into a spell sequence if both are 2nd level or lower, discharging both as a single free action.
+  - Functions like [*Simbul's spell matrix*](spells-shroudofu-si.md#simbuls-spell-matrix), except stores up to two spells of up to 3rd level (2d6 damage on casting; closes after 2 rounds). Caster may link the two stored spells into a spell sequence if both are 2nd level or lower, discharging both as a single free action.
 
 ### Simbul's Spell Trigger
 - **Source**: *Player's Guide to Faerûn*, p. 111
@@ -235,7 +239,7 @@
 - **Duration**: 1 round
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - When this spell is cast, it causes the targets, which must be currently in water or another liquid, to sink. Each subject descends 100 feet down into the liquid (or to the bottom, if the liquid is not deep enough). Affected creatures can then swim up normally. Once on the bottom, a creature must still make a Swim check to move, or else it can move along the bottom at one-quarter its land speed.
+  - **Effect**: Targets (must be in water or another liquid) sink 100 ft. (or to the bottom). Affected creatures can swim up normally, or move along the bottom at `1/4` land speed (with Swim check as needed).
 
 ### Sinsabur's Baleful Bolt
 - **Source**: *Unapproachable East*, p. 52
@@ -284,5 +288,6 @@
 - **Target**: You
 - **Duration**: 1 round/level
 - **Mechanics**:
-  - For the duration of this spell, you gain a +4 enhancement bonus to Charisma and Dexterity, a deflection bonus to AC equal to your Charisma modifier, and a +8 bonus on Perform checks. You also gain a swim speed of 60 feet and the ability to breathe water. You can move and attack normally while underwater, even with slashing or bludgeoning weapons.
+  - **Bonuses**: Grants `+4` enhancement bonus to Cha and Dex, deflection bonus to AC equal to Cha modifier, and `+8` bonus on Perform checks.
+  - **Aquatic**: Grants 60-ft. swim speed, water breathing, and ability to move and attack normally underwater (even with slashing or bludgeoning weapons).
   - **Material Component**: A shard of mirror.

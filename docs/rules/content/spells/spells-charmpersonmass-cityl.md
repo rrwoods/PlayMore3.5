@@ -8,8 +8,8 @@
 - **Duration**: 1 hour/level
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Functions like [*charm person*](spells-chainofs-charmperson.md#charm-person), except affects a number of creatures whose combined HD do not exceed twice your caster level, or at least one creature regardless of HD.
-  - If more potential targets exist than you can affect, you choose them one at a time until you choose a creature with too many HD.
+  - **Effect**: Functions like [*charm person*](spells-chainofs-charmperson.md#charm-person), except affects a number of creatures whose combined HD do not exceed twice the caster's level, or at least one creature regardless of HD.
+  - **Target Selection**: If more potential targets exist than the caster can affect, the caster chooses them one at a time until choosing a creature with too many HD.
 
 ### Charm Person or Ghost
 - **Source**: *Ghostwalk*, p. 50
@@ -53,9 +53,9 @@
 - **Duration**: 1 minute/level or until discharged
 - **Saving Throw**: Will negates; see text | **Spell Resistance**: No
 - **Mechanics**:
-  - At one point during the duration of this spell, you can attempt to alter the outcome of a game of chance. This spell can affect only nonmagical games, such as those using cards or dice. It cannot affect a game involving magic, nor a magic item involved in a game of chance (such as a deck of many things).
-    - Whenever a dice roll is made to determine the outcome of the game, a character under the effect of this spell can demand a reroll and take the better of the two rolls. Anyone observing the game of chance is allowed a Will saving throw to realize something fishy is going on, and might suspect that the outcome of the game has been magically altered.
-    - For example, Darkon is playing a game that he has a 1 in 4 chance of winning. The DM secretly rolls 1d4 and tells the player that Darkon lost. Because Darkon is under the effect of a cheat spell, the player can have the DM reroll. The spell alters probability, so there is no subterfuge that another character could notice (except for the casting of the spell itself).
+  - **Effect**: Once during the duration, alters a nonmagical game of chance (e.g., cards or dice; cannot affect magical games or magic items such as a *deck of many things*).
+  - **Reroll**: When a die roll determines the game's outcome, the affected creature may demand a reroll and take the better result.
+  - **Detection**: Observers receive a Will save to suspect magical tampering (no physical subterfuge to notice other than casting the spell).
   - **Focus**: A pair of dice made from human bones.
 
 ### Checkmate's Light
@@ -68,7 +68,9 @@
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - You imbue the touched weapon with a +1 enhancement bonus per three caster levels (maximum +5 at 15th level), and it is treated as lawful-aligned for the purpose of overcoming damage reduction. In addition, you can cause it to cast a red glow as bright as a torch. Any creature within the radius of its clear illumination (20 feet) gets a +1 morale bonus on saving throws against fear effects. If the weapon leaves your grasp, the spell effect is suppressed until you or another worshiper of your deity picks it up. Time that passes while the spell’s effects are suppressed counts against the spell’s duration.
+  - **Weapon Bonus**: Grants a +1 enhancement bonus per 3 caster levels (maximum +5 at 15th level) and treats the weapon as lawful-aligned for overcoming damage reduction.
+  - **Light & Aura**: Optionally sheds red torch-bright light (20-ft. clear illumination); creatures within clear illumination gain a +1 morale bonus on saves vs. fear.
+  - **Suppression**: If the weapon leaves the caster's grasp, the spell is suppressed until the caster or another worshiper of the caster's deity picks it up (suppressed time counts against duration).
 
 ### Chill Metal
 - **Source**: *Player's Handbook*, p. 209
@@ -97,7 +99,7 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You must succeed on a ranged touch attack with the ray to strike a target. The subject takes 1d10 points of cold damage. This damage increases to 2d10 at caster level 4th, 3d10 at caster level 7th, and 4d10 at caster level 10th.
+  - **Damage**: Ranged touch attack deals 1d10 cold damage (2d10 at CL 4th, 3d10 at CL 7th, 4d10 at CL 10th).
 
 ### Chill Touch
 - **Source**: *Player's Handbook*, p. 209
@@ -150,10 +152,9 @@
 - **Duration**: 1 minute/level (D)
 - **Saving Throw**: Fortitude partial | **Spell Resistance**: No
 - **Mechanics**:
-  - This spell covers an area in layers of clinging filaments that resemble old, dusty cobwebs. Unlike a web spell, the strands of a choking cobwebs spell need not be anchored to two or more solid and diametrically opposed points, though they can be. Unsupported cobwebs flutter in the air as through held up by a rising current.
-  - The cobwebs block sight beyond 5 feet. A creature within 5 feet has concealment. Creatures farther away have total concealment.
-  - Entering a square of cobwebs costs 2 squares of movement. A living creature that enters choking cobwebs falls into a fit of horrific coughing, making it sickened for as long as it remains in the area and for 1 round after it leaves. A successful Fortitude save negates the sickened effect, but the save must be repeated each round the creature enters or remains within the area.
-  - If two or more choking cobwebs spells overlap the same area, the overlapping area of the two spells becomes a nearly impenetrable barrier of stands. In addition to the effects described above, any creature within the overlapping area has cover against adjacent creatures, and total cover against creatures more than 5 feet away. Entering a square of overlapping cobwebs costs 4 squares of movement, and a living creature within this area is nauseated rather than sickened (Fortitude negates) and also takes 1d4 points of Constitution damage in each round that it is nauseated.
+  - **Obscurement & Movement**: Strands need not be anchored to solid points (unsupported cobwebs flutter in air). Blocks sight beyond 5 ft. (concealment within 5 ft.; total concealment farther). Entering a square costs 2 squares of movement.
+  - **Condition**: Living creatures entering or remaining inside become sickened while inside and for 1 round after leaving (Fortitude negates, repeated each round).
+  - **Overlapping Spells**: Overlapping *choking cobwebs* grant cover vs. adjacent creatures and total cover vs. >5 ft. away, cost 4 squares of movement per square, nauseate instead of sicken (Fortitude negates), and deal 1d4 Con damage each round the creature is nauseated.
 
 ### Choking Sands
 - **Source**: *Sandstorm*, p. 112
@@ -177,7 +178,7 @@
 - **Target**: You
 - **Duration**: 1 round/level
 - **Mechanics**:
-  - For the duration of the spell, any time you make an attack roll, skill check, ability check, or saving throw, you may roll twice and select which die roll to use.
+  - **Effect**: Whenever the caster makes an attack roll, skill check, ability check, or saving throw, roll twice and select which die roll to use.
 
 ### Chromatic Ray
 - **Source**: *Dragons of Faerûn*, p. 113
@@ -201,7 +202,8 @@
 - **Target**: You
 - **Duration**: Instantaneous
 - **Mechanics**:
-  - You divine the relative direction and condition of another creature. You must have firsthand knowledge of the creature for the spell to function. If the creature is alive and on the same plane as you, the spell leaves you facing in its direction. You also get an impression of its physical and emotional condition (unharmed, w o u n d e d , unconscious, dying, and so on). If the creature you seek is on a different plane or dead, you feel nothing.
+  - **Condition**: Caster must have firsthand knowledge of the target creature.
+  - **Effect**: If the target is alive and on the same plane, the caster ends facing its direction and learns its general physical and emotional condition (unharmed, wounded, unconscious, dying, etc.); if dead or on another plane, reveals nothing.
 
 ### Circle of Death
 - **Source**: *Player's Handbook*, p. 209
@@ -267,8 +269,7 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: Fortitude partial | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Temporarily absorbs all nearby artificial light (magical and mundane sources flicker out momentarily), then flares from you; afterward, lights return to normal.
-  - All creatures within the area (except you) are blinded for 1 round on a failed Fortitude save; regardless of save result, all creatures in the area are dazzled for 1 minute. Sightless creatures are unaffected.
-  - Functions only if at least four active artificial light sources (torches, lanterns, *light* spells, etc.) are within 60 feet of the caster.
-  - Counters or dispels any darkness spell of equal or lower level (such as [*darkness*](../invocations/invocations-g-r.md#darkness)).
+  - **Condition**: Functions only if at least four active artificial light sources (torches, lanterns, *light* spells, etc.) are within 60 ft. of the caster.
+  - **Effect**: Momentarily absorbs nearby artificial light (sources flicker out briefly, then return to normal) and flares from the caster; creatures in the area (except the caster) are blinded for 1 round (Fortitude partial) and dazzled for 1 minute regardless of save (sightless creatures unaffected).
+  - **Counter/Dispel**: Counters or dispels any darkness spell of equal or lower level (such as [*darkness*](../invocations/invocations-g-r.md#darkness)).
   - **Material Component**: A pinch of tinder.

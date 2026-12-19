@@ -54,7 +54,8 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: Will negates (object) | **Spell Resistance**: Yes (object)
 - **Mechanics**:
-  - Black flames flicker over a corpse, utterly consuming it. You destroy the remains of a dead person or creature, preventing any form of raising or resurrection that requires part of the corpse. There is a 50% chance that a wish, miracle, or true resurrection spell cannot restore to life a victim consumed by a barghest’s feast spell. Check once for each destroyed creature. If the d% roll fails, the creature cannot be brought back to life by mortal magic.
+  - **Effect**: Destroys the remains of the targeted corpse, preventing any form of raising or resurrection that requires part of the corpse.
+  - **Resurrection Prevention**: 50% chance that *wish*, *miracle*, or *true resurrection* cannot restore the victim to life (roll d% once per destroyed creature; on a failure, the creature cannot be brought back to life by mortal magic).
   - **Material Component**: A diamond worth 5,000 gp.
 
 ### Barkskin
@@ -93,8 +94,10 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You create a ramlike force that can strike with considerable power. The force can target a creature or an object. The force deals 1d6 points of damage to the subject. If the subject is a creature, this attack initiates a bull rush (as a Medium creature with Strength 30, for a +10 bonus on the bull rush attempt). If the subject is a movable object, such as a door, you can make a Strength check (with a +10 bonus) to attempt to force open the door.
-  - **Focus**: A piece of carved ram’s horn.
+  - **Damage**: Deals 1d6 damage to the targeted creature or object.
+  - **Creature Target**: Initiates a bull rush as a Medium creature with Str 30 (+10 bonus on the bull rush attempt).
+  - **Object Target**: For a movable object (such as a door), the caster makes a Strength check with a +10 bonus to attempt to force it open.
+  - **Focus**: A piece of carved ram's horn.
 
 ### Battlecry
 - **Source**: *Complete Mage*, p. 96
@@ -106,9 +109,9 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - When you cast battlecry, you and your allies gain a burst of confidence and combat prowess. The next single attack made by any affected creature gains a +5 morale bonus on the damage roll, provided the attack is made before the end of your next turn. This bonus applies only to a single attack.
-  - In addition, any ally who is currently under a charm, compulsion, or fear effect can attempt a new save against that effect with a +2 morale bonus.
-  - Battlecry also extends by 3 rounds the duration of inspire courage, inspire greatness, or inspire heroics bardic music effects currently affecting any ally. If an ally is under the effect of more than one of these, all durations are extended.
+  - **Attack Bonus**: The next single attack made by the caster or any affected ally before the end of the caster's next turn gains a +5 morale bonus on the damage roll (applies to one attack only).
+  - **Save Reroll**: Any ally currently under a charm, compulsion, or fear effect can attempt a new save against that effect with a +2 morale bonus.
+  - **Bardic Music Extension**: Extends by 3 rounds the duration of *inspire courage*, *inspire greatness*, or *inspire heroics* bardic music effects currently affecting any ally (if affected by more than one, all durations are extended).
 
 ### Battlefield Fortification
 - **Source**: *Heroes of Battle*, p. 125
@@ -146,7 +149,8 @@
 - **Duration**: 1 round/level
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - This spell brings forth a stirring martial tune that inspires all creatures within the area who are friendly to you. These creatures can reroll one Will save that they have just made each round for the duration of the spell. The reroll must be made before the DM declares whether the roll results in success or failure, and the result of the second roll must be used, even if it is a lower result.
+  - **Targets**: All creatures within the area friendly to the caster.
+  - **Effect**: Affected creatures can reroll one Will save just made each round for the duration. The reroll must be made before the DM declares success or failure, and the second result must be used even if lower.
 
 ### Battle Line
 - **Source**: *Champions of Ruin*, p. 28
@@ -171,9 +175,9 @@
 - **Duration**: 10 minutes/level (D)
 - **Saving Throw**: — | **Spell Resistance**: —
 - **Mechanics**:
-  - Grants a +5 competence bonus on Spellcraft checks to identify a spell as it is being cast.
-  - If you have at least 5 ranks in Spellcraft, you sense the use of any spell or spell-like ability within 100 ft. (requires line of effect to the caster). With a DC 15 + spell level Spellcraft check, you identify the spell quickly enough to attempt to counter it as a free action (even without line of sight; counterspell attempts are otherwise normal).
-  - Countering a spell in this manner immediately ends *battlemagic perception*.
+  - **Skill Bonus**: Grants the caster a +5 competence bonus on Spellcraft checks to identify a spell as it is being cast.
+  - **Counterspell**: With at least 5 ranks in Spellcraft, the caster senses any spell or spell-like ability used within 100 ft. (requires line of effect). A DC 15 + spell level Spellcraft check identifies the spell quickly enough to attempt to counter it as a free action (even without line of sight; counterspell attempts are otherwise normal).
+  - **Termination**: Countering a spell in this manner immediately ends *battlemagic perception*.
 
 ### Battletide
 - **Source**: *Player's Guide to Faerûn*, p. 99
@@ -185,12 +189,10 @@
 - **Duration**: 1 round/level
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - human would under the ambient lighting conditions (counting the light that the ball itself sheds). For example, you could program one lightning ball to follow the left wall of a corridor and strike the first creature it "sees," another to follow the right wall and do the same, and the remainder to follow 5 feet behind you in a semicircle.
-    - The first two lightning balls would turn corners to follow the walls, even if doing so took them out of your line of sight, and each would strike the first creature it "saw," which would cancel its program and leave it in its target's square. Programming You steal energy from others. Each target other than you takes a –2 penalty on saving throws, attack rolls, and weapon damage rolls.
-    - As long as at least one enemy is affected by the spell, you receive the following benefits. * 3You gain a +1 bonus on attack rolls and Reflex saves, and a +1 dodge bonus to AC. Any condition that causes you to lose your Dexterity bonus to Armor Class (if any) also negates this dodge bonus.
-    - * 3All of your modes of movement increase by 30 feet, to a maximum of twice your normal speed with each form of movement. This increase counts as an enhancement bonus. * 3When using a full attack action, you may make one extra attack with any weapon you are holding. You make this attack using your full base attack bonus, plus any modifiers appropriate to the situation.
-    - This effect is not cumulative with similar effects, such as that provided by the haste spell or a weapon with the speed special ability. * 3If you do not make an extra attack, you may cast any 0-level or 1st-level spell you have prepared as a free action, as though you had applied the Quicken Spell feat to it.
-    - For every two caster levels beyond 9th, you may apply this benefit to a spell one level higher (to 2nd-level spells at 11th level, 3rd-level spells at 13th level, 4th-level spells at 15th level, and 5th-level spells at 17th level). The benefit cannot be applied to spells higher than 5th level.
+  - **Penalty**: Each target other than the caster takes a –2 penalty on saving throws, attack rolls, and weapon damage rolls.
+  - **Caster Buffs**: While at least one enemy is affected, the caster gains a +1 bonus on attack rolls and Reflex saves, and a +1 dodge bonus to AC (negated by any condition that causes loss of Dexterity bonus to AC).
+  - **Speed**: All modes of the caster's movement increase by 30 ft., up to a maximum of twice normal speed for each form of movement (enhancement bonus).
+  - **Extra Attack or Quicken**: When using a full attack action, the caster may make one extra attack with any held weapon at full base attack bonus plus normal modifiers (does not stack with *haste*, *speed* weapons, or similar effects). Alternatively, if not making the extra attack, the caster may cast any prepared 0-level or 1st-level spell as a free action as if Quicken Spell were applied; this maximum spell level increases by 1 per two caster levels beyond 9th (2nd at 11th, 3rd at 13th, 4th at 15th, 5th at 17th; max 5th level).
 
 ### Bear's Endurance
 - **Source**: *Player's Handbook*, p. 203
@@ -236,7 +238,9 @@
 - **Target**: You
 - **Duration**: 1 hour/level
 - **Mechanics**:
-  - You gain two claw attacks that act as slashing melee weapons, dealing 1d4 points of damage with a threat range of 19–20. Attacks with your transformed hands do not provoke attacks of opportunity. Your claws work just like the natural weapons of many monsters. You can make an attack with one claw or a full attack with two claws at your normal attack bonus, replacing your normal attack routine. You take no penalties for two-weapon fighting, and neither attack is a secondary attack. If your base attack bonus is +6 or higher, you do not gain any additional attacks—you simply have two claw attacks at your normal attack bonus. If you attack with a manufactured weapon or another natural attack, you can’t make any claw attacks in that round. The claws do not hinder your manual dexterity or spellcasting.
+  - **Natural Weapons**: Grants two claw attacks (slashing melee weapons, 1d4 damage, 19–20 threat range); attacks with transformed hands do not provoke attacks of opportunity.
+  - **Attack Routine**: Caster can attack with one claw or full-attack with two claws at normal attack bonus, replacing the normal attack routine (no two-weapon fighting penalties; neither attack is secondary). Does not grant additional attacks if BAB is +6 or higher.
+  - **Restriction**: If the caster attacks with a manufactured weapon or another natural attack, no claw attacks can be made that round. Claws do not hinder manual dexterity or spellcasting.
   - **Material Component**: The claw of a bird of prey, such as an eagle or falcon.
 
 ### Beastland Ferocity

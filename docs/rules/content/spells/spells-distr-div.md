@@ -8,8 +8,8 @@
 - **Duration**: 1 round/level
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - This spell arouses a zest and appreciation for life in the targets. The targets are distracted as they study the shapes of the clouds, the texture of tree bark, the patterns carved into a stone wall, the temperature and scent of a breeze—anything and everything gets their attention, if just for a moment.
-  - The targets of this spell must succeed on a Will save or lose themselves to the urge to experience nearly everything. Failure indicates the creatures take a –4 penalty on all Concentration, Listen, Search, and Spot checks, and can take only a single standard or move action each round, but not both. Creatures with more than 6 HD are unaffected.
+  - **Effect**: Targets take a `-4` penalty on Concentration, Listen, Search, and Spot checks, and can take only a single standard or move action each round (not both).
+  - **Cap**: Creatures with more than 6 HD are unaffected.
 
 ### Distract Assailant
 - **Source**: *Spell Compendium*, p. 69
@@ -34,7 +34,8 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - You must succeed on a ranged touch attack with the ray to strike a target. This ray attempts to undo magic as it is being cast. Used in the same manner as a counterspell (as a readied action), the ray interferes with the manipulation of divine or arcane magic by dazzling the target. If the ray successfully strikes a spellcaster, and that spellcaster is in the process of casting a spell, then the target spellcaster must make a Concentration check to avoid losing the spell. The DC of the Concentration check is equal to 17 + the level of the spell the target is casting.
+  - **Trigger & Attack**: Cast as a readied action (as a counterspell); requires a ranged touch attack against a spellcaster in the process of casting a spell.
+  - **Effect**: Target must succeed on a Concentration check (DC `17 + level of spell being cast`) or lose the spell.
 
 ### Distracting Shadows
 - **Source**: *Magic of Eberron*, p. 95
@@ -87,7 +88,7 @@
 - **Duration**: 1 round/level
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: No
 - **Mechanics**:
-  - You grant the subject a +10 enhancement bonus to Dexterity.
+  - **Bonus**: `+10` enhancement bonus to Dexterity.
 
 ### Divine Favor
 - **Source**: *Player's Handbook*, p. 224
@@ -121,7 +122,8 @@
 - **Target**: You
 - **Duration**: 1 hour/level or until discharged (D)
 - **Mechanics**:
-  - Once during the spell’s duration, you can choose to use its effect. This spell grants you an insight bonus equal to 5 + your caster level (maximum bonus of +15) on any single skill check. Activating the effect requires an immediate action. You must choose to use the insight bonus before you make the check you want to modify. Once used, the spell ends. You can’t have more than one divine insight effect active on you at the same time.
+  - **Activation & Bonus**: Once during the duration, as an immediate action before rolling a single skill check, caster gains an insight bonus equal to `5 + caster level` (max `+15`) on that check; spell then ends.
+  - **Stacking**: Cannot have more than one *divine insight* effect active simultaneously.
 
 ### Divine Inspiration
 - **Source**: *Book of Exalted Deeds*, p. 96
@@ -146,7 +148,8 @@
 - **Duration**: 1 round/level
 - **Saving Throw**: Will negates or None (object); see text | **Spell Resistance**: Yes or No (object); see text
 - **Mechanics**:
-  - This spell can be cast at a point in space, but the effect is stationary unless cast on a mobile object. The spell can be cast on a creature, and the effect then radiates from the creature and moves as it moves. A creature can attempt a Will save to negate the spell, and spell resistance, if any, applies if the spell is cast on a creature. Divine interdiction interferes with a cleric’s connection to her divine source of power, resulting in a temporary loss of the ability to turn or rebuke creatures and loss of granted domain powers. Paladins, blackguards, and other classes capable of rebuking and turning also suffer a temporary loss of this ability. This affects the subject’s ability to channel energy through the use of a turn or rebuke attempt, and so also interferes with the use of many divine feats.
+  - **Placement**: Cast on a point in space (stationary), mobile object (moves with object), or creature (moves with creature; Will negates and SR applies only if cast on a creature).
+  - **Effect**: Creatures in the emanation temporarily lose the ability to turn or rebuke creatures and lose granted domain powers; interferes with channeling energy via turn/rebuke attempts (including divine feats).
 
 ### Divine Power
 - **Source**: *Player's Handbook*, p. 224
@@ -168,8 +171,8 @@
 - **Target**: You
 - **Duration**: 10 minutes/level (D)
 - **Mechanics**:
-  - Gain a +5 sacred (good or neutral deity) or profane (evil deity) bonus on Intimidate checks against creatures that do not worship your deity.
-  - Bonus increases to +10 against creatures with one alignment component opposed to yours (chaos/law or good/evil), and +15 against creatures whose alignment is diametrically opposed to yours.
+  - **Bonus**: `+5` sacred (good/neutral deity) or profane (evil deity) bonus on Intimidate checks against creatures that do not worship the caster's deity.
+  - **Alignment Scaling**: Increases to `+10` against creatures with one alignment component opposed to the caster's (chaos/law or good/evil), and `+15` against creatures whose alignment is diametrically opposed to the caster's.
 
 ### Divine Protection
 - **Source**: *Spell Compendium*, p. 70
@@ -193,9 +196,9 @@
 - **Duration**: 1 round
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - Mimics your deity's favored weapon (sized to your current size, sharing your space, with appropriate reach/range).
-  - Strikes your foe every time you are struck for damage by a melee attack (no limit on attacks per round).
-  - Attack bonus = caster level + Str or Wis modifier (your choice); damage = deity's favored weapon + 1-1/2 times Str or Wis modifier (your choice).
+  - **Weapon**: Mimics caster's deity's favored weapon (sized to caster's current size, sharing caster's space, with appropriate reach/range).
+  - **Trigger**: Strikes the attacker every time caster is struck for damage by a melee attack (no limit on attacks per round).
+  - **Attack & Damage**: Attack bonus = `caster level + Str or Wis modifier` (caster's choice); damage = deity's favored weapon base damage + `1-1/2 × (Str or Wis modifier)` (caster's choice).
 
 ### Divine Retribution
 - **Source**: *Complete Champion*, p. 119
@@ -207,8 +210,8 @@
 - **Duration**: 10 minutes/level or until discharged
 - **Saving Throw**: Will partial | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Any creature that attacks you (physical attack, spell, or other means) is struck immediately after you are affected for 1d6/caster level (max 15d6) damage (half energy, half divine power) and 1d4 points of ability damage, determined by your deity. A successful Will save halves hit point damage and negates ability damage. Discharges and ends the spell.
-  - Only one *divine retribution* can be in effect on you at any time. If you worship no deity, choose one within one step of your alignment on first casting (cannot change unless alignment shifts to invalidate it).
+  - **Trigger & Damage**: Any creature that attacks the caster (physical attack, spell, or other means) is struck immediately after the caster is affected for `1d6/caster level` (max `15d6`) damage (half energy, half divine power) and `1d4` ability damage (determined by deity); Will save halves hp damage and negates ability damage. Discharges and ends the spell.
+  - **Restriction**: Only one *divine retribution* may be active on the caster at a time. A caster who worships no deity chooses one within one step of the caster's alignment on first casting (cannot change unless alignment shifts to invalidate it).
 
 | Deity | Energy | Ability Damaged |
 | :--- | :--- | :--- |
@@ -245,7 +248,8 @@
 - **Target**: You
 - **Duration**: 1 round/level
 - **Mechanics**:
-  - Your first attack each round for the duration of the spell deals an extra 5d6 points of damage if it hits, and you take 10 points of damage each time you make such an attack, whether or not the attack is successful.
+  - **Damage**: Caster's first attack each round deals `+5d6` extra damage on a hit.
+  - **Cost**: Caster takes 10 damage each time the caster makes that first attack of the round, hit or miss.
 
 ### Divine Storm
 - **Source**: *Defenders of the Faith*, p. 85

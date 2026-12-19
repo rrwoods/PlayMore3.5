@@ -39,7 +39,10 @@
 - **Target**: One creature or 4 cubic ft. of material
 - **Duration**: 1 hour/level | **Saving Throw**: Fortitude negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You transform the target into glass. You can cast either of these two versions: Glass Creature: As flesh to stone, but the target becomes glass. Glass Object: An object of up to 4 cubic feet in volume is affected. Part of a larger object (such as a floor or wall) can be transformed by this spell. Neither version of the spell affects magic items (magic items carried by a transformed creature remain intact). When the duration ends, the target returns to its original materials. If the target was broken or damaged while in glass form, its normal form has similar damage. Focus: A piece of glass from a mirror.
+  - **Glass Creature**: Functions as *flesh to stone*, transforming target creature into glass.
+  - **Glass Object**: Transforms up to 4 cu. ft. of an object (or part of a larger object such as a floor or wall) into glass.
+  - **Restrictions & Reversion**: Does not affect magic items (magic items carried by a transformed creature remain intact). Target reverts to original material when duration ends; any damage or breakage suffered while glass carries over to normal form.
+  - **Focus**: A piece of glass from a mirror.
 
 ### Diamond Spray
 - **Source**: *Book of Exalted Deeds*, p. 96
@@ -64,7 +67,7 @@
 - **Duration**: 1 round/level
 - **Saving Throw**: Will negates (object) | **Spell Resistance**: Yes (object)
 - **Mechanics**:
-  - Diamondsteel enhances the strength of one suit of metal armor. The armor provides damage reduction equal to half the AC bonus of the armor. This damage reduction can be overcome only by adamantine weapons. For example, a suit of full plate would provide damage reduction 4/adamantine, and a +1 breastplate (+6 AC) would provide damage reduction 3/adamantine.
+  - **Effect**: Touched suit of metal armor provides DR equal to half the armor's AC bonus, overcome only by adamantine weapons (e.g., full plate grants DR `4/adamantine`; `+1` breastplate (`+6` AC) grants DR `3/adamantine`).
   - **Material Component**: Diamond dust worth at least 50 gp.
 
 ### Dictum
@@ -134,7 +137,7 @@
 - **Target**: You and touched objects or other touched willing creatures
 - **Duration**: 1 round/2 levels
 - **Mechanics**:
-  - This spell functions like dimension door (PH 221), except as noted above and that you can transfer the targets once per round, up to a distance of 25 feet + 5 feet per two levels, as a move action that does not provoke attacks of opportunity.
+  - **Effect**: Functions like *dimension door* (PH 221), except as noted above and the caster can transfer the targets once per round, up to `25 ft. + 5 ft./2 levels`, as a move action that does not provoke attacks of opportunity.
 
 ### Dimension Hop
 - **Source**: *Player's Handbook II*, p. 110
@@ -158,8 +161,8 @@
 - **Duration**: 1 round/level
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - For the duration of this spell, you gain the ability to teleport yourself up to 30 feet once per round as a move action. You can bring along held or carried objects, as long as their weight doesn't exceed your maximum load. You can't transport other creatures except for a familiar.
-  - You must be able to see your destination; if you attempt to teleport into a solid object, the action is wasted but the spell remains in effect. If you don't end your teleport on a solid surface, you fall immediately.
+  - **Effect**: Once per round as a move action, caster can teleport up to 30 ft. to a visible destination (with held/carried objects up to max load; no other creatures except a familiar).
+  - **Hazards**: Attempting to teleport into a solid object wastes the action (spell remains in effect); ending a teleport not on a solid surface causes an immediate fall.
 
 ### Dimension Jumper, Greater
 - **Source**: *Complete Mage*, p. 102
@@ -168,7 +171,7 @@
 - **Casting Time**: — | **Range**: —
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - This spell functions like dimension jumper, except that you teleport as a swift action rather than as a move action, and the range of your teleport extends to 60 feet.
+  - **Effect**: Functions like *dimension jumper*, except teleportation is a swift action rather than a move action, and teleport range extends to 60 ft.
 
 ### Dimension Leap
 - **Source**: *Magic of Eberron*, p. 95
@@ -193,7 +196,7 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: Will negates; see text | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Transfers each subject to any other spot within 30 feet within your line of sight (unwilling creatures get Will negates).
+  - Transfers each subject to any other spot within 30 feet within the caster's line of sight (unwilling creatures get Will negates).
   - Creature must be placed on solid ground capable of supporting its weight (if placed in a solid object or space where it cannot fit, the spell fails).
 
 ### Dimension Step
@@ -249,7 +252,8 @@
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: Reflex half | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Creatures in the spell’s area take 1d12 points of damage +1 point per caster level (up to +20). Creatures more than 10 feet above the ground are not affected by dinosaur stampede. With a simple gesture (a free action), you can make the spectral forms move along the ground up to 40 feet per round (moving its effective point of origin). Creatures cannot be damaged more than once per round by dinosaur stampede.
+  - **Damage**: Deals `1d12 + 1/caster level` force damage (max `+20`, Reflex half) to creatures in the area; creatures more than 10 ft. above the ground are unaffected, and a creature cannot be damaged more than once per round.
+  - **Movement**: As a free action, caster can move the spell's effective point of origin along the ground up to 40 ft./round.
   - **Material Component**: A fossil.
 
 ### Dire Hunger
@@ -262,12 +266,8 @@
 - **Duration**: 1 round/level
 - **Saving Throw**: Fortitude negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - The spell’s subject becomes maddened by terrible pangs of hunger, viewing all creatures as food sources.
-  - A dinosaur stampede mows down anything in its path The subject creature gains a new bite attack that does damage according to the creature’s size:
-  - Fine 1 Diminutive 1d2 Tiny 1d3 Small 1d4 Medium 1d6 Large 1d8 Huge 2d6 Gargantuan 2d8 Colossal 4d6 The subject creature adds 1-1/2 times its Strength bonus to this damage. If the creature already has a bite attack that deals more damage, use that damage value instead. The subject creature eschews all other attacks or actions except for its new bite attack, but it defends itself normally.
-    - It moves to attack the nearest living creature it can get to and attacks this creature until it is dead or until another living creature is closer. The subject creature attacks whatever living creature is nearest, regardless of former allegiance or personal connection.
-    - If moving toward the nearest living creature would move the creature into a dangerous area (precarious footing, a huge fire, or a deadly trap is in the way) the subject creature moves around the hazard if it can or moves to attack another creature if moving around the hazard isn’t possible.
-    - If such movement brings the subject creature closer to another living creature, it attacks that creature instead. If the subject of the spell cannot detect or get to a living creature nearby, it goes looking for one to attack.
+  - **Bite Attack**: Subject gains a bite attack dealing size-based damage (Fine `1`, Diminutive `1d2`, Tiny `1d3`, Small `1d4`, Medium `1d6`, Large `1d8`, Huge `2d6`, Gargantuan `2d8`, Colossal `4d6`) + `1-1/2 × Str bonus` (uses existing bite damage if higher).
+  - **Behavior**: Subject eschews all other attacks/actions except this bite (though it defends itself normally), moving to attack the nearest living creature regardless of allegiance; routes around dangerous hazards if possible (or picks another target), switches to closer living creatures if encountered, and searches if none are nearby/reachable.
 
 ### Dirge
 - **Source**: *Spell Compendium*, p. 65
@@ -279,4 +279,4 @@
 - **Duration**: 1 round/level
 - **Saving Throw**: Fortitude negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Your song draws the energies of death and destruction down on your enemies. Each round, any enemy in the area takes 2 points of Strength and Dexterity damage. Subjects can attempt a Fortitude save each round to negate the damage, but a successful save does not prevent damage in future rounds.
+  - **Effect**: Each round, every enemy in the area takes `2` points of Strength and Dexterity damage (Fortitude negates each round; a successful save does not prevent damage in future rounds).

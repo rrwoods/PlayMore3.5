@@ -7,7 +7,8 @@
 - **Target**: You
 - **Duration**: 1 hour/level or until expended; see text
 - **Mechanics**:
-  - This spell functions like [tree stride](spells-transfo-tri.md#tree-stride), but it is used for diving into pools of water rather than trees. Each pool must be at least 1 foot deep, and the exit pool of water must be similar in depth to the entry pool (within 1 foot). Unlike with tree stride, each jump has a maximum range of 500 feet. All other effects and limitations are the same.
+  - **Effect**: Functions as [*tree stride*](spells-transfo-tri.md#tree-stride), except using pools of water at least 1 ft. deep instead of trees.
+  - **Limits**: Exit pool must be within 1 ft. of the entry pool's depth; maximum range per jump is 500 ft.
 
 ### Sweet Water
 - **Source**: *Defenders of the Faith*, p. 90
@@ -32,7 +33,9 @@
 - **Duration**: 10 minutes/level (D)
 - **Saving Throw**: None | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - This spell gives the recipient a swim speed of 30 feet (although not the ability to breathe water or hold one’s breath beyond normal limits). As long as the creature isn’t carrying more than a light load, it can swim without making Swim checks. It also gains a +8 bonus on any Swim checks to perform special actions or avoid hazards, though it still takes the normal penalty for weight carried (–1 per 5 pounds). The recipient can choose to take 10 on Swim checks, even if rushed or threatened, and can use the run action while swimming if it swims in a straight line. If the creature is carrying more than a light load, it must make Swim checks to move (taking the normal penalty for weight carried), but all other benefits of the spell still apply.
+  - **Swim Speed**: Grants a 30-ft. swim speed (does not grant water breathing or extended breath-holding).
+  - **Swim Checks**: Light load or less requires no Swim checks to swim; `+8` bonus on Swim checks for special actions or avoiding hazards (normal `-1` per 5 lb. weight penalty still applies). May take 10 on Swim checks even if rushed or threatened, and may run while swimming in a straight line.
+  - **Encumbrance**: If carrying more than a light load, must make Swim checks to move (with normal weight penalty), but retains all other benefits.
   - **Material Component**: A goldfish scale.
 
 ### Swim, Mass
@@ -51,7 +54,10 @@
 ### Sword and Hammer, Greater
 - **Source**: *Player's Guide to Faerûn*, p. 115
 - **Mechanics**:
-  - Evocation \[Force\] Level: Initiate of Tyr 6 This spell functions like sword and hammer, except as indicated here. The longsword and warhammer are sized for Large creatures, and each deals 2d6 points of force damage +1 point per three caster levels (maximum +10) on a successful hit. Each weapon grants a +2 bonus on attack rolls. Furthermore, each threatens critical hits as if you had the Improved Critical feat (the longsword on a roll of 17–20, This spell functions like spiritual weapon, except as indicated here. When you cast the spell, two weapons made of force come into and the warhammer on a roll of 19–20).
+  - **School/Level**: Evocation \[Force\]; Initiate of Tyr 6.
+  - **Base Effect**: Functions like *sword and hammer* (*spiritual weapon* variant creating two force weapons), except Large-sized longsword and warhammer.
+  - **Damage & Attack**: Each deals `2d6 + 1/3 caster levels` (max `+10`) force damage on hit, with a `+2` bonus on attack rolls.
+  - **Critical Threat**: Threatens critical hits as with Improved Critical (longsword `17–20`, warhammer `19–20`).
 
 ### Sword of Conscience
 - **Source**: *Book of Exalted Deeds*, p. 109
@@ -75,7 +81,9 @@
 - **Components**: V, S, M
 - **Effect**: Black blade of negative energy
 - **Mechanics**:
-  - This spell functions like sword of deception (see below), except that you cause a black blade of pure negative energy to appear and attack opponents at a distance, as directed by you. Instead of dealing damage, a sword of darkness bestows one negative level on each successful hit against a living creature, threatens a critical hit on a roll of 19–20, and bestows two negative levels on a critical hit. Negative levels usually have a chance of permanently draining the subject’s levels, but the negative levels from sword of darkness don’t last long enough to do so. However, if the subject gains at least as many negative levels as it has Hit Dice, it dies. If the sword strikes an undead creature, it grants that creature 5 temporary hit points per two caster levels (maximum 25 temporary hit points) that last for up to 1 hour.
+  - **Base Effect**: Functions as *sword of deception*, except the black negative-energy blade is directed by the caster and deals no hit point damage.
+  - **Living Targets**: Bestows 1 negative level per hit (2 negative levels on a `19–20` critical hit). Negative levels expire before causing permanent level drain, but a target with negative levels equal to or exceeding its Hit Dice dies.
+  - **Undead Targets**: Grants `5` temporary hp per 2 caster levels (max `25` temporary hp) lasting up to 1 hour.
   - **Material Component**: A bastard sword or longsword, which is shattered against a stone while casting the spell.
 
 ### Sword of Deception
@@ -88,12 +96,10 @@
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You cause a blade of pale green force to appear and strike the opponent you designate, starting with one attack in the round when the spell is cast and continuing each round thereafter. Though it makes regular melee attacks, the sword strikes as a spell, not a weapon (and so can strike incorporeal creatures).
-    - A sword of deception always strikes from your direction, and so it can’t be used to flank with your attacks, but it could flank with your allies. The blade attacks with a base attack bonus equal to your caster level, dealing 1d8 points of damage per hit and threatening a critical hit on a roll of 19–20.
-    - In addition, each successful hit provides a –2 penalty on the target’s next saving throw roll (–4 on a successful critical hit). This penalty is cumulative (to a maximum of –5 on a single creature) and lasts until the creature is forced to make a saving throw in a dangerous situation or receives the benefit of a remove curse spell.
-    - Each round, a sword of deception continues to attack the previous round’s target unless you use a standard action to switch it to a new target within range. In any round when the weapon switches targets, it gets one attack as a standard action (as it does in the round when the spell is cast).
-    - The weapon can make multiple attack rolls against a single target with a full attack action if its base attack bonus permits. A sword of deception cannot be attacked or damaged (though it can be dispelled as any other spell). If an attacked creature has spell resistance, make a caster level check the first time the sword attacks.
-    - If the check is successful, the sword can attack that creature with normal effect for the duration of the spell. If not, the sword of deception is dispelled. If the target goes beyond the spell range or out of your sight, the sword of deception returns to you and hovers.
+  - **Attack**: Creates a force blade that strikes a designated opponent starting with 1 attack in the casting round; makes melee attacks as a spell (can hit incorporeal creatures) with BAB equal to caster level, dealing `1d8` damage (`19–20` crit). Strikes from the caster's direction (cannot flank with the caster, but can flank with allies).
+  - **Save Penalty**: Each hit imposes a `-2` penalty on the target's next saving throw (`-4` on a critical hit), cumulative up to `-5` on one creature, lasting until forced to make a save in a dangerous situation or cured by *remove curse*.
+  - **Targeting & Actions**: Continues attacking the previous target (multiple attacks on a full attack if BAB permits) unless redirected as a standard action (1 attack when switching targets). Cannot be attacked or damaged (can be dispelled); returns to hover by the caster if target leaves range or sight.
+  - **Spell Resistance**: Check SR on the first attack against a creature; failure dispels *sword of deception*, success bypasses that creature's SR for the duration.
   - **Focus**: A miniature replica of a sword and a set of loaded dice.
 
 ### Sword Stream
@@ -202,7 +208,9 @@
 - **Duration**: See text
 - **Saving Throw**: Will negates | **Spell Resistance**: No
 - **Mechanics**:
-  - This spell functions like [symbol of death](#symbol-of-death), except that when it is triggered, the symbol begins to attack the minds of spellcasters within 60 feet. Each must attempt a Will saving throw every round they are within range, at the beginning of their turn. Failure means that the highest-level spell prepared by the spellcaster (or highest-level spell slot, if the character casts spells spontaneously) is lost for the day. The symbol remains active for 10 minutes per level or until it has erased fifty levels of spells. The symbol attacks creatures with spell-like abilities as if they had spells, consuming a daily use of the highest-level ability the creature possesses, or suppressing an ability usable at will for 1 round.
+  - **Trigger & Area**: Functions as [*symbol of death*](#symbol-of-death), except when triggered it affects spellcasters within 60 ft. for `10 min./level` or until 50 spell levels are erased.
+  - **Effect**: Affected creatures make a Will save at the start of their turn each round in range; failure loses the highest-level prepared spell or spell slot for the day.
+  - **Spell-Like Abilities**: Treated as spells, consuming a daily use of the highest-level SLA or suppressing an at-will SLA for 1 round.
 
 ### Symbol of Stunning
 - **Source**: *Player's Handbook*, p. 291
@@ -274,11 +282,9 @@
 - **Duration**: 24 hours/level (D)
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - A creature targeted by this spell loses the ability to dream during sleep or rest. Rather, in place of dreams, the subject’s slumbering mind is filled with the sounds of a discordant orchestra. After the victim’s first attempt to sleep, it incurs a –2 penalty on Wisdom-based skill checks. This penalty persists as long as the symphonic nightmare maintains its hold.
-    - This spell affects all creatures that sleep or enter sleeplike trances, although creatures without the need to sleep are effectively immune. In addition, the creature’s sleep is now haunted. It can no longer gain complete rest from sleeping or resting.
-    - The subject does not regain hit points or heal ability damage naturally, nor is it able to prepare spells if doing so requires a full night’s rest. The creature is, however, now immune to the dream and nightmare spells, as well as to other effects that cause nightmares (such as the night hag’s dream haunting ability).
-    - You can lift the effect of this curse at will, but it is otherwise difficult to remove a symphonic nightmare before its duration expires. A remove curse cast at a higher caster level than the symphonic nightmare spell removes it, as does a successful break enchantment. Otherwise, a wish or miracle is required to lift the curse.
-    - This spell can also be cast on a creature you are scrying, or on a creature distant from you if you hold something the creature carried within the past 24 hours.
+  - **Targeting**: Affects creatures that sleep or enter sleeplike trances (creatures that do not need to sleep are immune). May also be cast on a scried creature or a distant creature if the caster holds an item it carried within the past 24 hours.
+  - **Penalty & Rest**: After the first sleep attempt, target takes a `-2` penalty on Wisdom-based skill checks for the duration, cannot gain complete rest (no natural hp/ability damage healing, cannot prepare spells requiring a full night's rest), and becomes immune to *dream*, *nightmare*, and other nightmare-causing effects (e.g., night hag dream haunting).
+  - **Removal**: Caster may lift at will; otherwise removable only by *remove curse* at a higher CL, *break enchantment*, *wish*, or *miracle*.
   - **Focus**: A small statue of an opened skull, within which is arranged a miniature orchestra. The quality of this component must be extraordinary, and it carries a value of 1,000 gp.
 
 ### Synostodweomer
@@ -290,4 +296,4 @@
 - **Target**: One of your spells
 - **Duration**: 1 round
 - **Mechanics**:
-  - You channel the spell energy from a spell you know into healing magic. After you cast this spell, the next spell you cast in the same round is converted to positive energy. When you cast the second spell, you touch yourself or another creature, curing 1d8 points of damage for every spell level of the spell you cast. If the spell you cast was prepared with a metamagic feat, you use the level of the spell slot the spell occupied.
+  - **Effect**: Converts the next spell cast by the caster in the same round into positive energy; touching the caster or another creature cures `1d8` damage per spell level of that spell (using the metamagic-adjusted slot level if prepared with a metamagic feat).

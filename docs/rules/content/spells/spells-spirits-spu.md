@@ -8,9 +8,9 @@
 - **Duration**: 1 minute (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - Sends your spirit out in incorporeal form (speed 90 ft., max 200 ft. from body); can be contacted by *commune with lesser/greater spirit* (same "spirit" definition), can cast verbal-only spells, cannot physically affect the world, and can return to your body as a standard action.
-  - Your body is half-awake (1 move action/round, loses Dex to AC, foes get +2 to hit; within 5 ft., you can command simple actions like walking, slurred speech, or eating).
-  - Shared hp total; you die if reduced to 0 or fewer hp, if your body moves >200 ft. away while you cannot follow, or if prevented from returning when the spell ends.
+  - **Spirit Form**: Caster's spirit leaves as an incorporeal form (speed `90 ft.`, max `200 ft.` from body); contactable by *commune with lesser/greater spirit* (same "spirit" definition), can cast verbal-only spells, cannot physically affect the world, and can return to the body as a standard action.
+  - **Body**: Half-awake (`1` move action/round, loses Dex to AC, foes gain `+2` to hit); within `5 ft.`, spirit can command simple actions (walking, slurred speech, eating).
+  - **Death Triggers**: Shares hp total; caster dies if reduced to `0` or fewer hp, if body moves `> 200 ft.` away while spirit cannot follow, or if prevented from returning when the spell ends.
   - **Material Component**: A small prayer wheel.
 
 ### Spirit Steed
@@ -31,7 +31,7 @@
 - **Target**: You
 - **Duration**: 1 minute/level
 - **Mechanics**:
-  - Gain a +4 insight bonus on all Knowledge checks, and you can make checks with untrained Knowledge skills or retry Knowledge checks failed before casting the spell.
+  - Grants a `+4` insight bonus on all Knowledge checks; allows untrained Knowledge checks and retries of Knowledge checks failed before casting.
 
 ### Spiritual Cavalry
 - **Source**: *Heroes of Battle*, p. 127
@@ -43,8 +43,8 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: None and Fortitude negates; see text | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Functions as [*spiritual charger*](spells-spirits-spu.md#spiritual-charger), except you create one horseman per 4 caster levels (maximum 5 horsemen at 20th level). No more than one horseman can attack any single target.
-  - Any Large or smaller creature struck must succeed on a Fortitude save or be knocked prone and trampled, taking an additional 1d8 points of force damage.
+  - **Effect**: Functions as [*spiritual charger*](spells-spirits-spu.md#spiritual-charger), except creates `1` horseman per `4` caster levels (max `5` at CL 20); max `1` horseman per target.
+  - **Trample**: Large or smaller creature struck must succeed on a Fortitude save or be knocked prone and trampled for an extra `1d8` force damage.
 
 ### Spiritual Charger
 - **Source**: *Heroes of Battle*, p. 128
@@ -56,8 +56,8 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Makes one immediate attack against a designated target within range with an attack bonus equal to your base attack bonus + your Wisdom modifier. If it appears at least 10 ft. from its target, it charges for an additional +2 attack bonus.
-  - Deals 2d8 + 1/three caster levels points of force damage (maximum 2d8+5 at 15th level); threatens a critical hit on a natural 20 for triple damage (x3).
+  - **Attack**: Makes one immediate attack against a designated target (`BAB + Wis modifier`); gains `+2` attack bonus if appearing at least `10 ft.` from target.
+  - **Damage**: Deals `2d8 + 1/3 CL` force damage (max `2d8+5` at CL 15); threatens a critical hit on natural `20` (`×3`).
 
 ### Spiritual Chariot
 - **Source**: *Spell Compendium*, p. 202
@@ -69,7 +69,8 @@
 - **Duration**: 1 hour/level
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - You conjure a chariot of force. When the chariot appears, your special mount is correctly harnessed to it. The chariot can hold one Medium creature or two Small creatures plus the driver (usually the paladin). Although the chariot seems large and sturdy, it and its occupants have no weight for the purpose of the mount’s load, so the mount can travel at full speed. If the chariot is ever unhitched from the special mount, it disappears. The driver of the spiritual chariot gains a +4 sacred bonus on Handle Animal checks. The chariot is made of magical force and has immunity to most types of damage. It interacts with other spells just as a wall of force (PH 298) does. Those in the chariot have cover based on their size and the position of their attackers. In most situations, Medium creatures inside the chariot gain cover.
+  - **Effect**: Conjures a magical force chariot harnessed to the caster's special mount (holds `1` Medium or `2` Small creatures plus driver). Chariot and occupants add no weight to mount's load; disappears if unhitched.
+  - **Defenses & Bonus**: Driver gains `+4` sacred bonus on Handle Animal checks. Chariot is immune to most damage and interacts with spells as *wall of force* (*PH* 298); occupants gain cover (typically Medium creatures inside gain cover based on size and attacker position).
 
 ### Spiritual Guardian
 - **Source**: *Complete Champion*, p. 127
@@ -81,9 +82,8 @@
 - **Duration**: 1 minute/level or 1 round/level; see text
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - Force knight stays within 5 ft. of you, matching your speed and travel mode, and grants you a +6 deflection bonus to AC.
-  - As a standard action, you can command it to make one longsword attack against a creature within 5 ft. using your BAB + Wisdom modifier, dealing 1d8 + 1/three caster levels (max +10) force damage.
-  - You can turn the knight loose to fight independently (speed 60 ft., full attacks using your BAB + Wisdom modifier; move action to redirect to a new foe). Doing so permanently loses the +6 deflection bonus to AC and converts remaining duration from minutes/level to rounds/level 1:1.
+  - **Guarding Mode**: Force knight stays within `5 ft.` of caster (matching speed and travel mode) and grants a `+6` deflection bonus to AC; as a standard action, caster can command one longsword attack against a creature within `5 ft.` (`BAB + Wis modifier`, `1d8 + 1/3 CL` force damage, max `+10`).
+  - **Independent Mode**: Caster can release knight to fight independently (`60 ft.` speed, full attacks using `caster's BAB + Wis modifier`, move action to redirect), permanently losing the `+6` deflection AC bonus and converting remaining duration `1:1` from minutes/level to rounds/level.
 
 ### Spiritual Weapon
 - **Source**: *Player's Handbook*, p. 283
@@ -149,9 +149,10 @@
 - **Duration**: 1 minute/level (D)
 - **Saving Throw**: None; see text | **Spell Resistance**: No
 - **Mechanics**:
-  - One side of the wall, selected by you, emits a low groaning that causes creatures within 60 feet of that side to make a Will save or become frightened and flee for 1d4 rounds. Any living creature that merely touches the wall takes 1d10 points of damage as its life force is disrupted. A living creature passing through the wall takes 1d10 points of damage, as above, and must make a Fortitude save or gain one negative level. The barrier is semimaterial and opaque, providing cover and total concealment against physical attacks, and it blocks line of effect for magical effects (including spells, spell-like abilities, and supernatural abilities).
+  - **Fear Aura**: One caster-selected side emits groaning; creatures within `60 ft.` of that side must make a Will save or become frightened and flee for `1d4` rounds.
+  - **Contact & Passage**: Living creature touching the wall takes `1d10` damage; passing through deals `1d10` damage and requires a Fortitude save or gain `1` negative level.
+  - **Barrier**: Semimaterial and opaque; provides cover and total concealment against physical attacks and blocks line of effect for spells, spell-like abilities, and supernatural abilities.
   - **Material Component**: A clear cut gemstone.
-  - A spirit wall can only effectively bar the living
 
 ### Spirit Worm
 - **Source**: *Spell Compendium*, p. 202
@@ -163,7 +164,7 @@
 - **Duration**: 1 round/level, up to 5 rounds; see text
 - **Saving Throw**: Fortitude negates; see text | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You create a lingering decay in the spirit and body of the target. If the target fails its saving throw, it takes 1 point of Constitution damage each round while the spell lasts (maximum 5 points). The victim can attempt a Fortitude saving throw each round, and success negates the Constitution damage for that round and ends the spell.
+  - **Effect**: Target takes `1` Con damage per round (max `5` points) on a failed Fortitude save; target attempts a new Fortitude save each round to negate that round's damage and end the spell.
   - **Material Component**: A piece of fireblackened ivory or bone carved in the shape of a segmented worm.
 
 ### Spittle Spray
@@ -176,7 +177,7 @@
 - **Duration**: 1 round/level
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - Allows you to spit a poison bite attack as a ranged touch attack out to close range (25 ft. + 5 ft./2 levels); target saves against your poison as if bitten.
+  - Caster can spit a poison bite attack as a ranged touch attack out to close range (`25 ft. + 5 ft./2 levels`); target saves against the caster's poison as if bitten.
 
 ### Splinterbolt
 - **Source**: *Spell Compendium*, p. 203
@@ -188,7 +189,8 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - You must make a ranged attack to hit the target. If you hit, the splinterbolt deals 4d6 points of piercing damage. A splinterbolt threatens a critical hit on a roll of 18–20. You can fire one additional splinterbolt for every four levels beyond 3rd (to a maximum of three at 11th level). You can fire these splinterbolts at the same or different targets, but all splinterbolts must be aimed at targets within 30 feet of each other and fired simultaneously. A creature’s damage reduction, if any, applies to the damage from this spell. The damage from splinterbolt is treated as magic and piercing for the purpose of overcoming damage reduction.
+  - **Attack & Damage**: Ranged attack deals `4d6` piercing damage (crit `18–20/×2`); damage is treated as magic and piercing for overcoming DR.
+  - **Scaling**: Fires `+1` additional splinterbolt per `4` caster levels beyond 3rd (max `3` at CL 11), aimed simultaneously at targets within `30 ft.` of each other.
   - **Material Component**: A splinter of wood.
 
 ### Spontaneous Search
@@ -211,10 +213,9 @@
 - **Target**: You
 - **Duration**: 1 minute/level
 - **Mechanics**:
-  - You become shrouded in a dense cloud of yellow mold spores. You can see through the cloud with ease and are not affected by it in any way, but it provides you one-half concealment (20% miss chance). The cloak of swirling yellow spores travels with you and does not leave a trail as you move.
-    - Anyone who passes through your square, or anyone whom you successfully overrun, bull rush, grapple, or who otherwise shares your area must make a Fortitude saving throw or suffer 1d6 points of temporary Constitution damage; another Fortitude saving throw is required 1 minute later to avoid taking 2d6 points of temporary Constitution damage.
-    - As long as the spore cloak is active, you are immune to fungal infestations such as the spores of brown or yellow mold and the rotting touch of violet fungi. If you fail a saving throw against a fire spell or effect, the spores are instantly burnt away and the spell ends. If you are in direct sunlight, the spell continues but the spores become inert until you reach shelter.
-    - Inert spores continue to provide onehalf concealment but cannot infest others and do not provide protection from fungal attacks.
+  - **Concealment**: Shrouds caster in yellow mold spores providing one-half concealment (`20%` miss chance); caster sees through it normally and leaves no trail.
+  - **Infestation**: Any creature passing through caster's square or sharing caster's space (via overrun, bull rush, grapple, etc.) must make a Fortitude save or take `1d6` temporary Con damage, plus another Fortitude save `1` minute later or take `2d6` temporary Con damage.
+  - **Immunity & Suppression**: Grants immunity to fungal infestations (brown/yellow mold spores, violet fungi rotting touch). Failing a save vs. a fire effect burns away the spores and ends the spell; direct sunlight renders spores inert (still grants concealment, but cannot infest or protect from fungal attacks) until caster reaches shelter.
 
 ### Spore Field
 - **Source**: *Complete Scoundrel*, p. 104
@@ -289,5 +290,5 @@
 - **Duration**: Concentration, up to 1 round/level
 - **Saving Throw**: Fortitude negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Suppresses `1` chosen supernatural ability of the target, plus `1` additional supernatural ability per `5` points by which your Truespeak check beats the DC. (Does not affect Ex or Sp abilities.)
+  - Suppresses `1` chosen supernatural ability of the target, plus `1` additional supernatural ability per `5` points by which the caster's Truespeak check exceeds the DC (does not affect Ex or Sp abilities).
   - **Truename Component**: Speak the target's personal truename.

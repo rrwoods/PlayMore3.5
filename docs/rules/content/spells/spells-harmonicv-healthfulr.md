@@ -8,7 +8,7 @@
 - **Duration**: Concentration, up to 1 round/level
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - Any creature other than you attempting to cast a spell with a verbal component inside the area must succeed on a Concentration check (DC 20 + spell level) or the spell fails and the slot/spell is expended.
+  - Any creature other than the caster attempting to cast a spell with a verbal component inside the area must succeed on a Concentration check (DC 20 + spell level) or the spell fails and the slot/spell is expended.
   - Does not affect supernatural abilities, magic items, or spells without verbal components.
 
 ### Harmonize
@@ -42,7 +42,8 @@
 - **Target**: You
 - **Duration**: Variable; see text
 - **Mechanics**:
-  - When you play your instrument, sing your song, recite your epic poem, or speak your words of encouragement, you fill your allies with greater confidence than normal. When you use the inspire courage function of your bardic music ability while this spell is in effect, the morale bonus on saving throws against charm and fear effects increases by 2, and the morale bonus on attack rolls and damage rolls increases by 1. This effect lasts until your inspire courage effect ends. If you don't begin to use your inspire courage ability within 1 minute of casting this spell, the harmony effect ends. Handfire
+  - **Effect**: When using the *inspire courage* bardic music ability, increases the morale bonus on saves against charm and fear by `+2` and the morale bonus on attack and damage rolls by `+1`.
+  - **Duration**: Lasts until the *inspire courage* effect ends; if *inspire courage* is not begun within 1 minute of casting, *harmony* ends.
 
 ### Harrier
 - **Source**: *Defenders of the Faith*, p. 87
@@ -82,7 +83,7 @@
 - **Target**: You
 - **Duration**: 1d4 rounds
 - **Mechanics**:
-  - This spell functions like [haste](#haste), except as noted above. This spell counters and dispels any slow effect on you.
+  - Functions as [*haste*](#haste), except as noted above. Counters and dispels any *slow* effect on the caster.
 
 ### Haunting Tune
 - **Source**: *Spell Compendium*, p. 110
@@ -119,7 +120,7 @@
 - **Target**: You
 - **Duration**: 10 minutes/level (D)
 - **Mechanics**:
-  - Your range increment for ranged weapons increases by 50%, and you gain a +5 competence bonus on Spot checks.
+  - Caster's range increment for ranged weapons increases by 50%, and caster gains a `+5` competence bonus on Spot checks.
 
 ### Haze of Smoldering Stone
 - **Source**: *Dragon Magic*, p. 68
@@ -132,7 +133,7 @@
 - **Saving Throw**: Reflex half | **Spell Resistance**: Yes
 - **Mechanics**:
   - Deals `4d6` bludgeoning damage and `8d6` fire damage.
-  - If cast again before the end of your next turn, the second casting deals `5d6` bludgeoning damage and `10d6` fire damage.
+  - If cast again before the end of the caster's next turn, the second casting deals `5d6` bludgeoning damage and `10d6` fire damage.
   - **Special**: A character who learns this spell gains resistance to fire `3` (stacks with any other resistance to fire).
 
 ### Heal
@@ -159,7 +160,7 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - This spell functions like [heal](#heal), except that it affects only your animal companion.
+  - Functions as [*heal*](#heal), except it affects only the caster's animal companion.
 
 ### Healer's Vision
 - **Source**: *Complete Scoundrel*, p. 100
@@ -171,7 +172,7 @@
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - Gain a +5 insight bonus on Heal checks, and any cure spell you cast on a living creature heals 1 extra point of damage per spell level.
+  - Gain a `+5` insight bonus on Heal checks, and any cure spell the caster casts on a living creature heals 1 extra point of damage per spell level.
   - Gain a +2 bonus on attack rolls and damage rolls when making a precision-based attack (e.g., sneak attack, sudden strike) against a living creature. Does not grant precision-based attacks or allow them against immune creatures.
   - Grants no Heal or attack/damage benefit against creatures disguised by illusions or magical disguises.
 
@@ -200,7 +201,10 @@
 - **Target**: You
 - **Duration**: 10 minutes/level
 - **Mechanics**:
-  - A caster with 5 or more ranks in Heal can, when casting a conjuration (healing) spell, choose to remove any one of the following conditions affecting the subject of the spell, in addition to the spell’s normal effects: dazed, dazzled, or fatigued. A caster with 10 or more ranks in Heal can choose from the following conditions in addition to those above: exhausted, nauseated, or sickened. Also, when determining the amount of damage healed by your conjuration (healing) spells, you can substitute your total ranks in Heal for your caster level. The normal caster level limit for individual spells still applies; thus, a 3rd-level cleric with 6 ranks in Heal when under the effect of healing lorecall cures 1d8+5 points of damage with a cure light wounds spell.
+  - **Condition Removal**: When casting a conjuration (healing) spell, caster may additionally remove 1 condition from the subject based on Heal ranks:
+    - 5+ ranks: dazed, dazzled, or fatigued.
+    - 10+ ranks: also exhausted, nauseated, or sickened.
+  - **Healing Scaling**: Caster may substitute total Heal ranks for caster level when determining damage healed by conjuration (healing) spells (individual spell CL caps still apply).
   - **Material Component**: A mint leaf.
 
 ### Healing Spirit
@@ -214,8 +218,8 @@
 - **Saving Throw**: Will half (harmless); see text | **Spell Resistance**: Yes (harmless); see text
 - **Mechanics**:
   - Incorporeal 1-ft.-diameter ball of light (bright illumination 10 ft., shadowy 20 ft.), immune to attacks and spells, fly 30 ft. (perfect).
-  - On casting and once per round at the start of your turn thereafter, direct it to enter a creature's space: heals living creature 1d8 damage, or damages undead 1d8 (incorporeal touch attack using your BAB + 0 Str; undead gets Will half and SR applies).
-  - Ends if it travels farther from you than the spell's range.
+  - On casting and once per round at the start of the caster's turn thereafter, direct it to enter a creature's space: heals living creature `1d8` damage, or damages undead `1d8` (incorporeal touch attack using the caster's BAB + 0 Str; undead gets Will half and SR applies).
+  - Ends if it travels farther from the caster than the spell's range.
 
 ### Healing Sting
 - **Source**: *Spell Compendium*, p. 110
@@ -227,7 +231,7 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Focusing the power of negative energy, you deal 1d12 points of damage +1 per caster level (maximum 1d12+10) to a living creature and gain an equal amount of hit points if you make a successful melee touch attack. A healing sting cannot give you more hit points than your full normal total. Excess hit points are lost.
+  - **Attack & Effect**: Melee touch attack deals `1d12 + 1/level` damage (max `1d12+10`) to a living creature and heals the caster for an equal amount (cannot exceed caster's full normal hp; excess is lost).
   - **Material Component**: Five dried wasp bodies.
 
 ### Healing Touch
@@ -240,8 +244,8 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: Will half; see text | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - The skin of your hands turns translucent, showing the muscle and bone beneath. You touch your badly injured ally and feel your own vitality leave your body and enter his damaged form.
-  - You transfer some of your life essence to the subject of the spell, healing it. You can heal up to 1d6 points of damage per two caster levels (maximum 10d6), and you decide how many dice to roll when you cast the spell. You take damage equal to half the amount your subject was healed. This spell cannot heal a subject of more damage than your current hit points +10, which is enough to kill you.
+  - **Healing & Cost**: Heals target up to `1d6` damage per 2 caster levels (max `10d6`; caster chooses number of dice at casting), and caster takes damage equal to half the amount healed.
+  - **Cap**: Cannot heal a subject of more damage than `caster's current hp + 10` (which is enough to kill the caster).
 
 ### Heal, Mass
 - **Source**: *Player's Handbook*, p. 239
@@ -274,5 +278,4 @@
 - **Duration**: 24 hours
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - Healthful rest doubles the subjects’ natural healing rate. Each affected creature regains twice the hit points and ability damage it otherwise would have regained during that day, depending on its activity level (PH 76).
-  - Collecting material components can be a laborious process, so alchemists often offer them for sale
+  - Doubles each subject's natural healing rate: regains twice the hit points and ability damage it would otherwise regain during that day based on activity level (*PH* 76).

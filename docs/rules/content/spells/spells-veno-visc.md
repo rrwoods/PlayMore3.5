@@ -45,7 +45,7 @@
 - **Target**: You
 - **Duration**: 1 round/level
 - **Mechanics**:
-  - Created by the legendary Shadowking of the Talfir, Verraketh's shadow crowncloaks the top of your head in a crown of magical shadow. For the duration of this spell, your bardic music abilities tap the Shadow Weave instead of the Weave. You receive a +4 competence bonus on Perform checks while under the effects of this spell. The effects of this spell do not stack with the Shadow Weave Magic feat.
+  - **Effect**: Caster's bardic music abilities tap the Shadow Weave instead of the Weave; grants `+4` competence bonus on Perform checks (does not stack with Shadow Weave Magic feat).
 
 ### Vertigo
 - **Source**: *Player's Handbook II*, pp. 127–128
@@ -72,7 +72,7 @@
 - **Mechanics**:
   - Area counts as difficult terrain; attacks made through or from inside the field have a 20% miss chance.
   - A creature beginning its turn inside the field must make a Fortitude save or become nauseated for 1 round (once it fails this save, it does not need to make another save against this effect).
-  - On casting, you can designate up to your caster level in allies to be exempt from the nauseating effect (they still treat the area as difficult terrain and suffer the 20% miss chance).
+  - On casting, the caster can designate up to caster level in allies to be exempt from the nauseating effect (they still treat the area as difficult terrain and suffer the 20% miss chance).
 
 ### Vigilant Slumber
 - **Source**: *Complete Mage*, p. 122
@@ -84,7 +84,7 @@
 - **Duration**: 12 hours or until awakened
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - You set a specific condition under which you automatically wake up. This condition might be anything from "If any Tiny or larger creature comes within 10 feet of me" to "When the moon is at its zenith." The condition must be something that you would normally be able to observe if you were awake. Thus, you can't set the spell to wake you when something happens elsewhere, or when an invisible foe sneaks into your campsite. You awaken fully alert and ready for action.
+  - **Effect**: Caster sets a specific observable wake-up condition (must be something the caster could normally observe while awake, e.g., not elsewhere or an invisible foe); awakens fully alert and ready for action when triggered.
 
 ### Vigor
 - **Source**: *Spell Compendium*, p. 229
@@ -112,7 +112,8 @@
 - **Duration**: 10 rounds + 1 round/level (max 15 rounds)
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - The subject gains fast healing 1, enabling it to heal 1 hit point per round until the spell ends and automatically becoming stabilized if it begins dying from hit point loss during that time. Lesser vigor does not restore hit points lost from starvation, thirst, or suffocation, nor does it allow a creature to regrow or attach lost body parts. The effects of multiple vigor spells do not stack; only the highest-level effect applies.
+  - **Effect**: Grants fast healing 1 (heals 1 hp/round; automatically stabilizes if dying from hp loss).
+  - **Limitations**: Does not restore hp lost from starvation, thirst, or suffocation, nor regrow/attach lost body parts. Does not stack with other *vigor* spells (highest-level applies).
 
 ### Vigor, Mass Lesser
 - **Source**: *Spell Compendium*, p. 229
@@ -142,7 +143,8 @@
 - **Duration**: Permanent (D)
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You summon the spirit of a fiend from the depths of the Nine Hells or the Abyss and bind it into the body of a corporeal undead creature—either a bodak, devourer, ghast, ghoul, mohrg, mummy, nightshade, skeleton, vampire, vampire spawn, wight, or zombie. Binding the fiend applies the fiendish template (MM 108) to the undead creature. The resulting creature is independent of you, and can act on its own. Its initial attitude toward you is indifferent.
+  - **Target**: Corporeal undead (bodak, devourer, ghast, ghoul, mohrg, mummy, nightshade, skeleton, vampire, vampire spawn, wight, or zombie).
+  - **Effect**: Applies the fiendish template (*MM* 108) to the undead; resulting creature is independent with initial attitude indifferent toward the caster.
   - **Material Component**: A bit of brimstone and a bloodstone worth at least 500 gp.
   - **XP Cost**: 100 XP.
 
@@ -168,11 +170,7 @@
 - **Duration**: 10 minutes/level
 - **Saving Throw**: See text | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You create and direct the rapid growth of vines. When you cast the spell, choose one of the following effects.
-  - * Climbing aid (treat as knotted ropes)
-  - * Bind helpless targets (Escape Artist DC 25 to escape)
-  - * Hamper movement (as heavy undergrowth)
-  - * Camouflage (add +4 competence bonus on Hide checks) As a standard action, you can redirect the vines’ growth (thus changing the effect).
+  - **Effect**: Creates vines with one chosen effect (changeable as a standard action): climbing aid (knotted ropes), bind helpless targets (`Escape Artist DC 25`), hamper movement (heavy undergrowth), or camouflage (`+4` competence bonus on Hide checks).
   - **Material Component**: A crown of ivy leaves.
 
 ### Vine Strike
@@ -184,7 +182,7 @@
 - **Target**: You
 - **Duration**: 1 round
 - **Mechanics**:
-  - While this spell is in effect, you have a special connection to the forces of nature that allows you to deliver sneak attacks on plant creatures as if they were not immune to sneak attacks. To attack a plant creature in this manner, you must still meet the other requirements for making a sneak attack. This spell applies only to sneak attack damage. It gives you no ability to affect plant creatures with critical hits, nor does it confer any special ability to overcome the damage reduction or other defenses of plant creatures.
+  - **Effect**: Caster can deal sneak attack damage to plant creatures as if they were not immune (must still meet normal sneak attack requirements); does not allow critical hits or bypass DR/other defenses.
 
 ### Vipergout
 - **Source**: *Spell Compendium*, p. 230
@@ -196,11 +194,8 @@
 - **Duration**: 1 round/level
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
-  - This spell summons 1d4+1 celestial or fiendish Medium vipers (MM 280), which leap forth from your mouth to attack your enemies. A celestial viper summoned by this spell has resistance to acid 5, cold 5, and electricity 5; spell resistance 7; and a smite evil attack that provides a +2 bonus on one damage roll.
-    - A fiendish viper summoned by this spell has resistance to acid 5 and fire 5; spell resistance 7; and a smite good attack that provides a +2 bonus on one damage roll.
-    - Starting in the round you complete the spell, you can spit three vipers as a standard action or one viper as a move action. (Thus, if you move and then cast this spell, you cannot spit any vipers until your next turn, but if you cast this spell without moving, you can spit forth one viper as your move action in that round.) Spat vipers land at your feet in an adjacent square of your choice and act on the same round, on your turn, just as creatures summoned by a summon monster spell do.
-    - The snakes are not actually present in your mouth, and they do not interfere with your breathing. However, until you have brought forth all the snakes summoned by the spell, you cannot speak, cast spells with verbal components, or activate items that require speech.
-    - When the spell’s duration expires, all the vipers disappear, and any not yet brought forth are lost. When you use a summoning spell to summon a good creature or an evil creature, it is a spell of that type.
+  - **Effect**: Summons `1d4+1` celestial (`acid/cold/electricity resistance 5`, `SR 7`, smite evil `+2` damage) or fiendish (`acid/fire resistance 5`, `SR 7`, smite good `+2` damage) Medium vipers (*MM* 280); spell gains `[Good]` or `[Evil]` descriptor accordingly.
+  - **Spitting & Action**: Spit 3 vipers as a standard action or 1 as a move action starting on casting round; land in adjacent square and act on caster's turn. While un-spat vipers remain, caster cannot speak, cast verbal-component spells, or activate speech-dependent items; un-spat vipers are lost when duration ends.
   - **Material Component**: A snakeskin.
 
 ### Vipers
@@ -225,38 +220,18 @@
 - **School**: Transmutation \[Evil or Good\]
 - **Level**: Cleric 6, Mysticism 6
 - **Mechanics**:
-  - This spell functions like lesser visage of the deity, except that you take on many qualities of a celestial or fiendish creature, as follows.
-  - * You take on a shining, metallic appearance (for good clerics) or a more fearsome appearance (for evil clerics).
-  - * You gain the ability to smite evil (for good clerics) or good (for evil clerics) once a day. Add your Charisma modifier to your attack roll and your character level to your damage roll against a foe of the appropriate alignment.
-  - * You gain darkvision out to 60 feet.
-  - * You gain resistance to acid 20, cold 20, and electricity 20 (for good clerics) or resistance to cold 20 and fire 20 (for evil clerics).
-  - * You gain damage reduction 10/magic.
-  - * You gain spell resistance 20. Your creature type does not change (you do not become an outsider).
+  - **Base**: Functions as *lesser visage of the deity*, adding celestial (good clerics) or fiendish (evil clerics) traits; creature type does not change.
+  - **Good**: Shining metallic appearance; smite evil 1/day (`+Cha` to attack, `+character level` to damage); darkvision `60 ft.`; acid/cold/electricity resistance `20`; DR `10/magic`; SR `20`.
+  - **Evil**: Fearsome appearance; smite good 1/day (`+Cha` to attack, `+character level` to damage); darkvision `60 ft.`; cold/fire resistance `20`; DR `10/magic`; SR `20`.
 
 ### Visage of the Deity, Greater
 - **Source**: *Spell Compendium*, p. 231
 - **School**: Transmutation \[Evil or Good\]
 - **Level**: Cleric 9, Competition 9, Mysticism 9, Purification 9
 - **Mechanics**:
-  - This spell functions like lesser visage of the deity, except that you take on many qualities of a half-celestial or half-fiendish creature. Your creature type changes to outsider for the duration of the spell. Unlike other outsiders, you can be brought back from the dead if you are killed in this form. Good clerics undergo the following transformations.
-  - * You grow feathered wings that allow you to fly at twice your normal speed (good maneuverability).
-  - * You gain +1 natural armor.
-  - * You gain low-light vision.
-  - * You gain resistance to acid 10, cold 10, and electricity 10.
-  - * You gain immunity to disease.
-  - * You gain a +4 racial bonus on saving throws against poison.
-  - * You gain damage reduction 10/magic.
-  - * You gain spell resistance 25.
-  - * You gain the following bonuses to your ability scores: +4 Str, +2 Dex, +4 Con, +2 Int, +4 Wis, +4 Cha. Evil clerics undergo the following transformations.
-  - * You grow batlike wings that allow you to fly at your normal speed (average maneuverability).
-  - * You gain +1 natural armor.
-  - * You gain bite and claw attacks. If you are size Medium or larger, your bite deals 1d6 points of damage and each claw attack deals 1d4 points of damage. If you are Small, your bite deals 1d4 points of damage and each claw attack deals 1d3 points of damage.
-  - * You gain darkvision out to 60 feet.
-  - * You gain immunity to poison.
-  - * You gain resistance to acid 10, cold 10, electricity 10, and fire 10.
-  - * You gain damage reduction 10/magic.
-  - * You gain spell resistance 25.
-  - * You gain the following bonuses to your ability scores: +4 Str, +4 Dex, +2 Con, +4 Int, +2 Cha.
+  - **Base**: Functions as *lesser visage of the deity*, changing creature type to outsider for duration (can still be raised/resurrected if killed).
+  - **Good**: Feathered wings (fly `2×` normal speed, good); `+1` natural armor; low-light vision; acid/cold/electricity resistance `10`; immunity to disease; `+4` racial bonus vs. poison; DR `10/magic`; SR `25`; `+4 Str, +2 Dex, +4 Con, +2 Int, +4 Wis, +4 Cha`.
+  - **Evil**: Batlike wings (fly normal speed, average); `+1` natural armor; bite (`1d6` Medium+, `1d4` Small) and 2 claws (`1d4` Medium+, `1d3` Small); darkvision `60 ft.`; immunity to poison; acid/cold/electricity/fire resistance `10`; DR `10/magic`; SR `25`; `+4 Str, +4 Dex, +2 Con, +4 Int, +2 Cha`.
 
 ### Visage of the Deity, Lesser
 - **Source**: *Spell Compendium*, p. 231
@@ -267,8 +242,7 @@
 - **Target**: You
 - **Duration**: 1 round/level
 - **Mechanics**:
-  - As you end your prayer, you can feel the hand of your deity upon you. Your appearance reflects her divine power, and her touch grants you resistance from some of the damage of this world.
-  - You gain a +4 enhancement bonus to Charisma. You also gain resistance to acid 10, cold 10, and electricity 10 if you are good, or resistance to cold 10 and fire 10 if you are evil.
+  - **Bonuses**: `+4` enhancement bonus to Cha; acid/cold/electricity resistance `10` (if good) or cold/fire resistance `10` (if evil).
 
 ### Viscid Glob
 - **Source**: *Spell Compendium*, p. 231
@@ -280,9 +254,8 @@
 - **Duration**: 1 hour/level
 - **Saving Throw**: Reflex negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - When you attack with a viscid glob, you make a ranged touch attack against the target. If you miss, the glob might strike a nearby square or creature (see Missing with a Thrown Weapon, PH 158). Once you have established the direction of the miss, roll 1d4 to determine the number of squares away from the target square that the glob lands.
-    - A Medium or smaller creature struck by the glob must make a successful Reflex save or be instantly stuck in place.
-    - A stuck creature can speak but is otherwise limited to purely mental actions (such as casting spells with no somatic or material components) and attempts to free itself by means of a Strength check or Escape Artist check (against a DC equal to this spell’s DC) made as a full-round action.
-    - A Large or larger creature stuck in the goo can’t move from the spot where it is glued, but it can otherwise act normally. The glob dissipates when the spell duration expires. Until then, it remains sticky, and any creature touching it (for example, a creature attempting to pull out an ally) must make a successful Reflex save or become stuck itself.
-    - A creature stuck by such secondary contact is not trapped as thoroughly as a creature targeted by the glob, however, so the DC of the Strength check or Escape Artist check required to get free is reduced by 5.
+  - **Attack**: Ranged touch attack; on a miss, lands `1d4` squares away in missed-thrown-weapon direction (*PH* 158).
+  - **Medium or Smaller**: Failed Reflex save sticks target in place (can speak and take purely mental actions only; full-round Str or Escape Artist check vs. spell DC to escape).
+  - **Large or Larger**: Failed Reflex save prevents movement from spot, but can otherwise act normally.
+  - **Secondary Contact**: Any creature touching the glob must save (Reflex) or become stuck (escape DC `-5`).
   - **Material Component**: A tiny ball of spider silk.

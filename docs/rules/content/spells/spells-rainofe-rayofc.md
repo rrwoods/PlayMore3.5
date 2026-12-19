@@ -47,8 +47,8 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: Reflex partial | **Spell Resistance**: No
 - **Mechanics**:
-  - You cause a veritable storm of small, piercing metallic projectiles to rain from the air. This spell deals 6d6 points of damage to each creature in the area. In addition, each creature in the area is knocked prone and immobilized by spines pinning it to the floor. A successful Reflex save halves the damage and negates the secondary effect.
-  - Few weapons are as potent as a prismatic bow (see page 113) A creature immobilized by spines is considered entangled and can't move from its space for 1 round per caster level; a DC 20 grapple check or Escape Artist check allows it to break free and end the secondary effect.
+  - **Damage & Effect**: Deals `6d6` damage to each creature in area, knocks them prone, and immobilizes them with spines (Reflex save halves damage and negates prone/immobilization).
+  - **Immobilization**: Immobilized creatures are entangled and cannot move from their space for `1 round/caster level`; `DC 20` grapple or Escape Artist check breaks free and ends the secondary effect.
 
 ### Raise Dead
 - **Source**: *Player's Handbook*, p. 268
@@ -77,10 +77,8 @@
 - **Duration**: 1 hour/level
 - **Saving Throw**: Fortitude negates (object) | **Spell Resistance**: Yes (object)
 - **Mechanics**:
-  - The subject of this spell gains magical buoyancy and floats on the surface of the water for the duration of the spell, despite its weight or normal buoyancy. It cannot swim below the surface of the water. Creatures that must breathe water can still do so. If the subject is underwater at the time this spell is cast, it rises toward the surface at a speed of 150 feet.
-    - The magic of the spell prevents the subject from taking damage from the speed of the ascent. This spell is particularly effective at raising sunken ships from the deep. If you know the exact details of the shipwreck (its appearance, its name, the date of its creation, its history, and the circumstances of its sinking), the vertical distance between you and the subject is not a factor.
-    - When cast to raise a shipwreck, the spell brings up all surviving fragments of the ship, along with any loose objects that are in contact with the ship or enclosed inside it.
-    - The ship and its fragments remain on the surface of the ocean until the spell’s duration ends, at which point the ship sinks again if it has not been repaired. (Multiple consecutive castings of the spell might be needed to keep the ship afloat long enough to be fully repaired.)
+  - **Buoyancy**: Target floats on the water's surface for the duration regardless of weight or normal buoyancy, and cannot swim below the surface (water-breathing creatures can still breathe). Underwater targets rise at `150 ft.` (no damage from ascent speed).
+  - **Shipwrecks**: If caster knows exact details of a shipwreck (appearance, name, creation date, history, sinking circumstances), vertical distance is ignored; raises all surviving fragments and loose objects inside or in contact. Ship sinks again when duration ends unless repaired.
 
 ### Raise Ghost
 - **Source**: *Ghostwalk*, p. 57; *Ghostwalk Update for D&D v.3.5*, p. 1
@@ -111,7 +109,7 @@
 - **Target**: You
 - **Duration**: 1 minute/level
 - **Mechanics**:
-  - You gain a +2 enhancement bonus to Strength, and your unarmed attacks deal lethal instead of nonlethal damage. You are considered armed. The spell has no other effect; you can cast spells and manipulate objects normally.
+  - Caster gains a `+2` enhancement bonus to Strength, unarmed attacks deal lethal instead of nonlethal damage, and caster is considered armed (can cast spells and manipulate objects normally).
 
 ### Rapid Burrowing
 - **Source**: *Spell Compendium*, p. 166
@@ -123,7 +121,7 @@
 - **Duration**: 10 minutes/level
 - **Saving Throw**: Fortitude negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - This spell increases the touched creature’s burrow speed by 20 feet. It has no effect on other modes of movement, nor does it grant the subject a burrow speed or the ability to burrow through stone if the creature cannot already do so.
+  - **Effect**: Increases target's burrow speed by `+20 ft.` (no effect on other movement modes; does not grant a burrow speed or ability to burrow through stone if target lacks it).
 
 ### Raptor Cloud
 - **Source**: *Secrets of Sarlona*, p. 129
@@ -136,7 +134,7 @@
 - **Saving Throw**: Reflex half (see text) | **Spell Resistance**: Yes
 - **Mechanics**:
   - Grants concealment, soft cover (+4 AC, no Reflex bonus, no Hide), and +5 bonus on Jump and Tumble checks.
-  - Creatures making melee attacks against you (except with reach weapons, though natural reach still triggers) take 1d8 slashing damage (no save; SR applies).
+  - Creatures making melee attacks against caster (except with reach weapons, though natural reach still triggers) take 1d8 slashing damage (no save; SR applies).
   - As a standard action, expend the cloud against one adjacent creature/object for 6d8 damage (Reflex half), ending the spell.
 
 ### Raptor's Sight
@@ -190,7 +188,7 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - Rary's arcane conversion allows you to exchange a prepared wizard spell for another spell of equal or lower level. For instance, upon casting this spell, you could choose to lose a prepared fly spell and have fireball prepared in its place. The replacement spell must be one already scribed in your spellbook. The new spell is now prepared and ready to cast as normal, just as though you had prepared it when you last studied your spells.
+  - **Effect**: Caster exchanges one prepared wizard spell for another spell of equal or lower level already scribed in caster's spellbook; the new spell is immediately prepared and ready to cast.
 
 ### Rary's Interplanar Telepathic Bond
 - **Source**: *Planar Handbook*, p. 104
@@ -272,7 +270,7 @@
 - **Duration**: 1 minute/level
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - For the duration of the spell, you are protected against ranged touch attacks, including ray spells and ray attacks made by creatures. Any ray attack directed at you is automatically reflected harmlessly away.
+  - **Effect**: Automatically reflects harmlessly away any ranged touch attack (including ray spells and creature ray attacks) directed at caster.
   - **Focus**: A glass prism.
 
 ### Ray of Clumsiness
@@ -285,4 +283,4 @@
 - **Duration**: 1 minute/level
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You must succeed on a ranged touch attack with the ray to strike a target. The energy of the ray stiffens the subject’s muscles and joints, making it more difficult for the subject to move. The subject takes a penalty to Dexterity equal to 1d6+1 per two caster levels (maximum penalty 1d6+5, minimum Dexterity 1).
+  - **Effect**: Ranged touch attack; target takes a `1d6 + 1 per 2 caster levels` penalty to Dexterity (max `1d6+5`, min Dexterity `1`).

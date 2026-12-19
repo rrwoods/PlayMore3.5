@@ -8,8 +8,9 @@
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: Fortitude partial; see text | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You create a terrible sphere that destroys anything it touches. The sphere flies up to 30 feet per round. The sphere stops moving when it enters a space containing a creature, automatically striking it. You must actively direct it to a new target as a move action.
-  - 200 A sphere of ultimate destruction destroys everything it touches When struck by the sphere, a subject takes 2d6 points of damage per caster level (maximum 40d6). Any creature reduced to 0 or fewer hit points by this spell is disintegrated, leaving behind only a trace of fine dust (though its equipment is unaffected). When used against an object, the sphere disintegrates as much as one 10-foot cube of nonliving matter. A creature or object that makes a successful Fortitude save is partially affected, taking only 5d6 points of damage. If this damage reduces the creature or object to 0 or fewer hit points, it is disintegrated. The effects of the sphere count as a disintegrate spell for the purpose of destroying a wall of force or any other spell or effect specifically affected by disintegrate. If the sphere moves beyond the spell’s range, it winks out.
+  - **Movement**: Flies up to `30 ft./round`; stops when entering a creature's space and automatically strikes it. Redirecting to a new target requires a move action. Winks out if it moves beyond spell range.
+  - **Damage & Disintegration**: Struck subject takes `2d6/CL` damage (max `40d6`); Fortitude partial reduces damage to `5d6`. Any creature reduced to `0` or fewer hp is disintegrated, leaving fine dust (equipment unaffected).
+  - **Objects & Force Effects**: Disintegrates up to one 10-ft. cube of nonliving matter on a failed save (or `5d6` damage on a successful save; disintegrated if reduced to `0` or fewer hp). Counts as *disintegrate* for destroying *wall of force* and similar effects.
   - **Material Component**: A pinch of dust from a disintegrated creature.
 
 ### Spiderbind

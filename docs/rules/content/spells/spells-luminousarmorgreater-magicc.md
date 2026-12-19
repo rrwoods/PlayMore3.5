@@ -38,7 +38,7 @@
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
   - Appears in an adjacent square above one creature within range and drops onto it, attacking as it falls (target is flat-footed against this initial attack).
-  - Acts after your turn each round; pursues fleeing targets. If target dies or escapes, waits for you to direct it to another target (free action); cannot be directed to another target while original target lives within range, nor commanded to do anything except attack or wait (defend itself). Vanishes when duration expires.
+  - Acts after the caster's turn each round; pursues fleeing targets. If target dies or escapes, waits for the caster to direct it to another target (free action); cannot be directed to another target while original target lives within range, nor commanded to do anything except attack or wait (defend itself). Vanishes when duration expires.
   - **Lesser Luminous Assassin (CR 1)**: Male human rogue 1, N Medium humanoid (human, extraplanar); Init +6; Senses Listen +4, Spot +4; AC 15, touch 13 `[flat-footed truncated]`; hp 7 (1 HD); Fort +1, Ref +4, Will +0; Speed 30 ft.; Melee mwk rapier +2 (1d6+1/18–20); Ranged mwk shortbow +4 (1d6/x3); BAB +0; Sneak Attack +1d6 `[OCR "1d5"]`; Str 12, Dex 15, Con 13, Int `[truncated]`, Wis 10, Cha 8; Feats Dodge, Improved Initiative.
   - **Focus**: A serrated dagger.
 
@@ -51,7 +51,7 @@
 - **Target**: You
 - **Duration**: 1 round/level
 - **Mechanics**:
-  - This spell causes your eyes to glow with an unearthly radiance. The glow from your eyes provides light as per the light spell. Each creature within a 20-foot radius of you is dazzled as long as they remain with range. Sightless creatures are unaffected.
+  - **Effect**: Caster's eyes shed light as *light*; creatures within 20 ft. of the caster are dazzled while in range (sightless creatures unaffected).
 
 ### Luminous Swarm
 - **Source**: *Complete Mage*, p. 110
@@ -63,14 +63,15 @@
 - **Duration**: 5 rounds
 - **Saving Throw**: Reflex partial | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You create a swarm of faintly luminous motes of pure force that engulf one creature, obscuring its vision. If the target relies on sight, all its attacks have a 20% miss chance while the motes last.
-  - The motes also deal 1d6 points of damage each round. The target can attempt a Reflex save each round to avoid the damage.
-  - If a subject under the effects of luminous swarm is targeted by fever dream (page 104), the two spells interact to create a greater effect. See the fever dream spell for details.
+  - **Effect**: Engulfs target in luminous force motes; if target relies on sight, all its attacks suffer a 20% miss chance.
+  - **Damage**: Deals `1d6` damage per round (Reflex save each round negates that round's damage).
+  - **Synergy**: Interacts with *fever dream* (*CM* 104) to create a greater effect.
 
 ### Lutzaen's Frequent Jaunt
 - **Source**: *Magic of Faerûn*, p. 106
 - **Mechanics**:
-  - **LUTZAEN'S FREQUENT JAUNT** Transmutation \[Teleportation\] Level: Sor/Wiz 5 Range: Close (25 ft. + 5 ft./2 levels) Duration: 1 round/2 levels As dimension door, except as noted above and that you can transfer yourself once per round as a move-equivalent action that does not provoke an attack of opportunity.
+  - Transmutation \[Teleportation\] | Level: Sor/Wiz 5 | Range: Close (25 ft. + 5 ft./2 levels) | Duration: 1 round/2 levels
+  - **Effect**: Functions like *dimension door*, except the caster can teleport once per round as a move-equivalent action without provoking attacks of opportunity.
 
 ### Mace of Odo
 - **Source**: *Player's Guide to Faerûn*, p. 106
@@ -82,7 +83,9 @@
 - **Duration**: 1 round/level
 - **Saving Throw**: Fortitude negates; see text | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You create a glowing mace of force that appears in your hand. You must make a melee touch attack to strike a target with the mace. If it hits, the mace of Odo deals 1d6 points of force damage per caster level (maximum 10d6). An undead target takes an additional +1 point of damage per caster level (maximum +10). Any creature struck by the mace must make a Fortitude save or be paralyzed for 1 round. You may attack once with the mace of Odo on the same round that you summoned it.
+  - **Attack**: Creates a glowing mace of force in the caster's hand; melee touch attack (caster may attack once on the round summoned).
+  - **Damage**: Deals `1d6` force damage per caster level (max `10d6`), plus `+1` per caster level (max `+10`) against undead.
+  - **Condition**: Struck creature must succeed on a Fortitude save or be paralyzed for 1 round.
 
 ### Maddening Scream
 - **Source**: *Spell Compendium*, p. 135
@@ -94,7 +97,7 @@
 - **Duration**: 1d4+1 rounds
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
-  - This spell makes it impossible for the victim to do anything other than race about caterwauling. The creature must move its speed each turn, unless somehow prevented, and can take no other action. The spell gives the subject a –4 penalty to Armor Class, its Reflex saving throws fail except on a roll of 20, and the subject cannot use a shield.
+  - **Effect**: Victim must move its speed each turn (unless prevented) and can take no other action; takes a `-4` penalty to AC, cannot use a shield, and fails all Reflex saves except on a natural 20.
 
 ### Maddening Whispers
 - **Source**: *Spell Compendium*, p. 135
@@ -106,9 +109,11 @@
 - **Duration**: 1 round/level
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You can choose to inflict one of the following conditions upon any creatures that fail their saving throws.
-  - Lucent lance bores a hole through a shadow Hysteria: The subjects fall into fits of uncontrollable laughing or crying (equal chance for either). This hysteria affects subjects as though they were nauseated; they are unable to attack, cast spells, concentrate on spells, or do anything else requiring attention. The only action a subject can take is a single move action per turn. Panic: The subjects become panicked. If cornered, a panicked creature cowers.
-  - Violent Hallucinations: The subjects perceive any nearby creatures as dangerous enemies, attacking the nearest ones and fighting until the subjects are slain or until no more creatures are in sight. Stupor: The subjects curl up on the floor and remain oblivious to events around them. Characters in a stupor are effectively stunned and prone.
+  - **Effect**: Caster chooses one condition to inflict on targets that fail their Will saves:
+    - **Hysteria**: Uncontrollable laughing or crying (50% each); acts as nauseated (only a single move action per turn).
+    - **Panic**: Subjects become panicked (cower if cornered).
+    - **Violent Hallucinations**: Subjects perceive nearby creatures as enemies and attack the nearest ones until slain or no creatures remain in sight.
+    - **Stupor**: Subjects curl up on the floor, effectively stunned and prone.
 
 ### Maelstrom
 - **Source**: *Spell Compendium*, p. 135
@@ -120,8 +125,9 @@
 - **Duration**: 1 round/level
 - **Saving Throw**: Reflex negates; see text | **Spell Resistance**: No
 - **Mechanics**:
-  - Maelstrom causes a deadly vortex to form in water. A body of water in which you form the maelstrom must be at least 120 feet wide and 60 feet deep, or the spell is wasted.
-  - Waterborne creatures or objects within 50 feet of the vortex (below and on all sides) must make successful Reflex saves or be sucked in. Trained swimmers can attempt Swim checks instead if their skill modifier is higher than their Reflex save bonus. Waterborne vessels avoid being sucked in if their operators make Profession (sailor) checks against the same DC as the spell’s saving throw. These creatures and objects take 3d8 points of damage upon being sucked in. Once inside, creatures and objects take 3d8 points of bludgeoning damage each round at the beginning of your turn. They remain trapped for 2d4 rounds, after which time they are ejected to any square adjacent to the bottom of the vortex (your choice). Ejected subjects might be sucked back into the vortex, but they receive a new Reflex save. Subjects of Large or smaller size are ejected from the bottom of the vortex. Larger subjects are ejected from the top.
+  - **Condition**: Must be cast in a body of water at least 120 ft. wide and 60 ft. deep, or spell is wasted.
+  - **Suction**: Waterborne creatures/objects within 50 ft. of the vortex must succeed on a Reflex save (trained swimmers may use Swim if higher; vessels use operator's Profession (sailor) check) or be sucked in, taking `3d8` damage.
+  - **Trapped**: Inside, creatures/objects take `3d8` bludgeoning damage each round at the start of the caster's turn for `2d4` rounds, then are ejected to a square adjacent to the bottom of the vortex (caster's choice; Large or smaller from bottom, Huge+ from top; may be sucked back in with a new save).
 
 ### Mage Armor
 - **Source**: *Player's Handbook*, p. 249
@@ -199,7 +205,8 @@
 - **Duration**: Concentration
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - A greater mage hand spell can lift an object and move it at will from a distance. As a move action, you can propel the target up to 20 feet in any direction, although the spell ends if the distance between you and the subject ever exceeds the spell’s range. A creature can negate the effect against an object it possesses with a successful Will save or if you fail to overcome its spell resistance. An object can be telekinetically manipulated as if with one hand. For example, a lever or rope can be pulled, a key can be turned, an object rotated, and so on, if the force required is within the weight limitation. The spell has an effective Strength of 10.
+  - **Effect**: Telekinetically lifts and moves target (up to 40 lb.) up to 20 ft. in any direction as a move action (ends if distance exceeds range); effective Str 10 (can manipulate as one hand, e.g., pull lever, turn key, rotate).
+  - **Defense**: A creature may negate the effect on an attended object with a Will save or if SR blocks.
 
 ### Magical Backlash
 - **Source**: *Drow of the Underdark*, p. 62
@@ -266,10 +273,8 @@
 - **Duration**: 10 minutes/level
 - **Saving Throw**: None | **Spell Resistance**: No (see text)
 - **Mechanics**:
-  - As [*protection from Taint*](spells-protectionfromar-ps.md#protection-from-taint), except that it encompasses a much larger area and its duration is longer. Unlike *protection from Taint*, this spell has a special function that you may choose when casting the spell. A magic circle can be focused inward rather than outward.
-    - In this case, it serves as an immobile, temporary magical prison for a called creature.
-    - The creature cannot cross the circle's boundaries. (See Calling in the *Player's Handbook* for more information on using this spell in conjunction with calling spells.) You must beat a creature's spell resistance in order to keep it at bay (as in the third function of *protection from evil*), but the deflection and resistance bonuses and the protection from mental control apply regardless of enemies' spell resistance.
-    - If a creature too large to fit into the spell's area is the subject of the spell, the spell acts as a normal *protection from Taint* spell for that creature only. This spell is not cumulative with *protection from Taint* and vice versa.
+  - **Effect**: Functions like [*protection from Taint*](spells-protectionfromar-ps.md#protection-from-taint) with a larger area and longer duration (does not stack with *protection from Taint*). Subjects too large to fit in the area receive only normal *protection from Taint*.
+  - **Inward Focus**: May be focused inward at casting as an immobile temporary prison for a called creature (cannot cross boundaries). Caster must overcome SR to keep it at bay, though deflection/resistance bonuses and mental control protection apply regardless of SR.
 
 ### Magic Convalescence
 - **Source**: *Player's Handbook II*, p. 118
@@ -281,5 +286,5 @@
 - **Duration**: 1 round/level
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - You heal 1 hit point per spell level of each spell cast within the area; the effect of each spell cast resolves prior to your receiving the healing.
+  - The caster heals `1` hp per spell level of each spell cast within the area; each spell resolves before the caster receives healing.
   - **Material Component**: A specially prepared, scented ointment.

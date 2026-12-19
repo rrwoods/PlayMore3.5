@@ -21,8 +21,8 @@
 - **Duration**: 10 minutes/level
 - **Saving Throw**: Will negates; see text | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You and the other target switch locations, as if simultaneously using dimension door spells (PH 221) and exchange appearances, as if using disguise self spells (PH 222) to appear as each other. Your target can negate this spell with a successful saving throw. If you or your target exceed the capacity of the dimension door spell or if you and your target have bodies that are so different that the disguise self spell could not disguise you as your target, this spell fails.
-  - Magic that penetrates disguises (such as true seeing) reveals the identities of you and your target. Otherwise, you are considered to be disguised as your target and vice versa for the duration of the spell. You get a +10 bonus on Disguise checks to impersonate the target. When the spell ends, you and your target revert to your true appearances in your current locations. You do not switch places again.
+  - **Swap**: Caster and target switch locations (as simultaneous *dimension door*) and exchange appearances (as *disguise self*). Will save negates; spell fails if either exceeds *dimension door* capacity or bodies are too different for *disguise self*.
+  - **Disguise**: `+10` bonus on Disguise checks to impersonate each other (pierced by *true seeing* or similar). When duration ends, both revert to true appearances in current locations (do not swap back).
 
 ### Transmute Metal to Wood
 - **Source**: *Player's Handbook*, p. 294
@@ -61,11 +61,9 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: Reflex Half; See Text | **Spell Resistance**: No
 - **Mechanics**:
-  - You transform natural, uncut, or unworked rock of any sort into an equal volume of red-hot molten lava. All creatures in the spell’s area that make successful Reflex saves take 6d6 points of fire damage, provided they can physically escape the area on their next turn.
-    - Creatures that fail their saves, or those unable to escape the area, take 20d6 points of fire damage in each round they remain in the area. Creatures in the lava have their speed reduced to 5 feet and take a –2 penalty on attack rolls and to Armor Class. Even after leaving the area of the spell, creatures that were exposed to the lava take half damage (either 3d6 or 10d6) for 1 additional round.
-    - If transmute rock to lava is cast upon the ceiling of a cavern or tunnel, the lava falls to the floor and spreads out in a 15-foot-radius pool at a depth of approximately 1-1/2 feet. The rain of lava deals 2d6 points of fire damage to anyone caught directly beneath (Reflex half). In addition, creatures take 10d6 points of fire damage each round when they are caught in the area of the pool.
-    - Although constructions of worked stone can’t be targeted with this spell, casting it on unworked stone below or adjacent to such structures deals 10d6 points of fire damage per round to any part of the structure in contact with the lava. Wooden structures in contact with lava instantly burst into flame.
-    - The lava cools naturally from its surface toward its center, and it no longer deals fire damage after 2d6 hours as it slowly reverts to stone. Though a 15-foot-radius pool can take as long as two days to completely cool, the core of a 10-foot cube of lava might remain molten for a month or more. Magical or enchanted stone is not affected by the spell.
+  - **Area & Damage**: Converts natural, uncut, unworked nonmagical rock into molten lava (magical/enchanted stone unaffected). Creatures making a Reflex save take `6d6` fire damage if they can physically escape on their next turn; those failing or unable to escape take `20d6` fire damage per round in the area (speed reduced to 5 ft., `-2` penalty on attack rolls and AC), plus half damage (`3d6` or `10d6`) for 1 round after leaving.
+  - **Ceiling Cast**: Lava falls into a 15-ft.-radius, 1.5-ft.-deep pool; falling lava deals `2d6` fire damage (Reflex half), and pool deals `10d6` fire damage/round.
+  - **Structures & Cooling**: Unworked lava adjacent to/below worked stone structures deals `10d6` fire damage/round to contacted parts; wooden structures in contact ignite immediately. Lava stops dealing damage after `2d6` hours (pool cools in up to 2 days; 10-ft. cube core may stay molten 1+ month).
 
 ### Transmute Rock to Mud
 - **Source**: *Player's Handbook*, p. 295
@@ -170,7 +168,8 @@
 - **Duration**: 1 hour/level
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - The touched animal or magical beast gets a 20-foot enhancement bonus to its speed, and it can hustle without taking damage or becoming fatigued as long as the spell is in effect. While bearing The treasure scent spell allows a spellcaster to sniff out riches a rider, the mount no longer attacks in combat. The steed willingly bears its rider into battle; it just can’t use its own natural weapons for the duration of the spell.
+  - **Effect**: Target animal or magical beast gains `+20 ft.` enhancement bonus to speed and can hustle without taking damage or becoming fatigued.
+  - **Combat Restriction**: While bearing a rider, the mount willingly enters battle but cannot attack with its natural weapons.
 
 ### Treacherous Weapon
 - **Source**: *Exemplars of Evil*, p. 29
@@ -195,9 +194,8 @@
 - **Target**: You
 - **Duration**: 1 hour/level
 - **Mechanics**:
-  - You can detect copper, silver, gold, platinum, and gems within 30 feet, as well as differentiate between the five kinds of valuables.
-  - When you detect one of these types of valuables, the exact location of the source is not revealed—only its presence and direction.
-  - Whenever you come within 5 feet of the treasure, you can pinpoint its exact location. The spell can penetrate barriers, but 1 foot of stone, 1 inch of common metal, a thin sheet of lead, or 3 feet of wood or dirt blocks it.
+  - **Detection**: Detects copper, silver, gold, platinum, and gems within 30 ft., distinguishing between the five types; reveals presence and direction (pinpoints exact location within 5 ft.).
+  - **Barriers**: Blocked by 1 ft. of stone, 1 in. of common metal, a thin sheet of lead, or 3 ft. of wood or dirt.
 
 ### Tree Shape
 - **Source**: *Player's Handbook*, p. 296
@@ -236,7 +234,8 @@
 - **Duration**: 1 round/3 levels
 - **Saving Throw**: See text | **Spell Resistance**: No
 - **Mechanics**:
-  - This minor quake is not strong enough to damage structures. The effect lasts for 1 round per three caster levels, during which time any spellcaster on the ground in the area must succeed on a Concentration check (DC 15 + spell level) or lose any spell she is casting. A creature attempting to use a skill that would provoke attacks of opportunity (such as Disable Device, Heal, Open Lock, and Use Rope, among others) must succeed on a DC 15 Concentration check, or the action automatically fails and is wasted. Each creature in the area must make a Reflex save each round or be knocked prone.
+  - **Concentration & Skills**: Spellcasters on the ground in area must make a Concentration check (DC `15 + spell level`) or lose the spell; creatures attempting AoO-provoking skills (e.g., Disable Device, Heal, Open Lock, Use Rope) must make a DC 15 Concentration check or the action fails and is wasted.
+  - **Knockdown**: Creatures in area must make a Reflex save each round or be knocked prone (no structural damage).
 
 ### Tremorsense
 - **Source**: *Spell Compendium*, p. 224
@@ -247,9 +246,8 @@
 - **Target**: You
 - **Duration**: 10 minutes/level (D)
 - **Mechanics**:
-  - You can automatically pinpoint the location of any object or creature within 30 feet that is in contact with the ground.
-  - Arcane
-  - **Focus**: A fleck of skin from a creature that has tremorsense.
+  - **Effect**: Automatically pinpoint the location of any object or creature within 30 ft. in contact with the ground.
+  - **Arcane Focus**: A fleck of skin from a creature that has tremorsense.
 
 ### Triadspell
 - **Source**: *Spell Compendium*, p. 224
@@ -260,7 +258,8 @@
 - **Target**: You
 - **Duration**: Instantaneous
 - **Mechanics**:
-  - You alter one of your prepared spells so that you can cast it three times before it is expended. The prepared spell must be of 3rd level or lower, and once the triad spell is cast, you can cast the altered spell two additional times (a total of three times) before it is expended. The altered spell functions normally and requires components or XP for each use as if you were casting three separate spells. If you later choose to prepare a different spell in that spell slot, any extra castings provided by the triad spell are lost. You cannot cast triad spell more than once upon a single prepared spell.
+  - **Effect**: Alters one prepared spell of 3rd level or lower so it can be cast three times before being expended (requires components/XP for each casting).
+  - **Restrictions**: Extra castings are lost if a different spell is prepared in that slot; cannot be cast more than once on the same prepared spell.
 
 ### Triple Mask
 - **Source**: *Player's Guide to Faerûn*, p. 116
@@ -272,13 +271,10 @@
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: Will disbelief (if interacted with) | **Spell Resistance**: No
 - **Mechanics**:
-  - You create three shadow duplicates of yourself. These images look, sound, and smell like you but are intangible. You can switch your perceptions to any shadow or your own body as a free action on your turn. When you use the perceptions of a shadow, it mimics your actions (including speech) unless you concentrate on making it act differently.
-    - Any shadows you are not controlling remain motionless and unreactive. If you desire, any spell you cast whose range is touch or greater can originate from a controlled shadow instead of from you. (The shadows are quasi-real—just real enough to cast spells that you originate.) A shadow can cast only spells that affect shadows on itself.
-    - The shadows behave like the servant conjured by an unseen servant spell. They are mindless, so while they can perform simple tasks such as opening doors, they cannot perform complex tasks such as puzzle solving. A controlled shadow can also be programmed to move in a particular direction or to a location you know.
-    - It moves at You enter a normal tree, which must be large enough to accommodate your body in all three dimensions. You can remain hidden within it for as long as you desire, up to 1 day. While you remain inside it, the tree nourishes and heals you. You have no need to breathe or eat, and you regain a number of lost hit points equal to your character level for each hour spent in the tree.
-    - If you remain inside for an entire day, you receive the benefit of a heal spell. The tree also grants you total cover and protects you from extreme heat or cold, rain, sunlight, snow, and all other environmental conditions.
-    - You can hear but not see your speed and continues to move in this manner until either it reaches its destination or you shift your perceptions to it and program it to go somewhere else. If you use dimension door, teleport, plane shift, or a similar spell that removes you from the same plane as the shadows, even momentarily, the spell ends.
-    - Normally this spell is used to give you several false bodies—one that acts as a safe haven for casting spells (similar to project image) and the other two as distractions.
+  - **Duplicates**: Creates three intangible shadow duplicates (look, sound, smell like caster) that act like *unseen servant* (mindless; simple tasks only).
+  - **Perception & Control**: Free action on caster's turn to shift perceptions to any shadow or caster's body; the controlled shadow mimics caster's actions/speech unless caster concentrates to direct it differently (uncontrolled shadows remain motionless). Programmed shadows move at the caster's speed toward a known location or direction until arriving or reprogrammed.
+  - **Spellcasting**: Any spell with range touch or greater cast by the caster may originate from a controlled shadow instead (shadows can only cast shadow-affecting spells on themselves).
+  - **Termination**: Ends immediately if the caster uses *dimension door*, *teleport*, *plane shift*, or similar to leave the shadows' plane, even momentarily.
 
 ### Trip Vine
 - **Source**: *Heroes of Battle*, p. 128

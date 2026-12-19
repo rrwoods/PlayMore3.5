@@ -71,11 +71,10 @@
 - **Duration**: 1 round/2 levels
 - **Saving Throw**: Reflex partial; see text | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You must succeed on a ranged touch attack with the ray to strike a target. A target struck takes 2d6 points of cold damage. A creature struck must succeed on a Reflex save or be encased in a 5-inch-thick sheath of ice and be immobilized (and thus helpless). A creature encased in ice takes 2d6 points of cold damage each round until freed.
-    - A target encased in ice is aware and breathes normally but cannot speak or move other than to attempt to escape by making a Strength check (see below). It can still execute purely mental actions, such as using a spell-like ability.
-    - A spellcaster can cast a spell with no verbal or somatic component as long as the spell lacks a focus or material component, or the material component, focus, or divine focus is already in the spellcaster’s hand. The ice blocks line of effect. A winged creature cannot flap its wings and falls. A swimmer can’t swim but, because ice floats, the encased swimmer will rise to the surface and bob about.
-    - A DC 22 Strength check breaks the ice, freeing the encased creature. Creatures other than the target can also attack the ice. The ice has hardness 0 and 15 hit points. When the duration of the spell expires, the ice melts and the encased creature is freed.
-    - Damage that would harm the creature must first deal enough damage to destroy the ice before the creature takes damage, and damage dealt to the ice is subtracted from damage that would be dealt to the creature.
+  - **Attack & Initial Damage**: Ranged touch attack; hit deals `2d6` cold damage.
+  - **Encasement**: Target struck must succeed on a Reflex save or be encased in a 5-inch-thick sheath of ice, becoming immobilized (and thus helpless) and taking `2d6` cold damage each round until freed.
+  - **Encased Limitations**: Target is aware and breathes normally, cannot speak or move (except Strength checks to escape), and can take purely mental actions (e.g., spell-like abilities). Can cast spells with no V or S components if the spell has no M/F/DF or the M/F/DF is already in hand. Ice blocks line of effect. Winged creatures cannot flap wings and fall; swimmers cannot swim and float to the surface.
+  - **Escape & Destruction**: Breaks on a DC 22 Strength check or when destroyed (hardness 0, 15 hp). Melts when duration expires, freeing the creature. Damage that would harm the creature must first destroy the ice; damage dealt to the ice is subtracted from damage dealt to the creature.
 
 ### Freeze Armor
 - **Source**: *Frostburn*, p. 94
@@ -101,8 +100,11 @@
 - **Duration**: 1 minute/level
 - **Saving Throw**: Reflex partial; see text | **Spell Resistance**: No
 - **Mechanics**:
-  - A bank of freezing mist billows out from the point you designate, obscuring all sight (including darkvision) beyond 5 feet. A creature within 5 feet has concealment, while creatures farther away have total concealment. Each round on your turn, the frigid mist deals 1d6 points of cold damage to each creature and object within it. The fog is so thick that any creature attempting to move through it progresses at a maximum speed of 5 feet (regardless of its normal speed) and takes a –2 penalty on melee attack rolls and damage rolls and a –6 penalty on ranged weapon attack rolls (but not ranged spell attack rolls). A creature or object that falls into the fog from above is slowed, so that each 10 feet of mist it passes through effectively reduces overall falling damage by 1d6.
-  - Freezing fog also coats all solid surfaces in its area with a slick, icy rime, and on your turn each round, each creature in the area of the fog must make a successful Reflex save or fall prone. A creature that manages to stand must make a DC 10 Balance check in order to move, falling prone if it fails its save by 5 or more. Creatures in the fog can’t take a 5-foot step. A severe wind disperses the cloud in 1 round. The spell does not function underwater.
+  - **Obscurement**: Obscures all sight (including darkvision) beyond 5 ft.; creatures within 5 ft. have concealment, farther away have total concealment.
+  - **Cold Damage**: Deals `1d6` cold damage each round on the caster's turn to each creature and object in the area.
+  - **Movement & Combat Penalties**: Maximum speed through the fog is 5 ft.; `-2` penalty on melee attack and damage rolls; `-6` penalty on ranged weapon attack rolls (not ranged spell attack rolls). Falling creatures/objects reduce falling damage by `1d6` per 10 ft. of mist passed through.
+  - **Icy Surface**: Solid surfaces are coated in slick rime. Each round on the caster's turn, creatures in the area must succeed on a Reflex save or fall prone. Standing creatures must succeed on a DC 10 Balance check to move, falling prone if failing the save by 5 or more. Creatures in the fog cannot take 5-foot steps.
+  - **Restrictions**: Severe wind disperses the cloud in 1 round. Does not function underwater.
 
 ### Freezing Glance
 - **Source**: *Frostburn*, p. 95
@@ -125,8 +127,8 @@
 - **Target**: You
 - **Duration**: 10 min./level (D)
 - **Mechanics**:
-  - Gain a +5 circumstance bonus on Diplomacy and Gather Information checks made to influence or gain information from creatures with Intelligence scores of 3 or higher that are not already hostile toward you.
-  - Does not alter your appearance significantly and provides no bonus on Disguise checks.
+  - `+5` circumstance bonus on Diplomacy and Gather Information checks to influence or gain information from non-hostile creatures with Intelligence 3 or higher.
+  - Does not alter the caster's appearance significantly; grants no Disguise bonus.
 
 ### Friendly Fire
 - **Source**: *Exemplars of Evil*, p. 27
@@ -138,7 +140,7 @@
 - **Duration**: Instantaneous or 1 round/level (see Mechanics)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - Deflects a ranged attack or ranged touch attack targeting you toward another target within 30 feet, using the original attack roll.
+  - Deflects a ranged attack or ranged touch attack targeting the caster toward another target within 30 ft., using the original attack roll.
   - If cast as a full-round action instead of an immediate action, duration becomes 1 round/level.
 
 ### Friend to Foe
@@ -176,8 +178,9 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: Reflex half | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You breathe a cone of intense cold at your foes. The spell deals 1d4 points of cold damage per two caster levels (maximum 5d4). In addition, all creatures damaged by the frost breath that fail their Reflex save are dazed for 1 round by the sudden shock of cold.
-  - **Material Component**: Three drops of water or fragments of ice (which are held in a cupped palm and blown toward the target).
+  - **Damage**: Cone deals `1d4` cold damage per 2 caster levels (max `5d4`).
+  - **Condition**: Damaged creatures failing their Reflex save are dazed for 1 round.
+  - **Material Component**: Three drops of water or fragments of ice.
 
 ### Frostburn
 - **Source**: *Frostburn*, p. 95
@@ -263,9 +266,15 @@
 - **Duration**: Concentration, up to 1 round/level
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Creatures that fail their save become affected by the haunting fugue in semirandom ways. On each affected creature’s turn (as long as it remains in the affected area), you make a Perform check. The check result determines how the victim’s mind and body are affected by the spell. You can select any of the effects for which your Perform check equals or exceeds the required DC.
-  - DC Result 15 Victim takes 3d6 points of nonlethal damage 20 Victim takes 3d6 points of sonic damage 25 Victim is knocked prone 30 Victim is nauseated for 1 round 35 Victim is stunned for 1 round 40 Victim attacks nearest target All creatures that succeed on their saves against the spell are disoriented and take a –2 penalty on attack rolls and skill checks as long as they remain in the affected area.
-  - **Focus**: A miniature violin bow made of platinum worth 250 gp.
+  - **Successful Save**: Disoriented; `-2` penalty on attack rolls and skill checks while remaining in the area.
+  - **Failed Save**: On each affected creature's turn while in the area, the caster makes a Perform check and selects any single effect whose DC is met or exceeded:
+    - DC 15: `3d6` nonlethal damage.
+    - DC 20: `3d6` sonic damage.
+    - DC 25: Knocked prone.
+    - DC 30: Nauseated for 1 round.
+    - DC 35: Stunned for 1 round.
+    - DC 40: Attacks nearest target.
+  - **Focus**: Miniature platinum violin bow worth 250 gp.
 
 ### Furnace Within
 - **Source**: *Races of Eberron*, p. 185

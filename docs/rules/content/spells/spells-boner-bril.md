@@ -50,8 +50,8 @@
 - **Duration**: 3 rounds
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - A sudden confused look appears on your target's face as the words coining from his mouth become nonsense. The subject can't make himself understood through verbal communication. No matter how hard he tries, he can't speak a language, but only utters non-sense sounds. His ability to write is unimpeded. To cast a spell with a verbal component, the subject must succeed on a Concentration check; the DC equals this spell's save DC + level of the spell to be cast.
-  - If you cast bothersome babble on a creature currently affected by a previous casting of the spell, the second spell has a different effect. As long as both spells' durations last, the subject's speech is physically painful to it. In any round in which the creature speaks, it takes 1d8 points of damage. Treat this as continuous damage for the purpose of making Concentration checks to cast spells. When the first duration ends, this secondary effect is replaced by the normal effect of the spell.
+  - **Effect**: Target cannot make itself understood verbally or speak a language (utters only nonsense; writing is unimpeded). Casting a spell with a verbal component requires a Concentration check (DC equal to this spell's save DC + spell level).
+  - **Overlapping Castings**: Casting *bothersome babble* on a creature already affected causes its speech to be physically painful while both durations overlap: in any round it speaks, it takes 1d8 damage (treated as continuous damage for Concentration checks to cast spells).
 
 ### Bottle of Smoke
 - **Source**: *Spell Compendium*, p. 37
@@ -63,12 +63,9 @@
 - **Duration**: 1 hour/level
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - You create a plume of smoke that you capture in a special bottle you’re holding. If the bottle is thereafter opened before the spell duration expires, the smoke emerges to form a vaguely horselike creature made of wisps of smoke. It makes no sound, and anything that touches it simply passes through it.
-    - To mount this smoke horse, the would-be rider must make a DC 10 Ride check while holding the bottle in one hand. Anyone attempting to mount without the bottle simply passes through the horse’s form. Letting go of the bottle after mounting causes the rider to fall through the horse’s smoky form; he or she cannot thereafter remount without the intact bottle in hand.
-    - If the bottle is broken, the spell ends immediately and the rider (if mounted) falls to the ground. The smoke horse has a speed of 20 feet per caster level, to a maximum of 240 feet. It can send smoke billowing out behind it at the rider’s behest, leaving behind a bank of smoke 5 feet wide and 20 feet high as it moves.
-    - A severe wind, or magical wind of any kind, disperses the horse (and any smoke it has produced) instantly. Otherwise, the bank of smoke lasts 10 minutes, starting on the turn it was laid down. Starting or stopping the smoke trail is a free action. The mount and the smoke trail it produces give concealment to anyone behind them.
-    - The mount is immune to all damage and other attacks because material objects and spells simply pass through it. It cannot attack. The rider can return the smoke horse to the bottle, and thus pause the spell, at any time by simply uncorking it (a move action) and stoppering it again (another move action) in the next round after the horse is inside.
-    - If the bottle is reopened later, the spell reactivates with its remaining duration intact. Regardless of how much duration remains unused, the spell ceases functioning 24 hours after it is cast. If dispelled at any time while the bottle is corked, the spell ends.
+  - **Creation & Mounting**: Captures smoke in a held bottle; opening it before duration expires releases a silent smoky horse (speed 20 ft./caster level, max 240 ft.; cannot attack; immune to all damage and spells, which pass through it). Mounting requires a DC 10 Ride check while holding the bottle in one hand (letting go causes the rider to fall through; breaking the bottle ends the spell immediately).
+  - **Smoke Trail**: At rider's behest (start/stop as a free action), leaves a 5-ft.-wide, 20-ft.-high smoke bank lasting 10 minutes (grants concealment to anyone behind the mount or trail). Severe or magical wind disperses the horse and any smoke trail instantly.
+  - **Pausing & Expiration**: Rider can return the horse to the bottle to pause the duration by uncorking (move action) and stoppering it the next round (move action). Reopening resumes remaining duration, but the spell ceases functioning 24 hours after casting regardless of remaining duration (dispellable while corked).
   - **Focus**: An ornate, corked bottle worth at least 50 gp.
 
 ### Bottomless Hate
@@ -81,7 +78,7 @@
 - **Duration**: 1 round/level
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - Gain a +1 morale bonus per three caster levels on attack and damage rolls against your favored enemies. Suppressed by *calm emotions*.
+  - Caster gains a +1 morale bonus per three caster levels on attack and damage rolls against favored enemies. Suppressed by *calm emotions*.
 
 ### Brain Spider
 - **Source**: *Spell Compendium*, p. 38; *Expanded Psionics Handbook*, p. 219
@@ -93,12 +90,9 @@
 - **Duration**: 1 minute/level
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - For the duration of the spell, as a standard action, you can eavesdrop on the thoughts of up to eight other creatures at once, hearing as desired:
-  - * A creature’s surface thoughts.
-  - * Individual trains of thought in whatever order you desire.
-  - * One nugget of information per caster level from all the minds regarding one particular topic, thing, or being.
-  - * The thoughts and memories of one creature of the group in detail. Once per round, if you do not perform a detailed study of one creature’s mind, you can attempt (as a standard action) to implant a suggestion (PH 285) in the mind of any one of the affected creatures. The creature can make another Will saving throw to resist the suggestion, using the original save DC. (Creatures with special resistance to enchantment spells can use this resistance to keep from being affected by the suggestion.) Success on this saving throw does not negate the other effects of the brain spider for that creature.
-  - **Material Component**: A dead spider of any size or type. It must still have all eight legs.
+  - **Eavesdropping**: Each round as a standard action, caster can eavesdrop on up to eight affected creatures' thoughts, hearing as desired: (a) surface thoughts; (b) individual trains of thought in any order; (c) 1 nugget of information per caster level from all minds on a specific topic, thing, or being; or (d) detailed thoughts and memories of one creature.
+  - **Suggestion**: Once per round, if not performing a detailed study of one mind, caster can attempt (as a standard action) to implant a *suggestion* (*PH* 285) in any one affected creature (new Will save at original DC; special enchantment resistances apply; saving does not end *brain spider*).
+  - **Material Component**: A dead spider of any size or type with all eight legs intact.
 
 ### Brambles
 - **Source**: *Spell Compendium*, p. 38
@@ -110,9 +104,8 @@
 - **Duration**: 1 round/level
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - For the duration of the spell, the weapon deals both piercing and bludgeoning damage. It gains a +1 enhancement bonus on its attacks and also gains a +1 enhancement bonus per caster level on melee damage rolls (maximum +10). This spell works only on melee weapons with wooden striking surfaces. For instance, it does not work on a bow, an arrow, or a metal mace.
+  - **Weapon Enhancement**: Affects only melee weapons with wooden striking surfaces (not bows, arrows, or metal maces). Weapon deals both piercing and bludgeoning damage, and gains a +1 enhancement bonus on attack rolls and +1 enhancement bonus per caster level on melee damage rolls (max +10).
   - **Material Component**: A small thorn.
-  - Branch to branch allows a druid or ranger to swing through the trees like a monkey
 
 ### Branch to Branch
 - **Source**: *Spell Compendium*, p. 38
@@ -123,7 +116,7 @@
 - **Target**: You
 - **Duration**: 1 hour/level (D)
 - **Mechanics**:
-  - You gain a +10 competence bonus on Climb checks made in trees. As long as you remain at least 10 feet above the ground, you can brachiate (swing by branches and vines) in medium or dense forest, but not in sparse forest. When you brachiate, you gain a 10-foot enhancement bonus to your land speed and ignore the hampered movement penalties for undergrowth and other terrain features. You can charge while brachiating, but you can’t run. Naturally, some local conditions, such as areas of sparse forest, clearings, wide rivers, or other breaks in the forest canopy, might force you to return to the ground.
+  - **Climb & Brachiation**: Grants a +10 competence bonus on Climb checks in trees. While at least 10 ft. above ground in medium or dense forest (not sparse forest), caster can brachiate, gaining a +10-ft. enhancement bonus to land speed and ignoring hampered movement penalties for undergrowth and terrain (can charge while brachiating, cannot run).
 
 ### Break Enchantment
 - **Source**: *Player's Handbook*, p. 207
@@ -148,7 +141,8 @@
 - **Target**: Your breath weapon
 - **Duration**: 1 round
 - **Mechanics**:
-  - For this spell to function, you must have a breath weapon that uses fire or electricity, either as a supernatural ability or as the result of casting a spell such as dragon breath (page 73). When you successfully cast this spell, your breath weapon is suffused with bright light. In addition to taking the normal fire or electricity damage, creatures that fail their saving throws against the breath weapon are dazzled for 1 minute per caster level. Sightless creatures are not affected by breath flare.
+  - **Prerequisite**: Caster must have a fire or electricity breath weapon (supernatural ability or spell such as *dragon breath*).
+  - **Effect**: Target breath weapon is suffused with bright light; creatures failing their saving throws against the breath weapon are dazzled for 1 minute/caster level (sightless creatures are unaffected).
 
 ### Breath of the Jungle
 - **Source**: *Spell Compendium*, p. 39
@@ -171,9 +165,8 @@
 - **Target**: Your breath weapon
 - **Duration**: 1 round
 - **Mechanics**:
-  - For this spell to function, you must have a breath weapon, either as a supernatural ability or as the result of casting a spell such as dragon breath (page 73). When you successfully cast this spell, you choose one type of energy other than that normally associated with your breath weapon: acid, cold, electricity, fire, or sonic.
-    - You can modify your breath weapon to add an equal amount of the energy you choose. For example, a great wyrm red dragon whose breath weapon normally deals 24d10 points of fire damage could use this spell to produce a cone dealing 24d10 points of fire damage and 24d10 points of acid damage. Even opposed types of energy, such as fire and cold, can be combined using this spell.
-    - If you choose sonic energy, the save DC of your breath weapon is reduced by 2. When you use this spell to produce acid, cold, electricity, or fire energy, it is a spell of that type. For example, breath weapon admixture is an acid spell when you cast it to add acid damage to your breath weapon.
+  - **Prerequisite**: Caster must have a breath weapon (supernatural ability or spell such as *dragon breath*).
+  - **Effect**: Adds an equal amount of a chosen energy type (acid, cold, electricity, fire, or sonic) different from the breath weapon's normal energy type (even opposed types like fire and cold). Choosing sonic reduces the breath weapon's save DC by 2. Spell gains the descriptor of the chosen energy type.
 
 ### Breath Weapon Substitution
 - **Source**: *Spell Compendium*, p. 39
@@ -184,16 +177,14 @@
 - **Target**: Your breath weapon
 - **Duration**: 1 round
 - **Mechanics**:
-  - For this spell to function, you must have a breath weapon, either as a supernatural ability or as the result of casting a spell such as dragon breath (page 73). When you successfully cast this spell, you choose one type of energy other than that normally associated with your breath weapon: acid, cold, electricity, or fire. You can modify your breath weapon to use the selected energy type instead of its normal energy type. For example, an old red dragon whose breath weapon normally deals 16d10 points of fire damage could use this spell to produce a cone dealing 16d10 points of acid damage instead.
-  - When you use this spell to produce acid, cold, electricity, or fire energy, it is a spell of that type. For example, breath weapon substitution is an acid spell when you cast it to change your breath weapon to deal acid damage.
+  - **Prerequisite**: Caster must have a breath weapon (supernatural ability or spell such as *dragon breath*).
+  - **Effect**: Replaces the breath weapon's normal energy type with a chosen energy type (acid, cold, electricity, or fire) for the same amount of damage. Spell gains the descriptor of the chosen energy type.
 
 ### Briartangle
 - **Source**: *Player's Guide to Faerûn*, p. 100
 - **Mechanics**:
-  - You spit caustic saliva into your target's eyes with a successful ranged touch attack. A –4 penalty applies to the attack roll. The spittle blinds the target until it can wash its eyes with water or some other rinsing fluid. This spell has no effect on creatures without eyes or creatures that don't depend on eyes for vision.
-    - Transmutation Level: Initiate of Nature 4 This spell functions like entangle, except as follows. The entangling plants are changed to tangled briars covered with sharp thorns that grow to a height of 6 feet. Each entangled creature takes 1d8 points of piercing damage +1 point per two caster levels in the round it becomes entangled.
-    - In each subsequent round that it attempts to break free or move within the briars, it takes a like amount of damage. An entangled creature attempting to cast a spell within the briars must make a successful Concentration check (DC 20 + the spell's level) or lose the spell. The briars are thick and tall enough to grant cover to creatures within or behind them.
-    - This spell grants the subject the blindsight ability out to 30 feet. (For details, see page 290 of the Dungeon Master's Guide.)
+  - **Effect**: Functions like *entangle* (Initiate of Nature 4, Transmutation), except plants become 6-ft.-tall thorny briars that grant cover to creatures within or behind them.
+  - **Damage & Spellcasting**: Entangled creatures take 1d8 + 1 per two caster levels piercing damage in the round entangled and in each subsequent round they attempt to break free or move within the briars. Casting a spell while entangled requires a Concentration check (DC 20 + spell level) or the spell is lost.
 
 ### Briar Web
 - **Source**: *Spell Compendium*, p. 39
@@ -205,7 +196,8 @@
 - **Duration**: 1 minute/level
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - This spell causes grasses, weeds, bushes, and even trees to grow thorns and wrap and twist around creatures in or entering the area. The spell’s area becomes difficult terrain, and creatures move at half speed within the affected area. Any creature moving through the area also takes 1 point of nonmagical piercing damage for each 5 feet moved. A creature with freedom of movement or the woodland stride ability is unaffected by this spell.
+  - **Terrain & Damage**: Area becomes difficult terrain (half speed); creatures moving through take 1 nonmagical piercing damage per 5 ft. moved.
+  - **Immunity**: Creatures with *freedom of movement* or woodland stride are unaffected.
 
 ### Bridge of Sound
 - **Source**: *Savage Species*, p. 63
@@ -232,7 +224,7 @@
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: Reflex half | **Spell Resistance**: No
 - **Mechanics**:
-  - On casting and at the beginning of each of your later turns, deals 2d6 fire damage to any of your enemies in the area (3d6/round at 11th caster level, 4d6/round at 15th).
+  - On casting and at the beginning of each of the caster's later turns, deals 2d6 fire damage to any of the caster's enemies in the area (3d6/round at 11th caster level, 4d6/round at 15th).
   - Any area spell that deals cold damage eliminates the *bright worms* from its area.
 
 ### Brilliant Aura
@@ -255,7 +247,8 @@
 - **Duration**: 1 minute/level
 - **Saving Throw**: Will negates (harmless, object) | **Spell Resistance**: Yes (harmless, object)
 - **Mechanics**:
-  - You transform a single melee weapon, natural weap on, thrown weapon, or group of projectiles into a weapon with the brilliant energy special ability (DMG 224). If this spell is cast on arrows or crossbow bolts, the effect on a particular projectile ends after one use, whether or not the missile strikes its intended target. Treat shuriken as arrows, rather than as thrown weapons, for the purpose of this spell.
+  - **Effect**: Transforms one melee weapon, natural weapon, thrown weapon, or group of 50 projectiles into a weapon with the *brilliant energy* special ability (*DMG* 224).
+  - **Projectiles**: Effect on an individual arrow or crossbow bolt ends after one use (hit or miss); shuriken count as arrows rather than thrown weapons.
 
 ### Brilliant Emanation
 - **Source**: *Book of Exalted Deeds*, p. 92

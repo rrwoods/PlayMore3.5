@@ -19,7 +19,8 @@
 - **Duration**: 3 rounds/level
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - As [*invisibility to spirits*](spells-invisibilitysw-iv.md#invisibility-to-spirits), but the warded creature is invisible to all creatures who may have hostile intentions against it. Mindless creatures are not affected by the spell and can see the warded creature normally, since they are incapable of forming hostile intentions. Animals and other creatures with Intelligence scores lower than 5 are also not affected, since their motivations are based on survival, not on hostile intent. *Focus:* A white robe covered with handwritten symbols and verses.
+  - **Effect**: As [*invisibility to spirits*](spells-invisibilitysw-iv.md#invisibility-to-spirits), except the warded creature is invisible to all creatures with hostile intentions toward it (mindless creatures and creatures with Int `< 5` are unaffected).
+  - **Focus**: A white robe covered with handwritten symbols and verses.
 
 ### Invisibility to Spirits
 - **Source**: *Oriental Adventures*, p. 106
@@ -31,7 +32,8 @@
 - **Duration**: 10 minutes/level (D)
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - If a spirit fails its saving throw, it can't perceive the warded creatures and acts as though the warded creatures are not there. The warded creatures can move freely among spirits without being noticed, although they are perfectly visible to all other types of creatures. If a warded creature touches or attacks a spirit (even with a spell), the spell ends for all recipients. *Note:* A spirit gets one saving throw against the spell. It either sees all the warded creatures or none of them. *Material Component:* Red ink, with which you write prayers and scriptures on each warded creature.
+  - **Effect**: Spirits failing a single Will save (all-or-nothing across all warded creatures) cannot perceive warded creatures; touching or attacking a spirit (even with a spell) ends the spell for all recipients. Non-spirits see warded creatures normally.
+  - **Material Component**: Red ink used to write prayers and scriptures on each warded creature.
 
 ### Invoke Magic
 - **Source**: *Lords of Madness*, p. 212
@@ -44,7 +46,7 @@
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
   - Causes a flicker of magic to momentarily exist where magic cannot normally function (such as an *antimagic field*, dead magic area, or null-magic plane).
-  - Allows you to cast a single spell of 4th level or lower, which then ends *invoke magic*'s effect.
+  - Allows the caster to cast a single spell of 4th level or lower, which then ends *invoke magic*'s effect.
 
 ### Invoke the Cerulean Sign
 - **Source**: *Lords of Madness*, p. 211
@@ -123,8 +125,8 @@
 - **Source**: *Spell Compendium*, p. 125
 - **Level**: Cleric 4, Sorcerer/Wizard 4
 - **Mechanics**:
-  - This spell functions like stone bones (page 208), except that the subject creature’s skeleton changes to iron. The creature gains a +6 natural armor bonus to AC.
-  - **Arcane Focus**: A miniature skull made out of iron or steel.
+  - **Effect**: Functions like *stone bones* (*SpC* 208), except the target's skeleton becomes iron, granting a `+6` natural armor bonus to AC.
+  - **Arcane Focus**: A miniature skull made of iron or steel.
 
 ### Iron Construct
 - **Source**: *Eberron Campaign Setting*, p. 113
@@ -141,9 +143,9 @@
 - **Level**: Sorcerer/Wizard 7
 - **Components**: V, S, F, M
 - **Mechanics**:
-  - This spell functions like lesser ironguard, except that the subject you touch is immune to magic metal as well.
+  - **Effect**: Functions like *lesser ironguard*, except the target is immune to magic metal as well.
   - **Material Component**: A tiny shield of wood, glass, or crystal.
-  - **Focus**: A small nugget of adamantine worth 100 gp.
+  - **Focus**: A small nugget of adamantine worth `100` gp.
 
 ### Ironguard, Greater
 - **Source**: *Magic of Faerûn*, p. 97
@@ -152,7 +154,9 @@
 - **Target**: Creature touched
 - **Duration**: 1 round/level | **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - You or a creature you touch is immune to nonmagical metal and magic metal with less than a +3 enhancement bonus. Metal items pass through you, and you can walk through metal barriers such as iron bars. Spells, spelllike abilities, and supernatural effects affect you normally. If the spell expires while metal is inside you, the object is shunted out of your body (or you away from the metal, if it is an immovable object such as a set of iron bars). You and the object each take 1d6 points of damage as a result (ignoring the object's hardness for determining damage to it). Because you pass through metal, you may ignore armor bonuses from metal armor on opponents you attack with unarmed attacks. Material Component: A tiny shield of wood, glass, or crystal. Focus: A small nugget of adamantine worth 100 gp.
+  - **Effect**: Target is immune to nonmagical metal and magic metal with less than `+3` enhancement bonus; metal passes through the target and target can walk through metal barriers (e.g., iron bars), and unarmed attacks ignore armor bonuses from such metal armor. Spells, SLAs, and supernatural effects affect target normally.
+  - **Expiration**: If metal is inside the target when the spell ends, the object is shunted out (or target shunted away from immovable metal), dealing `1d6` damage to both target and object (ignoring object's hardness).
+  - **Material Component**: A tiny shield of wood, glass, or crystal. **Focus**: A small nugget of adamantine worth `100` gp.
 
 ### Ironguard, Lesser
 - **Source**: *Spell Compendium*, p. 125
@@ -164,7 +168,8 @@
 - **Duration**: 1 round/level
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - The subject of lesser ironguard becomes immune to nonmagical metal. Metal items (including metal weapons) simply pass through you, and you can walk through metal barriers such as iron bars. Magic metal affects you normally, as do spells, spell-like abilities, and supernatural effects. Attacks delivered by metal items (such as poison on a dagger) affect you normally. If the spell expires while metal is inside you, the metal object is shunted out of your body (or you away from the metal, if it is an immovable object such as a set of iron bars). You and the object each take 1d6 points of damage as a result (ignoring the object’s hardness for determining damage to it). Because you pass through metal, you can ignore armor bonuses from nonmagic metal armor on opponents you attack with unarmed attacks.
+  - **Effect**: Target is immune to nonmagical metal: metal passes through the target, target can walk through nonmagical metal barriers, and unarmed attacks ignore armor bonuses from nonmagical metal armor. Magic metal, spells, SLAs, supernatural effects, and secondary effects delivered by metal (e.g., poison on a dagger) affect target normally.
+  - **Expiration**: If metal is inside the target when the spell ends, it is shunted out (or target shunted away from immovable metal), dealing `1d6` damage to both target and object (ignoring object's hardness).
   - **Material Component**: A tiny shield of wood, glass, or crystal.
 
 ### Ironguts
@@ -177,7 +182,7 @@
 - **Duration**: 10 minutes/level
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You enable a creature to better fight off the effect of poison. The subject is filled with antitoxin and gains a +5 alchemical bonus on Fortitude saves against all kinds of poisons, whether injury, contact, ingestion, or inhalation. After the spell ends, the subject is nauseated for 1 round.
+  - **Effect**: Target gains a `+5` alchemical bonus on Fortitude saves against all poisons (injury, contact, ingestion, inhalation); nauseated for 1 round when the spell ends.
   - **Material Component**: A vial containing the diluted poison of four different creatures.
 
 ### Iron Scarf
@@ -203,7 +208,7 @@
 - **Duration**: 1 hour/level (D)
 - **Saving Throw**: Will negates (harmless, object) | **Spell Resistance**: Yes (harmless, object)
 - **Mechanics**:
-  - While this spell is in effect, the armor check penalty from the affected suit or suits of armor does not apply on Hide and Move Silently checks. Only wearers proficient in the armor’s use get this benefit when wearing the affected armor. The armor check penalty still applies to other skill checks as normal.
+  - **Effect**: Armor check penalty of affected armor does not apply to Hide or Move Silently checks for proficient wearers (still applies to all other skill checks).
 
 ### Ironthunder Horn
 - **Source**: *Spell Compendium*, p. 126
@@ -215,7 +220,7 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: Reflex negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You create a deep resonant vibration that can shake creatures off their feet. Creatures in the area must succeed on a Reflex saving throw or fall prone.
+  - **Effect**: Creatures in the cone must succeed on a Reflex save or fall prone.
 
 ### Ironwood
 - **Source**: *Player's Handbook*, p. 246

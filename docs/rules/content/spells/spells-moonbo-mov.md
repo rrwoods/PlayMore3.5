@@ -8,7 +8,8 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: Fortitude half (living target) or Will negates (undead target) | **Spell Resistance**: Yes
 - **Mechanics**:
-  - A moon bolt strikes unerringly against any living or undead creature in range. A living creature struck by a moon bolt takes 1d4 points of Strength damage per three caster levels (maximum 5d4). If the subject makes a successful Fortitude saving throw, the Strength damage is halved. An undead creature struck by a moon bolt must make a Will save or fall helpless for 1d4 rounds, after which time it is no longer helpless and can stand upright, but it takes a –2 penalty on attack rolls and Will saving throws for the next minute.
+  - **Living Target**: Strikes unerringly; deals `1d4` Strength damage per 3 caster levels (max `5d4`), Fortitude save halves.
+  - **Undead Target**: Strikes unerringly; Will save or fall helpless for `1d4` rounds, after which it can stand upright but takes a `-2` penalty on attack rolls and Will saves for `1` minute.
 
 ### Moonbow
 - **Source**: *Spell Compendium*, p. 144; *Spell Compendium Errata*, p. 1
@@ -20,7 +21,8 @@
 - **Duration**: Instantaneous or up to 3 rounds; see text
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
-  - This spell conjures three glowing motes of electricity. You direct any number of the motes to fly off and strike targets within the spell’s range. Multiple motes can be fired at the same target, or each can be sent against a separate target. You must succeed on a ranged touch attack with a mote to strike a target. Any creature struck by a mote takes 1d6 points of electricity damage per two caster levels (maximum 10d6). If you do not immediately fire all the motes created by the spell, you can choose to fire as many of the remaining ones as you wish as a standard action during the next round. If a round passes in which you do not fire one of your motes, the spell ends and all remaining motes vanish.
+  - **Effect**: Conjures `3` motes of electricity; ranged touch attack deals `1d6` electricity damage per 2 caster levels (max `10d6`) per mote. Multiple motes may target the same or separate creatures within range.
+  - **Action/Expiration**: Any unfired motes may be fired (as many as desired) as a standard action on the next round; if a round passes without firing a mote, the spell ends and remaining motes vanish.
   - **Material Component**: A small piece of moonstone.
 
 ### Moonfire
@@ -33,10 +35,9 @@
 - **Duration**: Instantaneous and 1 round/level; see text
 - **Saving Throw**: Reflex half and Will negates; see text | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Living creatures in the area of a moonfire spell feel an unnatural chill and take 1d8 points of damage per two caster levels (maximum 10d8). Undead and shapechangers take 1d8 points of damage per caster level (maximum 20d8). This application of the spell allows a Reflex save for half damage. All magical auras within the cone glow with a faint blue light for 1 round per caster level.
-    - Disguised, shapechanged, or polymorphed creatures and objects in the spell’s area at the time the spell is cast must make Will saves or immediately return to their normal forms. Even if the save succeeds, they remain covered in ghostly white outlines that show their true forms for 1 round per caster level. The entire area covered by the cone glows silver-white for 1 round per caster level.
-    - This radiance is as bright as the light of a full moon and negates electricity damage for 1 round per caster level unless the item or creature generating the electricity effect makes a caster level check (1d20 + item’s caster level or creature’s caster level) against a DC equal to 10 + your caster level.
-    - If an electricity effect is generated outside the glowing cone, the cone blocks the electricity effect unless the creature generating the effect succeeds on a caster level check. If an electricity effect is generated inside the glowing cone, the cone negates the electricity effect unless the creature generating the effect succeeds on a caster level check.
+  - **Damage**: Deals `1d8` damage per 2 caster levels (max `10d8`) to living creatures, or `1d8` damage per caster level (max `20d8`) to undead and shapechangers (Reflex half).
+  - **Aura/True Form**: Magical auras glow faint blue for `1 round/level`. Disguised, shapechanged, or polymorphed creatures/objects in the area when cast must make a Will save or revert to normal form; even on a success, ghostly white outlines reveal their true forms for `1 round/level`.
+  - **Light/Electricity**: Cone glows silver-white as bright as a full moon for `1 round/level`, negating or blocking electricity effects generated inside or outside the cone unless the creator succeeds on a caster level check (DC `10` + caster level).
 
 ### Moon Lust
 - **Source**: *Spell Compendium*, p. 143
@@ -48,8 +49,8 @@
 - **Duration**: 1 round/level
 - **Saving Throw**: Will partial | **Spell Resistance**: Yes
 - **Mechanics**:
-  - This spell instills in the target an obsessive fascination with the moon. If the target fails its save, it fixates on the moon, staring at the moon or imagining it in its mind, and is considered fascinated for the duration of the spell. If the saving throw is successful, the subject is instead dazzled for the duration of the spell. Sightless creatures are not affected by this spell.
-  - **Focus**: A silver ingot worth 5 gp.
+  - **Effect**: On a failed Will save, target becomes fascinated for the duration; on a successful save, target is dazzled for the duration instead. Sightless creatures are unaffected.
+  - **Focus**: A silver ingot worth `5 gp`.
 
 ### Moon Path
 - **Source**: *Spell Compendium*, p. 143
@@ -61,14 +62,10 @@
 - **Duration**: 1 minute/level (D)
 - **Saving Throw**: None; see text | **Spell Resistance**: No
 - **Mechanics**:
-  - Moon path allows you to create a stair or bridge from one spot to another. The effect is a railless ribbon of glowing white translucent force like a glass strip. The strip can be from 3 to 20 feet wide as you decide. (You can vary the width over the ribbon’s length if you want.) It sticks to its endpoints unshakably, even if these endpoints are in midair.
-    - At the time of casting, you designate up to one creature per caster level to receive extra protection while standing on or moving along the moon path. Protected creatures gain the benefit of a sanctuary effect. This functions like the 1st-level spell sanctuary except that the save DC is 15 + your Wis modifier, and any subject of the spell who attacks breaks the sanctuary effect for all subjects.
-    - Protected creatures also stick to the top of the moon path as though they have received spider climb spells. A creature loses both benefits immediately when it leaves the path. Unlike a wall of force, a moon path can be dispelled. It is otherwise similar to a wall of force in that it needs no supports and it is immune to damage of all kinds.
-    - A disintegrate spell blasts a hole in the path 10 feet square, leaving the rest of the path intact. (If the moon path is 10 feet wide or less, this merely creates a 10-foot gap.) A hit from a rod of cancellation, a sphere of annihilation, or Mordenkainen’s disjunction destroys a moon path.
-    - Spells and breath weapons cannot pass through a moon path, although dimension door, teleport, and similar effects can bypass the barrier. It blocks ethereal creatures as well as material creatures. Gaze attacks cannot operate through a moon path. A moon path must be straight, continuous, and unbroken when formed. If its surface would be interrupted by any object or creature, the spell fails.
-    - The bridge version of the spell must be created flat. The stair version cannot rise or descend any more sharply than 45 degrees.
-  - Arcane
-  - **Material Component**: A white handkerchief.
+  - **Effect**: Creates a railless, straight, continuous, unbroken ribbon of glowing white translucent force (3 to 20 ft. wide, width may vary) anchored unshakably at its endpoints (even in midair). Bridges must be flat; stairs cannot rise or descend steeper than 45 degrees. Fails if interrupted by any object or creature when formed.
+  - **Protection**: At casting, designate up to `1` creature/caster level to gain *sanctuary* (Will DC `15` + Wis modifier; any protected creature attacking breaks *sanctuary* for all) and *spider climb* while on the path (both lost immediately upon leaving).
+  - **Properties**: Needs no supports and is immune to all damage, but can be dispelled. *Disintegrate* blasts a 10-ft.-square hole (or 10-ft. gap if 10 ft. wide or less). Destroyed by *rod of cancellation*, *sphere of annihilation*, or *Mordenkainen's disjunction*. Blocks spells, breath weapons, gaze attacks, and ethereal/material creatures (*dimension door*, *teleport*, etc. bypass).
+  - **Material Component (Arcane)**: A white handkerchief.
 
 ### Moonweb
 - **Source**: *Player's Guide to Faerûn*, p. 106
@@ -80,10 +77,8 @@
 - **Duration**: 10 min./level
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
-  - When you cast this spell, you summon several pairs of mystical, disembodied jaws that fly about and attack your foes. These pairs of jaws may be commanded to attack separate targets, or multiple pairs may be sent to attack a single foe. The jaws originate at your location and fly out to attack their targets, moving at a fly speed of 40 feet with perfect maneuverability.
-    - You may redirect as many of the jaws as you desire as a standard action. Each round on your action, each pair of jaws automatically hits its target and deals 1d4 points of damage, or half that amount with a successful Reflex save. A creature targeted by multiple pairs of jaws in a single round makes only one saving throw, with success halving the total damage. Material Component: A pair of teeth.
-    - You create an immobile barrier of force that glows as though with moonlight. You can form the barrier either as a circular shield 5 feet in diameter and 10 feet high around a willing creature, or as a flat, 10foot-square plane placed either horizontally (across a doorway, for example) or vertically (covering a pit or trap door), as long as it is anchored along at least one edge.
-    - The barrier has an inside and an outside. From the inside, it is transparent and passable; any creature can move through it. From the outside, it is opaque and virtually impassable—no creature or attack can pass through from this direction. Creatures inside the moonweb have cover and total concealment against attacks that originate on the outside.
+  - **Effect**: Creates an immobile glowing barrier of force, formed either as a circular shield (`5 ft.` diameter, `10 ft.` high) around a willing creature or as a flat `10-ft.`-square plane (horizontal or vertical, anchored along at least one edge).
+  - **Passability/Cover**: Transparent and passable from the inside; opaque and impassable to creatures and attacks from the outside. Creatures inside gain cover and total concealment against attacks originating outside.
 
 ### Moral Façade
 - **Source**: *Complete Champion*, p. 125
@@ -237,8 +232,8 @@
 - **Effect**: Phantom bloodhound
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - This spell functions like Mordenkainen's faithful hound, except that the phantom bloodhound created can also track a creature as if it had the Track feat. Its Survival modifier is equal to your caster level for this purpose, but it can't use the Survival skill for any other tasks. A trusted bloodhound has a land speed equal to yours, and can move at full speed without taking a penalty on Survival checks to track.
-  - A trusted bloodhound can't attack, provide a flank, or have any other effect on combat. However, as a standard action, you can instruct a trusted bloodhound to serve as a watchdog; in this role it functions identically to Mordenkainen's faithful hound, except that its attack bonus equals your caster level. You can command a trusted bloodhound to resume its tracking again as a standard action.
+  - **Effect**: Functions like [*Mordenkainen's faithful hound*](spells-moonbo-mov.md#mordenkainens-faithful-hound), except the phantom bloodhound has a land speed equal to the caster's and can track as if it had the Track feat (Survival modifier equals caster level for tracking only; moves at full speed without tracking penalty).
+  - **Combat/Watchdog**: Cannot attack, flank, or affect combat while tracking. As a standard action, caster can command it to act as a watchdog (identical to *Mordenkainen's faithful hound*, except attack bonus equals caster level), or resume tracking as a standard action.
 
 ### Mount
 - **Source**: *Player's Handbook*, p. 256
@@ -263,8 +258,8 @@
 - **Duration**: 1 minute/level
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: No
 - **Mechanics**:
-  - While this spell is in effect, the subject can root itself to the ground as a free action. The subject gains a bonus equal to your caster level against any attempts to grapple, lift, push, bull rush, overrun, throw, trip, or otherwise force the subject to move against its will through either physical or magical means.
-  - If at any point such an effort succeeds and the subject is forced to move, the spell ends immediately. Any voluntary movement on the subject’s part does not end the spell (although a creature cannot be rooted while it moves), and the subject can “reroot” itself elsewhere in the same manner as described above.
+  - **Effect**: As a free action, target can root itself to the ground, gaining a bonus equal to caster level against attempts to grapple, lift, push, bull rush, overrun, throw, trip, or otherwise force it to move against its will (physical or magical).
+  - **Condition**: Ends immediately if any forced-movement attempt succeeds. Voluntary movement does not end the spell (cannot be rooted while moving; can reroot elsewhere as a free action).
 
 ### Move Earth
 - **Source**: *Player's Handbook*, p. 257

@@ -20,8 +20,10 @@
 - **Effect**: Dragon-shaped armor of energy and bones
 - **Duration**: 1 round/level (D)
 - **Mechanics**:
-  - You summon unholy power to gird yourself in a dragon-shaped cocoon of bones and negative energy.
-  - The cocoon created by this spell gives you a +4 enhancement bonus to natural armor and a +4 deflection bonus to Armor Class. You are treated as armed when you make unarmed attacks, and you deal damage as if your limbs were short swords of an appropriate size. You can use your off hand to attack, incurring the standard two-weapon fighting penalties (PH 160). The cocoon prevents you from casting spells with somatic, material, or focus (but not divine focus) components, but does not otherwise hinder your actions or movement. As a standard action, you can project a cone of fear or make a melee touch attack to use inflict critical wounds on the creature touched (the caster level of these effects equals your own). These effects are otherwise identical to the spells of the same names, but have saving throw DCs equal to what this spell’s save DC would be if the spell allowed a save.
+  - **Defenses**: Grants a `+4` enhancement bonus to natural armor and a `+4` deflection bonus to AC.
+  - **Attacks**: Caster is treated as armed with unarmed attacks, dealing damage as short swords of appropriate size (off-hand attacks incur standard two-weapon fighting penalties, PH 160).
+  - **Casting Restriction**: Prevents casting spells with somatic, material, or focus (but not divine focus) components; does not otherwise hinder actions or movement.
+  - **Special Actions**: As a standard action, project a cone of *fear* or make a melee touch attack to use *inflict critical wounds* (uses caster's CL; save DCs equal what this spell's DC would be if it allowed a save).
 
 ### Death Grimace
 - **Source**: *Book of Vile Darkness*, p. 90
@@ -81,8 +83,8 @@
 - **Duration**: Permanent until triggered
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - This spell allows the target to enter into a binding agreement with your deity that brings the target back to life if it is slain. When this spell is cast, the subject’s Constitution is permanently lowered by 2 points. In exchange for this, if the subject should die, a true resurrection spell (PH 296) is immediately cast upon the subject. However, the resurrected creature does not regain the 2 Constitution points when returned to life.
-  - If the spell is dispelled before the subject dies, it does not regain its 2 lost Constitution points. A wish or miracle spell can return the lost Constitution, but only after the death pact has been activated or dispelled.
+  - **Effect**: Upon casting, subject's Constitution is permanently lowered by 2 points; if the subject is later slain, *true resurrection* (PH 296) is immediately cast upon it (does not restore the 2 lost Con points).
+  - **Removal**: If dispelled before the subject dies, the 2 lost Con points are not regained. *Wish* or *miracle* can restore the lost Con only after the *death pact* has been activated or dispelled.
   - **Material Component**: A diamond worth at least 1,000 gp.
 
 ### Death's Call
@@ -95,8 +97,8 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: Fortitude partial | **Spell Resistance**: Yes
 - **Mechanics**:
-  - All living creatures within the area (other than you) take 1 point of damage per caster level (maximum 5) and become fatigued. A successful Fortitude save negates the fatigue.
-  - Any swarm in the area of death's call instead takes 1d4 points of damage per caster level (maximum 5d4) and becomes fatigued (Fortitude save negates fatigue). This supersedes the normal +50% damage dealt to a swarm by an area spell.
+  - **Living Creatures**: All living creatures in the area (other than the caster) take `1/caster level` damage (max `5`) and become fatigued (Fortitude negates fatigue).
+  - **Swarms**: Swarms in the area instead take `1d4/caster level` damage (max `5d4`) and become fatigued (Fortitude negates fatigue); supersedes the normal +50% area-spell damage to swarms.
 
 ### Deathsight
 - **Source**: *Complete Mage*, p. 102
@@ -108,8 +110,8 @@
 - **Duration**: One attack
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - You gain temporary, intuitive insight into the actions and physiology of your foes. Your next attack (if it is made before the end of your next turn) is considered a death attack, without the need for the standard 3 rounds of observation. All other rules for a death attack, such as determining success and damage dealt, apply as normal.
-  - If you don't have the ability to deliver a death attack, this spell has no effect.
+  - **Effect**: Caster's next attack made before the end of the caster's next turn counts as a death attack without the standard 3 rounds of observation (all other death attack rules apply normally).
+  - **Restriction**: No effect if the caster lacks the death attack ability.
 
 ### Death Throes
 - **Source**: *Spell Compendium*, p. 60
@@ -121,7 +123,8 @@
 - **Duration**: 1 hour/level or until you are killed
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - If you are killed, your body is instantaneously destroyed in an explosion that deals 1d8 points of damage per caster level to everyone in a 30-foot-radius burst. This explosion destroys your body, preventing any form of raising or resurrection that requires part of the corpse. A wish, miracle, or true resurrection spell can restore life.
+  - **Effect**: If the caster is killed, the caster's body is instantaneously destroyed in an explosion dealing `1d8/caster level` force damage in a 30-ft.-radius burst.
+  - **Resurrection**: Body destruction prevents raising or resurrection requiring part of the corpse; *wish*, *miracle*, or *true resurrection* can restore life.
 
 ### Death Ward
 - **Source**: *Player's Handbook*, p. 217
@@ -197,9 +200,9 @@
 - **Duration**: 10 minutes/level (D)
 - **Saving Throw**: Will negates (harmless, object) or Will disbelief (if interacted with, everyone else) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - Deceptive facade allows you to alter the appearance of another being or object. When cast on another creature, it functions as disguise self, except that it can affect a target other than yourself.
-  - When cast on an inanimate object or a structure, the spell allows you to alter the object's visible characteristics. You might change its color, make it appear to be made of a different material or substance, increase or decrease its apparent size by up to 10 percent, or modify other cosmetic details. Deceptive facade does not alter any other sensory properties of the target.
-  - A creature that interacts with the glamer can make a Will save to recognize the illusion, just as with disguise self.
+  - **Creature Target**: Functions as *disguise self*, except it can affect a target other than the caster.
+  - **Object/Structure Target**: Alters visible characteristics (color, apparent material/substance, apparent size `+/-10%`, or other cosmetic details); does not alter other sensory properties.
+  - **Disbelief**: Creatures interacting with the glamer get a Will save to recognize the illusion, as *disguise self*.
 
 ### Decomposition
 - **Source**: *Spell Compendium*, p. 61
@@ -211,10 +214,8 @@
 - **Duration**: 1 round/level
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Whenever an enemy within the area takes normal (not nonlethal) damage, that wound festers for an additional 3 points of damage at the beginning of its turn each round thereafter for the duration of the spell. A DC 15 Heal check or the application of any cure spell or other healing magic stops the festering.
-    - Only one wound festers at a time; additional wounds taken while the first is still festering are not subject to this effect. Once festering has been The deep breath spell gives Mialee some confidence she’ll survive being dragged beneath the water by the sahuagin stopped, however, any new wound taken while the subject is within the area (before the spell expires) begins the process anew.
-    - For example, a subject who takes 6 points of damage from an attack while within the area of a decomposition spell takes 3 points of damage from the festering wound in the next round, and another 3 points in the round after that.
-    - In the following round, that subject receives 4 points of healing from a cure light wounds spell, so the festering stops and the subject takes no festering damage that round. In the next round, the subject remains within the emanation and takes another 3 points of damage in battle. The festering begins again, dealing 3 points of festering damage in the following round.
+  - **Effect**: Whenever an enemy within the area takes lethal damage, that wound festers for 3 additional damage at the start of its turn each round for the duration.
+  - **Stopping Festering**: A DC 15 Heal check or any *cure* spell or healing magic stops the festering. Only one wound festers at a time; once stopped, any new wound taken while in the area begins the process anew.
 
 ### Decoy Image
 - **Source**: *Spell Compendium*, p. 61
@@ -226,8 +227,8 @@
 - **Duration**: 8 hours (D)
 - **Saving Throw**: Will disbelief; see text | **Spell Resistance**: No
 - **Mechanics**:
-  - In order to flush ambushes, you project a duplicate image of yourself and your companions.
-  - This spell creates an illusion complete with visual images, sounds (including speech), smells, textures, and temperature. It mimics exactly what you and any of your allies within 50 feet of you do. If the terrain differs significantly between that of the illusion and that of the characters, or if any character takes an action the illusion can’t duplicate (for instance, climbing a tree if none are present for the illusory duplicate to mimic) onlookers automatically receive a saving throw. In addition, anyone who moves out of the spell’s area disappears from the illusion.
+  - **Effect**: Creates a full sensory illusion (sight, sound including speech, smell, texture, temperature) that mimics the caster and all allies within 50 ft. of the caster.
+  - **Disbelief & Limits**: Onlookers automatically receive a Will save if terrain differs significantly or a character takes an action the illusion cannot duplicate (e.g., climbing a nonexistent tree). Anyone moving out of the spell's area disappears from the illusion.
 
 ### Deep Breath
 - **Source**: *Spell Compendium*, p. 61
@@ -238,7 +239,7 @@
 - **Target**: You
 - **Duration**: 1 round/level
 - **Mechanics**:
-  - Your lungs instantly fill with air, and continue to refill with air for the duration of the spell. When the spell’s duration expires, you can continue to hold your breath as if you had just gulped down a lungful of air. You can cast this spell with an instant utterance, quickly enough to save yourself from drowning after being suddenly plunged into water.
+  - **Effect**: Caster's lungs immediately fill with air and continue refilling for the duration; upon expiration, the caster can hold breath as if having just taken a full breath (castable immediately upon sudden submersion).
 
 ### Deeper Darkness
 - **Source**: *Player's Handbook*, p. 217

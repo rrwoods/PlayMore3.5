@@ -27,7 +27,7 @@
 - **Casting Time**: — | **Range**: —
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - This spell functions like alarm, except that you immediately know the type and number of creatures that triggered the spell. This effect applies only to creatures that cross the boundary during the round in which the spell is triggered; creatures that come afterward are not automatically detected.
+  - Functions like *alarm*, except the caster immediately knows the type and number of creatures that triggered the spell (applies only to creatures crossing the boundary during the triggering round; subsequent creatures are not automatically detected).
 
 ### Attune Form
 - **Source**: *Spell Compendium*, p. 17
@@ -39,9 +39,8 @@
 - **Duration**: 24 hours
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - This spell allows you to attune the affected creatures to the plane you are currently on, negating the harmful effects of that plane. Affected creatures gain the protections described in the avoid planar effects spell (page 19).
-  - Arcane
-  - **Material Component**: A bit of stone or earth from your home plane.
+  - **Effect**: Attunes affected creatures to the caster's current plane, granting the protections of *avoid planar effects* against that plane's harmful effects.
+  - **Arcane Material Component**: A bit of stone or earth from the caster's home plane.
 
 ### Augment Familiar
 - **Source**: *Spell Compendium*, p. 17
@@ -53,7 +52,7 @@
 - **Duration**: Concentration + 1 round/level
 - **Saving Throw**: Fortitude negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - This spell grants your familiar a +4 enhancement bonus to Strength, Dexterity, and Constitution, damage reduction 5/magic, and a +2 resistance bonus on saving throws.
+  - **Effect**: Grants the caster's familiar a `+4` enhancement bonus to Strength, Dexterity, and Constitution, DR `5/magic`, and a `+2` resistance bonus on saving throws.
 
 ### Augment Object
 - **Source**: *Stronghold Builder's Guidebook*, p. 41
@@ -107,10 +106,8 @@
 - **Target**: You
 - **Duration**: 1 round/level
 - **Mechanics**:
-  - You create an aura of blue mist that protects you against fire, absorbing the first 10 points of fire damage as a resist energy (fire) spell (PH 272). In addition to the resist energy (fire) effect, the spell can be used to snuff out fires. Any nonmagical flame that the aura contacts is immediately extinguished if the flame’s maximum damage is 10 or fewer points per round.
-    - This means that torches, small fires, and hurled alchemist’s fire are snuffed out and cause no damage if used against you or if you touch them. You can use a standard action to touch an existing magical fire (such as a flaming sphere or a wall of fire) and attempt to dispel it as if using a dispel magic spell against it (use the caster level of aura against flame for the caster level check).
-    - If you succeed, you take no damage from the touch and the magical fire and aura both vanish. If you fail, you take damage from the magical fire source normally (reduced by your aura against flame), and both spells remain. With a readied action, you can use the aura as a dispel magic effect to counterspell a magical fire attack against you.
-    - If successful, the spell is counterspelled and the aura disappears. If you fail the dispel check, or if the attack is not a fire attack, the aura remains.
+  - **Fire Resistance**: Absorbs the first 10 points of fire damage per attack (as *resist energy (fire)*, *PH* 272) and automatically extinguishes any contacted nonmagical flame dealing <=10 max damage/round (e.g., torches, alchemist's fire).
+  - **Dispel/Counterspell**: Caster can touch an existing magical fire (standard action) or ready an action to counterspell a magical fire attack as *dispel magic* (using this spell's CL). On success, no damage is taken and both the magical fire and aura vanish; on failure, fire damage is reduced normally and both spells remain (if attack is not fire, aura remains).
 
 ### Aura of Cold, Greater
 - **Source**: *Frostburn*, p. 88
@@ -122,7 +119,7 @@
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
-  - As [*lesser aura of cold*](spells-at-awakenm.md#aura-of-cold-lesser), except deals `2d6` cold damage at the start of your turn to each creature within 10 ft.
+  - As [*lesser aura of cold*](spells-at-awakenm.md#aura-of-cold-lesser), except deals `2d6` cold damage at the start of the caster's turn to each creature within 10 ft.
 
 ### Aura of Cold, Lesser
 - **Source**: *Frostburn*, p. 88
@@ -134,7 +131,7 @@
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Deals `1d6` cold damage at the start of your turn to each creature within 5 ft.
+  - Deals `1d6` cold damage at the start of the caster's turn to each creature within 5 ft.
 
 ### Aura of Evasion
 - **Source**: *Spell Compendium*, p. 18
@@ -146,7 +143,7 @@
 - **Duration**: 1 minute/level
 - **Saving Throw**: No | **Spell Resistance**: No
 - **Mechanics**:
-  - You and all creatures within 10 feet of you gain evasion, but only against breath weapons. (If a breath weapon would normally allow a Reflex saving throw for half damage, a creature within an aura of evasion that successfully saves takes no damage instead.) Creatures within the spell’s area that already have evasion or improved evasion get a +4 bonus on Reflex saving throws against breath weapons.
+  - **Effect**: The caster and all creatures within 10 ft. of the caster gain evasion against breath weapons (successful Reflex save for half damage takes no damage instead); creatures already possessing evasion or improved evasion gain a `+4` bonus on Reflex saves against breath weapons.
   - **Material Component**: Powdered emerald worth 500 gp.
 
 ### Aura of Glory
@@ -159,7 +156,7 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - You channel divine power into yourself, spreading glory to your comrades. This spell removes any fear effect from all allies within your aura of courage.
+  - **Effect**: Removes any fear effect from all allies within the caster's aura of courage.
 
 ### Aura of Terror
 - **Source**: *Spell Compendium*, p. 18
@@ -170,10 +167,8 @@
 - **Duration**: 1 minute/level
 - **Saving Throw**: Will negates; see text | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You become surrounded by an aura of fear, granting you a frightful presence not unlike that of a dragon. Whenever you charge or attack, you inspire fear in all creatures within 30 feet that have fewer Hit Dice than your caster level. Each potentially affected opponent must succeed on a Will save or become shaken—a condition that lasts until the opponent is out of range. A successful save leaves that opponent immune to your frightful presence for 24 hours. If you cast this spell when you already have the frightful presence ability or a fear aura, the existing ability becomes more effective in the following ways:
-  - * The radius of the area affected by the ability increases by 10 feet.
-  - * The DC of your frightful presence ability increases by 2.
-  - * Creatures that would normally be shaken by your fear aura are frightened instead, and creatures that would normally be frightened are panicked.
+  - **Frightful Presence**: Whenever the caster charges or attacks, creatures within 30 ft. with fewer HD than the caster's CL must succeed on a Will save or become shaken until out of range; a successful save grants immunity for 24 hours.
+  - **Stacking**: If the caster already has frightful presence or a fear aura, its radius increases by `+10 ft.`, its save DC increases by `+2`, and its fear severity escalates (shaken becomes frightened; frightened becomes panicked).
 
 ### Aura of the Sun
 - **Source**: *Lost Empires of Faerûn*, p. 30
@@ -186,7 +181,7 @@
 - **Saving Throw**: No | **Spell Resistance**: None
 - **Mechanics**:
   - Eliminates natural shadows, imposes bright-light penalties on creatures sensitive to bright light, and imposes a –4 penalty on Hide checks inside the area.
-  - Creatures attempting to cast shadow subschool or `[Darkness]` spells inside the aura must succeed on a caster level check (DC 11 + your caster level) or the spell fails; overlapping 3rd-level or lower magical darkness is temporarily suppressed.
+  - Creatures attempting to cast shadow subschool or `[Darkness]` spells inside the aura must succeed on a caster level check (DC `11 + caster's CL`) or the spell fails; overlapping 3rd-level or lower magical darkness is temporarily suppressed.
   - Undead take 1d6 positive energy damage at the end of their turn each round spent in the aura.
 
 ### Aura of Vitality
@@ -211,12 +206,10 @@
 - **Duration**: See text
 - **Saving Throw**: Fortitude partial and Reflex negates; see text | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You must succeed on a ranged touch attack with the ray to strike a target. If the attack is successful, the subject loses half its hit points (rounded down) and is stunned for 1 round. On a successful Fortitude saving throw, the subject is not stunned. Oozes and plants are not affected by this spell.
-    - The avascular mass instantaneously erupts from the subject and must be anchored to at least two opposed points—such as floor and ceiling or opposite walls—or else the mass collapses and has no effect. Creatures caught within a 20-foot-radius avascular mass become entangled. The original target of the spell is automatically entangled.
-    - Because the avascular mass is magically animate and gradually tightens on those it holds, an entangled character who attempts to cast a spell must make a DC 25 Concentration check or lose the spell. Anyone within 20 feet of the primary target when the spell is cast must make a Reflex save.
-    - If this save succeeds, the creature is not stuck in the avascular mass and is free to act, though moving might be a problem (see below). If the save fails, the creature is stuck. A stuck creature can break loose by spending 1 round and succeeding on a DC 20 Strength check or a DC 25 Escape Artist check.
-    - Once loose (either from making the initial Reflex save or a later Strength check or Escape Artist check), a creature can progress through the writhing blood vessels very slowly. Each round devoted to moving allows the creature to make a new Strength check or Escape Artist check. The creature moves 5 feet for each full 5 points by which the check result exceeds 10.
-    - If you have at least 5 feet of avascular mass between you and an opponent, it provides cover. If you have at least 20 feet of avascular mass between you, it provides total cover. The avascular mass of entangling tissue persists for 1 round per caster level. When the duration elapses, the blood vessel mass becomes so much limp, decaying tissue.
+  - **Ray & HP Loss**: Ranged touch attack; on hit, target loses half its current hp (rounded down) and is stunned for 1 round (Fortitude negates stun). Oozes and plants are unaffected.
+  - **Mass & Entanglement**: A 20-ft.-radius web of blood vessels erupts from the target (must anchor to at least two opposed surfaces or collapses with no effect), automatically entangling the target and forcing creatures within 20 ft. to make a Reflex save or be stuck. Entangled casters must make a DC 25 Concentration check or lose spells.
+  - **Escape & Movement**: Stuck creatures can break free (full-round action, DC 20 Strength or DC 25 Escape Artist). Unstuck creatures move 5 ft. per full 5 points by which a Strength or Escape Artist check exceeds 10 (1 round per move).
+  - **Cover & Duration**: At least 5 ft. of mass between combatants grants cover; 20 ft. grants total cover. Persists `1 round/caster level`, then decays.
 
 ### Avasculate
 - **Source**: *Spell Compendium*, p. 19
@@ -228,7 +221,7 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: Fortitude partial | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You must succeed on a ranged touch attack with the ray to strike a target. If the attack succeeds, the subject is reduced to half of its current hit points (rounded down) and stunned for 1 round. On a successful Fortitude saving throw, the subject is not stunned.
+  - **Effect**: Ranged touch attack; on hit, target is reduced to half its current hp (rounded down) and stunned for 1 round (Fortitude negates stun).
 
 ### Avoid Planar Effects
 - **Source**: *Spell Compendium*, p. 19
@@ -240,13 +233,8 @@
 - **Duration**: 1 minute/level
 - **Saving Throw**: None | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - You gain a temporary respite from the natural effects of a specific plane. These effects include extremes in temperature, lack of air, poisonous fumes, emanations of positive or negative energy, or other attributes of the plane itself (DMG 150). Avoid planar effects provides protection from the 3d10 points of fire damage that characters normally take when on a plane with the fire-dominant trait.
-    - Avoid planar effects allows a character to breathe water on a waterdominant plane and ignore the threat of suffocation on an earth-dominant plane. A character protected by avoid planar effects can’t be blinded by the energy of a major positive-dominant plane and automatically stops gaining temporary hit points when they equal the character’s full normal hit point total.
-    - Negative-dominant planes don’t deal damage or bestow negative levels to characters protected by avoid planar effects. In addition, some effects specific to a plane are negated by avoid planar effects. In the D&D cosmology, avoid planar effects negates the deafening effect of Pandemonium and the cold damage on the Cania layer of the Nine Hells.
-    - The DM can add additional protections for a cosmology he creates. If the campaign has an Elemental Plane of Cold, for example, avoid planar effects protects against the base cold damage dealt to everyone on the plane.
-    - The effects of gravity traits, alignment traits, and magic traits aren’t negated by avoid planar effects, nor is the special entrapping trait of certain planes (such as Elysium and Hades). The spell does not provide protection against creatures, native or otherwise, nor does it protect against spells, special abilities, or extreme and nonnatural formations within the plane.
-    - This spell allows you to survive on the Elemental Plane of Earth, for instance, but it won’t protect you if you walk into a pool of magma on that same plane.
-  - Mass awaken creates powerful allies for a druid
+  - **Effect**: Protects against natural planar hazards (extreme temperatures, lack of air, poisonous fumes, positive/negative energy emanations, *DMG* 150), including fire-dominant `3d10` fire damage, breathing water on water-dominant planes, suffocation on earth-dominant planes, major positive-dominant blinding and excessive temp hp, negative-dominant damage/negative levels, Pandemonium's deafening, and Cania's cold.
+  - **Exclusions**: Does not negate gravity, alignment, magic, or entrapping traits (e.g., Elysium, Hades), nor protect against creatures, spells, special abilities, or extreme nonnatural formations (e.g., magma pools).
 
 ### Awaken
 - **Source**: *Player's Handbook*, p. 202
@@ -275,7 +263,7 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - This spell awakens a humanoid-shaped construct to humanlike sentience. An awakened construct’s Intelligence, Wisdom, and Charisma scores are all 3d6. The spell does not work on constructs that are constructs only temporarily (such as objects affected by an animate objects spell). The awakened creature is independent of both you and the being who originally made it, though it is initially friendly toward both you and its maker. (See [Improving Monsters](../../mechanics/improving-monsters.md#creature-improvement-by-type-table-41) for information on skills and feats the creature gains.)
+  - **Effect**: Awakens a humanoid-shaped construct to sentience (Int, Wis, Cha `3d6`); does not work on temporary constructs (e.g., *animate objects*). Independent of both the caster and its original maker, though initially friendly toward both (see [Improving Monsters](../../mechanics/improving-monsters.md#creature-improvement-by-type-table-41) for skills/feats).
   - **Material Component**: The brain of a humanoid that has been dead less than 8 hours.
   - **XP Cost**: 5,000 XP.
 
@@ -289,8 +277,6 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: See text | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You awaken one or more trees or animals to humanlike sentience. All awakened creatures must be of the same kind. To succeed, you must make a Will save (DC 10 + the HD of the highest-HD target, or the HD the highest-HD tree has once awakened, whichever is greater). Failure indicates that the spell fails for all targets. The awakened animal or tree is friendly toward you.
-    - You have no special empathy or connection with it, but it serves you in specific tasks or endeavors if you communicate your desires to it. An awakened tree has characteristics as if it were an [animated object](../monsters/monsters-animat-ann.md#animated-object-gargantuan-cr-7), except that its Intelligence, Wisdom, and Charisma scores are all 3d6.
-    - Awakened plants gain the ability to move their limbs, roots, vines, creepers, and so forth, and they have senses similar to a human’s. An awakened animal has 3d6 Intelligence, a +1d3 bonus to Charisma, and +2 HD.
-    - An awakened tree or animal can speak one language that you know, plus one additional language that you know per point of its Intelligence bonus, if it has one. (See [Improving Monsters](../../mechanics/improving-monsters.md#creature-improvement-by-type-table-41) for information on skills and feats the creature gains.)
+  - **Effect**: Awakens one or more animals or trees (all of the same kind) to sentience if caster succeeds on a Will save (DC `10 + highest target HD`, or resulting tree HD if greater; failure fails for all). Awakened creatures are friendly toward the caster and serve in specific communicated tasks (no special empathy/connection).
+  - **Stats & Languages**: Awakened trees use [animated object](../monsters/monsters-animat-ann.md#animated-object-gargantuan-cr-7) stats with Int/Wis/Cha `3d6` and mobile limbs/human senses; awakened animals gain `3d6` Int, `+1d3` Cha, and `+2` HD. Speaks one language known by the caster plus one per Int bonus (see [Improving Monsters](../../mechanics/improving-monsters.md#creature-improvement-by-type-table-41) for skills/feats).
   - **XP Cost**: 250 XP per creature awakened.

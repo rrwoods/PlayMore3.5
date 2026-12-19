@@ -8,8 +8,9 @@
 - **Duration**: 10 minutes/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - When the spell is complete, 2d4 celestial lions (MM 274) appear. Ten minutes later, 1d4 celestial dire lions (MM 63) appear. Each creature has maximum hit points per Hit Die. Once these creatures appear, they serve you for the duration of the spell.
-  - A field of icy razors stops a centaur’s charge A celestial lion called by this spell has damage reduction 5/magic; resistance to acid 5, cold 5, and electricity 5; spell resistance 9; and a smite evil attack that provides a +5 bonus on one damage roll. A celestial dire lion called by this spell has damage reduction 5/magic; resistance to acid 10, cold 10, and electricity 10; spell resistance 13; and a smite evil attack that provides a +8 bonus on one damage roll. The creatures obey you explicitly and never attack you, even if someone else manages to gain control over them. You do not need to concentrate to maintain control over the creatures. You can dismiss them singly or in groups at any time.
+  - **Summon**: Immediately summons `2d4` celestial lions (MM 274), plus `1d4` celestial dire lions (MM 63) 10 minutes later; all have max hp per HD.
+  - **Traits**: Celestial lions have DR `5/magic`, acid/cold/electricity resistance 5, SR 9, and smite evil (`+5` damage on one attack). Celestial dire lions have DR `5/magic`, acid/cold/electricity resistance 10, SR 13, and smite evil (`+8` damage on one attack).
+  - **Control**: Creatures obey the caster explicitly and never attack the caster (even if controlled by another); no concentration required, and caster can dismiss them singly or in groups at any time.
 
 ### Fiery Eyes
 - **Source**: *Complete Arcane*, p. 106
@@ -21,7 +22,8 @@
 - **Duration**: 1 minute
 - **Saving Throw**: Reflex special (see text) | **Spell Resistance**: No
 - **Mechanics**:
-  - Projects bright light illuminating a 5-ft. square to 5 ft.; as a full-round action, fixing your gaze on a spot within 60 ft. ignites combustibles (creatures carrying/wearing ignited items take 1d6 fire damage and must make a DC 15 Reflex save or catch fire).
+  - **Light**: Projects bright light illuminating a 5-ft. square to 5 ft.
+  - **Ignition**: As a full-round action, fixing the caster's gaze on a spot within 60 ft. ignites combustibles (creatures carrying/wearing ignited items take `1d6` fire damage and must make a DC 15 Reflex save or catch fire).
 
 ### Fiery Vision
 - **Source**: *Shining South*, p. 46
@@ -72,8 +74,8 @@
 - **Duration**: 10 minutes (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - As [*aiming at the target*](spells-acidr-airb.md#aiming-at-the-target), except your unconscious mind maintains concentration on the previously cast spell, freeing you to move, attack, and cast other spells.
-  - Only death or mind-affecting spells/conditions (e.g., *feeblemind*, *confusion*) disrupt concentration, though *charm*/*suggestion* might convince you to dismiss it.
+  - **Effect**: Functions as [*aiming at the target*](spells-acidr-airb.md#aiming-at-the-target), except the caster's unconscious mind maintains concentration on the previously cast spell, freeing the caster to move, attack, and cast other spells.
+  - **Disruption**: Only death or mind-affecting spells/conditions (e.g., *feeblemind*, *confusion*) disrupt concentration, though *charm* or *suggestion* might convince the caster to dismiss it.
 
 ### Find Temple
 - **Source**: *Spell Compendium*, p. 91
@@ -85,7 +87,8 @@
 - **Duration**: 1 hour/level
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - With this spell, you can easily find a place to worship and possible aid or shelter from the priests within. When the spell is cast, you sense the direction of the nearest temple to your god. If there is none within the spell’s area, the spell instead shows you the direction of the nearest temple dedicated to a god of the same alignment as yours. You can also specify a particular temple to search for, but you must have visited the temple personally at some point in the past (seeing the temple through a divination does not count).
+  - **Effect**: Senses direction of the nearest temple to the caster's deity within the area (or, if none, nearest temple to a deity of the same alignment).
+  - **Specific Temple**: Can instead search for a specific temple the caster has personally visited in the past (divination viewing does not count).
 
 ### Find the Gap
 - **Source**: *Spell Compendium*, p. 91
@@ -96,7 +99,8 @@
 - **Target**: You
 - **Duration**: 1 round/level
 - **Mechanics**:
-  - You gain the ability to perceive weak points in your opponent’s armor. Your first melee or ranged attack each round is resolved as a touch attack, disregarding the subject’s armor, shield, and natural armor bonuses (including any enhancement bonuses) to Armor Class. Other AC bonuses, such as dodge bonuses, deflection bonuses, and luck bonuses, still apply.
+  - **Effect**: Caster's first melee or ranged attack each round is resolved as a touch attack, disregarding the target's armor, shield, and natural armor bonuses (including enhancement bonuses) to AC.
+  - **Exceptions**: Other AC bonuses (dodge, deflection, luck, etc.) still apply.
 
 ### Find the Path
 - **Source**: *Player's Handbook*, p. 230
@@ -149,7 +153,8 @@
 - **Duration**: 3 rounds
 - **Saving Throw**: Fortitude partial | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You magically disrupt the subject's internal organs, causing it great pain. Each round on your turn, the subject takes 3d6 points of damage and becomes nauseated for 1 round. A successful Fortitude save halves the damage and lessens the nauseated condition to sickened.
+  - **Damage & Condition**: Each round on the caster's turn, the target takes `3d6` damage and is nauseated for 1 round.
+  - **Save**: Successful Fortitude save halves the damage and reduces the condition from nauseated to sickened.
 
 ### Finger of Death
 - **Source**: *Player's Handbook*, p. 230
@@ -174,7 +179,8 @@
 - **Duration**: 1 hour/level
 - **Saving Throw**: Fortitude negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - This spell transforms tails, tentacles, or finned extremities into humanoid legs and feet. Creatures so affected lose any natural swim speed they possess, but gain a land speed instead. Transmuted Medium creatures have a base land speed of 30 feet, Small and smaller creatures have a base land speed of 20 feet, and Large or larger creatures have a base land speed of 40 feet. The subject loses any natural attacks based on its tail or tentacles.
+  - **Effect**: Transforms tails, tentacles, or finned extremities into humanoid legs and feet; subject loses any natural swim speed and any natural attacks based on its tail or tentacles.
+  - **Land Speed**: Grants base land speed by size: Small or smaller 20 ft., Medium 30 ft., Large or larger 40 ft.
 
 ### Fire and Brimstone
 - **Source**: *Complete Mage*, p. 104
@@ -186,8 +192,8 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: Fortitude partial | **Spell Resistance**: No
 - **Mechanics**:
-  - The subject ignites in a burst of sulfuric fire that deals 1d6 points of damage per caster level (maximum 15d6) and causes the subject to be sickened for 5 rounds. A successful Fortitude save halves the damage and negates the sickening.
-  - Material Component: A pinch of brimstone.
+  - **Damage & Condition**: Deals `1d6` damage per caster level (max `15d6`) and sickens the target for 5 rounds; successful Fortitude save halves damage and negates the sickened condition.
+  - **Material Component**: A pinch of brimstone.
 
 ### Fireball
 - **Source**: *Player's Handbook*, p. 231
@@ -214,8 +220,9 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: Reflex half | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Each burst deals 1d6 points of fire damage per caster level (maximum 10d6) to all creatures within the area. All subjects hit by the burst in the round the spell is cast or within the area in the following round take 1d6 points of fire damage per two caster levels (maximum 5d6). A character struck in the round the spell is cast can attempt to extinguish the flames on itself as a full-round action with a successful DC 15 Reflex save. Burst effects that overlap do not deal additional damage (a creature can be affected by only one burst).
-  - **Material Component**: A flask of alchemist’s fire (worth 20 gp).
+  - **Initial Damage**: Each 5-ft.-radius burst deals `1d6` fire damage/caster level (max `10d6`, Reflex half); overlapping bursts do not deal additional damage (each creature affected by at most one burst).
+  - **Secondary Burn**: Subjects hit in the casting round or within the area on the following round take `1d6` fire damage per 2 caster levels (max `5d6`); a creature struck in the casting round can extinguish the flames as a full-round action (DC 15 Reflex save).
+  - **Material Component**: A flask of alchemist's fire (20 gp).
 
 ### Fire Breath
 - **Source**: *Complete Arcane*, p. 106
@@ -239,7 +246,7 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: Reflex half | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Fireburst causes a powerful explosion of flame to burst from you, damaging anyone within 10 feet of you. All creatures and objects within that area, except for you and any creatures or objects that share your space, take 1d8 points of fire damage per caster level (maximum 5d8).
+  - **Damage**: Deals `1d8` fire damage per caster level (max `5d8`) to all creatures and objects within 10 ft. of the caster, except the caster and any creatures or objects sharing the caster's space.
   - **Material Component**: A bit of sulfur.
 
 ### Fireburst, Greater
@@ -248,7 +255,7 @@
 - **Level**: Sorcerer/Wizard 5, Warmage 5
 - **Effect**: Burst of fire extending 15 ft. from you
 - **Mechanics**:
-  - This spell functions like fireburst, except that it affects creatures within 15 feet of you and deals 1d10 points of fire damage per caster level (maximum 15d10).
+  - **Effect**: Functions like *fireburst*, except it affects creatures within 15 ft. of the caster and deals `1d10` fire damage per caster level (max `15d10`).
 
 ### Fire Eyes
 - **Source**: *Masters of the Wild*, p. 88
@@ -272,7 +279,7 @@
 - **Duration**: 1 min./level
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - Any attacker dealing slashing or piercing melee damage to you is sprayed by corrosive blood for cumulative `1d6` damage per hit (`1d6`, `2d6`, ..., up to `5d6`; no save or SR; does not splash adjacent squares). Spell ends immediately once any single foe takes `5d6` damage from one spray.
+  - Any attacker dealing slashing or piercing melee damage to the caster is sprayed by corrosive blood for cumulative `1d6` damage per hit (`1d6`, `2d6`, ..., up to `5d6`; no save or SR; does not splash adjacent squares). Spell ends immediately once any single foe takes `5d6` damage from one spray.
 
 ### Fire Orb
 - **Source**: *Tome and Blood*, p. 89

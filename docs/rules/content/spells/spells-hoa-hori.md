@@ -8,10 +8,9 @@
 - **Duration**: 1 hour/level
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - Gain a magical second stomach to safely swallow and transport objects you could normally swallow (including items at least three size categories smaller than you).
-  - Capacity: `100` lb. and/or `10` cu. ft. per caster level (maximum `1,000` lb. and `100` cu. ft.); otherwise functions as a [*bag of holding*](../items/magic-items/wondrous-items/wondrous-items-as-bandsofe.md#bag-of-holding).
-  - Individual items cannot be removed; as a full-round action, expel the entire contents into your square. At duration end, remaining contents are immediately brought up next to you.
-  - Only one *hoard gullet* can be active at a time; recasting ends the previous casting.
+  - **Effect**: Grants a magical second stomach to swallow and carry objects the caster could normally swallow (including items at least three size categories smaller than the caster).
+  - **Capacity**: `100` lb. and/or `10` cu. ft. per CL (max `1,000` lb. and `100` cu. ft.); otherwise functions as a [*bag of holding*](../items/magic-items/wondrous-items/wondrous-items-as-bandsofe.md#bag-of-holding).
+  - **Retrieval / Limit**: Individual items cannot be removed; expelling the entire contents into the caster's square is a full-round action (remaining contents emerge next to the caster at duration end). Only one *hoard gullet* can be active at a time; recasting ends the previous instance.
 
 ### Hoard Life
 - **Source**: *Races of the Dragon*, p. 113
@@ -23,10 +22,10 @@
 - **Duration**: 1 hour/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - Upon casting, deals nonlethal damage to you equal to 2 × caster level and makes you fatigued; if you are immune to nonlethal damage, the spell automatically fails.
-  - At any point during the duration, as a standard action while holding the gem (does not provoke attacks of opportunity), you can heal yourself of hit point damage equal to the nonlethal damage dealt by casting (cannot exceed full normal hit points; excess is lost).
-  - Triggering the healing ends the spell's duration; if the duration elapses first, you gain no benefit. Casting *hoard life* a second time automatically ends any previous active casting.
-  - **Special**: A dragonblooded character or creature with the dragon type casts this spell at +1 caster level.
+  - **Cost / Condition**: Upon casting, deals `2 × CL` nonlethal damage to the caster and makes the caster fatigued (automatically fails if immune to nonlethal damage).
+  - **Healing Trigger**: As a standard action while holding the gem (no AoO), the caster can heal hp damage equal to the nonlethal damage taken (capped at full normal hp; excess is lost), ending the spell.
+  - **Duration / Limit**: Expiring before triggering grants no healing; recasting ends any active instance.
+  - **Special**: Dragonblooded creatures and dragons cast this spell at `+1` CL.
 
 ### Hold Animal
 - **Source**: *Player's Handbook*, p. 241
@@ -130,7 +129,7 @@
 - **Duration**: 1 round/level
 - **Saving Throw**: None | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - Your special mount gains the celestial template (MM 31) for the duration of the spell.
+  - **Effect**: The caster's special mount gains the celestial template (*MM* 31) for the duration.
 
 ### Holy Smite
 - **Source**: *Player's Handbook*, p. 241
@@ -156,7 +155,7 @@
 - **Duration**: 1 round
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - This spell increases your special mount’s base land speed by 40 feet. This adjustment is treated as an enhancement bonus.
+  - **Effect**: Increases the caster's special mount's base land speed by `+40` ft. (enhancement bonus).
 
 ### Holy Star
 - **Source**: *Spell Compendium*, p. 115
@@ -167,10 +166,10 @@
 - **Effect**: Protective star of energy
 - **Duration**: 3 rounds (D)
 - **Mechanics**:
-  - You create a glowing mote of energy that stays near your shoulder, providing light equal to that of a candle. This star has the following three functions, and you can designate which function to activate as a free action on your turn.
-  - Spell Turning: A holy star can turn a total of four to seven (1d4+3) spell levels, as the spell turning spell (PH 282). Any turning potential depleted through this use remains so for the duration of the spell; the holy star does not return to full capacity every time you choose this function. If its entire spell turning capacity is expended, this function no longer works, but the others do.
-  - Protection: A holy star gives you a +6 circumstance bonus to AC.
-  - Fire Bolt: A holy star lashes out with a beam of energy as a ranged touch attack against a creature (you choose the target) up to 90 feet away (no range increment). This attack uses your attack bonus and deals fire damage equal to 1d6 points per two caster levels (maximum 10d6).
+  - **Effect**: Creates a glowing mote near the caster's shoulder shedding candle-equivalent light; each turn as a free action, the caster activates one of three functions:
+  - **Spell Turning**: Turns `1d4+3` spell levels total as *spell turning* (*PH* 282); expended turning capacity does not refresh when switching functions, and once exhausted this function ceases.
+  - **Protection**: Grants a `+6` circumstance bonus to AC.
+  - **Fire Bolt**: Ranged touch attack up to 90 ft. (no range increment) using the caster's attack bonus, dealing `1d6` fire damage per 2 CL (max `10d6`).
 
 ### Holy Storm
 - **Source**: *Spell Compendium*, p. 115
@@ -182,8 +181,9 @@
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - A driving rain falls around you. It falls in a fixed area once created. The storm reduces hearing and visibility, resulting in a –4 penalty on Listen, Spot, and Search checks. It also applies a –4 penalty on ranged attacks made into, out of, or through the storm. Finally, it automatically extinguishes any unprotected flames and has a 50% chance to extinguish protected flames (such as those of lanterns). The rain damages evil creatures, dealing 2d6 points of damage per round (evil outsiders take double damage) at the beginning of your turn.
-  - **Material Component**: A flask of holy water (25 gp).
+  - **Area / Obstruction**: Creates a fixed rainstorm imposing a `-4` penalty on Listen, Spot, and Search checks and on ranged attacks into, out of, or through the area; automatically extinguishes unprotected flames (50% chance for protected flames such as lanterns).
+  - **Damage**: Deals `2d6` damage/round to evil creatures (`4d6` to evil outsiders) at the start of the caster's turn.
+  - **Material Component**: A flask of holy water (`25` gp).
 
 ### Holy Sword
 - **Source**: *Player's Handbook*, p. 242
@@ -205,7 +205,9 @@
 - **School**: Transmutation \[Good\]
 - **Level**: Cleric 7
 - **Mechanics**:
-  - This spell functions like lesser holy transformation, but when you cast this spell, you assume the physical appearance and many of the qualities and abilities of a hound archon (MM 16). While under the effect of the spell, your creature type changes to outsider (archon, good, lawful), and your size changes to Medium. You have the space and reach of a hound archon (5 feet/5 feet). You gain a +4 sacred bonus to Strength and Constitution. You gain darkvision out to 60 feet. You gain a +4 sacred bonus on saving throws. You gain damage reduction 5/evil. Evil creatures within 10 feet of you take a –2 penalty on attack rolls and saving throws. You gain the ability to speak and understand Celestial.
+  - **Base Effect**: Functions like *lesser holy transformation*, except the caster assumes the form of a hound archon (*MM* 16): type changes to outsider (archon, good, lawful), size Medium (5 ft. space/reach).
+  - **Bonuses & Traits**: `+4` sacred bonus to Str, Con, and saving throws; darkvision 60 ft.; DR `5/evil`; Celestial language.
+  - **Aura**: Evil creatures within 10 ft. take a `-2` penalty on attack rolls and saving throws.
 
 ### Holy Transformation, Lesser
 - **Source**: *Spell Compendium*, p. 116
@@ -216,9 +218,8 @@
 - **Target**: You
 - **Duration**: 1 round/level (D)
 - **Mechanics**:
-  - When you cast this spell, you assume the physical appearance and many of the qualities and abilities of a protectar (Miniatures Handbook 66). While under the effect of the spell, your creature type changes to outsider (good), and your size changes to Medium. You have the space and reach of a protectar (5 feet/5 feet). You gain a +2 sacred bonus to Strength and Constitution. You gain a fly speed of 60 feet (good). You gain darkvision out to 60 feet.
-  - You gain a +2 sacred bonus on saving throws. You gain the ability to speak and understand Celestial.
-  - Howling chain is tremendously useful against enemy spellcasters
+  - **Effect**: Caster assumes the form of a protectar (*Miniatures Handbook* 66): type changes to outsider (good), size Medium (5 ft. space/reach).
+  - **Bonuses & Traits**: `+2` sacred bonus to Str, Con, and saving throws; fly 60 ft. (good); darkvision 60 ft.; Celestial language.
 
 ### Holy Word
 - **Source**: *Player's Handbook*, p. 242
@@ -249,9 +250,8 @@
 - **Duration**: 1 round/3 levels; see text
 - **Saving Throw**: Will disbelief, then Fortitude negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - The subject perceives that you have grown serpentine features, including a cobra's hood, a snake's slitted eyes, and venomous fangs. A successful Will save allows him to recognize the illusion as unreal, which ends the spell's effect.
-  - However, if the Will save fails, the subject is shaken for as long as he can see you. Closing his eyes negates this effect but also effectively blinds him.
-  - In addition, if you make a successful melee touch attack (a standard action) against the target while the spell's duration lasts, he believes that he has been bitten by a venomous serpent and takes 1d6 points of Constitution damage (Fortitude negates). Unlike normal poison, this attack has no secondary damage, though you can continue to "bite" the subject each round. Immunity or resistance to poison applies normally against this effect, even though it isn't real poison (the subject and his body both believe it to be real).
+  - **Effect**: Target perceives the caster with serpentine features; failing the initial Will save leaves the target shaken while able to see the caster (closing eyes negates shaken but effectively blinds the target).
+  - **Venomous Touch**: As a standard action, a melee touch attack makes the target believe it was bitten, dealing `1d6` Con damage (Fortitude negates; no secondary damage; repeatable 1/round). Poison immunity or resistance applies normally.
 
 ### Horizikaul's Boom
 - **Source**: *Magic of Faerûn*, p. 101
@@ -260,7 +260,8 @@
 - **Target**: One creature
 - **Duration**: Instantaneous | **Saving Throw**: Will partial | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You blast the target with loud and high-pitched sounds. Horizikaul's boomstrikes unerringly, even if the target is in melee or has anything less than total cover or concealment. The target takes 1d4 points of sonic damage per two caster levels (minimum 1d4, maximum 5d4) and must make a Will save or be deafened for 1d4 rounds. This spell has no effect if cast into the area of a silence spell.
+  - **Attack / Damage**: Strikes unerringly (even in melee or with less than total cover/concealment), dealing `1d4` sonic damage per 2 CL (min `1d4`, max `5d4`).
+  - **Condition / Exception**: Target must succeed on a Will save or be deafened for `1d4` rounds; no effect if cast into a *silence* area.
 
 ### Horizikaul's Cough
 - **Source**: *Magic of Faerûn*, p. 101
@@ -269,7 +270,8 @@
 - **Target**: One creature or object
 - **Duration**: Instantaneous | **Saving Throw**: Will partial | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You create a brief but loud noise adjacent to the target. Horizikaul's coughstrikes unerringly, even if the target is in melee or has anything less than total cover or concealment. The target takes 1 point of sonic damage and must succeed at a Will saving throw or be deafened for 1 round. This spell has no effect if cast into the area of a silence spell.
+  - **Attack / Damage**: Strikes unerringly (even in melee or with less than total cover/concealment), dealing `1` sonic damage.
+  - **Condition / Exception**: Target must succeed on a Will save or be deafened for `1` round; no effect if cast into a *silence* area.
 
 ### Horizikaul's Versatile Vibration
 - **Source**: *Magic of Faerûn*, p. 101
@@ -278,4 +280,5 @@
 - **Area**: Cone
 - **Duration**: Concentration, up to 1 round/level | **Saving Throw**: Reflex half | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You create a cone of powerful sound that can be used to attack or move objects or creatures. If used to attack, the cone inflicts 1 point of sonic damage per two levels each round a creature is within the area; a successful Reflex save reduces this damage by half. If used to move objects or creatures, it functions as the sustained force version of telekinesis, although you can only move objects away from you. Targets within the effect of a silence spell cannot be moved. The spell's sound is a sustained hum as loud as a battle. Focus: A hollow cone of brass and gold worth 50 gp.
+  - **Effect (Attack or Move)**: Each round, choose to attack (deals `1` sonic damage per 2 CL per round in the cone; Reflex half) or move objects/creatures away from the caster (as sustained force *telekinesis*, except away only; targets inside *silence* cannot be moved). Emits battle-loud hum.
+  - **Focus**: Hollow cone of brass and gold (`50` gp).

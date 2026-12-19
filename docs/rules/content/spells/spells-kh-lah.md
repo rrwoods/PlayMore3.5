@@ -51,7 +51,7 @@
 - **Saving Throw**: Fortitude negates (see text) | **Spell Resistance**: Yes (see text)
 - **Mechanics**:
   - Enemies attempting to cast a spell within the area must succeed on a Fortitude save or the spell is lost (as if cast) with no effect; a creature that saves is immune for 24 hours. Check SR the first time a creature attempts to cast within the area.
-  - While active, as an immediate action automatically counter a single spell of 5th level or lower cast within the area (no spell slot expended, no Spellcraft check needed, though you may make one to verify it is 5th level or lower); doing so ends the spell immediately.
+  - While active, as an immediate action automatically counter a single spell of 5th level or lower cast within the area (no spell slot expended, no Spellcraft check needed, though the caster may make one to verify it is 5th level or lower); doing so ends the spell immediately.
 
 ### Kiss of the Toad
 - **Source**: *Complete Arcane*, p. 113
@@ -64,7 +64,7 @@
 - **Saving Throw**: Fortitude negates (see text) | **Spell Resistance**: Yes
 - **Mechanics**:
   - Melee touch attack deals 1d6 Constitution damage immediately and another 1d6 Constitution damage 1 minute later (separate Fortitude save negates each instance).
-  - **Focus**: A tattoo of a toad on your skin.
+  - **Focus**: A tattoo of a toad on the caster's skin.
 
 ### Kiss of the Vampire
 - **Source**: *Spell Compendium*, p. 128
@@ -75,12 +75,11 @@
 - **Target**: You
 - **Duration**: 1 round/level
 - **Mechanics**:
-  - You gain damage reduction 10/magic, and you can use any one of the following abilities each round as a standard action.
-  - * enervation, as a melee touch attack
-  - * vampiric touch, as a melee touch attack
-  - * charm person
-  - * gaseous form (self only) While you are using this spell, inflict spells heal you and cure spells hurt you. You are treated as if you were undead for the purpose of all spells and effects. A successful turn (or rebuke) attempt against an undead of your Hit Dice requires you to make a Will saving throw (DC 10 + turning character’s Cha modifier) or be panicked (or cowering) for 10 rounds. A turn attempt that would destroy (or command) undead of your Hit Dice requires you to make a Will save (DC 15 + turning character’s Cha modifier) or be stunned (or charmed as by charm monster) for 10 rounds. Any charm effect you create with this spell ends when the spell ends, but all other effects remain until their normal duration expires.
-  - **Material Component**: A black onyx worth at least 50 gp that has been carved with the image of a fangmouthed face.
+  - **Defense**: Caster gains DR 10/magic.
+  - **Abilities**: Once per round as a standard action, caster may use *enervation* (melee touch), *vampiric touch* (melee touch), *charm person*, or *gaseous form* (self only). Any *charm* effect ends when this spell ends; other effects last their normal duration.
+  - **Undead Traits**: Caster is treated as undead for all spells and effects (*inflict* spells heal; *cure* spells harm).
+  - **Turning**: Successful turn/rebuke against undead of caster's HD requires Will save (DC `10 + turning character's Cha modifier`) or be panicked/cowering for 10 rounds; turn/rebuke that would destroy/command requires Will save (DC `15 + turning character's Cha modifier`) or be stunned/charmed (as *charm monster*) for 10 rounds.
+  - **Material Component**: A black onyx worth at least 50 gp carved with a fangmouthed face.
 
 ### Knife Spray
 - **Source**: *Defenders of the Faith*, p. 87
@@ -103,7 +102,7 @@
 - **Target**: You
 - **Duration**: Instantaneous
 - **Mechanics**:
-  - You can teleport with a limited distance and a circumspect form of movement. You can instantly move up to 5 feet per two caster levels with this spell, but you must end this movement in a square that leaves you flanking an enemy.
+  - **Effect**: Caster teleports up to 5 ft. per 2 caster levels, ending in a square that flanks an enemy.
 
 ### Knock
 - **Source**: *Player's Handbook*, p. 246
@@ -153,8 +152,8 @@
 - **Duration**: Concentration, up to 1 round/level
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
-  - This spell evaluates the creatures in the area and determines the relative power level of each. Creatures are evaluated as follows.
-  - CR Strength 4 or lower Weak 5–10 Moderate 11–15 Strong 16 or higher Overwhelming Among creatures within the same category, you know which is the most powerful, but not why. For example, among a group of ogres (CR 2), you would know one of them (an ogre with two levels of barbarian, CR 4) was the most powerful, but not know if it was because the ogre had class levels, a template (such as half-fiendish), or for another reason. Any spell of 3rd level or higher that prevents scrying attempts on a creature (such as nondetection) or an area (such as false vision) thwarts this spell’s ability to evaluate that creature or creatures within that area.
+  - **Effect**: Evaluates creatures in the area by CR: 4 or lower (Weak), 5–10 (Moderate), 11–15 (Strong), 16 or higher (Overwhelming). Among creatures in the same category, reveals which is most powerful (not why).
+  - **Counter**: Any spell of 3rd level or higher that prevents scrying on a creature (e.g., *nondetection*) or area (e.g., *false vision*) thwarts evaluation.
 
 ### Know Motivation
 - **Source**: *Oriental Adventures*, p. 107
@@ -166,7 +165,8 @@
 - **Duration**: Concentration, up to 1 minute/level (D)
 - **Saving Throw**: Will negates (see text) | **Spell Resistance**: No
 - **Mechanics**:
-  - You can sense the basic needs, drives, and emotions of creatures within the spell area. Each round, you can focus your attention on one creature within the area and learn what is currently motivating its actions—for example, hunger, thirst, fear, fatigue, pain, uncertainty, rage, hatred, curiosity, hostility, friendliness, love, and so on. *Focus:* A prayer written on a strip of cloth and tied around your forehead.
+  - **Effect**: Each round, caster may focus on one creature in the area to learn its current motivating need, drive, or emotion (e.g., hunger, fear, rage, hatred, love).
+  - **Focus**: A prayer written on a strip of cloth tied around the caster's forehead.
 
 ### Know Opponent
 - **Source**: *Spell Compendium*, p. 129
@@ -178,8 +178,8 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You gauge the strengths and weaknesses of an opponent to gain combat advantages. Upon casting this spell, you learn a number of strengths or weaknesses of the target equal to one, plus one strength or weakness per two caster levels (maximum four). You can choose to learn strengths, weaknesses, or some combination thereof that you specify. If a creature has more strengths or weaknesses than you can learn with a single casting, you learn the most powerful ones first. Thus, if a monster can use finger of death at will and has resistance to sonic 5, you would learn about finger of death first.
-  - Strengths can include attack forms and special abilities (including spelllike abilities or supernatural abilities). Weaknesses include vulnerability to an energy type. For example, suppose a 7th-level cleric casts know opponent on a blackarmored warrior, choosing to learn one strength and two weaknesses. The warrior fails his save, and the DM informs the cleric’s player that the opponent has the ability to drain energy (a strength), is adversely affected by sunlight, and can be repelled by a holy symbol (both weaknesses). The cleric then concludes that he faces a vampire and breaks out the wooden stakes.
+  - **Effect**: Reveals `1 + 1 per 2 caster levels` (max 4) strengths or weaknesses of the target (caster chooses the mix); most powerful are revealed first.
+  - **Scope**: Strengths include attack forms and special abilities (including SLAs and Su abilities); weaknesses include energy vulnerabilities and specific banes (e.g., sunlight or holy symbols).
 
 ### Know Protections
 - **Source**: *Magic of Faerûn*, p. 104
@@ -190,7 +190,7 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You learn many of the unusual defenses the target creature has. The spell tells you the creature's damage reduction, spell resistance, and any resistances or immunity to energy attacks. For example, if cast upon a vampire, you learn that it has damage reduction 15/+1, and cold and electricity resistance 20; you do not learn about its fast healing or turn resistance. If cast upon a pit fiend, you learn that it has damage reduction 25/+2, spell resistance 28, is immune to fire, and has acid and cold resistance 20; it does not tell you any of its other defenses, such as fast healing or immunity to poison.
+  - **Effect**: Reveals the target's damage reduction, spell resistance, and energy resistances or immunities (does not reveal fast healing, turn resistance, or poison immunity).
 
 ### Know the Shadows
 - **Source**: *Oriental Adventures*, p. 107
@@ -202,7 +202,9 @@
 - **Duration**: 1 minute/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - You bend surrounding shadows and blend them to yourself, making yourself one with the darkness. As long as you remain within 10 feet of some kind of shadow (except your own shadow) or within at least moderate darkness, your ability to hide is greatly enhanced. You can hide yourself from view in the open without anything to hide behind, even while being observed, and you gain a +20 circumstance bonus on Hide checks. Unlike *invisibility*, this spell's effects do not end when you attack, though you cannot hide and attack at the same time. You are clearly visible while attacking (and thus do not gain a +2 bonus on your attack for being invisible, nor is your target denied its Dexterity bonus to AC), but you can use a move action to hide again after attacking (or hide as part of a move action), and you still gain the +20 circumstance bonus on your Hide check. Your opponent can ready an action to attack you when you come into view to attack.
+  - **Condition**: Active only while within 10 ft. of a shadow (other than the caster's own) or in at least moderate darkness.
+  - **Effect**: Grants a `+20` circumstance bonus on Hide checks and allows hiding in the open without cover/concealment, even while observed.
+  - **Combat**: Does not end when attacking, though caster is visible while attacking (no `+2` invisible attack bonus, target retains Dex to AC, and opponents may ready actions against the attack); may use a move action (or part of one) to hide again afterward.
 
 ### Know Vulnerabilities
 - **Source**: *Spell Compendium*, p. 129
@@ -214,7 +216,7 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You learn any special qualities, vulnerabilities, and resistances the target creature has. Vulnerabilities include anything that causes the creature more than the normal amount of damage (such as a creature with the cold subtype having vulnerability to fire or a crystalline creature’s susceptibility to the shatter spell). Resistances include any effects that reduce or negate damage the creature takes and immunities to particular attacks. The spell identifies resistances and vulnerabilities granted by spell effects. For example, if cast upon a balor, you learn that it has damage reduction 15/cold iron and good; spell resistance 28; immunity to poison, fire, and electricity; resistance to acid 10 and cold 10; and that it does not have any particular vulnerabilities.
+  - **Effect**: Reveals all special qualities, vulnerabilities (anything causing extra damage, including spell-granted ones), resistances, and immunities of the target creature.
 
 ### Kuo-Toa Skin
 - **Source**: *Stormwrack*, p. 118

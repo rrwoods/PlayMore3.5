@@ -112,7 +112,7 @@
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You manipulate the senses of one creature so that it perceives itself to be the only real creature in all of existence and everything around it to be merely an illusion. If the target fails its save, it is convinced of the unreality of every situation it might encounter. It takes no actions, not even purely mental actions, and instead watches the world around it with bemusement. The subject becomes effectively helpless and takes no steps to defend itself from any threat, since it considers any hostile action merely another illusion.
+  - **Effect**: Target perceives itself as the only real creature in existence and everything else as illusion; takes no actions (not even purely mental actions), takes no steps to defend itself, and is effectively helpless.
 
 ### Songbird
 - **Source**: *Spell Compendium*, p. 195
@@ -123,7 +123,8 @@
 - **Target**: You
 - **Duration**: Performance +1 hour or until discharged; see text
 - **Mechanics**:
-  - You acquire an even greater charisma when you perform. Anyone who hears or views your performance becomes favorably inclined toward you. This spell grants you a +1 competence bonus on your next Charisma-based check involving any one person who saw the performance. This effect lasts for the duration of your performance and up to 1 hour immediately following. You must begin the performance within 1 hour of casting the spell for it to have any effect.
+  - **Effect**: Grants `+1` competence bonus on caster's next Charisma-based check involving any one person who saw or heard the performance.
+  - **Timing**: Performance must begin within 1 hour of casting; effect lasts for the performance plus up to 1 hour afterward (or until discharged).
 
 ### Song of Discord
 - **Source**: *Player's Handbook*, p. 281
@@ -172,7 +173,7 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: Will partial | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You blast the target with loud and highpitched sounds. The subject takes 1d4 points of sonic damage per two caster levels (maximum 5d4) and must make a Will save or be deafened for 1d4 rounds. This spell has no effect if cast into the area of a silence spell.
+  - **Effect**: Deals `1d4` sonic damage per 2 CL (max `5d4`) and deafens target for `1d4` rounds (Will save negates deafness only). No effect if cast into a *silence* spell's area.
 
 ### Sonic Orb
 - **Source**: *Tome and Blood*, p. 96
@@ -199,7 +200,7 @@
 - **Duration**: Concentration, up to 1 round/level
 - **Saving Throw**: Reflex half | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You create a cone of powerful sound. If used to attack, the cone deals 1d6 points of sonic damage per two levels (maximum 10d6) each round a creature is within the area; a successful Reflex save reduces this damage by half. Targets within the area of a silence spell are immune.
+  - **Effect**: Cone deals `1d6` sonic damage per 2 CL (max `10d6`) each round a creature is in the area (Reflex half); targets in a *silence* spell's area are immune.
   - **Focus**: A hollow cone of brass and gold worth 50 gp.
 
 ### Sonic Shield
@@ -212,8 +213,8 @@
 - **Duration**: 1 round/level
 - **Saving Throw**: None (see text) | **Spell Resistance**: No (see text)
 - **Mechanics**:
-  - Grants a +4 deflection bonus to AC.
-  - Any creature that successfully hits you with a melee attack takes 1d8 sonic damage and must make a Fortitude save or be knocked 5 ft. away from you into an unoccupied square of your choice (if no space of sufficient size is available, it takes an extra 1d8 sonic damage instead).
+  - **Defense**: Grants `+4` deflection bonus to AC.
+  - **Retaliation**: Any creature hitting the caster with a melee attack takes `1d8` sonic damage and must make a Fortitude save or be knocked 5 ft. away into an unoccupied square of the caster's choice (if no sufficient space is available, takes an extra `1d8` sonic damage instead).
 
 ### Sonic Snap
 - **Source**: *Spell Compendium*, p. 195
@@ -225,7 +226,7 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: Will partial | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You create a brief but loud noise adjacent to the target. The subject takes 1 point of sonic damage and must succeed on a Will saving throw or be deafened for 1 round. This spell has no effect if cast into the area of a silence spell.
+  - **Effect**: Deals `1` point of sonic damage and deafens target for 1 round (Will save negates deafness only). No effect if cast into a *silence* spell's area.
 
 ### Sonic Weapon
 - **Source**: *Spell Compendium*, p. 195
@@ -236,7 +237,7 @@
 - **Target**: Weapon touched
 - **Duration**: 1 minute/level (D)
 - **Mechanics**:
-  - While the spell is in effect, the affected weapon deals an extra 1d6 points of sonic damage with each successful attack. The sonic energy does not harm the weapon’s wielder. Bows, crossbows, and slings that are affected by this spell bestow the sonic energy upon their ammunition.
+  - **Effect**: Touched weapon deals an extra `1d6` sonic damage per hit (does not harm wielder). Bows, crossbows, and slings bestow the sonic energy on their ammunition.
 
 ### Sonic Whip
 - **Source**: *Spell Compendium*, p. 195
@@ -248,7 +249,8 @@
 - **Duration**: 1 round/level
 - **Saving Throw**: Will negates; see text | **Spell Resistance**: No
 - **Mechanics**:
-  - This spell creates a whip of sonic energy that you wield as if you had proficiency with it. Simply cracking a sonic whip as a free action keeps normal animals (but not dire animals, magical beasts, or vermin) at bay unless they succeed on a Will save. Affected animals stay at least 30 feet away from you for the duration of the spell, as space permits. On a successful ranged attack with the whip, any normal animal you strike must succeed on a Will save or become frightened. Against other creature types, you can use a sonic whip in combat as if it were a normal whip.
+  - **Effect**: Creates a whip of sonic energy wielded with proficiency; functions as a normal whip against non-animals.
+  - **Animal Deterrence**: Cracking as a free action keeps normal animals (not dire animals, magical beasts, or vermin) at least 30 ft. away as space permits (Will negates). On a successful ranged attack, struck normal animal must make a Will save or become frightened.
   - **Material Component**: A miniature silk whip.
 
 ### Sonorous Hum
@@ -260,11 +262,8 @@
 - **Target**: You
 - **Duration**: 1 minute/level (D)
 - **Mechanics**:
-  - After you cast this spell, the next spell you cast within the duration that requires concentration to maintain is maintained for you until the sonorous hum spell expires. This effect allows you to cast other spells, even another spell that also requires concentration.
-    - If the spell maintained by the sonorous hum has a shorter duration than that of this spell, the maintained spell expires as it normally would, and you gain no further benefits from this casting of sonorous hum. The sound created by the spell is as loud as a person in armor walking at a slow pace trying not to make noise (normally a DC 5 Listen check to detect).
-    - You can end the spell as a free action. For example, you could cast this spell, then cast detect thoughts, and this spell maintains the concentration on detect thoughts while you cast discern lies and maintain concentration on that spell yourself.
-    - You control all aspects of both spells, so you could change the orientation of the detect thoughts effect and select a different target for your discern lies spell in the same round.
-  - If you take damage, you must still make a Concentration check to maintain the spell.
+  - **Effect**: Automatically maintains concentration on the next concentration-duration spell the caster casts within the duration until *sonorous hum* expires (or the maintained spell's shorter duration ends), allowing the caster to cast other spells (even another concentration spell) and direct both.
+  - **Audibility & Ending**: Audible as an armored person walking slowly (`DC 5` Listen check). Caster can end as a free action; taking damage still requires a Concentration check to maintain the spell.
 
 ### Sorrow
 - **Source**: *Book of Vile Darkness*, p. 103

@@ -66,7 +66,7 @@
 - **Duration**: 1 minute/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - Functions like [*mirror image*](spells-mir-moonbl.md#mirror-image), except an additional image is created each round after the first (up to a maximum of eight concurrent images), and it can be cast when it is not your turn. If all images are destroyed, the spell ends.
+  - **Effect**: Functions like [*mirror image*](spells-mir-moonbl.md#mirror-image), except an additional image is created each round after the first (up to a maximum of `8` concurrent images), and it can be cast when it is not the caster's turn. Spell ends if all images are destroyed.
 
 ### Mirror Magic
 - **Source**: *Expedition to the Demonweb Pits*, p. 177
@@ -104,9 +104,9 @@
 - **Duration**: Special (until passing through a mirror again)
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Target passes through a mirror/reflective surface large enough to fit through onto the Plane of Mirrors (spawning a hostile mirror-self; see [Demiplanes and Variant Planes](../../mechanics/demiplanes-and-variant-planes.md)).
-  - While on the Plane of Mirrors, you can spy through linked mirrors unseen, reach through to grab items, or grapple someone within arm's reach (pulling them onto the Plane of Mirrors as a new subject of *mirror walking*).
-  - *Focus*: A mirror or reflective surface large enough to step through.
+  - **Effect**: Target passes through a mirror or reflective surface large enough to fit through onto the Plane of Mirrors (spawning a hostile mirror-self; see [Demiplanes and Variant Planes](../../mechanics/demiplanes-and-variant-planes.md)).
+  - **Plane of Mirrors**: Target can spy through linked mirrors unseen, reach through to grab items, or grapple someone within arm's reach (pulling them onto the Plane of Mirrors as a new subject of *mirror walking*).
+  - **Focus**: A mirror or reflective surface large enough to step through.
 
 ### Misdirection
 - **Source**: *Player's Handbook*, p. 254
@@ -130,7 +130,8 @@
 - **Duration**: 1 round/level
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - When you cast this spell, you designate a target creature and specify an object, both of which must be within the spell’s range. If the target creature fails its saving throw, it becomes consumed by a powerful desire for the object. For the duration of the spell, the creature seeks to obtain the object (going so far as to attack anyone holding or wearing it). Once the creature gains possession of the object, it protects the item greedily, attacking anyone who approaches within 30 feet or who otherwise appears to be trying to take the object away. If no one approaches within 30 feet or seems interested in trying to take the object, the subject can act normally. Dragons, due to their greedy nature, take a –4 penalty on their saving throws against this spell.
+  - **Effect**: Designate a target creature and an object (both within range). On a failed Will save, target seeks to obtain the object (even attacking anyone holding or wearing it). Once possessing it, target attacks anyone approaching within `30 ft.` or appearing to try to take it (acts normally otherwise).
+  - **Penalty**: Dragons take a `-4` penalty on their saving throws against this spell.
   - **Material Component**: A copper piece.
 
 ### Mislead
@@ -192,7 +193,8 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - The mace occupies your hand but does not disappear if you cast another spell. If you are targeted with a spell while holding the mace, you may choose to have the mace absorb that spell. When the mace strikes a creature, or is used to absorb a spell, or is removed from your grasp for any reason, it vanishes. The point in space where it vanished glows as though under the effect of a light spell for the remainder of the duration. You cause a 5-foot-diameter patch of brown mold to appear, centered on the point you touch. You can cause it to appear on a living target by making a successful melee touch attack against that creature. As described on page 76 of the Dungeon Master'sGuide, every living creature within 5 feet of the brown mold takes 3d6 points of nonlethal cold damage each round. Fire brought within 5 feet of the patch instantly doubles its size, and cold damage instantly destroys it.
+  - **Effect**: Creates a `5-ft.`-diameter patch of brown mold centered on the touched point (melee touch attack to place on a living creature).
+  - **Damage/Interaction**: Living creatures within `5 ft.` of brown mold take `3d6` nonlethal cold damage each round (*DMG* p. 76). Fire within `5 ft.` instantly doubles its size; cold damage instantly destroys it.
 
 ### Molten Strike
 - **Source**: *Heroes of Battle*, p. 127
@@ -218,7 +220,7 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - When you cast this spell and touch a creature that is under the influence of a mind-affecting spell or ability, that creature immediately receives another saving throw against the effect’s original DC to break free of the effect. If the spell or ability did not originally permit a saving throw, this spell has no effect.
+  - **Effect**: Touched creature under a mind-affecting spell or ability immediately receives another saving throw against the effect's original DC to break free (no effect if the original effect did not permit a saving throw).
 
 ### Moment of Prescience
 - **Source**: *Player's Handbook*, p. 255
@@ -240,9 +242,9 @@
 - **Duration**: 1 round/2 levels
 - **Saving Throw**: Will half (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - You give the target the regeneration ability that some monsters possess. Attacks against the creature except fire and acid inflict subdual damage instead of lethal damage. It heals subdual damage at a rate of 4 points per round. A regenerating creature that has been rendered unconscious through subdual damage can be killed with a coup de grace. The attack has to inflict fire or acid damage.
-    - Attack forms that don't inflict hit point damage (for example, most poisons and disintegration) ignore regeneration. Regeneration also does not restore hit points lost from starvation, thirst, or suffocation.
-    - A regenerating creature can regrow lost portions of its body (although the spell duration is usually not long enough to allow this except for very small portions such as fingers) and can reattach severed limbs as a move-equivalent action. Severed parts that are not reattached wither and die normally. Mystic lash When the spell ends, all the creature's subdual damage is converted to normal damage.
+  - **Effect**: Grants target regeneration: all attacks except fire and acid deal nonlethal (subdual) damage instead of lethal damage, and target heals `4` points of nonlethal damage per round. Unconscious target can be killed with a coup de grace using fire or acid.
+  - **Exceptions**: Attack forms that do not deal hit point damage (e.g., most poisons, *disintegration*) ignore regeneration; does not restore hit points lost from starvation, thirst, or suffocation.
+  - **Limbs/Expiration**: Target can regrow lost body parts and reattach severed limbs as a move-equivalent action (unreattached parts wither and die). When the spell ends, all remaining nonlethal damage converts to lethal damage.
 
 ### Monstrous Thrall
 - **Source**: *Spell Compendium*, p. 142
@@ -254,7 +256,8 @@
 - **Duration**: 24 hours/level
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - This spell functions like [true domination](spells-tro-turb.md#true-domination), except that the subject can be any creature and is permanently dominated if it fails its initial Will save. A subject ordered to take an action against its nature receives a saving throw with a –4 penalty to resist taking that particular action. If the save succeeds, the subject still remains your thrall despite its minor mutiny. Once a subject makes a successful saving throw to resist a specific order, it makes all future saving throws to resist taking that specific action without a penalty.
+  - **Effect**: Functions like [*true domination*](spells-tro-turb.md#true-domination), except target can be any creature and is permanently dominated on a failed initial Will save.
+  - **Resistance**: Target ordered to act against its nature receives a Will save at `-4` to resist that order (remains the caster's thrall on success; future saves against that specific order take no penalty).
 
 ### Moonbeam
 - **Source**: *Spell Compendium*, p. 144
@@ -266,9 +269,10 @@
 - **Duration**: 1 minute/level (D)
 - **Saving Throw**: None or Will negates; see text | **Spell Resistance**: No
 - **Mechanics**:
-  - On your turn each round, you can change the direction the cone of light points. Light from a moonbeam spell does not adversely affect creatures that are sensitive to light, but lycanthropes in humanoid form caught in the cone must make a Will save to avoid involuntarily assuming their animal forms. A lycanthrope in animal form can change out of it on the creature’s next turn (spending a round in animal form). However, if it is still in the area of the spell, it must succeed on a Will save to do so. Once a lycanthrope successfully saves against moonbeam, it is not affected by any more of your moonbeam spells for 24 hours. Moonbeam penetrates any darkness spell of equal or lower level, but does not counter or dispel it. Darkness spells of higher level block a moonbeam.
-  - Arcane
-  - **Material Component**: A pinch of white powder.
+  - **Effect**: Cone of light (direction changeable once per round on caster's turn) does not harm light-sensitive creatures, but lycanthropes in humanoid form in the cone must succeed on a Will save or involuntarily assume animal form.
+  - **Recovery/Immunity**: A lycanthrope in animal form can change back on its next turn (spending a round in animal form), but must succeed on a Will save if still in the area. A lycanthrope that succeeds on its save is immune to the caster's *moonbeam* spells for `24` hours.
+  - **Darkness Interaction**: Penetrates darkness spells of equal or lower level (does not counter or dispel them); blocked by higher-level darkness spells.
+  - **Material Component (Arcane)**: A pinch of white powder.
 
 ### Moon Blade
 - **Source**: *Spell Compendium*, p. 143
@@ -280,9 +284,7 @@
 - **Duration**: 1 minute/level (D)
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You call a swordlike beam of moonlight into your hand. Anyone who can cast moon blade can wield the beam with proficiency. However, if you are proficient with any type of sword, you can wield the beam as if it were any type of sword and thus gain the benefits of any special sword skill you might have, such as Weapon Focus. Attacks with a moon blade are melee touch attacks.
-    - Its strike saps vitality or life force, causing no visible wounds but dealing 1d8 points of damage +1 point per two caster levels (to a maximum of +10) to any type of creature except undead. Undead are visibly wounded by a moon blade. Their substance boils away from its touch, and they take 2d8 points of damage +1 point per caster level (to a maximum of +20) per blow.
-    - The blade is immaterial, and your Strength modifier does not apply to the damage. A successful moon blade strike temporarily scrambles magic. On the target’s next turn after a hit from a moon blade, the creature must make a Concentration check to use any spell or spell-like ability.
-    - The DC is equal to 10 + damage dealt + spell level. (An opponent hit by a moon blade while casting a spell must make the usual Concentration check to avoid losing the spell in addition to the check on its next turn.)
-  - Arcane
-  - **Material Component**: A small candy made with wintergreen oil.
+  - **Weapon**: Summons a weightless swordlike beam of moonlight into the caster's hand; anyone able to cast *moon blade* is proficient (if proficient with any sword, wield as any sword type for feats such as Weapon Focus). Attacks are melee touch attacks.
+  - **Damage**: Deals `1d8 + 1/2 caster levels` (max `+10`) damage to non-undead, or `2d8 + 1/caster level` (max `+20`) to undead; Strength modifier does not apply.
+  - **Spell Disruption**: A hit scrambles magic: on the target's next turn, it must succeed on a Concentration check (DC `10` + damage dealt + spell level) to use any spell or spell-like ability (in addition to the normal Concentration check if hit while casting).
+  - **Material Component (Arcane)**: A small candy made with wintergreen oil.

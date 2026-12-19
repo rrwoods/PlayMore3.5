@@ -8,8 +8,7 @@
 - **Duration**: Concentration + 1 round/level
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You create an unholy, cacophonous dirge that fills the targets’ minds with the screams of the dying, the wailing of the damned, and the howling of the mad.
-  - Creatures affected by this spell take a –4 penalty on attack rolls and Dexterity, a 50% reduction in their speed (to a minimum of 5 feet), and must make a Concentration check to cast any spell (DC equal to this spell’s DC + the level of the spell being cast).
+  - **Penalties**: Affected creatures take a `-4` penalty on attack rolls and Dexterity, a 50% speed reduction (min 5 ft.), and must succeed on a Concentration check (DC = spell's DC + level of spell cast) to cast any spell.
   - **Material Component**: A pinch of ashes from a destrachan.
 
 ### Disable Construct
@@ -32,7 +31,7 @@
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
   - Instantly learn the race of the targeted individual, plus any inherited templates (such as celestial or half-dragon).
-  - Each round you maintain concentration, you can determine the race and inherited templates of another target.
+  - Each round concentration is maintained, the caster can determine the race and inherited templates of another target.
   - **Material Component**: A drop of blood.
 
 ### Discern Lies
@@ -69,10 +68,9 @@
 - **Target**: You
 - **Duration**: 1 round/level
 - **Mechanics**:
-  - By taking a standard action to concentrate, you can see the true form of creatures within 60 feet. Each round, you can examine one creature you can see to determine whether it is polymorphed, disguised, or transmuted, and what its true form is. If you look at a shapechanger in its true form, you immediately sense its shapechanging ability, but you can’t determine what other forms it might be capable of assuming.
-  - For the purpose of this spell, a shapechanger is any creature with the shapechanger type or a supernatural or extraordinary ability that allows it to assume an alternate form. A wizard who knows alter self is not a shapechanger (since a spell is not a supernatural or extraordinary ability), but a barghest is (since it has the supernatural ability to assume alternate forms, even though its type is outsider).
-  - **Material Component**: A balm of honey and lotus flower costing 25 gp, smeared on your eyelids.
-  - Many wizards jealously guard their spellbooks, placing magical and mundane wards upon them
+  - **Effect**: Taking a standard action to concentrate lets the caster see the true form of creatures within 60 ft.; each round, examine one visible creature to learn whether it is polymorphed, disguised, or transmuted and its true form.
+  - **Shapechangers**: Viewing a shapechanger (shapechanger type, or Su/Ex ability to assume an alternate form; does not include spell-based *alter self*) in its true form reveals its shapechanging ability, though not its other possible forms.
+  - **Material Component**: A balm of honey and lotus flower costing 25 gp, smeared on the caster's eyelids.
 
 ### Discolor Pool
 - **Source**: *Spell Compendium*, p. 66
@@ -84,7 +82,7 @@
 - **Duration**: 1 hour/level (D)
 - **Saving Throw**: Will disbelief (if interacted with) | **Spell Resistance**: No
 - **Mechanics**:
-  - This spell causes a color pool on the Astral Plane—an irregular patch of color containing a portal to another plane—to appear to be a different color, and thus, to lead to another plane. True seeing or analyze portal reveals the true nature of the pool.
+  - **Effect**: Causes an Astral Plane color pool (portal to another plane) to appear a different color as if leading to another plane; *true seeing* or *analyze portal* reveals the pool's true nature.
   - **Material Component**: Four drops of colored ink.
 
 ### Discordant Malediction
@@ -136,10 +134,10 @@
 - **Duration**: 24 hours
 - **Saving Throw**: None | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - You make one undead—including its clothing, armor, weapons, and equipment—look different. You can make it seem 1 foot shorter or taller, thin, fat, or in between. You cannot change the creature’s body type. For example, a wight could look human, humanoid, or like any other generally humanshaped bipedal creature. Otherwise, the extent of the apparent change is up to you.
-    - You could add or obscure a minor feature, such as a mole or a beard, or make it look like an entirely different creature. The spell does not provide the abilities or mannerisms of the chosen form. It does not alter the perceived tactile (touch) or audible (sound) properties of the undead or its equipment. A battleaxe made to look like a dagger still functions as a battleaxe.
-    - This spell also foils magical means of detecting undead. The subject of disguise undead detects as a creature of the type simulated. Creatures get Will saves to recognize the glamer as an illusion if they interact with the subject (such as by touching the undead and having that not match what they see, in the case of this spell).
-  - **Focus**: A cocoon of a death’s head moth.
+  - **Appearance**: Alters one corporeal undead's appearance (including clothing, armor, weapons, and equipment) by `+/-1` ft. height, thin/fat/in between, or minor features without changing body type (e.g., wight as human-shaped biped).
+  - **Limits**: Does not grant abilities or mannerisms of the form, nor alter tactile or audible properties.
+  - **Detection & Disbelief**: Foils magical detection of undead (registers as simulated creature type); creatures interacting with the subject (e.g., touching it) get a Will save to recognize the illusion.
+  - **Focus**: A cocoon of a death's head moth.
 
 ### Disintegrate
 - **Source**: *Player's Handbook*, p. 222
@@ -178,7 +176,7 @@
 - **Target**: You
 - **Duration**: 1 round/level or until discharged (D)
 - **Mechanics**:
-  - Grants resistance to cold 5. First creature striking you with a natural attack, unarmed strike, or non-reach melee weapon takes 1d6 + 1/CL fire damage (max +5; SR applies) and discharges the spell (reach weapons trigger and discharge without damaging the attacker). Can also discharge via melee touch attack.
+  - Grants resistance to cold 5. First creature striking the caster with a natural attack, unarmed strike, or non-reach melee weapon takes `1d6 + 1/CL` fire damage (max `+5`; SR applies) and discharges the spell (reach weapons trigger and discharge without damaging the attacker). Can also discharge via melee touch attack.
 
 ### Dismissal
 - **Source**: *Player's Handbook*, p. 222
@@ -223,7 +221,7 @@
 - **Duration**: 1 round/level or until discharged
 - **Saving Throw**: See text | **Spell Resistance**: See text
 - **Mechanics**:
-  - Functions as [*dispel evil*](#dispel-evil), except you are surrounded by blue-white cold energy and the spell affects cold creatures and spells instead of evil ones.
+  - Functions as [*dispel evil*](#dispel-evil), except the caster is surrounded by blue-white cold energy and the spell affects cold creatures and spells instead of evil ones.
 
 ### Dispel Evil
 - **Source**: *Player's Handbook*, p. 222
@@ -252,7 +250,7 @@
 - **Duration**: 1 round/level or until discharged
 - **Saving Throw**: See text | **Spell Resistance**: See text
 - **Mechanics**:
-  - Functions as [*dispel evil*](#dispel-evil), except you are surrounded by red, orange, and yellow flames and the spell affects fire creatures and spells instead of evil ones.
+  - Functions as [*dispel evil*](#dispel-evil), except the caster is surrounded by red, orange, and yellow flames and the spell affects fire creatures and spells instead of evil ones.
 
 ### Dispel Fog
 - **Source**: *Shining South*, p. 46

@@ -109,9 +109,10 @@
 - **Duration**: 1 round/level
 - **Saving Throw**: Reflex negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - A globe of supernaturally dry air rolls in whichever direction you point and engulfs those it strikes. It moves 30 feet per round and can leap up to 30 feet to strike a target. If it enters a space with a creature, it stops moving for the round and deals 2d4 points of damage as it evaporates moisture from the subject. (The subject can negate this damage with a successful Reflex save.) Oozes, creatures composed of water (such as water elementals), and creatures with the aquatic subtype take 2d6 points of damage. The bubble moves as long as you actively direct it (a move action for you); otherwise, it merely stays at rest. The surface of the bubble has a spongy, yielding consistency (similar to that of a soap bubble, but not fragile and allowing objects to pass through it without affecting the spell) and so does not cause damage except by absorbing moisture. It cannot batter down large obstacles. The bubble winks out if it exceeds the spell’s range.
-  - Arcane
-  - **Material Component**: A tiny bag or bladder filled with air, and a sprinkle of dust.
+  - **Movement**: Globe moves 30 ft./round (can leap up to 30 ft. to strike a target) as long as the caster directs it as a move action; otherwise remains at rest. Winks out if it exceeds range.
+  - **Damage**: Entering a creature's space stops movement for the round and deals `2d4` desiccation damage (Reflex negates); oozes, water creatures (e.g., water elementals), and aquatic creatures take `2d6` damage.
+  - **Properties**: Spongy, yielding surface allows objects to pass through without affecting the spell; deals no damage except by absorbing moisture and cannot batter down large obstacles.
+  - **Arcane Material Component**: A tiny bag or bladder filled with air, and a sprinkle of dust.
 
 ### Despoil
 - **Source**: *Fiendish Codex I: Hordes of the Abyss*, p. 92
@@ -124,7 +125,7 @@
 - **Saving Throw**: Fortitude partial (plants) or Fortitude negates (other living creatures) | **Spell Resistance**: Yes
 - **Mechanics**:
   - Plant creatures (>1 HD) must save or die (`5d6` damage on success); lesser plants shrivel and die permanently (only *wish* or *miracle* restores plant growth).
-  - Other living creatures (except you) must save or take `1d4` Str damage.
+  - Other living creatures (except the caster) must save or take `1d4` Str damage.
   - Unattended objects lose half hardness (rounded down, min 1) and take `1d6` damage bypassing remaining hardness.
   - Material component: Fresh or preserved corpse of a living creature.
 
@@ -153,7 +154,7 @@
 - **Mechanics**:
   - Detects aberrations in the area, penetrating barriers except 1 ft. of stone, 1 in. of common metal, a thin sheet of lead, or 3 ft. of wood or dirt.
   - **1st Round**: Presence or absence of aberrant life.
-  - **2nd Round**: Number of different aberrant auras and strength of strongest aura. If an overwhelming aura's source has HD or level >= twice your character level, you are stunned for 1 round and the spell ends.
+  - **2nd Round**: Number of different aberrant auras and strength of strongest aura. If an overwhelming aura's source has HD or level >= twice the caster's character level, the caster is stunned for 1 round and the spell ends.
   - **3rd Round**: Strength and location of each aura.
   - **Aura Strength**: 1–3 HD (or lower) = Faint (lingers 1d6 min); 4–7 HD = Moderate (lingers 1d6 × 10 min); 8–13 HD = Strong (lingers 1d6 hours); 14+ HD = Overwhelming (lingers 1d6 days). A humanoid with Aberration Blood detects as Faint even with > 3 HD.
 
@@ -196,7 +197,8 @@
 - **Duration**: Concentration up to 10 minutes/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - You can see fey crossroads within 60 feet, if your visibility isn't blocked. A crossroads appears to you as a bluehued, x-shaped shadow upon the ground. You recognize the crossroads for what it is, and won't be fooled by a false or illusory one. Detect crossroadsgives you no information on where the backroad leads. If the nearest crossroads is less than a mile away, but blocked visually from you either by distance or barriers, you can still sense its general direction. Each round, you can turn to detect in a new direction. See the previous chapter for more on crossroads.
+  - **Within 60 ft.**: Reveals fey crossroads within 60 ft. (if visibility is unblocked) as a blue-hued, x-shaped shadow on the ground; caster recognizes it and is not fooled by false or illusory crossroads (no information on destination).
+  - **Within 1 Mile**: If nearest crossroads is < 1 mile away and visually blocked by distance or barriers, caster senses its general direction. Caster can turn to detect in a new direction each round.
 
 ### Detect Dragonblood
 - **Source**: *Dragon Magic*, p. 65
@@ -257,8 +259,10 @@
 - **Duration**: Concentration, up to 10 minutes/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - You can sense the presence of a favored enemy. The amount of information revealed depends on how long you study a particular area. 1st Round: Presence or absence of a favored enemy in the area.
-  - 2nd Round: Types of favored enemies in the area and the number of each type. 3rd Round: The location and HD of each individual present. Note: Each round you can turn to detect things in a new area. The spell can penetrate barriers, but 1 foot of stone, 1 inch of common metal, a thin sheet of lead, or 3 feet of wood or dirt blocks detection.
+  - **1st Round**: Presence or absence of a favored enemy in the area.
+  - **2nd Round**: Types of favored enemies in the area and the number of each type.
+  - **3rd Round**: Location and HD of each individual present.
+  - **Restrictions**: Caster can turn to detect in a new area each round. Penetrates barriers except 1 ft. of stone, 1 in. of common metal, a thin sheet of lead, or 3 ft. of wood or dirt.
 
 ### Detect Fire
 - **Source**: *Frostburn*, p. 92

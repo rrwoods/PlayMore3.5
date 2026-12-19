@@ -37,7 +37,7 @@
 - **Duration**: 1 minute
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - Grow to Huge, Gargantuan, or Colossal size (you may choose a smaller size than your maximum); equipment scales with you (use [Increasing Weapon Damage by Size](../../mechanics/weapons.md#increasing-weapon-damage-by-size-rules-compendium-p-152) for weapon damage).
+  - Caster grows to Huge, Gargantuan, or Colossal size (may choose a smaller size than the maximum); equipment scales with the caster (use [Increasing Weapon Damage by Size](../../mechanics/weapons.md#increasing-weapon-damage-by-size-rules-compendium-p-152) for weapon damage).
   - **CL 1st–15th (Huge, 20 ft.)**: +16 Str, -2 Dex, +4 Con, +3 natural armor, -2 AC/attack, 15 ft./15 ft. space/reach.
   - **CL 16th–18th (Gargantuan, 40 ft.)**: +24 Str, -2 Dex, +8 Con, +7 natural armor, -4 AC/attack, 20 ft./20 ft. space/reach.
   - **CL 19th+ (Colossal, 72 ft.)**: +32 Str, -2 Dex, +12 Con, +12 natural armor, -8 AC/attack, 30 ft./30 ft. space/reach.

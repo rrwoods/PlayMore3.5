@@ -8,7 +8,7 @@
 - **Duration**: 1 round
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - Deal voluntary Constitution damage to yourself (max `CL` points, cap 10) to gain +1 caster level per 2 points of Con damage taken (max +5 CL). Creatures without Con or immune to Con damage cannot cast.
+  - Deals voluntary Con damage to caster (max `CL` points, cap `10`) to gain `+1` caster level per `2` points of Con damage taken (max `+5` CL). Creatures without Con or immune to Con damage cannot cast.
 
 ### Suggestion
 - **Source**: *Player's Handbook*, p. 285
@@ -47,9 +47,8 @@
 - **Duration**: Concentration (maximum of 1 round/level) + 1 round
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - Nongood spellcasters cannot cast this spell.
-  - Summons an [aspect of Bahamut](../monsters/monsters-aspectofbaa-aspectofbah.md#aspect-of-bahamut-cr-12) where designated; it acts immediately on your turn and attacks opponents to the best of its ability.
-  - If you can communicate with it (understands Celestial, Common, Draconic), you can direct it to perform other actions before the duration elapses.
+  - **Restriction**: Nongood spellcasters cannot cast this spell.
+  - **Effect**: Summons an [aspect of Bahamut](../monsters/monsters-aspectofbaa-aspectofbah.md#aspect-of-bahamut-cr-12) that acts immediately on the caster's turn, attacking opponents (or following other commands if communicated with in Celestial, Common, or Draconic).
 
 ### Summon Babau Demon
 - **Source**: *Spell Compendium*, p. 213
@@ -61,7 +60,7 @@
 - **Duration**: Concentration, up to 1 round/level + 1 round
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - This spell summons a [babau demon](../monsters/monsters-baaz-bale.md#babau-cr-6) from the Infinite Layers of the Abyss. It appears where you designate and acts immediately, on your turn. It understands your speech (regardless of your language), and it follows your commands to the best of its ability. You must concentrate to maintain the spell’s effect, but commanding the creature is a free action. A summoned creature cannot summon or otherwise conjure another creature, nor can it use any teleportation or planar travel abilities.
+  - Summons a [babau demon](../monsters/monsters-baaz-bale.md#babau-cr-6) that acts immediately on the caster's turn, understands the caster's speech (regardless of language), and follows commands (free action to command; requires concentration to maintain). Cannot summon/conjure creatures or use teleportation/planar travel abilities.
 
 ### Summon Bearded Devil
 - **Source**: *Spell Compendium*, p. 213
@@ -73,7 +72,7 @@
 - **Duration**: Concentration, up to 1 round/level + 1 round
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - This spell summons a [bearded devil](../monsters/monsters-bearbr-behir.md#bearded-devil-barbazu-cr-5) from the Nine Hells of Baator. It appears where you designate and acts immediately, on your turn. It understands your speech (regardless of your language), and it follows your commands to the best of its ability. You must concentrate to maintain the spell’s effect, but commanding the creature is a free action. A summoned creature cannot summon or otherwise conjure another creature, nor can it use any teleportation or planar travel abilities.
+  - Summons a [bearded devil](../monsters/monsters-bearbr-behir.md#bearded-devil-barbazu-cr-5) that acts immediately on the caster's turn, understands the caster's speech (regardless of language), and follows commands (free action to command; requires concentration to maintain). Cannot summon/conjure creatures or use teleportation/planar travel abilities.
 
 ### Summon Bralani Eladrin
 - **Source**: *Spell Compendium*, p. 213
@@ -85,7 +84,7 @@
 - **Duration**: Concentration, up to 1 round/level + 1 round
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - This spell summons a [bralani eladrin](../monsters/monsters-bonespu-bran.md#bralani-cr-6) from the Olympian Glades of Arborea. It appears where you designate and acts immediately, on your turn. It understands your speech (regardless of your language), and it follows your commands to the best of its ability. You must concentrate to maintain the spell’s effect, but commanding the creature is a free action.
+  - Summons a [bralani eladrin](../monsters/monsters-bonespu-bran.md#bralani-cr-6) that acts immediately on the caster's turn, understands the caster's speech (regardless of language), and follows commands (free action to command; requires concentration to maintain).
 
 ### Summon Component
 - **Source**: *Complete Mage*, p. 118
@@ -97,7 +96,7 @@
 - **Duration**: 1 round
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - You conjure the material component or components for a single spell that you can cast. No component you summon can be worth more than a single gold piece, and it can't be a magic item. Summoned components disappear when the spell duration expires, if they were not consumed in casting the spell.
+  - Conjures noncostly material component(s) for a single spell the caster can cast (max `1 gp` value per component; cannot be a magic item). Disappears when duration expires if unconsumed.
 
 ### Summon Desert Ally I
 - **Source**: *Sandstorm*, p. 122
@@ -109,7 +108,7 @@
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - Summons one 1st-level [dustform creature](../templates/templates-de-ea.md#dustform-creature-acquired) (neutral unless noted) from the list below; acts immediately on your turn. Cannot summon/conjure or use teleportation/planar travel.
+  - Summons one 1st-level [dustform creature](../templates/templates-de-ea.md#dustform-creature-acquired) (neutral unless noted) from the list below; acts immediately on the caster's turn. Cannot summon/conjure or use teleportation/planar travel.
   - **1st-Level List**: Baboon, [badger](../monsters/monsters-baaz-bale.md#badger-cr-12), [dire rat](../monsters/monsters-direp-direti.md#dire-rat-cr-13), [dog](../monsters/monsters-displacers-dol.md#dog-cr-13), giant fire beetle, [hawk](../monsters/monsters-harpya-hecate.md#hawk-cr-13), jackal (*Sandstorm* Ch. 6), Medium monstrous centipede, Small monstrous scorpion, Small monstrous spider, [owl](../monsters/monsters-ort-owl.md#owl-cr-14), [raven](../monsters/monsters-ras-raz.md#raven-cr-16), serval (*Sandstorm* Ch. 6), [Small viper snake](../monsters/monsters-snaked-snakes.md#snake-small-viper-cr-12).
 
 ### Summon Desert Ally II
@@ -226,7 +225,7 @@
 - **Duration**: 1 hour/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - Summons a [roc](../monsters/monsters-rip-roth.md#roc-cr-9) in a space large enough for a Gargantuan creature; acts immediately on your turn; telepathic command as a free action.
+  - Summons a [roc](../monsters/monsters-rip-roth.md#roc-cr-9) in a space large enough for a Gargantuan creature; acts immediately on the caster's turn; telepathic command as a free action.
   - Gains a +5 enhancement bonus on attack rolls, damage rolls, and saving throws; natural weapons count as magic for overcoming DR.
 
 ### Summon Dire Hawk
@@ -239,7 +238,7 @@
 - **Duration**: 1 minute/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - Summons a [dire hawk](../monsters/monsters-direel-direm.md#dire-hawk-cr-2); acts immediately on your turn; telepathic command as a free action.
+  - Summons a [dire hawk](../monsters/monsters-direel-direm.md#dire-hawk-cr-2); acts immediately on the caster's turn; telepathic command as a free action.
 
 ### Summon Elemental Monolith
 - **Source**: *Spell Compendium*, p. 214
@@ -251,11 +250,9 @@
 - **Duration**: Concentration, up to 1 round/level
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - You conjure a tremendously powerful creature known as an elemental monolith ([air](../monsters/monsters-airdr-airm.md#air-monolith-cr-17), [earth](../monsters/monsters-earthelementalh-eca.md#earth-monolith-cr-17), [fire](../monsters/monsters-fireelementall-firespe.md#fire-monolith-cr-17), or [water](../monsters/monsters-waterm-web.md#water-monolith-cr-17)).
-    - It appears at the spot you designate and acts immediately on your turn, attacking your opponents to the best of its ability. You must concentrate to maintain the spell’s effect, but commanding the creature is a free action.
-    - If you speak the elemental monolith’s language and are close enough to communicate with it, you can direct it not to attack, to attack particular enemies, or to perform other actions. A monolith can’t be summoned into an environment hostile to it in any way (for example, you couldn’t summon a fire monolith underwater or an earth monolith high in midair).
-    - When you use a summoning spell to summon an air, earth, fire, or water creature, it becomes a spell of that type.
-  - **Material Component**: A gem worth 100 gp—aquamarine for air, tourmaline for earth, garnet for fire, or pearl for water.
+  - **Effect**: Summons an elemental monolith ([air](../monsters/monsters-airdr-airm.md#air-monolith-cr-17), [earth](../monsters/monsters-earthelementalh-eca.md#earth-monolith-cr-17), [fire](../monsters/monsters-fireelementall-firespe.md#fire-monolith-cr-17), or [water](../monsters/monsters-waterm-web.md#water-monolith-cr-17)) that acts immediately on the caster's turn (free action to command; requires concentration to maintain). Cannot be summoned into a hostile environment (e.g., fire monolith underwater, earth monolith in midair). Gains the `[Air]`, `[Earth]`, `[Fire]`, or `[Water]` descriptor matching the summoned creature.
+  - **Control**: Attacks opponents by default; if caster speaks its language and is within communication range, it can be directed to perform other actions.
+  - **Material Component**: A `100 gp` gem (aquamarine for air, tourmaline for earth, garnet for fire, pearl for water).
 
 ### Summon Elementite Swarm
 - **Source**: *Spell Compendium*, p. 214
@@ -267,8 +264,7 @@
 - **Duration**: Concentration, up to 1 round/level + 1 round
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - You summon what looks like a host of small pebbles, which immediately descend upon your foes.
-  - This spell summons an elementite swarm—[air](../monsters/monsters-airdr-airm.md#air-elementite-swarm-cr-4), [earth](../monsters/monsters-earthelementalh-eca.md#earth-elementite-swarm-cr-4), [fire](../monsters/monsters-fireelementall-firespe.md#fire-elementite-swarm-cr-4), or [water](../monsters/monsters-waterelementals-waterg.md#water-elementite-swarm-cr-4), at your option— from the appropriate Elemental Plane. It appears where you designate and acts immediately, on your turn. It understands your speech (regardless of your language), and it follows your commands to the best of its ability. You must concentrate to maintain the spell’s effect, but commanding the creature is a free action. When you use a summoning spell to summon an air, earth, fire, or water creature, it is a spell of that type.
+  - Summons an elementite swarm ([air](../monsters/monsters-airdr-airm.md#air-elementite-swarm-cr-4), [earth](../monsters/monsters-earthelementalh-eca.md#earth-elementite-swarm-cr-4), [fire](../monsters/monsters-fireelementall-firespe.md#fire-elementite-swarm-cr-4), or [water](../monsters/monsters-waterelementals-waterg.md#water-elementite-swarm-cr-4)) that acts immediately on the caster's turn, understands the caster's speech (regardless of language), and follows commands (free action to command; requires concentration to maintain). Gains the matching elemental descriptor.
 
 ### Summon Elysian Thrush
 - **Source**: *Spell Compendium*, p. 214
@@ -280,4 +276,4 @@
 - **Duration**: 8 hours
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - This spell summons an [Elysian thrush](../monsters/monsters-elv-energonspiritovoresoulsc.md#elysian-thrush-cr-14), a birdlike creature native to the Blessed Fields of Elysium. The creature has no significant combat utility, but its song accelerates the natural healing rate of living creatures. Those within 30 feet who listen to the thrush’s song while resting recover at twice the normal natural healing rate.
+  - Summons an [Elysian thrush](../monsters/monsters-elv-energonspiritovoresoulsc.md#elysian-thrush-cr-14) (no significant combat utility); living creatures within `30 ft.` listening to its song while resting recover at twice the normal natural healing rate.

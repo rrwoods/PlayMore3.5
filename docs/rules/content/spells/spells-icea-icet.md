@@ -8,9 +8,9 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: None; see text | **Spell Resistance**: No
 - **Mechanics**:
-  - Creates a near-perfect duplicate of an existing creature with the cold subtype, possessing all skills, abilities, and memories of the original, driven to slay the original (uses *locate creature* constantly at your CL). Appears as an animated ice statue to the original; Disguise check (`+10` circumstance bonus) determines likeness against Spot checks.
-  - Under your absolute command with a telepathic link, scrying-like sight on concentration, and ability to share personal ("You") spells while within 1 mile. Cannot gain levels or abilities; repaired only via laboratory (1 day, 100 gp/hp).
-  - Reduced to 0 hp by non-fire damage: explodes in a 20-ft. radius for `1d6` cold damage/2 CL (Reflex half). Slain by fire: melts harmlessly.
+  - **Effect**: Creates a near-perfect duplicate of an existing creature with the cold subtype (retains all skills, abilities, and memories; driven to slay the original via constant *locate creature* at caster's CL). Appears as an animated ice statue to the original; Disguise check (`+10` circumstance bonus) opposes Spot.
+  - **Control & Repair**: Under caster's absolute command with telepathic link, scrying-like sight on concentration, and shared personal ("You") spells within 1 mile. Cannot gain levels/abilities; repaired only in a laboratory (1 day, `100` gp/hp).
+  - **Destruction**: Reduced to 0 hp by non-fire damage: explodes in a 20-ft. radius for `1d6` cold damage per 2 CL (Reflex half). Slain by fire: melts harmlessly.
 
 ### Ice Axe
 - **Source**: *Spell Compendium*, p. 118
@@ -22,7 +22,8 @@
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
-  - This spell creates a battleaxe-shaped formation of jagged, fast-swirling ice shards in your hand. You are automatically considered proficient with the ice axe. Attacks with the ice axe are melee touch attacks. The axe deals 2d12 points of cold damage +1 point per two caster levels (maximum +10) with a successful hit. You cannot be disarmed of the ice axe nor can it be sundered. Since the axe is virtually weightless, your Strength modifier does not apply on Dwarf clerics employ the ice axe spell when fighting fiery foes damage rolls. If your base attack bonus is high enough to allow for multiple attacks in a round, you can make them with the ice axe. If you choose to hold something other than the ice axe in your hand or use the hand in some other way, the ice axe vanishes until the hand is empty again.
+  - **Effect**: Creates a weightless battleaxe of swirling ice in the caster's hand (caster is proficient; cannot be disarmed or sundered); vanishes while the hand holds anything else or is used otherwise.
+  - **Attack / Damage**: Melee touch attacks (multiple attacks allowed with sufficient BAB) dealing `2d12 + 1/2 CL` (max `+10`) cold damage; Strength modifier does not apply.
   - **Material Component**: A shard of ice, glass, or crystal.
 
 ### Iceberg
@@ -88,9 +89,9 @@
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
-  - This spell creates a massive reptilian claw made of ice. The ice claw can make one grapple attack per round. Its attack bonus and grapple modifier are equal to your caster level + your Int modifier or Cha modifier (for wizards and sorcerers, respectively) + 7 for the claw’s Strength (24).
-  - In any round when the claw is grappling a target, it deals 1d8 points of cold damage.
-  - The claw can attack in the round it appears. Directing it to change targets is a standard action. It always attacks from your direction and does not get a flanking bonus or help a combatant get one. The claw has as many hit points as you do when undamaged and has AC 20 (+10 natural). It takes damage as a normal creature, but most magical effects that do not deal damage do not affect it. The claw cannot push through a wall of force or enter an antimagic field. It suffers the full effects of a prismatic wall or prismatic sphere. The claw has your saving throw bonuses. Disintegrate or a successful dispel magic destroys it. It has immunity to cold and vulnerability to fire.
+  - **Effect**: Creates a 10-ft. ice claw that makes 1 grapple attack/round (can attack on cast round; redirecting target is a standard action; always attacks from caster's direction; cannot flank or aid flanking).
+  - **Combat Stats**: Attack/grapple bonus = `CL + Int/Cha mod + 7` (Str 24); deals `1d8` cold damage per round while grappling. AC 20 (`+10` natural), hp = caster's full normal hp, uses caster's saves.
+  - **Interactions**: Immune to cold, vulnerable to fire (`+50%` damage), immune to most non-damaging magic; blocked by *wall of force*/*antimagic field*; suffers full effects of *prismatic wall*/*sphere*; destroyed by *disintegrate* or *dispel magic*.
   - **Focus**: A white leather glove and a piece of clear rock crystal.
 
 ### Ice Dagger
@@ -103,8 +104,8 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
-  - The ice dagger created by this spell launches itself at a target. Treat the attack as a thrown splash weapon (PH 158) that requires a ranged touch attack to hit. The ice dagger deals 1d4 points of cold damage to the target per caster level (maximum 5d4), and splash damage of 1 point of cold damage to adjacent creatures.
-  - **Material Component**: A few drops of water made from melted ice.
+  - **Effect**: Launches as a thrown splash weapon (*PH* 158) using a ranged touch attack, dealing `1d4` cold damage per CL (max `5d4`) to the target and `1` cold splash damage to adjacent creatures.
+  - **Material Component**: A few drops of water from melted ice.
 
 ### Ice Darts
 - **Source**: *Frostburn*, p. 98
@@ -128,7 +129,8 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: Reflex half | **Spell Resistance**: No
 - **Mechanics**:
-  - This spell causes moisture in the ground at a point you designate to freeze into a mound of solid ice covered by a layer of soil, which bursts violently through the surface. This flings dangerous ice shards and small stones throughout the area, turning the surface of the ground in the spell’s area into dense rubble (DMG 90). The shards and stones deal 1d6 points of damage per caster level (maximum 15d6). Half the damage is cold damage. The origin point of the spell must be on the ground. This spell has no effect in desert terrain or on solid stone.
+  - **Effect**: Deals `1d6` damage per CL (max `15d6`; half cold, half piercing/bludgeoning) in the burst and turns the ground into dense rubble (*DMG* 90).
+  - **Restriction**: Origin point must be on the ground; no effect in desert terrain or on solid stone.
 
 ### Ice Gauntlet
 - **Source**: *Spell Compendium*, p. 119
@@ -139,7 +141,8 @@
 - **Target**: You
 - **Duration**: 1 minute/level (D)
 - **Mechanics**:
-  - You can attack with your fist in all respects as if you were wearing a +1 spiked gauntlet. The An icelance spell pins a gnoll to a tree +1 spiked gauntlet deals normal damage for your size and 1d4 points of cold damage. Damage reduction applies to the ice gauntlet’s normal damage, but it does not affect the cold damage. If you fail a saving throw against a fire effect, the ice gauntlet melts and the spell ends.
+  - **Effect**: Caster attacks with fist as a `+1` spiked gauntlet dealing normal size-based damage plus `1d4` cold damage (DR applies to physical damage only, not cold).
+  - **Termination**: Melts and ends the spell if the caster fails a saving throw against a fire effect.
 
 ### Ice Knife
 - **Source**: *Spell Compendium*, p. 119
@@ -151,8 +154,8 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: Fortitude partial or Reflex half; see text | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You must succeed on a normal ranged attack to hit (with a +2 bonus on the attack roll for every two caster levels). If it hits, an ice knife deals 2d8 points of cold damage and 2 points of Dexterity damage (a successful Fortitude save negates the Dexterity damage). Creatures that have immunity to cold also take no Dexterity damage automatically.
-  - A knife that misses creates a shower of ice crystals in a 10- foot-radius burst (see [Missing with a Thrown Weapon](../../mechanics/throwing-splash-weapons.md#missing-the-target) to determine where the shard hits). The icy burst deals 1d8 points of cold damage to all creatures within the area (Reflex half).
+  - **Direct Hit**: Normal ranged attack (`+2` per 2 CL) dealing `2d8` cold damage and `2` Dexterity damage (Fortitude negates Dex damage; cold-immune creatures take no Dex damage).
+  - **Miss**: Bursts in a 10-ft. radius (per [Missing with a Thrown Weapon](../../mechanics/throwing-splash-weapons.md#missing-the-target)), dealing `1d8` cold damage to all creatures in the area (Reflex half).
   - **Material Component**: A drop of water or piece of ice.
 
 ### Icelance
@@ -165,8 +168,8 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: Fortitude partial | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You must succeed on a normal ranged attack to strike a target with an icelance. You gain a +4 bonus on your attack roll. If you hit, the icelance deals 6d6 points of damage to the target. Half of this damage is piercing damage; the rest is cold damage. In addition, the target must make a Fortitude save or be stunned for 1d4 rounds. Regardless of the result of the attack, the icelance shatters upon its first use.
-  - **Focus**: A 50-gp clear quartz gemstone. Alternatively, if you are in a cold region, you can substitute 10 pounds of ice or snow for the quartz.
+  - **Attack / Damage**: Normal ranged attack with `+4` bonus; deals `6d6` damage (half piercing, half cold) and stuns target for `1d4` rounds (Fortitude negates stun). Shatters after first use regardless of hit or miss.
+  - **Focus**: A `50`-gp clear quartz gemstone (or `10` lb. of ice/snow in a cold region).
 
 ### Ice Rift
 - **Source**: *Frostburn*, p. 99

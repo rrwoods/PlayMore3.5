@@ -34,7 +34,9 @@
 - **Duration**: 1 round/level
 - **Saving Throw**: Reflex partial; see text | **Spell Resistance**: No
 - **Mechanics**:
-  - You create a cloud of scalding hot steam that moves in a straight line, away from you, at a speed of 10 feet per round. Anyone within the cloud takes 2d6 points of damage and is permanently blinded. If a creature within the area makes a successful Reflex saving throw, it takes only half damage and is not blinded. Any creature within the cloud has concealment. Winds do not affect the cloud’s direction or speed. However, a moderate wind (11+ mph) disperses the cloud in 4 rounds, and a strong wind (21+ mph) disperses it in 1 round.
+  - **Effect**: Creates a cloud of scalding steam moving in a straight line away from the caster at `10 ft./round`; creatures inside have concealment.
+  - **Damage/Blindness**: Creatures in the cloud take `2d6` damage and are permanently blinded (Reflex save halves damage and negates blindness).
+  - **Wind**: Wind does not alter direction or speed; moderate wind (`11+ mph`) disperses in `4` rounds, strong wind (`21+ mph`) disperses in `1` round.
 
 ### Mycontil's Last Resort
 - **Source**: *Shining South*, p. 48
@@ -58,11 +60,9 @@
 - **Duration**: 5 rounds or until expended
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - This spell creates a field around you that deflects physical blows. The field affects melee and ranged attacks made with natural or manufactured weapons, but not spells or magical attacks unless they are delivered with a physical touch attack.
-  - Anyone who aims a melee or ranged attack against you must make a Will save to overcome the spell's effect. If the save fails, all attacks that individual makes against you while the spell lasts have a 50% chance to be deflected to another target instead. Spell resistance applies to this effect.
-  - If a melee attack is deflected, the new target must be a creature both adjacent to you and within your attacker's melee reach. If a ranged attack is deflected, the new target must be both adjacent to you and within your attacker's range.
-  - If more than one target is available, determine which creature is attacked randomly. Any combat modifiers (such as cover) apply to the attack. A creature that has total cover against the attacker can't be selected as a target, nor can the attacker. If no eligible target exists, the attack misses.
-  - As an immediate action while the spell lasts, you can choose to redirect a deflected attack back at the attacker. You can wait to make this decision until after you know an attack has been deflected, but you must do so before you know which creature is the target of the deflected attack. Using this ability ends the spell's duration.
+  - **Effect**: Attackers aiming melee or ranged attacks (natural/manufactured weapons, or physical touch-attack spells) at the caster must succeed on a Will save (SR applies) or have a `50%` chance for each attack against the caster during the duration to deflect to another target.
+  - **Deflection Target**: Deflected melee attacks target a random creature adjacent to the caster and within attacker's reach; ranged attacks target a random creature adjacent to the caster and within attacker's range (excluding the attacker and creatures with total cover from attacker; normal combat modifiers apply). If no eligible target exists, the attack misses.
+  - **Redirect Back**: As an immediate action after learning an attack is deflected (before determining the new target), caster may redirect the attack back at the attacker; doing so ends the spell.
 
 ### Mystic Aegis
 - **Source**: *Player's Handbook II*, p. 120
@@ -74,7 +74,7 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - Cast immediately when targeted by a hostile spell; gain spell resistance equal to 12 + your caster level against that spell.
+  - **Effect**: Cast immediately when targeted by a hostile spell; grants spell resistance equal to `12` + caster level against that spell.
 
 ### Mystic Lash
 - **Source**: *Player's Guide to Faerûn*, p. 106
@@ -86,10 +86,9 @@
 - **Duration**: 1 round/level
 - **Saving Throw**: Fortitude partial | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You create a long whip of ghostly red energy that emanates from your hand and never harms you. You can wield this weapon as if it were an actual whip and you were proficient with it. You must succeed on a ranged touch attack with the mystic lash to strike a target.
-    - Any creature struck by it takes 1d6 points of electricity damage per three caster levels (maximum 4d6) and must succeed on a Fortitude save or be stunned for 1 round. You gain a bonus on damage rolls equal to your Charisma modifier, but your Strength modifier does not apply, since the lash is immaterial.
-    - If you release the lash from your hand after it hits a target, it continues to attack that target automatically, leaving your hand free. If the lash's target falls unconscious, dies, or is destroyed, the lash returns to you on its next action.
-    - If you do not grasp it on the round it returns, it dissipates; otherwise, you can use the lash on another creature and begin the cycle again. As with a normal whip, you can use the mystic lash to make trip or disarm attacks, but only if you are actually wielding it. It cannot make such attacks on its own.
+  - **Weapon**: Creates a ghostly red whip wielded with proficiency as a whip (never harms caster); attacks are ranged touch attacks.
+  - **Damage/Stun**: Deals `1d6` electricity damage per 3 caster levels (max `4d6`) + Cha modifier (no Str modifier) and stuns target for `1` round (Fortitude negates stun).
+  - **Release/Control**: If released after hitting a target, it continues attacking that target automatically each round (leaving hand free); if that target falls unconscious, dies, or is destroyed, it returns to the caster on its next action (dissipates if not grasped on the round it returns). Trip/disarm attacks require wielding the lash.
 
 ### Mystic Shield
 - **Source**: *Anauroch: The Empire of Shade*, p. 141
@@ -178,8 +177,8 @@
 - **Target**: You
 - **Duration**: 1 minute/level
 - **Mechanics**:
-  - One of your natural weapons gains a magic weapon special ability equivalent to +1 bonus or up to 10,000 gp (does not require or grant an enhancement bonus).
-  - **Special**: Warforged casters cast at +1 caster level.
+  - **Effect**: One of the caster's natural weapons gains a magic weapon special ability equivalent to a `+1` bonus or up to `10,000 gp` (does not require or grant an enhancement bonus).
+  - **Special**: Warforged casters cast at `+1` caster level.
 
 ### Nature's Avatar
 - **Source**: *Spell Compendium*, p. 145
@@ -203,7 +202,7 @@
 - **Duration**: 10 minutes/level
 - **Saving Throw**: Fortitude negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - You take a –4 penalty to your choice of Strength, Dexterity, or Constitution, and your subject gains an equivalent bonus to the same ability score. You get no saving throw to avoid the loss, but your subject can attempt a Fortitude save to avoid the gain, if desired.
+  - **Effect**: Caster takes a `-4` penalty to Strength, Dexterity, or Constitution (no save), and target gains a `+4` bonus to the same ability score (Fortitude negates gain if desired).
 
 ### Nature's Favor
 - **Source**: *Spell Compendium*, p. 146
@@ -215,7 +214,7 @@
 - **Duration**: 1 minute
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - You grant the subject animal a +1 luck bonus on attack rolls and damage rolls for every three caster levels you possess (maximum +5).
+  - **Effect**: Target animal gains a `+1` luck bonus on attack rolls and damage rolls per 3 caster levels (max `+5`).
 
 ### Nature's Purity
 - **Source**: *Lords of Madness*, p. 212
@@ -241,9 +240,11 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - You shape a natural setting into a formidable defensive position. Usually this spell is used to prepare an open outdoor area such as a hillside or a forest, but a large natural cavern could be shaped into a divine rampart. Artificial structures or features are not affected, although nature’s rampart could be positioned to fill a gap between two buildings or barricade an unpaved road. The effect of the spell depends on the terrain:
-  - Open Outdoor Site: A rampart or dike of earth 5 feet high and 5 feet thick at its base rises immediately behind a shallow ditch 5 feet wide and 5 feet deep along the perimeter of the site. Creatures behind the dike receive cover. Attackers approaching on foot must scramble down into the ditch and then climbing 10 feet to reach the top of the dike (Climb DC 10). Rough Outdoor Site or Cavern: Loose stones and boulders, dead wood, and patches of dense briars are arranged to form a defensible wall 5 feet high and 2 feet thick at the base around the perimeter of the site. Creatures behind the wall receive cover. Marshy or Low-Lying Site: In areas such as marsh, bog, swamp, or tundra, nature’s rampart cannot raise a wall, but instead creates a water-filled ditch 10 feet wide and 5 feet deep. Creatures forced to wade the ditch are reduced to 1/4 their normal speed (minimum 5 feet) and cannot charge or run.
-  - **Focus**: A small quartz gem engraved with the image of an exquisite tiny castle, worth at least 100 gp.
+  - **Condition**: Shapes natural outdoor terrain or large natural caverns (artificial structures/features unaffected, though can fill a gap between buildings or barricade an unpaved road).
+  - **Open Outdoor Site**: Raises a `5-ft.`-high, `5-ft.`-thick earthen rampart behind a `5-ft.`-wide, `5-ft.`-deep ditch around the perimeter (grants cover; approaching attackers on foot must climb `10 ft.` up from the ditch, Climb DC `10`).
+  - **Rough Site/Cavern**: Forms a `5-ft.`-high, `2-ft.`-thick wall of loose stones, dead wood, and dense briars around the perimeter (grants cover).
+  - **Marshy/Low-Lying Site**: Creates a `10-ft.`-wide, `5-ft.`-deep water-filled ditch (no wall); wading creatures move at `1/4` normal speed (min `5 ft.`) and cannot charge or run.
+  - **Focus**: A small quartz gem engraved with an exquisite tiny castle (`100 gp`).
 
 ### Nature's Wrath
 - **Source**: *Eberron Campaign Setting*, p. 114
@@ -263,7 +264,7 @@
 - **Duration**: 10 minutes/level
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - This spell is similar to [deathwatch](spells-deathb-dee.md#deathwatch), but it functions only on animals and plants. In addition, it also allows you to determine a variety of other mundane information about the animals and plants (whether or not the plants are dehydrated, the animals are malnourished, and so forth).
+  - **Effect**: Functions like [*deathwatch*](spells-deathb-dee.md#deathwatch) on animals and plants only, and reveals mundane status (e.g., whether plants are dehydrated or animals are malnourished).
 
 ### Nauseating Breath
 - **Source**: *Spell Compendium*, p. 146
@@ -275,8 +276,8 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: Fortitude negates | **Spell Resistance**: No
 - **Mechanics**:
-  - You breathe out a cone of nauseating vapors. Any creature in the area must succeed on a Fortitude save or be nauseated for 1d6 rounds.
-  - **Material Component**: A piece of fish at least one day old.
+  - **Effect**: Creatures in the cone must succeed on a Fortitude save or be nauseated for `1d6` rounds.
+  - **Material Component**: A piece of fish at least 1 day old.
 
 ### Nchaser's
 - **Source**: *Player's Guide to Faerûn*, p. 107

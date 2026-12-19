@@ -6,8 +6,9 @@
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - Target or Area: One creature or object, or 20-ft.-radius burst Duration: Instantaneous Saving Throw: None Spell Resistance: No A wave of your hand sweeps away some of the magical effects on your target, but a surge of energy within you wants another try. This spell functions as a targeted dispel magic.
-  - If you cast tenacious dispelling again before the end of your next turn, the second casting can function either as a targeted or area dispel magic, and you gain a +2 bonus on dispel checks made as part of the spell.
+  - **Target/Area & Duration**: One creature or object, or 20-ft.-radius burst; Instantaneous.
+  - **Effect**: Functions as a targeted *dispel magic*.
+  - **Chain Casting**: If cast again before the end of the caster's next turn, the second casting may function as either a targeted or area *dispel magic* and grants a `+2` bonus on its dispel checks.
 
 ### Tenser's Floating Disk
 - **Source**: *Player's Handbook*, p. 294
@@ -87,7 +88,8 @@
 - **Duration**: 1 minute/level (D)
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
-  - A 6-foot-long tetsubo formed of earth springs forth from your hands. You wield this weapon with proficiency as if it were a greatclub. Attacks with the *tetsubo of earth* are regular melee attacks. The tetsubo deals 1d10 points of damage +1 point per two caster levels (maximum +10). The tetsubo is considered a +1 weapon for purposes of overcoming damage reduction.
+  - **Effect**: Creates a 6-ft.-long earthen tetsubo wielded with proficiency as a greatclub; makes regular melee attacks dealing `1d10 + 1/2 caster levels` (max `+10`) damage.
+  - **Magic Weapon**: Treated as a `+1` weapon for overcoming damage reduction.
 
 ### Thalassemia
 - **Source**: *Stormwrack*, p. 123
@@ -112,7 +114,7 @@
 - **Duration**: 1 round/level
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - Extend your senses to perceive everything sensed by every person, creature, and object within 30 ft.
+  - **Senses**: Extends the caster's senses to perceive everything sensed by every person, creature, and object within 30 ft.
   - +20 bonus on Search, Spot, and Listen checks for the duration.
   - Never considered flat-footed, and cannot be flanked unless every other creature within 30 ft. is also flanked.
 
@@ -138,7 +140,7 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Subjects non-grappling targets to a bull rush as if by a Large foe with Strength 20 + your caster level (max 25) moving with the target (provokes AoOs; you do not move).
+  - **Effect**: Subjects non-grappling targets to a bull rush as if by a Large foe with Str `20 + caster level` (max `25`) moving with the target (provokes AoOs; the caster does not move).
 
 ### Thin Air
 - **Source**: *Frostburn*, p. 105
@@ -161,7 +163,8 @@
 - **Target**: You
 - **Duration**: 1 round/level (D)
 - **Mechanics**:
-  - Your skin sprouts thorns when this spell is cast, increasing the damage you deal with an unarmed strike and making you difficult to grab. As well as dealing lethal damage with your unarmed strikes (if you don’t already do so), you deal an extra 1d6 points of piercing damage (so that a human under the effect of thornskin would deal 1d3 points of bludgeoning damage + 1d6 points of piercing damage with an unarmed strike). In addition, any creature that hits you with a natural weapon or unarmed strike (including all successful grapple checks) takes 5 points of piercing damage. A creature’s damage reduction, if any, applies to the damage from this spell. The damage from thornskin is treated as piercing for the purpose of overcoming damage reduction.
+  - **Unarmed Strikes**: Caster's unarmed strikes deal lethal damage (if not already) plus `+1d6` piercing damage.
+  - **Retaliation**: Any creature hitting the caster with a natural weapon or unarmed strike (including successful grapple checks) takes `5` piercing damage (subject to DR; treated as piercing for overcoming DR).
   - **Material Component**: A thorn.
 
 ### Thorn Spray
@@ -174,11 +177,9 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: Fortitude partial | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You hurl a thorny plant in the direction of the targets. The spell transforms the plant's small thorns into a spray of thorns that deals damage to the targets you select. You make a normal ranged attack against each target separately, taking no penalty for lack of proficiency.
-    - The thorns deal a total of 1d6 points of damage per caster level (maximum 20d6), but you can divide this damage among the targets you select. You must choose how to divide the damage before making your attack rolls.
-    - Thus, an 8th-level caster can target a single creature with an attack that deals 8d6 points of damage on a successful hit, two creatures for 4d6 points of damage each, four creatures for 2d6 points of damage each, and so on. You may divide the damage as you wish.
-    - A creature that takes damage from the thorns is wracked with pain as though its body were covered with stinging nettles, and it is also sickened for 2d4 rounds. A successful Fortitude save negates the sickened effect. Sunrise being: a longsword and a warhammer. Both weapons grant you a +1 bonus on attack rolls.
-    - If you direct the weapons to attack the same foe, they flank that opponent, and each gains the appropriate bonus (+2) on attack rolls for flanking. The weapons do not deal sneak attack damage even if you have levels in a class that grants the sneak attack ability.
+  - **Attack**: Caster makes a separate normal ranged attack (no nonproficiency penalty) against each selected target.
+  - **Damage**: Total pool of `1d6` damage per caster level (max `20d6`), divided among selected targets before rolling attacks.
+  - **Condition**: Any creature taking damage is sickened for `2d4` rounds (Fortitude negates sickened).
 
 ### Thousand Needles
 - **Source**: *Book of Vile Darkness*, pp. 106–107
@@ -203,7 +204,7 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: Fortitude negates (object) | **Spell Resistance**: No
 - **Mechanics**:
-  - Splits target weapon into three duplicates and launches them as ranged attacks at up to three targets within close range (attack bonus = your ranged attack bonus or a fighter of level = CL, whichever is higher, with full proficiency).
+  - **Effect**: Splits target weapon into three duplicates launched as ranged attacks at up to three targets within close range (attack bonus = caster's ranged attack bonus or fighter of level equal to CL, whichever is higher, with full proficiency).
   - Duplicates gain +1 enhancement bonus to attack and damage if weapon has none. Hits deal full melee weapon damage (including *bane*, *smite evil*, criticals, sneak attack, Weapon Focus, etc.) without Str bonus; no flanking. Destroys original weapon and duplicates. Cannot target artifacts, natural weapons, or animated/magical force weapons.
 
 ### Thunder Field
@@ -228,7 +229,7 @@
 - **Duration**: 1 round/level
 - **Saving Throw**: Reflex negates; see text | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Thunderhead creates a small thundercloud over the subject’s head. The cloud moves with the subject, following it unerringly even if he becomes invisible or leaves the region. In every round of the spell’s duration, a miniature bolt of lightning leaps from the thundercloud to strike the subject. Each bolt deals 1 point of electricity damage that is negated by a successful Reflex save.
+  - **Effect**: Creates a small thundercloud over the subject that follows it unerringly (even if invisible or leaving the region), striking once per round for `1` electricity damage (Reflex negates).
   - **Material Component**: A small piece of copper wire.
 
 ### Thunderlance
@@ -241,9 +242,9 @@
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - When you cast this spell, you create a deadly lance of force. You can freely make a thunderlance retract or grow to any length from 1 foot to 20 feet, but it always remains a straight lance of force. This effect gives you a natural reach of 20 feet. You can use a thunderlance to make powerful melee attacks. You can wield a thunderlance in one or two hands, dealing a base 3d6 points of damage (crit 20/×3). Instead of using your Strength modifier, you use the higher of your Intelligence modifier or Charisma modifier as a bonus on attack rolls and damage rolls. If you successfully strike a target protected by any force effect of 3rd level or lower, such as a shield or mage armor spell, the thunderlance might dispel the force effect in addition to damaging the target. Make a dispel check against the level of the caster who created the effect. If you succeed, the effect is dispelled. The thunderlance remains whether you succeed or fail on this check.
+  - **Weapon**: Creates a straight force lance (freely adjustable 1–20 ft. length, granting 20-ft. natural reach), wieldable in one or two hands for `3d6` base damage (crit `20/×3`). Uses the higher of the caster's Int or Cha modifier instead of Str on attack and damage rolls.
+  - **Force Dispel**: Hitting a target protected by a force effect of 3rd level or lower (e.g., *shield*, *mage armor*) triggers a dispel check against the effect's CL in addition to normal damage; *thunderlance* remains regardless of check outcome.
   - **Material Component**: A small metal spear.
-  - The thunderhead spell seems a nuisance, but it can be deadly
 
 ### Thunderous Roar
 - **Source**: *Spell Compendium*, p. 220
@@ -255,7 +256,8 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: Fortitude partial; see text | **Spell Resistance**: Yes
 - **Mechanics**:
-  - The resulting blast of sound from the casting of thunderous roar can be heard for miles, but the spell affects only those in its area. All creatures in the affected area take 1d6 points of sonic damage per two caster levels (maximum 5d6). A successful Fortitude saving throw halves the damage. Additionally, any creature that takes damage from this spell must make a Reflex saving throw or be knocked prone from the force of the roar. Crystalline creatures take 1d6 points of sonic damage per caster level (maximum 10d6).
+  - **Damage**: Deals `1d6` sonic damage per 2 caster levels (max `5d6`; Fortitude half), or `1d6/caster level` (max `10d6`) to crystalline creatures; audible for miles, affects only creatures in area.
+  - **Knockdown**: Any creature taking damage must succeed on a Reflex save or be knocked prone.
 
 ### Thunderstroke
 - **Source**: *Champions of Valor*, p. 59

@@ -16,7 +16,7 @@
 - **Target**: You
 - **Duration**: 24 hours or until discharged
 - **Mechanics**:
-  - Absorbs up to `1d6/caster level` damage (max `15d6`) from the first triggering energy type (`acid`, `cold`, `electricity`, `fire`, or `sonic`), protecting you and your equipment.
+  - Absorbs up to `1d6/caster level` damage (max `15d6`) from the first triggering energy type (`acid`, `cold`, `electricity`, `fire`, or `sonic`), protecting the caster and the caster's equipment.
   - Once triggered, the aura lasts `1 round` or until its absorption capacity is exhausted (cannot change energy type once triggered).
   - Overlaps (does not stack) with *endure elements*, *resist elements*, and *protection from elements* (absorbs first until exhausted; other wards still protect against other energy types).
 
@@ -39,7 +39,8 @@
 - **Duration**: 1 round/level
 - **Saving Throw**: Fortitude partial; see text | **Spell Resistance**: Yes
 - **Mechanics**:
-  - This spell functions like [enervation](#enervation), except the creature struck gains negative levels over an extended period. You must succeed on a ranged touch attack with the ray to strike a target. If the attack succeeds, the subject initially gains one negative level, then continues to gain another negative level each round thereafter as its life force slowly bleeds away. The drain can be stopped only by a successful DC 23 Heal check or the application of a heal, restoration, or greater restoration spell. Each round after the first, on your turn, the affected creature can attempt a Fortitude saving throw to end the effect. If you strike an undead creature, that creature gains 4d4×5 temporary hit points that last for up to 1 hour.
+  - **Attack & Drain**: Functions as [enervation](#enervation), except a ranged touch attack ray inflicts 1 negative level initially plus 1 additional negative level each round thereafter (stopped only by DC 23 Heal check, *heal*, *restoration*, or *greater restoration*). Undead struck gain `4d4×5` temporary hp for up to 1 hour.
+  - **Save**: Each round after the first on the caster's turn, target attempts a Fortitude save to end the effect.
 
 ### Energy Immunity
 - **Source**: *Spell Compendium*, p. 80
@@ -51,7 +52,7 @@
 - **Duration**: 24 hours
 - **Saving Throw**: None | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - This abjuration grants a creature and its equipment complete immunity to damage from one of the five energy types—acid, cold, electricity, fire, or sonic. Energy immunity absorbs only hit point damage, so the recipient could still suffer side effects such as drowning in acid, being deafened by a sonic attack, or becoming immobilized in ice (and thus helpless). Energy immunity overlaps protection from energy and resist energy. As long as energy immunity is in effect, the other spells absorb no damage.
+  - **Effect**: Grants target and equipment complete immunity to hp damage from one chosen energy type (acid, cold, electricity, fire, or sonic); does not prevent non-damage side effects (e.g., drowning in acid, sonic deafening, ice immobilization). Overlaps *protection from energy* and *resist energy* (absorbs first).
 
 ### Energy Spheres
 - **Source**: *Spell Compendium*, p. 80
@@ -63,10 +64,9 @@
 - **Duration**: 1 round/level or until discharged
 - **Saving Throw**: Reflex half; see text | **Spell Resistance**: Yes; see text
 - **Mechanics**:
-  - You create a circle of five colored spheres that orbit your head at a distance of 1 foot. These spheres provide as much light as a torch and can be used offensively or defensively. Each sphere corresponds to one of the five types of energy (acid, cold, electricity, fire, sonic).
-    - If used to attack, on your turn as a standard action you can direct one or more spheres to strike a creature or creatures in range, no two of which are more than 30 feet apart. Each sphere deals 5 points of energy damage per five caster levels (maximum 20 points of damage) to a single creature, so an 11th-level caster’s sphere deals 10 points of energy damage.
-    - The subject can make a Reflex save for half damage against each sphere. If you are attacked with an effect that causes energy damage, and the sphere of that type of energy is still present, you can have that sphere absorb some of that energy damage. Each sphere grants you energy resistance 5 per five caster levels. If a sphere is used to absorb damage, that sphere is destroyed.
-    - When used to attack a creature with spell resistance, make one spell resistance roll for all spheres that attack the target in a round. Success or failure applies to all spheres striking the creature that round.
+  - **Effect**: Five colored spheres orbit the caster's head (1 ft. away, torchlight), one per energy type (acid, cold, electricity, fire, sonic).
+  - **Attack**: Standard action on caster's turn to direct 1+ spheres at creatures in range (no two >30 ft. apart); each deals `5` energy damage per 5 caster levels (max `20`; Reflex half per sphere). One SR roll applies to all spheres striking a target in a round.
+  - **Defense**: When caster is attacked with energy damage, the matching sphere (if present) grants energy resistance `5` per 5 caster levels and is destroyed upon absorbing damage.
   - **Material Component**: Five glass marbles.
 
 ### Energy Surge
@@ -115,18 +115,10 @@
 - **Duration**: Permanent
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You create a lingering zone of transformative magic that absorbs magic energy from magic items or spellcasting and uses it to power another spell tied to that location. For example, you could have an energy transformation field tied to a summon monster V spell that would summon a monster when the field had absorbed enough magic.
-    - The field absorbs the magic of spells cast, spell-like or supernatural abilities that are activated, and magic items used within its dimensions. Each source of magic provides spell levels of energy to the field equal to the spell level of the effect used. Supernatural abilities that emulate spells provide energy equal to the spell level of the effect.
-    - Supernatural abilities that do not emulate spells provide energy equal to the HD of the creature using the ability. For example, a cast fireball spell or a charge from a wand of fireball would add three spell levels to the field’s store, a potion of cure light wounds would add one, and a wish from a ring of three wishes would add nine.
-    - Items that don’t have a clearly defined spell level (such as the effects of most rods) use the prerequisite caster level needed to create that item (so an immovable rod would provide two spell levels every time it was activated because of its levitate prerequisite). Effects that are absorbed give no indication of where the magic went; they simply vanish.
-    - The field absorbs only magic that is actually used within its area. Ongoing magical effects that enter the area, including spells cast from outside the area into the field or continually functioning items such as a +1 mace, are often visibly reduced, but do not have their actual effects hindered. For example, a continual flame would dim slightly, but its overall magic would not be affected.
-    - An energy transformation field has a single spell linked to it. When the field has absorbed spell levels equal to the spell level of its linked spell, it automatically casts that spell at a point within the field designated by you at the time of the casting of the field. This expends those absorbed spell levels (although unused levels remain until they are used or expire).
-    - The cast spell functions as if cast by you in terms of duration and all level-based spell effects. Absorbed spell levels fade at a rate of one per day if not used. The field automatically triggers its linked spell if it has enough stored spell levels and the dura-This gnome druid chose to cast a cold version of energy vortex tion of its previous casting has expired.
-    - If a linked spell requires concentration to maintain, the field expends one spell level for every hour of concentration (the field’s concentration is interrupted only by its complete destruction). Spells that require a target will target the living creature nearest to the field.
-    - Typical spells linked to an energy transformation field are blindness/deafness, fireball, suggestion, summon monster, or wall of force. Spells that have a costly material component or an XP cost cannot be linked to a field, but those with a costly focus can if the focus object is present within the field (typically sealed into a wall or in a secret compartment).
-    - Only Mordenkainen’s disjunction, limited wish, wish, or similar spells can destroy the energy transformation field. Spells of lower level, such as dispel magic and greater dispel magic, are absorbed by it, and an antimagic field prevents it from absorbing magical energy within the field but does not otherwise hamper this spell.
-    - If two or more field spells share an overlapping area, each field has an equal chance of absorbing a spell effect in that area.
-  - **Material Component**: Three drops of your blood, an eye from any humanoid, and 5,000 gp worth of powdered diamond.
+  - **Absorption**: Absorbs magic from spells cast, SLAs/SUs activated, and magic items used within the area (spells, spell-emulating SUs, and items add their spell level; non-emulating SUs add user's HD; items without a clear spell level use prerequisite CL). Absorbed effects vanish silently. Ongoing effects entering from outside or continually functioning items are visibly reduced (e.g., dimmed) without hindering actual effects.
+  - **Trigger & Linked Spell**: Linked at casting to one spell (cannot have costly material or XP cost; costly focus must be present in field). When absorbed levels equal linked spell's level (unused levels fade at 1/day), field automatically casts it at a caster-designated point once any prior casting's duration expires (uses caster's CL/duration; concentration spells spend 1 level/hour; targeted spells hit nearest living creature).
+  - **Overlapping & Destruction**: Overlapping fields have equal chance to absorb an effect. Only *Mordenkainen's disjunction*, *limited wish*, *wish*, or similar spells destroy the field (lower-level spells like *dispel magic* are absorbed; *antimagic field* prevents absorption without hampering the field).
+  - **Material Component**: Three drops of the caster's blood, an eye from any humanoid, and 5,000 gp worth of powdered diamond.
   - **XP Cost**: 250 XP.
 
 ### Energy Vortex
@@ -139,7 +131,8 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: Reflex half | **Spell Resistance**: Yes
 - **Mechanics**:
-  - When you cast energy vortex, you choose one of four energy types: acid, cold, electricity, or fire. A blast of that energy type bursts in all directions from you, dealing 1d8 points of damage +1 point per caster level (maximum +20) to nearby creatures other than you. If you are willing to take the damage yourself, you deal twice as much damage. You don’t get a Reflex save, but spell resistance applies, as do any resistances and immunities you have to the energy type. The descriptor of this spell is the same as the energy type you choose when you cast it.
+  - **Damage & Descriptor**: Caster chooses acid, cold, electricity, or fire (spell gains that descriptor); burst deals `1d8 + 1/caster level` (max `+20`) energy damage to nearby creatures other than the caster.
+  - **Self-Damage Option**: Caster may choose to take the damage (no Reflex save; SR and caster's resistances/immunities apply) to double the damage dealt to all other creatures.
 
 ### Energy Vulnerability
 - **Source**: *Player's Handbook II*, pp. 112–113
@@ -163,11 +156,10 @@
 - **Target**: Your breath weapon
 - **Duration**: 1 round
 - **Mechanics**:
-  - For this spell to function, you must have a breath weapon, either as a supernatural ability or as the result of casting a spell such as [dragon breath](spells-dragonallyl-dragons.md#dragon-breath). When you successfully cast this spell, you can modify your breath weapon so that it is laced with negative energy.
-    - In addition to the normal energy damage your breath weapon deals, creatures that fail their saving throws against the breath weapon gain 2d4 negative levels. If the subject gains at least as many negative levels as it has Hit Dice, it dies.
-    - Each negative level gives a creature the following penalties: –1 penalty on attack rolls, saving throws, skill checks, ability checks, and effective level (for determining the power, duration, DC, and other details of spells or special abilities). Additionally, a spellcaster loses one spell or spell slot from her highest available level.
-    - Assuming the subjects survive, they regain lost levels after a number of hours equal to your caster level. Ordinarily, negative levels have a chance of permanently draining the subject’s level, but the negative levels from enervating breath don’t last long enough to do so.
-    - If an undead creature is caught within the breath weapon, it gains 2d4×5 temporary hit points before taking damage from the breath weapon. These temporary hit points last for up to 1 hour.
+  - **Requirement & Effect**: Caster must have a breath weapon (SU or from a spell such as [*dragon breath*](spells-dragonallyl-dragons.md#dragon-breath)). Laces breath weapon with negative energy: creatures failing their save against the breath weapon also gain `2d4` negative levels (death if negative levels ≥ HD).
+  - **Penalties**: Each negative level imposes `-1` on attack rolls, saves, skill/ability checks, and effective level; spellcasters lose 1 spell/slot from highest available level.
+  - **Recovery**: Surviving targets regain lost levels after `1 hour/caster level` (never causes permanent level drain).
+  - **Undead**: Undead caught in the breath weapon gain `2d4×5` temporary hp (up to 1 hour) before taking breath weapon damage.
 
 ### Enervation
 - **Source**: *Player's Handbook*, p. 226
@@ -196,7 +188,7 @@
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
   - Creates a [gelatinous cube](../monsters/monsters-garl-gem.md#gelatinous-cube-cr-3) in a designated space; if the space is not large enough to accommodate it, the spell automatically fails.
-  - Acts on your turn, attacking the nearest living creature each round; you have no control over it and cannot direct it.
+  - Acts on the caster's turn, attacking the nearest living creature each round; caster has no control over it and cannot direct it.
   - Remains until destroyed or until it has no remaining targets to attack, at which point it moves away in a random direction.
 
 ### Enhanced Shifting
@@ -220,7 +212,7 @@
 - **Duration**: 1 hour/level
 - **Saving Throw**: None | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - You infuse your familiar with vigor, granting it a +2 competence bonus on saves, attack rolls, and melee damage rolls, as well as a +2 dodge bonus to Armor Class.
+  - **Bonus**: Familiar gains `+2` competence bonus on saves, attack rolls, and melee damage rolls, plus `+2` dodge bonus to AC.
 
 ### Enhancement Alteration
 - **Source**: *Eberron Campaign Setting*, p. 111
@@ -240,12 +232,12 @@
 - **Target**: You
 - **Duration**: 1 hour/level
 - **Mechanics**:
-  - This spell infuses your wild shape ability with magical energy, magnifying and enhancing its power. The type of enhancement must be chosen at the time the spell is cast and cannot be changed once the spell is in effect. The next time you activate your wild shape ability (during the duration of enhance wild shape), this spell enhances your new form in the way you selected. The enhancement to your wild shape remains as long as you stay in that form (or until the spell’s duration expires) but does not apply to your next wild shape form. If you do not activate your wild shape ability during the duration of enhance wild shape, the spell has no effect. You select one of the following enhancements when you cast this spell.
-  - * Assume the form of a plant with your next wild shape.
-  - * Gain the extraordinary abilities of the new form.
-  - * The new form assumed is stronger than normal and gains a +2 bonus to Strength.
-  - * The new form assumed is more agile than normal and gains a +2 bonus to Dexterity.
-  - * The new form assumed is healthier than normal and gains a +2 bonus to Constitution. A druid can be affected by more than one enhance wild shape spell at a time, but a different wild shape enhancement must be chosen each time.
+  - **Effect**: Enhances the caster's next *wild shape* activation within the duration (remains while in that form or until duration expires; no effect if *wild shape* is not activated). Choose one at casting (cannot change later):
+    - Assume the form of a plant with the next *wild shape*.
+    - Gain the extraordinary abilities of the new form.
+    - `+2` bonus to Strength in the new form.
+    - `+2` bonus to Dexterity in the new form.
+    - `+2` bonus to Constitution in the new form. (Multiple castings stack if different enhancements are chosen.)
 
 ### Enlarge Person
 - **Source**: *Player's Handbook*, p. 226
@@ -294,5 +286,5 @@
 - **Duration**: 1 round/level
 - **Saving Throw**: Will negates (harmless, object) | **Spell Resistance**: Yes (harmless, object)
 - **Mechanics**:
-  - Melee weapon you hold grows by one size category ([increasing damage](../../mechanics/weapons.md#increasing-weapon-damage-by-size-rules-compendium-p-152)); the weapon can be wielded as a weapon of its original size.
-  - Spell ends if you drop the weapon, are disarmed, or hand it to another creature. No effect on weapons already enlarged by another effect (e.g., *enlarge person*).
+  - Melee weapon held by the caster grows by one size category ([increasing damage](../../mechanics/weapons.md#increasing-weapon-damage-by-size-rules-compendium-p-152)); can be wielded as a weapon of its original size.
+  - Spell ends if the caster drops the weapon, is disarmed, or hands it to another creature. No effect on weapons already enlarged by another effect (e.g., *enlarge person*).

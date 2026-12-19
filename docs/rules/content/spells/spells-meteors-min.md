@@ -22,8 +22,8 @@
 - **Duration**: 3 rounds/level
 - **Saving Throw**: Fortitude negates; see text | **Spell Resistance**: Yes
 - **Mechanics**:
-  - By filling the subject’s mouth and throat with unbreathable gas, you prevent it from doing much more than coughing and spitting. An affected creature cannot speak, cast spells with verbal components, use breath weapons, or utter command words to activate magic items, but it can otherwise act normally. The subject can hold its breath for 2 rounds per point of Constitution but must make a Constitution check (DC 10 +1 per previous success) each round thereafter to continue doing so. Failure on any such check (or voluntary resumption of breathing) causes the subject to fall unconscious (0 hp). On the next round, the subject drops to –1 hit points and is dying; on the third round, it suffocates (DMG 304).
-  - Metal melt can cause a metal weapon to run like water
+  - **Effect**: Target cannot speak, cast spells with verbal components, use breath weapons, or utter command words to activate magic items, but can otherwise act normally.
+  - **Suffocation**: Target can hold its breath for `2` rounds per point of Constitution, then must succeed on a Constitution check (DC `10` + `1` per previous success) each round to continue holding its breath. Failing any check (or voluntarily resuming breathing) drops target to `0 hp` (unconscious), `-1 hp` (dying) on the next round, and dead from suffocation on the third round (*DMG* 304).
 
 ### Miasma of Entropy
 - **Source**: *Spell Compendium*, p. 141
@@ -35,9 +35,8 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: Fortitude half or Will negates (object); see text | **Spell Resistance**: Yes (object)
 - **Mechanics**:
-  - Miasma of entropy causes accelerated decay in all wood, leather, and other natural materials in the spell’s area. It destroys nonmagical objects of wood, leather, paper, and other formerly living organic matter.
-  - All such objects within the area rot into slimy, pulpy masses. Objects weighing more than 1 pound per caster level are not affected, but all other objects of the appropriate composition are ruined.
-  - Alternatively, you can target miasma of entropy against a single solid object of nonliving nonmagical organic matter that weighs up to 10 pounds per caster level.
+  - **Area Effect**: Cone-shaped burst destroys all nonmagical objects of wood, leather, paper, and other formerly living organic matter weighing `1 lb./caster level` or less (rotting them into slimy, pulpy masses).
+  - **Targeted Effect**: Alternatively, targets a single solid nonliving nonmagical organic object weighing up to `10 lb./caster level`.
 
 ### Might of the Oak
 - **Source**: *Masters of the Wild*, p. 91
@@ -87,8 +86,8 @@
 - **Duration**: 1 minute/level
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - Perfectly mimic familiar sounds, voices, and accents you have heard before, within the physical range of noises your voice can produce. Does not allow speaking unknown languages.
-  - Duplicating a specific individual's voice requires a Bluff check opposed by a familiar listener's Sense Motive check.
+  - **Effect**: Perfectly mimic familiar sounds, voices, and accents previously heard within the physical range of noises the caster's voice can produce (does not grant ability to speak unknown languages).
+  - **Check**: Duplicating a specific individual's voice requires a Bluff check opposed by a familiar listener's Sense Motive check.
 
 ### Mind Blank
 - **Source**: *Player's Handbook*, p. 253
@@ -112,7 +111,7 @@
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - You and your special mount gain `+4` flanking bonus (instead of `+2`) when flanking the same foe; mount gains `+1` competence bonus on attack rolls per 3 paladin levels (max `+5`) while within range.
+  - **Effect**: Caster and special mount gain a `+4` flanking bonus (instead of `+2`) when flanking the same foe; mount gains a `+1` competence bonus on attack rolls per 3 paladin levels (max `+5`) while within range.
 
 ### Mindburn
 - **Source**: *Magic of Eberron*, p. 99
@@ -162,13 +161,10 @@
 - **Duration**: 1 round/level
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You fill the subject with so great a rage that it can do nothing but focus on engaging you in personal physical combat. The target must be able to see you when you cast this spell.
-    - If the subject later loses line of sight to you, the spell immediately ends. (A subject can’t voluntarily break line of sight with you, such as by closing its eyes, to end this spell prematurely.) If the subject threatens you, it must make a full attack against you using a melee weapon or a natural weapon.
-    - If the subject doesn’t threaten you at the start of its turn, it must move toward you (taking nothing but move actions) and end its movement as close to you as possible. If it gets close enough with a single move action to threaten you, it stops and makes a melee attack against you as normal.
-    - While under the effect of a mindless rage spell, the subject can make use of all its normal melee combat skills, abilities, and feats—either offensive or defensive. However, the subject can’t make ranged attacks, cast spells, or activate magic items that require a command word, a spell trigger, or spell completion to function. The subject can’t make any attack against a creature other than you.
-    - The subject of this spell, though overcome with rage, is by no means rendered idiotic or suicidal. For example, an affected creature will not charge off a cliff in an attempt to reach you. An interesting side effect of mindless rage occurs when the spell affects any character or creature that has the rage ability (such as a barbarian).
-    - In these cases, the mindless rage spell automatically activates the creature’s rage ability (and counts as one of the creature’s uses of rage for that day).
-  - **Focus**: A scarlet handkerchief or similar piece of cloth, waved in the target’s direction while you vocalize the verbal component.
+  - **Condition**: Target must be able to see the caster when cast; spell ends immediately if target later loses line of sight to the caster (cannot voluntarily break line of sight, e.g., by closing eyes).
+  - **Behavior**: Target cannot make ranged attacks, cast spells, activate command-word/spell-trigger/spell-completion magic items, or attack any creature other than the caster (not suicidal; will not charge off a cliff). If threatening the caster, target must make a full attack with a melee or natural weapon; otherwise, it must spend move actions to end as close to the caster as possible (stopping to make a melee attack if a single move action brings it into threatening range). Uses normal offensive/defensive melee skills, abilities, and feats.
+  - **Rage Interaction**: Automatically activates the rage ability of any target that has it (e.g., barbarian), counting as one daily use.
+  - **Focus**: A scarlet handkerchief or similar cloth waved toward the target during the verbal component.
 
 ### Mind of the Labyrinth
 - **Source**: *Dragon Magic*, p. 70
@@ -180,9 +176,9 @@
 - **Duration**: 1 hour/level or until expended
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - Any enemy casting a mind-affecting spell or ability that targets you becomes confused for `1` round (whether or not it affects you); Will save (DC `18` + Int modifier) negates and grants immunity to this casting.
-  - While active, use an immediate action to activate *dominate person* (duration `1` hour) on one humanoid who casts a mind-affecting spell on you; doing so ends *mind of the labyrinth*.
-  - **Special**: A character who learns this spell gains a `+1` competence bonus on Bluff checks.
+  - **Trigger**: Any enemy casting a mind-affecting spell or ability targeting the caster becomes confused for `1` round (whether or not it affects the caster); Will save (DC `18` + Int modifier) negates and grants immunity to this casting.
+  - **Immediate Action**: While active, caster may use an immediate action to activate *dominate person* (duration `1` hour) on one humanoid who casts a mind-affecting spell on the caster; doing so ends *mind of the labyrinth*.
+  - **Special**: Learning this spell grants a `+1` competence bonus on Bluff checks.
 
 ### Mind Poison
 - **Source**: *Spell Compendium*, p. 141
@@ -194,7 +190,8 @@
 - **Duration**: Instantaneous; see text
 - **Saving Throw**: Fortitude negates; see text | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You infect the subject with a poison that saps willpower, dealing 1d10 points of Wisdom damage immediately and another 1d10 points of Wisdom damage 1 minute later. Each instance of damage can be negated by a Fortitude save (DC 10 + 1/2 your caster level + your Int or Cha modifier, for wizards or sorcerers, respectively).
+  - **Damage**: Deals `1d10` Wisdom damage immediately and another `1d10` Wisdom damage `1` minute later.
+  - **Save**: Fortitude negates each instance of damage separately (DC `10` + `1/2` caster level + Int modifier for wizards or Cha modifier for sorcerers).
   - **Material Component**: A piece of a toadstool.
 
 ### Mindrape
@@ -219,8 +216,8 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: No (object)
 - **Mechanics**:
-  - Subject gains the [mineral warrior template](../templates/templates-lycanthropew-necrom.md#mineral-warrior-acquired) and is compelled to serve you for a year and a day.
-  - Control limit: 2 HD of mineral warriors per caster level (shared with other earth-subtype control spells).
+  - **Effect**: Subject gains the [mineral warrior template](../templates/templates-lycanthropew-necrom.md#mineral-warrior-acquired) and is compelled to serve the caster for a year and a day.
+  - **Control Limit**: `2` HD of mineral warriors per caster level (shared with other earth-subtype control spells).
 
 ### Minor Creation
 - **Source**: *Player's Handbook*, p. 253
@@ -245,7 +242,7 @@
 - **Target**: You
 - **Duration**: 1 hour
 - **Mechanics**:
-  - You use magic to make minor, cosmetic changes in your appearance. The spell does not change the actual structure of either your features or body. It can add color to hair, paint wrinkles upon your face, give you a scar, or darken your teeth. This spell gives you a +2 competence bonus on the next Disguise check you make during its duration.
+  - **Effect**: Makes minor cosmetic changes to appearance (e.g., hair color, wrinkles, scars, teeth) without altering body or feature structure; grants a `+2` competence bonus on the next Disguise check made during the duration.
 
 ### Minor Image
 - **Source**: *Player's Handbook*, p. 254
@@ -265,8 +262,8 @@
 - **Duration**: Permanent (D)
 - **Saving Throw**: None (object) | **Spell Resistance**: Yes (object)
 - **Mechanics**:
-  - Animates an inanimate nonmagical object (wood, metal, stone, fabric, leather, ceramic, glass, or raw matter such as water or rock) up to `1 cu. ft./level`; gains `1 Hit Die` per cubic foot of volume, Intelligence `3d6`, and Charisma `1d3` (other statistics as animated object in *Monster Manual*).
-  - Friendly toward you and serves in specific tasks if you communicate your desires, with no special empathy or connection.
+  - **Effect**: Animates an inanimate nonmagical object (wood, metal, stone, fabric, leather, ceramic, glass, or raw matter such as water or rock) up to `1 cu. ft./level`; gains `1` HD per cubic foot of volume, Int `3d6`, and Cha `1d3` (other statistics as animated object in *Monster Manual*).
+  - **Control**: Friendly toward the caster and serves in specific tasks if desires are communicated, with no special empathy or connection.
   - **Material Component**: A piece or handful of material of the same type as the object. **XP Cost**: `250 XP` per cubic foot affected.
 
 ### Minute Form
@@ -279,7 +276,7 @@
 - **Duration**: 1 minute
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - Shrink to Tiny, Diminutive, or Fine size (you may choose a larger size than your minimum; no ability score reduced below 1); equipment scales with you (use [*DMG* Table 2-3](../../mechanics/weapons.md#decreasing-weapon-damage-by-size-rules-compendium-p-152) for weapon damage).
+  - **Effect**: Shrinks caster to Tiny, Diminutive, or Fine size (caster may choose a larger size than minimum; no ability score reduced below `1`); equipment scales with caster (use [*DMG* Table 2-3](../../mechanics/weapons.md#decreasing-weapon-damage-by-size-rules-compendium-p-152) for weapon damage).
   - **CL 15th–16th (Tiny, 18 in.)**: -8 Str, +4 Dex, -2 Con, +2 AC/attack, 2-1/2 ft./0 ft. space/reach.
   - **CL 17th–18th (Diminutive, 9 in.)**: -10 Str, +6 Dex, -2 Con, +4 AC/attack, 1 ft./0 ft. space/reach.
   - **CL 19th+ (Fine, 3 in.)**: -10 Str, +8 Dex, -2 Con, +8 AC/attack, 1/2 ft./0 ft. space/reach.

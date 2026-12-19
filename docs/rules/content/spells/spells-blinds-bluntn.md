@@ -43,7 +43,9 @@
 - **School**: Transmutation
 - **Level**: Bard 5, Celerity 8, Sorcerer/Wizard 5
 - **Mechanics**:
-  - This spell functions like [blink](#blink), except that you have control over the timing of your “blinking” back and forth between the Ethereal Plane and the Material Plane. You can also ready an action to blink away from any physical or magical attack. The attack misses automatically unless it also affects ethereal targets (as a force effect does). While blinking, you have no chance of interfering with your own attacks or your own spells. When moving through solid objects, you do not risk materializing inside one unless you actually end your movement there, in which case you materialize and are shunted off to the nearest open space, taking 1d6 points of damage per 5 feet traveled in this manner.
+  - **Timing Control**: Functions like [blink](#blink), except the caster controls the timing of blinking between the Ethereal and Material Planes, with no chance of interfering with the caster's own attacks or spells.
+  - **Readied Evasion**: Caster can ready an action to blink away from any physical or magical attack (automatic miss unless it affects ethereal targets, such as a force effect).
+  - **Solid Objects**: Moving through solid objects does not risk materializing inside unless ending movement there, in which case the caster materializes, is shunted to the nearest open space, and takes 1d6 damage per 5 ft. traveled.
 
 ### Blink, Improved
 - **Source**: *Complete Divine*, p. 154
@@ -54,10 +56,10 @@
 - **Target**: You
 - **Duration**: 1 round/level (D)
 - **Mechanics**:
-  - As [*blink*](spells-blinds-bluntn.md#blink), but you control timing: no interference with your own attacks or spells; 50% miss chance against physical attacks (20% if able to strike invisible/incorporeal; 0% if able to see and strike ethereal; Blind-Fight does not help); 50% failure chance for individually targeted spells (unless able to target invisible, ethereal creatures).
-  - Half damage from area attacks (full if extending to Ethereal Plane) and falling; strike as invisible (+2 attack, target denied Dex to AC).
-  - Can ready an action to blink away from a specific physical/magical attack (automatic miss unless it affects ethereal targets).
-  - Move at three-quarters speed; can step through solid objects (must not end move inside one, else shunted to nearest open space and take 1d6 damage per 5 ft. traveled); can see and attack ethereal creatures.
+  - **Timing Control**: As [*blink*](spells-blinds-bluntn.md#blink), but caster controls timing: no interference with own attacks or spells; 50% miss chance against physical attacks (20% if able to strike invisible/incorporeal; 0% if able to see and strike ethereal; Blind-Fight does not help); 50% failure chance for individually targeted spells (unless able to target invisible, ethereal creatures).
+  - **Defense & Offense**: Half damage from area attacks (full if extending to Ethereal Plane) and falling; strike as invisible (+2 attack, target denied Dex to AC).
+  - **Readied Evasion**: Can ready an action to blink away from a specific physical/magical attack (automatic miss unless it affects ethereal targets).
+  - **Movement**: Move at three-quarters speed; can step through solid objects (must not end move inside one, else shunted to nearest open space and take 1d6 damage per 5 ft. traveled); can see and attack ethereal creatures.
 
 ### Blistering Radiance
 - **Source**: *Spell Compendium*, p. 33
@@ -69,7 +71,8 @@
 - **Duration**: 1 round/level
 - **Saving Throw**: None and Fortitude partial; see text | **Spell Resistance**: Yes
 - **Mechanics**:
-  - All sighted creatures in the area are dazzled (no save), and the heat from the blistering radiance deals 2d6 points of fire damage to all creatures and objects in the area each round on your turn (Fortitude half). Like a fireball spell, blistering radiance erupts if it strikes any material body or solid barrier before attaining the prescribed range, and you must make a successful ranged touch attack to send the sphere through a narrow opening or passage. Blistering radiance counters or dispels any darkness spell of equal or lower level.
+  - **Dazzle & Damage**: Sighted creatures in the area are dazzled (no save); deals 2d6 fire damage to all creatures and objects in the area each round on the caster's turn (Fortitude half).
+  - **Trajectory & Darkness**: Erupts if it strikes a material body or solid barrier before reaching range (requires ranged touch attack to pass through a narrow opening/passage). Counters or dispels any darkness spell of equal or lower level.
   - **Material Component**: A bit of tinder and a small lens.
 
 ### Blizzard
@@ -160,8 +163,8 @@
 - **Target**: You
 - **Duration**: 24 hours (D)
 - **Mechanics**:
-  - If you fail a Survival check to track a creature while this spell functions, you can immediately attempt another roll against the same DC to reestablish the trail. If the reroll fails, you must search for the trail for 30 minutes (if outdoors) or 5 minutes (if indoors) before trying again.
-  - A blood sirocco leeches away life by drawing blood into its howling winds
+  - **Effect**: When failing a Survival check to track a creature, the caster may immediately attempt another roll against the same DC to reestablish the trail.
+  - **Failure**: If the reroll fails, the caster must search for 30 minutes (outdoors) or 5 minutes (indoors) before trying again.
 
 ### Bloodletting
 - **Source**: *Complete Mage*, p. 97
@@ -173,10 +176,9 @@
 - **Duration**: See text
 - **Saving Throw**: None | **Spell Resistance**: Yes; see text
 - **Mechanics**:
-  - You imbue a light weapon you hold in your hand with the power to wound grievously. The next time that weapon deals damage to a living creature, the wound continues to bleed, dealing an extra 1d6 points of damage each round for the remainder of the spell's duration. A successful DC 15 Heal check or at least 1 point of magical healing stops this additional damage.
-  - A creature that is struck by the weapon but takes no damage from the initial attack (such as because of damage reduction) doesn't trigger the spell's effect.
-  - Check to overcome a target's spell resistance when you first strike the creature. If the check fails, the spell has no effect and is discharged, but the weapon still d e a l s d a m a g e normally.
-  - The spell lasts for 3 rounds. If you don't deal damage to a living creature during the 3 rounds after casting the spell, it ends with no effect. The bleeding effect begins in the round when the creature is struck by the ensorcelled weapon and lasts until the spell ends (if struck on the first round after casting, the subject bleeds for 3 rounds; if struck in the second round after casting, the subject bleeds for 2 rounds, and so on). The spell ends immediately if the weapon leaves your hand.
+  - **Effect**: Imbues a held light weapon; the next time it deals damage to a living creature (triggering only if >0 damage is dealt after DR, etc.), the wound bleeds for an extra 1d6 damage each round for the remainder of the 3-round duration (bleeding begins on the round struck).
+  - **Stopping Bleed**: Stopped by a successful DC 15 Heal check or at least 1 point of magical healing.
+  - **Spell Resistance & End**: Check SR on the first strike; if SR is not overcome, the spell has no effect and is discharged (weapon still deals normal damage). Ends with no effect if no living creature is damaged within 3 rounds, or immediately if the weapon leaves the caster's hand.
 
 ### Blood of the Martyr
 - **Source**: *Book of Exalted Deeds*, p. 92
@@ -188,7 +190,7 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Transfer at least 20 of your actual hp (not temporary hp) to target, taking that much damage yourself; target heals as *cure* spell (cannot exceed max hp). Unconscious target counts as willing.
+  - Transfer at least 20 of the caster's actual hp (not temporary hp) to target, taking that much damage; target heals as *cure* spell (cannot exceed max hp). Unconscious target counts as willing.
 
 ### Blood Sirocco
 - **Source**: *Spell Compendium*, p. 33
@@ -200,9 +202,9 @@
 - **Duration**: 1 round/level
 - **Saving Throw**: Fortitude negates; see text | **Spell Resistance**: Yes
 - **Mechanics**:
-  - A blood sirocco blows out from your location with the force of a [windstorm](../../mechanics/weather.md#3-wind). Creatures in the affected area of Small or smaller size are knocked prone and rolled 1d4×10 feet, taking 1d4 points of nonlethal damage per 10 feet. Medium creatures are knocked prone, and creatures of Large or Huge size are unable to move toward the origin point of the cone.
-    - A successful Fortitude save allows the creature to move normally in that round. In addition, the stifling winds dehydrate those within the cone. In each round when an affected living creature fails its saving throw, it takes 2 points of damage. The wind of a blood sirocco automatically extinguishes candles, torches, and similar unprotected flames.
-    - It causes protected flames, such as those of lanterns, to dance wildly and has a 50% chance to extinguish these lights. The wind of a blood sirocco continues to blow from the origin point to the wide end of the cone for the duration of the spell. Any creature within this area is entitled a saving throw each round to ignore the effects of the blood sirocco.
+  - **Wind Force**: Blows from the caster's location with [windstorm](../../mechanics/weather.md#3-wind) force: Small or smaller creatures are knocked prone and rolled 1d4×10 ft. (1d4 nonlethal damage per 10 ft.); Medium creatures are knocked prone; Large or Huge creatures cannot move toward the cone's origin. Successful Fortitude save allows normal movement that round.
+  - **Dehydration**: Each round an affected living creature fails its Fortitude save, it takes 2 points of damage. Creatures within the area attempt a Fortitude save each round to ignore the effects.
+  - **Flames**: Automatically extinguishes candles, torches, and similar unprotected flames; protected flames (e.g., lanterns) have a 50% chance to be extinguished.
 
 ### Blood Snow
 - **Source**: *Frostburn*, p. 89
@@ -227,7 +229,7 @@
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
   - Grants the spear the [*wounding* special ability](../items/magic-items/weapons/properties/properties-sw-w.md#wounding) for the duration.
-  - Canceled 1 round after leaving your hand; only one *bloodspear* can be active at a time.
+  - Canceled 1 round after leaving the caster's hand; only one *bloodspear* can be active at a time.
 
 ### Bloodstar
 - **Source**: *Spell Compendium*, p. 34
@@ -239,7 +241,8 @@
 - **Duration**: 1 round/level
 - **Saving Throw**: Fortitude negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You create a magic construct called a bloodstar that shoots from your hand and hovers in the air anywhere within the limit of the range (each round, you can move the bloodstar anywhere within range with a standard action spent concentrating on the new position). The bloodstar pulses with ruby light (providing illumination in a 20-foot radius). Any creature you initially designate within 10 feet of the bloodstar that takes damage from any source must make a saving throw. On a failed save, the victim takes 1 point of Constitution damage. Each time victims are damaged, they can attempt new saves. The bloodstar cannot be attacked or harmed by physical attacks.
+  - **Creation & Movement**: Creates a glowing construct (20-ft.-radius ruby illumination) anywhere within range; moving it anywhere within range each round is a standard action (concentration). Cannot be attacked or harmed by physical attacks.
+  - **Effect**: Any creature initially designated by the caster within 10 ft. of the bloodstar that takes damage from any source must succeed on a Fortitude save or take 1 point of Constitution damage (new save each time damaged).
   - **Focus**: A ruby worth at least 30 gp.
 
 ### Blood to Water
@@ -252,7 +255,8 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: Fortitude half | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You transmute the subjects’ blood into pure water, dealing 2d6 points of Constitution damage. A successful Fortitude save halves the Constitution damage. This spell has no effect on living creatures with the fire or water subtype.
+  - **Damage**: Deals 2d6 Constitution damage (Fortitude half).
+  - **Immunity**: No effect on living creatures with the fire or water subtype.
 
 ### Blood Wind
 - **Source**: *Spell Compendium*, p. 33
@@ -264,7 +268,8 @@
 - **Duration**: 1 round
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - The subject can take a full attack action to use all of its natural weapons or unarmed strikes as if they were thrown weapons with a 20-foot range increment. The subject gestures as if making a melee attack, but the result of the attack affects a target within range. This spell does not actually grant reach, and so does not help provide a flanking bonus or allow the subject to make attacks of opportunity at any range greater than normal. The subject uses its normal melee attack bonuses and deals damage normally if it hits, though the target of the attacks can benefit from cover or concealment.
+  - **Ranged Full Attack**: Subject can take a full attack action to use all natural weapons or unarmed strikes as thrown weapons with a 20-ft. range increment (uses normal melee attack bonuses and deals normal damage; targets benefit from cover and concealment).
+  - **Restrictions**: Does not grant actual reach, provide flanking, or allow attacks of opportunity beyond normal reach.
 
 ### Blunt Natural Weapons
 - **Source**: *Dragons of Faerûn*, p. 113

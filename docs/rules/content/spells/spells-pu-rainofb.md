@@ -8,7 +8,7 @@
 - **Duration**: 1 round/level
 - **Saving Throw**: Will half | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Starting in the round cast, deals `2d6` points of unholy damage per round on your turn to all enemies in the area.
+  - Starting in the round cast, deals `2d6` points of unholy damage per round on caster's turn to all enemies in the area.
 
 ### Puppeteer
 - **Source**: *Spell Compendium*, p. 163
@@ -20,7 +20,8 @@
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You force the subject to mimic your actions. The subject matches your motions exactly, though it takes a –4 penalty to Dexterity and Strength. Its movements look awkward, and its actions aren’t as effective as if it were actually doing them itself. You can try to make the subject commit a suicidal act, but it receives another Will save to break the spell. If that save is successful, the subject collapses, helpless and in a comatose state, for 1d4 rounds. Anyone observing the subject of this spell can determine that the subject’s actions are being controlled by making a DC 15 Sense Motive check (or DC 10 if the controlling bard is also visible). This spell doesn’t grant the subject extraordinary, supernatural, spell-like abilities, or spellcasting abilities, even if you have and use such abilities during the spell’s duration.
+  - **Effect**: Target mimics caster's exact motions, taking `-4` penalty to Dexterity and Strength (does not grant target Ex, Su, SLA, or spellcasting abilities even if caster uses them).
+  - **Suicidal Act & Detection**: Commanding a suicidal act grants a new Will save to break the spell; if successful, target collapses helpless and comatose for `1d4` rounds. Observers can detect control with a `DC 15` Sense Motive check (`DC 10` if caster is visible).
 
 ### Purify Food and Drink
 - **Source**: *Player's Handbook*, p. 267
@@ -76,7 +77,7 @@
 - **Duration**: 1 round
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - Quick march increases your allies’ base land speed by 30 feet. (This adjustment is considered an enhancement bonus.) There is no effect on other modes of movement, such as burrow, climb, fly, or swim. As with any effect that increases a creature’s speed, this spell affects maximum jumping distance.
+  - **Effect**: Increases allies' base land speed by `+30 ft.` (enhancement bonus; affects maximum jumping distance; no effect on burrow, climb, fly, or swim speeds).
 
 ### Quick Potion
 - **Source**: *Spell Compendium*, p. 164
@@ -88,7 +89,7 @@
 - **Duration**: 1 hour/level
 - **Saving Throw**: Will negates (object) | **Spell Resistance**: Yes (object)
 - **Mechanics**:
-  - You transform the water in a flask so that it is capable of storing a spell in the manner of a potion. On your next turn, you or another spellcaster can cast a spell into the water, transforming the water into a potion of the appropriate type. Only spells suitable for making potions can be used in this way.
+  - **Effect**: Transforms water in touched flask to store a spell like a potion. On caster's next turn, caster or another spellcaster can cast a potion-eligible spell into the water, turning it into a potion of that spell.
 
 ### Quickshift
 - **Source**: *Book of Exalted Deeds*, p. 104
@@ -99,7 +100,7 @@
 - **Target**: You
 - **Duration**: 1 round/level
 - **Mechanics**:
-  - Your *teleport* or *greater teleport* spell-like ability is quickened (as Quicken Spell) for the duration.
+  - Caster's *teleport* or *greater teleport* spell-like ability is quickened (as Quicken Spell) for the duration.
 
 ### Quickswim
 - **Source**: *Stormwrack*, p. 120
@@ -111,7 +112,7 @@
 - **Duration**: 1 hour/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - Increases your base swim speed by `+10 ft.` (enhancement bonus). No effect if you do not already have a swim speed or on other movement modes.
+  - Increases caster's base swim speed by `+10 ft.` (enhancement bonus). No effect if caster does not already have a swim speed or on other movement modes.
   - Arcane Material Component: A scale from any fish.
 
 ### Quill Blast
@@ -124,7 +125,8 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: Reflex half; see text | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Creatures within the spread of a quill blast are hit by one or more quills, depending on their size: Tiny or smaller, 4 quills; Small, 6 quills; Medium, 8 quills; Large, 10 quills; and Huge or larger, 12 quills. Small or larger creatures that make their saves are struck by half as many quills; Tiny or smaller creatures that make their saves avoid the quills completely. Each quill deals 1d6 points of damage and lodges itself into the creature it hits. Lodged quills impose a noncumulative –1 penalty on attack rolls, saves, and checks. All quills can be removed safely as a standard action with a DC 20 Heal check. Otherwise, removing the quills deals an extra 1d6 points of damage.
+  - **Quills & Save**: Creatures in area are struck by quills based on size: Tiny or smaller `4`, Small `6`, Medium `8`, Large `10`, Huge or larger `12`. Reflex save halves quills for Small or larger (Tiny or smaller avoid completely).
+  - **Damage & Penalties**: Each quill deals `1d6` damage and lodges in target, imposing a noncumulative `-1` penalty on attack rolls, saves, and checks. Standard action with `DC 20` Heal check safely removes all quills; otherwise removal deals an extra `1d6` damage.
   - **Material Component**: A porcupine quill.
 
 ### Quillfire
@@ -136,7 +138,7 @@
 - **Target**: You
 - **Duration**: 1 round/level
 - **Mechanics**:
-  - Your hand sprouts poisonous quills that you can use in melee or as a ranged attack. The quills deal 1d8 points of damage. They can be thrown (range increment 10 feet). The quills are poisonous (injury DC equal DC of quillfire, 1d6 Str/1d6 Str).
+  - **Effect**: Caster's hand sprouts poisonous quills usable in melee or thrown (`10-ft.` range increment), dealing `1d8` damage plus injury poison (Fortitude `DC = quillfire save DC`, `1d6` Str / `1d6` Str).
 
 ### Radiance
 - **Source**: *Player's Handbook II*, p. 122
@@ -160,8 +162,8 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: Will partial | **Spell Resistance**: Yes
 - **Mechanics**:
-  - This spell releases energy in the form of a multitude of rainbow-colored beams that erupt in every direction within the area designated by you. This kaleidoscopic burst of energy deals 1d6 points of damage per caster level (maximum 15d6), and all creatures within the burst are dazed for 1d6 rounds. Those that succeed on a Will save take only half normal damage and are dazzled for 1d6 rounds instead. Sightless creatures are unaffected by this spell.
-  - **Focus**: An eye from any outsider that has 4 or more Hit Dice.
+  - **Effect**: Deals `1d6/caster level` damage (max `15d6`) and dazes creatures in burst for `1d6` rounds (Will save halves damage and reduces condition to dazzled for `1d6` rounds). Sightless creatures are unaffected.
+  - **Focus**: An eye from any outsider with 4+ HD.
 
 ### Radiant Fog
 - **Source**: *Book of Exalted Deeds*, p. 104
@@ -185,7 +187,7 @@
 - **Target**: You
 - **Duration**: 1 round/level (D)
 - **Mechanics**:
-  - Creatures striking you with natural or handheld weapons take `1d6 + 1/level` electricity damage (SR applies). You take half damage from electricity attacks (0 on successful Reflex save for half). Illuminates as [*light*](spells-leomundss-lightoff.md#light) (10 ft. bright, 20 ft. shadowy).
+  - Creatures striking caster with natural or handheld weapons take `1d6 + 1/level` electricity damage (SR applies). Caster takes half damage from electricity attacks (0 on successful Reflex save for half). Illuminates as [*light*](spells-leomundss-lightoff.md#light) (10 ft. bright, 20 ft. shadowy).
   - **Abstinence Component**: No darkness or Necromancy spell cast within past 24 hours.
 
 ### Rage
@@ -210,8 +212,9 @@
 - **Duration**: 1 minute
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - This spell inflames existing fire, giving it a passion to burn. All normal fires within the affected area flare up, burning twice as hot and twice as bright. The illumination radii of all nonmagical fires double (so a torch casts bright illumination in a 40-foot radius), and all nonmagical fires deal double damage (so a creature that catches on fire takes 2d6 points of fire damage per round). Fire that leaves the area remains affected by the spell. Fire affected by this spell burns out twice as quickly, so a torch that is the subject of a raging flame spell burns out in 30 minutes instead of the normal hour. Magical fire in the area, such as from a produce flame or fireball spell, burns hotter, dealing +1 point of fire damage per die.
-  - Raging flame counters or dispels the effect of slow burn (page 192).
+  - **Nonmagical Fire**: Doubles illumination radii (e.g., torch bright light becomes 40 ft.), doubles damage (e.g., catching on fire deals `2d6`/round), and doubles burn rate (e.g., torch burns out in 30 min.); fire leaving the area remains affected.
+  - **Magical Fire**: Magical fires in the area deal `+1` fire damage per die.
+  - **Counterspell**: Counters or dispels *slow burn*.
 
 ### Rainbow Beam
 - **Source**: *Spell Compendium*, p. 165
@@ -223,9 +226,9 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You must succeed on a ranged touch attack with the ray to strike a target. If you hit, the subject is dazzled for 1 minute. The spell also deals 1d12 points of damage per three caster levels (maximum 5d12). A rainbow beam deals a random type of damage as determined by the following table. If two types of energy are indicated, rainbow beam deals half its damage from each type A rainbow blast spell strikes foes with every type of energy of energy indicated. Creatures apply energy resistance separately to each type of damage.
-  - 1d8 Color Damage Type 1 red fire 2 orange acid 3 yellow electricity 4 green poison 5 blue cold 6 indigo sonic 7 violet force 8 multihued roll twice (ignore further results of 8)
-  - **Focus**: A small clear gem or crystal prism worth at least 10 gp.
+  - **Effect**: Ranged touch attack; on hit, target is dazzled for `1 minute` and takes `1d12 per 3 caster levels` damage (max `5d12`) of a random type (`1d8`). If two types are rolled, half damage is dealt from each type (energy resistance applies separately to each).
+  - **Damage Type (`1d8`)**: `1` red (fire), `2` orange (acid), `3` yellow (electricity), `4` green (poison), `5` blue (cold), `6` indigo (sonic), `7` violet (force), `8` multihued (roll twice, ignoring further `8`s).
+  - **Focus**: A small clear gem or crystal prism (`>= 10 gp`).
 
 ### Rainbow Blast
 - **Source**: *Spell Compendium*, p. 165
@@ -237,8 +240,8 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: Reflex half | **Spell Resistance**: Yes
 - **Mechanics**:
-  - This spell is a wide-spectrum blast of radiant energy composed of all five energy types. Rainbow blast deals 1d6 points of damage from each of the five energy types (acid, cold, electricity, fire, and sonic), for a total of 5d6 points of damage. Creatures apply resistance to energy separately for each type of damage. As you gain in levels, the damage die increases in size. At 7th level the spell deals 5d8 points of damage, at 9th level it deals 5d10 points of damage, and at 11th level it deals 5d12 points of damage—one die for each of the five energy types.
-  - **Focus**: A small clear gem or crystal prism worth at least 50 gp.
+  - **Damage**: Deals `1d6` damage of each of the five energy types (acid, cold, electricity, fire, sonic; total `5d6`), scaling to `5d8` at 7th level, `5d10` at 9th level, and `5d12` at 11th level (1 die per energy type). Energy resistance applies separately to each type.
+  - **Focus**: A small clear gem or crystal prism (`>= 50 gp`).
 
 ### Rainbow Pattern
 - **Source**: *Player's Handbook*, p. 268

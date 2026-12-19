@@ -8,7 +8,10 @@
 - **Duration**: 10 minutes/level (D)
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You cannot enter a land womb through stone or rock, only through tillable soil. The land womb holds you secure 10 feet below the surface. Anyone in a land womb cannot be perceived by divination spells of 4th level or less. You can bring one additional creature per caster level with you into the land womb. All creatures to be brought into the land womb must be touching each other (for instance, holding hands in a ring). Land womb creates an underground space large enough to hold all target creatures. While space is tight, spellcasting by targets is still possible while in the confines of the spell’s effect. You can no longer hear or see anything on the surface by nonmagical means. You can end the spell at will, but those who are with you cannot. At the end of the spell’s duration, all within the land womb return to the spot where they stood before the spell took effect.
+  - **Condition**: Must enter through tillable soil (not stone or rock); holds targets 10 ft. below the surface. All creatures brought in must be touching each other.
+  - **Effect**: Creates a tight underground space (spellcasting still possible; no nonmagical sight or hearing of the surface).
+  - **Concealment**: Occupants cannot be perceived by divination spells of 4th level or lower.
+  - **Termination**: Only the caster can dismiss the spell; when it ends, all occupants return to their original surface spots.
 
 ### Languor
 - **Source**: *Spell Compendium*, p. 130
@@ -20,8 +23,8 @@
 - **Duration**: 1 round/level
 - **Saving Throw**: Will partial | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You must succeed on a ranged touch attack with the ray to strike a target. This ray causes creatures it hits to become weak and slow for the spell’s duration. A struck creature takes a penalty to Strength equal to 1d6+1 per two caster levels (maximum 1d6+10). In addition, a subject that fails a Will save is slowed. The spell’s slow effect counters and is countered by haste.
-  - Lawful sword gives a paladin the upper hand over chaotic foes
+  - **Attack**: Ranged touch attack with ray.
+  - **Effect**: Target takes a Str penalty of `1d6 + 1` per 2 caster levels (max `1d6+10`) and is *slowed* (Will save negates the *slow* effect; counters and is countered by *haste*).
 
 ### Lantern Light
 - **Source**: *Book of Exalted Deeds*, p. 101
@@ -53,9 +56,9 @@
 - **Casting Time**: 1 standard action | **Range**: 10 ft. or 30 ft.; see text
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - Effect or Area: One whip or 30-ft.
-  - line Duration: 1 round/level or until exhausted Saving Throw: None or Reflex partial Spell Resistance: Yes The air around you begins to thrash and churn with invisible forces. This spell brings into being an invisible, whiplike tendril of force. As an immediate action, you can command the lash to strike any creature within 10 feet of you. The lash strikes automatically and deals 5d6 points of damage. You must be able to see the target to be struck, but the lash otherwise ignores concealment. As a force effect, it can even strike incorporeal or ethereal creatures.
-  - At any point during the spell's duration, you can use a standard action to unleash a single 30-foot line of force that deals 15d6 points of damage and knocks prone any creatures in its area. A successful Reflex save halves the damage and prevents the creature from being knocked prone. This effect instantly ends the spell's duration.
+  - Effect or Area: One whip or 30-ft. line | Duration: 1 round/level or until exhausted | Saving Throw: None or Reflex partial | Spell Resistance: Yes
+  - **Whip**: As an immediate action, command the lash to strike any visible creature within 10 ft. for `5d6` force damage (hits automatically, ignores concealment, strikes incorporeal/ethereal creatures).
+  - **Line**: As a standard action, unleash a 30-ft. line dealing `15d6` force damage and knocking creatures prone (Reflex half damage and negates prone); doing so ends the spell immediately.
 
 ### Lastai's Caress
 - **Source**: *Book of Exalted Deeds*, p. 102
@@ -80,7 +83,7 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - Last breath restores life to a recently deceased creature, creating a new body for the returning spirit to inhabit. However, the spell must be cast within 1 round of the victim’s death. This spell functions like [reincarnate](spells-rege-removef.md#reincarnate), except that the reincarnated creature receives no level loss, no Constitution loss, and no loss of spells. The creature has –1 hit points (but is stable).
+  - **Effect**: Functions like [reincarnate](spells-rege-removef.md#reincarnate), except it must be cast within 1 round of the creature's death; the reincarnated creature suffers no level loss, no Con loss, and no spell loss, and has `-1` hp (stable).
   - **Material Component**: Rare oils and unguents worth a total of at least 500 gp, spread over the remains.
 
 ### Last Judgment
@@ -105,7 +108,7 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - You cast this spell on a crossbow bolt, causing it to fly at a target of your choice as if you had fired it from a light crossbow, using a ranged attack roll. The bolt has a range increment of 80 feet. Any properties of the crossbow bolt (such as magical abilities, masterwork quality, and so on) or feats you possess (such as Point Blank Shot, Weapon Focus \[light crossbow\], and so on) apply. Drawing a bolt for this spell is a free action.
+  - **Effect**: Fires the crossbow bolt as if from a light crossbow (80-ft. range increment, ranged attack roll); bolt properties (magic, masterwork) and caster's relevant feats (e.g., Point Blank Shot, Weapon Focus (light crossbow)) apply. Drawing the bolt is a free action.
   - **Material Component**: The crossbow bolt to be fired (1 sp).
 
 ### Launch Item
@@ -118,7 +121,7 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - You cause a Fine item in your possession to fly at great speed to a target or location you specify, out to medium range (100 ft. + 10 ft./level). This spell is normally used to launch dangerous items (flasks of acid, thunderstones, and so on) farther than you could normally throw them. You can use this spell to make an attack with a splash weapon. If you choose to do so, you must make an attack roll as normal, but you suffer no penalties for range.
+  - **Effect**: Launches a Fine item in the caster's possession up to medium range (`100 ft. + 10 ft./level`). If used to attack with a splash weapon, make a normal attack roll with no range penalties.
 
 ### Lava Missile
 - **Source**: *Serpent Kingdoms*, p. 156
@@ -156,7 +159,7 @@
 - **Duration**: 1 round/level
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - This spell functions like [holy sword](spells-hoa-hori.md#holy-sword), except as follows. The weapon functions as a +5 axiomatic weapon (+5 enhancement bonus on attack rolls and damage rolls, lawful-aligned, deals an extra 2d6 points of damage against chaotic opponents). It also emits a magic circle against chaos effect (as the spell).
+  - **Effect**: Functions like [holy sword](spells-hoa-hori.md#holy-sword), except the weapon acts as a `+5 axiomatic` weapon (`+5` enhancement bonus on attack and damage, lawful-aligned, `+2d6` damage vs. chaotic opponents) and emits a *magic circle against chaos* effect.
 
 ### Lay of the Land
 - **Source**: *Spell Compendium*, p. 131
@@ -167,9 +170,8 @@
 - **Target**: You
 - **Duration**: Instantaneous
 - **Mechanics**:
-  - You instantly gain an overview of the area around you. Lay of the land gives basic information relevant to major landmarks, such as rivers, lakes, and settlements (of at least hamlet size). It indicates the direction and distance to each from the current location. You have a good understanding of the terrain up to 50 miles from your current location. Unlike find the path, this spell does not give information on traps, passwords, or impediments to a journey.
-  - Arcane
-  - **Focus**: A small piece of lodestone.
+  - **Effect**: Reveals basic geography (major landmarks such as rivers, lakes, and settlements of at least hamlet size) with direction and distance, plus terrain overview within 50 miles (does not reveal traps, passwords, or journey impediments).
+  - **Arcane Focus**: A small piece of lodestone.
 
 ### Leap Into Animal
 - **Source**: *Magic of Eberron*, p. 97
@@ -181,8 +183,9 @@
 - **Duration**: 1 minute/level (D)
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Meld body and up to 100 lb. of gear into the animal (cannot be detected/affected; injury to animal does not harm you). Mentally direct its physical actions using your intelligence and its senses/skills; cannot take other mental actions except dismissing. When ended or animal dies, emerge within 10 ft. (or shunted with 1d6 damage per 10 ft.).
-  - Mark of Handling dragonmark or Favored in House (Vadalis) allows merging with an unwilling animal.
+  - **Effect**: Caster melds body and up to 100 lb. of gear into the animal (undetectable/unaffected; injury to animal does not harm caster) and mentally directs its physical actions using caster's Int and the animal's senses/skills (no other mental actions except dismissing).
+  - **Termination**: When spell ends or animal dies, caster emerges within 10 ft. (or is shunted, taking `1d6` damage per 10 ft.).
+  - **Special**: Mark of Handling dragonmark or Favored in House (Vadalis) allows merging with an unwilling animal.
 
 ### Leech Ghost Skill
 - **Source**: *Ghostwalk Web Enhancement* (web supplement), p. 7
@@ -208,7 +211,7 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: Will half | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Deals `5 × CL` (max 100) damage to target undead and grants you temporary hp (lasts 1 hour) equal to damage dealt (capped at target's current hp).
+  - Deals `5 × CL` (max 100) damage to target undead and grants the caster temporary hp (lasts 1 hour) equal to damage dealt (capped at target's current hp).
 
 ### Legend Lore
 - **Source**: *Player's Handbook*, p. 246
@@ -240,9 +243,9 @@
 - **Duration**: 1 round/level
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - A ghostly, incorporeal swordfighter appears in each square covered by the area (can share a space with another creature or object); each threatens adjacent squares and only makes attacks of opportunity (one per round), at an attack bonus equal to your caster level, threatening critical hits on a 19–20, and dealing `1d8` points of slashing damage + `1` per three caster levels (max `+5`), affected by damage reduction.
-  - Swordfighters do not hinder movement, block terrain, or block line of effect; they can flank with each other and with your allies.
-  - Each swordfighter has hp equal to twice your caster level, AC 25, and makes saving throws or checks with a bonus equal to your caster level.
+  - A ghostly, incorporeal swordfighter appears in each square covered by the area (can share a space with another creature or object); each threatens adjacent squares and only makes attacks of opportunity (one per round), at an attack bonus equal to `CL`, threatening critical hits on a 19–20, and dealing `1d8` points of slashing damage + `1` per three caster levels (max `+5`), affected by damage reduction.
+  - Swordfighters do not hinder movement, block terrain, or block line of effect; they can flank with each other and with the caster's allies.
+  - Each swordfighter has hp equal to `2 × CL`, AC 25, and makes saving throws or checks with a bonus equal to `CL`.
   - **Material Component**: A pewter swordfighter miniature figure.
 
 ### Leomund's Billet

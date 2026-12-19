@@ -90,14 +90,16 @@
 - **Duration**: 1 round/level
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Greater consumptive field snuffs out the lives of the weak and grants tremendous power to evil clerics All creatures in the area with fewer than 0 hit points that fail their saving throws die, and you gain 1d8 temporary hit points and a +2 bonus to Strength for each death caused by this spell and until the spell’s duration expires. Additionally, your effective caster level increases by one per death caused by this spell, to a maximum increase of half your original caster level, improving spell effects that are dependent on caster level. (This increase in effective caster level does not grant you access to more spells, and it does not increase the duration of this spell.) Creatures that fall to –1 hit points or lower in the area after the spell is cast are likewise subject to its effect. No creature can be affected by this spell more than once per casting, regardless of the number of times that the area of the spell passes over them.
+  - **Death & Buff**: Creatures in the area with fewer than 0 hp (or that fall to –1 hp or lower while inside) die (Will negates). Each death grants the caster 1d8 temporary hp and a +2 bonus to Strength until the spell expires.
+  - **Caster Level**: Effective caster level increases by +1 per death caused (max +half original CL), improving CL-dependent spell effects (grants no extra spells and does not extend this spell's duration).
+  - **Limit**: No creature can be affected more than once per casting, regardless of how many times the area passes over it.
 
 ### Consumptive Field, Greater
 - **Source**: *Spell Compendium*, p. 51
 - **School**: Necromancy \[Death, Evil\]
 - **Level**: Cleric 7
 - **Mechanics**:
-  - This spell functions like consumptive field, except that the field affects all creatures in the area with 9 hit points or fewer. Such creatures that fail their saving throws die, and creatures that fall to 9 hit points or lower in the area after the spell is cast are likewise subject to its effect.
+  - **Effect**: As [*consumptive field*](#consumptive-field), except affects all creatures in the area with 9 hp or fewer (and creatures that fall to 9 hp or lower while inside).
 
 ### Contact Other Plane
 - **Source**: *Player's Handbook*, pp. 212–213
@@ -150,10 +152,8 @@
 - **Duration**: 1 round/level
 - **Saving Throw**: See text
 - **Mechanics**:
-  - This spell functions like [fog cloud](spells-floatingdiskgreater-forced.md#fog-cloud), except as noted here. Each round that a creature is within the fog, it must make a Fortitude save or contract a disease equivalent to [the shakes](../../mechanics/disease.md#6-typical-diseases-table-82-dmg-p-292), which strikes immediately (no incubation period).
-    - A creature afflicted with this disease takes 1d8 points of Dexterity damage immediately, and each day that the disease persists, it must make a DC 13 Fortitude save or take another 1d8 points of Dexterity damage.
-    - The fog moves away from you at 10 feet per round, rolling along the surface of the ground or water. (Figure out the cloud’s new spread each round based on its new center, which is 10 feet farther away from the point of origin where you cast the spell.) Because the vapors are heavier than air, they sink to the lowest level of the surface over which they move, pouring down sinkhole openings, and even down through minute cracks.
-    - Contagious fog cannot penetrate liquids, nor can it be cast underwater.
+  - **Effect**: Functions as [*fog cloud*](spells-floatingdiskgreater-forced.md#fog-cloud), except creatures inside must make a Fortitude save each round or immediately contract [the shakes](../../mechanics/disease.md#6-typical-diseases-table-82-dmg-p-292) (no incubation; 1d8 Dex damage immediately, then DC 13 Fortitude daily or 1d8 Dex damage).
+  - **Movement**: Rolls away from the caster at 10 ft./round along ground or water (recalculate spread from new center 10 ft. farther from origin each round). Heavier than air: sinks to lowest surface level, pouring down sinkholes and minute cracks; cannot penetrate liquids or be cast underwater.
   - **Material Component**: A used handkerchief.
 
 ### Contagious Touch
@@ -166,7 +166,7 @@
 - **Duration**: 1 round/level
 - **Saving Throw**: Fortitude negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Upon casting this spell, you choose one disease from this list: [blinding sickness, cackle fever, filth fever, mindfire, red ache, the shakes, or slimy doom](../../mechanics/disease.md#6-typical-diseases-table-82-dmg-p-292). Any living creature you hit with a melee touch attack during the spell’s duration is affected as though by the contagion spell, immediately contracting the disease you have selected unless it makes a successful Fortitude save. You cannot infect more than one creature per round.
+  - **Effect**: At casting, select one disease ([blinding sickness, cackle fever, filth fever, mindfire, red ache, the shakes, or slimy doom](../../mechanics/disease.md#6-typical-diseases-table-82-dmg-p-292)). Any living creature hit by a melee touch attack during the duration contracts that disease immediately as *contagion* (Fortitude negates; max 1 creature infected per round).
 
 ### Contingency
 - **Source**: *Player's Handbook*, p. 213
@@ -192,11 +192,8 @@
 - **Casting Time**: 1 minute
 - **Duration**: 1 hour/level (D)
 - **Mechanics**:
-  - As you finish chanting the words, a pearlescent film covers your body before fading into your skin, a pale rainbow of colors offering their protection against potential damage to come.
-  - This spell functions similarly to [contingency](#contingency), but with a more limited scope.
-    - While contingent energy resistance is in effect, if you are dealt damage associated with one of the five types of energy (acid, cold, electricity, fire, or sonic), the spell automatically grants you resistance 10 against that type of energy for up to 10 minutes per caster level, or until the remainder of the spell’s duration, just as if you were under the effect of a resist energy spell of the appropriate type.
-    - Once the energy type protected against by a particular casting of this spell is determined, it can’t be changed. You can’t have more than one contingent energy resistance in effect on yourself at the same time—if you cast the spell a second time while an earlier casting is still in effect, the earlier spell automatically expires.
-    - The energy resistance granted by this spell does not stack with similar benefits against the same energy type (such as from the resist energy spell). However, it is possible to be simultaneously under the effect of resist energy (fire) and contingent energy resistance (electricity), or any other two such spells that protect against different types of energy.
+  - **Trigger & Effect**: Functions like [*contingency*](#contingency) with limited scope: upon taking acid, cold, electricity, fire, or sonic damage, automatically grants resistance 10 against that energy type (as *resist energy*) for up to 10 min./caster level or the remaining duration.
+  - **Restrictions**: Energy type is fixed once triggered. Only one *contingent energy resistance* may be active at a time (a second casting ends the first). Resistance does not stack with similar benefits against the same energy type (e.g., *resist energy*), though different energy types may coexist.
   - **Material Component**: An oyster shell.
 
 ### Contingent Spell Lock
@@ -209,8 +206,8 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - Transfer up to one prepared spell or available spell slot per spell level you can cast into a hidden part of your soul (expending those slots while stored).
-  - If you die and become an ethereal ghost, those spells/slots are available for use by your ghost (if raised, they become inaccessible again until recovered on next spell preparation).
+  - **Effect**: Transfers up to 1 prepared spell or available spell slot per castable spell level into a hidden part of the caster's soul (expending those slots while stored).
+  - **Trigger**: If the caster dies and becomes an ethereal ghost, stored spells/slots become usable by the ghost (if raised, they become inaccessible again until recovered on next spell preparation).
 
 ### Continual Flame
 - **Source**: *Player's Handbook*, p. 213
@@ -274,7 +271,7 @@
 - **Duration**: 1 minute/level
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Command the elemental by voice (understands regardless of language; won't attack you even if unable to hear). For a bound elemental, physical contact with its Khyber shard (or vessel helm) establishes line of effect and is required to issue orders.
+  - Command the elemental by voice (understands regardless of language; won't attack the caster even if unable to hear). For a bound elemental, physical contact with its Khyber shard (or vessel helm) establishes line of effect and is required to issue orders.
 
 ### Control Plants
 - **Source**: *Player's Handbook*, p. 213

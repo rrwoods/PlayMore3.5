@@ -58,7 +58,7 @@
     - **Knowledge**: None +10 (requires a connection), Secondhand +5, Firsthand +0, Familiar -5.
     - **Location**: Per 1,000 miles away +2, Indoors or underground +2, On another plane +10.
     - **Connection**: Likeness/picture -2, Object in location ≥1 week within past year -4, Plant/mineral/object taken from area within past year -10.
-  - On success, creates an invisible, stationary, rotatable sensor with your full visual acuity (and magical senses), allowing normal Spot and Listen checks. *Detect chaos/evil/good/law/magic* and *message* have a 5% chance per caster level of operating through the sensor.
+  - On success, creates an invisible, stationary, rotatable sensor with the caster's full visual acuity (and magical senses), allowing normal Spot and Listen checks. *Detect chaos/evil/good/law/magic* and *message* have a 5% chance per caster level of operating through the sensor.
   - On failure, cannot attempt to scry within 1 mile of that location for 24 hours.
   - **Arcane Material Component**: Eye of a mole, badger, or xorn, plus nitric acid, copper, and zinc.
   - **Focus**: Silver mirror ≥2 ft. × 4 ft. (1,000 gp; Wizard/Sorcerer/Bard), holy water font (100 gp; Cleric), or natural pool of water (Druid).
@@ -73,7 +73,7 @@
 - **Duration**: 1 hour/level
 - **Saving Throw**: See text | **Spell Resistance**: See text
 - **Mechanics**:
-  - Triggers automatically when subject comes within 10 ft. of a scrying sensor: deals `1d6/CL` (max 15d6) damage and blinds scryer for 1 minute (Will half and negates blindness; SR applies). Scryer must also make a CL check (`DC 10 + your CL`) or scrying is dispelled (no SR).
+  - Triggers automatically when subject comes within 10 ft. of a scrying sensor: deals `1d6/CL` (max 15d6) damage and blinds scryer for 1 minute (Will half and negates blindness; SR applies). Scryer must also make a CL check (`DC 10 + caster's CL`) or scrying is dispelled (no SR).
   - Mark of Detection dragonmark or Favored in House (Medani) casts at +1 CL.
 
 ### Sculpt Sound
@@ -112,7 +112,7 @@
 - **Duration**: Permanent (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - You can permanently seal an interplanar gate or portal. The spell prevents any use of the portal, although seal portal can be dispelled by a dispel magic spell. A knock spell does not function on a sealed portal, but a chime of opening dispels seal portal if seal portal was cast by a spellcaster of lower than 15th level. Once a portal is opened, seal portal does not remain in effect and must be cast again.
+  - **Effect**: Permanently seals an interplanar gate or portal, preventing use. Cannot be opened by *knock*; *chime of opening* dispels it only if cast at CL `<15th`; *dispel magic* can dispel it. Once opened, the spell ends and must be recast.
   - **Material Component**: A silver bar worth 50 gp.
 
 ### Searing Exposure
@@ -152,7 +152,7 @@
 - **Duration**: Instantaneous and 1 hour/level; see text
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - This spell removes fatigue from a subject and provides a +4 bonus on Constitution checks for the duration of the spell. If the subject creature is exhausted when you cast this spell, its condition is improved to fatigued.
+  - Removes fatigue (improves exhausted to fatigued) and grants a `+4` bonus on Constitution checks for the duration.
 
 ### Secret Page
 - **Source**: *Player's Handbook*, p. 275
@@ -179,7 +179,7 @@
 - **Duration**: 1 round
 - **Saving Throw**: None | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - Nonverbally communicates up to 25 words if you share a language, or a simple emotional appeal (e.g., "help," "danger") if not; usable even if bound and gagged as long as the focus is on your person.
+  - Nonverbally communicates up to 25 words if the caster and target share a language, or a simple emotional appeal (e.g., "help," "danger") if not; usable even if bound and gagged while the focus is on the caster's person.
   - **Focus**: A small glass cone.
 
 ### Secret Weapon
@@ -230,9 +230,9 @@
 - **Duration**: 1 day/level (D)
 - **Saving Throw**: Fortitude negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You plant a kernel of negative energy in a subject, which is held in check by the positive energy inherent to the subject's own life force. Seed of undeath does not, in and of itself, harm the subject. Should the subject die before the spell expires, however, it rises as a zombie 1 round later (as per the animate dead spell), as long as a sufficient corpse remains.
-  - Any undead created in this manner are automatically under your control. At any given time, you can have a number of HD worth of undead animated through seed of undeath equal to your own HD, and they count against the maximum number of HD worth of undead you can control at any time (as described under animate dead).
-  - Material Component: A black onyx gem worth 25 gp per HD of the subject.
+  - **Effect**: Plants negative energy in a living humanoid or animal (causes no direct harm). If the subject dies before expiration and a sufficient corpse remains, it rises 1 round later as a zombie (as *animate dead*) under the caster's control.
+  - **Control Cap**: Caster can maintain up to their own HD in undead animated by *seed of undeath*, which count against the caster's normal *animate dead* control limit.
+  - **Material Component**: A black onyx gem worth `25 gp × subject's HD`.
 
 ### Seed of Undeath, Greater
 - **Source**: *Complete Mage*, p. 116
@@ -243,9 +243,8 @@
 - **Area**: 40-ft.-radius emanation
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - This spell functions like seed of undeath, except it applies to any humanoid or animal that dies in the area while the spell is in effect.
-  - Corpses of creatures that died before you cast the spell, or that died outside the area and were then carried within, are unaffected.
-  - Material Component: A black onyx worth at least 5,000 gp.
+  - **Effect**: Functions like *seed of undeath*, except applies to any humanoid or animal that dies within the area while active (corpses of creatures that died before casting or outside the area are unaffected).
+  - **Material Component**: A black onyx worth at least 5,000 gp.
 
 ### See Invisibility
 - **Source**: *Player's Handbook*, p. 275
@@ -270,4 +269,4 @@
 - **Target**: You
 - **Duration**: 1 hour/level
 - **Mechanics**:
-  - You improve your ability to turn undead. For the purpose of turning or destroying undead, you are treated as a cleric of your paladin level.
+  - For turning or destroying undead, the caster is treated as a cleric of their paladin level.

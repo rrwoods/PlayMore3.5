@@ -39,7 +39,8 @@
 - **Duration**: 1 round/level
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Allies gain one additional melee attack each round, at their highest attack bonus, when making a full attack. (This additional attack is not cumulative with other effects that grant extra attacks, such as a haste spell.) They also gain a +3 morale bonus on melee attack rolls and damage rolls. (This bonus on melee attack rolls does stack with the bonus provided by haste.)
+  - **Extra Attack**: Allies gain one additional melee attack at their highest attack bonus on a full attack (does not stack with *haste* or similar extra-attack effects).
+  - **Bonus**: Allies gain a `+3` morale bonus on melee attack rolls and damage rolls (attack bonus stacks with *haste*).
 
 ### Rigor Mortis
 - **Source**: *Heroes of Horror*, p. 132
@@ -62,7 +63,8 @@
 - **Target**: You
 - **Duration**: 1 minute/level
 - **Mechanics**:
-  - This spell conjures a horizontal ring of swirling metal blades around you. The ring extends 5 feet from you, into all squares adjacent to your space, and it moves with you as you move. Each round, at the beginning of your turn, and also when you cast the spell, the blades deal 1d6 points of damage +1 point per caster level (maximum +10) to all creatures in the affected area. Spell resistance does not apply to the damage dealt, but a creature’s damage reduction does apply. The blades are treated as magic, silvered, and slashing for the purpose of overcoming damage reduction.
+  - **Effect**: Horizontal ring of swirling blades extends 5 ft. into all squares adjacent to the caster (moves with caster). Deals `1d6 + 1/caster level` slashing damage (max `+10`) to all creatures in the area upon casting and each round at the start of the caster's turn.
+  - **Defenses**: SR does not apply; DR applies (blades count as magic, silvered, and slashing).
   - **Material Component**: A small dagger.
 
 ### Ring of Fire
@@ -171,7 +173,7 @@
 - **Duration**: 1 round/level
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - Prismatic eye You cause the target to glow with a soft, faint, rosy radiance equal to candlelight. This glow grants the subject a sacred bonus equal to +1 per caster level (maximum +10) on saving throws against effects that work by causing pain (such as Nybor's gentle reminder), effects that would cause the target to become sickened or nauseated, and fear effects.
+  - Target glows like candlelight and gains a sacred bonus equal to `+1/caster level` (max `+10`) on saving throws against pain effects (e.g., *Nybor's gentle reminder*), effects causing sickened or nauseated, and fear effects.
 
 ### Rot of Ages
 - **Source**: *Dragon Magic*, p. 72
@@ -222,13 +224,13 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - Each version of this spell can target one of the hazards described below and “correct” it in the manner described. Unless specifically stated otherwise, this spell affects magical and mundane hazards of the indicated type equally. For example, a ruby ray of reversal can eliminate the webs of a monstrous spider or the effect of a web spell.
-  - * Any trap targeted by the ray is sprung. This version of the spell can have adverse effects on creatures standing within a trap’s area. You must be aware of a trap to cast ruby ray of reversal on it.
-  - * The spell unties knots and causes chains, manacles, and similar restraining devices to fall away. Entangle and similar magical effects are dispelled. Doors (or chests, drawers, cabinets, and so on) that are locked, barred, or under the effect of an arcane lock spell are opened.
-  - * A 5-foot-diameter hole is created in a wall of force, forcecage, or similar spell or effect. This function of the spell does not destroy the targeted effect, but creatures trapped by it might be able to wriggle free.
-  - * A creature that has been polymorphed, turned to stone, or otherwise transformed from its natural state is returned to its natural form.
-  - * A magic jar spell is dispelled if a ruby ray of reversal targets the crystal holding the caster’s soul.
-  - * Webs, slime, grease, and other substances that would hamper movement are destroyed in a 20-foot-radius spread.
+  - **Effect**: Targets one natural or magical hazard and corrects it (affects magical and mundane hazards equally unless noted):
+    - **Trap**: Springs one trap the caster is aware of (may affect creatures in the trap's area).
+    - **Restraints & Locks**: Unties knots, causes chains/manacles/similar restraints to fall away, dispels *entangle* and similar magic, and opens locked, barred, or *arcane lock*ed doors/chests/cabinets.
+    - **Force Barrier**: Creates a 5-ft.-diameter hole in a *wall of force*, *forcecage*, or similar effect (does not destroy the effect).
+    - **Transformation**: Returns a polymorphed, petrified, or otherwise transformed creature to its natural form.
+    - **Magic Jar**: Dispels *magic jar* if targeting the crystal holding the caster's soul.
+    - **Area Hazard**: Destroys webs, slime, grease, and similar movement-hampering substances in a 20-ft.-radius spread.
   - **Focus**: A ruby worth at least 500 gp.
 
 ### Ruin Delver's Fortune
@@ -240,11 +242,11 @@
 - **Target**: You
 - **Duration**: 1d4 rounds
 - **Mechanics**:
-  - When the spell is cast, choose from one of the following effects.
-  - * Gain a luck bonus on Fortitude saving throws equal to your Charisma modifier, and immunity to poison.
-  - * Gain a luck bonus on Reflex saving throws equal to your Charisma modifier, and the evasion ability.
-  - * Gain a luck bonus on Will saving throws equal to your Charisma modifier, and immunity to fear effects.
-  - * Gain temporary hit points equal to 4d8 + your Cha modifier. These hit points vanish at the end of the spell’s duration. You can cast this spell multiple times. Each time you do, choose a different benefit.
+  - **Effect**: Choose one of the following benefits (multiple castings can grant different benefits):
+    - **Fortitude**: Luck bonus on Fortitude saves equal to caster's Cha modifier, plus immunity to poison.
+    - **Reflex**: Luck bonus on Reflex saves equal to caster's Cha modifier, plus evasion.
+    - **Will**: Luck bonus on Will saves equal to caster's Cha modifier, plus immunity to fear effects.
+    - **Hit Points**: Temporary hp equal to `4d8 + Cha modifier` (vanish at duration end).
 
 ### Runic Marker
 - **Source**: *Champions of Valor*, p. 57
@@ -268,7 +270,8 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: None; see text | **Spell Resistance**: No
 - **Mechanics**:
-  - Cold water gushes in a great wave outward from the point you choose, violently spreading to the limits of the area. This wave makes a bull rush attempt against each creature in the affected area without provoking attacks of opportunity. The wave has a +15 bonus on the opposed Strength check. If the wave wins the opposed Strength check, the defender is moved 5 The rust ray spell can destroy a weapon in the blink of an eye feet directly away from the spell’s point of origin, plus an additional 5 feet for every 5 points by which the wave’s check result exceeds that of the defender. Any creature moved 5 or more feet by rushing waters must succeed on a Reflex save or fall prone. The wave also drenches anything in its area and extinguishes any normal fire as large as a bonfire.
+  - **Bull Rush**: Wave makes a bull rush attempt (`+15` opposed Strength check; provokes no AoO) against each creature in the area, pushing defenders `5 ft. + 5 ft. per 5 points` by which the check exceeds theirs directly away from the origin.
+  - **Prone & Water**: Creatures moved 5+ ft. must succeed on a Reflex save or fall prone. Wave drenches everything in the area and extinguishes normal fires up to bonfire size.
 
 ### Rusted Blade
 - **Source**: *Complete Mage*, p. 116
@@ -280,5 +283,5 @@
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: Will negates (object, harmless) and Fortitude negates | **Spell Resistance**: Yes (object, harmless)
 - **Mechanics**:
-  - grows dull and pitted. You cause a rustlike patina to temporarily cover the target weapon. (Despite its name, the spell can affect any kind of weapon regardless of material.) For the duration of the spell, any living creature damaged by the weapon must succeed on a Fortitude save or contract filth fever (DMG 292). Use the spell's normal save DC for the initial saving throw, but use filth fever's normal DC 12 for later saves. Multiple applications of the disease do not stack, but even a creature that succeeds on one or more saves must continue to save each time it takes damage from the weapon.
-  - Despite the change in appearance, this spell has no ill effect on the target weapon.
+  - **Effect**: Affects any weapon regardless of material (no ill effect on the weapon itself). Any living creature damaged by the weapon must succeed on a Fortitude save (`spell's save DC` for initial save; `DC 12` for subsequent saves) or contract filth fever (*DMG* 292).
+  - **Stacking**: Multiple applications do not stack, but a creature that saves must save again each time it takes damage from the weapon.

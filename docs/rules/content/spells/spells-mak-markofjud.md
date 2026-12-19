@@ -8,7 +8,9 @@
 - **Duration**: 1 round/level
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You can cause one creature on a [coexistent plane](../../mechanics/planes.md#5-planar-interaction-p-150), along with its personal belongings, to suddenly appear on your plane of existence. An affected creature appears in the location analogous to the space it occupied on the coexistent plane. For example, the make manifest spell allows you to cause a target on the Ethereal Plane to appear on the Material Plane, and vice versa. This spell does not grant the ability to pinpoint the location of ethereal creatures. For the duration of the spell, the target creature retains all its abilities except for those that allow it to enter other planes. For example, a ghost brought in from the Ethereal Plane would be unable to return to the Ethereal Plane but would remain incorporeal. At the end of the spell’s duration, the target creature returns to whatever plane it was on before it was targeted by the spell, even if it has moved beyond the range of make manifest.
+  - **Effect**: Brings one creature on a [coexistent plane](../../mechanics/planes.md#5-planar-interaction-p-150) (with its personal belongings) to the caster's plane at the analogous location (e.g., Ethereal to Material, or vice versa); does not pinpoint ethereal creatures.
+  - **Restriction**: Target retains all abilities except those allowing entry to other planes (e.g., a ghost remains incorporeal but cannot return to the Ethereal Plane).
+  - **Termination**: At duration's end, target returns to its prior plane even if beyond spell range.
 
 ### Make Manifest, Mass
 - **Source**: *Spell Compendium*, p. 137
@@ -18,7 +20,7 @@
 - **Area**: 25-ft.-radius emanation centered on a point in space
 - **Saving Throw**: None
 - **Mechanics**:
-  - This spell functions like make manifest, except that all creatures and unattended objects on coterminous and coexistent planes within the area of this spell are instantly brought onto your plane. For the duration of the spell, the target creatures retain all their abilities except for those that allow them to enter other planes. At the end of mass make manifest’s duration, objects and creatures return to their plane of origin, even if they have left the spell’s area.
+  - **Effect**: Functions like *make manifest*, except brings all creatures and unattended objects on coterminous and coexistent planes within the area onto the caster's plane (returns them to their origin plane at duration's end even if outside the area).
   - **Material Component**: A handful of copper dust.
 
 ### Make Whole
@@ -40,7 +42,7 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: Fortitude negates | **Spell Resistance**: No
 - **Mechanics**:
-  - The spell produces a toxic fog that deals 1d4 points of nonlethal damage per level (maximum 5d4). Creatures in the area that hold their breath are still subject to the effect. Creatures that are immune to poison are not affected by this spell.
+  - **Effect**: Toxic fog deals `1d4` nonlethal damage per caster level (max `5d4`); holding breath does not protect, though poison-immune creatures are unaffected.
   - **Focus**: Three polished gray stones.
 
 ### Mana Flux
@@ -66,7 +68,7 @@
 - **Duration**: 1 round/level
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You and all creatures within 15 ft. must make a Will save: success grants *true seeing*, failure inflicts *confusion* for the duration.
+  - The caster and all creatures within 15 ft. must make a Will save: success grants *true seeing*, failure inflicts *confusion* for the duration.
   - **Material Component**: Mandrake root worth >= 100 gp in a secure container worth >= 100 gp.
 
 ### Manifestation of the Deity
@@ -79,7 +81,7 @@
 - **Duration**: 1 round/3 levels (D)
 - **Saving Throw**: Will negates | **Spell Resistance**: No
 - **Mechanics**:
-  - Transparent spectral image overlaid on your form (grants no concealment).
+  - Transparent spectral image overlaid on the caster's form (grants no concealment).
   - Any enemy who can see the effect becomes shaken for 1 round (Will negates). No creature can be affected more than once by the same casting.
 
 ### Manifest Desire
@@ -104,9 +106,9 @@
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - Creates a wyvern that appears where designated and acts immediately on your turn, attacking your opponents to the best of its ability.
+  - Creates a wyvern that appears where designated and acts immediately on the caster's turn, attacking the caster's opponents to the best of its ability.
   - Requires speaking Draconic or telepathic communication without a shared language to direct it to do anything else.
-  - The conjured creature gains bonus hit points equal to 2 × your caster level. If it is killed, you take 2d6 points of damage.
+  - The conjured creature gains bonus hit points equal to `2 × CL`. If it is killed, the caster takes `2d6` points of damage.
 
 ### Manifest Dragon Heritage, Greater
 - **Source**: *Races of the Dragon*, p. 114
@@ -118,7 +120,7 @@
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - As [*manifest dragon heritage*](spells-mak-markofjud.md#manifest-dragon-heritage), except that you create a dragon turtle.
+  - As [*manifest dragon heritage*](spells-mak-markofjud.md#manifest-dragon-heritage), except that the caster creates a dragon turtle.
 
 ### Manifest Nightmare
 - **Source**: *Heroes of Horror*, p. 130
@@ -142,7 +144,7 @@
 - **Duration**: 10 minutes/level (D)
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
-  - The power of this spell grants you spell resistance equal to 12 + your caster level against spells with the lawful descriptor.
+  - Grants the caster spell resistance equal to `12 + CL` against spells with the `[Lawful]` descriptor.
 
 ### Mantle of Evil
 - **Source**: *Spell Compendium*, p. 137
@@ -175,7 +177,7 @@
 - **Duration**: 1 min./level
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - Each time a specific foe attacks you (melee or ranged), gain against that foe: cumulative `+1` to attack and damage (max `+caster level`), ability to overcome any DR it has, and cumulative DR `1/—` (max DR `15/—`), tracked separately per attacker.
+  - Each time a specific foe attacks the caster (melee or ranged), gain against that foe: cumulative `+1` to attack and damage (max `+CL`), ability to overcome any DR it has, and cumulative DR `1/—` (max DR `15/—`), tracked separately per attacker.
 
 ### Mantle of the Fiery Spirit
 - **Source**: *Sandstorm*, p. 118
@@ -201,7 +203,7 @@
 - **Duration**: 1 hour/level
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - The subject creature gains the cold subtype, granting it immunity to cold and vulnerability to fire (the creature takes half again as much damage from fire effects). A fire creature subjected to this spell does not gain the cold subtype, but it loses the fire subtype for the duration.
+  - **Effect**: Target gains the cold subtype (immunity to cold, vulnerability to fire: `+50%` damage). A fire-subtype creature does not gain the cold subtype, but loses its fire subtype for the duration.
   - **Material Component**: A pinch of sapphire dust worth 10 gp.
 
 ### Mantle of the Slime Lord
@@ -214,7 +216,7 @@
 - **Duration**: 10 minutes/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - Nonintelligent oozes do not attack you unless you attack them.
+  - Nonintelligent oozes do not attack the caster unless the caster attacks them.
   - Grants immunity to poison, sleep effects, paralysis, polymorph, and stunning effects, plus a 75% chance to negate critical hits and sneak attacks.
 
 ### Manyjaws
@@ -227,7 +229,8 @@
 - **Duration**: Concentration, up to 3 rounds
 - **Saving Throw**: See text | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Manyjaws gives wizards a potent offense they can use while taking other actions When you cast this spell, you summon several pairs of mystical, disembodied jaws that fly about and attack your foes. These pairs of jaws can be commanded to attack separate targets, or multiple pairs can be sent to attack a single foe. The jaws originate at your location and fly out to attack their targets, moving at a fly speed of 40 feet with perfect maneuverability. You can redirect as many of the jaws as you desire as a standard action. Each round on your action, each pair of jaws automatically hits its target and deals 1d6 points of damage, or half that amount with a successful Reflex save. A creature targeted by multiple pairs of jaws in a single round makes only one saving throw, with success halving the total damage.
+  - **Effect**: Summons `1` pair of flying force jaws per caster level (max 10 pairs) originating at caster's location (fly speed 40 ft., perfect maneuverability); may target one or multiple foes (redirect any number as a standard action).
+  - **Damage**: Each round on caster's turn, each pair automatically hits its target for `1d6` force damage (Reflex half; a creature targeted by multiple pairs makes one save for total damage).
   - **Material Component**: A pair of teeth.
 
 ### Marked Object
@@ -239,9 +242,9 @@
 - **Target**: You
 - **Duration**: 24 hours/level
 - **Mechanics**:
-  - Upon casting this spell, you become attuned to the specific creature that owns the spell’s focus item. (A creature is considered to own an item if it was the last creature to carry the item on its person for 24 hours or more. You do not count when considering what creature was last to carry an item.) This attunement grants you a +10 bonus on Search and Survival checks made to track the item’s owner or find evidence of the owner’s passage. This spell does not give you insight into who or what the creature you are attuned to is or where that creature ultimately might be. Also, the spell does not provide a trail that is not already there nor provide you with the benefit of the Track feat.
-  - Arcane
-  - **Focus**: An object owned by the creature or a piece of the creature to be tracked, such as a tuft of hair or a fingernail.
+  - **Effect**: Attunes caster to the focus item's owner (last creature other than the caster to carry the item for 24+ hours), granting a `+10` bonus on Search and Survival checks to track the owner or find evidence of passage.
+  - **Limitation**: Does not identify the owner, reveal location, create a trail, or grant the Track feat.
+  - **Arcane Focus**: An object owned by the creature or a piece of the creature (e.g., tuft of hair or fingernail).
 
 ### Marked Pulse
 - **Source**: *Dragonmarked*, p. 152
@@ -254,7 +257,7 @@
 - **Saving Throw**: Fortitude half (see text) | **Spell Resistance**: Yes
 - **Mechanics**:
   - Selected creatures in the area take force damage based on dragonmark strength: **Least** `2d6`, **Lesser** `3d6`, **Greater** `4d6`, **Siberys** `5d6`.
-  - If you possess a greater or Siberys dragonmark, any creature that fails its Fortitude save is also knocked prone.
+  - If the caster possesses a greater or Siberys dragonmark, any creature that fails its Fortitude save is also knocked prone.
 
 ### Mark of Doom
 - **Source**: *Player's Handbook II*, p. 119; *Player's Handbook II Errata*, p. 2
@@ -266,7 +269,7 @@
 - **Duration**: 1 round/level
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - Subject must have an alignment opposing yours on at least one axis (a neutral caster can target any good, evil, lawful, or chaotic foe).
+  - Subject must have an alignment opposing the caster's on at least one axis (a neutral caster can target any good, evil, lawful, or chaotic foe).
   - Subject takes 1d6 points of damage each time it casts a spell that causes damage or disables a creature, makes a melee or ranged attack, or uses spell-like or supernatural abilities to harm other creatures.
   - A caster cannot place more than one mark upon a single opponent. If a second mark is placed on a creature by the same caster, its effects supersede the previous mark.
 
@@ -280,6 +283,6 @@
 - **Duration**: 1 round/level
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Targets must have an alignment opposing yours on at least one axis (a neutral caster can target any good, evil, lawful, or chaotic foe).
+  - Targets must have an alignment opposing the caster's on at least one axis (a neutral caster can target any good, evil, lawful, or chaotic foe).
   - Whenever a creature succeeds on a melee or ranged attack against any subject of *mark of judgment*, that attacker heals 2 points of damage.
   - A caster cannot place more than one mark upon a single opponent. If a second mark is placed on a creature by the same caster, its effects supersede the previous mark.

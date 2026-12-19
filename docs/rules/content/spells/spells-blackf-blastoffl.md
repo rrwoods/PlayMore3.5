@@ -8,10 +8,10 @@
 - **Duration**: 1 round/level
 - **Saving Throw**: Fortitude partial and Reflex negates; see text | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You must succeed on a ranged touch attack with the ray to strike a target. On a successful attack, a living target is engulfed in chill black flames that feed on the fuel of their victim’s life force. A creature engulfed in blackfire must make a successful Fortitude save each round that the spell is in effect or take 1d4 points of Constitution damage and become nauseated.
-    - A creature that makes its Fortitude save takes no damage for that round and is sickened instead. In addition to its effects on the subject, blackfire can spread rapidly. Each round on its turn, any living creature adjacent to a creature engulfed in blackfire must succeed on a Reflex save or become engulfed itself.
-    - Any creature that has its Constitution reduced to 0 or lower by the spell is turned into a pile of black ash and can be returned to life only by true resurrection or wish, the caster of which must succeed on a DC 30 caster level check to restore the victim to life. If a creature succeeds on its Fortitude save in 3 consecutive rounds, the blackfire affecting it gutters out.
-    - The black flames cannot otherwise be extinguished by normal means (such as immersion in water or smothering), but antimagic field, a successful dispel magic, remove curse, or break enchantment snuffs it out. As well, a creature protected by death ward has immunity to blackfire’s effects.
+  - **Attack & Damage**: Ranged touch attack; hit engulfs a living target in black flames. Each round, engulfed creature must succeed on a Fortitude save or take 1d4 Constitution damage and become nauseated (on a successful save, takes no damage that round and is sickened instead).
+  - **Spread**: Each round on its turn, any living creature adjacent to an engulfed creature must succeed on a Reflex save or become engulfed itself.
+  - **Death & Extinction**: Constitution reduced to 0 or lower turns the creature into black ash (restorable only by *true resurrection* or *wish* with a DC 30 caster level check). Three consecutive successful Fortitude saves extinguish the flames.
+  - **Countermeasures**: Cannot be extinguished by normal means (e.g., water or smothering), but *antimagic field*, successful *dispel magic*, *remove curse*, or *break enchantment* snuffs it out. *Death ward* grants immunity.
   - **Material Component**: A pinch of dust from a vampire destroyed by sunlight.
 
 ### Black Karma Curse
@@ -36,9 +36,9 @@
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: Will negates or none (object) | **Spell Resistance**: Yes or no (object)
 - **Mechanics**:
-  - You create an area of total darkness. The darkness is impenetrable to normal vision and darkvision, but you can see normally within the blacklit area. Creatures outside the spell’s area, even you, cannot see through it.
-  - You can cast the spell on a point in space, but the effect is stationary unless you cast it cast on a mobile object. You can cast the spell on a creature, and the effect then radiates from the creature and moves as it moves. Unattended objects and points in space do not get saving throws or benefit from spell resistance.
-  - Wands provide spellcasters with a way to keep spells on hand even when their daily spells are exhausted Blacklight counters or dispels any light spell of equal or lower level, such as daylight.
+  - **Darkness**: Creates a 20-ft.-radius emanation of total darkness impenetrable to normal vision and darkvision. The caster can see normally within the area, though creatures outside (including the caster) cannot see through it.
+  - **Anchoring**: Can be cast on a point in space (stationary), a mobile object, or a creature (moves with it). Unattended objects and points in space get no save or SR.
+  - **Counter/Dispel**: Counters or dispels any light spell of equal or lower level, such as *daylight*.
   - **Material Component**: A piece of coal and the dried eyeball of any creature.
 
 ### Black Lungs
@@ -64,9 +64,8 @@
 - **Duration**: 1 round/level
 - **Saving Throw**: Fortitude partial or Fortitude negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - This spell allows you to deliver a single touch that either damages a plant creature over a number of rounds or renders a wooden weapon poisonous.
-  - When used as a touch attack against a plant creature, the spell deals 1d8 points of damage per round. A successful Fortitude save reduces the duration to 1 round.
-  - Alternatively, you can touch a weapon with a wooden striking surface (such as a club or quarterstaff). Any creature damaged by the weapon is sickened for 1 round unless it succeeds on a Fortitude save. Treat this as a poison effect for creatures immune or resistant to such effects.
+  - **Plant Target**: Melee touch attack deals 1d8 damage per round for the duration (successful Fortitude save reduces duration to 1 round).
+  - **Wooden Weapon Target**: Touches a weapon with a wooden striking surface (e.g., club, quarterstaff); any creature damaged by it is sickened for 1 round unless it succeeds on a Fortitude save (treated as a poison effect for creatures immune or resistant to poison).
 
 ### Black Sand
 - **Source**: *Sandstorm*, p. 111
@@ -92,10 +91,10 @@
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: See text | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Created by the renowned archmage Khelben Arunsun and shared only with those whom he trusts implicitly, blackstaff has three principal effects: First, the spell gives the affected staff or quarterstaff a +4 enhancement bonus on attack and damage rolls. Second, any creature or object struckby a successful melee attack or melee touch attack with the blackstaff is subject to a dispel magic effect.
-    - This effect works exactly like a targeted dispel magic cast by the creator of the blackstaff. Third, any spellcaster struck by a successful melee or melee touch attack with the blackstaff loses one prepared spell (or one unused spell slot, for spellcasters who do not prepare spells) of the highest spell level available.
-    - A successful Will save negates the spell loss, but not any damage or dispel effects caused by a strike of the blackstaff. Black blade of disaster Blackstaff may be cast upon any nonmagical quarterstaff or on a magic staff in the caster's possession.
-    - If cast on a magic staff, the wielder of the staff must decide as a free action on his turn each round whether he will use the staff's normal abilities or the effects of the blackstaff spell. Nothing prevents the caster from giving a staff or quarterstaff under the effect of blackstaff to another character to wield after casting the spell. Focus: A nonmagical quarterstaff or a magic staff.
+  - **Enhancement**: Grants the touched staff or quarterstaff a +4 enhancement bonus on attack and damage rolls.
+  - **Dispel & Spell Loss**: Any creature or object struck by a melee attack or melee touch attack with the staff is subject to a targeted *dispel magic* (using the caster's CL). Any spellcaster struck must also succeed on a Will save or lose one prepared spell (or unused spell slot) of the highest spell level available (save does not negate damage or dispel).
+  - **Usage**: Can be cast on any nonmagical quarterstaff or a magic staff in the caster's possession (wielder chooses as a free action each round whether to use normal staff abilities or *blackstaff* effects); may be handed to another character to wield.
+  - **Focus**: A nonmagical quarterstaff or a magic staff.
 
 ### Black Talon
 - **Source**: *Player's Guide to Faerûn*, p. 100
@@ -190,9 +189,9 @@
 - **Duration**: 1 round/level or until discharged
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - Next time the weapon strikes a living creature, the spell discharges to deal +1d6 damage.
-  - You can voluntarily take 5 hit points of damage to empower the weapon to deal an extra 2d6 damage (for +3d6 total).
-  - Weapon loses this property if its wielder drops it or otherwise loses contact with it.
+  - **Effect**: Next time the weapon strikes a living creature, the spell discharges to deal +1d6 damage.
+  - **Empowerment**: The caster can voluntarily take 5 hp of damage to empower the weapon to deal an extra 2d6 damage (+3d6 total).
+  - **Condition**: Weapon loses this property if its wielder drops it or otherwise loses contact with it.
 
 ### Blade of Pain and Fear
 - **Source**: *Spell Compendium*, p. 30
@@ -204,7 +203,8 @@
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: Will partial | **Spell Resistance**: Yes
 - **Mechanics**:
-  - For the duration of the spell, you can make melee touch attacks that deal 1d6 points of damage +1 point per two caster levels (maximum +10). Your Strength modifier does not apply to the damage. A creature that you successfully deal damage to must also make a Will saving throw or become frightened for 1d4 rounds.
+  - **Attack & Damage**: Caster can make melee touch attacks dealing 1d6 + 1 per two caster levels damage (max +10; Str modifier does not apply).
+  - **Fear**: Creature damaged by the blade must succeed on a Will save or become frightened for 1d4 rounds.
 
 ### Blades of Fire
 - **Source**: *Spell Compendium*, p. 31
@@ -216,7 +216,7 @@
 - **Duration**: 1 round
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - Your melee weapons each deal an extra 1d8 points of fire damage. This damage stacks with any energy damage your weapons already deal.
+  - **Damage**: Targeted melee weapons each deal an extra 1d8 fire damage, stacking with any energy damage the weapons already deal.
 
 ### Blade Storm
 - **Source**: *Spell Compendium*, p. 30
@@ -227,7 +227,8 @@
 - **Target**: You
 - **Duration**: 1 round
 - **Mechanics**:
-  - You can cast this spell only at the beginning of your turn, before you take any other actions. After casting blade storm, you can take a full-round action to make one attack with each melee weapon you are currently wielding against every foe within reach. If you wield more than one weapon, or a double weapon, you can attack each foe once with each weapon or end, using the normal rules for [two-weapon fighting](../../mechanics/two-weapon-fighting.md#two-weapon-fighting). So, a ranger wielding a longsword and a short sword could attack each opponent he can reach with both weapons. If you choose not to spend a full-round action in this fashion after casting the spell, the spell has no effect.
+  - **Timing**: Can be cast only at the beginning of the caster's turn, before taking any other actions.
+  - **Effect**: Caster may take a full-round action to make one attack with each currently wielded melee weapon against every foe within reach (using normal [two-weapon fighting](../../mechanics/two-weapon-fighting.md#two-weapon-fighting) rules if wielding multiple weapons or a double weapon). If not spent this way, the spell has no effect.
 
 ### Blade Thirst
 - **Source**: *Spell Compendium*, p. 31
@@ -239,7 +240,7 @@
 - **Duration**: 1 round/level
 - **Saving Throw**: None (object) | **Spell Resistance**: Yes (object)
 - **Mechanics**:
-  - You grant a slashing weapon a +3 enhancement bonus. The weapon sheds illumination as if it were a torch.
+  - **Effect**: Grants a slashing weapon a +3 enhancement bonus and causes it to shed illumination as a torch.
 
 ### Bladeweave
 - **Source**: *Spell Compendium*, p. 31
@@ -251,7 +252,7 @@
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: See text | **Spell Resistance**: See text
 - **Mechanics**:
-  - Once per round, choose one target that you successfully attacked with a melee weapon. That creature must succeed on a Will save or be dazed for 1 round. Spell resistance applies to this effect.
+  - **Effect**: Once per round, choose one target successfully attacked with a melee weapon; target must succeed on a Will save or be dazed for 1 round (SR applies).
 
 ### Blasphemy
 - **Source**: *Player's Handbook*, p. 205

@@ -37,10 +37,7 @@
 - **Duration**: 1 round
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - see text Duration: Instantaneous Saving Throw: None Spell Resistance: No From your fingertips springs a thin line of bright red light that can negate any of several magical or mundane hazards. Each version of this spell can target one of the hazards described below and "correct" it in the manner described.
-    - Unless specifically stated otherwise, this spell affects magical and mundane hazards of the indicated type equally. For example, a ruby ray of reversal can eliminate the webs of a monstrous spider or the effect of a web spell. * FAny trap targeted by the ray is sprung. This version of the spell may have adverse effects on creatures standing within a trap's area.
-    - You must be aware of a trap to cast ruby ray of reversal on it. * FThe spell unties knots and causes chains, manacles, and similar restraining devices to fall away. Entangle and similar magical effects are dispelled. Doors (or chests, drawers, cabinets, and so on) that are locked, barred, or under the effect of an arcane lock spell are opened.
-    - * FA hole with a radius of up to 1 foot is created in a wall of force,forcecage, or similar spell or effect. This function of the spell does not destroy the targeted effect, but creatures trapped by it may be able to wriggle free. The touched creature gains damage reduction 15/– for 1 round.
+  - **Effect**: Touched living creature gains DR `15/–` for 1 round.
 
 ### Shield of Lathander, Greater
 - **Source**: *Player's Guide to Faerûn*, p. 110
@@ -122,7 +119,9 @@
 - **Duration**: 1 hour/level
 - **Saving Throw**: Will disbelief (if interacted with) | **Spell Resistance**: Yes
 - **Mechanics**:
-  - This spell simultaneously hides a path or road specified by you, while simultaneously creating an illusory path. The illusory path starts at a point chosen by you within the range of the spell. It continues in the direction you indicate, to the limit of the spell’s area, where it ends abruptly. The illusory path avoids obstacles and provides no bridges, stairs, ladders, ramps, or other methods of traversing such obstacles. There is no way to force the illusory path to lead over a cliff or across a river more than 4 feet deep. Those who fail their Will saves struggle along the illusory path. If vegetation or rough terrain slows their progress, they believe the path is sloping enough to justify the reduced speed. Those who succeed on their Will saves see both paths, but the illusory path is shadowy and obviously unreal.
+  - **Effect**: Hides a specified path or road while creating an illusory path starting at a chosen point in range and continuing in the chosen direction to the area's edge, where it ends abruptly.
+  - **Path Limits**: Avoids obstacles; provides no bridges, stairs, ladders, or ramps; cannot lead over a cliff or across a river > 4 ft. deep.
+  - **Saves**: Creatures failing Will save follow the illusory path (attributing speed reduction from vegetation/rough terrain to slope). Creatures succeeding see both paths, with the illusory path appearing shadowy and obviously unreal.
 
 ### Shillelagh
 - **Source**: *Player's Handbook*, p. 278
@@ -171,7 +170,8 @@
 - **Duration**: 1 round
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
-  - This spell distracts its targets, preventing them from reacting with the deftness they might otherwise possess. Only effective when cast in the surprise round of combat and against flat-footed creatures, this spell causes those it affects to take a –10 penalty on their next initiative check. Targets that cannot be caught flat-footed (such as a rogue with uncanny dodge) cannot be affected by this spell.
+  - **Trigger & Target**: Effective only when cast in the surprise round against flat-footed creatures (targets immune to being flat-footed, such as a rogue with uncanny dodge, are unaffected).
+  - **Effect**: Affected targets take a `–10` penalty on their next initiative check.
 
 ### Shocking Grasp
 - **Source**: *Player's Handbook*, p. 279
@@ -284,5 +284,6 @@
 - **Duration**: 1 round/level
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
-  - This spell causes a creature to take 2d6 points of fire damage in each round of the spell’s duration. The shroud of flame around the creature sheds bright illumination out to 40 feet and negates any concealment the creature might have. Immersing the subject creature in a nonflammable liquid ends the spell.
+  - **Damage & Illumination**: Target takes `2d6` fire damage each round for the duration, sheds bright illumination to 40 ft., and loses any concealment.
+  - **Termination**: Immersing the target in a nonflammable liquid ends the spell.
   - **Material Component**: A pinch of saltpeter, a small piece of phosphorus, and a scrap of lace cloth or a spiderweb.

@@ -34,7 +34,7 @@
 - **Duration**: 1 hour/level
 - **Saving Throw**: Fortitude negates (see text) | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Transfers one supernatural ability of your choice from one creature to the other (both must remain within 30 ft. and conscious throughout casting).
+  - Transfers one supernatural ability of the caster's choice from one creature to the other (both must remain within 30 ft. and conscious throughout casting).
   - Recipient permanently loses one supernatural ability it already possesses, or if it has none, loses 2 class levels (or 2 HD if it has no class levels).
   - Class features cannot be transferred. Fails if recipient lacks required body parts, size, or criteria, or has fewer than 2 HD and no supernatural abilities to trade. Either subject may negate with a Fortitude save.
   - **Material Component**: A caterpillar in a cocoon.
@@ -115,9 +115,11 @@
 - **Duration**: 1 hour/level (D)
 - **Saving Throw**: Will negates (object); see text | **Spell Resistance**: Yes (object)
 - **Mechanics**:
-  - You can harmlessly absorb a weapon you are touching (even a poisoned one) into your arm, as long as it is not in another creature’s possession. The weapon must be a light weapon for you at the time you cast the spell. The absorbed weapon cannot be felt under the skin and doesn’t restrict your range of motion in any way.
-    - An absorbed weapon cannot be detected with even a careful search, although detect magic reveals the presence of a magical aura. The only evidence of its presence is a faint blotch on your skin shaped vaguely like the weapon. When you touch the spot (an action equivalent to drawing a weapon), or when the spell duration expires, the weapon appears in your hand and the spell ends.
-    - If you attack with the weapon in the same round that you retrieve it from its hiding place, you can attempt a Bluff check to feint in combat as a free action, and you gain a +4 bonus on the Bluff check. An intelligent magic weapon gets a saving throw against this spell, but other weapons do not.
+  - **Effect**: Absorbs one touched light weapon (relative to the caster, even if poisoned) not in another creature's possession into the caster's arm; does not restrict motion.
+  - **Concealment/Detection**: Cannot be felt under skin or found by searching; leaves a faint weapon-shaped blotch on the skin and registers a magical aura to *detect magic*.
+  - **Retrieval/End**: Touching the blotch (equivalent to drawing a weapon) or duration expiration returns the weapon to the caster's hand and ends the spell.
+  - **Feint Bonus**: Attacking with the weapon in the same round it is retrieved grants a Bluff check to feint in combat as a free action with a `+4` bonus.
+  - **Save**: Only intelligent magic weapons receive a Will saving throw.
 
 ### Absorption
 - **Source**: *Spell Compendium*, p. 6
@@ -128,12 +130,9 @@
 - **Target**: You
 - **Duration**: Until expended or 10 minutes/level
 - **Mechanics**:
-  - Spells and spell-like effects that target you are absorbed, their energy stored to power spells of your own. Absorption absorbs only ranged spells that have you as a target. Touch spells, effect spells, and area spells that affect you cannot be absorbed. Once the spell is cast, you can absorb 1d4+6 spell levels (rolled secretly by the DM).
-    - The level of each spell you absorb is subtracted from the total. If a spell is only partially absorbed (because its level exceeds the number of levels remaining to be absorbed), divide the number of spell levels left unabsorbed by the original spell level. For spells that deal damage, use the result to determine what fraction of the damage you take.
-    - For spells that create effects, use the result as a percentage chance to be affected. For example, you have three spell levels of absorption remaining and are struck by dominate person cast as a 5thlevel spell. Absorption absorbs three levels of the spell, resulting in a 40% chance (2/5) that you will be affected normally. If affected, any saving throw the spell allows you still applies.
-    - Likewise, if you’re struck by disintegrate cast as a 6th-level spell with four levels of absorption remaining, two levels of the spell remain, and you take only 33% (1/3) of the damage you would normally take from the spell.
-    - You can use captured spell energy to cast any spell you know or have prepared, but spells so cast don’t disappear from your list of prepared spells or count against the number of spells you can normally cast per day (so you so must keep a running total of spell levels absorbed and used).
-    - The levels of spell energy you have stored must be equal to or greater than the level of the spell you want to cast, and you must have at hand (and expend) any material components required for the spell.
+  - **Capacity**: Absorbs `1d4+6` spell levels (rolled secretly by the DM) of ranged spells and spell-like effects targeting the caster; touch, effect, and area spells are not absorbed.
+  - **Partial Absorption**: If a spell's level exceeds remaining absorption capacity, divide unabsorbed levels by original spell level: damage spells deal that fraction of normal damage; effect spells have that percentage chance to affect the caster (normal saving throws still apply if affected).
+  - **Spellcasting Use**: Stored spell energy can cast any known or prepared spell of equal or lower level without expending a prepared spell or daily slot; caster must still provide and expend any required material components, and track absorbed and used levels.
 
 ### Abyssal Army
 - **Source**: *Spell Compendium*, p. 7
@@ -145,7 +144,8 @@
 - **Duration**: 10 minutes/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - This spell summons a pack of demons from the Infinite Layers of the Abyss to serve you. When the spell is complete, 2d4 dretches (MM 42) appear. Ten minutes later, 1d4 babau demons (MM 40) appear. Ten minutes after that, one vrock demon (MM 48) appears. Each creature has maximum hit points per Hit Die. Once these creatures appear, they serve you for the duration of the spell. The demons obey you explicitly and never attack you, even if someone else manages to gain control over them. You do not need to concentrate to maintain control over the demons. You can dismiss them singly or in groups at any time.
+  - **Summoning Schedule**: Summons `2d4` dretches (*MM* 42) on completion, `1d4` babau demons (*MM* 40) 10 minutes later, and 1 vrock demon (*MM* 48) 10 minutes after that; all have maximum hit points per Hit Die.
+  - **Control**: Demons obey the caster explicitly without concentration, never attack the caster (even if another creature gains control), and can be dismissed singly or in groups at any time.
 
 ### Abyssal Frenzy
 - **Source**: *Fiendish Codex I: Hordes of the Abyss*, p. 90
@@ -213,7 +213,7 @@
 - **Target**: You
 - **Duration**: 1 round/level (D)
 - **Mechanics**:
-  - While this spell is in effect, you can move at your normal speed when using Balance, Climb, Hide, Move Silently, and Tumble without taking any penalty on your check. This spell does not affect the penalty for using these skills while running or charging.
+  - **Effect**: Caster moves at normal speed when using Balance, Climb, Hide, Move Silently, and Tumble without taking check penalties; does not negate penalties for using these skills while running or charging.
   - **Material Component**: A dead cockroach.
 
 ### Accuracy
@@ -239,7 +239,7 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: Reflex half | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You breathe forth a cone of acidic droplets. The cone deals 1d6 points of acid damage per caster level (maximum 10d6).
+  - **Damage**: `1d6` acid damage per caster level (max `10d6`).
   - **Material Component**: A handful of fire ants (alive or dead).
 
 ### Acid Fog

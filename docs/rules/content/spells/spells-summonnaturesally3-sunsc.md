@@ -97,8 +97,8 @@
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - Summons a pest swarm (*Cityscape*, p. 136) that acts at the start of your turn and attacks any creature other than you in its space.
-  - Remains stationary unless directed by you (a move action); disappears if it moves beyond the spell's range.
+  - **Effect**: Summons a pest swarm (*Cityscape*, p. 136) that acts at the start of the caster's turn and attacks any creature other than the caster in its space.
+  - **Control**: Remains stationary unless directed by the caster (move action); disappears if it moves beyond spell range.
 
 ### Summon Swarm
 - **Source**: *Player's Handbook*, p. 289
@@ -133,7 +133,7 @@
 - **Duration**: 1 round/level
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - This spell functions like [*summon monster I*](spells-summong-summonmonster7.md#summon-monster-i), except that you summon an undead creature from the 1st-level list below. You choose which creature to summon, and you can change that choice each time you cast the spell. Summoned undead do not count toward the total Hit Dice of undead that you can control with *animate dead* or the other command undead abilities. No undead creature you summon can have more Hit Dice than your caster level `+1`.
+  - Functions like [*summon monster I*](spells-summong-summonmonster7.md#summon-monster-i), except summons an undead creature from the 1st-level list below (chosen at each casting); summoned undead do not count toward *animate dead* or command undead HD limits, and cannot exceed `CL + 1` HD.
   - **Focus**: A tiny bag, a small (not lit) candle, and a carved bone from any humanoid.
   - **1st-Level List**: [Human Warrior Skeleton](../monsters/monsters-hull-icedem.md#human-warrior-skeleton-cr-13), [Kobold Zombie](../templates/templates-y-z.md#zombie-acquired).
 
@@ -143,7 +143,7 @@
 - **Level**: Blackguard 2, Cleric 2, Dread Necromancer 2, Sorcerer/Wizard 2
 - **Effect**: One or more summoned creatures, no two of which are more than 30 ft. apart
 - **Mechanics**:
-  - Functions like [*summon undead I*](#summon-undead-i), except that you can summon one undead from the 2nd-level list below or two undead of the same kind from the [1st-level list](#summon-undead-i).
+  - Functions like [*summon undead I*](#summon-undead-i), except summons `1` undead from the 2nd-level list below or `2` undead of the same kind from the [1st-level list](#summon-undead-i).
   - **2nd-Level List**: [Owlbear Skeleton](../monsters/monsters-owla-paind.md#owlbear-skeleton-cr-2), [Bugbear Zombie](../monsters/monsters-broodsw-bul.md#bugbear-zombie-cr-2).
 
 ### Summon Undead III
@@ -152,7 +152,7 @@
 - **Level**: Blackguard 3, Cleric 3, Dread Necromancer 3, Sorcerer/Wizard 3
 - **Effect**: One or more summoned creatures, no two of which are more than 30 ft. apart
 - **Mechanics**:
-  - Functions like [*summon undead I*](#summon-undead-i), except that you can summon one undead from the 3rd-level list below, two undead of the same kind from the [2nd-level list](#summon-undead-ii), or four undead of the same kind from the [1st-level list](#summon-undead-i).
+  - Functions like [*summon undead I*](#summon-undead-i), except summons `1` undead from the 3rd-level list below, `2` undead of the same kind from the [2nd-level list](#summon-undead-ii), or `4` undead of the same kind from the [1st-level list](#summon-undead-i).
   - **3rd-Level List**: [Ghoul](../monsters/monsters-ghi-gianta.md#ghoul-cr-1), [Troll Skeleton](../monsters/monsters-trollf-tsoc.md#troll-skeleton-cr-3), [Ogre Zombie](../monsters/monsters-ogre4-ol.md#ogre-zombie-cr-3).
 
 ### Summon Undead IV
@@ -161,7 +161,7 @@
 - **Level**: Blackguard 4, Cleric 4, Dread Necromancer 4, Sorcerer/Wizard 4
 - **Effect**: One or more summoned creatures, no two of which are more than 30 ft. apart
 - **Mechanics**:
-  - Functions like [*summon undead I*](#summon-undead-i), except that you can summon one undead from the 4th-level list below, two undead of the same kind from the [3rd-level list](#summon-undead-iii), or four undead of the same kind from a lower-level list ([1st](#summon-undead-i)–[2nd](#summon-undead-ii)).
+  - Functions like [*summon undead I*](#summon-undead-i), except summons `1` undead from the 4th-level list below, `2` undead of the same kind from the [3rd-level list](#summon-undead-iii), or `4` undead of the same kind from a lower-level list ([1st](#summon-undead-i)–[2nd](#summon-undead-ii)).
   - **4th-Level List**: [Allip](../monsters/monsters-all-amphib.md#allip-cr-3), [Ghast](../monsters/monsters-gen-gha.md#ghast-cr-3), [Wyvern Zombie](../monsters/monsters-wyvernz-x.md#wyvern-zombie-cr-4).
 
 ### Summon Undead V
@@ -170,7 +170,7 @@
 - **Level**: Cleric 5, Dread Necromancer 5, Sorcerer/Wizard 5
 - **Effect**: One or more summoned creatures, no two of which are more than 30 ft. apart
 - **Mechanics**:
-  - Functions like [*summon undead I*](#summon-undead-i), except that you can summon one undead from the 5th-level list below, two undead of the same kind from the [4th-level list](#summon-undead-iv), or four undead of the same kind from a lower-level list ([1st](#summon-undead-i)–[3rd](#summon-undead-iii)).
+  - Functions like [*summon undead I*](#summon-undead-i), except summons `1` undead from the 5th-level list below, `2` undead of the same kind from the [4th-level list](#summon-undead-iv), or `4` undead of the same kind from a lower-level list ([1st](#summon-undead-i)–[3rd](#summon-undead-iii)).
   - **5th-Level List**: [Mummy](../monsters/monsters-muc-mur.md#mummy-cr-5), [Shadow](../monsters/monsters-shada-shadowf.md#shadow-cr-3), [Vampire Spawn](../monsters/monsters-uv-vam.md#vampire-spawn-cr-4), [Wight](../monsters/monsters-whitespawni-windg.md#wight-cr-3).
 
 ### Summon Warforged Champion
@@ -184,7 +184,7 @@
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
   - Functions as [*summon monster IX*](spells-summonmonster8-summonnaturesally2.md#summon-monster-ix), summoning one advanced warforged titan (24 HD, 172 hp; BAB +18; Grp +35; Atk Axe +25 melee 2d8+9/×3 or maul +25 melee 2d8+9/×3; Fort +8, Ref +7, Will +8; Jump +44; Great Cleave, Greater Powerful Charge +4d6, Improved Damage Reduction ×2 for DR 12/adamantine).
-  - While within 15 feet of you, active, and under your control, grants you a +5 shield bonus to AC.
+  - While within `15 ft.` of the caster, active, and under the caster's control, grants the caster a `+5` shield bonus to AC.
 
 ### Summon Weapon
 - **Source**: *Complete Mage*, p. 118
@@ -196,7 +196,7 @@
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - You conjure a nonmagical light weapon sized for you. The weapon is normal in every respect. It can't be made of any unusual metal, nor is it masterwork.
+  - Conjures a nonmagical, non-masterwork light weapon sized for the caster, made of standard material (no unusual metals).
 
 ### Sunbeam
 - **Source**: *Player's Handbook*, p. 289
@@ -264,9 +264,8 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: Reflex partial; see text | **Spell Resistance**: Yes
 - **Mechanics**:
-  - wizard 4 Effect: One or more summoned creatures, no two of which can be more than 30 ft. apart This spell functions like summon undead I, except that you can summon one undead from the 4th-level list, two undead of the same kind from the 3rd-level list, or four undead of the same kind from a lowerlevel list. You create a burst of dazzling light that is equivalent to natural sunlight.
-    - Any creature in the area to which sunlight is harmful or unnatural is blinded and takes 4d6 points of damage; every other creature in the area is blinded and takes 2d6 points of damage. A successful Reflex save negates the blindness and halves the damage in either case. An undead creature caught within the burst takes 1d6 points of damage per caster level (maximum 10d6).
-    - A successful Reflex save negates the blindness and halves the damage. The ultraviolet light generated by the spell also deals damage to fungi, molds, oozes, and slimes just as if they were undead creatures. Sunrise dispels any darkness spells of 3rd level or lower within its area.
+  - **Light & Darkness**: Creates a burst of dazzling light equivalent to natural sunlight; dispels darkness spells of 3rd level or lower in the area.
+  - **Damage & Blindness**: Creatures harmed by or unnatural to sunlight are blinded and take `4d6` damage; other creatures are blinded and take `2d6` damage (Reflex negates blindness and halves damage). Undead take `1d6/CL` damage (max `10d6`, Reflex half and negates blindness); ultraviolet light also damages fungi, molds, oozes, and slimes as undead.
 
 ### Sun Scepter
 - **Source**: *Lost Empires of Faerûn*, p. 34

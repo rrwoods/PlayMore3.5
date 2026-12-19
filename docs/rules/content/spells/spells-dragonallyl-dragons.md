@@ -8,9 +8,11 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - This spell calls a dragon. You can ask the dragon to perform one task in exchange for a payment from you. Tasks might range from the simple (fly us across the chasm, help us fight a battle) to the complex (spy on our enemies, protect us on our foray into the dungeon). You must be able to communicate with the dragon to bargain for its services.
-  - The summoned dragon requires payment for its services, which takes the form of coins, gems, or other precious objects the dragon can add to its hoard. This payment must be made before the dragon agrees to perform any services. The bargaining takes at least 1 round, so any actions by the creature begin in the round after it arrives. Tasks requiring up to 1 minute per caster level require a payment of 50 gp per HD of the called dragon. For a task requiring up to 1 hour per caster level, the creature requires a payment of 250 gp per HD. Long-term tasks (those requiring up to 1 day per caster level) require a payment of 500 gp per HD. Especially hazardous tasks require a greater gift, up to twice the given amount. A dragon never accepts less than the indicated amount, even for a nonhazardous task. At the end of its task, or when the duration bargained for elapses, the creature returns to the place it was called from (after reporting back to you, if appropriate and possible).
-  - **XP Cost**: 100 XP. Special: Sorcerers cast this spell at +1 caster level.
+  - **Effect**: Calls a dragon of 15 HD or less; caster must be able to communicate with it to bargain for one task.
+  - **Bargaining & Payment**: Bargaining takes at least 1 round (dragon acts starting the round after arrival). Upfront payment (coins, gems, or precious objects for its hoard) is required: `50 gp/HD` (up to `1 min./CL`), `250 gp/HD` (up to `1 hr./CL`), `500 gp/HD` (up to `1 day/CL`), up to `2×` for especially hazardous tasks (never accepts less than indicated).
+  - **Return**: Upon completing the task or when the bargained duration elapses, the dragon returns to its origin (after reporting back to the caster, if appropriate and possible).
+  - **XP Cost**: 100 XP.
+  - **Special**: Sorcerers cast this spell at `+1` caster level.
 
 ### Dragon Blight
 - **Source**: *Dragons of Faerûn*, p. 114
@@ -75,11 +77,10 @@
 - **Target**: You
 - **Duration**: 1 round/level
 - **Mechanics**:
-  - You gain the ability to breathe a gout of energy as a standard action that mimics a dragon’s breath. Once you’ve used the breath attack, you must wait 1d4 rounds before doing so again. When you cast dragon breath, you choose one true dragon whose breath you’re emulating. If you choose a chromatic dragon, then the spell gains the evil descriptor. If you choose a metallic dragon, then it gains the good descriptor. Particulars for the breath weapons of each of the true dragons are provided below.
-  - Chromatic Dragons Black: 30-ft. line of acid, 1d8/2 caster levels (maximum 10d8); Reflex half. Blue: 30-ft. line of electricity, 1d8/2 caster levels (maximum 10d8); Reflex half. Green: 15-ft. cone of acid, 1d8/2 caster levels (maximum 10d8); Reflex half. Red: 15-ft. cone of fire, 1d8/2 caster levels (maximum 10d8); Reflex half. White: 15-ft. cone of cold, 1d8/2 caster levels (maximum 10d8); Reflex half.
-  - Metallic Dragons Brass: 15-ft. cone of sleep, lasts 1d6 rounds; Will negates. Bronze: 30-ft. line of electricity, 1d8/2 caster levels (maximum 10d8); Reflex half. Copper: 15-ft. cone of slow, lasts 1d6 rounds; Will negates. Gold: 15-ft. cone of fire, 1d8/2 caster levels (maximum 10d8); Reflex half. Silver: 15-ft. cone of paralysis, lasts 1d6 rounds; Fort negates.
-  - Arcane
-  - **Material Component**: A dragonscale of the appropriate color.
+  - **Effect**: Caster gains a breath weapon as a standard action (`1d4` rounds cooldown between uses) emulating one chosen true dragon; gains `[Evil]` descriptor for chromatic or `[Good]` descriptor for metallic.
+  - **Chromatic Breath Weapons** (`1d8/2 caster levels`, max `10d8`, Reflex half): Black (`30-ft. line` acid), Blue (`30-ft. line` electricity), Green (`15-ft. cone` acid), Red (`15-ft. cone` fire), White (`15-ft. cone` cold).
+  - **Metallic Breath Weapons**: Brass (`15-ft. cone` sleep, `1d6` rounds, Will negates), Bronze (`30-ft. line` electricity, `1d8/2 caster levels`, max `10d8`, Reflex half), Copper (`15-ft. cone` slow, `1d6` rounds, Will negates), Gold (`15-ft. cone` fire, `1d8/2 caster levels`, max `10d8`, Reflex half), Silver (`15-ft. cone` paralysis, `1d6` rounds, Fortitude negates).
+  - **Arcane Material Component**: A dragonscale of the appropriate color.
 
 ### Dragoncall
 - **Source**: *Dragons of Faerûn*, p. 115
@@ -166,7 +167,7 @@
 - **Duration**: 1 round (if cast as immediate action, ends at the end of your next turn)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - Negates *magic missile* attacks directed at you.
+  - Negates *magic missile* attacks directed at the caster.
   - Grants a shield bonus to AC (applies against incorporeal touch attacks; no armor check penalty or arcane spell failure) and a bonus on Reflex saves based on dragonmark strength: **Least +2**, **Lesser +3**, **Greater +4**, **Siberys +5**.
 
 ### Dragonmark Symbol
@@ -198,7 +199,7 @@
   - Treated as a magic weapon for bypassing DR; 10-ft. reach (does not threaten); user is proficient; cannot be sundered or disarmed.
   - Deals 1d8 + 1/caster level (max +10) damage on a melee hit. Can instead deliver touch spells of 4th level or lower as a normal touch attack using the whip's reach (deals no whip damage; cannot hold charge on a miss).
   - If it fails to penetrate a target's SR, it cannot damage that target for the remainder of the duration.
-  - While active, your dragonmark is not visible, but dragonmark SLAs function normally.
+  - While active, the caster's dragonmark is not visible, but dragonmark SLAs function normally.
 
 ### Dragonmark Whip, Greater
 - **Source**: *Dragonmarked*, p. 151
@@ -255,7 +256,8 @@
 - **Target**: You
 - **Duration**: 1 hour/level (D)
 - **Mechanics**:
-  - You gain the visual acuity of a dragon, including low-light vision, darkvision, and blindsense. You can see four times as well as a normal human in low-light conditions and twice as well in normal light. Your darkvision is effective out to 10 feet per caster level. You take half the normal penalties for distance on Spot checks. Your blindsense has a range of 5 feet per caster level. None of these effects stack with any low-light vision, darkvision, or blindsense you might already have.
+  - **Senses**: Caster gains low-light vision (4× normal human in low light, 2× in normal light), darkvision (`10 ft./caster level`), and blindsense (`5 ft./caster level`).
+  - **Spot & Stacking**: Half normal distance penalties on Spot checks; does not stack with existing low-light vision, darkvision, or blindsense.
   - **Focus**: A dragon’s eye.
 
 ### Dragonskin
@@ -267,5 +269,7 @@
 - **Target**: You
 - **Duration**: 10 minutes/level
 - **Mechanics**:
-  - Your skin toughens and becomes scaly like that of a chromatic dragon, of a color that you select. You gain an enhancement bonus to natural armor equal to +1 per two levels (to a maximum of +5 at 10th level), as well as energy resistance 10 against the type of energy appropriate to the color you select: acid (black or green), cold (white), electricity (blue), or fire (red). Your energy resistance increases to 20 at 10th level.
-  - **Material Component**: A dragon’s scale. Special: Sorcerers cast this spell at +1 caster level.
+  - **Natural Armor**: Enhancement bonus to natural armor equal to `+1 per 2 caster levels` (max `+5` at 10th level).
+  - **Energy Resistance**: Energy resistance 10 (increases to 20 at 10th level) against chosen chromatic dragon's energy type: acid (black/green), cold (white), electricity (blue), or fire (red).
+  - **Material Component**: A dragon’s scale.
+  - **Special**: Sorcerers cast this spell at `+1` caster level.

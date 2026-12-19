@@ -21,9 +21,9 @@
 - **Duration**: 1 round/level
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - Detonates a small ether cyclone on the Ethereal Plane centered on you. Creatures on the Material Plane are unaffected (including you if cast from there); if cast on the Ethereal Plane, you are affected as well.
-  - Creatures on the Ethereal Plane within or entering the area suffer the effects of an ether cyclone (see [Transitive Planes](../../mechanics/transitive-planes.md)). Undead and large ethereal objects are unaffected; unattended objects weighing `50 lb.` or less are swept away.
-  - *Material Component*: Tooth of an ethereal creature (e.g., blink dog, ethereal marauder) or claw of a phase spider.
+  - **Effect**: Detonates a small ether cyclone on the Ethereal Plane centered on the caster. Creatures on the Material Plane are unaffected (including the caster if cast from there); if cast on the Ethereal Plane, the caster is affected as well.
+  - **Area Effects**: Creatures on the Ethereal Plane within or entering the area suffer the effects of an ether cyclone (see [Transitive Planes](../../mechanics/transitive-planes.md)). Undead and large ethereal objects are unaffected; unattended objects weighing `50 lb.` or less are swept away.
+  - **Material Component**: Tooth of an ethereal creature (e.g., blink dog, ethereal marauder) or claw of a phase spider.
 
 ### Ethereal Alarm
 - **Source**: *Ghostwalk*, p. 52
@@ -41,8 +41,8 @@
 - **Target**: Your breath weapon
 - **Duration**: 1 round
 - **Mechanics**:
-  - After the casting of ethereal breath, a dragon’s breath weapon affects incorporeal creatures You exhale a blast of fire down the corridor, but none of the furnishings take any damage. On another plane of existence, a horde of ethereal marauders is now nothing more than smoldering meat.
-  - For this spell to function, you must have a breath weapon, either as a supernatural ability or as the result of casting a spell such as [dragon breath](spells-dragonallyl-dragons.md#dragon-breath). When you successfully cast this spell, you can modify your breath weapon to manifest on the Ethereal Plane instead of on the Material Plane. (You must be on the Material Plane, or on another plane with a coexistent Ethereal Plane, for this spell to function.) Your breath weapon affects ethereal creatures as if they were material, and does not affect material creatures in its area.
+  - **Prerequisite**: Caster must have a breath weapon (supernatural ability or from a spell such as [dragon breath](spells-dragonallyl-dragons.md#dragon-breath)) and be on the Material Plane or a plane with a coexistent Ethereal Plane.
+  - **Effect**: Modifies the caster's breath weapon to manifest on the Ethereal Plane instead of the Material Plane, affecting ethereal creatures as if material and leaving material creatures in the area unaffected.
 
 ### Ethereal Chamber
 - **Source**: *Spell Compendium*, p. 84
@@ -54,7 +54,10 @@
 - **Duration**: 1 minute/level
 - **Saving Throw**: Reflex negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You create a translucent prison of pure crystalline force around a target on the Ethereal Plane. You must be able to see or otherwise target the creature you wish to affect. The subject affected by the chamber cannot move on either the Ethereal Plane or its coterminous planes for the duration of the spell but is otherwise unaffected. The subject cannot move onto another plane while inside the chamber, including the Material Plane. The subject within the crystalline prison cannot make physical attacks or be attacked and is unaffected by most spells and supernatural abilities. Gaze attacks and sonic spells function through the walls of the crystalline prison, but a creature within the chamber gains a +2 bonus on saving throws. The target of ethereal chamber can break the crystalline prison by making a Strength check (DC 10 + caster level). A disintegrate spell destroys an ethereal chamber.
+  - **Targeting**: Requires ability to see or otherwise target an ethereal creature; encloses it in a translucent prison of crystalline force.
+  - **Restrictions**: Target cannot move on the Ethereal Plane or coterminous planes (including shifting to the Material Plane), cannot make physical attacks or be attacked, and is unaffected by most spells and supernatural abilities.
+  - **Exceptions**: Gaze attacks and sonic spells function through the walls, though the trapped creature gains a +2 bonus on saving throws.
+  - **Escape / Destruction**: Target can break the prison with a Strength check (DC 10 + caster level); *disintegrate* destroys the chamber.
   - **Material Component**: A piece of translucent glass.
 
 ### Ethereal Jaunt
@@ -78,7 +81,9 @@
 - **Level**: Bard 4, Sorcerer/Wizard 4
 - **Effect**: One quasi-real mount, plus one additional mount/2 levels
 - **Mechanics**:
-  - This spell functions like [phantom steed](spells-phantomc-planarbindingg.md#phantom-steed), except as noted here. You call into being one or more quasi-real mounts. These mounts accept only you and those that you designate as riders. The mounts appear as horses or any other commonly ridden mounts, but they have a foggy, almost translucent nature, and their colors shift across the spectrum over time. These mounts have AC 18 (–1 size, +4 natural armor, +5 Dex), and hit points equal to 10 + your caster level. They do not fight and have no attacks. If reduced to 0 hit points, an ethereal mount melts into the ethereal fog from which it came. An ethereal mount has a speed of 240 feet on the Ethereal Plane and can carry its rider’s weight plus 10 pounds per level. (If the Deep Ethereal is used in your cosmology, then the amount of time to reach destinations is halved while on an ethereal mount.)
+  - **Effect**: Functions like [phantom steed](spells-phantomc-planarbindingg.md#phantom-steed), creating one or more quasi-real mounts that accept only the caster and designated riders.
+  - **Mount Stats**: AC 18 (-1 size, +4 natural armor, +5 Dex); hp `10 + caster level`; no attacks and does not fight; melts into ethereal fog at 0 hp.
+  - **Movement & Load**: Speed 240 ft. on the Ethereal Plane (halves travel time in the Deep Ethereal, if used); carries rider's weight plus 10 lb./caster level.
 
 ### Etherealness
 - **Source**: *Player's Handbook*, p. 228
@@ -115,10 +120,10 @@
 - **Duration**: 24 hours
 - **Saving Throw**: None (harmless) | **Spell Resistance**: No (harmless)
 - **Mechanics**:
-  - Inscribes an invisible rune (detected as an invisible *arcane mark*) on a touched surface or inanimate object.
-  - Once during duration, you can teleport back to the mark (as [*greater teleport*](spells-ta-tem.md#teleport-greater), except it affects the caster and no others) as a swift action, ending the spell; after teleporting, you cannot take any other actions until your next turn.
-  - Not alerted if dispelled or destroyed (attempting to teleport to a destroyed/dispelled/extraplanar mark still costs a swift action and fails).
-  - If inscribed on a moved portable object and destination is covered/too small: take 1d6 damage and shunt to random open space within 100 ft.; if none, +2d6 damage and shunt within 1,000 ft.; if none, +4d6 damage and teleport fails.
+  - **Effect**: Inscribes an invisible rune (detected as an invisible *arcane mark*) on a touched surface or inanimate object.
+  - **Trigger**: Once during duration, the caster can teleport back to the mark (as [*greater teleport*](spells-ta-tem.md#teleport-greater), affecting only the caster) as a swift action, ending the spell; after teleporting, the caster cannot take any other actions until the next turn.
+  - **Failure**: Caster is not alerted if the rune is dispelled or destroyed; attempting to teleport to a destroyed, dispelled, or extraplanar mark still costs a swift action and fails.
+  - **Shunt**: If inscribed on a moved portable object and the destination is covered or too small, the caster takes 1d6 damage and shunts to a random open space within 100 ft. (if none, +2d6 damage and shunt within 1,000 ft.; if none, +4d6 damage and teleport fails).
   - **Material Component**: Blood of an owl, hawk, or eagle.
 
 ### Evard's Black Tentacles
@@ -147,8 +152,8 @@
 - **Duration**: 1 round/level
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - Two black tentacles sprout from your shoulders with 10-ft. reach and threaten the area within their reach. Each round as a free action starting on the turn cast, direct each tentacle to attack one opponent within reach (using your BAB and Str score), dealing `1d8` bludgeoning damage + your Str modifier; each can make one AoO per round.
-  - Grants a `+4` bonus on Climb checks.
+  - **Effect**: Two black tentacles sprout from the caster's shoulders with 10-ft. reach, threatening the area within reach. Each round as a free action (starting on the turn cast), the caster can direct each tentacle to attack one opponent within reach (using caster's BAB and Str score), dealing `1d8 + caster's Str modifier` bludgeoning damage; each can make one AoO per round.
+  - **Skill Bonus**: Grants a `+4` bonus on Climb checks.
   - **Material Component**: A piece of octopus, squid, or carrion crawler tentacle.
 
 ### Evergreen
@@ -185,8 +190,8 @@
 - **Duration**: 1 round/level; see text
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Immediately upon completion of the casting of this spell, you target a living creature within range with your glare; that creature becomes paralyzed with fear for 1d8 rounds. You must be able to see the creature, and it must be able to see you (though it need not meet your gaze).
-  - Once per round after that for the duration of the spell, you can target another creature with your glare as a standard action. You can’t target the same creature twice with a single casting of the spell, regardless of the outcome of its saves.
+  - **Initial Target**: Upon completion of casting, caster targets one living creature within range with a glare (both must be able to see each other, though it need not meet the caster's gaze); target becomes paralyzed with fear for `1d8` rounds.
+  - **Subsequent Targets**: Once per round thereafter as a standard action, caster can target another living creature within range; a creature cannot be targeted twice by the same casting regardless of save outcome.
 
 ### Evil Weather
 - **Source**: *Book of Vile Darkness*, p. 94
@@ -212,7 +217,9 @@
 - **Duration**: 1 minute/level
 - **Saving Throw**: Will negates (harmless, object) | **Spell Resistance**: Yes (harmless, object)
 - **Mechanics**:
-  - All rolls made to confirm critical threats by the target weapon against your favored enemies automatically succeed, so every threat is a critical hit. The affected weapon also ignores any miss chance due to concealment whenever you fire at a favored enemy (unless the target has total concealment, in which case the normal miss chance applies). If the ranged weapon or the projectile fired has any magical effect or property related to critical hits, this spell has no effect on it.
+  - **Critical Confirmation**: Rolls to confirm critical threats with the target weapon against the caster's favored enemies automatically succeed.
+  - **Concealment**: Weapon ignores miss chance from concealment when fired at a favored enemy (total concealment still applies its normal miss chance).
+  - **Restriction**: Has no effect if the ranged weapon or fired projectile has any magical effect or property related to critical hits.
 
 ### Exalted Fury
 - **Source**: *Book of Exalted Deeds*, p. 99
@@ -224,8 +231,8 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
-  - All evil creatures in area take damage equal to `your current hp + 50`.
-  - **Sacrifice**: You die (can be raised or resurrected normally).
+  - **Damage**: All evil creatures in the area take damage equal to `caster's current hp + 50`.
+  - **Sacrifice**: The caster dies (can be raised or resurrected normally).
 
 ### Exalted Raiment
 - **Source**: *Book of Exalted Deeds*, p. 99
@@ -250,7 +257,9 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - As with passwall (PH 259), this spell allows you to create a passage through wooden, plaster, or stone walls, but not through metal or harder materials. If a wall’s thickness is more than 1 foot per caster level, then a single excavate spell simply makes a niche or short tunnel with the stated dimensions. Several excavate spells can be used in succession to breach very thick walls by forming a continuing passage. Unlike passwall, excavate is an instantaneous effect that does not end and cannot be dispelled; any passage it creates is permanent.
+  - **Effect**: Functions as *passwall* (PH 259) through wooden, plaster, or stone walls (not metal or harder materials), creating a 5-ft.-by-5-ft. opening 1 ft./caster level deep.
+  - **Thick Walls**: If a wall is thicker than 1 ft./caster level, creates a niche or short tunnel; successive castings can breach thicker walls.
+  - **Duration**: Instantaneous; passage is permanent and cannot be dispelled.
   - **Material Component**: A pinch of excavated earth.
 
 ### Execration
@@ -263,8 +272,8 @@
 - **Duration**: 10 minutes/level or until discharged
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Imposes a -2 luck penalty on all of the subject's saving throws.
-  - Before duration expires, as an immediate action (requiring line of sight), you can force the subject to reroll a single attack roll, saving throw, skill check, or ability check (before or after the roll), taking the lower result; ends spell immediately.
+  - **Penalty**: Imposes a `-2` luck penalty on all of the subject's saving throws.
+  - **Discharge**: Before duration expires, as an immediate action (requiring line of sight), the caster can force the subject to reroll a single attack roll, saving throw, skill check, or ability check (before or after the roll), taking the lower result; ends the spell immediately.
 
 ### Exorcism
 - **Source**: *Fiendish Codex I: Hordes of the Abyss*, p. 92

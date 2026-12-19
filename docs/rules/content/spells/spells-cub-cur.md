@@ -98,7 +98,8 @@
 - **Duration**: 1 minute/level
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - A weapon affected by this spell deals wounds that can’t be healed in the usual fashion. Any damage dealt by the weapon (not including damage from special weapon properties such as flaming, holy, wounding, and so on) cannot be cured by any means until the damaged individual has received a remove curse spell (or some other effect that neutralizes a curse). If a creature is slain by a weapon that is under the effect of this spell, it can’t be raised from the dead unless a remove curse spell (or similar effect) is cast on the body or a true resurrection spell is used.
+  - **Wound Restriction**: Damage dealt by the weapon (excluding special weapon properties such as *flaming*, *holy*, or *wounding*) cannot be cured by any means until the victim receives *remove curse* or a similar curse-neutralizing effect.
+  - **Death Restriction**: A creature slain by the affected weapon cannot be raised from the dead unless *remove curse* (or similar) is cast on the body or *true resurrection* is used.
 
 ### Cursed Dragonmark
 - **Source**: *Dragonmarked*, p. 149
@@ -136,7 +137,8 @@
 - **Duration**: 1 minute/level
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You place a temporary curse upon the subject, giving it a –3 penalty on attack rolls, saving throws, ability checks, and skill checks. Curse of ill fortune is negated by any spell that removes a bestow curse spell.
+  - **Effect**: Subject takes a `-3` penalty on attack rolls, saving throws, ability checks, and skill checks.
+  - **Removal**: Negated by any spell that removes *bestow curse*.
 
 ### Curse of Ill Fortune, Mass
 - **Source**: *Spell Compendium*, p. 56
@@ -156,9 +158,9 @@
 - **Duration**: 1 minute/level
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
-  - The target of the spell has a hard time avoiding attacks, sometimes even seeming to stumble into harm’s way. The subject takes a –2 penalty to AC. The curse cannot be dispelled, but it can be removed with a break enchantment, limited wish, miracle, remove curse, or wish spell.
-  - Arcane
-  - **Material Component**: A nail through a piece of leather.
+  - **Effect**: Subject takes a `-2` penalty to AC.
+  - **Removal**: Cannot be dispelled; removable via *break enchantment*, *limited wish*, *miracle*, *remove curse*, or *wish*.
+  - **Arcane Material Component**: A nail through a piece of leather.
 
 ### Curse of Impending Blades, Legion's
 - **Source**: *Miniatures Handbook*, p. 35
@@ -187,7 +189,8 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: Fortitude negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - If the target fails its saving throw, it dies, and 1d6 wererats (in [wererat form](../monsters/monsters-wee-werer.md#wererat-dire-rat-form-cr-2)) claw their way out of its body. The wererats do not attack you or your allies, but might attack nearby living creatures. If no target is available, the wererats scurry away to spread their lycanthropy.
+  - **Effect**: On a failed save, target dies and `1d6` wererats (in [wererat form](../monsters/monsters-wee-werer.md#wererat-dire-rat-form-cr-2)) emerge from its body.
+  - **Behavior**: Emerged wererats do not attack the caster or caster's allies, but may attack nearby living creatures or scurry away to spread lycanthropy if none are present.
   - **Material Component**: A pint of animal blood.
 
 ### Curse of Petty Failing
@@ -234,10 +237,10 @@
 - **Duration**: 24 hours
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Select acid, cold, electricity, or fire; affected targets take `+1d6` damage from any of your spells dealing that energy type (does not apply to non-spell effects or damage dealt by others).
+  - **Effect**: Choose acid, cold, electricity, or fire; affected targets take `+1d6` damage from any of the caster's spells dealing that energy type (excludes non-spell effects and damage dealt by others).
   - **Augment**: As part of casting, sacrifice one additional sorcerer spell slot up to 9th level to increase extra damage by `+1` point per level of the sacrificed slot.
-  - Cannot be dispelled, but can be removed by any effect that removes a curse.
-  - **Special**: If of the [dragonblood subtype](../../mechanics/creature-subtypes.md#dragonblood), the extra damage also applies to your breath weapon if it deals the chosen energy type.
+  - **Removal**: Cannot be dispelled; removable by any effect that removes a curse.
+  - **Special**: If of the [dragonblood subtype](../../mechanics/creature-subtypes.md#dragonblood), the extra damage also applies to the caster's breath weapon if it deals the chosen energy type.
 
 ### Curse of the Putrid Husk
 - **Source**: *Book of Vile Darkness*, p. 89
@@ -274,6 +277,6 @@
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: See text | **Spell Resistance**: No
 - **Mechanics**:
-  - Immobile vertical curtain; chosen side deals `2d4` damage to evil creatures within 10 ft. and `1d4` within 10–20 ft. on creation and at start of your turn each round. Evil creatures passing through take `2d6 + 1/level` (max `+20`). Double damage to undead on contact.
+  - Immobile vertical curtain; chosen side deals `2d4` damage to evil creatures within 10 ft. and `1d4` within 10–20 ft. on creation and at the start of the caster's turn each round. Evil creatures passing through take `2d6 + 1/level` (max `+20`). Double damage to undead on contact.
   - Counters darkness `<= 5th` level (5th+ darkness counters it). Impervious to physical attacks and spells except *antimagic field*, *dispel magic*, *greater dispel magic*, *Mordenkainen's disjunction*. Can be made permanent with *permanency* (reforms 10 min after destruction).
   - **Sacrifice**: `1d4` Str damage.

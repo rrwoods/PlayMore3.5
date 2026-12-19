@@ -7,7 +7,7 @@
 - **Target**: You
 - **Duration**: 1 hour/level (D)
 - **Mechanics**:
-  - As [*polymorph other*](spells-planarbindingl-polymorpho.md#polymorph-other), except you assume the form of another creature.
+  - As [*polymorph other*](spells-planarbindingl-polymorpho.md#polymorph-other), except caster assumes the form of another creature.
 
 ### Portal Alarm
 - **Source**: *Spell Compendium*, p. 160
@@ -19,9 +19,10 @@
 - **Duration**: 2 hours/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - Portal alarm sounds a mental or audible alarm each time a creature of Tiny or larger size passes through the magic gate or portal the spell is cast upon. You decide at the time of casting whether the portal alarm will be mental or audible.
-  - Mental Alarm: A mental alarm alerts you (and only you) as long as you remain within 1 mile of the warded area and on the same plane. You notice a mental tremor that would awaken you from a normal sleep but does not otherwise disturb concentration (it would not interfere with spellcasting). A silence spell has no effect on a mental alarm.
-  - Audible Alarm: An audible portal alarm produces the sound of a hand bell, buzzer, or other similar repeating sound that can be heard clearly up to 60 feet away, and it pierces closed doors and extends onto other planes. The ringing can be heard faintly up to 180 feet away and lasts for 1 round. Creatures within the area of a silence spell cannot hear the ringing, and if the portal itself is within the area of a silence spell, no alarm is sounded. Ethereal and astral creatures trigger a portal alarm if they pass through the portal. You can set a portal alarm with a password, determined at the time of the casting, and this password can be discerned with the analyze portal spell (page 10). Those speaking the password before passing through the portal do not set off the alarm.
+  - **Trigger**: Sounds a mental or audible alarm (chosen at casting) whenever a Tiny or larger creature (including ethereal and astral creatures) passes through the warded gate or portal.
+  - **Mental Alarm**: Alerts only caster within 1 mile on the same plane; wakes caster from normal sleep without disturbing concentration or spellcasting; unaffected by *silence*.
+  - **Audible Alarm**: Hand bell/buzzer sound lasting 1 round, heard clearly up to 60 ft. (faintly up to 180 ft.), piercing closed doors and extending onto other planes. Suppressed by *silence* (on listeners or on the portal itself).
+  - **Password**: Optional password set at casting (discernible via *analyze portal*); speaking it before passing prevents triggering.
   - **Material Component**: A tiny bell.
 
 ### Portal Alarm, Improved
@@ -31,10 +32,9 @@
 - **Components**: V, S, F
 - **Duration**: 8 hours/level (D)
 - **Mechanics**:
-  - This spell functions like portal alarm, with the following additions.
-  - * You can designate the alarm set off by an improved portal alarm to be mental, audible, or both.
-  - * If a mental alarm is chosen, you receive a mental picture of all creatures that have passed through the portal and which direction they passed through. The mental image provides information as if you were standing 10 feet away from the portal.
-  - * You can enable another creature to receive the mental alarm instead of yourself. You must touch the creature, which receives a Will saving throw to negate the effect, if applicable.
+  - **Effect**: Functions like *portal alarm*, except alarm can be mental, audible, or both.
+  - **Mental Picture**: Mental alarm provides a mental image of all creatures passing through and their direction, as if caster stood 10 ft. from the portal.
+  - **Reassignment**: Caster can touch another creature to receive the mental alarm instead (Will negates, if applicable).
   - **Focus**: A small leather pouch containing three brass bells.
 
 ### Portal Barricade
@@ -59,7 +59,8 @@
 - **Duration**: 1 hour/level
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - You alter a magic gate or portal so it sends out a mental beacon for up to six creatures, including yourself if you choose. These individuals must be known to you but need not be present at the time of casting. Once you cast portal beacon, these creatures know the direction and distance to the targeted portal for the spell’s duration. Moving to a plane other than the two connected by the portal ends the spell for that creature but leaves it intact for others. You can have any number of portal beacons tuned to you without impairing other abilities or actions.
+  - **Effect**: Alters portal to send a mental beacon to up to 6 known creatures (need not be present; may include caster), granting knowledge of direction and distance to the portal for the duration.
+  - **Plane Restriction & Stacking**: Moving to a plane other than the two connected by the portal ends the effect for that creature only. Any number of *portal beacons* can be tuned to a creature without impairing other abilities or actions.
 
 ### Portal Reformat
 - **Source**: *Underdark*, p. 60
@@ -95,7 +96,7 @@
 - **Duration**: 1 hour/level
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - Temporarily changes portal destination to any existing portal through which you have traveled, preserving special properties (one-way, creature-only, etc.).
+  - Temporarily changes portal destination to any existing portal through which caster has traveled, preserving special properties (one-way, creature-only, etc.).
 
 ### Portal View
 - **Source**: *Underdark*, p. 60
@@ -107,7 +108,7 @@
 - **Duration**: 1 min./level
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - Makes portal transparent from your side (line of sight, no line of effect); does not reveal portal properties.
+  - Makes portal transparent from caster's side (line of sight, no line of effect); does not reveal portal properties.
 
 ### Portal Well
 - **Source**: *Champions of Valor*, p. 56
@@ -119,7 +120,7 @@
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - Upon entering a portal you can activate, wait inside a personal extradimensional space (holding you and gear up to max heavy load) with blurry sight of both ends; exit at origin or destination when spell ends. Negating/sealing the portal traps you until restored; destroying the portal ejects you from a random end for 5d6 damage.
+  - Upon entering a portal caster can activate, caster waits inside a personal extradimensional space (holding caster and gear up to max heavy load) with blurry sight of both ends; exits at origin or destination when spell ends. Negating/sealing the portal traps caster until restored; destroying the portal ejects caster from a random end for 5d6 damage.
 
 ### Positive Energy Aura
 - **Source**: *Spell Compendium*, p. 161
@@ -131,7 +132,7 @@
 - **Duration**: 1 round/level
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - Each round on your turn, every living creature within 10 feet of you gains 1 hit point per three caster levels (maximum 5). Creatures can’t exceed their full normal hit point totals as a result of this effect. Undead creatures take 2 points of damage per round. Characters with immunity to positive energy effects are not affected by this aura. A positive energy aura does not affect you.
+  - **Effect**: Each round on caster's turn, living creatures within 10 ft. (excluding caster and those immune to positive energy) heal `1 hp per 3 caster levels` (max `5`, cannot exceed full normal hp); undead take `2` damage per round.
 
 ### Positive Energy Protection
 - **Source**: *Manual of the Planes*, p. 37
@@ -157,7 +158,8 @@
 - **Duration**: —
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - As [*possess animal*](spells-polymorphs-powerwordk.md#possess-animal), but you can take over the body of any creature. The possessed creature retains no memory of actions performed during the possession or knowledge of who possessed it. *Material Component:* A bowl of incense.
+  - Functions like [*possess animal*](spells-polymorphs-powerwordk.md#possess-animal), except caster can take over the body of any creature. Possessed creature retains no memory of actions performed or who possessed it.
+  - **Material Component**: A bowl of incense.
 
 ### Possess Animal
 - **Source**: *Player's Guide to Faerûn*, p. 108
@@ -169,10 +171,10 @@
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You project your spirit into the body of an animal, forcing it to behave as you direct. The target must be a normal animal (not a magical beast, vermin, or other monster type), and your caster level must exceed its Hit Dice. The animal's soul remains in its body but has no control over it while your spirit is there. Your own body lies comatose for the duration of the spell.
-    - While in the animal's body, you keep your Intelligence, Wisdom, Charisma, level, classes, base attack bonus, base save bonuses, alignment, and mental abilities. You can cast spells while you possess the animal only if you have the Natural Spell feat or an equivalent ability, and you can't activate the body's extraordinary or supernatural abilities.
-    - Furthermore, for every 2 points of damage taken by the animal body while you are possessing it, you take 1 point of damage. If the animal body is killed while you are possessing it, you must make a DC 10 Fortitude save or die as well. If your body is destroyed while your spirit is in the animal's body, you die at the end of the spell's duration.
-    - Material Component: A bowl of incense and a morsel of food appealing to the target animal.
+  - **Effect**: Projects caster's spirit into a normal animal (not magical beast, vermin, or other type) whose HD `< caster level`; animal's soul remains powerless while caster's body lies comatose.
+  - **Retained/Lost Abilities**: Caster retains Int, Wis, Cha, level, classes, BAB, base saves, alignment, and mental abilities; cannot activate animal's Ex/Su abilities; can cast spells only with Natural Spell or equivalent.
+  - **Shared Damage & Death**: Caster takes `1` damage for every `2` damage taken by animal body. If animal body dies, caster must succeed on a `DC 10` Fortitude save or die; if caster's body is destroyed, caster dies when spell ends.
+  - **Material Component**: A bowl of incense and a morsel of food appealing to the target animal.
 
 ### Power Leech
 - **Source**: *Book of Vile Darkness*, p. 101

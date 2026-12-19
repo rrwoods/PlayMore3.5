@@ -99,7 +99,7 @@
 - **Duration**: 1 day/level
 - **Saving Throw**: See text | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Casting a second *lookingglass* on another natural reflective surface before the first expires links them for *clairvoyance*; within `1 minute/level` of the second casting, you and up to `1 creature/level` may step through as *teleport without error*.
+  - Casting a second *lookingglass* on another natural reflective surface before the first expires links them for *clairvoyance*; within `1 minute/level` of the second casting, the caster and up to `1 creature/level` may step through as *teleport without error*.
 
 ### Lord of the Sky
 - **Source**: *Dragon Magic*, p. 69
@@ -111,9 +111,9 @@
 - **Duration**: 1 min./level
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - Gain fly speed `40 ft.` (good) (`30 ft.` in medium/heavy armor or medium/heavy load); if you already have fly speed `40+ ft.`, gain `+10 ft.` fly speed and maneuverability improves to good (if not already better).
+  - Gain fly speed `40 ft.` (good) (`30 ft.` in medium/heavy armor or medium/heavy load); if the caster already has fly speed `40+ ft.`, gain `+10 ft.` fly speed and maneuverability improves to good (if not already better).
   - While airborne, use a swift action each round to fire a ranged touch lightning bolt at an airborne target within `60 ft.`, dealing `1` electricity damage/caster level (max `20`) and halving the target's fly speed for the spell's duration (non-stacking, though damage still applies).
-  - While active, activate one *lightning bolt* (as the spell) as a standard action; doing so ends *lord of the sky* (if you have no natural fly speed, you drift down as [*fly*](spells-floatingdiskgreater-forced.md#fly)).
+  - While active, activate one *lightning bolt* (as the spell) as a standard action; doing so ends *lord of the sky* (if the caster has no natural fly speed, the caster drifts down as [*fly*](spells-floatingdiskgreater-forced.md#fly)).
   - **Special**: If of the [dragonblood subtype](../../mechanics/creature-subtypes.md#dragonblood), grants fly speed `60 ft.` (`40 ft.` if encumbered); dragonblooded casters with `60+ ft.` fly speed gain `+10 ft.` instead.
 
 ### Lore of the Gods
@@ -125,8 +125,8 @@
 - **Target**: You
 - **Duration**: 10 minutes/level or until discharged
 - **Mechanics**:
-  - Gain a +5 insight bonus on all Knowledge checks (+10 if you worship a deity granting the Knowledge domain, even if you did not choose that domain).
-  - Before duration expires, you can make a check with an untrained Knowledge skill or retry a previously failed Knowledge check (insight bonus still applies), which discharges the spell.
+  - Gain a `+5` insight bonus on all Knowledge checks (`+10` if the caster worships a deity granting the Knowledge domain, even if that domain was not chosen).
+  - Before duration expires, the caster can make a check with an untrained Knowledge skill or retry a previously failed Knowledge check (insight bonus still applies), which discharges the spell.
 
 ### Love Bite
 - **Source**: *Champions of Valor*, p. 56
@@ -177,7 +177,7 @@
 - **Saving Throw**: Fortitude negates (see text) | **Spell Resistance**: No
 - **Mechanics**:
   - Reduces target's spell resistance by `1/caster level` (max 15, minimum SR 0).
-  - Target takes a penalty on its saving throw against this spell equal to your caster level.
+  - Target takes a penalty on its saving throw against this spell equal to `CL`.
 
 ### Low-light Vision
 - **Source**: *Spell Compendium*, p. 134
@@ -203,7 +203,9 @@
 - **Duration**: 10 minutes/level; see text
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - You protect the subjects against mindaffecting spells and abilities, giving them a +3 sacred bonus on saving throws against such effects. The spell also helps prevent them from being magically compelled to harm you or anyone else affected by this spell. Any attempt to make a loyal vassal do so (whether the originating effect occurred before or after this spell was cast) counts as a suicidal order, triggering appropriate responses and possibly ending the controlling spell. If the subjects willingly attempt to harm you, the spell is broken for them immediately.
+  - **Defense**: Subjects gain a `+3` sacred bonus on saving throws against mind-affecting spells and abilities.
+  - **Compulsion Protection**: Any attempt to magically compel a subject to harm the caster or another *loyal vassal* (whether the originating effect occurred before or after this spell) counts as a suicidal order, triggering appropriate responses and possibly ending the controlling spell.
+  - **Termination**: If a subject willingly attempts to harm the caster, the spell ends for that subject immediately.
 
 ### Lucent Lance
 - **Source**: *Spell Compendium*, p. 134
@@ -215,7 +217,9 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: Yes; see text
 - **Mechanics**:
-  - You must succeed on a ranged touch attack with the ray to strike a target. A creature struck is blinded for 1 round, and dazzled for 1 round per caster level. A creature sensitive to bright light (such as a drow, duergar, or kuo-toa) takes penalties as if it had been exposed to full daylight for 1 round if struck by the beam, even if it resists the spell’s other effects. In addition to this dazzling effect, lucent lance deals damage based on the level of light available within your square. In bright light, it deals 1d6 points of damage per caster level (maximum 15d6). In shadowy illumination, it deals 1d4 points of damage per caster level (maximum 15d4). If no light is present in your square, the spell cannot be cast at all.
+  - **Attack**: Ranged touch attack with ray.
+  - **Condition**: Target struck is blinded for 1 round and dazzled for `1 round/caster level`. Light-sensitive creatures (e.g., drow, duergar, kuo-toa) suffer full daylight penalties for 1 round even if they resist the spell's other effects.
+  - **Damage**: Based on light in the caster's square: bright light deals `1d6` damage per caster level (max `15d6`); shadowy illumination deals `1d4` damage per caster level (max `15d4`); if no light is present in the caster's square, the spell cannot be cast.
   - **Focus**: A clear glass or crystal rod.
 
 ### Lucky Blade

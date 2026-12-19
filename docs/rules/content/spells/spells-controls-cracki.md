@@ -130,7 +130,7 @@
 - **Duration**: 10 minutes/level
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - This spell bolsters the mental, physical, and spiritual strength of the creature touched. The spell grants the subject a +2 morale bonus on saving throws, with an additional +1 to the bonus for every six caster levels you have (maximum +5 morale bonus at 18th level).
+  - **Effect**: Target gains a +2 morale bonus on saving throws, plus +1 per 6 caster levels (maximum +5 morale bonus at 18th level).
   - **Material Component**: A small parchment with a bit of holy text written upon it.
 
 ### Conviction, Legion's
@@ -173,7 +173,8 @@
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: Fortitude negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You are surrounded by a protective aura of cold that also causes damage to others within its radius. You gain resistance to fire 10. Starting in the round you cast the spell, corona of cold also deals 1d12 points of cold damage each round at the beginning of your turn to all other creatures within the area. A successful save prevents the damage caused by the spell in that round, but does not prevent damage in future rounds. Creatures damaged by the spell shiver uncontrollably, taking a –2 penalty to their Strength and Dexterity and moving at half speed for as long as they remain within the area; these penalties do not stack with consecutive rounds of damage or additional corona of cold spells.
+  - **Defense**: Caster gains resistance to fire 10.
+  - **Aura Damage & Penalties**: Starting on the round cast, deals 1d12 cold damage each round at the beginning of the caster's turn to all other creatures in the area (Fortitude negates for that round only). Damaged creatures take a –2 penalty to Strength and Dexterity and move at half speed while inside (penalties do not stack across rounds or multiple *corona of cold* spells).
 
 ### Corporeal Instability
 - **Source**: *Spell Compendium*, p. 53
@@ -185,7 +186,9 @@
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: Fortitude negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Your touch transforms a living creature into a spongy, amorphous mass, its shape melting and writhing uncontrollably. An affected creature is unable to hold or use any item. Soft or misshapen feet and legs reduce speed to 10 feet, or one-quarter normal, whichever is less (minimum 5 feet). The victim becomes blinded and cannot cast spells or use magic items, and searing pain renders it incapable of attacking. While in this form, the creature has immunity to extra damage from critical hits and sneak attacks due to its amorphous nature. A conscious victim can regain its own shape by taking a standard action to attempt a new save in any later round. Success ends the spell effect. Each round the victim spends in an amorphous state, it takes 1 point of Wisdom drain from mental shock. If the victim’s Wisdom is reduced to 0, it falls unconscious.
+  - **Condition**: Transforms target into an amorphous mass: cannot hold/use items, cast spells, use magic items, or attack; blinded; speed reduced to 10 ft. or one-quarter normal, whichever is less (minimum 5 ft.).
+  - **Immunity**: Target gains immunity to extra damage from critical hits and sneak attacks.
+  - **Damage & Recovery**: Target takes 1 point of Wisdom drain each round (falls unconscious at Wis 0). A conscious victim can spend a standard action in any later round to attempt a new Fortitude save to end the spell.
 
 ### Corpse Candle
 - **Source**: *Spell Compendium*, p. 53
@@ -197,7 +200,9 @@
 - **Duration**: 1 minute/level (D); see text
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - The ghostly hand carries a lit candle that sheds light in a 5-foot radius. You can move the hand at the beginning of your turn as you desire—forward or back, up or down, straight or around corners—up to 50 feet per round. Directing the candle is a free action. The hand and candle are incorporeal and can pass through objects. A corpse candle illuminates hidden, ethereal, and invisible beings and items, all of which become faintly visible as wispy outlines. Ethereal creatures remain unreachable from the Material Plane (except with force effects), but illuminated incorporeal and invisible creatures do not benefit from concealment, and so attacks against them suffer no miss chance. The hand cannot be attacked or damaged, though dispel magic and similar spells can dispel it. The hand winks out if the distance between you and it exceeds the spell’s range.
+  - **Light & Movement**: Ghostly hand and candle shed light in a 5-ft. radius; caster directs it as a free action at the start of the caster's turn up to 50 ft./round (incorporeal, passes through objects). Winks out if distance from caster exceeds spell range.
+  - **Detection**: Illuminates hidden, ethereal, and invisible beings and items as wispy outlines; illuminated incorporeal and invisible creatures lose concealment (no miss chance; ethereal creatures remain unreachable from the Material Plane except with force effects).
+  - **Vulnerability**: Cannot be attacked or damaged, but *dispel magic* and similar spells can dispel it.
   - **Material Component**: A piece of a corpse untreated by any kind of preservative.
 
 ### Corrosive Grasp
@@ -210,7 +215,8 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
-  - A touch attack with this hand causes 1d8 points of acid damage. You can use this melee touch attack up to one time per level. You can also deal this damage as extra damage with an unarmed strike or an attack with a natural weapon. If you grapple an opponent, you can deal this damage in addition to other damage you deal with a successful grapple check.
+  - **Effect**: Melee touch attack deals 1d8 acid damage (usable up to 1 time per caster level).
+  - **Unarmed & Grapple**: May instead deal this acid damage as extra damage on an unarmed strike, natural weapon attack, or successful grapple check.
 
 ### Corrupt Summons
 - **Source**: *Book of Vile Darkness*, p. 90 (listed as [*Distort Summons*](spells-dispelli-disto.md#distort-summons) in text)
@@ -258,7 +264,7 @@
 - **Duration**: 1 minute/level
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - When the subject of this spell charges, it gains a +4 bonus on its attack roll and takes no penalty to Armor Class. This benefit replaces the normal +2 bonus on attack rolls and –2 penalty to AC that a charge attack normally confers. If the creature is capable of multiple attacks after a charge, such as a lion with the pounce ability, the bonus applies only to the first attack.
+  - **Effect**: When charging, target gains a +4 bonus on its attack roll and takes no AC penalty (replaces normal +2 attack / –2 AC). If capable of multiple attacks after a charge (e.g., pounce), the bonus applies only to the first attack.
   - **Material Component**: A crab’s leg.
 
 ### Crack Ice

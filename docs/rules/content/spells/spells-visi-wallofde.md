@@ -30,7 +30,7 @@
 - **Duration**: 1 minute or until discharged
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You give the subject creature a brief vision of a divine entity that is giving it support and inspiring it to continue. The creature gets a morale bonus equal to your Charisma modifier on a single saving throw. It must choose to use the bonus before making the roll to which it applies. Using the bonus discharges the spell.
+  - **Effect**: Subject gains a morale bonus equal to the caster's Cha modifier on one saving throw (must declare before rolling; discharges spell).
 
 ### Vision of Heaven
 - **Source**: *Book of Exalted Deeds*, p. 111
@@ -67,7 +67,7 @@
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
   - Gain a `+10` insight bonus on Spot checks and immunity to being dazzled or blinded (if already dazzled or blinded, see normally for the spell's duration).
-  - If cast while under *see invisibility*, *true seeing*, or any other spell allowing you to see invisible creatures, activate *faerie fire* (`1` minute duration) on any invisible creature or object within `60 ft.` as a swift action; doing so ends *vision of the omniscient eye*.
+  - If cast while under *see invisibility*, *true seeing*, or any other spell allowing the caster to see invisible creatures, activate *faerie fire* (`1` minute duration) on any invisible creature or object within `60 ft.` as a swift action; doing so ends *vision of the omniscient eye*.
   - **Special**: A character who learns this spell gains a `+1` competence bonus on Spot checks.
 
 ### Visions of the Future
@@ -81,7 +81,7 @@
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
   - Gain a +2 sacred bonus on all saving throws and +2 dodge bonus to AC.
-  - Once during duration as an immediate action, discharge to gain a sacred bonus on all saves and dodge bonus to AC equal to 1/2 your caster level (maximum +25), lasting until the beginning of your `[next turn — truncated in source scan, p. 128]`.
+  - Once during duration as an immediate action, discharge to gain a sacred bonus on all saves and dodge bonus to AC equal to 1/2 caster level (maximum +25), lasting until the beginning of the caster's `[next turn — truncated in source scan, p. 128]`.
 
 ### Vital Strike
 - **Source**: *Complete Mage*, p. 122
@@ -93,7 +93,8 @@
 - **Duration**: One attack
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - You gain temporary, intuitive insight into the actions of your foes. Your next single attack roll (if it is made before the end of the next round) is considered a sneak attack, even if your foe is neither flat-footed nor flanked. This spell does not allow you to sneak attack creatures normally immune to such attacks, nor does it allow you to make use of other abilities—such as certain feats—that deal ability damage, or otherwise grant you extra benefits, when you make a sneak attack.
+  - **Effect**: Caster's next single attack roll (if made before the end of the next round) counts as a sneak attack even if the foe is neither flat-footed nor flanked.
+  - **Restrictions**: Does not bypass sneak attack immunity and does not allow use of feats/abilities that deal ability damage or grant extra benefits on a sneak attack.
 
 ### Vitrify
 - **Source**: *Sandstorm*, p. 125
@@ -119,7 +120,7 @@
 - **Duration**: Instantaneous; see text
 - **Saving Throw**: Reflex partial; see text | **Spell Resistance**: No
 - **Mechanics**:
-  - Affected creatures take 6d6 points of acid damage. Creatures that succeed on their Reflex saving throws take half of this damage. Creatures that fail their Reflex saves take full damage, and also take 6d6 points of acid damage in each of the following 2 rounds.
+  - **Damage**: Deals `6d6` acid damage (Reflex half); creatures failing the Reflex save also take `6d6` acid damage in each of the following 2 rounds.
   - **Material Component**: A tiny glass vial filled with aqua regia.
 
 ### Voice of the Dragon
@@ -131,7 +132,8 @@
 - **Target**: You
 - **Duration**: 10 minutes/level (D)
 - **Mechanics**:
-  - You gain a +10 enhancement bonus on Bluff, Diplomacy, and Intimidate checks. You also gain the ability to speak and understand (but not read) Draconic. At any time before the spell’s duration expires, you can use a standard action to target a creature with a [suggestion](spells-suffert-summone.md#suggestion) effect, which functions identically to the spell of that name, including range, duration, and other effects. Doing this causes the voice of the dragon spell to end, though the suggestion itself lasts for the normal duration thereafter.
+  - **Bonuses**: `+10` enhancement bonus on Bluff, Diplomacy, and Intimidate checks; can speak and understand (not read) Draconic.
+  - **Discharge**: As a standard action, cast [*suggestion*](spells-suffert-summone.md#suggestion) on a target (ends *voice of the dragon*, though *suggestion* lasts its normal duration).
   - Special: Sorcerers cast this spell at +1 caster level.
 
 ### Vortex of Teeth
@@ -144,7 +146,7 @@
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Creatures in the area take 3d8 points of damage per round at the beginning of your turn. Because this spell is a force effect, it harms incorporeal creatures.
+  - Creatures in the area take `3d8` force damage per round at the beginning of the caster's turn (harms incorporeal creatures).
   - **Material Component**: A fish tooth.
 
 ### Vulnerability
@@ -157,7 +159,7 @@
 - **Duration**: 1 round/level
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - This spell lowers the subject’s damage reduction by 5 (to a minimum of 5). For instance, if you successfully cast vulnerability on a dragon with damage reduction 10/magic, its damage reduction becomes 5/magic. For every four caster levels beyond 9th, the subject’s damage reduction lowers by an additional 5: a reduction of 10 at caster level 15th and a reduction of 15 at caster level 19th.
+  - **Effect**: Lowers subject's DR by 5 (minimum 5), plus an additional 5 per 4 caster levels beyond 9th (`10` at CL 15th, `15` at CL 19th).
 
 ### Wages of Sin
 - **Source**: *Book of Exalted Deeds*, p. 111
@@ -182,7 +184,7 @@
 - **Duration**: Instantaneous + 1 round/level or 1 round; see text
 - **Saving Throw**: Will partial; see text | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Anyone caught in the area of this spell suffers excruciating pain and becomes demoralized. Each creature takes 1d4 points of damage per caster level (maximum 15d4) and becomes panicked for 1 round per caster level. A successful Will save halves the damage, reduces the panicked effect to shaken, and reduces the duration of the shaken effect to 1 round.
+  - **Effect**: Deals `1d4/level` damage (max `15d4`) and panics creatures for `1 round/level` (Will save halves damage and reduces panic to shaken for `1 round`).
 
 ### Wail of the Banshee
 - **Source**: *Player's Handbook*, p. 298
@@ -267,7 +269,7 @@
 - **Duration**: Concentration + 1 round/level
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Selected side radiates `2d4` cold damage within 10 ft. and `1d4` cold damage from 10–20 ft. on appearance and each round on your turn. Passing through (or appearing on a creature) deals `2d6 + 1/level` frostburn damage (max `+20`).
+  - Selected side radiates `2d4` cold damage within 10 ft. and `1d4` cold damage from 10–20 ft. on appearance and each round on the caster's turn. Passing through (or appearing on a creature) deals `2d6 + 1/level` frostburn damage (max `+20`).
   - Grants concealment (20% miss chance) through the wall. `20+` fire damage in 1 round extinguishes a 5-ft. length (fire damage not divided by 4). Can be made permanent with *permanency* (extinguished segments reform after 10 minutes).
 
 ### Wall of Deadly Chains

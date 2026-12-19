@@ -34,7 +34,9 @@
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: Fortitude negates; see text | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Storm tower gives a druid respite from foes A storm tower absorbs any electricity damage dealt to those within it. Magic missiles cannot be cast into, out of, or within a storm tower. The storm tower is composed of [windstorm-strength winds](../../mechanics/weather.md#wind-categories), making ranged attacks impossible within it, though it has no effect on the movement of creatures within it. However, only Gargantuan or Colossal creatures can pass through the outer edge of the storm tower; all creatures of smaller size must succeed on a Fortitude saving throw to enter; otherwise, they are checked at the edge. Anyone within a storm tower has concealment relative to those outside the tower. The howling winds of a storm tower also apply a –10 penalty on Listen checks made within 50 feet of it (including all those made inside the tower).
+  - **Protection**: Absorbs all electricity damage dealt to creatures inside; *magic missile* cannot be cast into, out of, or within the tower.
+  - **Winds & Entry**: Composed of [windstorm-strength winds](../../mechanics/weather.md#wind-categories) (ranged attacks impossible inside; does not impede movement once inside). Only Gargantuan+ creatures can pass the outer edge freely; smaller creatures must succeed on a Fortitude save to enter or be checked at the edge.
+  - **Concealment & Sound**: Creatures inside have concealment relative to those outside; `-10` penalty on Listen checks within `50 ft.` (including inside).
 
 ### Stormvoice
 - **Source**: *Champions of Valor*, p. 59
@@ -45,7 +47,7 @@
 - **Target**: You
 - **Duration**: 1 minute/level (D) or until discharged
 - **Mechanics**:
-  - Subtract 10 from Listen DCs to hear you; +2 competence bonus on Intimidate checks. As a swift action, shout a 15-ft. cone dealing 1d8 sonic damage and stunning for 1 round (Fortitude negates stun; deaf targets still take damage), discharging the spell.
+  - Subtracts `10` from Listen DCs to hear the caster and grants `+2` competence bonus on Intimidate checks. As a swift action, shout a 15-ft. cone dealing `1d8` sonic damage and stunning for `1` round (Fortitude negates stun; deaf targets still take damage), discharging the spell.
 
 ### Stormwalk
 - **Source**: *Stormwrack*, p. 122
@@ -81,7 +83,7 @@
 - **Target**: You
 - **Duration**: 1 round/level
 - **Mechanics**:
-  - You gain the benefit of the [Mobility](../feats/feats-minde-mona.md#mobility) feat, even if you not meet the prerequisites. You do not have to be charging to gain this benefit.
+  - Grants the benefit of the [Mobility](../feats/feats-minde-mona.md#mobility) feat without meeting its prerequisites; does not require charging.
 
 ### Streamers
 - **Source**: *Shining South*, p. 50
@@ -104,12 +106,12 @@
 - **Target**: You
 - **Duration**: 1 round
 - **Mechanics**:
-  - The spell grants you a +8 enhancement bonus to Strength. The spell ends instantly if you lose contact with the ground. This means you cannot jump, tumble, charge, run, or move more than your speed in a round (because these acts cause both of your feet to leave the ground) without breaking the spell. A natural stone wall or ceiling counts as the ground for the purpose of this spell (so you could climb a cavern wall and not lose the spell).
+  - Grants `+8` enhancement bonus to Str. Ends immediately if caster loses contact with the ground (jumping, tumbling, charging, running, or moving faster than base speed); natural stone walls and ceilings count as ground.
 
 ### Strength Of the Beast
 - **Source**: *Player's Guide to Faerûn*, p. 114
 - **Mechanics**:
-  - Transmutation Level: Initiate of Malar 4, initiate of Selûne 4 Components: V, F Casting Time: 1 standard action Range: Personal Target: You Duration: 1 round/level
+  - **Metadata**: Transmutation; Level: Initiate of Malar 4, Initiate of Selûne 4; Components: V, F; Casting Time: 1 standard action; Range: Personal; Target: Caster; Duration: 1 round/level.
 
 ### Stretch Weapon
 - **Source**: *Player's Handbook II*, p. 126
@@ -132,7 +134,7 @@
 - **Target**: Your breath weapon
 - **Duration**: Instantaneous
 - **Mechanics**:
-  - For this spell to function, you must have a breath weapon that deals hit point damage, either as a supernatural ability or as the result of casting a spell such as [dragon breath](spells-dragonallyl-dragons.md#dragon-breath). When you successfully cast this spell, you imbue your breath weapon with concussive force that can stun those caught in its area. Creatures that take damage from the breath weapon must make successful Fortitude saves (DC equal to your breath weapon save DC) or be stunned for 1 round.
+  - Requires a damaging breath weapon (Su or spell such as [dragon breath](spells-dragonallyl-dragons.md#dragon-breath)). Creatures damaged by the breath weapon must succeed on a Fortitude save (DC equal to breath weapon's save DC) or be stunned for `1` round.
 
 ### Stunning Breath, Greater
 - **Source**: *Spell Compendium*, p. 211
@@ -164,7 +166,7 @@
 - **Duration**: 1d4+1 rounds; see text
 - **Saving Throw**: Fortitude partial; see text | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You blast an enemy with a scintillating ray of electricity. You must succeed on a ranged touch attack with the ray to strike a target. The target is stunned for 1d4+1 rounds by the ray of electricity. If the subject makes a successful Fortitude save, it is stunned for only 1 round. Creatures that have immunity to electricity are not affected by this spell.
+  - **Effect**: Ranged touch attack stuns target for `1d4+1` rounds (Fortitude partial reduces to `1` round). Creatures immune to electricity are unaffected.
   - **Material Component**: A coiled copper wire.
 
 ### Stupor
@@ -214,13 +216,10 @@
 - **Duration**: 1 hour/level
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - You grant the ship touched a swim speed of 60 feet and the ability to move beneath the surface of the water. You can control the ship’s speed and direction as a free action. All interior spaces of the ship remain dry even if a doorway or porthole is open while the ship is underwater.
-    - Any creature aboard the ship when the spell is cast can move about the ship with ease (including climbing and jumping) as if it were afloat on a calm sea.
-    - Such creatures can breathe water for the duration of the spell as long as they remain within 10 feet of the ship. External forces, such as a storm or an angry dragon, can still jostle the ship and cause it to shake and possibly knock passengers and objects from it, but nothing falls from the ship as a result of your direction of its movement.
-    - You can transfer control of the ship to another individual by giving that individual the miniature rudder you used as a focus to cast the spell. If the focus is ever lost or becomes unattended, the spell’s duration expires.
-    - Once the spell ends (either because the duration expired, the focus was lost or became unattended, or the magic was successfully dispelled), the magic lingers for 1 additional round per caster level. During this time, the ship ascends toward the water’s surface at a rate of 60 feet per round.
-    - If the ship is still underwater when this additional time runs out, it immediately sinks, and its passengers risk drowning.
-  - **Focus**: A miniature wooden rudder inlaid with silver, worth 2,500 gp.
+  - **Movement & Interior**: Ship gains `60 ft.` swim speed and underwater travel (free action to control speed/direction). Interior spaces remain dry even with open doors/portholes.
+  - **Passengers**: Creatures aboard at casting move normally as on calm water (nothing falls due to caster-directed movement, though external forces can jostle the ship) and can breathe water while within `10 ft.` of the ship.
+  - **Control & Expiration**: Giving the focus to another creature transfers control; if focus is lost or unattended, duration expires. Upon ending (expiration, lost focus, or dispelling), magic lingers `1 round/level` as the ship ascends at `60 ft./round`; if still underwater when this ends, it sinks.
+  - **Focus**: A miniature wooden rudder inlaid with silver (`2,500 gp`).
 
 ### Substitute Domain
 - **Source**: *Complete Champion*, p. 128
@@ -231,7 +230,7 @@
 - **Target**: You
 - **Duration**: 1 day/level (D)
 - **Mechanics**:
-  - Swap one of your current domains for another domain your deity offers, gaining its granted power and spell access (must still prepare spells normally) while losing the swapped-out domain's granted power and spells.
+  - Swaps one current domain for another domain offered by the caster's deity, gaining its granted power and spell access (must still prepare spells normally) while losing the swapped-out domain's granted power and spells.
 
 ### Substitution
 - **Source**: *Oriental Adventures*, p. 115
@@ -243,10 +242,9 @@
 - **Duration**: 1 hour/level or until discharged (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - This spell creates a mystic connection between you and a specially prepared figure representing your deity or a spirit you revere. For the duration of the spell, you take only half damage from all wounds and attacks (including those inflicted by special abilities) that deal you hit point damage. The amount of damage not taken by you is taken by the figure instead.
-    - Forms of harm that do not involve hit points, such as charm effects, temporary ability damage, level draining, and *disintegration*, are not affected. If you suffer a reduction of hit points from a lowered Constitution score, the reduction is not split with the figure because it is not hit point damage. The spell is discharged when the figure runs out of hit points (i.e. when they reach 0).
-    - When the spell ends, subsequent damage is no longer divided between you and the figure, but damage already split is not reassigned to you. *Material Component:* Offerings to a spirit you revere worth 10 gp. *Focus:* A figure of a spirit you revere, made of glass, wood, stone, or iron. The statue's hit points and cost depend on the substance of which it is made.
-    - A glass figure has 10 hit points and costs 25 gp, a wood figure has 25 hit points and costs 250 gp, a stone figure has 50 hit points and costs 375 gp, and an iron figure has 100 hit points and costs 750 gp. You may use this figure for multiple castings of this spell, but you cannot repair it or restore its lost hit points.
+  - **Damage Split**: Links caster to a spirit figure; caster takes half damage from all hp-damaging wounds and attacks (including special abilities), with the figure taking the other half. Non-hp harm (charms, ability damage, level drain, *disintegration*) and hp loss from lowered Con are unaffected.
+  - **Discharge**: Spell ends when the figure reaches `0` hp (already-split damage is not reassigned). Figure cannot be repaired or healed, though it may be reused across castings while it has hp remaining.
+  - **Material Component**: Offerings worth `10 gp`. **Focus**: Spirit figure—glass (`10` hp, `25 gp`), wood (`25` hp, `250 gp`), stone (`50` hp, `375 gp`), or iron (`100` hp, `750 gp`).
 
 ### Subvert Planar Essence
 - **Source**: *Spell Compendium*, p. 211
@@ -258,12 +256,9 @@
 - **Duration**: 1 round/level
 - **Saving Throw**: Fortitude negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - The submerge ship spell allows everyone to travel beneath the waves Outsiders within the emanation of a subvert planar essence spell find their connection disrupted with the planar forces that created them. Outsiders that fail their saves have their damage reduction and spell resistance each reduced by 10.
-    - For example, a barbed devil subject to subvert planar essence would have no damage reduction and spell resistance 13, while a pit fiend would have damage reduction 5/good and silver, and spell resistance 22. An outsider attempts a Fortitude save and checks spell resistance when it first enter the spell’s area.
-    - If it makes the save or the spell fails to overcome its spell resistance, that creature is thereafter unaffected by this casting of subvert planar essence and can enter and exit the spell area without making further saves.
-    - Outsiders that fail their saves and have their spell resistance overcome by the spell are affected as long as they remain within the spell’s area, and they are automatically affected if they leave and reenter the area.
-  - Arcane
-  - **Material Component**: A tuning fork made from cold iron.
+  - **Effect**: Outsiders in the emanation that have SR overcome and fail a Fortitude save have their DR and SR each reduced by `10` while within the area (automatically re-affected if they leave and reenter).
+  - **Resistance**: Saving or resisting SR upon first entering renders the outsider immune to this casting.
+  - **Material Component**: A cold iron tuning fork.
 
 ### Sudden Stalagmite
 - **Source**: *Spell Compendium*, p. 213
@@ -275,10 +270,8 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: Reflex half | **Spell Resistance**: No
 - **Mechanics**:
-  - This spell creates a stalagmite about 1 foot wide at its base and up to 10 feet tall. If it encounters a ceiling before it reaches full size, it stops growing. The stalagmite grows from the ground under the target creature and shoots upward.
-    - An airborne creature within 10 feet of the ground gains a +4 bonus on its saving throw, and airborne creatures more than 10 feet above the ground cannot be harmed by this spell. The stalagmite deals 1d6 points of piercing damage per caster level (maximum 10d6).
-    - In addition, a target that fails to make a saving throw against this spell and takes damage from it is impaled on the stalagmite and cannot move from its current location until it makes a DC 15 Escape Artist check. The stalagmite can be removed in other ways as well, such as with a stone shape spell.
-    - The victim can break free with a DC 25 Strength check, although doing this deals it 3d6 points of slashing damage. A creature’s damage reduction, if any, applies to the damage from this spell. The damage from sudden stalagmite is treated as piercing for the purpose of overcoming damage reduction.
+  - **Effect**: Stalagmite (`1 ft.` wide at base, up to `10 ft.` tall, stops at ceiling) erupts under target, dealing `1d6/CL` piercing damage (max `10d6`, Reflex half; treated as piercing for DR, DR applies). Airborne targets within `10 ft.` of ground gain `+4` on save; `> 10 ft.` above ground are unaffected.
+  - **Impale**: Target failing save and taking damage is impaled and immobile until freed (DC `15` Escape Artist, *stone shape*, or DC `25` Strength check which deals `3d6` slashing damage).
 
 ### Suffering Domain
 - **Source**: *Expedition to the Ruins of Greyhawk*, p. 219

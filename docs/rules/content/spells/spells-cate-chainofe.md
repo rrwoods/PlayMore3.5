@@ -8,7 +8,7 @@
 - **Duration**: 1 round
 - **Saving Throw**: Will partial | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You draw upon your primal emotions to emit a stomach-churning wail. Creatures in the area become nauseated for 1 round; those that make successful Will saves become sickened for 1 round instead.
+  - **Effect**: Creatures in the area become nauseated for 1 round (Will partial: sickened for 1 round on a successful save).
 
 ### Catsfeet
 - **Source**: *Complete Mage*, p. 98
@@ -20,7 +20,7 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - When you cast this spell, you can immediately reroll a Balance, Climb, Jump, or Move Silently check that you have just rolled. This second roll gains a +5 insight bonus. You must abide by the second result, even if it is worse than the first.
+  - **Effect**: Immediately reroll a just-rolled Balance, Climb, Jump, or Move Silently check with a +5 insight bonus; the caster must abide by the second result even if worse.
 
 ### Cat's Grace
 - **Source**: *Player's Handbook*, p. 208
@@ -67,8 +67,9 @@
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - the area before you. You cover the ground in an acidic slime, roughly the consistency of thick mud. The sludge is sticky; entering any square affected by caustic mire costs 2 squares of movement. In addition, each square entered deals 1d6 points of acid damage to the creature moving. A creature who stands in the area without moving from its space takes 1d6 points of damage per round at the end of its turn.
-  - The fumes rising out of caustic mire are flammable. Any effect that deals fire damage within an area of caustic mire deals an extra 1 point of damage per die (minimum +1 damage).
+  - **Movement**: Entering any affected square costs 2 squares of movement.
+  - **Damage**: Deals 1d6 acid damage per square entered; a creature remaining stationary in the area takes 1d6 acid damage per round at the end of its turn.
+  - **Fire Interaction**: Fire damage effects within the area deal +1 damage per die (minimum +1).
 
 ### Caustic Smoke
 - **Source**: *Complete Mage*, p. 98; *Complete Mage Errata*, p. 1
@@ -80,8 +81,9 @@
 - **Duration**: 5 rounds
 - **Saving Throw**: Fortitude partial | **Spell Resistance**: No
 - **Mechanics**:
-  - You create a bank of smoke, similar in effect to a fog cloud. In addition to obscuring sight, the cloud deals 1d6 points of acid damage per round to all creatures within. Furthermore, its acrid fumes burn the eyes, imposing a –5 penalty on all attack rolls and Search and Spot checks unless a creature succeeds on a Fortitude save (repeated each round the creature is within the cloud). These penalties last as long as the subject remains within the cloud, plus an additional 2 rounds thereafter.
-  - If a creature within the cloud takes acid damage from any other effect, it must succeed on a Fortitude save (using this spell's save DC) or be blinded for 1 round.
+  - **Obscurement & Damage**: Obscures sight like *fog cloud*; deals 1d6 acid damage per round to all creatures within.
+  - **Penalties**: Imposes a –5 penalty on attack rolls, Search, and Spot checks while inside and for 2 rounds after leaving (Fortitude negates, repeated each round inside).
+  - **Condition**: A creature inside taking acid damage from any other effect must succeed on a Fortitude save (at this spell's DC) or be blinded for 1 round.
 
 ### Celebration
 - **Source**: *Spell Compendium*, p. 44
@@ -93,7 +95,9 @@
 - **Duration**: 1 round/level
 - **Saving Throw**: Will negates; see text | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You cause any creatures in the area to feel increasingly more intoxicated the longer you perform a drinking song. In the round this spell is cast, all creatures that fail their saving throws take a –2 penalty to Dexterity, Intelligence, and Wisdom. If you use a standard action to continue performing in a second consecutive round, each affected creature must succeed on a second Will saving throw or become nauseated. Succeeding on this saving throw prevents the nausea, and the creature is immune to further effects of this spell. If you use a standard action to continue performing in a third consecutive round, any affected creatures must succeed on a Will save or pass out, becoming unconscious and helpless.
+  - **Round 1**: Creatures failing Will save take a –2 penalty to Dexterity, Intelligence, and Wisdom.
+  - **Round 2 (Standard Action)**: Continuing performance forces a second Will save or affected creatures become nauseated; success prevents nausea and grants immunity to further effects of this casting.
+  - **Round 3 (Standard Action)**: Continuing performance forces a third Will save or affected creatures pass out (unconscious and helpless).
 
 ### Celerity
 - **Source**: *Player's Handbook II*, p. 105
@@ -105,7 +109,7 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - Works like [*lesser celerity*](spells-cate-chainofe.md#celerity-lesser), except you immediately take a standard action (as if readied; can interrupt another creature's turn), and are dazed until the end of your `[partially truncated in source scan, p. 105]`.
+  - **Effect**: As [*lesser celerity*](spells-cate-chainofe.md#celerity-lesser), except the caster immediately takes a standard action (as if readied; can interrupt another creature's turn), then is dazed until the end of the caster's `[partially truncated in source scan, p. 105]`.
 
 ### Celerity, Greater
 - **Source**: *Player's Handbook II*, p. 105
@@ -117,7 +121,7 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - Works like [*celerity*](spells-cate-chainofe.md#celerity), except you immediately take a full-round action (or a standard + move action, or two move actions), and are dazed until the end `[partially truncated in source scan, p. 105]`.
+  - **Effect**: As [*celerity*](spells-cate-chainofe.md#celerity), except the caster immediately takes a full-round action (or a standard + move action, or two move actions), then is dazed until the end `[partially truncated in source scan, p. 105]`.
 
 ### Celerity, Lesser
 - **Source**: *Player's Handbook II*, p. 105
@@ -129,7 +133,7 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - Upon casting, you immediately take a move action, then are dazed until the end of your next turn.
+  - **Effect**: Caster immediately takes a move action, then is dazed until the end of the caster's next turn.
 
 ### Celestial Aspect
 - **Source**: *Book of Exalted Deeds*, p. 93
@@ -214,7 +218,7 @@
 - **School**: Evocation
 - **Level**: Sorcerer/Wizard 9
 - **Mechanics**:
-  - As [*contingency*](spells-constru-controlp.md#contingency), except you can place up to `3` other spells upon your person to trigger under a dictated condition, either simultaneously or `1` per round.
+  - **Effect**: As [*contingency*](spells-constru-controlp.md#contingency), except the caster can place up to `3` other spells upon their person to trigger under a dictated condition, either simultaneously or `1` per round.
 
 ### Chain Dispel
 - **Source**: *Player's Handbook II*, p. 105
@@ -226,8 +230,8 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - Each targeted creature is affected as by a targeted *dispel magic*, except you add your caster level to the dispel check (maximum +25).
-  - **Material Component**: A pair of bronze nails, each no less than 6 inches in length.
+  - **Effect**: Each targeted creature is affected as by a targeted *dispel magic*, adding the caster's full caster level to the dispel check (maximum +25).
+  - **Material Component**: A pair of bronze nails, each at least 6 inches long.
 
 ### Chain Lightning
 - **Source**: *Player's Handbook*, p. 208
@@ -254,11 +258,9 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Missiles of magical energy dart from your fingertip to unerringly strike a creature. The missiles strike one creature initially, then spring to other targets. Each missile deals 1d4+1 points of force damage. One missile strikes the primary target per two caster levels, to a maximum of ten missiles (dealing 10d4+10 points of damage).
-    - After the missiles strike, they ricochet to a number of targets up to the number of missiles created by the spell. Each secondary target takes 1d4+1 points of damage, as if struck by a single magic missile. You choose secondary targets as you like, but they must all be within 30 feet of the primary target, and no secondary target can be struck more than once.
-    - You can choose to affect fewer secondary targets than the maximum (to avoid allies in the area, for example). Missiles without a secondary target do not ricochet off the primary target. Spells, magic items, and abilities that protect against magic missile (such as the shield spell or a brooch of shielding) also protect against this spell.
-    - If the primary target has that sort of protection, the spell has no effect against it but still springs to all secondary targets. (A brooch of shielding loses a number of charges equal to the number of missiles hitting the creature—up to ten missiles.) If spell resistance causes the spell to fail to harm the primary target, the spell fails and missiles do not ricochet to additional targets.
-    - The missiles strike unerringly, even if the targets are in melee or have anything less then total cover or concealment. You cannot single out specific parts of a creature to strike. This spell cannot target or damage inanimate objects.
+  - **Damage**: Unerring force missiles deal `1d4+1` damage each; 1 missile per 2 caster levels (max 10 missiles, `10d4+10` damage) strikes the primary target.
+  - **Ricochet**: After striking, missiles ricochet to up to an equal number of secondary targets within 30 ft. of the primary target (max 1 missile per secondary target; caster may choose fewer, and excess missiles do not ricochet).
+  - **Targeting & Protections**: Strikes unerringly even in melee or with less than total cover/concealment; cannot target specific body parts or inanimate objects. *Magic missile* protections (e.g., *shield*, *brooch of shielding*) negate the primary hit without stopping ricochets (*brooch of shielding* loses 1 charge per hitting missile, max 10); SR failure on the primary target negates the entire spell.
 
 ### Chain of Chaos
 - **Source**: *Defenders of the Faith*, p. 83
@@ -284,5 +286,5 @@
 - **Duration**: 1 hour/level
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You can use another creature’s vision instead of your own. While this spell gives you no control over the subject, each time it comes into physical contact with another living being, you can choose to transfer your sensor to the new creature. During your turn in a round, you can use a free action to switch from seeing through the current creature’s eyes to seeing normally or back again. Each transfer attempt allows the new target a saving throw and spell resistance. If a target resists, the spell ends.
-  - A druid can cast charge of the triceratops on herself, an ally, or an animal companion
+  - **Effect**: Caster sees through the target's eyes (grants no control over target). Switching between normal vision and the sensor's vision is a free action on the caster's turn.
+  - **Transfer**: Whenever the current host physically contacts another living creature, the caster may transfer the sensor to the new creature (Will negates, SR applies; if resisted, the spell ends).

@@ -8,7 +8,7 @@
 - **Duration**: 1 minute/level
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - Every creature in range receives a sacred (if your deity is good or neutral) or profane (if evil) blessing from its own deity (creatures venerating multiple deities roll randomly):
+  - Every creature in range receives a sacred (if the caster's deity is good or neutral) or profane (if evil) blessing from its own deity (creatures venerating multiple deities roll randomly):
     - **Bahamut, St. Cuthbert, or Yondalla**: +1 on attack rolls and saves.
     - **Boccob, Corellon Larethian, Vecna, or Wee Jas**: +1 on attack rolls and skill checks.
     - **Ehlonna, Obad-Hai, or general worship of nature**: +1 on attack rolls and to AC.
@@ -28,7 +28,7 @@
 - **Duration**: 5 rounds
 - **Saving Throw**: Will partial | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You fill the target's mind with a barrage of illusory sound. The subject takes a –10 penalty on Listen checks and 2d6 points of sonic damage each round. A successful Will save reduces the duration to 1 round.
+  - **Effect**: Target takes a `-10` penalty on Listen checks and `2d6` sonic damage each round (Will save reduces duration to 1 round).
 
 ### Internal Fire
 - **Source**: *Complete Arcane*, p. 112
@@ -53,10 +53,8 @@
 - **Duration**: 24 hours/level or until discharged
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - This spell allows you to send a limited message of twenty-five words or less to the targeted creature, who can be on another plane when the message is received. Casting the spell takes a standard action, during which you touch the creature you intend to communicate with.
-    - That creature should be able to understand a language you know (otherwise, when the magic is activated, the creature knows that you sent the message, but has no idea what the message is). At any time afterward, you can send your interplanar message to that creature. The message pops into the target’s mind, awake or asleep, and the target is aware that the message has been delivered.
-    - If the message arrives when the target is asleep, it might appear as a vivid dream that the target remembers upon awakening. This spell does not obligate nor force the creature you communicate with to act. The target cannot reply to tell you its plans or intentions.
-    - The message travels through the Astral Plane to reach its target, so the spell cannot reach planes separate from (not coterminous to or coexistent with) the Astral Plane. You can have only one interplanar message active at any given time.
+  - **Effect**: Touching the target lets the caster send one message of 25 words or fewer at any later time while active, even across planes (requires a shared language; otherwise target knows who sent it but not the content). Target cannot reply and is not compelled to act; appears as a vivid dream if asleep.
+  - **Restriction / Limit**: Travels via the Astral Plane (cannot reach planes not coterminous/coexistent with the Astral Plane); only one *interplanar message* can be active at a time.
 
 ### Interplanar Telepathic Bond
 - **Source**: *Spell Compendium*, p. 125
@@ -280,4 +278,5 @@
 - **Duration**: 1 minute/level (D)
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: No
 - **Mechanics**:
-  - This powerful glamer functions like invisibility (PH 245), except that it masks image, scent, and sound alike, concealing the subject from all senses except touch. As with greater invisibility, this spell doesn’t end if the subject attacks. While invisible, the subject exudes no scent and is undetectable by scent, blindsense, tremorsense, and blindsight. Superior invisibility renders the recipient immune to detection by see invisibility, faerie fire, glitterdust, invisibility purge, and dust of appearance, although creatures under the effect of the spell can be detected by true seeing. Certain mundane conditions (such as leaving footprints) can also render a subject detectable.
+  - **Effect**: Functions like *invisibility* (*PH* 245), except it does not end when attacking (as *greater invisibility*) and conceals image, scent, and sound (undetectable by scent, blindsense, tremorsense, blindsight, *see invisibility*, *faerie fire*, *glitterdust*, *invisibility purge*, and *dust of appearance*).
+  - **Detection**: *True seeing* and mundane physical clues (e.g., footprints) still detect the subject.

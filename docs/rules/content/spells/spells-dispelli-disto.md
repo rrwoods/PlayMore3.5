@@ -7,11 +7,12 @@
 - **Target**: Your breath weapon
 - **Duration**: 1 round
 - **Mechanics**:
-  - For this spell to function, you must have a breath weapon, either as a supernatural ability or as the result of casting a spell such as dragon breath (page 73). When you successfully cast this spell, your breath weapon acts as a targeted dispel magic (PH 223).
-    - For each creature or object that fails its saving throw against your breath weapon and that is the subject of one or more spells, you make a dispel check against the highest level spell currently in effect on the object or creature. A dispel check is 1d20 + 1 per caster level (maximum +15) against a DC of 11 + the spell’s caster level.
-    - If that check fails, you make dispel checks against progressively weaker spells until you dispel one spell or until you fail all your checks. A creature’s magic items are not affected, and creatures and objects that rolled successful saving throws against your breath weapon are likewise not affected.
-    - If a creature that is the effect of an ongoing spell (such as a monster summoned by monster summoning), is in the area and fails its saving throw against your breath weapon, you can also make a dispel check to end the spell that conjured the creature (returning it whence it came).
-    - For each ongoing area or effect spell centered within the area of your breath weapon, you make a dispel check to dispel the spell. Spells are dispelled prior to the effect of your breath weapon being resolved. You can choose to automatically succeed on dispel checks against any spell in the area that you have cast.
+  - **Requirement**: Caster must have a breath weapon (supernatural ability or from a spell such as *dragon breath*).
+  - **Effect**: Caster's breath weapon acts as a targeted *dispel magic* (PH 223) against each creature or object that fails its saving throw against the breath weapon and is subject to one or more spells.
+  - **Dispel Check**: `1d20 + caster level` (max `+15`) vs. DC `11 + spell's caster level`; checks highest-level spell first, then progressively weaker spells until one is dispelled or all checks fail.
+  - **Exceptions**: Magic items carried by a creature and creatures/objects that succeed on their saving throw against the breath weapon are unaffected.
+  - **Summoned Creatures**: If a creature that is the effect of an ongoing spell is in the area and fails its save against the breath weapon, caster can make a dispel check to end the conjuring spell.
+  - **Area/Effect Spells**: For each ongoing area or effect spell centered within the breath weapon's area, caster makes a dispel check before the breath weapon's effect is resolved; caster may automatically succeed on dispel checks against the caster's own spells.
 
 ### Dispelling Screen
 - **Source**: *Spell Compendium*, p. 67
@@ -23,7 +24,10 @@
 - **Duration**: 1 minute/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - Any spell effect operating on a creature or unattended object that passes through the screen is affected as by a targeted dispel magic (PH 223) at your caster level. Attended items that pass through are not affected by the screen, which is the only way the screen differs from a normal targeted casting of dispel magic—attended items are essentially not targeted by the screen. Make a caster level check (1d20 + 1 per caster level, maximum +10) to dispel spell effects (DC 11 + caster level) or suppress an unattended object’s magical properties for 1d4 rounds (DC equal to the item’s caster level). Spell effects not operating on objects or creatures cannot pass through the screen. A disintegrate or successful dispel magic removes dispelling screen, while an antimagic field suppresses it.
+  - **Effect**: Any spell effect operating on a creature or unattended object passing through the screen is subject to targeted *dispel magic* (PH 223) at the caster's caster level.
+  - **Dispel Check**: `1d20 + caster level` (max `+10`) vs. DC `11 + spell's caster level` to dispel spell effects, or vs. item's caster level to suppress an unattended object's magical properties for `1d4` rounds.
+  - **Exceptions**: Attended items passing through are not targeted; spell effects not operating on objects or creatures cannot pass through the screen.
+  - **Counter/Removal**: *Disintegrate* or a successful *dispel magic* removes the screen; *antimagic field* suppresses it.
   - **Material Component**: A sheet of fine lead crystal.
 
 ### Dispelling Screen, Greater
@@ -118,7 +122,8 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - This spell functions like dispel magic (PH 223), except that it can be used only in the targeted or area version, and it affects only abjuration magic placed upon objects or areas (such as arcane lock, explosive runes, fire trap, glyph of warding, and guards and wards.) The maximum bonus on the level check is +10.
+  - **Effect**: Functions as *dispel magic* (PH 223), except limited to targeted or area dispel modes and affecting only abjuration magic on objects or areas (e.g., *arcane lock*, *explosive runes*, *fire trap*, *glyph of warding*, *guards and wards*).
+  - **Dispel Cap**: Maximum caster level bonus on the dispel check is `+10`.
 
 ### Dispel Water
 - **Source**: *Sandstorm*, p. 114
@@ -157,11 +162,11 @@
 - **Target**: You
 - **Duration**: 1 round/level (D)
 - **Mechanics**:
-  - When you cast this spell, you assume the physical appearance and many of the qualities and abilities of a displacer beast (MM 66). While under the effect of the spell, your creature type changes to magical beast, and your size changes to Large. You have the space and reach of a displacer beast (15 feet/5 feet \[10 feet with tentacles\]).
-    - You gain two tentacle attacks, which each deal 1d6 points of damage + your Str modifier. You gain the Strength, Dexterity, and Constitution of an average displacer Displacer form gives a spellcaster some obvious advantages beast (Str 18, Dex 15, Con 16), but you retain your own mental ability scores. Your base land speed becomes 40 feet. You gain darkvision out to 60 feet.
-    - You also gain low-light vision. Your class and level, hit points, alignment, base attack bonus, and base saving throw bonuses all remain the same. You lose any spell-like abilities of your own form, and you lose any extraordinary special abilities from your own form. You retain any supernatural abilities of your own form.
-    - You keep all extraordinary special attacks derived from class levels (such as a barbarian’s rage or a rogue’s sneak attack), but you lose any from your normal form that are not derived from class levels. You can speak and cast spells while in displacer beast form, but you must physically touch any necessary material components.
-    - Your natural armor bonus becomes +5, regardless of any natural armor bonus from your normal form. While in displacer beast form, you gain the displacer beast’s displacement and resistance to ranged attacks abilities. Your equipment melds into your new form and becomes nonfunctional.
+  - **Form**: Caster assumes displacer beast form (MM 66); type becomes magical beast, size becomes Large (space 15 ft., reach 5 ft. / 10 ft. with tentacles), base land speed 40 ft.
+  - **Ability Scores & Defenses**: Gains Str 18, Dex 15, Con 16 (retains own mental scores); natural armor bonus becomes `+5` (replaces normal form's natural armor).
+  - **Attacks & Senses**: Gains two tentacle attacks (`1d6 + Str mod` each), darkvision 60 ft., and low-light vision.
+  - **Special Qualities**: Gains displacer beast's *displacement* and *resistance to ranged attacks*; retains own supernatural abilities and class-derived extraordinary special attacks (e.g., rage, sneak attack), but loses own SLAs, extraordinary special abilities, and non-class extraordinary special attacks.
+  - **Preserved Stats & Casting**: Retains class/level, hp, alignment, BAB, and base saves. Can speak and cast spells, but must physically touch material components; equipment melds into form and becomes nonfunctional.
   - **Material Component**: A single claw from a displacer beast.
 
 ### Disquietude
@@ -174,7 +179,8 @@
 - **Duration**: 1 round/level
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - The affected subject restricts its movement to avoid any physical contact, even with allies. Any ally that wishes to touch the subject must make a successful melee touch attack to do so. The subject must stay 15 feet away from all other creatures. If, at the beginning of its turn, the creature is within 15 feet of any creature, it must first move away (beyond 15 feet from any creature) before taking any action. If the subject cannot safely move that distance, it instead must take the total defense action and remain in its space.
+  - **Effect**: Target restricts movement to avoid all physical contact, even with allies; allies must succeed on a melee touch attack to touch the target.
+  - **Movement Restriction**: Target must stay 15 ft. away from all other creatures. If within 15 ft. of any creature at the start of its turn, it must move beyond 15 ft. of all creatures before taking any other action; if it cannot safely do so, it must take the total defense action and remain in its space.
 
 ### Disrupt Ectoplasm
 - **Source**: *Ghostwalk*, p. 52
@@ -222,7 +228,8 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You must succeed on a ranged touch attack with the ray to strike a target. This spell functions like disrupt undead (PH 223), except that this ray deals 1d8 points of damage per caster level to any undead, to a maximum of 10d8. If the damage is sufficient to destroy the first target, then you can redirect the ray to another undead target within 15 feet of the first target. If you make a successful ranged touch attack on the second target, that target takes half of the damage rolled for the first target.
+  - **Attack & Damage**: Functions as *disrupt undead* (PH 223), except the ranged touch attack ray deals `1d8/caster level` damage (max `10d8`) to undead.
+  - **Redirect**: If the damage destroys the first target, caster may redirect the ray to another undead target within 15 ft. of the first; on a successful ranged touch attack, the second target takes half the damage rolled for the first target.
 
 ### Dissonant Chant
 - **Source**: *Spell Compendium*, p. 69
@@ -234,7 +241,8 @@
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: None; see text | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You create a distracting and discordant chant. Affected creatures that attempt spellcasting or other activities that require concentration must make Concentration checks (DC equal to this spell’s DC + the level of the spell being cast). The DCs of activities that already require Concentration checks, such as casting defensively, increase by 4. Creatures within the area gain a +4 bonus on saving throws against language-dependent effects.
+  - **Concentration Penalty**: Creatures in the area attempting spellcasting or other concentration-requiring activities must make a Concentration check (DC = spell's DC + level of spell being cast); DCs for activities that already require Concentration checks (e.g., casting defensively) increase by `+4`.
+  - **Save Bonus**: Creatures in the area gain a `+4` bonus on saving throws against language-dependent effects.
 
 ### Dissonant Chord
 - **Source**: *Spell Compendium*, p. 69
@@ -246,7 +254,7 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: Fortitude half | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Creatures (other than you) in the affected area take 1d8 points of sonic damage per two caster levels (maximum 5d8).
+  - **Damage**: `1d8` sonic damage per 2 caster levels (max `5d8`) to all creatures in the area except the caster.
 
 ### Distilled Joy
 - **Source**: *Book of Exalted Deeds*, p. 96

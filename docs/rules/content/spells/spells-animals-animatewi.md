@@ -63,7 +63,7 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Target performs one trick of your choice that it does not know (retains no knowledge of the trick afterward).
+  - Target performs one trick of the caster's choice that it does not know (retains no knowledge of the trick afterward).
 
 ### Animate Breath
 - **Source**: *Spell Compendium*, p. 11
@@ -74,11 +74,10 @@
 - **Target**: Your breath weapon
 - **Duration**: 1 round/level
 - **Mechanics**:
-  - For this spell to function, you must have a breath weapon, either as a supernatural ability or as the result of casting a spell such as [dragon breath](spells-dragonallyl-dragons.md#dragon-breath). When you successfully cast this spell, you imbue the energy of your breath weapon with coherence, mobility, and a semblance of life. The Animate breath gives a lone dragon a powerful ally animated breath then attacks whomever or whatever you designate. The spell works only on breath weapons that deal energy (acid, cold, electricity, fire, or sonic) damage. The animated breath uses the statistics of a [Huge fire elemental](../monsters/monsters-fih-fireelementalh.md#fire-elemental-huge-cr-7), with the following exceptions.
-  - * The creature’s subtype changes to match the energy damage dealt by the breath weapon.
-  - * The creature deals 2d8 points of damage of the same type as the breath weapon with each successful slam attack, instead of 2d8 points of fire.
-  - * The creature has immunity to its own energy type, but no vulnerability to another energy type.
-  - * The creature does not have the burn ability.
+  - **Prerequisite**: Caster must have an energy breath weapon (acid, cold, electricity, fire, or sonic) from a supernatural ability or spell (e.g., *dragon breath*).
+  - **Effect**: Animates the breath weapon as a [Huge fire elemental](../monsters/monsters-fih-fireelementalh.md#fire-elemental-huge-cr-7) attacking targets designated by the caster, with the following changes:
+    - Subtype changes to match the breath weapon's energy type; gains immunity to that energy type and has no vulnerability to any energy type.
+    - Slam attacks deal `2d8` damage of the breath weapon's energy type (instead of fire); loses the burn ability.
 
 ### Animate City
 - **Source**: *Races of Destiny*, p. 164
@@ -90,7 +89,7 @@
 - **Duration**: 1 min./level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - Every round on your turn, every enemy within the area is subject to one melee attack as if from a Gargantuan animated object (slam +15 melee, 2d8+10 damage).
+  - Every round on the caster's turn, every enemy within the area is subject to one melee attack as if from a Gargantuan animated object (slam `+15` melee, `2d8+10` damage).
   - Attacks disregard cover and concealment (even invisibility is useless).
   - All enemies within the area move at half normal speed (regardless of mode of movement).
   - Damage dealt to the animated city structures has no effect.
@@ -137,7 +136,7 @@
 - **Duration**: Concentration, up to 1 round/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - You animate a fire, which must be approximately the size of a campfire. The animated fire has the statistics of a [Small fire elemental](../monsters/monsters-fireelementall-firespe.md#fire-elemental-small-cr-1), and attacks as you direct. It cannot move beyond the range of its source fire (25 ft. + 5 ft./2 levels).
+  - **Effect**: Animates a campfire-sized fire as a [Small fire elemental](../monsters/monsters-fireelementall-firespe.md#fire-elemental-small-cr-1) that attacks as directed by the caster; cannot move beyond `25 ft. + 5 ft./2 levels` from its source fire.
   - **Material Component**: A handful of charcoal, sulfur, and soda ash.
 
 ### Animate Instrument
@@ -150,11 +149,9 @@
 - **Duration**: 1 minute/level
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - Animates a nonmagical musical instrument (e.g., piano, fiddle, harp) to play at your command.
-  - As a swift action while the spell is in effect, you can cause the instrument to begin playing, mimicking and continuing your bardic music performance without requiring your concentration.
-  - Uses your Perform modifier for bardic music checks. While it plays, you can cast spells, activate magic items (spell completion or command word), or use another bardic music ability.
-  - If the instrument must be held/carried to play, it floats in the square where you cast the spell; it cannot move.
-  - AC is 10 + size modifier (most handheld instruments are Tiny). Continues until spell expires or instrument is damaged.
+  - **Effect**: Animates a nonmagical musical instrument; as a swift action, caster can command it to mimic and continue the caster's bardic music performance without requiring concentration.
+  - **Performance**: Uses caster's Perform modifier for bardic music checks; while it plays, caster can cast spells, activate magic items (spell completion or command word), or use another bardic music ability.
+  - **Position/Stats**: Instruments that must be held/carried float in the square where cast and cannot move; AC `10 + size modifier` (most handheld instruments are Tiny). Continues until duration expires or instrument is damaged.
 
 ### Animate Legion
 - **Source**: *Heroes of Battle*, p. 124
@@ -167,7 +164,7 @@
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
   - Temporarily animates corpses as undead [skeletons](../templates/templates-shadowsl-sy.md#skeleton-acquired) or [zombies](../templates/templates-y-z.md#zombie-acquired), up to 2 HD per caster level total. Follows [*animate dead*](#animate-dead) rules for corpse requirements.
-  - Created undead are mindless and not initially under your command; unless otherwise influenced (e.g., rebuke attempt or *control undead*), they attack the nearest living creatures.
+  - Created undead are mindless and not initially under the caster's command; unless otherwise influenced (e.g., rebuke attempt or *control undead*), they attack the nearest living creatures.
   - **Material Component**: A black onyx gem worth at least 100 gp.
 
 ### Animate Objects
@@ -229,8 +226,8 @@
 - **Duration**: 1 round/level
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - Imbues a [siege weapon](../../mechanics/battlefield-siege-and-volleys.md#table-41-siege-engines) (see Size column) with mobility and semblance of life; it attacks whomever or whatever you designate. You can give it a new command as a free action within range, including allowing it to be operated normally (in which case it gains none of the spell's benefits).
-  - Operates itself as if crewed by a normal complement, automatically succeeds on any checks required to operate it, and uses your caster level as its attack bonus when acting as a siege weapon.
+  - **Effect**: Animates a [siege weapon](../../mechanics/battlefield-siege-and-volleys.md#table-41-siege-engines) (see Size column) to attack targets designated by the caster; caster can issue a new command within range as a free action (including allowing normal operation, which forfeits spell benefits).
+  - **Operation**: Operates as if fully crewed, automatically succeeds on all operation checks, and uses caster's CL as its attack bonus.
 
 ### Animate Snow
 - **Source**: *Spell Compendium*, p. 12
@@ -242,8 +239,8 @@
 - **Duration**: 1 round/level
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - You cause snow in the area to become 1d3+2 Large animated objects, 1d3 Huge animated objects, or one [Gargantuan animated object](../monsters/monsters-animat-ann.md#animated-object-gargantuan-cr-7). The animated snow attacks as directed by your vocal commands.
-  - Animated snow does not have a hardness score. It possesses improved speed as if it had legs, granting it a speed of 30 feet, as well as the [blind special ability](../monsters/monsters-animat-ann.md#animated-object-gargantuan-cr-7). In addition, each animated snow object has the cold subtype and deals an extra 1d6 points of cold damage on a successful hit. Animated snow objects take 1d6 points of damage per round in a place where the temperature is above freezing.
+  - **Effect**: Animates snow in the area into `1d3+2` Large, `1d3` Huge, or 1 [Gargantuan animated object](../monsters/monsters-animat-ann.md#animated-object-gargantuan-cr-7), attacking as directed by the caster's vocal commands.
+  - **Traits**: No hardness; speed `30 ft.` (as if legged); gains [blind](../monsters/monsters-animat-ann.md#animated-object-gargantuan-cr-7) special ability, `[Cold]` subtype, and `+1d6` cold damage on hits; takes `1d6` damage/round in above-freezing temperatures.
 
 ### Animate Water
 - **Source**: *Spell Compendium*, p. 13
@@ -252,7 +249,7 @@
 - **Range**: Close (25 ft. + 5 ft./2 levels)
 - **Target**: Cube of water up to 5 ft. on a side
 - **Mechanics**:
-  - This spell functions like animate fire, but you can instead animate a quantity of water of at least 4 cubic feet into a [Small water elemental](../monsters/monsters-waterelementals-waterg.md#water-elemental-small-cr-1).
+  - **Effect**: Functions like *animate fire*, except it animates at least 4 cubic feet of water into a [Small water elemental](../monsters/monsters-waterelementals-waterg.md#water-elemental-small-cr-1).
   - **Material Component**: A vial of pure spring water mixed with cinnabar oil.
 
 ### Animate Weapon
@@ -265,9 +262,9 @@
 - **Duration**: Concentration + 1 round
 - **Saving Throw**: Will negates (object) | **Spell Resistance**: Yes
 - **Mechanics**:
-  - A weapon affected by this spell gains the ability to move and attack on its own and functions in most ways like an [animated object of its size](../monsters/monsters-animat-ann.md#animated-object-gargantuan-cr-7). Treat a light weapon as an object two size categories smaller than its wielder, a one-handed weapon as one size category smaller than its wielder, and a two-handed weapon as an object of the same size as its wielder. However, the weapon deals its normal damage, not the damage noted for an animated object of its size, and it gains a bonus on attack rolls equal to the ability modifier used to set your spell save DCs. Diminutive or smaller objects are unaffected by the spell.
-  - An animated weapon attacks the nearest enemy to the best of its ability. You can use a move action to direct it to a different target, but if at the end of your turn you are more than 30 feet from the weapon, the spell ends. A weapon held or carried by another creature can't be affected by this spell.
-  - The weapon doesn't gain the benefit of any of your class features, feats, or other special abilities that would improve its combat ability. If the weapon has an enhancement bonus or other special properties, these apply as normal. For example, an animated +1 flaming long-sword gains a +1 enhancement bonus on attack rolls and damage rolls and deals an extra 1d6 points of fire damage on a successful hit.
+  - **Effect**: Animates a touched weapon (not held/carried; Diminutive or smaller unaffected) as an [animated object](../monsters/monsters-animat-ann.md#animated-object-gargantuan-cr-7) (light = 2 sizes smaller than wielder; one-handed = 1 size smaller; two-handed = same size as wielder).
+  - **Combat**: Deals weapon's normal damage (retaining enhancement bonuses and special properties, but not caster's class features, feats, or special abilities) and adds caster's spellcasting ability modifier (used for save DCs) to attack rolls.
+  - **Control/Range**: Attacks nearest enemy; caster can redirect as a move action. Spell ends if caster ends turn >30 ft. from the weapon.
 
 ### Animate with the Spirit
 - **Source**: *Champions of Valor*, p. 52

@@ -24,8 +24,8 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
-  - This spell deals 1 point of damage to every creature in the area that has 0 or fewer hit points. Stable creatures that were at –1 to –8 hit points become dying, while creatures at –9 hit points die immediately.
-  - This spell has no effect on creatures that have more than 0 hp.
+  - **Damage**: Deals 1 point of damage to every creature in the area with 0 or fewer hp (no effect on creatures with >0 hp).
+  - **Condition**: Stable creatures at –1 to –8 hp become dying; creatures at –9 hp die immediately.
 
 ### Reaving Dispel
 - **Source**: *Spell Compendium*, p. 169
@@ -33,17 +33,11 @@
 - **Level**: Sorcerer/Wizard 9
 - **Saving Throw**: See text | **Spell Resistance**: No
 - **Mechanics**:
-  - d% Plane 01–05 Heroic Domains of Ysgard 06–10 Ever-Changing Chaos of Limbo 11–15 Windswept Depths of Pandemonium 16–20 Infinite Layers of the Abyss 21–25 Tarterian Depths of Carceri 26–30 Gray Waste of Hades 31–35 Bleak Eternity of Gehenna 36–40 Nine Hells of Baator 41–45 Infernal Battlefield of Acheron 46–50 Clockwork Nirvana of Mechanus 51–55 Peaceable Kingdoms of Arcadia 56–60 Seven Mounting Heavens of Celestia 61–65 Twin Paradises of Bytopia 66–70 Blessed Fields of Elysium 71–75 Wilderness of the Beastlands 76–80 Olympian Glades of Arborea 81–89 Concordant Domain of the Outlands 90–91 Elemental Plane of Fire 92–93 Elemental Plane of Earth 94–95 Elemental Plane of Air 96–97 Elemental Plane of Water 98 Positive Energy Plane 99 Negative Energy Plane 100 Demiplane of DM’s choice pqqqqqqqqqqqqqqqqqqqqrs
-  - mages as you prepare to absorb the spell energies you have targeted. Your body shakes uncontrollably, as if eagerly anticipating the power behind those spells.
-  - This spell functions like dispel magic (PH 223), except that your caster level for your dispel check is a maximum of +20 instead of +10, and (as with greater dispel magic) you have a chance to dispel any effect that remove curse can remove, even if dispel magic can’t dispel that effect.
-    - When casting a targeted dispel or counterspell, you can choose to reave each spell you successfully dispel, stealing its power and effect for yourself. When making a targeted dispel, make a Spellcraft check (DC 25 + spell level) to identify the target spell or each ongoing spell currently in effect on the target creature or object.
-    - Each spell you dispel with a targeted dispel can be reaved if you so desire, and the spell’s effects are redirected to you, continuing as if cast on you by the original caster with no interruption to or extension of duration. Once you reave the spell, you identify it if you haven’t done so already (see below).
-    - If the subject was the caster and the spell is dismissible, you can dismiss it as if you had cast it yourself. Likewise, if the subject was the caster and the spell requires concentration, you must Random Planar Destinations concentrate to maintain the spell’s effect as if you had cast it yourself.
-    - You can still attempt to reave a spell you didn’t identify with your Spellcraft check, but doing so can be risky if you don’t know the specifics of the spell’s effect. For example, if you fail to identity an ongoing spell effect on an enemy character and choose to reave anyway, you might find yourself under the influence of the dominate person effect that character was suffering from.
-    - Any spell resistance you might have has no effect against harmful spells you might inadvertently reave, but you get the same chance to save against those spell effects as the original target.
-    - If you choose to reave a spell you have successfully counterspelled with reaving dispel, you seize control of the spell after the enemy caster completes it, and you can redirect the spell to whatever targets or area you wish (including the original caster, if appropriate).
-    - Again, you must make a Spellcraft check (DC 25 + spell level) to identify the spell you intend to reave, but you are free to choose to redirect a spell whose effect, range, and area you don’t know. If the redirected spell’s correct casting conditions aren’t met (because you guess at an improper target or range, for example), the spell fails.
-  - Reaving dispel can be used to cast an area dispel with the increased maximum caster level, but any magical effects so dispelled cannot be reaved.
+  - **Dispel**: Functions like *dispel magic* (*PH* 223), except maximum caster level bonus on dispel check is `+20` (instead of `+10`) and, as *greater dispel magic*, can dispel any effect *remove curse* can remove.
+  - **Targeted Dispel / Reave**: When casting a targeted dispel, caster can make a Spellcraft check (`DC 25 + spell level`) to identify the target spell or each ongoing spell on the target creature/object. Each dispelled spell may be reaved, redirecting its effects to the caster as if cast on the caster by the original caster with no interruption or extension of duration; reaved spells are identified if not already known.
+  - **Reaved Control & Risk**: If the subject was the caster and the spell is dismissible or requires concentration, the caster may dismiss it or must concentrate to maintain it as if cast by the caster. Unidentified spells can still be reaved (risking harmful effects); caster's SR does not apply against harmful reaved spells, though the caster gets the original target's saving throw.
+  - **Counterspell / Reave**: When counterspelling with *reaving dispel*, caster may seize control after the enemy caster completes the spell and redirect it to any targets or area (including the original caster if appropriate). Spellcraft check (`DC 25 + spell level`) identifies the spell; caster may redirect an unidentified spell, but it fails if casting conditions (proper target, range, etc.) are not met.
+  - **Area Dispel**: Can be used as an area dispel with the `+20` max CL bonus, but dispelled effects cannot be reaved.
 
 ### Rebirth of Iron
 - **Source**: *Complete Mage*, p. 114
@@ -55,8 +49,8 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: Fortitude negates (harmless, object) | **Spell Resistance**: Yes (harmless, object)
 - **Mechanics**:
-  - You instantly restore a single metal object that has been damaged or destroyed by rust. This works even if the object has been reduced to powder, such as by the rusting grasp spell. Even if the object is partly missing, such as one partially consumed by a rust monster, the spell functions as long as at least 1/4 of the object remains.
-  - This spell does not restore the magical properties of any magic item or construct destroyed by rust. A slain or destroyed metallic creature such as an iron golem is restored in physical form, but it remains "dead," having lost all magical qualities.
+  - **Effect**: Instantly restores one metal object damaged or destroyed by rust (even if reduced to powder by *rusting grasp*), provided at least 1/4 of the object remains (e.g., if partially consumed by a rust monster).
+  - **Limitation**: Does not restore magical properties of magic items or constructs destroyed by rust; a destroyed metallic creature (e.g., iron golem) is restored in physical form only, remaining "dead" without magical qualities.
 
 ### Rebuke
 - **Source**: *Spell Compendium*, p. 170
@@ -68,7 +62,8 @@
 - **Duration**: 1 round/level
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - When the spell is cast, the subject is dazed for 1 round and shaken for the duration of the spell. Furthermore, a spellcaster targeted by rebuke must make a successful Concentration check (DC equal to the save DC for this spell + the level of the spell being cast) to cast spells while under its effect.
+  - **Condition**: Target is dazed for 1 round and shaken for the duration.
+  - **Spellcasting**: Targeted spellcaster must succeed on a Concentration check (`DC = spell save DC + level of spell being cast`) to cast spells while affected.
   - **Focus**: A stick at least 1 foot long.
 
 ### Rebuke, Final
@@ -77,7 +72,7 @@
 - **Level**: Sorcerer/Wizard 7
 - **Saving Throw**: Will partial
 - **Mechanics**:
-  - This spell functions like rebuke, except that the target dies instantly if it fails its saving throw. A creature that survives this effect is dazed for 1 round.
+  - Functions like *rebuke*, except target dies instantly on a failed save; a creature that survives is dazed for 1 round.
 
 ### Rebuke, Greater
 - **Source**: *Spell Compendium*, p. 170
@@ -95,7 +90,8 @@
 - **Target**: Your breath weapon
 - **Duration**: 1 round
 - **Mechanics**:
-  - For this spell to function, you must have a breath weapon, either as a supernatural ability or as the result of casting a spell such as dragon breath (page 73). When you successfully cast this spell, you imbue your breath weapon with negative energy that rebukes undead in its area. Undead within the area of your breath weapon that fail their saving throws against it cower as if in awe for 1 round.
+  - **Requirement**: Caster must have a breath weapon (supernatural ability or from a spell such as *dragon breath*).
+  - **Effect**: Imbues caster's breath weapon with negative energy; undead in the breath weapon's area that fail their saving throws against it cower as if in awe for 1 round.
 
 ### Reciprocal Gyre
 - **Source**: *Spell Compendium*, p. 170
@@ -107,7 +103,8 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: Will half, then Fortitude negates; see text | **Spell Resistance**: No
 - **Mechanics**:
-  - The subject takes 1d12 points of damage per functioning spell or spell-like ability currently affecting it (maximum 25d12). In addition, any creature so affected that fails its Will save must then succeed on a Fortitude save or be dazed for 1d6 rounds. Only spells specifically targeted on the creature in question can be used to create the backlash of a reciprocal gyre, so spells that affect an area can’t be used to deal reciprocal damage to creatures within their area. Likewise, persistent or continuous effects from magic items can’t be used to deal reciprocal damage, but targeted spell effects can be.
+  - **Damage**: Deals `1d12` damage per functioning spell or spell-like ability currently affecting the target (max `25d12`). Only spells specifically targeted on the creature count (area spells and persistent/continuous magic item effects do not deal reciprocal damage, though targeted spell effects do).
+  - **Condition**: Affected creature that fails its Will save must succeed on a Fortitude save or be dazed for `1d6` rounds.
   - **Material Component**: A tiny closed loop of copper wire.
 
 ### Recitation
@@ -120,9 +117,9 @@
 - **Duration**: 1 round/level
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
-  - The spell affects all allies within the spell’s area at the moment you cast it. Your allies gain a +2 luck bonus to AC, on attack rolls, and on saving throws, or a +3 luck bonus if they worship the same deity as you.
-  - Divine
-  - **Focus**: In addition to your holy symbol, this spell requires a sacred text as a divine focus.
+  - **Target**: Affects all allies within the area at the moment of casting.
+  - **Bonus**: Allies gain a `+2` luck bonus to AC, on attack rolls, and on saving throws (`+3` luck bonus if they worship the same deity as the caster).
+  - **Divine Focus**: Holy symbol plus a sacred text.
 
 ### Red Fester
 - **Source**: *Book of Vile Darkness*, pp. 101–102
@@ -147,7 +144,7 @@
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Spells targeting the warded ally (not area or effect spells) are redirected to target you instead, provided both you and the ally are within the spell's range. Ends if you and the ally move out of range of each other.
+  - Spells targeting the warded ally (not area or effect spells) are redirected to target the caster instead, provided both caster and ally are within the spell's range. Ends if caster and ally move out of range of each other.
 
 ### Red Tide
 - **Source**: *Spell Compendium*, p. 170
@@ -159,7 +156,9 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: Fortitude partial; see text | **Spell Resistance**: Yes
 - **Mechanics**:
-  - All creatures in the area of a red tide spell are immediately knocked prone and must make a Fortitude saving throw. A creature that makes its Fortitude save against a red tide is sickened for 1 minute. A creature that fails this saving throw is nauseated for 1 minute, and it takes 2d6 points of Strength damage. After 1 minute, the nausea ends but the creature must make a second Fortitude saving throw or take an additional 2d6 points of Strength damage. Creatures that are immune to poison are immune to these effects of a red tide. Creatures with the fire subtype take 1d6 points of damage per caster level (maximum 20d6), or half with a successful Reflex save. The tainted water evoked by this spell vanishes almost immediately, and any objects or creatures in the area do not emerge wet.
+  - **Effect**: All creatures in the area are immediately knocked prone and must make a Fortitude save. Tainted water vanishes almost immediately (objects and creatures do not emerge wet).
+  - **Save**: Success: sickened for 1 minute. Failure: nauseated for 1 minute and takes `2d6` Strength damage; after 1 minute, nausea ends and creature must make a second Fortitude save or take an additional `2d6` Strength damage. Creatures immune to poison are immune to these effects.
+  - **Fire Subtype**: Creatures with the fire subtype take `1d6` damage per caster level (max `20d6`; Reflex half).
 
 ### Reduce Animal
 - **Source**: *Player's Handbook*, p. 269
@@ -217,8 +216,9 @@
 - **Target**: You
 - **Duration**: 10 minutes/level
 - **Mechanics**:
-  - A reflective disguise spell causes any intelligent creature viewing you to perceive you as the same species and gender as itself, provided that its size category is no more than one step different from your own. The spell changes perceptions of clothing, race, and gender. Reflective disguise does not give you any knowledge of the abilities or mannerisms of the reflected form, nor does it alter the perceived tactile (touch), audible (sound), or olfactory (smell) properties of you or your equipment. A creature that interacts with the glamer, beyond simply viewing it, gets a Will save to recognize it as an illusion. For example, a creature that touched you and realized that the tactile sensation did not match the visual one would be entitled to such a save. A creature with the scent ability automatically gets a Will save if you are within its scent range.
-  - Red tide bowls over, nauseates, and weakens foes
+  - **Effect**: Any intelligent creature viewing the caster perceives the caster as its own species and gender (if its size category is within one step of the caster's), altering perceived clothing, race, and gender.
+  - **Limitation**: Grants no knowledge of the reflected form's abilities or mannerisms; does not alter tactile, audible, or olfactory properties of the caster or equipment.
+  - **Save**: A creature interacting beyond viewing (e.g., touching and noticing tactile mismatch) gets a Will save to disbelieve; creatures with the scent ability automatically get a Will save within scent range.
 
 ### Reflective Disguise, Mass
 - **Source**: *Spell Compendium*, p. 171
@@ -229,7 +229,7 @@
 - **Duration**: 12 hours (D)
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - This spell functions like reflective disguise, except you can change the appearance of other creatures as well. Affected creatures resume their normal appearances if slain. An unwilling target can negate the spell’s effect on itself by making a successful Will save or with spell resistance.
+  - Functions like *reflective disguise*, except affects multiple creatures; affected creatures resume normal appearances if slain. Unwilling targets may negate with a Will save or SR.
 
 ### Refreshment
 - **Source**: *Book of Exalted Deeds*, p. 105
@@ -268,13 +268,10 @@
 - **Duration**: 1 hour/level
 - **Saving Throw**: Will negates; see text | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You create a special ward that prevents unauthorized spellcasters or creatures with spell-like abilities from entering an area. Any creature that has spells prepared, spell slots available for casting without preparation, or innate spell-like abilities must succeed on a Will save or be halted by an invisible barrier that prevents passage.
-    - The DC of the Will save increases by a number equal to the spell level of the highestlevel spell the creature has prepared or is capable of casting (so that a 10th-level sorcerer who hasn’t yet depleted his 5thlevel spell slots for the day adds 5 to the save DC).
-    - You can choose to designate a password or special condition (such as character race, alignment, possession of a token, or any other observable or detectable characteristic) by which spellcasting characters and creatures can enter the refusal-warded area.
-    - Creatures that have no spellcasting capability or spell-like abilities (including spellcasters who have used up their spell slots and creatures with spell trigger or spell completion magic items) can pass through the barrier with no difficulty.
-    - Spellcasters and creatures that have spell-like abilities and that are already within the area you protect when you create the ward are not compelled to leave or restricted in their movement within it (and spells and spell-like abilities can pass through the barrier in either direction with no difficulty).
-    - However, if such creatures leave the area, they must succeed on saving throws as described above to return. Creatures attempting to use any teleportation spell or effect to enter the warded area make the normal saving throw. They are shunted harmlessly to the nearest safe space outside the warded area if they fail.
-  - **Material Component**: A pinch of dust from a wizard’s tomb.
+  - **Ward**: Creates an invisible barrier barring creatures with prepared spells, available spell slots, or innate spell-like abilities from entering unless they succeed on a Will save (`DC + highest-level spell prepared or castable`). Caster may designate a password or observable/detectable condition (race, alignment, token, etc.) to allow entry.
+  - **Exceptions**: Creatures without spellcasting capability or spell-like abilities (including casters who used up all slots and creatures with spell trigger/completion items) pass freely. Creatures already inside are not forced out or restricted within, and spells/SLAs pass freely in both directions; leaving requires saving to re-enter.
+  - **Teleportation**: Creatures attempting to enter via teleportation make the normal Will save; on failure, shunted harmlessly to the nearest safe space outside.
+  - **Material Component**: A pinch of dust from a wizard's tomb.
 
 ### Regal Procession
 - **Source**: *Spell Compendium*, p. 172
@@ -282,4 +279,4 @@
 - **Level**: Paladin 3, Sorcerer/Wizard 3
 - **Effect**: One mount/level
 - **Mechanics**:
-  - This spell functions like mount (PH 256), except you can summon several mounts. Each comes with a bit and bridle, riding saddle, saddle blanket, ribbons, adornments, and a banner. You select the colors of the horses and the livery, either or both of which can include a heraldic or personal symbol.
+  - Functions like *mount* (*PH* 256), except summons multiple mounts (each with bit and bridle, riding saddle, saddle blanket, ribbons, adornments, and a banner); caster selects horse colors and livery (including optional heraldic or personal symbol).

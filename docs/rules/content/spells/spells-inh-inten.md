@@ -8,7 +8,7 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You inhibit your foe from acting. The subject is forced to delay until the following round, acting immediately before you on your initiative count.
+  - **Effect**: Target is forced to delay until the following round, acting immediately before the caster on the caster's initiative count.
 
 ### Inky Cloud
 - **Source**: *Spell Compendium*, p. 123
@@ -20,8 +20,8 @@
 - **Duration**: 10 minutes/level
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - You create an inky cloud that billows out from your location. The cloud obscures all sight, including darkvision, beyond 5 feet. A creature within 5 feet has concealment. Creatures farther away have total concealment. A moderate current disperses the cloud in 4 rounds; a strong current disperses the cloud in 1 round. This spell functions only underwater.
-  - **Material Component**: A small vial containing the ink of a squid or octopus.
+  - **Effect**: Underwater-only ink cloud obscuring all sight (including darkvision) beyond 5 ft. (concealment within 5 ft., total concealment beyond 5 ft.); dispersed by moderate current in 4 rounds or strong current in 1 round.
+  - **Material Component**: A small vial of squid or octopus ink.
 
 ### Inner Beauty
 - **Source**: *Fiendish Codex I: Hordes of the Abyss*, p. 94
@@ -100,7 +100,7 @@
 - **Duration**: 1 minute/level
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - The subject takes a –4 penalty on Intelligence-based skill checks and Concentration checks due to an endlessly recycling melody stuck in its mind. Whenever the subject attempts to cast, concentrate on, or direct a spell, it must succeed on a Concentration check (DC equal to insidious rhythm’s save DC + spell’s level) or fail at the attempt.
+  - **Effect**: Target takes a `-4` penalty on Intelligence-based skill checks and Concentration checks; casting, concentrating on, or directing a spell requires a Concentration check (`DC = spell's save DC + cast spell's level`) or the attempt fails.
 
 ### Insidious Suggestion
 - **Source**: *Races of Eberron*, p. 187
@@ -112,7 +112,7 @@
 - **Duration**: See text
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - As [*suggestion*](spells-suffert-summone.md#suggestion) (up to 1 hour/level or until completed), except if target saves, the same suggestion repeats on your turn each subsequent round (max 1 round/CL) forcing another save each round.
+  - As [*suggestion*](spells-suffert-summone.md#suggestion) (up to 1 hour/level or until completed), except if target saves, the same suggestion repeats on the caster's turn each subsequent round (max 1 round/CL) forcing another save each round.
   - **Special**: Gnome casters cast at +1 caster level.
   - **Mindset**: While prepared, +2 competence bonus on Bluff, Diplomacy, and Intimidate checks.
 
@@ -125,7 +125,7 @@
 - **Target**: You
 - **Duration**: 1 round
 - **Mechanics**:
-  - You gain a +10 insight bonus on the next single Bluff check that you make to feint in combat (if it is made before the start of your next turn). You can make the feint as a move action, or once as a free action if you have the Improved Feint feat.
+  - **Effect**: Grants a `+10` insight bonus on the caster's next single Bluff check to feint in combat before the start of the caster's next turn (feint as a move action, or once as a free action with Improved Feint).
 
 ### Insight of Good Fortune
 - **Source**: *Player's Handbook II*, p. 115
@@ -204,7 +204,7 @@
 - **Target**: You
 - **Duration**: 1 round or special; see text
 - **Mechanics**:
-  - While this spell is in effect, the morale bonus granted by your inspire courage bardic music increases by 1. The effect lasts until your inspire courage effect ends. If you don’t begin to use your inspire courage ability before the beginning of your next turn, the spell’s effect ends.
+  - **Effect**: Increases the morale bonus of the caster's *inspire courage* bardic music by `+1` until *inspire courage* ends; expires if *inspire courage* is not started before the beginning of the caster's next turn.
 
 ### Inspired Aim
 - **Source**: *Book of Exalted Deeds*, p. 101
@@ -228,9 +228,8 @@
 - **Duration**: 1 round
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - Creates 1 illusory double of you plus 1 per four caster levels (minimum 1, maximum 5) that split off from your original location while you are free to go elsewhere.
-  - Doubles move at your speed and can emit minor sounds (footsteps, metal clanking), but can only move, withdraw, or run.
-  - Any successful attack against a double destroys it; each double has AC = 10 + your size modifier + your Dex modifier. Figments react normally to area spells.
+  - **Effect**: Creates `1 + floor(CL / 4)` illusory doubles (min 1, max 5) that split off from the caster's original square while the caster moves freely.
+  - **Behavior / Destruction**: Doubles move at the caster's speed and can emit minor sounds (footsteps, clanking) but can only move, withdraw, or run; any successful attack destroys a double (`AC 10 + caster's size mod + caster's Dex mod`; figments react normally to area spells).
 
 ### Instant Locksmith
 - **Source**: *Spell Compendium*, p. 124
@@ -241,7 +240,7 @@
 - **Target**: You
 - **Duration**: 1 round
 - **Mechanics**:
-  - You can make one Disable Device check or one Open Lock check in this round as a free action. You gain a +2 insight bonus on the check.
+  - **Effect**: Caster makes one Disable Device or Open Lock check this round as a free action with a `+2` insight bonus.
 
 ### Instant Refuge
 - **Source**: *Spell Compendium*, p. 124
@@ -252,9 +251,8 @@
 - **Target**: You
 - **Duration**: Until discharged
 - **Mechanics**:
-  - This powerful variant of the contingency spell automatically transfers you and everything you carry or touch (except for other creatures or objects that weigh more than 50 pounds) to a locale you name. When casting instant refuge, you must specify the locale and detail up to six specific conditions that trigger the spell. When any of these situations occurs, you are whisked away to the location. The location can be any place you have visited, even on another plane.
-  - **Material Component**: A concoction made from demon skin and rare herbs worth 250 gp.
-  - **XP Cost**: 100 XP.
+  - **Effect**: Functions as *contingency*, teleporting the caster and carried/touched gear (excluding other creatures or objects over `50` lb.) to a named, previously visited location (even on another plane) when any of up to 6 specified conditions occurs.
+  - **Material Component**: A concoction of demon skin and rare herbs (`250` gp). **XP Cost**: `100 XP`.
 
 ### Instant Search
 - **Source**: *Spell Compendium*, p. 124
@@ -265,7 +263,7 @@
 - **Target**: You
 - **Duration**: 1 round
 - **Mechanics**:
-  - You can make one Search check in this round as a free action. You gain a +2 insight bonus on the check.
+  - **Effect**: Caster makes one Search check this round as a free action with a `+2` insight bonus.
 
 ### Intensify Manifest Zone
 - **Source**: *Faiths of Eberron*, p. 151
@@ -277,6 +275,6 @@
 - **Duration**: Permanent
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Enhances a manifest zone (or ring of a ringed zone) by one step: ringed zones advance to the next inmost ring's effect; uniform zones or innermost rings gain one planar trait of your choice from the associated plane.
+  - Enhances a manifest zone (or ring of a ringed zone) by one step: ringed zones advance to the next inmost ring's effect; uniform zones or innermost rings gain one planar trait of the caster's choice from the associated plane.
   - Cannot stack multiple *intensify manifest zone* castings on the same zone/ring.
   - Cannot be dispelled; removable only via *limited wish*, *miracle*, *planar bubble*, or *wish*.

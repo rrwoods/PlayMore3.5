@@ -8,7 +8,9 @@
 - **Duration**: 1 round/level
 - **Saving Throw**: None | **Spell Resistance**: None
 - **Mechanics**:
-  - You infuse a handful of stone pebbles with powerful transmutation magic. For the duration of the spell, you can hurl one pebble as an attack action that provokes attacks of opportunity. The instant the pebble leaves contact with your hand, its size and the force of your throw increase dramatically, as the pebble transforms into a boulder. The boulder has a range increment of 120 feet, and you must succeed on a ranged attack to strike a target with the boulder. If you hit the target, the boulder deals 2d6 points of bludgeoning damage + your Str modifier. You gain an insight bonus equal to your caster level on attack rolls and damage rolls (maximum +10) with these boulders. If you drop a pebble or give it to another creature, the pebbles’ magic dissipates harmlessly.
+  - **Attack**: Hurl 1 pebble as an attack action (provokes attacks of opportunity); upon leaving the caster's hand, it transforms into a boulder with a 120-ft. range increment (ranged attack).
+  - **Damage & Bonus**: Deals `2d6 + Str modifier` bludgeoning damage, plus an insight bonus equal to caster level (max `+10`) on attack and damage rolls.
+  - **Restriction**: Dropping a pebble or giving it to another creature dissipates its magic harmlessly.
   - **Material Component**: The pebbles to be transmuted.
 
 ### Giant Vermin
@@ -38,7 +40,8 @@
 - **Duration**: 10 minutes/level
 - **Saving Throw**: Fortitude negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - You give the subject an additional pair of arms. Each of its arms—new and old—ends in a clawed hand with fingers and an opposable thumb. The creature’s original arms (if any) are its primary arms, and new limbs are secondary limbs (if the subject had no arms, the arms created by the spell are its primary arms). The creature gains four claw attacks, each using its base attack bonus + its Str modifier for attack rolls. Each claw deals 1d4 points of damage + the subject’s Str modifier, and if an opponent is struck by two or more claws in 1 round, the subject can rend it for an additional 2d4 points of damage + 1-1/2 times its Str modifier. A creature cannot use normal weapons and the claw attacks in the same round, and the subject does not gain additional claw attacks from a high base attack bonus.
+  - **Extra Limbs**: Grants an additional pair of arms; all arms (new and old) end in clawed hands with fingers and opposable thumbs. Original arms (if any) are primary limbs and new arms are secondary limbs (if the target had no arms, the new arms are primary).
+  - **Attacks & Rend**: Grants 4 claw attacks (each at `BAB + Str modifier`), dealing `1d4 + Str modifier` damage each. Hitting with 2 or more claws in 1 round allows a rend for an additional `2d4 + 1-1/2 × Str modifier` damage. Cannot use normal weapons and claw attacks in the same round; high BAB does not grant extra claw attacks.
   - **Material Component**: A few strands of girallon hair.
 
 ### Glacial Globe of Invulnerability
@@ -102,7 +105,9 @@
 - **Duration**: 1 hour/level
 - **Saving Throw**: Fortitude negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You transform the target into glass. You can cast either of these two versions: Glass Creature: As [flesh to stone](spells-flamew-float.md#flesh-to-stone), but the subject becomes glass. Glass Object: An object of up to 4 cubic feet in volume is affected. Part of a larger object (such as a floor or wall) can be transformed by this spell. Glass has hardness 1, and 1 hit point per inch of thickness. Neither version of the spell affects magic items (magic items carried by a transformed creature remain intact). When the duration ends, the subject returns to its original materials. If the subject was broken or damaged while in glass form, its normal form has similar damage.
+  - **Glass Creature**: Functions as [*flesh to stone*](spells-flamew-float.md#flesh-to-stone), except the target becomes glass.
+  - **Glass Object**: Transforms up to 4 cubic ft. of material (including part of a larger object such as a floor or wall) into glass (hardness 1, 1 hp per inch of thickness).
+  - **Restrictions & Reversion**: Does not affect magic items (carried magic items remain intact). When duration ends, the target reverts to its original material; any damage or breakage suffered in glass form carries over as similar damage to its normal form.
   - **Focus**: A piece of glass from a mirror.
 
 ### Glaze Lock
@@ -241,8 +246,8 @@
 - **Duration**: 1 hour/level (D)
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - Subjects gain `+1` deflection bonus to AC, `+1` resistance bonus on saves, and take half hp damage from wounds/attacks (other half dealt to you). If you die, spell ends in a burst healing `1d8` hp to each subject. Moving out of range severs that subject's link.
-  - **Focus**: Platinum ring (50 gp+) worn by you and each subject.
+  - Subjects gain `+1` deflection bonus to AC, `+1` resistance bonus on saves, and take half hp damage from wounds/attacks (other half dealt to the caster). If the caster dies, spell ends in a burst healing `1d8` hp to each subject. Moving out of range severs that subject's link.
+  - **Focus**: Platinum ring (50 gp+) worn by the caster and each subject.
 
 ### Glossolalia
 - **Source**: *Expanded Psionics Handbook*, p. 220
@@ -267,8 +272,9 @@
 - **Duration**: Permanent
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - This spell places a magical light source inside a glass sphere roughly the size of a human fist. You can control the light level generated by a glowing orb by mental command (a standard action), provided that the orb is within 30 feet of you. The light level ranges from no light at all to illumination within a 60-foot radius. There is no limit to the number of glowing orbs you can possess, and you can control their light levels independently or in concert. If a glowing orb is smashed, the magic is lost. If you die, however, an orb retains its magic. Any character with an Intelligence or Wisdom of at least 13 can gain control of an orb simply by touching it.
-  - **Focus**: A glass sphere (50 gp) into which the light is placed. An orb usable for this purpose has hardness 0 and 2 hit points.
+  - **Effect**: Places a controllable light source inside a fist-sized glass sphere. Caster can mentally adjust light level (standard action, within 30 ft.) from no light up to 60-ft.-radius illumination.
+  - **Control & Destruction**: No limit to the number of orbs controlled (independently or together). Smashing the orb destroys the magic; orb retains magic if the caster dies. Any creature with Int or Wis 13+ can claim control by touching it.
+  - **Focus**: A glass sphere (50 gp; hardness 0, 2 hp).
 
 ### Glyph of Turning
 - **Source**: *Ghostwalk*, p. 54; *Ghostwalk Update for D&D v.3.5*, p. 1

@@ -8,7 +8,8 @@
 - **Duration**: See text
 - **Saving Throw**: See text | **Spell Resistance**: See text
 - **Mechanics**:
-  - You duplicate the effect of any one spell or spell-like ability you have seen within the last round. This spell can duplicate only spells and spell-like abilities of 8th level or lower. This duplication functions like the ability of a wish spell to duplicate another spell, except that it is not limited by type of spell (divine or arcane) or by what school the effect is from. If the casting time of the spell you observed is greater than 1 round, the casting time of this spell is increased to the same. A duplicated spell or spell-like ability functions as if you had the appropriate spell prepared and were casting it yourself. If the spell or ability has an XP cost, you must pay that XP cost. If the spell has a costly material component, you must provide that component or pay an additional XP cost equal to the gold piece value of that component divided by 5.
+  - **Effect**: Duplicates any spell or spell-like ability of 8th level or lower seen within the last round; functions like *wish* spell duplication, except not limited by arcane/divine type or school, and functions as if the caster had the spell prepared and cast it.
+  - **Casting Time & Costs**: If the observed spell's casting time exceeds 1 round, this spell's casting time increases to match. Caster must pay any XP cost; for costly material components, caster must provide the component or pay an additional XP cost equal to `gp value / 5`.
 
 ### Repulsion
 - **Source**: *Player's Handbook*, p. 271
@@ -31,13 +32,12 @@
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - Area or Target: One object or 10-ft.
-  - square Duration: 1 round/level (D) Saving Throw: See text Spell Resistance: No A sticky layer of black liquid coats your target.
-  - Rain of spines brings a frost giant dawn to size The resinous tar spell makes a solid surface sticky. Movement costs across the area are doubled. Any prone creature in the area must succeed on a DC 10 Strength check to stand up.
-  - The spell can also be used to create a sticky coating on an item. Items not in use or in a creature's possession are always affected by this spell. An object wielded or held by a creature receives a Reflex saving throw to avoid the effect. A creature holding an affected item must use a full-round action to let go of the item, drop it, put it away, pick it up from the ground, or ready it for use.
-  - A creature wielding an affected item gains a +5 circumstance bonus on opposed checks to avoid being disarmed. A creature wearing armor or clothing affected by this spell takes a –5 penalty on Escape Artist checks and on grapple checks made to resist or escape a grapple or to escape a pin.
-  - Resinous tar counters and dispels grease (and vice versa).
-  - Material Component: A drop of honey, molasses, or pine resin.
+  - **Parameters**: Affects one object or 10-ft. square; duration `1 round/level (D)`; saving throw: see text.
+  - **Surface**: Movement costs across the coated 10-ft. square are doubled; prone creatures in the area must succeed on a DC 10 Strength check to stand up.
+  - **Object**: Unattended items are automatically affected; wielded or held objects get a Reflex save. Releasing, dropping, putting away, picking up, or readying an affected held item requires a full-round action.
+  - **Combat Modifiers**: Wielding an affected item grants a `+5` circumstance bonus on opposed checks to avoid being disarmed. Wearing affected armor or clothing imposes a `–5` penalty on Escape Artist checks and on grapple checks to resist/escape a grapple or escape a pin.
+  - **Counters**: Counters and dispels *grease* (and vice versa).
+  - **Material Component**: A drop of honey, molasses, or pine resin.
 
 ### Resistance
 - **Source**: *Player's Handbook*, p. 272
@@ -59,7 +59,7 @@
 - **Level**: Bard 4, Cleric 4, Druid 4, Sorcerer/Wizard 4
 - **Duration**: 24 hours
 - **Mechanics**:
-  - This spell functions like resistance (PH 272), except as noted here. You grant the subject a +3 resistance bonus on saves.
+  - Functions like *resistance* (*PH* 272), except grants a `+3` resistance bonus on saves.
 
 ### Resistance Item
 - **Source**: *Eberron Campaign Setting*, p. 114
@@ -76,7 +76,7 @@
 - **Level**: Bard 6, Cleric 6, Druid 6, Sorcerer/Wizard 6
 - **Duration**: 24 hours
 - **Mechanics**:
-  - This spell functions like resistance (PH 272), except as noted here. You grant the subject a +6 resistance bonus on saves.
+  - Functions like *resistance* (*PH* 272), except grants a `+6` resistance bonus on saves.
 
 ### Resist Elements, Mass
 - **Source**: *Tome and Blood*, p. 93
@@ -119,7 +119,7 @@
 - **Duration**: 10 minutes/level
 - **Saving Throw**: Fortitude negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - This abjuration grants a creature limited protection from a plane’s alignment traits (DMG 149). When the subject visits a plane with an alignment trait, this spell grants it immunity to penalties on its Charisma-based checks that mildly aligned planes impose on visitors of opposed alignments. The Charisma-, Wisdom-, and Intelligencebased check penalties associated with strongly aligned planes are halved while the spell’s duration lasts.
+  - Grants immunity to Charisma-based check penalties imposed by mildly aligned planes on visitors of opposed alignments (*DMG* 149), and halves Charisma-, Wisdom-, and Intelligence-based check penalties from strongly aligned planes.
 
 ### Resist Taint
 - **Source**: *Heroes of Horror*, p. 132
@@ -143,8 +143,8 @@
 - **Duration**: 1 round/level
 - **Saving Throw**: Fortitude partial | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You make a touch attack to set up agonizing vibrations within the body of the target. If you hit, the target is nauseated for the duration of the spell. Each round on its turn it can attempt a Fortitude save to lessen this effect to sickened for that round.
-  - A subject under the effect of painful echoes (page 112) takes 1 point of Constitution damage each time it fails a Fortitude save against resonating agony.
+  - **Effect**: Melee touch attack; on a hit, target is nauseated for the duration. Each round on its turn, target may attempt a Fortitude save to reduce the effect to sickened for that round.
+  - **Synergy**: A subject under *painful echoes* takes 1 point of Constitution damage each time it fails a Fortitude save against *resonating agony*.
 
 ### Resonating Bolt
 - **Source**: *Spell Compendium*, p. 174
@@ -156,7 +156,8 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: Reflex half | **Spell Resistance**: Yes
 - **Mechanics**:
-  - The bolt of sonic energy deals 1d4 points of sonic damage per caster level (maximum 10d4) to each creature within its area. In addition, a resonating bolt deals full damage to objects and can easily shatter or break interposing barriers. If the bolt destroys a barrier, it can continue beyond the barrier if its range permits; otherwise, it stops.
+  - **Damage**: Deals `1d4` sonic damage per caster level (max `10d4`) to creatures in the line; deals full damage to objects.
+  - **Barriers**: If the bolt destroys an interposing barrier, it continues beyond the barrier if range permits; otherwise it stops.
 
 ### Resonating Resistance
 - **Source**: *Book of Vile Darkness*, p. 102
@@ -179,8 +180,8 @@
 - **Duration**: 5 rounds (D)
 - **Saving Throw**: Fortitude partial | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You fill the area with discordant crashes of sonic energy that deal 4d6 points of sonic damage per round to creatures within the area. Furthermore, any creature within or entering the area becomes deafened as long as it remains within and for 1 round thereafter. A successful Fortitude save halves the damage and negates the deafened effect.
-  - The clamorous sound in the area also interferes with all sonic spells and effects. Any such spell or effect has only a 50% chance to affect a creature within the area of resounding thunder.
+  - **Damage & Condition**: Deals `4d6` sonic damage per round to creatures in the area and deafens creatures within or entering the area (persists while inside and for 1 round after leaving); Fortitude save halves damage and negates deafened.
+  - **Interference**: Sonic spells and effects have only a 50% chance to affect a creature within the area.
 
 ### Resounding Voice
 - **Source**: *Heroes of Battle*, p. 127
@@ -272,7 +273,8 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - The subject of a resurgence spell can make a second attempt to save against an ongoing spell, spell-like ability, or supernatural ability, such as dominate person. If the subject of resurgence is affected by more than one ongoing magical effect, the subject chooses one of them to retry the save against. If the subject succeeds on the saving throw on the second attempt, the effect ends immediately. Resurgence never restores hit points or ability score damage, but it does eliminate any conditions such as shaken, fatigued, or nauseated that were caused by a spell, spell-like ability, or supernatural ability. If a spell, spell-like ability, or supernatural ability doesn’t allow a save (such as power word stun), then resurgence won’t help the subject recover.
+  - **Effect**: Subject makes a second saving throw against one ongoing spell, spell-like ability, or supernatural ability (subject chooses which if affected by multiple). On a success, that effect ends immediately and any conditions it caused (e.g., shaken, fatigued, nauseated) are eliminated.
+  - **Limitation**: Never restores hit points or ability score damage, and does not help against effects that do not allow a saving throw (e.g., *power word stun*).
 
 ### Resurgence, Mass
 - **Source**: *Spell Compendium*, p. 175
@@ -281,4 +283,4 @@
 - **Range**: Close (25 ft. + 5 ft./2 levels)
 - **Target**: One creature/level, no two of which are more than 30 ft. apart
 - **Mechanics**:
-  - This spell functions like resurgence, except as noted here. The spell grants a second save attempt against a single spell or ability chosen by you. For instance, if three of your allies have been mind blasted by mind flayers and two others have been turned into toads by baleful polymorph spells, you must choose to affect either the mind blast (granting three new save attempts) or the baleful polymorphs (granting two new save attempts).
+  - Functions like *resurgence*, except grants all targeted creatures a second save attempt against a single spell or ability chosen by the caster.

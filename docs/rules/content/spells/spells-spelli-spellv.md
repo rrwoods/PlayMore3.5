@@ -30,7 +30,8 @@
 - **Duration**: 10 minutes/level
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - This spell protects one creature from a single 1st- or 2nd-level spell. The creature effectively has unbeatable spell resistance regarding the chosen spell. Lesser spell immunity can’t protect a creature from a spell to which spell resistance doesn’t apply. This spell works against other spells, spell-like effects, and innate spell-like abilities. It does not protect against supernatural or extraordinary abilities, such as breath weapons or gaze attacks. Only a particular spell can be protected against, not a school of spells or a group of spells with similar effects; thus, a creature given immunity to inflict light wounds is still susceptible to inflict moderate wounds. A creature can have only one lesser spell immunity or spell immunity (PH 282) in effect at a time.
+  - **Effect**: Target gains unbeatable SR against one chosen 1st- or 2nd-level spell (protects against spells, spell-like effects, and innate SLAs; does not protect against spells ignoring SR, Su/Ex abilities, or schools/groups of similar spells).
+  - **Stacking**: Target can have only one *lesser spell immunity* or *spell immunity* in effect at a time.
 
 ### Spellmantle
 - **Source**: *Player's Guide to Faerûn*, p. 112
@@ -42,17 +43,10 @@
 - **Duration**: 10 min./level
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - underneath you so that you may ride it immediately. The stag has a speed of 60 feet and can act as soon as it appears, moving as you direct. Controlling the stag is a free action. It can move through the air as if it were on firm land, as a phantom steed spell (caster level 12th). It can bear its rider's weight plus up to 10 pounds of additional weight per caster level.
-    - The stag is a Large creature with an Armor Class of 18 (–1 size, +4 natural armor, +5 Dex) and 7 hit points +1 hit point per caster level. If it loses all its hit points, the spectral stag disappears. If directed to attack a creature, the stag charges its target and initiates a bull rush. It has an effective Strength of 18 for this purpose.
-    - The stag cannot be attacked or damaged, but if you are riding it when it attempts a bull rush, the defender may use her attack of opportunity against you instead of the stag. If the bull rush fails, the stag (and you, if you are riding it) moves 5 feet straight back to where it was before it moved into the target's space.
-    - If the bull rush succeeds, the stag moves the defender the maximum distance possible. The defender must also make a Fortitude saving throw or be stunned for 1 round. When the spell ends, the stag vanishes. If you were riding it at the time, you land safely on the ground. You create a magical aura around the subject that protects it against certain spells.
-    - Upon casting, you must designate one spell of 4th level or lower per four caster levels you possess. These choices cannot be spells delivered by touch attacks. When the subject of this spell is the target of or within the area of one of the designated spells, the spellmantle absorbs the incoming spell's energy completely. The target can then direct this energy to one of the following two purposes.
-    - Healing: The subject immediately receives a cure wounds spell of the same level as the spell that was absorbed. The cure spell functions as if you had cast it upon the target. If the subject is unconscious, the incoming spell is automatically converted to a cure spell. Receive Spell: The incoming spell's energy can immediately trigger another spell upon the target.
-    - To allow the subject this option, you must designate one spell of 4th level or lower that you have prepared at the time of casting. This spell must be one that affects the target's person. Designating one of your spells for this purpose does not cause you to lose the prepared spell, either now or when the effect is triggered.
-    - If the level of the incoming spell is lower than that of your designated spell, the subject cannot activate this effect. Otherwise, if the subject chooses this option, your designated spell functions as if you had cast it. The duration of this triggered spell can outlast that of the spellmantle itself.
-    - For example, you could designate lightning bolt as one of the spells the spellmantle absorbs and choose magic circle against evil to be the spell the target receives. In that case, every time the subject is in the area of a lightning bolt (or any other spell of 3rd level or higher that you designate), it can choose to be immediately protected by magic circle against evil.
-    - The spellmantle can absorb from three to nine spell levels (1d4 +1 per four caster This spell enhances the next spell you cast, making it more difficult for targets to resist. After you cast this spell, you can cast another in the same round (as if it had been quickened) at +2 caster level. levels) of incoming spells.
-    - If the spellmantle lacks sufficient capacity to absorb a spell, the absorption does not occur. Once it has absorbed its capacity, it dissipates.
+  - **Designation & Capacity**: On casting, caster designates `1 per 4 CL` spells of 4th level or lower (not touch-delivered). Absorbs `1d4 + 1 per 4 CL` (3 to 9) spell levels of incoming designated spells (target or area). If remaining capacity is insufficient, absorption does not occur; dissipates once capacity is expended.
+  - **Redirection Options** (target chooses on absorption):
+    - *Healing*: Target immediately receives a *cure wounds* spell of the absorbed spell's level (as if cast by caster; automatic if target is unconscious).
+    - *Receive Spell*: Triggers one prepared personal-affecting spell of 4th level or lower designated by caster at casting (does not consume the prepared spell; requires incoming spell level `>=` designated spell level; triggered spell's duration can outlast *spellmantle*).
 
 ### Spell Matrix
 - **Source**: *Spell Compendium*, p. 199
@@ -60,7 +54,7 @@
 - **Level**: Sorcerer/Wizard 7
 - **Effect**: Matrix that holds two of your spells
 - **Mechanics**:
-  - This spell functions like lesser spell matrix, except that you can store up to two spells of up to 3rd level, and you take 2d6 points of damage instead of 1d6 upon casting. The matrix closes after 2 rounds and no more spells can be added, even if it is not full. In addition, you can decide to link the two spells stored in the matrix into a spell sequence if both are 2nd level or lower. You can then discharge the two linked spells as a single swift action, just as if you were casting the lone spell from a spell matrix.
+  - **Effect**: Functions as *lesser spell matrix*, except stores up to two spells of up to 3rd level (`2d6` damage on casting; closes after 2 rounds). Caster may link both stored spells into a spell sequence if both are 2nd level or lower, discharging both as a single swift action.
   - **Focus**: A sapphire with a minimum value of 1,000 gp.
 
 ### Spell Matrix, Greater
@@ -69,7 +63,8 @@
 - **Level**: Sorcerer/Wizard 9
 - **Effect**: Matrix that holds three of your spells
 - **Mechanics**:
-  - This spell functions like lesser spell matrix, except that you can store up to three spells of up to 3rd level, and you take 3d6 points of damage instead of 1d6 upon casting. The matrix closes after 3 rounds and no more spells can be added, even if it is not full. In addition, you can designate one spell or one spell sequence held in the matrix to come into effect under a condition you dictate when casting greater spell matrix. The spell (or sequence of spells) to be activated by the triggering condition must be of a type that affects your own person, such as levitate or feather fall. The conditions required to bring the desired spell or spells into effect must be clear, although they can be general. In all cases, greater spell matrix immediately brings into effect the designated spell or sequence of spells, which is cast instantaneously when the designated circumstances occur. You cannot choose to have the spell or spells not activate when the triggering event occurs.
+  - **Effect**: Functions as *lesser spell matrix*, except stores up to three spells of up to 3rd level (`3d6` damage on casting; closes after 3 rounds).
+  - **Trigger**: Caster may designate one stored spell or spell sequence (affecting caster's own person, e.g., *levitate*, *feather fall*) to activate automatically and instantaneously on a clear, stated condition (cannot choose not to activate when triggered).
   - **Focus**: A diamond with a minimum value of 1,500 gp.
 
 ### Spell Matrix, Lesser
@@ -81,10 +76,9 @@
 - **Effect**: Matrix that holds one of your spells
 - **Duration**: 10 minutes/level (D)
 - **Mechanics**:
-  - You prepare a magical matrix that allows you to store one of your spells and use it later as a swift action. In the round after you cast lesser spell matrix, you can cast one spell of up to 3rd level to be stored in it. The matrix closes after 1 round, whether or not you have stored a spell in it.
-    - Only a spell that can be altered by the Quicken Spell feat can be placed in the matrix, and any spell stored there is treated as a prepared spell. Casting lesser spell matrix deals 1d6 points of damage to you, and this damage cannot be healed by any means while the matrix exists. While the matrix is active, you can cast the spell stored in it as a swift action.
-    - Once it is cast from the matrix, the spell is gone. A dispel magic spell that successfully dispels the matrix also dispels the spell held inside it. If you are affected by an antimagic field, the duration of the matrix is interrupted, but the spell does not activate. The matrix becomes active again when you emerge from the antimagic field.
-    - If you die while the spell is still held in the matrix, both the spell and the matrix dissipate harmlessly.
+  - **Storage**: In the round after casting, caster may cast one spell of up to 3rd level (eligible for Quicken Spell) to store in the matrix; closes after 1 round whether filled or not. Stored spell counts as prepared.
+  - **Cost & Discharge**: Casting deals `1d6` damage to caster (cannot be healed by any means while matrix exists). Stored spell can be cast as a swift action (consumed on use).
+  - **Interactions**: *Dispel magic* on matrix also dispels stored spell; *antimagic field* suspends duration without activating; caster death dissipates both harmlessly.
   - **Focus**: A piece of amber with a minimum value of 500 gp.
 
 ### Spell Phylactery
@@ -124,9 +118,9 @@
 ### Spell Sequencer
 - **Source**: *Player's Guide to Faerûn*, p. 111
 - **Mechanics**:
-  - Transmutation Level: Sorcerer/wizard 7 Effect: Matrix that holds two of your spells This spell functions like Simbul's spell matrix, except that you can store up to two spells of up to 3rd level, and you take 2d6 points of damage instead of 1d6 upon casting. The matrix closes after 2 rounds and no more spells can be added, even if it is not full.
-    - In addition, you may decide to link the two spells stored in the matrix into a spell sequence if both are 2nd level or lower. You may then discharge the two linked spells as a single free action, just as if you were casting the lone spell from a Simbul's spell matrix. A dispel magic spell that successfully dispels the matrix also dispels all the spells held inside it.
-    - If you are affected by an antimagic field, the duration of the matrix is interrupted, but the spells do not activate. The matrix becomes active again when you emerge from the antimagic field. If you die, all spells in the matrix dissipate harmlessly. Focus: A sapphire with a minimum value of 1,000 gp.
+  - **Effect**: Functions as *Simbul's spell matrix*, except stores up to two spells of up to 3rd level (`2d6` damage on casting; closes after 2 rounds). Caster may link both stored spells into a spell sequence if both are 2nd level or lower, discharging both as a single free action.
+  - **Interactions**: *Dispel magic* on matrix also dispels stored spells; *antimagic field* suspends duration without activating; caster death dissipates all stored spells harmlessly.
+  - **Focus**: A sapphire with a minimum value of 1,000 gp.
 
 ### Spell Shield
 - **Source**: *Player's Guide to Faerûn*, p. 113
@@ -138,11 +132,9 @@
 - **Duration**: 1 min./level
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - You create a set of triggering conditions for a scroll that bears a spell on your spell list. The spell must be one that affects your person, and it must be of a level no higher than one-fourth your caster level (rounded down, maximum 5th). Any limitations that would normally apply to your reading of the scroll (such as a minimum ability score or a caster level check) still apply.
-    - The conditions needed to bring the spell into effect must be clear as defined by the contingency spell description, although they can be general. For example, a spell phylactery used with a scroll of water breathing might prescribe that any time you are engulfed in water or any similar liquid, the water breathing spell instantly comes into effect.
-    - Or a spell phylactery used with a feather fall scroll could trigger any time you fall more than 4 feet. Complicated or convoluted conditions may cause the spell phylactery to fail when called upon. The scroll is activated based solely on the stated conditions, regardless of your wishes at the time.
-    - When the stated conditions are met, the spell on the scroll is cast upon you as if you had spent a standard action to use the scroll yourself. If the scroll contains a spell that is not on your spell list, or limitations on the spell that would prevent you from casting it at the time, it is not cast when the triggering condition occurs, and the magic of the spell phylactery dissipates.
-    - The scroll prepared with this spell must be bound to your arm or forehead (usually rolled tightly or placed in a small box for this purpose), and it counts as a
+  - Caster creates a set of triggering conditions for a scroll bearing a spell on caster's spell list (personal-affecting, level `<= 1/4 CL` rounded down, max 5th; normal scroll reading limitations still apply).
+  - Triggering conditions must be clear as defined by *contingency* (general conditions allowed; complicated/convoluted conditions may fail); scroll activates based solely on stated conditions regardless of caster's wishes at the time, casting the spell as if spending a standard action. If the spell is not on caster's list or prevented by limitations, it fails to cast and the magic dissipates.
+  - Scroll must be bound to caster's arm or forehead (truncated in source; note: text belongs to *spell phylactery*).
 
 ### Spellslayer Arrow
 - **Source**: *Champions of Ruin*, p. 35
@@ -228,7 +220,7 @@
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
   - Instantly discern all spells currently affecting the target and their effects.
-  - For each dispellable spell for which you are a legal target, make a dispel check (`1d20 + CL`, max +15) vs. DC `11 + spell's CL`. On success, the opponent loses that spell and you gain its effect for the remainder of its duration.
+  - For each dispellable spell for which caster is a legal target, make a dispel check (`1d20 + CL`, max +15) vs. DC `11 + spell's CL`. On success, the opponent loses that spell and caster gains its effect for the remainder of its duration.
 
 ### Spell Turning
 - **Source**: *Player's Handbook*, p. 282
@@ -259,4 +251,4 @@
 - **Duration**: 1 minute/level
 - **Saving Throw**: Fortitude negates | **Spell Resistance**: No
 - **Mechanics**:
-  - This spell reduces the subject’s spell resistance by 1 per caster level (maximum reduction 15). This reduction can’t lower a subject’s spell resistance below 0.
+  - **Effect**: Reduces target's spell resistance by `1` per CL (max `15` reduction; cannot reduce below `0`).

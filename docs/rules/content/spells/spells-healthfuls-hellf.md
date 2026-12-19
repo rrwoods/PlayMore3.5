@@ -44,7 +44,9 @@
 - **Duration**: 1 round/level
 - **Saving Throw**: Fortitude partial | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Outlined subjects shed light as torches. Outlined creatures do not benefit from the concealment normally provided by darkness (although a 3rd-level or higher magical darkness effect functions normally), blur, displacement, invisibility, or similar effects. In addition, if they fail a Fortitude save, affected creatures take 1d4 points of fire damage each round as their passions manifest as physically damaging fire. Creatures that make a successful Fortitude save take only half damage each round for the duration of the spell (minimum 1 point per round). Spellcasters affected by this spell who try to cast spells must make Concentration checks (DC 10 + half the continuous damage last dealt) each round as they take continuous damage from the spell. The fire created by this spell can be extinguished by normal means; doing so ends the outlining effect.
+  - **Illumination**: Outlined targets shed light as torches and lose concealment from darkness (except 3rd-level or higher magical darkness), *blur*, *displacement*, *invisibility*, or similar effects.
+  - **Damage & Concentration**: Living targets take `1d4` fire damage per round (Fortitude half, minimum 1/round). Affected spellcasters must succeed on a Concentration check (DC `10 + half continuous damage last dealt`) each round when casting spells.
+  - **Extinguishing**: Normal fire-extinguishing means put out the flames and end the outlining effect.
 
 ### Heartfreeze
 - **Source**: *Frostburn*, p. 97
@@ -69,9 +71,9 @@
 - **Duration**: 1 hour/level (D) or until expended
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - This spell converts part of your body into elemental air, freeing you somewhat from the bonds of gravity. You gain a +10 enhancement bonus on Jump checks, and if you have a fly speed, that speed gains a +10-foot enhancement bonus.
-  - Furthermore, while this spell is active, you can activate a feather fall effect (as the spell) on yourself as an immediate action. This benefit lasts for 1 round per level, at the end of which time the spell's entire effect ends.
-  - If heart of air is active on you at the same time as heart of earth, heart of fire, or heart of water, you gain light fortification. If all four of these spells are active on you at the same time, you become immune to extra damage from critical hits and sneak attacks.
+  - **Passive**: `+10` enhancement bonus on Jump checks; `+10`-ft. enhancement bonus to fly speed (if any).
+  - **Discharge**: Immediate action activates *feather fall* on the caster for `1 round/level`; entire spell ends when *feather fall* expires.
+  - **Synergy**: Active with 1+ other *heart of* spells (*earth*, *fire*, *water*) grants light fortification; all 4 active grants immunity to extra damage from critical hits and sneak attacks.
 
 ### Heart of Earth
 - **Source**: *Complete Mage*, p. 106
@@ -83,9 +85,9 @@
 - **Duration**: 1 hour/level (D) or until expended
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - This spell converts part of your body into elemental earth, which toughens you considerably. You gain a +8 bonus on checks to resist a bull rush, overrun, or trip attack. You also gain temporary hit points equal to twice your caster level (up to 30 hp).
-  - Furthermore, while this spell is active, you can activate a stoneskin effect (as the spell) on yourself as a swift action. This benefit lasts for 1 round per level (or until the stoneskin's total protection is consumed), at the end of which time the spell's entire effect ends.
-  - If heart of earth is active on you at the same time as heart of air, heart of fire, or heart of water, you gain light fortification. If all four of these spells are active on you at the same time, you become immune to extra damage from critical hits and sneak attacks.
+  - **Passive**: `+8` bonus on checks to resist bull rush, overrun, or trip attacks; temporary hp equal to `2 × caster level` (max 30 hp).
+  - **Discharge**: Swift action activates *stoneskin* on the caster for `1 round/level` (or until total protection is consumed); entire spell ends when *stoneskin* expires.
+  - **Synergy**: Active with 1+ other *heart of* spells (*air*, *fire*, *water*) grants light fortification; all 4 active grants immunity to extra damage from critical hits and sneak attacks.
 
 ### Heart of Fire
 - **Source**: *Complete Mage*, p. 107
@@ -97,9 +99,9 @@
 - **Duration**: 1 hour/level (D) or until expended
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - This spell converts part of your body into elemental fire, which speeds your step and toughens your flesh. You gain a +10-foot enhancement bonus to your land speed and resistance to fire 20.
-  - Furthermore, while this spell is active, you can activate a fire shield effect (as the spell; fire-based protection only) on yourself as a swift action. This benefit lasts for 1 round per level, at the end of which time the spell's entire effect ends.
-  - If heart of fire is active on you at the same time as heart of air, heart of earth, or heart of water, you gain light fortification. If all four of these spells are active on you at the same time, you become immune to extra damage from critical hits and sneak attacks.
+  - **Passive**: `+10`-ft. enhancement bonus to land speed; resistance to fire `20`.
+  - **Discharge**: Swift action activates *fire shield* (fire-based protection only) on the caster for `1 round/level`; entire spell ends when *fire shield* expires.
+  - **Synergy**: Active with 1+ other *heart of* spells (*air*, *earth*, *water*) grants light fortification; all 4 active grants immunity to extra damage from critical hits and sneak attacks.
 
 ### Heart of Stone
 - **Source**: *Spell Compendium*, p. 111
@@ -110,11 +112,10 @@
 - **Target**: You
 - **Duration**: 1 year
 - **Mechanics**:
-  - You exchange your own living heart for a finely crafted heart of perfect, unblemished stone, altering the nature of your body. Your living heart can be stored or hidden anywhere you like, where it continues to beat for the duration of the spell.
-    - While under the effect of heart of stone, you gain damage reduction 5/— and resistance to cold 5, fire 5, and electricity 5, but are subject to the following disadvantages. Your rate of natural healing slows to only 1 hit point per day (regardless of character level or whether you rest).
-    - In addition, your own living heart is susceptible to attack; if it is damaged or destroyed, you are instantly slain. Heart of stone can be dispelled, in which case your living heart instantly returns to its proper place while the stone heart is transported to the place where you left your heart.
-    - Your heart and the stone heart likewise switch places if you enter an antimagic field (temporarily negating the spell’s effects), but the spell resumes when you leave it. Stone to flesh can also end the spell, though you get a Fortitude saving throw to resist.
-  - **Focus**: A carved stone heart of exceptional quality (jade, obsidian, or goldveined marble) worth 5,000 gp.
+  - **Effect**: Replaces caster's living heart with a stone heart (living heart may be stored/hidden anywhere and continues beating); grants DR `5/—` and resistance to cold `5`, fire `5`, and electricity `5`.
+  - **Drawbacks**: Natural healing slows to 1 hp/day regardless of level or rest. If the stored living heart is damaged or destroyed, the caster dies instantly.
+  - **Termination & Suppression**: Dispelling or *stone to flesh* (Fortitude negates) ends the spell and swaps the hearts back (stone heart moves to where the living heart was kept). *Antimagic field* temporarily swaps them back and suppresses the spell until the caster exits.
+  - **Focus**: Carved stone heart (jade, obsidian, or gold-veined marble) worth 5,000 gp.
   - **XP Cost**: 500 XP.
 
 ### Heart of Water
@@ -127,9 +128,9 @@
 - **Duration**: 1 hour/level (D) or until expended
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - This spell converts part of your body into elemental water, which makes you better able to navigate aquatic environments and slip through confined spaces. You gain a swim speed equal to your land speed, which grants you certain benefits (including a +8 racial bonus on Swim checks; see MM 311). You also gain the ability to breathe water (as if under the effect of a water breathing spell). Finally, you gain a +5 enhancement bonus on Escape Artist checks.
-  - Furthermore, while this spell is active, you can activate a freedom of movement effect (as the spell) on yourself as a swift action. This benefit lasts for 1 round per level, at the end of which time the spell's entire effect ends.
-  - If heart of water is active on you at the same time as heart of air, heart of earth, or heart of fire, you gain light fortification. If all four of these spells are active on you at the same time, you become immune to extra damage from critical hits and sneak attacks.
+  - **Passive**: Swim speed equal to land speed (includes `+8` racial bonus on Swim checks, *MM* 311); breathe water as *water breathing*; `+5` enhancement bonus on Escape Artist checks.
+  - **Discharge**: Swift action activates *freedom of movement* on the caster for `1 round/level`; entire spell ends when *freedom of movement* expires.
+  - **Synergy**: Active with 1+ other *heart of* spells (*air*, *earth*, *fire*) grants light fortification; all 4 active grants immunity to extra damage from critical hits and sneak attacks.
 
 ### Heart Ripper
 - **Source**: *Spell Compendium*, p. 111
@@ -141,7 +142,8 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: Fortitude negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Invisible bolts of force instantly slay the target you designate by driving its heart from its body unless it succeeds on a Fortitude save. If the target has HD higher than your caster level, it does not die on a failed saving throw, but instead is stunned for 1d4 rounds. Creatures that don’t depend on their hearts for survival, creatures with no anatomy, and creatures immune to extra damage from critical hits are unaffected by the spell.
+  - **Effect**: Target with `HD <= caster level` dies on a failed Fortitude save; target with `HD > caster level` is stunned for `1d4` rounds instead.
+  - **Immunities**: Creatures without anatomy, not reliant on a heart for survival, or immune to extra damage from critical hits are unaffected.
 
 ### Heart's Ease
 - **Source**: *Book of Exalted Deeds*, p. 100
@@ -165,7 +167,8 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: Fortitude negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You drain the heat from all living creatures within the affected area except you. This influx of warmth heals and empowers you. All affected living creatures take 1d6 points of cold damage per caster level (maximum 20d6). For every living creature that takes damage from this spell, you gain 2 temporary hit points. The temporary hit points last for up to 1 minute per level.
+  - Deals `1d6` cold damage per caster level (max `20d6`) to all other living creatures in the area (Fortitude negates).
+  - Caster gains 2 temporary hp per living creature damaged, lasting up to `1 minute/level`.
 
 ### Heat Leech
 - **Source**: *Frostburn*, p. 97
@@ -177,7 +180,7 @@
 - **Duration**: 1 round/level
 - **Saving Throw**: Fortitude negates; see text | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Each round on your turn (including the casting round), the living target must succeed on a Fortitude save or take `1d8` cold damage.
+  - Each round on the caster's turn (including the casting round), the living target must succeed on a Fortitude save or take `1d8` cold damage.
 
 ### Heat Metal
 - **Source**: *Player's Handbook*, p. 239
@@ -206,7 +209,9 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: Fortitude partial | **Spell Resistance**: Yes
 - **Mechanics**:
-  - If the target creature fails to resist the spell, it immediately becomes fatigued. If it is already fatigued, it instead becomes exhausted. The subject takes 2d6 points of nonlethal damage from the oppressive heat as well, even if it makes the Fortitude saving throw to avoid fatigue or exhaustion. A creature wearing heavy armor takes a –4 penalty on its save. Creatures with immunity or resistance to fire are not affected by this spell.
+  - **Damage**: Deals `2d6` nonlethal damage regardless of save.
+  - **Condition**: Failed Fortitude save causes target to become fatigued (or exhausted if already fatigued). Creatures wearing heavy armor take a `-4` penalty on the save.
+  - **Immunities**: Creatures with fire immunity or resistance are unaffected.
 
 ### Heavenly Host
 - **Source**: *Spell Compendium*, p. 113
@@ -218,7 +223,8 @@
 - **Duration**: 10 minutes/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - When the spell is complete, 2d4 lantern archons (MM 16) appear. Ten minutes later, 1d4 hound archons (MM 17) appear. Each creature has maximum hit points per Hit Die. Once these creatures appear, they serve you for the duration of the spell. The creatures obey you explicitly and never attack you, even if someone else manages to gain control over them. You do not need to concentrate to maintain control over the creatures. You can dismiss them singly or in groups at any time.
+  - **Summoning**: Immediately summons `2d4` lantern archons (*MM* 16); 10 minutes later, summons `1d4` hound archons (*MM* 17). All summoned creatures have maximum hp per HD.
+  - **Control**: Creatures obey the caster explicitly and never attack the caster (even if controlled by another); no concentration required. Caster can dismiss them singly or in groups at any time.
 
 ### Heavenly Lightning
 - **Source**: *Book of Exalted Deeds*, p. 100

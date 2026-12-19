@@ -43,7 +43,7 @@
 - **Duration**: 1 hour/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - Conjures an ornate carriage (`4` passengers comfortably, `6` cramped) pulled by `4` translucent horses (similar to [*phantom steed*](spells-phantomc-planarbindingg.md#phantom-steed), without level-based abilities) controlled by your thoughts at up to `50 ft.` speed.
+  - Conjures an ornate carriage (`4` passengers comfortably, `6` cramped) pulled by `4` translucent horses (similar to [*phantom steed*](spells-phantomc-planarbindingg.md#phantom-steed), without level-based abilities) controlled by the caster's thoughts at up to `50 ft.` speed.
   - Resists flames as if stone; impervious to normal missiles (not siege engines or giant-thrown missiles). Opening side windows for missile fire or spellcasting grants cover to occupants instead of missile immunity.
 
 ### Leomund's Tiny Hut
@@ -74,7 +74,7 @@
 - **Duration**: 2 hours/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - Houses up to 1 Large, 3 Medium, or 12 Small creatures in addition to you; interior stays at 50° F and walls do not melt. Includes sleeping platform and smokeless lamp.
+  - Houses up to 1 Large, 3 Medium, or 12 Small creatures in addition to the caster; interior stays at 50° F and walls do not melt. Includes sleeping platform and smokeless lamp.
   - Withstands winds less than hurricane force (75+ mph destroys it). Hardness 0, 3 hp per inch of thickness.
 
 ### Leomund's Trap
@@ -128,7 +128,8 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You draw forth some of your own life force to create a beam of positive energy that harms undead. You must succeed on a ranged touch attack with the ray to strike a target. You must make a ranged touch attack to hit, and if the ray hits an undead creature, it deals 1d12 points of damage. Creating each beam deals you 1 point of nonlethal damage. For every two caster levels beyond 1st, you can create an additional ray, up to a maximum of five rays at 9th level. If you shoot multiple rays, you can have them strike a single creature or several creatures. You must designate targets before you check for spell resistance or roll damage. All rays must be aimed at enemies that are all within 30 feet of each other.
+  - **Attack**: Fires `1` ray + `1` per 2 caster levels beyond 1st (max 5 at 9th) as ranged touch attacks; all targets must be within 30 ft. of each other and designated before checking SR or rolling damage.
+  - **Damage**: Each ray hitting an undead creature deals `1d12` positive energy damage; creating each ray deals `1` nonlethal damage to the caster.
 
 ### Lifebound
 - **Source**: *Secrets of Sarlona*, p. 129
@@ -154,9 +155,8 @@
 - **Duration**: 1 minute/level
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - The living creature touched becomes immune to all death spells, magical death effects, energy drain, and any negative energy effects.
-    - In addition, the subject is immune to undead special attacks that deal ability damage, ability drain, and magical disease (such as mummy rot), even if these attacks do not have a magical source. (For example, the spell prevents poison damage from the poisonous bite of an undead creature.) This spell does not prevent such attacks from undead originating from spells, magic items, or class abilities; only the special attacks from the undead’s base nature are affected.
-    - In addition, the subject’s armor or clothing is considered ghost touch armor, and its armor bonus counts against incorporeal attacks. (A suit of clothing is considered armor that gives +0 AC for this purpose, though it can be enhanced with spells such as magic vestment.) This spell doesn’t remove negative levels that the subject has already gained, nor does it affect the saving throw necessary 24 hours after gaining a negative level.
+  - **Immunities**: Living target becomes immune to death spells, magical death effects, energy drain, negative energy effects, and undead special attacks dealing ability damage, ability drain, or magical disease (even if nonmagical, e.g., undead poison; excludes undead attacks from spells, magic items, or class abilities).
+  - **Armor**: Subject's armor or clothing counts as *ghost touch* armor (ordinary clothing counts as `+0` armor, which can be enhanced by *magic vestment*). Does not remove existing negative levels or affect 24-hour saves for them.
 
 ### Life Ward
 - **Source**: *Spell Compendium*, p. 131
@@ -168,7 +168,7 @@
 - **Duration**: 1 minute/level
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - A creature warded by this spell gains protection from the effects of positive energy, including magical healing. The spell can be cast upon undead to offer additional protection against the turning abilities of clerics. The subject is immune to all positive energy effects, including conjuration (healing) spells, channeled positive energy such as from the turn undead ability, or other effects that derive their power from positive energy. This spell offers protection from the blinding effect of the Positive Energy Plane, and warded creatures gain no temporary hit points while there.
+  - **Effect**: Target is immune to all positive energy effects (including conjuration (healing) spells, channeled positive energy such as turn undead, Positive Energy Plane blinding effect, and gaining temporary hp on the Positive Energy Plane).
 
 ### Light
 - **Source**: *Player's Handbook*, p. 248
@@ -193,7 +193,7 @@
 - **Target**: You
 - **Duration**: 1 round
 - **Mechanics**:
-  - You provoke no attacks of opportunity when moving.
+  - Caster provokes no attacks of opportunity when moving.
 
 ### Lighting Leap
 - **Source**: *Complete Mage*, p. 109
@@ -203,8 +203,9 @@
 - **Casting Time**: 1 standard action | **Range**: Personal and 60 ft.
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - Target/Area: You/10-to–60-ft. line Duration: Instantaneous Saving Throw: None and Reflex half Spell Resistance: No and Yes With a sudden flash, you find yourself standing on the other side of the battle, leaving a smoking trail behind you. You transform yourself into a line of lightning, similar to that created by the lightning bolt spell. This line can be of any length from 10 feet to 60 feet, measured in 5-foot increments. You reappear in any square adjacent to the last square entered by the line, along with any gear worn or carried (up to a maximum of your heavy load limit). You can't bring along other creatures except for your familiar.
-  - The line deals 1d6 points of electricity damage per caster level (maximum 15d6) to anything in its area. A successful Reflex save halves this damage, and spell resistance applies.
+  - Target/Area: You/10-to–60-ft. line | Duration: Instantaneous | Saving Throw: None and Reflex half | Spell Resistance: No and Yes
+  - **Movement**: Caster transforms into a line of lightning (10 ft. to 60 ft. in 5-ft. increments) and reappears in any square adjacent to the last square entered, with gear up to heavy load limit (no other creatures except familiar).
+  - **Damage**: Deals `1d6` electricity damage per caster level (max `15d6`) to anything in the line (Reflex half; SR applies).
 
 ### Lightning Blade
 - **Source**: *Complete Arcane*, p. 113
@@ -244,7 +245,7 @@
 - **Duration**: 1 round/level
 - **Saving Throw**: Reflex half | **Spell Resistance**: No
 - **Mechanics**:
-  - Obscures sight like *fog cloud* and deals 1d4 + 1/caster level (max +15) electricity damage each round on your turn to everything inside (Reflex half). Dispersed by wind; cannot be cast underwater.
+  - Obscures sight like *fog cloud* and deals 1d4 + 1/caster level (max +15) electricity damage each round on the caster's turn to everything inside (Reflex half). Dispersed by wind; cannot be cast underwater.
 
 ### Lightning Ring
 - **Source**: *Spell Compendium*, p. 132
@@ -256,7 +257,10 @@
 - **Duration**: 1 round/2 levels
 - **Saving Throw**: See text | **Spell Resistance**: Yes
 - **Mechanics**:
-  - The ring of electricity moves with you and does not interfere with your spellcasting or attacks, or with others attacking you. As long as the lightning ring is in effect, you gain resistance to electricity 20. At the beginning of your turn each round, adjacent creatures take 10d6 points of electricity damage, or half that with a successful Reflex save. In addition, each round as a free action at the beginning of your turn, you can direct two lightning bolts that deal 5d6 points of electricity damage each, exactly as the lightning bolt spell (caster level 5th), in any directions you choose. Each bolt can be aimed separately. A creature struck by one of these bolts can make a Reflex save for half damage. The DC for this save is calculated for an 8th-level spell, even though the bolts mimic a 3rd-level spell. Material Components: A small glass ring and a bit of fur from any animal.
+  - **Defense**: Ring moves with caster without interfering with actions/attacks; grants electricity resistance 20.
+  - **Aura**: At the start of caster's turn each round, adjacent creatures take `10d6` electricity damage (Reflex half).
+  - **Bolts**: At the start of caster's turn each round (free action), caster may direct two `5d6` *lightning bolts* (as the spell at CL 5th, but using 8th-level spell save DC) in any directions.
+  - **Material Components**: A small glass ring and a bit of animal fur.
 
 ### Light of Courage
 - **Source**: *Complete Champion*, p. 123; *Complete Champion Errata*, p. 7
@@ -268,7 +272,7 @@
 - **Duration**: 1 round/level, or until discharged
 - **Saving Throw**: Will half | **Spell Resistance**: No
 - **Mechanics**:
-  - If you make a turning check before duration expires, each undead creature on which your turning check succeeds (regardless of whether they take turning damage) takes 1d8 points of damage per two caster levels (max 10d8).
+  - If the caster makes a turning check before duration expires, each undead creature on which the turning check succeeds (regardless of whether it takes turning damage) takes `1d8` points of damage per two caster levels (max `10d8`).
 
 ### Light of Faith
 - **Source**: *Complete Champion*, p. 123; *Complete Champion Errata*, p. 7
@@ -280,4 +284,4 @@
 - **Duration**: 1 round/level, or until discharged
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - Grants a sacred bonus equal to one-half your divine caster level (max +5) on your next turning check.
+  - Grants a sacred bonus equal to one-half the caster's divine caster level (max `+5`) on the caster's next turning check.

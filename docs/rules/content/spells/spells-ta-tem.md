@@ -8,7 +8,7 @@
 - **Duration**: 1 round/level
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - When you cast this spell, you grant your allies greater insight into one another’s actions, allowing them to better coordinate their attacks. If two affected allies flank the same creature, each gains a +2 insight bonus on melee attack rolls and deals an extra 1d6 points of damage against the flanked creature. Creatures not subject to extra damage from sneak attacks are immune to this extra damage.
+  - **Flanking Bonus**: When two affected allies flank the same creature, each gains a `+2 insight bonus` on melee attack rolls and deals `+1d6` extra damage against the flanked creature (creatures immune to sneak attack extra damage are immune to this extra damage).
   - **Material Component**: A toy soldier.
 
 ### Tactical Teleportation
@@ -21,9 +21,9 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: None and Will negates (object) | **Spell Resistance**: No and Yes (object)
 - **Mechanics**:
-  - This spell instantly teleports a number of willing creatures a short distance with no chance for mishap, as greater teleport. Effectively, tactical teleportation lets you reposition a number of allies (including yourself, if you choose) around the battlefield. Each creature to be affected must be within range of you, and no creature can be transported farther away from your original position than the range allows. You must have line of sight to all the intended destinations when you cast the spell.
-  - Each subject can bring along held or carried objects as long as their weight doesn't exceed the subject's maximum load. Only objects held or in use (attended) by another individual receive saving throws and spell resistance.
-  - If any subject would appear in a space occupied by another creature or a solid object, that subject is unaffected by the spell, but the rest of the effect resolves normally.
+  - **Effect**: Instantly teleports willing creatures (including the caster, if chosen) with no mishap chance, as *greater teleport*. Each target must be within range of the caster, no destination may be farther from the caster's original position than the spell's range, and the caster must have line of sight to all destinations.
+  - **Gear & Saves**: Subjects may bring held/carried objects up to their maximum load; only attended objects held/in use by another creature receive saving throws and SR.
+  - **Occupied Space**: Any subject whose destination is occupied by a creature or solid object is unaffected, while the rest of the spell resolves normally.
 
 ### Tail Slap
 - **Source**: *Races of the Dragon*, p. 118
@@ -35,9 +35,8 @@
 - **Duration**: 1 round/level
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - Evokes a tail that you can use once per round as a standard action (including the round cast) to make a melee touch attack dealing 1d6 points of damage per two caster levels (max 10d6).
-  - On the attack made in the round you cast the spell, if a struck subject up to one size category larger than you fails a Strength check (DC = caster level + 12), it is pushed back 5 ft. + 5 ft. per 5 points of damage dealt (does not provoke attacks of opportunity).
-  - If a wall or solid object prevents pushback, the subject slams into it for an extra 2d6 points of damage (no save).
+  - **Attack**: Evokes a tail usable once per round as a standard action (including the casting round) for a melee touch attack dealing `1d6` damage per 2 caster levels (max `10d6`).
+  - **Pushback**: On the casting-round attack, if a struck subject up to one size category larger than the caster fails a Strength check (DC `12 + caster level`), it is pushed back `5 ft. + 5 ft. per 5 points of damage dealt` (does not provoke AoOs); striking a wall or solid object deals `+2d6` extra damage (no save).
   - **Special**: A dragonblooded character or creature with the dragon type gains the pushback chance on every attack during the spell's duration.
 
 ### Tail Sweep
@@ -91,7 +90,8 @@
 - **Duration**: 1 round/level
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - The ray acts as a rangefinder for you and any allies. You must succeed on a ranged touch attack with the ray to strike a target. It provides a +1 insight bonus per three caster levels on ranged attacks directed at the subject for the duration of the spell. Your allies need not see you, but they must be able to see the ray. You can otherwise act normally for the duration of the spell. Allies who can see the target of the ray receive the bonus even if you lose line of sight to the target.
+  - **Effect**: Requires a ranged touch attack; grants the caster and allies a `+1 insight bonus` per 3 caster levels on ranged attacks against the struck target for the duration.
+  - **Line of Sight**: Caster may act normally after casting. Allies need not see the caster, only the ray/target, and retain the bonus even if the caster loses line of sight to the target.
   - **Focus**: A small metal or stone tube.
 
 ### Tasha's Hideous Laughter
@@ -118,8 +118,8 @@
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - If the dragon fails its save and does anything other than attack you or move to attack you, it takes a penalty on attack rolls, skill checks, and saving throws by mark strength (Least `-5`, Lesser `-10`, Greater or Siberys `-20`).
-  - Ends immediately if line of sight is broken or if you are disabled, dying, or dead. Multiple *taunt dragon* spells only apply the penalty for the last caster.
+  - **Effect**: On a failed save, if the dragon does anything other than attack or move to attack the caster, it takes a penalty on attack rolls, skill checks, and saving throws by dragonmark strength (Least `-5`, Lesser `-10`, Greater or Siberys `-20`).
+  - **Termination & Stacking**: Ends immediately if line of sight is broken or if the caster is disabled, dying, or dead; multiple *taunt dragon* spells apply only the last caster's penalty.
 
 ### Telekinesis
 - **Source**: *Player's Handbook*, p. 292
@@ -151,7 +151,8 @@
 - **Duration**: 10 minutes/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - You can mentally communicate with all allies within range, though this is one-way communication. (You can send thoughts, but you cannot receive thoughts in response.) Anything you choose to send is received by all creatures you perceive as allies within the emanation (you cannot send thoughts only to certain allies), and they all understand you regardless of language. Allies with Intelligence scores lower than 3 understand basic commands but not complex information (“Attack” is understood, but “Ignore the foot soldiers and attack the spellcasters” gets the same reaction as “Attack”).
+  - **Effect**: One-way mental communication from the caster to all creatures within the emanation perceived as allies (cannot target individual allies; cannot receive replies), understood regardless of language.
+  - **Intelligence Limit**: Allies with Int `< 3` understand basic commands (e.g., "Attack") but not complex instructions.
 
 ### Telepathic Bond, Lesser
 - **Source**: *Spell Compendium*, p. 219; *Expanded Psionics Handbook*, p. 221
@@ -163,7 +164,7 @@
 - **Duration**: 10 minutes/level
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - You forge a telepathic bond with another creature with an Intelligence score of 6 or higher. You can communicate telepathically through the bond regardless of language. No special power or influence is established as a result of the bond. Once the bond is formed, it works over any distance (although not from one plane to another).
+  - **Effect**: Forges a two-way telepathic bond between the caster and one willing creature with Int 6+, allowing communication regardless of language over any distance on the same plane (grants no special power or influence).
 
 ### Telepathy Block
 - **Source**: *Book of Exalted Deeds*, p. 109
@@ -187,7 +188,7 @@
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - Overhear telepathic conversations of up to `1 + Int bonus` chosen creatures per round in languages you understand (blocked by *mind blank*).
+  - **Effect**: Overhear telepathic conversations of up to `1 + Int bonus` chosen creatures per round in languages the caster understands (blocked by *mind blank*).
   - **Sacrifice**: `1d3` Str damage.
 
 ### Teleport
@@ -248,7 +249,7 @@
 - **Components**: V, S
 - **Casting Time**: 1 full round | **Target**: Touched objects or touched willing creatures weighing up to 100 lb./level
 - **Mechanics**:
-  - As [*teleport*](spells-ta-tem.md#teleport), except as noted above. You do not have to teleport yourself when you cast a mass teleport spell.
+  - **Effect**: Functions as [*teleport*](spells-ta-tem.md#teleport), except as noted above; the caster need not teleport personally.
 
 ### Teleport Object
 - **Source**: *Player's Handbook*, p. 293

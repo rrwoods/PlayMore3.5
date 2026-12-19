@@ -8,10 +8,10 @@
 - **Duration**: 1 minute/level (D)
 - **Saving Throw**: No | **Spell Resistance**: No
 - **Mechanics**:
-  - You can temporarily stash small items on the [Plane of Shadow](../../mechanics/great-wheel.md#1-transitive-planes-pp-151154) or permanently dispose of them there. This spell opens a small portal to the Plane of Shadow that is invisible on the Material Plane and appears as a small disk on the Plane of Shadow.
-    - You can reach into the Plane of Shadow through the portal created by shadow cache, but only small, nonliving objects can pass entirely through the hole. The cache can hold up to 30 cubic feet of material, or 250 pounds. You can recover objects placed in the portal throughout the duration of the spell, or by casting another shadow cache later.
-    - A shadow cache remains stationary at the point where you create it. Items placed in a shadow cache can possibly be picked up by natives of the Plane of Shadow, and in any event are slowly moved by the morphic trait of the plane. For every 24 hours that passes, there is a 10% chance each day that objects placed on the Plane of Shadow with shadow cache are gone (either moved or taken).
-    - The spell cannot be cast on the Plane of Shadow itself, but only on planes coexistent with the Plane of Shadow.
+  - **Effect**: Opens a 1-ft.-diameter portal to the [Plane of Shadow](../../mechanics/great-wheel.md#1-transitive-planes-pp-151154) (invisible on Material Plane; small disk on Plane of Shadow) stationary at the point of creation.
+  - **Capacity & Access**: Holds up to `30 cu. ft.` or `250 lb.` of small, nonliving objects. Caster can reach through to store or recover items during the duration, or via a subsequent *shadow cache*.
+  - **Risk**: 10% chance per 24 hours that stored items are lost (moved by planar morphic trait or taken by natives).
+  - **Restriction**: Cannot be cast on the Plane of Shadow itself; only on planes coexistent with it.
 
 ### Shadow Canopy
 - **Source**: *Races of Faerûn*, p. 190
@@ -22,10 +22,10 @@
 - **Duration**: 1 hour/level
 - **Saving Throw**: Will negates or none (object) | **Spell Resistance**: Yes
 - **Mechanics**:
-  - or no (object) You create a field of shadow. The outer surface of the field is impenetrable to normal vision and darkvision, granting 100% concealment to creatures and objects within the spell's area. A creature under the effect of blacklightcannot see through the field.
-    - The interior of the field casts a deep shadow on everything within, reducing normal vision to 5 feet; creatures with darkvision can see normally within the field. Light, including sunlight, cannot penetrate the field. Creatures that would normally be adversely affected by sunlight, such as shades and vampires, are able to function normally within the field.
-    - You can cast the spell on a point in space, but the effect is stationary unless you cast it on a mobile object. You can cast the spell on a creature, and the effect radiates from the creature and moves as it moves. Unattended objects and points in space do not get saving throws or benefit from spell resistance to resist this spell.
-    - Shadow canopycounters or dispels any light spell of equal or lower level. Light spells of equal level have no effect on shadow canopy, but light spells of higher level counter or dispel shadow canopy. Material Component:A handful of coal dust and the dried eyeball of any diurnal creature.
+  - **Concealment & Vision**: Outer surface blocks normal vision and darkvision (100% concealment inside; *blacklight* cannot pierce). Interior reduces normal vision to 5 ft.; darkvision works normally. Blocks all light including sunlight (sunlight-vulnerable creatures such as shades and vampires function normally inside).
+  - **Placement**: Stationary if cast on a point in space; moves with a targeted mobile object or creature. Unattended objects and points in space get no save or SR.
+  - **Interaction**: Counters/dispels any light spell of equal or lower level; unaffected by equal-level light spells, but countered/dispelled by higher-level light spells.
+  - **Material Component**: A handful of coal dust and the dried eyeball of any diurnal creature.
 
 ### Shadow Conjuration
 - **Source**: *Player's Handbook*, p. 276
@@ -67,12 +67,10 @@
 - **Duration**: 1 round/level
 - **Saving Throw**: Will disbelief | **Spell Resistance**: No
 - **Mechanics**:
-  - Creates a shadowy duplicate of yourself (occupying a space identical to yours; not incorporeal, cannot share a space with another creature or object) within range.
-  - Attacks an adjacent target on your turn once per round (starting the round cast) with an attack bonus equal to your BAB + your spell save DC modifier, dealing 1 point of Strength damage per hit.
-  - Each round after the first, you can use a standard action to direct it to attack another target (teleports instantaneously to any legal space within 30 ft.); otherwise it continues attacking the same target.
-  - First time a target is hit, it can attempt a Will save to disbelieve, negating the damage and rendering it immune to further attacks by the *shadow double*.
-  - Can provide a flanking bonus against any creature that has not yet succeeded on its Will save against it; can strike incorporeal creatures, but not ethereal creatures.
-  - AC equals `10 + size modifier + deflection bonus equal to spell save DC modifier`; hit points equal 1/5 of your full normal hit points. Spell ends if reduced to 0 hp or if you create a second *shadow double* while the first still exists.
+  - **Effect**: Creates a shadowy duplicate of the caster in an unoccupied space within range (not incorporeal; cannot share a space with another creature or object).
+  - **Attack**: Attacks an adjacent target once per round on the caster's turn (starting the round cast) at `BAB + spell save DC modifier`, dealing 1 Str damage per hit. Each round after the first, caster may spend a standard action to redirect it to another target (teleports instantaneously to any legal space within 30 ft.); otherwise it continues attacking the same target.
+  - **Disbelief & Flanking**: First hit grants target a Will save to disbelieve (negates damage and renders target immune to further attacks from this *shadow double*). Provides flanking against creatures that have not disbelieved; can strike incorporeal creatures, not ethereal ones.
+  - **Stats & Termination**: `AC = 10 + size modifier + deflection bonus equal to spell save DC modifier`; hp equal `1/5` of caster's full normal hp. Ends if reduced to 0 hp or if caster creates another *shadow double*.
 
 ### Shadow Evocation
 - **Source**: *Player's Handbook*, p. 277
@@ -106,7 +104,8 @@
 - **Duration**: 1 minute/level
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You open a 10-foot-diameter portal onto the Plane of Shadow, allowing you and creatures you designate within range to pass into that area. This does not grant you the ability to open another such portal automatically, so the spell is often used as a temporary hiding place or a method of gaining access to the Plane of Shadow. The portal remains for the duration of the spell, and other creatures can pass through it in either direction if they make a Will save. The portal is invisible from the Material Plane and looks like a white hole on the Plane of Shadow. You must be in a region of heavy shadows to cast shadowfade. The spell can be cast only on a plane coexistent with the [Plane of Shadow](../../mechanics/great-wheel.md#1-transitive-planes-pp-151154), and it cannot be cast on the Plane of Shadow itself.
+  - **Effect**: Opens a 10-ft.-diameter portal onto the [Plane of Shadow](../../mechanics/great-wheel.md#1-transitive-planes-pp-151154) (invisible on Material Plane; white hole on Plane of Shadow). Caster and designated creatures within range pass through freely; other creatures may pass in either direction with a Will save. Does not grant a return portal.
+  - **Restriction**: Must be cast in heavy shadows on a plane coexistent with the Plane of Shadow (cannot be cast on the Plane of Shadow itself).
 
 ### Shadow Form
 - **Source**: *Spell Compendium*, p. 183
@@ -117,7 +116,8 @@
 - **Target**: You
 - **Duration**: 1 minute/level (D)
 - **Mechanics**:
-  - While this spell is in effect, you gain a number of benefits. The shadows wrapping your form grant you a +4 competence bonus on Escape Artist, Hide, and Move Silently checks. Your shadowy form also provides you with concealment. This shadowy concealment is not negated by a see invisibility spell, but a true seeing spell counteracts the effect. Standing within the radius of a daylight spell or in bright natural sunlight temporarily suppresses the concealment effect. In addition, if you have 5 ranks in Escape Artist, you can attempt to slip through a solid object or barrier up to 5 feet thick with a DC 20 Escape Artist check, though doing this ends the spell as soon as the attempt is completed (regardless of success). If you have 10 ranks in Escape Artist, you can attempt to pass through an object or barrier up to 10 feet thick. If you have 15 ranks in Escape Artist, you can attempt to pass through a barrier composed of magical force (or similar magical obstacles).
+  - **Stealth & Concealment**: Grants `+4` competence bonus on Escape Artist, Hide, and Move Silently checks, plus concealment (not negated by *see invisibility*; counteracted by *true seeing*; suppressed in *daylight* radius or bright natural sunlight).
+  - **Barrier Passing**: With 5+ Escape Artist ranks, caster can attempt a `DC 20` Escape Artist check to slip through a solid object/barrier up to 5 ft. thick (10+ ranks: up to 10 ft. thick; 15+ ranks: barriers of magical force or similar obstacles); attempting this ends the spell immediately upon completion regardless of success.
   - **Material Component**: A small piece of black cloth taken from a funeral shroud.
 
 ### Shadow Guardians
@@ -127,7 +127,7 @@
 - **Saving Throw**: Will disbelief (if interacted with)
 - **Mechanics**:
   - Functions as [*phantom guardians*](spells-phantomc-planarbindingg.md#phantom-guardians) (same Components, Casting Time, Range, Effect, Duration, and Spell Resistance), except the figures are partially real.
-  - In addition to brief orders, you can give each guardian a simple trigger that causes it to attack (e.g., approaching within 30 feet or not wearing specific colors). Guardians have no special visual acuity and are easily fooled by invisibility or disguises.
+  - In addition to brief orders, the caster can give each guardian a simple trigger that causes it to attack (e.g., approaching within 30 feet or not wearing specific colors). Guardians have no special visual acuity and are easily fooled by invisibility or disguises.
   - Guardians deal normal damage; against a creature that recognizes a shadow guardian as an illusion, it deals only 50% normal damage.
   - **Shadow Guardian** (regardless of actual size or appearance): Medium construct; HD 4d8; hp 18; Init +1; Spd 30 ft.; AC 17, touch 17, flat-footed 15; Base Atk +2; Grp +4; Atk +4 melee (1d8+2, weapon); AL N; SV Fort +2, Ref +4, Will +4; Str 14, Dex 14, Con —, Int —, Wis 14, Cha 1.
 
@@ -141,10 +141,9 @@
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You create a floating Medium hand made of shadow material. A shadow hand is an opaque gray color, 5 feet long, and 5 feet wide with its fingers outstretched. It can grant total concealment against a single opponent you designate, carry materials as [Tenser’s floating disk](spells-ten-th.md#tensers-floating-disk), or point or gesture as a normal hand does.
-    - The hand has an AC of 18 (+6 natural, +2 deflection) and has half as many hit points as your full normal total. It can be damaged just as [Bigby’s interposing hand](spells-bigbysh-blackb.md#bigbys-interposing-hand) can be, and it makes all saving throws as if it were you. Changing the hand’s task or target is a standard action, and it can move anywhere in range.
-    - If not given any The shadow landscape spell brings a bit of the Plane of Shadow to the Material Plane commands, the hand follows you at your speed, maintaining the same distance from you. The spell ends if the hand moves out of the spell’s range.
-    - If carrying items and commanded to do something else, the hand drops whatever it is holding to complete its task (you can order the hand to rid itself of items gently as a standard action). Unlike Tenser’s floating disk, it does not have to follow you at a fixed distance—you direct where the hand goes.
+  - **Effect**: Creates a floating opaque gray Medium hand (5 ft. × 5 ft.) that can grant total concealment against one designated opponent, carry materials as [*Tenser's floating disk*](spells-ten-th.md#tensers-floating-disk), or point/gesture.
+  - **Stats & Control**: AC 18 (`+6` natural, `+2` deflection), hp equal to half caster's full normal total; damaged as [*Bigby's interposing hand*](spells-bigbysh-blackb.md#bigbys-interposing-hand), saves using caster's bonuses. Changing task/target is a standard action; moves anywhere in range.
+  - **Movement & Carrying**: If uncommanded, follows caster at caster's speed maintaining distance; ends if it leaves range. When given a new task while carrying items, drops them (or sets them down gently as a standard action). Unlike *Tenser's floating disk*, it does not have to follow at a fixed distance.
 
 ### Shadow Landscape
 - **Source**: *Spell Compendium*, p. 184
@@ -156,18 +155,16 @@
 - **Duration**: 24 hours/level (D)
 - **Saving Throw**: Reflex partial; see text | **Spell Resistance**: Yes
 - **Mechanics**:
-  - The spell’s exact effects vary with the terrain upon which it is cast.
-  - Desert: The spell transforms a desert into a place where no one goes willingly. The average temperature increases by 30 degrees, or decreases by 30 degrees if the desert is actually a tundra (see [Cold Dangers and Heat Dangers](../../mechanics/weather.md#2-temperature)). Sandstorms (or snowstorms if in a tundra) blow through a shadow landscape desert on an hourly basis.
-  - Forest: Forests augmented with a shadow landscape spell become frightening places where a canopy of rotting leaves blocks the sun and all the trees are strangely twisted. Spaces with light undergrowth have heavy undergrowth instead, and spaces covered with heavy undergrowth grasp at passersby as if an [entangle](spells-enr-es.md#entangle) spell had been cast on them (save DC equal to the shadow landscape’s DC).
-  - Hill: Even gentle hills become more treacherous under the effect of a shadow landscape spell. Light undergrowth becomes heavy undergrowth in hill terrain, and slopes seem steeper than their elevation would indicate. It takes 2 squares of movement to move uphill on a gradual slope, and 4 squares to move uphill on a steep slope. Cliffs have frequent overhangs and are made of crumbling rock, requiring a DC 25 Climb check to ascend or descend.
-  - Marsh: Marshes seem swampier and more forbidding. Half the undergrowth spaces in the marsh become [quicksand](../../mechanics/natural-hazards.md#5-quicksand).
-  - Mountain: The mountains become places of jagged peaks, slippery slopes, and howling winds. Cliffs and chasms require a DC 25 Climb check to scale. Creatures who fail Climb checks or make loud noises have a 10% chance of starting an [avalanche](../../mechanics/natural-hazards.md#2-avalanches). Altitude effects are one category worse: areas lower than 5,000 feet are treated as the 5,000- to 15,000-foot category, and anything above 5,000 feet is treated as being above 15,000 feet.
-  - Plain: Only natural grasslands change as a result of shadow landscape, but they become wide-open spaces with stands of thick bushes where thunderstorms and tornados are frequent. Half the spaces with undergrowth (light or heavy) grasp at passersby as if an [entangle](spells-enr-es.md#entangle) spell had been cast on them (save DC equal to the shadow landscape’s DC). Underground: Ordinary dungeons aren’t affected by shadow landscape, but naturally occurring caverns are. Natural stone floors take 4 squares of movement per space to enter. Stalagmites cover 10% of the available floor space.
-  - In addition to terrain-specific effects, a shadow landscape spell worsens the weather within the spell’s area. When rolling [random weather](../../mechanics/weather.md#random-weather-table), roll twice and take the higher result. In plains terrain, roll three times and take the highest result. This effect does not apply underground.
-    - You don’t suffer the terrain-specific effects (entangling terrain, hindrances to movement, altitude effects, higher Climb DCs, and so on) of a shadow landscape you created. When you cast shadow landscape, you can designate one creature per four caster levels as a designated traveler.
-    - Creatures so designated don’t suffer the terrain-specific effects of the spell, but they’re still subject to the bad weather. You can also designate one or more animals, plants, or magical beasts native to the spell’s area as shadow guardians of the landscape. You can designate 1 HD of creature per caster level, split up however you like.
-    - For example, a 20th-level druid could designate two treants (7 HD each) and a dire wolf (6 HD) as shadow guardians.
-    - As long as the designated guardians remain within the spell’s area, they have a friendly attitude toward you and the travelers you have designated, and they also gain the following special qualities: resistance to cold 10, darkvision out to 60 feet, damage reduction 5/magic, evasion, and lowlight vision. If the creature already has one or more of these special qualities, use the better value.
+  - **Terrain Effects** (varies by terrain):
+    - *Desert*: Average temperature `+30°F` (`-30°F` in tundra; see [Cold Dangers and Heat Dangers](../../mechanics/weather.md#2-temperature)); hourly sandstorms (or snowstorms in tundra).
+    - *Forest*: Canopy blocks sun; light undergrowth becomes heavy undergrowth; heavy undergrowth acts as [*entangle*](spells-enr-es.md#entangle) (DC = spell DC).
+    - *Hill*: Light undergrowth becomes heavy; gradual uphill slopes cost 2 squares/square, steep uphill slopes cost 4; cliffs require `DC 25` Climb.
+    - *Marsh*: Half of undergrowth spaces become [quicksand](../../mechanics/natural-hazards.md#5-quicksand).
+    - *Mountain*: Cliffs/chasms require `DC 25` Climb; failed Climb checks or loud noises have 10% chance to trigger an [avalanche](../../mechanics/natural-hazards.md#2-avalanches); altitude effects worsen by one category (`<5,000 ft.` treated as `5,000–15,000 ft.`; `>5,000 ft.` treated as `>15,000 ft.`).
+    - *Plain*: Natural grasslands only; half of undergrowth spaces act as [*entangle*](spells-enr-es.md#entangle) (DC = spell DC); frequent thunderstorms and tornadoes.
+    - *Underground*: Natural caverns only (not dungeons); natural stone floors cost 4 squares/space; stalagmites cover 10% of floor space.
+  - **Weather**: Outside underground, roll twice on [random weather](../../mechanics/weather.md#random-weather-table) and take the higher result (three times in plains, taking highest).
+  - **Immunities & Guardians**: Caster and `1 per 4 CL` designated travelers ignore terrain effects (still subject to weather). Caster may designate `1 HD/CL` of native animals, plants, or magical beasts as guardians; while in the area they are friendly to caster and designated travelers and gain cold resistance 10, darkvision 60 ft., DR 5/magic, evasion, and low-light vision (use better value if already possessed).
 
 ### Shadow Mask
 - **Source**: *Spell Compendium*, p. 185
@@ -178,7 +175,9 @@
 - **Target**: You
 - **Duration**: 10 minutes/level (D)
 - **Mechanics**:
-  - You cause a mask of shadows to form around your face. It does not impede your vision, cannot be physically removed, completely hides your features, and protects you against certain attacks. You receive a +4 bonus on saving throws against light or darkness spells and any spells that rely on bright light for damaging effects, such as the flare spell or the fireworks effect of pyrotechnics. You also gain a 50% chance each round to avoid having to make a saving throw against gaze attacks, just as if you averted your eyes. If you avert your eyes while using shadow mask, you get to check twice to see if you avoid having to make the saving throw. When the spell’s duration ends, the shadow mask fades over the course of 1d4 rounds (rather than immediately), giving you time to keep your face hidden by other means. A successful dispel magic cast against a shadow mask effectively ends the spell and causes the same slow fading.
+  - **Effect**: Forms a shadow mask around the caster's face that hides features, cannot be physically removed, and does not impede vision.
+  - **Defenses**: Grants `+4` bonus on saves against light/darkness spells and spells relying on bright light for damage (e.g., *flare*, *pyrotechnics* fireworks). Grants 50% chance each round to avoid gaze-attack saves as if averting eyes (roll twice if actually averting eyes).
+  - **Ending**: Fades over `1d4` rounds when duration ends or when dispelled by *dispel magic*.
   - **Material Component**: A mask of black cloth.
 
 ### Shadow of the Dark Queen
@@ -206,7 +205,8 @@
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: Fortitude negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - The spell temporarily transposes some of the subject’s tissue with shadow-stuff, making the subject partially incorporeal. This partially incorporeal state does not allow the subject to pass through walls or other solid objects. Nonmagical physical attacks directed against the spell’s subject suffer a 50% miss chance. Magical attacks, such as supernatural and spell-like abilities, spells, and magic weapons, suffer a 20% miss chance.
+  - **Effect**: Target becomes partially incorporeal (cannot pass through walls or solid objects).
+  - **Miss Chance**: Nonmagical physical attacks suffer 50% miss chance; magical attacks (spells, SLAs, Su abilities, magic weapons) suffer 20% miss chance.
 
 ### Shadow Radiance
 - **Source**: *Spell Compendium*, p. 185
@@ -218,7 +218,8 @@
 - **Duration**: 1 round/level
 - **Saving Throw**: Will disbelief (if interacted with) | **Spell Resistance**: Yes
 - **Mechanics**:
-  - This spell creates an intensifying illusion of bright light that affects all creatures within the area (except those that are sightless or blinded). Viewers that fail their saving throws see a burst of bright light on the first round and become blinded for 1 round. On subsequent rounds for the rest of the spell’s duration, the affected creatures continue to perceive a bright light. If they take penalties in bright illumination, they take them for the duration of their exposure to this light. Additionally, they are dazzled while in the area of the spell. Those who escape the area of a shadow radiance spell completely recover within 1 round. Those who make their saves and those outside the initial burst see only the equivalent of torchlight emanating from the center of the area.
+  - **Effect**: Sighted creatures in the area that fail their Will save see a burst of bright light, becoming blinded for 1 round, then dazzled and subject to bright-illumination penalties for the remaining duration while inside the area (full recovery 1 round after leaving).
+  - **Save / Outside**: Creatures that succeed on the save or are outside the initial burst see only torchlight.
   - **Material Component**: A flame at least the size of a torch.
 
 ### Shadow Shroud
@@ -231,9 +232,8 @@
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - Negates all penalties or other harmful effects imposed by your light blindness or light vulnerability.
-  - Grants a +5 competence bonus on Hide checks made in areas of shadow or darkness.
-  - Effect is suppressed if you enter the area of a light spell of 3rd level or higher.
+  - **Effect**: Negates all penalties/harmful effects of the caster's light blindness or light vulnerability; grants `+5` competence bonus on Hide checks in shadow or darkness.
+  - **Suppression**: Suppressed while the caster is in the area of a 3rd-level or higher light spell.
 
 ### Shadow Spray
 - **Source**: *Spell Compendium*, p. 186; *Spell Compendium Errata*, p. 1
@@ -245,7 +245,7 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: Fortitude negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You cause a multitude of ribbonlike shadows to instantaneously explode outward from the point of origin. Creatures in the area take 4 points of Strength damage and are dazed for 1 round.
+  - **Effect**: Creatures in the area take `4` points of Strength damage and are dazed for 1 round.
   - **Material Component**: A handful of black ribbons.
 
 ### Shadow Tentacle, Greater

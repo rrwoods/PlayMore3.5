@@ -9,9 +9,9 @@
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
   - Grants a +2 competence bonus on Craft, Disable Device, and Open Lock checks.
-  - Can hold a single object weighing up to 20 lb.; you can grasp or place an object in its grasp as a swift action.
-  - Remains in your square at all times, matches your speed, and travels with you via *dimension door*, *teleport*, etc.; if separated from you, the spell ends.
-  - Hand is ~1 ft. long, has hp equal to half your full normal hp, AC 20 (+4 size, +6 natural), uses your total save bonuses, and takes damage normally.
+  - Can hold a single object weighing up to 20 lb.; the caster can grasp or place an object in its grasp as a swift action.
+  - Remains in the caster's square at all times, matches the caster's speed, and travels with the caster via *dimension door*, *teleport*, etc.; if separated from the caster, the spell ends.
+  - Hand is ~1 ft. long, has hp equal to half the caster's full normal hp, AC 20 (+4 size, +6 natural), uses the caster's total save bonuses, and takes damage normally.
   - **Focus**: A soft glove.
 
 ### Bigby's Interposing Hand
@@ -42,8 +42,8 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: None; see text | **Spell Resistance**: Yes
 - **Mechanics**:
-  - This spell distracts the subject, causing it to immediately provoke attacks of opportunity from creatures threatening its space. The spell allows no saving throw, but a slapped creature can negate the effect with a DC 20 Concentration check.
-  - **Focus:** A leather glove.
+  - **Effect**: Distracts the subject, causing it to immediately provoke attacks of opportunity from creatures threatening its space. No saving throw, but a slapped creature can negate the effect with a DC 20 Concentration check.
+  - **Focus**: A leather glove.
 
 ### Bigby's Striking Fist
 - **Source**: *Player's Handbook II*, p. 103
@@ -56,7 +56,7 @@
 - **Saving Throw**: Reflex partial | **Spell Resistance**: Yes
 - **Mechanics**:
   - Attack bonus equals caster level + key ability modifier + 2 (for the hand's Str 14).
-  - Deals 1d6 nonlethal damage per two caster levels (maximum 5d6) and attempts a bull rush (*PH* 154) with a bonus of +4 plus +1 per two caster levels, knocking the subject back in a direction of your choice without provoking attacks of opportunity.
+  - Deals 1d6 nonlethal damage per two caster levels (maximum 5d6) and attempts a bull rush (*PH* 154) with a bonus of +4 plus +1 per two caster levels, knocking the subject back in a direction of the caster's choice without provoking attacks of opportunity.
   - Successful Reflex save halves damage and negates the bull rush attempt.
   - **Material Component**: Three glass beads.
 
@@ -85,8 +85,8 @@
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
   - Designate a target on casting (retargable as a move action); no effect on Huge or larger creatures.
-  - Each round the target attempts to move, it must make a Strength check (DC 12 + your key ability modifier) or move at half speed.
-  - Hand is ~1 ft. long, has hp equal to half your full normal hp, AC 20 (+4 size, +6 natural), uses your total save bonuses, and takes damage from spells and attacks normally.
+  - Each round the target attempts to move, it must make a Strength check (DC 12 + caster's key ability modifier) or move at half speed.
+  - Hand is ~1 ft. long, has hp equal to half the caster's full normal hp, AC 20 (+4 size, +6 natural), uses the caster's total save bonuses, and takes damage from spells and attacks normally.
   - **Focus**: A soft glove.
 
 ### Big Sky
@@ -99,7 +99,7 @@
 - **Duration**: 1 round/level
 - **Saving Throw**: Will negates (see text) | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You and allies in area gain +2 morale bonus on attack rolls and +4 morale bonus on saves vs. fear.
+  - The caster and allies in area gain a +2 morale bonus on attack rolls and +4 morale bonus on saves vs. fear.
   - Enemies in area who fail a Will save act as if affected by *fear* (new Will save each round; a successful save grants immunity for the duration). Creatures immune to fear are immune to both effects.
 
 ### Billim's Bifrost Bridge
@@ -183,7 +183,8 @@
 - **Duration**: Concentration
 - **Saving Throw**: Reflex negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - The subject can act normally, but it cannot move from its current location. The winds carry its voice away, so it can speak but cannot be heard, and it cannot hear anything but the roar of the winds. This spell distracts spellcasters, and so a Concentration check is required to successfully cast any spell (DC equal to this spell’s DC + the level of the spell being cast). Furthermore, no sonic or languagedependent spells or effects can be cast into or out of the winds (though spells cast by you upon yourself function normally). Ranged attacks made into or out of the winds take a –2 penalty. Binding winds holds flying creatures in midair.
+  - **Movement & Sound**: Subject can act normally, but cannot move from its current location (holds flying creatures in midair). Winds carry its voice away (can speak but cannot be heard) and prevent hearing anything other than the wind's roar.
+  - **Spellcasting & Ranged**: Casting any spell requires a Concentration check (DC equal to this spell's DC + level of spell being cast). No sonic or language-dependent spells or effects can be cast into or out of the winds (spells cast by the subject upon itself function normally). Ranged attacks into or out of the winds take a –2 penalty.
 
 ### Bite of the King
 - **Source**: *Spell Compendium*, p. 28
@@ -195,7 +196,8 @@
 - **Duration**: 1 round/level
 - **Saving Throw**: Fortitude negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - When you cast this spell, you can send a creature to a pocket “stomach” dimension with a successful melee touch attack. The target you touch must make a successful Fortitude save. If it fails its saving throw, the creature is sent to the stomach dimension. The victim takes 2d8+12 points of bludgeoning damage and 12 points of acid damage per round while in the stomach dimension. The victim can cut its way out by using a light slashing or piercing weapon to deal 35 points of damage to the stomach dimension (AC 21). A creature that successfully exits appears to cut its way free from thin air, appearing in a space adjacent to you. Each time you cast this spell, you create a separate temporary stomach dimension.
+  - **Effect**: Successful melee touch attack forces a Fortitude save; failure sends the target to a temporary pocket "stomach" dimension (each casting creates a separate dimension).
+  - **Damage & Escape**: Victim takes 2d8+12 bludgeoning damage and 12 acid damage per round while inside. Victim can cut its way out using a light slashing or piercing weapon to deal 35 damage to the stomach dimension (AC 21), emerging in a space adjacent to the caster.
 
 ### Bite of the Werebear
 - **Source**: *Spell Compendium*, p. 28
@@ -206,7 +208,8 @@
 - **Target**: You
 - **Duration**: 1 round/level
 - **Mechanics**:
-  - You gain a +16 enhancement bonus to Strength, a +2 enhancement bonus to Dexterity, a +8 enhancement bonus to Constitution, and a +7 enhancement bonus to natural armor. Your hands become claws, granting you two claw attacks, and your mouth becomes that of a bear, giving you a bite attack. You can attack with both claws at your full attack bonus, but your bite attack takes a –2 penalty (as if you had the Multiattack feat). Each claw deals 1d8 points of damage (1d6 if you are Small) + your Str modifier, and your bite deals 2d8 points of damage (2d6 if you are Small) + 1/2 your Str modifier. You gain the benefits of the Blind-Fight and Power Attack feats, as well. If your base attack bonus is +6 or higher, you do not gain any additional attacks.
+  - **Bonuses & Feats**: Caster gains +16 enhancement to Str, +2 enhancement to Dex, +8 enhancement to Con, +7 enhancement to natural armor, and the benefits of Blind-Fight and Power Attack.
+  - **Natural Weapons**: Grants two claw attacks (1d8 damage, or 1d6 if Small, + Str modifier; full attack bonus) and a secondary bite attack (2d8 damage, or 2d6 if Small, + 1/2 Str modifier; –2 penalty as if with Multiattack). No additional attacks gained if BAB is +6 or higher.
   - **Material Component**: A tuft of bear fur.
 
 ### Bite of the Wereboar
@@ -218,7 +221,8 @@
 - **Target**: You
 - **Duration**: 1 round/level
 - **Mechanics**:
-  - You gain a +4 enhancement bonus to Strength, a +6 enhancement bonus to Constitution, and a +8 enhancement bonus to natural armor. Your face becomes that of a boar, and you gain a bite attack that deals 1d8 points of damage (or 1d6 points if you are Small) + 1-1/2 times your Str modifier. You also gain the benefit of the Blind-Fight feat. If your base attack bonus is +6 or higher, you do not gain any additional attacks.
+  - **Bonuses & Feats**: Caster gains +4 enhancement to Str, +6 enhancement to Con, +8 enhancement to natural armor, and the benefit of Blind-Fight.
+  - **Natural Weapon**: Grants a bite attack (1d8 damage, or 1d6 if Small, + 1-1/2 Str modifier). No additional attacks gained if BAB is +6 or higher.
   - **Material Component**: Four boar bristles.
 
 ### Bite of the Wererat
@@ -230,8 +234,9 @@
 - **Target**: You
 - **Duration**: 1 round/level
 - **Mechanics**:
-  - You gain a +6 enhancement bonus to Dexterity, a +2 enhancement bonus to Constitution, and a +3 enhancement bonus to natural armor. Your face lengthens into a ratlike snout, and you gain a bite attack that deals 1d4 points of damage (or 1d3 points if you are Small) + 1-1/2 times your Str modifier. You also gain the benefit of the Weapon Finesse feat. If your base attack bonus is +6 or higher, you do not gain any additional attacks.
-  - **Material Component**: A rat’s tail.
+  - **Bonuses & Feats**: Caster gains +6 enhancement to Dex, +2 enhancement to Con, +3 enhancement to natural armor, and the benefit of Weapon Finesse.
+  - **Natural Weapon**: Grants a bite attack (1d4 damage, or 1d3 if Small, + 1-1/2 Str modifier). No additional attacks gained if BAB is +6 or higher.
+  - **Material Component**: A rat's tail.
 
 ### Bite of the Weretiger
 - **Source**: *Spell Compendium*, p. 28
@@ -242,8 +247,9 @@
 - **Target**: You
 - **Duration**: 1 round/level
 - **Mechanics**:
-  - You gain a +12 enhancement bonus to Strength, a +4 enhancement bonus to Dexterity, a +6 enhancement bonus to Constitution, and a +5 enhancement bonus to natural armor. Your hands become claws, granting you two claw attacks, and your mouth becomes that of a tiger, giving you a bite attack. You can attack with both claws at your full base attack bonus, but your bite attack takes a –2 penalty (as if you had the Multiattack feat). Each claw deals 1d8 points of damage (1d6 if you are Small) + your Str modifier, and your bite deals 2d6 points of damage (2d6 if you are Small) + 1/2 your Str modifier. You gain the benefits of the Blind-Fight and Power Attack feats, as well. If your base attack bonus is +6 or higher, you do not gain any additional attacks.
-  - **Material Component**: A tiger’s claw.
+  - **Bonuses & Feats**: Caster gains +12 enhancement to Str, +4 enhancement to Dex, +6 enhancement to Con, +5 enhancement to natural armor, and the benefits of Blind-Fight and Power Attack.
+  - **Natural Weapons**: Grants two claw attacks (1d8 damage, or 1d6 if Small, + Str modifier; full BAB) and a secondary bite attack (2d6 damage, or 2d6 if Small, + 1/2 Str modifier; –2 penalty as if with Multiattack). No additional attacks gained if BAB is +6 or higher.
+  - **Material Component**: A tiger's claw.
 
 ### Bite of the Werewolf
 - **Source**: *Spell Compendium*, p. 29
@@ -254,8 +260,9 @@
 - **Target**: You
 - **Duration**: 1 round/level
 - **Mechanics**:
-  - You gain a +2 enhancement bonus to Strength, a +4 enhancement bonus to Dexterity, a +4 enhancement bonus to Constitution, and a +4 enhancement bonus to natural armor. You gain a bite attack that deals 1d6 points of damage (or 1d4 points if you are Small) + 1-1/2 times your Str modifier. You also gain the benefit of the Blind-Fight feat. If your base attack bonus is +6 or higher, you do not gain any additional attacks.
-  - **Material Component**: A wolf’s tooth.
+  - **Bonuses & Feats**: Caster gains +2 enhancement to Str, +4 enhancement to Dex, +4 enhancement to Con, +4 enhancement to natural armor, and the benefit of Blind-Fight.
+  - **Natural Weapon**: Grants a bite attack (1d6 damage, or 1d4 if Small, + 1-1/2 Str modifier). No additional attacks gained if BAB is +6 or higher.
+  - **Material Component**: A wolf's tooth.
 
 ### Black Bag
 - **Source**: *Book of Vile Darkness*, p. 85
@@ -280,8 +287,7 @@
 - **Duration**: Concentration, up to 1 round/level
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You create a black blade-shaped planar rift about 3 feet long. The blade strikes at any creature within its range, as you desire, starting the round you cast the spell. The blade makes a melee touch attack against its designated target once each round. Its attack bonus is equal to your base attack bonus + your Intelligence bonus or your Charisma bonus (for wizards and sorcerers, respectively).
-  - A black blade of disaster can bring death to any creature it touches Anything hit by the blade is disintegrated if it fails a Fortitude save, taking 2d6 points of damage per caster level (maximum 40d6), or 5d6 points of damage if the saving throw is successful.
-    - The blade can pass through any magical barrier equal to or less than its spell level, but cannot penetrate dead magic areas or an antimagic field. It can harm ethereal and incorporeal creatures as if it were a force effect. The blade always strikes from your direction. It does not get a flanking bonus or help a combatant get one.
-    - If the blade exceeds its range or goes out of your line of sight, the spell ends. You can direct the blade to attack another target as a standard action. A gate spell can be used to counterspell a black blade of disaster. A dimensional anchor spell cast at the blade dispels it automatically.
-    - The blade cannot be harmed by physical attacks, but dispel magic, a sphere of annihilation, or a rod of cancellation can affect it. Its touch attack AC is 13.
+  - **Attack**: Creates a ~3-ft. black blade-shaped planar rift that makes one melee touch attack per round against a designated target within range (starting on the round cast; retargeting is a standard action). Attack bonus equals caster's BAB + Int (wizard) or Cha (sorcerer) modifier.
+  - **Damage**: Hit disintegrates target on a failed Fortitude save, dealing 2d6 damage/caster level (max 40d6), or 5d6 damage on a successful save.
+  - **Properties**: Passes through any magical barrier of spell level <= 9th (cannot penetrate dead magic areas or *antimagic field*); harms ethereal and incorporeal creatures as a force effect. Always strikes from the caster's direction; cannot flank or grant flanking. Ends if it exceeds range or leaves caster's line of sight.
+  - **Countermeasures**: Immune to physical attacks (touch AC 13); affected by *dispel magic*, *sphere of annihilation*, or *rod of cancellation*. *Dimensional anchor* cast at the blade dispels it automatically; *gate* can counterspell it.

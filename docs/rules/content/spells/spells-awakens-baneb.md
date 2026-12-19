@@ -9,7 +9,7 @@
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
   - Requires a DC 18 Will save by the caster to succeed; awakened sand is friendly and serves in specific tasks if communicated.
-  - Statistics as a Huge animated object with land speed `40 ft.`, burrow speed `20 ft.`, `[Earth]` subtype, Int/Wis/Cha `3d6`, and immunity to polymorphing; speaks one language you know plus one per Int bonus.
+  - Statistics as a Huge animated object with land speed `40 ft.`, burrow speed `20 ft.`, `[Earth]` subtype, Int/Wis/Cha `3d6`, and immunity to polymorphing; speaks one language known by the caster plus one per Int bonus.
   - **Engulf (Ex)**: Standard action (no slam that round) to move over Large or smaller opponents; opponents may make AoOs (forgoing save) or attempt a DC 19 Reflex save (Str-based; success pushes back/aside). Engulfed foes are grappled, take `1d6+3` damage each subsequent round, and risk [suffocation](../../mechanics/suffocation.md#suffocation).
   - Amorphous; passing through an opening two size categories smaller takes a full-round action.
   - **XP Cost**: 500 XP.
@@ -36,10 +36,9 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: None (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - This spell grants intelligence to mindless undead such as skeletons and zombies. Undead creatures with Intelligence scores are unaffected. A mindless undead gains an Intelligence score of 1d6+4, subject to the limitation that an undead cannot be more intelligent than is typical of a living creature of the same kind.
-    - A dog skeleton simply has Intelligence 2 (no roll needed), while an orc skeleton makes the die roll but can’t have more than Intelligence 8. (See [Improving Monsters](../../mechanics/improving-monsters.md#creature-improvement-by-type-table-41) for information on skills and feats the creature gains.) Undead regain the armor and weapon proficiencies they had in life (assume the undead were formerly warriors unless the DM specifies otherwise) and will don armor and take up weapons while obeying your commands.
-    - A zombie fighter can wear any armor and wield any simple or martial weapon, and a warhorse zombie can wear any armor. Undead also regain any extraordinary racial abilities they had in life, such as poison or scent. Awakened undead gain a +2 profane bonus on their Will saving throws to resist control undead.
-    - Awakened undead also gain +2 turn resistance (or retain their own turn resistance, if any, and if it is better than +2).
+  - **Intelligence**: Mindless undead (skeletons, zombies; intelligent undead unaffected) gain Int `1d6+4`, capped at the typical Int of a living creature of that kind (e.g., dog skeleton = 2 without roll; orc skeleton = max 8); see [Improving Monsters](../../mechanics/improving-monsters.md#creature-improvement-by-type-table-41) for skills/feats.
+  - **Proficiencies & Abilities**: Regain armor/weapon proficiencies from life (assumed warrior unless specified; will don armor and wield weapons while obeying caster) and extraordinary racial abilities from life (e.g., poison, scent).
+  - **Defenses**: Gain `+2` profane bonus on Will saves vs. *control undead* and `+2` turn resistance (or retain own if higher).
   - **Material Component**: A humanoid finger bone.
   - **XP Cost**: 250 XP.
 
@@ -67,7 +66,8 @@
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - A driving rain falls around you. It falls in a fixed area once created. The storm reduces hearing and visibility, resulting in a –4 penalty on Listen, Spot, and Search checks. It also applies a –4 penalty on ranged attacks made into, out of, or through the storm. Finally, it automatically extinguishes any unprotected flames and has a 50% chance to extinguish protected flames (such as those of lanterns). The rain damages chaotic creatures, dealing 2d6 points of damage per round (chaotic outsiders take double damage). In addition, each round, a gout of acid strikes a randomly selected chaotic outsider within the spell’s area, dealing 5d6 points of acid damage. After the spell’s duration expires, the water disappears.
+  - **Area Penalties**: Downpour falls in a fixed area, imposing a `-4` penalty on Listen, Spot, and Search checks and a `-4` penalty on ranged attacks into, out of, or through the storm; extinguishes unprotected flames and has a 50% chance to extinguish protected flames (e.g., lanterns).
+  - **Damage**: Deals `2d6` damage/round to chaotic creatures (double to chaotic outsiders); each round, an acid gout strikes one randomly selected chaotic outsider in the area for `5d6` acid damage. Water disappears when duration expires.
   - **Material Component**: A flask of axiomatic water (see the axiomatic water spell, below).
 
 ### Axiomatic Water
@@ -80,7 +80,8 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: Will negates (object) | **Spell Resistance**: Yes (object)
 - **Mechanics**:
-  - This transmutation imbues a flask (1 pint) of water with the order of law, turning it into axiomatic water. Axiomatic water damages chaotic outsiders the way holy water damages undead and evil outsiders. A flask of axiomatic water can be thrown as a splash weapon. Treat this attack as a ranged touch attack with a range increment of 10 feet. A flask breaks if thrown against the body of a corporeal creature, but to use it against an incorporeal creature, the bearer must open the flask and pout the axiomatic water out onto the target. Thus, a character can douse an incorporeal creature with axiomatic water only if he is adjacent to it. Doing so is a ranged touch attack that does not provoke attacks of opportunity. A direct hit by a flask of axiomatic water deals 2d4 points of damage to a chaotic outsider. Each such creature within 5 feet of the point where the flask hits takes 1 point of damage from the splash.
+  - **Effect**: Imbues 1 pint (flask) of water with law; functions as a splash weapon (ranged touch attack, 10-ft. range increment) against chaotic outsiders.
+  - **Damage & Incorporeal Use**: Direct hit deals `2d4` damage (`1` splash damage within 5 ft.) to chaotic outsiders. Flask breaks on corporeal targets; against incorporeal targets, bearer must be adjacent and pour it out (ranged touch attack, no AoO).
   - **Material Component**: 5 pounds of powdered iron and silver (worth 25 gp).
 
 ### Ayailla's Radiant Burst
@@ -104,7 +105,7 @@
 - **Target**: You
 - **Duration**: Instantaneous
 - **Mechanics**:
-  - You alter one of your prepared spells (3rd level or lower) so that you can cast it two additional times (3 times total) before it is expended. Each casting requires components or XP as normal. Preparing a different spell in that slot forfeits remaining castings; cannot be cast more than once on the same prepared spell.
+  - **Effect**: Alters one prepared spell (3rd level or lower) so it can be cast two additional times (3 total) before being expended; each casting requires normal components/XP. Preparing a different spell in that slot forfeits remaining castings; cannot be cast more than once on the same prepared spell.
 
 ### Babau Slime
 - **Source**: *Spell Compendium*, p. 22
@@ -116,10 +117,8 @@
 - **Duration**: 1 minute/level
 - **Saving Throw**: Fortitude negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - This demon-inspired transmutation causes the subject to secrete a slimy red layer of jelly that coats its skin, armor, and equipment. A creature that strikes a slime-protected subject with an unarmed strike, a touch attack (including a touch spell), or a natural weapon takes 1d8 points of acid damage. Any creature in a grapple with the target of babau slime takes 1d8 points of acid damage at the beginning of its turn.
-  - Arcane
-  - **Material Component**: A drop of babau slime.
-  - Backbiter turns a weapon against its wielder
+  - **Effect**: Subject secretes a red slime coating skin, armor, and gear; creatures striking it with an unarmed strike, touch attack (including touch spells), or natural weapon take `1d8` acid damage. Creatures grappling the subject take `1d8` acid damage at the start of their turn.
+  - **Arcane Material Component**: A drop of babau slime.
 
 ### Backbiter
 - **Source**: *Spell Compendium*, p. 23
@@ -131,7 +130,8 @@
 - **Duration**: 1 round/level or until discharged
 - **Saving Throw**: Will negates; see text | **Spell Resistance**: Yes (object)
 - **Mechanics**:
-  - You cast this spell on any melee weapon. The next time that weapon is used to make a melee attack, its shaft twists around so that the weapon strikes the wielder instead. The weapon hits automatically, and no attack roll is made. The wielder gets no warning or knowledge of the spell’s effect on his weapon, and although he makes the attack, the self-dealt damage can’t be consciously reduced (though damage reduction applies) or changed to nonlethal damage. Once the weapon attacks its wielder (whether successfully or not), the spell is discharged. Magic weapons targeted by this spell receive a Will save. An item in a creature’s possession uses its own Will save bonus or its wielder’s bonus, whichever is higher.
+  - **Effect**: On the target melee weapon's next melee attack, it twists to strike its wielder instead (hits automatically, no attack roll; wielder has no warning and cannot consciously reduce damage or deal nonlethal damage, though DR applies), discharging the spell.
+  - **Save**: Magic weapons receive a Will save; attended items use their own or their wielder's Will save bonus, whichever is higher.
   - **Focus**: A dagger.
 
 ### Backblast
@@ -144,7 +144,7 @@
 - **Duration**: Until expended or 10 minutes/level (D)
 - **Saving Throw**: — | **Spell Resistance**: —
 - **Mechanics**:
-  - Functions like [*spell turning*](spells-spelli-spellv.md#spell-turning) (DM secretly rolls 1d4+2 spell levels turned), but affects only `[Fire]` spells targeted on you (not effect, area, or touch spells).
+  - Functions like [*spell turning*](spells-spelli-spellv.md#spell-turning) (DM secretly rolls 1d4+2 spell levels turned), but affects only `[Fire]` spells targeted on the caster (not effect, area, or touch spells).
   - Grants fire resistance 10 until the end of the round in which the turning effect ends.
 
 ### Backlash
@@ -166,7 +166,8 @@
 - **Area**: Cone
 - **Duration**: Instantaneous | **Saving Throw**: None (see text) | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You create a deep, resonant vibration that can shake creatures off their feet as if they were being tripped. Make a single Strength check as if your Strength were 20. Creatures in the area make individual opposed Dexterity or Strength checks against your roll. Those who fail are tripped and fall prone. Those who succeed are unaffected, but cannot make a trip attack against you in response to this spell. Unlike a regular trip attack, you may trip any creature touching the ground, regardless of size. You cannot use the Improved Trip feat to immediately make a melee attack against a creature you have tripped with this spell.
+  - **Effect**: Creates a sonic cone that trips creatures touching the ground regardless of size; caster makes one Strength check as if Str 20, opposed by each target's Dexterity or Strength check.
+  - **Resolution**: Targets failing the check are tripped and fall prone; targets succeeding cannot make a reactive trip attempt against the caster. Caster cannot use Improved Trip to make an immediate melee attack against tripped targets.
 
 ### Balancing Lorecall
 - **Source**: *Spell Compendium*, p. 23
@@ -176,12 +177,10 @@
 - **Target**: You
 - **Duration**: 1 minute/level (D)
 - **Mechanics**:
-  - You gain a +4 insight bonus on Balance checks. If you have sufficient ranks in the Balance skill, you can even balance on an otherwise-impossible surface with a DC 20 Balance check.
-    - If you have 5 or more ranks in Balance, you can balance on vertical surfaces; the normal modifier for a sloped or angled surface no longer applies to you, though other DC modifiers (such as for a slippery surface) do apply. If you balance on a vertical surface, you can move up or down as if you were climbing.
-    - However, you are not actually climbing, so you can make attacks normally, retain your Dexterity bonus to Armor Class, and generally follow the rules of the Balance skill rather than the Climb skill. If you have 10 or more ranks in Balance, you can balance on liquids, semisolid surfaces such as mud or snow, or similar surfaces that normally couldn’t support your weight.
-    - For each consecutive round that you begin balanced on a particular surface of this sort, the DC of your Balance check increases by 5. As with all uses of the Balance skill, you move at half speed unless you decide to use the accelerated movement option (thereby increasing the DC of the Balance check by 5).
-  - Arcane
-  - **Material Component**: A thin, 3-inch-long wooden dowel.
+  - **Skill Bonus**: Grants a `+4` insight bonus on Balance checks; sufficient Balance ranks allow balancing on normally impossible surfaces (DC 20).
+  - **5+ Ranks**: Can balance on vertical surfaces (slope/angle modifiers do not apply, though other modifiers like slippery surfaces still apply) and move up/down as if climbing while retaining Dex bonus to AC and ability to attack normally.
+  - **10+ Ranks**: Can balance on liquids, mud, snow, or similar nonsupportive surfaces; Balance DC increases by `+5` for each consecutive round begun on such a surface. Moves at half speed unless using accelerated movement (`+5` DC).
+  - **Arcane Material Component**: A thin, 3-inch-long wooden dowel.
 
 ### Baleful Blink
 - **Source**: *Player's Handbook II*, p. 102
@@ -223,7 +222,7 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Two target creatures, of which you can be one, instantly swap positions. A solid object such as the ground, a bridge, or a rope must connect the creatures. Both subjects must be within range. Objects carried by the creatures (up to the creatures’ maximum loads) go with them, but other creatures do not, even if they are carried. The movement is instantaneous and does not provoke attacks of opportunity. If either creature succeeds on its Will save, the spell is negated.
+  - **Effect**: Two target creatures within range (caster may be one) instantly swap positions if connected by a solid object (ground, bridge, rope); movement is instantaneous and provokes no AoOs. Carried objects up to max load travel with them, but carried creatures do not; either creature succeeding on its Will save negates the spell.
 
 ### Ball Lightning
 - **Source**: *Spell Compendium*, p. 23
@@ -235,7 +234,8 @@
 - **Duration**: 1 round/level
 - **Saving Throw**: Reflex negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You create a 5-foot-diameter ball of concentrated electricity that rolls in whichever direction you point, dealing electricity damage to creatures it strikes. It moves 30 feet per round. As part of this movement, it can ascend or jump up to 30 feet to strike a subject. If it enters a space with a creature, it stops moving for the round and deals 1d6 points of electricity damage per caster level (maximum 15d6), though a successful Reflex save negates that damage. The ball moves as long as you actively direct it (a move action for you), otherwise it merely stays at rest, damaging any creature in its space. It cannot push aside unwilling creatures or batter down large obstacles. The lightning winks out if it exceeds the spell’s range.
+  - **Movement**: Creates a 5-ft.-diameter ball of electricity moving `30 ft./round` (can ascend/jump up to `30 ft.`) when directed by the caster (move action); otherwise remains stationary. Cannot push unwilling creatures or batter large obstacles; winks out if exceeding range.
+  - **Damage**: Entering a creature's space stops its movement for the round and deals `1d6` electricity damage per caster level (max `15d6`; Reflex negates); also damages creatures in its space while stationary.
   - **Material Component**: A handful of copper and iron pellets.
 
 ### Balor Nimbus
@@ -247,9 +247,8 @@
 - **Target**: You
 - **Duration**: 1 round/level
 - **Mechanics**:
-  - The flames created by this spell do not harm you or any equipment you carry or wear. Each round, the flames deal 6d6 points of fire damage to any creature grappling you (or any creature you grapple) on your turn.
-  - Arcane
-  - **Material Component**: A pinch of soot.
+  - **Effect**: Harmlessly surrounds caster and equipment in flames, dealing `6d6` fire damage each round on the caster's turn to any creature grappling or grappled by the caster.
+  - **Arcane Material Component**: A pinch of soot.
 
 ### Bands of Steel
 - **Source**: *Spell Compendium*, p. 24
@@ -288,7 +287,7 @@
 - **Duration**: 1 round/level
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - Weapon gains +5 enhancement bonus on attack and damage rolls, plus *bane* quality (+7 enhancement bonus on attack and damage, +2d6 damage) against one of your favored enemy types.
-  - Canceled 1 round after weapon leaves your hand; max one *bane bow* active at a time.
+  - Weapon gains +5 enhancement bonus on attack and damage rolls, plus *bane* quality (+7 enhancement bonus on attack and damage, +2d6 damage) against one of the caster's favored enemy types.
+  - Canceled 1 round after weapon leaves the caster's hand; max one *bane bow* active at a time.
   - Supersedes existing magic weapon enhancements/powers for duration; does not stack with other weapon-modifying spells or masterwork attack bonus; does not work on artifacts.
   - Ammunition fired loses its own magic qualities (using *bane bow*'s instead) but retains material qualities (e.g., silver) for overcoming DR.

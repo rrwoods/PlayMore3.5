@@ -9,7 +9,7 @@
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
   - Grants an enhancement bonus to natural armor (+2 at 1st–5th, +3 at 6th–8th, +4 at 9th–11th, +5 at 12th+); stacks with base natural armor (0 if none), not with other enhancement bonuses to natural armor.
-  - **Focus**: A tattoo of a lizard on your skin.
+  - **Focus**: A tattoo of a lizard on the caster's skin.
 
 ### Scales of the Sealord
 - **Source**: *Stormwrack*, p. 121
@@ -21,7 +21,7 @@
 - **Duration**: 1 hour/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - Swim speed increases by `+10 ft.` (or gain a `15 ft.` swim speed if you had none, with `+8` racial bonus on Swim checks to perform special actions/avoid hazards, always take 10 on Swim, and run while swimming in a straight line).
+  - Swim speed increases by `+10 ft.` (or gain a `15 ft.` swim speed if the caster had none, with `+8` racial bonus on Swim checks to perform special actions/avoid hazards, always take 10 on Swim, and run while swimming in a straight line).
   - Gain a natural armor bonus of `+1` per 3 caster levels (max `+5`), and an equal penalty on Charisma-based checks with nonaquatic creatures.
   - Material Component: Handful of thick scales.
 
@@ -32,13 +32,8 @@
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action
 - **Mechanics**:
-  - Range: Close (25 ft. + 5 ft./2 levels)
-  - Effect: Ray
-  - Duration: 1 minute/level (D)
-  - Saving Throw: None
-  - Spell Resistance: Yes
-  - As you cast this spell, the snakeskin vaporizes. A dull gray ray projects from your hand. Where the ray strikes, your foe’s skin seems brittle and more frail.
-  - You must succeed on a ranged touch attack with the ray to strike a target. The subject’s natural armor bonus is reduced by 1 point per three caster levels (maximum reduction 5 points at 15th level). This spell can’t reduce a creature’s natural armor bonus to less than 0, nor does it have any effect on an enhancement bonus to natural armor (such as that granted by the barkskin spell).
+  - **Parameters**: Range `Close (25 ft. + 5 ft./2 levels)`; Effect `Ray`; Duration `1 minute/level (D)`; Saving Throw `None`; Spell Resistance `Yes`.
+  - **Effect**: Ranged touch attack reduces target's natural armor bonus by `1 per 3 caster levels` (max `5` at 15th level; cannot reduce below 0; does not affect enhancement bonuses to natural armor such as *barkskin*).
   - **Material Component**: A shed snakeskin.
 
 ### Scare
@@ -77,7 +72,7 @@
 - **Saving Throw**: Will negates | **Spell Resistance**: No
 - **Mechanics**:
   - Creates four mobile 5-ft.-square, 10-ft.-tall cylinders of magical darkness ("glooms") that move randomly at ground level within the area, granting concealment to/from engulfed creatures.
-  - Free action on your turn to direct a gloom to attach to a target (Will negates and dissipates gloom; failure surrounds target in magical darkness for the duration).
+  - Free action on the caster's turn to direct a gloom to attach to a target (Will negates and dissipates gloom; failure surrounds target in magical darkness for the duration).
 
 ### Scattering Trap
 - **Source**: *Player's Handbook II*, p. 123
@@ -103,8 +98,7 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: See text | **Spell Resistance**: No
 - **Mechanics**:
-  - You can point to a collection of little, unsecured items and cause them to fly off in all directions simultaneously. The spray of items creates a burst with a 10-foot radius.
-  - If the items are fairly hard or sharp (such as stones, sling bullets, coins, or the like), creatures in the burst take 1d8 points of damage. A successful Reflex save negates this damage. Eggs, fruit, and other soft objects can be used, but the damage then dealt is nonlethal damage.
+  - **Effect**: Causes targeted unsecured items to fly outward in a 10-ft.-radius burst, dealing `1d8` damage (Reflex negates). Hard/sharp items (stones, coins, sling bullets) deal lethal damage; soft items (eggs, fruit) deal nonlethal damage.
 
 ### Scent
 - **Source**: *Spell Compendium*, p. 180
@@ -116,7 +110,7 @@
 - **Duration**: 10 minutes/level
 - **Saving Throw**: None | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - You give the creature touched the scent ability (MM 314).
+  - Grants the touched creature the scent ability (*MM* 314).
   - **Material Component**: A sprinkle of mustard and pepper.
 
 ### Scholar's Touch
@@ -128,8 +122,7 @@
 - **Target**: One book/round
 - **Duration**: Concentration, up to 1 round/level
 - **Mechanics**:
-  - Touch a book or scroll and absorb the knowledge within as if you had read it completely once (solid reading, not deep study or perfect recall).
-  - Has no effect if you cannot read the language of the source.
+  - **Effect**: Touching a book or scroll absorbs its knowledge as if read once completely (solid reading, not deep study or perfect recall); no effect if the caster cannot read the language.
   - Cannot be used to prepare spells, cast magical scrolls, or read magical books (such as a *tome of understanding*).
   - **Material Component**: A scrap of parchment and a pinch of tinder.
   - **Focus**: A thin crystal disc.
@@ -173,7 +166,7 @@
 - **Target**: You
 - **Duration**: 1 minute/level
 - **Mechanics**:
-  - This spell transforms your natural armor bonus to Armor Class into a deflection bonus to your Armor Class. While your overall Armor Class might not change, the deflection bonus applies to melee touch attacks and ranged touch attacks, including incorporeal touch attacks. If you have no natural armor bonus, this spell has no effect.
+  - Converts the caster's natural armor bonus to AC into a deflection bonus to AC (applies to melee, ranged, and incorporeal touch attacks); no effect if caster has no natural armor bonus.
 
 ### Scintillating Sphere
 - **Source**: *Spell Compendium*, p. 181
@@ -238,8 +231,9 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: Fortitude negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - The target creatures are infected with a vile disease unless they succeed on a Fortitude save. Once it has infected a creature, the disease immediately deals 1d6 points of Strength and Dexterity damage, and it deals the same damage each subsequent day. A creature is allowed an additional saving throw each day to avoid that day’s damage. As with mummy rot (DMG 292), successful saves do not allow the creature to recover. The symptoms persist until the creature finds some magical means to remove the disease. The disease can be removed by first casting break enchantment or remove curse on the subject (requiring a DC 20 caster level check for either spell), after which a remove disease, heal, or similar spell will cure the victim.
-  - **Focus**: A black whip or riding crop, which is cracked in the direction of the intended victims during the casting of the spell.
+  - **Effect**: Targets failing a Fortitude save contract a vile disease dealing `1d6` Str and `1d6` Dex damage immediately and each subsequent day (daily Fortitude save avoids that day's damage, but successful saves do not cure it, as *mummy rot*, *DMG* 292).
+  - **Cure**: Requires *break enchantment* or *remove curse* (`DC 20` caster level check), followed by *remove disease*, *heal*, or similar spell.
+  - **Focus**: A black whip or riding crop cracked toward the victims during casting.
 
 ### Scourge of Force
 - **Source**: *Champions of Ruin*, p. 34
@@ -251,7 +245,7 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Make a melee touch attack for each tendril at your highest attack bonus; each hit deals 1d8 + 1/2 CL force damage (max 1d8+5). Multiple tendrils may target the same foe.
+  - Make a melee touch attack for each tendril at the caster's highest attack bonus; each hit deals `1d8 + 1/2 CL` force damage (max `1d8+5`). Multiple tendrils may target the same foe.
 
 ### Scramble Portal
 - **Source**: *Spell Compendium*, p. 181; *Spell Compendium Errata*, p. 1
@@ -263,7 +257,7 @@
 - **Duration**: 1 round/level
 - **Saving Throw**: None (for portal) | **Spell Resistance**: No
 - **Mechanics**:
-  - You randomize the destination of one interplanar gate or portal for the duration of the spell. Anyone who passes through the portal from either side is sent to a random plane instead of the portal’s normal destination.
+  - **Effect**: Randomizes the destination of one interplanar gate or portal; anyone passing through from either side is sent to a random plane instead of the normal destination.
   - **Material Component**: A cracked mirror.
 
 ### Scramble True Position

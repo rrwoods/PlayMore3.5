@@ -8,7 +8,8 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: Fortitude partial | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You must succeed on a ranged touch attack with the ray to strike a target. A blast of force deals 1d6 points of damage per two caster levels (maximum 5d6). In addition, a successful hit forces the subject to make a Fortitude save or be knocked prone (size and stability modifiers apply to the saving throw as if the spell were a bull rush).
+  - **Attack & Damage**: Ranged touch attack; deals 1d6 damage per two caster levels (max 5d6).
+  - **Knockdown**: On a hit, target must succeed on a Fortitude save or be knocked prone (size and stability modifiers apply to the saving throw as if the spell were a bull rush).
 
 ### Blast of Sand
 - **Source**: *Sandstorm*, p. 112
@@ -100,7 +101,7 @@
 - **Duration**: 1 minute/level
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: No
 - **Mechanics**:
-  - This spell grants your allies within the spread a +2 morale bonus on ranged attack rolls.
+  - **Bonus**: Grants allies within the spread a +2 morale bonus on ranged attack rolls.
 
 ### Blessed Sight
 - **Source**: *Book of Exalted Deeds*, p. 92
@@ -122,8 +123,8 @@
 - **Target**: You
 - **Duration**: 1 round/level
 - **Mechanics**:
-  - You gain damage reduction 10/magic for the spell’s duration.
-  - **Material Component**: A canary feather, which is flung into the air.
+  - **Defense**: Caster gains damage reduction 10/magic.
+  - **Material Component**: A canary feather, flung into the air.
 
 ### Blessing of the Righteous
 - **Source**: *Player's Handbook II*, p. 104
@@ -135,7 +136,7 @@
 - **Duration**: 1 round/level
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - You and your allies' melee and ranged attacks deal an extra 1d6 points of holy damage and are considered good-aligned for overcoming damage reduction.
+  - **Effect**: Caster's and allies' melee and ranged attacks deal an extra 1d6 holy damage and are considered good-aligned for overcoming damage reduction.
 
 ### Blessing of the Snake Mother
 - **Source**: *Ghostwalk*, p. 49
@@ -211,7 +212,7 @@
 - **Target**: You
 - **Duration**: 1 round/level
 - **Mechanics**:
-  - Humanoids within 60 ft. who look directly at you must succeed on a Fortitude save or be permanently blinded (as *blindness*). Suppress or resume as a free action.
+  - Humanoids within 60 ft. who look directly at the caster must succeed on a Fortitude save or be permanently blinded (as *blindness*). Suppress or resume as a free action.
   - **Abstinence Component**: Abstain from sexual intercourse for 1 week before casting.
 
 ### Blinding Breath
@@ -219,7 +220,7 @@
 - **School**: Transmutation \[Light\]
 - **Level**: Sorcerer/Wizard 4
 - **Mechanics**:
-  - The blessed aim spell grants all of a blackguard’s nearby allies a better chance to hit with ranged attacks This spell functions like [breath flare](spells-boner-bril.md#breath-flare), except that targets that fail their saving throws against your breath weapon are permanently blinded, rather than dazzled.
+  - Functions like [breath flare](spells-boner-bril.md#breath-flare), except targets that fail their saving throws against the caster's breath weapon are permanently blinded rather than dazzled.
 
 ### Blinding Color Surge
 - **Source**: *Player's Handbook II*, p. 104
@@ -232,7 +233,7 @@
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
   - Target creature must make a Will save or be blinded for 1 round.
-  - You gain the benefit of *invisibility* for the spell's duration, even if the target succeeds on its save or its SR protects it.
+  - Caster gains the benefit of *invisibility* for the spell's duration, even if the target succeeds on its save or its SR protects it.
   - **Focus**: A small prism.
 
 ### Blinding Glory
@@ -258,8 +259,8 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You spit caustic saliva into your target’s eyes with a successful ranged touch attack. A –4 penalty applies to the attack roll. The subject is blinded until it can wash its eyes with water or some other rinsing fluid, which requires a standard action.
-  - This spell has no effect on creatures without eyes or creatures that don’t depend on eyes for vision.
+  - **Attack & Blindness**: Ranged touch attack with a –4 penalty; hit blinds the target until it washes its eyes with water or other rinsing fluid (a standard action).
+  - **Immunity**: No effect on creatures without eyes or creatures that do not depend on eyes for vision.
 
 ### Blindness/Deafness
 - **Source**: *Player's Handbook*, p. 206

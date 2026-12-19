@@ -8,11 +8,11 @@
 - **Duration**: 24 hours/level
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You turn a humanoid into a creature resembling a [drider](../monsters/monsters-dreadr-dri.md#drider-cr-7) that obeys your mental commands. The transmuted subject gains a spider’s body with a humanoid head, arms, and torso, just like a drider. The subject has a drider’s speed, natural armor, bite attack, and poison (but see below).
-    - The subject gains a +4 bonus to Strength, Dexterity, and Constitution. The subject becomes size Large, with a space of 10 feet and a reach of 5 feet. The subject gains a –1 penalty to AC and on attack rolls due to size.
-    - The subject retains its Intelligence, Wisdom, and Charisma scores, level and class, hit points (despite any change in Constitution), alignment, base attack bonus, and base saves. (New Strength, Dexterity, and Constitution scores might affect final Armor Class, attack, and save bonuses.) The subject’s equipment remains and continues to function as long as it fits a drider’s body shape.
-    - Otherwise it is subsumed into the new form and ceases to function for the duration of the spell. Retained items include anything worn on the upper body (head, neck, shoulders, hands, arms, and waist). Nonfunctioning items include anything worn on the legs, feet, or the whole body (armor, robes, vestments, and boots).
-    - The subject’s bite delivers a poison with a Fortitude save DC of 16 + your Wisdom bonus. Initial and secondary damage is 1d6 points of Strength damage. Your control over the subject is like that provided by a [dominate person](spells-dol-doublesp.md#dominate-person) spell. (You telepathically control the creature as long as it remains within range.)
+  - **Form**: Transmutes target into a Large [drider](../monsters/monsters-dreadr-dri.md#drider-cr-7)-like creature (10-ft. space, 5-ft. reach) with drider speed, natural armor, bite attack, and poison; gains `+4` Str, `+4` Dex, `+4` Con, and `-1` size penalty to AC and attack rolls.
+  - **Retained Traits**: Retains Int, Wis, Cha, level, class, hp (unaffected by Con change), alignment, BAB, and base saves (new Str/Dex/Con modify final AC, attack, and save bonuses).
+  - **Equipment**: Upper-body items (head, neck, shoulders, hands, arms, waist) remain and function; leg, foot, and full-body items (armor, robes, vestments, boots) are subsumed and nonfunctional.
+  - **Poison**: Bite delivers poison (Fortitude DC `16 + caster's Wis modifier`; initial and secondary damage `1d6` Str).
+  - **Control**: Telepathic control within range as [*dominate person*](spells-dol-doublesp.md#dominate-person).
 
 ### Spider Form
 - **Source**: *Drow of the Underdark*, p. 63
@@ -24,7 +24,7 @@
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - As [*lesser spider form*](spells-spidercu-spiritn.md#spider-form-lesser), except you assume the form and abilities of a Large fiendish [monstrous spider](../monsters/monsters-monstrousscorpionl-monstrousspiders.md#monstrous-spider-large-cr-2) and are treated as having 4 Hit Dice for adjudicating fiendish template special abilities.
+  - As [*lesser spider form*](spells-spidercu-spiritn.md#spider-form-lesser), except the caster assumes the form and abilities of a Large fiendish [monstrous spider](../monsters/monsters-monstrousscorpionl-monstrousspiders.md#monstrous-spider-large-cr-2) and counts as having `4` HD for adjudicating fiendish template special abilities.
 
 ### Spiderform
 - **Source**: *Spell Compendium*, p. 201
@@ -35,10 +35,10 @@
 - **Target**: You
 - **Duration**: 1 hour/level (D)
 - **Mechanics**:
-  - You can polymorph into a [drider](../monsters/monsters-dreadr-dri.md#drider-cr-7) or a Tiny, Small, Medium, or Large [monstrous spider](../monsters/monsters-monstrousspidert-mork.md#monstrous-spider-tiny-cr-14). You regain lost hit points as if you rested for a day on the initial transformation. The spell lasts until you decide to resume your normal shape.
-    - You acquire the physical and natural abilities of the creature you polymorph into, including natural size, Strength, Dexterity, and Constitution, armor, attack routines, and movement capabilities. You also acquire the poisonous bite and web-spinning ability of whichever spider form you choose.
-    - You retain your Intelligence, Wisdom, and Charisma scores, level and class, hit points (despite any change in Constitution), alignment, base attack bonus, and base saves. (New Strength, Dexterity, and Constitution scores might affect final attack and save bonuses.) You can cast spells and use magic items if you choose drider form, but no other spider form is capable of spellcasting or manipulating devices.
-    - If you choose drider form, your equipment remains and continues to function as long as it fits a drider’s body shape. Retained items include anything worn on the upper body (head, neck, shoulders, hands, arms, and waist). Otherwise your equipment is subsumed into the new form and ceases to function for the duration of the spell.
+  - **Form**: Polymorphs the caster into a [drider](../monsters/monsters-dreadr-dri.md#drider-cr-7) or a Tiny, Small, Medium, or Large [monstrous spider](../monsters/monsters-monstrousspidert-mork.md#monstrous-spider-tiny-cr-14) until resumed; initial transformation heals hp as 1 day of rest.
+  - **Gained Traits**: Acquires physical and natural abilities of chosen form (size, Str, Dex, Con, natural armor, attack routines, movement, poisonous bite, web-spinning).
+  - **Retained Traits**: Retains Int, Wis, Cha, level, class, hp (unaffected by Con change), alignment, BAB, and base saves (new physical scores modify final attack and save bonuses).
+  - **Spellcasting & Equipment**: Only drider form allows spellcasting and magic item use; in drider form, upper-body equipment (head, neck, shoulders, hands, arms, waist) functions, while other equipment is subsumed and nonfunctional.
 
 ### Spider Form, Greater
 - **Source**: *Drow of the Underdark*, p. 63
@@ -50,7 +50,7 @@
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - As [*lesser spider form*](spells-spidercu-spiritn.md#spider-form-lesser), except you assume the form and abilities of a Huge fiendish [monstrous spider](../monsters/monsters-monstrousscorpionl-monstrousspiders.md#monstrous-spider-huge-cr-5) and are treated as having 8 Hit Dice for adjudicating fiendish template special abilities.
+  - As [*lesser spider form*](spells-spidercu-spiritn.md#spider-form-lesser), except the caster assumes the form and abilities of a Huge fiendish [monstrous spider](../monsters/monsters-monstrousscorpionl-monstrousspiders.md#monstrous-spider-huge-cr-5) and counts as having `8` HD for adjudicating fiendish template special abilities.
 
 ### Spider Form, Lesser
 - **Source**: *Drow of the Underdark*, p. 63
@@ -98,8 +98,9 @@
 - **Duration**: 1 round/level
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - This spell summons five celestial or fiendish Large [monstrous spiders](../monsters/monsters-monstrousscorpionl-monstrousspiders.md#monstrous-spider-large-cr-2). They appear where you designate and act immediately, on your turn. They attack your opponents to the best of their ability. If you can communicate with the spiders, you can direct them not to attack, to attack particular enemies, or to perform other actions. A celestial spider summoned by this spell has damage reduction 5/magic; resistance to acid 5, cold 5, and electricity 5; spell resistance 9; and a smite evil attack that provides a +4 bonus on one damage roll.
-  - A [fiendish creature](../templates/templates-ef-ghos.md#fiendish-creature-inherited) summoned by this spell has damage reduction 5/magic; resistance to acid 5 and fire 5; spell resistance 9; and a smite good attack that provides a +4 bonus on one damage roll. When you use a summoning spell to summon an evil or good creature, it is a spell of that type.
+  - **Effect**: Summons 5 celestial or fiendish Large [monstrous spiders](../monsters/monsters-monstrousscorpionl-monstrousspiders.md#monstrous-spider-large-cr-2) that act immediately on the caster's turn, attacking opponents (or following other commands if communication is possible). Gains the `[Good]` or `[Evil]` descriptor matching the summoned creatures.
+  - **Celestial Traits**: DR `5/magic`; resistance to acid `5`, cold `5`, electricity `5`; SR `9`; smite evil (`+4` on one damage roll).
+  - **Fiendish Traits**: DR `5/magic`; resistance to acid `5`, fire `5`; SR `9`; smite good (`+4` on one damage roll).
 
 ### Spider Poison
 - **Source**: *Spell Compendium*, p. 201
@@ -111,7 +112,7 @@
 - **Duration**: Instantaneous; see text
 - **Saving Throw**: Fortitude negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You poison a subject by making a successful melee touch attack. The poison deals 1d6 points of Strength damage immediately and another 1d6 points of Strength damage 1 minute later. Each instance of damage can be negated by a Fortitude save (DC 10 + 1/2 your caster level + your relevant spellcasting ability modifier (Intelligence for wizards and assassins, Charisma for sorcerers).
+  - **Effect**: Melee touch attack delivers poison dealing `1d6` Str damage immediately and `1d6` Str damage `1` minute later; Fortitude save negates each instance (DC `10 + 1/2 CL + caster's spellcasting ability modifier` (Int for wizards/assassins, Cha for sorcerers)).
   - **Material Component**: A poisonous spider, alive or dead.
 
 ### Spider Shapes
@@ -124,7 +125,8 @@
 - **Duration**: 1 hour/level (D)
 - **Saving Throw**: None; see text | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - This spell functions like [polymorph](spells-planarbindingl-polymorpho.md#polymorph), except that you polymorph up to one willing creature per level into a [monstrous spider](../monsters/monsters-monstrousspidert-mork.md#monstrous-spider-tiny-cr-14) of any size from Tiny to Huge as you decide. Unlike with polymorph, this spell allows the subjects to gain a spider’s poisonous bite. All the creatures you transmute must become spiders of the same size. Subjects remain in the spider form until the spell expires or you dismiss the spell for all subjects. In addition, an individual subject can choose to resume its normal form as a full-round action. Doing so ends the spell for that creature only.
+  - **Effect**: Functions like [polymorph](spells-planarbindingl-polymorpho.md#polymorph), except it polymorphs up to `1` willing creature/level into [monstrous spiders](../monsters/monsters-monstrousspidert-mork.md#monstrous-spider-tiny-cr-14) of the same caster-chosen size (Tiny to Huge); targets gain the spider's poisonous bite.
+  - **Duration/Dismissal**: Lasts until expired or dismissed for all subjects; an individual subject may resume its normal form as a full-round action (ending the spell for itself only).
 
 ### Spiderskin
 - **Source**: *Spell Compendium*, p. 202
@@ -136,8 +138,7 @@
 - **Duration**: 10 minutes/level
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - The spell grants the recipient a +1 enhancement bonus to its existing natural armor bonus, a +1 racial bonus on saves against poison, and a +1 racial bonus on Hide checks for every three caster levels you have. This means that the bonuses to natural armor, saves, and Hide checks improve to +2 at caster level 6th, +3 at caster level 9th, +4 at 12th, and +5 at 15th. The enhancement bonus provided by spiderskin stacks with the subject’s natural armor bonus, but not with other enhancement bonuses to natural armor. A creature without natural armor has an effective natural armor bonus of +0, much as a character wearing only normal clothing has an armor bonus of +0.
-  - Arcane
+  - **Effect**: Grants `+1` enhancement bonus to natural armor, `+1` racial bonus on poison saves, and `+1` racial bonus on Hide checks per `3` caster levels (`+2` at CL 6, `+3` at CL 9, `+4` at CL 12, `+5` at CL 15). Stacks with existing natural armor (creatures without natural armor have base `+0`), not with other natural armor enhancement bonuses.
   - **Material Component**: The leg of a spider.
 
 ### Spike Growth
@@ -161,7 +162,7 @@
 - **School**: Transmutation
 - **Level**: Cleric 3, Druid 3
 - **Mechanics**:
-  - This spell functions like [brambles](spells-boner-bril.md#brambles), except that the affected weapon gains a +2 enhancement bonus on its attack rolls, and its threat range is doubled. This effect does not stack with other effects that increase a weapon’s threat range, such as the Improved Critical feat.
+  - Functions like [brambles](spells-boner-bril.md#brambles), except the affected weapon gains a `+2` enhancement bonus on attack rolls and its threat range is doubled (does not stack with other threat-range increases such as Improved Critical).
 
 ### Spike Stones
 - **Source**: *Player's Handbook*, p. 283
@@ -190,7 +191,7 @@
 - **Duration**: —
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - As [*lesser spirit ally*](spells-spidercu-spiritn.md#spirit-ally-lesser), except you may call a single spirit of up to 16 HD or a number of spirits of the same type whose HD total no more than 16. The spirits, as a group, agree to perform one task for you and request one favor in return.
+  - As [*lesser spirit ally*](spells-spidercu-spiritn.md#spirit-ally-lesser), except calls a single spirit of up to `16` HD or multiple spirits of the same type totaling at most `16` HD; the spirits bargain as a group for one task and one return favor.
 
 ### Spirit Ally, Greater
 - **Source**: *Oriental Adventures*, p. 105
@@ -202,7 +203,7 @@
 - **Duration**: —
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - As [*lesser spirit ally*](spells-spidercu-spiritn.md#spirit-ally-lesser), except you may call a single spirit of up to 24 HD or a number of spirits of the same type whose HD total no more than 24. The spirits agree to help you and request your return favor together.
+  - As [*lesser spirit ally*](spells-spidercu-spiritn.md#spirit-ally-lesser), except calls a single spirit of up to `24` HD or multiple spirits of the same type totaling at most `24` HD; the spirits bargain as a group for one task and one return favor.
 
 ### Spirit Ally, Lesser
 - **Source**: *Oriental Adventures*, p. 108
@@ -214,10 +215,8 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - By casting this spell, you request the services of a spirit (of up to 8 HD) that shares your philosophical alignment. If you know an individual spirit's name, you may request that individual by speaking the name during the casting of the spell (though you might get a different creature anyway). You may ask the spirit to perform one task for you, and the spirit may request some service in return.
-    - The more demanding your request, the greater return favor the spirit asks for. This bargaining takes at least 1 round, so any actions by the spirit begin in the round after it arrives. If you agree to the service, the spirit performs the task you requested, reports back to you afterward (if possible), and returns to its home. You are honor bound to perform the return favor.
-    - A spirit may accept some form of payment, such as a magic item, in return for its service. The spirit may keep it or may deliver the item to another shaman somewhere else, where it can help the spirit's cause. *Note:* When you use a calling spell that calls an air, chaotic, earth, evil, fire, good, lawful, or water creature, it is a spell of that type.
-    - For example, *lesser spirit ally* is a fire spell when it calls a fire elemental.
+  - **Effect**: Calls a spirit (up to `8` HD) matching the caster's philosophical alignment (a named individual may be requested, though a different spirit may arrive). Gains the alignment or elemental descriptor of the called creature.
+  - **Bargaining**: Bargaining for one task takes at least `1` round (spirit acts starting the round after arrival); the caster is honor-bound to perform the requested return service or payment (e.g., a magic item), after which the spirit reports back if possible and returns home.
 
 ### Spirit Binding
 - **Source**: *Complete Arcane*, p. 123
@@ -265,15 +264,10 @@
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
-  - This spell creates a set of powerful jaws of force. The jaws attempt to grapple the designated opponent, starting with one attack in the round the spell is cast and continuing each round thereafter. The spiritjaws use your base attack bonus (possibly allowing it multiple attacks per round in subsequent rounds) + your Wis modifier as its attack bonus.
-    - If an initial attack hits, the spiritjaws deal 2d6 points of damage and attempt to start a grapple as a free action. The jaws’ bonus on grapple checks is equal to their attack bonus + 4. Once the opponent is grappled, the jaws deal 2d6 points of damage with each subsequent grapple check. The target is considered to be grappling and cannot move.
-    - The target creature no longer threatens squares and loses its Dexterity bonus to AC against opponents not grappling it. The set of jaws always strikes from your direction. It does not get a bonus for flanking or help a combatant get one. Your feats do not affect the jaws. If the jaws move beyond the range of the spell, they vanish. Attacking the set of jaws has no effect.
-    - As a magical force effect, the jaws cannot be damaged, but disintegrate or a sphere of annihilation destroys the effect. The grappled opponent can cast a spell only if the spell has no somatic component, the material components are in hand, and a Concentration check (DC 20 + spell level) is made.
-    - A creature grappled by the set of jaws can attempt to escape by succeeding on a grapple check against the jaws or by making a successful Escape Artist check as a standard action opposed by the set of jaws’ grapple check. As a free action, you can direct the jaws to pin a grappled opponent instead of dealing damage with a grapple check.
-    - If the jaws win the opposed grapple check, the opponent is pinned. A pinned opponent is held immobile and must break the pin before it can escape the grapple. Creatures other than those grappling the pinned target gain a +4 bonus on attack rolls to hit it.
-    - If the jaws have multiple attacks (granted by your attack bonus), you can use them to cause damage to a pinned target or to make more grapple attempts against that target. If you become unable to command the jaws, they vanish. Each round after the first, you can use a move action to redirect the spiritjaws to a new target.
-    - If you do not, the spiritjaws continue to attack the previous round's target. On any round that the spiritjaws switches targets, it gets one attack; subsequent rounds of attacking that target allow the spiritjaws to make multiple attacks if your base attack bonus would allow it to.
-  - **Material Component**: A piece of bone from a dinosaur’s jaw.
+  - **Attack & Damage**: Force jaws make `1` attack on the casting round and full attacks in subsequent rounds using `caster's BAB + Wis modifier` (caster's feats do not apply; always strikes from caster's direction; no flanking bonus). On a hit, deals `2d6` damage and initiates a free-action grapple (`grapple bonus = attack bonus + 4`); each subsequent grapple check deals `2d6` damage.
+  - **Grapple & Pin**: Grappled target cannot move, does not threaten squares, loses Dex to AC vs. non-grapplers, and can cast only spells without somatic components (with material components in hand and Concentration DC `20 + spell level`). Target escapes via opposed grapple check or standard-action Escape Artist check. Caster may direct jaws (free action) to pin instead of dealing damage (immobile; `+4` to hit for non-grapplers; extra attacks can deal damage or make more grapple checks).
+  - **Redirection & Immunity**: Move action redirects jaws (1 attack on switch round); vanishes if caster cannot command, if jaws leave spell range, or via *disintegrate* or *sphere of annihilation* (immune to normal attacks).
+  - **Material Component**: A piece of bone from a dinosaur's jaw.
 
 ### Spirit Needle
 - **Source**: *Complete Arcane*, p. 123; *Complete Arcane Errata*, p. 1

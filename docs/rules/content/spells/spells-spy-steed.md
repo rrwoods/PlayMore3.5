@@ -8,8 +8,8 @@
 - **Duration**: 1 hour/level or until triggered, then Concentration up to 1 round/level
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - Imbues a Fine object with a dormant scrying sensor (detecting its magical aura requires a CL check vs. DC `15 + CL`).
-  - Once during duration, as a standard action you can concentrate to see or hear (your choice) as [*clairaudience/clairvoyance*](spells-citys-clon.md#clairaudienceclairvoyance) (same plane only, no special senses, no control over object movement) for up to 1 round/level; stopping concentration ends the spell.
+  - **Sensor**: Imbues a Fine object with a dormant scrying sensor (detecting its aura requires a CL check vs. DC `15 + CL`).
+  - **Activation**: Once during duration, as a standard action the caster can concentrate to see or hear (caster's choice) as [*clairaudience/clairvoyance*](spells-citys-clon.md#clairaudienceclairvoyance) (same plane only, no special senses, no control over object movement) for up to `1 round/level`; ending concentration ends the spell.
   - **Focus**: One Fine-sized object.
 
 ### Srinshee's Spell Shift
@@ -35,7 +35,7 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: Will negates (harmless); see text | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - This spell, designed to work on the battlefield, allows you to stabilize the dying all around you. A burst of positive energy spreads out from you, healing 1 point of damage to all living creatures in the affected area, whether allied or not. This spell deals 1 point of damage to undead creatures, which are allowed a Will saving throw to negate the effect.
+  - Emits a burst of positive energy centered on the caster that heals `1` hp to all living creatures in the area (ally or foe) and deals `1` damage to undead creatures (Will negates).
 
 ### Stalking Brand
 - **Source**: *Spell Compendium*, p. 204
@@ -47,7 +47,7 @@
 - **Duration**: 24 hours/level
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
-  - This spell marks your target with a tiny symbol visible only to you and to detect magic. The brand appears as you envision it, approximately 1 inch in diameter. You can see the brand even if the subject uses magical means to change or hide its appearance. Spells such as disguise self, polymorph, and invisibility do not hide the brand. To your eyes, the mark glows a light green.
+  - Marks target with a ~1-inch glowing light-green symbol (shape chosen by caster) visible only to the caster and *detect magic*; remains visible through *disguise self*, *polymorph*, *invisibility*, and similar magic.
 
 ### Stalking Spell
 - **Source**: *Savage Species*, p. 71
@@ -71,8 +71,9 @@
 - **Duration**: Permanent until triggered, then 1 round/level
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - Once this spell is cast, it remains dormant until the subject is reduced to half or less of its full normal hit points. Once the subject has taken enough damage to reduce it to half or lower hit points, it immediately gains 5 temporary hit points per two caster levels (maximum 35 hit points at 14th level), damage reduction 5/magic, and a +2 luck bonus on saving throws. The hit points, damage reduction, and saving throw bonus disappear when the spell ends.
-  - **Material Component**: Incense worth 250 gp.
+  - **Trigger**: Remains dormant until target is reduced to half or less of its full normal hp.
+  - **Effect**: Grants `5` temporary hp per `2` caster levels (max `35` at CL 14), DR `5/magic`, and a `+2` luck bonus on saving throws for `1 round/level`.
+  - **Material Component**: Incense worth `250 gp`.
 
 ### Stand
 - **Source**: *Player's Handbook II*, p. 125
@@ -96,8 +97,8 @@
 - **Duration**: 10 minutes/level (D)
 - **Saving Throw**: Reflex negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You command the waters to lift a creature or object and propel it forward. An object so lifted can contain creatures or other objects. The maximum size of the creature or object the wave can lift depends on your caster level.
-  - Caster Level Size of Creature or Object 5th Medium 7th Large 9th Huge 11th Gargantuan 13th Colossal Standing wave moves the lifted creature or object in a straight line at a The standing wave spell is useful for moving foes—and for simply moving speed of 60 feet over water. The spell dissipates when the wave contacts land, lowering its burden harmlessly to shore. If you are riding in or standing on the object, the object continues to move until you are no longer in or on the object or the spell is dismissed; otherwise, the object is moved to the extent of the spell’s range when you cast the spell.
+  - **Capacity**: Lifts a creature or object (which may contain other creatures/objects) up to size based on CL: `5th` Medium, `7th` Large, `9th` Huge, `11th` Gargantuan, `13th` Colossal.
+  - **Movement**: Propels target in a straight line over water at `60 ft.` speed; dissipates upon contacting land (harmlessly lowering burden to shore). If caster is riding in/on the object, movement continues until caster exits or dismisses the spell; otherwise moves to the extent of spell range.
 
 ### Starmantle
 - **Source**: *Book of Exalted Deeds*, p. 108
@@ -154,7 +155,7 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: Fortitude partial | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You inflict wracking hunger pangs on the target creature. It must make a Fortitude save or take 1d6 points of nonlethal damage per caster level (maximum 10d6) and become fatigued. A creature that makes a successful save takes half damage and is not fatigued by the spell. A fatigued creature becomes exhausted when doing anything that causes the creature to become fatigued (such as dangerous environmental temperatures or ending a barbarian rage). A fatigued creature that fails its saving throw against starvation takes nonlethal damage as normal and becomes exhausted.
+  - **Effect**: Deals `1d6/CL` nonlethal damage (max `10d6`) and fatigues target; Fortitude partial halves damage and negates fatigue. An already-fatigued target that fails its save takes normal nonlethal damage and becomes exhausted (any subsequent fatiguing condition also exhausts a fatigued creature).
   - **Material Component**: A piece of spoiled food.
 
 ### Stasis Clone
@@ -214,8 +215,8 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Cast during an opponent's turn after it announces its intention to attack you or target you with a spell.
-  - On a failed save, target refrains from attacking you or targeting you with spells for the remainder of the current round; it can choose a new target to attack (with a -4 circumstance penalty on the attack roll) or redirect its spell (must succeed on a Concentration check DC 15 + spell level or the spell is wasted).
+  - **Trigger**: Cast during an opponent's turn after it announces an attack or spell targeting the caster.
+  - **Effect**: On a failed save, target refrains from attacking or targeting the caster with spells for the rest of the round; it may choose a new attack target (at `-4` circumstance penalty) or redirect its spell (Concentration DC `15 + spell level` or spell is wasted).
 
 ### Steal Life
 - **Source**: *Book of Vile Darkness*, p. 106
@@ -240,8 +241,8 @@
 - **Duration**: 1 minute/level (D)
 - **Saving Throw**: Fortitude negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Target that fails a Fortitude save shrinks by one size category (halving height, length, width; dividing weight by 8, as [*reduce person*](spells-rean-rega.md#reduce-person)), while you grow by one size category (doubling height, length, width; multiplying weight by 8, as [*enlarge person*](spells-energyal-enl.md#enlarge-person)).
-  - If the spell ends for either creature, it ends for both.
+  - **Effect**: On a failed Fortitude save, target shrinks by `1` size category (as [*reduce person*](spells-rean-rega.md#reduce-person)) while caster grows by `1` size category (as [*enlarge person*](spells-energyal-enl.md#enlarge-person)).
+  - **Termination**: If the spell ends for either creature, it ends for both.
 
 ### Steal Summoning
 - **Source**: *Complete Mage*, p. 118
@@ -253,9 +254,8 @@
 - **Duration**: Concentration (up to 1 round/level) + 1 round
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - You steal control of a creature as it is being summoned. If you succeed on a caster level check (DC 11 + the caster level of the summoned), you gain control over the target creature as if you had summoned it.
-  - You must cast this spell immediately after the spell or spell-like ability that summoned the target resolves, before the creature takes even a single action.
-  - If this spell's duration expires before the spell that summoned the creature ends, the target returns to its original master's control at that time. If the original master is no longer available to control it, it becomes free-willed until its original master returns.
+  - **Timing**: Must be cast immediately after a summoning spell or spell-like ability resolves, before the summoned creature takes any action.
+  - **Effect**: On a successful CL check (DC `11 + summoner's CL`), caster gains control of the target as if having summoned it. When this spell ends before the original summoning expires, control reverts to the original master (or the creature becomes free-willed if the original master is unavailable).
 
 ### Steam Breath
 - **Source**: *Complete Arcane*, p. 124
@@ -280,4 +280,4 @@
 - **Duration**: 2 hours/level (D)
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Grants your mount the aquatic subtype, amphibious breathing (air and water), and a swim speed equal to half its normal speed.
+  - Grants the caster's mount the aquatic subtype, amphibious breathing (air and water), and a swim speed equal to half its normal speed.

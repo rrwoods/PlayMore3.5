@@ -42,7 +42,7 @@
 - **Saving Throw**: Fortitude negates; see text | **Spell Resistance**: Yes
 - **Mechanics**:
   - Creates a thick cloud similar to [*fog cloud*](spells-floatingdiskgreater-forced.md#fog-cloud), except living creatures in the cloud become sickened for as long as they remain in the cloud plus 1d4+1 rounds after leaving (roll separately for each individual).
-  - A creature that succeeds on its save but remains in the cloud must continue to save each round on your turn.
+  - A creature that succeeds on its save but remains in the cloud must continue to save each round on the caster's turn.
   - Creatures with sensitive olfactory senses (such as gnomes or creatures with the scent ability) take a –4 penalty on their saving throws.
 
 ### Golden Barding
@@ -55,7 +55,8 @@
 - **Duration**: 1 hour/level
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - You create a suit of barding for your mount to wear. The armor appears on your mount, fitting perfectly. The golden barding you create has no armor check penalty and has no effect on your mount’s speed. The exact nature of the barding depends on your caster level. 2nd–3rd: Scale mail barding (+4 armor bonus). 4th–5th: Chainmail barding (+5). 6th–7th: Splint mail barding (+6). 8th–9th: Half-plate barding (+7). 10th+: Full plate barding (+8). You can cast magic vestment or other spells that target a suit of armor on the golden barding.
+  - **Effect**: Creates a perfectly fitting suit of barding on the mount with no armor check penalty and no speed reduction. Can be targeted by *magic vestment* or other armor-targeting spells.
+  - **Armor Bonus by Caster Level**: CL 2nd–3rd scale mail (`+4`), CL 4th–5th chainmail (`+5`), CL 6th–7th splint mail (`+6`), CL 8th–9th half-plate (`+7`), CL 10th+ full plate (`+8`).
 
 ### Golden Dragonmail
 - **Source**: *Champions of Valor*, p. 55
@@ -93,7 +94,8 @@
 - **Target**: You
 - **Duration**: 1 round
 - **Mechanics**:
-  - For 1 round, you can deliver sneak attacks against constructs as if they were not immune to extra damage from sneak attacks. To attack a construct in this manner, you must still meet the other requirements for making a sneak attack. This spell applies only to sneak attack damage. It gives you no ability to affect constructs with critical hits, nor does it confer any special ability to overcome the damage reduction or other defenses of constructs.
+  - Caster can deliver sneak attacks against constructs for 1 round as if they were not immune (all other sneak attack requirements still apply).
+  - Applies only to sneak attack damage; does not allow critical hits or bypass construct DR or other defenses.
 
 ### Goodberry
 - **Source**: *Player's Handbook*, p. 237
@@ -130,7 +132,9 @@
 - **Target**: You
 - **Duration**: 1 round/level
 - **Mechanics**:
-  - You create a silvery glow around your body that provides illumination to a radius of 60 feet. You gain a –20 circumstance penalty on Hide checks made while under the effect of this spell. For the duration of the spell, you gain a +2 sacred bonus to Dexterity, and your base land speed increases by 10 feet. Your touch attacks and any melee weapons you wield become infused with this power as well. They are treated as good-aligned weapons for the purpose of overcoming damage reduction.
+  - **Illumination & Penalty**: Caster glows to a 60-ft. radius and takes a `-20` circumstance penalty on Hide checks.
+  - **Bonuses**: Grants `+2` sacred bonus to Dexterity and `+10` ft. to base land speed.
+  - **Weapons**: Caster's touch attacks and wielded melee weapons count as good-aligned for overcoming damage reduction.
 
 ### Grasping Wall
 - **Source**: *Complete Scoundrel*, p. 99
@@ -156,7 +160,8 @@
 - **Target**: You
 - **Duration**: 1 round
 - **Mechanics**:
-  - For 1 round, you can deliver sneak attacks against undead as if they were not immune to extra damage from sneak attacks. To attack an undead creature in this manner, you must A rogue and a cleric of Olidammara, this halfling delivers a fatal blow to a vampire with the grave strike spell still meet the other requirements for making a sneak attack. This spell applies only to sneak attack damage. It gives you no ability to affect undead with critical hits, nor does it confer any special ability to overcome the damage reduction or other defenses of undead creatures.
+  - Caster can deliver sneak attacks against undead for 1 round as if they were not immune (all other sneak attack requirements still apply).
+  - Applies only to sneak attack damage; does not allow critical hits or bypass undead DR or other defenses.
 
 ### Graymantle
 - **Source**: *Spell Compendium*, p. 107
@@ -168,9 +173,8 @@
 - **Duration**: 1 round/level
 - **Saving Throw**: Fortitude negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You create a cloud of sickly gray energy that streaks toward a living creature, wrapping it in the foul essence of unlife.
-  - A skull-shaped cloud of gray energy strikes your target. The gray radiance is transferred to the creature, covering it entirely. For the duration of the spell, a living subject cannot regain hit points or ability score points by any means (undead creatures can still gain hit points), nor can the creature remove negative levels. Regeneration or fast healing abilities the subject has from any source are suppressed for the duration of the spell. Spells that heal damage do not work on that individual. The subject can improve its current hit points by boosting its Constitution score and can receive temporary hit points (from an aid spell, for example).
-  - When the spell ends, automatic healing abilities, such as a troll’s regeneration, and items that restore hit points, such as a ring of regeneration, begin to function again.
+  - **Effect**: Failed Fortitude save prevents the living target from regaining hit points or ability score points by any means, and from removing negative levels, for the duration (undead can still gain hp).
+  - **Suppression**: Suppresses regeneration, fast healing, and hp-healing spells/items (resumes when spell ends). Target can still raise current hp by boosting Constitution or gaining temporary hp (e.g., *aid*).
   - **Material Component**: A skull.
 
 ### Graz'zt's Long Grasp
@@ -224,8 +228,7 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: See Text | **Spell Resistance**: No
 - **Mechanics**:
-  - You create a loud noise equivalent to a peal of thunder. The spell has three effects. First, all creatures in the area must make Will saves to avoid being stunned for 1 round. Second, the creatures must make Fortitude saves or be deafened for 1 minute. Third, they must make Reflex saves or fall prone.
-  - Creatures that cannot hear are not stunned, but might still fall prone.
+  - **Effects**: All creatures in the area must make three saves: Will save or be stunned for 1 round (creatures unable to hear are not stunned); Fortitude save or be deafened for 1 minute; Reflex save or fall prone.
   - **Focus**: An iron bell.
 
 ### Great Worm of the Earth
@@ -238,10 +241,9 @@
 - **Duration**: 1 round/level or until escaped
 - **Saving Throw**: Reflex partial | **Spell Resistance**: No
 - **Mechanics**:
-  - You conjure a great wormlike maw from the ground beneath the feet of another creature, which immediately bites and tries to swallow that creature. A successful Reflex save means the creature takes only 4d6 points of damage and the spell ends.
-  - If the creature fails its save, it takes 8d6 points of damage and becomes "swallowed" by the mouth, dragged beneath the ground. A creature so trapped can't act except to try to escape and takes an additional 2d6 points of acid damage each round on your turn as the worm "digests" it.
-  - Each round on its turn, a creature trapped within the worm can take a full-round action to attempt a new Reflex save to escape. If successful, the creature appears prone in its original space and the spell ends. An ally in or adjacent to the creature's original space can use the aid another action to help unearth it; a successful DC 10 Strength check grants a +2 bonus on the creature's next Reflex save to escape.
-  - You can place this spell's effect only on a horizontal area of dirt or stone at least 10 feet thick. Any creature more than 5 feet off the ground can't be affected by this spell.
+  - **Initial Bite**: Conjures a maw beneath a target's feet. Successful Reflex save deals `4d6` damage and ends the spell; failed save deals `8d6` damage and swallows/drags the target underground.
+  - **Swallowed**: Trapped target cannot act except to attempt escape, and takes `2d6` acid damage each round on the caster's turn. Each round on its turn, the trapped creature can spend a full-round action to attempt a new Reflex save (success places it prone in its original space and ends the spell). An ally in or adjacent to the original space can aid another (DC 10 Strength check) for a `+2` bonus on the next escape Reflex save.
+  - **Restrictions**: Must be placed on a horizontal area of dirt or stone at least 10 ft. thick; cannot affect creatures >5 ft. off the ground.
 
 ### Green Blockade
 - **Source**: *Masters of the Wild*, p. 89

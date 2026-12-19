@@ -8,7 +8,9 @@
 - **Duration**: 10 minutes/level
 - **Saving Throw**: Fortitude negates; see text | **Spell Resistance**: No
 - **Mechanics**:
-  - Any creature that bites the spell’s subject must succeed on a Fortitude saving throw or be nauseated until the end of its next turn. If a creature of animal Intelligence (2 or lower) fails its saving throw, it will not willingly bite the subject a second time; someone trying to direct the creature to bite the subject again must make a Handle Animal check as if he was trying to “push” the creature. This check must be made every time he tries to make the creature bite. Creatures that are immune to poison or that lack the ability to taste are unaffected by this spell.
+  - **Effect**: Any creature biting the target must succeed on a Fortitude save or be nauseated until the end of its next turn.
+  - **Animal Intelligence**: Creatures with Int `<= 2` that fail the save will not willingly bite the target again (directing them to bite again requires a Handle Animal "push" check each time).
+  - **Immunity**: Creatures immune to poison or lacking taste are unaffected.
   - **Material Component**: A pinch of rotten meat.
 
 ### Horrid Sickness
@@ -21,8 +23,8 @@
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: Fortitude partial | **Spell Resistance**: Yes Your victim's eyes water and her flesh pales
 - **Mechanics**:
-  - Waves of pain and sickness wrack the subjects, rendering them nauseated. A successful Fortitude save negates this effect.
-  - If a subject fails the initial Fortitude save, she can attempt a Fortitude save as a move action each round on her turn; success indicates that she is instead sickened for the duration of the spell.
+  - **Effect**: Targets are nauseated (Fortitude negates).
+  - **Recovery**: A target that fails the initial save may attempt a Fortitude save as a move action each round on its turn; success reduces the condition to sickened for the remaining duration.
 
 ### Horrid Wilting
 - **Source**: *Player's Handbook*, p. 242
@@ -61,9 +63,9 @@
 - **Duration**: 1 hour/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - You gain the Scent special ability (fully described in Chapter 3 of the *Dungeon Master's Guide*). You can detect approaching enemies, sniff out hidden foes, and track by sense of smell. You can detect opponents by sense of smell within 30 feet. If the opponent is upwind, the range is 60 feet; if it is downwind, the range is only 15 feet.
-    - Strong and overpowering scents increase the range (as noted in the DMG). You can note a creature's presence; determining the direction of the scent requires a move action, and you can pinpoint the creature's location if you move to within 5 feet of it. You can make a Wisdom check to find or follow a track by scent. The typical DC for a fresh trail is 10. Modifiers to the DC are listed in the DMG.
-    - Water ruins the trail. You can identify familiar odors just like you identify familiar sights. However, an odor is not necessarily familiar to you if your only previous exposure to it was while you were not under the influence of *horse's nose*. You only recognize odors that you could detect normally (without the aid of this spell).
+  - **Effect**: Grants the scent special ability (*DMG* Ch. 3): detect opponents within 30 ft. (60 ft. upwind, 15 ft. downwind; increased by strong/overpowering scents).
+  - **Tracking / Pinpointing**: Determining scent direction is a move action; moving within 5 ft. pinpoints location. Track by scent via Wisdom check (base DC 10 for fresh trail; water ruins the trail).
+  - **Odor Recognition**: Identifies familiar odors like familiar sights, but only odors detectable without this spell (prior exposure while not under *horse's nose* does not automatically count as familiar).
 
 ### Hound of Doom
 - **Source**: *Complete Warrior*, p. 117
@@ -93,10 +95,10 @@
 - **Duration**: 1 round/level
 - **Saving Throw**: See text | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You create a chain of force, which lashes out and attacks your enemies. The chain has a reach of 15 feet, but cannot move from the space you designate. The chain attacks by attempting to trip your foes (+12 melee touch attack, +15 on the opposed Strength check). It does not provoke attacks of opportunity for tripping, nor can it be tripped in response on a failed attempt.
-    - If it succeeds in tripping an enemy, it immediately follows up with a melee attack on the prone defender (+12 melee attack, 2d6+10 points of damage). Any creature struck by the chain must make a Will saving throw or become shaken. A howling chain can make one attack of opportunity each round for every four caster levels you have, using the same tactic as above.
-    - A howling chain has as many hit points as you do when you’re undamaged, and its AC is AC 20 (–1 size, +11 natural). It takes damage as a normal creature, but most magical effects that don’t deal damage do not affect it. It makes saving throws as its caster. Disintegrate or a successful dispel magic destroys it.
-  - **Focus**: A small length of platinum chain worth at least 500 gp.
+  - **Effect**: Creates a stationary chain of force (15-ft. reach) that attacks by tripping (`+12` melee touch, `+15` opposed Str check; no AoO, cannot be counter-tripped).
+  - **Follow-up & AoOs**: On a successful trip, immediately makes a melee attack (`+12` melee, `2d6+10` damage); any creature struck must succeed on a Will save or become shaken. Makes up to `1` AoO/round per 4 CL using the same trip-and-strike sequence.
+  - **Statistics**: AC 20 (`-1` size, `+11` natural), hp equal to caster's full normal hp, uses caster's saving throws; immune to most non-damaging magic, destroyed by *disintegrate* or *dispel magic*.
+  - **Focus**: A small length of platinum chain worth at least `500` gp.
 
 ### Humanoid Essence
 - **Source**: *Races of Eberron*, p. 186
@@ -147,11 +149,9 @@
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: Reflex negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - A Large bulbous, fleshy mass seethes into being around a single Medium or smaller target within range. The target can make a Reflex save to avoid becoming engulfed by the hungry gizzard, otherwise it is entombed within the disembodied digestive organ. If the target successfully saves, the gizzard immediately vanishes without further effect.
-    - Each round a creature remains trapped inside a hungry gizzard (starting in the round the spell is cast), the target creature is considered grappled and takes 2d8+8 points of crushing damage per round and 1d8 points of acid damage.
-    - While engulfed, the target creature can cast a spell only if the spell has no somatic component, the material components are in hand, and it makes a Concentration check (DC 20 + spell level). An engulfed creature can cut its way out by using claws or a light slashing weapon to deal 25 points of damage to the gizzard (AC 12).
-    - Once the creature exits, the gizzard immediately melts into a pool of blood and meaty chunks. There is no immediate physical exit; the only way for those trapped inside to escape is to cut their way free, to dispel the spell, or to have allies outside destroy the gizzard. The gizzard is fairly easy to strike in combat from a vantage point outside of its interior, due to its size (AC 4).
-    - A newly formed hungry gizzard has 5 hit points per caster level. The gizzard is treated like an unattended object for the purpose of saving throws. A hungry gizzard reduced to 0 hit points is immediately destroyed.
+  - **Effect**: Engulfs a Medium or smaller target on a failed Reflex save (vanishes immediately if the save succeeds).
+  - **Engulfed Condition & Damage**: Each round (starting on cast round), trapped target is grappled and takes `2d8+8` crushing damage and `1d8` acid damage; can cast only spells without somatic components (material components in hand) with a Concentration check (`DC 20 + spell level`).
+  - **Escape / Destruction**: No natural exit; destroyed by *dispel magic*, cutting out from inside (`25` damage with claws or light slashing weapon, AC 12), or reducing it to 0 hp from outside (AC 4, `5` hp/CL, saves as unattended object). Melts upon exit.
   - **Material Component**: A dried gizzard.
 
 ### Hunter's Eye
@@ -175,8 +175,7 @@
 - **Target**: You
 - **Duration**: 1 round
 - **Mechanics**:
-  - A small glowing dot reveals the creature’s weakest point.
-  - This transmutation makes a bow strike true. Your first hit with a bow (not including crossbows) in the next round is automatically a critical hit. If you don’t hit in the round following the casting of this spell, the effect is wasted.
+  - **Effect**: The caster's first hit with a bow (excluding crossbows) in the next round is automatically a critical hit; wasted if no hit lands in that round.
 
 ### Hunters of Hades
 - **Source**: *Spell Compendium*, p. 117
@@ -188,8 +187,9 @@
 - **Duration**: 10 minutes/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - This spell summons either a single [retriever](../monsters/monsters-ret-rim.md#retriever-cr-11) or a pair of [pack fiends](../monsters/monsters-owla-paind.md#pack-fiend-cr-8) from the Gray Waste of Hades to serve you. The creatures magically understand your spoken commands (regardless of your language). They are treated as trained hunting beasts, so you can command them to track if you so choose. The creatures obey you explicitly and never attack you, even if someone else manages to gain control over them. You do not need to concentrate to maintain control over the creatures. You can dismiss them singly or in groups at any time.
-  - **Material Component**: A pinch of ash. If a retriever is summoned, a 500 gp bloodstone must also be used.
+  - **Effect**: Summons 1 [retriever](../monsters/monsters-ret-rim.md#retriever-cr-11) or 2 [pack fiends](../monsters/monsters-owla-paind.md#pack-fiend-cr-8) that understand the caster's spoken commands regardless of language and can be commanded to track as trained hunting beasts.
+  - **Control**: Creatures obey explicitly without concentration and never attack the caster even if another gains control; dismissible singly or in groups.
+  - **Material Component**: A pinch of ash (plus a `500` gp bloodstone if summoning a retriever).
 
 ### Hurl
 - **Source**: *Spell Compendium*, p. 117
@@ -201,7 +201,8 @@
 - **Duration**: 1 minute/level
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - The hurl spell enhances one melee weapon so that it returns to the thrower after being thrown. For the duration of the spell, when thrown, the weapon returns to its wielder at the beginning of the wielder’s next action. The weapon returns whether it hit or missed its target. On its return, the thrown weapon hovers for 1 round next to the wielder and can then be seized and thrown again. After 1 round, the weapon falls to the ground. The weapon returns to its wielder only if thrown; it doesn’t automatically fly back if dropped or seized by another creature. (An improvised weapon or a weapon not designed for throwing has a range increment of 10 feet.) Throwing a two-handed weapon is a full-round action.
+  - **Effect**: Targeted melee weapon returns to its wielder at the start of the wielder's next action after being thrown (hit or miss), hovering adjacent for 1 round to be seized and thrown again before falling (only returns when thrown, not if dropped or seized by another).
+  - **Throwing Rules**: Improvised/non-thrown weapons gain a 10-ft. range increment; throwing a two-handed weapon is a full-round action.
 
 ### Hurtling Stone
 - **Source**: *Heroes of Battle*, p. 127
@@ -239,7 +240,8 @@
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You can strike up a rousing, inspirational song that temporarily boosts by 2 the effective caster level of each goodaligned divine spellcaster within range. This increase does not grant access to additional spells, but it does improve all spell effects that are dependent on caster level. Within the spell’s area, each good-aligned divine spellcaster gains a +4 sacred bonus on Charisma checks to turn undead, and each evilaligned divine spellcaster takes a –4 sacred penalty on Charisma checks to rebuke undead.
+  - **Effect**: Good-aligned divine spellcasters within range gain `+2` effective caster level (improves CL-dependent effects; grants no extra spells) and a `+4` sacred bonus on Charisma checks to turn undead.
+  - **Penalty**: Evil-aligned divine spellcasters in the area take a `-4` sacred penalty on Charisma checks to rebuke undead.
 
 ### Hypnotic Pattern
 - **Source**: *Player's Handbook*, p. 242
@@ -282,4 +284,4 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: Fortitude partial | **Spell Resistance**: Yes
 - **Mechanics**:
-  - The subject takes 1d6 points of cold damage per caster level (maximum 10d6) and becomes fatigued. A successful Fortitude save halves the damage and negates the fatigue.
+  - **Effect**: Deals `1d6` cold damage per CL (max `10d6`) and renders the target fatigued (Fortitude halves damage and negates fatigue).

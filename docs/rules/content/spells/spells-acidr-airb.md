@@ -21,7 +21,10 @@
 - **Target**: You
 - **Duration**: 1 round/level (D)
 - **Mechanics**:
-  - You enclose yourself in a fluid sheath of acid that does not harm you. You can breathe normally and cast spells while the acid sheath is present. Any creature striking you deals normal damage, but at the same time the attacker takes 2 points of acid damage per caster level (maximum 30 points). Reach weapons, such as longspears, do not endanger their users in this way. The acid sheath does not protect you against other attack forms, such as fire. If you are in a grapple, other creatures in the grapple takes acid damage once per round at the beginning of their turn. Any spell you cast with the acid descriptor while the sheath surrounds you deals an extra 1 point of damage per die.
+  - **Effect**: Caster is enclosed in an acid sheath without harm, can breathe normally, and can cast spells; provides no protection against other attack forms (e.g., fire).
+  - **Retaliatory Damage**: Creatures striking the caster (not with reach weapons such as longspears) take `2` acid damage per caster level (max `30`).
+  - **Grapple**: Other creatures in a grapple with the caster take this acid damage once per round at the start of their turn.
+  - **Spell Boost**: Caster's `[Acid]` spells deal `+1` damage per die while the sheath persists.
   - **Material Component**: A handful of fire ants (alive or dead).
   - **Focus**: A glass sculpture of a humanoid (worth 50 gp).
 
@@ -73,9 +76,9 @@
 - **Duration**: 1 hour/level (D) or until expended
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - You grow a pair of adamantine wings. The wings grant you a fly speed of 60 feet (or 40 feet if you wear medium or heavy armor or carry a medium or heavy load), with good maneuverability.
-  - If you are not flying, you can use a standard action to make one wing attack or a full attack action to make two such attacks (as if they were natural weapons). Each wing deals 2d6 points of slashing damage (plus your Strength modifier), and threatens a critical hit on a 19–20. The wings are considered both magic and adamantine for the purpose of overcoming damage reduction or penetrating hardness. Wing strikes are not additional attacks; they replace any other attack or full attack action.
-  - As a swift action, you can choose to launch the adamantine feathers as a burst of razor-sharp blades. This attack takes the form of a 60-foot cone-shaped burst. All creatures within the cone take 10d6 points of damage (Reflex half; spell resistance applies). Since this is a spell effect, damage reduction does not affect the damage dealt by the cone. This action immediately ends the spell's duration.
+  - **Flight**: Grants fly speed `60 ft.` (`40 ft.` in medium/heavy armor or medium/heavy load), good maneuverability.
+  - **Wing Attacks**: When not flying, caster can make 1 wing attack (standard action) or 2 wing attacks (full-attack action) as natural weapons, replacing any other attack/full-attack action; each deals `2d6 + Str modifier` slashing damage, threatens a critical on 19–20, and counts as magic and adamantine for DR and hardness.
+  - **Feather Burst**: As a swift action, caster can launch feathers in a `60-ft.` cone-shaped burst dealing `10d6` damage (Reflex half; SR applies; DR does not apply); immediately ends the spell.
 
 ### Addiction
 - **Source**: *Book of Vile Darkness*, p. 84
@@ -119,7 +122,10 @@
 ### Admonishment
 - **Source**: *Player's Guide to Faerûn*, p. 107
 - **Mechanics**:
-  - Enchantment (Compulsion) \[MindAffecting\] Level: Sorcerer/wizard 3 Duration: 1 round/level This spell functions like Nybor's gentle reminder, except that the subject is dazed for 1d4 rounds. You lend some of your ability score points to your target. You take a –4 penalty to any single ability score of your choice, and your target gains an equivalent enhancement bonus to the same ability score. You get no saving throw to avoid the loss, but your target may attempt a Fortitude save to avoid the gain, if desired. If you cast this spell a second time within 1 hour, you take 2d10 points of damage in addition to the normal effect.
+  - **Classification**: Enchantment (Compulsion) \[Mind-Affecting\]; Level: Sorcerer/Wizard 3; Duration: 1 round/level.
+  - **Effect**: Functions like *Nybor's gentle reminder*, except the subject is dazed for `1d4` rounds.
+  - **Ability Transfer**: Caster takes a `-4` penalty to a chosen ability score (no save) and the target gains an equivalent `+4` enhancement bonus to the same ability score (Fortitude save to avoid the gain if desired).
+  - **Recast Penalty**: Casting a second time within 1 hour deals `2d10` damage to the caster in addition to the normal effect.
 
 ### Adoration of the Frightful
 - **Source**: *Dragon Magic*, p. 64
@@ -131,8 +137,8 @@
 - **Duration**: 1 min./level
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - While active, any creature in the area that is shaken, frightened, or panicked has its attitude toward you shifted to [friendly](../../mechanics/influence-and-interaction.md#influencing-npc-attitudes).
-  - Effect ends for a creature if the fear effect is removed, or if you or an ally attacks it or takes any hostile act toward it.
+  - While active, any creature in the area that is shaken, frightened, or panicked has its attitude toward the caster shifted to [friendly](../../mechanics/influence-and-interaction.md#influencing-npc-attitudes).
+  - Effect ends for a creature if the fear effect is removed, or if the caster or an ally attacks it or takes any hostile act toward it.
   - **Special**: A character who learns this spell gains a `+1` competence bonus on Diplomacy checks.
 
 ### Adrenaline Surge
@@ -145,7 +151,7 @@
 - **Duration**: 1 round/level
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - Each of your summoned creatures within the area gains a +4 enhancement bonus to Strength until the spell ends or the creature leaves the area.
+  - Each of the caster's summoned creatures within the area gains a `+4` enhancement bonus to Strength until the spell ends or the creature leaves the area.
 
 ### Aerial Alacrity
 - **Source**: *Races of the Wild*, p. 174
@@ -256,7 +262,8 @@
 - **Target**: You
 - **Duration**: Concentration, up to 20 minutes; see text
 - **Mechanics**:
-  - When you cast this spell, you increase your ability to concentrate on a spell you have already cast. You can cast this spell while maintaining concentration on another spell. Aiming at the target gives you a +10 circumstance bonus on Concentration checks you make to maintain concentration on the other spell, and its effect lasts as long as you concentrate on the other spell (to a maximum of 20 minutes).
+  - **Effect**: Can be cast while maintaining concentration on another spell; grants a `+10` circumstance bonus on Concentration checks to maintain that other spell.
+  - **Duration**: Lasts as long as the caster concentrates on the other spell (max 20 minutes).
 
 ### Air Breathing
 - **Source**: *Spell Compendium*, p. 8
@@ -268,6 +275,6 @@
 - **Duration**: 2 hours/level; see text
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - Nebin surprises the trolls with acid breath The transmuted creatures can breathe air freely. Divide the duration evenly among all the creatures you touch. This spell does not make creatures unable to breathe water.
-  - Arcane
-  - **Material Component**: A short reed or piece of straw.
+  - **Effect**: Transmuted creatures can breathe air freely (does not remove ability to breathe water).
+  - **Duration Division**: Divide duration evenly among all touched creatures.
+  - **Arcane Material Component**: A short reed or piece of straw.

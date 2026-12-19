@@ -8,10 +8,9 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: Reflex half | **Spell Resistance**: Yes
 - **Mechanics**:
-  - When you cast this spell, you create a huge wave of water that slams into one or more targets within range. If no large, natural source of water (a river, lake, or ocean) exists within the spell’s range, you can affect only one target. If such a source of water exists within the range of the spell, the spell creates a burst centered on a location you designate.
-    - In either case, the water deals 1d6 points of damage per caster level (maximum 15d6) to the target or to creatures within the burst. In addition, all affected creatures are subjected to a bull rush attack, forcing them to make opposed Strength checks against the wave of water. The water has a +5 bonus on the opposed Strength check, or a +10 bonus if the spell is cast near a source of water.
-    - You designate the direction the wave pushes when you cast the spell; creatures that lose the opposed Strength check are pushed back 5 feet, plus an additional 5 feet for every 5 points by which the wave beats their Strength checks, in the chosen direction. It is possible for a wave arising from a body of water to push characters into the water.
-    - The wave puts out torches, campfires, exposed lanterns, and other open flames if they are carried by the target or located within the area and they are Large or smaller. If the wave hits a magical fire, those flames are targeted by a dispel magic effect as if you had cast the spell.
+  - **Wave**: Affects 1 target if no large natural water source (river, lake, ocean) is within range; otherwise creates a 20-ft.-radius burst at a designated location.
+  - **Damage & Bull Rush**: Deals `1d6/caster level` (max `15d6`) damage (Reflex half) and subjects affected creatures to a bull rush (opposed Str check vs. wave's `+5` bonus, or `+10` near a water source); losers are pushed `5 ft. + 5 ft. per 5 points` by which the wave wins in the caster's chosen direction (can push into water).
+  - **Flames**: Extinguishes Large or smaller open flames (torches, campfires, lanterns) in the area or carried; magical fires are targeted by *dispel magic* at the caster's CL.
 
 ### Tidal Wave
 - **Source**: *Shining South*, p. 51
@@ -73,10 +72,9 @@
 - **Duration**: Concentration
 - **Saving Throw**: Fortitude partial | **Spell Resistance**: Yes
 - **Mechanics**:
-  - When you cast this spell, you attempt to draw out the impure substance of a Tainted creature and replace it with your own pure substance. The spell is draining for you to cast, but it is deadly to creatures that are infected with the Shadowlands Taint. You can only cast this spell on a Shadowlands creature (a creature with the Shadowlands subtype or with a Taint score).
-    - When you touch the creature, it must make a Fortitude saving throw. If it succeeds, it is unaffected by the spell. If it fails, its skin turns to jade and it is immobilized, standing helpless. The creature is aware and breathes normally, but cannot take any physical actions, even speech. It can, however, execute purely mental actions (such as using a spell-like ability).
-    - The effect is similar to that of *hold person*. Each round you maintain the spell, the creature must attempt another Fortitude save. If it fails the save, it takes 1d6 points of permanent Constitution drain. Each round you maintain the spell, however, you take 1d6 points of subdual damage. If you fall unconscious, or if the creature succeeds at its Fortitude save, the spell ends.
-    - *Material Component:* A finger of jade worth at least 50 gp.
+  - **Target & Initial Save**: Touch Shadowlands creature (Shadowlands subtype or Taint score); on failed Fortitude save, skin turns to jade, immobilizing it (helpless; aware and breathes normally, cannot take physical actions or speak, may take purely mental actions such as SLAs).
+  - **Maintenance**: Each round concentrated, target makes a new Fortitude save or takes `1d6` permanent Con drain, while the caster takes `1d6` nonlethal (subdual) damage; ends if caster falls unconscious or target succeeds on a save.
+  - **Material Component**: A finger of jade worth at least 50 gp.
 
 ### Tomb of Light
 - **Source**: *Book of Exalted Deeds*, p. 110
@@ -88,7 +86,7 @@
 - **Duration**: Concentration
 - **Saving Throw**: Fortitude partial | **Spell Resistance**: Yes
 - **Mechanics**:
-  - On failed initial Fortitude save, target is immobilized and helpless (can still take purely mental actions). Each round you maintain concentration, target must make another Fortitude save or take `1d6` permanent Constitution drain, while you take `1d6` nonlethal damage. Ends if you fall unconscious or target succeeds on a save.
+  - **Effect**: On failed initial Fortitude save, target is immobilized and helpless (can still take purely mental actions). Each round the caster maintains concentration, target must make another Fortitude save or take `1d6` permanent Constitution drain, while the caster takes `1d6` nonlethal damage; ends if caster falls unconscious or target succeeds on a save.
   - **Material Component**: Pure crystal or clear gemstone worth at least 50 gp.
 
 ### Tongue of Baalzebul
@@ -178,8 +176,8 @@
 - **Duration**: 5 rounds
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You force the subject to cry by drawing forth the water of his tears. For the duration of the spell, the subject is sickened and blinded; a successful Will save negates the effect.
-  - Material Component: A single tear.
+  - **Condition**: Subject is sickened and blinded for 5 rounds (Will negates).
+  - **Material Component**: A single tear.
 
 ### Tortoise Shell
 - **Source**: *Spell Compendium*, p. 221
@@ -191,7 +189,8 @@
 - **Duration**: 10 minutes/level
 - **Saving Throw**: None | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - Tortoise shell grants a +6 enhancement bonus to the subject’s existing natural armor bonus. This enhancement bonus increases by 1 for every three caster levels beyond 11th, to a maximum of +9 at 20th level. The enhancement bonus provided by tortoise shell stacks with the target’s natural armor bonus, but not with other enhancement bonuses to natural armor. A creature without natural armor has an effective natural armor of +0, much as a character wearing only normal clothing has an armor bonus of +0. Tortoise shell slows a creature’s movement as if it were wearing heavy armor. An elf subject to tortoise shell, for example, would have a speed of 20 feet and could run only 60 feet per round. The spell affects only a creature’s speed; tortoise shell doesn’t carry an armor check penalty or an arcane spell failure chance.
+  - **Natural Armor**: Grants `+6` enhancement bonus to natural armor (`+1` per 3 caster levels above 11th, max `+9` at 20th); stacks with existing natural armor (creatures without natural armor have effective `+0` base) but not other natural armor enhancement bonuses.
+  - **Speed**: Slows movement as if wearing heavy armor (e.g., 30-ft. speed becomes 20 ft., run `×3`); no armor check penalty or arcane spell failure.
 
 ### Total Repair
 - **Source**: *Eberron Campaign Setting*, p. 116
@@ -289,4 +288,4 @@
 - **Duration**: 1 round/level
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You can cause one living creature to become dazed by making a successful touch attack. If the target creature does not make a successful Will save, its mind is clouded and it takes no actions for 1 round per caster level.
+  - **Effect**: Melee touch attack; on failed Will save, target is dazed (takes no actions) for `1 round/caster level`.

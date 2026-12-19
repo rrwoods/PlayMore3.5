@@ -8,11 +8,9 @@
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: Fortitude partial; see text | **Spell Resistance**: Yes
 - **Mechanics**:
-  - When you cast this spell, you create a violently swirling sphere of air. As a move action, you can make the sphere travel up to 30 feet per round and strike a creature or object you indicate as a ranged touch attack. Any creature struck by the sphere takes 3d6 points of damage from the force of its winds.
-    - In addition, Medium or smaller creatures must succeed on a Fortitude save or be knocked prone. Creatures that fall prone must then succeed on a second Fortitude save or be swept up by the sphere and driven 1d8×10 feet into the air, dropping 1d6 squares from their original position in a random direction and taking falling damage as normal.
-    - If a window is within range, Scrolls provide spellcasters with a cheap way to have access to spells they don’t normally prepare the subject is automatically thrown in that direction.
-    - If some obstacle prevents the subject creature from reaching its expelled height, it takes 1d6 points of damage for every 10 feet of movement it was unable to complete, so that a creature hurled 50 feet up in a room with a 20- foot ceiling would take 3d6 points of damage from the impact, then take 2d6 points of damage when it falls back to the ground.
-  - The sphere can affect a maximum of one creature or object per round, and winks out if it exceeds the spell’s range.
+  - **Movement & Attack**: Move action directs sphere up to 30 ft./round to strike a creature or object via ranged touch attack, dealing `3d6` damage; affects max 1 creature or object/round, and winks out if it exceeds range.
+  - **Prone & Hurling**: Medium or smaller creatures struck must succeed on a Fortitude save or be knocked prone; prone creatures must succeed on a second Fortitude save or be swept `1d8 × 10` ft. into the air, dropping `1d6` squares away in a random direction (normal falling damage; if a window is within range, thrown in that direction).
+  - **Ceiling/Obstacle Impact**: If an obstacle blocks the upward path, target takes `1d6` damage per 10 ft. of uncompleted upward movement, plus falling damage back to the ground.
   - **Focus**: A gray pearl worth at least 100 gp.
 
 ### Defile Snow and Ice
@@ -37,7 +35,7 @@
 - **Duration**: 1 round or until discharged
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - Functions like [*lesser deflect*](spells-def-den.md#deflect-lesser), except you gain a shield bonus to AC equal to 1/2 your caster level (rounded down) against the next attack `[partially truncated in source scan, p. 109]`.
+  - **Effect**: Functions like [*lesser deflect*](spells-def-den.md#deflect-lesser), except the caster gains a shield bonus to AC equal to `1/2` caster level (rounded down) against the next attack `[partially truncated in source scan, p. 109]`.
 
 ### Deflect, Lesser
 - **Source**: *Player's Handbook II*, p. 109; *Player's Handbook II Errata*, p. 2
@@ -61,7 +59,8 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: Fortitude negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You afflict the target with a horrible, desiccating curse that deals 1d6 points of Constitution damage, plus 1 additional point of Constitution damage per three caster levels, to a maximum of 1d6+5 at 15th level. Oozes, plants, and creatures with the aquatic subtype are more susceptible to this spell than other targets. Such creatures take 1d8 points of Constitution damage, plus 1 additional point of Constitution damage per three caster levels, to a maximum of 1d8+5.
+  - **Damage**: Deals `1d6 + 1/3 caster levels` Constitution damage (max `1d6+5` at 15th level).
+  - **Vulnerable Targets**: Oozes, plants, and creatures with the aquatic subtype take `1d8 + 1/3 caster levels` Constitution damage (max `1d8+5`).
 
 ### Deific Bastion
 - **Source**: *Complete Champion*, p. 119
@@ -123,7 +122,9 @@
 - **Duration**: 1 round/level
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - The subject of this powerful spell is unable to die from hit point damage. While under the protection of this spell, the normal limit of –9 hit points before a character dies is extended without limit. A condition or spell that destroys enough of the subject’s body so as to not allow raise dead to work, such as a disintegrate effect, still kills the creature, as does death brought about by ability score damage, level drain, or a death effect. The spell does not prevent the subject from entering the dying state by dropping to –1 hit points. It merely prevents death as a result of hit point loss. If the subject has fewer than –9 hit points when the spell’s duration expires, it dies instantly.
+  - **Effect**: Subject cannot die from hit point damage; extends the `-9` hp death threshold without limit (subject still enters the dying state at `-1` hp or lower).
+  - **Exceptions**: Death still occurs from body destruction preventing *raise dead* (e.g., *disintegrate*), ability score damage, level drain, or death effects.
+  - **Expiration**: If subject has fewer than `-9` hp when the spell expires, it dies instantly.
 
 ### Delay Disease
 - **Source**: *Spell Compendium*, p. 63
@@ -135,7 +136,9 @@
 - **Duration**: 24 hours
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - The progress of any nonmagical disease that already afflicts the target is halted for the duration of the spell. Delay disease allows the subject to skip the required saving throw against the disease for the day that the spell is in effect. During this period, the subject accrues no further ability damage from the disease. A skipped saving throw counts as neither a success nor a failure for the purpose of recovery from the disease. Furthermore, the incubation period of any disease to which the subject is exposed during the spell’s duration does not begin until the spell expires. Delay disease does not cure any damage that a disease might already have dealt, and it has no effect on magical or supernatural diseases.
+  - **Effect**: Halts progress of any nonmagical disease currently afflicting the target; subject skips the daily saving throw and takes no further ability damage for the duration (skipped save counts as neither success nor failure for recovery).
+  - **Exposure**: Incubation period of any disease contracted during the duration does not begin until the spell expires.
+  - **Limits**: Does not cure prior disease damage; no effect on magical or supernatural diseases.
 
 ### Delayed Blast Fireball
 - **Source**: *Player's Handbook*, p. 217
@@ -180,7 +183,8 @@
 - **Duration**: 10 minutes/level
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - This powerful phantasm fools the subject into believing itself more competent and safe than it really is. The spell makes any action the subject considers attempting seem easily accomplished, requiring only a token effort. Deadly wounds seem like mere scratches, stalwart foes appear weak and intimidated, and the subject’s own attacks seem stronger and more effective. As a result of its skewed perceptions, the subject takes a –2 penalty on attack rolls, saves, ability checks, and skill checks, as well as to Wisdom. This penalty cannot reduce the subject’s Wisdom below 1. Finally, the subject becomes so completely enamored with its own (false) abilities that it cannot fight defensively or take the total defense action.
+  - **Penalties**: Subject takes a `-2` penalty on attack rolls, saves, ability checks, skill checks, and to Wisdom (cannot reduce Wisdom below 1).
+  - **Restrictions**: Subject cannot fight defensively or take the total defense action.
 
 ### Demand
 - **Source**: *Player's Handbook*, p. 217
@@ -214,7 +218,8 @@
 - **Duration**: 1d6 rounds; see text
 - **Saving Throw**: None or Fortitude partial; see text | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Demon dirge deals 2d6 points of damage each round for the duration of the spell to any creature that has both the chaotic and evil subtypes (such as a howler or a demon). No saving throw is allowed against this damage. If the target creature also possesses the tanar’ri subtype (MM 316), the spell has a much more powerful effect. In addition to the damage, a tanar’ri is stunned for the duration of the spell unless it succeeds on a Fortitude save.
+  - **Damage**: Deals `2d6` damage/round for the duration to any creature with both the chaotic and evil subtypes (no save).
+  - **Tanar'ri**: Creatures with the tanar'ri subtype (MM 316) are also stunned for the duration (Fortitude negates stun).
 
 ### Demonflesh
 - **Source**: *Fiendish Codex I: Hordes of the Abyss*, p. 92
@@ -264,7 +269,7 @@
 - **Duration**: 10 minutes/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - Gain wings granting a fly speed equal to your normal land speed (average maneuverability; encumbrance affects fly speed as land speed).
+  - **Effect**: Caster gains wings granting a fly speed equal to the caster's normal land speed (average maneuverability; encumbrance affects fly speed as land speed).
 
 ### Denounce
 - **Source**: *Fiendish Codex II: Tyrants of the Nine Hells*, p. 100

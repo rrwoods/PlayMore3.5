@@ -30,7 +30,8 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: Reflex half | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You create a path of flame when you cast this spell. Anything along this path takes 1d6 points of fire damage per caster level (maximum 10d6) to all creatures and objects it touches. The flame lights up the area as if it were a torch, and small sparks and decaying flames remain in the area for 1 round, shedding light as candles but dealing no damage. A creature or object can be affected only once by each casting of this spell. If the damage from the flame destroys an interposing barrier, the flame can move beyond the barrier if it has area remaining.
+  - **Damage**: Creates a continuous path of 5-ft. squares (1/caster level), dealing `1d6` fire damage per caster level (max `10d6`) to all creatures and objects touched; each creature or object can be affected only once per casting.
+  - **Barriers & Light**: If damage destroys an interposing barrier, the flame continues beyond it if area remains. Illuminates the path as a torch, leaving sparks/flames for 1 round that shed candle-level light (no damage).
   - **Material Component**: Bat guano, sulfur, and copper packed into a metal tube with one closed end.
 
 ### Explosive Rune Field
@@ -73,7 +74,7 @@
 - **Duration**: 1 minute/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - Gain insight bonus equal to CL (max +10) on Survival to track undead (can track DC > 10 as Track feat), Listen/Spot against undead, and Search to examine corpses (treated as having Investigate feat). Also +2 to save DC of *speak with dead* spells you cast.
+  - **Bonuses**: Grants an insight bonus equal to CL (max `+10`) on Survival checks to track undead (can track DC > 10 as Track feat), Listen/Spot checks against undead, and Search checks to examine corpses (treated as having Investigate feat). Also grants `+2` to save DC of *speak with dead* spells cast by the caster.
 
 ### Expunge the Supernatural
 - **Source**: *Tome of Magic*, p. 256
@@ -109,7 +110,7 @@
 - **Target**: You
 - **Duration**: 1 round/level
 - **Mechanics**:
-  - This spell lengthens your tentacles, increasing the reach of your tentacle attacks by 5 feet. The tentacles attack as normal. If you do not already have tentacles, the spell has no effect on you.
+  - **Effect**: Increases the reach of the caster's tentacle attacks by 5 ft.; tentacles attack as normal. No effect if the caster does not already have tentacles.
 
 ### Extract Drug
 - **Source**: *Book of Vile Darkness*, p. 94
@@ -135,7 +136,7 @@
   - Both targets must remain in prepared circles for 1 hour. Unwilling bound demon gets a Will save. Cannot be dispelled except by a higher-CL caster.
   - **Ability Bonus**: Enhancement bonus to one ability score up to `CL / 4` (rounded down); donor demon's ability modifier must be at least `2 × bonus`. Material cost: `bonus² × 1,000 gp`.
   - **Skill Bonus**: Competence bonus to one skill up to `CL / 2` (rounded down); donor demon's ranks must be at least `2 × bonus`. Material cost: `bonus² × 100 gp`.
-  - **Save DC Concessions** (adds \[Evil\] descriptor; effects cumulative, DC increases do not stack): +1 DC (*status* on recipient), +3 DC (see/hear through recipient), +5 DC (*Rary's telepathic bond*), +7 DC (*demand* 1/day, CL = your CL).
+  - **Save DC Concessions** (adds \[Evil\] descriptor; effects cumulative, DC increases do not stack): +1 DC (*status* on recipient), +3 DC (see/hear through recipient), +5 DC (*Rary's telepathic bond*), +7 DC (*demand* 1/day, CL = caster's CL).
   - XP cost: `1/25` of the required material component cost.
 
 ### Extract Water Elemental
@@ -148,7 +149,8 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: Fortitude half | **Spell Resistance**: Yes
 - **Mechanics**:
-  - This brutal spell causes the targeted creature to dehydrate horribly as the moisture in its body is forcibly extracted through its eyes, nostrils, mouth, and pores. This deals 1d6 points of damage per caster level (maximum 20d6), or half damage on a successful Fortitude save. If the targeted creature is slain by this spell, the extracted moisture is transformed into a water elemental of a size equal to the slain creature (up to Huge). The water elemental is under your control, as if you summoned it, and disappears after 1 minute. This spell has no effect on living creatures with the fire subtype.
+  - **Damage**: Deals `1d6` damage per caster level (max `20d6`, Fortitude half) to one living creature; no effect on creatures with the fire subtype.
+  - **Summon**: If the target is slain by this spell, its moisture forms a water elemental of the same size (up to Huge) under the caster's control (as if summoned) for 1 minute.
 
 ### Eyebite
 - **Source**: *Player's Handbook*, p. 228
@@ -177,7 +179,9 @@
 - **Duration**: 1 minute/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - This spell functions like [arcane eye](spells-arc-arm.md#arcane-eye), except as noted here. You can cast any spell of 3rd level or lower that has a range other than personal through the eye. Any spell so cast functions as though it had been cast from the eye’s location rather than yours. Casting any spell of higher than 3rd level through the eye not only produces no effect (though the spell is still expended), but it destroys the eye of power and ends the spell. Unlike an arcane eye, an eye of power is visible and corporeal, so it can be destroyed. The eye is a Fine object with AC 18 and 77 hit points. It uses your save bonuses for saving throws.
+  - **Effect**: Functions like [arcane eye](spells-arc-arm.md#arcane-eye), except the caster can cast spells of 3rd level or lower (range other than personal) through the eye as if cast from the eye's location.
+  - **Overload**: Casting a spell higher than 3rd level through the eye produces no effect (still expending the spell), destroys the *eye of power*, and ends the spell.
+  - **Stats**: Visible and corporeal Fine object (AC 18, 77 hp); uses the caster's save bonuses for saving throws.
   - **Material Component**: A bit of bat fur.
 
 ### Eye of Stone
@@ -213,14 +217,10 @@
 - **Duration**: 1 round/level
 - **Saving Throw**: Fortitude negates; see text | **Spell Resistance**: Yes
 - **Mechanics**:
-  - With this spell, you create a swirling miniature storm that provides a measure of protection, but leaves you and those near you unaffected.
-  - The storm that surrounds you has hurricane-force winds spinning in a circle with you at the center.
-  - Normal ranged attacks through the hurricane’s windy area are impossible, and even heavier projectiles such as siege weapons and giant boulders take a –8 penalty on the attack roll. Creatures who move inside the spell’s area suffer effects depending on their size and whether they’re airborne.
-  - Each creature must make a saving throw at the beginning of its turn or when it enters the affected area.
-  - Medium or smaller creatures must succeed on a Fortitude save or be knocked 1d4×10 feet away from the eye of the hurricane’s center and take 1d4 points of nonlethal damage per 10 feet traveled in this manner. Creatures blown away are knocked prone as well. Flying creatures are blown back 2d6×10 feet and take 2d6 points of nonlethal damage.
-    - Large creatures must succeed on a Fortitude save or be knocked prone by the force of the wind. Flying creatures are instead blown back 1d6×10 feet. Huge creatures must succeed on a Fortitude save or be checked. Flying creatures are instead blown back 1d6×5 feet. Gargantuan and Colossal creatures can move through the spell’s area without adverse consequences.
-    - Even creatures that succeed on their saving throws must attempt them again whenever they start a turn inside the spell’s area or whenever they move back into it. The spell’s area is effectively a sphere. Although the area is centered on you, you’re not within the wind. If you move, the eye of the hurricane moves as well to keep you in the center.
-    - If you cast eye of the hurricane so that creatures are inside the eye when the spell begins, they must make Fortitude saves when your movement brings the area of wind upon them. Thereafter, if you move the spell area into a square occupied by another creature, that creature makes a Fortitude save at the beginning of its next turn (assuming the windy area of the spell is still on it).
+  - **Area & Movement**: Creates a 40-ft.-radius hurricane-force wind emanation centered on the caster with a 10-ft.-radius calm center; moves with the caster. Creatures inside the calm center when cast save only when movement brings the wind onto them; creatures entered by movement save at the start of their next turn if still in the wind.
+  - **Ranged Attacks**: Normal ranged attacks through the wind are impossible; heavier projectiles (siege weapons, giant boulders) take a `-8` penalty on attack rolls.
+  - **Save Timing**: Creatures make a Fortitude save at the start of their turn or upon entering the wind (must re-save each turn they start inside or re-enter).
+  - **Size Effects (Ground / Flying)**: Medium or smaller: knocked `1d4×10` ft. away from center, prone, and `1d4` nonlethal damage/10 ft. traveled (flying: blown back `2d6×10` ft. and `2d6` nonlethal damage). Large: knocked prone (flying: blown back `1d6×10` ft.). Huge: checked (flying: blown back `1d6×5` ft.). Gargantuan/Colossal: unaffected.
 
 ### Eyes of the Avoral
 - **Source**: *Book of Exalted Deeds*, p. 99
@@ -244,12 +244,9 @@
 - **Duration**: Concentration + 5 rounds, up to 1 minute/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - You summon four [fiendish](../templates/templates-ef-ghos.md#fiendish-creature-inherited) [dire bats](../monsters/monsters-dio-direee.md#dire-bat-cr-2) that blaze with a faint ghoulgreen light (they glow as bright as a candle).
-    - These fiendish dire bats have damage reduction 5/magic; resistance to acid 5 and fire 5; spell resistance 9; and a smite good attack that provides a +4 bonus on one damage roll. The bats allow you to see through their eyes, from their perspective, using your own visual senses.
-    - If you have darkvision, low-light vision, or spells cast that enhance your visual senses, such as true seeing or see invisibility, you continue to gain the benefit of those abilities or spells through the eyes of your bat minions. The bats also give you the benefit of their blindsense ability for the purpose of viewing their surroundings for the duration of the spell.
-    - You can summon the bats at any point you can see, but they can then travel outside your line of sight without hindrance. Even while outside your line of sight, they follow your mental directions on where to explore. The dire bats travel together, never separating by more than 40 feet.
-    - They fly with a speed of 40 feet if viewing an area ahead as a human would (primarily looking at the floor) or at half speed (speed 20 feet) if examining the ceiling and walls as well as the floor ahead. The bats can travel in any direction as long as the spell lasts. You must concentrate to control the dire bats. If you do not concentrate, the bats move to attack the closest active creature.
-    - Once concentration lapses, the spell ends 5 rounds later.
+  - **Summon**: Summons four [fiendish](../templates/templates-ef-ghos.md#fiendish-creature-inherited) [dire bats](../monsters/monsters-dio-direee.md#dire-bat-cr-2) glowing with candle-bright ghoulgreen light (DR `5/magic`, acid/fire resistance 5, SR 9, smite good `+4` damage on one attack) at any visible point; they must stay within 40 ft. of each other.
+  - **Senses**: Caster sees through their eyes using the caster's visual senses (retaining darkvision, low-light vision, *true seeing*, *see invisibility*, etc.) and gains the bats' blindsense for viewing their surroundings.
+  - **Movement & Control**: Can travel outside line of sight in any direction per caster's mental direction (fly 40 ft. viewing ahead, or 20 ft. examining ceiling/walls/floor). Requires concentration to control; if concentration lapses, bats attack the closest active creature and the spell ends 5 rounds later.
   - **Material Component**: A bit of bat fur.
 
 ### Eyes of the Oracle
@@ -263,7 +260,7 @@
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
   - Gain `+2` insight bonus to AC and `+2` insight bonus on Reflex saves.
-  - At the end of your turn, you can ready a single standard action regardless of the number of actions taken this turn (behaves as a readied action, including initiative change); taking the readied action ends the spell immediately.
+  - At the end of the caster's turn, the caster can ready a single standard action regardless of the number of actions taken this turn (behaves as a readied action, including initiative change); taking the readied action ends the spell immediately.
   - **Special**: If of the [dragonblood subtype](../../mechanics/creature-subtypes.md#dragonblood), the AC and Reflex save bonuses improve to `+3`.
 
 ### Eyes of the Zombie

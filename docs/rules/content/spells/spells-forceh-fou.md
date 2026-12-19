@@ -20,7 +20,8 @@
 - **Duration**: 1 minute/level
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - You create an immobile transparent ladder made of force. The ladder is 2 feet wide and anywhere from 10 to 60 feet long, with rungs spaced 1 foot apart. The ladder functions as a normal ladder and can support any weight. It can be destroyed by anything that destroys a wall of force.
+  - **Effect**: Creates an immobile, transparent force ladder (2 ft. wide, 10–60 ft. long, rungs 1 ft. apart) functioning as a normal ladder and supporting any weight.
+  - **Destruction**: Destroyed by anything that destroys a *wall of force*.
   - **Focus**: A miniature silver ladder (50 gp).
 
 ### Force Missiles
@@ -33,7 +34,8 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You create powerful missiles of magical force, each of which darts from your fingertips and unerringly strikes its target, dealing 2d6 points of damage. The missile then explodes in a burst of force that deals half this amount of damage to any creatures adjacent to the primary target. The missile strikes unerringly, even if the target is in melee or has anything less than total cover or concealment. A caster cannot single out specific parts of a creature. The spell can target and damage unattended objects. You gain one missile for every four caster levels. You can make more than one missile strike a single target, if desired. However, you must designate targets before rolling for spell resistance or damage.
+  - **Missiles**: Grants 1 force missile per 4 caster levels; targets must be designated before rolling SR or damage (multiple missiles may strike one target).
+  - **Damage**: Each missile strikes unerringly (even in melee or with less than total cover/concealment), dealing `2d6` force damage to the target and exploding for half that damage (`floor(damage/2)`) to all adjacent creatures. Can target and damage unattended objects, but cannot single out specific parts of a creature.
 
 ### Force Orb
 - **Source**: *Unapproachable East*, p. 49
@@ -70,8 +72,9 @@
 - **Duration**: 1 minute/level
 - **Saving Throw**: Will negates; see text | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You create an unmoving, transparent sphere of force centered on you. The sphere negates force effects and provides an impassable barrier against incorporeal creatures. Spells with the force descriptor do not affect anything within the sphere, and any force spell that overlaps the area, such as wall of force, is automatically countered. Incorporeal creatures, or creatures with the force descriptor must make a Will save to enter the area of the sphere.
-  - Forceward does not push a creature out of the way if you move toward an incorporeal creature or force effect, and such creatures are treated as if they automatically succeeded on their saving throws against this spell.
+  - **Barrier**: Creates an unmoving, transparent force sphere centered on the caster that blocks force effects (spells with the force descriptor do not affect anything inside; overlapping force spells like *wall of force* are automatically countered).
+  - **Incorporeal & Force Creatures**: Must succeed on a Will save to enter the sphere.
+  - **Movement**: Moving toward an incorporeal creature or force effect does not push it away; such creatures automatically succeed on their saves against this spell.
 
 ### Forcewave
 - **Source**: *Spell Compendium*, p. 98
@@ -83,7 +86,7 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
-  - This spell initiates a bull rush against all creatures within 10 feet. The forcewave has a +10 bonus on the bull rush attempt. All creatures are pushed to the extent of the bull rush result, and the result of the bull rush can push creatures beyond the spell’s normal range.
+  - **Effect**: Initiates a bull rush with a `+10` bonus against all creatures within 10 ft.; pushed creatures move the full bull rush distance (can exceed spell's normal range).
   - **Focus**: A small piece of string and a drop of water.
 
 ### Force Whip
@@ -124,13 +127,12 @@
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - Draw a wooden duplicate your size from a tree at least one size category larger than you (from the tree touched or any tree of the same type within range). Vanishes immediately and ends spell if separated beyond spell range or if line of effect is lost.
-  - Mimics your actions and speech unless directed otherwise as a move action. You can switch between its senses and your own as a free action during your turn (while using its senses, your own body is blinded and deafened).
-  - Spells you cast with range touch or greater can originate from the duplicate instead of you (cannot cast spells on itself).
-  - Has hp equal to your character level. Physical attacks with it take a -4 penalty on attack rolls and deal your unarmed damage.
-  - As a standard action, you can swap places with the duplicate (a conjuration \[teleportation\] effect); reduces remaining duration by 5 rounds (cannot be used with fewer than 5 rounds left).
-  - If cast along with both *forest eyes* and *forest voice*, duration doubles and range quadruples.
-  - **Material Component**: Small hardwood replica of yourself (10 gp).
+  - **Duplicate**: Draws a wooden duplicate of the caster's size from a tree at least one size larger (touched or same type within range); vanishes and ends spell if separated beyond range or line of effect is lost.
+  - **Control & Senses**: Mimics caster's actions and speech unless directed otherwise as a move action. Caster can switch between its senses and own as a free action during caster's turn (own body is blinded and deafened while using duplicate's senses).
+  - **Spellcasting & Combat**: Caster's spells with range touch or greater can originate from the duplicate (cannot cast spells on itself). Has hp equal to caster's character level; physical attacks take `-4` attack penalty and deal caster's unarmed damage.
+  - **Swap**: As a standard action, caster can swap places with duplicate (conjuration \[teleportation\]); reduces remaining duration by 5 rounds (unusable with <5 rounds left).
+  - **Synergy**: Cast with both *forest eyes* and *forest voice*, duration doubles and range quadruples.
+  - **Material Component**: Small hardwood replica of the caster (10 gp).
 
 ### Forest Eyes
 - **Source**: *Complete Champion*, p. 121
@@ -154,7 +156,7 @@
 - **Target**: You
 - **Duration**: 1 hour/level (D)
 - **Mechanics**:
-  - You change your coloring and attune your footfalls to one specific kind of terrain (aquatic, desert, plains, forest, hills, mountains, marsh, or underground). While you are in terrain of that kind, you gain a +10 competence bonus on Hide and Move Silently checks. You retain these bonuses even if you leave the designated terrain and return within the duration of the spell.
+  - **Effect**: Grants a `+10` competence bonus on Hide and Move Silently checks in one chosen terrain type (aquatic, desert, plains, forest, hills, mountains, marsh, or underground); bonus is retained if leaving and returning within the duration.
 
 ### Forest Voice
 - **Source**: *Complete Champion*, p. 122
@@ -191,7 +193,7 @@
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - You take the form of a [chimera](../monsters/monsters-chas-chimera.md#chimera-cr-7); choose the color of your dragon head from the options noted in the monster description when you cast the spell. You gain 30 temporary hit points, which disappear at the end of the spell's duration. See the [Polymorph Subschool](../../mechanics/draconic-spellcasting.md#the-polymorph-subschool) for more details.
+  - **Effect**: Caster takes the form of a [chimera](../monsters/monsters-chas-chimera.md#chimera-cr-7) (choosing dragon head color at casting), following the [Polymorph Subschool](../../mechanics/draconic-spellcasting.md#the-polymorph-subschool), and gains `30` temporary hp (disappear at end of duration).
 
 ### Fortify Cold Creatures
 - **Source**: *Frostburn*, p. 94
@@ -228,7 +230,7 @@
 - **Duration**: 1 hour/level
 - **Saving Throw**: None | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - This spell makes your familiar tougher, granting it 2d8 temporary hit points and a +2 enhancement bonus to its natural armor. It also has a 25% chance to avoid extra damage from sneak attacks or critical hits (although such attacks still deal normal damage if successful). Temporary hit points gained in this fashion last for up to 1 hour.
+  - **Effect**: Grants the caster's familiar `2d8` temporary hp (lasting up to 1 hour), a `+2` enhancement bonus to natural armor, and a 25% chance to negate extra damage from sneak attacks or critical hits (normal damage still applies).
 
 ### Fortify Metal or Stone
 - **Source**: *Secrets of Sarlona*, p. 128
@@ -268,7 +270,8 @@
 - **Duration**: 10 minutes/level or until discharged
 - **Saving Throw**: None (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - You surround the subject with an aura that immediately heals the creature if it is subjected to an effect that would kill it (reduce its hit points to –10 or below). When this event occurs, the fortunate fate spell intervenes by immediately triggering a heal spell upon the target. If the effect is one that causes harm in a way that a heal spell can repair (disease, hit point damage, ability damage, or poison), the target does not actually die, saved by the heal. If the effect is one that heal cannot countermand (such as ability drain, old age, negative levels, disintegration, ability drain, or death effects), the fortunate fate spell cannot prevent the creature’s death.
+  - **Trigger**: Surrounds the subject with an aura that immediately triggers a *heal* spell on the subject if subjected to an effect that would reduce it to `-10` hp or below.
+  - **Scope**: Saves the target from death if the lethal harm is repairable by *heal* (hp damage, disease, ability damage, poison); cannot prevent death from effects *heal* cannot countermand (ability drain, old age, negative levels, disintegration, death effects).
 
 ### Foundation of Stone
 - **Source**: *Spell Compendium*, p. 99
@@ -280,4 +283,4 @@
 - **Duration**: 1 round/level
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - As long as they do not move and remain standing on solid ground, the subject creatures gain a +2 bonus to Armor Class and a +4 bonus on Strength checks made to resist being bull rushed or tripped. If this spell is cast in mountainous terrain, the bonus on Strength checks granted by this spell increases to +6.
+  - **Bonuses**: While stationary and standing on solid ground, subjects gain a `+2` bonus to AC and a `+4` bonus on Strength checks to resist being bull rushed or tripped (`+6` on Strength checks if cast in mountainous terrain).

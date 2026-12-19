@@ -8,8 +8,8 @@
 - **Duration**: 1 round/level
 - **Saving Throw**: Will negates; see text | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Creatures in the cone must succeed on a Will save or believe darkness has engulfed them, rendering them blinded. A creature that makes its initial Will save suffers no ill effects.
-  - A creature that fails its initial save can attempt a new saving throw each round until it succeeds or the spell expires. Failing the subsequent saving throws results in continued blindness. Success on a later save means the creature feels its vision beginning to clear, although its vision remains dim and hazy for the remainder of the spell. This results in a 20% miss chance for any attack the creature makes.
+  - **Effect**: Creatures in the cone must succeed on a Will save or believe darkness has engulfed them, becoming blinded (no effect on initial save).
+  - **Subsequent Saves**: Blinded creatures attempt a new Will save each round until succeeding or the spell expires; success clears blindness to dim, hazy vision (20% miss chance on all attacks) for the remaining duration.
 
 ### Cone of Euphoria
 - **Source**: *Dragons of Faerûn*, p. 114
@@ -33,9 +33,9 @@
 - **Duration**: 1 round/level
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Subject takes a -2 penalty on attack rolls against you, you gain a +2 circumstance bonus on attack rolls against it, and it cannot make attacks of opportunity against you.
-  - If you worship a deity granting the Trickery domain (even if you did not choose that domain), modifiers become -3 and +3.
-  - Successfully casting this spell on the same subject in 2 consecutive rounds extends these benefits to your allies as well.
+  - **Effect**: Target takes a –2 penalty on attack rolls against the caster, the caster gains a +2 circumstance bonus on attack rolls against it, and the target cannot make attacks of opportunity against the caster.
+  - **Deity Bonus**: If the caster worships a deity granting the Trickery domain (even without choosing that domain), modifiers become –3 and +3.
+  - **Consecutive Casting**: Successfully casting this spell on the same target in 2 consecutive rounds extends these benefits to the caster's allies as well.
 
 ### Confusion
 - **Source**: *Player's Handbook*, p. 212
@@ -77,7 +77,7 @@
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - As [*conjure lesser midnight construct*](spells-coneofd-constri.md#conjure-lesser-midnight-construct), except you conjure a [greater midnight construct](../monsters/monsters-met-mindflayer9.md#midnight-construct-greater-cr-10).
+  - As [*conjure lesser midnight construct*](spells-coneofd-constri.md#conjure-lesser-midnight-construct), except the caster conjures a [greater midnight construct](../monsters/monsters-met-mindflayer9.md#midnight-construct-greater-cr-10).
   - **Essentia**: Includes all options from *conjure lesser midnight construct* and *conjure midnight construct*, plus:
     - *Teleportation*: Teleport as a move action, 20 ft. per point of essentia invested.
     - *Soulburning Aura*: Adjacent creatures at end of construct's turn take 1 point of Strength damage per point of essentia invested (Will negates, DC 10 + 1/2 construct's HD + essentia invested).
@@ -200,7 +200,7 @@
 - **Duration**: 1 min./level
 - **Saving Throw**: None (harmless) | **Spell Resistance**: No
 - **Mechanics**:
-  - Conjures a transparent ice object in the shape of any object you have seen at least once. Objects with moving parts do not function; complex items require an appropriate Craft check.
+  - **Effect**: Conjures a transparent ice object in the shape of any object the caster has seen at least once. Objects with moving parts do not function; complex items require an appropriate Craft check.
 
 ### Conjure Lesser Midnight Construct
 - **Source**: *Magic of Incarnum*, p. 100
@@ -212,7 +212,7 @@
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - Creates a [lesser midnight construct](../monsters/monsters-met-mindflayer9.md#midnight-construct-lesser-cr-3) that acts immediately on your turn (free action to direct; acts normally on final round before dissipating). Not a summoned creature; unaffected by anti-summoning or anti-outsider wards.
+  - Creates a [lesser midnight construct](../monsters/monsters-met-mindflayer9.md#midnight-construct-lesser-cr-3) that acts immediately on the caster's turn (free action to direct; acts normally on final round before dissipating). Not a summoned creature; unaffected by anti-summoning or anti-outsider wards.
   - **Essentia**: Each point of essentia invested can be assigned to one modification:
     - *Combat Power*: +1 enhancement bonus on attack and damage rolls per essentia.
     - *Damage Reduction*: +2 DR per essentia.
@@ -229,7 +229,7 @@
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - As [*conjure lesser midnight construct*](spells-coneofd-constri.md#conjure-lesser-midnight-construct), except you conjure a [midnight construct](../monsters/monsters-met-mindflayer9.md#midnight-construct-cr-7).
+  - As [*conjure lesser midnight construct*](spells-coneofd-constri.md#conjure-lesser-midnight-construct), except the caster conjures a [midnight construct](../monsters/monsters-met-mindflayer9.md#midnight-construct-cr-7).
   - **Essentia**: Includes all options from *conjure lesser midnight construct*, plus:
     - *Fly Speed*: Gain fly speed of 20 ft. per point of essentia invested.
     - *Deadly Aura*: Adjacent creatures at end of construct's turn take 1d6 damage per point of essentia invested (Fortitude half, DC 10 + 1/2 construct's HD + essentia invested).

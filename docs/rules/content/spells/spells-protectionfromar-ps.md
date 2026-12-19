@@ -111,7 +111,7 @@
 - **Duration**: 10 minutes/level
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - The warded creature gains partial protection against negative energy effects. For as long as the spell lasts, it subtracts 10 from the hit point damage dealt by any negative energy effect (such as an inflict spell) that adversely affects it. Negative energy effects that don’t deal hit point damage to the subject, such as an energy drain spell, affect the subject normally.
+  - **Effect**: Subtracts `10` from hp damage dealt by any adverse negative energy effect (e.g., *inflict* spells). Non-hp negative energy effects (e.g., *energy drain*) affect target normally.
 
 ### Protection from Positive Energy
 - **Source**: *Spell Compendium*, p. 163
@@ -123,7 +123,7 @@
 - **Duration**: 10 minutes/level
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - The warded creature gains partial protection against positive energy effects. For as long as the spell lasts, it subtracts 10 from the hit point damage dealt by any positive energy effect (such as a cure spell) that adversely affects it. Positive energy effects that don’t deal hit point damage to the subject, such as turning attempts, affect the subject normally.
+  - **Effect**: Subtracts `10` from hp damage dealt by any adverse positive energy effect (e.g., *cure* spells). Non-hp positive energy effects (e.g., turning attempts) affect target normally.
 
 ### Protection from Possession
 - **Source**: *Ghostwalk*, p. 57
@@ -162,7 +162,9 @@
 - **Duration**: 1 minute/level (D)
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: No (see text)
 - **Mechanics**:
-  - This spell creates a magical barrier around the subject at a distance of 5 feet. The barrier moves with the subject and has two major effects. First, the subject gets a +2 deflection bonus to AC and a +2 resistance bonus on saves against attacks made by spirits. Second, the barrier prevents spirits from entering the area. This protection ends if the warded creature makes an attack against or tries to force the barrier against a blocked spirit. Spell resistance can allow a spirit to overcome this protection and enter the circle. *Focus:* A gingko wand with paper prayer strips attached.
+  - **Effect**: Moving `5-ft.` barrier around target grants `+2` deflection bonus to AC and `+2` resistance bonus on saves against spirit attacks, and prevents spirits from entering the area (SR allows a spirit to overcome and enter).
+  - **Termination**: Barrier against spirits ends if warded creature attacks or forces the barrier against a blocked spirit.
+  - **Focus**: A gingko wand with paper prayer strips attached.
 
 ### Protection from Taint
 - **Source**: *Oriental Adventures*, p. 111
@@ -174,13 +176,9 @@
 - **Duration**: 1 minute/level (D)
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: No (see text)
 - **Mechanics**:
-  - This spell wards a creature from attacks by Shadowlands creatures and creatures with the Shadowlands Taint, from mental control, and from summoned or conjured creatures. It creates a magical barrier around the subject at a distance of 1 foot. The barrier moves with the subject and has three major effects: First, the subject gets a +2 deflection bonus to AC and a +2 resistance bonus on saves.
-    - Both these bonuses apply against attacks made by creatures with the Shadowlands subtype and creatures with a Taint score.
-    - Second, the barrier blocks any attempt to possess the warded creature (as by a *magic jar* attack) or to exercise mental control over the creature (as by a vampire's supernatural domination ability, which works similar to [*dominate person*](spells-dol-doublesp.md#dominate-person)).
-    - The protection does not prevent a vampire's domination itself, but it prevents the vampire from mentally commanding the protected creature. If the *protection from Taint* effect ends before the domination effect does, the vampire would then be able to mentally command the controlled creature.
-    - Likewise, the barrier keeps out a possessing life force but does not expel one if it is in place before the spell is cast. This second effect works regardless of alignment. Third, the spell prevents bodily contact by summoned or conjured creatures (see the *Monster Manual*).
-    - This causes the natural weapon attacks of such creatures to fail and the creatures to recoil if such attacks require touching the warded creature. Good elementals and outsiders are immune to this effect. The protection against contact by summoned or conjured creatures ends if the warded creature makes an attack against or tries to force the barrier against the blocked creature.
-    - Spell resistance can allow a creature to overcome this protection and touch the warded creature.
+  - **Barrier & Bonuses**: Moving `1-ft.` barrier grants `+2` deflection bonus to AC and `+2` resistance bonus on saves against attacks by creatures with the Shadowlands subtype or a Taint score.
+  - **Mental Control & Possession**: Blocks possession (e.g., *magic jar*) and ongoing mental control (e.g., vampire domination, regardless of alignment); suppresses control without dispelling existing domination or expelling an existing possessor.
+  - **Summoned/Conjured Contact**: Prevents bodily contact/natural attacks by summoned or conjured creatures (good elementals/outsiders immune; SR can overcome); ends if warded creature attacks or forces barrier against blocked creature.
 
 ### Protection from Winged Flyers
 - **Source**: *Shining South*, p. 48
@@ -204,7 +202,7 @@
 - **Duration**: 1 minute/level (D)
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - You briefly grant some bard abilities to a creature of your choice. The subject of the spell can then function as a bard of one-half your current bard level with respect to bardic music and bardic knowledge. However, protégé imparts no spellcasting ability and does not grant access to spells not normally available to the subject. For Perform checks and bardic music prerequisites, the creature uses its own ranks in Perform or one-half of your ranks (modified by its own Charisma modifier), whichever is better.
+  - **Effect**: Target functions as a bard of `1/2 caster's bard level` for bardic music and bardic knowledge (grants no spellcasting or spell access). For Perform checks and bardic music prerequisites, target uses its own Perform ranks or `1/2 caster's Perform ranks` (with target's Cha mod), whichever is higher.
 
 ### Proud Arrogance
 - **Source**: *Races of Destiny*, p. 167
@@ -273,7 +271,7 @@
 - **Duration**: 1 round/level
 - **Saving Throw**: Will partial | **Spell Resistance**: Yes
 - **Mechanics**:
-  - On cast and each of your turns, psionic creatures in area lose `1 PP/ML` (half on Will save, rolled once on first contact).
+  - On cast and each of caster's turns, psionic creatures in area lose `1 PP/ML` (half on Will save, rolled once on first contact).
   - Material: Five playing cards torn in half.
 
 ### Psychic Turmoil, Greater

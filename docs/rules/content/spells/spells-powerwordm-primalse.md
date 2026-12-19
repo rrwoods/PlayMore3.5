@@ -203,7 +203,7 @@
 - **Duration**: 1 hour/level
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Functions identically to *charm person*, except for range and the requirement that the target accept your offer of a platinum piece (the focus) for the spell to take effect.
+  - Functions identically to *charm person*, except for range and the requirement that the target accept caster's offer of a platinum piece (the focus) for the spell to take effect.
   - Requires no gestures or incantations and shows no overt signs of magic; whether the target succeeds or fails on its save, it does not know a spell was cast (though *detect magic* and similar spells can detect the effect).
   - **Focus**: One platinum piece.
 
@@ -217,9 +217,9 @@
 - **Duration**: 5 rounds
 - **Saving Throw**: Fortitude negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - This spell causes the subject's skin to erupt in a blistering rash accompanied by a maddening itch. An affected creature is sickened while the spell lasts. In addition, if the creature takes any actions on its turn other than free, swift, or immediate actions, it takes 1d8 points of damage at the end of its turn.
-  - While affected by this spell, a creature takes a –2 penalty on saves to resist the distraction effect of any creature of the swarm subtype (in addition to the save penalty from the spell's sickening effect).
-  - If a subject under the effect of prickling torment is targeted by [fever dream](spells-favorablew-fien.md#fever-dream), the two spells interact to create a greater effect. See the fever dream spell for details.
+  - **Condition & Damage**: Target is sickened for the duration; if target takes any action on its turn other than free, swift, or immediate actions, it takes `1d8` damage at the end of its turn.
+  - **Swarm Penalty**: Target takes `-2` penalty on saves against the distraction effect of any swarm (in addition to sickened penalty).
+  - **Synergy**: Interacts with [fever dream](spells-favorablew-fien.md#fever-dream) if target is also under its effect (see *fever dream*).
 
 ### Primal Form
 - **Source**: *Spell Compendium*, p. 161
@@ -230,12 +230,9 @@
 - **Target**: You
 - **Duration**: 1 minute/level (D)
 - **Mechanics**:
-  - When you cast this spell, choose an element (air, earth, fire, or water). You assume the physical appearance and many of the qualities and abilities of a Medium elemental of the chosen element ([Air](../monsters/monsters-airdr-airm.md#air-elemental-medium-cr-3), [Fire](../monsters/monsters-fireelementall-firespe.md#fire-elemental-medium-cr-3); *MM* 96–100).
-    - Primal form also grants you the elemental The prismatic eye spell becomes more dangerous with multiple castings subtype appropriate to the chosen element. You gain a +4 bonus on saving throws against mind-affecting spells and abilities.
-    - There is a 25% chance that critical hits and sneak attacks scored on you are negated, as if you were wearing armor with the [light fortification](../items/magic-items/armor-and-shields/properties/properties-fo-l.md#fortification) special ability. You cannot cast spells, and you lose any spell-like, supernatural, and extraordinary abilities of your own form.
-    - You gain additional abilities depending on the element you chose when you cast the spell:
-  - Air: Fly speed 20 feet (perfect). Earth: Damage reduction 5/—. Fire: 1d4 fire damage, resistance to fire 10, [burn](../monsters/monsters-fireelementall-firespe.md#fire-elemental-medium-cr-3).
-  - Water: Swim 90 feet, [drench](../monsters/monsters-watc-waterelementalm.md#water-elemental-huge-cr-7). Your equipment melds into your new form and becomes nonfunctional.
+  - **Form**: Caster assumes physical appearance and abilities of a Medium elemental of chosen element (air, earth, fire, or water; *MM* 96–100), gaining that elemental subtype and `+4` bonus on saves against mind-affecting spells/abilities.
+  - **Defense & Restrictions**: `25%` chance to negate critical hits and sneak attacks (as *light fortification*). Cannot cast spells; loses own SLAs, Su, and Ex abilities; equipment melds and becomes nonfunctional.
+  - **Elemental Abilities**: Air: fly `20 ft.` (perfect). Earth: DR `5/—`. Fire: `1d4` fire damage, fire resistance `10`, [burn](../monsters/monsters-fireelementall-firespe.md#fire-elemental-medium-cr-3). Water: swim `90 ft.`, [drench](../monsters/monsters-watc-waterelementalm.md#water-elemental-huge-cr-7).
 
 ### Primal Hunter
 - **Source**: *Dragon Magic*, p. 71
@@ -249,7 +246,7 @@
 - **Mechanics**:
   - Gain a `+5` competence bonus on Climb, Jump, and Swim checks.
   - If active simultaneously with *primal instinct*, *primal senses*, or *primal speed*, gain uncanny dodge; if all four are active, gain improved uncanny dodge (effective barbarian level for flanking equals caster level).
-  - **Special**: If of the [dragonblood subtype](../../mechanics/creature-subtypes.md#dragonblood), you can cast this spell as a swift action.
+  - **Special**: If of the [dragonblood subtype](../../mechanics/creature-subtypes.md#dragonblood), caster can cast this spell as a swift action.
 
 ### Primal Instinct
 - **Source**: *Dragon Magic*, p. 72
@@ -263,7 +260,7 @@
 - **Mechanics**:
   - Gain a `+5` competence bonus on initiative checks and Survival checks.
   - Shares the uncanny dodge / improved uncanny dodge synergy with *primal hunter*, *primal senses*, and *primal speed*.
-  - **Special**: If of the [dragonblood subtype](../../mechanics/creature-subtypes.md#dragonblood), gain a `+5` competence bonus on any one Knowledge skill (chosen at casting) and treat yourself as trained in it.
+  - **Special**: If of the [dragonblood subtype](../../mechanics/creature-subtypes.md#dragonblood), gain a `+5` competence bonus on any one Knowledge skill (chosen at casting) and treat caster as trained in it.
 
 ### Primal Senses
 - **Source**: *Dragon Magic*, p. 72

@@ -8,7 +8,8 @@
 - **Duration**: 1 minute/level
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - For the duration of the spell, the weapon’s threat range is doubled, and its critical threats automatically confirm, so every threat is a critical hit. The latter effect does not apply to any weapon that already has a magical effect related to critical hits. Multiple effects that increase a weapon’s threat range (such as this spell and the Improved Critical feat) don’t stack. You can’t cast this spell on a natural weapon, such as a claw.
+  - **Effect**: Target weapon's threat range is doubled, and all critical threats automatically confirm.
+  - **Exceptions & Stacking**: Automatic confirmation does not apply to a weapon that already has a magical effect related to critical hits; threat-range doubling does not stack with other threat-range increases (e.g., Improved Critical). Cannot be cast on a natural weapon (e.g., a claw).
 
 ### Dolorous Motes
 - **Source**: *Book of Exalted Deeds*, p. 97
@@ -95,9 +96,9 @@
 - **Duration**: 1 minute/level
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Grants the target vermin your Intelligence and places it under your absolute mental control; it obeys simple commands ("Attack," "Run," "Fetch"), including suicidal commands, while within range (line of sight not required).
-  - Changing instructions or giving a new command is a move action (as redirecting a spell).
-  - If the vermin is slain, you take `1d4` Wisdom damage.
+  - **Effect**: Grants target vermin the caster's Intelligence and places it under the caster's absolute mental control; obeys simple commands ("Attack," "Run," "Fetch"), including suicidal commands, while within range (line of sight not required).
+  - **Redirecting**: Changing instructions or giving a new command is a move action (as redirecting a spell).
+  - **Backlash**: If the vermin is slain, caster takes `1d4` Wisdom damage.
 
 ### Doom
 - **Source**: *Player's Handbook*, p. 225
@@ -121,7 +122,7 @@
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - Summons a fiendish kraken that obeys you for the spell's duration.
+  - **Effect**: Summons a fiendish kraken that obeys the caster for the spell's duration.
   - XP Cost: `500 XP`.
   - **Fiendish Kraken**: 
     - NE Gargantuan outsider (aquatic)
@@ -190,8 +191,8 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: Will half | **Spell Resistance**: See text
 - **Mechanics**:
-  - Deals 1d6 damage per two caster levels (maximum 10d6) to all creatures in the area (SR does not apply to this damage).
-  - Secondary effect (SR applies): for each creature with spell resistance whose SR you overcome, you gain 1d4 temporary hit points lasting up to 1 hour.
+  - **Damage**: `1d6` damage per 2 caster levels (max `10d6`) to all creatures in the area (SR does not apply to damage).
+  - **Temporary HP (SR applies)**: For each creature with spell resistance whose SR the caster overcomes, caster gains `1d4` temporary hp lasting up to 1 hour.
 
 ### Doomtide
 - **Source**: *Spell Compendium*, p. 70
@@ -203,7 +204,9 @@
 - **Duration**: 1 round/level
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Creatures within the area must make Will saves or be dazed for 1 round. Any creature moving into the mist, or a creature that begins its turn in the mist, must succeed on a Will save or also be dazed for 1 round. The mist filling the area obscures all sight, including darkvision, beyond 5 feet. A creature within 5 feet has concealment. Creatures farther away have total concealment. When you cast the spell, you decide if the effect remains stationary or Denied the power to turn undead by her foe’s divine interdiction, a cleric falls before a horde of undead if its point of origin moves straight away from you at a rate of 10 feet per round. A moderate wind disperses the effect in 4 rounds; a strong wind disperses the mist in 1 round.
+  - **Daze**: Creatures in the area, entering the mist, or beginning their turn in the mist must succeed on a Will save or be dazed for 1 round.
+  - **Concealment**: Mist obscures all sight (including darkvision) beyond 5 ft.; creatures within 5 ft. have concealment, and creatures farther away have total concealment.
+  - **Movement & Dispersal**: On casting, caster chooses whether the effect remains stationary or its point of origin moves straight away from the caster at 10 ft./round. Moderate wind disperses the mist in 4 rounds; strong wind disperses it in 1 round.
 
 ### Door of Decay
 - **Source**: *Complete Champion*, p. 120
@@ -214,10 +217,10 @@
 - **Target**: You
 - **Duration**: Instantaneous
 - **Mechanics**:
-  - Step into a willing or controlled undead creature of your size category or larger and emerge from another designated willing or controlled undead creature of your size category or larger up to 100 miles/caster level away (mindless undead count as willing only if you control them).
-  - If you do not know the destination undead's precise location, you can select the controlled undead nearest your desired exit point.
-  - Worshippers of Wee Jas, Vecna, or another deity associated with both death and magic gain +4 caster level for determining maximum distance.
-  - Can bring objects up to your maximum load, but no other creatures.
+  - **Effect**: Caster steps into a willing or controlled undead creature of the caster's size category or larger and emerges from another designated willing or controlled undead creature of the caster's size category or larger up to `100 miles/caster level` away (mindless undead count as willing only if controlled by the caster).
+  - **Destination**: If the destination undead's precise location is unknown, caster can select the controlled undead nearest the desired exit point.
+  - **Deity Bonus**: Worshippers of Wee Jas, Vecna, or another deity associated with both death and magic gain `+4` caster level for determining maximum distance.
+  - **Load Limit**: Can bring objects up to the caster's maximum load, but no other creatures.
   - **Special**: A dread necromancer (*Heroes of Horror*) can learn this spell via advanced learning even though it is not a necromancy spell.
 
 ### Door to Great Evil
@@ -230,7 +233,7 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - Teleports you (or another willing paladin) with gear and special mount as [*teleport*](spells-ta-tem.md#teleport) to the nearest location on the same plane with at least one evil creature (or creature committing an evil act), of EL <= target's ECL – 2. Safe arrival guaranteed; grants vague sense of distance and direction back.
+  - **Effect**: Teleports the caster (or another willing paladin) with gear and special mount as [*teleport*](spells-ta-tem.md#teleport) to the nearest location on the same plane with at least one evil creature (or creature committing an evil act) of EL ≤ target's ECL − 2. Safe arrival guaranteed; grants vague sense of distance and direction back.
 
 ### Doppelganger Transformation
 - **Source**: *Races of Eberron*, p. 184
@@ -255,6 +258,7 @@
 - **Duration**: 1 minute/level (D)
 - **Saving Throw**: Will negates (harmless, target) or Will disbelief (if interacted with, everyone else) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - The subjects of the spell can speak about anything they like, but to everyone else, they sound like they are holding a mundane conversation about the weather, the taste of the food, local politics, and similarly banal topics. The illusion also modifies facial expressions and mouth movements to match the illusory words spoken. Anyone who spends at least 1 full round studying the conversation is allowed a Will save to disbelieve the illusion.
-  - Subjects of the spell know the gist of what the illusory voices talked about during the duration—that is, they know the topics covered—but not the precise phrases or details.
-  - Material Component: The tongue of a snake.
+  - **Effect**: Subjects can speak about anything, but to non-subjects they appear and sound as if holding a mundane conversation on banal topics (facial expressions and mouth movements are altered to match).
+  - **Disbelief**: Any observer who spends at least 1 full round studying the conversation is allowed a Will save to disbelieve the illusion.
+  - **Awareness**: Subjects know the gist (topics covered) of what the illusory voices talked about, but not the precise phrases or details.
+  - **Material Component**: The tongue of a snake.

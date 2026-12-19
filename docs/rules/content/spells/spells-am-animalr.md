@@ -8,10 +8,9 @@
 - **Duration**: 10 minutes/level
 - **Saving Throw**: Will negates (object) | **Spell Resistance**: Yes (object)
 - **Mechanics**:
-  - You cause writing from one source (such as a book) to be copied into a book, paper, or parchment. This spell copies 250 words per minute and creates a perfect duplicate of the original. The spell copies only nonmagical text, not illustrations or magical writings (such as the text of a spellbook, a spell scroll, or a sepia snake sigil).
-    - If the target contains normal and magical writing (such as a letter with explosive runes), only the normal text is copied, leaving blank space in the copied text where the magical writing would be expected. Likewise, if the target contains text and illustration, only the text is copied. The spell triggers (but does not copy) writing-based magic traps in the material being copied.
-    - Blank paper, parchment, or a book must be provided for the spell to write upon. If the target has multiple pages, the spell automatically turns to the next blank page whenever necessary. If more pages in the target exist than blank pages are available, the spell copies the original until it runs out of blank pages.
-    - At any time during the spell’s duration you can redirect the magic to copy from another target, copy onto a different blank source, or resume a duplication that was interrupted by a shortfall of blank pages. The spell does not translate the copied writing. If you do not understand the original, you have no additional ability to understand the copy.
+  - **Effect**: Copies nonmagical text from one source onto provided blank paper, parchment, or a book at 250 words/minute, creating a perfect duplicate; automatically turns pages and stops if blank pages run out.
+  - **Restrictions**: Does not copy illustrations or magical writings (e.g., spellbooks, scrolls, *sepia snake sigil*), leaving blank spaces where magical writing appears; triggers (but does not copy) writing-based magic traps.
+  - **Redirection/Translation**: Caster can redirect copying to another target, onto a different blank source, or resume an interrupted copy at any time; does not translate or grant understanding of unknown languages.
 
 ### Amber Sarcophagus
 - **Source**: *Book of Exalted Deeds*, p. 90
@@ -50,9 +49,10 @@
 - **Duration**: 1 minute/level (D)
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - The subject and all its gear become amorphous and oozelike. This new form is boneless and fluid, enabling the subject to pass through holes or narrow openings as small as 2 inches in diameter. While amorphous, the subject is immune to poison, polymorphing, and stunning, it cannot be flanked, and it is not subject to extra damage from critical hits.
-    - It gains a swim speed (if it does not have one already) equal to its land speed. The subject can remain submerged as long as desired without breathing. The subject’s armor (including natural armor) becomes worthless, though its modifiers for size, Dexterity, and deflection still apply to Armor Class, as do armor bonuses from force effects (for example, from the mage armor spell).
-    - While amorphous, the subject can’t attack or cast spells that require verbal, somatic, material, or focus components. (This limitation does not rule out the casting of any spells that the subject might have prepared using the metamagic feats Eschew Materials, Silent Spell, and Still Spell.) The subject loses all supernatural abilities while in amorphous form, and its magic items, aside from those bonuses noted above, cease functioning as long as it remains amorphous.
+  - **Form & Movement**: Subject and gear become boneless, fluid, and oozelike, able to pass through openings as small as 2 inches in diameter; gains a swim speed equal to land speed (if none) and can remain submerged indefinitely without breathing.
+  - **Immunities & Defenses**: Immune to poison, polymorphing, and stunning; cannot be flanked; immune to extra damage from critical hits.
+  - **AC & Gear**: Armor (including natural armor) becomes worthless; size, Dexterity, deflection, and force armor bonuses (e.g., *mage armor*) still apply. Magic items other than those providing such bonuses cease functioning.
+  - **Restrictions**: Cannot attack or cast spells requiring V, S, M, or F components (spells prepared with Eschew Materials, Silent Spell, and Still Spell remain usable); loses all supernatural abilities.
   - **Material Component**: A pinch of gelatin.
 
 ### Amplify
@@ -65,9 +65,9 @@
 - **Duration**: 1 minute/level (D)
 - **Saving Throw**: Will negates; see text | **Spell Resistance**: Yes; see text
 - **Mechanics**:
-  - You cause an amplification of all sounds within the spell’s area. This decreases the DC to hear those sounds by 20. Those creatures within the spell’s area do not notice the increased amplification. Thus, anyone whose voice is amplified remains unaware of the increase in volume. The spell can be centered on a creature, and the effect then radiates from the creature and moves as it moves.
-  - An unwilling creature can attempt a Will save to negate the spell and can apply spell resistance, if any. Items in a creature’s possession receive the benefits of saves and spell resistance, but unattended objects and points in space do not. Amplify counters and dispels silence, and is also countered and dispelled by silence.
-  - Gaining the benefits of the amorphous form spell can be disconcerting
+  - **Effect**: Decreases the Listen DC to hear all sounds in the area by 20; creatures in the area do not notice the increased volume. Can be centered on a creature (moves with it).
+  - **Saves/SR**: Unwilling creatures get a Will save and SR; attended items use their holder's save and SR, while unattended objects and points in space do not.
+  - **Counter/Dispel**: Counters and dispels *silence*, and is countered and dispelled by *silence*.
 
 ### Analyze Dweomer
 - **Source**: *Player's Handbook*, p. 197
@@ -121,7 +121,8 @@
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - The downpour created by this spell falls in a fixed area once created. The storm reduces hearing and visibility, resulting in a –4 penalty on Listen, Spot, and Search checks. It also applies a –4 penalty on ranged attacks made into, out of, or through the storm. Finally, it automatically extinguishes any unprotected flames and has a 50% chance to extinguish protected flames (such as those of lanterns). The rain damages lawful creatures, dealing 2d6 points of damage per round (lawful outsiders take double damage). In addition, each round, a bolt of lightning strikes a randomly selected lawful outsider within the spell’s area, dealing 5d6 points of electricity damage. After the spell’s duration expires, the water disappears.
+  - **Area Penalties**: Downpour falls in a fixed area, imposing a `-4` penalty on Listen, Spot, and Search checks and a `-4` penalty on ranged attacks into, out of, or through the storm; extinguishes unprotected flames and has a 50% chance to extinguish protected flames (e.g., lanterns).
+  - **Damage**: Deals `2d6` damage/round to lawful creatures (double to lawful outsiders); each round, a lightning bolt strikes one randomly selected lawful outsider in the area for `5d6` electricity damage. Water disappears when duration expires.
   - **Material Component**: A flask of anarchic water (see the anarchic water spell, below).
 
 ### Anarchic Water
@@ -134,7 +135,8 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: Will negates (object) | **Spell Resistance**: Yes (object)
 - **Mechanics**:
-  - This transmutation imbues a flask (1 pint) of water with the energy of chaos, turning it into anarchic water. Anarchic water damages lawful outsiders the way holy water damages undead and evil outsiders. A flask of anarchic water can be thrown as a splash weapon. Treat this attack as a ranged touch attack with a range increment of 10 feet. A flask breaks if thrown against the body of a corporeal creature, but to use it against an incorporeal creature, the bearer must open the flask and pour the anarchic water out onto the target. Thus, a character can douse an incorporeal creature with anarchic water only if he is adjacent to it. Doing so is a ranged touch attack that does not provoke attacks of opportunity. A direct hit by a flask of anarchic water deals 2d4 points of damage to a lawful outsider. Each such creature within 5 feet of the point where the flask hits takes 1 point of damage from the splash.
+  - **Effect**: Imbues 1 pint (flask) of water with chaos; functions as a splash weapon (ranged touch attack, 10-ft. range increment) against lawful outsiders.
+  - **Damage & Incorporeal Use**: Direct hit deals `2d4` damage (`1` splash damage within 5 ft.) to lawful outsiders. Flask breaks on corporeal targets; against incorporeal targets, bearer must be adjacent and pour it out (ranged touch attack, no AoO).
   - **Material Component**: 5 pounds of powdered iron and silver (worth 25 gp).
 
 ### Anathema
@@ -147,7 +149,7 @@
 - **Duration**: Permanent
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - Permanently breaks the divine link between your deity and a lower-level cleric, druid, ranger, paladin, or common worshiper of your faith (even across planes).
+  - Permanently breaks the divine link between the caster's deity and a lower-level cleric, druid, ranger, paladin, or common worshiper of the caster's faith (even across planes).
   - Target loses all divine spellcasting and divine class powers (turn/rebuke, smite, shapechange, etc.), cannot use church services, and upon death is condemned to the Wall of the Faithless.
   - Clerics, paladins, druids, and rangers of the faith automatically detect the anathema on sight.
   - Removed only by the original caster, a higher-level cleric of the same faith casting *atonement*, or the subject changing deities.
@@ -162,7 +164,7 @@
 - **Duration**: 1 hour/level or until discharged
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - Discharge as an immediate action before a Knowledge check for a +5 insight bonus (still untrained if you have 0 ranks).
+  - Discharge as an immediate action before a Knowledge check for a `+5` insight bonus (still untrained if the caster has 0 ranks).
   - Mark of Finding dragonmark or Favored in House (Tharashk) treats the Knowledge check as trained even with 0 ranks.
 
 ### Angelskin
@@ -187,7 +189,9 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: Reflex negates; see text | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Any creature within the area of the spell that can see you must make a saving throw or be temporarily blinded. The blindness lasts for 1 minute per caster level. An undead creature caught within the spell’s area takes 1d6 points of damage per two caster levels (maximum 10d6), or half damage if a Reflex save is successful. In addition, the beam results in the destruction of any undead creature specifically harmed by bright light (such as a vampire) if it fails its save. The ultraviolet light generated by the spell deals damage to fungi, mold, oozes, and slimes as if they were undead creatures.
+  - **Blindness**: Any creature in the area that can see the caster is blinded for `1 minute/caster level` (Reflex negates).
+  - **Damage**: Undead, fungi, mold, oozes, and slimes take `1d6` damage per 2 caster levels (max `10d6`; Reflex half).
+  - **Bright-Light Vulnerability**: Undead specifically harmed by bright light (e.g., vampires) are destroyed on a failed save.
 
 ### Angry Ache
 - **Source**: *Book of Vile Darkness*, p. 84

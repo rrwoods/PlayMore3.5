@@ -7,7 +7,8 @@
 - **Effect**: Flaming whips
 - **Duration**: 1 round/level (D)
 - **Mechanics**:
-  - Your forelimbs transform into flaming whips. You gain two melee touch attacks with a 15-foot reach that each deal 6d6 points of fire damage. Attacks with these flaming whips replace any natural attacks you had with those limbs. While this spell is in effect, you cannot cast spells with material components, nor can you carry items with your forelimbs. Any items worn on your forelimbs cease functioning while the spell is active.
+  - **Attacks**: Caster's forelimbs become flaming whips, granting two melee touch attacks with 15-ft. reach dealing `6d6` fire damage each (replaces any natural attacks with those limbs).
+  - **Restrictions**: While active, caster cannot cast spells with material components or carry items with forelimbs; any items worn on forelimbs cease functioning.
 
 ### Flaming Sphere
 - **Source**: *Player's Handbook*, p. 232
@@ -46,8 +47,8 @@
 - **Duration**: Instantaneous; see text
 - **Saving Throw**: Will partial; see text | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Flashburst creates a blinding, dazzling flash of light. Sighted creatures within the area are blinded for 2d8 rounds. A successful Will save negates the blindness. Creatures in the area are dazzled for 1 round even if their save was successful. Creatures outside the area, but within 120 feet of the burst, can be blinded for 2d8 rounds if they have line of sight to the burst (Will negates). Creatures outside the burst area are not dazzled.
-  - Arcane
+  - **Area Effect**: Sighted creatures in the 20-ft.-radius burst are blinded for `2d8` rounds (Will negates) and dazzled for 1 round (even on a successful save).
+  - **Outer Effect**: Sighted creatures outside the burst within 120 ft. with line of sight to the burst are blinded for `2d8` rounds (Will negates; not dazzled).
   - **Material Component**: A pinch of sulfur or phosphorus.
 
 ### Flashflood
@@ -87,9 +88,9 @@
 - **Duration**: 1 round/level
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - You grow four tentacles from your face, similar to those of a mind flayer. For the duration of the spell, you can attack with one tentacle as a standard action, or all four as a full-round action. Each tentacle deals 1d4 points of damage, plus your Strength modifier. When using the tentacles, you are treated as though you have the Improved Grapple feat. You can latch a tentacle onto a foe's head with a successful grapple check, and if you begin your turn with one tentacle successfully attached, you can attach the remaining three with a single check, though doing this still requires a full-round action. Your foe can escape with a single grapple check or Escape Artist check, but you gain a +2 bonus for each tentacle that is attached at the beginning of your foe's turn.
-  - If you begin your turn with all four tentacles attached, you can attempt to remove your foe's brain, killing him instantly The victim is entitled to a fortitude save to avoid this fate, though success indicates only that he evaded extraction; he is still grappled and must attempt to escape normally.
-  - You cannot use these ten-tacles to grapple foes more than one size category larger or smaller than you. Extracting the brain does nothing to constructs, elementals, oozes, plants, or undead, and is not instantly fatal to creatures with multiple heads.
+  - **Attacks**: Caster grows four facial tentacles; can attack with one as a standard action or all four as a full-round action, each dealing `1d4 + caster's Str modifier` damage.
+  - **Grapple**: Treated as having Improved Grapple when using tentacles; can latch onto a foe's head on a successful grapple check. If starting a turn with one tentacle attached, can attach the remaining three with one check (full-round action). Foe escapes with one grapple or Escape Artist check, but caster gains `+2` per tentacle attached at the start of the foe's turn. Cannot grapple foes more than one size category larger or smaller than the caster.
+  - **Brain Extraction**: If starting a turn with all four tentacles attached, caster can attempt to extract the foe's brain, killing it instantly (Fortitude save negates extraction, though foe remains grappled). No effect on constructs, elementals, oozes, plants, or undead; not instantly fatal to multi-headed creatures.
 
 ### Flaywind Burst
 - **Source**: *Sandstorm*, p. 115
@@ -131,8 +132,8 @@
 - **Duration**: 4 rounds
 - **Saving Throw**: Fortitude partial; see text | **Spell Resistance**: Yes
 - **Mechanics**:
-  - When you cast this spell, you literally strip the flesh from a corporeal creature’s body, inflicting incredible pain and psychological trauma. Each round, the subject takes 2d6 points of damage, 1d6 points of Charisma damage, and 1d6 points of Constitution damage. A successful Fortitude save negates the ability damage and reduces the hit point damage by half for that round, but does not end the spell.
-  - Flensing has no effect on creatures in gaseous form.
+  - **Damage**: Each round, deals `2d6` damage, `1d6` Charisma damage, and `1d6` Constitution damage; a successful Fortitude save negates the ability damage and halves the hp damage for that round (does not end the spell).
+  - **Exclusion**: No effect on creatures in gaseous form.
   - **Material Component**: An onion.
 
 ### Flesh Armor
@@ -183,8 +184,9 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: Fortitude partial; see text | **Spell Resistance**: Yes
 - **Mechanics**:
-  - A creature with Hit Dice less than or equal to your caster level is automatically stunned for 1 round (no saving throw). A creature with Hit Dice greater than your caster level is allowed a saving throw to negate the stunning effect. In the following round, the target must make a Fortitude save or take 1d6 points of damage per caster level (maximum 15d6) and be nauseated by the pain for 1d4+2 rounds.
-  - **Material Component**: A bone, which is snapped during the casting of the spell.
+  - **Stun**: Target with HD `<= caster level` is automatically stunned for 1 round (no save); target with HD `> caster level` gets a Fortitude save to negate the stun.
+  - **Secondary Effect**: On the following round, target must succeed on a Fortitude save or take `1d6` damage/caster level (max `15d6`) and be nauseated for `1d4+2` rounds.
+  - **Material Component**: A bone, snapped during casting.
 
 ### Flesh to Ice
 - **Source**: *Frostburn*, p. 94
@@ -261,10 +263,9 @@
 - **Target**: You
 - **Duration**: 10 minutes/level (D)
 - **Mechanics**:
-  - A powerful pair of wings sprout from your shoulders, granting you a fly speed of 100 feet (average). You can’t carry aloft more than a light load.
-  - When flying long distances, you can fly at 15 miles per hour (or 24 miles per hour at a hustle).
-  - **Material Component**: A dragon’s wing claw.
-  - Special: Sorcerers cast this spell at +1 caster level.
+  - **Flight**: Grants wings and a fly speed of 100 ft. (average maneuverability); light load only. Overland travel speed is 15 mph (24 mph at a hustle).
+  - **Material Component**: A dragon's wing claw.
+  - **Special**: Sorcerers cast this spell at `+1` caster level.
 
 ### Float
 - **Source**: *Frostburn*, p. 94

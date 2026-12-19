@@ -8,8 +8,8 @@
 - **Duration**: Concentration + 3 rounds
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Subject must take at least one move action each round to reach an adjacent square (using spells/abilities only if they bring it closer), avoiding obvious danger where possible.
-  - Once adjacent, stands motionless and flat-footed against you (follows if you move). Obvious hostile actions end the spell at the start of its next turn.
+  - Subject must take at least one move action each round to reach an adjacent square to the caster (using spells/abilities only if they bring it closer), avoiding obvious danger where possible.
+  - Once adjacent, stands motionless and flat-footed against the caster (follows if the caster moves). Obvious hostile actions end the spell at the start of its next turn.
   - Subject gains a new Will save at the end of each of its turns to end the effect.
 
 ### Beckon Monster
@@ -34,8 +34,8 @@
 - **Duration**: 1 round; see text (D)
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Subject must end each turn at least `10 ft.` closer to you if able (acts normally otherwise, or when adjacent unless you move away).
-  - **Truename Component**: Base `Truespeak DC 15`; add `+2 rounds` to duration for every `5` points by which you exceed the DC.
+  - Subject must end each turn at least `10 ft.` closer to the caster if able (acts normally otherwise, or when adjacent unless the caster moves away).
+  - **Truename Component**: Base `Truespeak DC 15`; add `+2 rounds` to duration for every `5` points by which the check exceeds the DC.
 
 ### Bedevil
 - **Source**: *Champions of Ruin*, p. 29
@@ -73,22 +73,12 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - With the bogun made, you take the final step and imbue it with sentience, pqqqqqqqqqqqqqqqqqqqqrs Bogun CR 1 N, CN, LN, NE, or NG Tiny construct Init +3; Senses darkvision 60 ft., low-light vision; Listen +1, Spot +1 Languages telepathic link with master AC 15, touch 15, flat-footed 12 hp 11 (2 HD) Fort +0, Ref +3, Will +1 Speed 20 ft. (4 squares), fly 50 ft. (good) Melee nettles +1 (1d4–2 plus poison) Space 2-1/2 ft.; Reach 0 ft. Base Atk +1; Grp –5 Atk Options poison (nettles, DC 11, 1d6 Dex/1d6 Dex)
-  - Abilities Str 7, Dex 16, Con —, Int 8, Wis 13, Cha 10 SQ construct traits (MM 307) Feats Stealthy Skills Hide +10, Move Silently +9 A bogun is a small nature servant created by a druid. Like a homunculus, it is an extension of its creator, sharing the same alignment and link to nature.
-    - A bogun does not fight particularly well, but it can perform any simple action, such as attacking, carrying a message, or opening a door or window. For the most part, a bogun simply carries out its creator’s instructions. Because it is self-aware and somewhat willful, however, its behavior is not entirely predictable.
-    - On rare occasions (5% of the time), a bogun might refuse to perform a particular task. In that case, the creator must make a DC 11 Diplomacy check to convince the creature to cooperate. Success means the bogun performs the task as requested; failure indicates that it either does exactly the opposite or refuses to do anything at all for 24 hours (DM’s option as to which).
-    - A bogun cannot speak, but the process of creating one links it telepathically with its creator. It knows what its creator knows and can convey to him or her everything it sees and hears, up to a range of 500 yards. A bogun never travels beyond this range willingly, though it can be removed forcibly. In that case, it does everything in its power to regain contact with its creator.
-    - An attack that destroys a bogun also deals pqqqqqqqqqqqqqqqqqqqqrs breathing life into your new servant and companion.
-  - Beget bogun allows you to infuse living magic into a small mannequin that you have created from vegetable matter. This is the final spell in the process of creating a bogun. See the bogun’s description for further details.
+  - **Effect**: Infuses living magic into a small vegetable-matter mannequin as the final step in creating a bogun.
+  - **Creation Requirements**: Creator must be at least 7th level with Craft Wondrous Item. Weave a mannequin from living or once-living vegetable matter incorporating a bit of the creator's body (hair or drop of blood) via a DC 12 Craft (basketweaving or weaving) check (no gp cost).
+  - **Ritual**: Animate via a 1-week ritual requiring at least 8 hours/day in complete solitude in a forest grove (interruption by another sentient creature undoes the magic; missing a day fails the ritual, though body and grove can be reused). On the final day, the creator must personally cast *control plants*, *wood shape*, and *beget bogun* (scrolls allowed).
+  - **Bogun**: Tiny construct (CR 1, N/CN/LN/NE/NG matching creator's alignment); 2 HD (11 hp), AC 15, Speed 20 ft., fly 50 ft. (good); melee nettles +1 (1d4–2 plus poison: DC 11, 1d6 Dex/1d6 Dex); darkvision 60 ft., low-light vision; telepathic link with creator (500 yards; never leaves willingly). 5% chance to refuse a task (DC 11 Diplomacy check to persuade, or it does the opposite or refuses all tasks for 24 hours). Destruction deals 2d10 damage to creator; if creator is slain, bogun dies.
   - **Material Component**: The mannequin from which the bogun is created.
   - **XP Cost**: 25 XP.
-  - its creator 2d10 points of damage. If its creator is slain, a bogun also dies, and its body collapses into a heap of rotting vegetation. A bogun looks like a vaguely humanoid mound of compost. The creator determines its precise features, but a typical bogun stands about 18 inches tall and has a wingspan of about 2 feet. Its skin is covered with nettles and branches.
-    - Combat: A bogun attacks by brushing against opponents with harsh nettles that deliver an irritating poison. Construction: Unlike a homunculus, a bogun is created from natural materials available in any forest. Thus, there is no gold piece cost for its creation. All materials used become permanent parts of the bogun.
-    - The creator must be at least 7th level and possess the Craft Wondrous Item feat to make a bogun. Before casting any spells, the creator must weave a physical form out of living (or once-living) vegetable matter to hold the magical energy.
-    - A bit of the creator’s own body, such as a few strands of hair or a drop of blood, must also be incorporated into this crude mannequin. The creator can assemble the body personally or hire someone else to do it. Creating this mannequin requires a DC 12 Craft (basketweaving or weaving) check.
-    - Once the body is finished, the creator must animate it through an extended magical ritual that requires a week to complete. The creator must labor for at least 8 hours each day in complete solitude in a forest grove; any interruption from another sentient creature undoes the magic. If the creator is personally weaving the creature’s body, that process and the ritual can be performed together.
-    - When not actively working on the ritual, the creator must rest and can perform no other activities except eating, sleeping, or talking. Missing even one day causes the process to fail. At that point, the ritual must be started anew, though the previously crafted body and the grove can be reused.
-    - On the final day of the ritual, the creator must personally cast control plants, wood shape, and beget bogun. These spells can come from outside sources, such as scrolls, rather than being prepared, if the creator prefers.
 
 ### Belker Claws
 - **Source**: *Spell Compendium*, p. 26
@@ -100,7 +90,8 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
-  - With a successful touch attack, you deal 2d12 points of damage. For every three caster levels, the smoke lasts for another round (to a maximum of 4 additional rounds at 12th level), dealing another 2d12 points of damage per round.
+  - **Damage**: Successful melee touch attack deals 2d12 damage.
+  - **Lingering Smoke**: For every three caster levels, the smoke lasts 1 additional round (maximum +4 rounds at 12th level), dealing 2d12 damage per round.
   - **Material Component**: A small vial of smoke.
 
 ### Benediction
@@ -123,7 +114,7 @@
 - **Components**: V, S, DF, sacrifice (1d2 Strength damage)
 - **Range**: See text
 - **Mechanics**:
-  - Functions like [*project image*](spells-primalsp-protectionfromal.md#project-image), except you can project your entire body or just your face, shed light as a candle at will, and the image can only mimic your actions/speech and cast abjuration, divination, and conjuration (healing) spells.
+  - Functions like [*project image*](spells-primalsp-protectionfromal.md#project-image), except the caster can project their entire body or just their face, shed light as a candle at will, and the image can only mimic the caster's actions/speech and cast abjuration, divination, and conjuration (healing) spells.
 
 ### Benign Transposition
 - **Source**: *Spell Compendium*, p. 27
@@ -135,7 +126,8 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - Two target creatures, of which you can be one, instantly swap positions. Both subjects must be within range. Objects carried by the creatures (up to the creatures’ maximum loads) go with them, but other creatures do not, even if they are carried. The movement is instantaneous and does not provoke attacks of opportunity.
+  - **Effect**: Two target creatures within range (one of which can be the caster) instantaneously swap positions.
+  - **Gear & Riders**: Carried objects (up to each creature's maximum load) travel with them, but other creatures do not, even if carried. Movement does not provoke attacks of opportunity.
 
 ### Bestow Curse
 - **Source**: *Player's Handbook*, p. 203
@@ -162,10 +154,8 @@
 - **Duration**: Permanent
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - The spellcaster places a curse on the creature touched, choosing one of the three following effects.
-  - * One ability score is reduced to 1, or two ability scores take –6 penalties (to a minimum score of 1).
-  - * –8 penalty on attack rolls, saving throws, ability checks, and skill checks.
-  - * Each turn, the subject has a 25% chance to act normally; otherwise, it takes no action. You can also invent your own curse, but it should be no more powerful than those described above, and the Dungeon Master has the final say on the curse’s effect. A greater curse cannot be dispelled, nor can it can be removed with break enchantment or limited wish. A miracle or wish spell removes a greater curse, as does remove curse cast by a spellcaster of at least 17th level.
+  - **Effect**: Places a curse on the touched creature (choose one): (a) one ability score reduced to 1, or two ability scores take –6 penalties (minimum 1); (b) –8 penalty on attack rolls, saving throws, ability checks, and skill checks; (c) each turn, 25% chance to act normally, otherwise takes no action; or (d) a custom curse no more powerful than these (DM's final say).
+  - **Removal**: Cannot be dispelled, nor removed by *break enchantment* or *limited wish*. Removed by *miracle*, *wish*, or *remove curse* cast by a spellcaster of at least 17th level.
 
 ### Bestow Greater Curse
 - **Source**: *Dragonlance Campaign Setting*, p. 104
@@ -190,7 +180,7 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: Fortitude negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Target takes damage equal to your wounds up to `1 hp/caster level` or the amount needed to bring you to max hp, whichever is less; you heal that same amount as if by a *cure* spell.
+  - Target takes damage equal to the caster's wounds up to `1 hp/caster level` or the amount needed to bring the caster to max hp, whichever is less; the caster heals that same amount as if by a *cure* spell.
 
 ### Bewildering Mischance
 - **Source**: *Complete Champion*, p. 116
@@ -215,7 +205,7 @@
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
   - Subject believes its nearest ally and nearest enemy have traded places (each appears and sounds like the other, including clothing and gear).
-  - Both ally and enemy must be within spell range; effect ends immediately if either moves out of range from you. Illusion affects only the subject.
+  - Both ally and enemy must be within spell range; effect ends immediately if either moves out of range from the caster. Illusion affects only the subject.
 
 ### Bewildering Visions
 - **Source**: *Complete Champion*, p. 117; *Complete Champion Errata*, p. 7
@@ -265,7 +255,7 @@
 - **Mechanics**:
   - Targets a single opponent within range (retargable as a move action).
   - When the target casts a spell, the hand punches it (no damage), forcing a Concentration check (DC equal to this spell's save DC); failure ruins the casting attempt.
-  - Hand is ~1 ft. long, has hp equal to half your full normal hp, AC 20 (+4 size, +6 natural), uses your total save bonuses, and takes damage normally.
+  - Hand is ~1 ft. long, has hp equal to half the caster's full normal hp, AC 20 (+4 size, +6 natural), uses the caster's total save bonuses, and takes damage normally.
   - **Focus**: A soft glove.
 
 ### Bigby's Forceful Hand

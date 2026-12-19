@@ -42,7 +42,7 @@
 - **Target**: You
 - **Duration**: 1 round/level (D)
 - **Mechanics**:
-  - You take on the form and abilities of a [troll](../monsters/monsters-tree-troll.md#troll-cr-5) and gain `30` temporary hit points (disappear at end of duration; see [Polymorph subschool rules](../../mechanics/draconic-spellcasting.md#the-polymorph-subschool)).
+  - **Effect**: Caster takes on the form and abilities of a [troll](../monsters/monsters-tree-troll.md#troll-cr-5) and gains `30` temporary hit points (disappear at end of duration; see [Polymorph subschool rules](../../mechanics/draconic-spellcasting.md#the-polymorph-subschool)).
 
 ### True Banishment
 - **Source**: *Tome of Magic*, p. 258
@@ -68,7 +68,7 @@
 - **Duration**: One spell
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - Your next single spell (if it is cast before the end of the next round) gains a +10 insight bonus on any caster level check made to overcome spell resistance.
+  - **Effect**: Caster's next single spell (if cast before the end of the next round) gains a `+10 insight bonus` on any caster level check to overcome spell resistance.
 
 ### True Creation
 - **Source**: *Spell Compendium*, p. 224
@@ -80,9 +80,9 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - You create a nonmagical, unattended object of any sort of matter. Items created are permanent and cannot be negated by dispelling magic or negating powers. For all intents and purposes, these items are completely real. The volume of the item created cannot exceed 1 cubic foot per caster level. You must succeed on an appropriate skill check to make a complex item, such as a Craft (bowmaking) check to make straight arrow shafts or a Craft (gemcutting) check to make a cut and polished gem. Unlike the items brought into being by the lower-level spells minor creation and major creation, objects created by the casting of true creation can be used as material components.
-  - **Material Component**: A small piece of matter of the same type of item you plan to create—a sliver of wood to create arrow shafts, a tiny piece of the appropriate stone to create a polished gem, and so forth.
-  - **XP Cost**: Half the item’s gold piece value in XP, or 50 XP, whichever is more.
+  - **Effect**: Creates a permanent, nonmagical, unattended object of any nonliving matter up to `1 cu. ft./caster level` (cannot be dispelled/negated; may be used as material components). Complex items require an appropriate Craft check.
+  - **Material Component**: A small piece of matter of the same type as the created item.
+  - **XP Cost**: Half the item's gp value in XP, or 50 XP, whichever is greater.
 
 ### True Domination
 - **Source**: *Spell Compendium*, p. 224
@@ -94,10 +94,8 @@
 - **Duration**: 24 hours/level
 - **Saving Throw**: Will negates; see text | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You can control the actions of any humanoid. You establish a telepathic link with the subject’s mind. If a common language is shared, you can generally force the subject to perform as you desire, within the limits of its abilities.
-    - If no common language is shared, you can communicate only basic commands, such as “Come here,” “Go there,” “Fight,” and “Stand still.” You know what the subject is experiencing, but you do not receive direct sensory input from it.
-    - Subjects have a chance of resisting this control by making a Will save to avoid the effect when the spell is cast. Those affected by the spell and then forced to take actions against their nature receive a new saving throw with a –4 penalty. Obviously self-destructive orders might be carried out, unless the subject can make a saving throw with the –4 penalty.
-    - Once control is established, the range at which it can be exercised is unlimited, as long as you and the subject are on the same plane. You need not see the subject to control it. Protection from evil or a similar spell can prevent you from exercising control or using the telepathic link while the subject is so warded, but it does not prevent the establishment of domination or dispel it.
+  - **Control**: Establishes a telepathic link to control one humanoid (unlimited range on same plane; line of sight not required). Shared language allows complex commands within target's abilities; without a common language, only basic commands ("Come here," "Go there," "Fight," "Stand still"). Caster knows what target experiences without direct sensory input.
+  - **Saves & Wards**: Target gets a new Will save at `-4` if forced to act against its nature or obey obviously self-destructive orders. *Protection from evil* or similar wards block control and telepathic link while active, but do not prevent or dispel the domination.
 
 ### Truename Binding
 - **Source**: *Tome of Magic*, p. 259
@@ -135,9 +133,8 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: Will negates | **Spell Resistance**: No and yes; see *lesser planar binding*
 - **Mechanics**:
-  - Functions as [*lesser planar binding*](spells-planarbindingl-polymorpho.md#planar-binding-lesser) on an elemental or outsider of CR `6` or less whose personal truename you know.
-  - Rolling a natural `1` on the Truespeak check allows the creature to break free and escape or attack you.
-  - Compel service using your casting Truespeak check opposed by the creature's Truespeak check (for its own personal truename) or Charisma check. Open-ended tasks last `1 day`, plus `1 additional day` per `5` points by which your check exceeds the creature's check.
+  - **Effect**: Functions as [*lesser planar binding*](spells-planarbindingl-polymorpho.md#planar-binding-lesser) on an elemental or outsider of CR `6` or less whose personal truename the caster knows.
+  - **Mishap & Service**: Natural `1` on the Truespeak check allows the creature to break free and escape or attack the caster. Compel service via casting Truespeak check opposed by target's Truespeak check (for its personal truename) or Charisma check; open-ended tasks last `1 day + 1 day per 5 points` by which caster's check exceeds target's.
   - **XP Cost**: `100 XP`.
 
 ### Truename Dispel
@@ -150,7 +147,7 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - Functions as [*dispel magic*](spells-dispelli-disto.md#dispel-magic) targeting a creature, except you learn all ongoing magical effects on the target and selectively dispel any or all of them automatically (no caster level check required).
+  - **Effect**: Functions as [*dispel magic*](spells-dispelli-disto.md#dispel-magic) targeting a creature, except the caster learns all ongoing magical effects on the target and selectively dispels any or all of them automatically (no caster level check required).
   - **Truename Component**: Speak the target's personal truename.
 
 ### True Prayer of the Chosen
@@ -164,7 +161,7 @@
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
   - Gain a `+3` insight bonus on saving throws and to AC.
-  - **Truename Component**: Speak your own personal truename.
+  - **Truename Component**: Speak the caster's own personal truename.
 
 ### True Prayer of the Faithful
 - **Source**: *Tome of Magic*, p. 259
@@ -177,7 +174,7 @@
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
   - Targets gain a `+1` luck bonus on attack rolls, weapon damage rolls, saves, and skill checks.
-  - **Truename Component**: `Truespeak DC 20`; affects `1` target plus `1` additional target per `5` points by which you exceed the DC. Gain `+1 round` of duration for each target's personal truename spoken during casting.
+  - **Truename Component**: `Truespeak DC 20`; affects `1` target plus `1` additional target per `5` points by which the caster exceeds the DC. Gain `+1 round` of duration for each target's personal truename spoken during casting.
 
 ### True Reincarnate
 - **Source**: *Masters of the Wild*, p. 96
@@ -250,13 +247,10 @@
 - **Duration**: Concentration, up to 1 round/level (D)
 - **Saving Throw**: Fortitude partial (object) | **Spell Resistance**: No
 - **Mechanics**:
-  - This spell creates a towering tsunami and sends it forth in a powerful wave to smash all in its path. The tsunami starts at any point you select within range of the spell and then moves at a speed of 60 feet in any direction chosen by you. Once the direction is set, the tsunami cannot change course.
-    - The tsunami deals 1d6 points of bludgeoning damage per caster level (maximum 20d6) to all in its path. Anything struck can make a Fortitude saving throw for half damage. Gargantuan or larger creatures that fail the save are knocked prone. Huge or smaller creatures that fail the save are picked up and carried with the wave.
-    - Each round a victim is carried by the tsunami, it takes the bludgeoning damage again and can make an additional Fortitude save for half damage. Creatures being carried by a tsunami cannot move in any other way. They can otherwise act normally, but must make a Concentration check (DC 20 + spell level) to cast a spell.
-    - Creatures caught in a tsunami take a –4 penalty to Dexterity and a –2 penalty on attack rolls. They can escape the wave by making successful DC 20 Swim checks, as long as they end their movement outside the effect of the tsunami. Any creature that comes in contact with a tsunami as a result of movement during its turn is considered to have been struck by the tsunami’s movement.
-    - A creature can attempt to extract another creature caught by a tsunami, providing the rescuer resists being swept up or knocked down by the tsunami and can reach the victim The tsunami spell can wash the natural world clean of unbalancing force Extracting a victim in this manner requires a DC 20 Strength check.
-    - A tsunami’s progress can be halted by anything that would normally block line of effect along its path, assuming the tsunami does not destroy the intervening object or creature. If only a portion of the tsunami is blocked, the rest of it continues on. Although this spell can be cast on dry land, it is most effective when cast on the open sea.
-    - In this case, saving throws to avoid full damage are made with a –4 penalty, and the width of the tsunami increases to 40 feet per caster level. A tsunami that begins on water but then travels onto land immediately shrinks to its land size and speed. A tsunami does not vanish if it moves beyond the spell’s initial range.
+  - **Movement**: Wave starts at a caster-chosen point within range and moves `60 ft./round` in a fixed direction; does not vanish if it moves beyond initial range. Halted only if line of effect is completely blocked without destroying the obstacle (partial blockage lets the rest continue).
+  - **Damage & Sweep**: Deals `1d6` bludgeoning damage per caster level (max `20d6`; Fortitude half). On failed save, Gargantuan+ creatures are knocked prone; Huge or smaller creatures are picked up and carried, taking the damage each round (Fortitude half), `-4` Dex, `-2` attack rolls, cannot move otherwise, and must make Concentration (DC `20 + spell level`) to cast.
+  - **Escape & Rescue**: Swept creatures escape via DC 20 Swim check ending outside the wave; rescuers outside or resisting sweep may extract a victim via DC 20 Strength check. Creatures moving into the wave on their turn are treated as struck.
+  - **Open Sea**: Saves to halve damage take `-4` penalty, and wave width doubles to `40 ft./caster level` (shrinks to land size/speed immediately upon reaching land).
   - **Material Component**: A crown of coral set with pearls (total value of at least 5,000 gp).
 
 ### Tunnel Swallow
@@ -269,7 +263,8 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: Reflex partial; see text | **Spell Resistance**: No
 - **Mechanics**:
-  - You cause a section of tunnel to flex with peristaltic convulsions, crushing its contents and moving them along its length in the direction you designate. Each creature and object in the affected tunnel section is crushed for 1d6 points of damage per level (maximum 15d6) and is moved from its former position to a point just outside the affected tunnel section. A creature that makes a successful Reflex saving throw takes only half damage and is moved halfway from its former position in the tunnel toward the designated end of the tunnel section. When the spell duration expires, the tunnel returns to its former shape and size, with no harm done to its structure. Tunnel swallow affects both worked and natural tunnels, as well as corridors in surface buildings, but does not harm the structure. Movement caused by this spell does not provoke attacks of -opportunity.
+  - **Effect**: Flexes a worked or natural tunnel (or surface corridor) without harming the structure, dealing `1d6/caster level` (max `15d6`) crushing damage to creatures/objects and moving them just outside the designated end (does not provoke AoOs).
+  - **Save**: Successful Reflex save halves damage and moves the creature only halfway from its starting position toward the designated end; tunnel returns to normal shape afterward.
   - **Material Component**: A lump of chewed vegetable or meat.
 
 ### Turbidity
@@ -283,6 +278,6 @@
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
   - Functions only underwater. Obscures all vision (including darkvision) beyond 5 ft.: concealment (`20%` miss chance) within 5 ft., total concealment (`50%` miss chance) farther away.
-  - Creatures other than you inside the cloud must make a Concentration check (`DC 15 + spell level`) to cast spells. Ranged attacks passing through automatically fail.
+  - **Spellcasting & Ranged**: Creatures other than the caster inside must make a Concentration check (`DC 15 + spell level`) to cast. Ranged attacks passing through automatically fail.
   - Vigorous current (1–3 knots) disperses cloud in 4 rounds; dangerous+ current (4+ knots) disperses it in 1 round.
   - Material Component: A handful of mud.

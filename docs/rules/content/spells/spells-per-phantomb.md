@@ -31,21 +31,19 @@
 - **Duration**: 1 round/level; see text
 - **Saving Throw**: None (object) and Reflex negates; see text | **Spell Resistance**: No
 - **Mechanics**:
-  - This spell grants temporary control over the terrain of Limbo. Normally, unless controlled, the [Ever-Changing Chaos of Limbo](../../mechanics/great-wheel.md#3-outer-planes-pp-158167) is just what the plane’s name implies: a roiling soup of energy and elements.
-    - Natives learn to control it or to inhabit areas that have enjoyed some measure of control for a long period, but visitors to areas of “raw” limbo must make a DC 16 Wisdom check to gain control over the dangerous roil. The perinarch spell gives you automatic control of a radius of raw Limbo (an area not already stabilized or within some other creature’s control) in close range.
-    - Control allows you to reshape the raw limbo as you desire, adding or subtracting one of the four basic elements once per round as a standard action. A favorite among travelers from the Material Plane is a chunk of earth surrounded by a small atmosphere of air. The effect of this spell overlaps with the control already (potentially) established with a Wisdom check.
-    - Your allies can give their control over to you concurrently with the spell being cast, if they so choose. Control cannot be wrested away from you while the spell is in effect (which is one of the best reasons to cast this spell, even if you have a high Wisdom). If you move more than 100 feet away from the area that you controlled, the order you imposed fades away.
-    - You are unable to achieve any works of complexity within an area you control, but you can mix two or three elements in a crude fashion; a few examples are provided below. You can attempt to seize control of a new area that already contains foes; however, foes can make a Reflex save to get out of the area.
-    - Thick Barrier: You can “thicken” empty air with dust and rock, creating a zone around yourself and your allies that outside creatures must hack or force a way through. Their speed drops to 5 feet, or 10 feet for Large or larger creatures. Fiery Barrier: You can create a thick field of flame that deals 3d10 points of fire damage to any creature attempting to pass through it.
-    - The field also deals 3d10 points of fire damage for each round a creature lingers within it. Complete Barrier: You can create a complete barrier of solid stone up to 1 foot thick encircling yourself and your allies, preventing access by any other than the most accomplished tunnelers. On the other hand, you can attempt to trap foes within their own bubble of solid stone.
+  - **Control**: Grants caster automatic control over a radius of raw Limbo (area not already stabilized or controlled by another creature) within close range; overlaps with control established via DC 16 Wisdom check. Allies may concurrently yield their control to the caster upon casting.
+  - **Reshaping**: Once per round as a standard action, caster can add or subtract one of the four basic elements, or crudely mix two or three elements (no complex works). Control cannot be wrested away while active; imposed order fades if caster moves >100 ft. from the controlled area.
+  - **Occupied Area**: Seizing control of an area containing foes allows those foes a Reflex save to exit the area.
+  - **Thick Barrier**: Thickens air with dust and rock; creatures moving through have speed reduced to 5 ft. (10 ft. for Large or larger).
+  - **Fiery Barrier**: Thick field of flame dealing `3d10` fire damage to any creature passing through or lingering within each round.
+  - **Complete Barrier**: Solid stone barrier up to 1 ft. thick encircling caster and allies, or trapping foes in a solid stone bubble.
 
 ### Perinarch, Planar
 - **Source**: *Spell Compendium*, p. 154
 - **School**: Transmutation
 - **Level**: Druid 9, Limbo 9, Sorcerer/Wizard 9
 - **Mechanics**:
-  - This spell functions like perinarch, except that you can cast this spell on any [highly morphic or divinely morphic](../../mechanics/planes.md#1-physical-traits-pp-147148) plane.
-  - Although only in the mind of the spell’s target, phantasmal assailants inflict very real harm to the weak-willed
+  - Functions like *perinarch*, except castable on any [highly morphic or divinely morphic](../../mechanics/planes.md#1-physical-traits-pp-147148) plane.
 
 ### Permanency
 - **Source**: *Player's Handbook*, p. 259
@@ -88,8 +86,8 @@
 - **Duration**: 1 round
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - You become incorporeal for 1 round (harmed only by incorporeal creatures, magic weapons, and spells, spell-like abilities, or supernatural abilities; 50% chance to ignore damage from corporeal sources except positive energy, negative energy, force effects, or *ghost touch* weapons; can enter or pass through solid objects).
-  - You cannot attack while incorporeal, though you can perform other actions as your incorporeal nature allows (including exiting an inhabited creature without damaging it).
+  - **Effect**: Caster becomes incorporeal for 1 round (harmed only by incorporeal creatures, magic weapons, spells, SLAs, or Su abilities; 50% chance to ignore damage from corporeal sources except positive energy, negative energy, force effects, or *ghost touch* weapons; can enter or pass through solid objects).
+  - **Restriction**: Caster cannot attack while incorporeal, but can perform other actions permitted by incorporeal nature (including exiting an inhabited creature without damaging it).
 
 ### Persistence of the Waves
 - **Source**: *Masters of the Wild*, p. 92
@@ -113,8 +111,9 @@
 - **Duration**: 1 round/level
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You bring into being a tiny blade of force. The blade flies at a speed of 40 feet (perfect) and attacks any target within its range, as you desire, starting in the round when you cast the spell. The blade attacks on your turn once each round, striking with an attack bonus equal to your base attack bonus + 1/2 your Cha modifier or Int modifier (for sorcerers and wizards, respectively) and deals 1d4 points of damage, with a critical threat range of 19–20. If an ally also attacks the creature, the blade moves on your turn to flank the target. As a force effect, it can strike ethereal and incorporeal creatures. The blade cannot be attacked.
-  - Each round after the first, you can use a standard action to switch the blade to a new target; otherwise, it continues to attack the same target. If an attacked creature has spell resistance, the resistance is checked the first time the persistent blade strikes. If the blade is successfully resisted, the spell is dispelled. If not, the blade has its normal full effect on that creature for the duration of the spell.
+  - **Effect**: Force dagger (`40 ft.` fly speed, perfect) attacks any target in range starting on the casting round, once per round on caster's turn.
+  - **Attack**: Attack bonus = `caster BAB + 1/2 Cha mod` (sorcerer) or `+ 1/2 Int mod` (wizard); deals `1d4` damage, crit `19–20`. Moves on caster's turn to flank target if an ally also attacks it. Can strike ethereal and incorporeal creatures; cannot be attacked.
+  - **Target Switching & SR**: Standard action on subsequent rounds to switch targets; otherwise attacks same target. SR checked on first strike: if resisted, spell is dispelled; if not, full effect for duration.
   - **Focus**: A silvered dagger.
 
 ### Persistent Image
@@ -162,7 +161,8 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: Will disbelief (if interacted with), then Fortitude half; see text | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You create phantasmal images of nightmare creatures in the target’s mind, visible only as shadowy shapes to you and unseen by all others. If the target succeeds on an initial Will save, it recognizes that the images are not real, and the spell fails. If not, the phantasms strike the target, dealing 8 points of Wisdom damage and 8 points of Dexterity damage (4 points each on a successful Fortitude save). If the subject of a phantasmal assailant succeeds in disbelieving and is wearing a helm of telepathy, the spell can be turned back upon you with the same effect.
+  - **Save & Effect**: Initial Will save to disbelieve (failure means phantasms strike for `8` Wis damage and `8` Dex damage; Fortitude save halves to `4` each).
+  - **Reflection**: If target disbelieves while wearing a *helm of telepathy*, spell can be turned back on caster with the same effect.
 
 ### Phantasmal Decoy
 - **Source**: *Spell Compendium*, p. 155
@@ -174,9 +174,9 @@
 - **Duration**: 1 round/level
 - **Saving Throw**: Will negates, and Will disbelief (if interacted with) | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You create a phantasmal image of the subject’s most hated enemy by sifting through the subconscious mind of the subject. Only you and the spell’s subject can see the phantasmal creature, and the phantasm seems blurry and indistinct to you. If the target fails its Will saving throw, you designate a space that the phantasm appears to occupy.
-    - The subject must attack the phantasm, or move to be adjacent to it. A creature that attacks the phantasm is allowed an additional saving throw to disbelieve the illusion. If moving up to the phantasm would cause the subject to cross dangerous terrain (such as a pool of lava), it does not move to be adjacent to the phantasm.
-    - It merely moves as close as it can and takes no further actions unless the phantasm moves to a space it can reach. As a move action, you can move a phantasmal decoy up to 60 feet in any direction. Because it’s not real, a phantasmal decoy isn’t affected by terrain that slows movement (although you can slow its progress voluntarily if you like to help maintain the facade of realism).
+  - **Effect**: On failed Will save, caster designates a space occupied by a phantasmal image of target's most hated enemy (visible only to caster and target). Target must attack the phantasm or move adjacent to it; attacking grants a second Will save to disbelieve.
+  - **Movement Restriction**: If moving adjacent would cross dangerous terrain (e.g., lava), target moves as close as possible and takes no further actions unless the phantasm moves to a reachable space.
+  - **Control**: Move action to move decoy up to `60 ft.` in any direction; unaffected by terrain that slows movement (caster may slow it voluntarily).
 
 ### Phantasmal Disorientation
 - **Source**: *Spell Compendium*, p. 155
@@ -188,8 +188,8 @@
 - **Duration**: 1 minute/level (D)
 - **Saving Throw**: Will negates; see text | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You create ever-shifting phantasmal terrain and landmarks that confuse the subject when it tries to move. The very ground shifts and twists beneath the subject’s feet, and the landscape moves of its own accord. The subject finds it nearly impossible to walk in a straight line.
-  - The target of a phantasmal disorientation spell must make a Will save after this spell is cast to discern true landmarks from phantasmal ones. If the save succeeds, the creature moves and acts normally. If the save fails, it instead moves in a direction 90 degrees to either side (equal chance of going left or right), and cannot target any creature with ranged attacks or ranged spells. Because of the disorientation, the subject doesn’t realize it’s headed in the wrong direction until it meaningfully interacts with its environment (by making an attack or manipulating an object such as a door, for example). For the duration of the spell, an affected creature must succeed on a Will save each round to move normally. A phantasmal disorientation spell affects only the direction of movement and attacks made at range. Creatures subject to it can still make melee attacks, cast personal or touch spells, or otherwise act normally.
+  - **Save & Effect**: Each round, target must succeed on a Will save to move normally and discern landmarks. On failure, target moves 90 degrees left or right (50% each) and cannot target any creature with ranged attacks or ranged spells; target remains unaware of wrong direction until meaningful environmental interaction (e.g., attacking or manipulating a door).
+  - **Unaffected Actions**: Target can still make melee attacks, cast personal or touch spells, or act otherwise normally.
 
 ### Phantasmal Injury
 - **Source**: *Exemplars of Evil*, p. 28
@@ -227,9 +227,8 @@
 - **Duration**: 5 rounds
 - **Saving Throw**: Will disbelief | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You fashion a nightmare creature from the subject's mind. Only the subject can sense the assailant, which exists only in the subject's mind. When you cast the spell, the subject gets an immediate Will save to recognize the attacker as unreal, which ends the spell. If that save fails, the subject is treated as if it were grappling the phantasmal strangles.
-  - Each round on your turn, a phantasmal strangler deals 2d6 points of damage to the subject. If the subject is reduced to –1 or fewer hit points, the spell ends.
-  - Each round on the subject's turn, it can attempt any of the actions normally allowed to a grappling character. Treat a phantasmal strangler's grapple modifier as equal to that of the subject (including modifiers for Strength, size, and all other factors). A phantasmal strangler can't be damaged, nor can it be pinned. If the subject escapes from the phantasmal strangler's grasp, the spell ends.
+  - **Save & Grapple**: Immediate Will save to disbelieve (ends spell). On failure, target is treated as grappling the strangler (strangler's grapple modifier equals target's total grapple modifier; strangler cannot be damaged or pinned).
+  - **Damage & Termination**: Deals `2d6` damage each round on caster's turn; spell ends if target drops to `-1` or fewer hp, or if target escapes the grapple on its turn (may attempt normal grapple actions).
 
 ### Phantasmal Thief
 - **Source**: *Spell Compendium*, p. 155
@@ -241,11 +240,9 @@
 - **Duration**: 1 round/level
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - An invisible force, not unlike the product of an unseen servant spell (PH 297), comes into being where you wish. On your turn, this force steals objects from others as you inaudibly direct it (a free action). A phantasmal thief can steal an object from a creature or can pick up an unattended object, as long as the object weighs no more than 1 pound per caster level.
-    - It cannot break into locked chests. A phantasmal thief has a Hide modifier (useful against those who can see invisible creatures) and a Move Silently modifier both equal to your caster level. If a phantasmal thief goes undetected, it can steal any object a creature possesses but is not holding or wearing. Even objects in a bag of holding can be stolen.
-    - It can steal objects, bring objects to you, or put them back where they came from. It can take no other actions. A phantasmal thief needs 1 round to steal an object and another round to bring it to you.
-    - A phantasmal thief can hold only one object at a time, and the object becomes invisible in its grasp. A thief cannot take an item if it is detected by the creature it’s trying to steal from (with a Listen or Spot check). However, the thief can repeat the attempt in the next round. It cannot be harmed in any way, although it can be dispelled.
-    - A phantasmal thief can steal an object from a creature’s hand by making a successful disarm attempt. It does so with a bonus on the disarm check equal to your caster level. If a phantasmal thief is used in this way, it disappears after it brings the stolen object to you.
+  - **Effect**: Invisible force directed as a free action on caster's turn steals attended/unattended objects weighing `<= 1 lb./caster level` (cannot break into locked chests; holds one object at a time, which becomes invisible).
+  - **Stealth & Theft**: Hide and Move Silently modifiers equal `caster level`. If undetected (Listen/Spot), can steal any object possessed but not held or worn (including from a *bag of holding*). Cannot steal if detected, but may retry next round. Cannot be harmed, though can be dispelled.
+  - **Timing & Disarm**: Requires `1 round` to steal an object and `1 round` to bring it to caster (or return it). Can steal a held object via a disarm attempt (`+caster level` bonus), after which it disappears upon delivering the object to caster.
   - **Material Component**: A spool of green thread.
 
 ### Phantasmal Wasting
@@ -282,6 +279,5 @@
 - **Duration**: Concentration, up to 1 round/level
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - This spell functions like phantom wolf (page 157), except that you conjure an incorporeal bear with a fearsome roar.
+  - Functions like *phantom wolf*, except conjures an incorporeal bear with a fearsome roar.
   - Phantom Bear CR 14 N Huge magical beast (incorporeal) Init +9; Senses darkvision 60 ft.; Listen +20, Spot +20 AC 25, touch 25, flat-footed 16; Dodge, Mobility hp 147 (14 HD) Fort +13, Ref +17, Will +7 Speed fly 60 ft. (good) Melee 2 claws +23 incorporeal touch (2d6 plus 3d6 cold) and bite +22 incorporeal touch (2d8 plus 3d6 cold) Space 15 ft.; Reach 15 ft. Base Atk +14; Grp — Atk Options Combat Reflexes Special Actions fearsome roar Abilities Str —, Dex 29, Con 20, Int 11, Wis 17, Cha 28 SQ incorporeal traits Feats Combat Reflexes, Dodge, Mobility, Multiattack, Weapon Focus (bite) Skills Listen +20, Spot +20 Fearsome Roar (Su) 120-ft. radius, once every 1d4 rounds, Will DC 26 negates. Creatures within 30 feet become panicked, others within the area become frightened for 3d6 rounds if they fail their saves.
-  - The phantom stag spell provides a druid with a powerful mount to ride into battle

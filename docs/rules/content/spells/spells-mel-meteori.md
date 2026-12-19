@@ -8,8 +8,8 @@
 - **Duration**: 10 min./level
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - Melds you and up to 100 lb. of nonliving gear into a block of ice large enough to hold you; you can hear outside and cast spells on yourself.
-  - Partial destruction expels you for `5d6` damage; complete destruction (or *thaw*) expels and slays you unless you make a DC 18 Fortitude save. *Ice to flesh* expels you for `5d6` damage; *ice shape* deals `3d6` damage without expelling; *pass through ice* expels without damage; expiration/dispelling expels violently for `5d6` damage.
+  - **Effect**: Melds the caster and up to 100 lb. of nonliving gear into a single block of ice large enough to hold the caster; caster can hear outside and cast spells on self.
+  - **Expulsion/Damage**: Partial destruction, *ice to flesh*, or duration expiration/dispelling violently expels the caster for `5d6` damage. Complete destruction (or *thaw*) expels and slays the caster unless succeeding on a DC 18 Fortitude save. *Ice shape* deals `3d6` damage without expelling; *pass through ice* expels without damage.
 
 ### Meld into Mirror
 - **Source**: *Expedition to the Demonweb Pits*, p. 177
@@ -20,9 +20,9 @@
 - **Target**: You
 - **Duration**: 10 minutes/level
 - **Mechanics**:
-  - Step into a mirror within 10 ft. and line of sight (tall and wide enough for you) with up to 100 lb. of nonliving gear.
-  - Inside, you can see out as through a window (invisible to outsiders; cannot hear, smell, or feel outside) and cast spells normally (range originates at mirror's surface).
-  - Destruction of the mirror, duration expiration, dispelling, or *shatter* violently expels you for 5d6 damage; *disintegrate* expels and slays you (Fortitude DC 18 negates death only); *passwall* expels you harmlessly.
+  - **Effect**: Step into a mirror within 10 ft. and line of sight (tall and wide enough for the caster) with up to 100 lb. of nonliving gear.
+  - **Inside**: Caster can see out as through a window (invisible to outsiders; cannot hear, smell, or feel outside) and cast spells normally (range originates at mirror's surface).
+  - **Expulsion/Damage**: Mirror destruction, duration expiration, dispelling, or *shatter* violently expels the caster for `5d6` damage; *disintegrate* expels and slays the caster (Fortitude DC 18 negates death only); *passwall* expels harmlessly.
 
 ### Meld into Stone
 - **Source**: *Player's Handbook*, p. 252
@@ -63,10 +63,10 @@
 - **Duration**: 1 round/level
 - **Saving Throw**: Will partial | **Spell Resistance**: Yes
 - **Mechanics**:
-  - At any time during this spell's duration, you can use a swift action to imbue an arrow that you hold with the power of slumber. Any creature of 15 HD or less that is dealt damage by this arrow before the end of your turn falls asleep for 1 hour. A successful Will save means the target becomes fatigued for 1 hour instead.
-  - Any arrow that doesn't deal damage to a target before your turn ends loses its magic (but can be imbued again on your next turn).
-  - You can imbue one arrow for every three caster levels you have (maximum five arrows).
-  - Material Component: A few poppy seeds.
+  - **Effect**: As a swift action during the duration, imbue a held arrow (1 arrow per 3 caster levels, max 5).
+  - **Hit**: Any creature of 15 HD or less dealt damage by an imbued arrow before the end of the caster's turn falls asleep for 1 hour (Will partial: fatigued for 1 hour instead).
+  - **Expiration**: An arrow that fails to deal damage before the caster's turn ends loses its magic (can be imbued again on a later turn).
+  - **Material Component**: A few poppy seeds.
 
 ### Melf's Unicorn Arrow
 - **Source**: *Player's Handbook II*, p. 119
@@ -106,7 +106,8 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: Fortitude negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You create a cloud of spores that infests the brain of the subject creature, gradually destroying its mind. The spores deal 1d6 points of Intelligence damage immediately. The spores then gradually eat away at the subject’s brain, dealing 1 point of Intelligence drain each round thereafter at the beginning of your turn. The subject can attempt a Fortitude save each round to combat the effect of the spores. A successful save ends the spores’ advance and halts any further Intelligence drain.
+  - **Damage**: Deals `1d6` Intelligence damage immediately, then `1` point of Intelligence drain each round thereafter at the start of the caster's turn.
+  - **Save**: Target may attempt a Fortitude save each round to end the spores' advance and halt further Intelligence drain.
 
 ### Mending
 - **Source**: *Player's Handbook*, p. 253
@@ -130,9 +131,9 @@
 - **Target**: You
 - **Duration**: 1 round/level
 - **Mechanics**:
-  - Gain +4 enhancement bonus to Int and Wis, `3 PP/caster level`, and ability to manifest *mind thrust*, *ego whip*, *psionic blast*, *id insinuation*, and *psychic crush* as a psion of your caster level.
-  - Lose spellcasting and ability to use spell-activation/completion magic items for the duration.
-  - Material: Potion of *fox's cunning* (consumed; overridden by spell).
+  - **Bonuses**: `+4` enhancement bonus to Int and Wis, `3 PP/caster level`, and ability to manifest *mind thrust*, *ego whip*, *psionic blast*, *id insinuation*, and *psychic crush* as a psion of the caster's caster level.
+  - **Restriction**: Lose spellcasting and ability to use spell-activation or spell-completion magic items for the duration.
+  - **Material Component**: Potion of *fox's cunning* (consumed; overridden by spell).
 
 ### Mental Strength
 - **Source**: *Oriental Adventures*, p. 110
@@ -144,7 +145,8 @@
 - **Duration**: 1 round/level
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - You imbue the recipient with magical energy that fortifies her will, granting her a +8 resistance bonus on all Will saves. *Focus:* The tail of a white fox.
+  - **Effect**: Grants target a `+8` resistance bonus on all Will saves.
+  - **Focus**: The tail of a white fox.
 
 ### Mental Weakness
 - **Source**: *Oriental Adventures*, p. 110
@@ -156,7 +158,8 @@
 - **Duration**: 1 round/level
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - This spell weakens the subject's mental resistance, giving him a -4 penalty on all Will saves. *Focus:* The tail of a red fox.
+  - **Effect**: Imposes a `-4` penalty on all Will saves.
+  - **Focus**: The tail of a red fox.
 
 ### Mephit Mob
 - **Source**: *Sandstorm*, p. 118
@@ -181,7 +184,7 @@
 - **Duration**: 1 round/level
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Directing your gaze toward the target creatures, you cause them to stop and stare blankly at you. Creatures that fail their saving throws become fascinated.
+  - **Effect**: Targets that fail their Will save become fascinated.
 
 ### Message
 - **Source**: *Player's Handbook*, p. 253
@@ -222,7 +225,8 @@
 - **Duration**: 1 round
 - **Saving Throw**: Will negates (object) | **Spell Resistance**: Yes (object)
 - **Mechanics**:
-  - You alter the physical properties of a metal object so that it runs like water. The melted metal does not change temperature but flows as a liquid for 1 round and then returns to its normal solid state, usually in a form resembling a puddle. An item in a creature’s possession is allowed a Will save, using the creature’s saving throw bonus unless its own is higher.
+  - **Effect**: Melts a nonmagical metal object into a liquid for 1 round without changing its temperature; after 1 round it returns to solid state (usually as a puddle).
+  - **Save**: An attended item uses the possessor's Will save bonus unless its own is higher.
   - **Material Component**: A drop of mercury in a vial.
 
 ### Metal Skin
@@ -257,7 +261,7 @@
 - **Duration**: 1 round/level or until used
 - **Saving Throw**: Will negates (harmless, object) | **Spell Resistance**: Yes (harmless, object)
 - **Mechanics**:
-  - Apply one metamagic feat you know (max +2 spell level adjustment) to the item's spell; next user within duration applies that metamagic feat (max 1 metamagic feat per spell via this infusion).
+  - **Effect**: Applies one metamagic feat known by the caster (max `+2` spell level adjustment) to the item's spell; the next user within the duration applies that feat (max 1 metamagic feat per spell via this infusion).
 
 ### Meteoric Strike
 - **Source**: *Player's Handbook II*, p. 120

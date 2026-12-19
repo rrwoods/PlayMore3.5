@@ -72,7 +72,9 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
-  - This spell creates shuriken formed of magical fire that you can throw as a normal ranged attack. You are automatically considered proficient with the fire shuriken, which have a range increment of 10 feet, threaten a critical hit on a roll of 19–20, and deal 3d6 points of fire damage each on a successful hit (although you and your possessions take no damage as the shuriken are thrown). Any additional damage Fire spiders are nearly impossible to defeat by attacking individual ones dealt by the fire shuriken (including your Strength bonus and sneak attack damage) is also fire damage. The shuriken disappear when they hit, so they cannot set fire to combustibles or damage objects. You can create one fire shuriken per three caster levels, up to a maximum of six at 18th level.
+  - **Creation**: Creates 1 magical fire shuriken per 3 caster levels (max 6 at 18th level).
+  - **Attack & Damage**: Caster is automatically proficient; 10-ft. range increment, threatens critical on 19–20, deals `3d6` fire damage on a hit (caster and possessions take no damage when thrown). Additional damage (including Str bonus and sneak attack) is also fire damage.
+  - **Restriction**: Shuriken disappear on hit and cannot ignite combustibles or damage objects.
   - **Material Component**: A shuriken coated with pine sap and sulfur.
 
 ### Fires of Purity
@@ -85,7 +87,8 @@
 - **Duration**: 1 round/level
 - **Saving Throw**: See text | **Spell Resistance**: Yes (harmless); see text
 - **Mechanics**:
-  - The creature you touch bursts into magical flames that do not harm the subject, but are capable of harming anyone else who comes into contact with the creature. With a successful melee attack, the subject deals an extra 1 point of fire damage per caster level (maximum +15). If the defender has spell resistance, it applies to this effect. Creatures that make successful melee attacks against the subject are susceptible to the same damage unless they attack with weapons that have reach, such as longspears. The subject of fires of purity takes only half damage from fire-based attacks. If such an attack allows a Reflex save for half damage, the subject takes no damage on a successful save.
+  - **Melee Aura**: Subject deals `+1` fire damage per caster level (max `+15`) on successful melee attacks (SR applies); creatures making successful melee attacks against the subject take the same fire damage unless using reach weapons (e.g., longspears).
+  - **Fire Defense**: Subject takes half damage from fire-based attacks (no damage on a successful Reflex save if the attack allows Reflex half).
 
 ### Fire Spiders
 - **Source**: *Spell Compendium*, p. 92
@@ -97,7 +100,8 @@
 - **Duration**: 1 round/level
 - **Saving Throw**: Reflex half | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You call forth a teeming mass of fire elementals the size of common spiders. A creature that starts its turn in the affected area takes 4d6 points of fire damage. Each round, you can use a move action to direct the spiders to move up to 30 feet. If the spiders are left undirected, they move at a speed of 15 feet toward the nearest living creature, if one isn’t already in the affected area. As fire elementals, the fire spiders have immunity to fire and are thwarted by barriers that block neutral outsiders. Any cold spell of 3rd level or higher can disperse the fire spiders, ending the spell.
+  - **Damage & Movement**: Summons fire elementals covering a 10-ft.-radius spread; creatures starting their turn in the area take `4d6` fire damage. Each round as a move action, caster can direct them up to 30 ft. (if undirected, they move 15 ft. toward the nearest living creature not already in the area).
+  - **Traits & Dispersal**: Immune to fire; blocked by barriers that block neutral outsiders. Any cold spell of 3rd level or higher disperses them and ends the spell.
   - **Material Component**: A pinch of sulfur.
 
 ### Fire Storm
@@ -121,10 +125,9 @@
 - **Target**: You
 - **Duration**: 10 minutes/level or until expended; see text
 - **Mechanics**:
-  - You gain the ability to step into fires and move from one fire to another. The fires you enter and move between must be at least as big around as you are. Fire elementals and other fire creatures are not considered “fires” for the purpose of this spell, nor are sources of great heat, such as pools of lava.
-    - Once in a fire, you instantly know the locations of all suitable fires within long range (400 ft. + 40 ft./level) and can transport yourself to one of them. Each transport counts as a full-round action. With each casting of the spell, you can transport yourself once per caster level.
-    - If a fire’s location doesn’t offer enough space for you (for example, a fire contained inside a furnace too small to hold you or a fire already occupied by a big cauldron), it is not a viable destination and you don’t sense its location. If a fire rests on a surface that can’t support you, it is still a viable destination and you suffer the appropriate consequences if you transport yourself to it.
-    - For example, if you transport yourself into a fire burning in a pit full of oil, you fall into the oil when you arrive there. Fire stride provides no protection against fire, so it is advisable to obtain such protection before using the spell.
+  - **Entry**: Caster can step into fires at least as large around as the caster (fire elementals, fire creatures, and heat sources like lava pools do not qualify).
+  - **Teleportation**: While in a fire, caster senses all suitable fires within Long range (`400 ft. + 40 ft./level`) and can transport to one as a full-round action, up to `1/caster level` transports per casting.
+  - **Restrictions**: Fires lacking space for the caster are not viable and not sensed; fires on unsupported surfaces (e.g., pit of oil) are viable with normal arrival consequences. Spell grants no fire protection.
 
 ### Firestride Exhalation
 - **Source**: *Dragon Magic*, p. 67
@@ -136,9 +139,8 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: Reflex half | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Cone of fire deals `8d6` points of fire damage.
-  - When casting (before resolving saves, SR, or other effects), you may choose to teleport instantly to any unoccupied space within the breath's area (your new space must share at least 1 square with the area).
-  - Bring gear worn or carried up to maximum load; cannot bring other creatures except your familiar; you take no damage from appearing within the area.
+  - **Damage**: Cone of fire deals `8d6` fire damage.
+  - **Teleport**: At casting (before resolving saves, SR, or other effects), caster may teleport instantly to any unoccupied space sharing at least 1 square with the breath's area, bringing worn/carried gear up to max load (no other creatures except caster's familiar); caster takes no damage from appearing in the area.
 
 ### Fire Trap
 - **Source**: *Player's Handbook*, p. 231
@@ -173,8 +175,8 @@
 - **Duration**: 1 hour/level
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - This spell functions like quench (PH 267), except as noted above. In addition, it has the following effects.
-  - A sorcerer keeps a flame dagger at the ready while she casts another spell While fireward remains in effect, no magical fire effect can function inside its area. This effect is similar to that of an antimagic field, but only magical fire is suppressed. Any nonmagical fire created inside or brought into the spell’s area is immediately extinguished as well.
+  - **Effect**: Functions like *quench* (PH 267), except as noted above.
+  - **Suppression**: Suppresses all magical fire effects within the area (similar to *antimagic field*, for magical fire only) and immediately extinguishes any nonmagical fire created inside or brought into the area.
 
 ### Fire Wings
 - **Source**: *Spell Compendium*, p. 93
@@ -185,12 +187,11 @@
 - **Target**: You
 - **Duration**: 1 minute/level
 - **Mechanics**:
-  - This spell transforms your arms into wings of brilliant fire. The flame does not damage you or any items you carry. Because your arms are transformed, you cannot hold items in your hands or cast spells that require somatic components, but rings, bracers, and other items worn on your arms when you cast the spell still function normally.
-    - The wings allow you to fly at a speed of 60 feet (or 40 feet if you wear medium or heavy armor), with good maneuverability. You can charge but not run while flying, and you cannot carry more than a light load aloft. Using a fire wings spell requires only as much concentration as walking, so you can take other actions normally.
-    - If the spell duration expires while you are aloft, you descend at a rate of 60 feet per round for 1d6 rounds, then fall the rest of the distance if you haven’t already landed. Because dispelling a spell effectively ends it, the subject also descends in this way if the fire wings spell is dispelled, but not if it is negated by an antimagic field.
-    - If you are not flying, you can make up to two attacks each round with the fire wings as if they were natural weapons. A successful attack deals 2d6 points of fire damage. The wings can be extinguished (and the spell canceled) by a quench spell, immersion in water, or a wind of hurricane or greater force.
-  - **Material Component**: The feather of a bird, which you must burn when you cast the spell.
-  - **Focus**: A golden amulet shaped like a phoenix (worth 150 gp).
+  - **Transformation**: Transforms caster's arms into fire wings (harmless to caster and carried items); cannot hold items or cast spells with somatic components, though worn arm items (rings, bracers) function normally.
+  - **Flight**: Fly speed 60 ft. (40 ft. in medium/heavy armor), good maneuverability; can charge but not run; light load only; requires walking-level concentration.
+  - **Descent**: If duration expires or spell is dispelled while aloft, descends 60 ft./round for `1d6` rounds then falls any remaining distance (does not descend if negated by *antimagic field*).
+  - **Attacks & Extinguish**: When not flying, can make up to 2 natural wing attacks/round dealing `2d6` fire damage each. Extinguished (ending the spell) by *quench*, water immersion, or hurricane-force+ wind.
+  - **Material Component**: A bird feather burned during casting. **Focus**: Golden phoenix amulet (150 gp).
 
 ### Fistandantilus's Portal
 - **Source**: *Dragonlance Campaign Setting*, pp. 107–108
@@ -213,7 +214,8 @@
 - **Target**: You
 - **Duration**: 1 minute
 - **Mechanics**:
-  - You transform one of your hands into a mighty fist of living stone, gaining a +6 enhancement bonus to Strength for the purposes of attack rolls, grapple checks, or breaking and crushing items. In addition, you gain the ability to make one natural slam attack, dealing 1d6 points of damage + your new Strength bonus (or 1-1/2 times your Strength bonus if you make no other attacks in that round). You can make the slam attack as a natural secondary attack with the normal –5 penalty, or a –2 penalty if you have the Multiattack feat (MM 304), as part of a full attack action. However, you cannot gain more than one slam attack per round with this spell due to a high base attack bonus (+6 or higher). Your fist undergoes no change in size or form, remaining as flexible and responsive as it would normally be while under the spell’s effect.
+  - **Strength Bonus**: Transforms one hand into living stone (no size/form change; remains flexible), granting a `+6` enhancement bonus to Strength for attack rolls, grapple checks, and breaking/crushing items.
+  - **Slam Attack**: Grants one natural slam attack dealing `1d6 + new Str bonus` (`1.5× Str bonus` if no other attacks that round), or as a secondary natural attack (`-5` penalty, or `-2` with Multiattack) in a full attack; high BAB never grants extra slam attacks.
   - **Material Component**: A pebble inscribed with a stylized fist design.
 
 ### Flame Arrow
@@ -253,7 +255,8 @@
 - **Duration**: 1 minute/level (D)
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You create a bladelike beam that you can wield as if it were a dagger. Attacks with a flame dagger are melee touch attacks, and the blade deals 1d4 points of fire damage +1 point per caster level (to a maximum of +10). Because the blade is immaterial, your Strength modifier does not apply to the damage. A flame dagger can ignite combustible materials such as parchment, straw, dry sticks, cloth, and so on. This spell does not function underwater.
+  - **Effect**: Creates a daggerlike beam wielded as a dagger; attacks are melee touch attacks dealing `1d4 + 1/caster level` fire damage (max `+10`; Str modifier does not apply).
+  - **Restrictions**: Ignites combustibles; does not function underwater.
   - **Material Component**: A candle.
 
 ### Flame of Faith
@@ -266,7 +269,7 @@
 - **Duration**: 1 round/level
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - You can temporarily turn any single normal or masterwork melee weapon into a magic, flaming one. For the duration of the spell, the weapon acts as a +1 flaming burst weapon.
+  - **Effect**: Temporarily turns a touched normal or masterwork melee weapon into a `+1 flaming burst` weapon.
   - **Material Component**: A lump of phosphorus, touched to the target weapon.
 
 ### Flame Strike

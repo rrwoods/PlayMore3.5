@@ -22,12 +22,9 @@
 - **Duration**: 1 round/level
 - **Saving Throw**: Reflex negates | **Spell Resistance**: No
 - **Mechanics**:
-  - Waterspout causes water to rise up into a whirling, cylindrical column. You can direct the movement of the waterspout as a move action.
-  - With a war cry spell, a roar of triumph brings victory closer A waterspout moves at a speed of 30 feet. You can concentrate on controlling the waterspout’s every movement or specify a simple program, such as move straight ahead, zigzag, circle, or the like. Directing a waterspout’s movement or changing its programmed movement is a move action for you.
-    - A waterspout always moves during your turn in the initiative order. If the waterspout exceeds the spell’s range, it collapses and the spell ends. A waterspout batters creatures and objects it touches, and it often sucks them up. Any creature or object that comes in contact with it must succeed on a Reflex save or take 3d8 points of damage.
-    - Medium or smaller creatures that fail their saves are sucked into the spout and held suspended in its powerful currents, taking 2d6 points of damage each round (no save). Trapped creatures remain inside for 1d3 rounds before the waterspout ejects them out the top of the spout, and they fall back to the surface (taking 8d6 points of falling damage) 1d8×5 feet from the base of the waterspout.
-    - Waterborne creatures or objects within 10 feet of the spout (below and on all sides) also must make successful Reflex saves or be sucked into the spout if they are Medium or smaller.
-  - Anything sucked into the spout takes 3d8 points of damage and is then trapped for 1d3 rounds as described above. Only the smallest of watercraft, such as canoes, kayaks, or coracles, can be sucked into the spout. The occupant of any such craft can make a Profession (sailor) check instead of a Reflex save if it so chooses to avoid being sucked up.
+  - **Movement**: Moves `30 ft./round` on caster's turn; directing or changing programmed movement (straight, zigzag, circle, etc.) is a move action. Collapses if exceeding spell range.
+  - **Damage & Trapping**: Creatures/objects contacted take `3d8` damage (Reflex negates). Medium or smaller creatures failing the save are sucked in for `1d3` rounds, taking `2d6` damage/round (no save), then ejected out the top to fall `1d8×5 ft.` from the base (`8d6` falling damage).
+  - **Pull Zone**: Waterborne creatures/objects within `10 ft.` of spout (below/sides) must also save (Reflex) or be sucked in (Medium or smaller) for `3d8` damage and trapped `1d3` rounds. Only smallest watercraft (canoes, kayaks, coracles) can be sucked in; occupants may substitute a Profession (sailor) check for the Reflex save.
 
 ### Water to Acid
 - **Source**: *Stormwrack*, p. 124
@@ -162,7 +159,9 @@
 - **Duration**: Permanent until discharged
 - **Saving Throw**: Will negates (harmless, object) | **Spell Resistance**: Yes (harmless, object)
 - **Mechanics**:
-  - You prepare one weapon for combat against a particular foe. While casting the spell, you write the identity of the foe on the weapon, along with spirit invocations to give the weapon power. Although you do not need to know the exact name of the intended victim, you must still identify the creature specifically. You cannot, for example, bless a weapon for use against "a kappa," but you can bless it for use against "the kappa who lives in Ch'i Sheng's pond." The first time the blessed weapon is used against the target creature, its wielder gains a +5 enhancement bonus on the first attack roll and a +5 bonus on damage if the first attack is successful. After the first attack, or if the weapon is used against another foe before it is used against the target creature, the writings on the blade disappear and the spell effect ends. *Focus:* A writing brush and ink.
+  - **Effect**: Designates one specific individual creature (not a generic type); the first time the weapon is used against that foe, the wielder gains `+5` enhancement bonus on the first attack roll and `+5` bonus on damage if it hits.
+  - **Discharge**: Ends after the first attack against the target, or immediately if used against any other foe first.
+  - **Focus**: A writing brush and ink.
 
 ### Weapon of Energy
 - **Source**: *Spell Compendium*, p. 236
@@ -174,9 +173,8 @@
 - **Duration**: 1 round/level
 - **Saving Throw**: Fortitude negates (object, harmless) | **Spell Resistance**: Yes (harmless, object)
 - **Mechanics**:
-  - You cause a weapon to gain the ability to deal energy damage in addition to its other abilities, similar to how a flaming burst weapon deals extra fire damage on a hit or a critical hit. The weapon can deal acid, cold, electricity, or fire damage, chosen by you at the time of casting. The weapon deals an extra 1d6 points of damage of that energy type on a successful hit.
-    - On a critical hit, the weapon deals an additional 1d10 points of energy damage. If the weapon’s critical multiplier is ×3, add 2d10 points of energy damage instead, and if the multiplier is ×4, add 3d10 points of energy damage. This spell can be cast on a weapon that already deals energy damage, and if the weapon already creates the same type of damage as the spell, the effects stack.
-    - For example, if cast on a +1 flaming longsword to give it additional fire damage, the weapon now deals an extra 2d6 points of fire damage per hit. This spell has a descriptor that is the same as the energy created by the target weapon. For example, weapon of energy is a fire spell when used to give a weapon bonus fire damage.
+  - **Effect**: Weapon deals `+1d6` extra energy damage (acid, cold, electricity, or fire, chosen at casting; spell gains that descriptor) on a hit, plus `+1d10` on a critical hit (`+2d10` for `×3`, `+3d10` for `×4`).
+  - **Stacking**: Stacks with existing weapon energy damage of the same type.
 
 ### Weapon of Impact
 - **Source**: *Spell Compendium*, p. 237
@@ -188,4 +186,4 @@
 - **Duration**: 10 minutes/level
 - **Saving Throw**: Fortitude negates (harmless, object) | **Spell Resistance**: Yes (harmless, object)
 - **Mechanics**:
-  - This spell makes a bludgeoning weapon have greater impact, improving its ability to deal telling blows. This transmutation doubles the threat range of the weapon. If the spell is cast on sling bullets or other bludgeoning projectiles, the weapon of impact effect on a particular projectile ends after one use, whether or not the missile strikes its intended target. Multiple effects that increase a weapon’s threat range, such as the Improved Critical feat, don’t stack.
+  - **Effect**: Doubles the threat range of a bludgeoning weapon (does not stack with other threat-range increases such as Improved Critical); effect on an individual projectile ends after one use (hit or miss).

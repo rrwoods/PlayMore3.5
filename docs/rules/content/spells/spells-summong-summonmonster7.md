@@ -20,7 +20,7 @@
 - **Duration**: 1 minute/level
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - Summons a flesh, clay, stone, or iron golem; begins acting at the start of your next turn and follows simple commands until destroyed or duration expires.
+  - Summons a flesh, clay, stone, or iron golem; begins acting at the start of the caster's next turn and follows simple commands until destroyed or duration expires.
   - **Focus**: A small lump of preserved flesh, dried clay, unworked stone, or iron ore.
 
 ### Summon Greater Elemental
@@ -33,7 +33,7 @@
 - **Duration**: Concentration, up to 1 round/level + 1 round
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - This spell summons a greater elemental—[air](../monsters/monsters-airdr-airm.md#air-elemental-greater-cr-9), [earth](../monsters/monsters-dwarfn-earthelementalg.md#earth-elemental-greater-cr-9), [fire](../monsters/monsters-fih-fireelementalh.md#fire-elemental-greater-cr-9), or [water](../monsters/monsters-watc-waterelementalm.md#water-elemental-greater-cr-9), at your option—from the appropriate Elemental Plane. The greater elemental appears where you designate and acts immediately, on your turn. It understands your speech (regardless of your language), and it follows your commands to the best of its ability. You must concentrate to maintain the spell’s effect, but commanding the creature is a free action. When you use a summoning spell to summon an air, earth, fire, or water creature, it is a spell of that type.
+  - Summons a greater elemental ([air](../monsters/monsters-airdr-airm.md#air-elemental-greater-cr-9), [earth](../monsters/monsters-dwarfn-earthelementalg.md#earth-elemental-greater-cr-9), [fire](../monsters/monsters-fih-fireelementalh.md#fire-elemental-greater-cr-9), or [water](../monsters/monsters-watc-waterelementalm.md#water-elemental-greater-cr-9)) that acts immediately on the caster's turn, understands the caster's speech (regardless of language), and follows commands (free action to command; requires concentration to maintain). Gains the matching elemental descriptor.
 
 ### Summon Holy Symbol
 - **Source**: *Complete Champion*, p. 128
@@ -45,7 +45,7 @@
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - Conjures a nonmagical, non-valuable wooden holy symbol in your hand usable for turning undead, as a divine focus, or any normal holy symbol purpose.
+  - Conjures a nonmagical, non-valuable wooden holy symbol in the caster's hand usable for turning undead, as a divine focus, or any normal holy symbol purpose.
 
 ### Summon Hound Archon
 - **Source**: *Spell Compendium*, p. 214
@@ -57,7 +57,7 @@
 - **Duration**: Concentration, up to 1 round/level + 1 round
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - This spell summons a [hound archon](../monsters/monsters-hou-how.md#hound-archon-cr-4) from the Seven Mounting Heavens of Celestia. It appears where you designate and acts immediately, on your turn. It understands your speech (regardless of your language), and it follows your commands to the best of its ability. You must concentrate to maintain the spell’s effect, but commanding the creature is a free action. A summoned creature cannot summon or otherwise conjure another creature, nor can it use any teleportation or planar travel abilities.
+  - Summons a [hound archon](../monsters/monsters-hou-how.md#hound-archon-cr-4) that acts immediately on the caster's turn, understands the caster's speech (regardless of language), and follows commands (free action to command; requires concentration to maintain). Cannot summon/conjure creatures or use teleportation/planar travel abilities.
 
 ### Summoning Oni
 - Casting *lesser planar binding*, *planar binding*, or *greater planar binding* to summon an oni requires giving it the proper name of a living person.
@@ -73,8 +73,8 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - Sends a message (up to 25 words), normal sounds (1 round), or air stirring to specific creatures distinguished by location, position, or feature other than race or class.
-  - Travels at your chosen speed (1 mph to 1 mile/10 min.) around obstacles (blocked by closed portals/windows); cannot speak verbal components, command words, or activate magic.
+  - **Effect**: Sends a message (up to `25` words), normal sounds (`1` round), or air stirring to specific creatures distinguished by location, position, or feature other than race or class.
+  - **Travel**: Moves at caster-chosen speed (`1 mph` to `1 mile/10 min.`) around obstacles (blocked by closed portals/windows); cannot speak verbal components, command words, or activate magic.
 
 ### Summon Instrument
 - **Source**: *Player's Handbook*, p. 285
@@ -115,7 +115,7 @@
 - **Mechanics**:
   - **Least Mark of Making**: Summons a [dedicated wright](../monsters/monsters-deathsl-dei.md#dedicated-wright-cr-12), [expeditious messenger](../monsters/monsters-etti-faeri.md#expeditious-messenger-cr-13), [furtive filcher](../monsters/monsters-frostwo-garg.md#furtive-filcher-cr-12), or [arbalester](../monsters/monsters-arb-arche.md#arbalester-cr-12).
   - **Lesser/Greater/Siberys Mark of Making**: Can instead summon a [true homunculus](../monsters/monsters-hom-hor.md#homunculus-cr-1), [iron defender](../monsters/monsters-irond-jac.md#iron-defender-cr-1), [packmate](../monsters/monsters-owla-paind.md#packmate-cr-1), or [persistent harrier](../monsters/monsters-pel-phaerli.md#persistent-harrier-cr-1).
-  - When reduced to 0 hp, explodes for 1d6 damage to all adjacent creatures except you.
+  - When reduced to `0` hp, explodes for `1d6` damage to all adjacent creatures except the caster.
   - **Material Component**: A pinch of dragonshard dust.
 
 ### Summon Mirror Mephit

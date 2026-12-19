@@ -8,7 +8,7 @@
 - **Duration**: Instantaneous, then 1 round/level or permanent; see text
 - **Saving Throw**: Fortitude partial, then Will negates; see text | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Effect depends on target's alignment relative to yours:
+  - Effect depends on target's alignment relative to the caster's:
     - **Same alignment**: No effect.
     - **Different, no opposed components**: 1 point of damage/caster level (max 15), no secondary effect.
     - **One opposed component**: 1d4/caster level (max 15d4) damage + minor secondary effect.
@@ -16,7 +16,7 @@
   - Casting on the same target in 2 consecutive rounds increases secondary effect severity by one step (minor -> moderate -> major). Minor/moderate effects last 1 round/level; major effects are permanent until dispelled.
   - Fortitude save halves damage; Will save negates secondary effect (even if duplicated spell normally allows no save).
 
-| Opposed Alignments (Yours / Target's) | Minor Effect | Moderate Effect | Major Effect |
+| Opposed Alignments (Caster's / Target's) | Minor Effect | Moderate Effect | Major Effect |
 | :--- | :--- | :--- | :--- |
 | Chaotic / lawful | -1 on saving throws | *Confusion* | *Baleful polymorph* |
 | Evil / good | -1 to Armor Class | *Crushing despair* | Weakened (*symbol of weakness*) |
@@ -94,11 +94,10 @@
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - When you cast this spell, your spirit enters the body of your horse (which you must be riding when you cast the spell) and merges with the horse's own. Your own body hunkers low on the horse's back and holds on tight for the duration of the spell; it is a part of the body you and your steed share, but not a particularly useful part.
-    - As a joint creature, you and your mount share all your skills, feats, and abilities. You make all checks, saves, and attack rolls using the better base number (yours or your horse's) and the better ability score modifier. You retain your own Intelligence, Wisdom, Charisma, memory, personality, level and class, alignment, and extraordinary and supernatural abilities.
-    - You gain your horse's Strength, Dexterity, Constitution, speed, natural armor and weapons, and extraordinary abilities. Opponents can attack either your body or your mount's. Your body uses the mount's Dexterity bonus to AC, not subject to the maximum Dexterity bonus for your armor type, with your own size modifier, armor bonus, and magical bonuses.
-    - Your mount's body uses its own Dexterity bonus, size modifier, armor bonus, natural armor bonus, and any magical bonuses derived from items on your body other than armor (such as an *amulet of natural armor* or *ring of protection*). You and your mount share a pool of hit points equal to your combined total hit points.
-    - When an opponent hits either your body or your mount's, the damage is subtracted from this combined pool. Neither you nor your mount becomes disabled or dying until all these combined hit points are exhausted. When the spell ends, you divide the hit points remaining in the pool as you choose between you and your mount.
+  - **Requirement**: Caster must be riding their horse when cast; caster's spirit merges with horse while body remains on horse's back.
+  - **Shared Traits**: Joint creature shares skills, feats, and abilities; uses better base number and better ability modifier for checks, saves, and attacks. Caster retains Int, Wis, Cha, memory, personality, class/level, alignment, and Ex/Su abilities; gains horse's Str, Dex, Con, speed, natural armor, natural weapons, and Ex abilities.
+  - **AC**: Opponents can attack either body. Caster's body uses mount's Dex (no max Dex from armor), caster's size, armor, and magic bonuses; mount's body uses its own Dex, size, armor, natural armor, and caster's non-armor magic item bonuses (e.g., *amulet of natural armor*, *ring of protection*).
+  - **Hit Points**: Combined HP pool; neither becomes disabled or dying until pool is exhausted. When spell ends, caster divides remaining HP between caster and mount as desired.
 
 ### Whip
 - **Source**: *Oriental Adventures*, p. 119
@@ -110,7 +109,9 @@
 - **Duration**: 1 round/level
 - **Saving Throw**: See text | **Spell Resistance**: No
 - **Mechanics**:
-  - This spell creates a whip formed of magical force; the spell also grants you the ability to wield this whip with proficiency. Simply cracking the whip creates a sonic, mind-affecting effect that keeps normal animals (not beasts, magical beasts, or vermin) at bay unless they succeed at a Will saving throw. Affected animals stay at least 30 feet away from you for the duration of the spell. If you succeed at a normal ranged attack with the whip against any normal animal, the target animal must succeed at a Will saving throw or become frightened. Frightened creatures suffer a -2 morale penalty on attack rolls, weapon damage rolls, and saving throws, and flee from you as well as they can. If unable to flee, creatures may fight. You can use the whip in combat against other opponents as if it were a normal whip. *Material Component:* A small silk whip.
+  - **Effect**: Creates a whip of force wielded with proficiency; usable as a normal whip against non-animals.
+  - **Against Normal Animals**: Cracking it (sonic, mind-affecting) keeps normal animals (not beasts, magical beasts, or vermin) at least 30 ft. away for duration (Will negates). A successful ranged attack forces a Will save or animal is frightened (`-2` morale penalty on attacks, weapon damage, and saves; flees or fights if unable).
+  - **Material Component**: A small silk whip.
 
 ### Whip of Thorns
 - **Source**: *Champions of Ruin*, p. 36
@@ -123,7 +124,7 @@
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
   - Wielded with proficiency as a whip dealing 1d8+1 lethal damage.
-  - On a hit against a Large or smaller foe, you may release the whip to entangle it (ending the spell). Breaking free requires an Escape Artist check (DC = spell save DC; failure deals 1d4 damage, success by ≤10 also deals 1d4 damage) or a DC 20 Strength check (deals 1d4 damage regardless of success).
+  - On a hit against a Large or smaller foe, the caster may release the whip to entangle it (ending the spell). Breaking free requires an Escape Artist check (DC = spell save DC; failure deals 1d4 damage, success by ≤10 also deals 1d4 damage) or a DC 20 Strength check (deals 1d4 damage regardless of success).
 
 ### Whirling Blade
 - **Source**: *Spell Compendium*, p. 238
@@ -135,8 +136,9 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - You hurl a weapon held at the time of casting, and it magically attacks all enemies along a line to the extent of the spell’s range. You make a normal melee attack, just as if you were attacking with the weapon in melee, against each foe in the weapon’s path, but you can choose to substitute your Intelligence modifier or your Charisma modifier (as appropriate for your spellcasting class) for your Strength modifier on the weapon’s attack rolls and damage rolls. Even if your base attack bonus would normally give you multiple attacks, a whirling blade gets only one attack (at your best attack bonus) against each target. The weapon deals damage just as if you had swung it in melee, including any bonuses you might have from ability scores or feats. No matter how many targets your weapon hits or misses, it instantly and unerringly returns to your hand after attempting the last of its attacks.
-  - **Focus**: A slashing melee weapon that you hurl.
+  - **Effect**: Hurls a held slashing melee weapon along a 60-ft. line, making 1 melee attack (at best BAB) against each enemy in the path, then returns to hand.
+  - **Modifiers**: May substitute Int or Cha modifier (matching spellcasting class) for Str on attack and damage rolls; deals normal melee damage (including ability/feat bonuses).
+  - **Focus**: A slashing melee weapon hurled by the caster.
 
 ### Whirl of Fangs
 - **Source**: *Serpent Kingdoms*, p. 158
@@ -177,14 +179,9 @@
 - **Duration**: 1 round/level
 - **Saving Throw**: Fortitude partial | **Spell Resistance**: Yes
 - **Mechanics**:
-  - This spell is a more potent version of whirlwind (PH 301). A greater whirlwind affects creatures differently, depending on their size and where they are in relation to the twister.
-    - Near the Tornado: Large or smaller creatures who start their turn within 60 feet of the center of a greater whirlwind must succeed on a Fortitude save or be dragged 1d4×10 feet toward the center of the twister, taking 1d4 points of nonlethal damage per 10 feet dragged. Huge creatures within 40 feet of the twister must succeed on a Fortitude save or be knocked prone.
-    - Gargantuan and Colossal creatures within 40 feet of the twister must succeed on a Fortitude save before moving away from the twister. Flying creatures of Huge size or smaller that fail their Fortitude saves are sucked to the center of the twister, taking 2d6 points of damage from the battering and buffeting.
-    - Gargantuan flying creatures must succeed on a Fortitude save or be pulled 1d6×10 feet toward the center of the twister. Colossal flyers must likewise make Fortitude saves or be pulled 1d6×5 feet toward the twister’s center. Any Huge or smaller creature that comes in contact with the spell effect must succeed on a Reflex save or take 3d6 points of damage.
-    - A Large or smaller creature that fails its first save must succeed on a second one or be picked up bodily by the cyclone and held suspended in its powerful winds. Any creature picked up is ejected 3 rounds later. Inside the Tornado: Creatures that start their turn inside the tornado take 6d6 points of damage for each round they remain inside at the beginning of your turn.
-    - Creatures inside the tornado can’t do much; attacks, spellcasting, and movement are impossible within a greater whirlwind. When the greater whirlwind ejects a creature, it reappears 4d6×5 feet away from the twister’s center in a random direction, and 4d6×5 feet off the ground (immediately falling if it can’t fly).
-    - Terrain and Structures: The tornado uproots trees and other vegetation automatically, and it leaves a trail of dense rubble (DMG 90) wherever it goes. Structures within a greater whirlwind take 2d6×10 points of damage per round. In a round or two, that amount of damage is sufficient to destroy any building made of materials less sturdy than reinforced masonry.
-    - No ranged attacks can pass through the twister. A greater whirlwind extinguishes all flames it touches. Listen checks are impossible within a greater whirlwind. A greater whirlwind remains stationary unless you direct it elsewhere as a move action. It moves up to 60 feet per round.
+  - **Movement & Environment**: Functions as *whirlwind* (*PH* 301) except as noted. Stationary unless directed as a move action (`60 ft./round`); uproots vegetation, leaves dense rubble (*DMG* 90), deals `2d6×10` damage/round to structures, blocks ranged attacks and Listen checks, extinguishes all flames touched.
+  - **Near Tornado**: At start of turn, Large or smaller within 60 ft. make Fort save or dragged `1d4×10 ft.` toward center (`1d4` nonlethal/`10 ft.`); Huge within 40 ft. make Fort save or knocked prone; Gargantuan/Colossal within 40 ft. must make Fort save before moving away. Huge or smaller flyers fail Fort -> sucked to center (`2d6` damage); Gargantuan flyers pulled `1d6×10 ft.`; Colossal flyers pulled `1d6×5 ft.`.
+  - **Contact & Inside**: Huge or smaller contacting it take `3d6` damage (Reflex negates); Large or smaller failing first save make second Reflex save or are picked up for 3 rounds. Creatures starting turn inside take `6d6` damage/round (at start of caster's turn) and cannot attack, cast, or move; ejected `4d6×5 ft.` away in a random direction and `4d6×5 ft.` high.
 
 ### Whirlwind of Teeth
 - **Source**: *Book of Vile Darkness*, p. 110
@@ -209,9 +206,8 @@
 - **Duration**: 1 round
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - The next spell you cast (5th level or lower) can be cast as a purely mental action, provided you can whisper.
-  - Requires no somatic or material components unless the spell has a focus or expensive material component (worth > 1 gp); if it does, you must have the focus or component on your person, and it is used or consumed normally without handling.
-  - If you do not cast a second spell while *whispercast* is in effect, you gain no benefit.
+  - **Effect**: Next spell cast (5th level or lower) can be cast as a purely mental action if the caster can whisper; requires no somatic or material components unless it has a focus or material component worth >1 gp (must be on caster's person and is used/consumed without handling).
+  - **Expiration**: Grants no benefit if no second spell is cast before duration expires.
 
 ### Whispering Sand
 - **Source**: *Sandstorm*, p. 128

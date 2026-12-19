@@ -61,8 +61,8 @@
 - **Duration**: 10 minutes/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - Invites a present, willing celestial (`<= 12 HD`) to occupy your body (per Celestial Channeling, Ch. 2). Ends early if a summoned celestial's duration expires.
-  - **Abstinence Component**: Abstain from intoxicants/stimulants for 24 hours; have no other active spell on you and no ability damage/drain or energy drain.
+  - **Effect**: Invites a present, willing celestial (`<= 12 HD`) to occupy the caster's body (per Celestial Channeling, Ch. 2). Ends early if a summoned celestial's duration expires.
+  - **Abstinence Component**: Caster must abstain from intoxicants/stimulants for 24 hours, have no other active spell on self, and have no ability damage/drain or energy drain.
   - **Sacrifice**: `1d3` Str and Dex damage.
 
 ### Channeled Divine Health
@@ -75,7 +75,7 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - You choose how long to channel when casting (no need to declare ahead of time; you decide when finished after the appropriate time passes), healing a living target or damaging an undead target:
+  - **Channeling**: Caster decides when finished channeling after the appropriate time passes (no advance declaration required); heals a living target or damages an undead target:
     - **Swift action**: Range touch; 1d8 damage healed/dealt.
     - **Standard action**: Range close; 1d8 + caster level (max +10).
     - **Full-round action**: Range medium; 2d8 + caster level (max +15).
@@ -91,7 +91,7 @@
 - **Duration**: 1 round/level
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - Duration begins when casting finishes; you decide when finished after the appropriate time passes:
+  - **Channeling**: Duration begins when casting finishes; caster decides when finished after the appropriate time passes (no advance declaration required):
     - **Swift action**: DR 2/evil.
     - **Standard action**: DR 5/evil.
     - **Full-round action**: DR 8/evil.
@@ -107,13 +107,11 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
-  - This spell uses negative energy to drain the vitality from a single foe. The spell's strength depends on the amount of time you spend channeling energy into it.
-  - If you cast channeled lifetheft as a swift action, it renders a single target fatigued, and you gain 5 temporary hit points.
-  - If you cast the spell as a standard action, it renders the target fatigued and deals 5d4 points of damage, and you gain temporary hit points equal to 5 + the damage dealt.
-  - If you cast channeled lifetheft as a full-round action, it renders the target exhausted and deals 5d4 points of damage, and you gain temporary hit points equal to 10 + the damage dealt.
-  - If you spend 2 full rounds casting this spell, it renders the target exhausted and deals 5d8 points of damage, and you gain temporary hit points equal to 10 + the damage dealt.
-  - Temporary hit points granted by this spell last for up to 1 hour.
-  - When you begin casting this spell, you decide when you are finished casting it after the appropriate time has passed. You do not need to declare ahead of time how long you want to spend casting the spell.
+  - **Channeling**: Caster decides when finished after the appropriate time passes (no advance declaration required); temporary hit points last up to 1 hour:
+    - **Swift action**: Target is fatigued; caster gains 5 temporary hp.
+    - **Standard action**: Target is fatigued and takes 5d4 negative energy damage; caster gains temporary hp equal to 5 + damage dealt.
+    - **Full-round action**: Target is exhausted and takes 5d4 negative energy damage; caster gains temporary hp equal to 10 + damage dealt.
+    - **2 full rounds**: Target is exhausted and takes 5d8 negative energy damage; caster gains temporary hp equal to 10 + damage dealt.
 
 ### Channeled Pyroburst
 - **Source**: *Player's Handbook II*, p. 106
@@ -125,7 +123,7 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: Reflex half | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You decide when finished channeling after the appropriate time passes:
+  - **Channeling**: Caster decides when finished channeling after the appropriate time passes:
     - **Swift action**: 1d4 fire damage per two caster levels (max 10d4) against a single target.
     - **Standard action**: 1d6 fire damage/level (max 10d6) in a 10-ft.-radius spread.
     - **Full-round action**: 1d8 fire damage/level (max 10d8) in a 15-ft.-radius spread.
@@ -141,12 +139,11 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: Fortitude half | **Spell Resistance**: Yes
 - **Mechanics**:
-  - and quake with power. When you have poured enough energy into the spell, you send a thunderous blast into your foes. This spell creates a cone of sonic energy that blasts your enemies. The spell's strength depends on the amount of time you spend channeling energy into it.
-  - If you cast channeled sound burst as a swift action, it deals 1d4 points of sonic damage per two levels in a 15-foot cone.
-  - If you cast the spell as a standard action, it deals 1d6 points of sonic damage per level in a 30-foot cone.
-  - If you cast channeled sound burst as a full-round action, it deals 1d8 points of sonic damage per level in a 30-foot cone.
-  - If you spend 2 full rounds casting this spell, it deals 1d10 points of sonic damage per level in a 60-foot-radius spread and permanently deafens all creatures in the area that fail Fortitude saves.
-  - Regardless of how long you spend casting this spell, it can't deal more than 10 dice of damage. When you begin casting this spell, you decide when you are finished casting it after the appropriate time has passed. You do not need to declare ahead of time how long you want to spend casting the spell.
+  - **Channeling**: Caster decides when finished after the appropriate time passes (no advance declaration required); max 10 dice of damage regardless of casting time:
+    - **Swift action**: 1d4 sonic damage per 2 caster levels in a 15-ft. cone.
+    - **Standard action**: 1d6 sonic damage per caster level in a 30-ft. cone.
+    - **Full-round action**: 1d8 sonic damage per caster level in a 30-ft. cone.
+    - **2 full rounds**: 1d10 sonic damage per caster level in a 60-ft.-radius spread, permanently deafening creatures failing Fortitude saves.
 
 ### Channel Greater Celestial
 - **Source**: *Book of Exalted Deeds*, p. 94
@@ -172,7 +169,7 @@
 - **Duration**: 1 round/level
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - Gain a 15-ft. cone-shaped burst breath weapon (standard action to use; wait `1d4` rounds between uses; spell resistance does not apply) and a defensive ability based on your favored element:
+  - Gain a 15-ft. cone-shaped burst breath weapon (standard action to use; wait `1d4` rounds between uses; spell resistance does not apply) and a defensive ability based on the caster's favored element:
     - **Earth (copper)**: Breath: *Slow* `1d6` rounds (Will negates) | Defense: DR `5/adamantine`.
     - **Fire (red)**: Breath: `7d6` fire (Ref half) | Defense: Resistance to fire `30`.
     - **Metal (silver)**: Breath: Paralysis `1` round (Will negates) | Defense: DR `5/adamantine`.
@@ -212,7 +209,7 @@
 - **Duration**: 1 hour
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - As [*channel the mishtai*](spells-chainofs-charmperson.md#channel-the-mishtai), except you choose which mishtai spirit to channel (1–10 for rilkan or skarn; 1–6 otherwise). Cannot attempt to channel the same spirit more than once per week.
+  - As [*channel the mishtai*](spells-chainofs-charmperson.md#channel-the-mishtai), except the caster chooses which mishtai spirit to channel (1–10 for rilkan or skarn; 1–6 otherwise). Cannot attempt to channel the same spirit more than once per week.
   - **Essentia**: +1 hour duration per point of essentia invested.
 
 ### Chaos Hammer
@@ -240,7 +237,9 @@
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes
 - **Mechanics**:
-  - The horns created by this spell grant a natural gore attack that deals 1d8 points of damage (1d6 points of damage if the subject creature is Small, 2d6 if Large). If the gore attack is used as part of a charge, it deals double damage. If the gore attack is used as a primary weapon, the subject adds 1-1/2 times its Strength bonus to the damage of the attack. If it is used as a secondary weapon, the subject adds only 1/2 its Strength bonus to the damage roll, and takes a –5 penalty on the attack roll. The recipient also gains a +4 enhancement bonus to its natural armor.
+  - **Natural Attack**: Grants a gore attack dealing 1d8 damage (1d6 Small, 2d6 Large), dealing double damage on a charge.
+  - **Weapon Modifiers**: As a primary weapon, adds 1.5× Str bonus to damage; as a secondary weapon, takes –5 on attack rolls and adds 0.5× Str bonus to damage.
+  - **Defense**: Grants a +4 enhancement bonus to natural armor.
 
 ### Charm Animal
 - **Source**: *Player's Handbook*, p. 208

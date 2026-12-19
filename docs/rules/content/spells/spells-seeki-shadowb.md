@@ -73,7 +73,7 @@
 - **Duration**: 10 minutes/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - This spell is usually cast on a weapon or a holy symbol. If an evil creature that has the ability to cast divine spells comes within 100 feet of the item, the item begins to glow with a faint blue radiance. You cannot tell where, or in which direction, the detected creature is, only that such a creature is within range. The spell can penetrate barriers, but 1 foot of stone, 1 inch of common metal, a thin sheet of lead, or 3 feet of wood or dirt blocks it.
+  - Touched object (typically weapon or holy symbol) glows faint blue when an evil divine spellcaster is within 100 ft. (presence only, no direction/location). Penetrates barriers except 1 ft. of stone, 1 in. of common metal, a thin sheet of lead, or 3 ft. of wood or dirt.
 
 ### Sense of the Dragon
 - **Source**: *Races of the Dragon*, p. 117
@@ -87,7 +87,7 @@
 - **Mechanics**:
   - Grants augmented nonvisual senses out to 30 ft.: subject does not need Spot or Listen checks to pinpoint creatures within 30 ft. to which it has line of effect.
   - Unseen opponents still have total concealment (normal miss chance applies), visibility still affects movement, and subject is still denied Dex bonus to AC against unseen attackers.
-  - Can be made permanent on yourself with *permanency* for 1,500 XP.
+  - Can be made permanent on the caster with *permanency* for 1,500 XP.
 
 ### Sense Weakness
 - **Source**: *Magic of Eberron*, p. 101
@@ -111,7 +111,7 @@
 - **Duration**: 1 round/level
 - **Saving Throw**: Will disbelief | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Rather than creating an illusion of something, this spell creates an illusion of absolute nothingness. The spell effect surrounds the subject in a dark, clinging shadow that only it perceives, which blocks all auditory, olfactory, taste, and visual sensations. In addition, it blocks finely tuned senses of touch such as those that provide a creature with tremorsense. A subject that fails its save is blinded and deafened, and it gains no benefit from blindsense, blindsight, scent, or tremorsense. The subject retains any telepathic or empathic links it might possess with other creatures while affected by the spell.
+  - **Effect**: Surrounds target in a dark clinging shadow (perceived only by target) blocking sight, hearing, smell, taste, and fine touch; failed save renders target blinded and deafened and negates blindsense, blindsight, scent, and tremorsense (telepathic and empathic links remain).
   - **Material Component**: Black silk cloth tied like a blindfold.
 
 ### Sentinel's Watch
@@ -152,7 +152,9 @@
 ### Sequencer
 - **Source**: *Magic of Faerûn*, p. 118
 - **Mechanics**:
-  - Transmutation Level: Sor/Wiz 7 As Simbul's spell matrix, except that spells of up to 5th level may be placed in the matrix. In addition, you may decide to link two or more of the matrixed spells into a spell sequence. Spells to be linked into a sequence must be of 2nd level or lower. You may discharge all the spells linked into a single sequence with a free action, just as if you were casting one spell out of the Simbul's spell matrix. Silverbeard Focus: A sapphire with a minimum value of 1,000 gp.
+  - **Parameters**: Transmutation | Level: Sorcerer/Wizard 7.
+  - **Effect**: Functions like *Simbul's spell matrix*, except holds spells up to 5th level. Caster may link 2+ matrixed spells of 2nd level or lower into a sequence, discharging all linked spells as a free action (as if casting one spell from the matrix).
+  - **Focus**: A sapphire worth at least 1,000 gp.
 
 ### Sequester
 - **Source**: *Player's Handbook*, p. 276
@@ -177,7 +179,7 @@
 - **Target**: You
 - **Duration**: 1 minute/level
 - **Mechanics**:
-  - Simple illusions aid your attempts to be persuasive. You gain an insight bonus equal to one-half your caster level (maximum +10) on Bluff checks.
+  - Grants an insight bonus equal to `1/2 caster level` (max `+10`) on Bluff checks.
 
 ### Serpent Arrow
 - **Source**: *Champions of Ruin*, p. 34
@@ -227,7 +229,7 @@
 - **Saving Throw**: Will negates (see text) | **Spell Resistance**: Yes
 - **Mechanics**:
   - Permanently disrupts the target's bond with all its legacy items; the target loses the Least Legacy, Lesser Legacy, and Greater Legacy feats for all its legacy items.
-  - If the target's HD exceed your caster level, the target adds the difference as a bonus on its Will save.
+  - If the target's HD exceed the caster's level, the target adds the difference as a bonus on its Will save.
   - A creature that successfully saves cannot be affected by *sever legacy* again for 24 hours.
   - The target does not regain personal costs already paid. Access can be restored by performing the requisite rituals again (without re-paying personal costs already paid), or by *miracle* or *wish*.
 
@@ -261,9 +263,8 @@
 - **Duration**: 1 round/level
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Creatures in the area that fail a Will save are entangled and unable to move. Breaking free of a shadow binding requires a DC 20 Strength check or a DC 20 Escape Artist check, taken as a full-round action.
+  - **Effect**: Creatures in the area failing a Will save are entangled and unable to move; breaking free requires a `DC 20` Strength or Escape Artist check as a full-round action.
   - **Material Component**: A few links of iron chain.
-  - Shadow binding only entraps the weak-willed
 
 ### Shadowblast
 - **Source**: *Spell Compendium*, p. 186
@@ -275,5 +276,6 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: Fortitude negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Natives of the Plane of Shadow caught in a shadowblast are stunned for 1d6 rounds if they fail a Fortitude saving throw. Shadow natives that are also undead or vulnerable to light take an additional 2d10 points of damage if they fail a second Fortitude save. Creatures that fail either Fortitude save cannot use spell-like or supernatural abilities to open any portal to the Plane of Shadow for 3d6 minutes. Shadowblast closes all portals, gates, and other openings to the Plane of Shadow in its area. Creatures on the other side of a portal are unaffected by shadowblast.
+  - **Effect**: Natives of the Plane of Shadow failing a Fortitude save are stunned for `1d6` rounds; shadow natives that are also undead or vulnerable to light take `2d10` damage on a failed second Fortitude save. Creatures failing either save cannot use Sp or Su abilities to open portals to the Plane of Shadow for `3d6` minutes.
+  - **Portals**: Closes all portals, gates, and openings to the Plane of Shadow in the area (creatures on the other side are unaffected).
   - **Material Component**: A handful of grave dirt, squeezed tightly and flung.

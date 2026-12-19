@@ -8,7 +8,8 @@
 - **Duration**: 10 minutes/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - When the spell is complete, 2d4 bearded devils (MM 52) appear. Ten minutes later, 1d4 chain devils (MM 53) appear. Ten minutes after that, one bone devil (MM 52) appears. Each creature has maximum hit points per Hit Die. Once these creatures appear, they serve you for the duration of the spell. The devils obey you explicitly and never attack you, even if someone else manages to gain control over them. You do not need to concentrate to maintain control over the devils. You can dismiss them singly or in groups at any time.
+  - **Effect**: Summons devils in waves (all with maximum hp per HD): `2d4` bearded devils (*MM* 52) on completion, `1d4` chain devils (*MM* 53) 10 minutes later, and 1 bone devil (*MM* 52) 10 minutes after that.
+  - **Control**: Devils obey the caster explicitly for the duration without requiring concentration and never attack the caster, even if another creature gains control over them; the caster can dismiss them singly or in groups at any time.
 
 ### Hell's Power
 - **Source**: *Book of Vile Darkness*, p. 97
@@ -53,7 +54,8 @@
 - **Duration**: 1 round
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Any creature with 5 Hit Dice or less is [slowed](spells-slo-snowshoes.md#slow) for 1 round. Creatures beyond the radius of the burst might hear the shout, but they are not slowed. An affected creature under the effect of a haste spell has the haste spell suppressed (not dispelled) for 1 round.
+  - **Effect**: Creatures with 5 HD or less in the area are [slowed](spells-slo-snowshoes.md#slow) for 1 round (creatures beyond the burst radius are unaffected even if they hear it).
+  - **Interaction**: Suppresses (does not dispel) an active *haste* spell on an affected creature for 1 round.
 
 ### Heroes' Feast
 - **Source**: *Player's Handbook*, p. 240
@@ -78,8 +80,8 @@
 - **Duration**: 10 minutes/level
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
-  - The heroics spell temporarily grants the subject a feat from the fighter’s bonus feat list. For the duration of the heroics spell, the subject can use the feat as if it were one of those the creature had selected. All prerequisites for the feat must be met by the target of this spell.
-  - **Material Component**: A bit of a weapon or armor that has been used in combat by a fighter of at least 15th level.
+  - **Effect**: Grants the target one fighter bonus feat for the duration (usable as if selected); target must meet all prerequisites for the feat.
+  - **Material Component**: A bit of a weapon or armor used in combat by a fighter of at least 15th level.
 
 ### Heroism
 - **Source**: *Player's Handbook*, p. 240
@@ -116,8 +118,8 @@
 - **Duration**: 1 round/level (D); see text
 - **Saving Throw**: Will negates; see text | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Cast at the start of opponent's turn; on a failed save, subject can take no action other than a move action on its current turn (still defends itself, no special attack bonuses against it).
-  - Ends immediately if you attack the affected creature. Each round as a swift action at the start of its turn, subject can attempt a new Will save to end the effect and act normally.
+  - **Trigger / Effect**: Cast at the start of an opponent's turn; on a failed Will save, target can take only a move action on its current turn (still defends itself; no special attack bonuses against it).
+  - **Duration / Recovery**: Ends immediately if the caster attacks the target; each round as a swift action at the start of its turn, target may attempt a new Will save to end the effect and act normally.
 
 ### Hibernal Healing
 - **Source**: *Frostburn*, p. 97
@@ -151,8 +153,9 @@
 - **Components**: V, S, F; see text
 - **Duration**: 24 hours
 - **Mechanics**:
-  - This spell functions like [Leomund’s secure shelter](spells-leomundss-lightoff.md#leomunds-secure-shelter), except as noted here. The house created by hidden lodge is perfectly camouflaged to blend in with whatever terrain or surroundings are appropriate. It might appear as a house-sized boulder in a rocky or mountainous area, as a sand dune in the desert, as a densely tangled thicket, a grassy knoll, or even a mighty tree. The lodge also obscures all telltale signs of habitation, including any smoke, light, or sound coming from within. At any distance of more than 30 feet, the lodge is indistinguishable from natural terrain. Any creature approaching within 30 feet is entitled to a DC 30 Survival check to spot the hidden lodge as an artificial dwelling and not a natural part of the landscape.
-  - **Focus**: The focus of an alarm spell (silver wire and a tiny bell), if this benefit is to be included in the hidden lodge (see Leomund’s secure shelter for more information).
+  - **Base Effect**: Functions like [*Leomund's secure shelter*](spells-leomundss-lightoff.md#leomunds-secure-shelter), except the dwelling is camouflaged to match local terrain and obscures all signs of habitation (smoke, light, sound).
+  - **Detection**: Indistinguishable from natural terrain beyond 30 ft.; creatures approaching within 30 ft. may attempt a DC 30 Survival check to recognize it as an artificial dwelling.
+  - **Focus**: Silver wire and a tiny bell (as *alarm*), if including the *alarm* benefit.
 
 ### Hidden Truename
 - **Source**: *Tome of Magic*, p. 256
@@ -234,9 +237,9 @@
 - **Target**: You
 - **Duration**: Instantaneous (see text)
 - **Mechanics**:
-  - Isolates your life force in a detached body part (typically little finger of left hand).
-  - While the receptacle remains intact, you ignore disabled, dying, and dead states—instead becoming staggered (partial actions only) and losing no hp for taking actions or being at negative hp.
-  - Healing adjusts hp upward normally rather than resetting to `0` (if you would otherwise be dead, healing does not work and you die immediately if the spell ends). Destroying the hidden body part breaks the spell.
+  - **Effect**: Isolates the caster's life force in a detached body part (typically the little finger of the left hand).
+  - **Survival**: While the receptacle remains intact, the caster ignores disabled, dying, and dead states, instead becoming staggered (partial actions only) and losing no hp for taking actions or being at negative hp.
+  - **Healing / Termination**: Healing adjusts hp upward normally rather than resetting to `0` (if the caster would otherwise be dead, healing has no effect and the caster dies immediately if the spell ends); destroying the hidden body part breaks the spell.
 
 ### Hide the Path
 - **Source**: *Spell Compendium*, p. 114
@@ -248,8 +251,9 @@
 - **Duration**: 24 hours (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - Hide the path wards a large, continuous area against divination magic. The ward protects 200 square feet per caster level and can be shaped as you desire. The warded area can be as much as 20 feet high. Find the path won’t function in an area warded by hide the path. In addition, any spellcaster attempting to cast a 1st- through 6th-level divination spell in the warded area must make a caster level check (DC 11 + your caster level) or the spell fails. Higher-level divinations function normally. Hide the path has no effect on divination spells cast outside the warded area.
-  - **Focus**: A 6-inch onyx sphere mounted upon an obsidian stand; the entire focus must be worth no less than 1,000 gp. Any creature in physical contact with the focus can cast divination spells without restriction from the hide the path effect. If the focus is destroyed or brought beyond the boundaries of the hide the path spell, the spell is immediately dismissed.
+  - **Area**: Wards a continuous, shapeable area up to `200` sq. ft./level and up to 20 ft. high.
+  - **Effect**: *Find the path* does not function inside the area; casting a 1st- through 6th-level divination spell within the area fails unless the caster succeeds on a caster level check (`DC 11 + caster's CL`). 7th-level+ divinations and divinations cast from outside the area are unaffected.
+  - **Focus**: A 6-inch onyx sphere on an obsidian stand (`1,000` gp minimum); anyone in physical contact with the focus ignores this ward, and destroying the focus or removing it from the area dismisses the spell.
 
 ### Hindsight
 - **Source**: *Spell Compendium*, p. 114
@@ -261,12 +265,12 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - You can see and hear into the past, getting a look at events that happened previously at your current location. The level of detail you see and hear by means of this spell depends on the span of time you wish to observe; concentrating on a span of days renders a more detailed perspective than a span of centuries, for example.
-    - You can view only one span of time per casting, chosen from the following options. Days: You sense the events of the past, stretching back one day per caster level. You gain detailed knowledge of the people, conversations, and events that transpired. Weeks: You gain a summary of the events of the past, stretching back one week per caster level.
-    - Exact wording and details are lost, but you know all the participants and the highlights of the conversations and events that took place. Years: You gain a general idea of the events of the past, stretching back one year per caster level. You notice only noteworthy events such as deaths, battles, scenes of great emotion, important discoveries, and significant happenings.
-    - Centuries: You gain a general idea of the events of the past, stretching back one century plus an additional century for every four caster levels beyond 1st. For instance, a 16th-level caster would gain insight into the events of four centuries in the past, and a 17th-level caster would see back across five centuries.
-    - You notice only the most remarkable of events: coronations, deaths of important personages, major battles, and other truly historic happenings.
-  - **Material Component**: An hourglass-shaped diamond worth at least 1,000 gp.
+  - **Effect**: Lets the caster see and hear past events at the current location for one chosen time span per casting:
+    - **Days**: `1 day/CL`; detailed knowledge of people, conversations, and events.
+    - **Weeks**: `1 week/CL`; summary of participants and highlights (exact wording/details lost).
+    - **Years**: `1 year/CL`; general idea of noteworthy events (deaths, battles, intense emotion, important discoveries).
+    - **Centuries**: `1 century + 1 century per 4 CL beyond 1st` (e.g., 4 centuries at 16th, 5 at 17th); only historic events (coronations, major deaths, major battles).
+  - **Material Component**: An hourglass-shaped diamond worth at least `1,000` gp.
 
 ### Hiss of Sleep
 - **Source**: *Spell Compendium*, p. 114
@@ -278,4 +282,5 @@
 - **Duration**: 1 round/level
 - **Saving Throw**: Will negates | **Spell Resistance**: No
 - **Mechanics**:
-  - The targets of this spell fall into a comatose slumber. Sleeping creatures are helpless. Slapping or wounding the subjects awakens them, but normal noise does not. Awakening a creature is a standard action.
+  - **Effect**: Targets fall into a comatose slumber (helpless).
+  - **Awakening**: Slapping or wounding a target awakens it (standard action to awaken); normal noise does not.

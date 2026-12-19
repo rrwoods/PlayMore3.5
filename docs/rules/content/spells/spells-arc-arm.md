@@ -23,8 +23,8 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - When you cast this spell, choose any 1st-level sorcerer spell you know and any 4th-level or lower sorcerer spell you know. Neither spell chosen can have a casting time longer than 1 standard action. Both spells take effect in the order you choose, as if you had cast them one after the other using only one standard action, but you don't expend any additional spell slots to cast those spells. Effectively, you cast two other spells using this spell's 5th-level spell slot. Each of the chosen spells has its normal effect, including range, target, area, duration, saving throw, and spell resistance as appropriate to the spell's level.
-  - If either spell requires a material component, focus, XP cost, or other special cost, these must be used or paid as part of the casting of arcane fusion. If applying a metamagic feat to a spell, use the adjusted spell level and casting time for purposes of determining eligibility for *arcane fusion*.
+  - **Effect**: Simultaneously casts one known 1st-level sorcerer spell and one known 4th-level or lower sorcerer spell (neither with casting time >1 standard action) in the caster's chosen order using this spell's 5th-level slot; each spell uses its normal range, target, area, duration, save, and SR.
+  - **Costs & Metamagic**: Caster must pay all material, focus, XP, or other special costs for both spells; metamagic-adjusted spell levels and casting times determine eligibility.
 
 ### Arcane Fusion, Greater
 - **Source**: *Complete Mage*, p. 96
@@ -33,7 +33,7 @@
 - **Casting Time**: — | **Range**: —
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - This spell works like arcane fusion, except that you choose any 4th-level or lower sorcerer spell that you know and any 7th-level or lower sorcerer spell that you know to cast together.
+  - **Effect**: Works like *arcane fusion*, except the caster chooses any known 4th-level or lower sorcerer spell and any known 7th-level or lower sorcerer spell to cast together.
 
 ### Arcane Lock
 - **Source**: *Player's Handbook*, p. 200
@@ -138,7 +138,7 @@
 - **Mechanics**:
   - Reduces casting times for arcane spells: `1 standard action` becomes `1 swift action`; `1 full round` becomes `1 standard action`; `2–10 rounds` becomes `1 round less than normal`.
   - No effect on spells with casting times greater than 1 minute or not listed; cannot opt to use normal casting time; does not stack with any other effect that reduces a spell's casting time.
-  - **Special**: If of the [dragonblood subtype](../../mechanics/creature-subtypes.md#dragonblood), you can cast this spell as a swift action.
+  - **Special**: If of the [dragonblood subtype](../../mechanics/creature-subtypes.md#dragonblood), a caster can cast this spell as a swift action.
 
 ### Arcane Turmoil
 - **Source**: *Complete Mage*, p. 96
@@ -150,9 +150,9 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: None or Will partial; see text | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You affect the subject of the spell as if by the targeted variant of dispel magic.
-  - Additionally, if the subject is a spell-caster who fails a Will save, she loses one randomly determined prepared spell or spell slot from her highest level of available spells remaining. This spell or spell slot is lost as if it had been cast or used for the day.
-  - Material Component: A broken eggshell.
+  - **Effect**: Affects target as a targeted *dispel magic*.
+  - **Spell Loss**: If target is a spellcaster and fails a Will save, loses one randomly determined prepared spell or spell slot from its highest remaining level as if cast/used.
+  - **Material Component**: A broken eggshell.
 
 ### Arc of Lightning
 - **Source**: *Spell Compendium*, p. 15
@@ -164,9 +164,8 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: Reflex half | **Spell Resistance**: No
 - **Mechanics**:
-  - This bolt deals 1d6 points of electricity damage per caster level (maximum 15d6) to both creatures and to anything in the line between them. Both creatures must be in range, and you must be able to target them both (as if this spell had them as its targets). Draw the line from any corner in one creature’s space to any corner in the other’s space. The bolt affects all squares in this line.
-  - Arcane
-  - **Material Component**: Two small iron rods.
+  - **Damage**: Deals `1d6` electricity damage per caster level (max `15d6`) to both targeted creatures (both must be in range and valid targets) and anything in the line between them (drawn from any corner of one creature's space to any corner of the other's).
+  - **Arcane Material Component**: Two small iron rods.
 
 ### Arctic Haze
 - **Source**: *Frostburn*, p. 88
@@ -260,7 +259,9 @@
 - **Duration**: 10 minutes/level
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - The shroud grants the subject a +4 deflection bonus to Armor Class plus an additional +1 for every three caster levels above 7th (for a total of +5 at 10th level, +6 at 13th, +7 at 16th, to a maximum of +8 at 19th level). The subject can see through the armor as if it did not exist and is also afforded darkvision out to 60 feet. The subject gains a +2 saving throw bonus against any holy, good, or light spells or effects. Undead creatures that are subjects of armor of darkness also gain +4 turn resistance.
+  - **AC Bonus**: Grants `+4` deflection bonus to AC, plus `+1` per 3 caster levels above 7th (max `+8` at 19th).
+  - **Senses & Saves**: Subject sees through the armor normally, gains darkvision 60 ft., and gains a `+2` bonus on saves against holy, good, or light spells/effects.
+  - **Undead**: Undead subjects also gain `+4` turn resistance.
 
 ### Arms of Plenty
 - **Source**: *Lords of Madness*, p. 209

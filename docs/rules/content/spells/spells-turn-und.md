@@ -7,7 +7,7 @@
 - **Target**: You
 - **Duration**: 10 minutes/level
 - **Mechanics**:
-  - Choose one non-neutral alignment component of your own alignment (neutral casters choose on first casting and cannot change unless alignment shifts to invalidate it); spell gains that descriptor.
+  - **Alignment**: Choose one non-neutral component of the caster's alignment (neutral casters choose on first casting and cannot change unless alignment shifts to invalidate it); spell gains that descriptor.
   - Spend daily turn/rebuke attempts to turn creatures with the opposing alignment subtype as though they were undead (turning only, never rebuking or destroying).
 
 ### Tvash-Prull's Bonefiddle
@@ -61,7 +61,7 @@
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
   - Temporarily severs 1 chakra bind per four caster levels (max 3 binds at 12th level) between the target and its soulmelds and/or magic items; target loses all benefits of severed binds for the duration and takes 1d6 damage per bind severed.
-  - You may specify which chakra binds to sever at casting; otherwise they are chosen randomly.
+  - **Selection**: Caster may specify which chakra binds to sever at casting; otherwise chosen randomly.
   - **Essentia**: +1d6 damage per chakra bind severed per point of essentia invested.
 
 ### Unbinding
@@ -74,11 +74,10 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - An unbinding spell negates charm and hold spells of all types; arcane locks and similar closures; and spells that create physical or magical barriers, such as wall of fire, wall of force, guards and wards, temporal stasis, and slow spells, among others. The effect of a statue spell is also ended, and a magic jar is shattered—forever destroyed—and the life force within snuffed out.
-    - In addition, any spell that holds magical effects, including other spells (magic mouth, imbue with spell ability, and so on), immediately releases them at a range of 0 feet. Protective spells such as protection from evil, shield, globe of invulnerability, and similar spells are not affected by an unbinding. Petrified creatures are neither revealed nor restored.
-    - Individuals bound to service are not freed (including creatures such as familiars, invisible stalkers, genies, and elementals). An antimagic field is not affected, nor does the effect of unbinding penetrate one. A magic circle against evil (or another alignment) that currently holds a creature imprisoned is dispelled.
-    - Curses and geas/quest spells are negated only if you are of a level equal to or greater than that of the original caster. All these effects occur without regard to the caster’s wishes. Spell effects on the person of the caster, or effects or items being carried or worn by the caster, remain undisturbed, but any others within the area are affected, including those of allies.
-    - The opening of locks or other closures triggers any alarms or traps attached to them. Any released creature might or might not be friendly to the caster. Material Components: A lodestone and a pinch of saltpeter.
+  - **Negated Effects**: Negates all *charm* and *hold* spells, *arcane lock* and similar closures, physical/magical barriers (*wall of fire*, *wall of force*, *guards and wards*, *temporal stasis*, *slow*, etc.), and *statue*; shatters *magic jar* (destroying the jar and snuffing out the life force inside). Opening closures triggers attached alarms/traps.
+  - **Released Effects**: Spells holding other magical effects (*magic mouth*, *imbue with spell ability*, etc.) immediately release them at range 0 ft. Dispels *magic circle* currently imprisoning a creature.
+  - **Conditional & Unaffected**: Curses and *geas/quest* are negated only if caster level `>=` original caster's CL. Does not affect protective spells (*protection from evil*, *shield*, *globe of invulnerability*, etc.), petrified creatures, creatures bound to service (familiars, invisible stalkers, genies, elementals), *antimagic field* (and does not penetrate one), or effects/items on or carried/worn by the caster (all others in area, including allies, are affected; released creatures need not be friendly).
+  - **Material Components**: A lodestone and a pinch of saltpeter.
 
 ### Undead Bane Weapon
 - **Source**: *Spell Compendium*, p. 226
@@ -90,7 +89,8 @@
 - **Duration**: 1 hour/level
 - **Saving Throw**: Will negates (harmless, object) | **Spell Resistance**: Yes (harmless, object)
 - **Mechanics**:
-  - You give a weapon the undead bane special ability in addition to any other properties it has. Against undead, your weapon’s enhancement bonus is 2 higher than normal, and it deals an extra 2d6 points of damage against undead. The spell has no effect if cast upon a weapon that already has the undead bane special ability. Alternatively, you can affect up to fifty arrows, bolts, or bullets. The projectiles must be of the same kind, and they have to be together, such as in the same quiver. Projectiles, but not thrown weapons, lose their transmutation after one attack. The weapon is treated as goodaligned for the purpose of overcoming damage reduction.
+  - **Effect**: Grants a weapon the *undead bane* special ability (`+2` higher enhancement bonus and `+2d6` extra damage against undead; no effect if weapon already has *undead bane*), and treats the weapon as good-aligned for overcoming DR.
+  - **Projectiles**: May instead affect up to 50 arrows, bolts, or bullets of the same kind in contact (e.g., same quiver); projectiles (not thrown weapons) lose the transmutation after 1 attack.
 
 ### Undead Eyes
 - **Source**: *Shadows of the Last War*, p. 20
@@ -117,8 +117,8 @@
 - **Duration**: 24 hours
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - You empower the subject undead with the authority of command over undead in your control. The targeted undead must have Intelligence 5 or higher. Undead under your control obey the target undead as if it were you. You can give orders to the undead normally, superseding the orders of the subject of this spell. The number of undead you can control is increased by an amount equal to your caster level as long as the undead lieutenant is active. If the target undead creature is destroyed, the spell ends.
-  - You can have only one undead lieutenant at any time.
+  - **Effect**: Empowers one undead with Int 5+ to command undead under the caster's control (caster's orders supersede the lieutenant's); increases the caster's controlled undead limit by `+caster level` while active.
+  - **Limits**: Ends if the target undead is destroyed; caster may have only one *undead lieutenant* at a time.
 
 ### Undead Mask
 - **Source**: *Savage Species*, p. 71
@@ -145,7 +145,8 @@
 - **Duration**: 1 round/level
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - The subject creature deals an extra 2d6 points of damage on melee attacks against living creatures. If an attacked creature has spell resistance, the resistance is checked the first time the undead subject attacks it. If your caster level check fails, the creature is unaffected by that casting of the undead torch. If the undead creature is destroyed, the undead torch continues to burn at the location of its destruction until the duration ends, and living creatures that pass through that area take 2d6 points of damage. If the undead creature assumes a nonphysical state (such as a vampire assuming gaseous form), the spell disperses harmlessly.
+  - **Effect**: Subjects deal `+2d6` extra damage on melee attacks against living creatures; SR is checked on each target's first attack against an SR creature (failed CL check means that creature is unaffected by this casting).
+  - **Destruction & State**: If a subject is destroyed, its torch continues burning at that spot until duration ends (living creatures passing through take `2d6` damage); if a subject assumes a nonphysical state (e.g., *gaseous form*), the spell disperses harmlessly.
   - **Material Component**: A living or dead firefly or glowworm.
 
 ### Undeath After Death
@@ -170,7 +171,8 @@
 - **Duration**: 1 round/level
 - **Saving Throw**: None (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - You grant one or more creatures special abilities that allow them to effectively destroy undead. All subjects receive a [death ward](spells-deathb-dee.md#death-ward) effect. The subjects also have immunity to the special attacks and abilities of undead that deal ability damage, ability drain, fear effects, disease, paralysis, or poison. Targets can make melee and ranged attacks against ethereal or incorporeal undead as if they were using ghost touch weapons. They also gain a +4 sacred bonus to AC against attacks by undead.
+  - **Protections**: Grants all subjects a [*death ward*](spells-deathb-dee.md#death-ward) effect, immunity to undead special attacks/abilities dealing ability damage, ability drain, fear, disease, paralysis, or poison, and a `+4 sacred bonus` to AC against attacks by undead.
+  - **Offense**: Subjects' melee and ranged attacks strike ethereal or incorporeal undead as if using *ghost touch* weapons.
 
 ### Undeath to Death
 - **Source**: *Player's Handbook*, p. 297
@@ -211,7 +213,7 @@
 - **Target**: You
 - **Duration**: 5 rounds
 - **Mechanics**:
-  - You take up the mantle of the earth, gaining power over it as long as you stand upon or beneath its surface. While energized with the awesome power of this spell, you can choose a spell from those listed below The undead torch spell lends an undead greater power to harm the living once per round and use it as a spelllike ability. Using a spell in this way requires a standard action, even if the spell would normally have a longer casting time (such as move earth). The spells granted by undermaster are earth lock, earthquake, excavate, flesh to stone, meld into stone, move earth, reverse gravity, soften earth and stone, statue, stone shape, stone tell, stone to flesh, transmute mud to rock, transmute rock to mud, tunnel swallow, wall of stone, and xorn movement.
+  - **Effect**: While standing upon or beneath the earth's surface, the caster may use one of the following spells once per round as an SLA (1 standard action each, even if normally longer): *earth lock*, *earthquake*, *excavate*, *flesh to stone*, *meld into stone*, *move earth*, *reverse gravity*, *soften earth and stone*, *statue*, *stone shape*, *stone tell*, *stone to flesh*, *transmute mud to rock*, *transmute rock to mud*, *tunnel swallow*, *wall of stone*, and *xorn movement*.
   - **Material Component**: A deep blue spinel worth 500 gp.
 
 ### Undersong
@@ -223,8 +225,7 @@
 - **Target**: You
 - **Duration**: 10 minutes/level
 - **Mechanics**:
-  - This spell brings to your mind a song that helps you retain your concentration. The song does not distract you from any task at hand—on the contrary, by humming along to the tune, you can focus your mind with ease.
-  - As long as this spell is in effect, you can make a Perform check in place of a Concentration check.
+  - **Effect**: Caster may substitute a Perform check for any Concentration check for the duration.
 
 ### Understand Device
 - **Source**: *Player's Guide to Faerûn*, p. 117
@@ -233,7 +234,7 @@
 - **Target**: You
 - **Duration**: 1 min./level
 - **Mechanics**:
-  - You gain an intuitive insight into the weaknesses and flaws of mechanical objects. You can make untrained Disable Device and Open Lock checks as if you had 1/2 rank in each skill. You gain an insight bonus equal to your caster level (maximum +15) on Disable Device and Open Lock checks.
+  - **Effect**: Caster may make untrained Disable Device and Open Lock checks as if having 1/2 rank in each, and gains an `+caster level` insight bonus (max `+15`) on Disable Device and Open Lock checks.
 
 ### Undetectable Alignment
 - **Source**: *Player's Handbook*, p. 297

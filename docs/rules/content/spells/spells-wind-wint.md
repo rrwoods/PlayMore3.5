@@ -8,7 +8,7 @@
 - **Duration**: 12 hours
 - **Saving Throw**: Fortitude negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - This spell doubles the overland speed (PH 164) of all subjects, assuming they are all traveling together in the same direction, including pack animals and mounts. This spell does not affect nonliving material. The spell does not affect tactical speed.
+  - **Effect**: Doubles overland speed (*PH* 164) of all subjects (including pack animals and mounts) traveling together in the same direction; does not affect nonliving material or tactical speed.
 
 ### Winding Alleys
 - **Source**: *Races of Destiny*, p. 169
@@ -47,7 +47,7 @@
 - **Duration**: 1 round/level
 - **Saving Throw**: Fortitude negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - You call on the wind to assist your allies’ accuracy. A wind tunnel improves the accuracy of your allies’ ranged weapons, granting each subject a +5 competence bonus on ranged attacks. Further, it doubles the range increment of these weapons.
+  - **Effect**: Grants subjects a `+5` competence bonus on ranged attacks and doubles their ranged weapons' range increments.
 
 ### Wind Walk
 - **Source**: *Player's Handbook*, p. 302
@@ -90,7 +90,8 @@
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: Reflex negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - A web of force surrounds the target, entangling it like a net. This spell functions like earthbind (page 76), except that an ensnared creature immediately falls to the ground, taking falling damage. An entangled creature can escape with a successful Escape Artist check against a DC equal to the save DC of the spell. Like a wall of force (PH 298), this web of force is impervious to most attacks: It is immune to damage of all kinds, cannot be burst with a Strength check, and is unaffected by most spells, including dispel magic. Also like a wall of force, the web is immediately destroyed by disintegrate, a rod of cancellation, a sphere of annihilation, or Mordenkainen’s disjunction.
+  - **Effect**: Functions as *earthbind* (*SpC* 76), except ensnared creature immediately falls (taking falling damage); escape via Escape Artist check vs. spell save DC.
+  - **Barrier Properties**: Immune to all damage, cannot be burst with Strength, unaffected by most spells (including *dispel magic*); destroyed by *disintegrate*, *rod of cancellation*, *sphere of annihilation*, or *Mordenkainen's disjunction*.
 
 ### Wingblast
 - **Source**: *Dragon Magic*, p. 74
@@ -103,7 +104,7 @@
 - **Saving Throw**: None or Fortitude negates (see text) | **Spell Resistance**: No or Yes (see text)
 - **Mechanics**:
   - Gain fly speed equal to base land speed (maximum `60 ft.`) with good maneuverability, even in medium/heavy armor or carrying a medium/heavy load.
-  - As a swift action, transform wings into one of two effects (immediately ends *wingblast*; you fall if flying): (1) `60-ft.` line *gust of wind* (Fortitude negates, SR applies), or (2) `20-ft.`-radius *obscuring mist* centered on you (`1` minute duration, no save, no SR).
+  - As a swift action, transform wings into one of two effects (immediately ends *wingblast*; caster falls if flying): (1) `60-ft.` line *gust of wind* (Fortitude negates, SR applies), or (2) `20-ft.`-radius *obscuring mist* centered on the caster (`1` minute duration, no save, no SR).
 
 ### Winged Mount
 - **Source**: *Spell Compendium*, p. 240
@@ -115,7 +116,7 @@
 - **Duration**: 10 minutes/level
 - **Saving Throw**: Fortitude negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - This spell grants your special mount a fly speed of 60 feet (good). The mount is slowed as normal because of weight carried, barding worn, and environmental factors.
+  - **Effect**: Grants caster's special mount a fly speed of `60 ft.` (good); slowed normally by carried weight, barding, and environment.
 
 ### Winged Watcher
 - **Source**: *Complete Scoundrel*, p. 106
@@ -127,7 +128,7 @@
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - Take the form of an owl (*MM* 277) or raven (*MM* 278). Although Intelligence changes to 2, you retain your normal ability to understand your surroundings.
+  - Take the form of an owl (*MM* 277) or raven (*MM* 278). Although Intelligence changes to 2, caster retains normal ability to understand surroundings.
   - Follows polymorph subschool rules (*CS* 91).
 
 ### Wings of Air
@@ -136,13 +137,11 @@
 - **Level**: Druid 2, Sorcerer/Wizard 2
 - **Components**: V
 - **Casting Time**: 1 standard action | **Range**: Touch
+- **Target**: Winged creature touched
+- **Duration**: 1 minute/level
+- **Saving Throw**: None (harmless) | **Spell Resistance**: No (harmless)
 - **Mechanics**:
-  - Target: Winged creature touched
-  - Duration: 1 minute/level
-  - Saving Throw: None (harmless)
-  - Spell Resistance: No (harmless)
-  - You place your hand on the creature’s shoulders, and a warm yellow radiance infuses it, spreading out to the tips of its wings.
-  - The creature you touch becomes more agile in the air, able to make quicker turns, and more maneuverable when flying. The subject must be capable of flight using wings. The creature’s maneuverability improves by one grade—from clumsy to poor, poor to average, average to good, or good to perfect. A single creature cannot benefit from multiple applications of this spell at one time.
+  - **Effect**: Improves winged subject's flight maneuverability by one grade (clumsy -> poor -> average -> good -> perfect); does not stack with multiple castings.
 
 ### Wings of Air, Greater
 - **Source**: *Spell Compendium*, p. 240
@@ -162,7 +161,7 @@
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
   - Grants a +20 circumstance bonus on a Jump check made in the same round.
-  - If intentionally jumping down from a height and succeeding on the DC 15 Jump check, you take falling damage as if you had dropped 30 fewer feet.
+  - If intentionally jumping down from a height and succeeding on the `DC 15` Jump check, caster takes falling damage as if having dropped `30` fewer feet.
   - **Special**: A dragonblooded character or creature with the dragon type gains an additional +1 bonus on the Jump check per two caster levels (max +10).
 
 ### Wings of Cover
@@ -175,7 +174,7 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - Provides total cover against a single melee, ranged, spell, or psionic attack, disrupting line of effect so the foe's first attack is wasted against you (foe may choose another action or continue with remaining iterative attacks).
+  - Provides total cover against a single melee, ranged, spell, or psionic attack, disrupting line of effect so the foe's first attack is wasted against the caster (foe may choose another action or continue with remaining iterative attacks).
   - Against an area attack (such as [*fireball*](spells-fier-fireorb.md#fireball)), grants +8 bonus to AC (if applicable) and +4 bonus on Reflex saves.
   - **Special**: A dragonblooded character or creature with the dragon type can provide cover for one additional adjacent ally per three caster levels.
 
@@ -203,7 +202,7 @@
 - **Duration**: 1 hour/level or until underlying flight effect lapses; see text
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - Adds +30 ft. to your fly speed granted by an active temporary magical or psionic flight effect (such as [*fly*](spells-floatingdiskgreater-forced.md#fly) or *overland flight*); ends immediately when the underlying flight effect lapses.
+  - Adds `+30 ft.` to the caster's fly speed granted by an active temporary magical or psionic flight effect (such as [*fly*](spells-floatingdiskgreater-forced.md#fly) or *overland flight*); ends immediately when the underlying flight effect lapses.
   - Creatures flying by natural means (such as natural wings) gain no benefit.
   - **Special**: A dragonblooded character or creature with the dragon type adds +40 ft. total to fly speed instead.
 
@@ -217,7 +216,7 @@
 - **Duration**: 1 minute/level
 - **Saving Throw**: Fortitude negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - This spell increases the touched creature’s swim speed by 30 feet. It has no effect on other modes of movement, nor does it give the subject a swim speed if it does not already have one.
+  - **Effect**: Increases subject's existing swim speed by `30 ft.` (no effect on other movement modes or creatures without a swim speed).
   - **Material Component**: A drop of water.
 
 ### Winter Chill
@@ -230,7 +229,7 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: Fortitude negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - The target creature must succeed on a Fortitude save or take 1d6 points of cold damage and become fatigued. A creature with immunity to cold is not affected by this spell.
+  - **Effect**: Deals `1d6` cold damage and fatigues target (Fortitude negates; creatures immune to cold are unaffected).
 
 ### Winter's Embrace
 - **Source**: *Spell Compendium*, p. 241
@@ -242,4 +241,5 @@
 - **Duration**: 1 round/level
 - **Saving Throw**: Fortitude negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - A target that fails its save takes 1d8 points of cold damage per round at the beginning of your turn. Each round, the subject can make a new Fortitude saving throw to avoid taking damage that round. The second time a subject takes damage from a single casting of winter’s embrace, it becomes fatigued. The fourth time it takes damage from the same spell, it becomes exhausted.
+  - **Damage**: Deals `1d8` cold damage/round at the start of the caster's turn (new Fortitude save each round negates that round's damage).
+  - **Conditions**: 2nd time taking damage from the same casting fatigues target; 4th time exhausts target.

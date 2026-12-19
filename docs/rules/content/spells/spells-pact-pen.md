@@ -25,7 +25,8 @@
 - **Duration**: 1 hour/level
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - Name a specific creature (must take an active part in your demise) or reasonably specific death circumstances. If you die (`-10` hp or lower) under those terms within duration, you are instantly [*resurrected*](spells-resurr-righteousg.md#resurrection) with no level loss. Multiple pacts may be active simultaneously; can be dispelled before triggering.
+  - **Effect**: Name a specific creature (must take an active part in the caster's demise) or reasonably specific death circumstances. If the caster dies (`-10` hp or lower) under those terms within duration, caster is instantly [*resurrected*](spells-resurr-righteousg.md#resurrection) with no level loss.
+  - **Limit**: Multiple pacts may be active simultaneously; can be dispelled before triggering.
 
 ### Pain
 - **Source**: *Complete Arcane*, p. 117
@@ -50,8 +51,8 @@
 - **Duration**: 1 round/level
 - **Saving Throw**: Fortitude partial | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You set up painful vibrations within your subjects. Each round, the spell deals 1d4 points of sonic damage and sickens each subject for 1 round. A successful Fortitude save negates the damage and the sickening effect for that round, but the subject must continue to save every round until the duration expires. Creatures that are immune to extra damage from critical hits are immune to the sickening effect.
-  - If a subject under the effect of painful echoes is affected by [deafening blast](spells-darkv-deatha.md#deafening-blast) or [resonating agony](spells-repl-resurg.md#resonating-agony), the two spells interact to create a greater effect. See the deafening blast and resonating agony spells for details.
+  - **Effect**: Each round, deals `1d4` sonic damage and sickens each target for `1` round (Fortitude save each round negates damage and sickening for that round; creatures immune to critical hits are immune to sickening).
+  - **Synergy**: If a subject is affected by [*deafening blast*](spells-darkv-deatha.md#deafening-blast) or [*resonating agony*](spells-repl-resurg.md#resonating-agony), the spells interact for a greater effect (see those spells).
 
 ### Painless Death
 - **Source**: *Ghostwalk*, p. 56
@@ -100,7 +101,7 @@
 - **Duration**: 1 round/level
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - This spell reduces illumination in the area to shadowy; these shadows are mental as well as physical. All creatures in the area take a –10 penalty on Listen, Search, Sense Motive, and Spot checks. A successful Will save negates these penalties, but not the effect of the darkness.
+  - **Effect**: Reduces illumination in the area to shadowy illumination and imposes a `-10` penalty on Listen, Search, Sense Motive, and Spot checks (Will save negates skill penalties only, not darkness).
 
 ### Panacea
 - **Source**: *Spell Compendium*, p. 152
@@ -112,8 +113,9 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: Will half (harmless); see text | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - This spell channels positive energy into a creature to wipe away its afflictions. It immediately ends any of the following conditions affecting the subject: blinded, confused, dazed, dazzled, deafened, diseased, exhausted, fatigued, frightened, nauseated, panicked, paralyzed, shaken, sickened, and stunned. It negates sleep effects and the effect of the feeblemind spell, and ends any additional effects from poison, as the neutralize poison spell. It also cures 1d8 points of damage + 1 point per caster level (maximum +20).
-  - Panacea does not remove ability damage, negative levels, or drained levels. Used against an undead creature, panacea deals damage instead of curing the creature (which takes half damage if it makes a Will saving throw), but it has no other effect.
+  - **Healing/Conditions**: Cures `1d8 + 1/caster level` (max `+20`) hp and immediately ends: blinded, confused, dazed, dazzled, deafened, diseased, exhausted, fatigued, frightened, nauseated, panicked, paralyzed, shaken, sickened, and stunned. Also negates sleep effects, *feeblemind*, and additional poison effects (as *neutralize poison*).
+  - **Exclusions**: Does not remove ability damage, negative levels, or drained levels.
+  - **Undead**: Deals damage instead of curing (Will half), with no other effect.
 
 ### Parboil
 - **Source**: *Sandstorm*, p. 118
@@ -150,9 +152,9 @@
 - **Duration**: 1 min./level (D) or until expended
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - Become a flying cloud of sand occupying your normal space; gain fly speed `40 ft.` (perfect) and lose other movement rates; otherwise functions as [*gaseous form*](spells-fus-ghorustothsma.md#gaseous-form).
-  - If you end your movement in another creature's space, that creature is blinded for `1` round (Fortitude negates; spell resistance does not apply).
-  - While active, activate *gust of wind* (as the spell) as a swift action; doing so ends *passage of the shifting sands*.
+  - **Effect**: Caster becomes a flying cloud of sand occupying normal space with fly speed `40 ft.` (perfect) and loses other movement rates; otherwise functions as [*gaseous form*](spells-fus-ghorustothsma.md#gaseous-form).
+  - **Blinding**: Ending movement in another creature's space blinds that creature for `1` round (Fortitude negates; SR does not apply).
+  - **Gust of Wind**: While active, caster may activate *gust of wind* (as the spell) as a swift action; doing so ends *passage of the shifting sands*.
   - **Special**: A blue dragon capable of casting 6th-level sorcerer spells can cast this spell as a swift action.
 
 ### Pass through Ice
@@ -227,10 +229,9 @@
 - **Duration**: 24 hours/level (D) plus 12 hours; see text
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - You conjure up a grand pavilion-sized tent that has a single entrance on the plane from which the spell was cast. The entry point looks like a faint shimmering in the air that is 10 feet wide by 15 feet high.
-    - Only those you A pavilion of grandeur spell provides adventurers with a spectacular resting place between battles designate can enter the pavilion, and the entrance is shut and made invisible behind you when you enter. You can open it again from your own side at will. Once observers have passed beyond the entrance, they are in a spacious tent decorated in the colors of your faith.
-    - The lighting can vary between darkness and daylight, and the temperature between 40 and 90 degrees Fahrenheit, at your discretion when casting the spell. The pavilion is sumptuously furnished, including a full meal for a dozen creatures per caster level. Anyone who spends 1 hour dining here gains benefits identical to those of a [heroes’ feast](spells-helli-hi.md#heroes-feast) spell.
-    - While in the pavilion, creatures heal naturally at double the normal rate (not including fast healing or regeneration).
+  - **Effect**: Conjures a grand extradimensional tent with a single shimmering `10 ft.` × `15 ft.` entrance on the casting plane (shuts and turns invisible behind caster upon entry; caster can reopen from inside at will). Only designated creatures may enter.
+  - **Environment/Feast**: Lighting (darkness to daylight) and temperature (`40°F` to `90°F`) set at casting. Sumptuously furnished with a full meal for `12` creatures per caster level (`1` hour dining grants [*heroes' feast*](spells-helli-hi.md#heroes-feast) benefits).
+  - **Healing**: Creatures inside heal naturally at double the normal rate (does not affect fast healing or regeneration).
 
 ### Peacebond
 - **Source**: *Cityscape*, p. 67

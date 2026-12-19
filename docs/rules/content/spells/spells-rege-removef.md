@@ -74,7 +74,7 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - Each subject teleports to a square adjacent to you (or as close as possible in an unoccupied square on a supporting surface if adjacent squares are occupied/unsupported).
+  - Each subject teleports to a square adjacent to the caster (or as close as possible in an unoccupied square on a supporting surface if adjacent squares are occupied/unsupported).
 
 ### Reincarnate
 - **Source**: *Player's Handbook*, p. 270
@@ -124,7 +124,8 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: Fortitude negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - A creature in the area must succeed on a Fortitude saving throw or be pushed away from you to a distance of 5 feet per caster level. If the creature is pushed into a wall or similarly solid surface, it takes 1d6 points of damage for every 10 feet it was moved. Movement forced by this spell can take the creature beyond the spell’s range.
+  - **Effect**: Creatures in the area that fail a Fortitude save are pushed away from the caster `5 ft./caster level` (can push beyond spell's range).
+  - **Damage**: If pushed into a wall or solid surface, takes `1d6` damage per 10 ft. moved.
 
 ### Rejuvenating Light
 - **Source**: *Complete Champion*, p. 126
@@ -151,8 +152,8 @@
 - **Duration**: 2 rounds
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - When you cast the spell, the rejuvenation cocoon forms around the subject. One round after the cocoon forms, it heals the subject of 10 points of damage per caster level (maximum 150 hit points) and purges the subject of poison and disease. At the end of the second round, the rejuvenation cocoon dissipates and the subject emerges, able to move and act freely. The cocoon is made of force, but it is somewhat flexible and responds to pressure from the inside of the cocoon. The subject can’t move from the space it is in while cocooned, however.
-  - The cocoon has hardness 10 and 10 hit points per caster level. If it is destroyed, the spell ends.
+  - **Effect**: Forms a flexible force cocoon around the subject (responds to internal pressure, but subject cannot move from its space). After 1 round, heals `10 hp/caster level` (max 150 hp) and purges poison and disease; at the end of round 2, cocoon dissipates and subject emerges able to move and act freely.
+  - **Cocoon Stats**: Hardness 10, `10 hp/caster level`; if destroyed, spell ends.
   - **Material Component**: A cocoon of a butterfly.
 
 ### Rejuvenative Corpse
@@ -165,10 +166,9 @@
 - **Duration**: 24 hours or until discharged; see text
 - **Saving Throw**: Will negates (object) | **Spell Resistance**: Yes (object)
 - **Mechanics**:
-  - You charge a dead body with negative energy, giving it the ability to heal an undead creature that dines upon its flesh. The corpse remains charged with this energy for up to 24 hours.
-    - If an undead creature eats a full meal of the corpse’s flesh within this time (a humanlike undead creature, such as a ghoul, generally taking 10 minutes), the undead gains fast healing 1 upon completing its feast, which lasts for the next 5 minutes. This effect does not stack with any fast healing the undead has from other sources.
-    - This spell does not allow the undead to regrow or attach lost body parts. Eating the flesh discharges the spell from the corpse. You can cast this spell multiple times on a corpse, allowing more than one undead to benefit from eating it, though a single undead gorging itself on multiple “meals” does not gain any extra benefit while the first meal is in effect (the fast healing does not stack).
-    - A typical Medium corpse is usually enough for ten such meals, a Small corpse five, Tiny two, and Diminutive one. A living creature that eats a charged corpse must succeed on a Fortitude saving throw or immediately contract filth fever (DMG 292; no incubation time). Creatures that are neither alive nor undead and eat the charged corpse are unaffected.
+  - **Effect**: Charges a corpse with negative energy for up to 24 hours (discharged when eaten). An undead creature eating a full meal of the corpse (typically 10 minutes for a humanlike undead such as a ghoul) gains fast healing 1 for 5 minutes (does not stack with other fast healing; does not regrow or attach lost body parts).
+  - **Meals & Stacking**: Typical Medium corpse provides 10 meals (Small 5, Tiny 2, Diminutive 1). Multiple castings on the same corpse allow multiple undead to benefit, though one undead eating multiple meals gains no extra fast healing while the first lasts.
+  - **Non-Undead**: A living creature eating a charged corpse must succeed on a Fortitude save or immediately contract filth fever (*DMG* 292; no incubation time). Creatures neither alive nor undead are unaffected.
 
 ### Remedy Moderate Wounds
 - **Source**: *Magic of Faerûn*, p. 113
@@ -177,7 +177,8 @@
 - **Target**: Living creature touched
 - **Duration**: 10 rounds +1 round/2 levels | **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - When laying your hand upon a living creature, you boost its life energy to grant it the fast healing ability. The target heals 2 hit points per round until the duration expires. This spell does not restore hit points lost from starvation, thirst, or suffocation, and it does not allow a creature to regrow or attach lost body parts. The effect of the spell automatically stabilizes a dying character. The effects of multiple remedy spells do not stack; only the highest-level effect applies. Applying a second remedy spell of equal level extends the spell's duration.
+  - **Effect**: Grants fast healing `2 hp/round` (automatically stabilizes a dying creature). Does not restore hp lost from starvation, thirst, or suffocation, and does not regrow or attach lost body parts.
+  - **Stacking**: Multiple *remedy* spells do not stack (highest-level applies; a second *remedy* spell of equal level extends duration).
 
 ### Reminder
 - **Source**: *Player's Guide to Faerûn*, p. 107
@@ -189,10 +190,9 @@
 - **Duration**: 1 round/level
 - **Saving Throw**: Fortitude negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - This potent spell conjures forth a thick, billowing cloud of mist that functions as a solid fog spell. In addition, the mist creates a "sinkhole" in the Weave, greatly reducing the power of spellcasters in that spot. Each character within the area of Mystra's miasma takes a –4 penalty on caster level checks when attempting to cast spells.
-    - A successful Will save made upon Wizards now employ it primarily as a combat spell. When the spell is cast, the subject suffers a sharp, agonizing pain that leaves it dazed for 1 round. In each subsequent round for the duration of the spell, the subject takes a –2 penalty on attacks, saving throws, and checks.
-    - Furthermore, a spellcaster targeted by Nybor's gentle reminder is distracted by the pain and must make a successful Concentration check to cast spells while under its effect (see the Concentration skill description, page 69 of the Player's Handbook). Focus: A stick at least 1 foot long. first entering the miasma negates this effect.
-    - Creatures who access the Shadow Weave to cast their spells are immune to the caster level check penalty unless you also call upon the Shadow Weave. In that case, the spell is called Shar's miasma and Weave users are immune to the caster level check penalty. Material Component: A small piece of quilted cloth, which must be soaked in water while the spell is cast.
+  - **Condition**: Target is dazed for 1 round, then takes a `–2` penalty on attack rolls, saving throws, and checks for the remaining duration.
+  - **Spellcasting**: Targeted spellcaster must succeed on a Concentration check (*PH* 69) to cast spells while affected.
+  - **Focus**: A stick at least 1 foot long.
 
 ### Remorseless Charm
 - **Source**: *Champions of Ruin*, p. 34

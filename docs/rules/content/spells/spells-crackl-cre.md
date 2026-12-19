@@ -19,7 +19,8 @@
 - **Target**: You
 - **Duration**: 1 minute/level (D)
 - **Mechanics**:
-  - This spell creates a number of tentacles that surround you but do not interfere with your movement or spellcasting. They provide concealment and completely hide your features. You gain a +4 competence bonus on grapple checks, Climb checks, and Escape Artist checks. When you are attacked, the tentacles strike back at your attacker. They have an attack bonus equal to your base attack bonus + your Wis modifier, and a successful attack deals 1d12 points of damage.
+  - **Defense & Mobility**: Surrounding tentacles do not interfere with movement or spellcasting, provide concealment, hide the caster's features, and grant a +4 competence bonus on grapple, Climb, and Escape Artist checks.
+  - **Counterattack**: When the caster is attacked, tentacles strike back at the attacker (attack bonus = BAB + Wis modifier; deals 1d12 damage on a hit).
 
 ### Creaking Cacophony
 - **Source**: *Spell Compendium*, p. 55
@@ -31,7 +32,8 @@
 - **Duration**: 1 round/level
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
-  - The sound from this spell is as loud as a pitched battle and is audible far beyond the spell’s area. Outside the spell’s area, the sound is merely loud. Inside the spell’s area, the sound is overwhelming. All creatures within the spell’s area take a –4 penalty on Listen checks. Spellcasters are distracted and must make a Concentration check to cast any spell (DC equals this spell’s DC + the level of the spell being cast). A creaking cacophony spell enhances and focuses sonic energy. Creatures in the area that do not have immunity to sonic damage gain vulnerability to sonic damage.
+  - **Noise & Penalties**: Audible far beyond the area; creatures inside take a –4 penalty on Listen checks and must make a Concentration check (DC = this spell's DC + level of spell cast) to cast any spell.
+  - **Sonic Vulnerability**: Creatures inside without immunity to sonic damage gain vulnerability to sonic damage.
 
 ### Create Crossroads and Backroad
 - **Source**: *Magic of Faerûn*, p. 86
@@ -41,7 +43,10 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - You form two crossroads and a backroad that links them. The crossroads are vertical, rectangular areas of up to 50 square feet each. You must have personally visited the end crossroads location in order to create the backroad. The spell summons a crossroads guardian and establishes a crossroads at each end. The crossroads guardians always start with a Helpful attitude toward their creator. The procedure requires your complete dedication and attention for a full day, preparing and nurturing the site, typically naturalizing it and removing signs of civilization. XP Cost: 3,500 XP.
+  - **Effect**: Forms two crossroads (vertical rectangular areas up to 50 sq. ft. each) linked by a backroad; caster must have personally visited the end crossroads location.
+  - **Guardian**: Summons a crossroads guardian at each end, starting with a Helpful attitude toward its creator.
+  - **Requirement**: Requires the caster's complete dedication and attention for 1 full day (preparing/nurturing the site, typically naturalizing it and removing signs of civilization).
+  - **XP Cost**: 3,500 XP.
 
 ### Create Deathless
 - **Source**: *Eberron Campaign Setting*, p. 109
@@ -89,11 +94,11 @@
 - **Duration**: 10 minutes/level
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - Creates a mindless replica of your form (same size, occupies space like a living creature, includes flimsy/useless replicas of your equipment that dissipate if separated).
-  - Likes/appearance determined by Disguise check at casting opposed by Spot; touching it reveals its soft, rubbery, magical nature.
-  - Stats: Str 6 (Medium fetch can lift 60 lb., drag 300 lb.; Large or Small fetch has same Str with size-adjusted carrying/drag capacity), Dex 10, no Con/Int/Wis/Cha, 10 hp (destroyed at 0 hp; cannot be healed or gain temporary hp), AC 10 + size modifier (gains no AC from initial replica gear, though it can wear real armor), normal land speed for your kind (no other movement modes), automatically fails all saves. Same alignment aura as you; detected by *detect magic*, not *detect thoughts*.
-  - Telepathic orders (standard action to change orders). Performs one simple task or imitates you tirelessly within range (destroyed if sent beyond range). Cannot perform checks with DC > 10 or trained-only skills; cannot attack, threaten, flank, or aid another for AC/attacks. Triggers weight/pressure traps normally.
-  - **Material Component**: One of your own hairs.
+  - **Effect**: Creates a mindless replica of the caster's form (same size, occupies space like a living creature, includes flimsy/useless replica equipment that dissipates if separated).
+  - **Appearance**: Likeness determined by Disguise check at casting opposed by Spot; touching it reveals its soft, rubbery, magical nature.
+  - **Stats**: Str 6 (Medium fetch lifts 60 lb., drags 300 lb.; Small/Large adjust carrying/drag capacity by size), Dex 10, no Con/Int/Wis/Cha, 10 hp (destroyed at 0 hp; cannot heal or gain temporary hp), AC 10 + size modifier (no AC from replica gear, can wear real armor), caster's normal land speed (no other movement modes), auto-fails all saves. Shares caster's alignment aura; detected by *detect magic*, not *detect thoughts*.
+  - **Control & Limits**: Telepathic orders (standard action to change). Performs one simple task or imitates caster tirelessly within range (destroyed if sent beyond range). Cannot make checks with DC > 10 or trained-only skills; cannot attack, threaten, flank, or aid another for AC/attacks. Triggers weight/pressure traps normally.
+  - **Material Component**: One of the caster's own hairs.
 
 ### Create Food and Water
 - **Source**: *Player's Handbook*, p. 214
@@ -134,7 +139,7 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - Creates a friendly lantern archon in your patron's service that performs one nonhazardous task up to 1 hour for free (or hazardous/longer tasks with payment per *lesser planar ally*), then transports to your deity's home plane.
+  - Creates a friendly lantern archon in the caster's patron's service that performs one nonhazardous task up to 1 hour for free (or hazardous/longer tasks with payment per *lesser planar ally*), then transports to the caster's deity's home plane.
 
 ### Create Magic Tattoo
 - **Source**: *Spell Compendium*, p. 55
@@ -146,15 +151,20 @@
 - **Duration**: 24 hours
 - **Saving Throw**: None | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - This spell creates a single magic tattoo. You determine the exact type of tattoo, though the selection is limited by your caster level, as indicated below. You must possess a modicum of artistic talent to sketch the desired tattoo—at least 1 rank of Craft (drawing), Craft (painting), Craft (calligraphy), or a similar Craft skill. Inscribing a magic tattoo requires a successful Craft check. The DC varies with the kind of tattoo, as noted below. If you are a 3rd- to 6th-level caster, you can inscribe a tattoo that generates any one of the following effects (Craft DC 10).
-  - * +2 resistance bonus on one type of saving throw (Fortitude, Reflex, or Will).
-  - * +1 luck bonus on attack rolls.
-  - * +1 deflection bonus to AC. At 7th to 12th caster level, you can add the following tattoos to the list that you can inscribe (Craft DC 15).
-  - * +2 resistance bonus on saving throws.
-  - * +2 competence bonus on attack rolls. When your caster level reaches 13th, you can add the following to the list of tattoos you can inscribe (Craft DC 20).
-  - * Spell resistance equal to 10 + 1 per three caster levels.
-  - * +2 enhancement bonus to any one ability score.
-  - * +1 spellcaster level. This effect increases the subject’s effective level, but not the total number of spells. For example, an 11th-level caster who receives this tattoo functions as a 12th-level caster for the purpose of determining level-based spell variables (such as range, area, effect, and so on), but he does not receive any extra spells. A single creature can have only three magic tattoos at a time. Any attempt to apply more than that automatically fails. A successful erase spell removes a single magic tattoo. A successful dispel magic spell can remove multiple magic tattoos if targeted on the creature bearing them. Material Components: Tattoo inks in appropriate colors costing at least 100 gp.
+  - **Prerequisite & Check**: Caster must have at least 1 rank in a relevant Craft skill (drawing, painting, calligraphy, etc.) and succeed on a Craft check (DC varies by tier).
+  - **CL 3rd–6th (Craft DC 10)**:
+    - +2 resistance bonus on one saving throw type (Fortitude, Reflex, or Will).
+    - +1 luck bonus on attack rolls.
+    - +1 deflection bonus to AC.
+  - **CL 7th–12th (Craft DC 15, adds to list)**:
+    - +2 resistance bonus on all saving throws.
+    - +2 competence bonus on attack rolls.
+  - **CL 13th+ (Craft DC 20, adds to list)**:
+    - Spell resistance equal to `10 + 1/3 caster levels`.
+    - +2 enhancement bonus to any one ability score.
+    - +1 effective caster level for level-dependent spell variables (does not grant extra spells).
+  - **Limits & Removal**: Max 3 magic tattoos per creature (additional attempts automatically fail). *Erase* removes 1 tattoo; targeted *dispel magic* can remove multiple tattoos.
+  - **Material Component**: Tattoo inks in appropriate colors worth at least 100 gp.
   - **Focus**: Tattoo needles.
 
 ### Create Spirit Idol
@@ -184,8 +194,8 @@
 - **Saving Throw**: No | **Spell Resistance**: No
 - **Mechanics**:
   - Creates a CR 1 trap selected from: basic arrow trap, fusillade of darts, scything blade trap, or spear trap (*DMG* 70–71).
-  - You can locate the 5-ft.-by-5-ft. trigger in any square within range.
-  - Once cast, the trap is active and ready to be sprung with every design feature installed.
+  - **Placement**: Caster locates the 5-ft.-by-5-ft. trigger in any square within range.
+  - **Activation**: Once cast, the trap is active and ready to be sprung with every design feature installed.
 
 ### Create Undead
 - **Source**: *Player's Handbook*, p. 215
@@ -230,7 +240,7 @@
 - **Duration**: 3 rounds
 - **Saving Throw**: Fortitude half | **Spell Resistance**: Yes
 - **Mechanics**:
-  - The subject takes 1d6 cumulative points of cold damage per round (that is, 1d6 on the 1st round, 2d6 on the second, and 3d6 on the third). Only one save is allowed against the spell; if successful, it halves the damage each round.
+  - **Damage**: Deals cumulative cold damage over 3 rounds (`1d6` round 1, `2d6` round 2, `3d6` round 3). Single Fortitude save halves damage each round.
   - **Focus**: A small glass or pottery vessel worth at least 25 gp filled with ice, snow, or water.
 
 ### Creeping Cold, Greater
@@ -239,7 +249,7 @@
 - **Level**: Druid 4
 - **Duration**: See text
 - **Mechanics**:
-  - This spell is the same as creeping cold, but the duration increases by 1 round, during which the subject takes 4d6 points of cold damage. If you are at least 15th level, the spell lasts for 5 rounds and deals 5d6 points of cold damage. If you are at least 20th level, the spell lasts for 6 rounds and deals 6d6 points of cold damage.
+  - **Effect**: As [*creeping cold*](#creeping-cold), except duration increases to 4 rounds (`4d6` on round 4), 5 rounds at CL 15th+ (`5d6` on round 5), or 6 rounds at CL 20th+ (`6d6` on round 6).
 
 ### Creeping Darkness
 - **Source**: *Complete Arcane*, p. 102
@@ -251,7 +261,7 @@
 - **Duration**: 3 rounds/level
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - Moves up to 20 ft./round while you concentrate, seeping through cracks; blocks all light and sound (creatures inside are blinded even with darkvision, deafened, unable to speak or cast verbal spells, and have total concealment).
+  - Moves up to 20 ft./round while the caster concentrates, seeping through cracks; blocks all light and sound (creatures inside are blinded even with darkvision, deafened, unable to speak or cast verbal spells, and have total concealment).
   - Moderate wind (11+ mph) disperses in 5 rounds; strong wind (21+ mph) disperses in 2 rounds.
   - **Material Component**: A black cat's whisker and a tiny bottle of smoke captured on a moonless night.
 

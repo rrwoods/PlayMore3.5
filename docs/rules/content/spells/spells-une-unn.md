@@ -7,7 +7,7 @@
 - **Target**: You
 - **Duration**: 1 round/level
 - **Mechanics**:
-  - As [*blinding beauty*](spells-blastoffo-blindn.md#blinding-beauty), plus at any time during duration as a free action, creatures within 30 ft. looking directly at you must succeed on a Will save or die.
+  - **Effect**: As [*blinding beauty*](spells-blastoffo-blindn.md#blinding-beauty), plus at any time during duration as a free action, creatures within 30 ft. looking directly at the caster must succeed on a Will save or die.
   - **Abstinence Component**: Abstain from sexual intercourse for 1 month prior.
 
 ### Unearthly Heat
@@ -57,7 +57,7 @@
 - **Target**: You
 - **Duration**: 1 round/level
 - **Mechanics**:
-  - Requires at least 1 action point to cast. Each round, gain 1 free temporary action point (lost if unspent by start of next turn) and may spend more than one action point per round (still max 1 per die roll/action). When spell ends, you become fatigued.
+  - **Effect**: Requires at least 1 action point to cast. Each round, caster gains 1 free temporary action point (lost if unspent by start of next turn) and may spend more than one action point per round (still max 1 per die roll/action); caster becomes fatigued when spell ends.
   - **Special**: Human casters cast at +1 caster level.
 
 ### Unhallow
@@ -118,7 +118,7 @@
 - **Duration**: 1 round/level
 - **Saving Throw**: Fortitude negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Animal gains +2 Str, +2 Dex, +2 Con, +2 natural armor, natural attack damage increased by one size category, and serves you as [*dominate animal*](spells-dol-doublesp.md#dominate-animal).
+  - **Effect**: Animal gains `+2` Str, `+2` Dex, `+2` Con, `+2` natural armor, natural attack damage increased by one size category, and serves the caster as [*dominate animal*](spells-dol-doublesp.md#dominate-animal).
 
 ### Unholy Blight
 - **Source**: *Player's Handbook*, p. 297
@@ -145,7 +145,8 @@
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - A driving rain falls around you. It falls in a fixed area once created. The storm reduces hearing and visibility, resulting in a –4 penalty on Listen, Spot, and Search checks. It also applies a –4 penalty on ranged attacks made into, out of, or through the storm. Finally, it automatically extinguishes any unprotected flames and has a 50% chance to extinguish protected flames (such as those of lanterns). The rain damages good creatures, dealing 2d6 points of damage per round (good outsiders take double damage).
+  - **Area & Penalties**: Fixed 20-ft.-radius, 20-ft.-high cylinder centered on caster at casting; imposes `-4` penalty on Listen, Spot, Search, and ranged attacks into/out of/through the storm.
+  - **Flames & Damage**: Extinguishes unprotected flames automatically (50% chance for protected flames such as lanterns); deals `2d6` damage/round to good creatures (double damage to good outsiders).
   - **Material Component**: A flask of unholy water (25 gp).
 
 ### Unicorn Blood
@@ -158,9 +159,8 @@
 - **Duration**: 10 minutes/level (D) or until expended
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - While this spell lasts, you gain immunity to poison and to compulsion and charm spells or effects.
-  - Once while the spell lasts, you can use a swift action to bestow temporary hit points equal to your caster level (maximum 15) to another willing creature you touch. This ends the duration of unicorn blood on you, though the temporary hit points last for the remainder of the original duration of the spell. You can't use this ability on yourself.
-  - If you are under the effect of this spell and the unicorn horn spell at the same time, you instead bestow temporary hit points equal to twice your caster level (maximum 30).
+  - **Immunities**: Caster gains immunity to poison, compulsion, and charm spells/effects.
+  - **Temporary HP**: Once during duration as a swift action, touching another willing creature (not self) bestows temporary hp equal to `caster level` (max `15`), or `2 × caster level` (max `30`) if also under *unicorn horn*; ends *unicorn blood* on the caster while temporary hp last for the remaining original duration.
 
 ### Unicorn Heart
 - **Source**: *Complete Mage*, p. 121
@@ -172,11 +172,9 @@
 - **Duration**: 1 hour/level (D) or until expended
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - This spell gives you a land speed of 60 feet. You gain a +4 enhancement bonus on Strength-, Dexterity-, and Constitution-based ability checks and skill checks.
-  - Once while the spell lasts you can instantly transport yourself, all objects that you carry (up to your maximum load), and one other creature you touch up to 360 feet as a swift action. The creature you transport does not count against your weight limit, but it too can't carry more than its maximum load. A familiar, special mount, or animal companion does not count against your weight limit or the single creature you can transport. You are free to act after transporting, assuming you have not used your actions for the round prior to transporting. Except as noted here, this effect works like a dimension door spell. Transporting in this fashion ends the spell's duration.
-  - If you are under the effect of this spell and the unicorn blood spell at the same time, this spell also creates a magic circle against evil effect, which is centered on you.
-  - If you are under the effect of this spell and the unicorn horn spell at the same time, you can use the horn to smite evil, dealing an extra 1 point of damage per level (maximum +20). You can smite evil only once per casting of unicorn horn.
-  - If you are the under the effect of this spell, unicorn blood, and unicorn horn at the same time, you gain damage reduction 5/evil.
+  - **Movement & Checks**: Caster gains 60-ft. land speed and `+4 enhancement bonus` on Str-, Dex-, and Con-based ability and skill checks.
+  - **Teleport**: Once during duration as a swift action, instantly transports caster, carried gear (up to max load), and one touched creature (plus familiar/special mount/animal companion, none counting toward weight or creature limit; touched creature up to its max load) up to 360 ft. as *dimension door*, ending the spell (caster may act afterward if actions remain).
+  - **Synergies**: With *unicorn blood*, creates a *magic circle against evil* centered on caster; with *unicorn horn*, may smite evil once per *unicorn horn* casting for `+1` damage/level (max `+20`); with both *unicorn blood* and *unicorn horn*, grants DR `5/evil`.
 
 ### Unicorn Horn
 - **Source**: *Complete Mage*, p. 121
@@ -188,10 +186,9 @@
 - **Duration**: 1 minute/level (D) or until expended
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - When you complete this spell, you grow a single horn about as long as your forearm from your forehead. As a standard action, you can use this horn to make a single gore attack as a natural weapon. A hit from the horn deals 1d8 points of piercing damage (if you are Medium) plus 1-1/2 times your Strength bonus. The horn overcomes damage reduction as if it were a magic weapon.
-  - Alternatively, you can use the horn in a charge attack. In this case, you deal double damage when you hit, or triple damage on a critical hit.
-  - As a swift action while the spell lasts, you can invoke the power of good. Doing this gives the horn a +3 enhancement bonus on attack rolls and damage rolls, allows it to overcome damage reduction as if it were good-aligned, and makes it deal an extra 3d6 points of damage against any evil-aligned creature of the following types: fey, giant, magical beast, or outsider. This effect lasts for 1 round, after which the spell's duration ends.
-  - If this spell is in effect when you cast unicorn blood or unicorn heart, the combined magic has an enhanced effect. See those spells for details.
+  - **Gore Attack**: Grows a forehead horn usable as a standard action natural weapon dealing `1d8` piercing (if Medium) `+ 1-1/2 × Str bonus`, overcoming DR as a magic weapon (`×2` damage on a charge, `×3` on a charge critical).
+  - **Invoke Good**: Swift action grants `+3 enhancement bonus` on attack and damage, good-aligned DR bypass, and `+3d6` extra damage against evil fey, giants, magical beasts, or outsiders for 1 round, then ends the spell.
+  - **Synergies**: Combines with *unicorn blood* and *unicorn heart* (see those spells).
 
 ### Unity Wine
 - **Source**: *Player's Guide to Eberron*, p. 74
@@ -229,7 +226,7 @@
 - **Duration**: 1 round/level
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - When you cast this spell, you negatively influence the randomness of fortune for the target. Whenever the affected creature undertakes an action involving random chance (specifically, whenever any die roll is made for the creature, including attack rolls, damage rolls, and saving throws), two separate rolls are made and the worse result applied. A creature carrying a stone of good luck is immune to the effect of unluck.
+  - **Effect**: Whenever target makes any die roll involving random chance (attacks, damage, saves, etc.), roll twice and apply the worse result; creatures carrying a *stone of good luck* are immune.
   - **Material Component**: A piece of a broken mirror.
 
 ### Unmovable Object
@@ -242,8 +239,8 @@
 - **Duration**: 1 round/level
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - Requires ground contact; ends immediately if you move or the ground ceases to support you.
-  - Grants +2 Str, +4 Con, +2 resistance bonus on saves, +4 dodge bonus to AC, +10 bonus to resist bull rush and trip attempts (stacks with stability bonuses), and +10 resistance bonus on rolls to resist effects that would force you to move from your spot.
+  - **Condition**: Requires ground contact; ends immediately if the caster moves or the ground ceases to support them.
+  - **Bonuses**: Grants `+2` Str, `+4` Con, `+2 resistance bonus` on saves, `+4 dodge bonus` to AC, `+10` bonus to resist bull rush and trip (stacks with stability), and `+10 resistance bonus` on rolls to resist forced movement.
 
 ### Unname
 - **Source**: *Tome of Magic*, p. 260

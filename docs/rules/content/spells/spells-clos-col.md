@@ -8,7 +8,8 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: Will half (harmless); see text | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - This spell cures 1d4 points of damage +1 point per caster level (maximum +5). If you cast this spell immediately after the subject takes damage, it effectively prevents the damage. It would keep alive someone who had just dropped to –10 hit points, for example, leaving the character at negative hit points but stable. Used against an undead creature, close wounds deals damage instead of curing the creature (which takes half damage if it makes a Will saving throw).
+  - **Healing/Damage**: Cures `1d4 + 1/caster level` (max +5) damage (against undead, deals that much damage; Will half).
+  - **Immediate Prevention**: If cast immediately after the target takes damage, effectively prevents it (e.g., a creature dropped to –10 hp remains at negative hp but stable).
 
 ### Clothier's Closet
 - **Source**: *Magic of Eberron*, p. 94
@@ -33,7 +34,9 @@
 - **Duration**: 10 minutes/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - The cloud wings spell gives great speed to a flying creature You cause clouds to gather and a heavy rain to fall. The rain reduces visibility ranges by half, resulting in a –4 penalty on Spot and Search checks. It automatically extinguishes unprotected flames and has a 50% chance of extinguishing protected flames. Ranged weapon attacks and Listen checks take a –4 penalty. Fire damage in this spell’s area is reduced by 1 point per die of damage. This spell does not function indoors, underground, underwater, or in desert climates. After the spell ends, the water created evaporates over the next 10 minutes. The water created with this spell does not slake thirst or provide any nourishment to plants.
+  - **Effect**: Heavy rain halves visibility ranges (–4 penalty on Spot, Search, Listen, and ranged weapon attacks).
+  - **Fire Interaction**: Automatically extinguishes unprotected flames, 50% chance to extinguish protected flames, and reduces fire damage in the area by 1 point per die.
+  - **Restrictions & Aftermath**: Does not function indoors, underground, underwater, or in desert climates. Created water evaporates over 10 minutes after the spell ends and neither slakes thirst nor nourishes plants.
 
 ### Cloud Chariot
 - **Source**: *Complete Arcane*, p. 100
@@ -45,7 +48,7 @@
 - **Duration**: 10 minutes (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - Carries you plus 1 Medium or smaller creature per 4 caster levels (Large = 2 Medium, Huge = 2 Large, etc.) at 10 miles/minute (100 miles in full duration), unaffected by weather.
+  - Carries the caster plus 1 Medium or smaller creature per 4 caster levels (Large = 2 Medium, Huge = 2 Large, etc.) at 10 miles/minute (100 miles in full duration), unaffected by weather.
   - If dismissed, settles gently; if duration expires or dispelled aloft, descends 60 ft./round for 1d6 rounds before falling (drops immediately in an *antimagic field*).
   - **Material Component**: A small ball of cotton.
 
@@ -75,7 +78,8 @@
 - **Duration**: 1 round/level
 - **Saving Throw**: Fortitude negates; see text | **Spell Resistance**: No
 - **Mechanics**:
-  - This spell creates a small cloud of nauseating vapors. Any living creature in the area becomes nauseated. This condition lasts as long as the creature is in the cloud and for 1d4+1 rounds after it leaves. Any creature that succeeds on its save but remains in the cloud must continue to save each round on your turn. The cloud obscures sight, including darkvision, providing concealment to creatures within the area or against attacks made through the cloud.
+  - **Condition**: Living creatures in the area become nauseated while inside and for 1d4+1 rounds after leaving (Fortitude negates; creatures remaining inside must save each round on the caster's turn).
+  - **Obscurement**: Obscures sight, including darkvision, granting concealment to creatures inside or against attacks made through the cloud.
   - **Material Component**: A rotten egg.
 
 ### Cloud of Knives
@@ -88,7 +92,7 @@
 - **Duration**: 1 round/level
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - Each round as a free action at the beginning of your turn, you can release one knife at any target within `30 ft.` that you can see as a ranged attack (attack bonus = caster level + key ability modifier).
+  - **Attack**: Each round as a free action at the beginning of the caster's turn, release one knife at any visible target within 30 ft. as a ranged attack (attack bonus = caster level + key ability modifier).
   - Successful hit deals `1d6` damage `+1` per three caster levels (maximum `+5`) and threatens a critical hit on 19–20. DR applies, but knives are treated as magic for overcoming DR.
   - **Material Component**: A knife. (Optional: using a silvered dagger \[22 gp\] allows the knives to overcome DR as both magic and silver, but they deal 1 less point of damage.)
 
@@ -129,7 +133,8 @@
 - **Duration**: 10 minutes/level (D)
 - **Saving Throw**: Reflex negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - Each subject of the spell can move with a fly speed of 60 feet (perfect maneuverability), but only outdoors. To touch the earth again, a subject must use a standard action to shake off the cloudstuff, which ends the spell for that creature. You can dismiss the spell, but only for all subjects at once—an act that can have significant consequences for subjects already in the air.
+  - **Effect**: Subjects gain a 60-ft. fly speed (perfect maneuverability), outdoors only.
+  - **Ending**: Touching the earth again requires a standard action to shake off the cloudstuff (ends spell for that creature). Dismissing the spell ends it for all subjects simultaneously.
 
 ### Cloudwalkers
 - **Source**: *Complete Divine*, p. 159
@@ -154,7 +159,7 @@
 - **Duration**: 1 hour/level
 - **Saving Throw**: Fortitude negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - This spell increases the subject’s fly speed by 30 feet. It has no effect on other modes of movement, nor does it allow the subject to fly if it cannot already do so.
+  - **Effect**: Increases the target's existing fly speed by 30 ft. Does not affect other movement modes or grant flight to a non-flying creature.
 
 ### Clutch of Orcus
 - **Source**: *Expedition to Undermountain*, p. 219
@@ -179,9 +184,9 @@
 - **Duration**: 1 minute/level (D) or until expended
 - **Saving Throw**: None | **Spell Resistance**: No or Yes; see text
 - **Mechanics**:
-  - You surround yourself with a ring of spinning force blades. This spell creates one blade per three caster levels, up to a maximum of six blades at 18th level. You gain a shield bonus to AC equal to the number of blades that circle you. This bonus applies against incorporeal touch attacks, since it is a force effect.
-  - Every round, as a move action, you can direct one of the blades to break off and strike any target within 30 feet. The blade strikes unerringly, requiring no attack roll, and deals 2d6 points of damage (even to incorporeal creatures) before disappearing. Spell resistance applies against this effect. Launching a blade in this fashion reduces your shield bonus accordingly.
-  - Any creature that grapples you is automatically struck by all the blades that still encircle you, which deal damage as normal but then disappear as though you had voluntarily launched them.
+  - **Defense**: Creates 1 spinning force blade per 3 caster levels (max 6 at 18th level), granting a shield bonus to AC equal to the remaining blades (applies against incorporeal touch attacks).
+  - **Offense**: Once per round as a move action, launch 1 blade at any target within 30 ft. for an unerring 2d6 force damage (affects incorporeal creatures; SR applies), reducing the shield bonus accordingly.
+  - **Grapple**: Any creature grappling the caster is automatically struck by all remaining blades (dealing normal damage and expending them).
 
 ### Cobra's Breath
 - **Source**: *Complete Arcane*, p. 101
@@ -206,7 +211,8 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: Fortitude negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - When cast upon a deceased creature (whose death can be no less recent than 1 round per caster level), this spell preserves the body and begins a slow process of rebirth. If the corpse is raised, resurrected, or reincarnated at any point during the next week, the creature takes no level loss or Constitution loss normally associated with such spells. At the conclusion of the week, if the subject has not been returned to life, the creature is automatically reincarnated, as the spell, with no loss of level or Constitution.
+  - **Effect**: Preserves a corpse (dead no longer than 1 round/caster level). If raised, resurrected, or reincarnated within 1 week, the creature suffers no normal level or Constitution loss.
+  - **Auto-Reincarnation**: If not returned to life after 1 week, the creature is automatically reincarnated (as *reincarnate*) with no level or Constitution loss.
   - **Material Component**: A silkworm cocoon.
   - **XP Cost**: 250 XP
 
@@ -220,7 +226,8 @@
 - **Duration**: 1 minute/level (D) (fire source) or Instantaneous (creature)
 - **Saving Throw**: No (fire source) or Fortitude half (creature) | **Spell Resistance**: No (fire source) or Yes (creature)
 - **Mechanics**:
-  - You are able to change the normal flames of a fire (any blaze that lasts for more than 1 round) into cold flames. Affected flames deal cold damage to creatures that come into contact with them. The spell can also affect magical fires such as those generated by a wall of fire, provided the affected fire is small enough. Cold fire flames burn blue and white for the duration of the spell. If the target is a creature with the fire subtype or vulnerability to cold, the spell deals 1d6 points of cold damage per two caster levels (maximum 5d6) to the creature, but has no further effect.
+  - **Fire Source**: Converts normal or magical fire (lasting >1 round; e.g., *wall of fire* if within size limit) into blue-white cold flames dealing cold damage on contact.
+  - **Creature Target**: Deals 1d6 cold damage per 2 caster levels (max 5d6, Fortitude half) to a creature with the fire subtype or vulnerability to cold.
 
 ### Cold Orb
 - **Source**: *Tome and Blood*, p. 86
@@ -247,7 +254,8 @@
 - **Duration**: 2d4 hours
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - This spell causes a powerful cold front to form, lowering the temperature in the affected area by 5 degrees Fahrenheit per caster level (maximum change of 50 degrees Fahrenheit), to a maximum low of –20 degrees Fahrenheit (see Cold Dangers, DMG 302). Spells with the cold descriptor deal an extra 1 point of damage per die when cast in the area.
+  - **Temperature**: Lowers area temperature by 5°F per caster level (max 50°F reduction), down to a minimum of –20°F (see Cold Dangers, *DMG* 302).
+  - **Cold Enhancement**: Spells with the `[Cold]` descriptor cast in the area deal +1 damage per die.
 
 ### Color Spray
 - **Source**: *Player's Handbook*, p. 210

@@ -7,12 +7,12 @@
 - **Target**: You
 - **Duration**: 1 round/level; see text
 - **Mechanics**:
-  - Gain an enhancement bonus to Strength and Constitution, plus damage reduction, based on the [size of the community](../../mechanics/settlements-and-demographics.md#community-size-categories-and-gp-limits) you are in:
+  - **Effect**: Caster gains an enhancement bonus to Strength and Constitution, plus damage reduction, based on the [size of the community](../../mechanics/settlements-and-demographics.md#community-size-categories-and-gp-limits) occupied:
     - Large town or smaller: +2 Str/Con, DR 2/adamantine
     - Small city: +4 Str/Con, DR 4/adamantine
     - Large city: +6 Str/Con, DR 6/adamantine
     - Metropolis: +10 Str/Con, DR 10/adamantine
-  - If you are not within 100 feet of a community when cast, the spell has no effect. If you move more than 100 feet from the community before the duration elapses, the spell ends immediately.
+  - **Condition**: Has no effect if cast while not within 100 ft. of a community; ends immediately if the caster moves more than 100 ft. from the community.
   - **Material Component**: A chip of city stone or brick.
 
 ### City Stride
@@ -25,11 +25,11 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: None and Will negates (object) | **Spell Resistance**: No and Yes (object)
 - **Mechanics**:
-  - Instantly transports you from one community to a second designated community (both at least as large as a [small city](../../mechanics/settlements-and-demographics.md#community-size-categories-and-gp-limits)).
-  - Maximum distance: 100 miles per caster level. Interplanar travel is not possible.
-  - You can bring along objects up to your maximum load, plus one additional willing Medium or smaller creature (carrying gear/objects up to its maximum load) or equivalent per 3 caster levels (Large = 2 Medium, Huge = 2 Large, etc.). All transported creatures must be in contact with one another, and at least one must be in contact with you.
-  - Only attended objects held or in use by another person receive saving throws and spell resistance.
-  - You must have visited the destination city in the past. You arrive at a randomly determined safe location within the city's borders (not within a building).
+  - **Effect**: Instantly transports the caster from one community to a second designated community (both at least [small city](../../mechanics/settlements-and-demographics.md#community-size-categories-and-gp-limits) size).
+  - **Range & Plane**: Maximum distance 100 miles per caster level; interplanar travel is not possible.
+  - **Capacity**: Carries objects up to the caster's maximum load, plus 1 additional willing Medium or smaller creature (with gear/objects up to its maximum load) or equivalent per 3 caster levels (Large = 2 Medium, Huge = 2 Large, etc.). All transported creatures must be in contact with one another, and at least one must contact the caster.
+  - **Saves & SR**: Only attended objects held or in use by another person receive saving throws and spell resistance.
+  - **Arrival**: Caster must have previously visited the destination city; arrives at a randomly determined safe location within city borders (not inside a building).
   - **Material Component**: A chip of city stone or brick from the selected destination.
 
 ### Clairaudience/Clairvoyance
@@ -55,7 +55,8 @@
 - **Duration**: 1 hour/level
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - You grant the subject a +4 insight bonus on saving throws against all mind-affecting spells and effects. If the subject of clarity of mind attacks a creature that has concealment and fails the miss chance roll, he can reroll the miss chance once to see if his attack actually hit the target.
+  - **Effect**: Target gains a +4 insight bonus on saving throws against all mind-affecting spells and effects.
+  - **Miss Chance**: When attacking a creature with concealment, if the target fails the miss chance roll, it may reroll the miss chance once.
 
 ### Claws of Darkness
 - **Source**: *Spell Compendium*, p. 47
@@ -67,9 +68,9 @@
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: Fortitude partial | **Spell Resistance**: Yes; see text
 - **Mechanics**:
-  - When you cast this spell, your hands become shadowy claws. Starting on your next action, you can use the claws to make unarmed attacks as if they were natural weapons. (You attack with one claw and can use the other claw for an off-hand attack. If you have multiple attacks, you use them normally when attacking with the claws.) Attacks with the claws are melee touch attacks.
-    - Each claw deals 1d8 points of cold damage. If you grapple an opponent, you deal claw damage with each successful grapple check, and the grappled target is under the effect of a slow spell for as long as you maintain the grapple. An opponent that makes a successful Fortitude save is not slowed, and it cannot be slowed by this casting of claws of darkness.
-    - You can extend the claws up to 6 feet, which gives you a natural reach of 10 feet, or retract them as a free action. When the spell is in effect, you cannot cast spells with components other than verbal ones, nor can you carry items with your hands. Any magic items worn on your hands are temporarily absorbed and cease functioning while the spell is active.
+  - **Natural Attacks**: Caster's hands become shadowy claws usable starting on the caster's next action as melee touch attacks (one claw primary, one off-hand; iterative attacks apply normally), dealing 1d8 cold damage each.
+  - **Grapple**: Deals claw damage on each successful grapple check and inflicts *slow* for as long as the grapple is maintained (Fortitude negates; a creature that saves cannot be slowed by this casting).
+  - **Reach & Restrictions**: Extend claws up to 6 ft. (10-ft. natural reach) or retract as a free action. While active, caster cannot cast spells with non-verbal components or hold items; magic items worn on hands are absorbed and cease functioning.
 
 ### Claws of the Bear
 - **Source**: *Spell Compendium*, p. 47
@@ -80,7 +81,8 @@
 - **Target**: You
 - **Duration**: 1 round/level
 - **Mechanics**:
-  - When you cast this spell, your hands become natural weapons that deal 1d8 points of damage each or your normal unarmed damage, whichever is greater. You are considered armed while this spell is in effect. If you are Small, your claws deal 1d6 points of damage, and if you are Large, they deal 2d6 points of damage. You add your Strength modifier to your claw damage rolls. Your claws work just like the natural weapons of many monsters. You can make an attack with one claw or a full attack with two claws at your normal attack bonus, replacing your normal attack routine. You take no penalties for two-weapon fighting, and neither attack is a secondary attack. If your base attack bonus is +6 or higher, you do not gain any additional attacks—you simply have two claw attacks at your normal attack bonus.
+  - **Natural Attacks**: Caster's hands become natural claw weapons (caster counts as armed) dealing 1d8 damage each (1d6 Small, 2d6 Large) or normal unarmed damage, whichever is greater, plus Str modifier.
+  - **Attack Routine**: Make 1 claw attack or a full attack with 2 claws at normal attack bonus (no two-weapon fighting penalties, neither is a secondary attack; replaces normal attack routine, no extra attacks from BAB +6 or higher).
 
 ### Claws of the Beast
 - **Source**: *Player's Guide to Faerûn*, p. 101
@@ -91,7 +93,7 @@
 - **Target**: You
 - **Duration**: 1 round/level
 - **Mechanics**:
-  - Transforms your hands into claws (see *Player's Guide to Faerûn*, p. 101).
+  - **Effect**: Transforms the caster's hands into claws (see *Player's Guide to Faerûn*, p. 101).
 
 ### Claws of the Bebilith
 - **Source**: *Book of Vile Darkness*, p. 87
@@ -125,7 +127,7 @@
 - **Target**: You
 - **Duration**: 10 minutes/level
 - **Mechanics**:
-  - You gain a +4 sacred bonus on saving throws made against mind-affecting spells and effects.
+  - **Effect**: Caster gains a +4 sacred bonus on saving throws against mind-affecting spells and effects.
 
 ### Clearstone
 - **Source**: *Lost Empires of Faerûn*, p. 31
@@ -150,8 +152,8 @@
 - **Duration**: 1 minute/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - You cause a 1-foot-diameter tree to grow in the center of any adjacent square. The tree can grow as high as 10 feet per caster level (to a maximum of 50 feet). The branches are evenly spaced and perfect for climbing; ascending the tree requires a successful DC 5 Climb check.
-  - The tree can grow only in soft terrain, such as dirt, soil, or sand. The tree has hardness 5 and 120 hit points; if cut down, it vanishes instantly. It can't be animated by any means, such as with animate plants, nor can it serve as the basis for any plant-related spell such as tree stride. Treat the tree as a [slender pillar](../../mechanics/dungeon-terrain.md#4-miscellaneous-features-pp-6365) for terrain purposes.
+  - **Effect**: Grows a 1-ft.-diameter tree in the center of an adjacent square, up to 10 ft. high per caster level (max 50 ft.); evenly spaced branches allow climbing with a DC 5 Climb check.
+  - **Restrictions & Stats**: Grows only in soft terrain (dirt, soil, sand). Has hardness 5, 120 hp, and vanishes instantly if cut down; treated as a [slender pillar](../../mechanics/dungeon-terrain.md#4-miscellaneous-features-pp-6365) for terrain. Cannot be animated (e.g., *animate plants*) or used for plant spells (e.g., *tree stride*).
 
 ### Climb Walls
 - **Source**: *Spell Compendium*, p. 47
@@ -163,7 +165,7 @@
 - **Duration**: 1 minute/level (D)
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - The subject gains a +10 enhancement bonus on Climb checks. The bonus increases to +20 at caster level 5th, and to +30 (the maximum) at caster level 9th. Unlike with spider climb, this spell does not allow the subject to climb on ceilings, and it does not give the creature a climb speed.
+  - **Effect**: Target gains a +10 enhancement bonus on Climb checks (+20 at CL 5th, +30 max at CL 9th). Does not grant a climb speed or allow climbing on ceilings (unlike *spider climb*).
   - **Material Component**: A drop of tree sap or equally sticky material.
 
 ### Cloak of Bravery
@@ -176,7 +178,7 @@
 - **Duration**: 10 minutes/level
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - All allies within the emanation (including you) gain a morale bonus on saves against fear effects equal to your caster level (to a maximum of +10 at caster level 10th).
+  - **Effect**: Allies within the emanation (including the caster) gain a morale bonus on saves against fear effects equal to caster level (maximum +10 at CL 10th).
 
 ### Cloak of Bravery, Greater
 - **Source**: *Spell Compendium*, p. 48
@@ -186,7 +188,7 @@
 - **Area**: 1-mile-radius emanation centered on you
 - **Duration**: 1 hour/level
 - **Mechanics**:
-  - This spell functions like cloak of bravery, except all allies within the emanation (including you) are immune to fear effects and gain a +2 morale bonus on attack rolls. Allies who don’t have line of sight to you are unaffected.
+  - **Effect**: As [*cloak of bravery*](#cloak-of-bravery), except all allies within the emanation (including the caster) are immune to fear effects and gain a +2 morale bonus on attack rolls (allies without line of sight to the caster are unaffected).
 
 ### Cloak of Chaos
 - **Source**: *Player's Handbook*, p. 210
@@ -253,7 +255,8 @@
 - **Duration**: 1 hour/level (D)
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - While underwater, the subject functions as if affected by [blur](spells-bluntw-bonef.md#blur), [freedom of movement](spells-fox-fur.md#freedom-of-movement), and [water breathing](spells-waterbr-weaponofi.md#water-breathing), and doesn’t take nonlethal damage for the duration of the spell. When out of the water (or even partially out), the subject gains none of these advantages except water breathing. The subject can leave and reenter water without ending the spell.
+  - **Underwater**: Target functions as if affected by [blur](spells-bluntw-bonef.md#blur), [freedom of movement](spells-fox-fur.md#freedom-of-movement), and [water breathing](spells-waterbr-weaponofi.md#water-breathing), and takes no nonlethal damage for the duration.
+  - **Out of Water**: When even partially out of water, target gains only *water breathing*; leaving and reentering water does not end the spell.
 
 ### Cloak Pool
 - **Source**: *Spell Compendium*, p. 48
@@ -265,7 +268,7 @@
 - **Duration**: 1 hour/level (D)
 - **Saving Throw**: Will negates (harmless, object) | **Spell Resistance**: No
 - **Mechanics**:
-  - This spell causes a [color pool on the Astral Plane](../../mechanics/transitive-planes.md#2-astral-plane-pp-4753)—an irregular patch of color containing a portal to another plane—to seemingly cease to exist. In truth, the color pool is only hidden from view. The use of this spell does not hide the area around the pool; it masks only the fact that a pool is present. See invisibility or true seeing reveals the presence of the pool, as does analyze portal.
+  - **Effect**: Masks a [color pool on the Astral Plane](../../mechanics/transitive-planes.md#2-astral-plane-pp-4753) from view without hiding the surrounding area. *See invisibility*, *true seeing*, and *analyze portal* reveal the pool.
 
 ### Clone
 - **Source**: *Player's Handbook*, p. 210

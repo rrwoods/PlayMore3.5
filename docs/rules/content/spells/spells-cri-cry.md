@@ -21,8 +21,8 @@
 - **Duration**: One attack
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - This spell guides your next attack to your foe's vital spots. Your next single attack roll (if it is made before the end of the next round) ignores any miss chance due to concealment. (In the case of a foe that has total concealment, you must still attack the correct square.) This even allows you to deliver a sneak attack against a foe that has concealment.
-  - Crystalline memories can be a real headache
+  - **Effect**: The caster's next single attack roll made before the end of the next round ignores miss chance due to concealment (for total concealment, the caster must still attack the correct square).
+  - **Special**: Allows delivering a sneak attack against a foe with concealment.
 
 ### Crown of Brilliance
 - **Source**: *Book of Exalted Deeds*, p. 95
@@ -34,8 +34,8 @@
 - **Duration**: 1 round/level
 - **Saving Throw**: Fortitude partial | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Creatures you engage in melee are blinded for `1d4` rounds (Fort negates; saving or recovering creatures remain dazzled while in melee with you).
-  - Light-sensitive or sunlight-harmed creatures in area must make a Will save or move outside the area; undead in area take `1d6` damage/round.
+  - **Melee Blindness**: Creatures the caster engages in melee are blinded for `1d4` rounds (Fortitude negates; creatures that save or recover remain dazzled while in melee with the caster).
+  - **Area Effects**: Light-sensitive or sunlight-harmed creatures in the area must succeed on a Will save or move outside the area; undead in the area take `1d6` damage/round.
 
 ### Crown of Clarity
 - **Source**: *Player's Handbook II*, p. 107
@@ -73,7 +73,8 @@
 - **Duration**: 1 minute/level
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - You are imbued with an aura of celestial authority, inspiring awe in all lesser creatures that behold your terrible perfection and righteousness. You gain a +4 enhancement bonus to Charisma for the duration of the spell. In addition, the subject creatures gain a +4 morale bonus on attack rolls, saves, and skill checks, immunity to fear effects, and temporary hit points equal to your caster level (maximum 20).
+  - **Caster Bonus**: Caster gains a `+4` enhancement bonus to Charisma for the duration.
+  - **Subject Bonuses**: Subject creatures gain a `+4` morale bonus on attack rolls, saves, and skill checks, immunity to fear effects, and temporary hit points equal to caster level (max 20).
 
 ### Crown of Might
 - **Source**: *Player's Handbook II*, p. 108
@@ -172,8 +173,8 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: Fortitude half (object) | **Spell Resistance**: Yes (object)
 - **Mechanics**:
-  - You bring the forces of erosion to bear on a fabricated structure such as a stone bridge, a wooden building, an iron wall, a construct, or any other object not formed by nature itself. The erosion deals 1d8 points of damage per caster level to the object (hardness does not apply) to a maximum of 10d8. The maximum size of the object affected depends on your level. If you cast this spell on an object of greater size than you can affect, the spell fails.
-  - Level Size of Object Affected Up to 9th Large 10th–15th Huge 16th–18th Gargantuan 19th–20th Colossal
+  - **Target Restriction**: Affects one fabricated structure (bridge, building, wall), construct, or other non-natural object; fails if object exceeds max size for caster level (up to 9th: Large; 10th–15th: Huge; 16th–18th: Gargantuan; 19th–20th: Colossal).
+  - **Damage**: Deals `1d8/caster level` damage (max `10d8`), ignoring hardness.
 
 ### Crunchy Snow
 - **Source**: *Frostburn*, p. 92
@@ -225,8 +226,8 @@
 - **Duration**: 3 rounds
 - **Saving Throw**: Fortitude negates; see text | **Spell Resistance**: Yes
 - **Mechanics**:
-  - When you start casting, target takes a -2 penalty on attacks, checks, saves, and AC, and a -20 ft. penalty to speed (no save, SR applies; if SR stops it, casting stops and secondary effect does not occur).
-  - At the beginning of your next turn when casting completes, target must make a Fortitude save or be paralyzed; even on a successful save, the initial penalties continue for the 3-round duration (duration begins after casting completes).
+  - **On Cast Start**: Target takes a `-2` penalty on attacks, checks, saves, and AC, and a `-20` ft. penalty to speed (no save, SR applies; if SR stops it, casting stops and the secondary effect does not occur).
+  - **On Cast Completion**: At the start of the caster's next turn, target must succeed on a Fortitude save or be paralyzed; even on a successful save, the initial penalties persist for the 3-round duration (which begins after casting completes).
 
 ### Crushing Sphere
 - **Source**: *Lost Empires of Faerûn*, p. 31
@@ -263,10 +264,10 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: Fortitude negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You bestow on your target a horrible disease effectively identical to mummy rot. The incubation period is instantaneous, and the initial save for the spell is calculated normally; all subsequent daily saves to avoid damage are DC 20.
-  - Mummy rot deals 1d6 points of Constitution damage and 1d6 points of Charisma damage immediately, and a similar amount per day thereafter; a victim reduced to 0 Constitution shrivels away into sand and dust.
-  - Furthermore, any character attempting to cast any healing spell on a creature afflicted with mummy rot must succeed on a DC 20 caster level check, or the spell has no effect.
-  - Unlike normal diseases, mummy rot can't be overcome through natural methods or successful saves. To eliminate mummy rot, the curse must first be broken with break enchantment, remove curse, or a similar effect (requiring a DC 20 caster level check). If this is done, a caster level check is no longer necessary to cast healing spells on the victim, and mummy rot can be magically cured like any disease.
+  - **Disease**: Target contracts mummy rot with instantaneous incubation; initial save uses spell DC, subsequent daily saves are DC 20.
+  - **Damage**: Deals `1d6` Con damage and `1d6` Cha damage immediately and each day thereafter; a victim reduced to 0 Con turns to sand and dust.
+  - **Healing Restriction**: Casting any healing spell on an afflicted creature requires a DC 20 caster level check or the spell has no effect.
+  - **Removal**: Cannot be overcome naturally or by saves; requires *break enchantment*, *remove curse*, or similar (DC 20 caster level check) to break the curse first, after which healing spells work normally and the disease can be magically cured.
 
 ### Crystalline Memories
 - **Source**: *Complete Mage*, p. 100
@@ -278,5 +279,6 @@
 - **Duration**: See text
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - After casting this spell, you must study the target for 3 consecutive rounds, concentrating each round on the effect. This is treated as [concentrating on a spell](../../mechanics/concentration.md#concentration), and if you are interrupted, the spell is lost. Once the study is complete, the target's current surface thoughts (as detect thoughts) congeal into a solid shard of crystal. This crystal then erupts from the target's head (dealing 2d8 points of damage and 2 points of Intelligence damage) and flies to your hand.
-  - Once you have the crystal, you (and only you) can use a full-round action to look into it and view the memories it contains. The crystal remains for 24 hours or until the memories have been viewed once.
+  - **Concentration**: Caster must study target for 3 consecutive rounds, concentrating each round (as [concentrating on a spell](../../mechanics/concentration.md#concentration); interruption loses the spell).
+  - **Effect**: Upon completion, target's current surface thoughts (as *detect thoughts*) solidify into a crystal shard that erupts from the target's head (dealing `2d8` damage and 2 Intelligence damage) and flies to the caster's hand.
+  - **Crystal Use**: Only the caster can view the memories (full-round action). The crystal lasts 24 hours or until viewed once.

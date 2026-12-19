@@ -8,7 +8,9 @@
 - **Duration**: Concentration +1 round/level
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Enrage animal affects only creatures of the animal type and bestows a +4 morale bonus to Strength and Constitution, a +2 morale bonus on Will saves, and a –2 penalty to Armor Class. This effect is otherwise identical to a [barbarian’s rage](../classes/half-orc-paragon.md#rage-ex), except that the animal is not fatigued at the end of the rage.
+  - **Target**: Creatures of the animal type only.
+  - **Effect**: Grants a +4 morale bonus to Strength and Constitution, a +2 morale bonus on Will saves, and a -2 penalty to AC.
+  - **Special**: Otherwise identical to a [barbarian's rage](../classes/half-orc-paragon.md#rage-ex), except the animal is not fatigued when the rage ends.
 
 ### Enrage Animals
 - **Source**: *Champions of Ruin*, p. 31
@@ -32,9 +34,9 @@
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Up to once per round, a melee touch attack permanently drains 1d4 Intelligence.
-  - Heal 5 hp per point of Intelligence drained (excess becomes temporary hp lasting 1 hour) and receive an immediate Fortitude save (at original DC, no penalty on failure) against any active disease or poison that allows a Fortitude save.
-  - Reducing a victim to 0 Intelligence kills it permanently (cannot be raised/resurrected unless via *miracle* or *wish*). Slaying a victim halts your aging for days equal to Intelligence drained (plus sum of prepared/available spell levels for spellcasters, or power point reserve for psions).
+  - **Drain**: Up to once per round, a melee touch attack permanently drains 1d4 Intelligence.
+  - **Healing & Recovery**: Caster heals 5 hp per point of Intelligence drained (excess becomes temporary hp lasting 1 hour) and receives an immediate Fortitude save (at original DC, no penalty on failure) against any active disease or poison allowing a Fortitude save.
+  - **Slaying**: Reducing a victim to 0 Intelligence kills it permanently (restorable only via *miracle* or *wish*); slaying a victim halts the caster's aging for days equal to total Intelligence drained (plus sum of prepared/available spell levels for spellcasters, or power point reserve for psions).
 
 ### Entangle
 - **Source**: *Player's Handbook*, p. 227
@@ -85,9 +87,9 @@
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: Fortitude negates (harmless, object) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - Each time you successfully strike a foe with the staff (a normal melee attack), you deal normal damage and can attempt to start a grapple as a free action without provoking attacks of opportunity. This grapple attempt does not require a separate touch attack. You gain a +8 bonus on grapple checks you cause by striking a foe with the entangling staff.
-    - You can attempt to grapple creatures up to one size category larger than you. If your grapple check succeeds, your quarterstaff’s vines constrict your foe, dealing 2d6 points of damage (you can choose to deal nonlethal damage instead of normal damage if you wish). You then have two choices: Release: You release your opponent from the grapple.
-    - Some vines remain clinging to your foe, leaving it entangled for the duration of the spell. You can attack different enemies in later rounds with the staff, potentially grappling and constricting or entangling them. Maintain: You maintain your hold. In subsequent rounds, you deal constriction damage with a successful grapple check. You can then choose to release or maintain the hold again.
+  - **Trigger**: On a successful melee attack with the staff, deals normal damage and grants a free-action grapple attempt (no AoO, no separate touch attack) with a +8 bonus on grapple checks.
+  - **Size & Constriction**: Can grapple creatures up to one size category larger than the caster; a successful grapple check constricts for 2d6 damage (caster may choose nonlethal damage).
+  - **Post-Grapple Options**: *Release* ends the grapple while clinging vines leave the foe entangled for the duration (allowing attacks on other foes in later rounds); *Maintain* continues the hold, dealing constriction damage on subsequent successful grapple checks (with the same release/maintain choice each round).
   - **Focus**: A quarterstaff.
 
 ### Enthrall
@@ -118,7 +120,9 @@
 - **Duration**: 1 round
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Entangling staff makes a simple piece of wood into a surprisingly versatile weapon You enchant a creature so that it feels suddenly compelled to give you what it is holding when you cast this spell. On the creature’s next action, it moves as close to you as it can get in a single round and offers you the object as a standard action. This spell allows you to act out of turn and accept the “gift” if the creature reaches you to hand you the object (assuming you have a free hand and can accept it). The subject defends itself normally and acts as it wishes on subsequent rounds, including attempting to get the object back if desired. If the subject is prevented from doing as the spell compels, the spell has no effect. For example, if the subject is paralyzed and cannot move or drop the item, nothing happens.
+  - **Compulsion**: On its next action, the target moves as close to the caster as possible in 1 round and offers its held object as a standard action.
+  - **Acceptance**: Caster may act out of turn to accept the object if the target reaches the caster (requires a free hand and ability to accept it).
+  - **Limits**: Target defends itself normally and acts freely on subsequent rounds (including attempting to recover the item); if prevented from complying (e.g., paralyzed), the spell has no effect.
 
 ### Entomb
 - **Source**: *Frostburn*, p. 93
@@ -164,8 +168,9 @@
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: Reflex negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - A cocoon of force encloses a creature of size Large or smaller, containing it for the spell’s duration or until the cocoon is destroyed. The cocoon has hardness 10 and 10 hit points per caster level. The enveloping cocoon prevents the creature trapped inside from moving or casting spells with somatic components. The cocoon is too confining to permit effective attacks with anything larger than a natural or light weapon (and the creature inside can attack only the cocoon in any event).
-  - You can attach a second spell to the cocoon by casting it at the cocoon. When the enveloping cocoon spell ends or is dismissed, the attached spell automatically affects the creature inside, with no save allowed (although spell resistance, if any, still applies). If the cocoon is destroyed before it is dismissed or the spell duration ends, the attached spell is wasted. Any of the following spells from this book can be attached to an enveloping cocoon: infestation of maggots, languor, miasma, and phantasmal disorientation. In addition, a cocoon can be used in conjunction with these spells from the Player’s Handbook: baleful polymorph, blight, contagion, dominate animal, flame strike, and poison (the subject fails the initial save but can attempt the second save).
+  - **Cocoon**: Encloses a Large or smaller creature in a force cocoon (hardness 10, 10 hp/caster level) for the duration or until destroyed; trapped creature cannot move or cast spells with somatic components, and can attack only the cocoon using natural or light weapons.
+  - **Attached Spell**: Caster may attach a second spell by casting it at the cocoon; when *enveloping cocoon* ends or is dismissed, the attached spell automatically affects the trapped creature with no save allowed (SR still applies). If the cocoon is destroyed early, the attached spell is wasted.
+  - **Attachable Spells**: *Spell Compendium* (*infestation of maggots*, *languor*, *miasma*, *phantasmal disorientation*) and *PHB* (*baleful polymorph*, *blight*, *contagion*, *dominate animal*, *flame strike*, *poison*—target fails initial save but may attempt the second save).
   - **Material Component**: A live caterpillar.
 
 ### Epidemic
@@ -179,7 +184,7 @@
 - **Saving Throw**: Fortitude negates | **Spell Resistance**: Yes
 - **Mechanics**:
   - Infects target immediately (no incubation) with blinding sickness, cackle fever, filth fever, mindfire, red ache, the shakes, or slimy doom.
-  - Any living creature (except you) within 30 ft. of an infected vector must make a Fortitude save or immediately contract the disease and become a vector (save DC drops by 1 per day; a successful save grants 1-day immunity).
+  - Any living creature (except the caster) within 30 ft. of an infected vector must make a Fortitude save or immediately contract the disease and become a vector (save DC drops by 1 per day; a successful save grants 1-day immunity).
 
 ### Eradicate Earth
 - **Source**: *Spell Compendium*, p. 84
@@ -191,7 +196,7 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: Fortitude half | **Spell Resistance**: Yes
 - **Mechanics**:
-  - A shock wave radiates from you, seismically damaging all nearby creatures that have the earth subtype. Any such creature that is within the area of the spell takes 1d8 points of damage per caster level (maximum 10d8).
+  - **Damage**: Shock wave deals 1d8 damage per caster level (max 10d8) to all creatures with the earth subtype within the 40-ft.-radius burst centered on the caster.
   - **Material Component**: A small stone.
 
 ### Erase
@@ -227,7 +232,8 @@
 - **Casting Time**: — | **Range**: —
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - This spell functions like ray of enfeeble¬ ment, except that if you cast it on a target that is already fatigued or exhausted, or one currently affected by a penalty, damage, or drain to its Strength, Dex-terity, or Constitution score, it instead applies a penalty to Strength equal to 1d10 +1 per two caster levels (maximum 1d10+5). This penalty doesn't stack with the penalty from ray of enfeeblement.
+  - **Effect**: Functions as *ray of enfeeblement*, except against a target that is fatigued, exhausted, or currently suffering a penalty, damage, or drain to Strength, Dexterity, or Constitution, it applies a Strength penalty of 1d10 + 1 per two caster levels (max 1d10+5).
+  - **Stacking**: Does not stack with the Strength penalty from *ray of enfeeblement*.
 
 ### Essence of the Dragon
 - **Source**: *Races of the Dragon*, p. 112
@@ -252,7 +258,8 @@
 - **Target**: You
 - **Duration**: 10 minutes/level (D)
 - **Mechanics**:
-  - Your physical appearance does not change. Your speed increases to 60 feet (if it is already 60 feet or faster, it does not change), and you gain a +8 bonus on Hide, Jump, Listen, Spot, and Survival checks. You also gain the [scent](../../mechanics/senses.md#scent) ability.
+  - **Effect**: Caster's speed increases to 60 ft. (no change if already 60 ft. or faster), with no change to physical appearance.
+  - **Bonuses**: Grants a +8 bonus on Hide, Jump, Listen, Spot, and Survival checks, plus the [scent](../../mechanics/senses.md#scent) ability.
 
 ### Essentia Lock
 - **Source**: *Magic of Incarnum*, p. 101

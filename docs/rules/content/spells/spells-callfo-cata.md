@@ -21,7 +21,7 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - By casting this spell, you receive the aid of a [kolyarut inevitable](../monsters/monsters-khay-kop.md#kolyarut-cr-12). If you know an individual kolyarut’s name, you can request that individual by speaking the name during the spell (though you might get a different creature, anyway). You can ask the kolyarut to perform one duty for you. The task must take no more than 1 hour to complete. The inevitable does not ask for any payment for the task.
+  - **Effect**: Calls a [kolyarut inevitable](../monsters/monsters-khay-kop.md#kolyarut-cr-12) to perform one duty for the caster taking no more than 1 hour (no payment required). Speaking a known individual kolyarut's name requests that individual (though a different one may still arrive).
   - **XP Cost**: 250 XP.
 
 ### Call Lemure Horde
@@ -61,7 +61,7 @@
 - **Duration**: 10 minutes/level
 - **Saving Throw**: Reflex half | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Functions outdoors in stormy conditions (ends if you leave the stormy area). Once every 5 minutes, spend a standard action to call a bolt dealing `1d10/level` electricity damage (max `15d10`) in a 10-ft. radius around the path/impact.
+  - Functions outdoors in stormy conditions (ends if caster leaves the stormy area). Once every 5 minutes, spend a standard action to call a bolt dealing `1d10/level` electricity damage (max `15d10`) in a 10-ft. radius around the path/impact.
 
 ### Call Lightning Storm
 - **Source**: *Player's Handbook*, p. 207
@@ -81,7 +81,7 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - A zelekhut only answers the call of a spellcaster who seeks justice By casting this spell, you receive the aid of a [marut inevitable](../monsters/monsters-marrus-maste.md#marut-cr-15). If you know an individual marut’s name, you can request that individual by speaking the name during the spell (though you might get a different creature, anyway). You can ask the marut to perform one duty for you. The task must take no more than 1 hour to complete. The inevitable does not ask for any payment for the task.
+  - **Effect**: Calls a [marut inevitable](../monsters/monsters-marrus-maste.md#marut-cr-15) to perform one duty for the caster taking no more than 1 hour (no payment required). Speaking a known individual marut's name requests that individual (though a different one may still arrive).
   - **XP Cost**: 500 XP.
 
 ### Call Mount
@@ -94,7 +94,7 @@
 - **Duration**: 1 hour/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - Summons your special mount as your class ability, even if already called today, for `1 hr./level`.
+  - Summons the caster's special mount as the class ability, even if already called today, for `1 hr./level`.
 
 ### Call Nightmare
 - **Source**: *Book of Vile Darkness*, p. 86
@@ -132,7 +132,7 @@
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
   - Summons one [twilight guardian](../monsters/monsters-tuskt-tyrann.md#twilight-guardian-cr-7), functioning like *summon nature's ally*.
-  - At any time, the summoned twilight guardian can sacrifice itself by touching you (standard action); it is immediately destroyed, and you gain hit points equal to `1/2` its remaining hit points before its sacrifice.
+  - At any time, the summoned twilight guardian can sacrifice itself by touching the caster (standard action); it is immediately destroyed, and the caster gains hit points equal to `1/2` its remaining hit points before its sacrifice.
   - **Special**: A character who learns this spell gains a `+1` competence bonus on Knowledge (nature) checks.
 
 ### Call Zelekhut
@@ -145,9 +145,7 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - it asks with the solemn tones of a judge’s gavel.
-  - By casting this spell, you receive the aid of a [zelekhut inevitable](../monsters/monsters-yuk-zel.md#zelekhut-cr-9). If you know an individual zelekhut’s name, you can request that individual by speaking the name during the spell (though you might get a different creature, anyway).
-  - You can ask the zelekhut to perform one duty for you. The task must take no more than 1 hour to complete. The inevitable does not ask for any payment for the task.
+  - **Effect**: Calls a [zelekhut inevitable](../monsters/monsters-yuk-zel.md#zelekhut-cr-9) to perform one duty for the caster taking no more than 1 hour (no payment required). Speaking a known individual zelekhut's name requests that individual (though a different one may still arrive).
   - **XP Cost**: 100 XP.
 
 ### Calm Animals
@@ -197,12 +195,8 @@
 - **Duration**: 1 round/level
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - A caltrops spell covers one 5-foot-by-5- foot square with caltrops. Every time a creature moves into an area covered by caltrops or spends a round fighting while standing in such an area, it might step on one. The caltrops make one attack roll (+0 melee) against the creature. For this attack, the target’s shield and deflection bonuses do not count, nor does its armor bonus for armor worn.
-    - A target wearing shoes or other footwear gains a +2 armor bonus to Armor Class (which does count). If the caltrops succeed on the attack, the creature has stepped on one. A successful attack by a caltrop deals 1 point of damage. If the target is Small, Medium, or Large, its land speed is reduced by one-half because of the injury.
-    - This movement penalty lasts for 24 hours, until the creature is successfully treated with a DC 15 Heal check, or until it receives at least 1 point of magical healing. A charging or running creature must immediately stop if it steps on a caltrop. Any creature moving at half speed or slower can pick its way through a bed of caltrops with no trouble.
-    - The DM judges the effectiveness of caltrops against unusual opponents or opponents outside the size range given above. A giant centipede, for example, can scramble among the caltrops with no chance of hurting itself, and a fire giant wearing thick, massive boots might be immune to their attacks.
-    - For every two caster levels beyond 1st, you can affect an additional 5-footby-5-foot square, and the caltrops’ attack bonus increases by 1. Thus, you affect two squares at 3rd level (+1 melee), three at 5th level (+2 melee), four at 7th level (+3 melee), and a maximum of five at 9th level or higher (+4 melee maximum).
-    - Multiple caltrops spells (or mundane caltrops) occupying the same space have no additional effect.
+  - **Area & Scaling**: Covers one 5-ft. square (+1 square per two caster levels beyond 1st, max 5 squares at 9th level). Overlapping *caltrops* spells or mundane caltrops have no additional effect.
+  - **Attack & Damage**: Any creature moving into or fighting in a covered square is attacked once per round at +0 melee (+1 per two caster levels beyond 1st, max +4 at 9th level). Shield, deflection, and armor bonuses do not apply, except footwear grants +2 armor bonus to AC. Hit deals 1 damage and halves Small, Medium, or Large creatures' land speed for 24 hours (ended by DC 15 Heal check or >=1 point of magical healing); charging or running creatures must immediately stop. Moving at half speed or slower avoids triggering.
 
 ### Camouflage
 - **Source**: *Spell Compendium*, p. 43
@@ -213,7 +207,7 @@
 - **Target**: You
 - **Duration**: 10 minutes/level
 - **Mechanics**:
-  - Throughout the duration of the spell, your coloration changes instantly to match the background of any new environment you enter, with no effort on your part. This effect grants you a +10 circumstance bonus on Hide checks.
+  - **Effect**: Caster's coloration shifts to match any new environment entered, granting a +10 circumstance bonus on Hide checks.
 
 ### Camouflage, Mass
 - **Source**: *Spell Compendium*, p. 43
@@ -223,7 +217,8 @@
 - **Target**: Any number of creatures, no two of which are more than 60 ft. apart
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - This spell functions like camouflage, except the effect is mobile with the group. The spell is broken for any individual who moves more than 60 feet from the nearest member of the group. (If only two individuals are affected, the one moving away from the other one loses its camouflage. If both are moving away from each other, they both become visible when the distance between them exceeds 60 feet.)
+  - **Effect**: Functions like *camouflage*, except mobile with the group.
+  - **Separation**: Spell breaks for any individual moving more than 60 ft. from the nearest group member (if only two remain and move apart, both lose the effect once >60 ft. apart).
 
 ### Candlelight
 - **Source**: *Ghostwalk Web Enhancement* (web supplement), p. 5
@@ -248,9 +243,8 @@
 - **Duration**: 1 round/level
 - **Saving Throw**: None or Reflex partial; see text | **Spell Resistance**: Yes
 - **Mechanics**:
-  - A ball of swirling wind and dust moves as you direct it, pushing your foes across the battlefield. From its starting point, a capricious zephyr moves 30 feet per round in the direction you point, regardless of the presence or absence of terrain. If the sphere enters a space with a creature, it stops moving for that round and tries to bowl over the creature with its wind force.
-    - That creature must resist a bull rush attack from the capricious zephyr, which has a +6 bonus on the check. If the spell wins the bull rush, it pushes the creature as far as it can in a random direction (roll 1d8; 1 indicates a push into the square closest to you, and 2 through 8 indicate the other squares, moving clockwise around the creature).
-    - Any creature pushed by the sphere must succeed on a Reflex save or fall prone. A capricious zephyr moves as long as you actively direct it (a move action for you). Otherwise, it merely stays at rest and attempts to bowl over anyone in its square. The spell ends if the distance between the sphere and you ever exceeds the spell’s range.
+  - **Movement**: 5-ft.-diameter sphere moves 30 ft./round in the direction pointed by the caster (regardless of terrain) when actively directed (move action); otherwise remains at rest and attempts to bowl over anyone in its square. Ends if distance from caster exceeds range.
+  - **Bull Rush**: Entering a creature's space stops the sphere for that round and initiates a bull rush (+6 check). On success, pushes the creature as far as possible in a random direction (1d8: 1 = square closest to caster, 2–8 = clockwise) and forces a Reflex save or fall prone.
 
 ### Castigate
 - **Source**: *Spell Compendium*, p. 44
@@ -262,8 +256,8 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: Fortitude half | **Spell Resistance**: Yes
 - **Mechanics**:
-  - This spell has no effect on creatures that cannot hear. All creatures whose alignment differs from yours on both the law–chaos and the good–evil axes take 1d4 points of damage per caster level (maximum 10d4). All creatures whose alignment differs from yours on one component take half damage, and this spell does not deal damage to those who share your alignment.
-  - Chain missile puts magic missile to shame For example, a lawful good cleric who casts this spell deals full damage to any creature that is not lawful and not good, half damage to any creature that is lawful or good (but not both), and no damage to lawful good creatures. A Fortitude saving throw reduces damage by half.
+  - **Damage by Alignment**: Deals 1d4 sonic damage/caster level (max 10d4) to creatures whose alignment differs from the caster's on both law–chaos and good–evil axes; half damage to creatures differing on one component; no damage to creatures sharing the caster's alignment (Fortitude save halves damage).
+  - **Immunity**: No effect on creatures that cannot hear.
 
 ### Cast in Stone
 - **Source**: *Spell Compendium*, p. 43
@@ -275,7 +269,8 @@
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: None and Fortitude negates; see text | **Spell Resistance**: No
 - **Mechanics**:
-  - Any creature within 30 feet that meets your gaze is permanently turned into a mindless, inert statue (as flesh to stone), unless it succeeds on a Fortitude save. You can free the victim of your own cast in stone at any time by speaking a command word you establish during the casting. Each creature within range of the gaze must attempt a saving throw against the gaze effect each round at the beginning of its turn. A creature can avert its eyes, which grants a 50% chance to avoid the gaze but in turn grants you concealment relative to it. A creature can close its eyes or turn away entirely; doing so prevents the gaze from affecting it but grants you total concealment from that creature. In addition, you can actively attempt to use the gaze as a standard action each round. To do so, you choose a target within range, and that target must attempt a saving throw. A target that is averting or shutting its eyes gains the above benefits.
+  - **Gaze Attack**: Creatures within 30 ft. meeting the caster's gaze must succeed on a Fortitude save (rolled each round at the start of their turn, or when targeted by the caster as a standard action) or be permanently turned into a mindless, inert statue (as *flesh to stone*). Caster can free victims at any time with a command word established during casting.
+  - **Averting/Closing Eyes**: Averting eyes grants a 50% chance to avoid the gaze (grants caster concealment vs. that creature); closing eyes or turning away prevents the gaze (grants caster total concealment vs. that creature).
 
 ### Catapult
 - **Source**: *Complete Scoundrel*, p. 95
@@ -287,6 +282,6 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: No | **Spell Resistance**: None
 - **Mechanics**:
-  - Propels a held nonliving object (thrown weapon, non-thrown weapon, or object) out of your hand; fails if nothing is held. Cannot propel living creatures.
+  - Propels a held nonliving object (thrown weapon, non-thrown weapon, or object) out of the caster's hand; fails if nothing is held. Cannot propel living creatures.
   - Make a ranged attack roll with a 30-ft. range increment (regardless of normal range increment). Do not add ability score modifiers to attack or damage; instead gain a competence bonus on damage equal to 1/3 caster level (max +5).
   - Objects not meant to be thrown incur the normal -4 nonproficiency penalty; non-weapon items weighing at least 1 lb. deal 1d6 base damage.

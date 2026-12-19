@@ -63,7 +63,7 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: Fortitude negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Your successful melee touch attack deals 1 point of Strength damage and 1 point of Constitution damage per two caster levels to the target (maximum of 10 points each). If you score a critical hit, the subject takes ability drain instead, but the effect is not doubled.
+  - **Effect**: Melee touch attack deals 1 Str and 1 Con damage per 2 caster levels (max 10 each); on a critical hit, deals ability drain instead (not doubled).
 
 ### Wither Limb
 - **Source**: *Spell Compendium*, p. 241
@@ -74,10 +74,9 @@
 - **Target**: Limbs of one humanoid
 - **Duration**: Permanent
 - **Mechanics**:
-  - Saving Throw: Fortitude negates
-  - Spell Resistance: Yes
-  - Uttering a rumbling phrase, you point at your foe and watch with delight as its limbs wither and twist, becoming useless.
-  - You choose to wither either the arms or the legs of a humanoid. Withered legs force a subject to fall prone while at the same time reducing the subject’s land speed to 5 feet. Withered arms make it impossible for the subject to use objects or cast spells with somatic components. A withered limb can be restored to normal by a successful dispel magic from a spellcaster of a level higher than the level of the wither limb caster.
+  - **Saving Throw**: Fortitude negates | **Spell Resistance**: Yes
+  - **Effect**: Withers target's arms (cannot use objects or cast somatic spells) or legs (falls prone, land speed reduced to 5 ft.).
+  - **Restoration**: Restored by successful *dispel magic* from a caster of higher level than the *wither limb* caster.
 
 ### Wooden Blight
 - **Source**: *Complete Champion*, p. 130
@@ -116,10 +115,11 @@
 - **Duration**: Instantaneous or 1 round/level; see text
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - When you cast this spell, an insidious rot immediately taints any wooden object or plant creature you touch. Any unattended nonmagical wooden item smaller than 6 feet in diameter, or a 3-foot-radius volume of a larger wooden object (such as a wooden door), is instantly destroyed by wood rot.
-  - In combat, you can use the spell to attempt to sunder any wooden or wooden-hafted weapon; the weapon or its wooden portion is destroyed on a successful melee touch attack. Attempting to sunder a weapon generally provokes attacks of opportunity, and wood rot has no effect on wooden or wooden-hafted weapons that strike you, even if you hold the charge.
-    - Against wooden shields or armor, you also make a melee touch attack. Such targets too large to be destroyed outright take a –1d6 penalty to their armor or shield bonus on a successful hit and are rendered unusable if the penalty exceeds the bonus. Any attack against a wooden object discharges the spell, and wooden magic items are immune to the effect of wood rot.
-    - Against plant creatures, wood rot deals 3d6 points of damage +1 point per caster level (maximum +15) on a successful attack. Against plant creatures, the spell lasts for 1 round per level, and you can make one melee touch attack per round. Once it is used to make an attack against a plant creature, wood rot cannot be used to attack or destroy wooden items.
+  - **Unattended Objects**: Instantly destroys any unattended nonmagical wooden item < 6 ft. in diameter, or a 3-ft.-radius volume of a larger wooden object (e.g., wooden door).
+  - **Weapons (Sunder)**: Melee touch attack (generally provokes attacks of opportunity) destroys a wooden or wooden-hafted weapon (or its wooden portion); has no effect on wooden weapons that strike the caster, even while holding the charge.
+  - **Shields/Armor**: Melee touch attack against wooden shields or armor too large to destroy outright imposes a `–1d6` penalty to their armor or shield bonus (rendered unusable if penalty exceeds bonus).
+  - **Object Restrictions**: Any attack against a wooden object discharges the spell; wooden magic items are immune.
+  - **Plant Creatures**: Duration becomes 1 round/level (1 melee touch attack/round), dealing `3d6 + 1/caster level` (max `+15`) damage per hit; once used to attack a plant creature, cannot be used against wooden items.
   - **Material Component**: A live termite.
 
 ### Wood Shape
@@ -145,7 +145,7 @@
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
   - Must be fired the same round; projectile is destroyed even on a miss.
-  - Passes through wood as air, negating wooden cover and wooden shield AC bonuses (target still has concealment unless you can see through wood).
+  - Passes through wood as air, negating wooden cover and wooden shield AC bonuses (target still has concealment unless the caster can see through wood).
 
 ### Wood Wose
 - **Source**: *Spell Compendium*, p. 242
@@ -157,10 +157,10 @@
 - **Duration**: 1 hour/level
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - A wood wose is a translucent green nature spirit that you can command to perform simple natural tasks. It can build a campfire, gather herbs, feed an animal companion, catch a fish, or perform any other simple task that doesn’t involve knowledge of technology. It cannot, for example, open a latched chest, since it doesn’t know how a latch works.
-    - A wood wose can perform only one activity at a time, but it repeats the same activity if told to do so. Thus, if you commanded it to gather leaves, it would continue to do so while you turned your attention elsewhere, as long as you remained within range. A wood wose has an effective Strength of 2, so it can lift 20 pounds or drag 100 pounds.
-    - It can trigger traps, but the 20 pounds of force it can exert is not enough to activate most pressure plates. It has a land speed of 15 feet and a fly speed of 15 feet (perfect). A wood wose cannot attack in any way; it is never allowed an attack roll or a saving throw. It cannot be killed, but it dissipates if it takes 6 points of damage from area attacks.
-    - If you attempt to send the wose beyond the spell’s range (measured from your current position), it ceases to exist.
+  - **Tasks**: Translucent green nature spirit performs one simple natural task at a time (e.g., building a campfire, gathering herbs, feeding an animal companion, catching fish; repeats if commanded), but cannot perform tasks requiring knowledge of technology (e.g., opening a latched chest).
+  - **Stats & Movement**: Effective Strength 2 (lifts 20 lb., drags 100 lb.; insufficient force for most pressure plates, though can trigger traps); land speed 15 ft., fly speed 15 ft. (perfect).
+  - **Combat & Durability**: Cannot attack, make attack rolls, or make saving throws; cannot be killed, but dissipates after taking 6 points of damage from area attacks.
+  - **Range**: Ceases to exist if sent beyond spell range (measured from caster's current position).
 
 ### Word of Balance
 - **Source**: *Spell Compendium*, p. 242
@@ -172,9 +172,8 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: None or Will negates; see text | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Any lawful good, chaotic good, lawful evil, or chaotic evil creature that hears a word of balance suffers ill effects according to its Hit Dice, as given below, with no saving throw. These effects are cumulative.
-  - HD Effect Equal to caster level Nauseated Up to caster level –1 Weakened, nauseated Up to caster level –5 Paralyzed, weakened, nauseated Up to caster level –10 Killed Nauseated: The creature is limited to a single move action for 1 round but can defend itself normally. Weakened: The creature’s Strength decreases by 2d6 points for 2d4 rounds. Paralyzed: The creature is paralyzed and helpless for 1d10 minutes. Killed: The creature dies if living or is destroyed if undead.
-  - If you are on your home plane when you cast this spell, every lawful good, chaotic good, lawful evil, and chaotic evil elemental and outsider within the area is instantly banished back to its home plane unless it makes a successful Will saving throw at a –4 penalty. Creatures so banished cannot return for at least 24 hours. The banishment effect occurs whether or not the creatures actually hear the word of balance, though those that do also suffer the appropriate effects (see above). Creatures whose HD exceed your caster level are unaffected by word of balance.
+  - **Targets**: LG, CG, LE, or CE creatures hearing the spell suffer cumulative effects by HD (no save; HD > CL unaffected): `HD = CL`: nauseated (1 round, single move action, can defend normally); `HD <= CL – 1`: also weakened (`-2d6` Str, `2d4` rounds); `HD <= CL – 5`: also paralyzed (helpless, `1d10` min.); `HD <= CL – 10`: also killed (living die, undead destroyed).
+  - **Banishment**: If cast on caster's home plane, all LG, CG, LE, and CE elementals and outsiders in area (whether or not they hear it) are banished to their home planes for >= 24 hours (Will `–4` negates; HD > CL unaffected).
 
 ### Word of Binding
 - **Source**: *Spell Compendium*, p. 242
@@ -186,7 +185,8 @@
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: Reflex negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You create masterwork steel manacles that attempt to bind your target. A successful Reflex save allows the target to dodge the forming manacles; otherwise it is bound at its wrists and ankles. The imprisoned creature can slip free with a DC 35 Escape Artist check or a DC 28 Strength check. The manacles have hardness 10 and hit points equal to 10 + 1 per caster level. The manacles automatically scale to fit any Medium or smaller humanoid creature. While imprisoned by the manacles, the subject cannot take any actions requiring the use of its hands and can move only 5 feet per round. The manacles come complete with an average quality lock (Open Lock DC 25).
+  - **Effect**: Masterwork steel manacles (auto-scaled to Medium or smaller humanoid) bind target's wrists and ankles on a failed Reflex save (cannot take hand actions, max 5 ft./round movement).
+  - **Escape / Stats**: Hardness 10, hp `10 + 1/caster level`; Escape Artist DC 35, Strength DC 28, or Open Lock DC 25 (average lock).
 
 ### Word of Chaos
 - **Source**: *Player's Handbook*, p. 303
@@ -217,7 +217,7 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - Creates a demiplane (`100-ft. radius`, growing `1 ft./week`). You set atmosphere, water, temperature, and general terrain (stone and dirt only; no esoteric materials, life/vegetation, constructed objects, lingering magic, or altered time trait).
+  - Creates a demiplane (`100-ft. radius`, growing `1 ft./week`). Caster sets atmosphere, water, temperature, and general terrain (stone and dirt only; no esoteric materials, life/vegetation, constructed objects, lingering magic, or altered time trait).
   - Recasting on the demiplane increases its radius by `+100 ft.` per casting.
   - **Truename Component**: Speak the truename of the created place (`Truespeak DC 50`).
   - **XP Cost**: `1,000 XP`.
@@ -270,7 +270,7 @@
 - **Target**: You
 - **Duration**: 1 round/level (D)
 - **Mechanics**:
-  - Any creature striking you with its body or a handheld weapon takes 1d6 points of sonic damage +1 point per caster level. If a creature has spell resistance, it applies to this damage. Weapons with reach, such as longspears, do not endanger their users in this way. You cannot use this spell to deal damage to another target (for instance, with an unarmed attack or by forcing the whispers against a target). Only if another creature touches you does the effect deal damage.
+  - **Effect**: Creature striking caster with its body or a non-reach handheld weapon takes `1d6 + 1/caster level` sonic damage (SR applies); reach weapons (e.g., longspear) and caster-initiated attacks/touches do not trigger damage.
 
 ### Wrack
 - **Source**: *Spell Compendium*, p. 243; *Spell Compendium Errata*, p. 1
@@ -282,7 +282,7 @@
 - **Duration**: 1 round/level + 3d10 minutes; see text
 - **Saving Throw**: Fortitude negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - This spell causes your target to experience excruciating pain. For the duration of the spell, the subject falls prone and is blinded and helpless. Even when the spell ends, the subject is still shaken for 3d10 minutes.
+  - **Effect**: Target falls prone, blinded, and helpless for `1 round/level`, then remains shaken for `3d10` minutes after the spell ends.
 
 ### Wrack Earth
 - **Source**: *Player's Handbook II*, p. 128

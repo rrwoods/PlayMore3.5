@@ -32,8 +32,8 @@
 - **Duration**: 1 round/level
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You create a ribbonlike, weightless, unbreakable bridge. A dark way must be anchored at both ends to solid objects, but otherwise can be at any angle. Like a [wall of force](spells-wallofdi-wallofsal.md#wall-of-force), it must be continuous and unbroken when formed. It is typically used to cross a chasm or a hazardous space. Creatures can move on a dark way without penalty, since it is no more slippery than a typical dungeon floor. A dark way can support a maximum of 200 pounds per caster level.
-  - Creatures that cause the total weight on a dark way to exceed this limit fall through it as if it weren’t there. You never fall through a dark way unless your own weight exceeds the spell’s maximum capacity.
+  - **Effect**: Creates a weightless, unbreakable bridge of force (must be anchored at both ends to solid objects, at any angle; continuous and unbroken when formed). Creatures move on it without penalty.
+  - **Weight Limit**: Supports up to 200 lb per caster level; creatures causing total weight to exceed this limit fall through as if it were not there (the caster never falls through unless the caster's own weight exceeds the limit).
 
 ### Darsson's Chilling Chamber
 - **Source**: *Shining South*, p. 45
@@ -82,7 +82,8 @@
 - **Duration**: 1 hour/level
 - **Saving Throw**: Will negates (object) | **Spell Resistance**: Yes (object)
 - **Mechanics**:
-  - You transform the water in a flask so that it is capable of storing a spell in the manner of a potion. On your next turn, you or another spellcaster can cast a spell into the water, transforming the water into a potion of the appropriate type. Only spells suitable for making potions can be used this way. The person casting the spell to be stored must spend XP as if a potion were being created with the Brew Potion feat.
+  - **Effect**: Transforms water in a flask to store a spell like a potion; on the caster's next turn, the caster or another spellcaster can cast a potion-eligible spell into the water to complete the potion.
+  - **XP Cost**: The spellcaster storing the spell must spend XP as if creating a potion with the Brew Potion feat.
 
 ### Darts of Life
 - **Source**: *Complete Champion*, p. 118; *Complete Champion Errata*, p. 7
@@ -94,7 +95,7 @@
 - **Duration**: 1 minute/level
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Creates 10 darts of light orbiting your head. Launch 1/round as a free action, up to 3/round as a standard action, or all remaining darts as a full-round action at designated allies within range.
+  - Creates 10 darts of light orbiting the caster's head. Launch 1/round as a free action, up to 3/round as a standard action, or all remaining darts as a full-round action at designated allies within range.
   - Each dart heals 1d8 points of damage (as a *cure* spell). Against undead, deals 1d8 positive energy damage per dart; requires a ranged touch attack per dart and allows spell resistance.
 
 ### Dawn
@@ -119,7 +120,8 @@
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: Reflex partial | **Spell Resistance**: Yes
 - **Mechanics**:
-  - All creatures in the area glow with light equivalent to a torch for the duration of the spell, making hiding difficult and even revealing the location of invisible creatures. (Invisible creatures are still considered to have concealment.) In addition, undead and creatures within the area that have light sensitivity or light blindness take 1d6 points of damage, +1 point of damage per caster level (maximum +5). A successful Reflex save halves this damage.
+  - **Illumination**: All creatures in the area glow with torch-equivalent light for the duration, making hiding difficult and revealing the location of invisible creatures (invisible creatures still have concealment).
+  - **Damage**: Undead and creatures with light sensitivity or light blindness in the area take `1d6 + 1/caster level` damage (max `+5`; Reflex half).
 
 ### Dawn Shroud
 - **Source**: *Champions of Valor*, p. 54
@@ -131,7 +133,7 @@
 - **Duration**: 10 minutes/level (D)
 - **Saving Throw**: Will half; see text | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Radiates *daylight* (suppress/restore 1/round as free action if cast on self). Oozes and undead take 1d6 damage when cast and at the start of each of your turns within 60 ft. bright light (1 damage within 60–120 ft. shadowy light). Oozes/undead touching or hitting target with natural/unarmed attack take 1d6 + 1/CL damage (max 1d6+15; Will half).
+  - Radiates *daylight* (suppress/restore 1/round as free action if cast on self). Oozes and undead take 1d6 damage when cast and at the start of each of the caster's turns within 60 ft. bright light (1 damage within 60–120 ft. shadowy light). Oozes/undead touching or hitting target with natural/unarmed attack take 1d6 + 1/CL damage (max 1d6+15; Will half).
 
 ### Daylight
 - **Source**: *Player's Handbook*, p. 216
@@ -191,7 +193,8 @@
 - **Duration**: 10 minutes/level (D)
 - **Saving Throw**: Will negates (harmless) or Will disbelief (if interacted with); see text | **Spell Resistance**: Yes
 - **Mechanics**:
-  - This spell flawlessly disguises the spoor left by the subjects, concealing their tracks, scent, and other signs of their passage with an illusion that defeats even the senses of taste and touch. Any creature making a Search check, using the scent ability, or using the Survival skill to track a creature affected by this spell interacts with the illusion and can make a Will save to disbelieve. Creatures that succeed on the save can detect the subjects normally. Creatures merely passing through an area the subjects passed through do not count as interacting with the illusion. Targets of this spell can make a Will save to negate it, and spell resistance applies.
+  - **Effect**: Disguises subjects' spoor (tracks, scent, and other signs of passage) with an illusion defeating taste and touch.
+  - **Disbelief**: Creatures making a Search check, using scent, or using Survival to track an affected creature interact with the illusion and gain a Will save to disbelieve (mere passersby do not interact).
   - **Material Component**: A pinch of some odoriferous spice.
 
 ### Deadfall
@@ -204,7 +207,9 @@
 - **Duration**: Instantaneous; see text
 - **Saving Throw**: Reflex partial; see text | **Spell Resistance**: No
 - **Mechanics**:
-  - Pick a point on the ground as the center of the radius and bottom of the cylinder. Deadfall creates a tangled mass of huge branches, logs, and fallen trees on the ground. The deadfall immediately collapses in on itself with terrific force and noise. Creatures and objects in the area take 1d6 points of damage per caster level (maximum 20d6). In addition, creatures in the area must succeed on a Reflex save or be knocked prone. Once you cast the spell, a considerable volume of dead wood remains behind. This pile of brush is 5 feet high, with a 20-foot radius, and it counts as dense rubble (DMG 90).
+  - **Effect**: Choose a point on the ground as the center and bottom of the cylinder; creates a collapsing mass of dead wood dealing `1d6/caster level` damage (max `20d6`) to creatures and objects in the area.
+  - **Condition**: Creatures in the area must succeed on a Reflex save or be knocked prone.
+  - **Aftermath**: Leaves a 5-ft.-high, 20-ft.-radius pile of brush that counts as dense rubble (DMG 90).
 
 ### Deadly Lahar
 - **Source**: *Complete Mage*, p. 101
@@ -216,7 +221,8 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: Reflex partial | **Spell Resistance**: No
 - **Mechanics**:
-  - You create a liquid landslide of moltenhot volcanic material. All creatures in the area of the spell take 10d6 points of fire damage. Additionally, those creatures are coated in a thick layer of the viscous substance, slowing them (as the slow spell) for the next 3 rounds and dealing an additional 5d6 points of fire damage per round. A successful Reflex save reduces the initial damage by half and prevents the slow effect and the additional damage.
+  - **Damage & Condition**: Deals `10d6` fire damage to all creatures in the area and coats them in viscous material, slowing them (as *slow*) for 3 rounds and dealing `5d6` additional fire damage per round.
+  - **Save**: Successful Reflex save halves initial damage and negates both the *slow* effect and ongoing fire damage.
 
 ### Deadly Sunstroke
 - **Source**: *Complete Mage*, p. 101; *Complete Mage Errata*, p. 1
@@ -228,8 +234,8 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: Fortitude partial | **Spell Resistance**: Yes
 - **Mechanics**:
-  - This spell creates waves of overwhelming heat that deal 1d6 points of fire damage per caster level, maximum 25d6. Undead and plants take +50% damage. Any living creature damaged by this spell becomes fatigued. A successful Fortitude save halves the damage and negates the fatigue.
-  - If you cast this spell in any locale where the temperature exceeds 90 degrees Fahrenheit, the spell instead deals 1d8 points of fire damage per caster level (maximum 25d8) and makes living creatures exhausted. A successful Fortitude save halves the damage and negates the exhaustion.
+  - **Damage & Condition**: Deals `1d6/caster level` fire damage (max `25d6`; undead and plants take `+50%` damage) and fatigues damaged living creatures (Fortitude halves damage and negates fatigue).
+  - **Hot Environment (>90° F)**: Deals `1d8/caster level` fire damage (max `25d8`) and exhausts damaged living creatures instead (Fortitude halves damage and negates exhaustion).
 
 ### Deafening Blast
 - **Source**: *Complete Mage*, p. 101
@@ -241,8 +247,8 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: Fortitude partial | **Spell Resistance**: Yes
 - **Mechanics**:
-  - All creatures in the area are permanently deafened. A successful Fortitude save reduces the duration of the deafness to 1 round.
-  - If a subject is already under the effect of painful echoes (page 112) when attacked by deafening blast, the two spells interact to create a greater effect. In addition to being deafened on a failed save, the subject is stunned for 1 round.
+  - **Effect**: Permanently deafens all creatures in the area (Fortitude reduces deafness to 1 round).
+  - **Synergy**: Creatures already affected by *painful echoes* (page 112) are also stunned for 1 round on a failed save.
 
 ### Deafening Breath
 - **Source**: *Draconomicon*, p. 78
@@ -254,7 +260,7 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: See text | **Spell Resistance**: No
 - **Mechanics**:
-  - As [*breath weapon admixture*](spells-boner-bril.md#breath-weapon-admixture), adding sonic damage equal to your normal breath weapon damage and permanently deafening creatures that fail their saving throws against your breath.
+  - As [*breath weapon admixture*](spells-boner-bril.md#breath-weapon-admixture), adding sonic damage equal to the caster's normal breath weapon damage and permanently deafening creatures that fail their saving throws against the breath.
   - Has no effect within an area of magical *silence*.
 
 ### Deafening Clang
@@ -267,7 +273,7 @@
 - **Duration**: 1 round
 - **Saving Throw**: Fortitude partial; see text | **Spell Resistance**: No
 - **Mechanics**:
-  - You empower the touched weapon with magic that causes it to emit a loud clang when it is struck against a hard surface, such as a floor, wall, or creature. The weapon deals 1d6 points of sonic damage with each successful hit, and any creature struck by the weapon must succeed on a Fortitude saving throw or be deafened for 1 minute.
+  - **Effect**: Touched weapon deals `+1d6` sonic damage on each hit, and any creature struck must succeed on a Fortitude save or be deafened for 1 minute.
 
 ### Death Armor
 - **Source**: *Spell Compendium*, p. 60
@@ -278,6 +284,6 @@
 - **Target**: You
 - **Duration**: 1 round/level
 - **Mechanics**:
-  - The black flames created by this spell injure creatures that contact them. Any The deadfall spell crushes the life fromits victims creature striking you with its body or handheld weapons takes 1d4 points of damage +1 point per two caster levels (maximum +10). If the creature has spell resistance, it applies to the damage. Weapons with reach, such as longspears, do not endanger their users in this way.
+  - **Effect**: Any creature striking the caster with its body or handheld weapons takes `1d4 + 1/2 caster levels` damage (max `+10`; SR applies). Reach weapons (such as longspears) do not endanger their users.
   - **Material Component**: Paste made from ground bones.
   - **Focus**: An onyx worth 50 gp.

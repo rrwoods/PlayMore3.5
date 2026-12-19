@@ -96,11 +96,10 @@
 - **Duration**: 1 minute/level
 - **Saving Throw**: Will negates (object) | **Spell Resistance**: Yes (object)
 - **Mechanics**:
-  - You gain an enhanced awareness of magical writing within range. Magical writing such as a glyph of warding, explosive runes, sepia snake sigil, or symbol is covered by a blue nimbus of light (which sheds light equal to a candle). This effect reveals the location of the writing without triggering it.
-    - For every source of magical writing, you can make a dispel check (1d20 + your caster level, maximum +10) against a DC equal to 11 + the writing’s caster level. If you are successful, the magical writing is suppressed for 1 minute per caster level.
-    - You and other creatures could then read a book warded by explosive runes, or open a drawer guarded by a glyph of warding, or pass through a doorway protected by a symbol without effect.
-    - This spell covers and negates any active or triggered magical writing (such as a quickly scribed symbol of fear or a triggered symbol of death), although creatures that have already succumbed to the effect of the writing are unaffected.
-    - Once this spell ends, all magical writing in the area can be triggered normally, and active or triggered writings resume their function if they have any duration left.
+  - **Detection**: Covers magical writing within range (e.g., *glyph of warding*, *explosive runes*, *sepia snake sigil*, *symbol*) in a blue nimbus shedding candle-equivalent light, revealing its location without triggering it.
+  - **Suppression**: For each source of magical writing, the caster may make a dispel check (`1d20 + caster level`, max `+10`) against DC `11 + writing's CL`; success suppresses it for `1 min./level` (creatures may read/open/pass without triggering).
+  - **Active/Triggered Writing**: Covers and negates active or triggered magical writing (e.g., quickly scribed *symbol of fear*, triggered *symbol of death*), though creatures already affected remain affected.
+  - **Expiration**: When the spell ends, suppressed writing can be triggered normally and active/triggered writing resumes any remaining duration.
 
 ### Suppress Legacy
 - **Source**: *Weapons of Legacy*, p. 18
@@ -125,8 +124,8 @@
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: See text | **Spell Resistance**: No
 - **Mechanics**:
-  - Make a caster level check against DC 11 + meldshaper level (or item's CL) to suppress all magical properties of a single magic item or soulmeld for the duration (as [*dispel magic*](spells-dispelli-disto.md#dispel-magic) targeted on an object, except duration and essentia investment; does not affect ongoing spell effects on items).
-  - **Essentia**: +2 insight bonus on the caster level check per point of essentia invested. If the spell fails to affect the target, invested essentia immediately returns to your pool.
+  - **Effect**: Caster level check vs. DC `11 + meldshaper level` (or item's CL) suppresses all magical properties of one magic item or soulmeld for the duration (as [*dispel magic*](spells-dispelli-disto.md#dispel-magic) targeted on an object, except duration and essentia investment; does not affect ongoing spell effects on items).
+  - **Essentia**: `+2 insight bonus` on the caster level check per point of essentia invested; if the spell fails to affect the target, invested essentia immediately returns to the caster's pool.
 
 ### Suppress Requirement
 - **Source**: *Eberron Campaign Setting*, p. 116
@@ -146,7 +145,8 @@
 - **Target**: You
 - **Duration**: 10 minutes/level
 - **Mechanics**:
-  - Your steps are sure and true, even on the narrowest ledges. You gain a +10 competence bonus on Balance, Climb, Jump, and Tumble checks. In addition, you do not lose your Dexterity bonus to AC when balancing or climbing.
+  - **Skill Bonus**: `+10 competence bonus` on Balance, Climb, Jump, and Tumble checks.
+  - **Defense**: The caster does not lose Dexterity bonus to AC when balancing or climbing.
 
 ### Surefooted Stride
 - **Source**: *Spell Compendium*, p. 216
@@ -158,7 +158,8 @@
 - **Duration**: 1 minute/level
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - You can move through [difficult terrain](../../mechanics/movement/tactical-movement.md#4-hampered-movement) at full speed for the duration of this spell, and you can even run, charge, and tumble through such terrain as though it were clear terrain. You also gain a +2 competence bonus on Climb checks.
+  - **Movement**: Move through [difficult terrain](../../mechanics/movement/tactical-movement.md#4-hampered-movement) at full speed; may run, charge, and tumble through difficult terrain as if it were clear terrain.
+  - **Skill Bonus**: `+2 competence bonus` on Climb checks.
 
 ### Surefooted Stride, Mass
 - **Source**: *Spell Compendium*, p. 216
@@ -179,8 +180,8 @@
 - **Duration**: 1 min./level
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - Protects you (not carried items) against one specified natural or nonmagical condition that would ordinarily cause certain death (not spells or creature actions).
-  - Take no damage or discomfort while spell lasts; full normal effects apply if still exposed when duration ends.
+  - **Protection**: Protects the caster (not carried items) against one specified natural or nonmagical condition that would ordinarily cause certain death (not spells or creature actions).
+  - **Effect**: Takes no damage or discomfort while active; full normal effects apply if still exposed when duration ends.
   - **Material Component**: An ointment of peach syrup and cinnabar.
 
 ### Sure Strike
@@ -193,7 +194,7 @@
 - **Duration**: 1 round or until discharged
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - Cast immediately before making an attack roll; grants a +1 insight bonus per three caster levels on your next attack roll.
+  - **Effect**: Cast immediately before making an attack roll; grants a `+1 insight bonus` per 3 caster levels on the caster's next attack roll.
 
 ### Surge of Fortune
 - **Source**: *Complete Champion*, p. 128
@@ -204,8 +205,8 @@
 - **Target**: You
 - **Duration**: 1 round/level or until discharged
 - **Mechanics**:
-  - Gain a +2 luck bonus on attack rolls, damage rolls, saving throws, skill checks, ability checks, spell penetration checks, and to AC.
-  - Before duration expires, as an immediate action, you can treat your next attack roll, saving throw, skill check, ability check, or spell penetration check within 1 round as a natural 20 (critical hits still require normal confirmation); ends spell immediately.
+  - **Bonus**: `+2 luck bonus` on attack rolls, damage rolls, saving throws, skill checks, ability checks, spell penetration checks, and to AC.
+  - **Discharge**: Before duration expires, as an immediate action, the caster may treat the next attack roll, saving throw, skill check, ability check, or spell penetration check within 1 round as a natural 20 (critical hits still require normal confirmation); ends spell immediately.
 
 ### Suspend Disease
 - **Source**: *Book of Vile Darkness*, p. 106
@@ -230,7 +231,8 @@
 - **Duration**: 24 hours or until discharged, then 6 rounds; see text
 - **Saving Throw**: None (object) | **Spell Resistance**: No (object)
 - **Mechanics**:
-  - When you touch the object and give the command word you designate, the object becomes the subject of a silence spell. The effect of the silence spell moves with the object and lasts for 6 rounds.
+  - **Trigger**: When touched by the caster and spoken the designated command word, the object becomes the subject of a *silence* effect.
+  - **Effect**: The *silence* effect moves with the object and lasts for 6 rounds.
   - **Material Component**: A feather and a handful of gem dust worth 50 gp.
 
 ### Suspension
@@ -282,4 +284,5 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: Fortitude negates | **Spell Resistance**: No
 - **Mechanics**:
-  - This spell causes stagnant swamp water to flood the target’s lungs. If the target is unable to breathe water, it must cough it out. If it makes the save, then this expulsion is done with little effort. If it fails the save, the creature falls prone in a coughing fit for 1d6 rounds and is helpless during that time. Furthermore, on a failed save, the subject contracts [filth fever](../../mechanics/disease.md#6-typical-diseases-table-82-dmg-p-292). Creatures able to breathe water must make the Fortitude save in order to avoid the disease, but are otherwise unaffected.
+  - **Non-Water-Breathers**: Floods target's lungs with stagnant swamp water; on a failed Fortitude save, target falls prone and is helpless in a coughing fit for `1d6` rounds and contracts [filth fever](../../mechanics/disease.md#6-typical-diseases-table-82-dmg-p-292) (successful save expels water with no penalty).
+  - **Water-Breathers**: Must still make the Fortitude save to avoid contracting filth fever, but are otherwise unaffected.

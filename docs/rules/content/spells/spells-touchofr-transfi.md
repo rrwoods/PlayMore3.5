@@ -7,8 +7,8 @@
 - **Target**: You
 - **Duration**: 1 minute
 - **Mechanics**:
-  - Allows your lay on hands ability to cure 1 point of ability damage per caster level (split among creatures as desired).
-  - Each point of ability damage cured subtracts 1 from your effective paladin level for determining hit points healed by lay on hands for the rest of the day.
+  - **Effect**: Allows the caster's lay on hands ability to cure `1` point of ability damage per caster level (split among creatures as desired).
+  - **Cost**: Each point of ability damage cured subtracts 1 from effective paladin level for determining hit points healed by lay on hands for the rest of the day.
 
 ### Touch of the Blackened Soul
 - **Source**: *Dragon Magic*, p. 73
@@ -20,7 +20,7 @@
 - **Duration**: 3 rounds or until ended
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - Your spells gain the `[Evil]` descriptor, and any spell you cast of 3rd level or lower deals `+50%` damage to good-aligned creatures.
+  - **Effect**: Caster's spells gain the `[Evil]` descriptor, and any spell of 3rd level or lower cast by the caster deals `+50%` damage to good-aligned creatures.
   - **Augment**: If a sorcerer, sacrifice one sorcerer spell slot of 5th to 9th level to raise the maximum affected spell level to (sacrificed slot level `- 1`).
   - **Special**: An evil-aligned caster of the dragonblood subtype can end this spell's duration as a swift action to activate *protection from good* (self only, normal duration).
 
@@ -34,9 +34,8 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: Fortitude partial or Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Your melee touch attacks channel negative energy that disrupts the life force of living creatures, dealing 10d6 points of damage. You can use this melee touch attack up to one time per three levels.
-  - Any target that has one or more negative levels also takes 1d6 points of Strength drain; a successful Fortitude save negates this secondary effect.
-  - An undead creature you touch takes no damage or Strength drain, but it must make a successful Will save or be controlled by you (as if you had cast control undead) for 1 round per level. You can't control more than one undead creature in this fashion (a second use frees the first controlled undead), and any undead with HD of more than twice your caster level is unaffected.
+  - **Living Targets**: Melee touch attacks (up to 1 per 3 caster levels) deal `10d6` negative energy damage; any target with 1+ negative levels also takes `1d6` Strength drain (Fortitude negates drain).
+  - **Undead Targets**: Take no damage or Str drain, but must make a Will save or be controlled as *control undead* for `1 round/level` (max 1 controlled undead at a time—a second use frees the first; undead with HD `> 2 × caster level` are unaffected).
 
 ### Touch of Vecna
 - **Source**: *Complete Mage*, p. 120
@@ -48,8 +47,8 @@
 - **Duration**: 1 round and permanent
 - **Saving Throw**: Fortitude partial | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Your touch bestows negative energy on the target, dealing 1d8 points of damage +1 point per caster level (maximum +10) and rendering it shaken for 1 round. (Creatures immune to fear aren't shaken but are still subject to the spell's other effects.) Additionally, the target is permanently paralyzed if it fails a Fortitude save.
-  - Creatures paralyzed in this fashion appear dead, though a DC 20 Spot check or a DC 15 Heal check reveals that they still live. Dispel magic doesn't help a creature paralyzed by this spell, though remove paralysis or any effect that can remove a curse can free the victim.
+  - **Damage & Fear**: Melee touch deals `1d8 + 1/caster level` (max `+10`) negative energy damage and renders target shaken for 1 round (fear-immune creatures are not shaken but still suffer other effects).
+  - **Paralysis**: Failed Fortitude save permanently paralyzes target (appears dead; DC 20 Spot or DC 15 Heal reveals it lives). *Dispel magic* cannot remove paralysis; *remove paralysis* or any curse-removing effect frees the victim.
 
 ### Touch of Years
 - **Source**: *Complete Mage*, p. 120
@@ -61,10 +60,9 @@
 - **Duration**: 1 day/level
 - **Saving Throw**: Fortitude negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Your touch deals 3 points of drain to the subject's Strength, Dexterity, and Con-stitution scores; a successful Fortitude save negates this effect and prevents any further harm.
-  - If the subject fails its initial saving throw, it takes another 3 points of drain to its Strength, Dexterity, and Constitution scores each day thereafter as long as the spell lasts. A successful Fortitude save negates this drain, but doesn't end the spell's duration. The ability drain from this spell can be eliminated as normal, but doing this doesn't end the spell's duration.
-  - If you cast this spell on a creature while another casting of touch of years is already in effect on it, the second spell doesn't deal ability drain. Instead, a failed initial Fortitude save renders the creature permanently deafened and blinded. These conditions can be removed by normal means (such as remove blindness/deafness), but doing this has no effect on the ability drain.
-  - This spell can't be dispelled, but any effect that would remove a curse allows the spellcaster a caster level check (DC 11 + your caster level) to end the spell's duration. This doesn't restore any ability score points already lost.
+  - **Initial & Ongoing Drain**: Melee touch deals `3` points of drain to Str, Dex, and Con (Fortitude negates and prevents further harm); on a failed initial save, target takes another `3` points of Str, Dex, and Con drain each day for the duration (daily Fortitude save negates that day's drain without ending the spell; healing the drain does not end the spell).
+  - **Stacking**: Casting on a creature already affected by *touch of years* deals no drain, instead permanently deafening and blinding it on a failed initial Fortitude save (removable normally without affecting the drain).
+  - **Removal**: Cannot be dispelled; any curse-removing effect allows a CL check (DC `11 + caster level`) to end the duration (does not restore lost ability points).
 
 ### Touchstone Lightning
 - **Source**: *Planar Handbook*, p. 106
@@ -97,7 +95,7 @@
 - **Target**: You
 - **Duration**: 1 round/level
 - **Mechanics**:
-  - You draw on the oak’s strength to improve your ability to intimidate your enemies. You gain a +10 competence bonus on Intimidate checks and a +2 enhancement bonus to Strength.
+  - **Bonus**: Grants `+10 competence bonus` on Intimidate checks and `+2 enhancement bonus` to Strength.
 
 ### Towering Thunderhead
 - **Source**: *Complete Mage*, p. 120
@@ -109,8 +107,8 @@
 - **Duration**: 3 rounds (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - This spell creates an enormous mass of dark clouds that provide concealment as fog cloud. Powerful and contrary currents of wind inside the cylinder have the effect of a wind wall spell. Movement within the cylinder is hampered; entering an affected square costs 2 squares of movement. You can see and move normally within your own towering thunderhead spell (though your ranged attacks are hindered as much as anyone else's).
-  - Any sonic or electricity spell of 7th level or lower cast by a creature within a towering thunderhead is automatically empowered (as if affected by the Empower Spell feat, but with no adjustment to the spell's level or casting time). Spells already affected by Empower Spell don't gain this benefit.
+  - **Obscurement & Wind**: Dark clouds provide concealment as *fog cloud*, with *wind wall* currents inside; entering an affected square costs 2 squares of movement. The caster sees and moves normally within the cylinder (ranged attacks are still hindered normally).
+  - **Metamagic**: Any sonic or electricity spell of 7th level or lower cast by a creature inside is automatically empowered (as Empower Spell, no slot/casting time change; does not stack with Empower Spell).
 
 ### Toxic Tongue
 - **Source**: *Complete Mage*, p. 120
@@ -122,10 +120,9 @@
 - **Duration**: 1 minute/level
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - You gain the ability to create a virulent poison in your mouth. You can then either spit the poison at a foe or apply it to a weapon. In either case, a Fortitude save negates each instance of damage, as normal for poison.
-  - Spitting the poison at a foe requires a standard action and a successful ranged touch attack; the range is 30 feet. In this form, the poison deals 1d3 points of Constitution damage as its initial and secondary damage.
-  - Applying the poison to a weapon requires a swift action (and requires you to touch the weapon). This form of the poison deals 1d6 points of Constitution damage as its initial and secondary damage. You can apply the poison either to a manufactured or natural weapon, including your own bite attack (if you have one). The poison remains on your weapon until you make a successful attack or until the spell's duration ends, whichever comes first.
-  - Each dose of poison you create reduces the remaining duration of the spell by 1 minute. The poison has no effect if ingested.
+  - **Spit**: Standard action ranged touch attack (30 ft.) dealing `1d3` initial and secondary Con damage (Fortitude negates each).
+  - **Weapon Coating**: Swift action (touching weapon, manufactured or natural including bite) dealing `1d6` initial and secondary Con damage (Fortitude negates each); lasts until a successful attack or spell ends.
+  - **Duration Cost & Limits**: Each dose created reduces remaining spell duration by 1 minute; poison has no effect if ingested.
 
 ### Toxic Weapon
 - **Source**: *Player's Handbook II*, pp. 126–127
@@ -150,7 +147,7 @@
 - **Duration**: 1 hour/level
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - While this spell is in effect, the affected animal gains a number of additional tricks equal to half your caster level (maximum five). This spell does not modify an animal’s attitude toward you, nor does it guarantee that an animal will cooperate when instructed to perform the newly learned tricks.
+  - **Effect**: Affected animal gains additional tricks equal to `1/2 caster level` (max 5); does not modify attitude toward the caster or guarantee cooperation.
 
 ### Trait Removal
 - **Source**: *Serpent Kingdoms*, p. 158
@@ -162,7 +159,7 @@
 - **Duration**: 1 hour/level
 - **Saving Throw**: Fortitude negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Temporarily removes one extraordinary or supernatural ability of your choice from the target. Does not affect constructs, oozes, or undead.
+  - **Effect**: Temporarily removes one extraordinary or supernatural ability of the caster's choice from the target; does not affect constructs, oozes, or undead.
   - **Material Component**: A pinch of ash.
 
 ### Trance
@@ -175,7 +172,7 @@
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - You place yourself in a deep trance, during which you cannot move, speak, or take any action. In the trance, you are highly attuned to the powers and forces in the immediate area. You can sense certain magical creatures and effects within the spell's area. Each round you remain in the trance, you feel the presence of any one lesser spirit, greater spirit, curse, permanent magical effect, or haunting within the spell's area. You can determine the general type of thing contacted (such as natural spirit, evil haunting), but cannot communicate with it in any way or gain any other information about it. Using this spell does give you enough information to subsequently cast *commune with lesser spirit* or a similar spell to communicate with the spirit you desire to contact.
+  - **Effect**: Caster enters a deep trance (cannot move, speak, or take actions) and senses one lesser spirit, greater spirit, curse, permanent magical effect, or haunting in the area per round, learning its general type (e.g., natural spirit, evil haunting) but not communicating or gaining other details (suffices to target *commune with lesser spirit*).
 
 ### Trance, Mass
 - **Source**: *Masters of the Wild*, p. 91
@@ -187,7 +184,7 @@
 - **Duration**: Concentration
 - **Saving Throw**: Will negates (see text) | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Subjects do nothing but watch you (same save rules as [*mass calm*](spells-callfo-cata.md#calm-mass)). Attackers gain +2 on attack rolls against entranced creatures, which breaks the spell on that creature.
+  - **Effect**: Subjects do nothing but watch the caster (same save rules as [*mass calm*](spells-callfo-cata.md#calm-mass)); attackers gain `+2` on attack rolls against entranced creatures, breaking the spell on that creature.
 
 ### Trance of the Verdant Domain
 - **Source**: *Dragon Magic*, p. 74
@@ -199,7 +196,7 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Target is fascinated for `3` rounds and takes a `-2` penalty on saves against mind-affecting effects you create.
+  - **Effect**: Target is fascinated for `3` rounds and takes a `-2` penalty on saves against mind-affecting effects created by the caster.
   - **Special**: A green dragon capable of casting 6th-level sorcerer spells can cast this spell as a swift action.
 
 ### Transcend Mortality
@@ -212,14 +209,8 @@
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - Transcend mortality was created as a lastditch effort, a spell to use when all other options have failed. For the duration of the spell, you are all but indestructible. You gain the following benefits:
-  - * Damage reduction 30/epic.
-  - * Spell resistance equal to 21 + you caster level.
-  - * Acid, cold, electricity, fire, and sonic resistance 50.
-  - * Immunity to ability damage, disease, energy drain, poison, and death effects.
-  - * +10 enhancement bonus on all saving throws.
-  - * You do not need to eat, drink, or breathe.
-  - Although this spell makes you effectively unkillable for the duration, that comes at a horrific price. You gain these benefits by using up all your remaining life force. When the spell ends, you are instantly slain and reduced to a pile of dust (as disintegrate). This effect allows no save and can't be prevented by any means, though you can be resurrected normally afterward.
+  - **Defenses**: Grants DR `30/epic`, SR `21 + caster level`, energy resistance `50` (acid, cold, electricity, fire, sonic), immunity to ability damage, disease, energy drain, poison, and death effects, `+10 enhancement bonus` on all saves, and no need to eat, drink, or breathe.
+  - **Cost**: When the spell ends, the caster is instantly slain and reduced to dust as *disintegrate* (no save, cannot be prevented by any means, though normal resurrection works).
 
 ### Transcribe Symbol
 - **Source**: *Spell Compendium*, p. 221
@@ -231,10 +222,9 @@
 - **Duration**: 10 minutes or until discharged
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - You place a protective spell upon your hand that allows you to touch an untriggered magic sigil (such as a glyph of warding or a symbol of death) without setting it off. The touched sigil is removed from its location and held as magical potential on your hand, as though it were a touch spell.
-    - To pick up a sigil in this manner, you must make a successful caster level check (DC 20 + the target glyph’s spell level). Failure indicates that you have triggered the glyph or symbol. If you successfully transfer the sigil to your hand, you can use a standard action to place it on a surface (not a creature) of the sort on which it can normally be scribed.
-    - The transferred sigil works normally thereafter and retains all its original triggering conditions, although its current location might make its triggers difficult or impossible to achieve. You can maintain the magic sigil on your hand as long as you concentrate.
-    - If your concentration lapses or the spell duration expires while the sigil is thus stored as potential, it immediately triggers upon you (and only you), even if you normally would not meet its trigger conditions. The effect has the same saving throw and spell resistance as the original spell did. The only safe way to rid yourself of the stored sigil is to place it upon a suitable surface.
+  - **Transfer**: Caster's hand can touch an untriggered magic sigil (e.g., *glyph of warding*, *symbol of death*); CL check (DC `20 + sigil's spell level`) removes and stores it on the hand as a touch spell (failure triggers the sigil).
+  - **Placement & Concentration**: Standard action places the stored sigil onto a valid surface (not a creature), retaining original triggers; maintaining it requires concentration.
+  - **Expiration**: If concentration lapses or duration expires while stored, the sigil triggers immediately upon the caster alone (same save and SR as original), even if trigger conditions aren't met.
   - **Focus**: A piece of slate that has been scoured bare and smooth on one side.
 
 ### Transcribe Symbol Tree Healing
@@ -253,12 +243,9 @@
 - **Duration**: 10 minutes or until discharged
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - You place a protective spell upon your hand that allows you to touch an untriggered magic sigil (such as a glyph of warding or a symbol of death) without setting it off. The touched sigil is removed from its location and held as magical potential on your hand, as though it were a touch spell. To pick up the spell in this manner, you must make a successful caster level check (DC 20 + spell level).
-    - Failure indicates that you have triggered the glyph or symbol. If you successfully transfer the sigil to your hand, you can use a standard action to place it on a surface (not a creature) of the sort on which it can normally be scribed.
-    - The transferred sigil works normally thereafter and retains all its original triggering conditions, although its current location might make its triggers difficult or impossible to achieve. You can maintain the magic sigil on your hand as long as you concentrate.
-    - If your concentration lapses or the spell duration expires while the sigil is thus stored as potential, it immediately triggers upon you (and only you), even if you normally would not meet its trigger conditions. The effect has the same saving throw and spell resistance aspects as the original spell did. The only safe way to rid yourself of the stored spell it to place it upon a suitable surface.
-    - Focus: A piece of slate that has been scoured bare and smooth on one side. Thorn spray what occurs outside the tree. Minor physical damage to the tree does not harm you, but its partial destruction (to the extent that you no longer fit within it) expels you and deals you 5d6 points of damage.
-    - If the tree is totally destroyed (by a forest fire or a blight spell, for example), you are expelled from the tree and instantly slain unless you succeed on a DC 18 Fortitude save.
+  - **Transcribe Symbol**: CL check (DC `20 + spell level`) removes an untriggered magic sigil onto the caster's hand (failure triggers it); requires concentration to hold, and standard action places it on a valid surface with original triggers. If concentration lapses or duration expires while held, it triggers on the caster alone (same save/SR).
+  - **Focus**: A piece of slate scoured bare and smooth on one side.
+  - **Tree Healing**: Partial tree destruction (no longer fitting caster) expels caster and deals `5d6` damage; total destruction expels caster and slays them unless succeeding on a DC 18 Fortitude save (minor physical damage to tree does not harm caster).
 
 ### Transference
 - **Source**: *Player's Handbook II, Part 1: Magic Items: Transferring XP Costs*, p. 1
@@ -285,9 +272,6 @@
 - **Duration**: 1 hour/level
 - **Saving Throw**: Will negates; see text | **Spell Resistance**: Yes
 - **Mechanics**:
-  - This spell causes any Medium or smaller humanoids within the area of the spell to become paralyzed. When casting the spell, you must specify a condition that will end it (“Wait here until the dragon arrives”), even if that condition can never feasibly be met (“Stay here until the sun shines at night”).
-    - Subjects in the area that fail their saves immediately become aware of the condition, but they cannot communicate it due to their paralyzed state (although someone could use a spell such as detect thoughts to ascertain the condition). For every hour the creatures are transfixed before the condition is met, they are allowed another saving throw to break free of the spell’s effect.
-    - As long as the spell operates, any Medium or smaller humanoid that enters its area must make a successful saving throw or become transfixed with the same exit conditions (they too become aware of the exit conditions on becoming transfixed). Likewise, any creatures removed from the area are freed from the spell’s effect.
-  - An affected creature that is attacked gains a new saving throw to break free of the enchantment.
+  - **Effect**: Medium or smaller humanoids in area are paralyzed until a caster-specified condition is met (even if impossible, e.g., "until the sun shines at night"); failing targets learn the condition but cannot communicate it.
+  - **Area & Saves**: Targets entering the area must save or be transfixed; creatures removed from the area are freed. Trapped creatures get a new Will save each hour and whenever attacked.
   - **Material Component**: A drop of pine resin.
-  - Transcribe symbol allows a wizard to pick up and move a protective glyph

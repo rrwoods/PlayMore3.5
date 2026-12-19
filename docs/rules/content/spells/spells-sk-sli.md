@@ -8,8 +8,8 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - You create a number of loyal skeletons from fingerbones. Treat all skeletons as human warrior skeletons (MM 226), except that each one has turn resistance equal to your caster level – 1. You can create one skeleton per caster level. These skeletons count toward the number of Hit Dice of undead you can have in your control (4 HD per caster level, as with animate dead).
-  - **Material Component**: One finger bone from a humanoid and one onyx gem worth 50 gp per skeleton to be created.
+  - **Effect**: Creates up to 1 human warrior skeleton (MM 226) per CL from fingerbones, each with turn resistance equal to `CL – 1`. Counts toward caster's undead control limit (`4 HD/CL`, as *animate dead*).
+  - **Material Component**: One humanoid finger bone and one onyx gem worth 50 gp per skeleton created.
 
 ### Skill Enhancement
 - **Source**: *Eberron Campaign Setting*, p. 115
@@ -56,15 +56,9 @@
 - **Duration**: 1 round/three levels
 - **Saving Throw**: None; see text | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You gain a gaze attack out to close range (25 ft. + 5 ft./2 levels) for the duration. Each creature within range that can see you must attempt a Will save at the beginning of its turn to avoid the effect; you can also actively gaze as an attack action at a target within range.
-  - Effect depends on the foe's HD:
-
-| HD | Effect |
-| :--- | :--- |
-| Equal to or greater than caster level | Charmed |
-| Less than caster level | Confused |
-
-  - While this spell is in effect, your eyes are black with skull-shaped irises.
+  - **Effect**: Caster gains a gaze attack out to close range (`25 ft. + 5 ft./2 levels`). Creatures within range able to see caster must make a Will save at the start of their turn; caster may also actively gaze as an attack action.
+  - **Condition** (by target HD vs. CL): `HD >= CL` -> charmed; `HD < CL` -> confused.
+  - **Appearance**: Caster's eyes turn black with skull-shaped irises.
 
 ### Skull of Secrets
 - **Source**: *Player's Guide to Faerûn*, p. 111
@@ -88,9 +82,9 @@
 - **Duration**: Permanent
 - **Saving Throw**: See text | **Spell Resistance**: No
 - **Mechanics**:
-  - The skull affected by a skull watch spell floats gently 5 feet off the ground, facing a direction you choose. It monitors an area 20 feet wide by 90 feet long, though walls and other opaque barriers can curtail this area. If any Tiny or larger living creature enters the area guarded by the skull, it emits a piercing shriek that can be heard up to a quarter mile away.
-    - Every creature within 60 feet of the skull when it shrieks must make a Fortitude save or be deafened for 1d6 rounds. Whether or not you can hear this audible alarm, you instantly become aware that the effect has been triggered, provided you are on the same plane as it is. The alarm resets 1d4 rounds later. When you cast the spell, you can specify creatures that will not trigger the alarm.
-    - The skull can be moved from its original position by anyone who can get to it without entering its monitored area. The skull has AC 12, hardness 1, and 1 hit point per caster level. You are not magically made aware of the skull’s destruction if it has not been triggered.
+  - **Sensor**: Touched skull floats 5 ft. above ground facing a chosen direction, monitoring a `20 ft. × 90 ft.` area (curtailed by walls/opaque barriers).
+  - **Trigger & Alarm**: Tiny or larger living creature (excluding creatures specified at casting) entering the area triggers a shriek audible to `1/4 mile`; creatures within 60 ft. must make a Fortitude save or be deafened for `1d6` rounds. Caster is alerted on the same plane regardless of hearing; alarm resets after `1d4` rounds.
+  - **Stats**: Can be moved without entering monitored area. `AC 12`, hardness `1`, `1 hp/CL`. Caster is not alerted if destroyed without triggering.
   - **Focus**: The humanoid skull upon which the spell is cast.
 
 ### Skyline Runner
@@ -115,7 +109,7 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: None; see text | **Spell Resistance**: Yes
 - **Mechanics**:
-  - This spell distracts the subject, causing it to immediately provoke attacks of opportunity from creatures threatening its space. The spell allows no saving throw, but a slapped creature can negate the effect with a DC 20 Concentration check.
+  - **Effect**: Target immediately provokes AoOs from creatures threatening its space unless it succeeds on a `DC 20` Concentration check (no save).
   - **Focus**: A leather glove.
 
 ### Slashing Darkness
@@ -128,7 +122,7 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You must succeed on a ranged touch attack with the ray to strike a target. A creature struck by this ray of negative energy takes 1d8 points of damage per two caster levels (maximum 5d8). An undead creature instead heals 1d8 points of damage per two caster levels (maximum 5d8).
+  - **Effect**: Ranged touch attack ray of negative energy deals `1d8` damage per 2 CL (max `5d8`) to living creatures, or heals `1d8` per 2 CL (max `5d8`) to undead.
 
 ### Slashing Dispel
 - **Source**: *Player's Handbook II*, p. 125
@@ -235,7 +229,8 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You slide the subject creature along the ground a distance of 5 feet in any direction. (If the creature is flying or otherwise not on the ground, it moves parallel to the ground.) You can’t slide the subject into a space that is occupied by an ally, an enemy, or a solid object; if you attempt to do so, the spell automatically ends. You cannot slide the subject up or down, but you can slide it over the edge of a cliff or other drop-off if you desire. This movement does not provoke attacks of opportunity.
+  - **Effect**: Slides target 5 ft. in any direction parallel to the ground (cannot move up/down, though can slide off a cliff/drop-off). Movement does not provoke AoOs.
+  - **Restriction**: Cannot slide target into a space occupied by an ally, enemy, or solid object (attempting so ends the spell).
 
 ### Slide, Greater
 - **Source**: *Spell Compendium*, p. 192
@@ -243,7 +238,7 @@
 - **Level**: Sorcerer/Wizard 2
 - **Range**: Medium (100 ft. + 10 ft./level)
 - **Mechanics**:
-  - This spell functions like slide, except as described above, and you can slide the subject creature 20 feet in a straight line. This movement likewise does not provoke attacks of opportunity.
+  - Functions like [*slide*](spells-sk-sli.md#slide), except slides the target 20 ft. in a straight line (does not provoke AoOs).
 
 ### Slime Hurl
 - **Source**: *Champions of Ruin*, p. 35

@@ -8,7 +8,7 @@
 - **Duration**: 1 round/level
 - **Saving Throw**: Fortitude negates (harmless, object) | **Spell Resistance**: Yes (harmless, object)
 - **Mechanics**:
-  - Must be holding your deity's favored weapon; grants proficiency with it for the duration.
+  - Must be holding the caster's deity's favored weapon; grants proficiency with it for the duration.
   - Weapon gains an enhancement bonus on attack and damage rolls scaling by caster level: +1 (base), +2 (CL 9th), +3 (CL 12th), +4 (CL 15th), +5 (CL 18th), plus a deity-specific special ability (double weapons apply both to one chosen end):
     - **Arawai**: *thundering* morningstar | **Aureon**: *spell-storing* quarterstaff | **Balinor**: *earthbound* battleaxe | **Becoming God**: *defending* spiked gauntlet or battlefist | **Blood of Vol**: *keen* dagger | **Boldrei**: *defending* spear | **Cults of the Dragon Below**: *vicious* heavy pick | **Dark Six**: *keen* kama | **Devourer**: *waterborn* trident | **Dol Arrah**: *merciful* halberd | **Dol Dorn**: *mighty cleaving* longsword | **Fury**: *vicious* rapier | **Keeper**: *frost* scythe | **Kol Korran**: *defending* heavy mace | **Lord of Blades**: *shock* greatsword | **Mockery**: *keen* kama | **Olladra**: *lucky* sickle | **Onatar**: *flaming* warhammer | **Path of Light**: *flaming* gauntlet (unarmed strike) | **Shadow**: *spell-storing* quarterstaff | **Silver Flame**: *seeking* longbow | **Sovereign Host**: *defending* longsword | **Spirits of the Past**: *keen* double scimitar | **Traveler**: *lucky* scimitar | **Undying Court**: *undead bane* scimitar.
     - Alignment fallback: **Chaos** (*shock* battleaxe), **Evil** (*mighty cleaving* light flail), **Good** (*frost* warhammer), **Law** (*flaming* longsword), **Neutral** (*defending* heavy mace).
@@ -143,7 +143,7 @@
 - **Duration**: 1 minute/level
 - **Saving Throw**: Fortitude negates (object) | **Spell Resistance**: Yes (object)
 - **Mechanics**:
-  - A weapon shift spell allows you to temporarily transform any one melee weapon into a different melee weapon. Thus, a greatclub could be transformed into a greatsword, a light pick into a morning star, or a dagger into a battleaxe. Improvised weapons and double weapons cannot be targeted or be the result of this spell. Magic weapons transformed retain all their special abilities as long as the new form could legally have those abilities, and weapons made from special materials retain their special materials.
+  - **Effect**: Transforms one melee weapon into another melee weapon (no improvised or double weapons). Magic weapons retain special abilities if legal for the new form; special materials are retained.
   - **Material Component**: A piece of parchment folded into the shape of the weapon type desired.
 
 ### Weather Eye
@@ -156,7 +156,7 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - You can accurately predict the natural weather up to one week into the future. If unnatural forces currently affect the weather, then weather eye reveals the spells or abilities in effect, though not the source of those abilities.
+  - **Effect**: Predicts natural weather up to 1 week ahead; if unnatural forces affect current weather, reveals the spells/abilities in effect (not their source).
   - **Material Component**: Incense.
   - **Focus**: A scrying device of some kind (bowl, mirror, crystal ball, and so forth).
 
@@ -195,12 +195,11 @@
 - **School**: Necromancy
 - **Level**: Balance 9
 - **Components**: V
+- **Casting Time**: 1 standard action | **Range**: 30 ft.
+- **Area**: Creatures in a 30-ft.-radius spread centered on you
+- **Duration**: Instantaneous
+- **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Casting Time: 1 standard action
-  - Range: 30 ft.
-  - Area: Creatures in a 30-ft.-radius spread centered on you
-  - Duration: Instantaneous
-  - Saving Throw: Will negates
-  - Spell Resistance: Yes
-  - You speak the words of power, and a warm orange fire radiates from you, aiding those that believe in the true balance, and harming all others.
-  - This spell harms or heals creatures within its area based on their alignments and life status. The effect does the most harm to those creatures most extreme in alignment and most out of balance with the natural world. For living creatures that have an alignment with no neutral component (LG, CG, LE, or CE), this spell acts as an [inflict critical wounds](spells-incorporeale-inf.md#inflict-critical-wounds) spell. For living creatures that have an alignment with a neutral component and one other (NG, LN, CN, or NE), this spell acts as an [inflict moderate wounds](spells-incorporeale-inf.md#inflict-moderate-wounds) spell. For living creatures that have a neutral alignment (N) and all undead creatures, this spell acts as a [heal](spells-harmonicv-healthfulr.md#heal) spell, dealing damage to undead but acting as a beneficial spell to neutral creatures.
+  - **Effect (Living, no neutral component — LG, CG, LE, CE)**: Acts as [*inflict critical wounds*](spells-incorporeale-inf.md#inflict-critical-wounds).
+  - **Effect (Living, one neutral component — NG, LN, CN, NE)**: Acts as [*inflict moderate wounds*](spells-incorporeale-inf.md#inflict-moderate-wounds).
+  - **Effect (Living N or any undead)**: Acts as [*heal*](spells-harmonicv-healthfulr.md#heal) (damages undead, heals neutral living creatures).

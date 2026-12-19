@@ -8,7 +8,7 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: None and Will negates (object) | **Spell Resistance**: No and Yes (object)
 - **Mechanics**:
-  - Instantly swap locations with an active *projected image* (no effect if none is active), leaving a *projected image* in your previous spot. Does not count as breaking line of sight with the *projected image*.
+  - Instantly swap locations with an active *projected image* (no effect if none is active), leaving a *projected image* in the caster's previous spot. Does not count as breaking line of sight with the *projected image*.
 
 ### Halaster's Light Step
 - **Source**: *City of Splendors: Waterdeep*, p. 154
@@ -141,9 +141,8 @@
 - **Duration**: 10 minutes/level
 - **Saving Throw**: Fortitude negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - Any creature hitting the subject of this spell with a handheld weapon or a natural weapon takes 1d8 points of slashing and piercing damage from the subject’s barbs. This damage does not apply to attackers using reach weapons, such as longspears. The subject itself is not harmed by its own barbs.
-  - Arcane
-  - **Material Component**: A barb from a hamatula.
+  - **Effect**: Creatures hitting the target with a handheld or natural weapon take `1d8` slashing and piercing damage from the barbs (does not apply to reach weapons such as longspears; target is not harmed by its own barbs).
+  - **Arcane Material Component**: A barb from a hamatula.
 
 ### Hammer of Righteousness
 - **Source**: *Book of Exalted Deeds*, p. 100
@@ -167,7 +166,7 @@
 - **Target**: You
 - **Duration**: 1 round/level
 - **Mechanics**:
-  - Creates a biting mouth in your palm. Touch attack deals 1d8 damage.
+  - Creates a biting mouth in the caster's palm. Touch attack deals `1d8` damage.
   - On a critical hit with the touch attack, start a grapple as a free action without provoking AoOs; establishing a hold deals an additional 1d6 damage each round until the hold is broken or the spell ends.
 
 ### Handfire
@@ -180,7 +179,8 @@
 - **Duration**: 1 min./level or until discharged
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Like shield other, this spell wards the subjects, creating a mystic connection between them and you that transfers some of their wounds to you. Each subject gains a +1 deflection bonus to AC and a +1 resistance bonus on all saving throws. In addition, You surround your hand with winking motes of light that resemble a cluster of constantly renewed sparks. The lights can be any color you choose, but the color cannot be changed once the spell is cast. Handfire provides illumination equal to that of a candle, but it does not give off heat and cannot ignite objects. Handfire can be used as a melee touch attack up to once per two caster levels. Against a living creature, this attack deals 1d8 points of damage +1 point per caster level (maximum +5). Against undead, handfire deals 2d6 points of damage +1 point per caster level (maximum +5). It has no effect on targets that are neither living nor undead (such as constructs).
+  - **Illumination**: Caster's hand emits candle-equivalent light (chosen color, fixed at casting; no heat, cannot ignite objects).
+  - **Attack & Damage**: Usable as a melee touch attack up to once per 2 caster levels; deals `1d8 + 1/level` damage (max `+5`) to living creatures, or `2d6 + 1/level` damage (max `+5`) to undead. No effect on targets that are neither living nor undead (e.g., constructs).
 
 ### Hand of Divinity
 - **Source**: *Spell Compendium*, p. 109
@@ -192,7 +192,8 @@
 - **Duration**: 1 minute/level
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - If your deity is non-evil, this spell grants a +2 sacred bonus on saving throws, and the spell is a good spell. If your deity is evil, this spell grants a +2 profane bonus on saving throws, and the spell is an evil spell. This spell works only on a creature with the same deity as you or the same alignment as your deity. If cast on a target that does not meet this criteria, the spell has no effect.
+  - **Bonus & Descriptor**: Grants `+2` sacred bonus on saving throws (and gains the `[Good]` descriptor) if the caster's deity is non-evil, or `+2` profane bonus on saving throws (and gains the `[Evil]` descriptor) if the caster's deity is evil.
+  - **Restriction**: Works only on a creature with the same deity as the caster or the same alignment as the caster's deity (no effect otherwise).
 
 ### Hand of the Faithful
 - **Source**: *Spell Compendium*, p. 109
@@ -204,8 +205,9 @@
 - **Duration**: 1 hour/level
 - **Saving Throw**: Fortitude negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You summon the protective field, and the shimmering border limns out along the floor, carrying with it the ephemeral image of blocking hands.
-  - You create an immobile zone of warding that is permeable to those of your religion but repels all others. Creatures that have the same deity as you, or are wearing the holy symbol of your deity, can enter and move within the warded area unhindered. Other creatures that try to enter or move within the area must make a Fortitude save each round or be stunned for 1 round. If the creature’s only action is to try to move completely out of the area, the ward does not hinder it. Once a creature succeeds on its saving throw, it is no longer affected by that casting of hand of the faithful. This spell has the alignment components of your deity, so if your deity is good and lawful, this is a lawful and good spell.
+  - **Descriptor**: Gains the alignment descriptors matching the caster's deity (e.g., `[Lawful, Good]` for a lawful good deity).
+  - **Ward Zone**: Immobile zone allows creatures with the caster's deity or wearing its holy symbol to enter and move unhindered.
+  - **Repulsion**: Other creatures attempting to enter or move within the area must succeed on a Fortitude save each round or be stunned for 1 round (not hindered if their only action is attempting to move completely out of the area). A creature that succeeds on its save is immune to that casting.
 
 ### Hand of Torm
 - **Source**: *Magic of Faerûn*, p. 99
@@ -216,7 +218,9 @@
 - **Duration**: 1 hour/level
 - **Saving Throw**: Fortitude negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You create an immobile zone of warding that is permeable to those of your religion but repels all others. The warded area has a shimmering visible border, above which is a ghostly image of a giant hand (the appearance of the hand depends upon your patron, so Torm's clerics have a shining metal gauntlet, while those of Bane have a black clawed metal gauntlet and those of Malar have a great beast's claw). that have the same patron as you, or are wearing a holy symbol of your patron, can enter and move within the warded area unhindered. Other creatures that try to enter or move within the area must make Fortitude saves or be stunned for 1 round. If a creature's only action is to try to move completely out of the area, the ward does not hinder it. Clerics and paladins of deities other than Torm name this spell after their own deity—hand of Ilmater, for example. This spell has the alignment components of your patron, so if your patron is Torm, this is a lawful and good spell.
+  - **Descriptor**: Gains the alignment descriptors matching the caster's patron deity (e.g., `[Lawful, Good]` for Torm; named after the caster's deity, e.g., *hand of Ilmater*).
+  - **Ward Zone**: Immobile zone with a shimmering visible border topped by a ghostly giant hand (form varies by patron) allows creatures with the caster's patron or wearing its holy symbol to enter and move unhindered.
+  - **Repulsion**: Other creatures attempting to enter or move within the area must succeed on a Fortitude save or be stunned for 1 round (not hindered if their only action is attempting to move completely out of the area).
 
 ### Hardening
 - **Source**: *Spell Compendium*, p. 109
@@ -228,9 +232,10 @@
 - **Duration**: Permanent
 - **Saving Throw**: None | **Spell Resistance**: Yes (object)
 - **Mechanics**:
-  - This spell increases the hardness of materials. Paper becomes harder to tear, glass becomes harder to break, wood becomes more resilient, and so on. For every two caster levels, add 1 point of hardness to the material targeted by the spell. This hardness increase improves only the material’s resistance to damage. Nothing else is modified by the improvement. For example, a longsword (treat steel as iron, base hardness 10) affected by a hardening spell cast by a 12th-level caster would have hardness 16 for the purpose of ignoring damage caused by someone making a sunder attack. The sword’s hit points, attack and damage modifiers, and other factors are not affected. A hardening spell does not in any way affect a substance’s resistance to other forms of transformation. Ice still melts, paper and wood still burn, rock still becomes transmutable to mud with the proper spell, and so on.
-  - This spell affects up to 10 cubic feet of material per level of the caster. If cast upon a metal or mineral, the spell affects only 1 cubic foot per level.
-  - **Material Component**: An ointment made with 50 gp of diamond dust per 10 cubic feet of material.
+  - **Hardness**: Increases target material's hardness by `+1` per 2 caster levels.
+  - **Scope**: Improves only damage resistance (does not alter hp, attack/damage modifiers, or resistance to transformations such as melting, burning, or *transmute rock to mud*).
+  - **Volume Limit**: Affects up to 10 cu. ft./level of material, or 1 cu. ft./level if cast on metal or mineral.
+  - **Material Component**: Ointment with 50 gp of diamond dust per 10 cu. ft. of material.
 
 ### Harm
 - **Source**: *Player's Handbook*, p. 239
@@ -279,5 +284,5 @@
 - **Duration**: Concentration, up to 1 round/level (D)
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Harmonic chorus lets you improve the spellcasting ability of another spellcaster. For the duration of the spell, the subject gains a +2 morale bonus to caster level and a +2 morale bonus on save DCs for all spells it casts.
+  - **Effect**: Target spellcaster gains a `+2` morale bonus to caster level and a `+2` morale bonus on save DCs for all spells it casts.
   - **Focus**: A tuning fork.

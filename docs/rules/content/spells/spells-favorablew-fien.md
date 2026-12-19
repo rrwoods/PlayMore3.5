@@ -8,7 +8,7 @@
 - **Duration**: 10 min./level (D)
 - **Saving Throw**: Fortitude negates | **Spell Resistance**: No
 - **Mechanics**:
-  - Produces a strong wind (~30 mph) blowing directly away from you; propels a sailing vessel when directed forward from astern of the mast.
+  - Produces a strong wind (~30 mph) blowing directly away from the caster; propels a sailing vessel when directed forward from astern of the mast.
   - Tiny or smaller creatures are knocked prone (or blown back `1d6 × 10 ft.` if flying); Small creatures are checked (blown back `1d6 × 5 ft.` if flying); Medium+ creatures move normally. Cannot push past range limit.
   - All creatures in the area take a `-2` penalty on ranged attacks and Listen checks. Extinguishes unprotected flames, fans large fires, disperses gases/vapors to range limit in 1 round.
 
@@ -34,10 +34,9 @@
 - **Duration**: 1 minute/level
 - **Saving Throw**: None | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - The subject gains immunity to nonlethal damage, charm and compulsion effects, and attacks that function specifically by causing pain, such as the [wrack](spells-wis-wracke.md#wrack) spell. It is further immune to effects that would cause it to be dazed, exhausted, fatigued, nauseated, sickened, staggered, or stunned.
-    - The subject remains conscious at –1 to –9 hit points and can take a single action each round while in that state, and does not lose hit points for acting.
-    - If any of the above conditions were in effect on the subject at the time of casting, they are suspended for the spell’s duration. (Thus, an unconscious subject becomes conscious and functional.) When the spell ends, any effects suspended by the spell that have not expired in the interim (such as the fatigued condition, which normally requires 8 hours of rest to recover from) return.
-    - Effects that expired during the duration of this spell do not resume when it ends. In addition to these effects, the subject gains the benefit of the Endurance feat for the duration of the spell.
+  - **Immunities**: Subject gains immunity to nonlethal damage, charm and compulsion effects, pain-based attacks (such as [wrack](spells-wis-wracke.md#wrack)), and effects causing dazed, exhausted, fatigued, nauseated, sickened, staggered, or stunned.
+  - **Dying State**: Subject remains conscious at `-1` to `-9` hp, can take a single action each round while in that state, and does not lose hp for acting.
+  - **Suspension & Bonus**: Any of the above conditions already active at casting are suspended for the duration (returning when the spell ends if not expired in the interim). Subject also gains the benefit of the Endurance feat for the duration.
 
 ### Favor of Tymora
 - **Source**: *Champions of Valor*, p. 55
@@ -86,7 +85,7 @@
 - **Target**: You
 - **Duration**: 1 round/level
 - **Mechanics**:
-  - You grow two tentacles that grant you a +4 circumstance bonus on grapple checks. These tentacles cannot attack, hold objects, manipulate items, or perform any action other than grappling. If your caster level is at least 9th, you grow four tentacles instead, and the circumstance bonus increases to +8.
+  - **Effect**: Caster grows two tentacles granting a `+4` circumstance bonus on grapple checks (`+8` with four tentacles at CL 9+); tentacles cannot attack, hold objects, manipulate items, or perform any action other than grappling.
 
 ### Feast of Champions
 - **Source**: *Eberron Campaign Setting*, p. 111
@@ -161,8 +160,8 @@
 - **Duration**: 1 round/level
 - **Saving Throw**: Fortitude negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - The subject gains the ability to deal greater damage against larger creatures. For every size category of an opponent bigger than the subject of the spell, the subject deals an extra 1d6 points of damage on any successful melee attack. For example, a Medium creature would deal an extra 1d6 points of damage against a Large creature, 2d6 against Huge, 3d6 against Gargantuan, or 4d6 against a Colossal creature.
-  - **Material Component**: A dragon’s claw or a giant’s fingernail.
+  - **Damage**: Subject deals `+1d6` extra damage on successful melee attacks for each size category by which the opponent is larger than the subject (e.g., Medium vs. Large `+1d6`, Huge `+2d6`, Gargantuan `+3d6`, Colossal `+4d6`).
+  - **Material Component**: A dragon's claw or a giant's fingernail.
 
 ### Ferocity of Sanguine Rage
 - **Source**: *Dragon Magic*, p. 67
@@ -174,9 +173,9 @@
 - **Duration**: 1 round/level or until expended
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - Gain a morale bonus on melee damage rolls (weapons or natural attacks) equal to `1/2` your caster level; does not impede spellcasting or other actions.
-  - While active, you can activate a *true strike* effect (as the spell) on yourself as a standard action; this lasts for the normal duration of *true strike* (one attack), after which the entire spell ends.
-  - **Special**: If of the [dragonblood subtype](../../mechanics/creature-subtypes.md#dragonblood), cast this spell at `+1` caster level.
+  - **Bonus**: Grants a morale bonus on melee damage rolls (weapons or natural attacks) equal to `1/2` caster level; does not impede spellcasting or other actions.
+  - **Discharge**: While active, caster can activate a *true strike* effect (as the spell) on self as a standard action; lasts for one attack, after which the entire spell ends.
+  - **Special**: If of the [dragonblood subtype](../../mechanics/creature-subtypes.md#dragonblood), cast at `+1` caster level.
 
 ### Fetid Breath
 - **Source**: *Ghostwalk Web Enhancement* (web supplement), p. 7
@@ -201,12 +200,10 @@
 - **Duration**: 5 rounds (D) + 1 round
 - **Saving Throw**: Will disbelief (if interacted with), then Fortitude partial | **Spell Resistance**: Yes
 - **Mechanics**:
-  - A creature subjected to this spell feels a spiking fever accompanied by vertigo and a phantasmagoric confusion of the senses.
-  - The target first gets a Will save to recognize the dream as unreal. If that save fails, the creature becomes exhausted while the spell lasts. A successful Fortitude save lessens the condition to fatigued.
-  - Regardless of the outcome of the Fortitude save, the subject has difficulty focusing its mind on spellcasting. Each time it attempts to cast, concentrate on, or direct a spell, it must first succeed on a Concentration check (DC equal to this spell's save DC + the level of the spell being used).
-  - When this spell ends (whether because its duration ends, you dismiss it, or it is dispelled), the subject is confused for 1 round afterward.
-  - If the subject of fever dream is already under the effect of a [luminous swarm](spells-luminousarmorgreater-magicc.md#luminous-swarm) spell, the Will save DC of this spell (as well as the DC for Con-centration checks required by this spell) increases by 2.
-  - If the subject of fever dream is already under the effect of a [prickling torment](spells-powerwordm-primalse.md#prickling-torment) spell, the Fortitude save DC of this spell increases by 2.
+  - **Saves & Condition**: Initial Will disbelief save; on failure, target becomes exhausted for the duration (Fortitude save lessens to fatigued).
+  - **Spellcasting**: Regardless of Fortitude save, target must succeed on a Concentration check (DC `spell save DC + level of spell used`) each time it attempts to cast, concentrate on, or direct a spell.
+  - **Aftereffect**: When the spell ends (duration expires, dismissed, or dispelled), target is confused for 1 round.
+  - **Synergy**: If target is already under [luminous swarm](spells-luminousarmorgreater-magicc.md#luminous-swarm), Will save DC and Concentration DCs increase by `+2`; if under [prickling torment](spells-powerwordm-primalse.md#prickling-torment), Fortitude save DC increases by `+2`.
 
 ### Field of Ghouls
 - **Source**: *Spell Compendium*, p. 90
@@ -218,11 +215,9 @@
 - **Duration**: 1 round/level
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Humanoid creatures in the area with –1 to –9 hit points that fail their saving throws die and immediately rise as ghouls (MM 118) under your control. You choose whether the ghouls follow you, or whether they can remain where formed and attack any creature (or just a specific kind of creature) the ghouls notice. The ghouls remain until they are destroyed.
-    - The ghouls that you create remain under your control indefinitely. No matter how many ghouls you generate with this spell, however, you can control only 4 HD worth of undead creatures per caster level (this includes undead from all sources under your control).
-    - If you exceed this number, all the newly created creatures fall under your control, and any excess undead from previous castings become uncontrolled (you choose which creatures are released). If you are a cleric, any undead you might command by virtue of your power to command or rebuke undead do not count toward the limit.
-    - Creatures that fall to –1 hit points or fewer in the area after the spell is cast are likewise subject to its effect and rise as ghouls on your next turn. No creature can be affected by this spell more than once per round, regardless of the number of times that the area of the spell passes over it.
-    - This spell does not affect creatures that are already dead, or creatures that are killed by reducing their hit points to –10.
+  - **Effect**: Humanoids in the area at `-1` to `-9` hp that fail Will saves die and immediately rise as ghouls (MM 118) under the caster's control until destroyed (caster chooses whether they follow or remain and attack all/specific creatures).
+  - **Control Cap**: Caster can control up to `4 HD/caster level` of undead from all sources; exceeding this keeps newly created ghouls and releases excess prior undead (caster's choice). Cleric rebuked/commanded undead do not count toward this limit.
+  - **Ongoing & Exclusions**: Creatures falling to `-1` hp or fewer in the area after casting are affected and rise on the caster's next turn (max 1 affect/round per creature). Does not affect already-dead creatures or those killed by reaching `-10` hp.
 
 ### Field of Icy Razors
 - **Source**: *Spell Compendium*, p. 90
@@ -234,7 +229,7 @@
 - **Duration**: Instantaneous plus 1 round/level; see text
 - **Saving Throw**: Reflex partial | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Razor-sharp ice crystals surround the targets. Each target takes 1d6 points of damage per caster level (maximum 20d6); half of this damage is cold damage, and half is slashing. In addition, each target’s speed is reduced by 20 feet for 1 round per caster level. Creatures that succeed on Reflex saving throws take half damage and their movement is unaffected.
+  - **Damage & Speed**: Deals `1d6` damage/caster level (max `20d6`; half cold, half slashing) and reduces each target's speed by 20 ft. for `1 round/level` (Reflex save halves damage and negates speed penalty).
   - **Focus**: A silver shuriken worth 50 gp that looks like a snowflake.
 
 ### Field of Resistance
@@ -258,7 +253,9 @@
 - **Target**: You
 - **Duration**: 1 minute/level
 - **Mechanics**:
-  - This spell functions like alter self (PH 197), except that you can take the form of any fiendish creature, demon, or devil that can be summoned by a summon monster I, II, III, or IV spell (MM 287), regardless of size. You can assume only one form with each use of the spell, but you gain all that form’s extraordinary, spell-like, and supernatural abilities, and your type changes to outsider. Spells and effects that harm or ward evil outsiders affect you, and any effect that would normally banish an outsider to its home plane instead ends the spell and leaves you dazed for 1 round per caster level.
+  - **Effect**: Functions like *alter self* (PH 197), except caster can assume one form of any fiendish creature, demon, or devil summonable by *summon monster I–IV* (MM 287), regardless of size.
+  - **Traits & Type**: Grants all extraordinary, spell-like, and supernatural abilities of the form; caster's type changes to outsider.
+  - **Vulnerabilities**: Effects that harm or ward evil outsiders affect the caster; any effect that would banish an outsider to its home plane instead ends the spell and leaves the caster dazed for `1 round/caster level`.
   - **Material Component**: A bone from any fiendish creature, half-fiend, demon, or devil.
 
 ### Fiendish Clarity

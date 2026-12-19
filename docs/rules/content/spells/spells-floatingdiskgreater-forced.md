@@ -8,7 +8,8 @@
 - **Duration**: 1 hour/level
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - This spell functions like Tenser’s floating disk (PH 294), except that the created disk does not need to stay within 3 feet of the surface beneath it. However, the disk must remain within 15 feet of you at all times. You can concentrate (as a standard action) on the disk to make it move with a fly speed of 20 feet (perfect). This allows you to sit on the disk and command it to carry you about.
+  - **Effect**: Functions like *Tenser's floating disk* (PH 294), except it need not stay within 3 ft. of the surface beneath it (must remain within 15 ft. of the caster at all times).
+  - **Control**: Concentrating (standard action) moves the disk at a fly speed of 20 ft. (perfect), allowing it to carry the caster.
   - **Material Component**: A drop of mercury.
 
 ### Flowsight
@@ -21,9 +22,9 @@
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: Will negates; see text | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Touching a water source allows you to perceive creatures and objects in contact with the water, retaining your full visual acuity and auditory enhancements.
-  - Focusing on a creature (by concentrating) alerts it to scrying; on a successful Will save, you learn no more about it and cannot retry on that subject for 24 hours (may switch to another subject each round).
-  - Arcane Material Component: A piece of limestone.
+  - **Effect**: Touching a water source allows the caster to perceive creatures and objects in contact with the water, retaining full visual acuity and auditory enhancements.
+  - **Focus**: Concentrating on a creature alerts it to scrying; on a successful Will save, the caster learns no more about it and cannot retry on that subject for 24 hours (may switch to another subject each round).
+  - **Material Component**: A piece of limestone.
 
 ### Fly
 - **Source**: *Player's Handbook*, p. 232
@@ -48,7 +49,8 @@
 - **Range**: Close (25 ft. + 5 ft./2 levels)
 - **Target**: One creature/level, no two of which are more than 30 ft. apart
 - **Mechanics**:
-  - This spell functions like [fly](#fly), except as noted here. This spell confers the power of flight upon all targeted creatures. Each recipient of the spell must remain within 30 feet of at least one other recipient, or the spell ends for the creature that is separated from the others. If only two individuals are affected, the spell ends for both if the distance between them exceeds 30 feet.
+  - **Effect**: Functions like [fly](#fly), conferring flight upon all targeted creatures.
+  - **Proximity**: Each recipient must remain within 30 ft. of at least one other recipient or the spell ends for the separated creature; if only two creatures are affected, separation beyond 30 ft. ends the spell for both.
 
 ### Fly, Swift
 - **Source**: *Spell Compendium*, p. 96
@@ -70,7 +72,7 @@
 - **Target**: You
 - **Duration**: 1 minute (D)
 - **Mechanics**:
-  - You gain a +1 circumstance bonus on attack rolls, skill checks, and ability checks for the duration of the spell.
+  - **Effect**: Grants a `+1` circumstance bonus on attack rolls, skill checks, and ability checks.
 
 ### Focus Touchstone Energy
 - **Source**: *Planar Handbook*, p. 98
@@ -94,7 +96,8 @@
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: Will negates (harmless, object) | **Spell Resistance**: Yes (harmless, object)
 - **Mechanics**:
-  - When you cast this spell, choose one of your favored enemies. Against creatures of the selected enemy kind, the weapon acts as a +5 magic weapon and deals an extra 2d6 points of damage. Furthermore, while you wield the weapon, you gain a +4 resistance bonus on saving throws against effects created by creatures of that kind. The spell is automatically canceled 1 round after the weapon leaves your hand for any reason. You cannot have more than one foebane weapon active at a time. If this spell is cast on a magic weapon, the powers of the spell supersede any that the weapon normally has, rendering the normal enhancement bonus and powers of the weapon inoperative for the duration of the spell. This spell is not cumulative with any other spell that might modify the weapon in any way. This spell does not work on artifacts.
+  - **Effect**: Choose one of the caster's favored enemies at casting; against that enemy kind, the weapon acts as a `+5` magic weapon dealing `+2d6` extra damage, and grants the wielder a `+4` resistance bonus on saves against effects created by that kind.
+  - **Restrictions**: Cancels 1 round after leaving the caster's hand; only one *foebane* weapon active at a time. Supersedes any existing weapon enhancement bonus and powers for the duration; does not stack with other weapon-modifying spells; no effect on artifacts.
 
 ### Fog Cloud
 - **Source**: *Player's Handbook*, p. 232
@@ -147,8 +150,8 @@
 - **Target**: You
 - **Duration**: See text
 - **Mechanics**:
-  - Gain a new movement mode and speed (or base speed bonus) from the table below. You may choose any deity's option, but choosing an option other than your own deity's halves the duration.
-  - You can discharge the spell to add +10 ft. to your speed per remaining round of the spell's duration; this effect lasts until the end of your turn.
+  - **Effect**: Grants a new movement mode and speed (or base speed bonus) from the table below; choosing a deity other than the caster's own halves the duration.
+  - **Discharge**: Caster can discharge the spell to add `+10 ft.` to speed per remaining round of duration (lasts until the end of the caster's turn).
 
 | Deity | Movement Mode | Speed |
 | :--- | :--- | :--- |
@@ -236,8 +239,9 @@
 - **Duration**: 24 hours/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - This spell brings into being a lidded box of force. The box appears in your hands, and you can choose to make it either invisible or merely translucent. The chest has no weight worth noting. Solid walls of force form the chest’s five sides and lid. You and other creatures cannot open the lid except by first speaking the password (determined by you at the time of casting). Both objects and Tiny and smaller creatures can fit in the box; it holds enough air to supply one Tiny, two Diminutive, or four Fine creatures for 1 hour. Like a wall of force spell, a force chest is immune to damage of all kinds and resists dispel magic, but it is susceptible to disintegrate and Mordenkainen’s disjunction, and it can be destroyed by a sphere of annihilation or a rod of cancellation. The box is a spell effect, and Open Lock and Use Magic Device cannot open it.
-  - A force chest spell gives a lich a sense of security when confronted by troublesome adventurers
+  - **Effect**: Creates a weightless lidded box of solid force (2 ft. on a side; invisible or translucent per caster's choice) in the caster's hands; opens only when a password set at casting is spoken (cannot be opened by Open Lock or Use Magic Device).
+  - **Capacity**: Holds objects and Tiny or smaller creatures; contains enough air for 1 Tiny, 2 Diminutive, or 4 Fine creatures for 1 hour.
+  - **Immunities**: Immune to all damage and resists *dispel magic*, but vulnerable to *disintegrate*, *Mordenkainen's disjunction*, *sphere of annihilation*, and *rod of cancellation*.
   - **Material Component**: A 2-inch-square glass cube.
 
 ### Force Claw
@@ -250,7 +254,8 @@
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Force claw creates a Medium claw of invisible force at any spot you designate within the spell’s range. The claw guards the area of a 20-foot cube that you specify. You can move the claw’s location up to 60 feet to another point within range each round on your turn as a move action. The claw is able to make attacks of opportunity against any enemy that provokes such attacks within the guarded area. It has a +10 bonus on the attack roll and deals 1d8+6 points of damage with a successful hit. It can make an unlimited number of attacks of opportunity each round, though it can make only one such attack per opportunity.
+  - **Effect**: Creates an invisible Medium claw of force guarding a specified 20-ft. cube; caster can move it up to 60 ft. within range each round as a move action.
+  - **Attacks of Opportunity**: Makes AoOs against enemies provoking within the guarded area (`+10` attack, `1d8+6` damage); unlimited AoOs per round, max 1 attack per opportunity.
   - **Material Component**: A small, dried claw from an animal.
 
 ### Forced Incorporeality

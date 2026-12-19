@@ -8,13 +8,9 @@
 - **Duration**: Concentration + 1 round/level
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - This spell conjures up a 10-foot-thick, viscous, opaque wall of swirling sand.
-  - The spell must be cast so that it rests on a solid surface. Once cast, the wall is immobile. The sand is sufficiently thick to block ranged attacks, providing normal cover appropriate for its size, but creatures can attempt to force their way through it. Moving through a wall of sand is difficult, requiring a full-round action and a Strength check.
-    - A creature moves 5 feet through a wall of sand for every 5 points by which its Strength check result exceeds 10. Creatures within a wall of sand are considered blinded and deafened, and they are unable to speak or breathe. Thus, they might begin to suffocate (DMG 304) if they remain within the wall too long.
-    - Spells with verbal components cannot be cast within the wall, and any other spell requires a successful Concentration check (DC 20 + spell level). Creatures with reach can attempt to attack through the wall, but targets have total concealment and total cover, and the attacker must have a general idea where the target is located.
-    - Any open, unprotected flame thrust into a wall of sand is instantly extinguished.
-  - Arcane
-  - **Material Component**: A handful of sand.
+  - **Structure**: Immobile 10-ft.-thick opaque sand wall resting on a solid surface; blocks ranged attacks and provides cover.
+  - **Movement & Inside**: Moving through requires a full-round action and Strength check (`5 ft.` per 5 points over `DC 10`). Creatures inside are blinded, deafened, unable to speak or breathe (risk suffocation, *DMG* 304), cannot cast verbal spells, and need Concentration (`DC 20 + spell level`) for other spells. Reach attacks through wall face total concealment and total cover (attacker must know general location). Open flames thrust in are extinguished.
+  - **Arcane Material Component**: A handful of sand.
 
 ### Wall of Scales
 - **Source**: *Races of the Dragon*, p. 118
@@ -40,8 +36,8 @@
 - **Duration**: 1 round/level
 - **Saving Throw**: Fortitude partial; see text | **Spell Resistance**: No
 - **Mechanics**:
-  - This spell creates a thin wall of black smoke. The wall is stationary once created. The wall blocks sight to a limited degree. Creatures on opposite sides of the wall that cannot see over it gain concealment from each other. A creature can pass through a wall of smoke, but it must make a Fortitude save to avoid being nauseated for 1 round.
-  - A moderate wind (11+ mph), such as from a gust of wind spell, destroys the wall in 1 round. This spell does not function underwater.
+  - **Effect**: Stationary thin black smoke wall; grants concealment across it. Creatures passing through must make a Fortitude save or be nauseated for 1 round.
+  - **Dispersal**: Moderate wind (`11+` mph, e.g., *gust of wind*) destroys it in 1 round; does not function underwater.
 
 ### Wall of Stone
 - **Source**: *Player's Handbook*, p. 299
@@ -101,10 +97,8 @@
 - **Duration**: 10 minutes/level
 - **Saving Throw**: Reflex negates; see text | **Spell Resistance**: No
 - **Mechanics**:
-  - This spell creates a 10-foot-thick wall of fresh water or seawater (as selected by you). The water forms around objects and creatures in its area, plunging these creatures and objects underwater. A creature in the area where the water is created can make a Reflex save to move to a random side of the wall before it forms completely.
-    - This movement must occur on the creature’s next turn, or it immediately suffers the full effect of being in the wall. Creatures can move through a wall of water by making Swim checks, or can walk along the floor at half speed; the water itself is considered to be calm water. Any open flames in the area when the water forms are immediately extinguished.
-    - Creatures with the fire subtype take 2d6 points of damage +1 point per caster level each round they remain partially or wholly in the wall. Although the wall is transparent, it provides cover to any targets inside against attacks launched from outside the wall. It cannot be destroyed by physical damage, nor can it be drained off to a different location.
-    - Water brought out of the wall in a container instantly evaporates as the wall itself forms more water to replace what was removed.
+  - **Effect**: Transparent 10-ft.-thick wall of fresh or salt water (caster's choice); creatures in area when cast may make a Reflex save to move to a random side on their next turn.
+  - **Movement & Combat**: Calm water (Swim check or walk along floor at half speed); provides cover to creatures inside from outside attacks. Extinguishes open flames; `[Fire]` creatures take `2d6 + 1/level` damage/round while in wall. Cannot be destroyed by physical damage or drained (removed water evaporates and is replaced).
   - **Material Component**: A sponge.
 
 ### Wand Modulation
@@ -117,7 +111,7 @@
 - **Duration**: 1 minute/level (D)
 - **Saving Throw**: Yes (harmless, object) | **Spell Resistance**: Yes (harmless, object)
 - **Mechanics**:
-  - The next spell you cast upon the touched wand alters it to cast that spell instead of its normal spell for the duration.
+  - The next spell the caster casts upon the touched wand alters it to cast that spell instead of its normal spell for the duration.
   - The replacement spell must be lower level than the wand's normal spell, cannot have a costly material component, costly focus, or XP component, is cast at minimum caster level, and expends 2 charges per activation instead of 1.
 
 ### War Cry
@@ -129,7 +123,7 @@
 - **Target**: You
 - **Duration**: 1 round
 - **Mechanics**:
-  - You gain a +4 morale bonus on attack rolls and damage rolls made as part of a charge. If you deal damage with a charge attack, your foe must succeed on a Will save or become panicked for 1 round (spell resistance applies to this effect).
+  - **Effect**: `+4` morale bonus on attack and damage rolls during a charge; if charge attack deals damage, foe must make a Will save (SR applies) or be panicked for 1 round.
 
 ### Warcry
 - **Source**: *Book of Exalted Deeds*, p. 111
@@ -179,13 +173,7 @@
 - **Duration**: 10 min./level
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - This spell heightens the subject's senses and awareness of danger.
-    - The subject gains a +4 insight bonus on Listen and Spot checks and gains uncanny dodge for the duration of the spell, retaining its Dexterity bonus to AC (if any) regardless of being caught flat-footed or struck by an invisible attacker. (The subject still loses its Dexterity bonus to AC if immobilized.) This spell conjures up a viscous, opaque wall of swirling sand.
-    - The spell must be cast so that it rests on a solid surface. Once cast, the wall is immobile. The sand is sufficiently thick to block ranged attacks, providing normal cover appropriate for its size, but creatures may attempt to force their way through it. Moving through the wall of sand is difficult, requiring a full-round action and a Strength check.
-    - A creature moves 5 feet through the wall of sand for every 5 points by which its Strength check result exceeds 15. Creatures within the wall of sand are considered blinded and deafened, and they are unable to speak or breathe. Thus, they may begin to suffocate if they remain within the wall too long (see page 304 of the Dungeon Master's Guide).
-    - Spells with verbal components cannot be cast within the wall, and any other spell requires a successful Concentration check (DC 20 + spell level). It is possible to attack a character inside or on the far side of the wall of sand with a melee weapon, provided that the following criteria are met.
-    - First, the attacker must have a general idea where the target is within the wall (that is, she must have seen her target enter the wall recently). Secondly, the target must be no deeper into the wall than the reach of the attacker's weapon (or, in the case of creatures on the far side of the wall, the wall itself must not be deeper than the attacker's reach).
-    - Even then, the target benefits from cover and total concealment.
+  - **Effect**: Subject gains `+4` insight bonus on Listen and Spot checks and uncanny dodge (retains Dex bonus to AC when flat-footed or struck by an invisible attacker, unless immobilized).
 
 ### Warning Shout
 - **Source**: *Spell Compendium*, p. 236
@@ -197,7 +185,7 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - All allies within range are no longer considered flat-footed, even if they have not yet acted in the current combat. Anyone sleeping naturally (as opposed to magically induced sleep, such as from a sleep spell) within the area is woken by a warning shout.
+  - **Effect**: Allies within range are no longer flat-footed (even if they have not yet acted); wakes anyone in natural (nonmagical) sleep within the area.
 
 ### Warp Destiny
 - **Source**: *Races of Destiny*, p. 169
@@ -208,9 +196,8 @@
 - **Target**: You
 - **Duration**: Instantaneous
 - **Mechanics**:
-  - After learning the result of a saving throw you rolled, cast this spell to reroll the save with an insight bonus equal to your caster level (maximum +20).
-  - Alternatively, if struck in combat, apply that insight bonus to your AC against the attack (even if flat-footed); if your new AC exceeds the attack roll, the attack misses.
-  - **Side Effect**: Until the start of your next turn, you take a –4 penalty on all saving throws and to your AC.
+  - **Effect**: After learning the result of a saving throw, reroll the save with an insight bonus equal to caster level (max `+20`). Alternatively, if struck in combat, add that insight bonus to AC against the attack (even if flat-footed); if new AC exceeds the attack roll, the attack misses.
+  - **Side Effect**: Until the start of the caster's next turn, caster takes `–4` penalty on all saving throws and to AC.
 
 ### Warp Truename
 - **Source**: *Tome of Magic*, p. 261
@@ -278,7 +265,7 @@
 - **Duration**: Permanent
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - Alerts you instantly when the object is damaged, moved, or touched (single-use, then discharged; a password can exempt chosen creatures). Physical touch also grants a mental image counting as firsthand knowledge for *scrying*.
+  - Alerts the caster instantly when the object is damaged, moved, or touched (single-use, then discharged; a password can exempt chosen creatures). Physical touch also grants a mental image counting as firsthand knowledge for *scrying*.
   - Functions as a magical trap (Search DC 30, Disable Device DC 30).
 
 ### Waterball

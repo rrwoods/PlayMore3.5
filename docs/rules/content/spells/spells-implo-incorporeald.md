@@ -69,9 +69,8 @@
 - **Duration**: Permanent
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - Functions identically to *arcane lock*, except at the time of casting you may attune up to 1 individual per caster level to the targeted object (individuals need not be present during casting).
-  - Attuned individuals can freely pass the *improved arcane lock* as if they had cast the spell.
-  - **Material Component**: Gold dust worth 25 gp, plus 5 gp per individual attuned.
+  - **Effect**: Functions as *arcane lock*, except at casting the caster may attune up to `1` individual per CL to the object (need not be present); attuned individuals pass freely as if they cast the spell.
+  - **Material Component**: Gold dust worth `25` gp, plus `5` gp per attuned individual.
 
 ### Improved Blindsight
 - **Source**: *Savage Species*, p. 67
@@ -118,7 +117,7 @@
 - **Target**: You
 - **Duration**: 1 round/level (D)
 - **Mechanics**:
-  - You gain access to a floating “pool” of luck, which manifests as bonus points you can use as desired to improve your odds of success at various tasks. This bonus pool consists of 2 points per caster level, which you can spend as you like to improve attack rolls, skill checks, and ability checks, although no single check can receive a bonus greater than one-half your caster level. You must declare any bonus point usage before the appropriate roll is made. Used points disappear from the pool, and any points remaining when the spell ends are wasted. These points count as luck bonuses for the purpose of stacking. For example, a 14th-level bard pauses while chasing a pickpocket to cast improvisation. At any time during the next 14 rounds, he could use the points to provide himself a +7 luck bonus on a Spot check, a +7 luck bonus on a Climb check, and a +7 luck bonus on two of his attacks.
+  - **Effect**: Grants a luck pool of `2` points per CL; before rolling an attack roll, skill check, or ability check, spend points to add a luck bonus (max `floor(CL / 2)` per check). Spent points are consumed; unused points expire at duration end.
   - **Material Component**: A pair of dice.
 
 ### Incarnate Construct
@@ -133,7 +132,7 @@
 - **Mechanics**:
   - Turns a humanoid-shaped construct into a living creature by applying the incarnate construct template (*Savage Species*, Chapter 10).
   - Does not work on temporary constructs (such as objects affected by *animate objects*).
-  - The incarnated creature is independent of you and its original maker, though initially friendly toward both.
+  - The incarnated creature is independent of the caster and its original maker, though initially friendly toward both.
   - **Material Component**: Heart of a humanoid dead less than 8 hours. **XP Cost**: `5,000 XP`.
 
 ### Incarnum Apotheosis
@@ -159,9 +158,9 @@
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: Reflex negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Creates a drifting incarnum rod at the designated point; at the end of each of your turns, an arc of soul energy forms between you and the rod, dealing 1d6 damage (Reflex negates) to any living creature in the line.
-  - You can move the rod up to 20 ft. as a move action, or move yourself. If the distance between you and the rod exceeds the spell's range at the end of your turn, no arc occurs that round (spell remains active).
-  - **Essentia**: +1d6 damage per point of essentia invested.
+  - **Effect**: Creates a drifting incarnum rod at the designated point; at the end of each of the caster's turns, an arc forms between the caster and the rod, dealing `1d6` damage (Reflex negates) to living creatures in the line.
+  - **Movement / Range**: Moving the rod up to 20 ft. is a move action (caster may also move); if distance exceeds spell range at the end of the caster's turn, no arc occurs that round (spell remains active).
+  - **Essentia**: `+1d6` damage per point of essentia invested.
   - **Material Component**: A small brass rod.
 
 ### Incarnum Bladestorm
@@ -174,8 +173,8 @@
 - **Duration**: 1 round/level
 - **Saving Throw**: Will half | **Spell Resistance**: No
 - **Mechanics**:
-  - Whirling storm of incarnum blades deals 1d6 points of Wisdom damage (Will half) to all living creatures within the area at the end of your turn each round and to any creature entering the storm. You can move the bladestorm up to 10 ft. as a move action.
-  - **Essentia**: +1 point of Wisdom damage per point of essentia invested.
+  - **Effect**: Deals `1d6` Wisdom damage (Will half) to all living creatures in the area at the end of the caster's turn each round and to any creature entering; moving the storm up to 10 ft. is a move action.
+  - **Essentia**: `+1` Wisdom damage per point of essentia invested.
   - **Material Component**: A handful of needles.
 
 ### Incarnum Vigor
@@ -188,8 +187,8 @@
 - **Duration**: 1 round/level
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - Subject gains fast healing 1. Any hit-point-healing spell the subject casts heals an additional amount to each affected creature equal to your caster level or twice the healing spell's level, whichever is lower.
-  - **Essentia**: +1 fast healing per point of essentia invested.
+  - **Effect**: Grants fast healing `1`; any hp-healing spell the target casts heals an additional amount per affected creature equal to `min(caster's CL, 2 × healing spell's level)`.
+  - **Essentia**: `+1` fast healing per point of essentia invested.
 
 ### Incarnum Weapon
 - **Source**: *Magic of Incarnum*, p. 102
@@ -201,10 +200,10 @@
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: Will partial | **Spell Resistance**: No
 - **Mechanics**:
-  - Conjures an alignment-shaped weapon (battleaxe \[chaotic\], flail \[evil\], warhammer \[good\], or longsword \[law\]; choose any non-opposed form) that deals 2d6 damage per hit plus 1 point of Wisdom drain (Will negates the Wisdom drain) to living creatures. Threatens critical on 20 (×2).
-  - Attacks on your turn using your BAB + Wis modifier (one attack on cast round and on any round switching targets; iterative attacks on subsequent rounds against the same target). Redirecting to a new target is a move action. Strikes as a spell (bypasses DR), does not flank, unaffected by your feats/combat actions; returns and hovers if out of range, out of sight, or undirected.
-  - Cannot be harmed by physical attacks; affected by effects targeting spells or soulmelds (touch AC 11).
-  - **Essentia**: +1 insight bonus on attack and damage rolls and +1 critical threat range per point of essentia invested (e.g., 2 essentia = +2 attack/damage, 18–20 threat range).
+  - **Effect**: Conjures an alignment-shaped weapon (battleaxe \[chaotic\], flail \[evil\], warhammer \[good\], or longsword \[law\]; any non-opposed form) dealing `2d6` damage plus `1` Wisdom drain to living creatures (Will negates drain); threatens critical on 20 (`×2`).
+  - **Attacks**: Attacks on the caster's turn using `caster's BAB + Wis mod` (1 attack on cast round and on target-switch rounds; iterative attacks on subsequent rounds vs. same target). Redirecting is a move action. Strikes as a spell (bypasses DR), cannot flank, unaffected by caster's feats/combat actions; returns and hovers if out of range, out of sight, or undirected.
+  - **Vulnerability**: Immune to physical attacks; affected by spell/soulmeld-targeting effects (touch AC 11).
+  - **Essentia**: `+1` insight bonus on attack and damage rolls and `+1` critical threat range per point of essentia invested.
 
 ### Incendiary Cloud
 - **Source**: *Player's Handbook*, p. 244
@@ -228,7 +227,7 @@
 - **Casting Time**: — | **Range**: —
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - This spell functions like grease (PH 237), but the liquid is also highly flammable. If any fire damage is dealt within the area of the spell (or to the subject of the spell), the spell's area (or subject) bursts into flame. This effect deals 4d6 points of damage to anyone in the area (or holding the subject), but also ends the spell's duration. A successful Reflex save halves this damage.
+  - **Effect**: Functions like *grease* (*PH* 237), except the liquid is flammable: any fire damage dealt within the area (or to the target) ignites it, dealing `4d6` fire damage to anyone in the area (or holding the target) (Reflex half) and ending the spell.
 
 ### Incendiary Surge
 - **Source**: *Complete Mage*, p. 108
@@ -240,8 +239,8 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: Reflex half | **Spell Resistance**: Yes
 - **Mechanics**:
-  - This spell deals 1d6 points of fire damage per caster level (maximum 10d6) to all creatures in the area.
-  - If you cast incendiary surge again before the end of your next turn, the second casting deals 1d8 points of damage per caster level (maximum 10d8), and you gain a +2 bonus on any caster level checks made to overcome spell resistance with that casting of the spell.
+  - **Damage**: Deals `1d6` fire damage per CL (max `10d6`) to all creatures in the cone.
+  - **Consecutive Cast**: Recasting *incendiary surge* before the end of the caster's next turn increases damage to `1d8` per CL (max `10d8`) and grants `+2` on CL checks to overcome SR for that casting.
 
 ### Incite
 - **Source**: *Spell Compendium*, p. 121
@@ -253,7 +252,7 @@
 - **Duration**: 1 minute/level
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Affected creatures are not allowed to delay or to ready an action. If a subject is currently delaying, it acts as soon as the spell is cast. If the subject currently has an action readied, it loses that action.
+  - **Effect**: Targets cannot delay or ready actions; a delaying target acts immediately upon casting, and a readied action is lost.
 
 ### Incite Riot
 - **Source**: *Player's Handbook II*, p. 115

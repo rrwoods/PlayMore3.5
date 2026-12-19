@@ -79,7 +79,7 @@
 - **Target**: You
 - **Duration**: 1 round
 - **Mechanics**:
-  - Targets of your ranged attacks do not gain AC bonuses from cover (still cannot hit targets with total cover).
+  - Targets of the caster's ranged attacks do not gain AC bonuses from cover (still cannot hit targets with total cover).
 
 ### Guided Path
 - **Source**: *Complete Mage*, p. 106
@@ -91,7 +91,8 @@
 - **Duration**: 10 minutes/level
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - This spell imparts to you the most direct route to a type of location within 1 mile. In this instance, a location is defined as a particular sort of building or establishment. For example, you could learn the route to the nearest tavern, temple, or blacksmith's workshop. You can't obtain directions to a specific location, such as the shop of Rufus the blacksmith. Additionally, the location's purpose must be publicly known. If the thieves guild secretly operates out of a warehouse, you can't obtain directions to the "headquarters of the thieves guild," because that is not publicly available information.
+  - Reveals the most direct route to the nearest example of a specified type of building or establishment within 1 mile (e.g., nearest tavern, temple, or blacksmith).
+  - **Restrictions**: Cannot locate a specific named location or any establishment whose purpose is not publicly known.
 
 ### Guided Shot
 - **Source**: *Spell Compendium*, p. 108
@@ -102,7 +103,8 @@
 - **Target**: You
 - **Duration**: 1 round
 - **Mechanics**:
-  - While this spell is in effect, your ranged attacks do not take a penalty due to distance. In addition, your ranged attacks ignore the AC bonus granted to targets by anything less than total cover, and also ignore the miss chance granted to targets by anything less than total concealment. This spell does not provide any ability to exceed the maximum range of the weapon with which you are attacking, nor does it confer any ability to attack targets protected by total cover.
+  - Caster's ranged attacks ignore range penalties, AC bonuses from less than total cover, and miss chances from less than total concealment.
+  - Does not extend the weapon's maximum range or allow attacks against targets with total cover.
 
 ### Guiding Light
 - **Source**: *Spell Compendium*, p. 108
@@ -114,7 +116,8 @@
 - **Duration**: 1 minute/level (D)
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
-  - A hail of stone spell pummels its target Bright lights shine at the targets. The lights grant a +2 circumstance bonus on ranged attack rolls against any highlighted target. If a creature gains total cover or total concealment relative to you, or if it leaves the area, the spell ends for that target.
+  - Bright lights highlight targets in the area, granting a `+2` circumstance bonus on ranged attack rolls against them.
+  - Ends for any target that leaves the area or gains total cover or total concealment relative to the caster.
 
 ### Gust of Wind
 - **Source**: *Player's Handbook*, p. 238
@@ -146,10 +149,9 @@
 - **Target**: You
 - **Duration**: 1 round/level (D)
 - **Mechanics**:
-  - The tentacle created by the gutsnake spell is equivalent to a giant constrictor snake (MM 280) except that it is completely obedient to you and moves as you command. The snake has hit points equal to your own full normal total. Attacks against the snake cause you no discomfort and do not disrupt your spellcasting. If it is “killed,” the tentacle disappears without causing harm to you.
-    - The tentacle does not interfere with spellcasting in any way. Once each round as a free action, you can have the tentacle attack a creature up to 10 feet away with its bite attack, and if it successfully hits, the tentacle can use the snake’s improved grab ability to deal damage through constriction.
-    - In each round when the gutsnake is constricting a target, you cannot move more than 5 feet away from that target, unless the gutsnake makes a successful grapple check to carry the opponent with you when you move (see PH 155 for grappling rules). This is the only way in which the tentacle restricts movement.
-    - While the snake is present, you can use its Balance and Climb skill modifiers instead of your own, and you gain a climb speed of 20 feet.
+  - **Tentacle Stats**: Equivalent to a giant constrictor snake (*MM* 280), completely obedient to the caster, with hp equal to the caster's full normal total. Attacks against it do not discomfort the caster or disrupt spellcasting; if "killed," it disappears without harming the caster.
+  - **Attacks & Grappling**: Does not interfere with spellcasting. Once per round as a free action, can bite a target up to 10 ft. away and use improved grab to constrict. While constricting, the caster cannot move >5 ft. from the target unless the snake wins a grapple check to drag the target along (*PH* 155).
+  - **Movement & Skills**: While active, caster gains a 20-ft. climb speed and may use the snake's Balance and Climb modifiers instead of their own.
   - **Focus**: A fang from any reptile.
 
 ### Gutwrench
@@ -202,7 +204,7 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - You create a rain of stones that deals 1d4 points of damage per caster level (maximum 5d4) to creatures and objects within the area.
+  - Deals `1d4` damage per caster level (max `5d4`) to creatures and objects in the area.
   - **Material Component**: A piece of jade worth at least 5 gp.
 
 ### Hailstones
@@ -215,7 +217,8 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You create frigid hailstones that strike your enemies. You must succeed on a ranged touch attack to hit with a globe. Each hailstone deals 5d6 points of cold damage. For every five caster levels, you gain an additional hailstone (maximum of four stones at 20th level), and all globes must be aimed at enemies that are all within 30 feet of each other.
+  - **Effect**: Creates 1 frigid globe per 5 caster levels (max 4 at CL 20th); all globes must be aimed at enemies within 30 ft. of each other.
+  - **Attack & Damage**: Ranged touch attack; each globe deals `5d6` cold damage.
   - **Material Component**: A handful of crystal globes.
 
 ### Halaster's Blacksphere

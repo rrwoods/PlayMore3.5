@@ -7,7 +7,7 @@
 - **Target**: Your hand
 - **Duration**: 1 round/level (D)
 - **Mechanics**:
-  - You alter the structure of your hand so that it becomes as hard and sharp as a blade. Your hand deals 1d6 points of damage (1d4 if you are Small, and 1d8 if you are Large) and gains a +2 enhancement bonus on attack rolls and damage rolls. You are considered armed with this hand. Your hand’s enhancement bonus does not apply to melee touch attacks.
+  - **Effect**: Caster's hand deals `1d6` damage (`1d4` if Small, `1d8` if Large) with a `+2` enhancement bonus on attack and damage rolls (enhancement bonus does not apply to melee touch attacks); caster is considered armed with this hand.
 
 ### Cyclonic Blast
 - **Source**: *Spell Compendium*, p. 57
@@ -19,11 +19,10 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: Reflex half | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You send a twisting torrent of wind, not unlike a tornado turned on its side, toward your enemies. A cyclonic blast deals 1d6 points of damage per caster level (maximum 15d6 points of damage) to all creatures and objects in the area. Objects bigger than Large take half damage. The cyclonic blast begins at your fingertips.
-    - Creatures who fail their Reflex saving throws against a cyclonic blast are additionally in danger of being knocked back by the force of the wind. Treat this as a bull rush attack made with a +12 bonus on the Strength check.
-    - The cyclonic blast always moves with the opponent to push that target back the full distance allowed, and (unlike a normal bull rush) you can exceed your normal movement limit with a sufficiently high check result. Airborne creatures are treated as if they were one size category smaller for the purpose of resisting the bull rush.
-    - If the damage caused to an interposing barrier by the blast shatters or breaks through it, the cyclonic blast can continue beyond the barrier if the spell’s range permits; otherwise, it stops at the barrier just as any other spell effect does.
-  - **Focus**: A child’s spinning top.
+  - **Damage**: 120-ft. line starting at the caster's fingertips deals `1d6/caster level` damage (max `15d6`) to all creatures and objects in the area; objects larger than Large take half damage.
+  - **Bull Rush**: Creatures failing the Reflex save are subject to a bull rush with a `+12` bonus on the Strength check; the blast moves with the target to push it the full distance (not limited by caster's movement). Airborne creatures count as one size category smaller for resisting.
+  - **Barriers**: Continues past an interposing barrier if damage shatters or breaks through it (within range); otherwise stops at the barrier.
+  - **Focus**: A child's spinning top.
 
 ### Daggerspell Stance
 - **Source**: *Spell Compendium*, p. 57
@@ -34,7 +33,8 @@
 - **Target**: You
 - **Duration**: 1 round/level (D)
 - **Mechanics**:
-  - While this spell is in effect, if you make a full attack while holding a dagger in each hand, you gain a +2 insight bonus on attack rolls and damage rolls made with daggers in that round. The magical energy that permeates your daggers while this spell is active allows you to deflect the magical energy of spells. When wielding two daggers and fighting defensively, you gain spell resistance equal to 5 + your caster level. The spell focuses your concentration so that when you devote all of your attention to defense, you can turn the force of most blows away from your body with your daggers. When wielding two daggers and using the total defense action, you gain both the spell resistance benefit described above and damage reduction 5/magic.
+  - **Full Attack**: While holding a dagger in each hand during a full attack, grants a `+2` insight bonus on attack and damage rolls with daggers that round.
+  - **Defensive Stances**: While wielding two daggers and fighting defensively, grants SR `5 + caster level`; when using total defense, grants both SR `5 + caster level` and DR `5/magic`.
   - **Focus**: A pair of daggers.
 
 ### Dalamar's Lightning Lance
@@ -101,9 +101,9 @@
 - **Duration**: 1 round/level
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - Animates a melee weapon in your possession (works on any melee weapon, not just blades).
-  - Once per round as a free action, direct it to attack an adjacent foe (10 ft. away for a reach weapon): attack bonus = caster level + key ability modifier + weapon enhancement bonus; damage = normal weapon damage + key ability modifier + weapon enhancement/inherent damage bonuses.
-  - Attacks once per round, cannot make attacks of opportunity, you are not considered armed with it, it remains in your space (moving with you physically or magically), and it cannot be disarmed.
+  - **Target**: Animates a melee weapon in the caster's possession (works on any melee weapon, not just blades).
+  - **Attack**: Once per round as a free action, direct it to attack an adjacent foe (10 ft. away for a reach weapon): attack bonus = caster level + key ability modifier + weapon enhancement bonus; damage = normal weapon damage + key ability modifier + weapon enhancement/inherent damage bonuses.
+  - **Restrictions**: Attacks once per round; cannot make attacks of opportunity; caster is not considered armed with it; remains in the caster's space (moving with the caster physically or magically); cannot be disarmed.
   - **Focus**: The melee weapon that serves as the target of the spell.
 
 ### Dance of Ruin
@@ -128,7 +128,8 @@
 - **Duration**: 1 minute/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - You surround yourself with a purifying, swirling mist that washes the air clean of smoke, dust, and poisons. Nonmagical contaminants, including inhaled poisons, are automatically negated within the cloud. Dance of the unicorn also grants everyone within the mist a +4 bonus on saving throws against magical or supernatural gas effects, such as acid fog, cloudkill, and green dragon breath. The cloud of mist leaves everything within its area damp.
+  - **Nonmagical Contaminants**: Purifying mist automatically negates nonmagical smoke, dust, and inhaled poisons within the area (leaves everything damp).
+  - **Save Bonus**: Grants everyone within the mist a `+4` bonus on saves against magical or supernatural gas effects (e.g., *acid fog*, *cloudkill*, green dragon breath).
 
 ### Dancing Blade
 - **Source**: *Complete Arcane*, p. 102
@@ -205,7 +206,8 @@
 - **Duration**: Instantaneous; see text
 - **Saving Throw**: Will partial | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You unleash beams of darkness from your open palm. You must succeed on a ranged touch attack to strike your target. You can hurl one bolt for every two caster levels you have (maximum seven bolts). You can hurl all the bolts at once, or you can hurl one bolt per round as a free action, starting in the round when you cast the spell. You do not have to hurl a bolt in every round, but if you don’t hurl the bolt you were entitled to in a round, it is lost. If you hurl all the bolts at once, all your targets must be within 60 feet of each other. A darkbolt deals 2d8 points of damage to a living creature, and the creature is dazed for 1 round unless it makes a Will save (a creature struck by multiple bolts during the same round is dazed for a maximum of 1 round, no matter how many times it fails its save). An undead creature takes no damage, but is dazed if it fails its save.
+  - **Attacks**: Hurl 1 ray/2 caster levels (max 7) via ranged touch attack; may hurl all at once (all targets within 60 ft. of each other) or 1/round as a free action starting on the casting round (unhurled bolts in a round are lost).
+  - **Damage & Condition**: Deals `2d8` damage to living creatures and dazes for 1 round (Will negates daze; multiple bolts in one round still daze for max 1 round). Undead take no damage, but are dazed on a failed save.
 
 ### Darkfire
 - **Source**: *Spell Compendium*, p. 59
@@ -217,7 +219,8 @@
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Dark flames appear in your hand. You can hurl them or use them to touch enemies. The flames appear in your open hand and harm neither you nor your equipment. They emit no light but produce the same amount of heat as an actual fire. Beginning the following round, you can strike opponents with a melee touch attack, dealing 1d6 points of fire damage per two caster levels (maximum 5d6). Alternatively, you can hurl the flames up to 120 feet as a thrown weapon. When doing so, you make a ranged touch attack (with no range penalty) and deal the same damage as with the melee attack. No sooner do you hurl the flames than a new set appears in your hand. The darkfire is invisible to normal vision but can be seen with darkvision as easily as a normal flame can be seen in darkness (this means that darkfire can be used as a signal or beacon for creatures with darkvision). The spell does not function underwater.
+  - **Flame**: Appears in caster's open hand (harms neither caster nor equipment); emits no light (invisible to normal vision, visible to darkvision) and produces normal fire heat. Does not function underwater.
+  - **Attacks**: Starting the following round, strike via melee touch attack or hurl up to 120 ft. as a thrown weapon (ranged touch attack, no range penalty), dealing `1d6/2 caster levels` fire damage (max `5d6`); a new flame immediately appears in hand after hurling.
 
 ### Darkflame Arrow
 - **Source**: *Champions of Ruin*, p. 30
@@ -230,7 +233,7 @@
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
   - Must be fired the same round; projectile is destroyed even on a miss.
-  - Deals normal damage plus 2d6 damage on impact, and 2d6 damage at the start of your turn for 2 more rounds (cannot be extinguished, though dispellable; bypasses fire immunity and resistance).
+  - **Damage**: Deals normal damage plus `2d6` damage on impact, and `2d6` damage at the start of the caster's turn for 2 more rounds (cannot be extinguished, though dispellable; bypasses fire immunity and resistance).
 
 ### Darklight
 - **Source**: *Book of Vile Darkness*, p. 90

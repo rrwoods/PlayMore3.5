@@ -22,12 +22,11 @@
 - **Duration**: 1 minute
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - This spell lends fuel to existing fires within the spell’s area, allowing them to burn off the intangible power of passion as much as from physical substance. Because these fires consume less of the physical fuel that sustain them, they burn for twice as long without losing any of their intensity, but their illumination radius is halved. In addition, an affected fire is much harder to extinguish.
-    - It takes twice as long to put out a fire that is under the effect of this spell, and if a roll is required (such as the Reflex save required to extinguish flames if a creature is on fire), two successful rolls over 2 rounds are required to successfully put out the fire.
-    - If one such roll fails, the creature must begin trying to extinguish the flames again as if it had never succeeded on the first roll. Magical fire used against a target in this spell’s area, such as from a produce flame or fireball spell, does not burn as effectively, and fire damage from such sources is reduced by 1 point per die.
-    - Slow burn counters or dispels the effect of [raging flame](spells-pu-rainofb.md#raging-flame).
-  - Arcane
-  - **Material Component**: An oilfilled hourglass.
+  - **Fire Duration & Light**: Existing fires in area burn twice as long without losing intensity, but illumination radius is halved.
+  - **Extinguishing**: Takes twice as long to extinguish affected fires; if a roll is required (e.g., Reflex save to extinguish burning creature), 2 consecutive successful rolls over 2 rounds are required (failing resets progress).
+  - **Magical Fire**: Magical fire damage against targets in the area is reduced by 1 point per die.
+  - **Interaction**: Counters or dispels [*raging flame*](spells-pu-rainofb.md#raging-flame).
+  - **Arcane Material Component**: An oil-filled hourglass.
 
 ### Slow Consumption
 - **Source**: *Book of Vile Darkness*, pp. 102–103
@@ -52,7 +51,7 @@
 - **Duration**: 1 minute/level
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You bestow on your target an aroma that attracts predatory animals. They prefer to attack the subject over other targets, and animals attacking the subject creature gain a +1 bonus per three caster levels (maximum +3) on attack rolls and damage rolls.
+  - **Effect**: Predatory animals prefer to attack target over other targets and gain `+1` per 3 CL (max `+3`) on attack and damage rolls against target.
 
 ### Smite Heretic
 - **Source**: *Book of Exalted Deeds*, p. 107
@@ -90,7 +89,7 @@
 - **Mechanics**:
   - Ascend vertically through columns of smoke from a natural fire filling at least a 5-ft. square (torches and fire/smoke creatures do not suffice) without taking fire damage.
   - Each 5 ft. of upward movement costs 2 squares of movement.
-  - If the smoke is dissipated (e.g., *gust of wind*, whirlwind), you lose footing and fall. If the fire is extinguished, the stairs linger for 1 round.
+  - **Termination**: Dissipating the smoke (e.g., *gust of wind*, whirlwind) causes the caster to lose footing and fall. If the fire is extinguished, the stairs linger for 1 round.
   - **Material Component**: A handful of dried leaves.
 
 ### Smoky Confinement
@@ -103,8 +102,8 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: Fortitude negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You transform the subject into smoke or gas, which is then stored inside the focus. The subject remains trapped within the focus, unaware and ageless. If the focus is ever broken or opened, the victim resumes his normal form in the same space as the focus.
-  - Focus: A tiny receptacle, such as a bottle or vase, of crystal or a similar material worth at least 100 gp. The receptacle must be able to be sealed.
+  - **Effect**: Transforms target into smoke or gas stored inside the focus receptacle (unaware and ageless). Breaking or opening the focus restores the target to normal form in the focus's space.
+  - **Focus**: A tiny sealable receptacle (e.g., bottle or vase) of crystal or similar material worth at least 100 gp.
 
 ### Snake Barrier
 - **Source**: *Oriental Adventures*, p. 113
@@ -116,7 +115,9 @@
 - **Duration**: 3 rounds/level
 - **Saving Throw**: Will negates or Fortitude half (see text) | **Spell Resistance**: Yes
 - **Mechanics**:
-  - This spell creates an invisible barrier that prevents reptiles, reptilian creatures, and dragons from crossing it. Affected creatures are aware of the barrier's presence and purpose, and reptiles that are not overtly hostile avoid the barrier and those protected by it. Reptilian creatures with hostile intent may try to penetrate the barrier. Affected creatures with 4 or fewer Hit Dice must make a successful Will saving throw to cross at all. Any affected creature that crosses the barrier takes 1d4 points of damage per caster level (maximum 10d4), with a successful Fortitude saving throw reducing the damage by half. Intelligent reptilian creatures that encounter the barrier usually find it infuriating, and are much less likely to befriend and aid the caster. *Material Component:* A shed snakeskin.
+  - **Effect**: Invisible barrier blocking reptiles, reptilian creatures, and dragons. Affected creatures are aware of it; non-hostile reptiles avoid it and protected creatures. Hostile affected creatures with `4 HD` or fewer must succeed on a Will save to cross at all.
+  - **Damage**: Any affected creature crossing takes `1d4` damage per CL (max `10d4`; Fortitude half). Intelligent reptilian creatures usually find it infuriating and are much less likely to befriend or aid the caster.
+  - **Material Component**: A shed snakeskin.
 
 ### Snakebite
 - **Source**: *Spell Compendium*, p. 193
@@ -127,7 +128,8 @@
 - **Target**: You
 - **Duration**: 1 round/level (D)
 - **Mechanics**:
-  - This spell transforms one of your arms into a poisonous serpent. As an attack action, you can strike an opponent with your snake arm by making a successful melee attack. The bite from the venomous serpent deals damage equal to 1d3 points + your Str modifier, and it carries a toxic venom that deals 2 points of Constitution damage as initial and secondary damage. Each instance of ability damage can be negated by a Fortitude save (DC equal to this spell’s DC). You can’t hold a weapon with your transformed hand, but your other hand can be used to wield weapons or cast spells with somatic components. Attacking with the transformed hand and a weapon incurs the standard twoweapon fighting penalties (PH 160). You can be under the effect of only one snakebite spell at any given time.
+  - **Effect**: Transforms one of caster's arms into a venomous serpent; as an attack action, melee strike deals `1d3 + Str modifier` damage plus poison (`2` Con initial / `2` Con secondary; Fortitude negates each at spell DC).
+  - **Limitation**: Transformed hand cannot hold a weapon; other hand can wield weapons or cast somatic spells (attacking with both incurs standard two-weapon fighting penalties). Only one *snakebite* active at a time.
 
 ### Snake Darts
 - **Source**: *Complete Arcane*, p. 122
@@ -141,7 +143,7 @@
 - **Mechanics**:
   - Two snakes automatically hit (3d6 damage each) and inject poison (1d6 Con immediately + 1d6 Con 1 minute later; separate Fortitude save negates each).
   - Snakes return and must be swallowed (standard action, no AoO, no harm) to restore the tattoos before casting again.
-  - **Focus**: Two snake tattoos on your skin.
+  - **Focus**: Two snake tattoos on the caster's skin.
 
 ### Snake's Swiftness
 - **Source**: *Spell Compendium*, p. 193
@@ -153,9 +155,9 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - The subject can immediately make one melee or ranged attack. Taking this action doesn’t affect the subject’s normal place in the initiative order. This is a single attack and follows the standard rules for attacking. This spell does not allow the subject to make more than one additional attack in a round. If the subject has already made an additional attack, due to a prior casting of this spell, from the haste spell, or from any other source, this spell fails.
-  - Arcane
-  - **Material Component**: A few scales from a snake.
+  - **Effect**: Target immediately makes one melee or ranged attack (standard attack rules; does not alter initiative order).
+  - **Limitation**: Fails if target has already made an extra attack this round (from *snake's swiftness*, *haste*, or any other source).
+  - **Arcane Material Component**: A few scales from a snake.
 
 ### Snake's Swiftness, Legion's
 - **Source**: *Miniatures Handbook*, p. 39
@@ -222,11 +224,8 @@
 - **Target**: You
 - **Duration**: 1 round/level (D)
 - **Mechanics**:
-  - When you cast sniper’s eye, you gain the following benefits.
-  - * +10 competence bonus on Spot checks.
-  - * Darkvision out to 60 feet.
-  - * The ability to make a ranged sneak attack at a range of up to 60 feet, rather than 30 feet.
-  - * The ability to make a death attack with a ranged weapon rather than just with a melee weapon. The target must be within 60 feet. This spell doesn’t grant you the ability to make a sneak attack or death attack if you don’t already have that ability. Sniper’s eye attunes you completely to the vantage point you had when you cast the spell. You understand the nuances of the breeze and every angle and shadow—from that spot. If you move even 5 feet from the place where you cast the spell, you lose the benefits of sniper’s eye until you return to that spot.
+  - **Bonuses**: Grants `+10` competence bonus on Spot checks, darkvision 60 ft., ranged sneak attack up to 60 ft. (instead of 30 ft.), and ranged death attack up to 60 ft. (does not grant sneak attack or death attack if not already possessed).
+  - **Position Requirement**: Moving even 5 ft. from the casting square suppresses all benefits until returning to that square.
   - **Focus**: A magnifying glass lens.
 
 ### Sniper's Shot
@@ -238,7 +237,7 @@
 - **Target**: You
 - **Duration**: 1 round
 - **Mechanics**:
-  - Your ranged attacks made before the start of your next turn can be sneak attacks regardless of the distance between you and your target. You must still fulfill the other conditions for making a sneak attack against the target. This spell doesn’t grant you the ability to make a sneak attack if you don’t already have that ability.
+  - **Effect**: Caster's ranged attacks made before the start of caster's next turn can be sneak attacks regardless of range (all other sneak attack conditions still apply; does not grant sneak attack if not already possessed).
 
 ### Snowball Swarm
 - **Source**: *Spell Compendium*, p. 194
@@ -252,8 +251,7 @@
   - Duration: Instantaneous
   - Saving Throw: Reflex half
   - Spell Resistance: Yes
-  - As you cast this spell, those around you sense an unnatural chill. This vanishes, though, as you release a burst of frost-filled power in the midst of your foes.
-  - A flurry of magic snowballs erupts from a point you select. The swarm of snowballs deals 2d6 points of cold damage to creatures and objects within the burst. For every two caster levels beyond 3rd, the snowballs deal an extra 1d6 points of damage, to a maximum of 5d6 at 9th level or higher.
+  - **Damage**: Deals `2d6` cold damage to creatures and objects in burst, plus `1d6` per 2 CL beyond 3rd (max `5d6` at CL 9th+).
   - **Material Component**: A piece of ice or a small white rock chip.
 
 ### Snowdrift
@@ -278,4 +276,5 @@
 - **Duration**: 1 hour/level (D)
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - The affected creature can walk lightly over ice and snow without having its speed reduced. The affected creature gains a 10-foot enhancement bonus to speed and is not required to make a Balance check or Reflex save to walk on ice and snow without slipping and falling, to avoid cracking ice it walks over, or to avoid falling through cracked ice. In addition, the affected creature does not leave a more readily discernible trail through ice and snow than it does on solid ground, denying trackers potential bonuses to follow the affected creature’s path. (See Weather, DMG 93–95, and Cold Dangers, DMG 302, for more details on the effects of weather and ice.)
+  - **Movement**: Target walks over ice and snow without speed reduction, gains `+10`-ft. enhancement bonus to speed, and needs no Balance checks or Reflex saves to avoid slipping, falling, cracking ice, or falling through cracked ice.
+  - **Tracking**: Leaves no more discernible trail on ice/snow than on solid ground (denies trackers terrain bonuses).

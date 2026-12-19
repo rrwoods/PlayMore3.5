@@ -8,7 +8,7 @@
 - **Duration**: 1 day/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - Functions as [*unseen servant*](spells-uns-veng.md#unseen-servant), performing one Craft task using your Craft ranks + casting ability modifier (can take 10 or work faster if commanded at casting). Ends when task is complete.
+  - Functions as [*unseen servant*](spells-uns-veng.md#unseen-servant), performing one Craft task using the caster's Craft ranks + casting ability modifier (can take 10 or work faster if commanded at casting). Ends when task is complete.
   - **Special**: +10 bonus on Craft check when commanded to repair a warforged.
 
 ### Unseen Servant
@@ -50,7 +50,8 @@
 - **Duration**: 1 hour/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - This spell has no immediate effect upon you. However, the next time you deliver a successful melee attack, you instantly turn invisible (as the invisibility spell). If you do not make a successful melee attack within 1 hour per level of casting the spell, the effect ends.
+  - **Effect**: No immediate effect; the next time the caster delivers a successful melee attack, the caster turns invisible (as *invisibility*).
+  - **Expiration**: Ends if no successful melee attack is made within 1 hour/level.
 
 ### Unshape Soulmeld
 - **Source**: *Magic of Incarnum*, p. 105
@@ -62,8 +63,8 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - Destroys one soulmeld (chosen by you or randomly) on the target via caster level check (1d20 + CL, max +15) against DC 11 + meldshaper level (+4 if bound to a chakra).
-  - If the unshaped soulmeld was bound to a chakra, the target takes 3d6 + 1/caster level damage (max 3d6+15). Invested essentia returns to the target's pool. No effect if target has no shaped soulmelds.
+  - **Effect**: Destroys one soulmeld (chosen by the caster or randomly) on the target via caster level check (`1d20 + CL`, max `+15`) vs. DC `11 + meldshaper level` (`+4` if bound to a chakra). No effect if target has no shaped soulmelds.
+  - **Damage & Essentia**: If bound to a chakra, deals `3d6 + 1/caster level` damage (max `3d6+15`). Invested essentia returns to the target's pool.
 
 ### Unyielding Form of Inevitable Death
 - **Source**: *Complete Mage*, p. 122
@@ -75,7 +76,9 @@
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - You take the form of a marut (MM 159), including the full plate armor normally worn by such a creature. You gain 50 temporary hit points, which disappear at the end of the spell's duration. You can use each of the marut's at-will spell-like abilities (such as dimension door) once per casting of the spell, but you don't gain access to any of the marut's 1/day or 1/week spell-like abilities (such as chain lightning or earthquake). See the Polymorph Subschool sidebar on page 91 for more details.
+  - **Form**: Caster takes the form of a marut (*MM* 159), including its normal full plate armor (follows Polymorph Subschool rules, *CM* 91).
+  - **Temporary HP**: Grants 50 temporary hit points (disappear at spell end).
+  - **Spell-Like Abilities**: May use each of the marut's at-will SLAs (e.g., *dimension door*) 1/casting; no access to 1/day or 1/week SLAs (e.g., *chain lightning*, *earthquake*).
 
 ### Unyielding Roots
 - **Source**: *Spell Compendium*, p. 228
@@ -87,9 +90,10 @@
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: Fortitude negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - The creature you touch must be standing on or otherwise touching the ground for this spell to have an effect on it. For the duration of the spell, the touched creature can’t move from its current space, nor can it be moved from its space by bull rushes, overruns, magic such as Bigby’s forceful hand, or any effect short of a massive earthquake. Such attempts simply fail.
-    - If an overrun attempt is made against a creature with unyielding roots, the rooted creature must block rather than avoid the overrun. The rooted creature automatically wins the Strength check to stop the overrun and can make a Strength check (opposed by the overrunning creature’s Strength or Dexterity check) to knock the overrunning creature prone.
-    - The roots draw life energy from the ground that feed the touched creature, healing up to 30 points of damage per round, neutralizing poisons automatically, and wiping away negative levels (as the restoration spell). The touched creature gets a +4 bonus on Fortitude and Will saves as long as the roots remain, but a –4 penalty on Reflex saves.
+  - **Requirement**: Target must stand on or touch the ground.
+  - **Immobility**: Target cannot move or be moved from its space (bull rush, overrun, *Bigby's forceful hand*, and similar effects fail; only a massive earthquake can move it).
+  - **Overrun Defense**: Must block rather than avoid overruns; automatically wins Strength check to stop overrun and may make opposed Strength check (vs. Strength or Dexterity) to knock overrunner prone.
+  - **Healing & Saves**: Heals up to 30 hp/round, neutralizes poisons automatically, and removes negative levels (as *restoration*); grants `+4` bonus on Fortitude and Will saves and `-4` penalty on Reflex saves.
 
 ### Updraft
 - **Source**: *Spell Compendium*, p. 228
@@ -100,7 +104,7 @@
 - **Target**: You
 - **Duration**: Instantaneous
 - **Mechanics**:
-  - Updraft conjures forth rushing air that propels you upward. You gain 10 feet per level of altitude, and then gently float back down to the ground. At any point during your descent, you can move up to 5 feet laterally.
+  - **Effect**: Propels the caster upward `10 ft./level`, then gently floats down; may move up to `5 ft.` laterally during descent.
   - **Material Component**: A miniature propeller or windmill.
 
 ### Urban Shield
@@ -113,7 +117,7 @@
 - **Duration**: 1 round/level
 - **Mechanics**:
   - Gain cover (+4 bonus to AC, +2 bonus on Reflex saves) against all attacks and spells.
-  - Against your attacks and spells, enemies within the city never benefit from cover gained from walls, objects, or other parts of the city and its structures.
+  - Against the caster's attacks and spells, enemies within the city never benefit from cover gained from walls, objects, or other parts of the city and its structures.
   - Must be within a community no smaller than a small city to cast this spell.
   - **Material Component**: A chip of stone or brick.
 
@@ -153,8 +157,8 @@
 - **Duration**: 1 round/level
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - The affected creature gains a +4 morale bonus to Strength and Constitution, and a +2 morale bonus on Will saves.
-  - In addition, when making a full attack, the affected creature can make one additional attack with any weapon it is holding. The attack is made using the creature’s full base attack bonus, plus any modifiers appropriate to the situation. This effect is not cumulative with similar effects, such as that provided by the haste spell.
+  - **Bonuses**: `+4` morale bonus to Strength and Constitution; `+2` morale bonus on Will saves.
+  - **Extra Attack**: On a full attack, grants 1 extra attack with any held weapon at full BAB (plus situational modifiers); does not stack with *haste* or similar effects.
 
 ### Valiant Spirit
 - **Source**: *Magic of Incarnum*, p. 106
@@ -229,7 +233,7 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
-  - A weaker (and perhaps older) variant of the power word spells, this horrible malediction was supposedly created by the Whispered One himself, long before his ascension to godhood. The subject of the spell is reduced to –9 hit points (no roll to check for becoming stable is necessary).
+  - **Effect**: Subject is reduced to `-9` hit points (automatically stable; no stabilization roll needed).
 
 ### Veil
 - **Source**: *Player's Handbook*, p. 298
@@ -253,7 +257,8 @@
 - **Target**: You
 - **Duration**: 1 minute/level
 - **Mechanics**:
-  - Swirling wisps of darkness obscure your form, granting you concealment. The 20% miss chance is in effect even if the attacker has darkvision. This spell effect is dispelled in daylight or in the area of a light spell of 3rd level or higher. See invisibility does not counter a veil of shadow’s concealment effect, but a true seeing spell does.
+  - **Concealment**: Grants concealment (`20%` miss chance), effective even against darkvision; *true seeing* counters it, *see invisibility* does not.
+  - **Suppression**: Dispelled in daylight or in the area of a 3rd-level or higher light spell.
 
 ### Veil of Undeath
 - **Source**: *Spell Compendium*, p. 229
@@ -264,7 +269,8 @@
 - **Target**: You
 - **Duration**: 10 minutes/level
 - **Mechanics**:
-  - You gain many of the traits common to undead creatures. While the spell lasts, you have immunity to mind-affecting spells and abilities, poison, sleep, paralysis, stunning, disease, death, extra damage from critical hits, nonlethal damage, death from massive damage, ability drain, energy drain, fatigue, exhaustion, damage to physical ability scores, and any effect requiring a Fortitude save unless it is harmless or affects objects. You need not breathe, eat, or sleep. Like an undead creature, you are damaged by cure spells and healed by inflict spells. You don’t actually gain the undead type from casting this spell.
+  - **Immunities**: Caster gains immunity to mind-affecting spells/abilities, poison, sleep, paralysis, stunning, disease, death effects, extra critical hit damage, nonlethal damage, death from massive damage, ability drain, energy drain, fatigue, exhaustion, physical ability score damage, and Fortitude-save effects (unless harmless or affecting objects).
+  - **Undead Traits**: No need to breathe, eat, or sleep; damaged by *cure* spells and healed by *inflict* spells; creature type does not change to undead.
   - **Material Component**: A finger from a zombie.
 
 ### Vengeance Halo

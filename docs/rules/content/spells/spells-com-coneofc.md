@@ -21,7 +21,8 @@
 - **Duration**: 10 minutes (D) or until expended
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - You allow one of the subjects to make use of the skill ranks of the other subject, in place of her own, up to a value equal to your caster level (maximum 10 ranks). You must decide which skill is affected when you cast the spell, and the spell lasts for long enough to attempt a single use of that skill, up to a maximum of 10 minutes. The beneficiary of the spell uses the other subject's skill ranks in place of her own but applies her own ability, racial, and other modifiers. The second subject does not lose access to his skill ranks while under the effect of this spell.
+  - **Effect**: Designate one skill at casting; one subject uses the other subject's skill ranks in that skill in place of their own, up to the caster's level (max 10 ranks), applying their own ability, racial, and other modifiers.
+  - **Duration & Limit**: Lasts for a single use of that skill (up to 10 minutes); the donor subject retains normal access to their own ranks.
 
 ### Combust
 - **Source**: *Spell Compendium*, p. 50
@@ -33,7 +34,8 @@
 - **Duration**: Instantaneous; see text
 - **Saving Throw**: Reflex partial | **Spell Resistance**: Yes
 - **Mechanics**:
-  - This spell makes a combustible object or a creature’s combustible equipment burst into flame, even if damp. If the target is a creature, the initial eruption of flame causes 1d8 points of fire damage per caster level (maximum 10d8) with no saving throw. Further, the creature must make a DC 15 Reflex save or catch fire (DMG 303). If the target is a combustible, unattended object, the initial eruption of flame deals fire damage to the object as noted above. The object catches fire and takes 1d6 points of fire damage each round until consumed or someone puts out the fire.
+  - **Creature Target**: Deals 1d8 fire damage per caster level (max 10d8, no save) and target must succeed on a DC 15 Reflex save or catch fire (*DMG* 303).
+  - **Object Target**: Ignites a combustible, unattended object (even if damp), dealing 1d8 fire damage/level (max 10d8) initially plus 1d6 fire damage/round until consumed or extinguished.
   - **Material Component**: A drop of oil and a piece of flint.
 
 ### Cometfall
@@ -46,7 +48,8 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: Reflex half | **Spell Resistance**: No
 - **Mechanics**:
-  - You conjure a comet that immediately falls to the ground, dealing 1d6 points of damage per caster level (maximum 15d6) to everything in the area. The force of the comet can also knock creatures over. Creatures who fail their Reflex save are knocked prone. A creature that succeeds on its saving throw takes half damage from the comet and is not knocked down. The comet breaks apart on impact, filling the 10-foot-square area with dense rubble (DMG 90). You must cast this spell in an area with at least 40 feet of vertical space above the point of impact. If you do not have 40 feet of space, the spell fails.
+  - **Damage & Condition**: Deals 1d6 damage per caster level (max 15d6) and knocks creatures prone (Reflex half, negates prone).
+  - **Terrain & Restriction**: Impact fills the 10-ft.-square area with dense rubble (*DMG* 90). Requires at least 40 ft. of vertical space above the impact point or the spell fails.
 
 ### Cometstrike
 - **Source**: *Frostburn*, p. 90
@@ -154,7 +157,9 @@
 ### Commune with Earth
 - **Source**: *Races of Faerûn*, p. 189
 - **Mechanics**:
-  - Divination Level: Clr 5, Drd 5 (dwarf) As commune with nature, except you instantly gain knowledge of the ground, minerals, bodies of water, people, general animal population, burrowing or subterranean creatures, fungi, and so on. The spell is only effective in hills, mountains, or underground (including mines). The spell operates in a radius of one-half mile per level of the caster and to a depth of one-quarter mile per level.
+  - Divination; Level: Clr 5, Drd 5 (dwarf).
+  - **Effect**: As *commune with nature*, except the caster instantly gains knowledge of the ground, minerals, bodies of water, people, general animal population, burrowing or subterranean creatures, fungi, etc.
+  - **Area & Restriction**: Effective only in hills, mountains, or underground (including mines); radius 0.5 miles/caster level, depth 0.25 miles/caster level.
 
 ### Commune with Greater Spirit
 - **Source**: *Complete Arcane*, p. 101
@@ -259,8 +264,8 @@
 - **Target**: You
 - **Duration**: 10 minutes/level or until discharged
 - **Mechanics**:
-  - Next time you use a class feature or racial ability to channel positive energy (such as turn undead or lay on hands), you also heal yourself for 2d10 + 1/caster level (max +10) points of damage.
-  - If already subject to an ongoing healing effect (such as [*vigor*](../powers/powers-tr-z.md#vigor)) or if you receive a *cure* spell while active, *conduit of life* instead heals 3d8 + 1/caster level points of damage and is discharged.
+  - **Trigger & Healing**: Next time the caster uses a class feature or racial ability to channel positive energy (such as turn undead or lay on hands), the caster also heals 2d10 + 1/caster level (max +10) hp.
+  - **Ongoing Healing Interaction**: If already subject to an ongoing healing effect (such as [*vigor*](../powers/powers-tr-z.md#vigor)) or upon receiving a *cure* spell while active, *conduit of life* instead heals 3d8 + 1/caster level hp and discharges.
 
 ### Cone of Cold
 - **Source**: *Player's Handbook*, p. 212

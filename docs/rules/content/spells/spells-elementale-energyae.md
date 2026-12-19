@@ -8,8 +8,8 @@
 - **Duration**: See text (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - You enspell a small object to serve as a magic sensor, much like that created by clairaudience/clairvoyance. Once you have touched the object and cast the spell, you have up to 1 hour/level to activate the magic, thus enabling you to plant the object in a location and then move to a different spot to spy on that location. Once you have activated the magic—that is, once you begin actually using the magic sensor to see—the spell lasts for 1 minute/level, or until you choose to end it. This spell otherwise functions as clairvoyance. If the object is moved, your sight moves with it, but the spell ends if the stone passes out of range.
-  - Focus: Depending on your chosen element, you must use one of the following as a focus: a stone (earth), a lump of charcoal (fire), a piece of metal (metal), a puddle of water (water), or a chunk of wood (wood). In each case, the object must weigh between 1/2 and 1 pound. The focus is also the target of the spell.
+  - **Effect**: Enspells focus object as a magic sensor (functions as *clairvoyance*): caster has up to `1 hour/level` to activate it, after which it lasts `1 minute/level` (D). If moved, sight moves with it; ends if object passes out of range.
+  - **Focus**: Chosen by element (weighing 1/2 to 1 lb.; focus is also the target): a stone (earth), lump of charcoal (fire), piece of metal (metal), puddle of water (water), or chunk of wood (wood).
 
 ### Elemental Prod
 - **Source**: *Magic of Eberron*, p. 96
@@ -49,7 +49,7 @@
 - **Duration**: 1 minute
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Drives off elementals of one specific type: any elemental of that type in the area must leave unless it succeeds on a Will save (spell fails if you try to force the barrier against an affected elemental).
+  - Drives off elementals of one specific type: any elemental of that type in the area must leave unless it succeeds on a Will save (spell fails if the caster tries to force the barrier against an affected elemental).
   - **Material Component**: Small quantity of the opposed element (fire for water, earth for air, air for earth, water for fire).
 
 ### Elminster's
@@ -67,7 +67,7 @@
 - **Duration**: Until discharged
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - Transfers you and carried/touched items (not other creatures or objects >50 lb.) to a named visited locale (even on another plane) when any of up to 6 specified trigger conditions occur.
+  - Transfers the caster and carried/touched items (not other creatures or objects >50 lb.) to a named visited locale (even on another plane) when any of up to 6 specified trigger conditions occur.
   - Cast *teleport without error* (*greater teleport* in 3.5e) and 1–2 companion personal-range spells (max spell level = 1/3 caster level, max 6th) during casting; companion spells take effect upon arrival.
   - Reunites separated body, mind, and soul (breaks *magic jar*); if trapped (*binding*, *imprisonment*, *trap the soul*), requires CL check (DC 11 + trapper's CL) to break.
   - Material Components: Companion spell components + quicksilver + eyelash of ogre mage/ki-rin/etc. + caster's fresh blood (1d4 temporary Con damage). Focus: Ivory statuette of caster (1,500+ gp, must be carried). XP Cost: 5,000 XP.
@@ -109,7 +109,8 @@
 - **Target**: You
 - **Duration**: 10 minutes/level (D)
 - **Mechanics**:
-  - Upon casting the spell, you gain the senses of animal creatures. You gain low-light vision and either blindsense out to 30 feet or scent (your choice). You also gain a +2 bonus on Listen and Spot checks.
+  - **Senses**: Grants low-light vision and either blindsense (30 ft.) or scent (caster's choice).
+  - **Skill Bonus**: `+2` bonus on Listen and Spot checks.
 
 ### Emerald Burst
 - **Source**: *Book of Exalted Deeds*, p. 98
@@ -134,7 +135,9 @@
 - **Duration**: 1 round/level; see text
 - **Saving Throw**: See text | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Emerald flame fist sends a strong message to your foes One of your hands bursts into an aura of brilliant emerald flame, shedding light equal to that of a torch. With a standard action, you can make a melee touch attack that deals 3d6 points of fire damage +1 point per caster level (maximum +20). The creature you touch is engulfed by the fiercely hot aura of flame. Each round at the beginning of its turn, the creature is allowed a Fortitude save to prevent further damage, but on a failed save the creature is still engulfed in the flaming aura and again takes 3d6 points of fire damage +1 point per caster level (maximum +20). An engulfed creature that fails its Fortitude save can use a full-round action to attempt a DC 15 Reflex save, which extinguishes the flames and ends the spell. You can use this spell to attack an object. Nonmagical, unattended objects are automatically engulfed in green flame and take 3d6 points of fire damage +1 point per caster level each round.
+  - **Touch Attack & Damage**: Sheds torchlight from one hand; as a standard action, caster can make a melee touch attack dealing `3d6 + 1/caster level` (max `+20`) fire damage and engulfing the target in flames.
+  - **Ongoing Fire**: At the start of its turn each round, an engulfed creature takes `3d6 + 1/caster level` (max `+20`) fire damage unless it succeeds on a Fortitude save; if it fails, it can spend a full-round action to attempt a DC 15 Reflex save to extinguish the flames and end the spell.
+  - **Objects**: Nonmagical, unattended objects are automatically engulfed and take `3d6 + 1/caster level` fire damage each round.
 
 ### Empyreal Ecstasy
 - **Source**: *Book of Exalted Deeds*, p. 98
@@ -158,8 +161,9 @@
 - **Duration**: Permanent
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You put a single subject into a magically induced slumber that lasts indefinitely. Normal stimuli, such as shouting or prodding, are insufficient to wake the subject, but any damage dealt to the subject causes her to rouse immediately. The subject can attempt a new save every 24 hours to awaken early. The subject does not need to eat or drink during this time.
-  - Material Component: A pinch of black sand.
+  - **Effect**: Target enters a permanent magical slumber; normal stimuli (shouting, prodding) do not wake it, and it does not need to eat or drink.
+  - **Awakening**: Any damage dealt to the target wakes it immediately; target also attempts a new Will save every 24 hours to awaken early.
+  - **Material Component**: A pinch of black sand.
 
 ### End to Strife
 - **Source**: *Book of Exalted Deeds*, p. 98
@@ -209,7 +213,8 @@
 - **Duration**: 1 day/level
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You designate a particular action when casting this spell. If the subject engages in or commits that particular action during the spell's duration, you are instantly alerted of that fact, regardless of the distance between you and the subject (and even if the subject is on another plane). For instance, you could command the spell to alert you if the subject casts a spell or kills someone. You do not necessarily know the precise details of when or how the subject committed the designated action; you only know, instantly, that he did so.
+  - **Effect**: Caster designates a specific action upon casting; if the target commits that action during the duration, caster is instantly alerted regardless of distance or plane.
+  - **Scope**: Alerts caster only that the designated action occurred, not the precise details of when or how.
 
 ### Energetic Healing
 - **Source**: *Book of Exalted Deeds*, p. 98
@@ -240,8 +245,9 @@
 - **Duration**: 1 round/level
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - When this spell is cast, the shield touched appears to be made entirely out of one type of energy (fire, cold, electricity, acid, or sonic). Whoever bears the shield gains resistance 5 against the chosen energy type. Additionally, if the wielder successfully hits someone with the shield with a shield bash attack, the victim takes 1d6 points of the appropriate energy damage in addition to the normal shield bash damage. The energy type must be chosen when the spell is cast and cannot be changed during the duration of the spell. The energy resistance overlaps (and does not stack) with resist elements. A given shield cannot be the subject of more than one lesser energized shield or energized shield spell at the same time.
-  - The descriptor of this spell is the same as the energy type you choose when you cast it.
+  - **Effect**: Touched shield grants resistance 5 against one chosen energy type (acid, cold, electricity, fire, or sonic; cannot be changed after casting; spell gains that energy descriptor).
+  - **Shield Bash**: A successful shield bash deals `+1d6` extra energy damage of the chosen type.
+  - **Stacking**: Energy resistance overlaps (does not stack) with *resist elements*; a shield cannot be the subject of more than one *lesser energized shield* or *energized shield* simultaneously.
 
 ### Energize Potion
 - **Source**: *Book of Exalted Deeds*, p. 98
@@ -266,8 +272,8 @@
 - **Duration**: 1 hour/level or until expended
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - The subject gains resistance 10 against all five energy types: acid, cold, electricity, fire, and sonic.
-  - As an immediate action, the subject can cause the spell to absorb the power of a single energy-based attack. The subject gains immunity to any energy types used in that attack (but only for that attack), and also heals a number of points of damage equal to 1/2 the damage the effect would normally have caused. For instance, if a red dragon breathes fire on the subject for 87 points of damage, he could decide as an immediate action to absorb the effect, thus healing 43 points of damage instead of taking any damage. Hit points in excess of the subject's normal maximum are lost. Taking advantage of this function ends the duration of the spell.
+  - **Passive**: Subject gains resistance 10 against all five energy types (acid, cold, electricity, fire, sonic).
+  - **Active Absorption**: As an immediate action, subject can absorb a single energy-based attack, gaining immunity to that attack's energy type(s) for that attack and healing hp equal to `1/2` the damage the effect would normally have dealt (rounded down; excess over max hp is lost). Ends the spell.
 
 ### Energy Aegis
 - **Source**: *Player's Handbook II*, pp. 111–112

@@ -8,8 +8,8 @@
 - **Duration**: 1 hour/level (D)
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Anyone in the area of the spell (including you) finds the undergrowth held aside while they pass. This effect essentially provides a trail through any kind of undergrowth, and you treat any trackless terrain as having a trail (PH 164). Once the effect of the spell passes, the plants return to their normal shape. The DC to track anyone who traveled within the area of this spell increases by 5 (the equivalent of hiding the trail). This spell has no effect on plant creatures (that is, they aren’t pushed or held aside by its effect).
-  - The easy climb spell can create a path of escape where none existed before
+  - **Effect**: Undergrowth in the area parts for all creatures (including the caster), providing a trail through any undergrowth; caster treats trackless terrain as having a trail (PH 164). Plants return to normal once the area passes.
+  - **Tracking & Exceptions**: Increases the DC to track anyone who traveled within the area by `+5` (as hiding the trail). No effect on plant creatures.
 
 ### Ebon Eyes
 - **Source**: *Spell Compendium*, p. 77
@@ -21,7 +21,7 @@
 - **Duration**: 10 minutes/level
 - **Saving Throw**: None | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - The subject of this spell gains the ability to see normally in natural and magical darkness, although it does not otherwise improve the subject’s ability to see in natural dark or shadowy conditions. The subject ignores the miss chance due to lack of illumination other than total darkness. While the spell is in effect, a jet-black film covers the subject’s eyes, a visual effect that gives the spell its name.
+  - **Effect**: Subject sees normally in natural and magical darkness (does not improve vision in natural dark or shadowy conditions); ignores miss chance from lack of illumination other than total darkness.
   - **Material Component**: A pinch of powdered black gemstone of any type.
 
 ### Ebon Ray of Doom
@@ -34,7 +34,7 @@
 - **Duration**: 1 round/level
 - **Saving Throw**: Fortitude partial; see text | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Any creature attempting to restore hit points to the subject via healing magic must succeed on a caster level check (DC 15 + your caster level) or the healing fails.
+  - Any creature attempting to restore hit points to the subject via healing magic must succeed on a caster level check (DC `15 + caster's caster level`) or the healing fails.
   - Fast healing or regeneration fails each round unless the subject succeeds on a Fortitude save at the beginning of its turn.
 
 ### Echo Skull
@@ -47,7 +47,8 @@
 - **Duration**: 1 hour/level (D)
 - **Saving Throw**: None | **Spell Resistance**: Yes (object)
 - **Mechanics**:
-  - You can see, hear, and speak through a tiny dried animal skull at any distance. As long as you and the skull remain on the same plane, you can see and hear as if you were standing where it is, and during your turn you can switch your perception from its location to your own or back again as a free action.
+  - **Effect**: Caster can see, hear, and speak through the touched tiny dried animal skull at any distance while both remain on the same plane.
+  - **Perception Switch**: Switching perception between the skull's location and the caster's own location is a free action on the caster's turn.
   - **Focus**: A tiny dried animal skull.
 
 ### Ectoplasmic Armor
@@ -60,7 +61,7 @@
 - **Duration**: 1 hour/level (D)
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: No
 - **Mechanics**:
-  - The subject of the spell gains a +5 armor bonus to AC, with an additional +1 to the bonus for every four caster levels you have (maximum +9 bonus at 16th level). This armor bonus applies only against incorporeal touch attacks. All other attacks ignore the armor bonus from ectoplasmic armor.
+  - **Effect**: Subject gains a `+5` armor bonus to AC (`+1` per 4 caster levels, max `+9` at 16th level) that applies only against incorporeal touch attacks (all other attacks ignore it).
 
 ### Ectoplasmic Decay
 - **Source**: *Ghostwalk*, p. 52
@@ -97,7 +98,7 @@
 - **Duration**: 1 minute/level (D)
 - **Saving Throw**: None | **Spell Resistance**: See text
 - **Mechanics**:
-  - Any creature that hits you with an incorporeal touch attack takes 1d6 points of force damage +1 point per caster level (maximum +10). If the attacker has spell resistance, it applies to this effect.
+  - **Trigger & Damage**: Any creature that hits the caster with an incorporeal touch attack takes `1d6 + 1/caster level` (max `+10`) force damage (SR applies).
 
 ### Ectoplasmic Web
 - **Source**: *Ghostwalk*, p. 52
@@ -118,7 +119,9 @@
 - **Duration**: 1 round/level
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - When you cast this spell, you bring forth one floating, silvery sphere per caster level, each about the size of your head. These spheres hover around you to provide protection from magical effects. As a standard action, you can shift the spell’s effect (and thus all the spheres) to any other creature within range. You can shift the effect once per round. Each of these spheres can absorb and completely negate any spell or spell-like ability, regardless of level, that directly targets the subject. The spheres do not automatically absorb all spells; the subject can choose whether or not to let them absorb any given spell cast upon it. (This option allows the creature to benefit from helpful spells.) Area spells and spells that do not actually have a target cannot be absorbed. Once a sphere has absorbed a spell or spell-like ability, it simply fades away. Only spells and spell-like abilities of deific power can overcome the protection provided by effulgent epuration.
+  - **Effect**: Creates 1 floating silvery sphere per caster level around the caster; as a standard action once per round, caster can shift the spell (and all spheres) to another creature within range.
+  - **Absorption**: Each sphere can absorb and completely negate one spell or SLA (of any level) that directly targets the subject, then fades away. Subject may choose whether to let spheres absorb a given spell (allowing beneficial spells); area spells and untargeted spells cannot be absorbed.
+  - **Exception**: Only spells and SLAs of deific power can overcome the protection.
 
 ### Eilistraee's Moonfire
 - **Source**: *Champions of Valor*, p. 55
@@ -177,7 +180,7 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You release a small stroke of electrical energy. You must succeed on a ranged touch attack with the ray to strike a target. The spell deals 1d3 points of electricity damage.
+  - **Effect**: Ranged touch attack ray dealing `1d3` electricity damage.
 
 ### Electric Loop
 - **Source**: *Spell Compendium*, p. 78
@@ -189,7 +192,8 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: Reflex half; see text | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You create one small stroke of lightning that targets one creature per three caster levels you possess (maximum four creatures). Each target must be in a square adjacent to another target. The spell deals 1d6 points of electricity damage per two caster levels (maximum 5d6) to each target. A creature that fails its Reflex save must make a successful Will save or be stunned for 1 round.
+  - **Targets & Damage**: Strikes 1 creature per 3 caster levels (max 4 creatures, each in a square adjacent to another target), dealing `1d6` electricity damage per 2 caster levels (max `5d6`) to each.
+  - **Condition**: A target that fails its Reflex save must succeed on a Will save or be stunned for 1 round.
   - **Material Component**: A loop of copper wire and a magnet.
 
 ### Electric Orb
@@ -221,7 +225,7 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Cast only when another creature has just dealt hit point damage to you with a melee attack; deals 2d8 electricity damage + 1 per caster level `[max +10 per Spell List]`.
+  - **Trigger & Damage**: Cast only when another creature has just dealt hit point damage to the caster with a melee attack; deals `2d8 + 1/caster level` electricity damage (`[max +10 per Spell List]`).
 
 ### Electric Vengeance, Greater
 - **Source**: *Player's Handbook II*, p. 111
@@ -234,7 +238,7 @@
 - **Saving Throw**: Fortitude partial
 - **Spell Resistance**: Yes
 - **Mechanics**:
-  - Functions like [*electric vengeance*](spells-easyt-elementald.md#electric-vengeance), except it deals 5d8 electricity damage + 1 per caster level (maximum +15), and target must succeed on a Fortitude save or be dazed until the end of your next turn.
+  - **Effect**: Functions like [*electric vengeance*](spells-easyt-elementald.md#electric-vengeance), except it deals `5d8 + 1/caster level` (max `+15`) electricity damage, and target must succeed on a Fortitude save or be dazed until the end of the caster's next turn.
 
 ### Elemental Body
 - **Source**: *Spell Compendium*, p. 78
@@ -245,15 +249,13 @@
 - **Target**: You
 - **Duration**: 1 hour/level
 - **Mechanics**:
-  - You can transform your body into a particular type of elemental substance. You and your possessions appear to be made of that element, though in the same general shape and size as your normal appearance. You gain the following abilities when you cast elemental body:
-  - * You have the benefits of the attune form spell (page 17) with respect to the appropriate element. If you choose a water body, for example, you can breathe normally on waterdominant planes.
-  - * You are immune to poison, sleep, paralysis, and stunning, and are not subject to extra damage from critical hits or flanking. You gain darkvision out to 60 feet.
-  - * Your creature type remains unchanged, so you are unaffected by spells that target elementals, but you gain the air, earth, fire, or water subtype depending on the elemental substance you chose.
-    - In addition, you gain the following exceptional abilities according to the element chosen: Air: Fly at your normal speed (perfect maneuverability), air mastery (airborne creatures take a –1 penalty on attack rolls and damage rolls against you).
-    - Earth: Earth mastery (you gain a +1 bonus on attack rolls and damage rolls if both you and your foe touch the ground), push (you can start a bull rush maneuver without provoking attacks of opportunity), +3 natural armor bonus to AC.
-    - Fire: Fire immunity, burn (those you hit in melee and those who attack you with natural weapons must make a Reflex save or catch fire, with a save DC equal to that of a fire elemental of the same size).
-    - Water: Swim at your normal speed, water mastery (you gain a +1 bonus on attack rolls and damage rolls if both you and your opponent touch water), drench (you can use your elemental form to put out nonmagical open flames and dispel magical fire you touch as if casting dispel magic at your caster level). The elemental body spell has the descriptor of the element you choose.
-    - So, if you choose a body of fire, elemental body is a fire spell.
+  - **Form & Descriptor**: Caster and possessions appear made of a chosen element (air, earth, fire, or water; spell gains that descriptor). Creature type is unchanged, but caster gains the chosen elemental subtype and *attune form* (p. 17) benefits for that element.
+  - **Immunities & Senses**: Immunity to poison, sleep, paralysis, stunning, critical hits, and flanking; darkvision 60 ft.
+  - **Elemental Abilities**:
+    - **Air**: Fly at normal speed (perfect), *air mastery* (airborne creatures take `-1` attack and damage against caster).
+    - **Earth**: *Earth mastery* (`+1` attack and damage if both caster and foe touch ground), *push* (bull rush without provoking AoOs), `+3` natural armor bonus to AC.
+    - **Fire**: Fire immunity, *burn* (creatures hit in melee or attacking with natural weapons must Reflex save or catch fire; DC = fire elemental of same size).
+    - **Water**: Swim at normal speed, *water mastery* (`+1` attack and damage if both caster and foe touch water), *drench* (extinguish nonmagical open flames and dispel magical fire touched as *dispel magic* at caster's CL).
   - **Material Component**: A bit of the element in question from a plane other than the one where the spell is being cast.
 
 ### Elemental Burst

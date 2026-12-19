@@ -21,7 +21,8 @@
 - **Duration**: 1 hour/level
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - The subject does not rise as an undead spawn should it perish from an undead’s attack that normally would turn it into a spawn, such as from the bite of a [ghoul](../monsters/monsters-ghi-gianta.md#ghoul-cr-1). This spell doesn’t prevent the subject from perishing or provide anything other than insurance that the subject’s body and spirit cannot be hijacked by an acquisitive undead creature. The protection applies if the duration is still in effect when the subject first dies; the spell need not linger in its effect during the period immediately prior to a spawn’s rise. This spell cannot be cast on the body of a creature that has already been killed by a spawncreating undead.
+  - **Effect**: Target does not rise as an undead spawn if killed by an undead's spawn-creating attack (e.g., [ghoul](../monsters/monsters-ghi-gianta.md#ghoul-cr-1) bite).
+  - **Timing**: Protection applies if the spell is active when the target dies (need not remain active until spawn rise). Cannot be cast on a creature already killed by a spawn-creating undead.
 
 ### Speaking Stones
 - **Source**: *Magic of Eberron*, p. 102
@@ -42,7 +43,7 @@
 - **Level**: Bard 2, Sorcerer/Wizard 2
 - **Target**: Any number of allied creatures, no two of which are more than 30 ft. apart
 - **Mechanics**:
-  - This spell functions like [message](spells-mel-meteori.md#message), except as noted above and that you and the recipients don’t have to mouth the words or whisper, which means that those skilled in reading lips have no opportunity to learn the messages.
+  - This spell functions like [message](spells-mel-meteori.md#message), except as noted above and that caster and recipients need not mouth the words or whisper, preventing lip-reading.
 
 ### Speak with Animals
 - **Source**: *Player's Handbook*, p. 281
@@ -144,7 +145,7 @@
 - **Duration**: 1 round/level
 - **Saving Throw**: See text | **Spell Resistance**: No
 - **Mechanics**:
-  - You conjure a quasi-real, staglike creature that you can direct to either attack a target or simply carry you on its back. When you cast the spell, you decide whether you want the stag to appear next to you or form
+  - Caster conjures a quasi-real, staglike creature that caster can direct to either attack a target or carry caster on its back; on casting, caster decides whether it appears next to caster or forms... *(truncated in source)*
 
 ### Spectral Touch
 - **Source**: *Spell Compendium*, p. 197
@@ -156,7 +157,8 @@
 - **Duration**: 1 round/level (D); see text
 - **Saving Throw**: Fortitude negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Each melee touch attack you successfully make during the spell’s duration channels negative energy that bestows one negative level on the target and grants you 5 temporary hit points. This spell cannot give you more temporary hit points than your normal starting hit points (your hit point total cannot exceed two times your normal starting hit points). Both the negative level and the temporary hit points last for up to 1 hour. You can use this attack once per round for a number of rounds equal to your caster level. Any charges of the spell not used by the time the duration expires are lost. An undead creature you touch instead gains 5 temporary hit points and you lose a like amount (no save). Temporary hit points gained in this way last for up to 1 hour.
+  - **Effect**: Melee touch attack (once per round, up to CL rounds) bestows 1 negative level and grants caster `5` temporary hp (both last up to 1 hour; total hp cannot exceed `2×` caster's normal starting hp). Unused charges are lost when duration expires.
+  - **Vs. Undead**: Touched undead gains `5` temporary hp (up to 1 hour) and caster loses `5` hp (no save).
 
 ### Spectral Weapon
 - **Source**: *Spell Compendium*, p. 197
@@ -168,8 +170,8 @@
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: See text | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You summon forth semisolid shadowstuff and force it to coalesce into a shape only you can wield. The shadow-formed weapon looks real at first glance, though it appears darkened as if perpetually in shadows. Wisps of shadow tendrils constantly follow the weapon as you move it about.
-  - Using material from the Plane of Shadow, you can fashion a quasi-real melee weapon of any type with which you are proficient. This spectral weapon appears in your hand and behaves as a normal weapon of its type, with two exceptions. First, you resolve attacks with your spectral weapon as melee touch attacks instead of melee attacks. Second, any foe you hit is entitled to a Will save to recognize the weapon’s shadowy, semi-insubstantial nature. If the save is successful, that opponent takes only half damage from the weapon on that attack and all subsequent attacks, and is only 50% likely to suffer any special effects of your attacks (such as a death attack delivered with the weapon). You can maintain only one spectral weapon at a time, and only you can wield it. The weapon dissipates when you let go of it or when the spell’s duration expires, whichever comes first.
+  - **Effect**: Creates a quasi-real melee weapon of any type with which caster is proficient; attacks resolve as melee touch attacks. Only caster can wield it; max 1 active; dissipates if released or duration ends.
+  - **Disbelief**: Each struck foe gets a Will save to recognize its shadowy nature (succeeding halves all weapon damage and reduces special attack effects, e.g., death attack, to 50% chance for that and all subsequent attacks).
 
 ### Speechlink
 - **Source**: *Spell Compendium*, p. 198
@@ -181,7 +183,7 @@
 - **Duration**: 10 minutes/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - You and a willing subject can communicate verbally no matter how much distance you put between yourselves on the same plane. Either participant can end the spell at any time. Speechlink allows you and your allies each to hear the other’s vocalizations, whatever their volume. It does not transfer other sounds from either participant’s location. This spell works on any creatures, including animals, but does not convey any special language comprehension ability.
+  - **Effect**: Caster and willing target communicate verbally at any distance on the same plane (either can end at any time). Transfers vocalizations regardless of volume, not other ambient sounds. Works on any creatures (including animals), but grants no language comprehension.
 
 ### Speed of the Wind
 - **Source**: *Masters of the Wild*, p. 94
@@ -202,7 +204,8 @@
 - **Target**: One creature
 - **Duration**: 1 minute/level (D) | **Saving Throw**: Yes (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - You give the subject creature the ability to swim at speed 30 feet (ignoring the effects of armor and encumbrance) without having to make Swim checks. He gets a +8 racial bonus on any Swim check to perform some special action or avoid a hazard. He can always choose to take 10, even if rushed or threatened when swimming. He can use the run action while swimming, provided he swims in a straight line. Focus: A miniature wooden paddle.
+  - **Effect**: Target gains 30-ft. swim speed (ignoring armor and encumbrance) without needing Swim checks, `+8` racial bonus on Swim checks for special actions/hazards, can always take 10 while swimming, and can run while swimming in a straight line.
+  - **Focus**: A miniature wooden paddle.
 
 ### Spellcaster's Bane
 - **Source**: *Complete Mage*, p. 117
@@ -214,7 +217,8 @@
 - **Duration**: 1 round/level
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - You gain a +2 insight bonus on dispel checks and caster level checks made to counterspell. If you have 5 or more ranks in Spellcraft, you also automatically recognize any spell being cast, as though you had succeeded on a Spellcraft check. You must have line of sight to the caster, but distance is otherwise not a factor. If you have 15 or more ranks in Spell-craft, you not only recognize any spell being cast, but you also know the caster level of any spell being cast. Again, you must have line of sight to the caster for this effect to function. With seed of undeatb, even slain enemies might not stay down
+  - **Effect**: Grants `+2` insight bonus on dispel checks and caster level checks to counterspell.
+  - **Spellcraft Synergy** (requires line of sight to caster; distance ignored): `5+` ranks automatically recognizes any spell being cast; `15+` ranks also reveals the spell's caster level.
 
 ### Spell Engine
 - **Source**: *Spell Compendium*, p. 198
@@ -226,8 +230,8 @@
 - **Duration**: See text
 - **Saving Throw**: None | **Spell Resistance**: Yes; see text
 - **Mechanics**:
-  - Upon casting this spell, you can swap out any or all of your prepared spells for other spells from your spellbook. Each prepared spell must be swapped for a spell of the same level. Empty spell slots from a spell cast earlier in the day (including the casting of this spell) cannot be refreshed. Preparing spells within the light provided by a spell engine takes only half as long as normal.
-  - Material Components: A disk of polished bone, one of your tears, and a silver wheel worth 500 gp.
+  - **Effect**: Caster swaps any or all prepared spells for other same-level spells from spellbook (expended slots cannot be refreshed). Preparing spells in the *spell engine*'s light takes half normal time.
+  - **Material Component**: A disk of polished bone, one of the caster's tears, and a silver wheel worth 500 gp.
   - **XP Cost**: 250 XP.
 
 ### Spell Enhancer
@@ -239,7 +243,7 @@
 - **Target**: You
 - **Duration**: 1 round
 - **Mechanics**:
-  - This spell enhances the next spell you cast, making it more difficult for targets to resist. The next spell you cast this round is cast at +2 caster level, and its save DC increases by 1.
+  - **Effect**: Next spell cast by the caster this round is cast at `+2` CL and `+1` save DC.
 
 ### Spell Fangs
 - **Source**: *Anauroch: The Empire of Shade*, p. 141
@@ -250,10 +254,10 @@
 - **Effect**: 30-ft.-long tentacle extending from your hand
 - **Duration**: Concentration, up to 1 round/level
 - **Mechanics**:
-  - Creates a shadowy tentacle extending 30 feet from your hand that splits into 1d6+2 smaller fanged tentacles about 10 feet from its end.
+  - Creates a shadowy tentacle extending 30 feet from caster's hand that splits into 1d6+2 smaller fanged tentacles about 10 feet from its end.
   - Directing all mouths to attack requires a full-round action; directing one mouth requires a standard action. Targets must be within 10 feet of each other.
-  - Each mouth attacks at your caster level + spellcasting ability modifier and deals 2d6 damage on a hit; damage dealt is gained by you as temporary hit points lasting 1 round.
-  - Each mouth has AC 15 and hit points equal to 10 + your caster level. Destroying all mouths ends the spell; the main tentacle cannot be attacked.
+  - Each mouth attacks at CL + caster's spellcasting ability modifier and deals 2d6 damage on a hit; damage dealt is gained by caster as temporary hit points lasting 1 round.
+  - Each mouth has AC 15 and hit points equal to 10 + CL. Destroying all mouths ends the spell; the main tentacle cannot be attacked.
   - *Material Component*: A hair and three teeth.
 
 ### Spell Flower
@@ -265,9 +269,8 @@
 - **Target**: You
 - **Duration**: 1 round/level
 - **Mechanics**:
-  - You are able to hold the charge for one touch spell per arm of your body as long as you don’t use a changed limb to cast another spell or touch anything with it. Each touch spell you cast resides in a different forelimb. For the duration of this spell, any touch spells you cast are discharged only if you cast another spell with that forelimb or touch something with that forelimb.
-  - For example, a human sorcerer casts this spell, then casts chill touch and holds the charge in his left hand, then casts shocking grasp and holds the charge in his right hand. Because of the spell flower, he can hold the charge on both of these spells at the same time. If he casts another spell with a somatic component (which requires the use of one of his hands), he immediately loses one of his held touch spells (his choice), but if the spell he casts is also a touch spell, he can immediately hold the charge in the available hand. If he chooses to attack with a touch spell, it works normally. Since he has multiple limbs that are considered armed, he can make an off-hand attack with the other touch spell in the same round, with the normal penalties for fighting with two weapons (PH 160).
-  - A marilith spellcaster could do the same as the sorcerer in the previous example, except that she could hold the charge on up to six touch spells. She could also use any of her spell-like or supernatural abilities, since those do not interfere with holding a charge. If the spell flower effect ends, the most recent touch spell cast remains as a held charge and all other held spells dissipate.
+  - **Effect**: Caster can hold the charge on one touch spell per forelimb (each in a different forelimb); a held touch spell discharges only if caster casts another spell with or touches something with that forelimb. Casting a spell with somatic components loses one held touch spell (caster's choice), unless the new spell is also a touch spell (held in the available forelimb).
+  - **Attacks & Termination**: Multiple armed limbs allow off-hand attacks with held touch spells using standard two-weapon fighting penalties; SLAs/Su abilities do not interfere. When duration ends, only the most recently cast touch spell remains held; all others dissipate.
 
 ### Spell Haven
 - **Source**: *Dragonmarked*, p. 153
@@ -279,6 +282,6 @@
 - **Duration**: Permanent until discharged (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - Stores one spell you can normally cast (casting time 1 round or less) in your dragonmark. Max stored spell level: **Least 1st**, **Lesser 3rd**, **Greater or Siberys 5th**.
+  - Stores one spell caster can normally cast (casting time 1 round or less) in caster's dragonmark. Max stored spell level: **Least 1st**, **Lesser 3rd**, **Greater or Siberys 5th**.
   - Stored spell can be cast as an immediate action without counting against daily spell limits; material components are consumed when stored. Cannot be lost or stolen by effects targeting prepared spells or spell slots.
   - **Focus**: Siberys dragonshard (true mark) or Khyber dragonshard (aberrant mark) worth at least 500 gp per level of the stored spell.

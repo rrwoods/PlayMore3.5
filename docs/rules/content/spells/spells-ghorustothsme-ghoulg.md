@@ -7,7 +7,9 @@
 - **Duration**: 1 round
 - **Saving Throw**: Will negates (object) | **Spell Resistance**: Yes (object)
 - **Mechanics**:
-  - You alter the physical properties of a metal object so that it runs like water. The melted metal does not change temperature but flows as a liquid for 1 round and then returns to its normal solid state, usually in a form resembling a puddle. If the object is a magic item, this renders it broken and nonfunctional, although a character with the appropriate item creation feat can repair it. Material Component: A drop of mercury in a vial.
+  - **Effect**: Melts a metal object into liquid for 1 round without changing its temperature; after 1 round, it resolidifies (typically into a puddle-like form).
+  - **Magic Items**: Magic items melted this way become broken and nonfunctional (repairable with the appropriate item creation feat).
+  - **Material Component**: A drop of mercury in a vial.
 
 ### Ghost Bane Weapon
 - **Source**: *Ghostwalk*, p. 53
@@ -42,21 +44,11 @@
 - **Target**: You
 - **Duration**: 1 round/level (D)
 - **Mechanics**:
-  - You assume a visible, incorporeal form like that of a manifesting ghost. You gain the incorporeal subtype for the duration of the spell, providing you with the following abilities and characteristics. You have no physical body while in this state.
-    - You can be harmed only by other incorporeal creatures, magic weapons or creatures that strike as magic weapons, and spells, spell-like abilities, or supernatural abilities.
-    - You are immune to all nonmagical attack forms. Even when hit by spells, including touch spells, or magic weapons, you have a 50% chance to ignore any damage from a corporeal source (except for positive energy, negative energy, force effects, or attacks made with ghost touch weapons).
-    - Nondamaging spell effects affect you normally unless they require corporeal targets to function (such as implosion) or they create a corporeal effect that incorporeal creatures would normally be unaffected by (such as a web or wall of stone spell).
-    - Your attacks while in ghostform pass through (ignore) natural armor, armor, and shields, although deflection bonuses and force effects (such as mage armor) work normally against you.
-    - Nonmagical attacks you make with a melee weapon have no effect on corporeal targets, and any melee attack you make with a magic weapon against a corporeal target has a 50% miss chance, except for attacks you make with a ghost touch weapon, which are made normally (no miss chance).
-    - Spells you cast while in ghostform affect corporeal targets normally, including spells that require you to make an attack roll (such as rays or melee touch spells). Any equipment you are wearing or carrying is also incorporeal as long as it remains in your possession. An object that you relinquish loses its incorporeal quality (and you lose the ability to manipulate the object).
-    - If you use a thrown weapon or a ranged weapon, the projectile becomes corporeal as soon as it is fired and can affect a corporeal target normally (no miss chance). Magic items you possess work normally with respect to their effects on you or on another target.
-    - As an incorporeal creature, you have no natural armor bonus but have a deflection bonus equal to your Charisma bonus (always at least +1, even if your Charisma score does not normally provide a bonus).
-    - You can enter or pass through solid objects while in ghostform, but you must remain adjacent to the object’s exterior, and so you cannot pass entirely through an object whose space is larger than your own. You can sense the presence of creatures or objects within a square adjacent to your current location, but enemies have total concealment from you while you are inside an object.
-    - In order to see farther from the object you are in and attack normally, you must emerge. While inside an object, you have total cover, but when you attack a creature outside the object you have cover only, so a creature outside with a readied action could strike at you as you attack. You cannot pass through a force effect. You can pass through and operate in water as easily as you do in air.
-    - You cannot fall or take falling damage. You cannot make trip or grapple attacks, nor can you be tripped or grappled. In fact, you cannot take any physical action that would move or manipulate an opponent or its equipment, nor are you subject to such actions. You have no weight while in ghostform and do not set off traps that are triggered by weight.
-    - You move silently and cannot be heard with Listen checks if you don’t wish to be while in ghostform. You have no Strength score while incorporeal, so your Dexterity modifier applies to both your melee attacks and ranged attacks. Nonvisual senses, such as scent and blindsight, are either ineffective or only partly effective with regard to you.
-    - You have an innate sense of direction and can move at full speed even when you cannot see.
-  - Already shaken by the appearance of the ghostly bard, the azers flee upon hearing the spirit’s haunting tune
+  - **Incorporeal Form**: Caster assumes a visible incorporeal form (gains incorporeal subtype; no physical body, no weight, does not trigger weight-based traps, moves silently and cannot be heard with Listen checks if desired).
+  - **Defenses**: Harmed only by incorporeal creatures, magic weapons (or creatures striking as magic weapons), spells, spell-like abilities, or supernatural abilities. Immune to nonmagical attacks; 50% chance to ignore damage from corporeal sources (including spells and magic weapons), except positive energy, negative energy, force effects, and *ghost touch* weapons. Nondamaging spells affect normally unless requiring corporeal targets (e.g., *implosion*) or creating corporeal effects (e.g., *web*, *wall of stone*).
+  - **AC & Movement**: Loses natural armor; gains deflection bonus to AC equal to Charisma bonus (minimum `+1`). Cannot fall or take falling damage. Moves at full speed even when unable to see (innate sense of direction) and moves through water as easily as air.
+  - **Pass Through Objects**: Can enter/pass through solid objects (not force effects) while remaining adjacent to the exterior (cannot pass through objects larger than caster's space). Senses creatures/objects in adjacent squares, but enemies have total concealment. Gains total cover inside objects, reduced to cover when emerging to attack (provoking readied actions).
+  - **Attacks & Equipment**: No Strength score (Dexterity modifier applies to melee and ranged attacks). Cannot trip, grapple, or physically move/manipulate opponents or objects. Attacks ignore armor, shields, and natural armor (deflection bonuses and force effects apply normally). Nonmagical melee attacks have no effect on corporeal targets; magic melee weapons have a 50% miss chance (except *ghost touch* weapons). Spells cast affect corporeal targets normally (including rays and touch spells). Held/worn gear is incorporeal while possessed (becomes corporeal if relinquished); fired/thrown projectiles become corporeal immediately (no miss chance). Magic items function normally. Nonvisual senses (scent, blindsight) are ineffective or only partly effective.
 
 ### Ghostharp
 - **Source**: *Spell Compendium*, p. 104
@@ -68,7 +60,9 @@
 - **Duration**: 5 minutes/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - You prepare an object that records and replays a song previously played or sung in its vicinity. When cast, the spell searches a radius of 50 feet for the lingering notes of a tune played there within the last day. It records these notes and reverberations. At your verbal command, “Play,” the ghostharp replays the music. The tune repeats until you command it to stop, or until its duration comes to an end. The ghostharp does not record conversations. Its imperfect replay can’t reproduce bardic music or other magical effects, nor can it cast spells.
+  - **Recording**: Searches a 50-ft. radius for lingering notes of a song played or sung within the last day and records them into the touched object.
+  - **Playback**: Replays the music continuously on the caster's verbal command ("Play") until commanded to stop or duration expires.
+  - **Limitations**: Does not record conversations; cannot reproduce bardic music, magical effects, or spells.
 
 ### Ghost Lantern
 - **Source**: *Complete Mage*, p. 106
@@ -80,10 +74,9 @@
 - **Duration**: 10 minutes/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - Ghost lantern causes an object to glow like a torch, shedding bright illumination in a 20-foot radius (and shadowy illumination for an additional 20 feet) from the point you touch. Unlike normal light spells, this light is only visible to you and a number of specifically designated creatures equal to one per three caster levels (maximum five).
-  - These creatures must be within 10 feet of you when you cast the spell but can later move as far apart as they want.
-  - No others can see the ghost lantern; it has no effect on them, and they are affected by other ambient light conditions as normal. Effectively, this spell allows you and your chosen companions to see in the dark.
-  - Material Component: A bit of phosphorescent fungus.
+  - **Illumination**: Touched object sheds bright light in a 20-ft. radius and shadowy illumination for an additional 20 ft.
+  - **Selective Visibility**: Visible only to the caster and up to 1 designated creature per 3 caster levels (max 5; must be within 10 ft. at casting, can separate afterward). Other creatures cannot see the light and are affected by ambient light normally.
+  - **Material Component**: A bit of phosphorescent fungus.
 
 ### Ghost Light
 - **Source**: *Complete Arcane*, p. 109
@@ -135,9 +128,9 @@
 - **Duration**: 1 hour/level
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - Evokes a tail that attacks foes taking an action that would provoke an attack of opportunity from you, even if you are not holding a melee weapon that normally threatens them.
-  - Attacks with a melee touch attack dealing 2d6 points of damage on a hit; usable only if you have not already taken your allowed number of attacks of opportunity in the round.
-  - **Special**: A dragonblooded character or a creature with the dragon type deals an extra +1 point of damage per caster level (max +20).
+  - Evokes a tail that attacks foes taking an action that would provoke an attack of opportunity from the caster, even if the caster is not holding a melee weapon that normally threatens them.
+  - Attacks with a melee touch attack dealing `2d6` damage on a hit; usable only if the caster has not already taken the allowed number of attacks of opportunity in the round.
+  - **Special**: A dragonblooded character or creature with the dragon type deals `+1` extra damage per caster level (max `+20`).
 
 ### Ghost Pipes
 - **Source**: *Lost Empires of Faerûn*, p. 31
@@ -149,7 +142,7 @@
 - **Duration**: 1 minute/level (D)
 - **Saving Throw**: Will negates (object) | **Spell Resistance**: Yes (object)
 - **Mechanics**:
-  - Instrument floats and plays any desired tune as a skilled musician; grants a +2 competence bonus on your Perform check when used with bardic music.
+  - Instrument floats and plays any desired tune as a skilled musician; grants a `+2` competence bonus on the caster's Perform check when used with bardic music.
 
 ### Ghost Sound
 - **Source**: *Player's Handbook*, p. 235
@@ -190,7 +183,8 @@
 - **Duration**: 1 minute/level
 - **Saving Throw**: Will negates (harmless, object) | **Spell Resistance**: Yes (harmless, object)
 - **Mechanics**:
-  - Ghost touch weapon makes a weapon magically capable of dealing damage normally to incorporeal creatures, regardless of its enhancement bonus. (An incorporeal creature’s 50% chance to avoid damage does not apply to attacks made with weapons under the effect of this spell.) A ranged weapon affected by this spell does not bestow the ability on its ammunition. The weapon can be picked up and moved by an incorporeal creature at any time. A manifesting ghost can wield the weapon against corporeal foes. Essentially, a weapon under the effect of this spell counts as either corporeal or incorporeal at any given time, whichever is more beneficial to the wielder.
+  - **Effect**: Target weapon deals normal damage to incorporeal creatures regardless of enhancement bonus (50% incorporeal miss chance does not apply).
+  - **Interaction**: Counts as corporeal or incorporeal at any time, whichever is more beneficial to the wielder; can be picked up/moved by incorporeal creatures and wielded by a manifesting ghost against corporeal foes. Ranged weapons do not bestow this property on their ammunition.
 
 ### Ghost Trap
 - **Source**: *Spell Compendium*, p. 103
@@ -202,7 +196,8 @@
 - **Duration**: 1 minute/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - You are surrounded by a field of energy that negates incorporeality. The radius of the field is 5 feet per caster level. All incorporeal creatures in this field become corporeal. Creatures cannot turn ethereal while in this area, and ethereal creatures cannot enter or affect the plane this spell was cast on while in this field.
+  - Creates a field (`5 ft./level` radius centered on caster) that negates incorporeality: all incorporeal creatures inside become corporeal.
+  - Creatures inside cannot turn ethereal, and ethereal creatures cannot enter or affect the casting plane within the field.
 
 ### Ghost Venom
 - **Source**: *Ghostwalk*, p. 54
@@ -221,10 +216,9 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: Fortitude negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - The subject takes 3d6 points of damage per round while its body slowly dies and its flesh is transformed into the cold, undying flesh of the undead. When the victim reaches 0 hit points, it becomes a [ghoul](../monsters/monsters-ghi-gianta.md#ghoul-cr-1).
-    - If the target fails its initial saving throw, remove disease, dispel magic, heal, limited wish, miracle, Mordenkainen’s disjunction, remove curse, wish, or greater restoration negates the gradual change. Healing spells can temporarily prolong the process by increasing the victim’s hit points, but the transformation continues unabated.
-    - The ghoul that you create remains under your control indefinitely. No matter how many ghouls you generate with this spell, however, you can control only 4 HD worth of undead creatures per caster level (this includes undead from all sources under your control).
-    - If you exceed this number, all the newly created creatures fall under your control, and any excess undead from previous castings become uncontrolled (you choose which creatures are released). If you are a cleric, any undead you might command by virtue of your power to command or rebuke undead do not count toward the limit.
+  - **Damage & Transformation**: Failed Fortitude save deals `3d6` damage per round until the target reaches 0 hp, transforming it into a [ghoul](../monsters/monsters-ghi-gianta.md#ghoul-cr-1).
+  - **Removal**: *Remove disease*, *dispel magic*, *heal*, *limited wish*, *miracle*, *Mordenkainen's disjunction*, *remove curse*, *wish*, or *greater restoration* halts the gradual change. Healing spells prolong the process by restoring hp but do not stop the transformation.
+  - **Control Limit**: Created ghoul is indefinitely under the caster's control, counting toward the caster's `4 HD/caster level` undead control limit from all sources (excluding undead commanded/rebuked by clerics). Exceeding the limit releases previously controlled undead of the caster's choice.
 
 ### Ghoul Gesture
 - **Source**: *Spell Compendium*, p. 104
@@ -236,8 +230,10 @@
 - **Duration**: 1 round/level
 - **Saving Throw**: Fortitude partial | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You must succeed on a ranged touch attack with the ray to strike a target. A subject that is successfully targeted must make a Fortitude save or be paralyzed for the duration of the spell. A subject of the ray that succeeds on its Fortitude save is instead sickened for the duration of the spell. Neutralize poison removes the sickened condition.
-  - **Material Component**: A small scrap of cloth taken from clothing worn by a ghoul, or a pinch of earth from a ghoul’s lair.
+  - **Attack & Effect**: Ranged touch attack ray; hit forces a Fortitude save.
+  - **Failed Save**: Target is paralyzed for the spell's duration (`1 round/level`).
+  - **Successful Save**: Target is sickened for the spell's duration (*neutralize poison* removes the sickened condition).
+  - **Material Component**: A scrap of cloth from a ghoul's clothing or a pinch of earth from a ghoul's lair.
 
 ### Ghoul Glyph
 - **Source**: *Spell Compendium*, p. 105
@@ -249,8 +245,8 @@
 - **Duration**: Permanent until discharged
 - **Saving Throw**: Fortitude partial | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You inscribe a glyph, approximately 1 foot across, that paralyzes any living creature of Large or smaller size that comes within 5 feet of the glyph. You can scribe the glyph to be visible as faintly glowing lines, or invisible. You can inscribe a ghoul glyph on a portable object, but if the object is moved more than 5 feet, the glyph fades. Conditions for triggering a ghoul glyph are stringent.
-    - It takes effect on any creature except yourself that moves within 5 feet. It affects invisible creatures normally but is not triggered by those that travel past it ethereally. Only a single ghoul glyph can be inscribed in a 5-foot square. Ghoul glyphs cannot be affected or bypassed by such means as physical or magical probing, though they can be dispelled.
-    - Mislead and nondetection can fool a ghoul glyph. Read magic allows identification of a ghoul glyph with a successful DC 13 Spellcraft check, if the glyph is noticed before it is activated. A rogue can use the Search skill to find a ghoul glyph and Disable Device to thwart it. The DC in each case is 27.
-  - Girallon’s blessing gives Krusk a hand in dealing with foes When a glyph is activated, the target is paralyzed for 1d6+2 rounds. Additionally, if the target fails a Fortitude save, the paralyzed subject exudes a carrion stench that causes distress in all creatures within a 10-foot radius. Those in the radius, including the target, must make a Fortitude save or take a –2 penalty on attack rolls, weapon damage rolls, saving throws, skill checks, and ability checks until the paralysis effect wears off.
-  - **Material Component**: You trace the glyph with earth from a ghoul’s lair.
+  - **Placement**: Inscribes a ~1-ft. glyph (visible as faintly glowing lines or invisible; max 1 per 5-ft. square). If scribed on a portable object and moved >5 ft., the glyph fades.
+  - **Trigger**: Triggers when any living creature of Large or smaller size (except the caster) moves within 5 ft. (affects invisible creatures; not triggered by ethereal passage). Cannot be bypassed by physical/magical probing, but can be dispelled; *mislead* and *nondetection* can fool it.
+  - **Detection & Disarming**: *Read magic* + DC 13 Spellcraft check identifies it if noticed; Search DC 27; Disable Device DC 27.
+  - **Effect**: Target is paralyzed for `1d6+2` rounds. Additionally, if the target fails a Fortitude save, it exudes a 10-ft.-radius carrion stench; all creatures in the radius (including the target) must succeed on a Fortitude save or take a `-2` penalty on attack rolls, weapon damage rolls, saving throws, skill checks, and ability checks until the paralysis ends.
+  - **Material Component**: Earth from a ghoul's lair used to trace the glyph.
