@@ -181,6 +181,13 @@
       <SubType>UserControl</SubType>
     </Compile>
     <Compile Include="UI\CharacterSheetPresenter.cs" />
+    <Compile Include="UI\CharacterTabCoordinator.cs" />
+    <Compile Include="UI\CharacterHeaderControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UI\CharacterTabControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
     <Compile Include="UI\TabularLedgerViewModel.cs" />
     <Compile Include="Global\IJsonable.cs" />
     <Compile Include="Effects\LargestAmount.cs" />
