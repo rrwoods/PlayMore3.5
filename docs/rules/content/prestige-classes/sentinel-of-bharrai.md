@@ -3,7 +3,7 @@
 - **Source**: *Book of Exalted Deeds*, pp. 69–71
 - **Hit Die**: d4
 - **Skill Points**: 4 + Int modifier per level
-- **Class Skills**: Alchemy (Int), Concentration (Con), Decipher Script (Int, exclusive skill), Gather Information (Cha), Handle Animal (Cha), Heal (Wis), Knowledge (all skills taken individually) (Int), Profession (Wis), Read/Write Language, Speak Language, Spellcraft (Int), Survival (Wis), Use Magic Device (Cha, exclusive skill)
+- **Class Skills**: Alchemy (Int), Concentration (Con), Decipher Script (Int, exclusive skill), Gather Information (Cha), Handle Animal (Cha), Heal (Wis), Knowledge (all skills taken individually) (Int), Profession (Wis), Read/Write Language, Speak Language, Spellcraft (Int), Survival (Wis), Use Magic Device (Cha, exclusive skill) (see [Removed 3.0e Skills](../../mechanics/skills/overview.md#7-removed-and-superseded-30e-skills))
 - **Weapon and Armor Proficiency**: None gained
 
 ## Requirements (p. 69)

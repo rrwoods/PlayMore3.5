@@ -3,7 +3,7 @@
 - **Source**: *Faiths & Pantheons*, p. 200
 - **Hit Die**: d6
 - **Skill Points**: 2 + Int modifier per level
-- **Class Skills**: Concentration (Con), Diplomacy (Cha), Disguise (Cha), Gather Information (Cha), Heal (Wis), Knowledge (religion) (Int), Scry (Int), Spellcraft (Int), Spot (Wis)
+- **Class Skills**: Concentration (Con), Diplomacy (Cha), Disguise (Cha), Gather Information (Cha), Heal (Wis), Knowledge (religion) (Int), Scry (Int), Spellcraft (Int), Spot (Wis) (see [Removed 3.0e Skills](../../mechanics/skills/overview.md#7-removed-and-superseded-30e-skills))
 - **Weapon and Armor Proficiency**: None gained
 
 ## Requirements (p. 200)

@@ -3,7 +3,7 @@
 - **Source**: *Magic of Faerûn*, p. 32
 - **Hit Die**: d4
 - **Skill Points**: 2 + Int modifier per level
-- **Class Skills**: Concentration (Con), Craft (Int), Gather Information (Cha), Intimidate (Cha), Knowledge (any) (Int), Scry (Int), and Spellcraft (Int)
+- **Class Skills**: Concentration (Con), Craft (Int), Gather Information (Cha), Intimidate (Cha), Knowledge (any) (Int), Scry (Int), and Spellcraft (Int) (see [Removed 3.0e Skills](../../mechanics/skills/overview.md#7-removed-and-superseded-30e-skills))
 - **Weapon and Armor Proficiency**: Mage-killers gain no proficiency with any weapon or armor.
 
 ## Requirements (p. 32)

@@ -3,7 +3,7 @@
 - **Source**: *Magic of Faerûn*, p. 37
 - **Hit Die**: d6
 - **Skill Points**: 4 + Int modifier per level
-- **Class Skills**: Concentration (Con), Craft (Int), Jump (Str), Knowledge (arcana) (Int), Perform (Cha), Profession (Wis), Scry (Int), Spellcraft (Int), Swim (Str), and Tumble (Dex)
+- **Class Skills**: Concentration (Con), Craft (Int), Jump (Str), Knowledge (arcana) (Int), Perform (Cha), Profession (Wis), Scry (Int), Spellcraft (Int), Swim (Str), and Tumble (Dex) (see [Removed 3.0e Skills](../../mechanics/skills/overview.md#7-removed-and-superseded-30e-skills))
 - **Weapon and Armor Proficiency**: Spelldancers are proficient with all simple weapons. They are not proficient with any type of armor or shields.
 
 ## Requirements (p. 37)

@@ -3,7 +3,7 @@
 - **Source**: *Book of Vile Darkness*, pp. 62–63
 - **Hit Die**: d8
 - **Skill Points**: 4 + Int modifier per level
-- **Class Skills**: Balance (Dex), Climb (Str), Disable Device (Int), Disguise (Cha), Escape Artist (Dex), Hide (Dex), Intimidate (Cha), Innuendo (Wis), Jump (Str), Knowledge (religion) (Int), Listen (Wis), Move Silently (Dex), Profession (any) (Wis), Ride (Dex), Search (Int), Spot (Wis).
+- **Class Skills**: Balance (Dex), Climb (Str), Disable Device (Int), Disguise (Cha), Escape Artist (Dex), Hide (Dex), Intimidate (Cha), Innuendo (Wis), Jump (Str), Knowledge (religion) (Int), Listen (Wis), Move Silently (Dex), Profession (any) (Wis), Ride (Dex), Search (Int), Spot (Wis). (see [Removed 3.0e Skills](../../mechanics/skills/overview.md#7-removed-and-superseded-30e-skills))
 - **Weapon and Armor Proficiency**: Proficient with all simple and martial weapons, all armor, and shields.
 
 ## Requirements (p. 62)

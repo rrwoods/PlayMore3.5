@@ -3,7 +3,7 @@
 - **Source**: *Savage Species*, pp. 77–79
 - **Hit Die**: d4
 - **Skill Points**: 2 + Int modifier per level
-- **Class Skills**: Bluff (Cha), Concentration (Con), Hide (Dex), Intimidate (Cha), Knowledge (any) (Int), Listen (Wis), Move Silently (Dex), Scry (Int, exclusive), Search (Int), Sense Motive (Wis), Spot (Wis)
+- **Class Skills**: Bluff (Cha), Concentration (Con), Hide (Dex), Intimidate (Cha), Knowledge (any) (Int), Listen (Wis), Move Silently (Dex), Scry (Int, exclusive), Search (Int), Sense Motive (Wis), Spot (Wis) (see [Removed 3.0e Skills](../../mechanics/skills/overview.md#7-removed-and-superseded-30e-skills))
 - **Weapon and Armor Proficiency**: Neither gains nor loses proficiency with any weapons, armor, or shields.
 
 ## Requirements (p. 77)

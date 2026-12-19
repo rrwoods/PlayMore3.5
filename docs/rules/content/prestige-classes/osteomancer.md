@@ -3,7 +3,7 @@
 - **Source**: *Dragon Compendium*, pp. 82–84
 - **Hit Die**: d8
 - **Skill Points**: 2 + Int modifier per level
-- **Class Skills**: Concentration (Con), Craft (Int), Disguise (Cha), Heal (Wis), Intimidate (Cha), Knowledge (all) (Int), Scry (Int), Spellcraft (Int), Use Magic Device (Cha)
+- **Class Skills**: Concentration (Con), Craft (Int), Disguise (Cha), Heal (Wis), Intimidate (Cha), Knowledge (all) (Int), Scry (Int), Spellcraft (Int), Use Magic Device (Cha) (see [Removed 3.0e Skills](../../mechanics/skills/overview.md#7-removed-and-superseded-30e-skills))
 - **Weapon and Armor Proficiency**: None gained (automatically proficient with own Bone Spurs natural weapons, but not normal armor spikes or spiked gauntlets).
 
 ## Requirements (p. 82)

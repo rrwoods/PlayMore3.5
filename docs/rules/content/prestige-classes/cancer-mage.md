@@ -3,7 +3,7 @@
 - **Source**: *Book of Vile Darkness*, pp. 51–53
 - **Hit Die**: d6
 - **Skill Points**: 6 + Int modifier per level
-- **Class Skills**: Alchemy (Int), Balance (Dex), Bluff (Cha), Climb (Str), Craft (Int), Disable Device (Int), Disguise (Cha), Escape Artist (Dex), Gather Information (Cha), Heal (Wis), Hide (Dex), Intimidate (Cha), Intuit Direction (Wis), Jump (Str), Knowledge (nature) (Int), Listen (Wis), Move Silently (Dex), Pick Pocket (Dex), Profession (Wis), Ride (Dex), Search (Int), Sense Motive (Wis), Spot (Wis), Swim (Str), Tumble (Dex), Use Rope (Dex).
+- **Class Skills**: Alchemy (Int), Balance (Dex), Bluff (Cha), Climb (Str), Craft (Int), Disable Device (Int), Disguise (Cha), Escape Artist (Dex), Gather Information (Cha), Heal (Wis), Hide (Dex), Intimidate (Cha), Intuit Direction (Wis), Jump (Str), Knowledge (nature) (Int), Listen (Wis), Move Silently (Dex), Pick Pocket (Dex), Profession (Wis), Ride (Dex), Search (Int), Sense Motive (Wis), Spot (Wis), Swim (Str), Tumble (Dex), Use Rope (Dex). (see [Removed 3.0e Skills](../../mechanics/skills/overview.md#7-removed-and-superseded-30e-skills))
 - **Weapon and Armor Proficiency**: Proficient with all simple and martial weapons, all armor, and shields.
 
 ## Requirements (p. 52)

@@ -33,3 +33,5 @@ Base and NPC classes in `docs/rules/content/classes/<class>.md` and prestige cla
 ## Ex-<Class>s (p. <Page>)
 - <Alignment/code violation and multiclassing restrictions, if applicable>
 ```
+
+When a class or prestige class involves a rules dysfunction or oversight, append `- **Rules Dysfunction** (\`dysfunction:<id>\`)` or `- **Rules Oversight** (\`oversight:<id>\`)` paired with `- **Human-Approved Correction**` beneath the affected field or feature (or append `(see [<Systemic Oversight>](...))` at the end of the line for systemic oversights).

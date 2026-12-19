@@ -3,11 +3,11 @@
 - **Source**: *Magic of Faerûn*, p. 34
 - **Hit Die**: d4
 - **Skill Points**: 2 + Int modifier per level
-- **Class Skills**: Alchemy (Int), Concentration (Con), Craft (Int), Knowledge (arcana) (Int), Profession (Wis), Scry (Int), and Spellcraft (Int)
+- **Class Skills**: Alchemy (Int), Concentration (Con), Craft (Int), Knowledge (arcana) (Int), Profession (Wis), Scry (Int), and Spellcraft (Int) (see [Removed 3.0e Skills](../../mechanics/skills/overview.md#7-removed-and-superseded-30e-skills))
 - **Weapon and Armor Proficiency**: Master alchemists gain no proficiency in any weapon or armor.
 
 ## Requirements (p. 34)
-- **Skills**: Alchemy 10 ranks, Spellcraft 10 ranks
+- **Skills**: Alchemy 10 ranks, Spellcraft 10 ranks (see [Removed 3.0e Skills](../../mechanics/skills/overview.md#7-removed-and-superseded-30e-skills))
 - **Feats**: Brew Potion, Magical Artisan (potions), Skill Focus (Alchemy)
 - **Spells / Spellcasting**: Ability to cast 4th-level arcane or divine spells
 

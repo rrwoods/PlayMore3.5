@@ -3,13 +3,13 @@
 - **Source**: *Book of Vile Darkness*, pp. 75–76
 - **Hit Die**: d10
 - **Skill Points**: 4 + Int modifier per level
-- **Class Skills**: Alchemy (Int), Bluff (Cha), Climb (Str), Concentration (Con), Hide (Dex), Jump (Str), Knowledge (arcana) (Int), Knowledge (the planes) (Int), Move Silently (Dex), Ride (Dex), Scry (Int), Spellcraft (Int).
+- **Class Skills**: Alchemy (Int), Bluff (Cha), Climb (Str), Concentration (Con), Hide (Dex), Jump (Str), Knowledge (arcana) (Int), Knowledge (the planes) (Int), Move Silently (Dex), Ride (Dex), Scry (Int), Spellcraft (Int). (see [Removed 3.0e Skills](../../mechanics/skills/overview.md#7-removed-and-superseded-30e-skills))
 - **Weapon and Armor Proficiency**: Proficient with all simple and martial weapons, all armor, and shields.
 
 ## Requirements (p. 75)
 - **Alignment**: Any evil
 - **Base Attack Bonus**: +5
-- **Skills**: Alchemy 3 ranks, Knowledge (arcana) 3 ranks, Speak Language (Abyssal or Infernal), Spellcraft 1 rank
+- **Skills**: Alchemy 3 ranks, Knowledge (arcana) 3 ranks, Speak Language (Abyssal or Infernal), Spellcraft 1 rank (see [Removed 3.0e Skills](../../mechanics/skills/overview.md#7-removed-and-superseded-30e-skills))
 - **Feats**: Iron Will
 - **Special**: Must endure a week of painful, scarring black magic rituals in solitude.
 

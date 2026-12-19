@@ -3,7 +3,7 @@
 - **Source**: *Faiths & Pantheons*, p. 188
 - **Hit Die**: d8
 - **Skill Points**: 2 + Int modifier per level
-- **Class Skills**: Bluff (Cha), Concentration (Con), Craft (Int), Diplomacy (Cha), Gather Information (Cha), Intimidate (Cha), Knowledge (arcana) (Int), Knowledge (geography) (Int), Knowledge (history) (Int), Knowledge (local) (Int), Knowledge (nobility and royalty) (Int), Knowledge (religion) (Int), Profession (Wis), Ride (Dex), Scry (Int, exclusive skill), Sense Motive (Wis), Speak Language, Spellcraft (Int)
+- **Class Skills**: Bluff (Cha), Concentration (Con), Craft (Int), Diplomacy (Cha), Gather Information (Cha), Intimidate (Cha), Knowledge (arcana) (Int), Knowledge (geography) (Int), Knowledge (history) (Int), Knowledge (local) (Int), Knowledge (nobility and royalty) (Int), Knowledge (religion) (Int), Profession (Wis), Ride (Dex), Scry (Int, exclusive skill), Sense Motive (Wis), Speak Language, Spellcraft (Int) (see [Removed 3.0e Skills](../../mechanics/skills/overview.md#7-removed-and-superseded-30e-skills))
 - **Weapon and Armor Proficiency**: None gained
 
 ## Requirements (p. 188)

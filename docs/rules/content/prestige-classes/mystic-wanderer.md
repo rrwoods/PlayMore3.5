@@ -3,12 +3,12 @@
 - **Source**: *Magic of Faerûn*, p. 35
 - **Hit Die**: d8
 - **Skill Points**: 2 + Int modifier per level
-- **Class Skills**: Alchemy (Int), Concentration (Con), Craft (Int), Diplomacy (Cha), Heal (Wis), Innuendo (Cha), Knowledge (arcana) (Int), Knowledge (nature) (Int), Knowledge (religion) (Int), Profession (Wis), Perform (Cha), and Spellcraft (Int)
+- **Class Skills**: Alchemy (Int), Concentration (Con), Craft (Int), Diplomacy (Cha), Heal (Wis), Innuendo (Cha), Knowledge (arcana) (Int), Knowledge (nature) (Int), Knowledge (religion) (Int), Profession (Wis), Perform (Cha), and Spellcraft (Int) (see [Removed 3.0e Skills](../../mechanics/skills/overview.md#7-removed-and-superseded-30e-skills))
 - **Weapon and Armor Proficiency**: Mystic wanderers gain no proficiency with any weapon or armor. Many of the mystic wanderer's abilities rely on her ability to fully utilize the movements of her body and her confidence in her appearance. When wearing any sort of armor or using a shield, her glory of the divine ability does not function and she cannot use any of her spell-like abilities.
 
 ## Requirements (p. 35)
 - **Alignment**: Any nonlawful
-- **Skills**: Alchemy 3 ranks, Diplomacy 8 ranks, Knowledge (nature) 3 ranks, Perform 3 ranks, Profession (herbalist) 3 ranks
+- **Skills**: Alchemy 3 ranks, Diplomacy 8 ranks, Knowledge (nature) 3 ranks, Perform 3 ranks, Profession (herbalist) 3 ranks (see [Removed 3.0e Skills](../../mechanics/skills/overview.md#7-removed-and-superseded-30e-skills))
 - **Feats**: Iron Will
 - **Spells / Spellcasting**: Able to cast 2nd-level divine spells
 

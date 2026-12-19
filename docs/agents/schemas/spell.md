@@ -18,7 +18,7 @@ Spells in `docs/rules/content/spells/` (organized alphabetically under the 300-l
   - <Operative mechanical rules: damage/healing formulas, level caps, conditions, bonuses/penalties with types, dispel/dismissal rules, costly material/focus/XP details>
 ```
 
-When a spell involves a rules dysfunction, append the two-part dysfunction fields directly beneath `Mechanics`:
+When a spell involves a rules dysfunction or oversight, append the two-part remediation fields directly beneath `Mechanics` (using `- **Rules Oversight** (\`oversight:<id>\`)` for editorial omissions or un-updated 3.0e remnants, or an inline `(see [...](...))` link for systemic oversights):
 
 ```markdown
 - **Rules Dysfunction** (`dysfunction:<id>`): <State the contradiction, omission, or deadlock in rules-as-written.>

@@ -3,7 +3,7 @@
 - **Source**: *Faiths & Pantheons*, p. 204
 - **Hit Die**: d6
 - **Skill Points**: 2 + Int modifier per level
-- **Class Skills**: Bluff (Cha), Concentration (Con), Diplomacy (Cha), Disguise (Cha), Gather Information (Cha), Hide (Dex), Innuendo (Wis), Intimidate (Cha), Knowledge (religion) (Int), Sense Motive (Wis)
+- **Class Skills**: Bluff (Cha), Concentration (Con), Diplomacy (Cha), Disguise (Cha), Gather Information (Cha), Hide (Dex), Innuendo (Wis), Intimidate (Cha), Knowledge (religion) (Int), Sense Motive (Wis) (see [Removed 3.0e Skills](../../mechanics/skills/overview.md#7-removed-and-superseded-30e-skills))
 - **Weapon and Armor Proficiency**: None gained
 
 ## Requirements (p. 204)

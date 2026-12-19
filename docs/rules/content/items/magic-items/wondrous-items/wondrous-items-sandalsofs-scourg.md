@@ -149,16 +149,6 @@
 - **Creation Prerequisites**: Craft Magic Arms and Armor, *clairaudience/clairvoyance*, *telekinesis*
 - **Mechanics**: *+2 javelin*; gains *distance* and *returning* special abilities when used by reptilian-subtype creatures.
 
-### Scarab Charm
-- **Source**: *Dragon Compendium*, p. 131 (Table 5-9 only)
-- **Slot / Type**: Wondrous Item
-- **Aura & Caster Level**: —
-- **Activation**: —
-- **Price**: 300 gp
-- **Creation Prerequisites**: —
-- **Mechanics**:
-  - **Rules Dysfunction** (`dysfunction:dcomp-scarab-charm`): Listed in Table 5-9: Wondrous Items (300 gp) on p. 131, but has no item description or mechanical rules text in *Dragon Compendium*.
-
 ### Scarab, Golembane
 - **Source**: *Dungeon Master's Guide*, p. 246
 - **Slot / Type**: Wondrous Item

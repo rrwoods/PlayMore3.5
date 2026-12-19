@@ -3,7 +3,7 @@
 - **Source**: *Faiths & Pantheons*, p. 209
 - **Hit Die**: d8
 - **Skill Points**: 2 + Int modifier per level
-- **Class Skills**: Animal Empathy (Cha), Concentration (Con), Craft (Int), Heal (Wis), Intuit Direction (Wis), Jump (Str), Knowledge (nature) (Int), Knowledge (religion) (Int), Profession (Wis), Swim (Str), Wilderness Lore (Wis)
+- **Class Skills**: Animal Empathy (Cha), Concentration (Con), Craft (Int), Heal (Wis), Intuit Direction (Wis), Jump (Str), Knowledge (nature) (Int), Knowledge (religion) (Int), Profession (Wis), Swim (Str), Wilderness Lore (Wis) (see [Removed 3.0e Skills](../../mechanics/skills/overview.md#7-removed-and-superseded-30e-skills))
 - **Weapon and Armor Proficiency**: None gained
 
 ## Requirements (p. 209)

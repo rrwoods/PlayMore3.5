@@ -16,7 +16,7 @@ Vestiges in `docs/rules/content/vestiges/` follow this structured reference form
     - **Mechanics**: <Operative mechanical text: targeting, range, duration, save type and DC formula, scaling, and whether showing the Sign is required>
 ```
 
-When a vestige involves a rules dysfunction, append the two-part dysfunction fields directly beneath `Granted Abilities`:
+When a vestige involves a rules dysfunction or oversight, append the two-part remediation fields directly beneath `Granted Abilities` (using `- **Rules Oversight** (\`oversight:<id>\`)` for editorial omissions or un-updated 3.0e remnants, or an inline `(see [...](...))` link for systemic oversights):
 
 ```markdown
 - **Rules Dysfunction** (`dysfunction:<id>`): <State the contradiction, omission, or deadlock in rules-as-written.>

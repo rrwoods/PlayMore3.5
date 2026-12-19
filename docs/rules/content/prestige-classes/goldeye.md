@@ -3,12 +3,12 @@
 - **Source**: *Faiths & Pantheons*, p. 194
 - **Hit Die**: d8
 - **Skill Points**: 4 + Int modifier per level
-- **Class Skills**: Appraise (Int), Bluff (Cha), Concentration (Con), Diplomacy (Cha), Forgery (Int), Gather Information (Cha), Innuendo (Wis), Intimidate (Cha), Knowledge (geography) (Int), Knowledge (history) (Int), Knowledge (local) (Int), Knowledge (nobility and royalty) (Int), Knowledge (religion) (Int), Listen (Wis), Open Lock (Dex), Profession (Wis), Read Lips (Int), Sense Motive (Wis)
+- **Class Skills**: Appraise (Int), Bluff (Cha), Concentration (Con), Diplomacy (Cha), Forgery (Int), Gather Information (Cha), Innuendo (Wis), Intimidate (Cha), Knowledge (geography) (Int), Knowledge (history) (Int), Knowledge (local) (Int), Knowledge (nobility and royalty) (Int), Knowledge (religion) (Int), Listen (Wis), Open Lock (Dex), Profession (Wis), Read Lips (Int), Sense Motive (Wis) (see [Removed 3.0e Skills](../../mechanics/skills/overview.md#7-removed-and-superseded-30e-skills))
 - **Weapon and Armor Proficiency**: None gained
 
 ## Requirements (p. 194)
 - **Alignment**: Neutral | **Patron**: Waukeen.
-- **Skills**: Appraise 4 ranks, Diplomacy 4 ranks, Innuendo 2 ranks, Profession (bookkeeper, innkeeper, scribe, or mercantile) 4 ranks, Speak Language (2 human languages from different regions outside home region).
+- **Skills**: Appraise 4 ranks, Diplomacy 4 ranks, Innuendo 2 ranks, Profession (bookkeeper, innkeeper, scribe, or mercantile) 4 ranks, Speak Language (2 human languages from different regions outside home region). (see [Removed 3.0e Skills](../../mechanics/skills/overview.md#7-removed-and-superseded-30e-skills))
 - **Feats**: Alertness, Exotic Weapon Proficiency (nunchaku), Skill Focus (Diplomacy).
 - **Spells**: Ability to cast 3rd-level divine spells.
 - **Special**: Acquired `>= 5,000 gp` in coins, gems, jewelry, or business investments (excluding borrowed funds).

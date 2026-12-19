@@ -3,14 +3,14 @@
 - **Source**: *Book of Vile Darkness*, pp. 64–66
 - **Hit Die**: d10
 - **Skill Points**: 4 + Int modifier per level
-- **Class Skills**: Bluff (Cha), Climb (Str), Concentration (Con), Disguise (Cha), Hide (Dex), Intuit Direction (Wis), Jump (Str), Knowledge (arcana) (Int), Knowledge (religion) (Int), Knowledge (the planes) (Int), Listen (Wis), Move Silently (Dex), Search (Int), Sense Motive (Wis), Spot (Wis), Wilderness Lore (Wis) \[3.5e: Survival\].
+- **Class Skills**: Bluff (Cha), Climb (Str), Concentration (Con), Disguise (Cha), Hide (Dex), Intuit Direction (Wis), Jump (Str), Knowledge (arcana) (Int), Knowledge (religion) (Int), Knowledge (the planes) (Int), Listen (Wis), Move Silently (Dex), Search (Int), Sense Motive (Wis), Spot (Wis), Wilderness Lore (Wis) \[3.5e: Survival\]. (see [Removed 3.0e Skills](../../mechanics/skills/overview.md#7-removed-and-superseded-30e-skills))
 - **Weapon and Armor Proficiency**: None.
 
 ## Requirements (p. 64)
 - **Type**: Any outsider
 - **Alignment**: Any evil
 - **Base Attack Bonus**: +5
-- **Skills**: Move Silently 3 ranks, Speak Language (Common), Wilderness Lore \[Survival\] 5 ranks
+- **Skills**: Move Silently 3 ranks, Speak Language (Common), Wilderness Lore \[Survival\] 5 ranks (see [Removed 3.0e Skills](../../mechanics/skills/overview.md#7-removed-and-superseded-30e-skills))
 - **Feats**: Alertness, Mortalbane, Track
 
 ## Class Progression (Table 5–10, p. 65)

@@ -3,11 +3,11 @@
 - **Source**: *Faiths & Pantheons*, p. 193
 - **Hit Die**: d8
 - **Skill Points**: 2 + Int modifier per level
-- **Class Skills**: Concentration (Con), Heal (Wis), Hide (Dex), Intimidate (Cha), Intuit Direction (Wis), Knowledge (geography) (Int), Knowledge (nature) (Int), Listen (Wis), Move Silently (Dex), Spot (Wis), Swim (Str), Wilderness Lore (Wis)
+- **Class Skills**: Concentration (Con), Heal (Wis), Hide (Dex), Intimidate (Cha), Intuit Direction (Wis), Knowledge (geography) (Int), Knowledge (nature) (Int), Listen (Wis), Move Silently (Dex), Spot (Wis), Swim (Str), Wilderness Lore (Wis) (see [Removed 3.0e Skills](../../mechanics/skills/overview.md#7-removed-and-superseded-30e-skills))
 - **Weapon and Armor Proficiency**: None gained
 
 ## Requirements (p. 193)
-- **Skills**: Intuit Direction 4 ranks, Knowledge (nature) 8 ranks, Wilderness Lore 13 ranks.
+- **Skills**: Intuit Direction 4 ranks, Knowledge (nature) 8 ranks, Wilderness Lore 13 ranks. (see [Removed 3.0e Skills](../../mechanics/skills/overview.md#7-removed-and-superseded-30e-skills))
 - **Feats**: Alertness, Endurance, Power Attack, Skill Focus (Wilderness Lore) | **Weapon Proficiency**: Maul.
 - **Spells**: Ability to cast *entangle*, *plant growth*, and *control plants* | **Patron**: Silvanus.
 - **Special**: Peaceful contact with a treant.

@@ -22,7 +22,7 @@ Creature templates in `docs/rules/content/templates/` (under the 300-line ceilin
 - **Level Adjustment**: <LA adjustment or "—">
 ```
 
-When a template involves a rules dysfunction, append the two-part dysfunction fields directly beneath the entry:
+When a template involves a rules dysfunction or oversight, append the two-part remediation fields directly beneath the entry (using `- **Rules Oversight** (\`oversight:<id>\`)` for editorial omissions or un-updated 3.0e remnants, or an inline `(see [...](...))` link for systemic oversights):
 
 ```markdown
 - **Rules Dysfunction** (`dysfunction:<id>`): <State the contradiction, omission, or deadlock in rules-as-written.>

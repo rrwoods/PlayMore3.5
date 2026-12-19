@@ -3,12 +3,12 @@
 - **Source**: *Magic of Faerûn*, p. 26
 - **Hit Die**: d4
 - **Skill Points**: 4 + Int modifier per level
-- **Class Skills**: Alchemy (Int), Concentration (Con), Craft (Int), Knowledge (any) (Int), Profession (Wis), Scry (Int), and Spellcraft (Int)
+- **Class Skills**: Alchemy (Int), Concentration (Con), Craft (Int), Knowledge (any) (Int), Profession (Wis), Scry (Int), and Spellcraft (Int) (see [Removed 3.0e Skills](../../mechanics/skills/overview.md#7-removed-and-superseded-30e-skills))
 - **Weapon and Armor Proficiency**: Guild wizards gain no proficiency with any weapon or armor.
 
 ## Requirements (p. 26)
 - **Alignment**: Any nonevil
-- **Skills**: Alchemy 4 ranks, Knowledge (arcana) 8 ranks, Scry 4 ranks, Spellcraft 8 ranks
+- **Skills**: Alchemy 4 ranks, Knowledge (arcana) 8 ranks, Scry 4 ranks, Spellcraft 8 ranks (see [Removed 3.0e Skills](../../mechanics/skills/overview.md#7-removed-and-superseded-30e-skills))
 - **Feats**: Scribe Scroll, any one metamagic feat, and either Spell Penetration or Spell Focus (choice of school)
 - **Spellcasting**: Ability to cast 3rd-level arcane spells
 - **Special**: Prospective members must pay an initiation fee of 1,000 gp

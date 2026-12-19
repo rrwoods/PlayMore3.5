@@ -3,7 +3,7 @@
 - **Source**: *Magic of Faerûn*, p. 38
 - **Hit Die**: d4
 - **Skill Points**: 2 + Int modifier per level
-- **Class Skills**: Bluff (Cha), Concentration (Con), Craft (Int), Disguise (Cha), Heal (Wis), Intimidate (Cha), Knowledge (arcana) (Int), Profession (Wis), Sense Motive (Wis), Spellcraft (Int), and Wilderness Lore (Wis)
+- **Class Skills**: Bluff (Cha), Concentration (Con), Craft (Int), Disguise (Cha), Heal (Wis), Intimidate (Cha), Knowledge (arcana) (Int), Profession (Wis), Sense Motive (Wis), Spellcraft (Int), and Wilderness Lore (Wis) (see [Removed 3.0e Skills](../../mechanics/skills/overview.md#7-removed-and-superseded-30e-skills))
 - **Weapon and Armor Proficiency**: Spellfire channelers are proficient with all simple weapons. They are not proficient with any type of armor or shields.
 
 ## Requirements (p. 38)

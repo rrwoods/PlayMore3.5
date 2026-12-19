@@ -3,7 +3,7 @@
 - **Source**: *Faiths & Pantheons*, p. 201
 - **Hit Die**: d8
 - **Skill Points**: 2 + Int modifier per level
-- **Class Skills**: Concentration (Con), Craft (Int), Diplomacy (Cha), Heal (Wis), Intuit Direction (Wis), Knowledge (arcana) (Int), Knowledge (geography) (Int), Knowledge (local) (Int), Knowledge (nature) (Int), Knowledge (religion) (Int), Knowledge (the planes) (Int), Profession (Wis), Scry (Int), Sense Motive (Wis), Spellcraft (Int), Wilderness Lore (Wis)
+- **Class Skills**: Concentration (Con), Craft (Int), Diplomacy (Cha), Heal (Wis), Intuit Direction (Wis), Knowledge (arcana) (Int), Knowledge (geography) (Int), Knowledge (local) (Int), Knowledge (nature) (Int), Knowledge (religion) (Int), Knowledge (the planes) (Int), Profession (Wis), Scry (Int), Sense Motive (Wis), Spellcraft (Int), Wilderness Lore (Wis) (see [Removed 3.0e Skills](../../mechanics/skills/overview.md#7-removed-and-superseded-30e-skills))
 - **Weapon and Armor Proficiency**: None gained (Selûne's favored weapon is the heavy mace)
 
 ## Requirements (p. 201)

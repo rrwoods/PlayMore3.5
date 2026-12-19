@@ -3,7 +3,7 @@
 - **Source**: *Magic of Faerûn*, p. 29
 - **Hit Die**: d8
 - **Skill Points**: 4 + Int modifier per level
-- **Class Skills**: Animal Empathy (Cha, exclusive skill), Concentration (Con), Craft (Int), Diplomacy (Cha), Handle Animal (Cha), Heal (Wis), Intuit Direction (Wis), Knowledge (any) (Int), Listen (Wis), Perform (Cha), Profession (Wis), Scry (Int), Sense Motive (Wis), Spellcraft (Int), Spot (Wis), Swim (Str), Wilderness Lore (Wis)
+- **Class Skills**: Animal Empathy (Cha, exclusive skill), Concentration (Con), Craft (Int), Diplomacy (Cha), Handle Animal (Cha), Heal (Wis), Intuit Direction (Wis), Knowledge (any) (Int), Listen (Wis), Perform (Cha), Profession (Wis), Scry (Int), Sense Motive (Wis), Spellcraft (Int), Spot (Wis), Swim (Str), Wilderness Lore (Wis) (see [Removed 3.0e Skills](../../mechanics/skills/overview.md#7-removed-and-superseded-30e-skills))
 - **Weapon and Armor Proficiency**: Harper priests are proficient with all simple weapons. They are also proficient with all types of armor (light, medium, and heavy) and shields.
 
 ## Requirements (p. 29)

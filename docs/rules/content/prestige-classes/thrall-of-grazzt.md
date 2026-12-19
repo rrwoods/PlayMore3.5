@@ -3,7 +3,7 @@
 - **Source**: *Book of Vile Darkness*, pp. 68–69
 - **Hit Die**: d6
 - **Skill Points**: 4 + Int modifier per level
-- **Class Skills**: Bluff (Cha), Concentration (Con), Decipher Script (Int), Diplomacy (Cha), Gather Information (Cha), Hide (Dex), Innuendo (Wis), Knowledge (any) (Int), Listen (Wis), Move Silently (Dex), Open Lock (Dex), Perform (Cha), Pick Pocket (Dex), Scry (Int), Search (Int), Sense Motive (Wis), Spellcraft (Int), Spot (Wis), Use Magic Device (Cha).
+- **Class Skills**: Bluff (Cha), Concentration (Con), Decipher Script (Int), Diplomacy (Cha), Gather Information (Cha), Hide (Dex), Innuendo (Wis), Knowledge (any) (Int), Listen (Wis), Move Silently (Dex), Open Lock (Dex), Perform (Cha), Pick Pocket (Dex), Scry (Int), Search (Int), Sense Motive (Wis), Spellcraft (Int), Spot (Wis), Use Magic Device (Cha). (see [Removed 3.0e Skills](../../mechanics/skills/overview.md#7-removed-and-superseded-30e-skills))
 - **Weapon and Armor Proficiency**: None.
 
 ## Requirements (p. 68)

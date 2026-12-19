@@ -16,7 +16,7 @@ Magic items in `docs/rules/content/items/magic-items/` (organized alphabetically
 
 For weapon/armor special abilities (e.g. *flaming*, *fortification*), use `+N bonus` (or `+N gp`) in **Price** and omit **Weight** if inherited from the base item.
 
-When a magic item involves a rules dysfunction, append the two-part dysfunction fields directly beneath `Mechanics`:
+When a magic item involves a rules dysfunction or oversight, append the two-part remediation fields directly beneath `Mechanics` (using `- **Rules Oversight** (\`oversight:<id>\`)` for editorial omissions or un-updated 3.0e remnants, or an inline `(see [...](...))` link for systemic oversights):
 
 ```markdown
 - **Rules Dysfunction** (`dysfunction:<id>`): <State the contradiction, omission, or deadlock in rules-as-written.>

@@ -3,7 +3,7 @@
 - **Source**: *Faiths & Pantheons*, p. 186
 - **Hit Die**: d6
 - **Skill Points**: 2 + Int modifier per level
-- **Class Skills**: Concentration (Con), Craft (Int), Diplomacy (Cha), Heal (Wis), Knowledge (arcana) (Int), Knowledge (nature) (Int), Knowledge (religion) (Int), Knowledge (the planes) (Int), Profession (Wis), Scry (Int), Spellcraft (Int)
+- **Class Skills**: Concentration (Con), Craft (Int), Diplomacy (Cha), Heal (Wis), Knowledge (arcana) (Int), Knowledge (nature) (Int), Knowledge (religion) (Int), Knowledge (the planes) (Int), Profession (Wis), Scry (Int), Spellcraft (Int) (see [Removed 3.0e Skills](../../mechanics/skills/overview.md#7-removed-and-superseded-30e-skills))
 - **Weapon and Armor Proficiency**: None gained
 
 ## Requirements (p. 186)

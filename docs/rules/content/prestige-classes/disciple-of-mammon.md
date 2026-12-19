@@ -3,13 +3,13 @@
 - **Source**: *Book of Vile Darkness*, pp. 60–61
 - **Hit Die**: d6
 - **Skill Points**: 4 + Int modifier per level
-- **Class Skills**: Appraise (Int), Balance (Dex), Disable Device (Int), Disguise (Cha), Escape Artist (Dex), Forgery (Int), Hide (Dex), Innuendo (Wis), Intimidate (Cha), Knowledge (any) (Int), Listen (Wis), Move Silently (Dex), Open Lock (Dex), Pick Pocket (Dex), Profession (any) (Wis), Search (Int), Spot (Wis).
+- **Class Skills**: Appraise (Int), Balance (Dex), Disable Device (Int), Disguise (Cha), Escape Artist (Dex), Forgery (Int), Hide (Dex), Innuendo (Wis), Intimidate (Cha), Knowledge (any) (Int), Listen (Wis), Move Silently (Dex), Open Lock (Dex), Pick Pocket (Dex), Profession (any) (Wis), Search (Int), Spot (Wis). (see [Removed 3.0e Skills](../../mechanics/skills/overview.md#7-removed-and-superseded-30e-skills))
 - **Weapon and Armor Proficiency**: Proficient with all simple and martial weapons, no armor or shields.
 
 ## Requirements (p. 61)
 - **Alignment**: Any evil
 - **Base Attack Bonus**: +4
-- **Skills**: Appraise 6 ranks, Open Lock 4 ranks, Pick Pocket 4 ranks
+- **Skills**: Appraise 6 ranks, Open Lock 4 ranks, Pick Pocket 4 ranks (see [Removed 3.0e Skills](../../mechanics/skills/overview.md#7-removed-and-superseded-30e-skills))
 - **Feats**: Disciple of Darkness
 - **Special**: Initiation ritual involving betraying her closest friend to an evil end.
 

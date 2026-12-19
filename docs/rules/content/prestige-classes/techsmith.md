@@ -3,7 +3,7 @@
 - **Source**: *Faiths & Pantheons*, p. 206
 - **Hit Die**: d6
 - **Skill Points**: 4 + Int modifier per level
-- **Class Skills**: Alchemy (Int), Appraise (Int), Concentration (Con), Craft (Int), Disable Device (Int), Knowledge (arcana) (Int), Knowledge (architecture and engineering) (Int), Knowledge (religion) (Int), Open Lock (Dex), Scry (Int), Spellcraft (Int)
+- **Class Skills**: Alchemy (Int), Appraise (Int), Concentration (Con), Craft (Int), Disable Device (Int), Knowledge (arcana) (Int), Knowledge (architecture and engineering) (Int), Knowledge (religion) (Int), Open Lock (Dex), Scry (Int), Spellcraft (Int) (see [Removed 3.0e Skills](../../mechanics/skills/overview.md#7-removed-and-superseded-30e-skills))
 - **Weapon and Armor Proficiency**: Proficient with all simple weapons; gains Exotic Weapon Proficiency (firearms) as a bonus feat if not already possessed.
 
 ## Requirements (p. 206)

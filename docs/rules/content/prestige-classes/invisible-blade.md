@@ -3,7 +3,7 @@
 - **Source**: *Complete Warrior*, pp. 44–46; *Complete Warrior Errata*, p. 1
 - **Hit Die**: d6
 - **Skill Points**: 4 + Int modifier per level
-- **Class Skills**: Balance (Dex), Bluff (Cha), Climb (Str), Craft (Int), Escape Artist (Dex), Jump (Str), Hide (Dex), Innuendo (Cha), Listen (Wis), Move Silently (Dex), Perform (Cha), Profession (Wis), Sense Motive (Wis), Spot (Wis), Tumble (Dex)
+- **Class Skills**: Balance (Dex), Bluff (Cha), Climb (Str), Craft (Int), Escape Artist (Dex), Jump (Str), Hide (Dex), Innuendo (Cha), Listen (Wis), Move Silently (Dex), Perform (Cha), Profession (Wis), Sense Motive (Wis), Spot (Wis), Tumble (Dex) (see [Removed 3.0e Skills](../../mechanics/skills/overview.md#7-removed-and-superseded-30e-skills))
 - **Weapon and Armor Proficiency**: None gained
 
 ## Requirements (p. 45)

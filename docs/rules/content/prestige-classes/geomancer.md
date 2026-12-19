@@ -3,7 +3,7 @@
 - **Source**: *Complete Divine*, pp. 41–44
 - **Hit Die**: d6
 - **Skill Points**: 4 + Int modifier per level
-- **Class Skills**: Climb (Str), Concentration (Con), Craft (any) (Int), Diplomacy (Cha), Handle Animal (Cha), Heal (Wis), Knowledge (arcana) (Int), Knowledge (geography) (Int), Knowledge (nature) (Int), Scry (Int), Spellcraft (Int), Survival (Wis), Swim (Str)
+- **Class Skills**: Climb (Str), Concentration (Con), Craft (any) (Int), Diplomacy (Cha), Handle Animal (Cha), Heal (Wis), Knowledge (arcana) (Int), Knowledge (geography) (Int), Knowledge (nature) (Int), Scry (Int), Spellcraft (Int), Survival (Wis), Swim (Str) (see [Removed 3.0e Skills](../../mechanics/skills/overview.md#7-removed-and-superseded-30e-skills))
 - **Weapon and Armor Proficiency**: None gained
 
 ## Requirements (p. 41)

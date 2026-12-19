@@ -3,7 +3,7 @@
 - **Source**: *Faiths & Pantheons*, p. 205
 - **Hit Die**: d8
 - **Skill Points**: 2 + Int modifier per level
-- **Class Skills**: Balance (Dex), Concentration (Con), Craft (Int), Diplomacy (Cha), Hide (Dex), Knowledge (history) (Int), Knowledge (local) (Int), Knowledge (nature) (Int), Knowledge (religion) (Int), Listen (Wis), Move Silently (Dex), Perform (Cha), Tumble (Dex), Wilderness Lore (Wis)
+- **Class Skills**: Balance (Dex), Concentration (Con), Craft (Int), Diplomacy (Cha), Hide (Dex), Knowledge (history) (Int), Knowledge (local) (Int), Knowledge (nature) (Int), Knowledge (religion) (Int), Listen (Wis), Move Silently (Dex), Perform (Cha), Tumble (Dex), Wilderness Lore (Wis) (see [Removed 3.0e Skills](../../mechanics/skills/overview.md#7-removed-and-superseded-30e-skills))
 - **Weapon and Armor Proficiency**: None gained; wearing medium/heavy armor or carrying/wearing a shield disables all special abilities; wearing light armor subjects prestige class SLAs and supernatural abilities (not spellcasting) to arcane spell failure
 
 ## Requirements (p. 205)

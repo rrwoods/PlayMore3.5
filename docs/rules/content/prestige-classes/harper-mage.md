@@ -3,12 +3,12 @@
 - **Source**: *Magic of Faerûn*, p. 28
 - **Hit Die**: d4
 - **Skill Points**: 4 + Int modifier per level
-- **Class Skills**: Alchemy (Int), Bluff (Cha), Concentration (Con), Craft (Int), Decipher Script (Int), Diplomacy (Cha), Disguise (Cha), Gather Information (Cha), Heal (Wis), Hide (Dex), Innuendo (Wis), Knowledge (any) (Int), Listen (Wis), Move Silently (Dex), Perform (Cha), Profession (Wis), Ride (Dex), Scry (Int), Sense Motive (Wis), Speak Language (Int), Spellcraft (Int), and Spot (Wis)
+- **Class Skills**: Alchemy (Int), Bluff (Cha), Concentration (Con), Craft (Int), Decipher Script (Int), Diplomacy (Cha), Disguise (Cha), Gather Information (Cha), Heal (Wis), Hide (Dex), Innuendo (Wis), Knowledge (any) (Int), Listen (Wis), Move Silently (Dex), Perform (Cha), Profession (Wis), Ride (Dex), Scry (Int), Sense Motive (Wis), Speak Language (Int), Spellcraft (Int), and Spot (Wis) (see [Removed 3.0e Skills](../../mechanics/skills/overview.md#7-removed-and-superseded-30e-skills))
 - **Weapon and Armor Proficiency**: Harper mages are proficient with simple weapons. They gain no proficiency in the use of any armor.
 
 ## Requirements (p. 28)
 - **Alignment**: Any nonevil
-- **Skills**: Concentration 4 ranks, Knowledge (arcana) 8 ranks, Knowledge (any other) 4 ranks, Scry 4 ranks, Sense Motive 2 ranks, Spellcraft 8 ranks
+- **Skills**: Concentration 4 ranks, Knowledge (arcana) 8 ranks, Knowledge (any other) 4 ranks, Scry 4 ranks, Sense Motive 2 ranks, Spellcraft 8 ranks (see [Removed 3.0e Skills](../../mechanics/skills/overview.md#7-removed-and-superseded-30e-skills))
 - **Feats**: Alertness, Education, Extend Spell
 - **Spellcasting**: Ability to cast 3rd-level arcane spells
 - **Special**: Sponsorship by a member of the Harpers, approval of the High Harpers

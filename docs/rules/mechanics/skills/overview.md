@@ -118,3 +118,21 @@
 - **Formula**: $1\text{d}20 + \text{Ability Modifier}$ (neither take 10 nor take 20 applies to caster level checks; normal take 10/take 20 rules apply to ability checks).
 - **Application**: Used when an action tests a raw physical or mental attribute without an applicable skill (single check, one ability check granting a `+2` modifier to another, or multipart checks).
 - **Straight Contests**: Straight tests of capability without luck (e.g., pure weight or arm wrestling between known scores) are won by the higher score without a roll.
+
+---
+
+## 7. Removed and Superseded 3.0e Skills
+- **Rules Oversight** (`oversight:3e-skill-conversion`): Un-updated D&D 3.0e classes, prestige classes, and prerequisites reference skills that were removed, renamed, or merged in D&D 3.5e without receiving individual sourcebook errata.
+- **Human-Approved Correction**: Apply the following default 3.0e → 3.5e skill conversion table whenever an un-updated 3.0e entry references a removed or superseded skill:
+
+  | 3.0e Skill | 3.5e Counterpart | Application Notes |
+  | :--- | :--- | :--- |
+  | **Alchemy** | **Craft (alchemy)** | Direct replacement in skill lists, prerequisites, and checks (requires spellcasting ability per *PHB*, p. 70). |
+  | **Animal Empathy** | **Handle Animal** | Use **Handle Animal** in class skill lists and skill-rank prerequisites (drop duplicate if **Handle Animal** is already listed); use the **Wild Empathy** class feature where a feature references Animal Empathy mechanics. |
+  | **Innuendo** | **Bluff** | Replace with **Bluff** (and/or **Sense Motive** where an ability specifically reads hidden messages). |
+  | **Intuit Direction** | **Survival** | Replace with **Survival** (or drop if a 3.5e update removed it from a non-wilderness class). |
+  | **Pick Pocket** | **Sleight of Hand** | Direct replacement. |
+  | **Read Lips** | **Spot** | Direct replacement. |
+  | **Rope Use** | **Use Rope** | Direct replacement. |
+  | **Scry** | **Removed** | Drop from class skill lists; replace Scry skill mechanics with **Caster Level checks** (see Section 5); in prerequisites, drop or substitute **Concentration** only where a specific 3.5e update or local table ruling specifies it. |
+  | **Wilderness Lore** | **Survival** | Direct replacement. |

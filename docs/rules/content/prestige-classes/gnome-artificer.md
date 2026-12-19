@@ -3,12 +3,12 @@
 - **Source**: *Magic of Faerûn*, p. 23
 - **Hit Die**: d6
 - **Skill Points**: 4 + Int modifier per level
-- **Class Skills**: Alchemy (Int), Appraise (Wis), Concentration (Con), Craft (Int), Disable Device (Int), Knowledge (architecture and engineering) (Int), Listen (Wis), Profession (Wis), Search (Int), and Use Rope (Dex)
+- **Class Skills**: Alchemy (Int), Appraise (Wis), Concentration (Con), Craft (Int), Disable Device (Int), Knowledge (architecture and engineering) (Int), Listen (Wis), Profession (Wis), Search (Int), and Use Rope (Dex) (see [Removed 3.0e Skills](../../mechanics/skills/overview.md#7-removed-and-superseded-30e-skills))
 - **Weapon and Armor Proficiency**: Gnome artificers are proficient with all simple weapons, light armor, medium armor, and shields. Armor check penalties for armor heavier than leather apply to the skills Balance, Climb, Escape Artist, Hide, Jump, Move Silently, Pick Pocket, and Tumble.
 
 ## Requirements (p. 23)
 - **Race**: Gnome (or human from the Lantan region)
-- **Skills**: Alchemy 3 ranks, Craft (armorsmithing, blacksmithing, gemcutting, locksmithing, metalworking, trapmaking, or weaponmaking) 8 ranks, Craft (any other two from the previous list) 4 ranks, Disable Device 2 ranks, Knowledge (architecture) 4 ranks, Knowledge (engineering) 4 ranks, Profession (apothecary, engineer, or siege engineer) 3 ranks
+- **Skills**: Alchemy 3 ranks, Craft (armorsmithing, blacksmithing, gemcutting, locksmithing, metalworking, trapmaking, or weaponmaking) 8 ranks, Craft (any other two from the previous list) 4 ranks, Disable Device 2 ranks, Knowledge (architecture) 4 ranks, Knowledge (engineering) 4 ranks, Profession (apothecary, engineer, or siege engineer) 3 ranks (see [Removed 3.0e Skills](../../mechanics/skills/overview.md#7-removed-and-superseded-30e-skills))
 - **Feats**: Lightning Reflexes, Skill Focus (any of the above Craft skills)
 - **Spellcasting**: Able to cast 1st-level arcane spells of the Illusion school
 

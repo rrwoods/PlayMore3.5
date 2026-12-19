@@ -3,7 +3,7 @@
 - **Source**: *Faiths & Pantheons*, p. 196
 - **Hit Die**: d4
 - **Skill Points**: 2 + Int modifier per level
-- **Class Skills**: Animal Empathy (Cha), Bluff (Cha), Concentration (Con), Craft (Int), Diplomacy (Cha), Disguise (Cha), Gather Information (Cha), Heal (Wis), Innuendo (Wis), Knowledge (religion) (Int), Perform (Cha), Profession (Wis), Sense Motive (Wis), Spellcraft (Int)
+- **Class Skills**: Animal Empathy (Cha), Bluff (Cha), Concentration (Con), Craft (Int), Diplomacy (Cha), Disguise (Cha), Gather Information (Cha), Heal (Wis), Innuendo (Wis), Knowledge (religion) (Int), Perform (Cha), Profession (Wis), Sense Motive (Wis), Spellcraft (Int) (see [Removed 3.0e Skills](../../mechanics/skills/overview.md#7-removed-and-superseded-30e-skills))
 - **Weapon and Armor Proficiency**: None gained
 
 ## Requirements (p. 196)

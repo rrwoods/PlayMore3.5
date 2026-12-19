@@ -3,7 +3,7 @@
 - **Source**: *Book of Vile Darkness*, pp. 54–55
 - **Hit Die**: d4
 - **Skill Points**: 4 + Int modifier per level
-- **Class Skills**: Alchemy (Int), Bluff (Cha), Concentration (Con), Decipher Script (Int), Forgery (Int), Intimidate (Cha), Knowledge (arcana) (Int), Knowledge (the planes) (Int), Knowledge (religion) (Int), Ride (Dex), Scry (Int), Sense Motive (Wis), Spellcraft (Int).
+- **Class Skills**: Alchemy (Int), Bluff (Cha), Concentration (Con), Decipher Script (Int), Forgery (Int), Intimidate (Cha), Knowledge (arcana) (Int), Knowledge (the planes) (Int), Knowledge (religion) (Int), Ride (Dex), Scry (Int), Sense Motive (Wis), Spellcraft (Int). (see [Removed 3.0e Skills](../../mechanics/skills/overview.md#7-removed-and-superseded-30e-skills))
 - **Weapon and Armor Proficiency**: None.
 
 ## Requirements (p. 55)

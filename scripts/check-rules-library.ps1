@@ -114,6 +114,35 @@ foreach ($file in $mdFiles) {
         if ($stripped -match '(?<!\\)[\[\]]') {
             $failures.Add("Unescaped literal bracket at ${rel}:$($i + 1)")
         }
+
+        if ($line -match '^(\s*)-\s+\*\*Rules (Dysfunction|Oversight)\*\*(.*)$') {
+            $remIndent = $Matches[1].Length
+            $remKind = $Matches[2]
+            $remRest = $Matches[3]
+            $tagPattern = if ($remKind -eq 'Oversight') { '^\s*\(`oversight:[a-z0-9-]+`\):' } else { '^\s*\(`(?:dysfunction:)?[a-z0-9-]+`\):' }
+            if ($remRest -notmatch $tagPattern) {
+                $failures.Add("Invalid Rules $remKind tag syntax at ${rel}:$($i + 1)")
+            }
+
+            $paired = $false
+            for ($j = $i + 1; $j -lt $lines.Length; $j++) {
+                $nextLine = $lines[$j]
+                if ($nextLine -match '^#{1,6}\s') { break }
+                if ($nextLine -match '^(\s*)-\s+') {
+                    $nextIndent = $Matches[1].Length
+                    if ($nextIndent -lt $remIndent) { break }
+                    if ($nextIndent -eq $remIndent) {
+                        if ($nextLine -match '^\s*-\s+\*\*(Human-Approved Correction|Table Ruling Options)\*\*:') {
+                            $paired = $true
+                        }
+                        break
+                    }
+                }
+            }
+            if (-not $paired) {
+                $failures.Add("Unpaired Rules $remKind at ${rel}:$($i + 1) (expected - **Human-Approved Correction**:)")
+            }
+        }
     }
 }
 

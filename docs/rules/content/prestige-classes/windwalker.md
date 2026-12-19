@@ -3,13 +3,13 @@
 - **Source**: *Faiths & Pantheons*, p. 212
 - **Hit Die**: d8
 - **Skill Points**: 4 + Int modifier per level
-- **Class Skills**: Climb (Str), Concentration (Con), Diplomacy (Cha), Heal (Wis), Hide (Dex), Intuit Direction (Wis), Jump (Str), Knowledge (nature) (Int), Knowledge (religion) (Int), Move Silently (Dex), Ride (Dex), Search (Int), Spot (Wis), Swim (Str), Wilderness Lore (Wis)
+- **Class Skills**: Climb (Str), Concentration (Con), Diplomacy (Cha), Heal (Wis), Hide (Dex), Intuit Direction (Wis), Jump (Str), Knowledge (nature) (Int), Knowledge (religion) (Int), Move Silently (Dex), Ride (Dex), Search (Int), Spot (Wis), Swim (Str), Wilderness Lore (Wis) (see [Removed 3.0e Skills](../../mechanics/skills/overview.md#7-removed-and-superseded-30e-skills))
 - **Weapon and Armor Proficiency**: None gained
 
 ## Requirements (p. 212)
 - **Race**: Human, half-elf, or air genasi
 - **Base Attack Bonus**: `+5`
-- **Skills**: Hide 5 ranks, Intuit Direction 5 ranks, Move Silently 5 ranks, Wilderness Lore 3 ranks
+- **Skills**: Hide 5 ranks, Intuit Direction 5 ranks, Move Silently 5 ranks, Wilderness Lore 3 ranks (see [Removed 3.0e Skills](../../mechanics/skills/overview.md#7-removed-and-superseded-30e-skills))
 - **Feats**: Lightning Reflexes, Track, Weapon Focus (greatsword)
 - **Spells**: Ability to cast divine spells (clerics must have Air or Travel domain)
 - **Special**: Patron: Shaundakul; visited at least 3 different regions; flown at least once for `>= 1 hour` (by magic or aerial mount)

@@ -3,7 +3,7 @@
 - **Source**: *Player's Guide to Faerûn*, p. 74; *Player's Guide to Faerûn Errata*, p. 4
 - **Hit Die**: d6
 - **Skill Points**: 6 + Int modifier per level
-- **Class Skills**: Appraise (Int), Bluff (Cha), Climb (Str), Craft (Int), Diplomacy (Cha), Disable Device (Dex), Forgery (Int), Innuendo (Wis), Intimidate (Cha), Jump (Str), Knowledge (local), Listen (Wis), Move Silently (Dex), Open Lock (Dex), Pick Pocket (Dex), Profession (Wis), Search (Int), Sense Motive (Wis), Spot (Wis), and Use Rope (Dex)
+- **Class Skills**: Appraise (Int), Bluff (Cha), Climb (Str), Craft (Int), Diplomacy (Cha), Disable Device (Dex), Forgery (Int), Innuendo (Wis), Intimidate (Cha), Jump (Str), Knowledge (local), Listen (Wis), Move Silently (Dex), Open Lock (Dex), Pick Pocket (Dex), Profession (Wis), Search (Int), Sense Motive (Wis), Spot (Wis), and Use Rope (Dex) (see [Removed 3.0e Skills](../../mechanics/skills/overview.md#7-removed-and-superseded-30e-skills))
 - **Weapon and Armor Proficiency**: Shadow thieves of Amn gain proficiency with all simple weapons and with light armor. Armor check penalties for armor heavier than leather apply to the skills Balance, Climb, Escape Artist, Hide, Jump, Move Silently, Sleight of Hand, and Tumble, and double the normal armor check penalty applies to Swim checks.
 
 ## Requirements (p. 74)

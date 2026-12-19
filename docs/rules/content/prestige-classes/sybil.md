@@ -3,7 +3,7 @@
 - **Source**: *Savage Species*, pp. 90–92
 - **Hit Die**: d4
 - **Skill Points**: 6 + Int modifier per level
-- **Class Skills**: Concentration (Con), Craft (any) (Int), Diplomacy (Cha), Gather Information (Cha), Hide (Dex), Knowledge (arcana) (Int), Knowledge (religion) (Int), Listen (Wis), Profession (any) (Wis), Scry (Int, exclusive), Sense Motive (Wis)
+- **Class Skills**: Concentration (Con), Craft (any) (Int), Diplomacy (Cha), Gather Information (Cha), Hide (Dex), Knowledge (arcana) (Int), Knowledge (religion) (Int), Listen (Wis), Profession (any) (Wis), Scry (Int, exclusive), Sense Motive (Wis) (see [Removed 3.0e Skills](../../mechanics/skills/overview.md#7-removed-and-superseded-30e-skills))
 - **Weapon and Armor Proficiency**: Neither gains nor loses proficiency with any weapons, armor, or shields.
 
 ## Requirements (p. 90)
