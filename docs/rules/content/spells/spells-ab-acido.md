@@ -252,8 +252,9 @@
 - **Duration**: 1 round/level
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - Acid fog creates a billowing mass of misty vapors similar to that produced by a [solid fog](spells-snowshoesmass-sor.md#solid-fog) spell. In addition to slowing creatures down and obscuring sight, this spell’s vapors are highly acidic. Each round on your turn, starting when you cast the spell, the fog deals 2d6 points of acid damage to each creature and object within it.
-  - Arcane Material Component: A pinch of dried, powdered peas combined with powdered animal hoof.
+  - **Effect**: Functions as [solid fog](spells-snowshoesmass-sor.md#solid-fog) (slows creatures and obscures sight).
+  - **Damage**: Deals `2d6` acid damage each round on the caster's turn (starting when cast) to each creature and object within the fog.
+  - **Arcane Material Component**: Pinch of dried, powdered peas combined with powdered animal hoof.
 
 ### Acidic Eruption
 - **Source**: *Secrets of Xen'drik*, p. 144

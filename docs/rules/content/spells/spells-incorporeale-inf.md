@@ -187,7 +187,7 @@
 - **School**: Necromancy
 - **Level**: Blackguard 4, Blighter 4, Cleric 4, Death Master 4, Destruction 4, Dread Necromancer 4, Shaman 4
 - **Mechanics**:
-  - This spell functions like inflict light wounds, except that you deal 4d8 points of damage +1 point per caster level (maximum +20).
+  - **Effect**: Functions as [*inflict light wounds*](#inflict-light-wounds), except dealing `4d8 + 1/CL` (max `+20`) damage.
 
 ### Inflict Critical Wounds, Mass
 - **Source**: *Player's Handbook*, p. 244
@@ -227,8 +227,8 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: Will half | **Spell Resistance**: Yes
 - **Mechanics**:
-  - When laying your hand upon a creature, you channel negative energy that deals 1d8 points of damage +1 point per caster level (maximum +5).
-  - Since undead are powered by negative energy, this spell cures such a creature of a like amount of damage, rather than harming it.
+  - **Effect**: Melee touch channels negative energy dealing `1d8 + 1/CL` (max `+5`) damage.
+  - **Vs. Undead**: Cures undead of an equal amount of damage instead of harming them.
 
 ### Inflict Light Wounds, Mass
 - **Source**: *Player's Handbook*, p. 244
@@ -240,8 +240,9 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: Will half | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Negative energy spreads out in all directions from the point of origin, dealing 1d8 points of damage +1 point per caster level (maximum +25) to nearby living enemies.
-  - Like other inflict spells, mass inflict light wounds cures undead in its area rather than damaging them. A cleric capable of spontaneously casting inflict spells can also spontaneously cast mass inflict spells.
+  - **Effect**: Deals `1d8 + 1/CL` (max `+25`) negative energy damage to targeted living enemies.
+  - **Vs. Undead**: Cures undead in the area rather than damaging them.
+  - **Spontaneous Casting**: Clerics capable of spontaneously casting *inflict* spells may also spontaneously cast *mass inflict* spells.
 
 ### Inflict Minor Wounds
 - **Source**: *Player's Handbook*, p. 244
@@ -263,7 +264,7 @@
 - **School**: Necromancy
 - **Level**: Blackguard 2, Blighter 2, Cleric 2, Death Master 2, Dread Necromancer 2, Shaman 2
 - **Mechanics**:
-  - This spell functions like inflict light wounds, except that you deal 2d8 points of damage +1 point per caster level (maximum +10).
+  - **Effect**: Functions as [*inflict light wounds*](#inflict-light-wounds), except dealing `2d8 + 1/CL` (max `+10`) damage.
 
 ### Inflict Moderate Wounds, Mass
 - **Source**: *Player's Handbook*, p. 244
@@ -277,7 +278,7 @@
 - **School**: Necromancy
 - **Level**: Blackguard 3, Blighter 3, Cleric 3, Death Master 3, Dread Necromancer 3, Shaman 3
 - **Mechanics**:
-  - This spell functions like inflict light wounds, except that you deal 3d8 points of damage +1 point per caster level (maximum +15).
+  - **Effect**: Functions as [*inflict light wounds*](#inflict-light-wounds), except dealing `3d8 + 1/CL` (max `+15`) damage.
 
 ### Inflict Serious Wounds, Mass
 - **Source**: *Player's Handbook*, p. 244

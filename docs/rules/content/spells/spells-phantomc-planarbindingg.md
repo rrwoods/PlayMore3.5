@@ -81,15 +81,14 @@
 - **Duration**: 1 hour/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - You conjure a Large, quasi-real, horselike creature. The steed can be ridden only by you or by the one person for whom you specifically created the mount. A phantom steed has a black head and body, gray mane and tail, and smoke-colored, insubstantial hooves that make no sound. It has what seems to be a saddle, bit, and bridle.
-  - It does not fight, but animals shun it and refuse to attack it.
-  - The mount has an AC of 18 (–1 size, +4 natural armor, +5 Dex) and 7 hit points +1 hit point per caster level. If it loses all its hit points, the phantom steed disappears.
-  - A phantom steed has a speed of 20 feet per caster level, to a maximum of 240 feet. It can bear its rider’s weight plus up to 10 pounds per caster level.
-  - These mounts gain certain powers according to caster level. A mount’s abilities include those of mounts of lower caster levels. Thus, a mount created by a 12th-level caster has the 8th, 10th, and 12th caster level abilities.
-  - 8th Level: The mount can ride over sandy, muddy, or even swampy ground without difficulty or decrease in speed.
-  - 10th Level: The mount can use water walk at will (as the spell, no action required to activate this ability).
-  - 12th Level: The mount can use air walk at will (as the spell, no action required to activate this ability) for up to 1 round at a time, after which it falls to the ground.
-  - 14th Level: The mount can fly at its speed (average maneuverability).
+  - **Mount**: Conjures a Large, quasi-real, horselike creature (black head/body, gray mane/tail, silent smoke-colored hooves, apparent saddle/bit/bridle) rideable only by the caster or one designated creature.
+  - **Combat & Stats**: Does not fight (animals shun it and refuse to attack it); AC `18` (`−1` size, `+4` natural armor, `+5` Dex), `7 + 1/caster level` hp (disappears if reduced to `0` hp).
+  - **Speed & Load**: Speed `20` ft./caster level (max `240` ft.); carries rider's weight plus up to `10` lb./caster level.
+  - **Level Scaling** (cumulative):
+    - **8th**: Crosses sandy, muddy, or swampy ground without difficulty or speed reduction.
+    - **10th**: *Water walk* at will (no action required).
+    - **12th**: *Air walk* at will (no action required) for up to `1` round at a time, then falls to the ground.
+    - **14th**: Fly at its speed (average maneuverability).
 
 ### Phantom Threat
 - **Source**: *Spell Compendium*, p. 157
@@ -126,12 +125,10 @@
 - **Duration**: One usage/two levels
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - This spell creates an ethereal passage through wooden, plaster, or stone walls, but not other materials. The phase door is invisible and inaccessible to all creatures except you, and only you can use the passage. You disappear when you enter the phase door and appear when you exit. If you desire, you can take one other creature (Medium or smaller) through the door. This counts as two uses of the door.
-  - The door does not allow light, sound, or spell effects through it, nor can you see through it without using it. Thus, the spell can provide an escape route, though certain creatures, such as phase spiders, can follow with ease. A gem of true seeing or similar magic reveals the presence of a phase door but does not allow its use.
-  - A phase door is subject to dispel magic. If anyone is within the passage when it is dispelled, he is harmlessly ejected just as if he were inside a passwall effect.
-  - You can allow other creatures to use the phase door by setting some triggering condition for the door. Such conditions can be as simple or elaborate as you desire.
-  - They can be based on a creature’s name, identity, or alignment, but otherwise must be based on observable actions or qualities. Intangibles such as level, class, Hit Dice, and hit points don’t qualify.
-  - Phase door can be made permanent with a permanency spell.
+  - **Passage**: Creates an invisible ethereal passage through wooden, plaster, or stone walls (not other materials); blocks light, sound, sight, and spell effects.
+  - **Users & Triggering**: Inaccessible to others unless the caster sets a triggering condition (based on name, identity, alignment, or observable actions/qualities; not intangibles like level, class, HD, or hp). Caster disappears on entry and appears on exit; may bring `1` Medium or smaller creature (counts as `2` uses of the door).
+  - **Detection & Dispel**: Revealed by *gem of true seeing* or similar magic (does not grant use); creatures able to enter the Ethereal Plane (e.g., phase spiders) can follow. Subject to *dispel magic* (anyone inside when dispelled is harmlessly ejected as from *passwall*).
+  - **Permanency**: Can be made permanent with *permanency*.
 
 ### Phieran's Resolve
 - **Source**: *Book of Exalted Deeds*, p. 103
@@ -239,8 +236,8 @@
 - **Level**: Apostle of Peace 8, Cleric 8, Exalted Arcanist 8
 - **Effect**: Up to three called elementals or outsiders, totaling no more than 18 HD, no two of which can be more than 30 ft. apart when they appear.
 - **Mechanics**:
-  - This spell functions like lesser planar ally, except that you may call a single creature of 18 HD or less, or up to three creatures of the same kind whose Hit Dice total no more than 18. The creatures agree to help you and request your return payment together.
-  - XP Cost: 500 XP.
+  - **Effect**: Functions as *lesser planar ally*, except calls a single creature of `18` HD or less, or up to `3` creatures of the same kind totaling `18` HD or less (all agree to help and request return payment together).
+  - **XP Cost**: `500 XP`.
 
 ### Planar Ally, Lesser
 - **Source**: *Player's Handbook*, p. 261
@@ -252,14 +249,16 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - By casting this spell, you request your deity to send you an elemental or outsider (of 6 HD or less) of the deity’s choice. If you serve no particular deity, the spell is a general plea answered by a creature sharing your philosophical alignment. If you know an individual creature’s name, you may request that individual by speaking the name during the spell (though you might get a different creature anyway).
-  - You may ask the creature to perform one task in exchange for a payment from you. Tasks might range from the simple (fly us across the chasm, help us fight a battle) to the complex (spy on our enemies, protect us on our foray into the dungeon). You must be able to communicate with the creature called in order to bargain for its services.
-  - The creature called requires a payment for its services. This payment can take a variety of forms, from donating gold or magic items to an allied temple, to a gift given directly to the creature, to some other action on your part that matches the creature’s alignment and goals. Regardless, this payment must be made before the creature agrees to perform any services. The bargaining takes at least 1 round, so any actions by the creature begin in the round after it arrives.
-  - A task taking up to 1 minute per caster level requires a payment of 100 gp per HD of the creature called. For a task taking up to 1 hour per caster level, the creature requires a payment of 500 gp per HD. A long-term task, one requiring up to one day per caster level, requires a payment of 1,000 gp per HD.
-  - A nonhazardous task requires only half the indicated payment, while an especially hazardous task might require a greater gift. Few if any creatures will accept a task that seems suicidal (remember, a called creature actually dies when it is killed, unlike a summoned creature). However, if the task is strongly aligned with the creature’s ethos, the DM may halve or even waive the payment. For instance, a celestial creature called to battle demons might require a gift of only half the normal value.
-  - At the end of its task, or when the duration bargained for expires, the creature returns to its home plane (after reporting back to you, if appropriate and possible).
-  - Note: When you use a calling spell that calls an air, chaotic, earth, evil, fire, good, lawful, or water creature, it is a spell of that type. For example, lesser planar ally is a fire spell when it calls a fire elemental.
-  - XP Cost: 100 XP.
+  - **Calling**: Requests the caster's deity (or philosophically allied creature if no deity) to send an elemental or outsider (`<= 6` HD) of the deity's choice; speaking an individual creature's name requests it specifically (though a different creature may arrive).
+  - **Descriptor**: Gains the `[Air]`, `[Chaotic]`, `[Earth]`, `[Evil]`, `[Fire]`, `[Good]`, `[Lawful]`, or `[Water]` descriptor matching the called creature.
+  - **Bargaining & Tasks**: Caster must communicate with the creature to bargain for `1` task; bargaining takes at least `1` round (actions begin the round after arrival), and payment must be made before service begins (gold/magic items to an allied temple, direct gift, or aligned action). Few creatures accept suicidal tasks (called creatures actually die if killed).
+  - **Payment Rates**:
+    - Up to `1 min./caster level`: `100` gp/HD.
+    - Up to `1 hour/caster level`: `500` gp/HD.
+    - Up to `1 day/caster level`: `1,000` gp/HD.
+    - Modifiers: `1/2` payment for nonhazardous tasks; higher gift for especially hazardous tasks; DM may halve or waive payment if strongly aligned with the creature's ethos.
+  - **Return**: Upon completing the task or bargained duration, the creature returns to its home plane (reporting back first if appropriate and possible).
+  - **XP Cost**: `100 XP`.
 
 ### Planar Binding
 - **Source**: *Player's Handbook*, p. 261
@@ -277,4 +276,5 @@
 - **Components**: V, S
 - **Target**: Up to three elementals or outsiders, totaling no more than 18 HD, no two of which can be more than 30 ft. apart when they appear.
 - **Mechanics**:
-  - This spell functions like lesser planar binding, except that you may call a single creature of 18 HD or less, or up to three creatures of the same kind whose Hit Dice total no more than 18. Each creature gets a saving throw, makes independent attempts to escape, and must be persuaded to aid you individually.
+  - **Effect**: Functions as *lesser planar binding*, except calls a single creature of `18` HD or less, or up to `3` creatures of the same kind totaling `18` HD or less.
+  - **Individual Checks**: Each creature receives a saving throw, makes independent escape attempts, and must be persuaded to aid individually.

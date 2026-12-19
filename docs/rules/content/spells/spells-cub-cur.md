@@ -37,8 +37,8 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: Will half (harmless); see text | **Spell Resistance**: Yes (harmless); see text
 - **Mechanics**:
-  - When laying your hand upon a living creature, you channel positive energy that cures 1d8 points of damage +1 point per caster level (maximum +5).
-  - Since undead are powered by negative energy, this spell deals damage to them instead of curing their wounds. An undead creature can apply spell resistance, and can attempt a Will save to take half damage.
+  - **Healing**: Channels positive energy to cure `1d8 + 1/caster level` damage (max `+5`) to a living creature touched.
+  - **Undead**: Deals `1d8 + 1/caster level` positive energy damage (max `+5`) to undead instead of healing (Will half; SR applies).
 
 ### Cure Light Wounds, Mass
 - **Source**: *Player's Handbook*, p. 216
@@ -48,10 +48,10 @@
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
 - **Target**: One creature/level, no two of which can be more than 30 ft. apart
 - **Duration**: Instantaneous
-- **Saving Throw**: Will half (harmless) or Will half; see text | **Spell Resistance**: Yes (harmless)
+- **Saving Throw**: Will half (harmless) or Will half; see text | **Spell Resistance**: Yes (harmless) or Yes; see text
 - **Mechanics**:
-  - or Yes; see text You channel positive energy to cure 1d8 points of damage +1 point per caster level (maximum +25) in each selected creature.
-  - Like other cure spells, mass cure light wounds deals damage to undead in its area rather than curing them. Each affected undead may attempt a Will save for half damage.
+  - **Healing**: Channels positive energy to cure `1d8 + 1/caster level` damage (max `+25`) to each selected living creature.
+  - **Undead**: Deals damage instead of curing to undead in the area (Will half; SR applies).
 
 ### Cure Minor Wounds
 - **Source**: *Player's Handbook*, p. 216
@@ -264,8 +264,8 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: Will negates (object) | **Spell Resistance**: Yes (object)
 - **Mechanics**:
-  - This spell imbues a flask (1 pint) of water with negative energy, turning it into unholy water. Unholy water damages good outsiders the way holy water damages undead and evil outsiders.
-  - Material Component: 5 pounds of powdered silver (worth 25 gp).
+  - **Effect**: Imbues a 1-pint flask of water with negative energy, turning it into unholy water (damages good outsiders as holy water damages undead and evil outsiders).
+  - **Material Component**: 5 lb. of powdered silver (worth 25 gp).
 
 ### Curtain of Light
 - **Source**: *Book of Exalted Deeds*, p. 96

@@ -20,10 +20,10 @@
 - **Duration**: 1 round/level
 - **Saving Throw**: Reflex negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - A burning globe of fire rolls in whichever direction you point and burns those it strikes. It moves 30 feet per round. As part of this movement, it can ascend or jump up to 30 feet to strike a target. If it enters a space with a creature, it stops moving for the round and deals 2d6 points of fire damage to that creature, though a successful Reflex save negates that damage. A flaming sphere rolls over barriers less than 4 feet tall, such as furniture and low walls.
-  - It ignites flammable substances it touches and illuminates the same area as a torch would.
-  - The sphere moves as long as you actively direct it (a move action for you); otherwise, it merely stays at rest and burns. It can be extinguished by any means that would put out a normal fire of its size. The surface of the sphere has a spongy, yielding consistency and so does not cause damage except by its flame. It cannot push aside unwilling creatures or batter down large obstacles. A flaming sphere winks out if it exceeds the spell’s range.
-  - Arcane Material Component: A bit of tallow, a pinch of brimstone, and a dusting of powdered iron.
+  - **Movement**: Moves `30 ft./round` (can ascend or jump up to `30 ft.` and roll over barriers less than `4 ft.` tall) when actively directed by the caster (move action); otherwise remains stationary and burns. Winks out if it exceeds the spell's range.
+  - **Damage & Ignition**: Entering a creature's space stops its movement for the round and deals `2d6` fire damage (Reflex negates); ignites flammable substances it touches and illuminates as a torch.
+  - **Properties & Extinguishing**: Spongy surface deals no physical damage and cannot push aside unwilling creatures or batter down large obstacles; extinguished by anything that puts out a normal fire of its size.
+  - **Arcane Material Component**: A bit of tallow, a pinch of brimstone, and a dusting of powdered iron.
 
 ### Flare
 - **Source**: *Player's Handbook*, p. 232
@@ -35,7 +35,8 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: Fortitude negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - This cantrip creates a burst of light. If you cause the light to burst directly in front of a single creature, that creature is dazzled for 1 minute unless it makes a successful Fortitude save.Sightless creatures, as well as creatures already dazzled, are not affected by flare.
+  - **Effect**: Burst of light directly in front of a single creature dazzles it for `1 minute` (Fortitude negates).
+  - **Immunities**: Sightless creatures and creatures already dazzled are unaffected.
 
 ### Flashburst
 - **Source**: *Spell Compendium*, p. 95
@@ -237,9 +238,9 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: Fortitude negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - The subject, along with all its carried gear, turns into a mindless, inert statue. If the statue resulting from this spell is broken or damaged, the subject (if ever returned to its original state) has similar damage or deformities. The creature is not dead, but it does not seem to be alive either when viewed with spells such as deathwatch.
-  - Only creatures made of flesh are affected by this spell.
-  - Material Component: Lime, water, and earth.
+  - **Effect**: Turns the subject and all carried gear into a mindless, inert statue (not dead, but does not register as alive to *deathwatch*); any damage or breakage to the statue carries over as similar damage or deformities if the subject is restored.
+  - **Restriction**: Affects only creatures made of flesh.
+  - **Material Component**: Lime, water, and earth.
 
 ### Flexform
 - **Source**: *Secrets of Sarlona*, p. 128

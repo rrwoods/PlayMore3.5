@@ -74,21 +74,15 @@
 - **Duration**: See text
 - **Saving Throw**: None; see text | **Spell Resistance**: Yes
 - **Mechanics**:
-  - A limited wish lets you create nearly any type of effect. For example, a limited wish can do any of the following things.
-  - * Duplicate any sorcerer/wizard spell of
-  - 6th level or lower, provided the spell is not of a school prohibited to you.
-  - * Duplicate any other spell of 5th level or
-  - lower, provided the spell is not of a school prohibited to you.
-  - * Duplicate any sorcerer/wizard spell of
-  - 5th level or lower, even if it’s of a prohibited school.
-  - * Duplicate any other spell of 4th level or
-  - lower, even if it’s of a prohibited school.
-  - * Undo the harmful effects of many
-  - spells, such as geas/quest or insanity.
-  - * Produce any other effect whose power
-  - level is in line with the above effects, such as a single creature automatically hitting on its next attack or taking a –7 penalty on its next saving throw.
-  - A duplicated spell allows saving throws and spell resistance as normal (but the save DC is for a 7th-level spell). When a limited wish duplicates a spell that has an XP cost, you must pay that cost or 300 XP, whichever is more. When a limited wish spell duplicates a spell with a material component that costs more than 1,000 gp, you must provide that component.
-  - XP Cost: 300 XP or more (see above).
+  - **Capabilities**:
+    - Duplicate any sorcerer/wizard spell of `6th` level or lower (not from a prohibited school).
+    - Duplicate any other spell of `5th` level or lower (not from a prohibited school).
+    - Duplicate any sorcerer/wizard spell of `5th` level or lower (even from a prohibited school).
+    - Duplicate any other spell of `4th` level or lower (even from a prohibited school).
+    - Undo harmful effects of many spells (e.g., *geas/quest*, *insanity*).
+    - Produce any other effect of comparable power (e.g., single creature automatically hits on its next attack or takes `-7` on its next saving throw).
+  - **Saves & SR**: Duplicated spells allow normal saves and SR, using the save DC of a `7th`-level spell.
+  - **XP & Material Costs**: Minimum `300 XP` (or the duplicated spell's XP cost, if higher); must provide any material component costing more than `1,000 gp` for a duplicated spell.
 
 ### Lingering Chorus
 - **Source**: *Complete Mage*, p. 110
@@ -225,9 +219,9 @@
 - **Duration**: One day/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - This spell turns an oak tree into a protector or guardian. The spell can be cast on only a single tree at a time; while liveoak is in effect, you can’t cast it again on another tree. The tree on which the spell is cast must be within 10 feet of your dwelling place, within a place sacred to you, or within 300 feet of something that you wish to guard or protect.
-  - Liveoak must be cast on a healthy, Huge oak. A triggering phrase of up to one word per caster level is placed on the targeted oak. For instance, “Attack any persons who come near without first saying ‘sacred mistletoe’ ” is an eleven-word trigger phrase that you could use at 11th level or higher. The liveoak spell triggers the tree into animating as a treant (see the Monster Manual). At the DM’s option, you can extrapolate statistics for a smaller tree from the treant statistics if you cast liveoak on a smaller oak.
-  - If liveoak is dispelled, the tree takes root immediately, wherever it happens to be. If released by you, the tree tries to return to its original location before taking root.
+  - **Eligibility & Limit**: Affects one healthy Huge oak (smaller oaks may use DM-extrapolated treant stats) within `10 ft.` of the caster's dwelling, within a sacred place, or within `300 ft.` of something the caster wishes to guard; max one active *liveoak* at a time.
+  - **Trigger & Animation**: Places a triggering phrase of up to `1 word/caster level` on the oak; when triggered, animates as a treant (*Monster Manual*).
+  - **Dispelling & Release**: If dispelled, takes root immediately wherever it is; if released by the caster, attempts to return to its original location before taking root.
 
 ### Living Prints
 - **Source**: *Spell Compendium*, p. 134

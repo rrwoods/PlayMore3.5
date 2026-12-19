@@ -35,8 +35,8 @@
 - **Duration**: 1 min./level (D)
 - **Saving Throw**: Will disbelief (if interacted with) | **Spell Resistance**: No
 - **Mechanics**:
-  - You can make your voice (or any sound that you can normally make vocally) seem to issue from someplace else, such as from another creature, a statue, from behind a door, down a passage, etc. You can speak in any language you know. With respect to such voices and sounds, anyone who hears the sound and rolls a successful save recognizes it as illusory (but still hears it).
-  - Focus: A parchment rolled up into a small cone.
+  - **Effect**: Projects caster's voice or vocal sounds (in any known language) to issue from another location (creature, statue, behind a door, etc.); listeners succeeding on a Will disbelief save recognize the sound as illusory (still hear it).
+  - **Focus**: A parchment rolled into a small cone.
 
 ### Verraketh's Shadow Crown
 - **Source**: *Races of Faerûn*, p. 191

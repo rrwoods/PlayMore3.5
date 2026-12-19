@@ -112,14 +112,12 @@
 - **Target**: You
 - **Duration**: 1 min./level (D)
 - **Mechanics**:
-  - This spell transforms your body into living iron, which grants you several powerful resistances and abilities.
-  - You gain damage reduction 15/adamantine. You are immune to blindness, critical hits, ability score damage, deafness, disease, drowning, electricity, poison, stunning, and all spells or attacks that affect your physiology or respiration, because you have no physiology or respiration while this spell is in effect. You take only half damage from acid and fire of all kinds.
-  - However, you also become vulnerable to all special attacks that affect iron golems.
-  - You gain a +6 enhancement bonus to your Strength score, but you take a –6 penalty to Dexterity as well (to a minimum Dexterity score of 1), and your speed is reduced to half normal. You have an arcane spell failure chance of 50% and a –8 armor check penalty, just as if you were clad in full plate armor. You cannot drink (and thus can’t use potions) or play wind instruments.
-  - Your unarmed attacks deal damage equal to a club sized for you (1d4 for Small characters or 1d6 for Medium characters), and you are considered armed when making unarmed attacks.
-  - Your weight increases by a factor of ten, causing you to sink in water like a stone.
-  - However, you could survive the crushing pressure and lack of air at the bottom of the ocean—at least until the spell duration expires.
-  - Arcane Material Component: A small piece of iron that was once part of either an iron golem, a hero’s armor, or a war machine.
+  - **Defenses & Immunities**: Grants DR `15/adamantine`, half damage from acid and fire of all kinds, and immunity to blindness, critical hits, ability score damage, deafness, disease, drowning, electricity, poison, stunning, and all spells or attacks affecting physiology or respiration (no physiology or respiration while active).
+  - **Vulnerability**: Caster becomes vulnerable to all special attacks that affect iron golems.
+  - **Ability & Movement**: Grants `+6` enhancement bonus to Strength, `−6` penalty to Dexterity (minimum `1`), and reduces speed to half normal; imposes `50%` arcane spell failure chance and `−8` armor check penalty (as full plate); cannot drink (including potions) or play wind instruments.
+  - **Unarmed Attacks**: Unarmed strikes count as armed and deal damage equal to a club sized for the caster (`1d4` Small, `1d6` Medium).
+  - **Weight & Pressure**: Weight increases `10×` (sinks in water like a stone); survives crushing pressure and lack of air at the bottom of the ocean until duration expires.
+  - **Arcane Material Component**: Small piece of iron from an iron golem, a hero's armor, or a war machine.
 
 ### Iron Bones
 - **Source**: *Spell Compendium*, p. 125
@@ -232,11 +230,10 @@
 - **Duration**: One day/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - Ironwood is a magical substance created by druids from normal wood. While remaining natural wood in almost every way, ironwood is as strong, heavy, and resistant to fire as steel. Spells that affect metal or iron (such as heat metal) do not function on ironwood. Spells that affect wood (such as wood shape) do affect ironwood, although ironwood does not burn.
-  - Using this spell with wood shape or a wood-related Craft check, you can fashion wooden items that function as steel items.
-  - Thus, wooden plate armor and wooden swords can be created that are as durable as their normal steel counterparts. These items are freely usable by druids.
-  - Further, if you make only half as much ironwood as the spell would normally allow, any weapon, shield, or suit of armor so created is treated as a magic item with a +1 enhancement bonus.
-  - Material Component: Wood shaped into the form of the intended ironwood object.
+  - **Properties**: Transforms normal wood into ironwood (as strong, heavy, and fire-resistant as steel while remaining natural wood); does not burn, unaffected by metal/iron spells (e.g., *heat metal*), affected by wood spells (e.g., *wood shape*).
+  - **Crafting**: Combined with *wood shape* or a wood-related Craft check, fashions wooden items (e.g., wooden plate armor, wooden swords) that function as durable steel equivalents and are freely usable by druids.
+  - **Magic Enhancement**: Creating only half the maximum weight (`2.5 lb./level`) treats any resulting weapon, shield, or suit of armor as a magic item with a `+1` enhancement bonus.
+  - **Material Component**: Wood shaped into the form of the intended ironwood object.
 
 ### Irresistible Force
 - **Source**: *Ghostwalk*, p. 55

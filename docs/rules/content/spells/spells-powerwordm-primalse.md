@@ -72,8 +72,8 @@
 - **Duration**: See text
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You utter a single word of power that instantly causes one creature of your choice to become stunned, whether the creature can hear the word or not. The duration of the spell depends on the target’s current hit point total. Any creature that currently has 151 or more hit points is unaffected by power word stun.
-  - Hit Points Duration 50 or less 4d4 rounds 51–100 2d4 rounds 101–150 1d4 rounds
+  - **Effect**: Instantly stuns one chosen creature (whether or not it can hear the word); creatures with 151+ current hp are unaffected.
+  - **Duration by Current HP**: `50 or less` = `4d4` rounds; `51–100` = `2d4` rounds; `101–150` = `1d4` rounds.
 
 ### Power Word Weaken
 - **Source**: *Races of the Dragon*, p. 117
@@ -110,7 +110,7 @@
 - **Duration**: 1 round/level
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You bring special favor upon yourself and your allies while bringing disfavor to your enemies. You and your each of your allies gain a +1 luck bonus on attack rolls, weapon damage rolls, saves, and skill checks, while each of your foes takes a –1 penalty on such rolls.
+  - **Effect**: Caster and allies in the area gain a `+1` luck bonus on attack rolls, weapon damage rolls, saves, and skill checks; foes in the area take a `-1` penalty on those rolls.
 
 ### Precipitate Breach
 - **Source**: *Planar Handbook*, p. 103
@@ -187,11 +187,9 @@
 - **Duration**: 1 hour
 - **Saving Throw**: See text | **Spell Resistance**: No
 - **Mechanics**:
-  - Prestidigitations are minor tricks that novice spellcasters use for practice. Once cast, a prestidigitation spell enables you to perform simple magical effects for 1 hour.
-  - The effects are minor and have severe limitations. A prestidigitation can slowly lift 1 pound of material. It can color, clean, or soil items in a 1-foot cube each round. It can chill, warm, or flavor 1 pound of non-living material. It cannot deal damage or affect the concentration of spellcasters.
-  - Prestidigitation can create small objects, but they look crude and artificial. The materials created by a prestidigitation spell are extremely fragile, and they cannot be used as tools, weapons, or spell components. Finally, a prestidigitation lacks the power to duplicate any other spell effects.
-  - Any actual change to an object (beyond just moving, cleaning, or soiling it) persists only 1 hour.
-  - Characters typically use prestidigitation spells to impress common folk, amuse children, and brighten dreary lives. Common tricks with prestidigitations include producing tinklings of ethereal music, brightening faded flowers, creating glowing balls that float over your hand, generating puffs of wind to flicker candles, spicing up aromas and flavors of bland food, and making little whirlwinds to sweep dust under rugs.
+  - **Effect**: Enables minor magical tricks for 1 hour: slowly lift 1 lb. of material; color, clean, or soil items in a 1-ft. cube/round; chill, warm, or flavor 1 lb. of nonliving material; or create small, crude, artificial, extremely fragile objects (e.g., ethereal music, glowing balls over hand, puffs of wind, little whirlwinds).
+  - **Restrictions**: Cannot deal damage, affect spellcaster concentration, duplicate any other spell effects, or create usable tools, weapons, or spell components.
+  - **Duration of Changes**: Any actual change to an object (beyond moving, cleaning, or soiling) persists only 1 hour.
 
 ### Price of Loyalty
 - **Source**: *Player's Guide to Eberron*, p. 150

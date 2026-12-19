@@ -33,11 +33,10 @@
 - **Duration**: 10 min./level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - This spell opens a portal to an Elemental Plane and summons elementals from it. A druid can choose the plane (Air, Earth, Fire, or Water); a cleric opens a portal to the plane matching his domain.
-  - When the spell is complete, 2d4 Large elementals appear. Ten minutes later, 1d4 Huge elementals appear. Ten minutes after that, one greater elemental appears.
-  - Each elemental has maximum hit points per HD. Once these creatures appear, they serve you for the duration of the spell.
-  - The elementals obey you explicitly and never attack you, even if someone else manages to gain control over them. You do not need to concentrate to maintain control over the elementals. You can dismiss them singly or in groups at any time.
-  - When you use a summoning spell to summon an air, earth, fire, or water creature, it is a spell of that type. For example, elemental swarm is a fire spell when you cast it to summon fire elementals and a water spell when you use it to summon water elementals.
+  - **Portal & Plane**: Opens a portal to an Elemental Plane (druid chooses Air, Earth, Fire, or Water; cleric opens a portal to the plane matching the caster's domain).
+  - **Summoning Schedule**: Upon completion, `2d4` Large elementals appear; 10 minutes later, `1d4` Huge elementals appear; 10 minutes after that, 1 greater elemental appears.
+  - **Stats & Control**: Each elemental has maximum hp per HD, obeys the caster explicitly without requiring concentration, never attacks the caster (even if another creature gains control), and can be dismissed singly or in groups at any time.
+  - **Descriptor**: Gains the `[Air]`, `[Earth]`, `[Fire]`, or `[Water]` descriptor matching the summoned elementals.
 
 ### Elemental Ward
 - **Source**: *Complete Arcane*, p. 105
@@ -187,8 +186,8 @@
 - **Duration**: 24 hours
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - A creature protected by endure elements suffers no harm from being in a hot or cold environment. It can exist comfortably in conditions between –50 and 140 degrees Fahrenheit without having to make Fortitude saves (as described in the Dungeon Master’s Guide). The creature’s equipment is likewise protected.
-  - Endure elements doesn’t provide any protection from fire or cold damage, nor does it protect against other environmental hazards such as smoke, lack of air, and so forth.
+  - **Effect**: Subject and its equipment suffer no harm from hot or cold environments, existing comfortably between `-50°F` and `140°F` without making Fortitude saves (DMG).
+  - **Limits**: Does not protect against fire or cold damage, nor against other environmental hazards (such as smoke or lack of air).
 
 ### Enduring Flight
 - **Source**: *Races of the Wild*, p. 175

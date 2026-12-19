@@ -98,7 +98,9 @@
 - **Duration**: 1 min./level (D)
 - **Saving Throw**: Will negates; see text or none (object) | **Spell Resistance**: Yes; see text
 - **Mechanics**:
-  - or no (object) Upon the casting of this spell, complete silence prevails in the affected area. All sound is stopped: Conversation is impossible, spells with verbal components cannot be cast, and no noise whatsoever issues from, enters, or passes through the area. The spell can be cast on a point in space, but the effect is stationary unless cast on a mobile object. The spell can be centered on a creature, and the effect then radiates from the creature and moves as it moves. An unwilling creature can attempt a Will save to negate the spell and can use spell resistance, if any. Items in a creature’s possession or magic items that emit sound receive the benefits of saves and spell resistance, but unattended objects and points in space do not. This spell provides a defense against sonic or language-based attacks, such as command, a harpy’s captivating song, a horn of blasting, and the like.
+  - **Effect**: Complete silence in a `20-ft.-radius` emanation; stops all sound (conversation impossible, spells with verbal components cannot be cast, no noise issues from, enters, or passes through).
+  - **Placement & Saves**: Stationary if cast on a point in space; moves with target if cast on a mobile object or creature. Unwilling creatures, items in a creature's possession, and sound-emitting magic items receive a Will save and Spell Resistance; unattended objects and points in space do not.
+  - **Defense**: Protects against sonic or language-based attacks (e.g., *command*, harpy's captivating song, *horn of blasting*).
 
 ### Silent Image
 - **Source**: *Player's Handbook*, p. 279
@@ -110,8 +112,8 @@
 - **Duration**: Concentration
 - **Saving Throw**: Will disbelief (if interacted with) | **Spell Resistance**: No
 - **Mechanics**:
-  - This spell creates the visual illusion of an object, creature, or force, as visualized by you. The illusion does not create sound, smell, texture, or temperature. You can move the image within the limits of the size of the effect.
-  - Focus: A bit of fleece.
+  - **Effect**: Creates a visual figment of an object, creature, or force (no sound, smell, texture, or temperature); caster can move the image within the size limits of the effect.
+  - **Focus**: A bit of fleece.
 
 ### Silent Portal
 - **Source**: *Spell Compendium*, p. 190
@@ -223,11 +225,12 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - Simulacrum creates an illusory duplicate of any creature. The duplicate creature is partially real and formed from ice or snow. It appears to be the same as the original, but it has only one-half of the real creature’s levels or Hit Dice (and the appropriate hit points, feats, skill ranks, and special abilities for a creature of that level or HD). You can’t create a simulacrum of a creature whose Hit Dice or levels exceed twice your caster level. You must make a Disguise check when you cast the spell to determine how good the likeness is. A creature familiar with the original might detect the ruse with a successful Spot check (opposed by the caster’s Disguise check) or a DC 20 Sense Motive check.
-  - At all times the simulacrum remains under your absolute command. No special telepathic link exists, so command must be exercised in some other manner.
-  - A simulacrum has no ability to become more powerful. It cannot increase its level or abilities. If reduced to 0 hit points or otherwise destroyed, it reverts to snow and melts instantly into nothingness. A complex process requiring at least 24 hours, 100 gp per hit point, and a fully equipped magical laboratory can repair damage to a simulacrum.
-  - Material Component: The spell is cast over the rough snow or ice form, and some piece of the creature to be duplicated (hair, nail, or the like) must be placed inside the snow or ice. Additionally, the spell requires powdered ruby worth 100 gp per HD of the simulacrum to be created.
-  - XP Cost: 100 XP per HD of the simulacrum to be created (minimum 1,000 XP).
+  - **Effect**: Creates a partially real illusory duplicate of any creature from ice or snow with `1/2` of the original's levels/HD (cannot duplicate a creature whose HD/levels exceed `2 × caster level`), with appropriate hp, feats, skill ranks, and special abilities for that level/HD.
+  - **Likeness & Detection**: Caster makes a Disguise check at casting; creatures familiar with the original can detect the ruse with an opposed Spot check or a `DC 20` Sense Motive check.
+  - **Control & Advancement**: Remains under caster's absolute command (no telepathic link; must command by other means); cannot become more powerful or increase its level or abilities.
+  - **Destruction & Repair**: Reverts to snow and melts instantly at `0` hp or when destroyed; repairing damage requires `24+ hours`, `100 gp/hp`, and a fully equipped magical laboratory.
+  - **Material Component**: Rough snow/ice form containing a piece of the original creature (hair, nail, etc.), plus powdered ruby worth `100 gp` per HD of the simulacrum.
+  - **XP Cost**: `100 XP` per HD of the simulacrum (min `1,000 XP`).
 
 ### Sink
 - **Source**: *Spell Compendium*, p. 190

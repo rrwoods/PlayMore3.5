@@ -95,38 +95,12 @@
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
-  - A weapon made of pure force springs into existence and attacks opponents at a distance, as you direct it, dealing 1d8 force damage per hit, +1 point per three caster levels (maximum +5 at 15th level).
-    - The weapon takes the shape of a weapon favored by your deity or a weapon with some spiritual significance or symbolism to you (see below) and has the same threat range and critical multipliers as a real weapon of its form. It strikes the opponent you designate, starting with one attack in the round the spell is cast and continuing each round thereafter on your turn.
-    - It uses your base attack bonus (possibly allowing it multiple attacks per round in subsequent rounds) plus your Wisdom modifier as its attack bonus. It strikes as a spell, not as a weapon, so, for example, it can damage creatures that have damage reduction. As a force effect, it can strike incorporeal creatures without the normal miss chance associated with incorporeality.
-    - The weapon always strikes from your direction. It does not get a flanking bonus or help a combatant get one. Your feats (such as Weapon Focus) or combat actions (such as charge) do not affect the weapon. If the weapon goes beyond the spell range, if it goes out of your sight, or if you have not designated an opponent, the weapon returns to you and hovers.
-  - Each round after the first, you can use a move action to redirect the weapon to a new target. If you do not, the weapon continues to attack the previous round’s target. On any round that the weapon switches targets, it gets one attack. Sub-sequent rounds of attacking that target allow the weapon to make multiple attacks if your base attack bonus would allow it to. Even if the spiritual weapon is a ranged weapon, use the spell’s range, not the weapon’s normal range increment, and switching targets still is a move action.
-  - A spiritual weapon cannot be attacked or harmed by physical attacks, but dispel magic, disintegrate, a sphere of annihilation, or a rod of cancellation affects it. A spiritual weapon’s AC against touch attacks is 12 (10 + size bonus for Tiny object).
-  - If an attacked creature has spell resistance, you make a caster level check (1d20 + caster level) against that spell resistance the first time the spiritual weapon strikes it.
-  - If the weapon is successfully resisted, the spell is dispelled. If not, the weapon has its normal full effect on that creature for the duration of the spell.
-  - The weapon that you get is often a force replica of your deity’s own personal weapon, many of which have individual names. A cleric without a deity gets a weapon based on his alignment. A neutral cleric without a deity can create a spiritual weapon of any alignment, provided he is acting at least generally in accord with that alignment at the time. The weapons associated with each deity or alignment are as follows.
-  - Boccob: Quarterstaff, “Staff of Boccob”
-  - Corellon Larethian: Longsword, “Sahandrian”
-  - Ehlonna: Longbow, “Jenevier”
-  - Erythnul: Morningstar, “Agony”
-  - Fharlanghn: Quarterstaff, “Traveler’s Friend”
-  - Garl Glittergold: Battleaxe, “Arumdina”
-  - Gruumsh: Spear, “Bloodspear”
-  - Longsword, “JusticeHeironeous: bringer”
-  - Hextor: Flail, “Executioner”
-  - Kord: Greatsword, “Kelmar”
-  - Moradin: Warhammer, “Soulhammer”
-  - Nerull: Scythe, “Lifecutter”
-  - Obad-Hai: Quarterstaff, “Stormstouch”
-  - Olidammara: Rapier, “Swiftstrike”
-  - Pelor: Heavy mace, “Sunscepter”
-  - St. Cuthbert: Heavy mace, “The Mace of Cuthbert”
-  - Vecna: Dagger, “Afterthought”
-  - Wee Jas: Dagger, “Discretion”
-  - Yondalla: Short sword or longsword, “Hornblade”
-  - Chaos: Battleaxe, “The Blade of Change”
-  - Evil: Light flail, “The Scourge of Souls”
-  - Good: Warhammer, “The Hammer of Justice”
-  - Law: Longsword, “The Sword of Truth”
+  - **Force Weapon**: Creates a pure force weapon (shaped as the deity's favored weapon or a weapon of spiritual significance, with matching threat range and critical multiplier) that attacks designated opponents at a distance, dealing `1d8 + 1/3 CL` force damage (max `+5` at 15th level).
+  - **Attacks & Targeting**: Starts with 1 attack on the cast round and continues each round on the caster's turn using `caster's BAB + Wis modifier` (allows iterative attacks on subsequent rounds when not switching targets; switching targets is a move action and allows 1 attack that round). Uses spell range (not weapon range increment); strikes as a spell (bypasses DR) and hits incorporeal creatures without miss chance.
+  - **Positioning & Limits**: Always strikes from the caster's direction (no flanking bonus or aiding flanks); unaffected by caster's feats (e.g., Weapon Focus) or combat actions (e.g., charge). Returns to hover by the caster if beyond spell range, out of sight, or lacking a designated target.
+  - **Vulnerability & SR**: Cannot be harmed by physical attacks (touch AC 12: 10 + Tiny size), though *dispel magic*, *disintegrate*, *sphere of annihilation*, or *rod of cancellation* affect it. CL check vs. SR is made on the first strike against a creature (if resisted, spell is dispelled; if not, full effect for duration).
+  - **Deity / Alignment Forms** (clerics without a deity use alignment; neutral clerics without a deity choose any alignment they are generally acting in accord with):
+    - Boccob: Quarterstaff ("Staff of Boccob"); Corellon Larethian: Longsword ("Sahandrian"); Ehlonna: Longbow ("Jenevier"); Erythnul: Morningstar ("Agony"); Fharlanghn: Quarterstaff ("Traveler's Friend"); Garl Glittergold: Battleaxe ("Arumdina"); Gruumsh: Spear ("Bloodspear"); Heironeous: Longsword ("Justicebringer"); Hextor: Flail ("Executioner"); Kord: Greatsword ("Kelmar"); Moradin: Warhammer ("Soulhammer"); Nerull: Scythe ("Lifecutter"); Obad-Hai: Quarterstaff ("Stormstouch"); Olidammara: Rapier ("Swiftstrike"); Pelor: Heavy mace ("Sunscepter"); St. Cuthbert: Heavy mace ("The Mace of Cuthbert"); Vecna: Dagger ("Afterthought"); Wee Jas: Dagger ("Discretion"); Yondalla: Short sword or longsword ("Hornblade"); Chaos: Battleaxe ("The Blade of Change"); Evil: Light flail ("The Scourge of Souls"); Good: Warhammer ("The Hammer of Justice"); Law: Longsword ("The Sword of Truth").
 
 ### Spirit Walk
 - **Source**: *Dragonlance Campaign Setting*, p. 111

@@ -79,10 +79,12 @@
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: None or Will negates; see text | **Spell Resistance**: No
 - **Mechanics**:
-  - You discern all spells and magical properties present in a number of creatures or objects. Each round, you may examine a single creature or object that you can see as a free action. In the case of a magic item, you learn its functions, how to activate its functions (if appropriate), and how many charges are left (if it uses charges). In the case of an object or creature with active spells cast upon it, you learn each spell, its effect, and its caster level.
-  - An attended object may attempt a Will save to resist this effect if its holder so desires. If the save succeeds, you learn nothing about the object except what you can discern by looking at it. An object that makes its save cannot be affected by any other analyze dweomer spells for 24 hours.
-  - Analyze dweomer does not function when used on an artifact (see the Dungeon Master’s Guide for details on artifacts).
-  - Focus: A tiny lens of ruby or sapphire set in a small golden loop. The gemstone must be worth at least 1,500 gp.
+  - **Inspection**: Each round, the caster can examine one visible creature or object within range as a free action.
+  - **Magic Items**: Reveals the item's functions, how to activate them (if appropriate), and remaining charges (if applicable).
+  - **Active Spells**: Reveals each active spell on the creature or object, its effect, and its caster level.
+  - **Attended Objects**: Holder may allow the object a Will save to resist; on success, the caster learns nothing beyond normal visual inspection and the object is immune to *analyze dweomer* for 24 hours.
+  - **Restriction**: Does not function on artifacts.
+  - **Focus**: A tiny lens of ruby or sapphire set in a small golden loop (worth at least 1,500 gp).
 
 ### Analyze Portal
 - **Source**: *Expedition to the Demonweb Pits*, p. 176
@@ -215,14 +217,12 @@
 - **Duration**: 1 min./level
 - **Saving Throw**: Fortitude negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - A number of animals grow to twice their normal size and eight times their normal weight. This alteration changes each animal’s size category to the next largest (from Large to Huge, for example), grants it a +8 size bonus to Strength and a +4 size bonus to Constitution (and thus an extra 2 hit points per HD), and imposes a –2 size penalty to Dexterity.
-  - The creature’s existing natural armor bonus increases by 2. The size change also affects the animal’s modifier to AC and attack rolls and its base damage, as detailed on Table 2–2 in the Dungeon Master’s Guide. The animal’s space and reach change as indicated on Table 8–4:
-  - Creature Size and Scale (page 149), but its speed does not change.
-  - The spell also grants each subject damage reduction 10/magic and a +4 resistance bonus on saving throws.
-  - If insufficient room is available for the desired growth, the creature attains the maximum possible size and may make a Strength check (using its increased Strength) to burst any enclosures in the process. If it fails, it is constrained without harm by the materials enclosing it— the spell cannot be used to crush a creature by increasing its size.
-  - All equipment worn or carried by an animal is similarly enlarged by the spell, though this change has no effect on the magical properties of any such equipment. Any enlarged item that leaves the enlarged creature’s possession instantly returns to its normal size.
-  - The spell gives no means of command or influence over the enlarged animals.
-  - Multiple magical effects that increase size do not stack, which means (among other things) that you can’t use a second casting of this spell to further increase the size of an animal that’s still under the effect of the first casting.
+  - **Size & Ability Modifiers**: Target animals double in size (next larger size category, 8× weight), gaining `+8` size bonus to Str, `+4` size bonus to Con (`+2 hp/HD`), and `-2` size penalty to Dex; speed is unchanged.
+  - **Defense & Attacks**: Existing natural armor bonus increases by `+2`; size modifiers to AC, attack rolls, base damage, space, and reach adjust per standard size rules.
+  - **Additional Defenses**: Grants DR `10/magic` and a `+4` resistance bonus on saving throws.
+  - **Space Constraint**: If room is insufficient, the animal grows to maximum available space and may attempt a Strength check (with increased Str) to burst enclosures; on failure, it is constrained without harm (cannot crush a creature).
+  - **Equipment**: Worn or carried gear enlarges with the animal (magical properties unchanged); any enlarged item leaving the animal's possession instantly returns to normal size.
+  - **Control & Stacking**: Grants no command or influence over targets; multiple size-increasing magical effects do not stack (a second casting cannot further enlarge an already affected animal).
 
 ### Animalistic Power
 - **Source**: *Player's Handbook II*, p. 101
@@ -259,11 +259,10 @@
 - **Duration**: One day/level
 - **Saving Throw**: None; see text | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You compel a Tiny animal to go to a spot you designate. The most common use for this spell is to get an animal to carry a message to your allies. The animal cannot be one tamed or trained by someone else, including such creatures as familiars and animal companions.
-  - Using some type of food desirable to the animal as a lure, you call the animal to you. It advances and awaits your bidding. You can mentally impress on the animal a certain place well known to you or an obvious landmark (such as the peak of a distant mountain). The directions must be simple, because the animal depends on your knowledge and can’t find a destination on its own. You can attach some small item or note to the messenger. The animal then goes to the designated location and waits there until the duration of the spell expires, whereupon it resumes its normal activities.
-  - During this period of waiting, the messenger allows others to approach it and remove any scroll or token it carries.
-  - Unless the intended recipient of a message is expecting a messenger in the form of a bird or other small animal, the carrier may be ignored. The intended recipient gains no special ability to communicate with the animal or read any attached message (if it’s written in a language he or she doesn’t know, for example).
-  - Material Component: A morsel of food the animal likes.
+  - **Target Restriction**: Compels one Tiny animal (cannot be tamed/trained by someone else, including familiars and animal companions) lured with desirable food.
+  - **Directions & Delivery**: Caster mentally impresses simple directions to a well-known place or obvious landmark (based on caster's knowledge) and may attach a small item or note; animal travels there and waits until duration expires, then resumes normal activities.
+  - **Recipient Interaction**: While waiting, the animal allows others to approach and remove any carried scroll or token; grants no special ability to communicate with the animal or read unknown languages, and an unsuspecting recipient may ignore the animal.
+  - **Material Component**: A morsel of food the animal likes.
 
 ### Animal Reduction
 - **Source**: *Masters of the Wild*, p. 82

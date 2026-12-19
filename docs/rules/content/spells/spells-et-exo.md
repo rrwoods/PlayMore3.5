@@ -69,11 +69,10 @@
 - **Target**: You
 - **Duration**: 1 round/level (D)
 - **Mechanics**:
-  - You become ethereal, along with your equipment. For the duration of the spell, you are in a place called the Ethereal Plane, which overlaps the normal, physical, Material Plane. When the spell expires, you return to material existence.
-  - An ethereal creature is invisible, insubstantial, and capable of moving in any direction, even up or down, albeit at half normal speed. As an insubstantial creature, you can move through solid objects, including living creatures. An ethereal creature can see and hear on the Material Plane, but everything looks gray and ephemeral. Sight and hearing onto the Material Plane are limited to 60 feet.
-  - Force effects (such as magic missile and wall of force) and abjurations affect an ethereal creature normally. Their effects extend onto the Ethereal Plane from the Material Plane, but not vice versa. An ethereal creature can’t attack material creatures, and spells you cast while ethereal affect only other ethereal things. Certain material creatures or objects have attacks or effects that work on the Ethereal Plane (such as a basilisk’s gaze attack).
-  - Treat other ethereal creatures and ethereal objects as if they were material.
-  - If you end the spell and become material while inside a material object (such as a solid wall), you are shunted off to the nearest open space and take 1d6 points of damage per 5 feet that you so travel.
+  - **Effect**: Caster and equipment become ethereal (move to the Ethereal Plane overlapping the Material Plane), returning to material existence when the spell expires.
+  - **Ethereal Properties**: Invisible, insubstantial, and able to move in any direction (including up/down) at half normal speed; can pass through solid objects and living creatures. Sees and hears onto the Material Plane in gray, ephemeral form out to 60 ft.; treats other ethereal creatures and objects as material.
+  - **Cross-Plane Interactions**: Force effects (e.g., *magic missile*, *wall of force*) and abjurations extend from the Material Plane to the Ethereal Plane, but not vice versa. Ethereal creatures cannot attack material creatures, and spells cast while ethereal affect only ethereal targets; certain material effects (e.g., a basilisk's gaze) still affect ethereal creatures.
+  - **Rematerializing**: Ending the spell while inside a material object (e.g., a solid wall) shunts the caster to the nearest open space and deals `1d6` damage per 5 ft. traveled.
 
 ### Ethereal Mount
 - **Source**: *Spell Compendium*, p. 85
@@ -94,8 +93,8 @@
 - **Duration**: 1 min./level (D)
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
-  - This spell functions like ethereal jaunt, except that you and other willing creatures joined by linked hands (along with their equipment) become ethereal. Besides yourself, you can bring one creature per three caster levels to the Ethereal Plane. Once ethereal, the subjects need not stay together.
-  - When the spell expires, all affected creatures on the Ethereal Plane return to material existence.
+  - **Effect**: Functions as [*ethereal jaunt*](#ethereal-jaunt), except the caster and up to `1` willing touched creature per `3` caster levels (joined by linked hands, along with their equipment) become ethereal; subjects need not stay together once ethereal.
+  - **Expiration**: All affected creatures on the Ethereal Plane return to material existence when the spell expires.
 
 ### Etherealness, Swift
 - **Source**: *Player's Handbook II*, p. 113
@@ -136,11 +135,10 @@
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - This spell conjures a field of rubbery black tentacles, each 10 feet long. These waving members seem to spring forth from the earth, floor, or whatever surface is underfoot—including water. They grasp and entwine around creatures that enter the area, holding them fast and crushing them with great strength.
-  - Every creature within the area of the spell must make a grapple check, opposed by the grapple check of the tentacles. Treat the tentacles attacking a particular target as a Large creature with a base attack bonus equal to your caster level and a Strength score of 19. Thus, its grapple check modifier is equal to your caster level +8. The ten-tacles are immune to all types of damage.
-  - Once the tentacles grapple an opponent, they may make a grapple check each round on your turn to deal 1d6+4 points of bludgeoning damage. The tentacles continue to crush the opponent until the spell ends or the opponent escapes.
-  - Any creature that enters the area of the spell is immediately attacked by the ten-tacles. Even creatures who aren’t grappling with the tentacles may move through the area at only half normal speed.
-  - Material Component: A piece of tentacle from a giant octopus or a giant squid.
+  - **Effect**: Conjures 10-ft.-long rubbery black tentacles across any underfoot surface (including water); immune to all damage.
+  - **Grapple**: Every creature in the area (and any entering it) is immediately grappled (Large creature, `BAB = CL`, `Str 19`, total grapple modifier `CL + 8`). Once grappled, tentacles make a grapple check each round on the caster's turn to deal `1d6+4` bludgeoning damage until the spell ends or the target escapes.
+  - **Movement**: Non-grappled creatures move through the area at half normal speed.
+  - **Material Component**: A piece of tentacle from a giant octopus or giant squid.
 
 ### Evard's Menacing Tentacles
 - **Source**: *Player's Handbook II*, p. 113

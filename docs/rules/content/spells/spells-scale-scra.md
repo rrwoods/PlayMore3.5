@@ -151,11 +151,13 @@
 - **Duration**: Concentration + 2 rounds
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
-  - A twisting pattern of discordant, coruscating colors weaves through the air, affecting creatures within it. The spell affects a total number of Hit Dice of creatures equal to your caster level (maximum 20). Creatures with the fewest HD are affected first; and, among creatures with equal HD, those who are closest to the spell’s point of origin are affected first. Hit Dice that are not sufficient to affect a creature are wasted. The spell affects each sub-ject according to its Hit Dice.
-  - 6 or less: Unconscious for 1d4 rounds, then stunned for 1d4 rounds, and then confused for 1d4 rounds. (Treat an unconscious result as stunned for nonliving creatures.) 7 to 12: Stunned for 1d4 rounds, then confused for 1d4 rounds.
-  - 13 or more: Confused for 1d4 rounds.
-  - Sightless creatures are not affected by scintillating pattern.
-  - Material Component: A small crystal prism.
+  - **HD Cap & Priority**: Affects a total HD of creatures up to `CL` (max `20 HD`), affecting lowest-HD creatures first (closest to origin first on ties); leftover HD insufficient to affect a creature are wasted.
+  - **Effects by Target HD**:
+    - `6 HD or less`: Unconscious (`1d4` rounds; treated as stunned for nonliving creatures), then stunned (`1d4` rounds), then confused (`1d4` rounds).
+    - `7–12 HD`: Stunned (`1d4` rounds), then confused (`1d4` rounds).
+    - `13+ HD`: Confused (`1d4` rounds).
+  - **Exclusion**: Sightless creatures are unaffected.
+  - **Material Component**: A small crystal prism.
 
 ### Scintillating Scales
 - **Source**: *Spell Compendium*, p. 181
@@ -204,10 +206,9 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You blast your enemies with fiery rays.
-  - You may fire one ray, plus one additional ray for every four levels beyond 3rd (to a maximum of three rays at 11th level).
-  - Each ray requires a ranged touch attack to hit and deals 4d6 points of fire damage.
-  - The rays may be fired at the same or different targets, but all bolts must be aimed at targets within 30 feet of each other and fired simultaneously.
+  - **Rays**: Fires 1 ray, plus 1 additional ray per 4 levels beyond 3rd (max 3 rays at 11th level).
+  - **Attack & Damage**: Each ray requires a ranged touch attack and deals `4d6` fire damage.
+  - **Targeting**: All rays are fired simultaneously and may strike the same or different targets, provided all targets are within 30 ft. of each other.
 
 ### Scorpion Tail
 - **Source**: *Races of Eberron*, p. 190

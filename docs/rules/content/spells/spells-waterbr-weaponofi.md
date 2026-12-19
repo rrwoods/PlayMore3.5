@@ -8,9 +8,8 @@
 - **Duration**: 2 hours/level; see text
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - The transmuted creatures can breathe water freely. Divide the duration evenly among all the creatures you touch.
-  - The spell does not make creatures unable to breathe air.
-  - Arcane Material Component: A short reed or piece of straw.
+  - **Effect**: Transmuted creatures breathe water freely without losing the ability to breathe air; divide duration evenly among all touched creatures.
+  - **Arcane Material Component**: Short reed or piece of straw.
 
 ### Waterspout
 - **Source**: *Spell Compendium*, p. 236
@@ -62,8 +61,8 @@
 - **Duration**: 10 min./level (D)
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - The transmuted creatures can tread on any liquid as if it were firm ground. Mud, oil, snow, quicksand, running water, ice, and even lava can be traversed easily, since the subjects’ feet hover an inch or two above the surface. (Creatures crossing molten lava still take damage from the heat because they are near it.) The sub-jects can walk, run, charge, or otherwise move across the surface as if it were normal ground.
-  - If the spell is cast underwater (or while the subjects are partially or wholly sub-merged in whatever liquid they are in), the subjects are borne toward the surface at 60 feet per round until they can stand on it.
+  - **Effect**: Subjects hover `1–2 inches` above any liquid (mud, oil, snow, quicksand, running water, ice, lava) and walk, run, charge, or move across it as firm ground (still take heat damage near molten lava).
+  - **Submerged**: If cast underwater or while submerged, subjects rise toward the surface at `60 ft./round` until standing on it.
 
 ### Wave Blessing
 - **Source**: *Stormwrack*, p. 125
@@ -126,7 +125,7 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Waves of negative energy cause all living creatures in the spell’s area to become ex-hausted. This spell has no effect on a creature that is already exhausted.
+  - **Effect**: Waves of negative energy cause all living creatures in the area to become exhausted (no effect on creatures already exhausted).
 
 ### Waves of Fatigue
 - **Source**: *Player's Handbook*, p. 301
@@ -138,7 +137,7 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Waves of negative energy render all living creatures in the spell’s area fatigued. This spell has no effect on a creature that is already fatigued.
+  - **Effect**: Waves of negative energy render all living creatures in the area fatigued (no effect on creatures already fatigued).
 
 ### Weapon Augmentation / Lesser / Greater / Personal
 - **Source**: *Eberron Campaign Setting*, p. 117

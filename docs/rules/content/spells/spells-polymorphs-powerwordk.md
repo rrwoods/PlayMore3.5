@@ -220,8 +220,8 @@
 - **Duration**: See text
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You utter a single word of power that causes one creature of your choice to be come blinded, whether the creature can hear the word or not. The duration of the spell depends on the target’s current hit point total. Any creature that currently has 201 or more hit points is unaffected by power word blind.
-  - Hit Points Duration 50 or less Permanent 51–100 1d4+1 minutes 101–200 1d4+1 rounds
+  - **Effect**: Blinds one creature with `<= 200` current hp regardless of whether it can hear (`201+` hp unaffected).
+  - **Duration by Current HP**: `<= 50` hp = Permanent; `51–100` hp = `1d4+1` minutes; `101–200` hp = `1d4+1` rounds.
 
 ### Power Word Deafen
 - **Source**: *Races of the Dragon*, p. 115
@@ -283,4 +283,4 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You utter a single word of power that in stantly kills one creature of your choice, whether the creature can hear the word or not. Any creature that currently has 101 or more hit points is unaffected by power word kill.
+  - **Effect**: Instantly kills one living creature with `<= 100` current hp regardless of whether it can hear (`101+` hp unaffected).

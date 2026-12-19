@@ -180,8 +180,9 @@
 - **Duration**: 1 minute (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - Depending on the version selected, you create up to four lights that resemble lanterns or torches (and cast that amount of light), or up to four glowing spheres of light (which look like will-o’-wisps), or one faintly glowing, vaguely humanoid shape. The dancing lights must stay within a 10-foot-radius area in relation to each other but otherwise move as you desire (no concentration required): forward or back, up or down, straight or turning corners, or the like. The lights can move up to 100 feet per round. A light winks out if the distance between you and it exceeds the spell’s range.
-  - Dancing lights can be made permanent with a permanency spell.
+  - **Effect**: Creates either up to `4` lights resembling lanterns/torches (casting equivalent light), up to `4` glowing spheres (resembling will-o'-wisps), or `1` faintly glowing, vaguely humanoid shape.
+  - **Movement & Range**: Lights must stay within a `10-ft.-radius` area relative to each other, move up to `100` ft./round as the caster directs (no concentration required), and wink out if distance from the caster exceeds spell range.
+  - **Permanency**: Can be made permanent with *permanency*.
 
 ### Dancing Web
 - **Source**: *Book of Exalted Deeds*, p. 96
@@ -257,11 +258,11 @@
 - **Duration**: 10 min./level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - This spell causes an object to radiate shadowy illumination out to a 20-foot radius. All creatures in the area gain concealment (20% miss chance). Even creatures that can normally see in such conditions (such as with darkvision or low-light vision) have the miss chance in an area shrouded in magical darkness.
-  - Normal lights (torches, candles, lanterns, and so forth) are incapable of brightening the area, as are light spells of lower level (such as light or dancing lights). Higherlevel light spells (such as daylight) are not affected by darkness.
-  - If darkness is cast on a small object that is then placed inside or under a lightproof covering, the spell’s effect is blocked until the covering is removed.
-  - Darkness counters or dispels any light spell of equal or lower spell level.
-  - Arcane Material Component: A bit of bat fur and either a drop of pitch or a piece of coal.
+  - **Illumination**: Touched object radiates shadowy illumination out to a `20-ft.` radius; all creatures in the area gain concealment (`20%` miss chance), even those with darkvision or low-light vision.
+  - **Light Interaction**: Normal lights (torches, candles, lanterns) and lower-level light spells (*light*, *dancing lights*) cannot brighten the area; higher-level light spells (*daylight*) are unaffected.
+  - **Blocking**: Placing a small touched object inside or under a lightproof covering blocks the effect until uncovered.
+  - **Counter/Dispel**: Counters or dispels any light spell of equal or lower spell level.
+  - **Arcane Material Component**: Bit of bat fur and either a drop of pitch or a piece of coal.
 
 ### Darkseed
 - **Source**: *Masters of the Wild*, p. 86

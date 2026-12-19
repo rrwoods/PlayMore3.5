@@ -8,9 +8,8 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: Fortitude negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - The subject’s severed body members (fingers, toes, hands, feet, arms, legs, tails, or even heads of multiheaded creatures), broken bones, and ruined organs grow back.
-  - After the spell is cast, the physical regeneration is complete in 1 round if the severed members are present and touching the creature. It takes 2d10 rounds otherwise.
-  - Regenerate also cures 4d8 points of damage +1 point per caster level (maximum +35), rids the subject of exhaustion and/or fatigue, and eliminates all non-lethal damage the subject has taken. It has no effect on nonliving creatures (including undead).
+  - **Regrowth**: Regrows severed body members (fingers, toes, hands, feet, arms, legs, tails, or heads of multiheaded creatures), broken bones, and ruined organs; completes in `1` round if severed members are present and touching the creature, or `2d10` rounds otherwise.
+  - **Healing**: Cures `4d8 + 1/caster level` damage (max `+35`), removes exhaustion and fatigue, and eliminates all nonlethal damage; no effect on nonliving creatures (including undead).
 
 ### Regenerate Circle
 - **Source**: *Masters of the Wild*, p. 92
@@ -86,20 +85,11 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: None; see text | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - With this spell, you bring back a dead creature in another body, provided that its death occurred no more than one week before the casting of the spell and the sub-ject’s soul is free and willing to return (see Bringing Back the Dead, page 171). If the subject’s soul is not willing to return, the spell does not work; therefore, a subject that wants to return receives no saving throw.
-  - Since the dead creature is returning in a new body, all physical ills and afflictions are repaired. The condition of the remains is not a factor. So long as some small portion of the creature’s body still exists, it can be reincarnated, but the portion receiving the spell must have been part of the creature’s body at the time of death.
-  - The magic of the spell creates an entirely new young adult body for the soul to inhabit from the natural elements at hand.
-  - This process takes 1 hour to complete.
-  - When the body is ready, the subject is reincarnated.
-  - A reincarnated creature recalls the majority of its former life and form. It retains any class abilities, feats, or skill ranks it formerly possessed. Its class, base attack bonus, base save bonuses, and hit points are unchanged. Strength, Dexterity, and Constitution scores depend partly on the new body. First eliminate the sub-ject’s racial adjustments (since it is no longer of his previous race) and then apply the adjustments found below to the its remaining ability scores. The subject’s level (or Hit Dice) is reduced by 1. If the subject was 1st level, its new Constitution score is reduced by 2. (If this reduction would put its Con at 0 or lower, it can’t be reincarnated). This level/HD loss or Constitution loss cannot be repaired by any means.
-  - It’s possible for the change in the sub-ject’s ability scores to make it difficult for it to pursue its previous character class. If this is the case, the subject is well advised to become a multiclass character.
-  - For a humanoid creature, the new incarnation is determined using the following table. For nonhumanoid creatures, the DM should create a similar table of creatures of the same type or simply choose the new form.
-  - A creature that has been turned into an undead creature or killed by a death effect can’t be returned to life by this spell. Constructs, elementals, outsiders, and undead creatures can’t be reincarnated. The spell cannot bring back a creature who has died of old age. d% Incarnation Str Dex Con 01 Bugbear +4 +2 +2 02–13 Dwarf +0 +0 +2 14–25 Elf +0 +2 –2 26 Gnoll +4 +0 +2 27–38 Gnome –2 +0 +2 39–42 Goblin –2 +2 +0 43–52 Half-elf +0 +0 +0 53–62 Half-orc +2 +0 +0 63–74 Halfling –2 +2 +0 75–89 Human +0 +0 +0 90–93 Kobold –4 +2 –2 94 Lizardfolk +2 +0 +2 95–98 Orc +4 +0 +0 99 Troglodyte +0 –2 +4 100 Other ?
-  - ?
-  - ?
-  - (DM’s choice) The reincarnated creature gains all abilities associated with its new form, including forms of movement and speeds, natural armor, natural attacks, extraordinary abilities, and the like, but it doesn’t automatically speak the language of the new form. Refer to the Monster Manual for details.
-  - A wish or a miracle spell can restore a reincarnated character to his or her original form.
-  - Material Component: Rare oils and unguents worth a total of least 1,000 gp, spread over the remains.
+  - **Eligibility**: Restores a creature dead `<= 1 week` with a free, willing soul (no save if willing; fails if unwilling); requires only a small portion of the body present at death. Cannot restore creatures turned undead, killed by a death effect, dead of old age, or constructs, elementals, outsiders, and undead.
+  - **New Body & Level Loss**: Creates a new young adult body over `1 hour` (all physical ills/afflictions repaired). Subject retains memories, class, class abilities, feats, skill ranks, BAB, base saves, and hp, but loses `1` level/HD (or `-2` Con if 1st level; fails if Con `<= 0`; level/Con loss cannot be repaired by any means).
+  - **Abilities & Form**: Removes prior racial ability adjustments and applies new form's adjustments, movement/speeds, natural armor, natural attacks, and Ex abilities (does not automatically speak new form's language); *wish* or *miracle* restores original form.
+  - **Humanoids (`d%`)**: `01` Bugbear (`+4 Str, +2 Dex, +2 Con`); `02–13` Dwarf (`+2 Con`); `14–25` Elf (`+2 Dex, -2 Con`); `26` Gnoll (`+4 Str, +2 Con`); `27–38` Gnome (`-2 Str, +2 Con`); `39–42` Goblin (`-2 Str, +2 Dex`); `43–52` Half-elf (`+0`); `53–62` Half-orc (`+2 Str`); `63–74` Halfling (`-2 Str, +2 Dex`); `75–89` Human (`+0`); `90–93` Kobold (`-4 Str, +2 Dex, -2 Con`); `94` Lizardfolk (`+2 Str, +2 Con`); `95–98` Orc (`+4 Str`); `99` Troglodyte (`-2 Dex, +4 Con`); `100` Other (DM's choice). Nonhumanoids use a DM-chosen form of the same type.
+  - **Material Component**: Rare oils and unguents worth at least `1,000 gp` total, spread over remains.
 
 ### Reinforce Construct
 - **Source**: *Magic of Eberron*, p. 100
@@ -227,8 +217,8 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: Fortitude negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - Remove blindness/deafness cures blindness or deafness (your choice), whether the effect is normal or magical in nature. The spell does not restore ears or eyes that have been lost, but it repairs them if they are damaged.
-  - Remove blindness/deafness counters and dispels blindness/deafness.
+  - **Effect**: Cures normal or magical blindness or deafness (caster's choice); repairs damaged ears/eyes but does not restore lost ones.
+  - **Counter/Dispel**: Counters and dispels *blindness/deafness*.
 
 ### Remove Curse
 - **Source**: *Player's Handbook*, p. 270
@@ -240,8 +230,8 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - Remove curse instantaneously removes all curses on an object or a creature. Remove curse does not remove the curse from a cursed shield, weapon, or suit of armor, although the spell typically enables the creature afflicted with any such cursed item to remove and get rid of it. Certain special curses may not be countered by this spell or may be countered only by a caster of a certain level or higher.
-  - Remove curse counters and dispels bestow curse.
+  - **Effect**: Instantaneously removes all curses on an object or creature; does not remove the curse from a cursed shield, weapon, or suit of armor, though it typically enables an afflicted creature to remove and discard it (special curses may resist or require a minimum caster level).
+  - **Counter/Dispel**: Counters and dispels *bestow curse*.
 
 ### Remove Disease
 - **Source**: *Player's Handbook*, p. 271
@@ -253,9 +243,7 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: Fortitude negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - Remove disease cures all diseases that the subject is suffering from. The spell also kills parasites, including green slime and others.
-  - Certain special diseases may not be countered by this spell or may be countered only by a caster of a certain level or higher.
-  - Note: Since the spell’s duration is instantaneous, it does not prevent reinfection after a new exposure to the same disease at a later date.
+  - **Effect**: Cures all diseases and kills parasites (including green slime); special diseases may resist or require a minimum caster level. Instantaneous duration does not prevent future reinfection.
 
 ### Remove Fatigue
 - **Source**: *Book of Exalted Deeds*, p. 105
@@ -279,5 +267,5 @@
 - **Duration**: 10 minutes; see text
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - You instill courage in the subject, granting it a +4 morale bonus against fear effects for 10 minutes. If the subject is under the influence of a fear effect when receiving the spell, that effect is suppressed for the duration of the spell.
-  - Remove fearcounters and dispels cause fear.
+  - **Effect**: Grants `+4` morale bonus against fear effects for `10 minutes`; suppresses active fear effects for the duration.
+  - **Counter/Dispel**: Counters and dispels *cause fear*.

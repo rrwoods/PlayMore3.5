@@ -8,13 +8,11 @@
 - **Duration**: 1 hour/level (D)
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - To use the shadow walk spell, you must be in an area of shadowy illumination. You and any creature you touch are then transported along a coiling path of shadowstuff to the edge of the Material Plane where it bor ders the Plane of Shadow. The effect is large ly illusory, but the path is quasi-real. You can take more than one creature along with you (subject to your level lim it), but all must be touching each other.
-  - In the region of shadow, you move at a rate of 50 miles per hour, moving normally on the borders of the Plane of Shadow but much more rapidly relative to the Material Plane. Thus, you can use this spell to travel rapidly by stepping onto the Plane of Shadow, moving the de sired distance, and then stepping back onto the Material Plane.
-  - Because of the blurring of reality be tween the Plane of Shadow and the Ma terial Plane, you can’t make out details of the terrain or areas you pass over during transit, nor can you predict perfectly where your travel will end. It’s impossible to judge distances accurately, making the spell virtually useless for scouting or spying. Furthermore, when the spell ef fect ends, you are shunted 1d10=100 feet in a random horizontal direction from your desired endpoint.
-  - If this would place you within a solid object, you are shunted 1d10=1,000 feet in the same di rection. If this would still place you with in a solid object, you (and any creatures with you) are shunted to the nearest emp ty space available, but the strain of this activity renders each creature fatigued (no save).
-  - Shadow walk can also be used to travel to other planes that border on the Plane of Shadow, but this usage requires the transit of the Plane of Shadow to arrive at a border with another plane of reality.
-  - The transit of the Plane of Shadow requires 1d4 hours.
-  - Any creatures touched by you when shadow walk is cast also make the transition to the borders of the Plane of Shadow. They may opt to follow you, wander off through the plane, or stumble back into the Material Plane (50% chance for either of the latter results if they are lost or abandoned by you). Creatures unwilling to accompany you into the Plane of Shadow receive a Will saving throw, ne gating the effect if successful.
+  - **Activation & Companions**: Must be cast in shadowy illumination; transports the caster and up to 1 touched creature/level (all touching each other; unwilling targets get a Will save) to the border of the Plane of Shadow and Material Plane.
+  - **Travel**: Moves at `50 mph` relative to the Material Plane; blurred reality prevents seeing terrain details or judging distance accurately (unusable for scouting/spying).
+  - **Arrival Shunting**: Upon ending, travelers are shunted `1d10 × 100 ft.` in a random horizontal direction from the desired endpoint; if inside a solid object, shunted `1d10 × 1,000 ft.` in the same direction; if still inside a solid object, shunted to the nearest empty space and rendered fatigued (no save).
+  - **Companions Lost/Abandoned**: Companions may follow the caster, wander off into the plane (50% if lost/abandoned), or stumble back to the Material Plane (50% if lost/abandoned).
+  - **Planar Travel**: Can reach other planes bordering the Plane of Shadow via `1d4 hours` of transit across the Plane of Shadow.
 
 ### Shadow Well
 - **Source**: *Spell Compendium*, p. 186
@@ -66,8 +64,9 @@
 - **Duration**: Seven days or seven months (D); see text
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - The shambler spell creates 1d4+2 shambling mounds with 11 HD each. (See the Monster Manual for details about shambling mounds.) The creatures willingly aid you in combat or battle, perform a specific mission, or serve as bodyguards. The creatures remain with you for seven days unless you dismiss them. If the shamblers are created only for guard duty, however, the duration of the spell is seven months. In this case, the shamblers can only be ordered to guard a specific site or location. Shamblers summoned to guard duty cannot move outside the spell’s range, which is measured from the point where each first appeared.
-  - The shamblers have resistance to fire as normal shambling mounds do only if the terrain is rainy, marshy, or damp.
+  - **Creatures**: Creates `1d4+2` shambling mounds (11 HD each) that aid the caster in combat, perform a specific mission, or serve as bodyguards.
+  - **Duration**: Lasts 7 days (D) for combat/missions, or 7 months (D) if created solely for guard duty at a specific site (cannot move outside spell range measured from each shambler's appearance point).
+  - **Fire Resistance**: Have normal shambling mound fire resistance only in rainy, marshy, or damp terrain.
 
 ### Shapechange
 - **Source**: *Player's Handbook*, p. 277
@@ -78,12 +77,10 @@
 - **Target**: You
 - **Duration**: 10 min./level (D)
 - **Mechanics**:
-  - This spell functions like polymorph, except that it enables you to assume the form of any single non-unique creature (of any type) from Fine to Colossal size.
-  - The assumed form can’t have more than your caster level in Hit Dice (to a maximum of 25 HD). Unlike polymorph, this spell allows incorporeal or gaseous forms to be assumed.
-  - You gain all extraordinary and supernatural abilities of the assumed form, but you lose your own supernatural abilities.
-  - You also gain the type of the assumed form in place of your own. The assumed form doesn’t disorient you. Parts of your body or pieces of equipment that are separated from you don’t revert to their natural forms.
-  - You can become any creature you’re familiar with, changing form up to once each round as a free action. The change can’t take place during another action. If you use this spell to create a disguise, you gain a +10 bonus on your Disguise check.
-  - Focus: A jade circlet worth at least 1,500 gp, which you must place on your head when casting the spell. This focus melds into your assumed form.
+  - **Form**: Functions like *polymorph*, except the caster can assume the form of any single non-unique creature (any type, Fine to Colossal) with HD up to `CL` (max 25 HD), including incorporeal or gaseous forms; assumes the new form's type in place of the caster's own, without disorientation.
+  - **Abilities**: Gains all extraordinary and supernatural abilities of the assumed form, but loses the caster's own supernatural abilities.
+  - **Shifting & Equipment**: Can change into any familiar creature up to once/round as a free action (not during another action); separated body parts or equipment do not revert; grants `+10` bonus on Disguise checks when used as a disguise.
+  - **Focus**: A jade circlet worth at least 1,500 gp placed on the caster's head when casting (melds into assumed form).
 
 ### Shape Metal
 - **Source**: *Races of Faerûn*, p. 191
@@ -209,11 +206,10 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: Will negates (object); Will negates (object) or Fortitude half; see text | **Spell Resistance**: Yes (object)
 - **Mechanics**:
-  - Shatter creates a loud, ringing noise that breaks brittle, nonmagical objects; sunders a single solid, nonmagical object; or damages a crystalline creature.
-  - Used as an area attack, shatter destroys nonmagical objects of crystal, glass, ce ramic, or porcelain, such as vials, bottles, flasks, jugs, windows, mirrors, and so forth. All such objects within a 5-foot radius of the point of origin are smashed into dozens of pieces by the spell. Objects weighing more than 1 pound per your level are not affected, but all other objects of the appropriate composition are shattered.
-  - Alternatively, you can target shatter against a single solid object, regardless of composition, weighing up to 10 pounds per caster level.
-  - Targeted against a crystalline creature (of any weight), shatter deals 1d6 points of sonic damage per caster level (maximum 10d6), with a Fortitude save for half damage.
-  - Arcane Material Component: A chip of mica.
+  - **Area Mode**: Destroys all nonmagical crystal, glass, ceramic, or porcelain objects within a 5-ft.-radius spread weighing up to `1 lb./CL`.
+  - **Single Object Mode**: Sunders one nonmagical solid object of any composition weighing up to `10 lb./CL`.
+  - **Crystalline Creature Mode**: Deals `1d6/CL` sonic damage (max `10d6`, Fortitude half) to one crystalline creature of any weight.
+  - **Arcane Material Component**: A chip of mica.
 
 ### Shatterfloor
 - **Source**: *Spell Compendium*, p. 187
@@ -264,7 +260,8 @@
 - **Target**: You
 - **Duration**: 1 min./level (D)
 - **Mechanics**:
-  - Shield creates an invisible, tower shieldsized mobile disk of force that hovers in front of you. It negates magic missile at tacks directed at you. The disk also pro vides a +4 shield bonus to AC. This bonus applies against incorporeal touch attacks, since it is a force effect. The shield has no armor check penalty or arcane spell failure chance. Unlike with a normal tower shield, you can’t use the shield spell for cover.
+  - **Effect**: Creates an invisible, tower-shield-sized mobile disk of force hovering in front of the caster, negating *magic missile* attacks directed at the caster.
+  - **AC & Restrictions**: Grants a `+4` shield bonus to AC (applies against incorporeal touch attacks as a force effect) with no armor check penalty or arcane spell failure chance; cannot be used for cover.
 
 ### Shieldbearer
 - **Source**: *Spell Compendium*, p. 188

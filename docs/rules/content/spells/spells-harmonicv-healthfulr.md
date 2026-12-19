@@ -68,11 +68,11 @@
 - **Duration**: 1 round/level
 - **Saving Throw**: Fortitude negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - The transmuted creatures move and act more quickly than normal. This extra speed has several effects.
-  - When making a full attack action, a hasted creature may make one extra attack with any weapon he is holding. The attack is made using the creature’s full base attack bonus, plus any modifiers appropriate to the situation. (This effect is not cumulative with similar effects, such as that provided by a weapon of speed, nor does it actually grant an extra action, so you can’t use it to cast a second spell or otherwise take an extra action in the round.) A hasted creature gains a +1 bonus on attack rolls and a +1 dodge bonus to AC and Reflex saves. Any condition that makes you lose your Dexterity bonus to Armor Class (if any) also makes you lose dodge bonuses.
-  - All of the hasted creature’s modes of movement (including land movement, burrow, climb, fly, and swim) increase by 30 feet, to a maximum of twice the sub-ject’s normal speed using that form of movement. This increase counts as an enhancement bonus, and it affects the creature’s jumping distance as normal for increased speed.
-  - Multiple haste effects don’t stack. Haste dispels and counters slow.
-  - Material Component: A shaving of licorice root.
+  - **Extra Attack**: On a full attack action, each hasted creature may make one extra attack with any held weapon at full BAB plus applicable modifiers (does not stack with *weapon of speed* or similar effects; grants no extra action for spellcasting or other actions).
+  - **Combat Bonuses**: `+1` bonus on attack rolls and `+1` dodge bonus to AC and Reflex saves (lost whenever Dexterity bonus to AC is lost).
+  - **Movement**: All movement modes (land, burrow, climb, fly, swim) increase by `+30 ft.` enhancement bonus, up to `2x` normal speed for that mode (improves jump distance normally).
+  - **Stacking & Counters**: Multiple *haste* effects do not stack; *haste* dispels and counters *slow*.
+  - **Material Component**: A shaving of licorice root.
 
 ### Haste, Swift
 - **Source**: *Spell Compendium*, p. 110
@@ -146,9 +146,10 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - Heal enables you to channel positive energy into a creature to wipe away injury and afflictions. It immediately ends any and all of the following adverse conditions affecting the target: ability damage, blinded, confused, dazed, dazzled, deafened, diseased, exhausted, fatigued, feebleminded, insanity, nauseated, sickened, stunned, and poisoned. It also cures 10 hit points of damage per level of the caster, to a maximum of 150 points at 15th level.
-  - Heal does not remove negative levels, restore permanently drained levels, or restore permanently drained ability score points.
-  - If used against an undead creature, heal instead acts like harm.
+  - **Condition Removal**: Immediately ends ability damage, blinded, confused, dazed, dazzled, deafened, diseased, exhausted, fatigued, feebleminded, insanity, nauseated, sickened, stunned, and poisoned.
+  - **Healing**: Cures `10` hp per caster level (max `150` hp at 15th level).
+  - **Limitations**: Does not remove negative levels, restore permanently drained levels, or restore permanently drained ability score points.
+  - **Vs. Undead**: Acts like *harm* when used against an undead creature.
 
 ### Heal Animal Companion
 - **Source**: *Spell Compendium*, p. 110

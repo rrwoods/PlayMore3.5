@@ -34,29 +34,21 @@
 - **Duration**: 2 hours/level (D)
 - **Saving Throw**: See text | **Spell Resistance**: Yes.
 - **Mechanics**:
-  - This powerful spell is primarily used to defend your stronghold. The ward protects 200 square feet per caster level. The warded area can be as much as 20 feet high, and shaped as you desire. You can ward several stories of a stronghold by dividing the area among them; you must be somewhere within the area to be warded to cast the spell. The spell creates the following magical effects within the warded area.
-  - Fog: Fog fills all corridors, obscuring all sight, including darkvision, beyond 5 feet.
-  - A creature within 5 feet has concealment (attacks have a 20% miss chance). Creatures farther away have total concealment (50% miss chance, and the attacker cannot use sight to locate the target). Saving
-  - Throw: None. Spell Resistance: No.
-  - Arcane Locks: All doors in the warded area are arcane locked. Saving Throw:
-  - None. Spell Resistance: No.
-  - Webs: Webs fill all stairs from top to bottom. These strands are identical with those created by the web spell, except that they regrow in 10 minutes if they are burned or torn away while the guards and wards spell lasts. Saving Throw: Reflex negates; see text for web. Spell Resistance: No.
-  - Confusion: Where there are choices in direction—such as a corridor intersection or side passage—a minor confusiontype effect functions so as to make it 50% probable that intruders believe they are going in the opposite direction from the one they actually chose. This is an enchantment, mind-affecting effect. Saving
-  - Throw: None. Spell Resistance: Yes.
-  - Lost Doors: One door per caster level is covered by a silent image to appear as if it were a plain wall. Saving Throw: Will disbelief (if interacted with). Spell Resistance: No.
-  - In addition, you can place your choice of one of the following five magical effects.
-  - 1. Dancing lights in four corridors. You can designate a simple program that causes the lights to repeat as long as the guards and wards spell lasts. Saving Throw:
-  - None. Spell Resistance: No.
-  - 2. A magic mouth in two places. Saving
-  - Throw: None. Spell Resistance: No.
-  - 3. A stinking cloud in two places. The vapors appear in the places you designate; they return within 10 minutes if dispersed by wind while the guards and wards spell lasts. Saving Throw: Fortitude negates; see text for stinking cloud. Spell
-  - Resistance: No.
-  - 4. A gust of wind in one corridor or room. Saving Throw: Fortitude negates.
-  - 5. A suggestion in one place. You select an area of up to 5 feet square, and any creature who enters or passes through the area receives the suggestion mentally. Saving
-  - Throw: Will negates. Spell Resistance: Yes.
-  - The whole warded area radiates strong magic of the abjuration school. A dispel magic cast on a specific effect, if successful, removes only that effect. A successful Mordenkainen’s disjunction destroys the entire guards and wards effect.
-  - Material Component: Burning incense, a small measure of brimstone and oil, a knotted string, and a small amount of umber hulk blood.
-  - Focus: A small silver rod.
+  - **Area**: Wards up to `200 sq. ft./caster level` (up to 20 ft. high, shaped as desired, dividable across multiple stories); caster must be inside the area when casting.
+  - **Fog**: Fills all corridors, obscuring sight (including darkvision) beyond 5 ft. (`20%` concealment within 5 ft., `50%` total concealment beyond 5 ft.); Save: None, SR: No.
+  - **Arcane Locks**: *Arcane lock* on all doors in the area; Save: None, SR: No.
+  - **Webs**: *Web* fills all stairs top to bottom (regrows in 10 minutes if burned or torn away while *guards and wards* lasts); Save: Reflex negates (per *web*), SR: No.
+  - **Confusion**: At direction choices (corridor intersections/side passages), `50%` chance intruders believe they are going the opposite direction (enchantment, mind-affecting); Save: None, SR: Yes.
+  - **Lost Doors**: `1 door/caster level` covered by *silent image* to appear as a plain wall; Save: Will disbelief (if interacted with), SR: No.
+  - **Additional Effect (Choose 1)**:
+    - *Dancing lights* in 4 corridors (simple repeating program for duration); Save: None, SR: No.
+    - *Magic mouth* in 2 places; Save: None, SR: No.
+    - *Stinking cloud* in 2 designated places (returns within 10 minutes if dispersed by wind); Save: Fortitude negates (per *stinking cloud*), SR: No.
+    - *Gust of wind* in 1 corridor or room; Save: Fortitude negates.
+    - *Suggestion* in 1 area up to 5 ft. square (mentally delivered to any creature entering/passing through); Save: Will negates, SR: Yes.
+  - **Aura & Dispel**: Whole area radiates strong abjuration; targeted *dispel magic* removes only the targeted effect, while *Mordenkainen's disjunction* destroys the entire *guards and wards*.
+  - **Material Component**: Burning incense, a small measure of brimstone and oil, a knotted string, and a small amount of umber hulk blood.
+  - **Focus**: A small silver rod.
 
 ### Guidance
 - **Source**: *Player's Handbook*, p. 238
@@ -68,7 +60,7 @@
 - **Duration**: 1 minute or until discharged
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes
 - **Mechanics**:
-  - This spell imbues the subject with a touch of divine guidance. The creature gets a +1 competence bonus on a single attack roll, saving throw, or skill check. It must choose to use the bonus before making the roll to which it applies.
+  - **Bonus**: Grants the subject a `+1` competence bonus on a single attack roll, saving throw, or skill check (must be declared before rolling).
 
 ### Guided Arrow
 - **Source**: *Miniatures Handbook*, p. 36
@@ -129,16 +121,11 @@
 - **Duration**: 1 round
 - **Saving Throw**: Fortitude negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - This spell creates a severe blast of air (approximately 50 mph) that originates from you, affecting all creatures in its path.
-  - A Tiny or smaller creature on the ground is knocked down and rolled 1d4×10 feet, taking 1d4 points of non-lethal damage per 10 feet. If flying, a Tiny or smaller creature is blown back 2d6×10 feet and takes 2d6 points of nonlethal damage due to battering and buffeting.
-  - Small creatures are knocked prone by the force of the wind, or if flying are blown back 1d6×10 feet.
-  - Medium creatures are unable to move forward against the force of the wind, or if flying are blown back 1d6×5 feet.
-  - Large or larger creatures may move normally within a gust of wind effect.
-  - A gust of wind can’t move a creature beyond the limit of its range.
-  - Any creature, regardless of size, takes a –4 penalty on ranged attacks and Listen checks in the area of a gust of wind.
-  - The force of the gust automatically ex-tinguishes candles, torches, and similar unprotected flames. It causes protected flames, such as those of lanterns, to dance wildly and has a 50% chance to extinguish those lights.
-  - In addition to the effects noted, a gust of wind can do anything that a sudden blast of wind would be expected to do. It can create a stinging spray of sand or dust, fan a large fire, overturn delicate awnings or hangings, heel over a small boat, and blow gases or vapors to the edge of its range.
-  - Gust of wind can be made permanent with a permanency spell.
+  - **Wind Force**: Creates a severe blast of air (~50 mph) along a 60-ft. line; cannot move any creature beyond the spell's 60-ft. range.
+  - **Size Effects**: Tiny or smaller (ground: knocked down, rolled `1d4 × 10` ft., `1d4` nonlethal damage/10 ft.; flying: blown back `2d6 × 10` ft., `2d6` nonlethal damage); Small (ground: knocked prone; flying: blown back `1d6 × 10` ft.); Medium (ground: cannot move forward against wind; flying: blown back `1d6 × 5` ft.); Large+ (move normally).
+  - **Penalties**: All creatures in the area take a `-4` penalty on ranged attacks and Listen checks.
+  - **Flames & Environment**: Automatically extinguishes candles, torches, and unprotected flames (`50%` chance to extinguish protected flames like lanterns); kicks up dust/sand, fans large fires, overturns delicate awnings/hangings, heels over small boats, and blows gases/vapors to the edge of range.
+  - **Permanency**: Can be made permanent with *permanency*.
 
 ### Gutsnake
 - **Source**: *Spell Compendium*, p. 108

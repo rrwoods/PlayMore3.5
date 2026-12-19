@@ -16,13 +16,11 @@
 - **Duration**: 10 min./level or until used
 - **Saving Throw**: None or Reflex half; see text | **Spell Resistance**: No
 - **Mechanics**:
-  - Depending on the version of fire seeds you choose, you turn acorns into splash weapons that you or another character can throw, or you turn holly berries into bombs that you can detonate on command.
-  - Acorn Grenades: As many as four acorns turn into special splash weapons that can be hurled as far as 100 feet. A ranged touch attack roll is required to strike the intended target. Together, the acorns are capable of dealing 1d6 points of fire damage per caster level (maximum 20d6), divided up among the acorns as you wish.
-  - For example, a 20th-level druid could create one 20d6 missile, two 10d6 missiles, one 11d6 and three 3d6 missiles, or any other combination totaling up to four acorns and 20d6 points of damage.
-  - Each acorn explodes upon striking any hard surface. In addition to its regular fire damage, it deals 1 point of splash damage per die, and it ignites any combustible materials within 10 feet. A creature within this area that makes a successful Reflex saving throw takes only half damage; a creature struck directly is not allowed a saving throw.
-  - Holly Berry Bombs: You turn as many as eight holly berries into special bombs.
-  - The holly berries are usually placed by hand, since they are too light to make effective thrown weapons (they can be tossed only 5 feet). If you are within 200 feet and speak a word of command, each berry instantly bursts into flame, causing 1d8 points of fire damage +1 point per caster level to every creature in a 5-foot-radius burst and igniting any combustible materials within 5 feet. A creature in the area that makes a successful Reflex saving throw takes only half damage.
-  - Material Component: The acorns or holly berries.
+  - **Modes**: Caster chooses either Acorn Grenades (up to 4 acorns) or Holly Berry Bombs (up to 8 holly berries).
+  - **Acorn Grenades**: Thrown as splash weapons up to 100 ft. (ranged touch attack); total damage across all acorns is `1d6` fire per caster level (max `20d6`), divided among the acorns as chosen at casting.
+  - **Acorn Detonation**: Explodes on striking a hard surface, dealing its assigned fire damage (no save on direct hit) plus `1` point of splash damage per die and igniting combustibles within 10 ft. (Reflex half for creatures in the 10-ft. splash area).
+  - **Holly Berry Bombs**: Placed by hand (can only be tossed 5 ft.); detonated on a word of command while the caster is within 200 ft., each deals `1d8 + 1/caster level` fire damage in a 5-ft.-radius burst and ignites combustibles within 5 ft. (Reflex half).
+  - **Material Component**: The acorns or holly berries.
 
 ### Fire Shield
 - **Source**: *Player's Handbook*, p. 230
@@ -33,12 +31,11 @@
 - **Target**: You
 - **Duration**: 1 round/level (D)
 - **Mechanics**:
-  - This spell wreathes you in flame and causes damage to each creature that attacks you in melee. The flames also protect you from either cold-based or firebased attacks (your choice).
-  - Any creature striking you with its body or a handheld weapon deals normal damage, but at the same time the attacker takes 1d6 points of damage +1 point per caster level (maximum +15). This damage is either cold damage (if the shield protects against fire-based attacks) or fire damage (if the shield protects against cold-based attacks). If the attacker has spell resistance, it applies to this effect. Creatures wielding weapons with exceptional reach, such as longspears, are not subject to this damage if they attack you.
-  - When casting this spell, you appear to immolate yourself, but the flames are thin and wispy, giving off light equal to only half the illumination of a normal torch (10 feet). The color of the flames is determined randomly (50% chance of either color)—blue or green if the chill shield is cast, violet or blue if the warm shield is employed. The special powers of each version are as follows.
-  - Warm Shield: The flames are warm to the touch. You take only half damage from cold-based attacks. If such an attack allows a Reflex save for half damage, you take no damage on a successful save.
-  - Chill Shield: The flames are cool to the touch. You take only half damage from fire-based attacks. If such an attack allows a Reflex save for half damage, you take no damage on a successful save.
-  - Arcane Material Component: A bit of phosphorus for the warm shield; a live firefly or glowworm or the tail portions of four dead ones for the chill shield.
+  - **Retaliation**: Creatures striking the caster in melee with their body or a handheld weapon (excluding exceptional-reach weapons such as longspears) take `1d6 + 1/caster level` damage (max `+15`; SR applies), either cold (if protecting vs. fire) or fire (if protecting vs. cold).
+  - **Illumination**: Sheds light equal to half a normal torch (10 ft.); flame color is 50% random (blue/green for chill shield; violet/blue for warm shield).
+  - **Warm Shield**: Protects against cold-based attacks (half damage, or no damage on a successful Reflex save for half).
+  - **Chill Shield**: Protects against fire-based attacks (half damage, or no damage on a successful Reflex save for half).
+  - **Arcane Material Component**: A bit of phosphorus (warm shield); a live firefly or glowworm, or the tail portions of four dead ones (chill shield).
 
 ### Fire Shield, Legion's
 - **Source**: *Miniatures Handbook*, p. 36
@@ -114,7 +111,8 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: Reflex half | **Spell Resistance**: Yes
 - **Mechanics**:
-  - When a fire storm spell is cast, the whole area is shot through with sheets of roaring flame. The raging flames do not harm natural vegetation, ground cover, and any plant creatures in the area that you wish to exclude from damage. Any other creature within the area takes 1d6 points of fire damage per caster level (maximum 20d6).
+  - **Damage**: Deals `1d6` fire damage per caster level (max `20d6`) to all creatures in the area.
+  - **Exclusions**: Does not harm natural vegetation, ground cover, or any plant creatures in the area the caster chooses to exclude.
 
 ### Fire Stride
 - **Source**: *Spell Compendium*, p. 93
@@ -152,18 +150,11 @@
 - **Duration**: Permanent until discharged (D)
 - **Saving Throw**: Reflex half; see text | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Fire trap creates a fiery explosion when an intruder opens the item that the trap protects. A fire trap can ward any object that can be opened and closed (book, box, bottle, chest, coffer, coffin, door, drawer, and so forth).
-  - When casting fire trap, you select a point on the object as the spell’s center.
-  - When someone other than you opens the object, a fiery explosion fills the area within a 5-foot radius around the spell’s center.
-  - The flames deal 1d4 points of fire damage +1 point per caster level (maximum +20).
-  - The item protected by the trap is not harmed by this explosion.
-  - A fire trapped item cannot have a second closure or warding spell placed on it.
-  - A knock spell does not bypass a fire trap.
-  - An unsuccessful dispel magic spell does not detonate the spell.
-  - Underwater, this ward deals half damage and creates a large cloud of steam.
-  - You can use the fire trapped object without discharging it, as can any individual to whom the object was specifically attuned when cast. Attuning a fire trapped object to an individual usually involves setting a password that you can share with friends.
-  - Note: Magic traps such as fire trap are hard to detect and disable. A rogue (only) can use the Search skill to find a fire trap and Disable Device to thwart it. The DC in each case is 25 + spell level (DC 27 for a druid’s fire trap or DC 29 for the arcane version).
-  - Material Component: A half-pound of gold dust (cost 25 gp) sprinkled on the warded object.
+  - **Trigger & Area**: Wards an openable/closable object (book, box, bottle, chest, coffer, coffin, door, drawer, etc.) at a chosen center point; when anyone other than the caster or an attuned individual (e.g., via password) opens it, a 5-ft.-radius fiery explosion erupts around that point.
+  - **Damage**: Deals `1d4 + 1/caster level` fire damage (max `+20`; half damage underwater, creating a large steam cloud); the warded object is unharmed.
+  - **Ward Interactions**: A warded item cannot hold a second closure/warding spell; *knock* does not bypass it, and an unsuccessful *dispel magic* does not detonate it.
+  - **Detection & Disarm**: Only a rogue can use Search to find and Disable Device to thwart *fire trap* (`DC 25 + spell level`: DC 27 druid, DC 29 arcane).
+  - **Material Component**: Half-pound of gold dust (25 gp) sprinkled on the warded object.
 
 ### Fireward
 - **Source**: *Spell Compendium*, p. 94
@@ -228,8 +219,9 @@
 - **Duration**: 10 min./level
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - You turn ammunition (such as arrows, bolts, shuriken, and stones) into fiery projectiles. Each piece of ammunition deals an extra 1d6 points of fire damage to any target it hits. A flaming projectile can easily ignite a flammable object or structure, but it won’t ignite a creature it strikes.
-  - Material Component: A drop of oil and a small piece of flint.
+  - **Effect**: Turns 50 pieces of ammunition (arrows, bolts, shuriken, stones) into fiery projectiles dealing `+1d6` fire damage on a hit.
+  - **Ignition**: Ignites flammable objects or structures, but does not ignite creatures struck.
+  - **Material Component**: A drop of oil and a small piece of flint.
 
 ### Flame Blade
 - **Source**: *Player's Handbook*, p. 231
@@ -241,9 +233,8 @@
 - **Duration**: 1 min./level (D)
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
-  - A 3-foot-long, blazing beam of red-hot fire springs forth from your hand. You wield this bladelike beam as if it were a scimitar.
-  - Attacks with the flame blade are melee touch attacks. The blade deals 1d8 points of fire damage +1 point per two caster levels (maximum +10). Since the blade is immaterial, your Strength modifier does not apply to the damage. A flame blade can ignite combustible materials such as parchment, straw, dry sticks, and cloth.
-  - The spell does not function underwater.
+  - **Weapon & Attacks**: Creates a 3-ft. beam of fire wielded as a scimitar; attacks are melee touch attacks dealing `1d8 + 1/2 caster levels` fire damage (max `+10`; Strength modifier does not apply).
+  - **Restrictions**: Ignites combustibles (parchment, straw, dry sticks, cloth); does not function underwater.
 
 ### Flame Dagger
 - **Source**: *Spell Compendium*, p. 94
@@ -282,4 +273,5 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: Reflex half | **Spell Resistance**: Yes
 - **Mechanics**:
-  - A flame strike produces a vertical column of divine fire roaring downward. The spell deals 1d6 points of damage per caster level (maximum 15d6). Half the damage is fire damage, but the other half results directly from divine power and is therefore not subject to being reduced by resistance to fire-based attacks, such as that granted by protection from energy (fire), fire shield (chill shield), and similar magic.
+  - **Damage**: Deals `1d6` damage per caster level (max `15d6`).
+  - **Damage Split**: Half is fire damage; the other half is direct divine power not reduced by fire resistance (such as *protection from energy* or *fire shield*).

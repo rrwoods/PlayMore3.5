@@ -34,10 +34,8 @@
 - **Duration**: 1 round/level
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You can enchant an animal and direct it with simple commands such as “Attack,”
-  - “Run,” and “Fetch.” Suicidal or self-destructive commands (including an order to attack a creature two or more size categories larger than the dominated animal) are simply ignored.
-  - Dominate animal establishes a mental link between you and the subject creature.
-  - The animal can be directed by silent mental command as long as it remains in range. You need not see the creature to control it. You do not receive direct sensory input from the creature, but you know what it is experiencing. Because you are directing the animal with your own intelligence, it may be able to undertake actions normally beyond its own comprehension, such as manipulating objects with its paws and mouth. You need not concentrate exclusively on controlling the creature unless you are trying to direct it to do something it normally couldn’t do. Changing your instructions or giving a dominated creature a new command is the equivalent of redirecting a spell, so it is a move action.
+  - **Telepathic Control**: Establishes a mental link allowing silent mental commands ("Attack," "Run," "Fetch") while the animal remains in range (line of sight not required); suicidal or self-destructive commands (including attacking a creature two or more size categories larger) are ignored.
+  - **Intelligence & Redirection**: Caster knows what the animal is experiencing (without direct sensory input) and directs it with the caster's own intelligence, enabling actions beyond its normal comprehension (e.g., manipulating objects with paws/mouth); exclusive concentration is unnecessary unless directing such unusual actions, and changing instructions or issuing a new command is a move action.
 
 ### Dominate Living Construct
 - **Source**: *Races of Eberron*, p. 184
@@ -69,15 +67,11 @@
 - **Duration**: One day/level
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You can control the actions of any humanoid creature through a telepathic link that you establish with the subject’s mind.
-  - If you and the subject have a common language, you can generally force the sub-ject to perform as you desire, within the limits of its abilities. If no common language exists, you can communicate only basic commands, such as “Come here,”
-  - “Go there,” “Fight,” and “Stand still.” You know what the subject is experiencing, but you do not receive direct sensory input from it, nor can it communicate with you telepathically.
-  - Once you have given a dominated creature a command, it continues to attempt to carry out that command to the exclusion of all other activities except those necessary for day-to-day survival (such as sleeping, eating, and so forth). Because of this limited range of activity, a Sense Motive check against DC 15 (rather than DC 25) can determine that the subject’s behavior is being influenced by an enchantment effect (see the Sense Motive skill description, page 81).
-  - Changing your instructions or giving a dominated creature a new command is the equivalent of redirecting a spell, so it is a move action.
-  - By concentrating fully on the spell (a standard action), you can receive full sensory input as interpreted by the mind of the subject, though it still can’t communicate with you. You can’t actually see through the subject’s eyes, so it’s not as good as being there yourself, but you still get a good idea of what’s going on (the subject is walking through a smelly courtyard, the subject is talking to a guard, the guard looks suspicious, and so forth).
-  - Subjects resist this control, and any subject forced to take actions against its nature receives a new saving throw with a +2 bonus. Obviously self-destructive orders are not carried out. Once control is established, the range at which it can be exercised is unlimited, as long as you and the subject are on the same plane. You need not see the subject to control it.
-  - If you don’t spend at least 1 round concentrating on the spell each day, the sub-ject receives a new saving throw to throw off the domination.
-  - Protection from evil or a similar spell can prevent you from exercising control or using the telepathic link while the subject is so warded, but such an effect neither prevents the establishment of domination nor dispels it.
+  - **Telepathic Link**: Controls a humanoid on the same plane regardless of distance or line of sight; shared language allows complex commands within the subject's abilities, while no shared language limits commands to basic ones ("Come here," "Go there," "Fight," "Stand still").
+  - **Command Execution & Detection**: Subject attempts the command exclusively except for day-to-day survival (sleeping, eating); a DC 15 Sense Motive check (rather than DC 25) detects the enchantment. Changing instructions or giving a new command is a move action.
+  - **Sensory Input**: Caster knows what the subject is experiencing; concentrating as a standard action grants full sensory input as interpreted by the subject's mind (not direct vision through its eyes, and subject cannot communicate telepathically).
+  - **Resistance & Maintenance**: Forcing actions against the subject's nature grants a new saving throw with a `+2` bonus; self-destructive orders are not carried out. Failing to spend at least 1 round concentrating on the spell each day grants a new saving throw to break free.
+  - **Counters**: *Protection from evil* or similar wards block control and the telepathic link while active, but neither prevent establishment nor dispel *dominate person*.
 
 ### Dominate Person or Ghost
 - **Source**: *Ghostwalk*, p. 52

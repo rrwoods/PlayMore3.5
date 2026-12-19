@@ -8,9 +8,10 @@
 - **Duration**: 1 round/level
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - An affected creature moves and attacks at a drastically slowed rate. A slowed creature can take only a single move action or standard action each turn, but not both (nor may it take full-round actions). Additionally, it takes a –1 penalty on attack rolls, AC, and Reflex saves. A slowed creature moves at half its normal speed (round down to the next 5-foot increment), which affects the creature’s jumping distance as normal for decreased speed.
-  - Multiple slow effects don’t stack. Slow counters and dispels haste.
-  - Material Component: A drop of molasses.
+  - **Action Limit**: Affected creatures can take only a single move action or standard action each turn (not both, and no full-round actions).
+  - **Penalties & Speed**: Imposes `-1` penalty on attack rolls, AC, and Reflex saves; halves normal speed (rounded down to the next 5-ft. increment), affecting jumping distance as normal for decreased speed.
+  - **Stacking & Counter**: Multiple *slow* effects do not stack; *slow* counters and dispels *haste*.
+  - **Material Component**: A drop of molasses.
 
 ### Slow Burn
 - **Source**: *Spell Compendium*, p. 192
@@ -187,8 +188,10 @@
 - **Duration**: Until triggered or broken
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - This spell enables you to make a snare that functions as a magic trap. The snare can be made from any supple vine, a thong, or a rope. When you cast snare upon it, the cordlike object blends with its surroundings (Search DC 23 for a character with the trapfinding ability to locate). One end of the snare is tied in a loop that contracts around one or more of the limbs of any creature stepping inside the circle. (The head of a worm or a snake could be thus ensnared, for example.) If a strong and supple tree is nearby, the snare can be fastened to it. The spell causes the tree to bend and then straighten when the loop is triggered, dealing 1d6 points of damage to the creature trapped and lifting it off the ground by the trapped limb or limbs. If no such tree is available, the cordlike object tightens around the creature, dealing no damage but causing it to be entangled.
-  - The snare is magical. To escape, a trapped creature must make a DC 23 Escape Artist check or a DC 23 Strength check that is a full-round action. The snare has AC 7 and 5 hit points. A successful escape from the snare breaks the loop and ends the spell.
+  - **Creation & Detection**: Turns a touched supple vine, thong, or rope circle into a magic trap that blends with its surroundings (`DC 23` Search check for a character with trapfinding to locate).
+  - **Trigger**: A loop at one end contracts around one or more limbs (or e.g. a worm/snake's head) of any creature stepping inside the circle.
+  - **Tree Snare vs. Ground Snare**: If fastened to a nearby strong, supple tree, the tree bends and straightens when triggered, dealing `1d6` damage and lifting the trapped creature off the ground by the trapped limb(s); without such a tree, the cord tightens around the creature, dealing no damage but entangling it.
+  - **Escape & Stats**: Full-round action `DC 23` Escape Artist or `DC 23` Strength check breaks the loop and ends the spell; the snare has `AC 7` and `5 hp`.
 
 ### Snare Astral Traveler
 - **Source**: *Book of Vile Darkness*, p. 103

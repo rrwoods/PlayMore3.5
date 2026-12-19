@@ -37,25 +37,18 @@
 - **Duration**: See text
 - **Saving Throw**: Will disbelief (if interacted with); varies; see text | **Spell Resistance**: Yes; see text
 - **Mechanics**:
-  - You use material from the Plane of Shadow to shape quasi-real illusions of one or more creatures, objects, or forces. Shadow conjuration can mimic any sorcerer or wizard conjuration (summoning) or conjuration (creation) spell of 3rd level or lower.
-  - Shadow conjurations are actually one-fifth (20%) as strong as the real things, though creatures who believe the shadow conjurations to be real are affected by them at full strength.
-  - Any creature that interacts with the conjured object, force, or creature can make a Will save to recognize its true nature.
-  - Spells that deal damage, such as Melf ’s acid arrow, have normal effects unless the affected creature succeeds on a Will save.
-  - Each disbelieving creature takes only one-fifth (20%) damage from the attack. If the disbelieved attack has a special effect other than damage, that effect is only 20% likely to occur. Regardless of the result of the save to disbelieve, an affected creature is also allowed any save that the spell being simulated allows, but the save DC is set according to shadow conjuration’s level (4th) rather than the spell’s normal level.
-  - In addition, any effect created by shadow conjuration allows spell resistance, even if the spell it is simulating does not.
-  - Shadow objects or substances, such as obscuring mist, have normal effects except against those who disbelieve them.
-  - Against disbelievers, they are 20% likely to work.
-  - A shadow creature has one-fifth the hit points of a normal creature of its kind (regardless of whether it’s recognized as shadowy). It deals normal damage and has all normal abilities and weaknesses.
-  - Against a creature that recognizes it as a shadow creature, however, the shadow creature’s damage is one-fifth (20%) normal, and all special abilities that do not deal lethal damage are only 20% likely to work. (Roll for each use and each affected character separately.) Furthermore, the shadow creature’s AC bonuses are one-fifth as large (so a +7 bonus resulting in AC 17 would change to a +1 total bonus for a new AC of 11).
-  - A creature that succeeds on its save sees the shadow conjurations as transparent images superimposed on vague, shadowy forms.
-  - Objects automatically succeed on their Will saves against this spell.
+  - **Scope**: Mimics any sorcerer or wizard conjuration (summoning) or conjuration (creation) spell of `3rd` level or lower (`20%` real to disbelievers, full strength to believers); any creature interacting with the conjured object, force, or creature gets a Will save to disbelieve (objects automatically succeed on Will saves; disbelievers see transparent images superimposed on vague shadowy forms).
+  - **SR & Saves**: Allows SR even if the simulated spell does not; affected creatures also get any save the simulated spell allows, using *shadow conjuration*'s DC (`4th` level) rather than the simulated spell's level.
+  - **Damaging Spells**: Normal effect unless disbelieved; disbelieving creatures take `1/5` (`20%`) damage, and any non-damage special effect is `20%` likely to occur.
+  - **Shadow Objects/Substances**: Normal effect unless disbelieved (`20%` likely to work against disbelievers).
+  - **Shadow Creatures**: Have `1/5` (`20%`) the hit points of a normal creature of their kind (regardless of disbelief), deal normal damage, and have all normal abilities/weaknesses; against a disbelieving creature, deal `1/5` (`20%`) normal damage, nonlethal special abilities are `20%` likely to work (roll per use and per affected character), and AC bonuses are `1/5` as large (e.g., `+7` bonus giving AC `17` becomes `+1` bonus giving AC `11`).
 
 ### Shadow Conjuration, Greater
 - **Source**: *Player's Handbook*, p. 276
 - **School**: Illusion (Shadow)
 - **Level**: Sorcerer/Wizard 7
 - **Mechanics**:
-  - This spell functions like shadow conjuration, except that it can duplicate any sorcerer or wizard conjuration (summoning) or conjuration (creation) spell of 6th level or lower. The illusory conjurations created deal three-fifths (60%) dam age to nonbelievers, and nondamaging effects are 60% likely to work against non-believers.
+  - **Effect**: Functions as *shadow conjuration*, except it can duplicate any sorcerer or wizard conjuration (summoning) or conjuration (creation) spell of `6th` level or lower; deals `3/5` (`60%`) damage to disbelievers, and nondamaging effects are `60%` likely to work against disbelievers.
 
 ### Shadow Double
 - **Source**: *Drow of the Underdark*, p. 62
@@ -82,17 +75,17 @@
 - **Duration**: See text
 - **Saving Throw**: Will disbelief (if interacted with) | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You tap energy from the Plane of Shadow to cast a quasi-real, illusory version of a sorcerer or wizard evocation spell of 4th level or lower. (For a spell with more than one level, use the best one applicable to you.) Spells that deal damage, such as lightning bolt, have normal effects unless an affected creature succeeds on a Will save.
-  - Each disbelieving creature takes only one-fifth damage from the attack. If the disbelieved attack has a special effect other than damage, that effect is one-fifth as strong (if applicable) or only 20% likely to occur. If recognized as a shadow evocation, a damaging spell deals only one-fifth (20%) damage. Regardless of the result of the save to disbelieve, an affected creature is also allowed any save (or spell re sistance) that the spell being simulated allows, but the save DC is set according to shadow evocation’s level (5th) rather than the spell’s normal level.
-  - Nondamaging effects, such as gust of wind, have normal effects except against those who disbelieve them. Against disbelievers, they have no effect.
-  - Objects automatically succeed on their Will saves against this spell.
+  - **Scope**: Mimics a quasi-real illusory version of any sorcerer or wizard evocation spell of `4th` level or lower (if a spell has multiple levels, uses the best applicable to the caster).
+  - **Saves & SR**: Affected creatures receive a Will save to disbelieve (objects automatically succeed on Will saves) plus any save or spell resistance the simulated spell allows, using *shadow evocation*'s DC (`5th` level) rather than the simulated spell's level.
+  - **Damaging Effects**: Normal effect unless disbelieved; disbelieving creatures take `1/5` (`20%`) damage, and any non-damage special effect is `1/5` as strong (if applicable) or `20%` likely to occur.
+  - **Nondamaging Effects**: Normal effect unless disbelieved; no effect against disbelievers.
 
 ### Shadow Evocation, Greater
 - **Source**: *Player's Handbook*, p. 277
 - **School**: Illusion (Shadow)
 - **Level**: Sorcerer/Wizard 8
 - **Mechanics**:
-  - This spell functions like shadow evocation, except that it enables you to create partially real, illusory versions of sorcerer or wizard evocation spells of 7th level or lower. If recognized as a greater shadow evocation, a damaging spell deals only three-fifths (60%) damage.
+  - **Effect**: Functions as *shadow evocation*, except it can mimic sorcerer or wizard evocation spells of `7th` level or lower, and a recognized damaging spell deals `3/5` (`60%`) damage.
 
 ### Shadowfade
 - **Source**: *Spell Compendium*, p. 186

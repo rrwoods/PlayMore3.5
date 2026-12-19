@@ -8,17 +8,15 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
-  - This spell removes the burden of evil acts or misdeeds from the subject. The creature seeking atonement must be truly repentant and desirous of setting right its misdeeds. If the atoning creature committed the evil act unwittingly or under some form of compulsion, atonement operates normally at no cost to you. However, in the case of a creature atoning for deliberate misdeeds and acts of a knowing and willful nature, you must intercede with your deity (requiring you to expend 500 XP) in order to expunge the subject’s burden. Many casters first assign a subject of this sort a quest (see geas/quest) or similar penance to determine whether the creature is truly contrite before casting the atonement spell on its behalf.
-  - Atonement may be cast for one of several purposes, depending on the version selected.
-  - Reverse Magical Alignment Change: If a creature has had its alignment magically changed, atonement returns its alignment to its original status at no cost in experience points.
-  - Restore Class: A paladin who has lost her class features due to committing an evil act may have her paladinhood restored to her by this spell.
-  - Restore Cleric or Druid Spell Powers: A cleric or druid who has lost the ability to cast spells by incurring the anger of his or her deity may regain that ability by seeking atonement from another cleric of the same deity or another druid. If the transgression was intentional, the casting cleric loses 500 XP for his intercession. If the transgression was unintentional, he does not lose XP.
-  - Redemption or Temptation: You may cast this spell upon a creature of an opposing alignment in order to offer it a chance to change its alignment to match yours. The prospective subject must be present for the entire casting process. Upon completion of the spell, the subject freely chooses whether it retains its original alignment or acquiesces to your offer and changes to your alignment. No duress, compulsion, or magical influence can force the subject to take advantage of the opportunity offered if it is unwilling to abandon its old alignment. This use of the spell does not work on outsiders or any creature incapable of changing its alignment naturally.
-  - Though the spell description refers to evil acts, atonement can also be used on any creature that has performed acts against its alignment, whether those acts are evil, good, chaotic, or lawful.
-  - Note: Normally, changing alignment is up to the player (for PCs) or the DM (for NPCs). This use of atonement simply offers a believable way for a character to change his or her alignment drastically, suddenly, and definitively.
-  - Material Component: Burning incense.
-  - Focus: In addition to your holy symbol or normal divine focus, you need a set of prayer beads (or other prayer device, such as a prayer wheel or prayer book) worth at least 500 gp.
-  - XP Cost: When cast for the benefit of a creature whose guilt was the result of deliberate acts, the cost to you is 500 XP per casting (see above).
+  - **Requirement**: Removes the burden of misdeeds (evil, good, chaotic, or lawful acts against alignment) from a truly repentant subject.
+  - **Unwitting vs. Deliberate Acts**: Operates at no XP cost if the subject acted unwittingly or under compulsion; deliberate, knowing, and willful misdeeds require the caster to expend 500 XP (casters often assign a *geas/quest* or penance first).
+  - **Reverse Magical Alignment Change**: Restores original alignment if magically altered (no XP cost).
+  - **Restore Class**: Restores lost paladinhood after an evil act (500 XP if deliberate).
+  - **Restore Cleric or Druid Spell Powers**: Restores lost deity-granted spellcasting when cast by another cleric of the same deity or another druid (500 XP if transgression was intentional; 0 XP if unintentional).
+  - **Redemption or Temptation**: Cast on a creature of opposing alignment present for the entire 1-hour casting to offer an alignment change to match the caster's; subject freely chooses whether to accept without duress, compulsion, or magic (does not affect outsiders or creatures incapable of natural alignment change).
+  - **Material Component**: Burning incense.
+  - **Focus**: Holy symbol/divine focus plus prayer beads, prayer wheel, or prayer book worth at least 500 gp.
+  - **XP Cost**: 500 XP when atoning for deliberate acts.
 
 ### Attentive Alarm
 - **Source**: *Complete Mage*, p. 96
@@ -88,14 +86,13 @@
 - **Components**: V, S, M, F
 - **Casting Time**: 1 minute | **Range**: Personal
 - **Target**: You
-- **Duration**: Instantaneous An augury can tell you whether a particular action will bring good or bad results for you in the immediate future. For example, if a character is considering destroying a weird seal that closes a portal, an augury might determine whether that act is a good idea.
+- **Duration**: Instantaneous
 - **Mechanics**:
-  - The base chance for receiving a meaningful reply is 70% + 1% per caster level, to a maximum of 90%; the DM makes the roll secretly. The DM may determine that a question is so straightforward that a successful result is automatic, or so vague as to have no chance of success. If the augury succeeds, you get one of four results: r Weal (if the action will probably bring good results). r Woe (for bad results). r Weal and woe (for both). r Nothing (for actions that don’t have especially good or bad results).
-  - If the spell fails, you get the “nothing” result. A cleric who gets the “nothing” result has no way to tell whether it was the consequence of a failed or successful augury.
-  - The augury can see into the future only about half an hour, so anything that might happen after that does not affect the result.
-  - Thus, the result might not take into account the long-term consequences of a contemplated action. All auguries cast by the same person about the same topic use the same dice result as the first casting.
-  - Material Component: Incense worth at least 25 gp.
-  - Focus: A set of marked sticks, bones, or similar tokens of at least 25 gp value.
+  - **Success Chance**: `70% + 1%/CL` (max 90%), rolled secretly by the DM (straightforward questions may auto-succeed; overly vague ones may have no chance).
+  - **Results**: Returns *weal* (good results), *woe* (bad results), *weal and woe* (both), or *nothing* (neither especially good nor bad); failed checks also return *nothing* (indistinguishable from a true *nothing*).
+  - **Time Horizon & Repeats**: Sees only ~30 minutes into the future; repeat *augury* castings by the same caster on the same topic reuse the first casting's dice result.
+  - **Material Component**: Incense worth at least 25 gp.
+  - **Focus**: Marked sticks, bones, or similar tokens worth at least 25 gp.
 
 ### Aura Against Flame
 - **Source**: *Spell Compendium*, p. 18
@@ -246,12 +243,12 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You awaken a tree or animal to humanlike sentience. To succeed, you must make a Will save (DC 10 + the animal’s current HD, or the HD the tree will have once awakened).
-  - The awakened animal or tree is friendly toward you. You have no special empathy or connection with a creature you awaken, although it serves you in specific tasks or endeavors if you communicate your desires to it.
-  - An awakened tree has characteristics as if it were an animated object (see the Monster Manual), except that it gains the plant type and its Intel ligence, Wisdom, and Charisma scores are each 3d6. An awakened plant gains the ability to move its limbs, roots, vines, creepers, and so forth, and it has senses similar to a human’s.
-  - An awakened animal gets 3d6 Intelligence, +1d3 Charisma, and +2 HD. Its type becomes magical beast (augmented animal). An awakened animal can’t serve as an animal companion, familiar, or special mount.
-  - An awakened tree or animal can speak one language that you know, plus one additional language that you know per point of Intelligence bonus (if any).
-  - XP Cost: 250 XP.
+  - **Save**: Caster must succeed on a Will save (`DC 10 + animal's current HD` or resulting tree HD) to succeed.
+  - **Disposition**: Awakened creature is friendly toward the caster and serves in specific communicated tasks (grants no special empathy or connection).
+  - **Awakened Tree**: Uses animated object stats with the plant type, Int/Wis/Cha `3d6`, mobile limbs/roots/vines/creepers, and humanlike senses.
+  - **Awakened Animal**: Gains Int `3d6`, `+1d3` Cha, and `+2` HD; type becomes magical beast (augmented animal); cannot serve as an animal companion, familiar, or special mount.
+  - **Languages**: Speaks one language known by the caster, plus one additional known language per point of Int bonus.
+  - **XP Cost**: 250 XP.
 
 ### Awaken Construct
 - **Source**: *Spell Compendium*, p. 21

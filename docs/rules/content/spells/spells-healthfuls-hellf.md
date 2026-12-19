@@ -192,12 +192,11 @@
 - **Duration**: 7 rounds
 - **Saving Throw**: Will negates (object) | **Spell Resistance**: Yes (object)
 - **Mechanics**:
-  - Heat metal makes metal extremely warm.
-  - Unattended, nonmagical metal gets no saving throw. Magical metal is allowed a saving throw against the spell. (Magic items’ saving throws are covered in the Dungeon Master’s Guide.) An item in a creature’s possession uses the creature’s saving throw bonus unless its own is higher.
-  - A creature takes fire damage if its equipment is heated. It takes full damage if its armor is affected or if it is holding, touching, wearing, or carrying metal weighing one-fifth of its weight. The creature takes minimum damage (1 point or 2 points; see the table) if it’s not wearing metal armor and the metal that it’s carrying weighs less than one-fifth of its weight.
-  - On the first round of the spell, the metal becomes warm and uncomfortable to touch but deals no damage. The same effect also occurs on the last round of the spell’s duration. During the second (and also the next-to-last) round, intense heat causes pain and damage. In the third, fourth, and fifth rounds, the metal is searing hot, causing more damage, as shown on the table below.
-  - Metal Round Temperature Damage 1 Warm None 2 Hot 1d4 points 3–5 Searing 2d4 points 6 Hot 1d4 points 7 Warm None Any cold intense enough to damage the creature negates fire damage from the spell (and vice versa) on a point-for-point basis. For example, if the damage roll from a heat metal spell indicates 2 points of fire damage and the subject is hit by a ray of frost in the same round and takes 3 points of cold damage, it winds up taking no fire damage and only 1 point of cold damage. If cast underwater, heat metal deals half damage and boils the surrounding water.
-  - Heat metal counters and dispels chill metal.
+  - **Saves**: Unattended nonmagical metal gets no save; magical metal gets a save, and attended items use the possessor's Will save bonus unless the item's own is higher.
+  - **Damage by Weight**: Creatures take full fire damage if their armor is affected or if holding, touching, wearing, or carrying metal weighing at least `1/5` of their body weight; otherwise (no metal armor and `< 1/5` body weight), they take minimum damage (`1` or `2` points).
+  - **Damage by Round**: Round 1 (Warm): `0` damage; Round 2 (Hot): `1d4`; Rounds 3–5 (Searing): `2d4`; Round 6 (Hot): `1d4`; Round 7 (Warm): `0` damage.
+  - **Cold & Underwater**: Cold intense enough to deal damage negates *heat metal* fire damage (and vice versa) point-for-point in the same round; underwater, deals half damage and boils surrounding water.
+  - **Counterspell**: Counters and dispels *chill metal*.
 
 ### Heatstroke
 - **Source**: *Spell Compendium*, p. 113

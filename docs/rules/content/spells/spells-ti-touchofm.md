@@ -45,9 +45,9 @@
 - **Target**: You
 - **Duration**: 1d4+1 rounds (apparent time); see text
 - **Mechanics**:
-  - This spell seems to make time cease to flow for everyone but you. In fact, you speed up so greatly that all other creatures seem frozen, though they are actually still moving at their normal speeds. You are free to act for 1d4+1 rounds of apparent time. Fire, cold, gas, and the like can still harm you. While the time stop is in effect, other creatures are invulnerable to your attacks and spells; you cannot target such creatures with any attack or spell. A spell that affects an area and has a duration longer than the remaining duration of the time stop (such as cloudkill) have their normal effects on other creatures once the time stop ends. Most spellcasters use the additional time to improve their defenses, summon allies, or flee from combat.
-  - You cannot move or harm items held, carried, or worn by a creature stuck in normal time, but you can affect any item that is not in another creature’s possession.
-  - You are undetectable while time stop lasts. You cannot enter an area protected by an antimagic field while under the effect of time stop.
+  - **Effect**: Caster acts freely for `1d4+1` rounds of apparent time while other creatures appear frozen (actually moving at normal speed); environmental hazards (fire, cold, gas, etc.) still harm the caster, and caster is undetectable while active.
+  - **Targeting & Restrictions**: Other creatures are invulnerable to caster's attacks and spells (cannot be targeted); cannot move or harm items held, carried, or worn by another creature (unattended items may be affected). Cannot enter an *antimagic field*.
+  - **Delayed Area Effects**: Area spells with duration longer than remaining *time stop* apparent rounds (e.g., *cloudkill*) take normal effect on other creatures once *time stop* ends.
 
 ### Tojanida Sight
 - **Source**: *Stormwrack*, p. 123
@@ -111,10 +111,10 @@
 - **Duration**: 10 min./level
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: No
 - **Mechanics**:
-  - This spell grants the creature touched the ability to speak and understand the language of any intelligent creature, whether it is a racial tongue or a regional dialect.
-  - The subject can speak only one language at a time, although it may be able to understand several languages. Tongues does not enable the subject to speak with creatures who don’t speak. The subject can make itself understood as far as its voice carries. This spell does not predispose any creature addressed toward the subject in any way.
-  - Tongues can be made permanent with a permanency spell.
-  - Arcane Material Component: A small clay model of a ziggurat, which shatters when the verbal component is pronounced.
+  - **Effect**: Grants touched creature the ability to speak and understand any intelligent creature's language (racial tongue or regional dialect); speaks only one language at a time (may understand several), understood as far as voice carries.
+  - **Limitations**: Does not enable speaking with creatures that do not speak; does not predispose listeners toward the subject.
+  - **Permanency**: May be made permanent with *permanency*.
+  - **Arcane Material Component**: A small clay model of a ziggurat (shatters when verbal component is pronounced).
 
 ### Tongue Serpents
 - **Source**: *Book of Vile Darkness*, p. 107
@@ -236,9 +236,8 @@
 - **Duration**: 1 round/level
 - **Saving Throw**: Fortitude negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You channel negative energy through your touch, fatiguing the target. You must succeed on a touch attack to strike a target. The subject is immediately fatigued for the spell’s duration.
-  - This spell has no effect on a creature that is already fatigued. Unlike with normal fatigue, the effect ends as soon as the spell’s duration expires.
-  - Material Component: A drop of sweat.
+  - **Effect**: Melee touch attack channels negative energy, immediately fatiguing target for the spell's duration (no effect if already fatigued; ends when duration expires).
+  - **Material Component**: A drop of sweat.
 
 ### Touch of Idiocy
 - **Source**: *Player's Handbook*, p. 294
@@ -250,8 +249,7 @@
 - **Duration**: 10 min./level
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
-  - With a touch, you reduce the target’s mental faculties. Your successful melee touch attack applies a 1d6 penalty to the target’s Intelligence, Wisdom, and Charisma scores. This penalty can’t reduce any of these scores below 1.
-  - This spell’s effect may make it impossible for the target to cast some or all of its spells, if the requisite ability score drops below the minimum required to cast spells of that level.
+  - **Effect**: Melee touch attack applies a `1d6` penalty to target's Intelligence, Wisdom, and Charisma scores (cannot reduce any score below `1`; may prevent casting spells requiring higher ability scores).
 
 ### Touch of Jorasco
 - **Source**: *Races of Eberron*, p. 190

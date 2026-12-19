@@ -7,8 +7,8 @@
 - **Target**: You
 - **Duration**: 1 min./level (D)
 - **Mechanics**:
-  - This spell increases your base land speed by 30 feet. (This adjustment is treated as an enhancement bonus.) There is no effect on other modes of movement, such as burrow, climb, fly, or swim. As with any effect that increases your speed, this spell affects your jumping distance (see the Jump skill, page 77).
-  - This spell need not be used as part of a retreat; the name of the spell merely hints at the typical wizard’s attitude toward combat.
+  - **Speed**: Increases the caster's base land speed by `+30` ft. (enhancement bonus; no effect on burrow, climb, fly, or swim speeds).
+  - **Jumping**: Increases jumping distance normally for increased land speed.
 
 ### Expeditious Retreat, Swift
 - **Source**: *Spell Compendium*, p. 85
@@ -58,11 +58,10 @@
 - **Duration**: Permanent until discharged (D)
 - **Saving Throw**: See text | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You trace these mystic runes upon a book, map, scroll, or similar object bearing written information. The runes detonate when read, dealing 6d6 points of force damage.
-  - Anyone next to the runes (close enough to read them) takes the full damage with no saving throw; any other creature within 10 feet of the runes is entitled to a Reflex save for half damage. The object on which the runes were written also takes full damage (no saving throw).
-  - You and any characters you specifically instruct can read the protected writing without triggering the runes. Likewise, you can remove the runes whenever desired. Another creature can remove them with a successful dispel magic or erase spell, but attempting to dispel or erase the runes and failing to do so triggers the explosion.
-  - Note: Magic traps such as explosive runes are hard to detect and disable. A rogue (only) can use the Search skill to find the runes and Disable Device to thwart them.
-  - The DC in each case is 25 + spell level, or 28 for explosive runes.
+  - **Placement & Trigger**: Runes traced on a book, map, scroll, or similar written object detonate when read, dealing `6d6` force damage.
+  - **Damage & Save**: Anyone next to the runes (close enough to read them) and the object itself take full damage with no saving throw; any other creature within `10` ft. gets a Reflex save for half damage.
+  - **Bypass & Removal**: The caster and specifically instructed characters can read the writing without triggering the runes, and the caster can remove them at will. Another creature can remove them with a successful *dispel magic* or *erase*, but failing the attempt triggers the explosion.
+  - **Trap Detection**: Only a rogue can use Search to find the runes and Disable Device to thwart them (`DC 25 + spell level`, or `DC 28` for *explosive runes*).
 
 ### Expose the Dead
 - **Source**: *Magic of Eberron*, p. 96
@@ -162,12 +161,14 @@
 - **Duration**: 1 round/three levels; see text
 - **Saving Throw**: Fortitude negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Each round, you may target a single living creature, striking it with waves of evil power. Depending on the target’s HD, this attack has as many as three effects.
-  - HD Effect 10 or more Sickened 5–9 Panicked, sickened 4 or less Comatose, panicked, sickened The effects are cumulative and concurrent.
-  - Sickened: Sudden pain and fever sweeps over the subject’s body. A sickened creature takes a –2 penalty on attack rolls, weapon damage rolls, saving throws, skill checks, and ability checks. A creature affected by this spell remains sickened for 10 minutes per caster level. The effects cannot be negated by a remove disease or heal spell, but a remove curse is effective.
-  - Panicked: The subject becomes panicked for 1d4 rounds. Even after the panic ends, the creature remains shaken for 10 minutes per caster level, and it automatically becomes panicked again if it comes within sight of you during that time. This is a fear effect.
-  - Comatose: The subject falls into a catatonic coma for 10 minutes per caster level. During this time, it cannot be awakened by any means short of dispelling the effect. This is not a sleep effect, and thus elves are not immune to it.
-  - The spell lasts for 1 round per three caster levels. You must spend a move action each round after the first to target a foe.
+  - **Targeting**: Caster targets one living creature per round (must spend a move action each round after the first to target a foe; duration `1 round/3 caster levels`).
+  - **HD Effects (Cumulative & Concurrent)**:
+    - **10 or more HD**: Sickened.
+    - **5–9 HD**: Panicked and sickened.
+    - **4 or fewer HD**: Comatose, panicked, and sickened.
+  - **Sickened**: Target takes `−2` penalty on attack rolls, weapon damage rolls, saving throws, skill checks, and ability checks for `10 min./caster level` (cannot be negated by *remove disease* or *heal*, but *remove curse* is effective).
+  - **Panicked**: Target is panicked for `1d4` rounds (fear effect), then remains shaken for `10 min./caster level` and automatically becomes panicked again if it comes within sight of the caster during that time.
+  - **Comatose**: Target falls into a catatonic coma for `10 min./caster level` and cannot be awakened short of dispelling the effect (not a sleep effect; elves are not immune).
 
 ### Eye of Power
 - **Source**: *Spell Compendium*, p. 87

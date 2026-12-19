@@ -108,17 +108,19 @@
 - **Components**: V
 - **Casting Time**: 10 minutes | **Range**: Personal
 - **Target**: You
-- **Duration**: Concentration You send your mind to another plane of existence (an Elemental Plane or some plane farther removed) in order to receive advice and information from powers there. (See the accompanying table for possible consequences and results of the attempt.) The powers reply in a language you understand, but they resent such contact and give only brief answers to your questions. (The DM answers all questions with “yes,” “no,” “maybe,” “never,” “irrelevant,” or some other one-word answer.) You must concentrate on maintaining the spell (a standard action) in order to ask questions at the rate of one per round. A question is answered by the power during the same round. For every two caster levels, you may ask one question.
+- **Duration**: Concentration
 - **Mechanics**:
-  - Contact with minds far removed from your home plane increases the probability that you will incur a decrease to Intelligence and Charisma, but the chance of the power knowing the answer, as well as the probability of the entity answering correctly, are likewise increased by moving to distant planes.
-  - Once the Outer Planes are reached, the power of the deity contacted determines the effects. (Random results obtained from the table are subject to DM
-  - Avoid Int/Cha True Don’t Random Plane Contacted Decrease Answer Know Lie Answer Elemental Plane DC 7/1 week 01–34 35–62 63–83 84–100 (appropriate) (DC 7/1 week) (01–68) (69–75) (76–98) (99–100) Positive/Negative Energy Plane DC 8/1 week 01–39 40–65 66–86 87–100 Astral Plane DC 9/1 week 01–44 45–67 68–88 89–100 Outer Plane, demideity DC 10/2 weeks 01–49 50–70 71–91 92–100 Outer Plane, lesser deity DC 12/3 weeks 01–60 61–75 76–95 96–100 Outer Plane, intermediate deity DC 14/4 weeks 01–73 74–81 82–98 99–100 Outer Plane, greater deity DC 16/5 weeks 01–88 89–90 91–99 100
-  - Avoid Int/Cha Decrease: You must succeed on an Intelligence check against this DC to avoid a decrease in Intelligence and Charisma. If the check fails, your Intelligence and Charisma scores each fall to 8 for the stated duration, and you become unable to cast arcane spells. If you lose Intelligence and Charisma, the effect strikes as soon as the first question is asked, and no answer is received. (The entries in parentheses are for questions that pertain to the appropriate Elemental Plane.)
-  - Results of a Successful Contact: The DM rolls d% for the result shown on the table:
-  - True Answer: You get a true, one-word answer. Questions that cannot be answered in this way are answered randomly.
-  - Don’t Know: The entity tells you that it doesn’t know.
-  - Lie: The entity intentionally lies to you.
-  - Random Answer: The entity tries to lie but doesn’t know the answer, so it makes one up. changes, the personalities of individual deities, and so on.) On rare occasions, this divination may be blocked by an act of certain deities or forces.
+  - **Contact & Questions**: Sends the caster's mind to an Elemental Plane or farther plane to ask 1 question per 2 caster levels (1/round while concentrating as a standard action); answers arrive the same round in a language the caster understands as one-word replies ("yes", "no", "maybe", "never", "irrelevant", etc.).
+  - **Int/Cha Decrease Check**: On asking the first question, the caster must succeed on an Intelligence check vs. the plane's DC or Int and Cha drop to `8` for the listed duration, preventing arcane spellcasting and yielding no answer.
+  - **Table (Plane | Int Check DC / Duration | True Answer | Don't Know | Lie | Random Answer)**:
+    - Elemental Plane: DC 7 / 1 week | 01–34 | 35–62 | 63–83 | 84–100 (appropriate plane: DC 7 / 1 week | 01–68 | 69–75 | 76–98 | 99–100)
+    - Positive/Negative Energy Plane: DC 8 / 1 week | 01–39 | 40–65 | 66–86 | 87–100
+    - Astral Plane: DC 9 / 1 week | 01–44 | 45–67 | 68–88 | 89–100
+    - Outer Plane, demideity: DC 10 / 2 weeks | 01–49 | 50–70 | 71–91 | 92–100
+    - Outer Plane, lesser deity: DC 12 / 3 weeks | 01–60 | 61–75 | 76–95 | 96–100
+    - Outer Plane, intermediate deity: DC 14 / 4 weeks | 01–73 | 74–81 | 82–98 | 99–100
+    - Outer Plane, greater deity: DC 16 / 5 weeks | 01–88 | 89–90 | 91–99 | 100
+  - **Result Types**: `True Answer` gives a true one-word answer (non-binary/unanswerable questions get random answers); `Don't Know` admits ignorance; `Lie` intentionally lies; `Random Answer` fabricates an answer when ignorant. Results may vary at DM discretion or be blocked by deities/forces.
 
 ### Contagion
 - **Source**: *Player's Handbook*, p. 213
@@ -130,9 +132,15 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: Fortitude negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - The subject contracts a disease selected from the table below, which strikes immediately (no incubation period). The DC noted is for the subsequent saves (use contagion’s normal save DC for the initial saving throw).
-  - Disease DC Damage 1d4 Str1 Blinding sickness 16 Cackle fever 16 1d6 Wis Filth fever 12 1d3 Dex and 1d3 Con Mindfire 12 1d4 Int Red ache 15 1d6 Str Shakes 13 1d8 Dex Slimy doom 14 1d4 Con 1 Each time a victim takes 2 or more points of Strength damage from blinding sickness, he or she must make another Fortitude save (using the disease’s save DC) or be permanently blinded.
-  - See the Dungeon Master’s Guide for descriptions of each disease, as well as for the general effects of disease.
+  - **Effect**: Subject immediately contracts a chosen disease (no incubation period; initial save uses *contagion*'s save DC, subsequent saves use the disease's DC; see DMG for disease rules).
+  - **Diseases (DC | Damage)**:
+    - Blinding sickness: DC 16 | `1d4` Str (taking 2+ Str damage forces another DC 16 Fort save or permanent blindness)
+    - Cackle fever: DC 16 | `1d6` Wis
+    - Filth fever: DC 12 | `1d3` Dex and `1d3` Con
+    - Mindfire: DC 12 | `1d4` Int
+    - Red ache: DC 15 | `1d6` Str
+    - Shakes: DC 13 | `1d8` Dex
+    - Slimy doom: DC 14 | `1d4` Con
 
 ### Contagion, Mass
 - **Source**: *Spell Compendium*, p. 51
@@ -175,14 +183,15 @@
 - **Components**: V, S, M, F
 - **Casting Time**: At least 10 minutes; see text | **Range**: Personal
 - **Target**: You
-- **Duration**: One day/level (D) or until discharged You can place another spell upon your person so that it comes into effect under some condition you dictate when casting contingency. The contingency spell and the companion spell are cast at the same time.
+- **Duration**: One day/level (D) or until discharged
 - **Mechanics**:
-  - The 10-minute casting time is the minimum total for both castings; if the companion spell has a casting time longer than 10 minutes, use that instead.
-  - The spell to be brought into effect by the contingency must be one that affects your person (feather fall, levitate, fly, teleport, and so forth) and be of a spell level no higher than one-third your caster level (rounded down, maximum 6th level).
-  - The conditions needed to bring the spell into effect must be clear, although they can be general. For example, a contingency cast with water breathing might pre-scribe that any time you are plunged into or otherwise engulfed in water or similar liquid, the water breathing spell instantly comes into effect. Or a contingency could bring a feather fall spell into effect any time you fall more than 4 feet. In all cases, the contingency immediately brings into effect the companion spell, the latter being “cast” instantaneously when the prescribed circumstances occur. If complicated or convoluted conditions are prescribed, the whole spell combination (contingency and the companion magic) may fail when called on. The companion spell occurs based solely on the stated conditions, regardless of whether you want it to.
-  - You can use only one contingency spell at a time; if a second is cast, the first one (if still active) is dispelled.
-  - Material Component: That of the companion spell, plus quicksilver and an eyelash of an ogre mage, rakshasa, or similar spell-using creature.
-  - Focus: A statuette of you carved from elephant ivory and decorated with gems (worth at least 1,500 gp). You must carry the focus for the contingency to work.
+  - **Effect**: Places a companion spell upon the caster's person, cast at the same time as *contingency*, to take effect instantaneously when a prescribed trigger condition occurs.
+  - **Casting Time**: Minimum 10 minutes total for both spells (uses the companion spell's casting time if longer than 10 minutes).
+  - **Companion Spell Limits**: Must affect the caster's person (e.g., *feather fall*, *levitate*, *fly*, *teleport*) and have a spell level no higher than `floor(CL / 3)` (max 6th level).
+  - **Trigger Condition**: Must be clear (though it may be general); complicated or convoluted conditions may cause both spells to fail when triggered. Triggers automatically based solely on the stated conditions regardless of caster intent.
+  - **Limit**: Only one *contingency* may be active on the caster at a time; casting a second dispels the first.
+  - **Material Component**: Companion spell's material components, plus quicksilver and an eyelash of an ogre mage, rakshasa, or similar spell-using creature.
+  - **Focus**: A statuette of the caster carved from elephant ivory and decorated with gems (worth at least 1,500 gp); must be carried by the caster for *contingency* to function.
 
 ### Contingent Energy Resistance
 - **Source**: *Spell Compendium*, p. 52
@@ -220,9 +229,9 @@
 - **Duration**: Permanent
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - A flame, equivalent in brightness to a torch, springs forth from an object that you touch. The effect looks like a regular flame, but it creates no heat and doesn’t use oxygen. A continual flame can be covered and hidden but not smothered or quenched.
-  - Light spells counter and dispel darkness spells of an equal or lower level.
-  - Material Component: You sprinkle ruby dust (worth 50 gp) on the item that is to carry the flame.
+  - **Effect**: Creates a heatless, oxygen-free flame as bright as a torch on the touched object; can be covered and hidden, but not smothered or quenched.
+  - **Counter/Dispel**: As a `[Light]` spell, counters and dispels `[Darkness]` spells of equal or lower level.
+  - **Material Component**: Ruby dust worth 50 gp sprinkled on the target object.
 
 ### Control Currents
 - **Source**: *Stormwrack*, p. 114
@@ -283,6 +292,6 @@
 - **Duration**: 1 min./level
 - **Saving Throw**: Will negates | **Spell Resistance**: No
 - **Mechanics**:
-  - This spell enables you to control the actions of one or more plant creatures for a short period of time. You command the creatures by voice and they understand you, no matter what language you speak.
-  - Even if vocal communication is impossible (in the area of a silence spell, for instance), the controlled plants do not attack you. At the end of the spell, the subjects revert to their normal behavior.
-  - Suicidal or self-destructive commands are simply ignored.
+  - **Control**: Enables the caster to command targeted plant creatures by voice; they understand regardless of language.
+  - **Restrictions**: Controlled plants do not attack the caster even if vocal communication is impossible (e.g., inside *silence*); suicidal or self-destructive commands are ignored.
+  - **Expiration**: Subjects revert to normal behavior when the spell ends.

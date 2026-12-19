@@ -60,9 +60,9 @@
 - **Duration**: Instantaneous (1 round); see text
 - **Saving Throw**: Will partial; see text | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You channel lawful power to smite enemies. The power takes the form of a three-dimensional grid of energy. Only chaotic and neutral (not lawful) creatures are harmed by the spell.
-  - The spell deals 1d8 points of damage per two caster levels (maximum 5d8) to chaotic creatures (or 1d6 points of damage per caster level, maximum 10d6, to chaotic outsiders) and causes them to be dazed for 1 round. A successful Will save reduces the damage to half and negates the daze effect.
-  - The spell deals only half damage to creatures who are neither chaotic nor lawful, and they are not dazed. They can reduce the damage in half again (down to one-quarter of the roll) with a successful Will save.
+  - **Targets**: Harms only chaotic and neutral (not lawful) creatures; lawful creatures are unaffected.
+  - **Chaotic Creatures**: Deals `1d8` damage per `2` caster levels (max `5d8`), or `1d6` damage per caster level (max `10d6`) to chaotic outsiders, and dazes them for `1` round; successful Will save halves damage and negates daze.
+  - **Neutral Creatures**: Deals half damage and does not daze; successful Will save halves damage again (to `1/4` total).
 
 ### Otiluke's Dispelling Screen
 - **Source**: *Complete Arcane*, p. 116
@@ -89,11 +89,10 @@
 - **Duration**: Instantaneous or 1 round/level; see text
 - **Saving Throw**: Reflex half; see text | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Otiluke’s freezing sphere creates a frigid globe of cold energy that streaks from your fingertips to the location you select, where it explodes in a 10-foot-radius burst, dealing 1d6 points of cold damage per caster level (maximum 15d6) to each creature in the area. An elemental (water) creature instead takes 1d8 points of cold damage per caster level (maximum 15d8).
-  - If the freezing sphere strikes a body of water or a liquid that is principally water (not including water-based creatures), it freezes the liquid to a depth of 6 inches over an area equal to 100 square feet (a 10-foot square) per caster level (maximum 1,500 square feet). This ice lasts for 1 round per caster level. Creatures that were swimming on the surface of frozen water become trapped in the ice. Attempting to break free is a full-round action. A trapped creature must make a DC 25 Strength check or a DC 25 Escape Artist check to do so.
-  - You can refrain from firing the globe after completing the spell, if you wish.
-  - Treat this as a touch spell for which you are holding the charge (see page 176). You can hold the charge for as long as 1 round per level, at the end of which time the freezing sphere bursts centered on you (and you receive no saving throw to resist its effect). Firing the globe in a later round is a standard action.
-  - Focus: A small crystal sphere.
+  - **Burst**: Globe explodes in a `10-ft.-radius` burst dealing `1d6` cold damage per caster level (max `15d6`), or `1d8` cold damage per caster level (max `15d8`) to water elementals (Reflex half).
+  - **Water Freezing**: Striking water (or mostly-water liquid, not water-based creatures) freezes it `6 inches` deep over `100 sq. ft.` (`10-ft.` square) per caster level (max `1,500 sq. ft.`) for `1 round/level`; swimming surface creatures are trapped (full-round action and `DC 25` Strength or `DC 25` Escape Artist check to break free).
+  - **Holding Charge**: May hold the globe as a touch spell for up to `1 round/level` and fire it in a later round as a standard action; if held until duration expires, it bursts centered on the caster (no save for the caster).
+  - **Focus**: Small crystal sphere.
 
 ### Otiluke's Greater Dispelling Screen
 - **Source**: *Complete Arcane*, p. 117
@@ -132,9 +131,9 @@
 - **Duration**: 1 min./level (D)
 - **Saving Throw**: Reflex negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - A globe of shimmering force encloses a creature, provided the creature is small enough to fit within the diameter of the sphere. The sphere contains its subject for the spell’s duration. The sphere is not subject to damage of any sort except from a rod of cancellation, a rod of negation, a disintegrate spell, or a targeted dispel magic spell. These effects destroy the sphere without harm to the subject. Nothing can pass through the sphere, inside or out, though the subject can breathe normally.
-  - The subject may struggle, but the sphere cannot be physically moved either by people outside it or by the struggles of those within.
-  - Material Component: A hemispherical piece of clear crystal and a matching hemispherical piece of gum arabic.
+  - **Effect**: Encloses a creature small enough to fit inside a `1-ft.-diameter/level` shimmering force sphere for the duration (subject can breathe normally; nothing can pass through inside or out).
+  - **Immobility & Destruction**: Cannot be physically moved from inside or outside; immune to all damage except *rod of cancellation*, *rod of negation*, *disintegrate*, or targeted *dispel magic* (which destroy it without harming the subject).
+  - **Material Component**: Hemispherical piece of clear crystal and matching hemispherical piece of gum arabic.
 
 ### Otiluke's Telekinetic Sphere
 - **Source**: *Player's Handbook*, p. 259
@@ -146,11 +145,9 @@
 - **Duration**: 1 min./level (D)
 - **Saving Throw**: Reflex negates (object) | **Spell Resistance**: Yes (object)
 - **Mechanics**:
-  - This spell functions like Otiluke’s resilient sphere, with the addition that the creatures or objects inside the globe are nearly weightless. Anything contained within an Otiluke’s telekinetic sphere weighs only one-sixteenth of its normal weight. You can telekinetically lift anything in the sphere that normally weighs 5,000 pounds or less. The telekinetic control extends from you out to medium range (100 feet + 10 feet per caster level) after the sphere has succeeded in encapsulating its contents.
-  - You can move objects or creatures in the sphere that weigh a total of 5,000 pounds or less by concentrating on the sphere. You can begin moving a sphere in the round after casting the spell. If you concentrate on doing so (a standard action), you can move the sphere as much as 30 feet in a round. If you cease concentrating, the sphere does not move in that round (if on a level surface) or descends at its falling rate (if aloft) until it reaches a level surface, or the spell’s duration expires, or you begin concentrating again. If you cease concentrating (voluntarily or due to failing a Concentration check), you can resume concentrating on your next turn or any later turn during the spell’s duration.
-  - The sphere falls at a rate of only 60 feet per round, which is not fast enough to cause damage to the contents of the sphere.
-  - You can move the sphere telekinetically even if you are in it.
-  - Material Component: A hemispherical piece of clear crystal, a matching hemispherical piece of gum arabic, and a pair of small bar magnets.
+  - **Effect**: Functions like *Otiluke's resilient sphere*, except enclosed creatures/objects weigh `1/16` normal weight; caster can telekinetically lift/move contents totaling `<= 5,000 lb.` (even if caster is inside) within medium range (`100 ft. + 10 ft./level`).
+  - **Movement & Falling**: Starting the round after casting, concentrating (standard action) moves the sphere up to `30 ft./round`; ceasing concentration stops it (if on a level surface) or lets it fall at `60 ft./round` (too slow to damage contents; caster may resume concentrating on any later turn).
+  - **Material Component**: Hemispherical piece of clear crystal, matching hemispherical piece of gum arabic, and a pair of small bar magnets.
 
 ### Otto's Imperative Ambulation
 - **Source**: *Complete Mage*, p. 112
@@ -175,7 +172,7 @@
 - **Duration**: 1d4+1 rounds
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
-  - The subject feels an undeniable urge to dance and begins doing so, complete with foot shuffling and tapping. The spell effect makes it impossible for the subject to do anything other than caper and prance in place. The effect imposes a –4 penalty to Armor Class and a –10 penalty on Reflex saves, and it negates any AC bonus granted by a shield the target holds. The dancing subject provokes attacks of opportunity each round on its turn.
+  - **Effect**: Target can do nothing but caper and prance in place; suffers `-4` AC, `-10` Reflex saves, loses any shield AC bonus, and provokes attacks of opportunity each round on its turn.
 
 ### Otto's Resistible Dance
 - **Source**: *Song and Silence*, p. 94
@@ -212,7 +209,8 @@
 - **Target**: You
 - **Duration**: 1 hour/level
 - **Mechanics**:
-  - This spell functions like a fly spell, except you can fly at a speed of 40 feet (30 feet if wearing medium or heavy armor, or if carrying a medium or heavy load) with average maneuverability. When using this spell for long-distance movement, you can hustle without taking nonlethal damage (a forced march still requires Constitution checks). This means you can cover 64 miles in an eight-hour period of flight (or 48 miles at a speed of 30 feet). See page 164 for more on overland movement.
+  - **Flight**: Functions like *fly*, except fly speed is `40 ft.` (`30 ft.` in medium/heavy armor or medium/heavy load) with average maneuverability.
+  - **Overland Travel**: Caster can hustle during long-distance flight without taking nonlethal damage (`64 miles` per `8` hours at `40 ft.`, or `48 miles` at `30 ft.`; forced march still requires Constitution checks).
 
 ### Overwhelm
 - **Source**: *Player's Handbook II*, p. 120
@@ -261,9 +259,8 @@
 - **Duration**: 1 min./level
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes
 - **Mechanics**:
-  - The transmuted creature becomes wiser.
-  - The spell grants a +4 enhancement bonus to Wisdom, adding the usual benefit to Wisdom-related skills. Clerics, druids, paladins, and rangers (and other Wisdombased spellcasters) who receive owl’s wisdom do not gain any additional bonus spells for the increased Wisdom, but the save DCs for their spells increase.
-  - Arcane Material Component: A few feathers, or a pinch of droppings, from an owl.
+  - **Bonus**: Grants `+4` enhancement bonus to Wisdom (improves Wisdom-related skills and spell save DCs, but does not grant bonus spells to Wisdom-based spellcasters).
+  - **Arcane Material Component**: A few feathers or a pinch of droppings from an owl.
 
 ### Owl's Wisdom, Mass
 - **Source**: *Player's Handbook*, p. 259

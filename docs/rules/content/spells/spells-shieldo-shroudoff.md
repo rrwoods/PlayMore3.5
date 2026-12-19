@@ -8,8 +8,8 @@
 - **Duration**: 1 min./level
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - This spell creates a shimmering, magical field around the touched creature that averts attacks. The spell grants the subject a +2 deflection bonus to AC, with an additional +1 to the bonus for every six levels you have (maximum +5 deflection bonus at 18th level).
-  - Material Component: A small parchment with a bit of holy text written upon it.
+  - **Bonus**: Subject gains a `+2` deflection bonus to AC, plus `+1` per `6` caster levels (max `+5` at `18th` level).
+  - **Material Component**: Small parchment with a bit of holy text written upon it.
 
 ### Shield of Faith, Legion's
 - **Source**: *Eberron Campaign Setting*, p. 115
@@ -54,12 +54,10 @@
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: See text | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - A dim, blue glow surrounds the subjects, protecting them from attacks, granting them resistance to spells cast by chaotic creatures, and slowing chaotic creatures when they strike the subjects. This abjuration has four effects.
-  - First, each warded creature gains a +4 deflection bonus to AC and a +4 resistance bonus on saves. Unlike protection from chaos, this benefit applies against all attacks, not just against attacks by chaotic creatures.
-  - Second, a warded creature gains spell resistance 25 against chaotic spells and spells cast by chaotic creatures.
-  - Third, the abjuration blocks possession and mental influence, just as protection from chaos does.
-  - Finally, if a chaotic creature succeeds on a melee attack against a warded creature, the attacker is slowed (Will save ne gates, as the slow spell, but against shield of law’s save DC).
-  - Focus: A tiny reliquary containing some sacred relic, such as a scrap of parchment from a lawful text. The reliquary costs at least 500 gp.
+  - **Bonuses**: Each warded creature gains a `+4` deflection bonus to AC and a `+4` resistance bonus on saves (applies against all attacks, not only chaotic ones), plus `SR 25` against chaotic spells and spells cast by chaotic creatures.
+  - **Mental Control & Possession**: Blocks possession and mental influence as *protection from chaos*.
+  - **Retaliation**: Any chaotic creature hitting a warded creature with a melee attack is slowed (as *slow*, Will negates at *shield of law*'s save DC).
+  - **Focus**: Tiny reliquary containing a sacred relic (e.g., scrap of parchment from a lawful text) worth at least `500` gp.
 
 ### Shield of the Archons
 - **Source**: *Book of Exalted Deeds*, p. 107
@@ -94,9 +92,9 @@
 - **Duration**: 1 hour/level (D)
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - This spell wards the subject and creates a mystic connection between you and the subject so that some of its wounds are transferred to you. The subject gains a +1 deflection bonus to AC and a +1 resistance bonus on saves. Additionally, the subject takes only half damage from all wounds and attacks (including that dealt by special abilities) that deal hit point damage. The amount of damage not taken by the warded creature is taken by you. Forms of harm that do not involve hit points, such as charm effects, temporary ability damage, level draining, and death effects, are not affected. If the sub-ject suf fers a reduction of hit points from a low ered Constitution score, the reduction is not split with you because it is not hit point damage. When the spell ends, sub sequent damage is no longer divided be tween the subject and you, but damage al ready split is not reassigned to the subject.
-  - If you and the subject of the spell move out of range of each other, the spell ends.
-  - Focus: A pair of platinum rings (worth at least 50 gp each) worn by both you and the warded creature.
+  - **Bonuses & Split Damage**: Subject gains `+1` deflection bonus to AC and `+1` resistance bonus on saves, and takes only half damage from all wounds and attacks (including special abilities) that deal hp damage; the caster takes the remaining half.
+  - **Exclusions & Expiration**: Does not split non-hp harm (charm effects, temporary ability damage, level drain, death effects, or hp loss from lowered Con); when the spell ends, subsequent damage is not split and already-split damage is not reassigned. Ends if caster and subject move out of range of each other.
+  - **Focus**: Pair of platinum rings (worth at least `50` gp each) worn by both the caster and the warded creature.
 
 ### Shifter Prowess
 - **Source**: *Races of Eberron*, p. 190
@@ -133,8 +131,8 @@
 - **Duration**: 1 min./level
 - **Saving Throw**: Will negates (object) | **Spell Resistance**: Yes (object)
 - **Mechanics**:
-  - Your own nonmagical club or quarterstaff becomes a weapon with a +1 en hancement bonus on attack and damage rolls.
-  - (A quarterstaff gains this enhancement for both ends of the weapon.) It deals damage as if it were two size categories larger (a Small club or quarterstaff so transmuted deals 1d8 points of damage, a Medium 2d6, and a Large 3d6), +1 for its enhancement bonus. These ef fects only occur when the weapon is wielded by you. If you do not wield it, the weapon behaves as if unaffected by this spell.
+  - **Effect**: Caster's own nonmagical oak club or quarterstaff gains a `+1` enhancement bonus on attack and damage rolls (applies to both ends of a quarterstaff) and deals damage as if two size categories larger (`1d8` Small, `2d6` Medium, `3d6` Large, plus `+1` enhancement).
+  - **Wielder Restriction**: Effects apply only while wielded by the caster; otherwise behaves as an unaffected weapon.
 
 ### Shivering Touch
 - **Source**: *Frostburn*, p. 104
@@ -183,7 +181,7 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Your successful melee touch attack deals 1d6 points of electricity damage per caster level (maximum 5d6). When delivering the jolt, you gain a +3 bonus on attack rolls if the opponent is wearing metal armor (or made out of metal, carrying a lot of metal, or the like).
+  - **Attack & Damage**: Successful melee touch attack deals `1d6` electricity damage per caster level (max `5d6`), with a `+3` bonus on the attack roll if the target wears metal armor, is made of metal, or carries a lot of metal.
 
 ### Shocking Spark
 - **Source**: *Dragonlance Campaign Setting*, p. 110
@@ -219,9 +217,9 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: Fortitude partial or Reflex negates (object); see text | **Spell Resistance**: Yes (object)
 - **Mechanics**:
-  - You emit an ear-splitting yell that deafens and damages creatures in its path. Any creature within the area is deafened for 2d6 rounds and takes 5d6 points of sonic damage. A successful save negates the deafness and reduces the damage by half.
-  - Any exposed brittle or crystalline object or crystalline creature takes 1d6 points of sonic damage per caster level (maximum 15d6). An affected creature is allowed a Fortitude save to reduce the damage by half, and a creature holding fragile objects can negate damage to them with a successful Reflex save.
-  - A shout spell cannot penetrate a silence spell.
+  - **Creatures**: Deals `5d6` sonic damage and deafens for `2d6` rounds (Fortitude save halves damage and negates deafness).
+  - **Brittle/Crystalline Targets**: Exposed brittle or crystalline objects or crystalline creatures take `1d6` sonic damage per caster level (max `15d6`; crystalline creature gets Fortitude half; creature holding fragile objects gets Reflex negates for those objects).
+  - **Restriction**: Cannot penetrate a *silence* spell.
 
 ### Shout, Greater
 - **Source**: *Player's Handbook*, p. 279
@@ -257,9 +255,9 @@
 - **Duration**: One day/level; see text
 - **Saving Throw**: Will negates (object) | **Spell Resistance**: Yes (object)
 - **Mechanics**:
-  - You are able to shrink one nonmagical item (if it is within the size limit) to 1/16 of its normal size in each dimension (to about 1/4,000 the original volume and mass). This change effectively reduces the object’s size by four categories (for instance, from Large to Diminutive). Optionally, you can also change its nowshrunken composition to a clothlike one.
-  - Objects changed by a shrink item spell can be returned to normal composition and size merely by tossing them onto any solid surface or by a word of command from the original caster. Even a burning fire and its fuel can be shrunk by this spell. Restoring the shrunken object to its normal size and composition ends the spell.
-  - Shrink item can be made permanent with a permanency spell, in which case the affected object can be shrunk and ex-panded an indefinite number of times, but only by the original caster.
+  - **Shrinking**: Shrinks one nonmagical item (within `2 cu. ft./level`) to `1/16` normal size in each dimension (`~1/4,000` volume and mass; reduces size by `4` categories, e.g., Large to Diminutive); optionally changes its shrunken composition to clothlike. Even a burning fire and its fuel can be shrunk.
+  - **Restoration**: Restored to normal size and composition (ending the spell) by tossing onto any solid surface or by a word of command from the original caster.
+  - **Permanency**: Can be made permanent with *permanency*, allowing the original caster (only) to shrink and expand the object indefinitely.
 
 ### Shriveling
 - **Source**: *Book of Vile Darkness*, p. 102

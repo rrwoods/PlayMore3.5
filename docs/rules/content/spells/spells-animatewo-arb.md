@@ -123,10 +123,10 @@
 - **Duration**: 10 min./level (D)
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You bring into being a mobile, hemispherical energy field that prevents the entrance of most types of living creatures.
-  - The effect hedges out animals, aberrations, dragons, fey, giants, humanoids, magical beasts, monstrous humanoids, oozes, plants, and vermin, but not constructs, elementals, outsiders, or undead.
-  - See the Monster Manual for more about creature types.
-  - This spell may be used only defensively, not aggressively. Forcing an abjuration barrier against creatures that the spell keeps at bay collapses the barrier (see Abjuration, page 172).
+  - **Effect**: Creates a mobile, hemispherical energy field that prevents the entrance of most living creature types.
+  - **Hedged Out**: Animals, aberrations, dragons, fey, giants, humanoids, magical beasts, monstrous humanoids, oozes, plants, and vermin.
+  - **Not Hedged Out**: Constructs, elementals, outsiders, and undead.
+  - **Defensive Use**: Forcing the abjuration barrier against creatures kept at bay collapses the barrier (*PH* 172).
 
 ### Antimagic Aura
 - **Source**: *Magic of Faerûn*, p. 77
@@ -148,16 +148,11 @@
 - **Duration**: 10 min./level (D)
 - **Saving Throw**: None | **Spell Resistance**: See text
 - **Mechanics**:
-  - An invisible barrier surrounds you and moves with you. The space within this barrier is impervious to most magical effects, including spells, spell-like abilities, and supernatural abilities. Likewise, it prevents the functioning of any magic items or spells within its confines.
-  - An antimagic field suppresses any spell or magical effect used within, brought into, or cast into the area, but does not dispel it. A hasted creature, for example, is not hasted while inside the field, but the spell resumes functioning when the creature leaves the field. Time spent within an antimagic field counts against the suppressed spell’s duration.
-  - Summoned creatures of any type and incorporeal undead wink out if they enter an antimagic field. They reappear in the same spot once the field goes away. Time spent winked out counts normally against the duration of the conjuration that is maintaining the creature.
-    - If you cast antimagic field in an area occupied by a summoned creature that has spell resistance, you must make a caster level check (1d20 + caster level) against the creature’s spell resistance to make it wink out. (The effects of instantaneous conjurations, such as create water, are not affected by an antimagic field because the conjuration itself is no longer in effect, only its result.) A normal creature (a normally encountered griffon rather than a conjured one, for instance) can enter the area, as can normal missiles.
-    - Furthermore, while a magic sword does not function magically within the area, it is still a sword (and a masterwork sword at that). The spell has no effect on golems and other constructs that are imbued with magic during their creation process and are thereafter self-supporting (unless they have been summoned, in which case they are treated like any other summoned creatures).
-    - Elementals, corporeal undead, and outsiders are likewise unaffected unless summoned.
-  - These creatures’ spell-like or supernatural abilities, however, may be temporarily nullified by the field.
-  - Dispel magic does not remove the field.
-  - Two or more antimagic fields sharing any of the same space have no effect on each other. Certain spells, such as wall of force, prismatic sphere, and prismatic wall, remain unaffected by antimagic field (see the individual spell descriptions). Artifacts and deities are unaffected by mortal magic such as this. (See the Dungeon Master’s Guide for more about artifacts.) Should a creature be larger than the area enclosed by the barrier, any part of it that lies outside the barrier is unaffected by the field.
-  - Arcane Material Component: A pinch of powdered iron or iron filings.
+  - **Suppression**: Invisible barrier moves with the caster and suppresses (without dispelling) any spell, SLA, supernatural ability, or magic item used within, brought into, or cast into the area; suppressed duration still elapses, and effects resume upon leaving.
+  - **Summoned Creatures & Incorporeal Undead**: Wink out upon entering and reappear in the same spot when the field leaves (time spent winked out counts against maintaining duration). Casting over an occupied summoned creature with SR requires a CL check (`1d20 + CL`) vs. SR to make it wink out.
+  - **Unaffected**: Instantaneous conjuration results (e.g., *create water*); normal creatures and normal missiles; non-magical properties of magic items (e.g., a magic sword functions as a masterwork sword); golems and self-supporting constructs (unless summoned); elementals, corporeal undead, and outsiders (unless summoned, though their SLAs/Su abilities are nullified); artifacts and deities; parts of creatures larger than the barrier lying outside it; and specific spells (*wall of force*, *prismatic sphere*, *prismatic wall*).
+  - **Interactions**: *Dispel magic* does not remove the field; overlapping *antimagic fields* have no effect on each other.
+  - **Arcane Material Component**: A pinch of powdered iron or iron filings.
 
 ### Antimagic Ray
 - **Source**: *Spell Compendium*, p. 14
@@ -184,12 +179,11 @@
 - **Duration**: 2 hours/level (D)
 - **Saving Throw**: Will partial | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You cause an object or location to emanate magical vibrations that repel either a specific kind of intelligent creature or creatures of a particular alignment, as defined by you. The kind of creature to be affected must be named specifically—for example, red dragons, hill giants, wererats, lammasus, cloakers, or vampires. A creature subtype (such as goblinoid) is not specific enough. Likewise, the specific alignment to be repelled must be named—for example, chaotic evil, chaotic good, lawful neutral, or neutral.
-  - Creatures of the designated kind or alignment feel an overpowering urge to leave the area or to avoid the affected item.
-  - A compulsion forces them to abandon the area or item, shunning it and never willingly returning to it while the spell is in effect. A creature that makes a successful saving throw can stay in the area or touch the item but feels uncomfortable doing so.
-  - This distracting discomfort reduces the creature’s Dexterity score by 4 points.
-  - Antipathy counters and dispels sympathy.
-  - Arcane Material Component: A lump of alum soaked in vinegar.
+  - **Targeting**: Affected object or location emanates vibrations repelling either one specifically named kind of intelligent creature (e.g., red dragons, hill giants, wererats, lammasus, cloakers, vampires; subtypes like "goblinoid" are not specific enough) or one specific alignment (e.g., chaotic evil, neutral).
+  - **Failed Save**: Compulsion forces designated creatures to abandon the area or avoid the item, shunning it and never willingly returning while active.
+  - **Successful Save**: Creature may stay in the area or touch the item, but takes a `-4` penalty to Dexterity from distracting discomfort.
+  - **Counters/Dispels**: *Sympathy*.
+  - **Arcane Material Component**: A lump of alum soaked in vinegar.
 
 ### Antiplant Shell
 - **Source**: *Player's Handbook*, p. 200
@@ -201,7 +195,8 @@
 - **Duration**: 10 min./level (D)
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
-  - The antiplant shell spell creates an invisible, mobile barrier that keeps all creatures within the shell protected from attacks by plant creatures or animated plants. As with many abjuration spells, forcing the barrier against creatures that the spell keeps at bay strains and collapses the field (see Abjuration, page 172).
+  - **Effect**: Creates an invisible, mobile barrier protecting all creatures inside from attacks by plant creatures or animated plants.
+  - **Defensive Use**: Forcing the barrier against creatures kept at bay strains and collapses the field (*PH* 172).
 
 ### Anyspell
 - **Source**: *Spell Compendium*, p. 14

@@ -54,10 +54,10 @@
 - **Duration**: Concentration + 1 round/level
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
-  - An immobile, blazing curtain of shimmering violet fire springs into existence. One side of the wall, selected by you, sends forth waves of heat, dealing 2d4 points of fire damage to creatures within 10 feet and 1d4 points of fire damage to those past 10 feet but within 20 feet. The wall deals this damage when it appears and on your turn each round to all creatures in the area. In addition, the wall deals 2d6 points of fire damage +1 point of fire damage per caster level (maximum +20) to any creature passing through it. The wall deals double damage to undead creatures.
-  - If you evoke the wall so that it appears where creatures are, each creature takes damage as if passing through the wall.
-  - If any 5-foot length of wall takes 20 points of cold damage or more in 1 round, that length goes out. (Do not divide cold damage by 4, as normal for objects.) Wall of fire can be made permanent with a permanency spell. A permanent wall of fire that is extinguished by cold damage becomes inactive for 10 minutes, then reforms at normal strength.
-  - Arcane Material Component: A small piece of phosphorus.
+  - **Heat Aura**: One caster-selected side radiates heat, dealing `2d4` fire damage to creatures within `10` ft. and `1d4` fire damage to creatures past `10` ft. and within `20` ft. (dealt on appearance and each round on the caster's turn).
+  - **Passage**: Deals `2d6 + 1/caster level` fire damage (max `+20`) to any creature passing through or occupying the wall's space when evoked; deals double damage to undead creatures.
+  - **Extinguishing & Permanency**: Dealing `20` or more cold damage in `1` round to any `5-ft.` length extinguishes that length (do not divide cold damage by `4` as normal for objects). Can be made permanent with *permanency* (extinguished segments become inactive for `10` minutes, then reform at normal strength).
+  - **Arcane Material Component**: A small piece of phosphorus.
 
 ### Wall of Force
 - **Source**: *Player's Handbook*, p. 298
@@ -69,12 +69,11 @@
 - **Duration**: 1 round /level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - A wall of force spell creates an invisible wall of force. The wall cannot move, it is immune to damage of all kinds, and it is unaffected by most spells, including dispel magic. However, disintegrate immediately destroys it, as does a rod of cancellation, a sphere of annihilation, or a Mordenkainen’s disjunction spell. Breath weapons and spells cannot pass through the wall in either direction, although dimension door, teleport, and similar effects can bypass the barrier. It blocks ethereal creatures as well as material ones (though ethereal creatures can usually get around the wall by floating under or over it through material floors and ceilings).
-  - Gaze attacks can operate through a wall of force.
-  - The caster can form the wall into a flat, vertical plane whose area is up to one 10-foot square per level. The wall must be continuous and unbroken when formed.
-  - If its surface is broken by any object or creature, the spell fails.
-  - Wall of force can be made permanent with a permanency spell.
-  - Material Component: A pinch of powder made from a clear gem.
+  - **Shape & Placement**: Flat, vertical plane up to `1` `10-ft.` square per caster level; must be continuous and unbroken when formed (spell fails if its surface is broken by any object or creature).
+  - **Durability**: Invisible and immobile; immune to damage of all kinds and unaffected by most spells (including *dispel magic*); destroyed immediately by *disintegrate*, *rod of cancellation*, *sphere of annihilation*, or *Mordenkainen's disjunction*.
+  - **Blocking**: Blocks breath weapons, spells in either direction, and material and ethereal creatures (ethereal creatures can usually go around via material floors/ceilings); bypassed by *dimension door*, *teleport*, and similar effects; gaze attacks operate through it normally.
+  - **Permanency**: Can be made permanent with *permanency*.
+  - **Material Component**: Pinch of powder made from a clear gem.
 
 ### Wall of Gears
 - **Source**: *Spell Compendium*, p. 233
@@ -135,14 +134,11 @@
 - **Duration**: 1 min./level
 - **Saving Throw**: Reflex negates; see text | **Spell Resistance**: Yes
 - **Mechanics**:
-  - This spell creates an anchored plane of ice or a hemisphere of ice, depending on the version selected. A wall of ice cannot form in an area occupied by physical objects or creatures. Its surface must be smooth and unbroken when created. Any creature adjacent to the wall when it is created may attempt a Reflex save to disrupt the wall as it is being formed. A successful save indicates that the spell automatically fails.
-  - Fire, including a fireball spell and red dragon breath, can melt a wall of ice, and it deals full damage to the wall (instead of the normal half damage taken by objects).
-  - Suddenly melting a wall of ice creates a great cloud of steamy fog that lasts for 10 minutes.
-  - Ice Plane: A sheet of strong, hard ice appears. The wall is 1 inch thick per caster level. It covers up to a 10-foot-square area per caster level (so a 10th-level wizard can create a wall of ice 100 feet long and 10 feet high, a wall 50 feet long and 20 feet high, or some other combination of length and height that does not exceed 1,000 square feet). The plane can be oriented in any fashion as long as it is anchored. A vertical wall need only be anchored on the floor, while a horizontal or slanting wall must be anchored on two opposite sides.
-  - The wall is primarily defensive in nature and is used to stop pursuers from following you and the like. Each 10-foot square of wall has 3 hit points per inch of thickness. Creatures can hit the wall automatically. A section of wall whose hit points drop to 0 is breached. If a creature tries to break through the wall with a single attack, the DC for the Strength check is 15 + caster level.
-  - Even when the ice has been broken through, a sheet of frigid air remains. Any creature stepping through it (including the one who broke through the wall) takes 1d6 points of cold damage +1 point per caster level (no save).
-  - Hemisphere: The wall takes the form of a hemisphere whose maximum radius is 3 feet + 1 foot per caster level. Thus, a 7th-level caster can create a hemisphere 10 feet in radius. The hemisphere is as hard to break through as the ice plane form, but it does not deal damage to those who go through a breach.
-  - Material Component: A small piece of quartz or similar rock crystal.
+  - **Placement & Disruption**: Smooth, unbroken surface; cannot form in spaces occupied by physical objects or creatures. Any creature adjacent to the wall as it forms may attempt a Reflex save to disrupt it (success causes the spell to fail).
+  - **Ice Plane**: `1` in. thick per caster level, up to `1` `10-ft.` square per caster level (vertical wall anchored on floor; horizontal/slanting wall anchored on two opposite sides). Each `10-ft.` square has `3` hp per inch of thickness (creatures hit automatically; break Strength DC `15 + caster level`); once breached, a sheet of frigid air remains, dealing `1d6 + 1/caster level` cold damage (no save) to any creature stepping through (including the creature that breached it).
+  - **Hemisphere**: Radius up to `3 ft. + 1 ft./caster level`; same hardness/hp as ice plane, but deals no cold damage to creatures passing through a breach.
+  - **Fire & Melting**: Fire (e.g., *fireball*, red dragon breath) melts it and deals full damage (not halved as normal for objects); suddenly melting it creates a great cloud of steamy fog lasting `10` minutes.
+  - **Material Component**: Small piece of quartz or similar rock crystal.
 
 ### Wall of Incarnum
 - **Source**: *Magic of Incarnum*, p. 106
@@ -169,11 +165,10 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: See text | **Spell Resistance**: No
 - **Mechanics**:
-  - You cause a flat, vertical iron wall to spring into being. This wall can be used to seal off a passage or close a breach, for the wall inserts itself into any surrounding nonliving material if its area is sufficient to do so. The wall cannot be conjured so that it occupies the same space as a creature or another object. It must always be a flat plane, though you can shape its edges to fit the available space.
-  - A wall of iron is 1 inch thick per four caster levels. You can double the wall’s area by halving its thickness. Each 5-foot square of the wall has 30 hit points per inch of thickness and hardness 10. A section of wall whose hit points drop to 0 is breached. If a creature tries to break through the wall with a single attack, the DC for the Strength check is 25 + 2 per inch of thickness.
-  - If you desire, the wall can be created vertically resting on a flat surface but not attached to the surface, so that it can be tipped over to fall on and crush creatures beneath it. The wall is 50% likely to tip in either direction if left unpushed. Creatures can push the wall in one direction rather than letting it fall randomly. A creature must make a DC 40 Strength check to push the wall over. Creatures with room to flee the falling wall may do so by making successful Reflex saves. Any Large or smaller creature that fails takes 10d6 points of damage. The wall cannot crush Huge and larger creatures.
-  - Like any iron wall, this wall is subject to rust, perforation, and other natural phenomena.
-  - Material Component: A small piece of sheet iron plus gold dust worth 50 gp (1 pound of gold dust).
+  - **Shape & Placement**: Flat, vertical iron plane (edges may be shaped to fit space); inserts itself into surrounding nonliving material if area suffices, and cannot occupy a creature's or object's space.
+  - **Dimensions & Durability**: `1` in. thick per `4` caster levels (area may be doubled by halving thickness); each `5-ft.` square has `30` hp per inch of thickness and hardness `10` (break Strength DC `25 + 2/inch of thickness`). Subject to rust, perforation, and natural phenomena.
+  - **Tipping Over**: If created resting vertically on a flat surface unattached, has `50%` chance to tip in either direction if unpushed, or can be pushed in one direction (DC `40` Strength check). Creatures with room to flee get a Reflex save; Large or smaller creatures that fail take `10d6` damage (cannot crush Huge or larger creatures).
+  - **Material Component**: Small piece of sheet iron plus gold dust worth `50` gp (`1` lb. of gold dust).
 
 ### Wall of Law
 - **Source**: *Spell Compendium*, p. 234

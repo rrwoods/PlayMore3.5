@@ -6,30 +6,22 @@
 - **Casting Time**: 10 minutes | **Range**: Touch
 - **Area**: Target or Area: Object touched or up to 5 sq. ft./level
 - **Duration**: Permanent until discharged (D)
-- **Saving Throw**: See text | **Spell Resistance**: No (object)
+- **Saving Throw**: See text | **Spell Resistance**: No (object) and Yes; see text
 - **Mechanics**:
-  - and Yes; see text This powerful inscription harms those who enter, pass, or open the warded area or object. A glyph of warding can guard a bridge or passage, ward a portal, trap a chest or box, and so on.
-  - You set the conditions of the ward. Typically, any creature entering the warded area or opening the warded object without speaking a password (which you set when casting the spell) is subject to the magic it stores. Alternatively or in addition to a password trigger, glyphs can be set according to physical characteristics (such as height or weight) or creature type, subtype, or kind (such as aberration, drow, or red dragon). Glyphs can also be set with respect to good, evil, law, or chaos, or to pass those of your religion.
-  - They cannot be set according to class, Hit Dice, or level. Glyphs respond to invisible creatures normally but are not triggered by those who travel past them ethereally.
-  - Multiple glyphs cannot be cast on the same area. However, if a cabinet has three drawers, each can be separately warded.
-  - When casting the spell, you weave a tracery of faintly glowing lines around the warding sigil. A glyph can be placed to conform to any shape up to the limitations of your total square footage. When the spell is completed, the glyph and tracery become nearly invisible.
-  - Glyphs cannot be affected or bypassed by such means as physical or magical probing, though they can be dispelled. Mislead, polymorph, and nondetection (and similar magical effects) can fool a glyph, though non-magical disguises and the like can’t.
-  - Read magic allows you to identify a glyph of warding with a DC 13 Spellcraft check. Identifying the glyph does not discharge it and allows you to know the basic nature of the glyph (version, type of damage caused, what spell is stored).
-  - The DM may decide that the exact glyphs available to you depend on your deity. He or she might also make new glyphs available according to the magical research rules in the Dungeon Master’s Guide.
-  - Note: Magic traps such as glyph of warding are hard to detect and disable. A rogue (only) can use the Search skill to find the glyph and Disable Device to thwart it. The DC in each case is 25 + spell level, or 28 for glyph of warding.
-  - Depending on the version selected, a glyph either blasts the intruder or activates a spell.
-  - Blast Glyph: A blast glyph deals 1d8 points of damage per two caster levels (maximum 5d8) to the intruder and to all within 5 feet of him or her. This damage is acid, cold, fire, electricity, or sonic (caster’s choice, made at time of casting). Each creature affected can attempt a Reflex save to take half damage. Spell resistance applies against this effect.
-  - Spell Glyph: You can store any harmful spell of 3rd level or lower that you know.
-  - All level-dependent features of the spell are based on your caster level at the time of casting the glyph. If the spell has a target, it targets the intruder. If the spell has an area or an amorphous effect (such as a cloud), the area or effect is centered on the intruder. If the spell summons creatures, they appear as close as possible to the intruder and attack. Saving throws and spell resistance operate as normal, except that the DC is based on the level of the spell stored in the glyph.
-  - Material Component: You trace the glyph with incense, which must first be sprinkled with powdered diamond worth at least 200 gp.
+  - **Ward & Triggers**: Nearly invisible ward guarding an area or object; triggers on entry/opening without a caster-set password, or by physical traits (height, weight), creature type/subtype/kind, alignment (good, evil, law, chaos), or religion (cannot filter by class, HD, or level).
+  - **Detection & Bypass**: Responds to invisible creatures, not ethereal ones; cannot overlap another glyph in the same area (separate drawers can each be warded). Unaffected by physical/magical probing, though dispellable; fooled by *mislead*, *polymorph*, and *nondetection* (not nonmagical disguises).
+  - **Identification & Traps**: *Read magic* + `DC 13` Spellcraft check identifies basic nature without discharging; rogue-only Search and Disable Device (`DC 25 + spell level`, i.e., `DC 28`).
+  - **Blast Glyph**: Deals `1d8` per 2 CL (max `5d8`) acid, cold, fire, electricity, or sonic damage (chosen at casting) to intruder and all within 5 ft. (Reflex half, SR applies).
+  - **Spell Glyph**: Stores any known harmful spell of 3rd level or lower (uses glyph's CL, stored spell's DC; targets intruder, centers area on intruder, or summons adjacent to attack).
+  - **Material Component**: Incense sprinkled with powdered diamond worth at least 200 gp.
 
 ### Glyph of Warding, Greater
 - **Source**: *Player's Handbook*, p. 237
 - **School**: Abjuration
 - **Level**: Cleric 6
 - **Mechanics**:
-  - This spell functions like glyph of warding, except that a greater blast glyph deals up to 10d8 points of damage, and a greater spell glyph can store a spell of 6th level or lower.
-  - Material Component: You trace the glyph with incense, which must first be sprinkled with powdered diamond worth at least 400 gp.
+  - **Effect**: Functions like *glyph of warding*, except a greater blast glyph deals up to `10d8` damage (`1d8/2 CL`) and a greater spell glyph stores a spell of 6th level or lower (Search/Disable Device `DC 31`).
+  - **Material Component**: Incense sprinkled with powdered diamond worth at least 400 gp.
 
 ### Gnome Blight
 - **Source**: *Races of the Dragon*, p. 113
@@ -107,8 +99,8 @@
 - **Duration**: One day/level
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Casting goodberry upon a handful of freshly picked berries makes 2d4 of them magical.
-  - You (as well as any other druid of 3rd or higher level) can immediately discern which berries are affected. Each transmuted berry provides nourishment as if it were a normal meal for a Medium creature. The berry also cures 1 point of damage when eaten, subject to a maximum of 8 points of such curing in any 24-hour period.
+  - **Effect**: Makes `2d4` freshly picked berries magical; any druid of 3rd+ level immediately discerns affected berries.
+  - **Nourishment & Healing**: Each berry nourishes as a normal meal for a Medium creature and cures `1` hp when eaten (max `8` hp cured from *goodberry* in any 24-hour period).
 
 ### Good Hope
 - **Source**: *Player's Handbook*, p. 237
@@ -120,8 +112,8 @@
 - **Duration**: 1 min./level
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - This spell instills powerful hope in the subjects. Each affected creature gains a +2 morale bonus on saving throws, attack rolls, ability checks, skill checks, and weapon damage rolls.
-  - Good hope counters and dispels crushing despair.
+  - **Bonus**: Each subject gains a `+2` morale bonus on saving throws, attack rolls, ability checks, skill checks, and weapon damage rolls.
+  - **Counter/Dispel**: Counters and dispels *crushing despair*.
 
 ### Grace
 - **Source**: *Spell Compendium*, p. 107
@@ -198,11 +190,11 @@
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: See text | **Spell Resistance**: No
 - **Mechanics**:
-  - A grease spell covers a solid surface with a layer of slippery grease. Any creature in the area when the spell is cast must make a successful Reflex save or fall. This save is repeated on your turn each round that the creature remains within the area. A creature can walk within or through the area of grease at half normal speed with a DC 10 Balance check. Failure means it can’t move that round (and must then make a Reflex save or fall), while failure by 5 or more means it falls (see the Balance skill for details).
-  - The DM should adjust saving throws by circumstance. For example, a creature charging down an incline that is suddenly greased has little chance to avoid the effect, but its ability to exit the affected area is almost assured (whether it wants to or not).
-  - The spell can also be used to create a greasy coating on an item—a rope, ladder rungs, or a weapon handle, for instance.
-  - Material objects not in use are always affected by this spell, while an object wielded or employed by a creature receives a Reflex saving throw to avoid the effect. If the initial saving throw fails, the creature immediately drops the item. A saving throw must be made in each round that the creature attempts to pick up or use the greased item. A creature wearing greased armor or clothing gains a +10 circumstance bonus on Escape Artist checks and on grapple checks made to resist or escape a grapple or to escape a pin.
-  - Material Component: A bit of pork rind or butter.
+  - **Surface**: Covers a 10-ft. square with slippery grease; creatures in the area at casting and on the caster's turn each round must succeed on a Reflex save or fall prone (DM adjusts saves for circumstance, e.g., inclines).
+  - **Movement**: Walking within or through greased area at half speed requires a `DC 10` Balance check; failure prevents movement that round (must make a Reflex save or fall), and failure by 5+ causes an immediate fall.
+  - **Objects**: Unattended objects are always affected; wielded/employed objects get a Reflex save (failure drops the item, and a new save is required each round to pick up or use it).
+  - **Armor/Clothing**: Wearing greased armor or clothing grants a `+10` circumstance bonus on Escape Artist checks and on grapple checks to resist/escape a grapple or escape a pin.
+  - **Material Component**: A bit of pork rind or butter.
 
 ### Great Shout
 - **Source**: *Tome and Blood*, p. 90

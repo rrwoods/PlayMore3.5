@@ -128,9 +128,10 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: See text | **Spell Resistance**: No
 - **Mechanics**:
-  - This spell frees victims from enchantments, transmutations, and curses. Break enchantment can reverse even an instantaneous effect, such as flesh to stone. For each such effect, you make a caster level check (1d20 + caster level, maximum +15) against a DC of 11 + caster level of the effect. Success means that the creature is free of the spell, curse, or effect. For a cursed magic item, the DC is 25.
-  - If the spell is one that cannot be dispelled by dispel magic, break enchantment works only if that spell is 5th level or lower. For instance, bestow curse cannot be dispelled by dispel magic, but break enchantment can dispel it.
-  - If the effect comes from some permanent magic item, such as a cursed sword, break enchantment does not remove the curse from the item, but it does frees the victim from the item’s effects. For example, a cursed item can change the alignment of its user. Break enchantment allows the victim to be rid of the item and negates the alignment change, but the item’s curse is intact and affects the next creature to pick up the item—even if it’s the recent recipient of the break enchantment spell.
+  - **Effect**: Frees victims from enchantments, transmutations, and curses, including instantaneous effects (e.g., *flesh to stone*).
+  - **Check**: For each effect, caster rolls `1d20 + CL` (max `+15`) against `DC 11 + effect's CL` (`DC 25` for a cursed magic item); success frees the creature.
+  - **Undispellable Spells**: Affects spells that cannot be dispelled by *dispel magic* (e.g., *bestow curse*) only if the spell is 5th level or lower.
+  - **Cursed Magic Items**: Frees the victim from the item's effects (allowing disposal and negating changes such as alignment alteration), but does not remove the curse from the item itself (still affects the next creature to pick it up, including the same victim).
 
 ### Breath Flare
 - **Source**: *Spell Compendium*, p. 38

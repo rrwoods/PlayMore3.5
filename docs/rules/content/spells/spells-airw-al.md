@@ -8,10 +8,10 @@
 - **Duration**: 10 min./level
 - **Saving Throw**: None | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - The subject can tread on air as if walking on solid ground. Moving upward is similar to walking up a hill. The maximum upward or downward angle possible is 45 degrees, at a rate equal to one-half the air walker’s normal speed.
-  - A strong wind (21+ mph) can push the subject along or hold it back. At the end of its turn each round, the wind blows the air walker 5 feet for each 5 miles per hour of wind speed. The creature can, at the DM’s option, be subject to additional penalties in exceptionally strong or turbulent winds, such as loss of control over movement or physical damage from being buffeted about.
-  - Should the spell duration expire while the subject is still aloft, the magic fails slowly. The subject floats downward 60 feet per round for 1d6 rounds. If it reaches the ground in that amount of time, it lands safely. If not, it falls the rest of the distance, taking 1d6 points of damage per 10 feet of fall. Since dispelling a spell effectively ends it, the subject also descends in this way if the air walk spell is dispelled, but not if it is negated by an antimagic field.
-  - You can cast air walk on a specially trained mount so it can be ridden through the air. You can train a mount to move with the aid of air walk (counts as a trick; see page 74) with one week of work and a DC 25 Handle Animal check.
+  - **Movement**: The subject treads on air as if walking on solid ground; upward or downward movement is at a maximum 45-degree angle at one-half normal speed.
+  - **Wind**: Strong wind (21+ mph) pushes or holds back the air walker; at the end of its turn each round, wind blows the subject 5 ft. per 5 mph of wind speed (DM discretion for additional loss-of-control or buffeting penalties in exceptionally strong/turbulent winds).
+  - **Expiration / Dispel**: If the spell expires or is dispelled while aloft, the subject floats downward 60 ft./round for `1d6` rounds; if it reaches the ground in time it lands safely, otherwise it falls the remaining distance (`1d6` damage per 10 ft. fallen). Negation by an *antimagic field* does not trigger this slow descent.
+  - **Mounts**: Can be cast on a mount trained for *air walk* (counts as a trick, PH p. 74; 1 week of work and DC 25 Handle Animal check).
 
 ### Airy Water
 - **Source**: *Stormwrack*, p. 113
@@ -40,13 +40,11 @@
 - **Duration**: 2 hours/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - Alarm sounds a mental or audible alarm each time a creature of Tiny or larger size enters the warded area or touches it. A creature that speaks the password (determined by you at the time of casting) does not set off the alarm. You decide at the time of casting whether the alarm will be mental or audible.
-  - Mental Alarm: A mental alarm alerts you (and only you) so long as you remain within 1 mile of the warded area. You note a single mental “ping” that awakens you from normal sleep but does not otherwise disturb concentration. A silence spell has no effect on a mental alarm.
-  - Audible Alarm: An audible alarm produces the sound of a hand bell, and anyone within 60 feet of the warded area can hear it clearly. Reduce the distance by 10 feet for each interposing closed door and by 20 feet for each substantial interposing wall.
-  - In quiet conditions, the ringing can be heard faintly as far as 180 feet away. The sound lasts for 1 round. Creatures within a silence spell cannot hear the ringing.
-  - Ethereal or astral creatures do not trigger the alarm.
-  - Alarm can be made permanent with a permanency spell.
-  - Arcane Focus: A tiny bell and a piece of very fine silver wire.
+  - **Trigger**: Sounds a mental or audible alarm (chosen at casting) whenever a Tiny or larger creature enters or touches the warded area without speaking the caster-determined password. Ethereal and astral creatures do not trigger the alarm.
+  - **Mental Alarm**: Alerts only the caster within 1 mile of the warded area via a single mental "ping" that awakens the caster from normal sleep without disturbing concentration; unaffected by *silence*.
+  - **Audible Alarm**: Produces a hand-bell sound for 1 round, heard clearly within 60 ft. (distance reduced by 10 ft. per interposing closed door and 20 ft. per substantial interposing wall) and faintly up to 180 ft. in quiet conditions; creatures inside a *silence* spell cannot hear it.
+  - **Permanency**: Can be made permanent with *permanency*.
+  - **Arcane Focus**: A tiny bell and a piece of very fine silver wire.
 
 ### Alarm, Greater
 - **Source**: *Spell Compendium*, p. 8
@@ -169,9 +167,9 @@
 - **Duration**: 1 min./level
 - **Saving Throw**: Will negates (harmless, object) | **Spell Resistance**: Yes (harmless, object)
 - **Mechanics**:
-  - Align weapon makes a weapon good, evil, lawful, or chaotic, as you choose. A weapon that is aligned can bypass the damage reduction of certain creatures, usually outsiders of the opposite alignment. This spell has no effect on a weapon that already has an alignment, such as a holy sword.
-  - You can’t cast this spell on a natural weapon, such as an unarmed strike.
-  - When you make a weapon good, evil, lawful, or chaotic, align weapon is a good, evil, lawful, or chaotic spell, respectively.
+  - **Effect**: Makes the targeted weapon good-, evil-, lawful-, or chaotic-aligned (caster's choice) to bypass matching damage reduction.
+  - **Restrictions**: No effect on a weapon that already has an alignment (such as a *holy sword*) or on natural weapons (such as an unarmed strike).
+  - **Descriptor**: Gains the `[Good]`, `[Evil]`, `[Lawful]`, or `[Chaotic]` descriptor matching the chosen alignment.
 
 ### Align Weapon, Legion's
 - **Source**: *Miniatures Handbook*, p. 33
@@ -251,19 +249,14 @@
 - **Target**: You
 - **Duration**: 10 min./level (D)
 - **Mechanics**:
-  - You assume the form of a creature of the same type as your normal form (such as humanoid or magical beast). The new form must be within one size category of your normal size. The maximum HD of an assumed form is equal to your caster level, to a maximum of 5 HD at 5th level.
-  - You can change into a member of your own kind or even into yourself.
-  - You retain your own ability scores. Your class and level, hit points, alignment, base attack bonus, and base save bonuses all remain the same. You retain all supernatural and spell-like special attacks and qualities of your normal form, except for those requiring a body part that the new form does not have (such as a mouth for a breath weapon or eyes for a gaze attack).
-  - You keep all extraordinary special attacks and qualities derived from class levels (such as a barbarian’s rage ability), but you lose any from your normal form that are not derived from class levels (such as a dragon’s frightful presence ability).
-  - If the new form is capable of speech, you can communicate normally. You retain any spellcasting ability you had in your original form, but the new form must be able to speak intelligibly (that is, speak a language) to use verbal components and must have limbs capable of fine manipulation to use somatic or material components.
-  - You acquire the physical qualities of the new form while retaining your own mind.
-  - Physical qualities include natural size, mundane movement capabilities (such as burrowing, climbing, walking, swimming, and flight with wings, to a maximum speed of 120 feet for flying or 60 feet for nonflying movement), natural armor bonus, natural weapons (such as claws, bite, and so on), racial skill bonuses, racial bonus feats, and any gross physical qualities (presence or absence of wings, number of extremities, and so forth). A body with extra limbs does not allow you to make more attacks (or more advantageous two-weapon attacks) than normal.
-  - You do not gain any extraordinary special attacks or special qualities not noted above under physical qualities, such as darkvision, low-light vision, blindsense, blindsight, fast healing, regeneration, scent, and so forth.
-  - You do not gain any supernatural special attacks, special qualities, or spell-like abilities of the new form. Your creature type and subtype (if any) remain the same regardless of your new form. You cannot take the form of any creature with a template, even if that template doesn’t change the creature type or subtype.
-  - You can freely designate the new form’s minor physical qualities (such as hair color, hair texture, and skin color) within the normal ranges for a creature of that kind.
-  - The new form’s significant physical qualities (such as height, weight, and gender) are also under your control, but they must fall within the norms for the new form’s kind.
-  - You are effectively disguised as an average member of the new form’s race. If you use this spell to create a disguise, you get a +10 bonus on your Disguise check.
-  - When the change occurs, your equipment, if any, either remains worn or held by the new form (if it is capable of wearing or holding the item), or melds into the new form and becomes nonfunctional. When you revert to your true form, any objects previously melded into the new form reappear in the same location on your body they previously occupied and are once again functional. Any new items you wore in the assumed form and can’t wear in your normal form fall off and land at your feet; any that you could wear in either form or carry in a body part common to both forms (mouth, hands, or the like) at the time of reversion are still held in the same way. Any part of the body or piece of equipment that is separated from the whole reverts to its true form.
+  - **Form Limits**: Assumes the form of a creature of the caster's same type (or the caster's own kind/self), within 1 size category of normal size, with maximum HD equal to `CL` (max 5 HD at 5th level); cannot assume the form of a creature with a template.
+  - **Retained Traits**: Retains own ability scores, class, level, hp, alignment, BAB, base save bonuses, creature type and subtype, and all supernatural and spell-like special attacks/qualities of normal form (unless requiring a body part the new form lacks).
+  - **Class vs. Racial Extraordinary Traits**: Retains extraordinary special attacks/qualities derived from class levels (e.g., barbarian rage), but loses non-class-derived extraordinary traits of the normal form (e.g., dragon frightful presence).
+  - **Communication & Spellcasting**: Can communicate normally if the new form can speak; retains spellcasting ability, provided the new form can speak intelligibly (for V components) and has limbs capable of fine manipulation (for S or M components).
+  - **Acquired Physical Qualities**: Gains natural size, mundane movement capabilities (burrowing, climbing, walking, swimming, winged flight; max 120 ft. fly or 60 ft. non-fly), natural armor bonus, natural weapons, racial skill bonuses, racial bonus feats, and gross physical qualities (extra limbs do not grant extra attacks or improved two-weapon fighting).
+  - **Excluded Form Traits**: Does not gain any other extraordinary special attacks/qualities (e.g., darkvision, low-light vision, blindsense, blindsight, fast healing, regeneration, scent) or any supernatural/spell-like abilities of the new form.
+  - **Appearance & Disguise**: Minor physical qualities (hair, skin) are freely chosen within racial norms; significant qualities (height, weight, gender) must fall within form norms. Grants `+10` bonus on Disguise checks to appear as an average member of the new form's race.
+  - **Equipment**: Gear remains worn/held if the new form can wear/hold it; otherwise it melds and becomes nonfunctional until reversion (reappearing in its prior slots). Items acquired in the new form that cannot be worn in normal form fall at the caster's feet on reversion; separated body parts or equipment revert to true form.
 
 ### Alustriel's Banner
 - **Source**: *More Marches* (web supplement), p. 3

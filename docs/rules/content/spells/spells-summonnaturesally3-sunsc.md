@@ -4,7 +4,7 @@
 - **Level**: Druid 3, Ranger 3, Shaman 3, Shugenja 3
 - **Effect**: One or more creatures, no two more than 30 ft. apart
 - **Mechanics**:
-  - Functions like [*summon nature’s ally I*](spells-summonmonster8-summonnaturesally2.md#summon-natures-ally-i), except you can summon 1 creature from the 3rd-level list below, `1d3` creatures of the same kind from the [2nd-level list](spells-summonmonster8-summonnaturesally2.md#summon-natures-ally-ii), or `1d4+1` creatures of the same kind from the [1st-level list](spells-summonmonster8-summonnaturesally2.md#summon-natures-ally-i). Summoning an air, chaotic, earth, evil, fire, good, lawful, or water creature gives the spell that descriptor.
+  - Functions like [*summon nature’s ally I*](spells-summonmonster8-summonnaturesally2.md#summon-natures-ally-i), except the caster can summon 1 creature from the 3rd-level list below, `1d3` creatures of the same kind from the [2nd-level list](spells-summonmonster8-summonnaturesally2.md#summon-natures-ally-ii), or `1d4+1` creatures of the same kind from the [1st-level list](spells-summonmonster8-summonnaturesally2.md#summon-natures-ally-i). Summoning an air, chaotic, earth, evil, fire, good, lawful, or water creature gives the spell that descriptor.
   - **3rd-Level List** (*PHB*, p. 288):
     - [Ape](../monsters/monsters-anu-apoc.md#ape-cr-2) (animal), [dire weasel](../monsters/monsters-direto-displacerb.md#dire-weasel-cr-2), [dire wolf](../monsters/monsters-direto-displacerb.md#dire-wolf-cr-3), [giant eagle](../monsters/monsters-dwarfn-earthelementalg.md#eagle-giant-cr-3) \[NG\], [lion](../monsters/monsters-lev-lio.md#lion-cr-3), [giant owl](../monsters/monsters-owla-paind.md#owl-giant-cr-3) \[NG\], [satyr](../monsters/monsters-sat-sci.md#satyr-cr-2-without-pipes-or-4-with-pipes) \[CN; without pipes\], [Large shark](../monsters/monsters-shae-shark.md#shark-large-cr-2)¹ (animal), [constrictor snake](../monsters/monsters-con-corpseg.md#constrictor-snake-cr-2) (animal), [Large viper snake](../monsters/monsters-snaked-snakes.md#snake-large-viper-cr-2) (animal), [thoqqua](../monsters/monsters-thoo-thoq.md#thoqqua-cr-2).
     - **Additions & Replacements**: Dire eel¹ (replaces dire wolf; *Stormwrack*, p. 170); Small storm elemental (*Monster Manual III*, pp. 48–49).
@@ -16,7 +16,7 @@
 - **Level**: Animal 4, Beloved of Valarian 4, Druid 4, Ranger 4, Shaman 4
 - **Effect**: One or more creatures, no two more than 30 ft. apart
 - **Mechanics**:
-  - Functions like [*summon nature’s ally I*](spells-summonmonster8-summonnaturesally2.md#summon-natures-ally-i), except you can summon 1 creature from the 4th-level list below, `1d3` creatures of the same kind from the [3rd-level list](#summon-natures-ally-iii), or `1d4+1` creatures of the same kind from a lower-level list ([1st](spells-summonmonster8-summonnaturesally2.md#summon-natures-ally-i)–[2nd](spells-summonmonster8-summonnaturesally2.md#summon-natures-ally-ii)). Summoning an air, chaotic, earth, evil, fire, good, lawful, or water creature gives the spell that descriptor.
+  - Functions like [*summon nature’s ally I*](spells-summonmonster8-summonnaturesally2.md#summon-natures-ally-i), except the caster can summon 1 creature from the 4th-level list below, `1d3` creatures of the same kind from the [3rd-level list](#summon-natures-ally-iii), or `1d4+1` creatures of the same kind from a lower-level list ([1st](spells-summonmonster8-summonnaturesally2.md#summon-natures-ally-i)–[2nd](spells-summonmonster8-summonnaturesally2.md#summon-natures-ally-ii)). Summoning an air, chaotic, earth, evil, fire, good, lawful, or water creature gives the spell that descriptor.
   - **4th-Level List** (*PHB*, p. 288):
     - [Juvenile arrowhawk](../monsters/monsters-junglel-juv.md#juvenile-arrowhawk-cr-3), [brown bear](../monsters/monsters-bearbr-behir.md#bear-brown-cr-4) (animal), [giant crocodile](../monsters/monsters-crio-crysm.md#crocodile-giant-cr-4) (animal), [deinonychus](../monsters/monsters-deathsl-dei.md#deinonychus-cr-3) (dinosaur), [dire ape](../monsters/monsters-dio-direee.md#dire-ape-cr-3), [dire boar](../monsters/monsters-dio-direee.md#dire-boar-cr-4), [dire wolverine](../monsters/monsters-direto-displacerb.md#dire-wolverine-cr-4), Medium elemental ([air](../monsters/monsters-airdr-airm.md#air-elemental-medium-cr-3), [earth](../monsters/monsters-earthelementalh-eca.md#earth-elemental-medium-cr-3), [fire](../monsters/monsters-fireelementall-firespe.md#fire-elemental-medium-cr-3), or [water](../monsters/monsters-watc-waterelementalm.md#water-elemental-medium-cr-3)), [flamebrother salamander](../monsters/monsters-firespi-fla.md#flamebrother-salamander-cr-3) \[NE\], [sea cat](../monsters/monsters-seac-seat.md#sea-cat-cr-4)¹, [Huge shark](../monsters/monsters-shae-shark.md#shark-huge-cr-4)¹ (animal), [Huge viper snake](../monsters/monsters-snaked-snakes.md#snake-huge-viper-cr-3) (animal), [tiger](../monsters/monsters-thun-tirbanae.md#tiger-cr-4) (animal), [juvenile tojanida](../monsters/monsters-junglel-juv.md#juvenile-tojanida-cr-3)¹, [unicorn](../monsters/monsters-umberhulkz-unr.md#unicorn-cr-3) \[CG\], minor xorn.
     - **Additions & Replacements**: [Bloodthorn](../monsters/monsters-bloodhu-bloodt.md#bloodthorn-cr-3) (*Fiend Folio*, p. 23); [spriggan](../monsters/monsters-spr-sta.md#spriggan-cr-3) (*Fiend Folio*, p. 162); [yellow musk creeper](../monsters/monsters-ya-ye.md#yellow-musk-creeper-cr-4) (*Fiend Folio*, p. 190); dire barracuda¹ (replaces dire boar; *Stormwrack*, p. 170).
@@ -28,7 +28,7 @@
 - **Level**: Druid 5, Shaman 5, Shugenja 5
 - **Effect**: One or more creatures, no two more than 30 ft. apart
 - **Mechanics**:
-  - Functions like [*summon nature’s ally I*](spells-summonmonster8-summonnaturesally2.md#summon-natures-ally-i), except you can summon 1 creature from the 5th-level list below, `1d3` creatures of the same kind from the [4th-level list](#summon-natures-ally-iv), or `1d4+1` creatures of the same kind from a lower-level list ([1st](spells-summonmonster8-summonnaturesally2.md#summon-natures-ally-i)–[3rd](#summon-natures-ally-iii)). Summoning an air, chaotic, earth, evil, fire, good, lawful, or water creature gives the spell that descriptor.
+  - Functions like [*summon nature’s ally I*](spells-summonmonster8-summonnaturesally2.md#summon-natures-ally-i), except the caster can summon 1 creature from the 5th-level list below, `1d3` creatures of the same kind from the [4th-level list](#summon-natures-ally-iv), or `1d4+1` creatures of the same kind from a lower-level list ([1st](spells-summonmonster8-summonnaturesally2.md#summon-natures-ally-i)–[3rd](#summon-natures-ally-iii)). Summoning an air, chaotic, earth, evil, fire, good, lawful, or water creature gives the spell that descriptor.
   - **5th-Level List** (*PHB*, p. 288):
     - [Adult arrowhawk](../monsters/monsters-aci-adultn.md#adult-arrowhawk-cr-5), [polar bear](../monsters/monsters-bearbr-behir.md#bear-polar-cr-4) (animal), [dire lion](../monsters/monsters-direel-direm.md#dire-lion-cr-5), [elasmosaurus](../monsters/monsters-elas-elderp.md#elasmosaurus-cr-7)¹ (dinosaur), Large elemental ([air](../monsters/monsters-airdr-airm.md#air-elemental-large-cr-5), [earth](../monsters/monsters-earthelementalh-eca.md#earth-elemental-large-cr-5), [fire](../monsters/monsters-fireelementall-firespe.md#fire-elemental-large-cr-5), or [water](../monsters/monsters-watc-waterelementalm.md#water-elemental-large-cr-5)), [griffon](../monsters/monsters-greenw-griml.md#griffon-cr-4), [janni](../monsters/monsters-jad-je.md#janni-cr-4) (genie), [rhinoceros](../monsters/monsters-ret-rim.md#rhinoceros-cr-4) (animal), [satyr](../monsters/monsters-sat-sci.md#satyr-cr-2-without-pipes-or-4-with-pipes) \[CN
       - with pipes\], [giant constrictor snake](../monsters/monsters-con-corpseg.md#constrictor-snake-giant-cr-5) (animal), [nixie](../monsters/monsters-nis-nu.md#nixie-cr-1) (sprite), [adult tojanida](../monsters/monsters-adultt-airde.md#adult-tojanida-cr-5)¹, [orca whale](../monsters/monsters-op-orcp.md#orca-cr-5)¹ (animal).
@@ -41,7 +41,7 @@
 - **Level**: Druid 6, Shaman 6, Shugenja 6
 - **Effect**: One or more creatures, no two more than 30 ft. apart
 - **Mechanics**:
-  - Functions like [*summon nature’s ally I*](spells-summonmonster8-summonnaturesally2.md#summon-natures-ally-i), except you can summon 1 creature from the 6th-level list below, `1d3` creatures of the same kind from the [5th-level list](spells-summonnaturesally3-sunsc.md#summon-natures-ally-v), or `1d4+1` creatures of the same kind from a lower-level list ([1st](spells-summonmonster8-summonnaturesally2.md#summon-natures-ally-i)–[4th](spells-summonnaturesally3-sunsc.md#summon-natures-ally-iv)). See [*summon nature’s ally I*](spells-summonmonster8-summonnaturesally2.md#summon-natures-ally-i) for global modifiers (`¹` = aquatic or watery environment only).
+  - Functions like [*summon nature’s ally I*](spells-summonmonster8-summonnaturesally2.md#summon-natures-ally-i), except the caster can summon 1 creature from the 6th-level list below, `1d3` creatures of the same kind from the [5th-level list](spells-summonnaturesally3-sunsc.md#summon-natures-ally-v), or `1d4+1` creatures of the same kind from a lower-level list ([1st](spells-summonmonster8-summonnaturesally2.md#summon-natures-ally-i)–[4th](spells-summonnaturesally3-sunsc.md#summon-natures-ally-iv)). See [*summon nature’s ally I*](spells-summonmonster8-summonnaturesally2.md#summon-natures-ally-i) for global modifiers (`¹` = aquatic or watery environment only).
   - **6th-Level List** (*PHB*, p. 288):
     - [Dire bear](../monsters/monsters-dio-direee.md#dire-bear-cr-7), Huge elemental ([air](../monsters/monsters-airdr-airm.md#air-elemental-huge-cr-7), [earth](../monsters/monsters-earthelementalh-eca.md#earth-elemental-huge-cr-7), [fire](../monsters/monsters-fih-fireelementalh.md#fire-elemental-huge-cr-7), or [water](../monsters/monsters-watc-waterelementalm.md#water-elemental-huge-cr-7)), [elephant](../monsters/monsters-eldritchgiantc-elt.md#elephant-cr-7) (animal), [girallon](../monsters/monsters-giantw-gis.md#girallon-cr-6), [megaraptor](../monsters/monsters-mediumm-megar.md#megaraptor-cr-6) (dinosaur), [giant octopus](../monsters/monsters-octopusg-ogre.md#octopus-giant-cr-8)¹ (animal), [pixie](../monsters/monsters-pi-plagueb.md#pixie-cr-4-5-with-ottos-irresistible-dance) (sprite) \[NG
       - no special arrows
@@ -55,7 +55,7 @@
 - **Level**: Druid 7, Shaman 7, Shugenja 7
 - **Effect**: One or more creatures, no two more than 30 ft. apart
 - **Mechanics**:
-  - Functions like [*summon nature’s ally I*](spells-summonmonster8-summonnaturesally2.md#summon-natures-ally-i), except you can summon 1 creature from the 7th-level list below, `1d3` creatures of the same kind from the [6th-level list](#summon-natures-ally-vi), or `1d4+1` creatures of the same kind from a lower-level list ([1st](spells-summonmonster8-summonnaturesally2.md#summon-natures-ally-i)–[5th](spells-summonnaturesally3-sunsc.md#summon-natures-ally-v)).
+  - Functions like [*summon nature’s ally I*](spells-summonmonster8-summonnaturesally2.md#summon-natures-ally-i), except the caster can summon 1 creature from the 7th-level list below, `1d3` creatures of the same kind from the [6th-level list](#summon-natures-ally-vi), or `1d4+1` creatures of the same kind from a lower-level list ([1st](spells-summonmonster8-summonnaturesally2.md#summon-natures-ally-i)–[5th](spells-summonnaturesally3-sunsc.md#summon-natures-ally-v)).
   - **7th-Level List** (*PHB*, p. 288):
     - [Elder arrowhawk](../monsters/monsters-elas-elderp.md#elder-arrowhawk-cr-8), [dire tiger](../monsters/monsters-direp-direti.md#dire-tiger-cr-8), greater elemental ([air](../monsters/monsters-airdr-airm.md#air-elemental-greater-cr-9), [earth](../monsters/monsters-dwarfn-earthelementalg.md#earth-elemental-greater-cr-9), [fire](../monsters/monsters-fih-fireelementalh.md#fire-elemental-greater-cr-9), or [water](../monsters/monsters-watc-waterelementalm.md#water-elemental-greater-cr-9)), [djinni](../monsters/monsters-displacers-dol.md#djinni-cr-5-noble-8) (genie) \[NG\], [invisible stalker](../monsters/monsters-inf-ironc.md#invisible-stalker-cr-7), [pixie](../monsters/monsters-pi-plagueb.md#pixie-cr-4-5-with-ottos-irresistible-dance) (sprite) \[NG
       - with sleep arrows
@@ -69,7 +69,7 @@
 - **Level**: Animal 8, Druid 8, Shaman 8, Shugenja 8
 - **Effect**: One or more creatures, no two more than 30 ft. apart
 - **Mechanics**:
-  - Functions like [*summon nature’s ally I*](spells-summonmonster8-summonnaturesally2.md#summon-natures-ally-i), except you can summon 1 creature from the 8th-level list below, `1d3` creatures of the same kind from the [7th-level list](#summon-natures-ally-vii), or `1d4+1` creatures of the same kind from a lower-level list ([1st](spells-summonmonster8-summonnaturesally2.md#summon-natures-ally-i)–[6th](#summon-natures-ally-vi)).
+  - Functions like [*summon nature’s ally I*](spells-summonmonster8-summonnaturesally2.md#summon-natures-ally-i), except the caster can summon 1 creature from the 8th-level list below, `1d3` creatures of the same kind from the [7th-level list](#summon-natures-ally-vii), or `1d4+1` creatures of the same kind from a lower-level list ([1st](spells-summonmonster8-summonnaturesally2.md#summon-natures-ally-i)–[6th](#summon-natures-ally-vi)).
   - **8th-Level List** (*PHB*, p. 288):
     - [Dire shark](../monsters/monsters-direp-direti.md#dire-shark-cr-9)¹, [roc](../monsters/monsters-rip-roth.md#roc-cr-9), [noble salamander](../monsters/monsters-nis-nu.md#noble-salamander-cr-10) \[NE\], [elder tojanida](../monsters/monsters-eldersp-eldritchgiant.md#elder-tojanida-cr-9).
     - **Additions & Replacements**: [Sporebat](../monsters/monsters-spiritw-spo.md#sporebat-cr-10) (*Fiend Folio*, p. 161); mosasaur¹ (replaces noble salamander; *Stormwrack*, p. 170); [greater storm elemental](../monsters/monsters-greaterst-greenh.md#greater-storm-elemental-cr-10) (*Monster Manual III*, pp. 48–49).
@@ -81,7 +81,7 @@
 - **Level**: Druid 9, Shaman 9, Shugenja 9
 - **Effect**: One or more creatures, no two more than 30 ft. apart
 - **Mechanics**:
-  - Functions like [*summon nature’s ally I*](spells-summonmonster8-summonnaturesally2.md#summon-natures-ally-i), except you can summon 1 creature from the 9th-level list below, `1d3` creatures of the same kind from the [8th-level list](#summon-natures-ally-viii), or `1d4+1` creatures of the same kind from a lower-level list ([1st](spells-summonmonster8-summonnaturesally2.md#summon-natures-ally-i)–[7th](#summon-natures-ally-vii)).
+  - Functions like [*summon nature’s ally I*](spells-summonmonster8-summonnaturesally2.md#summon-natures-ally-i), except the caster can summon 1 creature from the 9th-level list below, `1d3` creatures of the same kind from the [8th-level list](#summon-natures-ally-viii), or `1d4+1` creatures of the same kind from a lower-level list ([1st](spells-summonmonster8-summonnaturesally2.md#summon-natures-ally-i)–[7th](#summon-natures-ally-vii)).
   - **9th-Level List** (*PHB*, p. 288):
     - Elder elemental ([air](../monsters/monsters-airdr-airm.md#air-elemental-elder-cr-11), [earth](../monsters/monsters-dwarfn-earthelementalg.md#earth-elemental-elder-cr-11), [fire](../monsters/monsters-fih-fireelementalh.md#fire-elemental-elder-cr-11), or [water](../monsters/monsters-watc-waterelementalm.md#water-elemental-elder-cr-11)), [grig](../monsters/monsters-greenw-griml.md#grig-cr-1) (sprite) \[NG; with fiddle\], [pixie](../monsters/monsters-pi-plagueb.md#pixie-cr-4-5-with-ottos-irresistible-dance) (sprite) \[NG; with sleep and memory loss arrows; can cast *Otto's irresistible dance*\], [unicorn, celestial charger](../monsters/monsters-cel-centi.md#celestial-charger-7th-level-cleric-cr-13).
     - **Additions & Replacements**: [Kelpie](../monsters/monsters-karrnathis-kenku.md#kelpie-cr-10) (*Fiend Folio*, p. 114; *v.3.5 Update*, p. 24); [octopus tree](../monsters/monsters-octopusg-ogre.md#octopus-tree-cr-12) (*Fiend Folio*, p. 130); plesiosaur¹ (replaces celestial charger unicorn; *Stormwrack*, p. 170).
@@ -110,9 +110,8 @@
 - **Duration**: Concentration + 2 rounds
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - You summon a swarm of bats, rats, or spiders (your choice), which attacks all other creatures within its area. (You may summon the swarm so that it shares the area of other creatures.) If no living creatures are within its area, the swarm attacks or pursues the nearest creature as best it can. The caster has no control over its target or direction of travel.
-  - See the Monster Manual for details of bat, rat, and spider swarms.
-  - Arcane Material Component: A square of red cloth.
+  - **Effect**: Summons a swarm of bats, rats, or spiders (caster's choice; *Monster Manual* statistics), which may share other creatures' spaces; attacks all other creatures in its area (or pursues/attacks the nearest living creature if none are in its area), with no caster control over target or direction.
+  - **Arcane Material Component**: A square of red cloth.
 
 ### Summon Undead
 - **Source**: *Magic of Faerûn*, p. 126 (3.0e; superseded by *Spell Compendium*, p. 215)
@@ -208,10 +207,10 @@
 - **Duration**: 1 round/level or until all beams are exhausted
 - **Saving Throw**: Reflex negates and Reflex half; see text | **Spell Resistance**: Yes
 - **Mechanics**:
-  - For the duration of this spell, you can use a standard action to evoke a dazzling beam of intense light each round. You can call forth one beam per three caster levels (maximum six beams at 18th level). The spell ends when its duration runs out or your allotment of beams is exhausted.
-  - Each creature in the beam is blinded and takes 4d6 points of damage. Any creatures to which sunlight is harmful or unnatural take double damage. A successful Reflex save negates the blindness and reduces the damage by half.
-  - An undead creature caught within the beam takes 1d6 points of damage per caster level (maximum 20d6), or half damage if a Reflex save is successful. In addition, the beam results in the destruction of any undead creature specifically harmed by bright light (such as a vampire) if it fails its save.
-  - The ultraviolet light generated by the spell deals damage to fungi, mold, oozes, and slimes just as if they were undead creatures.
+  - **Beams**: Each round as a standard action, the caster may evoke `1` beam (up to `1` per `3` caster levels, maximum `6` beams at 18th level); spell ends when duration expires or all beams are used.
+  - **General Damage & Blindness**: Creatures in the beam are blinded and take `4d6` damage (`8d6` if sunlight is harmful or unnatural to the creature); a successful Reflex save negates blindness and halves damage.
+  - **Undead**: Undead in the beam take `1d6` damage per caster level (maximum `20d6`; Reflex half), and undead specifically harmed by bright light (e.g., vampire) are destroyed on a failed save.
+  - **Fungi, Mold, Oozes & Slimes**: Damaged by ultraviolet light as if they were undead creatures.
 
 ### Sun Bolt
 - **Source**: *Shining South*, p. 51
@@ -235,11 +234,11 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: Reflex partial; see text | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Sunburst causes a globe of searing radiance to explode silently from a point you select. All creatures in the globe are blinded and take 6d6 points of damage. A creature to which sunlight is harmful or unnatural takes double damage. A successful Reflex save negates the blindness and reduces the damage by half.
-  - An undead creature caught within the globe takes 1d6 points of damage per caster level (maximum 25d6), or half damage if a Reflex save is successful. In addition, the burst results in the destruction of any undead creature specifically harmed by bright light (such as a vampire) if it fail its save.
-  - The ultraviolet light generated by the spell deals damage to fungi, mold, oozes, and slimes just as if they were undead creatures.
-  - Sunburst dispels any darkness spells of lower than 9th level within its area.
-  - Arcane Material Component: A piece of sunstone and a naked flame.
+  - **General Damage & Blindness**: Creatures in the burst are blinded and take `6d6` damage (`12d6` if sunlight is harmful or unnatural to the creature); a successful Reflex save negates blindness and halves damage.
+  - **Undead**: Undead in the burst take `1d6` damage per caster level (maximum `25d6`; Reflex half), and undead specifically harmed by bright light (e.g., vampire) are destroyed on a failed save.
+  - **Fungi, Mold, Oozes & Slimes**: Damaged by ultraviolet light as if they were undead creatures.
+  - **Darkness Counter**: Dispels any darkness spells of `8th` level or lower within its area.
+  - **Arcane Material Component**: A piece of sunstone and a naked flame.
 
 ### Sunmantle
 - **Source**: *Book of Exalted Deeds*, p. 109

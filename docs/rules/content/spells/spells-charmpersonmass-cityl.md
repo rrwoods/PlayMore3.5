@@ -82,12 +82,11 @@
 - **Duration**: 7 rounds
 - **Saving Throw**: Will negates (object) | **Spell Resistance**: Yes (object)
 - **Mechanics**:
-  - Chill metal makes metal extremely cold.
-  - Unattended, nonmagical metal gets no saving throw. Magical metal is allowed a saving throw against the spell. (Magic items’ saving throws are covered in the Dungeon Master’s Guide.) An item in a creature’s possession uses the creature’s saving throw bonus unless its own is higher.
-  - A creature takes cold damage if its equipment is chilled. It takes full damage if its armor is affected or if it is holding, touching, wearing, or carrying metal weighing one-fifth of its weight. The creature takes minimum damage (1 point or 2 points; see the table) if it’s not wearing metal armor and the metal that it’s carrying weighs less than one-fifth of its weight.
-  - On the first round of the spell, the metal becomes chilly and uncomfortable to touch but deals no damage. The same effect also occurs on the last round of the spell’s duration. During the second (and also the next-to-last) round, icy coldness causes pain and damage. In the third, fourth, and fifth rounds, the metal is freezing cold, causing more damage, as shown on the table below.
-  - Metal Round Temperature Damage 1 Cold None 2 Icy 1d4 points 3–5 Freezing 2d4 points 6 Icy 1d4 points 7 Cold None Any heat intense enough to damage the creature negates cold damage from the spell (and vice versa) on a point-for-point basis. For example, if the damage roll from a chill metal spell indicates 5 points of cold damage and the subject plunges through a wall of fire in the same round and takes 8 points of fire damage, it winds up taking no cold damage and only 3 points of fire damage. Underwater, chill metal deals no damage, but ice immediately forms around the affected metal, making it more buoyant.
-  - Chill metal counters and dispels heat metal.
+  - **Target Saves**: Unattended nonmagical metal receives no save; magical metal receives a Will save (an item in a creature's possession uses the creature's save bonus unless its own is higher).
+  - **Damage Thresholds**: Creature takes full cold damage if its armor is affected or if it holds, touches, wears, or carries affected metal weighing at least `1/5` of its weight; takes minimum damage (`1` point on rounds 2 and 6; `2` points on rounds 3–5) if not wearing metal armor and carrying affected metal weighing `< 1/5` of its weight.
+  - **Damage Schedule**: Round 1: Cold (none); Round 2: Icy (`1d4`); Rounds 3–5: Freezing (`2d4`); Round 6: Icy (`1d4`); Round 7: Cold (none).
+  - **Heat Cancellation & Underwater**: Intense heat sufficient to damage the creature negates cold damage point-for-point (and vice versa). Underwater, deals no damage, but ice forms around affected metal, making it more buoyant.
+  - **Counter/Dispel**: Counters and dispels *heat metal*.
 
 ### Chill of the Grave
 - **Source**: *Spell Compendium*, p. 46
@@ -111,8 +110,8 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: Fortitude partial or Will negates; see text | **Spell Resistance**: Yes
 - **Mechanics**:
-  - A touch from your hand, which glows with blue energy, disrupts the life force of living creatures. Each touch channels negative energy that deals 1d6 points of damage. The touched creature also takes 1 point of Strength damage unless it makes a successful Fortitude saving throw. You can use this melee touch attack up to one time per level.
-  - An undead creature you touch takes no damage of either sort, but it must make a successful Will saving throw or flee as if panicked for 1d4 rounds +1 round per caster level.
+  - **Living Creatures**: Up to `1` melee touch attack per caster level; each hit channels negative energy dealing `1d6` damage plus `1` Strength damage (Fortitude negates Strength damage).
+  - **Undead Creatures**: Take no damage of either sort, but must succeed on a Will save or flee as if panicked for `1d4 + caster level` rounds.
 
 ### Choir
 - **Source**: *Song and Silence*, pp. 89–90
@@ -215,9 +214,9 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: Fortitude negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - A circle of death snuffs out the life force of living creatures, killing them instantly.
-  - The spell slays 1d4 HD worth of living creatures per caster level (maximum 20d4). Creatures with the fewest HD are affected first; among creatures with equal HD, those who are closest to the burst’s point of origin are affected first. No creature of 9 or more HD can be affected, and Hit Dice that are not sufficient to affect a creature are wasted.
-  - Material Component: The powder of a crushed black pearl with a minimum value of 500 gp.
+  - **Effect**: Instantly slays `1d4` HD of living creatures per caster level (max `20d4`).
+  - **Target Order & HD Cap**: Affects creatures with the fewest HD first (among equal HD, closest to the burst's point of origin first). Creatures with `9` or more HD cannot be affected; insufficient remaining HD are wasted.
+  - **Material Component**: Powder of a crushed black pearl worth at least `500 gp`.
 
 ### Circle of Nausea
 - **Source**: *Book of Vile Darkness*, p. 86

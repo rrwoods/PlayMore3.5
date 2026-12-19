@@ -72,11 +72,10 @@
 - **Target**: You
 - **Duration**: Instantaneous Similar to augury but more powerful, a divination spell can provide you with a useful piece of advice in reply to a question concerning a specific goal, event, or activity that is to occur within one week.
 - **Mechanics**:
-  - The advice can be as simple as a short phrase, or it might take the form of a cryptic rhyme or omen.
-  - For example, suppose the question is “Will we do well if we venture into the ruined temple of Erythnul?” The DM knows that a terrible troll guarding 10,000 gp and a +1 shield lurks near the entrance but estimates that your party could beat the troll after a hard fight. Therefore the divination response might be: “Ready oil and open flame light your way to wealth.”
-  - In all cases, the DM controls what information you receive. If your party doesn’t act on the information, the conditions may change so that the information is no longer useful. (For example, the troll could move away and take the treasure with it.) The base chance for a correct divination is 70% + 1% per caster level, to a maximum of 90%. The DM adjusts the chance if unusual circumstances require it (if, for example, unusual precautions against divination spells have been taken). If the dice roll fails, you know the spell failed, unless specific magic yielding false information is at work.
-  - As with augury, multiple divinations about the same topic by the same caster use the same dice result as the first divination spell and yield the same answer each time.
-  - Material Component: Incense and a sacrificial offering appropriate to your religion, together worth at least 25 gp.
+  - **Effect**: Provides useful advice (short phrase, cryptic rhyme, or omen) in reply to a question about a specific goal, event, or activity occurring within `1 week`; DM controls information (if party delays, conditions may change).
+  - **Success Chance**: Base `70% + 1%/caster level` (max `90%`), adjusted by DM for unusual circumstances; on failure, caster knows the spell failed unless specific magic yields false information.
+  - **Repeat Castings**: Multiple *divination* castings on the same topic by the same caster use the same dice result and yield the same answer.
+  - **Material Component**: Incense and a sacrificial offering appropriate to the caster's religion, worth at least `25 gp` total.
 
 ### Divine Agility
 - **Source**: *Spell Compendium*, p. 69
@@ -99,7 +98,7 @@
 - **Target**: You
 - **Duration**: 1 minute
 - **Mechanics**:
-  - Calling upon the strength and wisdom of a deity, you gain a +1 luck bonus on attack and weapon damage rolls for every three caster levels you have (at least +1, maximum +3). The bonus doesn’t apply to spell damage.
+  - **Bonus**: `+1` luck bonus on attack and weapon damage rolls per `3` caster levels (min `+1`, max `+3`); does not apply to spell damage.
 
 ### Divine Flame
 - **Source**: *Defenders of the Faith*, p. 85
@@ -160,7 +159,8 @@
 - **Target**: You
 - **Duration**: 1 round/level
 - **Mechanics**:
-  - Calling upon the divine power of your patron, you imbue yourself with strength and skill in combat. Your base attack bonus becomes equal to your character level (max. +20; this effect may give you additional attacks), you gain a +6 enhancement bonus to Strength, and you gain 1 temporary hit point per caster level.
+  - **BAB**: Caster's base attack bonus becomes equal to character level (max `+20`; may grant additional attacks).
+  - **Strength & HP**: Grants `+6` enhancement bonus to Strength and `1` temporary hp per caster level.
 
 ### Divine Presence
 - **Source**: *Complete Champion*, p. 119

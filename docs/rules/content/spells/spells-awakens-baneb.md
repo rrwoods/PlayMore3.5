@@ -206,11 +206,13 @@
 - **Duration**: Permanent
 - **Saving Throw**: Fortitude negates, Will partial; see text | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You transform the subject into a Small or smaller animal of no more than 1 HD (such as a dog, lizard, monkey, or toad). The target takes on all statistics and special abilities of an average member of the new form in place of its own, except it retains its alignment (and personality within the new form's ability limits), retains the shapechanger subtype (if any), retains its own hit points, counts as its normal HD for HD-based effects (such as [*sleep*](spells-sk-sli.md#sleep)) while using the new form's BAB, base saves, and other HD-derived statistics, and retains the ability to understand (not speak) its original languages (and write them if the new form is physically capable).
-  - The target loses all special abilities of its normal form, including class features. All items worn or carried fall to the ground at its feet, even if they could be worn or carried by the new form.
-  - If the new form would prove fatal to the creature (e.g., landbound target into a fish, or airborne target into a toad), the subject gains a +4 bonus on the save.
-  - If the subject remains in the new form for 24 consecutive hours, it must attempt a Will save; on failure, it loses language understanding and all memories of its previous form, and its HD and hit points change to match an average creature of its new form (all return to normal if the effect is later ended).
-  - Incorporeal or gaseous creatures are immune. A creature with the shapechanger subtype can revert to its natural form as a standard action, ending the spell.
+  - **Form**: Transforms the subject into a Small or smaller animal of no more than 1 HD (e.g., dog, lizard, monkey, toad); incorporeal or gaseous creatures are immune.
+  - **Statistics**: Subject takes all statistics and special abilities of an average member of the new form, losing all special abilities of its normal form (including class features).
+  - **Retained Traits**: Subject retains its alignment (and personality within the new form's ability limits), shapechanger subtype (if any), own hit points, normal HD for HD-based effects (such as [*sleep*](spells-sk-sli.md#sleep)) while using the new form's BAB, base saves, and other HD-derived statistics, and the ability to understand (not speak) its original languages (and write them if physically capable).
+  - **Equipment**: All worn or carried items fall to the ground at the subject's feet, even if usable by the new form.
+  - **Fatal Form**: Gains a `+4` bonus on the saving throw if the new form would prove fatal (e.g., landbound creature into a fish, airborne creature into a toad).
+  - **24-Hour Will Save**: After 24 consecutive hours in the new form, the subject must succeed on a Will save or lose language understanding and all memories of its previous form, and its HD and hit points change to match an average creature of its new form (all revert to normal if the spell is later ended).
+  - **Reversion**: A creature with the shapechanger subtype can revert to its natural form as a standard action, ending the spell.
 
 ### Baleful Transposition
 - **Source**: *Spell Compendium*, p. 23
@@ -274,8 +276,8 @@
 - **Duration**: 1 min./level
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Bane fills your enemies with fear and doubt. Each affected creature takes a –1 penalty on attack rolls and a –1 penalty on saving throws against fear effects.
-  - Bane counters and dispels bless.
+  - **Effect**: Affected enemies take a `-1` penalty on attack rolls and a `-1` penalty on saving throws against fear effects.
+  - **Counterspell**: Counters and dispels *bless*.
 
 ### Bane Bow
 - **Source**: *Complete Divine*, p. 151

@@ -8,12 +8,10 @@
 - **Duration**: See text
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - Any iron or iron alloy item you touch becomes instantaneously rusted, pitted, and worthless, effectively destroyed. If the item is so large that it cannot fit within a 3-foot radius (a large iron door or a wall of iron), a 3-foot-radius volume of the metal is rusted and destroyed. Magic items made of metal are immune to this spell.
-  - You may employ rusting grasp in combat with a successful melee touch attack.
-  - Rusting grasp used in this way instantaneously destroys 1d6 points of Armor Class gained from metal armor (to the maximum amount of protection the armor offered) through corrosion. For ex-ample, full plate armor (AC +8) could be reduced to +7 or as low as +2 in protection, depending on the die roll.
-  - Weapons in use by an opponent targeted by the spell are more difficult to grasp. You must succeed on a melee touch attack against the weapon. A metal weapon that is hit is destroyed.
-  - Note: Striking at an opponent’s weapon provokes an attack of opportunity. Also, you must touch the weapon and not the other way around.
-  - Against a ferrous creature, rusting grasp instantaneously deals 3d6 points of damage +1 per caster level (maximum +15) per successful attack. The spell lasts for 1 round per level, and you can make one melee touch attack per round.
+  - **Objects**: Touched nonmagical iron or iron-alloy object is instantaneously rusted and destroyed (for objects larger than a `3-ft.` radius, destroys a `3-ft.`-radius volume); magic metal items are immune.
+  - **Armor**: Melee touch attack instantaneously corrodes `1d6` points of AC from metal armor (up to the armor's total AC bonus).
+  - **Wielded Weapons**: Melee touch attack against an opponent's held metal weapon (provokes AoO; caster must touch weapon, not vice versa) destroys it.
+  - **Ferrous Creatures**: Lasts `1 round/caster level`, allowing `1` melee touch attack per round dealing `3d6 + 1/caster level` damage (maximum `+15`) per hit.
 
 ### Rust Ray
 - **Source**: *Spell Compendium*, p. 178
@@ -168,7 +166,9 @@
 - **Duration**: 1 round/level
 - **Saving Throw**: Will negates | **Spell Resistance**: No
 - **Mechanics**:
-  - Any opponent attempting to strike or otherwise directly attack the warded creature, even with a targeted spell, must attempt a Will save. If the save succeeds, the opponent can attack normally and is unaffected by that casting of the spell. If the save fails, the opponent can’t follow through with the attack, that part of its action is lost, and it can’t directly attack the warded creature for the duration of the spell. Those not attempting to attack the subject remain unaffected. This spell does not prevent the warded creature from being attacked or affected by area or effect spells. The subject cannot attack without breaking the spell but may use nonattack spells or otherwise act. This allows a warded cleric to heal wounds, for example, or to cast a bless spell, perform an augury, summon creatures, and so on.
+  - **Effect**: Opponents attempting to strike or directly attack the warded creature (including with targeted spells) must succeed on a Will save; on failure, the attack fails, that part of the action is lost, and the opponent cannot directly attack the subject for the duration (on success, attacks normally and is unaffected by this casting).
+  - **Exceptions**: Does not affect opponents not attacking the subject, nor protect against area or effect spells.
+  - **Breaking the Ward**: Subject cannot attack without breaking the spell, but may use nonattack spells (e.g., healing, *bless*, *augury*, summoning) or other nonattack actions.
 
 ### Sanctuary, Mass
 - **Source**: *Spell Compendium*, p. 179

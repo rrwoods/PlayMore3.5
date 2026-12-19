@@ -8,9 +8,9 @@
 - **Duration**: 1 hour/level
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - The subject gains the ability to see 60 feet even in total darkness. Darkvision is black and white only but otherwise like normal sight. Darkvision does not grant one the ability to see in magical darkness.
-  - Darkvision can be made permanent with a permanency spell.
-  - Material Component: Either a pinch of dried carrot or an agate.
+  - **Effect**: Subject gains 60-ft. darkvision (black-and-white sight in total darkness; does not pierce magical darkness).
+  - **Permanency**: May be made permanent with *permanency*.
+  - **Material Component**: A pinch of dried carrot or an agate.
 
 ### Darkvision, Mass
 - **Source**: *Spell Compendium*, p. 59
@@ -145,9 +145,8 @@
 - **Duration**: 10 min./level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - The object touched sheds light as bright as full daylight in a 60-foot radius, and dim light for an additional 60 feet beyond that. Creatures that take penalties in bright light also take them while within the radius of this magical light. Despite its name, this spell is not the equivalent of daylight for the purposes of creatures that are damaged or destroyed by bright light (such as vampires). If daylight is cast on a small object that is then placed inside or under a lightproof covering, the spell’s effects are blocked until the covering is removed.
-  - Daylight brought into an area of magical darkness (or vice versa) is temporarily negated, so that the otherwise prevailing light conditions exist in the overlapping areas of effect.
-  - Daylight counters or dispels any darkness spell of equal or lower level, such as darkness.
+  - **Illumination**: Touched object sheds bright light (full daylight) in a 60-ft. radius and dim light for an additional 60 ft.; creatures penalized by bright light take those penalties, though not treated as true daylight for creatures damaged or destroyed by bright light (e.g., vampires). Lightproof covering blocks the effect until removed.
+  - **Darkness Interaction**: Temporarily negates overlapping magical darkness (prevailing light conditions apply); counters or dispels any darkness spell of equal or lower level (e.g., *darkness*).
 
 ### Daze
 - **Source**: *Player's Handbook*, p. 217
@@ -159,8 +158,8 @@
 - **Duration**: 1 round
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - This enchantment clouds the mind of a humanoid creature with 4 or fewer Hit Dice so that it takes no actions. Humanoids of 5 or more HD are not affected. A dazed subject is not stunned, so attackers get no special advantage against it.
-  - Material Component: A pinch of wool or similar substance.
+  - **Effect**: Humanoid of 4 HD or less takes no actions for 1 round (5+ HD unaffected). Dazed subject is not stunned (attackers gain no special advantage).
+  - **Material Component**: A pinch of wool or similar substance.
 
 ### Daze Animal
 - **Source**: *Masters of the Wild*, p. 86

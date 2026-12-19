@@ -103,13 +103,12 @@
 - **Level**: Protection 9, Sorcerer/Wizard 9, Sun 9, Warmage 9
 - **Components**: V
 - **Casting Time**: See text | **Range**: 10 ft.
-- **Effect**: 10-ft.-radius sphere centered on you This spell functions like prismatic wall, ex-cept you conjure up an immobile, opaque globe of shimmering, multicolored light that surrounds you and protects you from all forms of attack. The sphere flashes in all colors of the visible spectrum.
+- **Effect**: 10-ft.-radius sphere centered on caster
 - **Mechanics**:
-  - The sphere’s blindness effect on creatures with less than 8 HD lasts 2d4×10 minutes.
-  - You can pass into and out of the prismatic sphere and remain near it without harm. However, when you’re inside it, the sphere blocks any attempt to project something through the sphere (including spells). Other creatures that attempt to attack you or pass through suffer the effects of each color, one at a time.
-  - Typically, only the upper hemisphere of the globe will exist, since you are at the center of the sphere, so the lower half is usually excluded by the floor surface you are standing on.
-  - The colors of the sphere have the same effects as the colors of a prismatic wall.
-  - Prismatic sphere can be made permanent with a permanency spell.
+  - **Effect**: Functions as [*prismatic wall*](#prismatic-wall), creating an immobile, opaque multicolored globe centered on the caster (typically an upper hemisphere excluded by the floor) that blocks all attempts to project anything (including spells) through it from inside.
+  - **Passage**: Caster may pass into/out of and remain near the sphere without harm; other creatures attacking or passing through suffer the effects of each color in order (same color effects and negations as *prismatic wall*).
+  - **Blindness**: Creatures with `< 8 HD` looking at the sphere are blinded for `2d4 x 10` minutes.
+  - **Permanency**: May be made permanent with *permanency*.
 
 ### Prismatic Spray
 - **Source**: *Player's Handbook*, p. 264
@@ -121,8 +120,16 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: See text | **Spell Resistance**: Yes
 - **Mechanics**:
-  - This spell causes seven shimmering, intertwined, multicolored beams of light to spray from your hand. Each beam has a different power. Creatures in the area of the spell with 8 HD or less are automatically blinded for 2d4 rounds. Every creature in the area is randomly struck by one or more beams, which have additional effects.
-  - Color 1d8 of Beam Effect 1 Red 20 points fire damage (Reflex half) 2 Orange 40 points acid damage (Reflex half) 3 Yellow 80 points electricity damage (Reflex half) 4 Green Poison (Kills; Fortitude partial, take 1d6 points of Con damage instead) 5 Blue Turned to stone (Fortitude negates) Insane, as insanity spell (Will 6 Indigo negates) 7 Violet Sent to another plane (Will negates) 8 Struck by two rays; roll twice more, ignoring any “8” results.
+  - **Blindness**: Creatures in the cone with `<= 8 HD` are automatically blinded for `2d4` rounds.
+  - **Beams (`1d8` per creature)**:
+    - `1` (Red): `20` fire damage (Reflex half).
+    - `2` (Orange): `40` acid damage (Reflex half).
+    - `3` (Yellow): `80` electricity damage (Reflex half).
+    - `4` (Green): Poison (kills; Fortitude partial for `1d6` Con damage instead).
+    - `5` (Blue): Turned to stone (Fortitude negates).
+    - `6` (Indigo): Insane, as *insanity* spell (Will negates).
+    - `7` (Violet): Sent to another plane (Will negates).
+    - `8`: Struck by two rays; roll twice more, ignoring any `8` results.
 
 ### Prismatic Wall
 - **Source**: *Player's Handbook*, pp. 264–265
@@ -134,25 +141,18 @@
 - **Duration**: 10 min./level (D)
 - **Saving Throw**: See text | **Spell Resistance**: See text
 - **Mechanics**:
-  - Prismatic wall creates a vertical, opaque wall—a shimmering, multicolored plane of light that protects you from all forms of attack. The wall flashes with seven colors, each of which has a distinct power and purpose. The wall is immobile, and you can pass through and remain near the wall without harm. However, any other creature with less than 8 HD that is within 20 feet of the wall is blinded for 2d4 rounds by the colors if it looks at the wall.
-  - The wall’s maximum proportions are 4 feet wide per caster level and 2 feet high per caster level. A prismatic wall spell cast to materialize in a space occupied by a creature is disrupted, and the spell is wasted.
-  - Each color in the wall has a special effect. The accompanying table shows the seven colors of the wall, the order in which they appear, their effects on creatures trying to attack you or pass through the wall, and the magic needed to negate each color.
-  - The wall can be destroyed, color by color, in consecutive order, by various magical effects; however, the first color must be brought down before the second can be affected, and so on. A rod of cancellation or a Mordenkainen’s disjunction spell destroys a prismatic wall, but an antimagic field fails to penetrate it. Dispel magic and greater dispel magic cannot dispel the wall or anything beyond it. Spell resistance is effective against a prismatic wall, but the
-  - Color Order Effect of Color Negated By Cone of cold Red 1st Stops nonmagical ranged weapons.
-  - Deals 20 points of fire damage (Reflex half).
-  - Gust of wind Orange 2nd Stops magical ranged weapons.
-  - Deals 40 points of acid damage (Reflex half).
-  - Disintegrate Yellow 3rd Stops poisons, gases, and petrification.
-  - Deals 80 points of electricity damage (Reflex half).
-  - Passwall Green 4th Stops breath weapons.
-  - Poison (Kills; Fortitude partial for 1d6 points of Con damage instead).
-  - Magic missile Blue 5th Stops divination and mental attacks.
-  - Turned to stone (Fortitude negates).
-  - Daylight Indigo 6th Stops all spells.
-  - Will save or become insane (as insanity spell).
-  - Energy field destroys all objects and effects.1 Dispel magic Violet 7th Creatures sent to another plane (Will negates).
-  - 1 The violet effect makes the special effects of the other six colors redundant, but these six effects are included here because certain magic items can create prismatic effects one color at a time, and spell resistance might render some colors ineffective (see above). caster level check must be repeated for each color present.
-  - Prismatic wall can be made permanent with a permanency spell.
+  - **Structure & Placement**: Immobile, vertical, opaque multicolored plane up to `4 ft./CL` wide and `2 ft./CL` high; disrupted and wasted if cast to materialize in a space occupied by a creature. Caster may pass through and remain near without harm.
+  - **Blindness**: Any other creature with `< 8 HD` within 20 ft. that looks at the wall is blinded for `2d4` rounds.
+  - **Colors (in order, front to back)**:
+    - `1st` (Red): Stops nonmagical ranged weapons; deals `20` fire damage (Reflex half). Negated by *cone of cold*.
+    - `2nd` (Orange): Stops magical ranged weapons; deals `40` acid damage (Reflex half). Negated by *gust of wind*.
+    - `3rd` (Yellow): Stops poisons, gases, and petrification; deals `80` electricity damage (Reflex half). Negated by *disintegrate*.
+    - `4th` (Green): Stops breath weapons; poison (kills; Fortitude partial for `1d6` Con damage instead). Negated by *passwall*.
+    - `5th` (Blue): Stops divination and mental attacks; turned to stone (Fortitude negates). Negated by *magic missile*.
+    - `6th` (Indigo): Stops all spells; Will save or insane (as *insanity* spell). Negated by *daylight*.
+    - `7th` (Violet): Energy field destroys all objects and effects; creatures sent to another plane (Will negates). Negated by *dispel magic*.
+  - **Destruction & Resistance**: Colors must be negated in consecutive order (`1st` through `7th`). *Rod of cancellation* or *Mordenkainen's disjunction* destroys the wall; *antimagic field*, *dispel magic*, and *greater dispel magic* do not dispel the wall or anything beyond it. SR applies, with a separate CL check repeated for each color present.
+  - **Permanency**: May be made permanent with *permanency*.
 
 ### Probe Thoughts
 - **Source**: *Spell Compendium*, p. 162; *Expanded Psionics Handbook*, p. 221
@@ -177,9 +177,10 @@
 - **Duration**: 1 min./level (D)
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Flames as bright as a torch appear in your open hand. The flames harm neither you nor your equipment.
-  - In addition to providing illumination, the flames can be hurled or used to touch enemies. You can strike an opponent with a melee touch attack, dealing fire damage equal to 1d6 +1 point per caster level (maximum +5). Alternatively, you can hurl the flames up to 120 feet as a thrown weapon. When doing so, you attack with a ranged touch attack (with no range penalty) and deal the same damage as with the melee attack. No sooner do you hurl the flames than a new set appears in your hand. Each attack you make reduces the remaining duration by 1 minute. If an attack reduces the remaining duration to 0 minutes or less, the spell ends after the attack resolves.
-  - This spell does not function underwater.
+  - **Illumination**: Flames as bright as a torch appear in the caster's open hand (harmless to caster and equipment).
+  - **Attacks**: Melee touch or hurled thrown attack (up to 120 ft., ranged touch with no range penalty) deals `1d6 + 1/CL` (max `+5`) fire damage; new flames appear in hand immediately after hurling.
+  - **Duration Reduction**: Each attack reduces remaining duration by `1 minute` (if reduced to `<= 0` minutes, spell ends after the attack resolves).
+  - **Restriction**: Does not function underwater.
 
 ### Profane Item
 - **Source**: *Complete Champion*, p. 126; *Complete Champion Errata*, p. 8
@@ -223,9 +224,9 @@
 - **Effect**: Visual figment that cannot extend beyond a 20-ft. cube + one 10-ft. cube/level (S)
 - **Duration**: Permanent until triggered, then 1 round/level
 - **Mechanics**:
-  - This spell functions like silent image, ex-cept that this spell’s figment activates when a specific condition occurs. The figment includes visual, auditory, olfactory, and thermal elements, including intelligible speech.
-  - You set the triggering condition (which may be a special word) when casting the spell. The event that triggers the illusion can be as general or as specific and detailed as desired but must be based on an audible, tactile, olfactory, or visual trigger. The trigger cannot be based on some quality not normally obvious to the senses, such as alignment. (See magic mouth for more details about such triggers.)
-  - Material Component: A bit of fleece and jade dust worth 25 gp.
+  - **Effect**: Functions as *silent image*, except the figment activates on a specified trigger and includes visual, auditory, olfactory, and thermal elements (including intelligible speech).
+  - **Trigger**: Set at casting (may be a special word); must be based on an audible, tactile, olfactory, or visual trigger, not an unobservable quality such as alignment (see *magic mouth*).
+  - **Material Component**: A bit of fleece and jade dust worth `25 gp`.
 
 ### Project Image
 - **Source**: *Player's Handbook*, p. 265
@@ -237,13 +238,11 @@
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: Will disbelief (if interacted with) | **Spell Resistance**: No
 - **Mechanics**:
-  - You tap energy from the Plane of Shadow to create a quasi-real, illusory version of yourself. The projected image looks, sounds, and smells like you but is intangible. The projected image mimics your actions (including speech) unless you direct it to act differently (which is a move action).
-  - You can see through its eyes and hear through its ears as if you were standing where it is, and during your turn you can switch from using its senses to using your own, or back again, as a free action. While you are using its senses, your body is considered blinded and deafened.
-  - If you desire, any spell you cast whose range is touch or greater can originate from the projected image instead of from you. The projected image can’t cast any spells on itself except for illusion spells.
-  - The spells affect other targets normally, despite originating from the projected image.
-  - Objects are affected by the projected image as if they had succeeded on their Will save.
-  - You must maintain line of effect to the projected image at all times. If your line of effect is obstructed, the spell ends. If you use dimension door, teleport, plane shift, or a similar spell that breaks your line of effect, even momentarily, the spell ends.
-  - Material Component: A small replica of you (a doll), which costs 5 gp to create.
+  - **Duplicate**: Creates a quasi-real, intangible shadow duplicate that looks, sounds, and smells like the caster; mimics caster's actions and speech unless directed otherwise (move action).
+  - **Senses**: Caster may switch between own senses and duplicate's senses once per turn as a free action (caster's body is blinded and deafened while using duplicate's senses).
+  - **Spellcasting**: Any spell cast with range touch or greater may originate from the duplicate instead of the caster (duplicate cannot cast spells on itself except illusion spells); objects are affected as if they succeeded on their Will save.
+  - **Line of Effect**: Caster must maintain continuous line of effect to the duplicate at all times; obstructing line of effect or using *dimension door*, *teleport*, *plane shift*, etc. ends the spell immediately.
+  - **Material Component**: A small replica doll of the caster (`5 gp`).
 
 ### Pronouncement of Fate
 - **Source**: *Heroes of Horror*, p. 132

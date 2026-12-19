@@ -8,8 +8,9 @@
 - **Duration**: 1 hour/level or until discharged
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - The warded creature gains resistance to ranged weapons. The subject gains damage reduction 10/magic against ranged weapons. (This spell doesn’t grant you the ability to damage creatures with similar damage reduction.) Once the spell has prevented a total of 10 points of damage per caster level (maximum 100 points), it is discharged.
-  - Focus: A piece of shell from a tortoise or a turtle.
+  - **Effect**: Subject gains `DR 10/magic` against ranged weapons (does not grant the ability to bypass DR on other creatures).
+  - **Discharge Cap**: Discharged once it has prevented `10` points of damage per caster level (max `100` points).
+  - **Focus**: Piece of shell from a tortoise or turtle.
 
 ### Protection from Chaos
 - **Source**: *Player's Handbook*, p. 266
@@ -54,8 +55,8 @@
 - **Duration**: 10 min./level or until discharged
 - **Saving Throw**: Fortitude negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - Protection from energy grants temporary immunity to the type of energy you specify when you cast it (acid, cold, electricity, fire, or sonic). When the spell absorbs 12 points per caster level of energy damage (to a maximum of 120 points at 10th level), it is discharged.
-  - Note: Protection from energy overlaps (and does not stack with) resist energy. If a character is warded by protection from energy and resist energy, the protection spell absorbs damage until its power is exhausted.
+  - **Effect**: Grants temporary immunity to one chosen energy type (acid, cold, electricity, fire, or sonic); discharged after absorbing `12` points of energy damage per caster level (max `120` points at `10th` level).
+  - **Stacking**: Overlaps (does not stack with) *resist energy*; if both are active, *protection from energy* absorbs damage until exhausted.
 
 ### Protection from Evil
 - **Source**: *Player's Handbook*, p. 266
@@ -67,12 +68,10 @@
 - **Duration**: 1 min./level (D)
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: No; see text
 - **Mechanics**:
-  - This spell wards a creature from attacks by evil creatures, from mental control, and from summoned creatures. It creates a magical barrier around the subject at a distance of 1 foot. The barrier moves with the subject and has three major effects.
-  - First, the subject gains a +2 deflection bonus to AC and a +2 resistance bonus on saves. Both these bonuses apply against attacks made or effects created by evil creatures.
-  - Second, the barrier blocks any attempt to possess the warded creature (by a magic jar attack, for example) or to exercise mental control over the creature (including enchantment (charm) effects and enchantment (compulsion) effects that grant the caster ongoing control over the subject, such as dominate person). The protection does not prevent such effects from targeting the protected creature, but it suppresses the effect for the duration of the protection from evil effect. If the protection from evil effect ends before the effect granting mental control does, the wouldbe controller would then be able to mentally command the controlled creature.
-  - Likewise, the barrier keeps out a possessing life force but does not expel one if it is in place before the spell is cast. This second effect works regardless of alignment.
-  - Third, the spell prevents bodily contact by summoned creatures. This causes the natural weapon attacks of such creatures to fail and the creatures to recoil if such attacks require touching the warded creature. Good summoned creatures are immune to this effect. The protection against contact by summoned creatures ends if the warded creature makes an attack against or tries to force the barrier against the blocked creature. Spell resistance can allow a creature to overcome this protection and touch the warded creature.
-  - Arcane Material Component: A little powdered silver with which you trace a 3-foot-diameter circle on the floor (or ground) around the creature to be warded.
+  - **Bonuses**: Moving `1-ft.` barrier around the subject grants `+2` deflection bonus to AC and `+2` resistance bonus on saves against attacks made or effects created by evil creatures.
+  - **Mental Control & Possession**: Blocks possession attempts (e.g., *magic jar*) and ongoing mental control (charm/compulsion effects granting ongoing control, such as *dominate person*), regardless of alignment; suppresses active control for the duration (control resumes if *protection from evil* ends first), and does not expel an already-present possessor.
+  - **Summoned Contact**: Prevents bodily contact and natural weapon attacks by summoned creatures (good summoned creatures are immune); ends if the warded creature attacks or forces the barrier against the blocked creature. SR allows a summoned creature to overcome this barrier.
+  - **Arcane Material Component**: Powdered silver used to trace a `3-ft.-diameter` circle around the target.
 
 ### Protection from Good
 - **Source**: *Player's Handbook*, p. 266
@@ -148,9 +147,9 @@
 - **Duration**: 10 min./level
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - The subject gains a +8 resistance bonus on saving throws against spells and spell-like abilities (but not against supernatural and extraordinary abilities).
-  - Material Component: A diamond of at least 500 gp value, which must be crushed and sprinkled over the targets.
-  - Focus: One 1,000 gp diamond per creature to be granted the protection. Each subject must carry one such gem for the duration of the spell. If a subject loses the gem, the spell ceases to affect him.
+  - **Bonus**: Subject gains a `+8` resistance bonus on saving throws against spells and spell-like abilities (not supernatural or extraordinary abilities).
+  - **Material Component**: A diamond worth at least `500` gp, crushed and sprinkled over the targets.
+  - **Focus**: One `1,000`-gp diamond per protected creature; each subject must carry one gem for the duration (losing the gem ends the spell for that subject).
 
 ### Protection from Spirits
 - **Source**: *Oriental Adventures*, p. 111
@@ -228,26 +227,17 @@
 - **Duration**: 1 hour/level (D); see text
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - You create a number of semitangible, visible magical orbs (called “eyes”) equal to 1d4 + your caster level. These eyes move out, scout around, and return as you direct them when casting the spell. Each eye can see 120 feet (normal vision only) in all directions.
-  - While the individual eyes are quite fragile, they’re small and difficult to spot.
-  - Each eye is a Fine construct, about the size of a small apple, that has 1 hit point, AC 18 (+8 bonus for its size), flies at a speed of 30 feet with perfect maneuverability, and has a +16 Hide modifier. It has a Spot modifier equal to your caster level (maximum +15) and is subject to illusions, darkness, fog, and any other factors that would affect your ability to receive visual information about your surroundings. An eye traveling through darkness must find its way by touch.
-  - When you create the eyes, you specify instructions you want them to follow in a command of no more than twenty-five words. Any knowledge you possess is known by the eyes as well, so if you know, for example, what a typical merchant looks like, the eyes do as well.
-  - A sample command: “Surround me at a range of four hundred feet and return if you spot any dangerous creatures.” The phrase “Surround me” directs the eyes to form an equally spaced, horizontal ring at whatever range you indicate, and then move with you. As eyes return or are destroyed, the rest automatically space themselves to compensate. In the case of this sample command, an eye returns only if it spots a creature you would regard as dangerous. A “peasant” that is actually a shapechanged dragon wouldn’t trigger an eye’s return. Ten eyes can form a ring with a radius of 400 feet and between themselves see everything that crosses the ring.
-  - Another sample command: “Spread out and search the town for Arweth. Follow him for three minutes, staying out of sight, and then return.” The phrase “Spread out” directs the eyes to move away from you in all directions. In this case, each eye would separately follow Arweth for three minutes once it spots him.
-  - Other commands that might be useful include having the eyes form a line in a certain manner, making them move at random within a certain range, or having them follow a certain type of creature.
-  - The DM is the final judge of the suitability of your directions.
-  - In order to report their findings, the eyes must return to your hand. Each replays in your mind all it has seen during its existence. It takes an eye 1 round to replay 1 hour of recorded images. After relaying its findings, an eye disappears.
-  - If an eye ever gets more than 1 mile away from you, it instantly ceases to exist.
-  - However, your link with the eye is such that you won’t know if the eye was destroyed because it wandered out of range or because of some other event.
-  - The eyes exist for up to 1 hour per caster level or until they return to you. Dispel magic can destroy eyes. Roll separately for each eye caught in an area dispel. Of course, if an eye is sent into darkness, it could hit a wall or similar obstacle and destroy itself.
-  - Material Component: A handful of crystal marbles.
+  - **Creation & Stats**: Creates `1d4 + caster level` semitangible visible Fine construct orbs (apple-sized, `1` hp, AC `18` (`+8` size), fly `30` ft. perfect, `+16` Hide, Spot = `CL` (max `+15`)); each has `120-ft.` normal vision in all directions (subject to illusions, darkness, fog, etc.; navigates darkness by touch and may destroy itself on walls/obstacles).
+  - **Commands**: Given at casting in `<= 25` words (e.g., "Surround me at 400 ft. and return if spotting dangerous creatures," "Spread out and search..."); eyes share the caster's knowledge (e.g., recognizing a typical merchant or shapechanged dragon). Remaining eyes automatically re-space to compensate if others return or are destroyed.
+  - **Reporting & Range**: An eye must return to the caster's hand to replay its recorded images (`1` round per `1` hour recorded), then disappears. Any eye moving more than `1` mile from the caster instantly ceases to exist (caster cannot tell whether destruction was due to range or another cause); *dispel magic* can destroy eyes (roll separately per eye in an area dispel).
+  - **Material Component**: A handful of crystal marbles.
 
 ### Prying Eyes, Greater
 - **Source**: *Player's Handbook*, p. 267
 - **School**: Divination
 - **Level**: Sorcerer/Wizard 8
 - **Mechanics**:
-  - This spell functions like prying eyes, except that the eyes can see all things as they actually are, just as if they had true seeing with a range of 120 feet. Thus, they can navigate darkened areas at full normal speed. Also, a greater prying eye’s maximum Spot modifier is +25 instead of +15.
+  - **Effect**: Functions as *prying eyes*, except eyes see all things as they actually are (as *true seeing* to `120` ft.), navigate darkened areas at full normal speed, and have a maximum Spot modifier of `+25` (instead of `+15`).
 
 ### Psychic Poison
 - **Source**: *Book of Vile Darkness*, p. 101

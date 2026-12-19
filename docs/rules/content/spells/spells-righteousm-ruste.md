@@ -7,15 +7,10 @@
 - **Target**: You
 - **Duration**: 1 round/level (D)
 - **Mechanics**:
-  - This spell causes you to grow, doubling your height and multiplying your weight by 8. This increase changes your size category to the next larger one, and you gain a +4 size bonus to Strength and a +2 size bonus to Constitution. You gain a +2 enhancement bonus to your natural armor.
-  - You gain damage reduction 3/evil (if you normally channel positive energy) or damage reduction 3/good (if you normally channel negative energy). At 12th level this damage reduction becomes 6/evil or 6/good, and at 15th level it becomes 9/evil or 9/good (the maximum).
-  - Your size modifier for AC and attacks changes as appropriate to your new size category (if your original size was Diminutive, Tiny, Small, Medium, or Large, the modifier decreases by 1; otherwise see [Size Modifier](../../mechanics/size.md#1-size-categories-and-modifiers)).
-  - Use Table 8–4: Creature Size and Scale to determine your new space and reach.
-  - This spell doesn’t change your speed.
-  - If insufficient room is available for the desired growth, you attain the maximum possible size and may make a Strength check (using your increased Strength) to burst any enclosures in the process. If you fail, you are constrained without harm by the materials enclosing you— the spell cannot crush you by increasing your size.
-  - All equipment you wear or carry is similarly enlarged by the spell. Melee and projectile weapons [deal more damage](../../mechanics/weapons.md#increasing-weapon-damage-by-size-rules-compendium-p-152). Other magical properties are not affected by this spell. Any enlarged item that leaves your possession (including a projectile or thrown weapon) instantly returns to its normal size.
-  - This means that thrown weapons deal their normal damage (projectiles deal damage based on the size of the weapon that fired them).
-  - Multiple magical effects that increase size do not stack, which means (among other things) that you can’t use a second casting of this spell to further increase your size while you are still under the effect of the first casting.
+  - **Size & Ability Bonuses**: Caster doubles height, multiplies weight by `8`, and increases size by `1` category; gains `+4` size bonus to Strength, `+2` size bonus to Constitution, `+2` enhancement bonus to natural armor, and size modifier change (`-1` AC/attack if originally Diminutive–Large; otherwise per [Size Modifier](../../mechanics/size.md#1-size-categories-and-modifiers)). Speed unchanged; space/reach per Table 8–4.
+  - **Damage Reduction**: DR `3/evil` (if channeling positive energy) or `3/good` (if channeling negative energy); `6/evil` or `6/good` at CL 12th; max `9/evil` or `9/good` at CL 15th.
+  - **Constrained Space & Stacking**: If room is insufficient, attains max possible size and may make a Strength check (with increased Str) to burst enclosures; if failed, constrained without harm (cannot crush). Multiple size-increasing magical effects do not stack.
+  - **Equipment**: Worn/carried gear enlarges (melee/projectile weapons [deal more damage](../../mechanics/weapons.md#increasing-weapon-damage-by-size-rules-compendium-p-152); thrown weapons/projectiles leaving possession revert to normal size, with projectiles dealing damage based on firing weapon's size; other magic properties unchanged).
 
 ### Righteous Smite
 - **Source**: *Book of Exalted Deeds*, p. 106
@@ -157,11 +152,11 @@
 - **Duration**: 1 hour/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - When this spell is cast upon a piece of rope from 5 to 30 feet long, one end of the rope rises into the air until the whole rope hangs perpendicular to the ground, as if affixed at the upper end. The upper end is, in fact, fastened to an extradimensional space that is outside the multiverse of extradimensional spaces (“planes”). Creatures in the extradimensional space are hidden, beyond the reach of spells (including divinations), unless those spells work across planes. The space holds as many as eight creatures (of any size).
-  - Creatures in the space can pull the rope up into the space, making the rope “disappear.” In that case, the rope counts as one of the eight creatures that can fit in the space. The rope can support up to 16,000 pounds. A weight greater than that can pull the rope free.
-  - Spells cannot be cast across the extradimensional interface, nor can area effects cross it. Those in the extradimensional space can see out of it as if a 3-foot-by-5-foot window were centered on the rope. The window is present on the Material Plane, but it’s invisible, and even creatures that can see the window can’t see through it. Anything inside the extradimensional space drops out when the spell ends. The rope can be climbed by only one person at a time. The rope trick spell enables climbers to reach a normal place if they do not climb all the way to the extradimensional space.
-  - Note: It is hazardous to create an ex-tradimensional space within an existing extradimensional space or to take an ex-tradimensional space into an existing one.
-  - Material Component: Powdered corn extract and a twisted loop of parchment.
+  - **Extradimensional Space**: Touched `5–30 ft.` rope rises perpendicular to ground into an extradimensional space outside normal planes; holds up to `8` creatures (any size), hidden from spells/divinations unless working across planes.
+  - **Rope & Capacity**: Supports up to `16,000 lb.` (greater weight pulls it free); pulling rope inside hides it (counts as `1` of the `8` creatures). Climbable by `1` person at a time; climbers can reach normal heights without entering the space.
+  - **Interface & Termination**: Spells and area effects cannot cross the interface; occupants see out via an invisible `3-ft. × 5-ft.` window centered on the rope (outsiders cannot see in). Contents drop out when spell ends.
+  - **Hazard**: Hazardous to create an extradimensional space inside another or take one into an existing one.
+  - **Material Component**: Powdered corn extract and a twisted loop of parchment.
 
 ### Rosemantle
 - **Source**: *Player's Guide to Faerûn*, p. 109

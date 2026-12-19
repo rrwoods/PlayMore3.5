@@ -33,16 +33,10 @@
 - **Duration**: 1 hour/level
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - You create the ghostly image of a hand, which you can send to find a creature within 5 miles. The hand then beckons to that creature and leads it to you if the creature is willing to follow.
-  - When the spell is cast, the hand appears in front of you. You then specify a person (or any creature) by physical description, which can include race, gender, and appearance but not ambiguous factors such as level, alignment, or class.
-  - When the description is complete, the hand streaks off in search of a subject that fits the description. The amount of time it takes to find the subject depends on how far away she is.
-  - Distance Time to Locate 100 ft. or less 1 round 1,000 ft.
-  - 1 minute 1 mile 10 minutes 2 miles 1 hour 3 miles 2 hours 4 miles 3 hours 5 miles 4 hours Once the hand locates the subject, it beckons the creature to follow it. If the subject does so, the hand points in your direction, indicating the most direct feasible route. The hand hovers 10 feet in front of the subject, moving before it at a speed of as much as 240 feet per round. Once the hand leads the sub-ject back to you, it disappears.
-  - The subject is not compelled to follow the hand or act in any particular way toward you. If the subject chooses not to follow, the hand continues to beckon for the duration of the spell, then disappears. If the spell expires while the subject is en route to you, the hand disappears; the sub-ject must then rely on her own devices to locate you.
-  - If more than one sub-ject in a 5-mile radius Jozan casts holy smite against a succubus. meets the description, the hand locates the closest creature. If that creature refuses to follow the hand, the hand does not seek out a second subject.
-  - If, at the end of 4 hours of searching, the hand has found no subject that matches the description within 5 miles, it returns to you, displays an outstretched palm (indicating that no such creature was found), and disappears.
-  - The ghostly hand has no physical form.
-  - It is invisible to anyone except you and a potential subject. It cannot engage in combat or execute any other task aside from locating a subject and leading it back to you. The hand can’t pass through solid objects but can ooze through small cracks and slits. The hand cannot travel more than 5 miles from the spot it appeared when you cast the spell.
+  - **Search**: Creates an invisible ghostly hand (visible only to the caster and potential subjects) sent to locate a creature within 5 miles described by physical traits (race, gender, appearance; not ambiguous traits like level, alignment, or class).
+  - **Search Time**: `100 ft. or less` (1 round), `1,000 ft.` (1 min.), `1 mile` (10 min.), `2 miles` (1 hour), `3 miles` (2 hours), `4 miles` (3 hours), `5 miles` (4 hours); if multiple creatures match within 5 miles, locates the closest (does not seek another if it refuses).
+  - **Guidance**: Upon locating the subject, beckons it to follow; if willing, hovers 10 ft. ahead and leads along the most direct feasible route at up to 240 ft./round, disappearing upon reaching the caster (not compelled to follow; if it refuses, beckons until duration expires; if spell expires en route, hand disappears).
+  - **Failure / Limits**: If no match is found after 4 hours, returns to the caster, shows an outstretched palm, and disappears. Cannot pass through solid objects (can ooze through small cracks/slits), cannot engage in combat or other tasks, and cannot travel more than 5 miles from its origin.
 
 ### Herald's Call
 - **Source**: *Spell Compendium*, p. 113
@@ -67,8 +61,8 @@
 - **Duration**: 1 hour plus 12 hours; see text
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - You bring forth a great feast, including a magnificent table, chairs, service, and food and drink. The feast takes 1 hour to consume, and the beneficial effects do not set in until this hour is over. Every creature partaking of the feast is cured of all diseases, sickness, and nausea; becomes immune to poison for 12 hours; and gains 1d8 temporary hit points +1 point per two caster levels (maximum +10) after imbibing the nectarlike beverage that is part of the feast. The ambrosial food that is consumed grants each creature that partakes a +1 morale bonus on attack rolls and Will saves and immunity to fear effects for 12 hours.
-  - If the feast is interrupted for any reason, the spell is ruined and all effects of the spell are negated.
+  - **Consumption**: Feast takes 1 hour to consume; beneficial effects begin only after the full hour (any interruption ruins the spell and negates all effects).
+  - **Effects (12 hours)**: Cures all diseases, sickness, and nausea; grants immunity to poison, immunity to fear effects, `+1` morale bonus on attack rolls and Will saves, and `1d8 + 1/2 caster levels` temporary hp (max `+10`).
 
 ### Heroics
 - **Source**: *Spell Compendium*, p. 113
@@ -93,11 +87,8 @@
 - **Duration**: 1 min./level
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - This spell imbues a single creature with great bravery and morale in battle.
-  - The target gains a +2 morale bonus on attack rolls, saves, and skill checks.
-  - Heroism, Greater
-  - Enchantment (Compulsion) \[MindAffecting\]
-  - This spell functions like heroism, except the creature gains a +4 morale bonus on attack rolls, saves, and skill checks, immunity to fear effects, and temporary hit points equal to your caster level (maximum 20).
+  - **Bonus**: Target gains a `+2` morale bonus on attack rolls, saves, and skill checks.
+  - **Heroism, Greater**: Enchantment (Compulsion) \[Mind-Affecting\]; functions like *heroism*, except grants `+4` morale bonus on attack rolls, saves, and skill checks, immunity to fear effects, and temporary hp equal to `CL` (max 20).
 
 ### Hero's Blade
 - **Source**: *Eberron Campaign Setting*, p. 112
@@ -194,7 +185,8 @@
 - **Duration**: 10 min./level (D)
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Animals cannot see, hear, or smell the warded creatures. Even extraordinary or supernatural sensory capabilities, such as blindsense, blindsight, scent, and tremorsense, cannot detect or locate warded creatures. Animals simply act as though the warded creatures are not there. Warded creatures could stand before the hungriest of lions and not be molested or even noticed. If a warded character touches an animal or attacks any creature, even with a spell, the spell ends for all recipients.
+  - **Effect**: Animals cannot see, hear, or smell warded creatures, nor detect or locate them via extraordinary or supernatural senses (blindsense, blindsight, scent, tremorsense).
+  - **Termination**: If any warded creature touches an animal or attacks any creature (even with a spell), the spell ends for all recipients.
 
 ### Hide from Dragons
 - **Source**: *Dragonmarked*, p. 152; *Draconomicon*, p. 113
@@ -225,8 +217,9 @@
 - **Duration**: 10 min./level (D)
 - **Saving Throw**: Will negates (harmless); see text | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Undead cannot see, hear, or smell the warded creatures. Even extraordinary or supernatural sensory capabilities, such as blindsense, blindsight, scent, and tremorsense, cannot detect or locate warded creatures. Nonintelligent undead creatures are automatically affected and act as though the warded creatures are not there. An intelligent undead creature gets a single Will saving throw. If it fails, the subject can’t see any of the warded creatures. However, if it has reason to believe unseen opponents are present, it can attempt to find or strike them.
-  - If a warded creature attempts to turn or command undead, touches an undead creature, or attacks any creature (even with a spell), the spell ends for all recipients.
+  - **Effect**: Undead cannot see, hear, or smell warded creatures, nor detect or locate them via extraordinary or supernatural senses (blindsense, blindsight, scent, tremorsense).
+  - **Intelligent vs. Nonintelligent**: Nonintelligent undead are automatically affected; intelligent undead get one Will save—on failure, they cannot see warded creatures, though if given reason to believe unseen opponents are present they may attempt to find or strike them.
+  - **Termination**: If any warded creature attempts to turn or command undead, touches an undead creature, or attacks any creature (even with a spell), the spell ends for all recipients.
 
 ### Hide Life
 - **Source**: *Tome and Blood*, p. 91

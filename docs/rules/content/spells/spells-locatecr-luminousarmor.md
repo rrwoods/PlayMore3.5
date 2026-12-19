@@ -5,12 +5,9 @@
 - **Components**: V, S, M
 - **Duration**: 10 min./level
 - **Mechanics**:
-  - This spell functions like locate object, ex-cept this spell locates a known or familiar creature.
-  - You slowly turn and sense when you are facing in the direction of the creature to be located, provided it is within range.
-  - You also know in which direction the creature is moving, if any.
-  - The spell can locate a creature of a specific kind (such as a human or a unicorn) or a specific creature known to you. It cannot find a creature of a certain type (such as humanoid or animal). To find a kind of creature, you must have seen such a creature up close (within 30 feet) at least once.
-  - Running water blocks the spell. It cannot detect objects. It can be fooled by mislead, nondetection, and polymorph spells.
-  - Material Component: A bit of fur from a bloodhound.
+  - **Effect**: Functions as [*locate object*](#locate-object), except locating a known individual creature or a specific kind of creature (e.g., human, unicorn; not a broad type like humanoid or animal) that the caster has seen up close (`<= 30 ft.`) at least once; reveals direction of the creature and its movement direction (if any) when facing it.
+  - **Counters & Blocks**: Blocked by running water; cannot detect objects; fooled by *mislead*, *nondetection*, and *polymorph* spells.
+  - **Material Component**: A bit of fur from a bloodhound.
 
 ### Locate Node
 - **Source**: *Champions of Ruin*, p. 31
@@ -35,9 +32,9 @@
 - **Duration**: 1 min./level
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - You sense the direction of a well-known or clearly visualized object. The spell locates such objects as apparel, jewelry, furniture, tools, weapons, or even a ladder. You can search for general items such as a stairway, a sword, or a jewel, in which case you locate the nearest one of its kind if more than one is within range. Attempting to find a certain item, such as a particular piece of jewelry, requires a specific and accurate mental image; if the image is not close enough to the actual object, the spell fails. You cannot specify a unique item (such as “Baron Vulden’s signet ring”) unless you have observed that particular item firsthand (not through divination).
-  - The spell is blocked by even a thin sheet of lead. Creatures cannot be found by this spell. Polymorph any object fools it.
-  - Arcane Focus: A forked twig.
+  - **Effect**: Senses direction of a well-known or clearly visualized object (nearest of its kind for general items like sword or stairway; specific item requires accurate mental image or spell fails; unique items require firsthand observation, not divination).
+  - **Counters & Blocks**: Blocked by even a thin sheet of lead; cannot locate creatures; fooled by *polymorph any object*.
+  - **Arcane Focus**: A forked twig.
 
 ### Locate Touchstone
 - **Source**: *Planar Handbook*, p. 100
@@ -74,8 +71,8 @@
 - **Target**: You
 - **Duration**: 1 hour/level (D)
 - **Mechanics**:
-  - This spell increases your base land speed by 10 feet. (This adjustment counts as an enhancement bonus.) It has no effect on other modes of movement, such as burrow, climb, fly, or swim.
-  - Material Component: A pinch of dirt.
+  - **Effect**: Increases caster's base land speed by `+10 ft.` enhancement bonus (no effect on burrow, climb, fly, or swim speeds).
+  - **Material Component**: A pinch of dirt.
 
 ### Longstrider, Mass
 - **Source**: *Player's Handbook II*, p. 117
@@ -268,7 +265,7 @@
 - **Duration**: Concentration + 1 round/level (D)
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Any creature within the area that fails a Will save becomes drowsy and inattentive, taking a –5 penalty on Listen and Spot checks and a –2 penalty on Will saves against sleep effects while the lullaby is in effect. Lullaby lasts for as long as the caster concentrates, plus up to 1 round per caster level thereafter.
+  - **Effect**: Living creatures failing Will save become drowsy and inattentive (`-5` penalty on Listen and Spot checks, `-2` penalty on Will saves against sleep effects) for as long as the caster concentrates plus up to `1 round/CL` thereafter.
 
 ### Luminous Armor
 - **Source**: *Book of Exalted Deeds*, p. 102

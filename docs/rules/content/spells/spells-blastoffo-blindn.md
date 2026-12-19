@@ -88,8 +88,8 @@
 - **Duration**: 1 min./level
 - **Saving Throw**: None | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - Bless fills your allies with courage. Each ally gains a +1 morale bonus on attack rolls and on saving throws against fear effects.
-  - Bless counters and dispels bane.
+  - **Bonus**: Grants the caster and allies in the area a `+1` morale bonus on attack rolls and on saving throws against fear effects.
+  - **Counter/Dispel**: Counters and dispels *bane*.
 
 ### Blessed Aim
 - **Source**: *Spell Compendium*, p. 31
@@ -175,9 +175,9 @@
 - **Duration**: 1 min./level
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - This transmutation makes a weapon strike true against evil foes. The weapon is treated as having a +1 enhancement bonus for the purpose of bypassing the damage reduction of evil creatures or striking evil incorporeal creatures (though the spell doesn’t grant an actual enhancement bonus). The weapon also becomes good, which means it can bypass the damage reduction of certain creatures, particularly evil outsiders.
-  - (This effect overrides and suppresses any other alignment the weapon might have.) Individual arrows or bolts can be transmuted, but affected projectile weapons (such as bows) don’t confer the benefit to the projectiles they shoot.
-  - In addition, all critical hit rolls against evil foes are automatically successful, so every threat is a critical hit. This last effect does not apply to any weapon that already has a magical effect related to critical hits, such as a keen weapon or a vorpal sword.
+  - **Enhancement & Alignment**: Weapon counts as having a `+1` enhancement bonus (no actual enhancement bonus granted) for bypassing DR of evil creatures or striking evil incorporeal creatures, and becomes good-aligned (overrides and suppresses any other alignment on the weapon) to bypass DR.
+  - **Ammunition**: Individual arrows or bolts can be transmuted; affected projectile weapons (e.g., bows) do not confer the benefit to their projectiles.
+  - **Auto-Confirm Criticals**: All critical threat rolls against evil foes automatically succeed; does not apply to weapons with an existing magical effect related to critical hits (e.g., *keen*, *vorpal*).
 
 ### Bless Weapon, Swift
 - **Source**: *Spell Compendium*, p. 31
@@ -199,9 +199,9 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: Fortitude half; see text | **Spell Resistance**: Yes
 - **Mechanics**:
-  - This spell withers a single plant of any size.
-  - An affected plant creature takes 1d6 points of damage per level (maximum 15d6) and may attempt a Fortitude saving throw for half damage. A plant that isn’t a creature (such as a tree or shrub) doesn’t receive a save and immediately withers and dies.
-  - This spell has no effect on the soil or surrounding plant life.
+  - **Plant Creature**: Deals `1d6` damage per caster level (max `15d6`; Fortitude half).
+  - **Noncreature Plant**: Plant of any size (e.g., tree, shrub) receives no save and immediately withers and dies.
+  - **Scope**: No effect on soil or surrounding plant life.
 
 ### Blinding Beauty
 - **Source**: *Book of Exalted Deeds*, p. 92
@@ -272,4 +272,4 @@
 - **Duration**: Permanent (D)
 - **Saving Throw**: Fortitude negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You call upon the powers of unlife to render the subject blinded or deafened, as you choose.
+  - **Effect**: Target is rendered blinded or deafened (caster's choice).

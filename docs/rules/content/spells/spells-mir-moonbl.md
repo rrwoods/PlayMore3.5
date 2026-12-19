@@ -8,27 +8,15 @@
 - **Duration**: See text
 - **Saving Throw**: See text | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You don’t so much cast a miracle as request one. You state what you would like to have happen and request that your deity (or the power you pray to for spells) intercede. The DM then determines the particular effect of the miracle.
-  - A miracle can do any of the following things.
-  - * Duplicate any cleric spell of 8th level or
-  - lower (including spells to which you have access because of your domains).
-  - * Duplicate any other spell of 7th level or
-  - lower.
-  - * Undo the harmful effects of certain
-  - spells, such as feeblemind or insanity.
-  - * Have any effect whose power level is in
-  - line with the above effects.
-  - If the miracle has any of the above effects, casting it has no experience point cost.
-  - Alternatively, a cleric can make a very powerful request. Casting such a miracle costs the cleric 5,000 XP because of the powerful divine energies involved. Ex-amples of especially powerful miracles of this sort could include the following.
-  - * Swinging the tide of a battle in your
-  - favor by raising fallen allies to continue fighting.
-  - * Moving you and your allies, with all
-  - your and their gear, from one plane to another through planar barriers to a specific locale with no chance of error.
-  - * Protecting a city from an earthquake,
-  - volcanic eruption, flood, or other major natural disaster.
-  - In any event, a request that is out of line with the deity’s (or alignment’s) nature is refused.
-  - A duplicated spell allows saving throws and spell resistance as normal, but the save DCs are as for a 9th-level spell. When a miracle duplicates a spell that has an XP cost, you must pay that cost. When a miracle spell duplicates a spell with a material component that costs more than 100 gp, you must provide that component.
-  - XP Cost: 5,000 XP (for some uses of the miracle spell; see above).
+  - **Standard Uses (`0 XP`)**: Requests intercession from the caster's deity (or power prayed to; DM determines exact effect):
+    - Duplicate any cleric spell of `8th` level or lower (including domain spells).
+    - Duplicate any other spell of `7th` level or lower.
+    - Undo harmful effects of certain spells (e.g., *feeblemind*, *insanity*).
+    - Produce any effect of comparable power.
+  - **Powerful Uses (`5,000 XP`)**: Requests major divine intervention (e.g., raising fallen allies mid-battle, transporting caster and allies with gear across planar barriers to a specific locale without error, or protecting a city from a major natural disaster).
+  - **Refusal**: Requests out of line with the deity's (or alignment's) nature are refused.
+  - **Saves, SR & Costs**: Duplicated spells allow normal saves and SR using `9th`-level spell save DCs; caster must pay any XP cost of a duplicated spell and provide any material component costing more than `100 gp`.
+  - **XP Cost**: `0 XP` (standard uses) or `5,000 XP` (powerful uses).
 
 ### Mirage Arcana
 - **Source**: *Player's Handbook*, p. 254
@@ -39,7 +27,8 @@
 - **Area**: One 20-ft. cube/level (S)
 - **Duration**: Concentration +1 hour/ level (D)
 - **Mechanics**:
-  - This spell functions like hallucinatory terrain, except that it enables you to make any area appear to be something other than it is. The illusion includes audible, visual, tactile, and olfactory elements. Unlike hallucinatory terrain, the spell can alter the appearance of structures (or add them where none are present). Still, it can’t disguise, conceal, or add creatures (though creatures within the area might hide themselves within the illusion just as they can hide themselves within a real location).
+  - **Effect**: Functions like *hallucinatory terrain*, except alters any area (including altering or adding structures) with audible, visual, tactile, and olfactory elements.
+  - **Limitation**: Cannot disguise, conceal, or add creatures (though creatures may hide within the illusion as in a real location).
 
 ### Mirror Image
 - **Source**: *Player's Handbook*, p. 254
@@ -50,11 +39,10 @@
 - **Target**: You
 - **Duration**: 1 min./level (D)
 - **Mechanics**:
-  - Several illusory duplicates of you pop into being, making it difficult for enemies to know which target to attack. The figments stay near you and disappear when struck.
-  - Mirror image creates 1d4 images plus one image per three caster levels (maximum eight images total). These figments separate from you and remain in a cluster, each within 5 feet of at least one other figment or you. You can move into and through a mirror image. When you and the mirror image separate, observers can’t use vision or hearing to tell which one is you and which the image. The figments may also move through each other. The figments mimic your actions, pretending to cast spells when you cast a spell, drink potions when you drink a potion, levitate when you levitate, and so on.
-  - Enemies attempting to attack you or cast spells at you must select from among indistinguishable targets. Generally, roll randomly to see whether the selected target is real or a figment. Any successful attack against an image destroys it. An image’s AC is 10 + your size modifier + your Dex modifier. Figments seem to react normally to area spells (such as looking like they’re burned or dead after being hit by a fireball).
-  - While moving, you can merge with and split off from figments so that enemies who have learned which image is real are again confounded.
-  - An attacker must be able to see the images to be fooled. If you are invisible or an attacker shuts his or her eyes, the spell has no effect. (Being unable to see carries the same penalties as being blinded.)
+  - **Images**: Creates `1d4 + 1 per 3 caster levels` illusory duplicates (max `8` total) in a cluster, each within `5 ft.` of the caster or another image; caster and images can move through each other, and images mimic the caster's actions (indistinguishable by sight or hearing).
+  - **Targeting & Destruction**: Attackers or targeted spells must select randomly among the caster and images; any successful attack destroys an image (image AC = `10 + caster's size modifier + caster's Dex modifier`), and images react visually to area spells.
+  - **Merging**: While moving, the caster can merge with and split off from figments to confound enemies who identified the real caster.
+  - **Sight Requirement**: Attackers must be able to see the images to be fooled; has no effect if the caster is invisible or an attacker shuts their eyes (which carries the penalties of being blinded).
 
 ### Mirror Image, Greater
 - **Source**: *Player's Handbook II*, p. 120
@@ -118,7 +106,9 @@
 - **Duration**: 1 hour/level
 - **Saving Throw**: None or Will negates; see text | **Spell Resistance**: No
 - **Mechanics**:
-  - By means of this spell, you misdirect the information from divination spells that reveal auras (detect evil, detect magic, discern lies, and the like). On casting the spell, you choose another object within range. For the duration of the spell, the subject of misdirection is detected as if it were the other object. (Neither the subject nor the other object gets a saving throw against this effect.) Detection spells provide information based on the second object rather than on the actual target of the detection unless the caster of the detection succeeds on a Will save. For instance, you could make yourself detect as a tree if one were within range at casting: not evil, not lying, not magical, neutral in alignment, and so forth. This spell does not affect other types of divination magic (augury, detect thoughts, clairaudience/clairvoyance, and the like).
+  - **Effect**: Misdirects aura-revealing divinations (*detect evil*, *detect magic*, *discern lies*, etc.) so the subject detects as another chosen object within range at casting (neither subject nor chosen object gets a save).
+  - **Save**: Detection spells return information for the chosen object unless the detection caster succeeds on a Will save.
+  - **Scope**: Does not affect other divination types (*augury*, *detect thoughts*, *clairaudience/clairvoyance*, etc.).
 
 ### Miser's Envy
 - **Source**: *Spell Compendium*, p. 142
@@ -143,9 +133,10 @@
 - **Duration**: 1 round/level (D) and concentration + 3 rounds; see text
 - **Saving Throw**: None or Will disbelief (if interacted with); see text | **Spell Resistance**: No
 - **Mechanics**:
-  - Target/Effect: You/one illusory double
-  - You become invisible (as greater invisibility, a glamer), and at the same time, an illusory double of you (as major image, a figment) appears. You are then free to go elsewhere while your double moves away. The double appears within range but thereafter moves as you direct it (which requires concentration beginning on the first round after the casting). You can make the figment appear superimposed perfectly over your own body so that observers don’t notice an image appearing and you turning invisible. You and the figment can then move in different directions. The double moves at your speed and can talk and gesture as if it were real, but it cannot attack or cast spells, though it can pre-tend to do so.
-  - The illusory double lasts as long as you concentrate upon it, plus 3 additional rounds. After you cease concentration, the illusory double continues to carry out the same activity (for instance, fleeing down a hallway) until the duration expires. The greater invisibility lasts for 1 round per level, regardless of concentration.
+  - **Target/Effect**: The caster and one illusory double.
+  - **Invisibility & Double**: Caster becomes invisible (as *greater invisibility*, glamer) while an illusory double (as *major image*, figment) appears within range (can be superimposed over the caster at casting so observers do not notice the split).
+  - **Control & Actions**: Double moves at the caster's speed as directed (requires concentration starting the round after casting) and can talk and gesture, but cannot attack or cast spells (only pretend to).
+  - **Durations**: Double lasts for concentration + `3` rounds (continues its last activity after concentration ends until expiration); *greater invisibility* lasts `1 round/caster level` regardless of concentration.
 
 ### Misrepresent Alignment
 - **Source**: *Races of Eberron*, p. 188
@@ -169,19 +160,13 @@
 - **Duration**: Permanent
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You reach into the subject’s mind and modify as many as 5 minutes of its memories in one of the following ways.
-  - * Eliminate all memory of an event the
-  - subject actually experienced. This spell cannot negate charm, geas/quest, suggestion, or similar spells.
-  - * Allow the subject to recall with perfect
-  - clarity an event it actually experienced.
-  - For instance, it could recall every word from a 5-minute conversation or every detail from a passage in a book.
-  - * Change the details of an event the sub-
-  - ject actually experienced.
-  - * Implant a memory of an event the sub-
-  - ject never experienced.
-  - Casting the spell takes 1 round. If the sub-ject fails to save, you proceed with the spell by spending as much as 5 minutes (a period of time equal to the amount of memory time you want to modify) visualizing the memory you wish to modify in the subject. If your concentration is disturbed before the visualization is complete, or if the subject is ever beyond the spell’s range during this time, the spell is lost.
-  - A modified memory does not necessarily affect the subject’s actions, particularly if it contradicts the creature’s natural inclinations. An illogical modified memory, such as the subject recalling how much it enjoyed drinking poison, is dismissed by the creature as a bad dream or a memory muddied by too much wine.
-  - More useful applications of modify memory include implanting memories of friendly encounters with you (inclining the subject to act favorably toward you), changing the details of orders given to the subject by a superior, or causing the subject to forget that it ever saw you or your party. The DM reserves the right to decide whether a modified memory is too nonsensical to significantly affect the subject.
+  - **Memory Options**: Modifies up to `5 minutes` of the subject's memories in one of four ways:
+    - Eliminate all memory of an experienced event (cannot negate *charm*, *geas/quest*, *suggestion*, or similar spells).
+    - Allow perfect recall of an experienced event (e.g., every word of a 5-minute conversation or book passage).
+    - Change details of an experienced event.
+    - Implant memory of an unexperienced event.
+  - **Visualization**: After the 1-round casting and a failed save, the caster must spend up to `5 minutes` (equal to the memory length being modified) visualizing the change; losing concentration or the subject leaving range during visualization ends the spell.
+  - **Behavioral Impact**: Does not necessarily alter actions if contradicting natural inclinations; illogical or nonsensical memories are dismissed by the subject as bad dreams or wine-muddied recollection (DM discretion).
 
 ### Mold Touch
 - **Source**: *Player's Guide to Faerûn*, p. 106
@@ -229,9 +214,11 @@
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Personal
 - **Target**: You
-- **Duration**: 1 hour/level or until discharged This spell grants you a powerful sixth sense in relation to yourself. Once during the spell’s duration, you may choose to use its effect. This spell grants you an insight bonus equal to your caster level (maximum +25) on any single attack roll, opposed ability or skill check, or saving throw. Alternatively, you can apply the insight bonus to your AC against a single attack (even if flatfooted). Activating the effect doesn’t take an action; you can even activate it on another character’s turn if needed. You must choose to use the moment of pre-science before you make the roll it is to modify. Once used, the spell ends.
+- **Duration**: 1 hour/level or until discharged
 - **Mechanics**:
-  - You can’t have more than one moment of prescience active on you at the same time.
+  - **Effect**: Once during the duration, grants an insight bonus equal to caster level (maximum `+25`) on any single attack roll, opposed ability or skill check, saving throw, or AC against a single attack (even if flat-footed).
+  - **Activation**: Takes no action (usable on another character's turn); must be declared before rolling the modified roll, and discharges the spell upon use.
+  - **Stacking**: Cannot have more than one *moment of prescience* active on the caster at the same time.
 
 ### Monstrous Regeneration
 - **Source**: *Magic of Faerûn*, p. 109

@@ -62,11 +62,9 @@
 - **Duration**: 1 min./level
 - **Saving Throw**: Fortitude partial; see text | **Spell Resistance**: No
 - **Mechanics**:
-  - This spell generates a bank of fog, similar to a fog cloud, except that its vapors are yellowish green and poisonous. These vapors automatically kill any living creature with 3 or fewer HD (no save). A living creature with 4 to 6 HD is slain unless it succeeds on a Fortitude save (in which case it takes 1d4 points of Constitution damage on your turn each round while in the cloud).
-  - A living creature with 6 or more HD takes 1d4 points of Constitution damage on your turn each round while in the cloud (a successful Fortitude save halves this damage). Holding one’s breath doesn’t help, but creatures immune to poison are unaffected by the spell.
-  - Unlike a fog cloud, the cloudkill moves away from you at 10 feet per round, rolling along the surface of the ground.
-  - Figure out the cloud’s new spread each round based on its new point of origin, which is 10 feet farther away from the point of origin where you cast the spell.
-  - Because the vapors are heavier than air, they sink to the lowest level of the land, even pouring down den or sinkhole openings; thus, the spell is ideal for slaying hives of giant ants, for example. It cannot penetrate liquids, nor can it be cast underwater.
+  - **Effect by HD**: Living creatures with `<= 3` HD are slain automatically (no save); `4–6` HD are slain unless succeeding on a Fortitude save (taking `1d4` Con damage on caster's turn each round inside); `6+` HD take `1d4` Con damage on caster's turn each round inside (Fortitude halves).
+  - **Immunity**: Holding breath does not help; creatures immune to poison are unaffected.
+  - **Movement**: Moves away from the caster's casting point of origin at 10 ft./round along the ground (recalculate spread from new origin each round); vapors are heavier than air and sink to the lowest level, pouring down openings. Cannot penetrate liquids or be cast underwater.
 
 ### Cloud of Bewilderment
 - **Source**: *Spell Compendium*, p. 48
@@ -267,12 +265,11 @@
 - **Duration**: Instantaneous; see text
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - A vivid cone of clashing colors springs forth from your hand, causing creatures to become stunned, perhaps also blinded, and possibly knocking them unconscious. Each creature within the cone is affected according to its Hit Dice.
-  - 2 HD or less: The creature is unconscious, blinded, and stunned for 2d4 rounds, then blinded and stunned for 1d4 rounds, and then stunned for 1 round.
-  - (Only living creatures are knocked unconscious.) 3 or 4 HD: The creature is blinded and stunned for 1d4 rounds, then stunned for 1 round.
-  - 5 or more HD: The creature is stunned for 1 round.
-  - Sightless creatures are not affected by color spray.
-  - Material Component: A pinch each of powder or sand that is colored red, yellow, and blue.
+  - **<= 2 HD**: Unconscious (living creatures only), blinded, and stunned for `2d4` rounds, then blinded and stunned for `1d4` rounds, then stunned for `1` round.
+  - **3–4 HD**: Blinded and stunned for `1d4` rounds, then stunned for `1` round.
+  - **5+ HD**: Stunned for `1` round.
+  - **Immunity**: Sightless creatures are unaffected.
+  - **Material Component**: A pinch each of red, yellow, and blue powder or sand.
 
 ### Column of Ice
 - **Source**: *Frostburn*, p. 90

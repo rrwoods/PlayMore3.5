@@ -23,9 +23,9 @@
 - **Duration**: 1d6+2 rounds
 - **Saving Throw**: Fortitude negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Imbuing you with negative energy, this spell allows you to paralyze a single living humanoid for the duration of the spell with a successful melee touch attack.
-  - Additionally, the paralyzed subject ex-udes a carrion stench that causes all living creatures (except you) in a 10-foot-radius spread to become sickened (Fortitude negates). A neutralize poison spell removes the effect from a sickened creature, and creatures immune to poison are unaffected by the stench.
-  - Material Component: A small scrap of cloth taken from clothing worn by a ghoul, or a pinch of earth from a ghoul’s lair.
+  - **Paralysis**: Melee touch attack paralyzes one living humanoid for `1d6+2` rounds (Fortitude negates).
+  - **Carrion Stench**: Paralyzed subject exudes a `10-ft.-radius` spread stench causing all living creatures (except caster) to become sickened (Fortitude negates); *neutralize poison* removes the sickened condition, and creatures immune to poison are unaffected.
+  - **Material Component**: Small scrap of cloth from a ghoul's clothing, or a pinch of earth from a ghoul's lair.
 
 ### Giant Size
 - **Source**: *Complete Arcane*, p. 109

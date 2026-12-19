@@ -128,8 +128,8 @@
 - **Duration**: 1 min./level (D)
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes
 - **Mechanics**:
-  - The subject gets a +10 enhancement bonus on Jump checks. The enhancement bonus increases to +20 at caster level 5th, and to +30 (the maximum) at caster level 9th.
-  - Material Component: A grasshopper’s hind leg, which you break when the spell is cast.
+  - **Bonus**: `+10` enhancement bonus on Jump checks (`+20` at CL 5th, `+30` max at CL 9th).
+  - **Material Component**: Grasshopper's hind leg (broken at casting).
 
 ### Jumpgout
 - **Source**: *City of Splendors: Waterdeep*, p. 155
@@ -242,9 +242,9 @@
 - **Duration**: 10 min./level
 - **Saving Throw**: Will negates (harmless, object) | **Spell Resistance**: Yes (harmless, object)
 - **Mechanics**:
-  - Target or Targets: One weapon or fifty projectiles, all of which must be in contact with each other at the time of casting
-  - This spell makes a weapon magically keen, improving its ability to deal telling blows. This transmutation doubles the threat range of the weapon. A threat range of 20 becomes 19–20, a threat range of 19–20 becomes 17–20, and a threat range of 18–20 becomes 15–20. The spell can be cast only on piercing or slashing weapons.
-  - If cast on arrows or crossbow bolts, the keen edge on a particular projectile ends after one use, whether or not the missile strikes its intended target. (Treat shuriken as arrows, rather than as thrown weapons, for the purpose of this spell.) Multiple effects that increase a weapon’s threat range (such as the keen edge spell and the Improved Critical feat) don’t stack. You can’t cast this spell on a natural weapon, such as a claw.
+  - **Target**: `1` piercing or slashing weapon or `50` projectiles (must be in contact at casting; shuriken count as arrows rather than thrown weapons; cannot target natural weapons such as claws).
+  - **Effect**: Doubles weapon critical threat range (`20` -> `19–20`, `19–20` -> `17–20`, `18–20` -> `15–20`); does not stack with other threat-range increases (e.g., Improved Critical).
+  - **Projectiles**: Effect on an arrow or crossbow bolt ends after `1` use, hit or miss.
 
 ### Kelgore's Fire Bolt
 - **Source**: *Player's Handbook II*, p. 116

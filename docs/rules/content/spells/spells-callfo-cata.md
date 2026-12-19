@@ -46,10 +46,9 @@
 - **Duration**: 1 min./level
 - **Saving Throw**: Reflex half | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Immediately upon completion of the spell, and once per round thereafter, you may call down a 5-foot-wide, 30-foot-long, vertical bolt of lightning that deals 3d6 points of electricity damage. The bolt of lightning flashes down in a vertical stroke at whatever target point you choose within the spell’s range (measured from your position at the time). Any creature in the target square or in the path of the bolt is affected.
-  - You need not call a bolt of lightning immediately; other actions, even spellcasting, can be performed. However, each round after the first you may use a standard action (concentrating on the spell) to call a bolt. You may call a total number of bolts equal to your caster level (maximum 10 bolts).
-  - If you are outdoors and in a stormy area—a rain shower, clouds and wind, hot and cloudy conditions, or even a tornado (including a whirlwind formed by a djinni or an air elemental of at least Large size; see the Monster Manual)—each bolt deals 3d10 points of electricity damage instead of 3d6.
-  - This spell functions indoors or underground but not underwater.
+  - **Calling Bolts**: Immediately upon completion and once per round thereafter (concentration, standard action after the first round), the caster may call down a 5-ft.-wide, 30-ft.-long vertical bolt at any target point within range (measured from caster's current position), up to `CL` total bolts (max 10); other actions (including spellcasting) are permitted between bolts.
+  - **Damage**: `3d6` electricity damage (`3d10` if outdoors in a stormy area, including rain showers, clouds and wind, hot and cloudy conditions, or tornadoes/whirlwinds from a djinni or Large+ air elemental) to any creature in the target square or bolt path (Reflex half).
+  - **Environment**: Functions indoors or underground, but not underwater.
 
 ### Call Lightning, Greater
 - **Source**: *Masters of the Wild*, p. 88
@@ -158,7 +157,9 @@
 - **Duration**: 1 min./level
 - **Saving Throw**: Will negates; see text | **Spell Resistance**: Yes
 - **Mechanics**:
-  - This spell soothes and quiets animals, rendering them docile and harmless. Only ordinary animals (those with Intelligence scores of 1 or 2) can be affected by this spell. All the subjects must be of the same kind, and no two may be more than 30 feet apart. The maximum number of Hit Dice of animals you can affect is equal to 2d4 + caster level. A dire animal or an animal trained to attack or guard is allowed a saving throw; other animals are not. (A druid could calm a normal bear or wolf with little trouble, but it’s more difficult to affect a trained guard dog.) The affected creatures remain where they are and do not attack or flee. They are not helpless and defend themselves normally if attacked. Any threat (such as fire, a hungry predator, or an imminent attack) breaks the spell on the threatened creatures.
+  - **Targets**: Ordinary animals (Int 1 or 2) of the same kind, no two more than 30 ft. apart, up to `2d4 + CL` total HD.
+  - **Save**: Dire animals and animals trained to attack or guard receive a Will save; normal animals do not.
+  - **Effect**: Affected creatures remain where they are and do not attack or flee (not helpless; defend normally if attacked). Any threat (fire, hungry predator, imminent attack) breaks the spell on threatened creatures.
 
 ### Calm Emotions
 - **Source**: *Player's Handbook*, p. 207
@@ -170,8 +171,8 @@
 - **Duration**: Concentration, up to 1 round/level (D)
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - This spell calms agitated creatures. You have no control over the affected creatures, but calm emotions can stop raging creatures from fighting or joyous ones from reveling. Creatures so affected cannot take violent actions (although they can defend themselves) or do anything destructive. Any aggressive action against or damage dealt to a calmed creature immediately breaks the spell on all calmed creatures.
-  - This spell automatically suppresses (but does not dispel) any morale bonuses granted by spells such as bless, good hope, and rage, as well as negating a bard’s ability to inspire courage or a barbarian’s rage ability. It also suppresses any fear effects and removes the confused condition from all targets. While the spell lasts, a suppressed spell or effect has no effect. When the calm emotions spell ends, the original spell or effect takes hold of the creature again, provided that its duration has not expired in the meantime.
+  - **Effect**: Affected creatures cannot take violent actions (may defend themselves) or do anything destructive; caster has no control over them. Any aggressive action against or damage dealt to a calmed creature immediately breaks the spell on all calmed creatures.
+  - **Suppression**: Automatically suppresses (without dispelling) morale bonuses from spells (e.g., *bless*, *good hope*, *rage*), bardic inspire courage, barbarian rage, fear effects, and the confused condition; suppressed effects resume if their duration has not expired when *calm emotions* ends.
 
 ### Calm, Mass
 - **Source**: *Masters of the Wild*, p. 91

@@ -45,8 +45,8 @@
 - **Duration**: 1 min./level
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - The subject becomes stronger. The spell grants a +4 enhancement bonus to Strength, adding the usual benefits to melee attack rolls, melee damage rolls, and other uses of the Strength modifier.
-  - Arcane Material Component: A few hairs, or a pinch of dung, from a bull.
+  - **Bonus**: Grants the subject a `+4` enhancement bonus to Strength (adding normal benefits to melee attack rolls, melee damage rolls, and other Strength-based checks).
+  - **Arcane Material Component**: A few hairs, or a pinch of dung, from a bull.
 
 ### Bull's Strength, Mass
 - **Source**: *Player's Handbook*, p. 207
@@ -121,7 +121,8 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: Reflex half | **Spell Resistance**: Yes
 - **Mechanics**:
-  - A cone of searing flame shoots from your fingertips. Any creature in the area of the flames takes 1d4 points of fire damage per caster level (maximum 5d4). Flammable materials such as cloth, paper, parchment, and thin wood burn if the flames touch them. A character can extinguish burning items as a full-round action.
+  - **Damage**: Cone of flame deals `1d4` fire damage per caster level (max `5d4`) to all creatures in the area.
+  - **Ignition**: Flammable materials (cloth, paper, parchment, thin wood) touched by the flames ignite; a character can extinguish burning items as a full-round action.
 
 ### Burning Rage
 - **Source**: *Player's Handbook II*, p. 105

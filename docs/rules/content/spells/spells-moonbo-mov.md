@@ -143,11 +143,9 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: Will negates (object) | **Spell Resistance**: No
 - **Mechanics**:
-  - All magical effects and magic items within the radius of the spell, except for those that you carry or touch, are disjoined.
-  - That is, spells and spell-like effects are separated into their individual components (ending the effect as a dispel magic spell does), and each permanent magic item must make a successful Will save or be turned into a normal item. An item in a creature’s possession uses its own Will save bonus or its possessor’s Will save bonus, whichever is higher.
-  - You also have a 1% chance per caster level of destroying an antimagic field. If the antimagic field survives the disjunction, no items within it are disjoined.
-  - Even artifacts are subject to disjunction, though there is only a 1% chance per caster level of actually affecting such powerful items. Additionally, if an artifact is destroyed, you must make a DC 25 Will save or permanently lose all spellcasting abilities. (These abilities cannot be recovered by mortal magic, not even miracle or wish.)
-  - Note: Destroying artifacts is a dangerous business, and it is 95% likely to attract the attention of some powerful being who has an interest in or connection with the device.
+  - **Effect**: All magical effects and magic items within the radius (except those carried or touched by the caster) are disjoined: spells and spell-like effects end (as *dispel magic*), and each permanent magic item must succeed on a Will save (using its own or its possessor's Will save bonus, whichever is higher) or become a normal item.
+  - **Antimagic Field**: `1%` chance per caster level of destroying an *antimagic field*; if the field survives, no items inside it are disjoined.
+  - **Artifacts**: `1%` chance per caster level of affecting an artifact; if destroyed, the caster must succeed on a DC `25` Will save or permanently lose all spellcasting abilities (unrecoverable by mortal magic, even *miracle* or *wish*). Destroying an artifact is `95%` likely to attract the attention of a powerful being connected to it.
 
 ### Mordenkainen's Faithful Hound
 - **Source**: *Player's Handbook*, p. 255
@@ -159,11 +157,10 @@
 - **Duration**: 1 hour/caster level or until discharged, then 1 round/caster level; see text
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - You conjure up a phantom watchdog that is invisible to everyone but yourself. It then guards the area where it was conjured (it does not move). The hound immediately starts barking loudly if any Small or larger creature approaches within 30 feet of it. (Those within 30 feet of the hound when it is conjured may move about in the area, but if they leave and return, they activate the barking.) The hound sees invisible and ethereal creatures. It does not react to figments, but it does react to shadow illusions.
-  - If an intruder approaches to within 5 feet of the hound, the dog stops barking and delivers a vicious bite (+10 attack bonus, 2d6+3 points of piercing damage) once per round. The dog also gets the bonuses appropriate to an invisible creature.
-  - The dog is considered ready to bite intruders, so it delivers its first bite on the intruder’s turn. Its bite is the equivalent of a magic weapon for the purpose of damage reduction. The hound cannot be attacked, but it can be dispelled.
-  - The spell lasts for 1 hour per caster level, but once the hound begins barking, it lasts only 1 round per caster level. If you are ever more than 100 feet distant from the hound, the spell ends.
-  - Material Component: A tiny silver whistle, a piece of bone, and a thread.
+  - **Guard & Detection**: Immobile phantom watchdog (invisible to everyone except the caster) sees invisible and ethereal creatures, ignores figments, and reacts to shadow illusions; barks loudly if any Small or larger creature approaches within `30` ft. (creatures already within `30` ft. at casting trigger barking only if they leave and return).
+  - **Attack**: When an intruder approaches within `5` ft., stops barking and bites once per round (`+10` attack bonus plus invisible-creature bonuses, `2d6+3` piercing damage, counts as magic weapon for DR; considered ready so first bite occurs on the intruder's turn).
+  - **Vulnerability & Termination**: Cannot be attacked, but can be dispelled; lasts `1 hour/caster level` until barking starts, then `1 round/caster level`; ends immediately if the caster moves more than `100` ft. away.
+  - **Material Component**: Tiny silver whistle, piece of bone, and a thread.
 
 ### Mordenkainen's Lucubration
 - **Source**: *Player's Handbook*, p. 256
@@ -172,10 +169,10 @@
 - **Components**: V, S
 - **Casting Time**: 1 standard action | **Range**: Personal
 - **Target**: You
-- **Duration**: Instantaneous You instantly recall any one spell of 5th level or lower that you have used during the past 24 hours. The spell must have been actually cast during that period. The recalled spell is stored in your mind as through prepared in the normal fashion.
+- **Duration**: Instantaneous
 - **Mechanics**:
-  - Wiz 6
-  - If the recalled spell requires material components, you must provide them. The recovered spell is not usable until the material components are available.
+  - **Effect**: Instantly recalls any one spell of `5th` level or lower actually cast by the caster during the past `24` hours; stored in mind as if prepared normally.
+  - **Components**: If the recalled spell requires material components, the caster must provide them before the recovered spell is usable.
 
 ### Mordenkainen's Magnificent Mansion
 - **Source**: *Player's Handbook*, p. 256
@@ -187,10 +184,10 @@
 - **Duration**: 2 hours/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - You conjure up an extradimensional dwelling that has a single entrance on the plane from which the spell was cast. The entry point looks like a faint shimmering in the air that is 4 feet wide and 8 feet high. Only those you designate may enter the mansion, and the portal is shut and made invisible behind you when you enter. You may open it again from your own side at will. Once observers have passed beyond the entrance, they are in a magnificent foyer with numerous chambers beyond. The atmosphere is clean, fresh, and warm.
-  - You can create any floor plan you desire to the limit of the spell’s effect. The place is furnished and contains sufficient foodstuffs to serve a nine-course banquet to a dozen people per caster level. A staff of near-transparent servants (as many as two per caster level), liveried and obedient, wait upon all who enter. The servants function as unseen servant spells except that they are visible and can go anywhere in the mansion.
-  - Since the place can be entered only through its special portal, outside conditions do not affect the mansion, nor do conditions inside it pass to the plane beyond.
-  - Focus: A miniature portal carved from ivory, a small piece of polished marble, and a tiny silver spoon (each item worth 5 gp).
+  - **Portal**: Single entrance (`4 ft.` wide × `8 ft.` high shimmering area) on the casting plane; only creatures designated by the caster may enter, and the portal shuts and turns invisible behind the caster upon entry (reopened at will from inside).
+  - **Interior & Staff**: Any floor plan within the volume limit; furnished with food for a nine-course banquet for `12` people per caster level, plus up to `2` near-transparent liveried servants per caster level (function as *unseen servant*, except visible and able to go anywhere in the mansion).
+  - **Isolation**: Outside conditions do not affect the mansion, nor do interior conditions pass outside.
+  - **Focus**: Miniature ivory portal, small piece of polished marble, and tiny silver spoon (`5` gp each).
 
 ### Mordenkainen's Private Sanctum
 - **Source**: *Player's Handbook*, p. 256
@@ -202,11 +199,10 @@
 - **Duration**: 24 hours (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - This spell ensures privacy. Anyone looking into the area from outside sees only a dark, foggy mass. Darkvision cannot penetrate it. No sounds, no matter how loud, can escape the area, so nobody can eavesdrop from outside. Those inside can see out normally.
-  - Divination (scrying) spells cannot perceive anything within the area, and those within are immune to detect thoughts. The ward prevents speech between those inside and those outside (because it blocks sound), but it does not prevent other communication, such as a sending or message spell, or telepathic communication, such as that between a wizard and her familiar.
-  - The spell does not prevent creatures or objects from moving into and out of the area.
-  - Mordenkainen’s private sanctum can be made permanent with a permanency spell.
-  - Material Component: A thin sheet of lead, a piece of opaque glass, a wad of cotton or cloth, and powdered chrysolite.
+  - **Sensory Ward**: Outsiders see only a dark, foggy mass (impenetrable to darkvision), and no sound can escape the area; creatures inside see out normally.
+  - **Divination & Movement**: Blocks divination (scrying) spells and grants immunity to *detect thoughts*; blocks speech between inside and outside, but does not block *sending*, *message*, telepathy (e.g., wizard/familiar), or physical movement of creatures/objects in or out.
+  - **Permanency**: Can be made permanent with *permanency*.
+  - **Material Component**: Thin sheet of lead, piece of opaque glass, wad of cotton or cloth, and powdered chrysolite.
 
 ### Mordenkainen's Sword
 - **Source**: *Player's Handbook*, p. 256
@@ -218,11 +214,10 @@
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
-  - This spell brings into being a shimmering, swordlike plane of force. The sword strikes at any opponent within its range, as you desire, starting in the round that you cast the spell. The sword attacks its designated target once each round on your turn. Its attack bonus is equal to your caster level + your Int bonus or your Cha bonus (for wizards or sorcerers, respectively) with an additional +3 enhancement bonus. As a force effect, it can strike ethereal and incorporeal creatures. It deals 4d6+3 points of force damage, with a threat range of 19–20 and a critical multi-plier of ×2.
-  - The sword always strikes from your direction. It does not get a bonus for flanking or help a combatant get one. If the sword goes beyond the spell range from you, if it goes out of your sight, or if you are not directing it, the sword returns to you and hovers.
-  - Each round after the first, you can use a standard action to switch the sword to a new target. If you do not, the sword continues to attack the previous round’s target. The sword cannot be attacked or harmed by physical attacks, but dispel magic, disintegrate, a sphere of annihilation, or a rod of cancellation affects it. The sword’s AC is 13 (10, +0 size bonus for Medium object, +3 deflection bonus).
-  - If an attacked creature has spell resistance, the resistance is checked the first time Mordenkainen’s sword strikes it. If the sword is successfully resisted, the spell is dispelled. If not, the sword has its normal full effect on that creature for the duration of the spell.
-  - Focus: A miniature platinum sword with a grip and pommel of copper and zinc. It costs 250 gp to construct.
+  - **Attack & Damage**: Plane of force strikes once per round on the caster's turn (starting round cast); attack bonus = `CL + Int/Cha modifier + 3` (enhancement), deals `4d6+3` force damage (`19–20/×2` crit), and strikes ethereal and incorporeal creatures.
+  - **Positioning & Switching**: Strikes from the caster's direction (no flanking bonus granted or received); returns and hovers if out of range, out of sight, or undirected. Switching targets takes a standard action after the first round (otherwise continues attacking prior target).
+  - **Defenses & SR**: Immune to physical attacks; AC `13` (`10 + 0` Medium + `3` deflection); affected by *dispel magic*, *disintegrate*, *sphere of annihilation*, or *rod of cancellation*. SR is checked on the first strike against a creature (if resisted, spell is dispelled; otherwise full effect for the duration).
+  - **Focus**: Miniature platinum sword with copper and zinc grip/pommel (`250` gp).
 
 ### Mordenkainen's Trusted Bloodhound
 - **Source**: *Complete Mage*, p. 111
@@ -245,8 +240,8 @@
 - **Duration**: 2 hours/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - You summon a light horse or a pony (your choice) to serve you as a mount. The steed serves willingly and well. The mount comes with a bit and bridle and a riding saddle.
-  - Material Component: A bit of horse hair.
+  - **Effect**: Summons a light horse or pony (caster's choice) equipped with a bit, bridle, and riding saddle to serve willingly as a mount.
+  - **Material Component**: A bit of horse hair.
 
 ### Mountain Stance
 - **Source**: *Spell Compendium*, p. 144
@@ -271,12 +266,9 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - Move earth moves dirt (clay, loam, sand), possibly collapsing embankments, moving hillocks, shifting dunes, and so forth.
-  - However, in no event can rock formations be collapsed or moved. The area to be affected determines the casting time. For every 150-foot square (up to 10 feet deep), casting takes 10 minutes. The maximum area, 750 feet by 750 feet, takes 4 hours and 10 minutes to move.
-  - This spell does not violently break the surface of the ground. Instead, it creates wavelike crests and troughs, with the earth reacting with glacierlike fluidity until the desired result is achieved. Trees, structures, rock formations, and such are mostly unaffected except for changes in elevation and relative topography.
-  - The spell cannot be used for tunneling and is generally too slow to trap or bury creatures. Its primary use is for digging or filling moats or for adjusting terrain contours before a battle.
-  - This spell has no effect on earth creatures.
-  - Material Component: A mixture of soils (clay, loam, and sand) in a small bag, and an iron blade.
+  - **Effect**: Smoothly reshapes dirt (clay, loam, sand) in wavelike crests and troughs; cannot collapse/move rock formations, cannot tunnel, too slow to trap/bury creatures, and does not affect earth creatures. Trees, structures, and rock formations are unaffected except for elevation/topography changes.
+  - **Casting Time**: `10` minutes per `150-ft.` square (up to `10` ft. deep); maximum `750-ft.` square takes `4` hours `10` minutes.
+  - **Material Component**: Mixture of soils (clay, loam, and sand) in a small bag, and an iron blade.
 
 ### Move Snow and Ice
 - **Source**: *Frostburn*, p. 102

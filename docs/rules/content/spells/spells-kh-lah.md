@@ -114,10 +114,9 @@
 - **Duration**: Instantaneous; see text
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - The knock spell opens stuck, barred, locked, held, or arcane locked doors. It opens secret doors, as well as locked or trick-opening boxes or chests. It also loosens welds, shackles, or chains (provided they serve to hold closures shut). If used to open a arcane locked door, the spell does not remove the arcane lock but simply suspends its functioning for 10 minutes.
-  - In all other cases, the door does not relock itself or become stuck again on its own.
-  - Knock does not raise barred gates or similar impediments (such as a portcullis), nor does it affect ropes, vines, and the like.
-  - The effect is limited by the area. A 3rd-level caster can cast a knock spell on a door of 30 square feet or less (for example, a standard 4-foot-by-7-foot door). Each spell can undo as many as two means of pre-venting egress. Thus if a door is locked, barred, and held, or quadruple locked, opening it requires two knock spells.
+  - **Effect**: Opens stuck, barred, locked, held, or *arcane locked* doors, secret doors, and locked or trick-opening boxes/chests; loosens welds, shackles, or chains holding closures shut.
+  - **Arcane Lock**: Suspends *arcane lock* for 10 minutes without removing it; otherwise doors do not relock or re-stick on their own.
+  - **Limitations**: Does not raise barred gates (e.g., portcullis) or affect ropes, vines, etc.; each casting undoes up to `2` means of preventing egress (area capped at `10 sq. ft./CL`).
 
 ### Know Bloodline
 - **Source**: *Lost Empires of Faerûn*, p. 32

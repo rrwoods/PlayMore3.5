@@ -8,13 +8,11 @@
 - **Duration**: Permanent until discharged
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - You call some nonliving item from virtually any location directly to your hand.
-  - First, you must place your [arcane mark](spells-arc-arm.md#arcane-mark) on the item. Then you cast this spell, which magically and invisibly inscribes the name of the item on a sapphire worth at least 1,000 gp. Thereafter, you can summon the item by speaking a special word (set by you when the spell is cast) and crushing the gem. The item appears instantly in your hand. Only you can use the gem in this way.
-  - If the item is in the possession of another creature, the spell does not work, but you know who the possessor is and roughly where that creature is located when the summons occurs.
-  - The inscription on the gem is invisible.
-  - It is also unreadable, except by means of a read magic spell, to anyone but you.
-  - The item can be summoned from another plane, but only if no other creature has claimed ownership of it.
-  - Material Component: A sapphire worth at least 1,000 gp.
+  - **Preparation**: Caster must first place their *arcane mark* on the nonliving item, then cast *drawmij's instant summons* to invisibly inscribe the item's name on a sapphire (worth at least 1,000 gp) and set a special word.
+  - **Summoning**: Speaking the special word and crushing the gem instantaneously summons the item into the caster's hand (only the caster can use the gem; works across planes if unclaimed).
+  - **Possession Check**: If another creature possesses the item, the summons fails, but the caster learns who the possessor is and roughly where that creature is located.
+  - **Inscription**: Invisible and unreadable to anyone except the caster (unless via *read magic*).
+  - **Material Component**: A sapphire worth at least 1,000 gp.
 
 ### Dread Blast
 - **Source**: *Player's Guide to Faerûn*, p. 101
@@ -61,11 +59,10 @@
 - **Duration**: See text
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You, or a messenger touched by you, sends a phantasmal message to others in the form of a dream. At the beginning of the spell, you must name the recipient or identify him or her by some title that leaves no doubt as to identity. The messenger then enters a trance, appears in the intended recipient’s dream, and delivers the message. The message can be of any length, and the recipient remembers it perfectly upon waking. The communication is one-way. The recipient cannot ask questions or offer information, nor can the messenger gain any information by observing the dreams of the recipient.
-  - Once the message is delivered, the messenger’s mind returns instantly to its body. The duration of the spell is the time required for the messenger to enter the recipient’s dream and deliver the message.
-  - If the recipient is awake when the spell begins, the messenger can choose to wake up (ending the spell) or remain in the trance. The messenger can remain in the trance until the recipient goes to sleep, then enter the recipient’s dream and deliver the message as normal. A messenger that is disturbed during the trance comes awake, ending the spell.
-  - Creatures who don’t sleep (such as elves, but not half-elves) or don’t dream cannot be contacted by this spell.
-  - The messenger is unaware of its own surroundings or of the activities around it while in the trance. It is defenseless both physically and mentally (always fails any saving throw, for example) while in the trance.
+  - **Delivery**: Caster or a touched messenger names or unambiguously identifies the recipient and enters a trance, appearing in the recipient's dream to deliver a message of any length (remembered perfectly upon waking); communication is one-way (no questions, no dream observation).
+  - **Duration & Trance**: Mind returns instantly once delivered (spell duration equals delivery time). If recipient is awake, messenger may wake (ending the spell) or wait in trance until recipient sleeps; disturbing the messenger wakes it and ends the spell.
+  - **Vulnerability**: While in the trance, the messenger is unaware of its surroundings and physically/mentally defenseless (automatically fails all saves).
+  - **Restriction**: Does not affect creatures that do not sleep (such as elves, though half-elves are affected) or do not dream.
 
 ### Dream Casting
 - **Source**: *Spell Compendium*, p. 73

@@ -36,9 +36,10 @@
 - **Duration**: 2 min./level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - The subject and all its gear become insubstantial, misty, and translucent. Its material armor (including natural armor) becomes worthless, though its size, Dexterity, deflection bonuses, and armor bonuses from force effects (for example, from the mage armor spell) still apply. The subject gains damage reduction 10/magic and becomes immune to poison and critical hits. It can’t attack or cast spells with verbal, somatic, material, or focus components while in gaseous form. (This does not rule out the use of certain spells that the subject may have prepared using the feats Silent Spell, Still Spell, and Eschew Materials.) The subject also loses supernatural abilities while in gaseous form. If it has a touch spell ready to use, that spell is discharged harmlessly when the gaseous form spell takes effect.
-  - A gaseous creature can’t run, but it can fly at a speed of 10 feet (maneuverability perfect). It can pass through small holes or narrow openings, even mere cracks, with all it was wearing or holding in its hands, as long as the spell persists. The creature is subject to the effects of wind, and it can’t enter water or other liquid. It also can’t manipulate objects or activate items, even those carried along with its gaseous form. Continuously active items remain active, though in some cases their effects may be moot (such as those that supply armor or natural armor bonuses).
-  - Arcane Material Component: A bit of gauze and a wisp of smoke.
+  - **Defenses & Immunities**: Subject and all gear become misty and insubstantial; material armor (including natural armor) becomes worthless, while size, Dexterity, deflection bonuses, and force armor bonuses (e.g., *mage armor*) still apply. Gains DR `10/magic` and immunity to poison and critical hits.
+  - **Restrictions**: Cannot attack, cast spells with verbal, somatic, material, or focus components (unless using Silent Spell, Still Spell, and Eschew Materials), manipulate objects, or activate carried items; loses supernatural abilities; any held touch spell discharges harmlessly upon taking effect. Continuously active items remain active (though armor/natural armor bonuses are moot).
+  - **Movement & Passage**: Cannot run, but can fly at `10 ft.` (perfect maneuverability) and pass through small holes or narrow cracks with all worn/held gear; subject to wind and cannot enter water or other liquid.
+  - **Arcane Material Component**: A bit of gauze and a wisp of smoke.
 
 ### Gate
 - **Source**: *Player's Handbook*, p. 234
@@ -50,23 +51,13 @@
 - **Duration**: Instantaneous or concentration (up to 1 round/level); see text
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - Casting a gate spell has two effects. First, it creates an interdimensional connection between your plane of existence and a plane you specify, allowing travel between those two planes in either direction.
-  - Second, you may then call a particular individual or kind of being through the gate.
-  - The gate itself is a circular hoop or disk from 5 to 20 feet in diameter (caster’s choice), oriented in the direction you desire when it comes into existence (typically vertical and facing you). It is a two-dimensional window looking into the plane you specified when casting the spell, and anyone or anything that moves through is shunted instantly to the other side.
-  - A gate has a front and a back. Creatures moving through the gate from the front are transported to the other plane; creatures moving through it from the back are not.
-  - Planar Travel: As a mode of planar travel, a gate spell functions much like a plane shift spell, except that the gate opens precisely at the point you desire (a creation effect). Deities and other beings who rule a planar realm can prevent a gate from opening in their presence or personal demesnes if they so desire. Travelers need not join hands with you—anyone who chooses to step through the portal is transported. A gate cannot be opened to another point on the same plane; the spell works only for interplanar travel.
-  - You could position a gate in a hallway in order to absorb any attack or force coming at you by shunting it to another plane. Whether the denizens of that plane appreciate this tactic is, of course, another matter.
-  - You may hold the gate open only for a brief time (no more than 1 round per caster level), and you must concentrate on doing so, or else the interplanar connection is severed.
-  - Calling Creatures: The second effect of the gate spell is to call an extraplanar creature to your aid (a calling effect). By naming a particular being or kind of being as you cast the spell, you cause the gate to open in the immediate vicinity of the desired creature and pull the subject through, willing or unwilling. Deities and unique beings are under no compulsion to come through the gate, although they may choose to do so of their own accord.
-  - This use of the spell creates a gate that remains open just long enough to transport the called creatures. This use of the spell has an XP cost (see below).
-  - If you choose to call a kind of creature instead of a known individual—for instance, a bearded devil or a ghaele eladrin—you may call either a single creature (of any HD) or several creatures. You can call and control several creatures as long as their HD total does not exceed your caster level. In the case of a single creature, you can control it if its HD do not exceed twice your caster level. A single creature with more HD than twice your caster level can’t be controlled. Deities and unique beings cannot be controlled in any event. An uncontrolled being acts as it pleases, making the calling of such creatures rather dangerous. An uncontrolled being may return to its home plane at any time.
-  - A controlled creature can be commanded to perform a service for you.
-  - Such services fall into two categories: immediate tasks and contractual service.
-  - Fighting for you in a single battle or taking any other actions that can be accomplished within 1 round per caster level counts as an immediate task; you need not make any agreement or pay any reward for the creature’s help. The creature departs at the end of the spell.
-  - If you choose to exact a longer or more involved form of service from a called creature, you must offer some fair trade in return for that service. The service exacted must be reasonable with respect to the promised favor or reward; see the lesser planar ally spell for appropriate rewards. (Some creatures may want their payment in “livestock” rather than in coin, which could involve complications.) Immediately upon completion of the service, the being is transported to your vicinity, and you must then and there turn over the promised reward. After this is done, the creature is instantly freed to return to its own plane.
-  - Failure to fulfill the promise to the letter results in your being subjected to service by the creature or by its liege and master, at the very least. At worst, the creature or its kin may attack you.
-  - Note: When you use a calling spell such as gate to call an air, chaotic, earth, evil, fire, good, lawful, or water creature, it becomes a spell of that type. For example, gate is a chaotic and evil spell when you cast it to call a demon.
-  - XP Cost: 1,000 XP (only for the calling creatures function).
+  - **Gate Geometry**: Creates a two-dimensional circular hoop or disk (`5` to `20 ft.` diameter, caster's choice) oriented as desired; creatures/effects entering from the front are shunted instantly to the other plane, while those entering from the back are not.
+  - **Planar Travel**: Functions like *plane shift* except opening precisely at the desired point on another plane (cannot connect two points on the same plane); travelers need not join hands, and deities or planar rulers can prevent a gate from opening in their presence or personal demesnes. Remains open up to `1 round/caster level` while the caster concentrates.
+  - **Calling Creatures**: Naming a specific being or kind of creature opens the gate near it and pulls it through (willing or unwilling; deities and unique beings are under no compulsion to enter); remains open only long enough to transport the called creatures.
+  - **Control Limits**: Calling a kind of creature allows multiple creatures totaling `<= caster level` HD (controlled) or a single creature of any HD (controlled if `<= 2 × caster level` HD; uncontrolled if higher). Deities and unique beings cannot be controlled; uncontrolled creatures act as they please and may return home at any time.
+  - **Service Terms**: Immediate tasks (accomplished within `1 round/caster level`, such as fighting in one battle) require no agreement or reward, and the creature departs at spell's end. Longer/more involved contractual service requires a fair trade (as *lesser planar ally*); upon completion, the creature returns for immediate payment and is freed—failure to fulfill the promise to the letter subjects the caster to service or attack by the creature or its master/kin.
+  - **Alignment Descriptor**: Calling an air, chaotic, earth, evil, fire, good, lawful, or water creature adds that descriptor to this casting.
+  - **XP Cost**: `1,000 XP` (calling creatures function only).
 
 ### Gate Seal
 - **Source**: *Forgotten Realms Campaign Setting*, p. 70
@@ -104,11 +95,10 @@
 - **Duration**: One day/level or until discharged (D)
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - A lesser geas places a magical command on a creature to carry out some service or to refrain from some action or course of activity, as desired by you. The creature must have 7 or fewer Hit Dice and be able to understand you. While a geas cannot compel a creature to kill itself or perform acts that would result in certain death, it can cause almost any other course of activity. The geased creature must follow the given instructions until the geas is completed, no matter how long it takes.
-  - If the instructions involve some openended task that the recipient cannot complete through his own actions (such as “Wait here” or “Defend this area against attack”), the spell remains in effect for a maximum of one day per caster level. A clever recipient can subvert some instructions: For example, if you order the recipient to protect you from all harm, it might place you in a nice, safe dungeon for the duration of the spell.
-  - If the subject is prevented from obeying the lesser geas for 24 hours, it takes a –2 penalty to each of its ability scores. Each day, another –2 penalty accumulates, up to a total of –8. No ability score can be reduced to less than 1 by this effect. The ability score penalties are removed 24 hours after the subject resumes obeying the lesser geas.
-  - A lesser geas (and all ability score penalties) can be ended by break enchantment, limited wish, remove curse, miracle, or wish.
-  - Dispel magic does not affect a lesser geas.
+  - **Compulsion**: Commands a creature (`<= 7 HD`, able to understand the caster) to perform a service or refrain from an action until completed; cannot compel suicide or acts resulting in certain death.
+  - **Open-Ended Tasks**: Instructions that cannot be completed through the subject's own actions (e.g., "Wait here," "Defend this area") last a maximum of `1 day/caster level`; clever subjects may subvert imprecise wording.
+  - **Disobedience Penalties**: Being prevented from obeying for 24 hours inflicts a `-2` penalty to each ability score, accumulating by `-2` per day up to `-8` (no score reduced below 1); penalties clear 24 hours after resuming obedience.
+  - **Removal**: Ended (along with all penalties) by *break enchantment*, *limited wish*, *remove curse*, *miracle*, or *wish*; *dispel magic* has no effect.
 
 ### Geas/Quest
 - **Source**: *Player's Handbook*, p. 234
@@ -118,10 +108,9 @@
 - **Target**: One living creature
 - **Saving Throw**: None This spell functions similarly to lesser geas, except that it affects a creature of any HD and allows no saving throw. | **Spell Resistance**: No
 - **Mechanics**:
-  - Instead of taking penalties to ability scores (as with lesser geas), the subject takes 3d6 points of damage each day it does not attempt to follow the geas/quest.
-  - Additionally, each day it must make a Fortitude saving throw or become sickened. These effects end 24 hours after the creature attempts to resume the geas/ quest.
-  - A remove curse spell ends a geas/quest spell only if its caster level is at least two higher than your caster level. Break enchantment does not end a geas/quest, but limited wish, miracle, and wish do.
-  - Bards, sorcerers, and wizards usually refer to this spell as geas, while clerics call the same spell quest.
+  - **Disobedience Penalties**: Instead of ability score penalties (as *lesser geas*), the subject takes `3d6` damage each day it does not attempt to follow the *geas/quest* and must succeed on a Fortitude save each day or become sickened; effects end 24 hours after attempting to resume the *geas/quest*.
+  - **Removal**: *Remove curse* ends the spell only if its caster level is at least `2` higher than the caster's; *break enchantment* does not end it, while *limited wish*, *miracle*, and *wish* do.
+  - **Nomenclature**: Known as *geas* to bards, sorcerers, and wizards, and *quest* to clerics.
 
 ### Gedlee's
 - **Source**: *Player's Guide to Faerûn*, p. 103
@@ -250,9 +239,8 @@
 - **Duration**: One day/level
 - **Saving Throw**: Will negates (object) | **Spell Resistance**: Yes (object)
 - **Mechanics**:
-  - You preserve the remains of a dead creature so that they do not decay. Doing so effectively extends the time limit on raising that creature from the dead (see raise dead). Days spent under the influence of this spell don’t count against the time limit. Additionally, this spell makes transporting a fallen comrade more pleasant.
-  - The spell also works on severed body parts and the like.
-  - Arcane Material Component: A pinch of salt, and a copper piece for each eye the corpse has (or had).
+  - **Effect**: Preserves a corpse (or severed body parts) against decay; days under this spell do not count against the time limit for *raise dead*.
+  - **Arcane Material Component**: A pinch of salt and a copper piece for each eye the corpse has (or had).
 
 ### Getaway
 - **Source**: *Song and Silence*, p. 92

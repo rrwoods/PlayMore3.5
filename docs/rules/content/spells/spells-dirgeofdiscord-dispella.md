@@ -44,7 +44,8 @@
 - **Duration**: Concentration, up to 1 round/level
 - **Saving Throw**: Will negates | **Spell Resistance**: No
 - **Mechanics**:
-  - Each round, you concentrate on one sub-ject, who must be within range. You know if the subject deliberately and knowingly speaks a lie by discerning disturbances in its aura caused by lying. The spell does not reveal the truth, uncover unintentional inaccuracies, or necessarily reveal evasions. Each round, you may concentrate on a different subject.
+  - **Effect**: Each round, the caster concentrates on one subject within range (may switch subjects each round) and discerns whether it deliberately and knowingly speaks a lie via aura disturbances.
+  - **Limits**: Does not reveal the truth, uncover unintentional inaccuracies, or necessarily reveal evasions.
 
 ### Discern Location
 - **Source**: *Player's Handbook*, p. 222
@@ -56,8 +57,8 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - A discern location spell is among the most powerful means of locating creatures or objects. Nothing short of a mind blank spell or the direct intervention of a deity keeps you from learning the exact location of a single individual or object. Discern location circumvents normal means of protection from scrying or location. The spell reveals the name of the creature or object’s location (place, name, business name, building name, or the like), community, county (or similar political division), country, continent, and the plane of existence where the target lies.
-  - To find a creature with the spell, you must have seen the creature or have some item that once belonged to it. To find an object, you must have touched it at least once.
+  - **Effect**: Reveals the exact location (place/business/building name, community, county/political division, country, continent, and plane of existence) of a single creature or object, circumventing normal anti-scrying/location protections; blocked only by *mind blank* or direct deity intervention.
+  - **Targeting Requirement**: To locate a creature, the caster must have seen it or possess an item that once belonged to it; to locate an object, the caster must have touched it at least once.
 
 ### Discern Shapechanger
 - **Source**: *Spell Compendium*, p. 66
@@ -106,10 +107,10 @@
 - **Target**: You
 - **Duration**: 10 min./level (D)
 - **Mechanics**:
-  - You make yourself—including clothing, armor, weapons, and equipment—look different. You can seem 1 foot shorter or taller, thin, fat, or in between. You cannot change your body type. For example, a human caster could look human, humanoid, or like any other human-shaped bipedal creature. Otherwise, the extent of the apparent change is up to you. You could add or obscure a minor feature, such as a mole or a beard, or look like an entirely different person.
-  - The spell does not provide the abilities or mannerisms of the chosen form, nor does it alter the perceived tactile (touch) or audible (sound) properties of you or your equipment. A battleaxe made to look like a dagger still functions as a battleaxe.
-  - If you use this spell to create a disguise, you get a +10 bonus on the Disguise check.
-  - A creature that interacts with the glamer gets a Will save to recognize it as an illusion. For example, a creature that touched you and realized that the tactile sensation did not match the visual one would be entitled to such a save.
+  - **Appearance**: Alters the caster's appearance (including clothing, armor, weapons, and equipment) to look 1 ft. shorter/taller, thin, fat, or in between, add/obscure minor features, or look like another person; cannot change body type.
+  - **Limits**: Grants no abilities or mannerisms of the form and does not alter perceived tactile or audible properties (e.g., a disguised battleaxe still functions as a battleaxe).
+  - **Skill Bonus**: Grants `+10` bonus on Disguise checks made with this spell.
+  - **Disbelief**: Any creature interacting with the glamer (e.g., touching the caster and noticing a tactile/visual mismatch) gets a Will save to recognize it as an illusion.
 
 ### Disguise Ship
 - **Source**: *Stormwrack*, p. 115
@@ -149,11 +150,11 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: Fortitude partial (object) | **Spell Resistance**: Yes
 - **Mechanics**:
-  - A thin, green ray springs from your pointing finger. You must make a successful ranged touch attack to hit. Any creature struck by the ray takes 2d6 points of damage per caster level (to a maximum of 40d6). Any creature reduced to 0 or fewer hit points by this spell is entirely disintegrated, leaving behind only a trace of fine dust. A disintegrated creature’s equipment is unaffected.
-  - When used against an object, the ray simply disintegrates as much as one 10-foot cube of nonliving matter. Thus, the spell disintegrates only part of any very large object or structure targeted. The ray affects even objects constructed entirely of force, such as Bigby’s forceful hand or a wall of force, but not magical effects such as a globe of invulnerability or an antimagic field.
-  - A creature or object that makes a successful Fortitude save is partially affected, taking only 5d6 points of damage. If this damage reduces the creature or object to 0 or fewer hit points, it is entirely disintegrated.
-  - Only the first creature or object struck can be affected; that is, the ray affects only one target per casting.
-  - Arcane Material Component: A lodestone and a pinch of dust.
+  - **Attack & Target**: Ranged touch attack ray affecting only the first creature or object struck.
+  - **Creature Damage**: Deals `2d6` damage per caster level (max `40d6`); any creature reduced to 0 or fewer hp is entirely disintegrated into fine dust (equipment unaffected).
+  - **Object Damage**: Disintegrates up to one 10-ft. cube of nonliving matter (affecting only part of a larger object/structure); affects objects made entirely of force (e.g., *Bigby's forceful hand*, *wall of force*), but not magical effects like *globe of invulnerability* or *antimagic field*.
+  - **Save**: Successful Fortitude save reduces damage to `5d6` (still disintegrates if reduced to 0 or fewer hp).
+  - **Arcane Material Component**: A lodestone and a pinch of dust.
 
 ### Disjoin
 - **Source**: *Dragonlance Campaign Setting*, p. 106
@@ -188,7 +189,8 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: Will negates; see text | **Spell Resistance**: Yes
 - **Mechanics**:
-  - This spell forces an extraplanar creature back to its proper plane if it fails a special Will save (DC = spell’s save DC – creature’s HD + your caster level). If the spell is successful, the creature is instantly whisked away, but there is a 20% chance of actually sending the subject to a plane other than its own.
+  - **Effect**: Forces an extraplanar creature back to its proper plane unless it succeeds on a special Will save (`DC = spell save DC - creature's HD + caster level`).
+  - **Misdirection**: `20%` chance on a successful dismissal to send the subject to a plane other than its own.
 
 ### Disobedience
 - **Source**: *Complete Scoundrel*, p. 97
@@ -209,7 +211,7 @@
 - **School**: Abjuration \[Lawful\]
 - **Level**: Cleric 5, Fiend of Blasphemy 5, Law 5, Paladin 4, Sohei 4
 - **Mechanics**:
-  - This spell functions like dispel evil, except that you are surrounded by constant, blue, lawful energy, and the spell affects chaotic creatures and spells rather than evil ones.
+  - **Effect**: Functions like *dispel evil*, except the caster is surrounded by blue lawful energy and the spell affects chaotic creatures and spells instead of evil ones.
 
 ### Dispel Cold
 - **Source**: *Frostburn*, p. 93
@@ -232,13 +234,10 @@
 - **Duration**: 1 round/level or until discharged, whichever comes first
 - **Saving Throw**: See text | **Spell Resistance**: See text
 - **Mechanics**:
-  - Target or Targets: You and a touched evil creature from another plane; or you and an enchantment or evil spell on a touched creature or object
-  - Shimmering, white, holy energy surrounds you. This power has three effects.
-  - First, you gain a +4 deflection bonus to AC against attacks by evil creatures.
-  - Second, on making a successful melee touch attack against an evil creature from another plane, you can choose to drive that creature back to its home plane. The creature can negate the effects with a successful Will save (spell resistance applies).
-  - This use discharges and ends the spell.
-  - Third, with a touch you can automatically dispel any one enchantment spell cast by an evil creature or any one evil spell. Exception: Spells that can’t be dispelled by dispel magic also can’t be dispelled by dispel evil. Saving throws and spell resistance do not apply to this effect.
-  - This use discharges and ends the spell.
+  - **Target**: The caster and a touched evil creature from another plane, or the caster and an enchantment or evil spell on a touched creature or object.
+  - **Defense**: Surrounds the caster in shimmering white holy energy, granting a `+4` deflection bonus to AC against attacks by evil creatures.
+  - **Banish (Discharges)**: On a successful melee touch attack against an extraplanar evil creature, drives it back to its home plane (Will negates; SR applies); discharges and ends the spell.
+  - **Dispel (Discharges)**: On a touch, automatically dispels any one enchantment spell cast by an evil creature or any one evil spell (no save, no SR; cannot dispel spells immune to *dispel magic*); discharges and ends the spell.
 
 ### Dispel Fire
 - **Source**: *Frostburn*, p. 93
@@ -269,11 +268,11 @@
 - **School**: Abjuration \[Evil\]
 - **Level**: Cleric 5, Death Master 5, Evil 5, Fiend of Blasphemy 5, Nar Demonbinder 5
 - **Mechanics**:
-  - This spell functions like dispel evil, except that you are surrounded by dark, wavering, unholy energy, and the spell affects good creatures and spells rather than evil ones.
+  - **Effect**: Functions like *dispel evil*, except the caster is surrounded by dark, wavering unholy energy and the spell affects good creatures and spells instead of evil ones.
 
 ### Dispel Law
 - **Source**: *Player's Handbook*, p. 223
 - **School**: Abjuration \[Chaotic\]
 - **Level**: Chaos 5, Cleric 5, Fiend of Blasphemy 5, Holy Liberator 4
 - **Mechanics**:
-  - This spell functions like dispel evil, except that you are surrounded by flickering, yellow, chaotic energy, and the spell affects lawful creatures and spells rather than evil ones.
+  - **Effect**: Functions like *dispel evil*, except the caster is surrounded by flickering yellow chaotic energy and the spell affects lawful creatures and spells instead of evil ones.

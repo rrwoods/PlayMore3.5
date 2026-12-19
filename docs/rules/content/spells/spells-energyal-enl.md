@@ -24,10 +24,11 @@
 - **Source**: *Player's Handbook*, p. 226
 - **School**: Necromancy
 - **Level**: Cleric 9, Death Master 9, Dread Necromancer 9, Maho-Tsukai 9, Sorcerer/Wizard 9
-- **Saving Throw**: Fortitude partial; see text for enervation This spell functions like enervation, except that the creature struck gains 2d4 negative levels, and the negative levels last longer. | **Spell Resistance**: No
+- **Saving Throw**: Fortitude partial; see text for enervation | **Spell Resistance**: No
 - **Mechanics**:
-  - There is no saving throw to avoid gaining the negative levels, but 24 hours after gaining them, the subject must make a Fortitude saving throw (DC = energy drain spell’s save DC) for each negative level. If the save succeeds, that negative level is removed. If it fails, the negative level also goes away, but one of the subject’s character levels is permanently drained.
-  - An undead creature struck by the ray gains 2d4×5 temporary hit points for 1 hour.
+  - **Effect**: Functions like *enervation*, except the ray inflicts `2d4` negative levels (no initial save to avoid them).
+  - **Permanent Drain**: After 24 hours, the subject makes a Fortitude save (at this spell's DC) for each negative level; success removes it, while failure removes it and permanently drains 1 character level.
+  - **Undead**: Undead struck by the ray gain `2d4 × 5` temporary hp for 1 hour.
 
 ### Energy Ebb
 - **Source**: *Spell Compendium*, p. 80
@@ -171,11 +172,10 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You point your finger and utter the incantation, releasing a black ray of crackling negative energy that suppresses the life force of any living creature it strikes. You must make a ranged touch attack to hit. If the attack succeeds, the subject gains 1d4 negative levels.
-  - If the subject has at least as many negative levels as HD, it dies. Each negative level gives a creature a –1 penalty on attack rolls, saving throws, skill checks, ability checks, and effective level (for determining the power, duration, DC, and other details of spells or special abilities).
-  - Additionally, a spellcaster loses one spell or spell slot from his or her highest available level. Negative levels stack.
-  - Assuming the subject survives, it regains lost levels after a number of hours equal to your caster level (maximum 15 hours). Usually, negative levels have a chance of permanently draining the victim’s levels, but the negative levels from enervation don’t last long enough to do so.
-  - An undead creature struck by the ray gains 1d4×5 temporary hit points for 1 hour.
+  - **Ray**: Ranged touch attack inflicts `1d4` negative levels on a living creature (target dies if negative levels `>=` HD; negative levels stack).
+  - **Penalties**: Each negative level imposes `-1` on attack rolls, saving throws, skill checks, ability checks, and effective level; spellcasters also lose 1 prepared spell or slot from their highest available level.
+  - **Duration**: Surviving targets regain lost levels after `1 hour/CL` (max 15 hours; never causes permanent level drain).
+  - **Undead**: Undead struck by the ray gain `1d4 × 5` temporary hp for 1 hour.
 
 ### Engulfing Terror
 - **Source**: *Drow of the Underdark*, p. 61
@@ -249,15 +249,12 @@
 - **Duration**: 1 min./level (D)
 - **Saving Throw**: Fortitude negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - This spell causes instant growth of a humanoid creature, doubling its height and multiplying its weight by 8. This increase changes the creature’s size category to the next larger one. The target gains a +2 size bonus to Strength, a –2 size penalty to Dexterity (to a minimum of 1), and a –1 penalty on attack rolls and AC due to its increased size.
-  - A humanoid creature whose size increases to Large has a space of 10 feet and a natural reach of 10 feet. This spell does not change the target’s speed.
-  - If insufficient room is available for the desired growth, the creature attains the maximum possible size and may make a Strength check (using its increased Strength) to burst any enclosures in the process. If it fails, it is constrained without harm by the materials enclosing it— the spell cannot be used to crush a creature by increasing its size.
-  - All equipment worn or carried by a creature is similarly enlarged by the spell.
-  - Melee and projectile weapons affected by this spell deal more damage (see Table 2–2 in the Dungeon Master’s Guide). Other magical properties are not affected by this spell. Any enlarged item that leaves an enlarged creature’s possession (including a projectile or thrown weapon) instantly returns to its normal size. This means that thrown weapons deal their normal damage, and projectiles deal damage based on the size of the weapon that fired them. Magical properties of enlarged items are not increased by this spell—an enlarged +1 sword still has only a +1 enhancement bonus, a staff-sized wand is still only capable of its normal functions, a giant-sized potion merely requires a greater fluid intake to make its magical effects operate, and so on.
-  - Multiple magical effects that increase size do not stack, which means (among other things) that you can’t use a second casting of this spell to further increase the size of a humanoid that’s still under the effect of the first casting.
-  - Enlarge person counters and dispels reduce person.
-  - Enlarge person can be made permanent with a permanency spell.
-  - Material Component: A pinch of powdered iron.
+  - **Size & Ability Modifiers**: Target humanoid doubles in height and multiplies weight by 8 (next larger size category), gaining `+2` size bonus to Str, `-2` size penalty to Dex (min 1), and `-1` size penalty on attack rolls and AC; speed is unchanged (Large humanoid has 10-ft. space and 10-ft. natural reach).
+  - **Space Constraint**: If room is insufficient, grows to maximum available space and may make a Strength check (with increased Str) to burst enclosures; on failure, constrained without harm (cannot crush a creature).
+  - **Equipment**: Worn or carried gear enlarges (melee and projectile weapons deal increased damage; magical properties unchanged); any enlarged item leaving the target's possession (including thrown weapons and projectiles) instantly returns to normal size (thrown weapons deal normal damage; projectiles deal damage based on the firing weapon's size).
+  - **Stacking & Counter**: Multiple size-increasing magical effects do not stack (a second casting cannot further enlarge an already affected humanoid). Counters and dispels *reduce person*.
+  - **Permanency**: Can be made permanent with *permanency*.
+  - **Material Component**: A pinch of powdered iron.
 
 ### Enlarge Person, Greater
 - **Source**: *Spell Compendium*, p. 82

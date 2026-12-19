@@ -152,11 +152,11 @@
 - **Duration**: One day/level (D)
 - **Saving Throw**: Will negates; see text | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You write instructions or other information on parchment, paper, or any suitable writing material. The illusory script appears to be some form of foreign or magical writing. Only the person (or people) designated by you at the time of the casting are able to read the writing; it’s unintelligible to any other character, although an illusionist recognizes it as illusory script.
-  - Any unauthorized creature attempting to read the script triggers a potent illusory effect and must make a saving throw. A successful saving throw means the creature can look away with only a mild sense of disorientation. Failure means the creature is subject to a suggestion implanted in the script by you at the time the illusory script spell was cast. The suggestion lasts only 30 minutes. Typical suggestions include “Close the book and leave,”
-  - “Forget the existence of the book,” and so forth. If successfully dispelled by dispel magic, the illusory script and its secret message disappear. The hidden message can be read by a combination of the true seeing spell with the read magic or comprehend languages spell.
-  - The casting time depends on how long a message you wish to write, but it is always at least 1 minute.
-  - Material Component: A lead-based ink (cost of not less than 50 gp).
+  - **Casting Time**: At least `1` minute (longer depending on message length).
+  - **Effect**: Text on parchment, paper, or writing material appears as foreign/magical writing; readable only by creatures designated by the caster at casting (unintelligible to others, though an illusionist recognizes it as *illusory script*).
+  - **Trap Trigger**: Any unauthorized creature attempting to read it must make a Will save: success allows looking away with mild disorientation; failure subjects it to a `30`-minute *suggestion* implanted at casting (e.g., "Close the book and leave," "Forget the existence of the book").
+  - **Dispel & Bypass**: Successful *dispel magic* destroys both the *illusory script* and its secret message; *true seeing* combined with *read magic* or *comprehend languages* reveals the hidden message.
+  - **Material Component**: Lead-based ink costing at least `50` gp.
 
 ### Illusory Wall
 - **Source**: *Player's Handbook*, p. 243
@@ -168,7 +168,8 @@
 - **Duration**: Permanent
 - **Saving Throw**: Will disbelief (if interacted with) | **Spell Resistance**: No
 - **Mechanics**:
-  - This spell creates the illusion of a wall, floor, ceiling, or similar surface. It appears absolutely real when viewed, but physical objects can pass through it without difficulty. When the spell is used to hide pits, traps, or normal doors, any detection abilities that do not require sight work normally. Touch or a probing search reveals the true nature of the surface, though such measures do not cause the illusion to disappear.
+  - **Effect**: Creates an illusory wall, floor, ceiling, or similar surface that appears completely real when viewed, while physical objects pass through freely.
+  - **Interaction**: When hiding pits, traps, or normal doors, non-visual detection abilities work normally; touch or a probing search reveals the surface's true nature without causing the illusion to disappear.
 
 ### Ilyykur's Mantle
 - **Source**: *Unapproachable East*, p. 50
@@ -206,10 +207,13 @@
 - **Duration**: Permanent until discharged (D)
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - You transfer some of your currently pre-pared spells, and the ability to cast them, to another creature. Only a creature with an Intelligence score of at least 5 and a Wisdom score of at least 9 can receive this bestowal. Only cleric spells from the schools of abjuration, divination, and conjuration (healing) can be transferred. The number and level of spells that the subject can be granted depends on its Hit Dice; even multiple castings of imbue with spell ability can’t exceed this limit.
-  - HD of Recipient Imbued 2 or lower One 1st-level spell 3–4 One or two 1st-level spells 5 or higher One or two 1st-level spells and one 2nd-level spell The transferred spell’s variable characteristics (range, duration, area, and the like) function according to your level, not the level of the recipient.
-  - Once you cast imbue with spell ability, you cannot prepare a new 4th-level spell to replace it until the recipient uses the imbued spells or is slain, or until you dismiss the imbue with spell ability spell. In the meantime, you remain responsible to your deity or your principles for the use to which the spell is put. If the number of 4th-level spells you can cast decreases, and that number drops below your current number of active imbue with spell ability spells, the more recently cast imbued spells are dispelled.
-  - To cast a spell with a verbal component, the subject must be able to speak. To cast a spell with a somatic component, it must have humanlike hands. To cast a spell with a material component or focus, it must have the materials or focus.
+  - **Eligibility & Schools**: Transfers prepared cleric spells (only from abjuration, divination, or conjuration \[healing\]) and the ability to cast them to a creature with Int `>= 5` and Wis `>= 9`.
+  - **Recipient HD Limit** (cannot be exceeded even by multiple castings):
+    - **2 HD or lower**: One `1st`-level spell.
+    - **3–4 HD**: One or two `1st`-level spells.
+    - **5 HD or higher**: One or two `1st`-level spells and one `2nd`-level spell.
+  - **Casting Mechanics**: Transferred spells use the caster's level for variable characteristics (range, duration, area, etc.); recipient must be able to speak (V), have humanlike hands (S), and possess any required materials or foci (M/F).
+  - **Slot Lock & Accountability**: Caster cannot prepare a new `4th`-level spell in the used slot until the recipient casts the imbued spells, is slain, or the caster dismisses the spell; caster remains responsible to their deity/principles for how the spells are used. If the caster's available `4th`-level spell slots drop below active castings, the most recently cast imbued spells are dispelled.
 
 ### Immediate Assistance
 - **Source**: *Complete Mage*, p. 108; *Complete Mage Errata*, p. 2

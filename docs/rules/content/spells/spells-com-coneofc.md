@@ -74,13 +74,12 @@
 - **Duration**: 1 round
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You give the subject a single command, which it obeys to the best of its ability at its earliest opportunity. You may select from the following options.
-  - Approach: On its turn, the subject moves toward you as quickly and directly as possible for 1 round. The creature may do nothing but move during its turn, and it provokes attacks of opportunity for this movement as normal.
-  - Drop: On its turn, the subject drops whatever it is holding. It can’t pick up any dropped item until its next turn.
-  - Fall: On its turn, the subject falls to the ground and remains prone for 1 round. It may act normally while prone but takes any appropriate penalties.
-  - Flee: On its turn, the subject moves away from you as quickly as possible for 1 round. It may do nothing but move during its turn, and it provokes attacks of opportunity for this movement as normal.
-  - Halt: The subject stands in place for 1 round. It may not take any actions but is not considered helpless.
-  - If the subject can’t carry out your command on its next turn, the spell automatically fails.
+  - **Command**: Subject obeys one chosen single-word command on its next turn to the best of its ability; spell automatically fails if the subject cannot carry it out on its next turn.
+    - **Approach**: Moves toward the caster as quickly and directly as possible for `1` round; may do nothing but move (provokes attacks of opportunity as normal).
+    - **Drop**: Drops whatever it is holding; cannot pick up any dropped item until its next turn.
+    - **Fall**: Falls to the ground and remains prone for `1` round; may act normally while prone with standard penalties.
+    - **Flee**: Moves away from the caster as quickly as possible for `1` round; may do nothing but move (provokes attacks of opportunity as normal).
+    - **Halt**: Stands in place for `1` round; may not take any actions, but is not considered helpless.
 
 ### Command, Greater
 - **Source**: *Player's Handbook*, p. 211
@@ -89,7 +88,8 @@
 - **Target**: One creature/level, no two of which can be more than 30 ft. apart
 - **Duration**: 1 round/level
 - **Mechanics**:
-  - This spell functions like command, except that up to one creature per level may be affected, and the activities continue beyond 1 round. At the start of each commanded creature’s action after the first, it gets another Will save to attempt to break free from the spell. Each creature must receive the same command.
+  - **Effect**: Functions as *command*, except up to `1` creature per caster level may be affected, all subjects receive the same command, and activities continue beyond `1` round.
+  - **Repeat Save**: At the start of each commanded creature's action after the first, it receives another Will save to break free from the spell.
 
 ### Command Plants
 - **Source**: *Player's Handbook*, p. 211
@@ -101,9 +101,9 @@
 - **Duration**: One day/level
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - This spell allows you some degree of control over one or more plant creatures.
-  - Affected plant creatures can understand you, and they perceive your words and actions in the most favorable way (treat their attitude as friendly). They will not attack you while the spell lasts. You can try to give a subject orders, but you must win an opposed Charisma check to convince it to do anything it wouldn’t ordinarily do. (Retries are not allowed.) A commanded plant never obeys suicidal or obviously harmful orders, but it might be convinced that something very dangerous is worth doing (see charm person).
-  - You can affect a number of plant creatures whose combined level or HD do not exceed twice your level.
+  - **Targets & Cap**: Affects plant creatures whose combined Hit Dice/levels do not exceed `2 × caster level`.
+  - **Attitude**: Affected plant creatures can understand the caster, treat their attitude as friendly, and will not attack the caster while the spell lasts.
+  - **Orders**: Caster can give orders via an opposed Charisma check (no retries) to convince a subject to do anything it would not ordinarily do; never obeys suicidal or obviously harmful orders, though it may be convinced something very dangerous is worth doing (as *charm person*).
 
 ### Command Undead
 - **Source**: *Player's Handbook*, p. 211
@@ -115,12 +115,10 @@
 - **Duration**: One day/level
 - **Saving Throw**: Will negates; see text | **Spell Resistance**: Yes
 - **Mechanics**:
-  - This spell allows you some degree of control over an undead creature. Assuming the subject is intelligent, it perceives your words and actions in the most favorable way (treat its attitude as friendly). It will not attack you while the spell lasts. You can try to give the subject orders, but you must win an opposed Charisma check to convince it to do anything it wouldn’t ordinarily do. (Retries are not allowed.) An intelligent commanded undead never obeys suicidal or obviously harmful orders, but it might be convinced that something very dangerous is worth doing (see charm person).
-  - A nonintelligent undead creature (such as a skeleton or zombie) gets no saving throw against this spell. When you control a mindless being, you can communicate only basic commands, such as “come here,” “go there,” “fight,”
-  - “stand still,” and so on. Nonintelligent undead won’t resist suicidal or obviously harmful orders.
-  - Any act by you or your apparent allies that threatens the commanded undead (regardless of its Intelligence) breaks the spell.
-  - Your commands are not telepathic. The undead creature must be able to hear you.
-  - Material Component: A shred of raw meat and a splinter of bone.
+  - **Intelligent Undead**: Will save applies; perceives the caster's words and actions as friendly and will not attack the caster. Caster can give orders via an opposed Charisma check (no retries) to do things it would not ordinarily do; never obeys suicidal or obviously harmful orders, though it may be convinced something very dangerous is worth doing (as *charm person*).
+  - **Mindless Undead**: Receives no saving throw; accepts only basic commands (e.g., "come here," "go there," "fight," "stand still") and does not resist suicidal or obviously harmful orders.
+  - **Communication & Break Condition**: Commands are not telepathic (target must be able to hear the caster); any threatening act by the caster or apparent allies breaks the spell regardless of the undead's Intelligence.
+  - **Material Component**: A shred of raw meat and a splinter of bone.
 
 ### Commune
 - **Source**: *Player's Handbook*, p. 211
@@ -131,10 +129,11 @@
 - **Target**: You
 - **Duration**: 1 round/level
 - **Mechanics**:
-  - You contact your deity—or agents thereof—and ask questions that can be answered by a simple yes or no. (A cleric of no particular deity contacts a philosophically allied deity.) You are allowed one such question per caster level. The answers given are correct within the limits of the entity’s knowledge. “Unclear” is a legitimate answer, because powerful beings of the Outer Planes are not necessarily omniscient. In cases where a oneword answer would be misleading or contrary to the deity’s interests, the DM should give a short phrase (five words or less) as an answer instead.
-  - The spell, at best, provides information to aid character decisions. The entities contacted structure their answers to further their own purposes. If you lag, discuss the answers, or go off to do anything else, the spell ends.
-  - Material Component: Holy (or unholy) water and incense.
-  - XP Cost: 100 XP.
+  - **Effect**: Caster contacts their deity (or philosophically allied deity/agents) and asks up to `1` yes-or-no question per caster level.
+  - **Answers**: Answers are correct within the entity's knowledge ("unclear" is valid, as Outer Plane beings are not necessarily omniscient); if a one-word answer would be misleading or contrary to the deity's interests, the DM provides a short phrase (`5` words or fewer). Entities structure answers to further their own purposes.
+  - **Termination**: Spell ends if the caster lags, discusses the answers, or goes off to do anything else.
+  - **Material Component**: Holy (or unholy) water and incense.
+  - **XP Cost**: `100 XP`.
 
 ### Commune with City
 - **Source**: *Races of Destiny*, p. 165
@@ -199,8 +198,9 @@
 - **Target**: You
 - **Duration**: Instantaneous You become one with nature, attaining knowledge of the surrounding territory.
 - **Mechanics**:
-  - You instantly gain knowledge of as many as three facts from among the following subjects: the ground or terrain, plants, minerals, bodies of water, people, general animal population, presence of woodland creatures, presence of powerful unnatural creatures, or even the general state of the natural setting. For example, you could determine the location of any powerful undead creatures, the location of all major sources of safe drinking water, and the location of any buildings (which register as blind spots).
-  - In outdoor settings, the spell operates in a radius of 1 mile per caster level. In natural underground settings—caves, caverns, and the like—the radius is limited to 100 feet per caster level. The spell does not function where nature has been replaced by construction or settlement, such as in dungeons and towns.
+  - **Effect**: Caster instantly gains knowledge of up to `3` facts from: ground/terrain, plants, minerals, bodies of water, people, general animal population, presence of woodland creatures, presence of powerful unnatural creatures, or general state of the natural setting (buildings register as blind spots).
+  - **Radius**: `1` mile per caster level outdoors; `100` ft. per caster level in natural underground settings (caves, caverns).
+  - **Restriction**: Does not function where nature has been replaced by construction or settlement (e.g., dungeons, towns).
 
 ### Compel Breath
 - **Source**: *Dragons of Faerûn*, p. 114
@@ -224,12 +224,11 @@
 - **Target**: You
 - **Duration**: 10 min./level
 - **Mechanics**:
-  - You can understand the spoken words of creatures or read otherwise incomprehensible written messages. In either case, you must touch the creature or the writing.
-  - The ability to read does not necessarily impart insight into the material, merely its literal meaning. The spell enables you to understand or read an unknown language, not speak or write it.
-  - Written material can be read at the rate of one page (250 words) per minute.
-  - Magical writing cannot be read, though the spell reveals that it is magical, but comprehend languages is often useful when deciphering treasure maps. This spell can be foiled by certain warding magic (such as the secret page and illusory script spells). It does not decipher codes or reveal messages concealed in otherwise normal text.
-  - Comprehend languages can be made permanent with a permanency spell.
-  - Arcane Material Component: A pinch of soot and a few grains of salt.
+  - **Effect**: Caster must touch the creature or writing to understand spoken words or read literal meaning of written messages in an unknown language (does not grant ability to speak or write it, nor insight beyond literal meaning).
+  - **Reading Rate**: `1` page (`250` words) per minute.
+  - **Limits**: Cannot read magical writing (only reveals that it is magical); foiled by warding magic such as *secret page* and *illusory script*; does not decipher codes or reveal messages concealed in normal text.
+  - **Permanency**: Can be made permanent with *permanency*.
+  - **Arcane Material Component**: Pinch of soot and a few grains of salt.
 
 ### Concurrent Infusions
 - **Source**: *Magic of Eberron*, p. 94
@@ -277,5 +276,5 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: Reflex half | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Cone of cold creates an area of extreme cold, originating at your hand and extending outward in a cone. It drains heat, dealing 1d6 points of cold damage per caster level (maximum 15d6).
-  - Arcane Material Component: A very small crystal or glass cone.
+  - **Damage**: Cone of extreme cold from the caster's hand deals `1d6` cold damage per caster level (max `15d6`).
+  - **Arcane Material Component**: A very small crystal or glass cone.

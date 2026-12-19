@@ -80,14 +80,11 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - When this spell is cast, all natural, undressed earth or stone in the spell’s area is softened. Wet earth becomes thick mud, dry earth becomes loose sand or dirt, and stone becomes soft clay that is easily molded or chopped. You affect a 10-foot-square area to a depth of 1 to 4 feet, depending on the toughness or resilience of the ground at that spot (DM’s option).
-  - Magical, enchanted, dressed, or worked stone cannot be affected. Earth or stone creatures are not affected.
-  - A creature in mud must succeed on a Reflex save or be caught for 1d2 rounds and unable to move, attack, or cast spells.
-  - A creature that succeeds on its save can move through the mud at half speed, and it can’t run or charge.
-  - Loose dirt is not as troublesome as mud, but all creatures in the area can move at only half their normal speed and can’t run or charge over the surface.
-  - Stone softened into clay does not hinder movement, but it does allow characters to cut, shape, or excavate areas they may not have been able to affect before.
-  - For example, a party of adventurers trying to break out of a cavern might use this spell to soften a wall. While soften earth and stone does not affect dressed or worked stone, cavern ceilings or vertical surfaces such as cliff faces can be affected. Usually, this causes a moderate collapse or landslide as the loosened material peels away from the face of the wall or roof and falls.
-  - A moderate amount of structural damage can be dealt to a manufactured structure (such as a wall or a tower) by softening the ground beneath it, causing it to settle. However, most well-built structures will only be damaged by this spell, not destroyed.
+  - **Effect**: Softens natural, undressed earth or stone to a depth of `1–4 ft.` (DM's option based on ground toughness); wet earth becomes thick mud, dry earth becomes loose sand/dirt, stone becomes easily molded/chopped soft clay.
+  - **Exclusions**: Does not affect magical, enchanted, dressed, or worked stone, nor earth/stone creatures.
+  - **Mud**: Creatures in mud must succeed on a Reflex save or be caught for `1d2` rounds (unable to move, attack, or cast spells); on success, move at half speed without running or charging.
+  - **Loose Dirt**: All creatures move at half speed and cannot run or charge.
+  - **Softened Stone**: Does not hinder movement, but permits cutting/shaping/excavation; softening cavern ceilings or cliff faces typically causes a moderate collapse/landslide; softening ground beneath a manufactured structure deals moderate structural damage by settling (rarely destroys well-built structures).
 
 ### Solid Fog
 - **Source**: *Player's Handbook*, p. 281
@@ -97,10 +94,10 @@
 - **Duration**: 1 min./level
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - This spell functions like fog cloud, but in addition to obscuring sight, the solid fogis so thick that any creature attempting to move through it progresses at a speed of 5 feet, regardless of its normal speed, and it takes a –2 penalty on all melee attack and melee damage rolls. The vapors prevent effective ranged weapon attacks (except for magic rays and the like). A creature or object that falls into solid fog is slowed, so that each 10 feet of vapor that it passes through reduces falling damage by 1d6. A creature can’t take a 5-foot step while in solid fog.
-  - However, unlike normal fog, only a severe wind (31+ mph) disperses these vapors, and it does so in 1 round.
-  - Solid fog can be made permanent with a permanency spell. A permanent solid fog dispersed by wind reforms in 10 minutes.
-  - Material Component: A pinch of dried, powdered peas combined with powdered animal hoof.
+  - **Base & Movement**: Functions like *fog cloud*, except speed through it is reduced to `5 ft.` regardless of normal speed, and creatures inside cannot take 5-ft. steps.
+  - **Combat & Falling**: Imposes a `-2` penalty on melee attack and melee damage rolls and prevents effective ranged weapon attacks (except magic rays and the like); each `10 ft.` of vapor passed through reduces falling damage by `1d6`.
+  - **Dispersal & Permanency**: Only severe wind (`31+ mph`) disperses it (in 1 round); can be made permanent with *permanency* (a permanent *solid fog* dispersed by wind reforms in 10 minutes).
+  - **Material Component**: A pinch of dried, powdered peas combined with powdered animal hoof.
 
 ### Solipsism
 - **Source**: *Spell Compendium*, p. 194
@@ -136,8 +133,8 @@
 - **Duration**: 1 round/level
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - This spell causes those within the area to turn on each other rather than attack their foes. Each affected creature has a 50% chance to attack the nearest target each round. (Roll to determine each creature’s behavior every round at the beginning of its turn.) A creature that does not attack its nearest neighbor is free to act normally for that round.
-  - Creatures forced by a song of discord to attack their fellows employ all methods at their disposal, choosing their deadliest spells and most advantageous combat tactics. They do not, however, harm targets that have fallen unconscious.
+  - **Effect**: At the start of each affected creature's turn each round, there is a `50%` chance it attacks the nearest target (otherwise it acts normally that round).
+  - **Tactics**: Forced attackers use all available methods, deadliest spells, and most advantageous combat tactics, but do not harm unconscious targets.
 
 ### Song of Festering Death
 - **Source**: *Book of Vile Darkness*, p. 103

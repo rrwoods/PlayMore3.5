@@ -3,7 +3,8 @@
 - **School**: Divination
 - **Level**: Adept 1, Cleric 1, Ebonmar Infiltrator 1, Fiend of Blasphemy 1, Mortal Hunter 1
 - **Mechanics**:
-  - This spell functions like detect evil, except that it detects the auras of good creatures, clerics or paladins of good deities, good spells, and good magic items, and you are vulnerable to an overwhelming good aura if you are evil. Healing potions, antidotes, and similar beneficial items are not good.
+  - **Effect**: Functions like *detect evil*, except it detects good creatures, clerics or paladins of good deities, good spells, and good magic items (healing potions, antidotes, and similar beneficial items are not good).
+  - **Overwhelming Aura**: An evil caster is vulnerable to an overwhelming good aura.
 
 ### Detect Incarnum
 - **Source**: *Magic of Incarnum*, p. 101
@@ -28,7 +29,8 @@
 - **School**: Divination
 - **Level**: Adept 1, Cleric 1, Ebonmar Infiltrator 1, Fiend of Blasphemy 1, Sohei 1, Temple Raider of Olidammara 1
 - **Mechanics**:
-  - This spell functions like detect evil, except that it detects the auras of lawful creatures, clerics of lawful deities, lawful spells, and lawful magic items, and you are vulnerable to an overwhelming lawful aura if you are chaotic.
+  - **Effect**: Functions like *detect evil*, except it detects lawful creatures, clerics of lawful deities, lawful spells, and lawful magic items.
+  - **Overwhelming Aura**: A chaotic caster is vulnerable to an overwhelming lawful aura.
 
 ### Detect Magic
 - **Source**: *Player's Handbook*, p. 219
@@ -40,16 +42,13 @@
 - **Duration**: Concentration, up to 1 min./level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - You detect magical auras. The amount of information revealed depends on how long you study a particular area or subject.
-  - 1st Round: Presence or absence of magical auras.
-  - 2nd Round: Number of different magical auras and the power of the most potent aura.
-  - 3rd Round: The strength and location of each aura. If the items or creatures bearing the auras are in line of sight, you can make Spellcraft skill checks to determine the school of magic involved in each. (Make one check per aura; DC 15 + spell level, or 15 + half caster level for a nonspell effect.) Magical areas, multiple types of magic, or strong local magical emanations may distort or conceal weaker auras.
-  - Aura Strength: An aura’s power depends on a spell’s functioning spell level or an item’s caster level. If an aura falls into more than one category, detect magic indicates the stronger of the two.
-  - Lingering Aura: A magical aura lingers after its original source dissipates (in the case of a spell) or is destroyed (in the case of a magic item). If detect magic is cast and directed at such a location, the spell indicates an aura strength of dim (even weaker than a faint aura). How long the aura lingers at this dim level depends on its original power:
-  - Duration of Original Strength Lingering Aura Faint 1d6 rounds Moderate 1d6 minutes 1d6×10 minutes Strong Overwhelming 1d6 days Outsiders and elementals are not magical in themselves, but if they are summoned, the conjuration spell registers.
-  - ————————— Aura Power —————————
-  - Spell or Object Faint Moderate Strong Overwhelming Functioning spell (spell level) 3rd or lower 4th–6th 7th–9th 10th+ (deity-level) Magic item (caster level) 5th or lower 6th–11th 12th–20th 21st+ (artifact) Each round, you can turn to detect magic in a new area. The spell can penetrate barriers, but 1 foot of stone, 1 inch of common metal, a thin sheet of lead, or 3 feet of wood or dirt blocks it.
-  - Detect magic can be made permanent with a permanency spell.
+  - **1st Round**: Presence or absence of magical auras.
+  - **2nd Round**: Number of different magical auras and the power of the most potent aura.
+  - **3rd Round**: Strength and location of each aura; if in line of sight, caster may make one Spellcraft check per aura (`DC 15 + spell level`, or `15 + 1/2 CL` for nonspell effects) to identify the school (magical areas, multiple magic types, or strong emanations may distort/conceal weaker auras).
+  - **Aura Power**: Uses the stronger of functioning spell level or item caster level: Faint (spell `<= 3rd`, item `CL <= 5th`), Moderate (spell `4th–6th`, item `CL 6th–11th`), Strong (spell `7th–9th`, item `CL 12th–20th`), Overwhelming (spell `10th+` / deity-level, item `CL 21st+` / artifact). Outsiders and elementals are not inherently magical, though the conjuration spell registers if summoned.
+  - **Lingering Aura**: Dissipated spells or destroyed magic items leave a *dim* aura (weaker than faint) for `1d6 rounds` (faint), `1d6 minutes` (moderate), `1d6 × 10 minutes` (strong), or `1d6 days` (overwhelming).
+  - **Scanning & Barriers**: Caster can turn to a new area each round; blocked by `1 ft.` of stone, `1 in.` of common metal, a thin sheet of lead, or `3 ft.` of wood or dirt.
+  - **Permanency**: Can be made permanent with *permanency*.
 
 ### Detect Manifest Zone
 - **Source**: *Faiths of Eberron*, p. 150
@@ -90,9 +89,9 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - You determine whether a creature, object, or area has been poisoned or is poisonous.
-  - You can determine the exact type of poison with a DC 20 Wisdom check. A character with the Craft (alchemy) skill may try a DC 20 Craft (alchemy) check if the Wisdom check fails, or may try the Craft (alchemy) check prior to the Wisdom check.
-  - The spell can penetrate barriers, but 1 foot of stone, 1 inch of common metal, a thin sheet of lead, or 3 feet of wood or dirt blocks it.
+  - **Effect**: Determines whether a target creature, object, or 5-ft. cube has been poisoned or is poisonous.
+  - **Identification**: Exact poison type identified with a `DC 20` Wisdom check, or a `DC 20` Craft (alchemy) check (may be attempted before or after a failed Wisdom check).
+  - **Barriers**: Blocked by `1 ft.` of stone, `1 in.` of common metal, a thin sheet of lead, or `3 ft.` of wood or dirt.
 
 ### Detect Scrying
 - **Source**: *Player's Handbook*, p. 219
@@ -104,9 +103,9 @@
 - **Duration**: 24 hours
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - You immediately become aware of any attempt to observe you by means of a divination (scrying) spell or effect. The spell’s area radiates from you and moves as you move. You know the location of every magical sensor within the spell’s area.
-  - If the scrying attempt originates within the area, you also know its location; otherwise, you and the scrier immediately make opposed caster level checks (1d20 + caster level). If you at least match the scrier’s result, you get a visual image of the scrier and an accurate sense of his or her direction and distance from you.
-  - Material Component: A small piece of mirror and a miniature brass hearing trumpet.
+  - **Awareness**: Area moves with the caster; immediately alerts the caster to any divination (scrying) attempt and reveals the location of every magical sensor in the area.
+  - **Opposed Check**: If the scrying originates inside the area, its location is revealed; otherwise, caster and scrier make opposed CL checks (`1d20 + CL`), and matching or beating the scrier grants a visual image of the scrier plus accurate direction and distance.
+  - **Material Component**: A small piece of mirror and a miniature brass hearing trumpet.
 
 ### Detect Secret Doors
 - **Source**: *Player's Handbook*, p. 220
@@ -118,11 +117,11 @@
 - **Duration**: Concentration, up to 1 min./level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - You can detect secret doors, compartments, caches, and so forth. Only passages, doors, or openings that have been specifically constructed to escape detection are detected by this spell—an ordinary trapdoor underneath a pile of crates would not be detected. The amount of information revealed depends on how long you study a particular area or subject.
-  - 1st Round: Presence or absence of secret doors.
-  - 2nd Round: Number of secret doors and the location of each. If an aura is outside your line of sight, then you discern its direction but not its exact location.
-  - Each Additional Round: The mechanism or trigger for one particular secret portal closely examined by you.
-  - Each round, you can turn to detect secret doors in a new area. The spell can penetrate barriers, but 1 foot of stone, 1 inch of common metal, a thin sheet of lead, or 3 feet of wood or dirt blocks it.
+  - **Scope**: Detects passages, doors, compartments, or caches specifically constructed to escape detection (not ordinary trapdoors under crates).
+  - **1st Round**: Presence or absence of secret doors.
+  - **2nd Round**: Number and location of secret doors (direction only if outside line of sight).
+  - **Each Additional Round**: Mechanism or trigger for one closely examined secret portal.
+  - **Scanning & Barriers**: Caster can turn to a new area each round; blocked by `1 ft.` of stone, `1 in.` of common metal, a thin sheet of lead, or `3 ft.` of wood or dirt.
 
 ### Detect Ship
 - **Source**: *Stormwrack*, p. 115
@@ -149,13 +148,11 @@
 - **Duration**: Concentration, up to 10 min./level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - You can detect simple pits, deadfalls, and snares as well as mechanical traps constructed of natural materials. The spell does not detect complex traps, including trapdoor traps.
-  - Detect snares and pits does detect certain natural hazards—quicksand (a snare), a sinkhole (a pit), or unsafe walls of natural rock (a deadfall). However, it does not reveal other potentially dangerous conditions, such as a cavern that floods during rain, an unsafe construction, or a naturally poisonous plant. The spell does not detect magic traps (except those that operate by pit, deadfall, or snaring; see the spell snare), nor mechanically complex ones, nor those that have been rendered safe or inactive.
-  - The amount of information revealed depends on how long you study a particular area.
-  - 1st Round: Presence or absence of hazards.
-  - 2nd Round: Number of hazards and the location of each. If a hazard is outside your line of sight, then you discern its direction but not its exact location.
-  - Each Additional Round: The general type and trigger for one particular hazard closely examined by you.
-  - Each round, you can turn to detect snares and pits in a new area. The spell can penetrate barriers, but 1 foot of stone, 1 inch of common metal, a thin sheet of lead, or 3 feet of wood or dirt blocks it.
+  - **Scope**: Detects simple pits, deadfalls, snares, mechanical traps of natural materials, and certain natural hazards (quicksand, sinkholes, unsafe natural rock walls); does not detect complex mechanical traps, trapdoor traps, unsafe construction, flooding caverns, naturally poisonous plants, inactive/disarmed hazards, or magic traps (except those operating via pit, deadfall, or snare, e.g., *snare*).
+  - **1st Round**: Presence or absence of hazards.
+  - **2nd Round**: Number and location of hazards (direction only if outside line of sight).
+  - **Each Additional Round**: General type and trigger for one closely examined hazard.
+  - **Scanning & Barriers**: Caster can turn to a new area each round; blocked by `1 ft.` of stone, `1 in.` of common metal, a thin sheet of lead, or `3 ft.` of wood or dirt.
 
 ### Detect Taint
 - **Source**: *Heroes of Horror*, p. 128
@@ -181,12 +178,11 @@
 - **Duration**: Concentration, up to 1 min./level (D)
 - **Saving Throw**: Will negates; see text | **Spell Resistance**: No
 - **Mechanics**:
-  - You detect surface thoughts. The amount of information revealed depends on how long you study a particular area or subject.
-  - 1st Round: Presence or absence of thoughts (from conscious creatures with Intelligence scores of 1 or higher).
-  - 2nd Round: Number of thinking minds and the Intelligence score of each. If the highest Intelligence is 26 or higher (and at least 10 points higher than your own Intelligence score), you are stunned for 1 round and the spell ends. This spell does not let you determine the location of the thinking minds if you can’t see the creatures whose thoughts you are detecting.
-  - 3rd Round: Surface thoughts of any mind in the area. A target’s Will save pre-vents you from reading its thoughts, and you must cast detect thoughts again to have another chance. Creatures of animal intelligence (Int 1 or 2) have simple, instinctual thoughts that you can pick up.
-  - Each round, you can turn to detect thoughts in a new area. The spell can penetrate barriers, but 1 foot of stone, 1 inch of common metal, a thin sheet of lead, or 3 feet of wood or dirt blocks it.
-  - Arcane Focus: A copper piece.
+  - **1st Round**: Presence or absence of thoughts (from conscious creatures with Int `1+`).
+  - **2nd Round**: Number of thinking minds and Int score of each (does not reveal location of unseen creatures); if highest Int is `26+` AND at least `10` points higher than caster's Int, caster is stunned for 1 round and spell ends.
+  - **3rd Round**: Surface thoughts of any mind in area (animal Int `1–2` yields simple, instinctual thoughts); a successful Will save prevents reading that target's thoughts until a new casting.
+  - **Scanning & Barriers**: Caster can turn to a new area each round; blocked by `1 ft.` of stone, `1 in.` of common metal, a thin sheet of lead, or `3 ft.` of wood or dirt.
+  - **Arcane Focus**: A copper piece.
 
 ### Detect Undead
 - **Source**: *Player's Handbook*, p. 220
@@ -198,15 +194,13 @@
 - **Duration**: Concentration, up to 1 minute/ level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - You can detect the aura that surrounds undead creatures. The amount of information revealed depends on how long you study a particular area.
-  - 1st Round: Presence or absence of undead auras.
-  - 2nd Round: Number of undead auras in the area and the strength of the strongest undead aura present. If you are of good alignment, and the strongest undead aura’s strength is overwhelming (see below), and the creature has HD of at least twice your character level, you are stunned for 1 round and the spell ends.
-  - 3rd Round: The strength and location of each undead aura. If an aura is outside your line of sight, then you discern its direction but not its exact location.
-  - Aura Strength: The strength of an undead aura is determined by the HD of the undead creature, as given on the following table:
-  - HD Strength 1 or lower Faint 2–4 Moderate 5–10 Strong 11 or higher Overwhelming
-  - Lingering Aura: An undead aura lingers after its original source is destroyed. If detect undead is cast and directed at such a location, the spell indicates an aura strength of dim (even weaker than a faint aura). How long the aura lingers at this dim level depends on its original power:
-  - Duration of Original Strength Lingering Aura Faint 1d6 rounds Moderate 1d6 minutes 1d6×10 minutes Strong Overwhelming 1d6 days Each round, you can turn to detect undead in a new area. The spell can penetrate barriers, but 1 foot of stone, 1 inch of common metal, a thin sheet of lead, or 3 feet of wood or dirt blocks it.
-  - Arcane Material Component: A bit of earth from a grave.
+  - **1st Round**: Presence or absence of undead auras.
+  - **2nd Round**: Number of undead auras and strength of strongest aura; if caster is good-aligned and strongest aura is overwhelming from an undead with `HD >= 2 × caster's character level`, caster is stunned for 1 round and spell ends.
+  - **3rd Round**: Strength and location of each undead aura (direction only if outside line of sight).
+  - **Aura Strength**: Faint (`<= 1 HD`), Moderate (`2–4 HD`), Strong (`5–10 HD`), Overwhelming (`11+ HD`).
+  - **Lingering Aura**: Destroyed undead leave a *dim* aura (weaker than faint) for `1d6 rounds` (faint), `1d6 minutes` (moderate), `1d6 × 10 minutes` (strong), or `1d6 days` (overwhelming).
+  - **Scanning & Barriers**: Caster can turn to a new area each round; blocked by `1 ft.` of stone, `1 in.` of common metal, a thin sheet of lead, or `3 ft.` of wood or dirt.
+  - **Arcane Material Component**: A bit of earth from a grave.
 
 ### Detect Weaponry
 - **Source**: *Cityscape*, p. 66

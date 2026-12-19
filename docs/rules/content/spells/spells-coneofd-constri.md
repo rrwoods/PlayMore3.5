@@ -47,14 +47,15 @@
 - **Duration**: 1 round/level
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - This spell causes the targets to become confused, making them unable to independently determine what they will do.
-  - Roll on the following table at the beginning of each subject’s turn each round to see what the subject does in that round. d% Behavior 01–10 Attack caster with melee or ranged weapons (or close with caster if attack is not possible).
-  - 11–20 Act normally.
-  - 21–50 Do nothing but babble incoherently.
-  - 51–70 Flee away from caster at top possible speed.
-  - 71–100 Attack nearest creature (for this purpose, a familiar counts as part of the subject’s self).
-  - A confused character who can’t carry out the indicated action does nothing but babble incoherently. Attackers are not at any special advantage when attacking a confused character. Any confused character who is attacked automatically attacks its attackers on its next turn, as long as it is still confused when its turn comes. Note that a confused character will not make attacks of opportunity against any creature that it is not already devoted to attacking (either because of its most recent action or because it has just been attacked).
-  - Arcane Material Component: A set of three nut shells.
+  - **Behavior Table (`d%`)**: Rolled at the start of each confused subject's turn:
+    - `01–10`: Attack caster with melee or ranged weapons (or close with caster if unable to attack).
+    - `11–20`: Act normally.
+    - `21–50`: Do nothing but babble incoherently.
+    - `51–70`: Flee away from caster at top possible speed.
+    - `71–100`: Attack nearest creature (a familiar counts as part of the subject's self).
+  - **Combat Rules**: A confused character unable to carry out the rolled action babbles incoherently; attackers gain no special advantage against a confused character.
+  - **Retaliation & AoOs**: Any confused character that is attacked automatically attacks its attackers on its next turn (if still confused); makes no attacks of opportunity against creatures it is not already devoted to attacking (by its most recent action or having just been attacked).
+  - **Arcane Material Component**: Three nutshells.
 
 ### Confusion, Lesser
 - **Source**: *Player's Handbook*, p. 212
@@ -65,7 +66,7 @@
 - **Target**: One living creature
 - **Duration**: 1 round
 - **Mechanics**:
-  - This spell causes a single creature to become confused for 1 round. See the confusion spell, above, to determine the exact effect on the subject.
+  - **Effect**: Causes one living creature to become confused for 1 round (using the [*confusion*](#confusion) behavior table).
 
 ### Conjure Greater Midnight Construct
 - **Source**: *Magic of Incarnum*, p. 100
@@ -244,11 +245,12 @@
 - **Duration**: 2 hours/level
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - This spell blesses an area with positive energy. Each Charisma check made to turn undead within this area gains a +3 sacred bonus. Every undead creature entering a consecrated area suffers minor disruption, giving it a –1 penalty on attack rolls, damage rolls, and saves. Undead cannot be created within or summoned into a consecrated area.
-  - If the consecrated area contains an altar, shrine, or other permanent fixture dedicated to your deity, pantheon, or aligned higher power, the modifiers given above are doubled (+6 sacred bonus on turning checks, –2 penalties for undead in the area). You cannot consecrate an area with a similar fixture of a deity other than your own patron.
-  - If the area does contain an altar, shrine, or other permanent fixture of a deity, pantheon, or higher power other than your patron, the consecrate spell instead curses the area, cutting off its connection with the associated deity or power. This secondary function, if used, does not also grant the bonuses and penalties relating to undead, as given above.
-  - Consecrate counters and dispels desecrate.
-  - Material Component: A vial of holy water and 25 gp worth (5 pounds) of silver dust, all of which must be sprinkled around the area.
+  - **Positive Energy**: Grants a `+3` sacred bonus on Charisma checks to turn undead within the area.
+  - **Undead Disruption**: Undead entering the area take a `-1` penalty on attack rolls, damage rolls, and saves; undead cannot be created within or summoned into the area.
+  - **Matching Shrine**: An altar, shrine, or permanent fixture dedicated to the caster's patron doubles the modifiers (`+6` sacred bonus on turning checks, `-2` penalties for undead); cannot consecrate an area with a fixture of another deity.
+  - **Opposing Shrine**: If the area contains a fixture of a different deity, pantheon, or higher power, *consecrate* instead curses the area and severs its connection to that power (grants none of the above undead bonuses/penalties).
+  - **Counter/Dispel**: Counters and dispels *desecrate*.
+  - **Material Component**: A vial of holy water and 25 gp (5 lb.) of silver dust sprinkled around the area.
 
 ### Consecrate Battlefield
 - **Source**: *Heroes of Battle*, p. 126

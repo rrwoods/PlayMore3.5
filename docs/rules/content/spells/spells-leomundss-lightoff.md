@@ -8,13 +8,11 @@
 - **Duration**: Sixty days or until discharged
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - You hide a chest on the Ethereal Plane for as long as sixty days and can retrieve it at will. The chest can contain up to 1 cubic foot of material per caster level (regardless of the chest’s actual size, which is about 3 feet by 2 feet by 2 feet). If any living creatures are in the chest, there is a 75% chance that the spell simply fails.
-  - Once the chest is hidden, you can retrieve it by concentrating (a standard action), and it appears next to you.
-  - The chest must be exceptionally well crafted and expensive, constructed for you by master crafters. If made principally of wood, it must be ebony, rosewood, sandalwood, teak, or the like, and all of its corner fittings, nails, and hardware must be platinum. If constructed of ivory, the metal fittings of the chest must be gold. If the chest is fashioned from bronze, copper, or silver, its fittings must be silver or electrum (a valuable metal).
-  - The cost of such a chest is never less than 5,000 gp. Once it is constructed, you must make a tiny replica (of the same materials and perfect in every detail), so that the miniature of the chest appears to be a perfect copy. (The replica costs 50 gp.) You can have but one pair of these chests at any given time—even a wish spell does not allow more. The chests are nonmagical and can be fitted with locks, wards, and so on, just as any normal chest can be.
-  - To hide the chest, you cast the spell while touching both the chest and the replica. The chest vanishes into the Ethereal Plane. You need the replica to recall the chest. After sixty days, there is a cumulative chance of 5% per day that the chest is irretrievably lost. If the miniature of the chest is lost or destroyed, there is no way, not even with a wish spell, that the large chest can be summoned back, although an extraplanar expedition might be mounted to find it.
-  - Living things in the chest eat, sleep, and age normally, and they die if they run out of food, air, water, or whatever they need to survive.
-  - Focus: The chest and its replica.
+  - **Effect**: Hides one chest (`3 ft. x 2 ft. x 2 ft.`, holding up to `1 cu. ft./CL` of goods) on the Ethereal Plane for up to 60 days; living creatures inside cause a 75% chance the spell fails (living things inside eat, sleep, age, and die normally if lacking necessities).
+  - **Retrieval**: Caster retrieves the chest next to them by concentrating (standard action) while touching/possessing the replica.
+  - **Loss**: After 60 days, cumulative `5%`/day chance the chest is irretrievably lost; if the replica is lost or destroyed, the chest cannot be summoned back even with *wish* (only via extraplanar expedition).
+  - **Limit**: Only one pair of chests may exist per caster at a time (even *wish* does not allow more); chests are nonmagical and may be fitted with normal locks/wards.
+  - **Focus**: Masterwork chest (min `5,000 gp`; wood with platinum hardware, ivory with gold, or bronze/copper/silver with silver/electrum) and an exact miniature replica (`50 gp`).
 
 ### Leomund's Secure Shelter
 - **Source**: *Player's Handbook*, p. 247
@@ -26,12 +24,11 @@
 - **Duration**: 2 hours/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - You conjure a sturdy cottage or lodge made of material that is common in the area where the spell is cast—stone, timber, or (at worst) sod. The floor is level, clean, and dry. In all respects the lodging resembles a normal cottage, with a sturdy door, two shuttered windows, and a small fireplace.
-  - The shelter has no heating or cooling source (other than natural insulation qualities). Therefore, it must be heated as a normal dwelling, and extreme heat adversely affects it and its occupants. The dwelling does, however, provide considerable security otherwise—it is as strong as a normal stone building, regardless of its material composition. The dwelling resists flames and fire as if it were stone. It is impervious to normal missiles (but not the sort cast by siege engines or giants).
-  - The door, shutters, and even chimney are secure against intrusion, the former two being arcane locked and the latter secured by an iron grate at the top and a narrow flue. In addition, these three areas are protected by an alarm spell. Finally, an unseen servant is conjured to provide service to you for the duration of the shelter.
-  - The secure shelter contains rude furnishings—eight bunks, a trestle table, eight stools, and a writing desk.
-  - Material Component: A square chip of stone, crushed lime, a few grains of sand, a sprinkling of water, and several splinters of wood. These must be augmented by the components of the unseen servant spell (string and a bit of wood) if this benefit is to be included.
-  - Focus: The focus of the alarm spell (silver wire and a tiny bell) if this benefit is to be included.
+  - **Structure**: Conjures a 20-ft.-square cottage of local material (stone, timber, or sod) with level dry floor, sturdy door, two shuttered windows, small fireplace, eight bunks, trestle table, eight stools, and writing desk.
+  - **Defenses**: As strong as a normal stone building and resists flames/fire as stone; impervious to normal missiles (not siege engines or giant-thrown missiles); door and shutters are *arcane locked*; chimney has an iron grate and narrow flue; door, shutters, and chimney are protected by *alarm*; an *unseen servant* serves the caster for the duration.
+  - **Climate**: No heating or cooling source beyond natural insulation (extreme heat affects occupants normally).
+  - **Material Component**: Square chip of stone, crushed lime, grains of sand, sprinkling of water, and splinters of wood (plus string and wood for *unseen servant* if included).
+  - **Focus**: Silver wire and tiny bell (focus of *alarm*) if included.
 
 ### Leomund's Spacious Carriage
 - **Source**: *Cityscape*, p. 66
@@ -56,13 +53,10 @@
 - **Duration**: 2 hours/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - You create an unmoving, opaque sphere of force of any color you desire around yourself. Half the sphere projects above the ground, and the lower hemisphere passes through the ground. As many as nine other Medium creatures can fit into the field with you; they can freely pass into and out of the hut without harming it. However, if you remove yourself from the hut, the spell ends.
-  - The temperature inside the hut is 70° F if the exterior temperature is between 0° and 100° F. An exterior temperature below 0° or above 100° lowers or raises the interior temperature on a 1-degree-for-1 basis (thus, if it’s –20° outside, inside the hut it’s 50°). The hut also provides protection against the elements, such as rain, dust, and sandstorms. The hut withstands any wind of less than hurricane force, but a hurricane (75+ mph wind speed) or greater force destroys it.
-  - The interior of the hut is a hemisphere.
-  - You can illuminate it dimly upon command or extinguish the light as desired.
-  - Although the force field is opaque from the outside, it is transparent from within.
-  - Missiles, weapons, and most spell effects can pass through the hut without affecting it, although the occupants cannot be seen from outside the hut (they have total concealment).
-  - Material Component: A small crystal bead that shatters when the spell duration expires or the hut is dispelled.
+  - **Structure**: Unmoving, opaque hemisphere of force (any color) projecting above ground (lower hemisphere passes through ground), fitting the caster plus up to `9` other Medium creatures; creatures pass freely in and out, but the spell ends if the caster leaves the hut.
+  - **Environment**: Interior is 70° F when exterior is 0°–100° F (changes 1° per 1° outside that range); blocks rain, dust, sandstorms, and winds under hurricane force (75+ mph destroys it).
+  - **Visibility & Combat**: Opaque from outside (occupants have total concealment), transparent from inside; dim illumination toggled on command. Missiles, weapons, and most spell effects pass through without harming the hut.
+  - **Material Component**: A small crystal bead (shatters when duration expires or hut is dispelled).
 
 ### Leomund's Tiny Igloo
 - **Source**: *Frostburn*, p. 101
@@ -87,9 +81,9 @@
 - **Duration**: Permanent (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - This spell makes a lock or other small mechanism seem to be trapped to anyone who can detect traps. You place the spell upon any small mechanism or device, such as a lock, hinge, hasp, cork, cap, or ratchet. Any character able to detect traps, or who uses any spell or device enabling trap detection, is 100% certain a real trap exists. Of course, the effect is illusory and nothing happens if the trap is “sprung”; its primary purpose is to frighten away thieves or make them waste precious time.
-  - If another Leomund’s trap is active within 50 feet when the spell is cast, the casting fails.
-  - Material Component: A piece of iron pyrite touched to the object to be trapped while the object is sprinkled with a special dust requiring 50 gp to prepare.
+  - **Effect**: Makes a small mechanism (lock, hinge, hasp, cork, cap, ratchet) appear trapped to anyone able to detect traps (characters, spells, or devices detecting traps are 100% certain a real trap exists); illusory only—nothing happens if sprung.
+  - **Restriction**: Fails if another *Leomund's trap* is active within 50 ft. at casting.
+  - **Material Component**: A piece of iron pyrite touched to the object while sprinkled with special dust (`50 gp`).
 
 ### Leonal's Roar
 - **Source**: *Book of Exalted Deeds*, p. 102
@@ -113,10 +107,9 @@
 - **Duration**: 1 min./level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - Levitate allows you to move yourself, another creature, or an object up and down as you wish. A creature must be willing to be levitated, and an object must be unattended or possessed by a willing creature.
-  - You can mentally direct the recipient to move up or down as much as 20 feet each round; doing so is a move action. You cannot move the recipient horizontally, but the recipient could clamber along the face of a cliff, for example, or push against a ceiling to move laterally (generally at half its base land speed).
-  - A levitating creature that attacks with a melee or ranged weapon finds itself increasingly unstable; the first attack has a –1 penalty on attack rolls, the second –2, and so on, to a maximum penalty of –5. A full round spent stabilizing allows the creature to begin again at –1.
-  - Focus: Either a small leather loop or a piece of golden wire bent into a cup shape with a long shank on one end.
+  - **Vertical Movement**: Caster may mentally direct the subject (willing creature, or unattended/willingly held object up to `100 lb./CL`) up or down up to `20 ft./round` as a move action; no direct horizontal movement (subject may pull or push against solid surfaces, generally at half base land speed).
+  - **Combat Instability**: Levitating creature making melee or ranged attacks takes a cumulative `-1` attack penalty per attack (`-1` on 1st, `-2` on 2nd, up to `-5` max); spending a full round stabilizing resets the penalty to `-1`.
+  - **Focus**: Small leather loop or bent golden wire cup with a long shank.
 
 ### Life Bolt
 - **Source**: *Spell Compendium*, p. 131
@@ -180,9 +173,9 @@
 - **Duration**: 10 min./level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - This spell causes an object to glow like a torch, shedding bright light in a 20-foot-radius (and dim light for an additional 20 feet) from the point you touch. The effect is immobile, but it can be cast on a movable object. Light taken into an area of magical darkness does not function.
-  - A light spell (one with the light descriptor) counters and dispels a darkness spell (one with the darkness descriptor) of an equal or lower level.
-  - Arcane Material Component: A firefly or a piece of phosphorescent moss.
+  - **Illumination**: Touched object glows like a torch (20-ft. bright light, +20-ft. dim light); immobile relative to the object, and suppressed inside magical darkness.
+  - **Counters/Dispels**: Any `[Darkness]` spell of equal or lower level.
+  - **Arcane Material Component**: A firefly or a piece of phosphorescent moss.
 
 ### Lightfoot
 - **Source**: *Spell Compendium*, p. 132
@@ -231,9 +224,9 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: Reflex half | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You release a powerful stroke of electrical energy that deals 1d6 points of electricity damage per caster level (maximum 10d6) to each creature within its area. The bolt begins at your fingertips.
-  - The lightning boltsets fire to combustibles and damages objects in its path. It can melt metals with a low melting point, such as lead, gold, copper, silver, or bronze. If the damage caused to an interposing barrier shatters or breaks through it, the bolt may continue beyond the barrier if the spell’s range permits; otherwise, it stops at the barrier just as any other spell effect does.
-  - Material Component: A bit of fur and an amber, crystal, or glass rod.
+  - **Damage**: `1d6` electricity damage per caster level (max `10d6`) along a 120-ft. line starting at the caster's fingertips (Reflex half).
+  - **Objects & Barriers**: Ignites combustibles, damages objects, and melts low-melting-point metals (lead, gold, copper, silver, bronze); if damage shatters or breaks through an interposing barrier, the bolt continues beyond if range permits (otherwise stops at the barrier).
+  - **Material Component**: A bit of fur and an amber, crystal, or glass rod.
 
 ### Lightning Fog
 - **Source**: *Shining South*, p. 47

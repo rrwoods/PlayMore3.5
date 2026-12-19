@@ -35,6 +35,6 @@
 - **Duration**: 10 min./level
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - The subject can climb and travel on vertical surfaces or even traverse ceilings as well as a spider does. The affected creature must have its hands free to climb in this manner. The subject gains a climb speed of 20 feet; furthermore, it need not make Climb checks to traverse a vertical or horizontal surface (even upside down).
-  - A spider climbing creature retains its Dexterity bonus to Armor Class (if any) while climbing, and opponents get no special bonus to their attacks against it. It cannot, however, use the run action while climbing.
-  - Material Component: A drop of bitumen and a live spider, both of which must be eaten by the subject.
+  - **Climb Speed**: Subject (with hands free) gains a `20-ft.` climb speed on vertical surfaces and ceilings (even upside down) without needing Climb checks.
+  - **Combat & Movement**: Retains Dexterity bonus to AC while climbing (opponents gain no special attack bonus), but cannot use the run action while climbing.
+  - **Material Component**: A drop of bitumen and a live spider, both eaten by the subject.

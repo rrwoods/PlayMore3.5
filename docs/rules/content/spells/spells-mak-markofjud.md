@@ -30,7 +30,8 @@
 - **Casting Time**: See text | **Range**: Close (25 ft. + 5 ft./2 levels)
 - **Target**: One object of up to 10 cu. ft./ level This spell functions like mending, except that make whole completely repairs an object made of any substance, even one with multiple breaks, to be as strong as new.
 - **Mechanics**:
-  - The spell does not restore the magical abilities of a broken magic item made whole, and it cannot mend broken magic rods, staffs, or wands. The spell does not repair items that have been warped, burned, disintegrated, ground to powder, melted, or vaporized, nor does it affect creatures (including constructs).
+  - **Effect**: Functions like *mending*, except completely repairs an object of any substance (even with multiple breaks) to as strong as new.
+  - **Exclusions**: Does not restore magical abilities of broken magic items; cannot mend broken magic rods, staffs, or wands; does not repair warped, burned, disintegrated, powdered, melted, or vaporized items; does not affect creatures (including constructs).
 
 ### Malevolent Miasma
 - **Source**: *Spell Compendium*, p. 137

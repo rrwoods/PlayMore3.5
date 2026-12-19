@@ -54,7 +54,7 @@
 - **Target**: You
 - **Duration**: 1 min./level
 - **Mechanics**:
-  - You can comprehend and communicate with animals. You are able to ask questions of and receive answers from animals, although the spell doesn’t make them any more friendly or cooperative than normal. Furthermore, wary and cunning animals are likely to be terse and evasive, while the more stupid ones make inane comments. If an animal is friendly toward you, it may do some favor or service for you (as determined by the DM).
+  - **Effect**: Caster can comprehend and communicate with animals (ask questions and receive answers); does not make animals friendlier or more cooperative (wary/cunning animals are terse/evasive; stupid ones make inane comments; friendly animals may do a favor/service per DM).
 
 ### Speak with Anything
 - **Source**: *Masters of the Wild*, p. 94
@@ -76,13 +76,9 @@
 - **Duration**: 1 min./level
 - **Saving Throw**: Will negates; see text | **Spell Resistance**: No
 - **Mechanics**:
-  - You grant the semblance of life and intellect to a corpse, allowing it to answer several questions that you put to it. You may ask one question per two caster levels.
-  - Unasked questions are wasted if the duration expires. The corpse’s knowledge is limited to what the creature knew during life, including the languages it spoke (if any).
-  - Answers are usually brief, cryptic, or repetitive. If the creature’s alignment was different from yours, the corpse gets a Will save to resist the spell as if it were alive.
-  - If the corpse has been subject to speak with dead within the past week, the new spell fails. You can cast this spell on a corpse that has been deceased for any amount of time, but the body must be mostly intact to be able to respond. A damaged corpse may be able to give partial answers or partially correct answers, but it must at least have a mouth in order to speak at all.
-  - This spell does not let you actually speak to the person (whose soul has departed). It instead draws on the imprinted knowledge stored in the corpse. The partially animated body retains the imprint of the soul that once inhabited it, and thus it can speak with all the knowledge that the creature had while alive. The corpse, however, cannot learn new information.
-  - Indeed, it can’t even remember being questioned.
-  - This spell does not affect a corpse that has been turned into an undead creature.
+  - **Questions**: Grants semblance of life/intellect to a corpse to answer `1` question per `2` caster levels (unasked questions are wasted when duration expires); draws on imprinted soul knowledge (corpse cannot learn new info or remember being questioned).
+  - **Limits & Save**: Knowledge is limited to what the creature knew in life, including languages spoken (answers are usually brief, cryptic, or repetitive); a corpse of a different alignment from the caster gets a Will save as if alive.
+  - **Corpse Condition & Exclusions**: Fails if subject to *speak with dead* within the past week, or if turned into an undead creature. Can be deceased any length of time, but must be mostly intact (damaged corpse gives partial/partially correct answers; must at least have a mouth to speak).
 
 ### Speak with Plants
 - **Source**: *Player's Handbook*, p. 282
@@ -93,8 +89,7 @@
 - **Target**: You
 - **Duration**: 1 min./level
 - **Mechanics**:
-  - You can comprehend and communicate with plants, including both normal plants and plant creatures. You are able to ask questions of and receive answers from plants. A regular plant’s sense of its surroundings is limited, so it won’t be able to give (or recognize) detailed descriptions of creatures or answer questions about events outside its immediate vicinity.
-  - The spell doesn’t make plant creatures any more friendly or cooperative than normal. Furthermore, wary and cunning plant creatures are likely to be terse and evasive, while the more stupid ones may make inane comments. If a plant creature is friendly toward you, it may do some favor or service for you (as determined by the DM).
+  - **Effect**: Caster can comprehend and communicate with normal plants and plant creatures; does not make plant creatures friendlier or more cooperative (regular plants have limited senses and cannot describe creatures or events outside their immediate vicinity; wary/cunning plant creatures are terse/evasive; stupid ones make inane comments; friendly plant creatures may do a favor/service per DM).
 
 ### Spear of Valarian
 - **Source**: *Book of Exalted Deeds*, p. 107
@@ -132,8 +127,9 @@
 - **Duration**: 1 min./level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - A ghostly, glowing hand shaped from your life force materializes and moves as you desire, allowing you to deliver low-level, touch range spells at a distance. On casting the spell, you lose 1d4 hit points that return when the spell ends (even if it is dispelled), but not if the hand is destroyed. (The hit points can be healed as normal.) For as long as the spell lasts, any touch range spell of 4th level or lower that you cast can be delivered by the spectral hand. The spell gives you a +2 bonus on your melee touch attack roll, and attacking with the hand counts normally as an attack. The hand always strikes from your direction. The hand cannot flank targets like a creature can. After it delivers a spell, or if the hand goes beyond the spell range, goes out of your sight, the hand returns to you and hovers.
-  - The hand is incorporeal and thus cannot be harmed by normal weapons. It has improved evasion (half damage on a failed Reflex save and no damage on a successful save), your save bonuses, and an AC of at least 22. Your Intelligence modifier applies to the hand’s AC as if it were the hand’s Dexterity modifier. The hand has 1 to 4 hit points, the same number that you lost in creating it.
+  - **Creation & Cost**: Creates a ghostly glowing hand from caster's life force; caster loses `1d4` hp on casting (hp return when spell ends or is dispelled, but not if hand is destroyed; can be healed normally). Hand has `1–4` hp (equal to hp lost).
+  - **Spell Delivery**: Delivers any touch-range spell of `4th` level or lower cast by the caster; grants `+2` on melee touch attack roll (counts as an attack; always strikes from caster's direction; cannot flank). Returns and hovers after delivering a spell or if beyond range/out of sight.
+  - **Stats & Defenses**: Incorporeal (unharmed by normal weapons), improved evasion, caster's save bonuses, and AC `>= 22` (caster's Int modifier applies to AC as Dex modifier).
 
 ### Spectral Stag
 - **Source**: *Player's Guide to Faerûn*, p. 112

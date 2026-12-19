@@ -21,8 +21,10 @@
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - An invisible, mobile field surrounds you and prevents creatures from approaching you. You decide how big the field is at the time of casting (to the limit your level allows). Any creature within or entering the field must attempt a save. If it fails, it becomes unable to move toward you for the duration of the spell. Repelled creatures’ actions are not otherwise restricted. They can fight other creatures and can cast spells and attack you with ranged weapons. If you move closer to an affected creature, nothing happens. (The creature is not forced back.) The creature is free to make melee attacks against you if you come within reach. If a repelled creature moves away from you and then tries to turn back toward you, it cannot move any closer if it is still within the spell’s area.
-  - Arcane Focus: A pair of small iron bars attached to two small canine statuettes, one black and one white, the whole array worth 50 gp.
+  - **Area**: Caster sets the emanation radius at casting (up to `10 ft./caster level`).
+  - **Movement Restriction**: Creatures within or entering the field failing a Will save cannot move toward the caster for the duration (if they move away, they cannot turn back closer while inside the area); caster moving closer does not push them back.
+  - **Allowed Actions**: Repelled creatures may still fight others, cast spells, use ranged attacks against the caster, and make melee attacks if the caster comes within reach.
+  - **Arcane Focus**: A pair of small iron bars attached to two small canine statuettes (one black, one white; `50 gp` total).
 
 ### Resinous Tar
 - **Source**: *Complete Mage*, p. 115
@@ -49,9 +51,9 @@
 - **Duration**: 1 minute
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - You imbue the subject with magical energy that protects it from harm, granting it a +1 resistance bonus on saves.
-  - Resistance can be made permanent with a permanency spell.
-  - Arcane Material Component: A miniature cloak.
+  - **Effect**: Grants a `+1` resistance bonus on saving throws.
+  - **Permanency**: Can be made permanent with *permanency*.
+  - **Arcane Material Component**: A miniature cloak.
 
 ### Resistance, Greater
 - **Source**: *Spell Compendium*, p. 174
@@ -96,9 +98,10 @@
 - **Duration**: 10 min./level
 - **Saving Throw**: Fortitude negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - This abjuration grants a creature limited protection from damage of whichever one of five energy types you select: acid, cold, electricity, fire, or sonic. The subject gains energy resistance 10 against the energy type chosen, meaning that each time the creature is subjected to such damage (whether from a natural or magical source), that damage is reduced by 10 points before being applied to the creature’s hit points. The value of the energy resistance granted increases to 20 points at 7th level and to a maximum of 30 points at 11th level. The spell protects the recipient’s equipment as well.
-  - Resist energy absorbs only damage. The subject could still suffer unfortunate side effects, such as drowning in acid (since drowning damage comes from lack of oxygen) or becoming encased in ice.
-  - Note: Resist energy overlaps (and does not stack with) protection from energy. If a character is warded by protection from energy and resist energy, the protection spell absorbs damage until its power is exhausted.
+  - **Effect**: Grants energy resistance `10` against one chosen energy type (acid, cold, electricity, fire, or sonic) from natural or magical sources; protects equipment as well.
+  - **Scaling**: Resistance increases to `20` at 7th level and `30` (maximum) at 11th level.
+  - **Limitations**: Absorbs only damage (does not prevent side effects such as drowning in acid or encasement in ice).
+  - **Stacking**: Overlaps (does not stack) with *protection from energy* (*protection from energy* absorbs damage first until exhausted).
 
 ### Resist Energy, Mass
 - **Source**: *Spell Compendium*, p. 174
@@ -212,22 +215,24 @@
 - **Source**: *Player's Handbook*, p. 272
 - **School**: Conjuration (Healing)
 - **Level**: Adept 4, Apostle of Peace 4, Champion of Gwynharwyf 4, Cleric 4, Death Delver 4, Fatemaker 4, Healer 3, Hunter of the Dead 4, Knight of the Weave 4, Paladin 4, Runescarred Berserker 4, Shaman 4, Shugenja 4, Sohei 4, Temple Raider of Olidammara 4
-- **Components**: V, S, M This spell functions like lesser restoration, except that it also dispels negative levels and restores one experience level to a creature who has had a level drained. The drained level is restored only if the time since the creature lost the level is equal to or less than one day per caster level. Thus, if a 10th-level character has been struck by a wight and drained to 9th level, restoration brings the character up to exactly the minimum number of experience points necessary to restore him to 10th level (45,000 XP), gaining him an additional Hit Die and level functions accordingly.
+- **Components**: V, S, M
 - **Mechanics**:
-  - Restoration cures all temporary ability damage, and it restores all points permanently drained from a single ability score (your choice if more than one is drained).
-  - It also eliminates any fatigue or exhaustion suffered by the target.
-  - Restoration does not restore levels or Constitution points lost due to death.
-  - Material Component: Diamond dust worth 100 gp that is sprinkled over the target.
+  - **Level & Negative Levels**: Functions like *lesser restoration*, plus dispels negative levels and restores `1` drained experience level (bringing the creature to the exact minimum XP for that level, restoring the Hit Die and level features) if lost within `1 day/caster level`.
+  - **Ability & Fatigue**: Cures all temporary ability damage, restores all permanently drained points from a single ability score (caster's choice), and eliminates fatigue and exhaustion.
+  - **Limitation**: Does not restore levels or Constitution points lost due to death.
+  - **Material Component**: Diamond dust worth `100 gp` sprinkled over the target.
 
 ### Restoration, Greater
 - **Source**: *Player's Handbook*, p. 272
 - **School**: Conjuration (Healing)
 - **Level**: Cleric 7, Healer 6, Shaman 7, Shugenja 7
 - **Components**: V, S, XP
-- **Casting Time**: 10 minutes This spell functions like lesser restoration, except that it dispels all negative levels afflicting the healed creature. This effect also reverses level drains by a force or creature, restoring the creature to the highest level it had previously attained. The drained levels are restored only if the time since the creature lost the level is no more than one week per caster level. | **Range**: See text
+- **Casting Time**: 10 minutes | **Range**: See text
 - **Mechanics**:
-  - Greater restoration also dispels all magical effects penalizing the creature’s abilities, cures all temporary ability damage, and restores all points permanently drained from all ability scores. It also eliminates fatigue and exhaustion, and removes all forms of insanity, confusion, and similar mental effects. Greater restoration does not restore levels or Constitution points lost due to death.
-  - XP Cost: 500 XP.
+  - **Level & Negative Levels**: Functions like *lesser restoration*, plus dispels all negative levels and restores all drained levels (to highest previously attained) if lost within `1 week/caster level`.
+  - **Ability & Mental Effects**: Dispels all magical effects penalizing ability scores, cures all temporary ability damage, restores all permanently drained points from all ability scores, eliminates fatigue and exhaustion, and removes all forms of insanity, confusion, and similar mental effects.
+  - **Limitation**: Does not restore levels or Constitution points lost due to death.
+  - **XP Cost**: `500 XP`.
 
 ### Restoration, Lesser
 - **Source**: *Player's Handbook*, p. 272
@@ -239,7 +244,8 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - Lesser restoration dispels any magical effects reducing one of the subject’s ability scores (such as ray of enfeeblement) or cures 1d4 points of temporary ability damage to one of the subject’s ability scores (such as from a shadow’s touch or from poison). It also eliminates any fatigue suffered by the character, and improves an exhausted condition to fatigued. It does not restore permanent ability drain.
+  - **Effect**: Dispels any magical effects reducing one of the subject's ability scores (e.g., *ray of enfeeblement*) or cures `1d4` temporary ability damage to one ability score; eliminates fatigue and improves exhausted to fatigued.
+  - **Limitation**: Does not restore permanent ability drain.
 
 ### Restoration, Mass
 - **Source**: *Spell Compendium*, p. 174

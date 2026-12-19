@@ -24,13 +24,12 @@
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Bigby’s interposing hand creates a Large magic hand that appears between you and one opponent. This floating, disembodied hand then moves to remain between the two of you, regardless of where you move or how the opponent tries to get around it, providing cover (+4 AC) for you against that opponent. Nothing can fool the hand—it sticks with the selected opponent in spite of darkness, invisibility, polymorphing, or any other attempt at hiding or disguise. The hand does not pursue an opponent, however.
-  - A Bigby’s hand is 10 feet long and about that wide with its fingers outstretched. It has as many hit points as you do when you’re undamaged, and its AC is 20 (–1 size, +11 natural). It takes damage as a normal creature, but most magical effects that don’t cause damage do not affect it.
-  - The hand never provokes attacks of opportunity from opponents. It cannot push through a wall of force or enter an antimagic field, but it suffers the full effect of a prismatic wall or prismatic sphere. The hand makes saving throws as its caster.
-  - Disintegrate or a successful dispel magic destroys it.
-  - Any creature weighing 2,000 pounds or less that tries to push past the hand is slowed to half its normal speed. The hand cannot reduce the speed of a creature weighing more than 2,000 pounds, but it still affects the creature’s attacks.
-  - Directing the spell to a new target is a move action.
-  - Focus: A soft glove.
+  - **Cover**: Creates a Large floating magic hand (`10 ft.` long and wide) between the caster and one designated opponent; moves to remain between them regardless of movement, providing cover (`+4` AC) to the caster against that opponent.
+  - **Tracking & Redirecting**: Sticks with the opponent despite darkness, invisibility, polymorphing, hiding, or disguise, but does not pursue; redirecting to a new target is a move action.
+  - **Movement Hindrance**: Creatures weighing `2,000 lb.` or less attempting to push past the hand move at half normal speed; heavier creatures are not slowed, but their attacks remain affected.
+  - **Statistics**: Has hp equal to the caster's undamaged full hp, AC 20 (`-1` size, `+11` natural), and uses the caster's saving throws; takes damage as a normal creature, but most non-damaging magical effects do not affect it.
+  - **Interactions**: Never provokes AoOs; cannot push through a *wall of force* or enter an *antimagic field*, but suffers full effects of *prismatic wall* or *prismatic sphere*; destroyed by *disintegrate* or successful *dispel magic*.
+  - **Focus**: A soft glove.
 
 ### Bigby's Slapping Hand
 - **Source**: *Complete Mage*, p. 144
@@ -126,23 +125,18 @@
 - **Duration**: See text (D)
 - **Saving Throw**: Will negates; see text | **Spell Resistance**: Yes
 - **Mechanics**:
-  - A binding spell creates a magical restraint to hold a creature. The target gets an initial saving throw only if its Hit Dice equal at least one-half your caster level.
-  - You may have as many as six assistants help you with the spell. For each assistant who casts suggestion, your caster level for this casting of binding increases by 1. For each assistant who casts dominate animal, dominate person, or dominate monster, your caster level for this casting of binding increases by a number equal to one-third of that assistant’s level, provided that the spell’s target is appropriate for a binding spell. Since the assistants’ spells are cast simply to improve your caster level for the purpose of the binding spell, saving throws and spell resistance against the assistants’ spells are irrelevant. Your caster level determines whether the target gets an initial Will saving throw and how long the binding lasts. All binding spells are dismissible.
-  - Regardless of the version of binding you cast, you can specify triggering conditions that end the spell and release the creature whenever they occur. These triggers can be as simple or elaborate as you desire, but the DM must agree that the condition is reasonable and has a likelihood of coming to pass. The conditions can be based on a creature’s name, identity, or alignment but otherwise must be based on observable actions or qualities.
-  - Intangibles such as level, class, Hit Dice, or hit points don’t qualify. For example, a bound creature can be released when a lawful good creature approaches, but not when a paladin approaches. Once the spell is cast, its triggering conditions cannot be changed. Setting a release condition increases the save DC (assuming a saving throw is allowed) by 2.
-  - If you are casting any of the first three versions of binding (those with limited durations), you may cast additional binding spells to prolong the effect, since the durations overlap. If you do so, the target gets a saving throw at the end of the first spell’s duration, even if your caster level was high enough to disallow an initial saving throw. If the creature succeeds on this save, all the binding spells it has received are broken.
-  - The binding spell has six versions.
-  - Choose one of the following versions when you cast the spell.
-  - Chaining: The subject is confined by restraints that generate an antipathy spell affecting all creatures who approach the subject, except you. The duration is one year per caster level. The subject of this form of binding is confined to the spot it occupied when it received the spell.
-  - Slumber: This version causes the subject to become comatose for as long as one year per caster level. The subject does not need to eat or drink while slumbering, nor does it age. This form of binding is more difficult to cast than chaining, making it slightly easier to resist. Reduce the spell’s save DC by 1.
-  - Bound Slumber: This combination of chaining and slumber lasts for as long as one month per caster level. Reduce the save DC by 2.
-  - Hedged Prison: The subject is transported to or otherwise brought within a confined area (such as a labyrinth) from which it cannot wander by any means.
-  - The effect is permanent. Reduce the save DC by 3.
-  - Metamorphosis: The subject assumes gaseous form, except for its head or face.
-  - It is held harmless in a jar or other container, which may be transparent if you so choose. The creature remains aware of its surroundings and can speak, but it cannot leave the container, attack, or use any of its powers or abilities. The binding is permanent. The subject does not need to breathe, eat, or drink while metamorphosed, nor does it age. Reduce the save DC by 4.
-  - Minimus Containment: The subject is shrunk to a height of 1 inch or even less and held within some gem, jar, or similar object. The binding is permanent. The sub-ject does not need to breathe, eat, or drink while contained, nor does it age. Reduce the save DC by 4.
-  - You can’t dispel a binding spell with dispel magic or a similar effect, though an antimagic field or Mordenkainen’s disjunction affects it normally. A bound extraplanar creature cannot be sent back to its home plane due to dismissal, banishment, or a similar effect.
-  - In addition to the specially made props suited to the specific type of binding (cost 500 gp), the spell requires opals worth at least 500 gp for each HD of the target and a vellum depiction or carved statuette of the subject to be captured.
+  - **Initial Save**: Target receives an initial Will save only if its Hit Dice equal at least one-half the caster's caster level.
+  - **Assistants**: Up to 6 assistants may aid the casting; each assistant casting *suggestion* increases the caster's CL for this casting by `+1`, and each casting *dominate animal*, *dominate person*, or *dominate monster* increases CL by `1/3` the assistant's level (if the target is valid for that spell); saves and SR against assistants' spells are irrelevant.
+  - **Release Conditions**: Caster may set triggering release conditions (reasonable and likely per DM; based on name, identity, alignment, or observable actions/qualities, not intangibles such as level, class, HD, or hp); conditions cannot be changed once cast and increase the save DC (if a save is allowed) by `+2`.
+  - **Prolonging**: Additional *binding* spells may be cast to overlap and prolong the first three versions; the target gets a Will save at the end of the first spell's duration (even if no initial save was allowed), breaking all *binding* spells on success.
+  - **Chaining**: Confines subject to its spot with restraints generating an *antipathy* effect against all approaching creatures except the caster; duration `1 year/caster level`.
+  - **Slumber**: Subject becomes comatose (no need to eat, drink, or age) for `1 year/caster level`; `-1` save DC.
+  - **Bound Slumber**: Combines *chaining* and *slumber* for `1 month/caster level`; `-2` save DC.
+  - **Hedged Prison**: Transports or confines subject in a delimited area (e.g., labyrinth) it cannot leave by any means; permanent, `-3` save DC.
+  - **Metamorphosis**: Subject assumes gaseous form except its head/face, held harmlessly in a container (transparent if desired), aware and able to speak but unable to leave, attack, or use abilities (no breathing, eating, drinking, or aging); permanent, `-4` save DC.
+  - **Minimus Containment**: Shrinks subject to 1 inch high or less inside a gem, jar, or similar object (no breathing, eating, drinking, or aging); permanent, `-4` save DC.
+  - **Immunities & Counters**: Cannot be dispelled by *dispel magic* or similar, though *antimagic field* and *Mordenkainen's disjunction* affect it normally; bound extraplanar creatures cannot be sent home via *dismissal*, *banishment*, or similar.
+  - **Material & Focus**: Version-specific props (`500 gp`), opals worth at least `500 gp/HD` of the target, and a vellum depiction or carved statuette of the target.
 
 ### Binding Chain of Fate
 - **Source**: *City of Splendors: Waterdeep*, p. 152

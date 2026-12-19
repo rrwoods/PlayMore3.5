@@ -2,12 +2,11 @@
 - **Source**: *Player's Handbook*, p. 272
 - **School**: Conjuration (Healing)
 - **Level**: Cleric 7, Healer 7, Shaman 7, Shugenja 7
-- **Casting Time**: 10 minutes This spell functions like raise dead, except that you are able to restore life and complete strength to any deceased creature. | **Range**: See text
+- **Casting Time**: 10 minutes | **Range**: See text
 - **Mechanics**:
-  - The condition of the remains is not a factor. So long as some small portion of the creature’s body still exists, it can be resurrected, but the portion receiving the spell must have been part of the creature’s body at the time of death. (The remains of a creature hit by a disintegrate spell count as a small portion of its body.) The creature can have been dead no longer than 10 years per caster level.
-  - Upon completion of the spell, the creature is immediately restored to full hit points, vigor, and health, with no loss of prepared spells. However, the subject loses one level, or 2 points of Constitution if the subject was 1st level. (If this reduction would bring its Con to 0 or lower, it can’t be resurrected). This level loss or Constitution loss cannot be repaired by any means.
-  - You can resurrect someone killed by a death effect or someone who has been turned into an undead creature and then destroyed. You cannot resurrect someone who has died of old age. Constructs, elementals, outsiders, and undead creatures can’t be resurrected.
-  - Material Component: A sprinkle of holy water and diamonds worth a total of at least 10,000 gp.
+  - **Effect**: Functions as *raise dead*, except restores life and complete strength (`full` hp, vigor, health, no loss of prepared spells); subject can have been dead up to `10 years/caster level`, and remains need only a small portion of the body that was part of it at death (including *disintegrate* remains).
+  - **Cost & Eligibility**: Subject loses `1` level (or `2` Con if `1st` level; cannot be resurrected if Con would drop to `0` or lower), unrepairable by any means. Can resurrect victims of death effects or destroyed undead, but not death from old age, constructs, elementals, outsiders, or undead.
+  - **Material Component**: Sprinkle of holy water and diamonds worth at least `10,000` gp.
 
 ### Retributive Enervation
 - **Source**: *Complete Mage*, p. 116
@@ -117,9 +116,9 @@
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: None; see text | **Spell Resistance**: No
 - **Mechanics**:
-  - This spell reverses gravity in an area, causing all unattached objects and creatures within that area to fall upward and reach the top of the area in 1 round. If some solid object (such as a ceiling) is encountered in this fall, falling objects and creatures strike it in the same manner as they would during a normal downward fall. If an object or creature reaches the top of the area without striking anything, it remains there, oscillating slightly, until the spell ends. At the end of the spell duration, affected objects and creatures fall downward.
-  - Provided it has something to hold onto, a creature caught in the area can attempt a Reflex save to secure itself when the spell strikes. Creatures who can fly or levitate can keep themselves from falling.
-  - Arcane Material Component: A lodestone and iron filings.
+  - **Effect**: Reverses gravity in the area; unattached objects and creatures fall upward, reaching the top of the area in `1` round (striking ceilings/obstacles as a normal fall, or oscillating slightly at the top if unobstructed) and falling downward when the spell ends.
+  - **Avoidance**: Creatures with something to hold onto can attempt a Reflex save to secure themselves when cast; flying or levitating creatures can keep themselves from falling.
+  - **Arcane Material Component**: A lodestone and iron filings.
 
 ### Revitalize Legacy, Greater
 - **Source**: *Weapons of Legacy*, p. 17

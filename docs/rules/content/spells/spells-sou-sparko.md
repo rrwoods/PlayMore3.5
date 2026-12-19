@@ -22,10 +22,9 @@
 - **Duration**: Permanent
 - **Saving Throw**: Will negates | **Spell Resistance**: No
 - **Mechanics**:
-  - You draw the soul from a newly dead body and imprison it in a black sapphire gem.
-  - The subject must have been dead no more than 1 round per caster level. The soul, once trapped in the gem, cannot be returned through clone, raise dead, reincarnation, resurrection, true resurrection, or even a miracle or a wish. Only by destroying the gem or dispelling the spell on the gem can one free the soul (which is then still dead).
-  - Focus: A black sapphire of at least 1,000 gp value for every Hit Die possessed by the creature whose soul is to be bound. If the gem is not valuable enough, it shatters when the binding is attempted. (While creatures have no concept of level or Hit Dice as such, the value of the gem needed to trap an individual can be researched.
-  - Remember that this value can change over time as creatures gain more Hit Dice.)
+  - **Effect**: Imprisons the soul of a corpse (dead `<= 1 round/CL`) in a black sapphire gem; prevents return via *clone*, *raise dead*, *reincarnation*, *resurrection*, *true resurrection*, *miracle*, or *wish*.
+  - **Freeing**: Destroying the gem or dispelling the spell on the gem frees the soul (creature remains dead).
+  - **Focus**: Black sapphire worth at least `1,000 gp per HD` of the creature (shatters if undervalued when binding is attempted).
 
 ### Soulbleed
 - **Source**: *Magic of Incarnum*, p. 105
@@ -237,9 +236,9 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: Fortitude partial | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You blast an area with a tremendous cacophony. Every creature in the area takes 1d8 points of sonic damage and must succeed on a Fortitude save to avoid being stunned for 1 round.
-  - Creatures that cannot hear are not stunned but are still damaged.
-  - Arcane Focus: A musical instrument.
+  - **Effect**: Deals `1d8` sonic damage to all creatures in the area and stuns for `1 round` (Fortitude save negates stun only).
+  - **Immunity**: Non-hearing creatures are not stunned, but still take sonic damage.
+  - **Arcane Focus**: A musical instrument.
 
 ### Sound Lance
 - **Source**: *Spell Compendium*, p. 196

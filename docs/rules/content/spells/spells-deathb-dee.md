@@ -59,7 +59,8 @@
 - **Duration**: Instantaneous/10 minutes per HD of subject; see text
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You draw forth the ebbing life force of a creature and use it to fuel your own power. Upon casting this spell, you touch a living creature that has –1 or fewer hit points. If the subject fails its saving throw, it dies, and you gain 1d8 temporary hit points and a +2 bonus to Strength. Additionally, your effective caster level goes up by +1, improving spell effects dependent on caster level. (This increase in effective caster level does not grant you access to more spells.) These effects last for 10 minutes per HD of the subject creature.
+  - **Trigger & Effect**: Touch a living creature at `-1` or fewer hp; on a failed Will save, the target dies.
+  - **Caster Bonuses**: Caster gains `1d8` temporary hp, `+2` Strength bonus, and `+1` effective caster level (improves CL-dependent spell effects; does not grant additional spells) for `10 minutes per HD` of the slain subject.
 
 ### Death Lock
 - **Source**: *Ghostwalk*, p. 51
@@ -159,7 +160,8 @@
 - **Duration**: 10 min./level
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - Using the foul sight granted by the powers of unlife, you can determine the condition of creatures near death within the spell’s range. You instantly know whether each creature within the area is dead, fragile (alive and wounded, with 3 or fewer hit points left), fighting off death (alive with 4 or more hit points), undead, or neither alive nor dead (such as a construct). Deathwatch sees through any spell or ability that allows creatures to feign death.
+  - **Effect**: Caster instantly knows the condition of each creature in the `30-ft.` cone-shaped emanation: dead, fragile (alive and wounded, `<= 3` hp), fighting off death (alive, `>= 4` hp), undead, or neither alive nor dead (e.g., construct).
+  - **Bypass**: Sees through any spell or ability that allows creatures to feign death.
 
 ### Decapitating Scarf
 - **Source**: *Complete Arcane*, p. 102

@@ -170,13 +170,12 @@
 - **Duration**: 10 min./level (D)
 - **Saving Throw**: Reflex negates; see text | **Spell Resistance**: No
 - **Mechanics**:
-  - Web creates a many-layered mass of strong, sticky strands. These strands trap those caught in them. The strands are similar to spider webs but far larger and tougher. These masses must be anchored to two or more solid and diametrically opposed points—floor and ceiling, opposite walls, or the like—or else the web collapses upon itself and disappears.
-  - Creatures caught within a web become entangled among the gluey fibers. Attacking a creature in a web won’t cause you to become entangled.
-  - Anyone in the effect’s area when the spell is cast must make a Reflex save. If this save succeeds, the creature is entangled, but not prevented from moving, though moving is more difficult than normal for being entangled (see below). If the save fails, the creature is entangled and can’t move from its space, but can break loose by spending 1 round and making a DC 20 Strength check or a DC 25 Escape Artist check. Once loose (either by making the initial Reflex save or a later Strength check or Escape Artist check), a creature remains entangled, but may move through the web very slowly. Each round devoted to moving allows the creature to make a new Strength check or Escape Artist check. The creature moves 5 feet for each full 5 points by which the check result exceeds 10.
-  - If you have at least 5 feet of web between you and an opponent, it provides cover. If you have at least 20 feet of web between you, it provides [total cover](../../mechanics/cover.md#total-cover).
-  - The strands of a web spell are flammable. A magic flaming sword can slash them away as easily as a hand brushes away cobwebs. Any fire—a torch, burning oil, a flaming sword, and so forth—can set the webs alight and burn away 5 square feet in 1 round. All creatures within flaming webs take 2d4 points of fire damage from the flames.
-  - Web can be made permanent with a permanency spell. A permanent web that is damaged (but not destroyed) regrows in 10 minutes.
-  - Material Component: A bit of spider web.
+  - **Anchoring**: Many-layered sticky strands must be anchored to `2+` solid, diametrically opposed points (floor/ceiling, opposite walls, etc.) or the web collapses and disappears.
+  - **Entanglement & Movement**: Creatures in area when cast make a Reflex save: success = entangled but can move; failure = entangled and unable to move from space (full-round `DC 20` Strength or `DC 25` Escape Artist check to break loose). Loose entangled creatures move through web by making a Strength or Escape Artist check each round (`5 ft.` per full `5` points above `10`). Attacking a creature in a web does not entangle the attacker.
+  - **Cover**: `>= 5 ft.` of web between combatants grants cover; `>= 20 ft.` grants [total cover](../../mechanics/cover.md#total-cover).
+  - **Flammability**: Flammable (any fire—torch, burning oil, flaming sword—ignites and burns away `5 sq. ft.` per round; flaming sword slashes through easily); creatures in flaming webs take `2d4` fire damage.
+  - **Permanency**: Can be made permanent with *permanency* (damaged but undestroyed permanent web regrows in `10 minutes`).
+  - **Material Component**: A bit of spider web.
 
 ### Webfoot
 - **Source**: *Stormwrack*, p. 125

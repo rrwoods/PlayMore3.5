@@ -154,11 +154,10 @@
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: Will disbelief (if interacted with) | **Spell Resistance**: No
 - **Mechanics**:
-  - Ghost sound allows you to create a volume of sound that rises, recedes, approaches, or remains at a fixed place. You choose what type of sound ghost sound creates when casting it and cannot thereafter change the sound’s basic character.
-  - The volume of sound created depends on your level. You can produce as much noise as four normal humans per caster level (maximum twenty humans). Thus, talking, singing, shouting, walking, marching, or running sounds can be created. The noise a ghost sound spell produces can be virtually any type of sound within the volume limit. A horde of rats running and squeaking is about the same volume as eight humans running and shouting. A roaring lion is equal to the noise from sixteen humans, while a roaring dire tiger is equal to the noise from twenty humans.
-  - Ghost sound can enhance the effectiveness of a silent image spell.
-  - Ghost sound can be made permanent with a permanency spell.
-  - Material Component: A bit of wool or a small lump of wax.
+  - **Effect**: Creates illusory sound that rises, recedes, approaches, or remains fixed; basic sound character is chosen at casting and cannot be changed afterward.
+  - **Volume Limit**: Produces noise up to `4` normal humans per caster level (max `20` humans; e.g., horde of rats = `8` humans, roaring lion = `16` humans, roaring dire tiger = `20` humans).
+  - **Synergy & Permanency**: Can enhance *silent image*; can be made permanent with *permanency*.
+  - **Material Component**: Bit of wool or a small lump of wax.
 
 ### Ghost Touch Armor
 - **Source**: *Spell Compendium*, p. 102

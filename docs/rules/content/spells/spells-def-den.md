@@ -146,8 +146,8 @@
 - **Level**: Sorcerer/Wizard 7, Warmage 7, Wu Jen 7
 - **Duration**: 5 rounds or less; see text
 - **Mechanics**:
-  - This spell functions like fireball, except that it is more powerful and can detonate up to 5 rounds after the spell is cast. The burst of flame deals 1d6 points of fire damage per caster level (maximum 20d6).
-  - The glowing bead created by delayed blast fireball can detonate immediately if you desire, or you can choose to delay the burst for as many as 5 rounds. You select the amount of delay upon completing the spell, and that time cannot change once it has been set unless someone touches the bead (see below). If you choose a delay, the glowing bead sits at its destination until it detonates. A creature can pick up and hurl the bead as a thrown weapon (range increment 10 feet). If a creature handles and moves the bead within 1 round of its detonation, there is a 25% chance that the bead detonates while being handled.
+  - **Effect**: Functions as *fireball*, except deals `1d6` fire damage per caster level (max `20d6`) and can detonate immediately or after a delay of up to `5` rounds (set at casting; cannot be changed unless touched).
+  - **Handling Bead**: While delayed, the glowing bead sits at its destination; a creature can pick it up and hurl it as a thrown weapon (`10-ft.` range increment). Handling and moving the bead within `1` round of detonation has a `25%` chance to detonate it immediately.
 
 ### Delay Manifestation
 - **Source**: *Ghostwalk*, p. 51
@@ -171,7 +171,8 @@
 - **Duration**: 1 hour/level
 - **Saving Throw**: Fortitude negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - The subject becomes temporarily immune to poison. Any poison in its system or any poison to which it is exposed during the spell’s duration does not affect the subject until the spell’s duration has expired. Delay poison does not cure any damage that poison may have already done.
+  - **Effect**: Subject becomes temporarily immune to poison; any poison in its system or to which it is exposed during the duration does not affect it until the spell expires.
+  - **Limit**: Does not cure any damage poison has already dealt.
 
 ### Delusions of Grandeur
 - **Source**: *Spell Compendium*, p. 63
@@ -192,9 +193,9 @@
 - **Level**: Beguiler 8, Sorcerer/Wizard 8, Witch 8
 - **Saving Throw**: Will partial | **Spell Resistance**: Yes
 - **Mechanics**:
-  - This spell functions like sending, but the message can also contain a suggestion (see the suggestion spell), which the subject does its best to carry out. A successful Will save negates the suggestion effect but not the contact itself. The demand, if received, is understood even if the sub-ject’s Intelligence score is as low as 1. If the message is impossible or meaningless according to the circumstances that exist for the subject at the time the demand is issued, the message is understood but the suggestion is ineffective.
-  - The demand’s message to the creature must be twenty-five words or less, including the suggestion. The creature can also give a short reply immediately.
-  - Material Component: A short piece of copper wire and some small part of the subject—a hair, a bit of nail, or the like.
+  - **Effect**: Functions as *sending* (message of `25` words or fewer; subject can give a short reply immediately), except the message can include a *suggestion* that the subject does its best to carry out.
+  - **Save & Comprehension**: Successful Will save negates the *suggestion* but not the contact; received message is understood even if subject's Int is as low as `1` (if impossible or meaningless given current circumstances, message is understood but *suggestion* is ineffective).
+  - **Material Component**: Short piece of copper wire and a small part of the subject (e.g., hair, bit of nail).
 
 ### Demoncall
 - **Source**: *Fiendish Codex I: Hordes of the Abyss*, p. 92

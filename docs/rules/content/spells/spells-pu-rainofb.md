@@ -33,8 +33,8 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: Will negates (object) | **Spell Resistance**: Yes (object)
 - **Mechanics**:
-  - This spell makes spoiled, rotten, poisonous, or otherwise contaminated food and water pure and suitable for eating and drinking. This spell does not prevent sub-sequent natural decay or spoilage. Unholy water and similar food and drink of significance is spoiled by purify food and drink, but the spell has no effect on creatures of any type nor upon magic potions.
-  - Note: Water weighs about 8 pounds per gallon. One cubic foot of water contains roughly 8 gallons and weighs about 60 pounds.
+  - **Effect**: Makes `1 cu. ft./level` of spoiled, rotten, poisonous, or otherwise contaminated food and water pure and safe (`1 cu. ft.` of water is ~`8 gallons`, ~`60 lb.`, ~`8 lb./gal`); does not prevent subsequent natural decay/spoilage.
+  - **Exclusions**: Spoils unholy water and similar significant food/drink; no effect on creatures or magic potions.
 
 ### Pyrotechnics
 - **Source**: *Player's Handbook*, p. 267
@@ -46,12 +46,9 @@
 - **Duration**: 1d4+1 rounds, or 1d4+1 rounds after creatures leave the smoke cloud; see text
 - **Saving Throw**: Will negates or Fortitude negates; see text | **Spell Resistance**: Yes
 - **Mechanics**:
-  - or No; see text Pyrotechnics turns a fire into either a burst of blinding fireworks or a thick cloud of choking smoke, depending on the version you choose.
-  - Fireworks: The fireworks are a flashing, fiery, momentary burst of glowing, colored aerial lights. This effect causes creatures within 120 feet of the fire source to become blinded for 1d4+1 rounds (Will negates). These creatures must have line of sight to the fire to be affected. Spell resistance can prevent blindness.
-  - Smoke Cloud: A writhing stream of smoke billows out from the source, forming a choking cloud. The cloud spreads 20 feet in all directions and lasts for 1 round per caster level. All sight, even darkvision, is ineffective in or through the cloud. All within the cloud take –4 penalties to Strength and Dexterity (Fortitude negates).
-  - These effects last for 1d4+1 rounds after the cloud dissipates or after the creature leaves the area of the cloud. Spell resistance does not apply.
-  - Material Component: The spell uses one fire source, which is immediately extinguished. A fire so large that it exceeds a 20-foot cube is only partly extinguished.
-  - Magical fires are not extinguished, although a fire-based creature (such as a fire elemental) used as a source takes 1 point of damage per caster level.
+  - **Material Component**: Consumes one nonmagical fire source up to a `20-ft.` cube (immediately extinguished; larger fires only partly extinguished; magical fires not extinguished; fire-based creature such as fire elemental takes `1` damage/caster level).
+  - **Fireworks (Option 1)**: Creatures within `120 ft.` with line of sight to the fire are blinded for `1d4+1` rounds (Will negates; SR applies).
+  - **Smoke Cloud (Option 2)**: `20-ft.-radius` cloud lasting `1 round/level`; blocks all sight (including darkvision) in or through it; creatures inside take `-4` penalty to Strength and Dexterity (Fortitude negates; SR does not apply), persisting `1d4+1` rounds after leaving or after cloud dissipates.
 
 ### Quench
 - **Source**: *Player's Handbook*, p. 267
@@ -63,9 +60,8 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: None or Will negates (object) | **Spell Resistance**: No
 - **Mechanics**:
-  - or Yes (object) Quench is often used to put out forest fires and other conflagrations. It extinguishes all nonmagical fires in its area. The spell also dispels any fire spells in its area, though you must succeed on a dispel check (1d20 +1 per caster level, maximum +15) against each spell to dispel it. The DC to dispel such spells is 11 + the caster level of the fire spell.
-  - Each elemental (fire) creature within the area of a quench spell takes 1d6 points of damage per caster level (maximum 15d6, no save allowed).
-  - Alternatively, you can target the spell on a single magic item that creates or controls flame, such as a wand of fireball or a flaming burst sword. The item loses all its fire-based magical abilities for 1d4 hours unless it succeeds on a Will save. (Artifacts are immune to this effect.)
+  - **Area Mode**: Extinguishes all nonmagical fires in `1` `20-ft.` cube/level; dispels fire spells via dispel check (`1d20 + caster level`, max `+15`) vs. DC `11 + fire spell's CL`; deals `1d6` damage per caster level (max `15d6`, no save) to each elemental (fire) creature in the area.
+  - **Item Mode**: Targets `1` magic item that creates or controls flame (e.g., *wand of fireball*, *flaming burst* sword), suppressing all its fire-based magical abilities for `1d4` hours (Will negates; artifacts immune).
 
 ### Quick March
 - **Source**: *Spell Compendium*, p. 164
@@ -200,7 +196,8 @@
 - **Duration**: Concentration + 1 round/level (D)
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Each affected creature gains a +2 morale bonus to Strength and Constitution, a +1 morale bonus on Will saves, and a –2 penalty to AC. The effect is otherwise identical with a barbarian’s rage (see page 25), except that the subjects aren’t fatigued at the end of the rage.
+  - **Effect**: Subjects gain `+2` morale bonus to Strength and Constitution, `+1` morale bonus on Will saves, and `-2` penalty to AC.
+  - **Barbarian Rage**: Otherwise identical to barbarian rage (*PH* 25), except subjects are not fatigued when the rage ends.
 
 ### Raging Flame
 - **Source**: *Spell Compendium*, p. 164
@@ -253,14 +250,9 @@
 - **Duration**: Concentration +1 round/ level (D)
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - A glowing, rainbow-hued pattern of interweaving colors fascinates those within it. Rainbow pattern fascinates a maximum of 24 Hit Dice of creatures. Creatures with the fewest HD are affected first.
-  - Among creatures with equal HD, those who are closest to the spell’s point of origin are affected first. An affected creature that fails its saves is fascinated by the pattern.
-  - With a simple gesture (a free action), you can make the rainbow pattern move up to 30 feet per round (moving its effective point of origin). All fascinated creatures follow the moving rainbow of light, trying to get or remain within the effect.
-  - Fascinated creatures who are restrained and removed from the pattern still try to follow it. If the pattern leads its subjects into a dangerous area (through flame, off a cliff, or the like), each fascinated creature gets a second save. If the view of the lights is completely blocked (by an obscuring mist spell, for instance), creatures who can’t see them are no longer affected.
-  - The spell does not affect sightless creatures.
-  - Verbal Component: A wizard or sorcerer need not utter a sound to cast this spell, but a bard must sing, play music, or recite a rhyme as a verbal component.
-  - Material Component: A piece of phosphor.
-  - Focus: A crystal prism.
+  - **HD Cap & Order**: Fascinates up to `24 HD` of creatures (fewest HD first; among equal HD, closest to point of origin first); sightless creatures are unaffected.
+  - **Movement & Hazard Save**: Free action (gesture) moves pattern up to `30 ft./round`; fascinated creatures follow (even if restrained and removed). Leading subjects into danger (flame, cliff, etc.) grants a second Will save; blocking view completely (e.g., *obscuring mist*) ends effect for those unable to see it.
+  - **Components**: Wizard/sorcerer needs no verbal component; bard must sing, play music, or recite a rhyme. **Material**: Piece of phosphor. **Focus**: Crystal prism.
 
 ### Rain of Black Tulips
 - **Source**: *Book of Exalted Deeds*, p. 104

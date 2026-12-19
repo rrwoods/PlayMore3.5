@@ -33,11 +33,15 @@
 - **Target**: You
 - **Duration**: 10 min./level
 - **Mechanics**:
-  - Meld into stone enables you to meld your body and possessions into a single block of stone. The stone must be large enough to accommodate your body in all three dimensions. When the casting is complete, you and not more than 100 pounds of nonliving gear merge with the stone. If either condition is violated, the spell fails and is wasted.
-  - While in the stone, you remain in contact, however tenuous, with the face of the stone through which you melded. You remain aware of the passage of time and can cast spells on yourself while hiding in the stone. Nothing that goes on outside the stone can be seen, but you can still hear what happens around you. Minor physical damage to the stone does not harm you, but its partial destruction (to the extent that you no longer fit within it) expels you and deals you 5d6 points of damage. The stone’s complete destruction expels you and slays you instantly unless you make a DC 18 Fortitude save.
-  - Any time before the duration expires, you can step out of the stone through the surface that you entered. If the spell’s duration expires or the effect is dispelled before you voluntarily exit the stone, you are violently expelled and take 5d6 points of damage.
-  - The following spells harm you if cast upon the stone that you are occupying:
-  - Stone to flesh expels you and deals you 5d6 points of damage. Stone shape deals you 3d6 points of damage but does not expel you. Transmute rock to mud expels you and then slays you instantly unless you make a DC 18 Fortitude save, in which case you are merely expelled. Finally, passwall ex-pels you without damage.
+  - **Entry**: Caster and up to `100` lb. of nonliving gear meld into a single block of stone large enough to accommodate the caster's body in all three dimensions (fails and is wasted if violated).
+  - **Inside Stone**: Caster remains in tenuous contact with the entry face, stays aware of time, can cast spells on self, and can hear (but not see) outside.
+  - **Exit & Expiration**: May step out through the entry surface anytime before duration expires; duration expiration or dispelling violently expels the caster and deals `5d6` damage.
+  - **Stone Damage & Spells**:
+    - Minor physical damage: no harm; partial destruction (too small to fit): expels and deals `5d6` damage; complete destruction: expels and slays instantly (Fortitude DC `18` negates death).
+    - *Stone to flesh*: expels and deals `5d6` damage.
+    - *Stone shape*: deals `3d6` damage without expelling.
+    - *Transmute rock to mud*: expels and slays instantly (Fortitude DC `18` negates death, leaving caster merely expelled).
+    - *Passwall*: expels without damage.
 
 ### Melf's Acid Arrow
 - **Source**: *Player's Handbook*, p. 253
@@ -49,9 +53,10 @@
 - **Duration**: 1 round + 1 round/three levels
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - A magical arrow of acid springs from your hand and speeds to its target. You must succeed on a ranged touch attack to hit your target. The arrow deals 2d4 points of acid damage with no splash damage. For every three caster levels (to a maximum of 18th), the acid, unless somehow neutralized, lasts for another round, dealing another 2d4 points of damage in that round.
-  - Material Component: Powdered rhubarb leaf and an adder’s stomach.
-  - Focus: A dart.
+  - **Attack & Damage**: Ranged touch attack deals `2d4` acid damage (no splash damage).
+  - **Ongoing Acid**: Unless neutralized, acid lasts `+1` additional round per `3` caster levels (max `+6` rounds at `18th` level), dealing `2d4` acid damage each round.
+  - **Material Component**: Powdered rhubarb leaf and an adder's stomach.
+  - **Focus**: A dart.
 
 ### Melf's Slumber Arrows
 - **Source**: *Complete Mage*, p. 110; *Complete Mage Errata*, p. 2
@@ -119,8 +124,8 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: Will negates (harmless, object) | **Spell Resistance**: Yes (harmless, object)
 - **Mechanics**:
-  - Mending repairs small breaks or tears in objects (but not warps, such as might be caused by a warp wood spell). It will weld broken metallic objects such as a ring, a chain link, a medallion, or a slender dagger, providing but one break exists.
-  - Ceramic or wooden objects with multiple breaks can be invisibly rejoined to be as strong as new. A hole in a leather sack or a wineskin is completely healed over by mending. The spell can repair a magic item, but the item’s magical abilities are not restored. (For restoring a broken magic item’s abilities, see the item creation feats in Chapter 5: Feats.) The spell cannot mend broken magic rods, staffs, or wands, nor does it affect creatures (including constructs).
+  - **Effect**: Repairs small breaks or tears in objects (not warps, such as from *warp wood*); welds single breaks in metallic objects (e.g., ring, chain link, medallion, slender dagger), invisibly rejoins ceramic or wooden objects with multiple breaks (as strong as new), and completely heals holes in leather sacks or wineskins.
+  - **Magic Items & Limits**: Can repair a magic item without restoring its magical abilities; cannot mend broken magic rods, staffs, or wands, and does not affect creatures (including constructs).
 
 ### Mental Pinnacle
 - **Source**: *Expanded Psionics Handbook*, p. 220
@@ -196,11 +201,10 @@
 - **Duration**: 10 min./level
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - You can whisper messages and receive whispered replies with little chance of being overheard. You point your finger at each creature you want to receive the message. When you whisper, the whispered message is audible to all targeted creatures within range. Magical silence, 1 foot of stone, 1 inch of common metal (or a thin sheet of lead), or 3 feet of wood or dirt blocks the spell. The message does not have to travel in a straight line. It can circumvent a barrier if there is an open path between you and the subject, and the path’s entire length lies within the spell’s range. The creatures that receive the message can whisper a reply that you hear.
-  - The spell transmits sound, not meaning.
-  - It doesn’t transcend language barriers.
-  - Note: To speak a message, you must mouth the words and whisper, possibly allowing observers the opportunity to read your lips.
-  - Focus: A short piece of copper wire.
+  - **Effect**: Caster points at each target and whispers; whispered message is audible to all targeted creatures within range, and recipients can whisper replies audible to the caster.
+  - **Pathing & Blocking**: Message need not travel in a straight line (can circumvent barriers via an open path within spell range); blocked by magical silence, `1` ft. of stone, `1` in. of common metal (or thin sheet of lead), or `3` ft. of wood or dirt.
+  - **Limits**: Transmits sound, not meaning (does not transcend language barriers); mouthing words and whispering may allow observers to read lips.
+  - **Focus**: A short piece of copper wire.
 
 ### Metal Fang
 - **Source**: *Complete Champion*, pp. 124–125; *Complete Champion Errata*, p. 8

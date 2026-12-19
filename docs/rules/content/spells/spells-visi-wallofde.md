@@ -196,8 +196,8 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: Fortitude negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You emit a terrible scream that kills creatures that hear it (except for yourself).
-  - Creatures closest to the point of origin are affected first.
+  - **Effect**: Emits a terrible scream that kills living creatures in the area that hear it (caster is unaffected; Fortitude negates).
+  - **Targeting Order**: Creatures closest to the point of origin are affected first (up to `1` living creature per caster level).
 
 ### Wake Trailing
 - **Source**: *Stormwrack*, p. 124

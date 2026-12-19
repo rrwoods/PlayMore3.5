@@ -34,8 +34,9 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: Yes (object); see text
 - **Mechanics**:
-  - This spell enables you to change all metal objects within its area to wood. Weapons, armor, and other metal objects carried by creatures are affected as well. A magic object made of metal effectively has spell resistance equal to 20 + its caster level against this spell. Artifacts cannot be transmuted. Weapons converted from metal to wood take a –2 penalty on attack and damage rolls. The armor bonus of any armor converted from metal to wood is reduced by 2. Weapons changed by this spell splinter and break on any natural attack roll of 1 or 2, and armor changed by this spell loses an additional point of armor bonus every time it is struck with a natural attack roll of 19 or 20.
-  - Only limited wish, miracle, wish, or similar magic can restore a transmuted object to its metallic state. Otherwise, for example, a metal door changed to wood is forevermore a wooden door.
+  - **Effect**: Converts all metal objects in the area (including carried weapons and armor) into wood; magic metal objects have effective SR `20 + CL`; artifacts are immune.
+  - **Weapons & Armor**: Converted weapons take `-2` on attack and damage rolls and splinter/break on a natural attack roll of `1` or `2`; converted armor loses `2` from its armor bonus and loses an additional `1` armor bonus each time it is struck with a natural attack roll of `19` or `20`.
+  - **Restoration**: Only *limited wish*, *miracle*, *wish*, or similar magic can restore a transmuted object to metal.
 
 ### Transmute Mud to Rock
 - **Source**: *Player's Handbook*, p. 295
@@ -47,9 +48,9 @@
 - **Duration**: Permanent
 - **Saving Throw**: See text | **Spell Resistance**: No
 - **Mechanics**:
-  - This spell transforms normal mud or quicksand of any depth into soft stone (sandstone or a similar mineral) permanently. Any creature in the mud is allowed a Reflex save to escape before the area is hardened to stone.
-  - Transmute mud to rock counters and dispels transmute rock to mud.
-  - Arcane Material Component: Sand, lime, and water.
+  - **Effect**: Permanently transforms normal mud or quicksand of any depth into soft stone (sandstone or similar mineral); creatures in the mud get a Reflex save to escape before hardening.
+  - **Counter/Dispel**: Counters and dispels *transmute rock to mud*.
+  - **Arcane Material Component**: Sand, lime, and water.
 
 ### Transmute Rock to Lava
 - **Source**: *Spell Compendium*, p. 222
@@ -75,11 +76,11 @@
 - **Duration**: Permanent; see text
 - **Saving Throw**: See text | **Spell Resistance**: No
 - **Mechanics**:
-  - This spell turns natural, uncut or unworked rock of any sort into an equal volume of mud. If the spell is cast upon a boulder, for example, the boulder collapses into mud. Magical stone is not affected by the spell. The depth of the mud created cannot exceed 10 feet. A creature unable to levitate, fly, or otherwise free itself from the mud sinks until hip-deep or chest-deep, reducing its speed to 5 feet and causing a –2 penalty on attack rolls and AC. Brush thrown atop the mud can support creatures able to climb on top of it. Creatures large enough to walk on the bottom can wade through the area at a speed of 5 feet.
-  - If transmute rock to mud is cast upon the ceiling of a cavern or tunnel, the mud falls to the floor and spreads out in a pool at a depth of 5 feet. For example, a 10th-level caster could convert twenty 10-foot cubes into mud. Pooling on the floor, this mud would cover an area of forty 10-foot squares to a depth of 5 feet. The falling mud and the ensuing cave-in deal 8d6 points of bludgeoning damage to anyone caught directly beneath the area, or half damage to those who succeed on Reflex saves.
-  - Castles and large stone buildings are generally immune to the effect of the spell, since transmute rock to mud can’t affect worked stone and doesn’t reach deep enough to undermine such buildings’ foundations. However, small buildings or structures often rest upon foundations shallow enough to be damaged or even partially toppled by this spell.
-  - The mud remains until a successful dispel magic or transmute mud to rock spell restores its substance—but not necessarily its form. Evaporation turns the mud to normal dirt over a period of days. The exact time depends on exposure to the sun, wind, and normal drainage.
-  - Arcane Material Component: Clay and water.
+  - **Effect**: Turns natural, uncut, unworked rock into an equal volume of mud (max depth `10 ft.`); magical stone is unaffected.
+  - **Movement & Penalties**: Creatures unable to levitate, fly, or free themselves sink hip-/chest-deep (`5 ft.` speed, `-2` attack rolls and AC); brush thrown atop mud supports creatures able to climb onto it; creatures tall enough to walk on the bottom wade at `5 ft.` speed.
+  - **Ceilings & Structures**: Cast on a cavern/tunnel ceiling, mud falls and pools `5 ft.` deep (e.g., 10th-level caster covers forty 10-ft. squares at 5 ft. deep), dealing `8d6` bludgeoning damage (Reflex half) to those directly beneath; castles/large stone buildings are generally immune (worked stone and deep foundations), though small structures with shallow foundations may be damaged or partially toppled.
+  - **Duration & Restoration**: Remains until *dispel magic* or *transmute mud to rock* restores substance (not necessarily form), or evaporates into normal dirt over days (depending on sun, wind, and drainage).
+  - **Arcane Material Component**: Clay and water.
 
 ### Transmute Sand to Glass
 - **Source**: *Sandstorm*, p. 124
@@ -133,10 +134,10 @@
 - **Duration**: 1 round
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - You can enter any normal plant (Medium or larger) and pass any distance to a plant of the same kind in a single round, regardless of the distance separating the two. The entry plant must be alive. The destination plant need not be familiar to you, but it also must be alive. If you are uncertain of the location of a particular kind of destination plant, you need merely designate direction and distance (“an oak tree one hundred miles due north of here”), and the transport via plants spell moves you as close as possible to the desired location. If a particular destination plant is desired (the oak tree outside your druid grove, for instance), but the plant is not living, the spell fails and you are ejected from the entry plant.
-  - You can bring along objects as long as their weight doesn’t exceed your maximum load. You may also bring one additional willing Medium or smaller creature (carrying gear or objects up to its maximum load) or its equivalent per three caster levels. Use the following equivalents to determine the maximum number of larger creatures you can bring along: A Large creature counts as two Medium creatures, a Huge creature counts as two Large creatures, and so forth. All creatures to be transported must be in contact with one another, and at least one of those creatures must be in contact with you.
-  - You can’t use this spell to travel through plant creatures such as shambling mounds and treants.
-  - The destruction of an occupied plant slays you and any creatures you have brought along, and ejects the bodies and all carried objects from the tree.
+  - **Travel**: Caster enters any living normal plant (Medium or larger) and passes any distance in 1 round to another living plant of the same kind (plant creatures such as shambling mounds and treants cannot be used).
+  - **Destination**: Need not be familiar; if uncertain of location, designating direction and distance moves the caster as close as possible; if a specific desired plant is dead, the spell fails and ejects the caster from the entry plant.
+  - **Capacity**: Carries objects up to the caster's max load plus `1` willing Medium or smaller creature per `3` CL (each carrying up to its max load; `1` Large = `2` Medium, `1` Huge = `2` Large, etc.); all passengers must be in contact with one another, with at least one touching the caster.
+  - **Hazard**: Destruction of an occupied plant slays the caster and all passengers, ejecting their bodies and carried objects.
 
 ### Trap the Soul
 - **Source**: *Player's Handbook*, p. 295
@@ -148,15 +149,11 @@
 - **Duration**: Permanent; see text
 - **Saving Throw**: See text | **Spell Resistance**: Yes; see text
 - **Mechanics**:
-  - Trap the soul forces a creature’s life force (and its material body) into a gem.
-  - The gem holds the trapped entity indefinitely or until the gem is broken and the life force is released, which allows the material body to reform. If the trapped creature is a powerful creature from another plane (which could mean a character trapped by an inhabitant of another plane when the character is not on the Material Plane), it can be required to perform a service immediately upon being freed. Otherwise, the creature can go free once the gem imprisoning it is broken.
-  - Depending on the version selected, the spell can be triggered in one of two ways.
-  - Spell Completion: First, the spell can be completed by speaking its final word as a standard action as if you were casting a regular spell at the subject. This allows spell resistance (if any) and a Will save to avoid the effect. If the creature’s name is spoken as well, any spell resistance is ignored and the save DC increases by 2. If the save or spell resistance is successful, the gem shatters.
-  - Trigger Object: The second method is far more insidious, for it tricks the sub-ject into accepting a trigger object inscribed with the final spell word, automatically placing the creature’s soul in the trap. To use this method, both the creature’s name and the trigger word must be inscribed on the trigger object when the gem is enspelled. A sympathy spell can also be placed on the trigger object. As soon as the subject picks up or accepts the trigger object, its life force is automatically transferred to the gem without the benefit of spell resistance or a save.
-  - Material Component: Before the actual casting of trap the soul, you must procure a gem of at least 1,000 gp value for every Hit Die possessed by the creature to be trapped (for example, it requires a gem of 10,000 gp value to trap a 10 HD creature).
-  - If the gem is not valuable enough, it shatters when the entrapment is attempted.
-  - (While creatures have no concept of level or Hit Dice as such, the value of the gem needed to trap an individual can be researched. Remember that this value can change over time as creatures gain more Hit Dice.)
-  - Focus (Trigger Object Only): If the trigger object method is used, a special trigger object, prepared as described above, is needed.
+  - **Effect**: Forces a creature's life force and material body into a gem indefinitely until the gem is broken (which reforms the body and frees the creature; powerful extraplanar creatures can be required to perform an immediate service upon release).
+  - **Spell Completion Method**: Speaking the final word as a standard action targets the subject (SR and Will save apply; speaking the creature's name ignores SR and adds `+2` to the save DC; if the save or SR succeeds, the gem shatters).
+  - **Trigger Object Method**: Target's name and trigger word are inscribed on a trigger object when the gem is enspelled (a *sympathy* spell may also be placed on it); picking up or accepting the trigger object automatically traps the creature with no SR or save.
+  - **Material Component**: A gem worth at least `1,000 gp × target's HD` (shatters on attempt if insufficiently valuable).
+  - **Focus (Trigger Object Only)**: The specially prepared trigger object.
 
 ### Traveler's Mount
 - **Source**: *Spell Compendium*, p. 223
@@ -206,9 +203,9 @@
 - **Target**: You
 - **Duration**: 1 hour/level (D)
 - **Mechanics**:
-  - By means of this spell, you are able to assume the form of a Large living tree or shrub or a Large dead tree trunk with a small number of limbs. The closest inspection cannot reveal that the tree in question is actually a magically concealed creature. To all normal tests you are, in fact, a tree or shrub, although a detect magic spell reveals a faint transmutation on the tree. While in tree form, you can observe all that transpires around you just as if you were in your normal form, and your hit points and save bonuses remain unaffected. You gain a +10 natural armor bonus to AC but have an effective Dexterity score of 0 and a speed of 0 feet. You are immune to critical hits while in tree form.
-  - All clothing and gear carried or worn changes with you.
-  - You can dismiss tree shape as a free action (instead of as a standard action).
+  - **Form**: Caster assumes the form of a Large living tree or shrub, or a Large dead tree trunk with a few limbs (all carried/worn gear transforms); passes all normal inspection as an actual tree/shrub (*detect magic* reveals a faint transmutation aura).
+  - **Stats & Senses**: Retains normal perception, hp, and save bonuses; gains `+10` natural armor bonus to AC and immunity to critical hits, with effective Dex `0` and speed `0 ft.`.
+  - **Dismissal**: Can be dismissed as a free action (instead of a standard action).
 
 ### Tree Stride
 - **Source**: *Player's Handbook*, p. 296
@@ -219,10 +216,10 @@
 - **Target**: You
 - **Duration**: 1 hour/level or until expended; see text
 - **Mechanics**:
-  - You gain the ability to enter trees and move from inside one tree to inside another tree.
-  - The first tree you enter and all others you enter must be of the same kind, must be living, and must have girth at least equal to yours. By moving into an oak tree (for example), you instantly know the location of all other oak trees within transport range (see below) and may choose whether you want to pass into one or simply step back out of the tree you moved into. You may choose to pass to any tree of the appropriate kind within the transport range as shown on the following table.
-  - Type of Tree Transport Range Oak, ash, yew 3,000 feet Elm, linden 2,000 feet Other deciduous 1,500 feet Any coniferous 1,000 feet All other trees 500 feet You may move into a tree up to one time per caster level (passing from one tree to another counts only as moving into one tree). The spell lasts until the duration expires or you exit a tree. This means that in a thick oak forest, a 10th-level druid could make ten transports over the course of 10 rounds, traveling as far as 30,000 feet (about 6 miles) in doing so. Each transport is a full-round action.
-  - You can, at your option, remain within a tree without transporting yourself, but you are forced out when the spell ends. If the tree in which you are concealed is chopped down or burned, you are slain if you do not exit before the process is complete.
+  - **Entry & Transport**: Caster can enter a living tree of girth at least equal to the caster's and transport (full-round action per transport) to any other living tree of the same kind and sufficient girth within transport range (locations of all eligible destination trees are known immediately upon entry; caster may also simply step back out).
+  - **Transport Range by Tree Type**: Oak, ash, yew (`3,000 ft.`); elm, linden (`2,000 ft.`); other deciduous (`1,500 ft.`); any coniferous (`1,000 ft.`); all other trees (`500 ft.`).
+  - **Uses & Duration**: Up to `1` tree entry per caster level (passing from one tree to another counts as one entry); spell ends when duration expires or the caster exits a tree.
+  - **Staying Inside & Hazard**: Caster may remain inside a tree without transporting (forced out when spell ends); if an occupied tree is chopped down or burned, the caster is slain unless exiting before the process completes.
 
 ### Tremor
 - **Source**: *Spell Compendium*, p. 223

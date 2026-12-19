@@ -32,8 +32,9 @@
 - **Duration**: 10 min./level or until discharged
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - The warded creature gains resistance to blows, cuts, stabs, and slashes. The subject gains damage reduction 10/adamantine. (It ignores the first 10 points of damage each time it takes damage from a weapon, though an adamantine weapon bypasses the reduction.) Once the spell has prevented a total of 10 points of damage per caster level (maximum 150 points), it is discharged.
-  - Material Component: Granite and 250 gp worth of diamond dust sprinkled on the target’s skin.
+  - **Damage Reduction**: Grants DR `10/adamantine` (ignores the first 10 points of damage from each weapon hit, bypassed by adamantine weapons).
+  - **Discharge Cap**: Discharges after preventing a total of `10/CL` damage (max `150` points).
+  - **Material Component**: Granite and 250 gp of diamond dust sprinkled on the target's skin.
 
 ### Stone Sphere
 - **Source**: *Spell Compendium*, p. 209
@@ -84,8 +85,7 @@
 - **Target**: You
 - **Duration**: 1 min./level
 - **Mechanics**:
-  - You gain the ability to speak with stones, which relate to you who or what has touched them as well as revealing what is covered or concealed behind or under them. The stones relate complete descriptions if asked. A stone’s perspective, perception, and knowledge may prevent the stone from providing the details you are looking for (as determined by the DM).
-  - You can speak with natural or worked stone.
+  - **Effect**: Caster can speak with natural or worked stones, which relate who or what has touched them and what is covered or concealed behind or under them (complete descriptions if asked, limited by the stone's perspective, perception, and knowledge as determined by the DM).
 
 ### Stone to Flesh
 - **Source**: *Player's Handbook*, p. 284
@@ -97,10 +97,9 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: Fortitude negates (object); see text | **Spell Resistance**: Yes
 - **Mechanics**:
-  - This spell restores a petrified creature to its normal state, restoring life and goods.
-  - The creature must make a DC 15 Fortitude save to survive the process. Any petrified creature, regardless of size, can be restored.
-  - The spell also can convert a mass of stone into a fleshy substance. Such flesh is inert and lacking a vital life force unless a life force or magical energy is available. (For example, this spell would turn a stone golem into a flesh golem, but an ordinary statue would become a corpse.) You can affect an object that fits within a cylinder from 1 foot to 3 feet in diameter and up to 10 feet long or a cylinder of up to those dimensions in a larger mass of stone.
-  - Material Component: A pinch of earth and a drop of blood.
+  - **Petrified Creature**: Restores a petrified creature of any size to its normal state with its life and goods; creature must succeed on a `DC 15` Fortitude save to survive.
+  - **Stone Mass**: Converts a stone cylinder (1–3 ft. diameter, up to 10 ft. long, or that volume within a larger mass) into inert flesh lacking a vital life force unless one or magical energy is available (e.g., stone golem becomes flesh golem; ordinary statue becomes a corpse).
+  - **Material Component**: A pinch of earth and a drop of blood.
 
 ### Stone Trap
 - **Source**: *Shining South*, pp. 49–50
@@ -247,14 +246,12 @@
 - **Duration**: Concentration (maximum 10 rounds) (D)
 - **Saving Throw**: See text | **Spell Resistance**: Yes
 - **Mechanics**:
-  - This spell creates an enormous black storm cloud. Lightning and crashing claps of thunder appear within the storm.
-  - Each creature beneath the cloud must succeed on a Fortitude save or be deafened for 1d4×10 minutes.
-  - If you do not maintain concentration on the spell after casting it, the spell ends.
-  - If you continue to concentrate, the spell generates additional effects in each following round, as noted below. Each effect occurs during your turn.
-  - 2nd Round: Acid rains down in the area, dealing 1d6 points of acid damage (no save).
-  - 3rd Round: You call six bolts of lightning down from the cloud. You decide where the bolts strike. No two bolts may be directed at the same target. Each bolt deals 10d6 points of electricity damage. A creature struck can attempt a Reflex save for half damage.
-  - 4th Round: Hailstones rain down in the area, dealing 5d6 points of bludgeoning damage (no save).
-  - 5th through 10th Rounds: Violent rain and wind gusts reduce visibility. The rain obscures all sight, including darkvision, beyond 5 feet. A creature 5 feet away has concealment (attacks have a 20% miss chance). Creatures farther away have total concealment (50% miss chance, and the attacker cannot use sight to locate the target). Speed is reduced by three-quarters. Ranged attacks within the area of the storm are impossible. Spells cast within the area are disrupted unless the caster succeeds on a Concentration check against a DC equal to the storm of vengeance’s save DC + the level of the spell the caster is trying to cast.
+  - **Concentration**: Ends immediately if the caster stops concentrating; each round's effect occurs during the caster's turn.
+  - **1st Round (Thunder/Lightning)**: Each creature beneath the 360-ft.-radius storm cloud must succeed on a Fortitude save or be deafened for `1d4 × 10` minutes.
+  - **2nd Round (Acid Rain)**: Deals `1d6` acid damage in the area (no save).
+  - **3rd Round (Lightning Bolts)**: Caster calls 6 lightning bolts at chosen targets (no two at the same target), each dealing `10d6` electricity damage (Reflex half).
+  - **4th Round (Hailstones)**: Deals `5d6` bludgeoning damage in the area (no save).
+  - **5th–10th Rounds (Storm)**: Rain obscures all sight (including darkvision) beyond `5 ft.` (`20%` miss chance at `5 ft.`, `50%` miss chance and unseen location farther away); speed reduced by three-quarters; ranged attacks within the storm are impossible; casting a spell in the area requires a Concentration check (`DC = storm of vengeance save DC + cast spell level`) or the spell is disrupted.
 
 ### Stormrage
 - **Source**: *Spell Compendium*, p. 210

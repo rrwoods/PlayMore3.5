@@ -59,35 +59,19 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - Because magic is powerful, so too is the ability to dispel magic. You can use dispel magic to end ongoing spells that have been cast on a creature or object, to temporarily suppress the magical abilities of a magic item, to end ongoing spells (or at least their effects) within an area, or to counter another spellcaster’s spell.
-  - A dispelled spell ends as if its duration had expired. Some spells, as detailed in their descriptions, can’t be defeated by dispel magic. Dispel magic can dispel (but not counter) spell-like effects just as it does spells.
-  - Note: The effect of a spell with an instantaneous duration can’t be dispelled, because the magical effect is already over before the dispel magic can take effect.
-  - Thus, you can’t use dispel magic to repair fire damage caused by a fireball or to turn a petrified character back to flesh. In these cases, the magic has departed, leaving only burned flesh or perfectly normal stone in its wake.
-  - You choose to use dispel magic in one of three ways: a targeted dispel, an area dispel, or a counterspell:
-  - Targeted Dispel: One object, creature, or spell is the target of the dispel magic spell.
-  - You make a dispel check (1d20 + your caster level, maximum +10) against the spell or against each ongoing spell currently in effect on the object or creature.
-  - The DC for this dispel check is 11 + the spell’s caster level.
-  - For example, Mialee, at 5th level, targets dispel magic on a drow who is under the effects of haste, mage armor, and bull’s strength. All three spells were cast on the drow by a 7th-level wizard. Mialee makes a dispel check (1d20 + 5 against DC 18) three times, once each for the haste, mage armor, and bull’s strength effects. If she succeeds on a particular check, that spell is dispelled (the drow’s spell resistance doesn’t help him); if she fails, that spell remains in effect.
-  - If you target an object or creature that is the effect of an ongoing spell (such as a monster summoned by monster summoning), you make a dispel check to end the spell that conjured the object or creature.
-  - If the object that you target is a magic item, you make a dispel check against the item’s caster level. If you succeed, all the item’s magical properties are suppressed for 1d4 rounds, after which the item recovers on its own. A suppressed item becomes nonmagical for the duration of the effect. An interdimensional interface (such as a bag of holding) is temporarily closed. A magic item’s physical properties are unchanged: A suppressed magic sword is still a sword (a masterwork sword, in fact). Artifacts and deities are unaffected by mortal magic such as this.
-  - You automatically succeed on your dispel check against any spell that you cast yourself.
-  - Area Dispel: When dispel magic is used in this way, the spell affects everything within a 20-foot radius.
-  - For each creature within the area that is the subject of one or more spells, you make a dispel check against the spell with the highest caster level. If that check fails, you make dispel checks against progressively weaker spells until you dispel one spell (which discharges the dispel magic spell so far as that target is concerned) or until you fail all your checks. The creature’s magic items are not affected.
-  - For each object within the area that is the target of one or more spells, you make dispel checks as with creatures. Magic items are not affected by an area dispel.
-  - For each ongoing area or effect spell whose point of origin is within the area of the dispel magic spell, you can make a dispel check to dispel the spell.
-  - For each ongoing spell whose area overlaps that of the dispel magic spell, you can make a dispel check to end the effect, but only within the overlapping area.
-  - If an object or creature that is the effect of an ongoing spell (such as a monster summoned by monster summoning) is in the area, you can make a dispel check to end the spell that conjured that object or creature (returning it whence it came) in addition to attempting to dispel spells targeting the creature or object.
-  - You may choose to automatically succeed on dispel checks against any spell that you have cast.
-  - Counterspell: When dispel magic is used in this way, the spell targets a spellcaster and is cast as a counterspell (page 170).
-  - Unlike a true counterspell, however, dispel magic may not work; you must make a dispel check to counter the other spellcaster’s spell.
+  - **Scope**: Ends ongoing spells on a creature/object or within an area, suppresses magic item properties, or counters a spell (dispels, but cannot counter, spell-like effects); cannot dispel instantaneous spell effects or spells explicitly immune to *dispel magic*.
+  - **Dispel Check**: `1d20 + caster level` (max `+10`) vs. DC `11 + spell's caster level`; caster automatically succeeds on dispel checks against the caster's own spells.
+  - **Targeted Dispel**: Targets one object, creature, or spell; checks against the spell or each ongoing spell on the target (also checks ongoing conjuration/summoning spells on summoned creatures/objects). On a magic item, suppresses all magical properties for `1d4` rounds (interdimensional interfaces close; physical properties unchanged; artifacts and deities unaffected).
+  - **Area Dispel**: Affects everything in a `20-ft.-radius` burst. For each creature or object with ongoing spells, checks highest-CL spell first, then progressively weaker spells until one is dispelled or all fail (magic items on creatures/objects are unaffected). Checks ongoing area/effect spells whose origin is in the area (or overlapping area only, if origin is outside), plus summoning spells for conjured creatures/objects in the area.
+  - **Counterspell**: Targets a spellcaster as a counterspell (PH 170); requires a dispel check to counter the target's spell.
 
 ### Dispel Magic, Greater
 - **Source**: *Player's Handbook*, p. 223
 - **School**: Abjuration
 - **Level**: Apostle of Peace 6, Bard 5, Beguiler 6, Blighter 6, Cleric 6, Death Master 6, Dread Necromancer 5, Druid 6, Knight of the Weave 6, Shugenja 6, Sorcerer/Wizard 6, Trapsmith 3, Urban Druid 6, Wu Jen 6
 - **Mechanics**:
-  - This spell functions like dispel magic, except that the maximum caster level on your dispel check is +20 instead of +10.
-  - Additionally, greater dispel magic has a chance to dispel any effect that remove curse can remove, even if dispel magic can’t dispel that effect.
+  - **Effect**: Functions like *dispel magic*, except max caster level bonus on the dispel check is `+20` (instead of `+10`).
+  - **Curse Removal**: Can also dispel any effect that *remove curse* can remove, even if *dispel magic* cannot dispel that effect.
 
 ### Dispel Possession
 - **Source**: *Ghostwalk*, p. 52; *Ghostwalk Update for D&D v.3.5*, p. 1
@@ -150,8 +134,8 @@
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - Emulating the natural ability of the displacer beast (see the Monster Manual), the subject of this spell appears to be about 2 feet away from its true location. The creature benefits from a 50% miss chance as if it had total concealment. However, unlike actual total concealment, displacement does not prevent enemies from targeting the creature normally. True seeing reveals its true location.
-  - Material Component: A small strip of leather made from displacer beast hide, twisted into a loop.
+  - **Effect**: Subject appears ~`2 ft.` from its true location, gaining a `50%` miss chance as if having total concealment (does not prevent enemies from targeting the creature normally); *true seeing* reveals true location.
+  - **Material Component**: Small strip of displacer beast hide leather, twisted into a loop.
 
 ### Displacer Form
 - **Source**: *Spell Compendium*, p. 67
@@ -204,7 +188,7 @@
 - **Duration**: 1 round/level
 - **Saving Throw**: Will negates (harmless, object); see text | **Spell Resistance**: Yes (harmless, object)
 - **Mechanics**:
-  - This spell makes a melee weapon deadly to undead. Any undead creature with HD equal to or less than your caster level must succeed on a Will save or be destroyed utterly if struck in combat with this weapon. Spell resistance does not apply against the destruction effect.
+  - **Effect**: Any undead creature with HD `<= caster level` struck in combat by the touched melee weapon must succeed on a Will save or be destroyed utterly (Spell Resistance does not apply to the destruction effect).
 
 ### Disrupt Undead
 - **Source**: *Player's Handbook*, p. 223
@@ -216,7 +200,7 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You direct a ray of positive energy. You must make a ranged touch attack to hit, and if the ray hits an undead creature, it deals 1d6 points of damage to it.
+  - **Attack & Damage**: Ranged touch attack ray of positive energy; deals `1d6` damage to an undead creature on a hit.
 
 ### Disrupt Undead, Greater
 - **Source**: *Spell Compendium*, p. 68

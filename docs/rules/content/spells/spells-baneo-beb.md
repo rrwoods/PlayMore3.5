@@ -38,11 +38,10 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - A banishment spell is a more powerful version of the dismissal spell. It enables you to force extraplanar creatures out of your home plane. As many as 2 Hit Dice of creatures per caster level can be banished.
-  - You can improve the spell’s chance of success by presenting at least one object or substance that the target hates, fears, or otherwise opposes. For each such object or substance, you gain a +1 bonus on your caster level check to overcome the target’s spell resistance (if any), the saving throw DC increases by 2. For example, if this spell were cast on a demon that hated light and was vulnerable to holy water and cold iron weapons, you might use iron, holy water, and a torch in the spell.
-  - The three items would give you a +3 bonus on your check to overcome the demon’s spell resistance and add 6 to the spell’s save DC.
-  - At the DM’s option, certain rare items might work twice as well as a normal item for the purpose of the bonuses (each providing a +2 bonus on the caster level check against spell resistance and increasing the save DC by 4).
-  - Arcane Focus: Any item that is distasteful to the subject (optional, see above).
+  - **Effect**: Functions as a more powerful *dismissal*, forcing extraplanar creatures off the caster's home plane; affects up to `2 HD/level` of creatures.
+  - **Focus Enhancement**: Presenting an object or substance the target hates, fears, or opposes grants `+1` on the caster level check to overcome SR and `+2` to the spell's save DC per item (stacking across multiple items).
+  - **Rare Focus**: At the DM's option, certain rare items grant double bonuses (`+2` on CL check vs. SR and `+4` to save DC).
+  - **Arcane Focus**: Any item distasteful to the subject (optional).
 
 ### Barghest's Feast
 - **Source**: *Spell Compendium*, p. 24
@@ -68,8 +67,8 @@
 - **Duration**: 10 min./level
 - **Saving Throw**: None | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - Barkskin toughens a creature’s skin. The effect grants a +2 enhancement bonus to the creature’s existing natural armor bonus. This enhancement bonus in creases by 1 for every three caster levels above 3rd, to a maximum of +5 at caster level 12th.
-  - The enhancement bonus provided by barkskin stacks with the target’s natural armor bonus, but not with other enhancement bonuses to natural armor. A creature without natural armor has an effective natural armor bonus of +0, much as a character wearing only normal clothing has an armor bonus of +0.
+  - **Bonus**: Grants `+2` enhancement bonus to the subject's natural armor bonus, increasing by `+1` per 3 caster levels above 3rd (max `+5` at CL 12th).
+  - **Stacking**: Stacks with the subject's natural armor bonus (creatures without natural armor have an effective `+0` natural armor bonus), but does not stack with other enhancement bonuses to natural armor.
 
 ### Bastion of Good
 - **Source**: *Book of Exalted Deeds*, p. 92
@@ -204,8 +203,8 @@
 - **Duration**: 1 min./level
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes
 - **Mechanics**:
-  - The affected creature gains greater vitality and stamina. The spell grants the subject a +4 enhancement bonus to Constitution, which adds the usual benefits to hit points, Fortitude saves, Constitution checks, and so forth.
-  - Hit points gained by a temporary increase in Constitution score are not temporary hit points. They go away when the subject’s Constitution drops back to normal. They are not lost first as temporary hit points are (see page 146).
+  - **Bonus**: Grants the subject a `+4` enhancement bonus to Constitution (adding normal benefits to hp, Fortitude saves, Constitution checks, etc.).
+  - **HP Rule**: Hit points gained from the temporary Constitution increase are not temporary hit points; they are not lost first and disappear when the Constitution bonus ends (PH p. 146).
 
 ### Bear's Endurance, Mass
 - **Source**: *Player's Handbook*, p. 203

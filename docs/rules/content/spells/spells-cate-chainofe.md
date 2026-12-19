@@ -32,8 +32,8 @@
 - **Duration**: 1 min./level
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes
 - **Mechanics**:
-  - The transmuted creature becomes more graceful, agile, and coordinated. The spell grants a +4 enhancement bonus to Dexterity, adding the usual benefits to AC, Reflex saves, and other uses of the Dexterity modifier.
-  - Material Component: A pinch of cat fur.
+  - **Bonus**: Target gains a `+4` enhancement bonus to Dexterity (with usual benefits to AC, Reflex saves, and Dexterity-based rolls).
+  - **Material Component**: A pinch of cat fur.
 
 ### Cat's Grace, Mass
 - **Source**: *Player's Handbook*, p. 208
@@ -54,8 +54,9 @@
 - **Duration**: 1d4 rounds or 1 round; see text
 - **Saving Throw**: Will partial | **Spell Resistance**: Yes
 - **Mechanics**:
-  - The affected creature becomes frightened. If the subject succeeds on a Will save, it is shaken for 1 round. Creatures with 6 or more Hit Dice are immune to this effect.
-  - Cause fear counters and dispels remove fear.
+  - **Effect**: Living creature (5 or fewer HD) becomes frightened; successful Will save reduces effect to shaken for `1` round.
+  - **Immunity**: Creatures with `6` or more HD are immune.
+  - **Counter/Dispel**: Counters and dispels *remove fear*.
 
 ### Caustic Mire
 - **Source**: *Complete Mage*, p. 98; *Complete Mage Errata*, p. 1
@@ -243,10 +244,9 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: Reflex half | **Spell Resistance**: Yes
 - **Mechanics**:
-  - This spell creates an electrical discharge that begins as a single stroke commencing from your fingertips. Unlike lightning bolt, chain lightning strikes one object or creature initially, then arcs to other targets.
-  - The bolt deals 1d6 points of electricity damage per caster level (maximum 20d6) to the primary target. After it strikes, lightning can arc to a number of secondary targets equal to your caster level (maximum 20). The secondary bolts each strike one target and deal half as much damage as the primary one did (rounded down). For example, a 19th-level sorcerer generates a primary bolt (19d6 points of damage) and as many as nineteen secondary bolts (each of which deals half as much damage as the primary bolt dealt). Each target can attempt a Reflex saving throw for half damage.
-  - You choose secondary targets as you like, but they must all be within 30 feet of the primary target, and no target can be struck more than once. You can choose to affect fewer secondary targets than the maximum (to avoid allies in the area, for example).
-  - Focus: A bit of fur; a piece of amber, glass, or a crystal rod; plus one silver pin for each of your caster levels.
+  - **Primary Target**: Deals `1d6` electricity damage per caster level (max `20d6`; Reflex half) to one initial object or creature.
+  - **Secondary Targets**: Arcs to up to `1` secondary target per caster level (max `20`, all within `30` ft. of primary target; caster may choose fewer, no target struck more than once); each secondary bolt deals half the primary bolt's damage (rounded down; Reflex half).
+  - **Focus**: A bit of fur; a piece of amber, glass, or crystal rod; plus one silver pin per caster level.
 
 ### Chain Missile
 - **Source**: *Spell Compendium*, p. 44

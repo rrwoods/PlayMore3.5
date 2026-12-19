@@ -48,9 +48,9 @@
 - **Duration**: 1 min./level (D)
 - **Saving Throw**: Reflex partial; see text | **Spell Resistance**: No
 - **Mechanics**:
-  - Grasses, weeds, bushes, and even trees wrap, twist, and entwine about creatures in the area or those that enter the area, holding them fast and causing them to become entangled. The creature can break free and move half its normal speed by using a full-round action to make a DC 20 Strength check or a DC 20 Escape Artist check. A creature that succeeds on a Reflex save is not entangled but can still move at only half speed through the area.
-  - Each round on your turn, the plants once again attempt to entangle all creatures that have avoided or escaped entanglement.
-  - Note: The DM may alter the effects of the spell somewhat, based on the nature of the entangling plants.
+  - **Effect**: Plants in the area wrap and twine around creatures inside or entering the area, entangling them; creatures succeeding on the Reflex save are not entangled but move at half speed through the area.
+  - **Escape**: An entangled creature can break free and move half normal speed as a full-round action with a `DC 20` Strength or `DC 20` Escape Artist check.
+  - **Recurring**: Each round on the caster's turn, the plants attempt again to entangle all creatures that avoided or escaped entanglement (DM may alter effects based on local plant nature).
 
 ### Entangling Dragonmark
 - **Source**: *Dragonmarked*, p. 151
@@ -102,13 +102,11 @@
 - **Duration**: 1 hour or less
 - **Saving Throw**: Will negates; see text | **Spell Resistance**: Yes
 - **Mechanics**:
-  - If you have the attention of a group of creatures, you can use this spell to hold them spellbound. To cast the spell, you must speak or sing without interruption for 1 full round. Thereafter, those affected give you their undivided attention, ignoring their surroundings. They are considered to have an attitude of friendly while under the effect of the spell (see the Dungeon Master’s Guide for information about NPC attitudes). Any potentially affected creature of a race or religion unfriendly to yours gets a +4 bonus on the saving throw.
-  - A creature with 4 or more HD or with a Wisdom score of 16 or higher remains aware of its surroundings and has an attitude of indifferent. It gains a new saving throw if it witnesses actions that it opposes.
-  - The effect lasts as long as you speak or sing, to a maximum of 1 hour. Those enthralled by your words take no action while you speak or sing and for 1d3 rounds thereafter while they discuss the topic or performance. Those entering the area during the performance must also successfully save or become enthralled.
-  - The speech ends (but the 1d3-round delay still applies) if you lose concentration or do anything other than speak or sing.
-  - If those not enthralled have unfriendly or hostile attitudes toward you, they can collectively make a Charisma check to try to end the spell by jeering and heckling.
-  - For this check, use the Charisma bonus of the creature with the highest Charisma in the group; others may make Charisma checks to assist (as described in [Aid Another](../../mechanics/checks.md#aid-another)). The heckling ends the spell if this check result beats your Charisma check result. Only one such challenge is allowed per use of the spell.
-  - If any member of the audience is attacked or subjected to some other overtly hostile act, the spell ends and the previously enthralled members become immediately unfriendly toward you. Each creature with 4 or more HD or with a Wisdom score of 16 or higher becomes hostile.
+  - **Casting & Target Attitude**: Caster speaks or sings uninterrupted for 1 full round; affected creatures give undivided attention, ignore surroundings, and become friendly toward the caster (DMG NPC attitudes); creatures of a race or religion unfriendly to the caster gain a `+4` bonus on the saving throw.
+  - **High-HD / High-Wis**: Creatures with 4+ HD or Wisdom 16+ remain aware of surroundings, have an indifferent attitude, and gain a new save if witnessing actions they oppose.
+  - **Duration & Delay**: Lasts as long as the caster speaks or sings (max 1 hour); enthralled creatures take no action during performance and for `1d3` rounds afterward while discussing it. Creatures entering the area during the performance must also save or become enthralled; losing concentration or doing anything other than speaking/singing ends the performance (the `1d3`-round delay still applies).
+  - **Heckling Challenge**: Non-enthralled creatures unfriendly or hostile toward the caster can make one collective Charisma check (highest Cha in group + Aid Another) to end the spell; if it beats the caster's Charisma check, the spell ends.
+  - **Hostile Act**: Attacking or taking overtly hostile action against any audience member immediately ends the spell; formerly enthralled creatures become unfriendly, or hostile if 4+ HD or Wisdom 16+.
 
 ### Entice Gift
 - **Source**: *Spell Compendium*, p. 83
@@ -209,8 +207,9 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: See text | **Spell Resistance**: No
 - **Mechanics**:
-  - Erase removes writings of either magical or mundane nature from a scroll or from one or two pages of paper, parchment, or similar surfaces. With this spell, you can remove explosive runes, a glyph of warding, a sepia snake sigil, or an arcane mark, but not illusory script or a symbol spell. Nonmagical writing is automatically erased if you touch it and no one else is holding it. Otherwise, the chance of erasing nonmagical writing is 90%.
-  - Magic writing must be touched to be erased, and you also must succeed on a caster level check (1d20 + caster level) against DC 15. (A natural 1 or 2 is always a failure on this check.) If you fail to erase explosive runes, a glyph of warding, or a sepia snake sigil, you accidentally activate that writing instead.
+  - **Scope**: Removes magical or mundane writings from a scroll or 1–2 pages of paper, parchment, or similar surface; can remove *explosive runes*, *glyph of warding*, *sepia snake sigil*, or *arcane mark*, but not *illusory script* or *symbol* spells.
+  - **Nonmagical Writing**: Automatically erased if touched and held by no one else; otherwise `90%` chance to erase.
+  - **Magic Writing**: Must be touched and requires a caster level check (`1d20 + CL`) vs. `DC 15` (natural 1 or 2 always fails); failing to erase *explosive runes*, *glyph of warding*, or *sepia snake sigil* accidentally activates it.
 
 ### Erupt
 - **Source**: *Serpent Kingdoms*, p. 155

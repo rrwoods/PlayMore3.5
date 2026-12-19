@@ -57,28 +57,26 @@
 - **Casting Time**: 1 standard action | **Range**: Touch
 - **Target**: You and one touched creature/ three levels
 - **Duration**: 1 hour/level (D); see text
-- **Saving Throw**: None and Will negates (harmless) | **Spell Resistance**: No
+- **Saving Throw**: None and Will negates (harmless) | **Spell Resistance**: No and Yes (harmless)
 - **Mechanics**:
-  - and Yes (harmless) You alter the substance of your body to a cloudlike vapor (as the gaseous form spell) and move through the air, possibly at great speed. You can take other creatures with you, each of which acts independently.
-  - Normally, a wind walker flies at a speed of 10 feet with perfect maneuverability. If desired by the subject, a magical wind wafts a wind walker along at up to 600 feet per round (60 mph) with poor maneuverability. Wind walkers are not invisible but rather appear misty and translucent.
-  - If fully clothed in white, they are 80% likely to be mistaken for clouds, fog, vapors, or the like.
-  - A wind walker can regain its physical form as desired and later resume the cloud form. Each change to and from vaporous form takes 5 rounds, which counts toward the duration of the spell (as does any time spent in physical form). As noted above, you can dismiss the spell, and you can even dismiss it for individual wind walkers and not others.
-  - For the last minute of the spell’s duration, a wind walker in cloud form automatically descends 60 feet per round (for a total of 600 feet), though it may descend faster if it wishes. This descent serves as a warning that the spell is about to end.
+  - **Effect**: Transforms caster and up to `1` touched creature per `3` caster levels into cloudlike vapor (as *gaseous form*), each acting independently; misty and translucent (`80%` chance to be mistaken for natural clouds/fog/vapor if fully clothed in white).
+  - **Flight**: Normal fly speed `10 ft.` (perfect); optionally wafted by magical wind up to `600 ft./round` (`60 mph`, poor maneuverability).
+  - **Form Switching & Dismissal**: Subjects may revert to physical form and resume cloud form at will (`5 rounds` per transition, counting against duration, as does time in physical form); caster may dismiss for individual walkers or all.
+  - **Ending Descent**: During the final minute of duration, walkers in cloud form automatically descend `60 ft./round` (`600 ft.` total; may descend faster voluntarily).
 
 ### Wind Wall
 - **Source**: *Player's Handbook*, p. 302
 - **School**: Evocation \[Air\]
-- **Level**: Air 2, Cleric 3, Death Master 3, Druid 3, Hexblade 3, Justice of Weald and Woe 3, Nentyar Hunter 3, Ranger 2, Shugenja 3
+- **Level**: Air 2, Cleric 3, Death Master 3, Druid 3, Hexblade 3, Justice of Weald and Woe 3, Nentyar Hunter 3, Ranger 2, Shugenja 3, Sorcerer/Wizard 3
 - **Components**: V, S, M/DF
 - **Casting Time**: 1 standard action | **Range**: Medium (100 ft. + 10 ft./level)
 - **Effect**: Wall up to 10 ft./level long and 5 ft./level high (S)
 - **Duration**: 1 round/level
 - **Saving Throw**: None; see text | **Spell Resistance**: Yes
 - **Mechanics**:
-  - , Sor/ Wiz 3
-  - An invisible vertical curtain of wind appears. It is 2 feet thick and of considerable strength. It is a roaring blast sufficient to blow away any bird smaller than an eagle, or tear papers and similar materials from unsuspecting hands. (A Reflex save allows a creature to maintain its grasp on an object.) Tiny and Small flying creatures cannot pass through the barrier. Loose materials and cloth garments fly upward when caught in a wind wall. Arrows and bolts are deflected upward and miss, while any other normal ranged weapon passing through the wall has a 30% miss chance. (A giant-thrown boulder, a siege engine projectile, and other massive ranged weapons are not affected.) Gases, most gaseous breath weapons, and creatures in gaseous form cannot pass through the wall (although it is no barrier to incorporeal creatures).
-  - While the wall must be vertical, you can shape it in any continuous path along the ground that you like. It is possible to create cylindrical or square wind walls to enclose specific points. A 5th-level caster can create a wall up to 50 feet long and up to 25 feet high, sufficient to form a cylinder of wind 15 feet in diameter.
-  - Arcane Material Component: A tiny fan and a feather of exotic origin.
+  - **Barrier**: Creates a 2-ft.-thick invisible vertical curtain of roaring wind (shapeable in any continuous path along the ground, including cylinders or squares); blows away birds smaller than an eagle, tears papers/light objects from hands (Reflex save to keep grasp), and blocks Tiny and Small flying creatures. Loose materials and cloth garments fly upward.
+  - **Ranged & Gaseous Blocking**: Deflects arrows and bolts upward (automatic miss); other normal ranged weapons have a `30%` miss chance (giant-thrown boulders, siege projectiles, and massive ranged weapons unaffected). Blocks gases, most gaseous breath weapons, and gaseous-form creatures (does not block incorporeal creatures).
+  - **Arcane Material Component**: A tiny fan and a feather of exotic origin.
 
 ### Wingbind
 - **Source**: *Spell Compendium*, p. 240

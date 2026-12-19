@@ -170,7 +170,7 @@
 - **Duration**: 1 hour/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - This spell functions like reduce person, ex-cept that it affects a single willing animal (not one with which you are engaged in combat, for instance). This decrease in size allows the animal to fit better into tight spaces, such as the typical dungeon room or subterranean passage. Reduce the damage dealt by the animal’s natural attacks as shown on Table 2–3 in the Dungeon Master’s Guide.
+  - **Effect**: Functions as *reduce person*, except affects one willing animal (not one engaged in combat), reducing natural attack damage per *DMG* Table 2–3.
 
 ### Reduce Person
 - **Source**: *Player's Handbook*, p. 269
@@ -182,14 +182,11 @@
 - **Duration**: 1 min./level (D)
 - **Saving Throw**: Fortitude negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - This spell causes instant diminution of a humanoid creature, halving its height, length, and width and dividing its weight by 8. This decrease changes the creature’s size category to the next smaller one. The target gains a +2 size bonus to Dexterity, a –2 size penalty to Strength (to a minimum of 1), and a +1 bonus on attack rolls and AC due to its reduced size.
-  - A Small humanoid creature whose size decreases to Tiny has a space of 2-1/2 feet and a natural reach of 0 feet (meaning that it must enter an opponent’s square to attack). A Large humanoid creature whose size decreases to Medium has a space of 5 feet and a natural reach of 5 feet. This spell doesn’t change the target’s speed.
-  - All equipment worn or carried by a creature is similarly reduced by the spell.
-  - Melee and projectile weapons deal less damage (see Table 2–3 in the Dungeon Master’s Guide). Other magical properties are not affected by this spell. Any reduced item that leaves the reduced creature’s possession (including a projectile or thrown weapon) instantly returns to its normal size. This means that thrown weapons deal their normal damage (projectiles deal damage based on the size of the weapon that fired them).
-  - Multiple magical effects that reduce size do not stack, which means (among other things) that you can’t use a second casting of this spell to further reduce the size of a humanoid that’s still under the effect of the first casting.
-  - Reduce person counters and dispels enlarge person.
-  - Reduce person can be made permanent with a permanency spell.
-  - Material Component: A pinch of powdered iron.
+  - **Size & Ability**: Halves target humanoid's height, length, and width, divides weight by `8`, and decreases size category by `1` step; grants `+2` size bonus to Dexterity, `−2` size penalty to Strength (min `1`), and `+1` size bonus on attack rolls and AC (speed unchanged).
+  - **Space & Reach**: Small -> Tiny (`2-1/2 ft.` space, `0 ft.` reach); Large -> Medium (`5 ft.` space, `5 ft.` reach).
+  - **Equipment**: Worn/carried gear is similarly reduced (melee/projectile weapons deal less damage per *DMG* Table 2–3; other magic properties unaffected). Any reduced item leaving the creature's possession (including projectiles or thrown weapons) immediately returns to normal size (thrown weapons deal normal damage; projectiles deal damage based on the firing weapon's size).
+  - **Stacking & Permanency**: Multiple size-reducing magical effects do not stack; counters and dispels *enlarge person*; can be made permanent with *permanency*.
+  - **Material Component**: A pinch of powdered iron.
 
 ### Reduce Person, Greater
 - **Source**: *Spell Compendium*, p. 171
@@ -253,10 +250,9 @@
 - **Duration**: Permanent until discharged
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - You create powerful magic in some specially prepared object—a statuette, a jeweled rod, a gem, or the like. This object contains the power to instantly transport its possessor across any distance within the same plane to your abode. Once the item is transmuted, you must give it willingly to a creature and at the same time inform it of a command word to be spoken when the item is used. To make use of the item, the subject speaks the command word at the same time that it rends or breaks the item (a standard action). When this is done, the individual and all objects it is wearing and carrying (to a maximum of the character’s heavy load) are instantly transported to your abode. No other creatures are affected (aside from a familiar that is touching the subject).
-  - You can alter the spell when casting it so that it transports you to within 10 feet of the possessor of the item when it is broken and the command word spoken.
-  - You will have a general idea of the location and situation of the item possessor at the time the refuge spell is discharged, but once you decide to alter the spell in this fashion, you have no choice whether or not to be transported.
-  - Material Component: The specially pre-pared object, whose construction requires gems worth 1,500 gp.
+  - **Object Mode**: Prepares a special object given willingly to a creature along with a command word; speaking the command word while rending/breaking the object (a standard action) transports the possessor and worn/carried gear (up to heavy load) across any distance on the same plane to the caster's abode (no other creatures affected, except a familiar touching the subject).
+  - **Caster-Summon Mode**: Caster may alter the spell at casting so breaking the object and speaking the command word instead transports the caster to within `10` ft. of the possessor; caster gains a general idea of the possessor's location/situation at discharge and has no choice whether to be transported.
+  - **Material Component**: Specially prepared object (e.g., statuette, jeweled rod, gem) constructed with gems worth `1,500` gp.
 
 ### Refusal
 - **Source**: *Spell Compendium*, p. 171

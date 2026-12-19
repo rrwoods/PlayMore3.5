@@ -20,8 +20,10 @@
 - **Duration**: 1 hour/level
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - You create a slightly concave, circular plane of force that follows you about and carries loads for you. The disk is 3 feet in diameter and 1 inch deep at its center. It can hold 100 pounds of weight per caster level. (If used to transport a liquid, its capacity is 2 gallons.) The disk floats approximately 3 feet above the ground at all times and remains level. It floats along horizontally within spell range and will accompany you at a rate of no more than your normal speed each round. If not otherwise directed, it maintains a constant interval of 5 feet between itself and you. The disk winks out of existence when the spell duration expires. The disk also winks out if you move beyond range (by moving too fast or by such means as a teleport spell) or try to take the disk more than 3 feet away from the surface beneath it. When the disk winks out, whatever it was supporting falls to the surface beneath it.
-  - Material Component: A drop of mercury.
+  - **Dimensions & Capacity**: Slightly concave circular force plane (`3 ft.` diameter, `1 in.` deep at center) holding up to `100 lb./CL` (or `2 gallons` of liquid).
+  - **Movement**: Floats level ~3 ft. above ground, moving horizontally within range up to the caster's normal speed each round; maintains a 5-ft. interval from the caster unless directed otherwise.
+  - **Dismissal**: Winks out (dropping its load to the surface beneath) when duration expires, if the caster moves out of range (e.g., too fast or via *teleport*), or if taken >3 ft. from the surface beneath it.
+  - **Material Component**: A drop of mercury.
 
 ### Tenser's Transformation
 - **Source**: *Player's Handbook*, p. 294
@@ -32,10 +34,9 @@
 - **Target**: You
 - **Duration**: 1 round/level
 - **Mechanics**:
-  - You become a virtual fighting machine— stronger, tougher, faster, and more skilled in combat. Your mind-set changes so that you relish combat and you can’t cast spells, even from magic items.
-  - You gain a +4 enhancement bonus to Strength, Dexterity, and Constitution, a +4 natural armor bonus to AC, a +5 competence bonus on Fortitude saves, and proficiency with all simple and martial weapons. Your base attack bonus equals your character level (max +20; this effect may give you additional attacks).
-  - You lose your spellcasting ability, including your ability to use spell activation or spell completion magic items, just as if the spells were no longer on your class list.
-  - Material Component: A potion of bull’s strength, which you drink (and whose effects are subsumed by the spell effects).
+  - **Combat Bonuses**: Grants `+4` enhancement bonus to Str, Dex, and Con, `+4` natural armor bonus to AC, `+5` competence bonus on Fortitude saves, proficiency with all simple and martial weapons, and BAB equal to character level (max `+20`, granting additional attacks if applicable).
+  - **Spellcasting Loss**: Caster loses all spellcasting ability, including spell-activation and spell-completion magic items (as if spells were no longer on the caster's class list).
+  - **Material Component**: A *potion of bull's strength*, drunk during casting (its effects are subsumed by this spell).
 
 ### Tern's Persistence
 - **Source**: *Stormwrack*, p. 123

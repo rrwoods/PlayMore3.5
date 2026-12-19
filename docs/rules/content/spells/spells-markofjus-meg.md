@@ -8,12 +8,9 @@
 - **Duration**: Permanent; see text
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
-  - When moral persuasion fails to win a criminal over to right conduct, you can use mark of justice to encourage the miscreant to walk the straight and narrow path.
-  - You draw an indelible mark on the sub-ject and state some behavior on the part of the subject that will activate the mark.
-  - When activated, the mark curses the sub-ject. Typically, you designate some sort of criminal behavior that activates the mark, but you can pick any act you please. The effect of the mark is identical with the effect of bestow curse.
-  - Since this spell takes 10 minutes to cast and involves writing on the target, you can cast it only on a creature that is willing or restrained.
-  - Like the effect of bestow curse, a mark of justice cannot be dispelled, but it can be removed with a break enchantment, limited wish, miracle, remove curse, or wish spell.
-  - Remove curse works only if its caster level is equal to or higher than your mark of justice caster level. These restrictions apply regardless of whether the mark has activated.
+  - **Inscription**: Draws an indelible mark on a willing or restrained subject and designates a triggering behavior (typically criminal conduct, though any act can be specified).
+  - **Trigger & Effect**: When the subject performs the designated behavior, the mark activates and curses the subject identically to *bestow curse*.
+  - **Removal**: Cannot be dispelled (whether activated or not); removed by *break enchantment*, *limited wish*, *miracle*, *wish*, or *remove curse* (only if *remove curse*'s CL `>=` *mark of justice*'s CL).
 
 ### Mark of Sin
 - **Source**: *Complete Champion*, p. 124; *Complete Champion Errata*, p. 8
@@ -263,9 +260,9 @@
 - **Duration**: See text
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You banish the subject into an extradimensional labyrinth of force planes. Each round on its turn, it may attempt a DC 20 Intelligence check to escape the labyrinth as a full-round action. If the subject doesn’t escape, the maze disappears after 10 minutes, forcing the subject to leave.
-  - On escaping or leaving the maze, the subject reappears where it had been when the maze spell was cast. If this location is filled with a solid object, the subject appears in the nearest open space.
-  - Spells and abilities that move a creature within a plane, such as teleport and dimension door, do not help a creature escape a maze spell, although a plane shift spell allows it to exit to whatever plane is designated in that spell. Minotaurs are not affected by this spell.
+  - **Banishment & Escape**: Banishes the subject into an extradimensional force-plane labyrinth; each round on its turn, subject may spend a full-round action to attempt a `DC 20` Intelligence check to escape, or is automatically released when the maze vanishes after 10 minutes.
+  - **Return**: Upon escaping or expiration, reappears at its original location (or nearest open space if occupied by a solid object).
+  - **Planar Magic & Immunity**: Intraplanar movement (*teleport*, *dimension door*) does not escape the maze, though *plane shift* exits to its designated plane; minotaurs are unaffected.
 
 ### Mechanus Mind
 - **Source**: *Spell Compendium*, p. 140

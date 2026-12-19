@@ -170,7 +170,7 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: Fortitude partial | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You can slay any one living creature. You must succeed on a melee touch attack to touch the subject, and it can avoid death with a successful Fortitude save. If it succeeds, it instead takes 3d6 points of damage +1 point per caster level. (Of course, the subject might die from damage even if it succeeds on its save.)
+  - **Effect**: Melee touch attack slays one living creature; a successful Fortitude save avoids death and instead deals `3d6 + 1/caster level` damage.
 
 ### Sleep
 - **Source**: *Player's Handbook*, p. 280
@@ -182,13 +182,10 @@
 - **Duration**: 1 min./level
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - A sleep spell causes a magical slumber to come upon 4 Hit Dice of creatures. Creatures with the fewest HD are affected first.
-  - Among creatures with equal HD, those who are closest to the spell’s point of origin are affected first. Hit Dice that are not sufficient to affect a creature are wasted.
-  - For example, Mialee casts sleep at one rat (1/4 HD), one kobold (1 HD), two gnolls (2 HD), and an ogre (4 HD). The rat, the kobold, and one gnoll are affected (1/4 + 1 + 2 = 3-1/4 HD). The remaining 3/4 HD is not enough to affect the last gnoll or the ogre. Mialee can’t choose to have sleep affect the ogre or the two gnolls.
-  - Sleeping creatures are helpless. Slapping or wounding awakens an affected creature, but normal noise does not.
-  - Awakening a creature is a standard action (an application of the aid another action).
-  - Sleep does not target unconscious creatures, constructs, or undead creatures.
-  - Material Component: A pinch of fine sand, rose petals, or a live cricket.
+  - **HD Limit & Order**: Puts up to `4 HD` of creatures into magical slumber; creatures with the fewest HD are affected first (ties broken by closest to the spell's point of origin), and remaining HD insufficient to affect a creature are wasted.
+  - **Condition & Awakening**: Sleeping creatures are helpless; slapping or wounding awakens an affected creature (normal noise does not), and awakening another creature is a standard action (application of aid another).
+  - **Exclusions**: Does not target unconscious creatures, constructs, or undead.
+  - **Material Component**: A pinch of fine sand, rose petals, or a live cricket.
 
 ### Sleep Mote
 - **Source**: *Sandstorm*, p. 121
@@ -215,9 +212,9 @@
 - **Duration**: 1 round/level
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - Driving sleet blocks all sight (even darkvision) within it and causes the ground in the area to be icy. A creature can walk within or through the area of sleet at half normal speed with a DC 10 Balance check. Failure means it can’t move in that round, while failure by 5 or more means it falls (see the Balance skill for details).
-  - The sleet extinguishes torches and small fires.
-  - Arcane Material Component: A pinch of dust and a few drops of water.
+  - **Visibility & Movement**: Driving sleet blocks all sight (including darkvision) within the area and coats the ground in ice; walking within or through the area at half normal speed requires a `DC 10` Balance check (failure prevents movement that round; failure by `5+` causes the creature to fall).
+  - **Flames**: Extinguishes torches and small fires.
+  - **Arcane Material Component**: A pinch of dust and a few drops of water.
 
 ### Slide
 - **Source**: *Spell Compendium*, p. 191

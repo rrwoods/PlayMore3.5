@@ -8,9 +8,9 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: None or Reflex half; see text | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Meteor swarm is a very powerful and spectacular spell that is similar to fireball in many aspects. When you cast it, four 2-foot-diameter spheres spring from your outstretched hand and streak in straight lines to the spots you select. The meteor spheres leave a fiery trail of sparks.
-  - If you aim a sphere at a specific creature, you may make a ranged touch attack to strike the target with the meteor. Any creature struck by one of these spheres takes 2d6 points of bludgeoning damage (no save) and receives no saving throw against the sphere’s fire damage (see below). If a targeted sphere misses its target, it simply explodes at the nearest corner of the target’s space. You may aim more than one meteor at the same target.
-  - Once a sphere reaches its destination, it explodes in a 40-foot-radius spread, dealing 6d6 points of fire damage to each creature in the area. If a creature is within the area of more than one sphere, it must save separately against each. (Fire resistance applies to each sphere’s damage individually.)
+  - **Spheres**: Launches `4` `2-ft.-diameter` spheres in straight lines to selected spots (may aim multiple at one target).
+  - **Direct Hit**: Ranged touch attack against a specific creature deals `2d6` bludgeoning damage (no save) and denies the Reflex save against that sphere's fire damage; on a miss, the sphere explodes at the nearest corner of the target's space.
+  - **Explosion**: Each sphere explodes in a `40-ft.-radius` spread for `6d6` fire damage (Reflex half); creatures in multiple spreads save separately against each (fire resistance applies individually per sphere).
 
 ### Miasma
 - **Source**: *Spell Compendium*, p. 141
@@ -99,7 +99,8 @@
 - **Duration**: 24 hours
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - The subject is protected from all devices and spells that detect, influence, or read emotions or thoughts. This spell protects against all mind-affecting spells and effects as well as information gathering by divination spells or effects. Mind blank even foils limited wish, miracle, and wish spells when they are used in such a way as to affect the subject’s mind or to gain information about it. In the case of scrying that scans an area the creature is in, such as arcane eye, the spell works but the creature simply isn’t detected. Scrying attempts that are targeted specifically at the subject do not work at all.
+  - **Effect**: Protects target from all devices and spells that detect, influence, or read emotions or thoughts, all mind-affecting spells/effects, and information-gathering divinations (including *limited wish*, *miracle*, and *wish* used to affect the mind or gain information).
+  - **Scrying**: Area-scanning scrying (e.g., *arcane eye*) functions normally but fails to detect the subject; targeted scrying fails completely.
 
 ### Mind Bond
 - **Source**: *Book of Exalted Deeds*, p. 102
@@ -135,9 +136,9 @@
 - **Duration**: 30 minutes and 2d6 rounds; see text
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Mind fog produces a bank of thin mist that weakens the mental resistance of those caught in it. Creatures in the mind fog take a –10 competence penalty on Wisdom checks and Will saves. (A creature that successfully saves against the fog is not affected and need not make further saves even if it remains in the fog.) Affected creatures take the penalty as long as they remain in the fog and for 2d6 rounds thereafter. The fog is stationary and lasts for 30 minutes (or until dispersed by wind).
-  - A moderate wind (11+ mph) disperses the fog in four rounds; a strong wind (21+ mph) disperses the fog in 1 round.
-  - The fog is thin and does not significantly hamper vision.
+  - **Effect**: Stationary thin mist (does not hamper vision) lasting `30 minutes`; creatures inside take a `-10` competence penalty on Wisdom checks and Will saves while inside and for `2d6` rounds after leaving.
+  - **Save**: Successful Will save negates the effect; creature need not save again even if remaining in the fog.
+  - **Dispersal**: Moderate wind (`11+ mph`) disperses fog in `4` rounds; strong wind (`21+ mph`) disperses it in `1` round.
 
 ### Mindfrost
 - **Source**: *Frostburn*, p. 102
@@ -229,9 +230,9 @@
 - **Duration**: 1 hour/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - You create a nonmagical, unattended object of nonliving, vegetable matter— linen clothes, a hemp rope, a wooden ladder, and so forth. The volume of the item created cannot exceed 1 cubic foot per caster level. You must succeed on an appropriate skill check to make a complex item, such as a Craft (bowmaking) check to make straight arrow shafts.
-  - Attempting to use any created object as a material component causes the spell to fail.
-  - Material Component: A tiny piece of matter of the same sort of item you plan to create with minor creation—a bit of twisted hemp to create rope, and so forth.
+  - **Effect**: Creates a nonmagical, unattended object of nonliving vegetable matter up to `1 cu. ft./caster level`; complex items require an appropriate skill check (e.g., Craft \[bowmaking\]).
+  - **Restriction**: Attempting to use any created object as a material component causes the spell to fail.
+  - **Material Component**: Tiny piece of matter of the same type as the created item.
 
 ### Minor Disguise
 - **Source**: *Spell Compendium*, p. 142

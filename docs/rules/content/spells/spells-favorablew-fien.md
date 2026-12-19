@@ -73,8 +73,8 @@
 - **Duration**: 1 round/level or 1 round; see text
 - **Saving Throw**: Will partial | **Spell Resistance**: Yes
 - **Mechanics**:
-  - An invisible cone of terror causes each living creature in the area to become panicked unless it succeeds on a Will save. If cornered, a panicked creature begins cowering. (See the Dungeon Master’s Guide for more information on fear-panicked creatures.) If the Will save succeeds, the creature is shaken for 1 round.
-  - Material Component: Either the heart of a hen or a white feather.
+  - **Effect**: Living creatures in the cone become panicked (cowering if cornered) for `1 round/level` on a failed Will save, or shaken for `1 round` on a successful save.
+  - **Material Component**: Heart of a hen or a white feather.
 
 ### Fearsome Grapple
 - **Source**: *Spell Compendium*, p. 90
@@ -105,11 +105,9 @@
 - **Duration**: Until landing or 1 round/level
 - **Saving Throw**: Will negates (harmless) or Will negates (object) | **Spell Resistance**: Yes (object)
 - **Mechanics**:
-  - The affected creatures or objects fall slowly, though faster than feathers typically do.
-  - Feather fall instantly changes the rate at which the targets fall to a mere 60 feet per round (equivalent to the end of a fall from a few feet), and the subjects take no damage upon landing while the spell is in effect.
-  - However, when the spell duration expires, a normal rate of falling resumes.
-  - The spell affects one or more Medium or smaller creatures (including gear and carried objects up to each creature’s maximum load) or objects, or the equivalent in larger creatures: A Large creature or object counts as two Medium creatures or objects, a Huge creature or object counts as two Large creatures or objects, and so forth.
-  - This spell has no special effect on ranged weapons unless they are falling quite a distance. If the spell is cast on a falling item, such as a boulder dropped from the top of a castle wall, the object does half normal damage based on its weight, with no bonus for the height of the drop. (See the Dungeon Master’s Guide for information on falling objects.) Feather fall works only upon free-falling objects. It does not affect a sword blow or a charging or flying creature.
+  - **Fall Rate & Landing**: Changes free-falling targets' descent rate to `60 ft./round`; subjects take no falling damage upon landing while active (normal falling resumes if duration expires before landing).
+  - **Target Equivalence**: Affects `1` Medium or smaller creature/object per level (including gear/carried objects up to max load); larger targets count as `2` of the next smaller size (Large = `2`, Huge = `4`, etc.).
+  - **Restrictions & Falling Objects**: Works only on free-falling objects (not sword blows, charging/flying creatures, or ranged weapons unless falling a long distance); falling objects (e.g., dropped boulders) deal half normal damage for their weight with no height bonus.
 
 ### Feathers
 - **Source**: *Masters of the Wild*, p. 88
@@ -133,8 +131,10 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: Will negates; see text | **Spell Resistance**: Yes
 - **Mechanics**:
-  - If the target creature fails a Will saving throw, its Intelligence and Charisma scores each drop to 1, giving it roughly the intellect of a lizard. The affected creature is unable to use Intelligence-based or Charisma-based skills, cast spells, understand language, or communicate coherently. Still, it knows who its friends are and can follow them and even protect them. The subject remains in this state until a heal, limited wish, miracle, or wish spell is used to cancel the effect of the feeblemind. A creature that can cast arcane spells, such as a sorcerer or a wizard, takes a –4 penalty on its saving throw.
-  - Material Component: A handful of clay, crystal, glass, or mineral spheres.
+  - **Effect**: On a failed Will save, target's Intelligence and Charisma scores drop to `1`; unable to use Int- or Cha-based skills, cast spells, understand language, or communicate coherently (still recognizes friends and can follow/protect them).
+  - **Save Penalty**: Arcane spellcasters take a `-4` penalty on the saving throw.
+  - **Removal**: Persists until canceled by *heal*, *limited wish*, *miracle*, or *wish*.
+  - **Material Component**: Handful of clay, crystal, glass, or mineral spheres.
 
 ### Feign Death
 - **Source**: *Tome and Blood*, p. 89

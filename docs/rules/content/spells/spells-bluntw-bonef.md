@@ -22,10 +22,8 @@
 - **Duration**: 1 min./level (D)
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - The subject’s outline appears blurred, shifting and wavering. This distortion grants the subject concealment (20% miss chance).
-  - A see invisibility spell does not counteract the blur effect, but a true seeing spell does.
-  - Opponents that cannot see the subject ignore the spell’s effect (though [fighting an unseen opponent](../../mechanics/concealment.md#3-total-concealment) carries penalties of its own).
-  - The subject of a blur spell.
+  - **Effect**: Subject's blurred outline grants concealment (`20%` miss chance).
+  - **Counters & Sight**: *See invisibility* does not counteract *blur*, but *true seeing* does; opponents unable to see the subject ignore the effect (though [fighting an unseen opponent](../../mechanics/concealment.md#3-total-concealment) carries its own penalties).
 
 ### Bodak Birth
 - **Source**: *Book of Vile Darkness*, p. 85

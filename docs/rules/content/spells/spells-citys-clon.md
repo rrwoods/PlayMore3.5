@@ -42,8 +42,10 @@
 - **Duration**: 1 min./level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - Clairaudience/clairvoyance creates an invisible magical sensor at a specific location that enables you to hear or see (your choice) almost as if you were there. You don’t need line of sight or line of effect, but the locale must be known—a place familiar to you or an obvious one, such as behind a door, around a corner, or in a grove of trees. Once you have selected the locale, the sensor doesn’t move, but you can rotate it in all directions to view the area as desired. Unlike other scrying spells, this spell does not allow magically or supernaturally enhanced senses to work through it. If the chosen locale is magically dark, you see nothing. If it is naturally pitch black, you can see in a 10-foot radius around the center of the spell’s effect. Clairaudience/clairvoyance functions only on the plane of existence you are currently occupying.
-  - Arcane Focus: A small horn (for hearing) or a glass eye (for seeing).
+  - **Sensor**: Creates an invisible, immobile magical sensor at a known locale (familiar or obvious, such as behind a door, around a corner, or in a grove of trees) on the caster's current plane, allowing the caster to hear or see (caster's choice) without line of sight or line of effect.
+  - **Rotation & Senses**: Caster can rotate the sensor in all directions; magical or supernatural senses do not function through it.
+  - **Lighting**: Caster sees nothing in magical darkness; in natural pitch blackness, caster sees in a `10-ft.` radius around the sensor's center.
+  - **Arcane Focus**: A small horn (for hearing) or a glass eye (for seeing).
 
 ### Clarity of Mind
 - **Source**: *Spell Compendium*, p. 46
@@ -200,12 +202,11 @@
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: See text | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - A random pattern of color surrounds the subjects, protecting them from attacks, granting them resistance to spells cast by lawful creatures, and causing lawful creatures that strike the subjects to become confused. This abjuration has four effects.
-  - First, each warded creature gains a +4 deflection bonus to AC and a +4 resistance bonus on saves. Unlike protection from law, the benefit of this spell applies against all attacks, not just against attacks by lawful creatures.
-  - Second, each warded creature gains spell resistance 25 against lawful spells and spells cast by lawful creatures.
-  - Third, the abjuration blocks possession and mental influence, just as protection from law does.
-  - Finally, if a lawful creature succeeds on a melee attack against a warded creature, the offending attacker is confused for 1 round (Will save negates, as with the confusion spell, but against the save DC of cloak of chaos).
-  - Focus: A tiny reliquary containing some sacred relic, such as a scrap of parchment from a chaotic text. The reliquary costs at least 500 gp.
+  - **Defenses**: Each warded creature gains a `+4` deflection bonus to AC and a `+4` resistance bonus on all saving throws (not restricted to lawful attackers).
+  - **Spell Resistance**: Grants SR `25` against lawful spells and spells cast by lawful creatures.
+  - **Mental Protection**: Blocks possession and mental influence as *protection from law*.
+  - **Retaliation**: A lawful creature succeeding on a melee attack against a warded creature is *confused* for 1 round (Will save negates against *cloak of chaos*'s save DC).
+  - **Focus**: A tiny reliquary containing a sacred chaotic relic (at least `500 gp`).
 
 ### Cloak of Dark Power
 - **Source**: *Expedition to Undermountain*, p. 218
@@ -280,10 +281,9 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - This spell makes an inert duplicate of a creature. If the original individual has been slain, its soul immediately transfers to the clone, creating a replacement (provided that the soul is free and willing to return; see [Bringing Back the Dead](../../mechanics/injury-healing-and-death.md#reviving-the-dead)). The original’s physical remains, should they still exist, become inert and cannot thereafter be restored to life. If the original creature has reached the end of its natural life span (that is, it has died of natural causes), any cloning attempt fails.
-  - To create the duplicate, you must have a piece of flesh (not hair, nails, scales, or the like) with a volume of at least 1 cubic inch that was taken from the original creature’s living body. The piece of flesh need not be fresh, but it must be kept from rotting (for example, by the gentle repose spell). Once the spell is cast, the duplicate must be grown in a laboratory for 2d4 months.
-  - When the clone is completed, the original’s soul enters it immediately, if that creature is already dead. The clone is physically identical with the original and possesses the same personality and memories as the original. In other respects, treat the clone as if it were the original character raised from the dead, including the loss of one level or 2 points of Constitution (if the original was a 1st-level character). If this Constitution adjustment would give the clone a Constitution score of 0, the spell fails. If the original creature has lost levels since the flesh sample was taken and died at a lower level than the clone would otherwise be, the clone is one level below the level at which the original died.
-  - The spell duplicates only the original’s body and mind, not its equipment.
-  - A duplicate can be grown while the original still lives, or when the original soul is unavailable, but the resulting body is merely a soulless bit of inert flesh, which rots if not preserved.
-  - Material Component: The piece of flesh and various laboratory supplies (cost 1,000 gp).
-  - Focus: Special laboratory equipment (cost 500 gp).
+  - **Flesh Sample & Growth**: Requires at least `1 cu. in.` of living flesh (not hair, nails, or scales) preserved from rotting (e.g., via *gentle repose*); grows in a laboratory for `2d4` months.
+  - **Soul Transfer**: If the original is already dead (and not from natural causes, which causes cloning to fail) and its soul is free and willing to return (see [Bringing Back the Dead](../../mechanics/injury-healing-and-death.md#reviving-the-dead)), the soul enters the completed clone immediately; original physical remains become inert and cannot be restored to life.
+  - **Clone Statistics**: Physically identical to the original with its personality, memories, and no equipment; treated as raised from the dead (`-1` level, or `-2` Con if 1st level; spell fails if Con becomes 0; if original lost levels after sample was taken, clone is 1 level below the level at death).
+  - **Living Original**: If grown while the original lives or its soul is unavailable, the clone is soulless inert flesh that rots unless preserved.
+  - **Material Component**: Flesh sample and laboratory supplies (`1,000 gp`).
+  - **Focus**: Special laboratory equipment (`500 gp`).

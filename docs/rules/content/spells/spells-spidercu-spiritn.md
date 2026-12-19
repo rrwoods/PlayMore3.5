@@ -151,11 +151,9 @@
 - **Duration**: 1 hour/level (D)
 - **Saving Throw**: Reflex partial | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Any ground-covering vegetation in the spell’s area becomes very hard and sharply pointed without changing its appearance.
-  - In areas of bare earth, roots and rootlets act in the same way. Typically, spike growth can be cast in any outdoor setting except open water, ice, heavy snow, sandy desert, or bare stone. Any creature moving on foot into or through the spell’s area takes 1d4 points of piercing damage for each 5 feet of movement through the spiked area.
-  - Any creature that takes damage from this spell must also succeed on a Reflex save or suffer injuries to its feet and legs that slow its land speed by one-half. This speed penalty lasts for 24 hours or until the injured creature receives a cure spell (which also restores lost hit points). Another character can remove the penalty by taking 10 minutes to dress the injuries and succeeding on a Heal check against the spell’s save DC.
-  - Spike growth can’t be disabled with the Disable Device skill.
-  - Note: Magic traps such as spike growth are hard to detect. A rogue (only) can use the Search skill to find a spike growth. The DC is 25 + spell level, or DC 28 for spike growth (or DC 27 for spike growth cast by a ranger).
+  - **Terrain & Damage**: Hardens and sharpens ground-covering vegetation (or roots/rootlets in bare earth) without changing appearance (castable outdoors except open water, ice, heavy snow, sandy desert, or bare stone); creatures moving on foot into or through the area take `1d4` piercing damage per `5` ft. moved.
+  - **Speed Penalty**: Any creature taking damage must succeed on a Reflex save or have its land speed halved for `24` hours, until receiving a *cure* spell (which also restores lost hp), or until another character spends `10` minutes dressing the injuries with a successful Heal check (`DC = spell save DC`).
+  - **Trap Detection**: Cannot be disabled with Disable Device; only a rogue can find it with Search (`DC 25 + spell level`: DC `28` for druid, DC `27` for ranger).
 
 ### Spikes
 - **Source**: *Spell Compendium*, p. 202
@@ -174,12 +172,9 @@
 - **Duration**: 1 hour/level (D)
 - **Saving Throw**: Reflex partial | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Rocky ground, stone floors, and similar surfaces shape themselves into long, sharp points that blend into the background. Spike stones impede progress through an area and deal damage. Any creature moving on foot into or through the spell’s area moves at half speed.
-  - In addition, each creature moving through the area takes 1d8 points of piercing damage for each 5 feet of movement through the spiked area.
-  - Any creature that takes damage from this spell must also succeed on a Reflex save to avoid injuries to its feet and legs. A failed save causes the creature’s speed to be reduced to half normal for 24 hours or until the injured creature receives a cure spell (which also restores lost hit points).
-  - Another character can remove the penalty by taking 10 minutes to dress the injuries and succeeding on a Heal check against the spell’s save DC.
-  - Spike stones is a magic trap that can’t be disabled with the Disable Device skill.
-  - Note: Magic traps such as spike stones are hard to detect. A rogue (only) can use the Search skill to find spike stones. The DC is 25 + spell level, or DC 29 for spike stones.
+  - **Movement & Damage**: Shapes rocky ground, stone floors, and similar surfaces into sharp points blending into the background; creatures moving on foot into or through the area move at half speed and take `1d8` piercing damage per `5` ft. moved.
+  - **Speed Penalty**: Any creature taking damage must succeed on a Reflex save or have its speed reduced to half normal for `24` hours, until receiving a *cure* spell (which also restores lost hp), or until another character spends `10` minutes dressing the injuries with a successful Heal check (`DC = spell save DC`).
+  - **Trap Detection**: Cannot be disabled with Disable Device; only a rogue can find it with Search (`DC 25 + spell level` = DC `29`).
 
 ### Spirit Ally
 - **Source**: *Oriental Adventures*, p. 114

@@ -161,9 +161,10 @@
 - **Duration**: 1 min./level (D)
 - **Saving Throw**: Reflex half or Reflex negates; see text | **Spell Resistance**: Yes
 - **Mechanics**:
-  - An immobile, vertical curtain of whirling blades shaped of pure force springs into existence. Any creature passing through the wall takes 1d6 points of damage per caster level (maximum 15d6), with a Reflex save for half damage.
-  - If you evoke the barrier so that it appears where creatures are, each creature takes damage as if passing through the wall. Each such creature can avoid the wall (ending up on the side of its choice) and thus take no damage by making a successful Reflex save.
-  - A blade barrier provides cover (+4 bonus to AC, +2 bonus on Reflex saves) against attacks made through it.
+  - **Barrier**: Creates an immobile, vertical curtain of whirling force blades.
+  - **Passing Through**: Any creature passing through takes `1d6/CL` damage (max `15d6`, Reflex half).
+  - **Appearing on Creatures**: Creatures in the barrier's space when cast take damage as if passing through, unless a successful Reflex save lets them avoid the wall (ending up on their chosen side) for no damage.
+  - **Cover**: Grants cover (`+4` AC, `+2` Reflex saves) against attacks made through it.
 
 ### Blade Brothers
 - **Source**: *Player's Handbook II*, p. 103
@@ -264,14 +265,13 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: None or Will negates; see text | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Any nonevil creature within the area of a blasphemy spell suffers the following ill effects.
-  - HD Effect Equal to caster level Dazed Up to caster level –1 Weakened, dazed Up to caster level –5 Paralyzed, weakened, dazed Up to caster level –10 Killed, paralyzed, weakened, dazed The effects are cumulative and concurrent. No saving throw is allowed against these effects.
-  - Dazed: The creature can take no actions for 1 round, though it defends itself normally.
-  - Weakened: The creature’s Strength score decreases by 2d6 points for 2d4 rounds.
-  - Paralyzed: The creature is paralyzed and helpless for 1d10 minutes.
-  - Killed: Living creatures die. Undead creatures are destroyed.
-  - Furthermore, if you are on your home plane when you cast this spell, nonevil extraplanar creatures within the area are instantly banished back to their home planes. Creatures so banished cannot return for at least 24 hours. This effect takes place regardless of whether the creatures hear the blasphemy. The banishment effect allows a Will save (at a –4 penalty) to negate.
-  - Creatures whose Hit Dice exceed your caster level are unaffected by blasphemy.
+  - **HD Cap**: Nonevil creatures with HD exceeding the caster's CL are unaffected.
+  - **Cumulative Effects (No Save)**: Nonevil creatures in the area suffer cumulative, concurrent effects based on HD relative to CL:
+    - `HD = CL`: Dazed (1 round; no actions, defends normally).
+    - `HD <= CL - 1`: Weakened (`-2d6` Str for `2d4` rounds) and dazed.
+    - `HD <= CL - 5`: Paralyzed (helpless for `1d10` minutes), weakened, and dazed.
+    - `HD <= CL - 10`: Killed (living die; undead destroyed), paralyzed, weakened, and dazed.
+  - **Banishment**: If cast on the caster's home plane, nonevil extraplanar creatures in the area are banished to their home planes for at least 24 hours regardless of hearing (Will save at `-4` penalty negates).
 
 ### Blast of Flame
 - **Source**: *Spell Compendium*, p. 31

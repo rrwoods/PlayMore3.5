@@ -8,8 +8,9 @@
 - **Duration**: 1 min./level
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes
 - **Mechanics**:
-  - The transmuted creature becomes smarter. The spell grants a +4 enhancement bonus to Intelligence, adding the usual benefits to Intelligence-based skill checks and other uses of the Intelligence modifier. Wizards (and other spellcasters who rely on Intelligence) affected by this spell do not gain any additional bonus spells for the increased Intelligence, but the save DCs for spells they cast while under this spell’s effect do increase. This spell doesn’t grant extra skill points.
-  - Arcane Material Component: A few hairs, or a pinch of dung, from a fox.
+  - **Bonus**: Grants a `+4` enhancement bonus to Intelligence (applies to Int-based skill checks and other Int modifier uses).
+  - **Spellcasting & Skills**: Increases spell save DCs for Int-based casters while active, but grants no bonus spells and no extra skill points.
+  - **Arcane Material Component**: A few hairs or a pinch of dung from a fox.
 
 ### Fox's Cunning, Mass
 - **Source**: *Player's Handbook*, p. 233
@@ -30,7 +31,8 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes
 - **Mechanics**:
-  - The subject is freed from spells and effects that restrict its movement, including binding, entangle, grappling, imprisonment, maze, paralysis, petrification, pinning, sleep, slow, stunning, temporal stasis, and web. To free a creature from imprisonment or maze, you must know its name and background, and you must cast this spell at the spot where it was entombed or banished into the maze.
+  - **Effect**: Frees the subject from movement-restricting spells and effects, including *binding*, *entangle*, grappling, *imprisonment*, *maze*, paralysis, petrification, pinning, *sleep*, *slow*, stunning, *temporal stasis*, and *web*.
+  - **Special Requirement**: To free a creature from *imprisonment* or *maze*, the caster must know its name and background and cast this spell at the spot where it was entombed or banished.
 
 ### Freedom of Breath
 - **Source**: *Sandstorm*, p. 116
@@ -56,10 +58,10 @@
 - **Duration**: 10 min./level
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - This spell enables you or a creature you touch to move and attack normally for the duration of the spell, even under the influence of magic that usually impedes movement, such as paralysis, solid fog, slow, and web. The subject automatically succeeds on any grapple check made to resist a grapple attempt, as well as on grapple checks or Escape Artist checks made to escape a grapple or a pin.
-  - The spell also allows the subject to move and attack normally while underwater, even with slashing weapons such as axes and swords or with bludgeoning weapons such as flails, hammers, and maces, provided that the weapon is wielded in the hand rather than hurled.
-  - The freedom of movement spell does not, however, allow water breathing.
-  - Material Component: A leather thong, bound around the arm or a similar appendage.
+  - **Movement & Combat**: Subject moves and attacks normally despite movement-impeding magic (e.g., paralysis, *solid fog*, *slow*, *web*).
+  - **Grapple**: Automatically succeeds on grapple checks to resist a grapple attempt and on grapple or Escape Artist checks to escape a grapple or pin.
+  - **Underwater**: Allows normal movement and attacks underwater, even with hand-wielded slashing or bludgeoning weapons (not hurled weapons); does not grant water breathing.
+  - **Material Component**: A leather thong bound around the arm or a similar appendage.
 
 ### Freeze
 - **Source**: *Spell Compendium*, p. 99

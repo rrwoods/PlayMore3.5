@@ -47,8 +47,9 @@
 - **Duration**: 1 min./level
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - This spell enables you to command undead creatures for a short period of time. You command them by voice and they understand you, no matter what language you speak. Even if vocal communication is impossible (in the area of a silence spell, for instance), the controlled undead do not attack you. At the end of the spell, the subjects revert to their normal behavior. Intelligent undead creatures remember that you controlled them.
-  - Material Component: A small piece of bone and a small piece of raw meat.
+  - **Command**: Caster commands affected undead by voice (understood regardless of language); even when vocal communication is impossible (e.g., *silence*), controlled undead do not attack the caster.
+  - **Expiration**: Subjects revert to normal behavior when the spell ends; intelligent undead remember being controlled.
+  - **Material Component**: A small piece of bone and a small piece of raw meat.
 
 ### Control Water
 - **Source**: *Player's Handbook*, p. 214
@@ -60,11 +61,10 @@
 - **Duration**: 10 min./level (D)
 - **Saving Throw**: None; see text | **Spell Resistance**: No
 - **Mechanics**:
-  - Depending on the version you choose, the control water spell raises or lowers water.
-  - Lower Water: This causes water or similar liquid to reduce its depth by as much as 2 feet per caster level (to a minimum depth of 1 inch). The water is lowered within a squarish depression whose sides are up to caster level × 10 feet long. In extremely large and deep bodies of water, such as a deep ocean, the spell creates a whirlpool that sweeps ships and similar craft downward, putting them at risk and rendering them unable to leave by normal movement for the duration of the spell. When cast on water elementals and other water-based creatures, this spell acts as a slow spell (Will negates). The spell has no effect on other creatures.
-  - Raise Water: This causes water or similar liquid to rise in height, just as the lower water version causes it to lower. Boats raised in this way slide down the sides of the hump that the spell creates. If the area affected by the spell includes riverbanks, a beach, or other land nearby, the water can spill over onto dry land.
-  - With either version, you may reduce one horizontal dimension by half and double the other horizontal dimension.
-  - Arcane Material Component: A drop of water (for raise water) or a pinch of dust (for lower water).
+  - **Dimensions**: Caster may halve one horizontal dimension and double the other.
+  - **Lower Water**: Reduces depth of water or similar liquid by up to `2 ft./caster level` (minimum `1 in.`) in a square depression up to `10 ft./level` per side; in deep bodies of water, creates a whirlpool sweeping vessels downward (at risk and unable to leave by normal movement for the duration); acts as *slow* (Will negates) on water elementals and water-based creatures (no effect on other creatures).
+  - **Raise Water**: Raises water or similar liquid by up to `2 ft./caster level`; boats slide down the sides of the hump, and water may spill onto adjacent dry land.
+  - **Arcane Material Component**: A drop of water (*raise water*) or a pinch of dust (*lower water*).
 
 ### Control Weather
 - **Source**: *Player's Handbook*, p. 214
@@ -76,10 +76,10 @@
 - **Duration**: 4d12 hours; see text
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - You change the weather in the local area. It takes 10 minutes to cast the spell and an additional 10 minutes for the effects to manifest. The current, natural weather conditions are determined by the DM. You can call forth weather appropriate to the climate and season of the area you are in.
-  - Season Possible Weather Spring Tornado, thunderstorm, sleet storm, or hot weather Summer Torrential rain, heat wave, or hailstorm Autumn Hot or cold weather, fog, or sleet Winter Frigid cold, blizzard, or thaw Late winter Hurricane-force winds or early spring (coastal area) You control the general tendencies of the weather, such as the direction and intensity of the wind. You cannot control specific applications of the weather—where lightning strikes, for example, or the exact path of a tornado. When you select a certain weather condition to occur, the weather assumes that condition 10 minutes later (changing gradually, not abruptly). The weather continues as you left it for the duration, or until you use a standard action to designate a new kind of weather (which fully manifests itself 10 minutes later). Contradictory conditions are not possible simultaneously—fog and strong wind, for example.
-  - Control weather can do away with atmospheric phenomena (naturally occurring or otherwise) as well as create them.
-  - A druid casting this spell doubles the duration and affects a circle with a 3-mile radius.
+  - **Manifestation & Control**: Takes 10 minutes to cast plus 10 minutes for weather to gradually assume the chosen condition; caster may designate a new weather type as a standard action (manifests 10 minutes later) and can dispel or create atmospheric phenomena (natural or otherwise), controlling general tendencies (wind direction/intensity) but not specific events (e.g., lightning strikes or tornado path).
+  - **Restrictions**: Weather must suit the local climate and season; contradictory conditions (e.g., fog and strong wind) cannot coexist.
+  - **Seasonal Weather**: Spring (tornado, thunderstorm, sleet storm, hot weather); Summer (torrential rain, heat wave, hailstorm); Autumn (hot or cold weather, fog, sleet); Winter (frigid cold, blizzard, thaw); Late winter (hurricane-force winds or early spring in coastal areas).
+  - **Druid Bonus**: Doubles duration (`8d12` hours) and increases area to a `3-mile-radius` circle.
 
 ### Control Winds
 - **Source**: *Player's Handbook*, p. 214
@@ -91,22 +91,10 @@
 - **Duration**: 10 min./level
 - **Saving Throw**: Fortitude negates | **Spell Resistance**: No
 - **Mechanics**:
-  - You alter wind force in the area surrounding you. You can make the wind blow in a certain direction or manner, increase its strength, or decrease its strength. The new wind direction and strength persist until the spell ends or until you choose to alter your handiwork, which requires concentration. You may create an “eye” of calm air up to 80 feet in diameter at the center of the area if you so desire, and you may choose to limit the area to any cylindrical area less than your full limit (for example, a 20-foot-diameter tornado centered 100 feet away).
-  - Wind Direction: You may choose one of four basic wind patterns to function over the spell’s area.
-  - * A downdraft blows from the center
-  - outward in equal strength in all directions.
-  - * An updraft blows from the outer edges
-  - in toward the center in equal strength from all directions, veering upward before impinging on the eye in the center.
-  - * A rotation causes the winds to circle
-  - the center in clockwise or counterclockwise fashion.
-  - * A blast simply causes the winds to blow
-  - in one direction across the entire area from one side to the other.
-  - Wind Strength: For every three caster levels, you can increase or decrease wind strength by one level. (The categories of wind strength are briefly described below, with more detail to be found in the Dungeon Master’s Guide.) Each round on your turn, a creature in the wind must make a Fortitude save or suffer the effect of being in the windy area.
-  - Strong winds (21+ mph) make sailing difficult.
-  - A severe wind (31+ mph) causes minor ship and building damage.
-  - A windstorm (51+ mph) drives most flying creatures from the skies, uproots small trees, knocks down light wooden structures, tears off roofs, and endangers ships.
-  - Hurricane force winds (75+ mph) destroy wooden buildings, sometimes uproot even large trees, and cause most ships to founder.
-  - A tornado (175+ mph) destroys all non-fortified buildings and often uproots large trees.
+  - **Area & Eye**: Caster may limit the effect to any smaller cylinder within the area and may form a calm "eye" up to `80 ft.` in diameter at the center; altering wind direction or strength after casting requires concentration.
+  - **Wind Direction**: Choose downdraft (center outward in all directions), updraft (outer edges inward and upward before the eye), rotation (clockwise or counterclockwise around center), or blast (one direction across entire area).
+  - **Wind Strength**: Increases or decreases wind strength by 1 category per 3 caster levels; each round on the caster's turn, creatures in the wind must succeed on a Fortitude save or suffer the wind's effects.
+  - **Wind Categories**: Strong (`21+ mph`, difficult sailing); Severe (`31+ mph`, minor ship/building damage); Windstorm (`51+ mph`, drives most fliers from sky, uproots small trees, knocks down light wooden structures, tears off roofs, endangers ships); Hurricane (`75+ mph`, destroys wooden buildings, sometimes uproots large trees, founders most ships); Tornado (`175+ mph`, destroys non-fortified buildings, often uproots large trees).
 
 ### Convert Wand
 - **Source**: *Champions of Valor*, p. 53

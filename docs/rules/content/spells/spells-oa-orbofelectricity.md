@@ -34,8 +34,8 @@
 - **Duration**: 8 hours (D)
 - **Saving Throw**: Will negates (object) | **Spell Resistance**: Yes (object)
 - **Mechanics**:
-  - This spell hides an object from location by divination (scrying) effects, such as the scrying spell or a crystal ball. Such an attempt automatically fails (if the divination is targeted on the object) or fails to perceive the object (if the divination is targeted on a nearby location, object, or person).
-  - Arcane Material Component: A piece of chameleon skin.
+  - **Effect**: Hides an object from divination (scrying) effects (e.g., *scrying*, *crystal ball*); scrying targeting the object automatically fails, and scrying targeting a nearby location, object, or creature fails to perceive the hidden object.
+  - **Arcane Material Component**: A piece of chameleon skin.
 
 ### Obscuring Mist
 - **Source**: *Player's Handbook*, p. 258
@@ -47,10 +47,9 @@
 - **Duration**: 1 min./level
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - A misty vapor arises around you. It is stationary once created. The vapor obscures all sight, including darkvision, beyond 5 feet.
-  - A creature 5 feet away has concealment (attacks have a 20% miss chance). Creatures farther away have total concealment (50% miss chance, and the attacker cannot use sight to locate the target).
-  - A moderate wind (11+ mph), such as from a gust of wind spell, disperses the fog in 4 rounds. A strong wind (21+ mph) disperses the fog in 1 round. A fireball, flame strike, or similar spell burns away the fog in the explosive or fiery spell’s area. A wall of fire burns away the fog in the area into which it deals damage.
-  - This spell does not function underwater.
+  - **Obscurement**: Stationary vapor obscures all sight (including darkvision) beyond `5 ft.`; creatures `5 ft.` away have concealment (`20%` miss chance), and creatures farther away have total concealment (`50%` miss chance, sight cannot locate target).
+  - **Dispersal**: Moderate wind (`11+ mph`, e.g., *gust of wind*) disperses the fog in 4 rounds; strong wind (`21+ mph`) disperses it in 1 round; *fireball*, *flame strike*, or similar spells burn it away in their area; *wall of fire* burns it away in the area into which it deals damage.
+  - **Restriction**: Does not function underwater.
 
 ### Obscuring Snow
 - **Source**: *Frostburn*, p. 103
@@ -166,9 +165,9 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: Will negates (object) | **Spell Resistance**: Yes (object)
 - **Mechanics**:
-  - You can open or close (your choice) a door, chest, box, window, bag, pouch, bottle, barrel, or other container. If anything resists this activity (such as a bar on a door or a lock on a chest), the spell fails. In addition, the spell can only open and close things weighing 30 pounds or less.
-  - Thus, doors, chests, and similar objects sized for enormous creatures may be beyond this spell’s ability to affect.
-  - Focus: A brass key.
+  - **Effect**: Opens or closes (caster's choice) a door, chest, box, window, bag, pouch, bottle, barrel, or other container weighing `30 lb.` or less.
+  - **Limitations**: Fails if anything resists the action (e.g., a bar on a door or a lock on a chest) or if the target exceeds `30 lb.` (such as doors/chests sized for enormous creatures).
+  - **Focus**: A brass key.
 
 ### Open Greater Chakra
 - **Source**: *Magic of Incarnum*, p. 103

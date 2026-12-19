@@ -112,12 +112,10 @@
 - **Duration**: 10 min./level
 - **Saving Throw**: None or Will negates (harmless) | **Spell Resistance**: No
 - **Mechanics**:
-  - or Yes (harmless) The recipient of this spell can find the shortest, most direct physical route to a specified destination, be it the way into or out of a locale. The locale can be outdoors, underground, or even inside a maze spell.
-  - Find the path works with respect to locations, not objects or creatures at a locale.
-  - Thus, the subject could not find the way to “a forest where a green dragon lives” or “a hoard of platinum pieces,” but it could find the exit to a labyrinth. The location must be on the same plane as you are at the time of casting.
-  - The spell enables the subject to sense the correct direction that will eventually lead it to its destination, indicating at appropriate times the exact path to follow or physical actions to take. For example, the spell enables the subject to sense trip wires or the proper word to bypass a glyph of warding. The spell ends when the destination is reached or the duration expires, whichever comes first. Find the path can be used to remove the subject and its companions from the effect of a maze spell in a single round.
-  - This divination is keyed to the recipient, not its companions, and its effect does not predict or allow for the actions of creatures (including guardians).
-  - Focus: A set of divination counters of the sort you favor—bones, ivory counters, sticks, carved runes, or the like
+  - **Effect**: Subject senses the shortest, most direct physical route to a specified destination (into or out of an outdoors, underground, or *maze* locale on the same plane as the caster at casting), including exact paths or physical actions needed (e.g., sensing trip wires or the word to bypass a *glyph of warding*).
+  - **Scope**: Works only for locations, not objects or creatures at a locale; keyed only to the recipient (not companions); does not predict or allow for creature/guardian actions.
+  - **Maze Exit & End**: Can remove the subject and its companions from a *maze* spell in `1` round; spell ends when the destination is reached or duration expires, whichever comes first.
+  - **Focus**: A set of divination counters (e.g., bones, ivory counters, sticks, carved runes).
 
 ### Find Traps
 - **Source**: *Player's Handbook*, p. 230
@@ -128,8 +126,8 @@
 - **Target**: You
 - **Duration**: 1 min./level
 - **Mechanics**:
-  - You gain intuitive insight into the workings of traps. You can use the Search skill to detect traps just as a rogue can. In addition, you gain an insight bonus equal to one-half your caster level (maximum +10) on Search checks made to find traps while the spell is in effect.
-  - Note that find traps grants no ability to disable the traps that you may find.
+  - **Effect**: Caster can use the Search skill to detect traps as a rogue can, and gains an insight bonus equal to `1/2` caster level (max `+10`) on Search checks to find traps.
+  - **Limit**: Grants no ability to disable traps found.
 
 ### Fine-Tuning
 - **Source**: *Song and Silence*, p. 90
@@ -166,8 +164,7 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: Fortitude partial | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You can slay any one living creature within range. The target is entitled to a Fortitude saving throw to survive the attack. If the save is successful, the creature instead takes 3d6 points of damage +1 point per caster level (maximum +25).
-  - The subject might die from damage even if it succeeds on its saving throw.
+  - **Effect**: Slays one living creature; successful Fortitude save reduces effect to `3d6 + 1/caster level` damage (max `+25`, which may still kill the subject).
 
 ### Fins to Feet
 - **Source**: *Spell Compendium*, p. 92
@@ -205,10 +202,10 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: Reflex half | **Spell Resistance**: Yes
 - **Mechanics**:
-  - A fireball spell is an explosion of flame that detonates with a low roar and deals 1d6 points of fire damage per caster level (maximum 10d6) to every creature within the area. Unattended objects also take this damage. The explosion creates almost no pressure.
-  - You point your finger and determine the range (distance and height) at which the fireball is to burst. A glowing, peasized bead streaks from the pointing digit and, unless it impacts upon a material body or solid barrier prior to attaining the prescribed range, blossoms into the fireball at that point. (An early impact results in an early detonation.) If you attempt to send the bead through a narrow passage, such as through an arrow slit, you must “hit” the opening with a ranged touch attack, or else the bead strikes the barrier and detonates prematurely.
-  - The fireball sets fire to combustibles and damages objects in the area. It can melt metals with low melting points, such as lead, gold, copper, silver, and bronze. If the damage caused to an interposing barrier shatters or breaks through it, the fireball may continue beyond the barrier if the area permits; otherwise it stops at the barrier just as any other spell effect does.
-  - Material Component: A tiny ball of bat guano and sulfur.
+  - **Damage**: Explosion of flame deals `1d6` fire damage per caster level (max `10d6`) to all creatures and unattended objects in the area (creates almost no pressure).
+  - **Delivery**: Glowing bead streaks to the chosen distance and height; hitting a material body or solid barrier early causes premature detonation. Sending the bead through a narrow opening (e.g., arrow slit) requires hitting the opening with a ranged touch attack.
+  - **Environment & Barriers**: Ignites combustibles, damages objects, and melts low-melting-point metals (lead, gold, copper, silver, bronze); if damage shatters or breaks through an interposing barrier, the fireball continues beyond it if area permits (otherwise stops at the barrier).
+  - **Material Component**: Tiny ball of bat guano and sulfur.
 
 ### Firebrand
 - **Source**: *Spell Compendium*, p. 93

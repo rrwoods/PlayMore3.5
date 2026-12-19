@@ -8,9 +8,9 @@
 - **Duration**: 1 hour/level (D)
 - **Saving Throw**: None; see text | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - You transform up to one willing creature per caster level into an animal of your choice; the spell has no effect on unwilling creatures. Use the alternate form special ability (Monster Manual, page 305) to determine each subject’s new abilities, rather than the polymorph subschool.
-  - The maximum Hit Dice of an assumed form is equal to the subject’s HD or your caster level, whichever is lower, to a maximum of 20 HD at 20th level.
-  - Recipients remain in the assumed form until the spell ends or until you dismiss it for all recipients. An individual recipient can resume its natural form as a full-round action. Doing so ends the spell only for that recipient.
+  - **Transformation**: Transforms up to `1` willing creature per caster level into an animal of the caster's choice (no effect on unwilling creatures); uses the *alternate form* special ability (Monster Manual, p. 305) rather than the polymorph subschool.
+  - **HD Cap**: Assumed form's max Hit Dice is `min(subject's HD, caster level)` (max `20 HD` at 20th level).
+  - **Duration & Dismissal**: Lasts until duration ends or caster dismisses for all recipients; an individual recipient can resume its natural form as a full-round action (ends spell only for that recipient).
 
 ### Animal Spirit
 - **Source**: *Magic of Incarnum*, p. 98
@@ -48,10 +48,8 @@
 - **Duration**: Concentration
 - **Saving Throw**: Will negates; see text | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Your swaying motions and music (or singing, or chanting) compel animals and magical beasts to do nothing but watch you.
-  - Only a creature with an Intelligence score of 1 or 2 can be fascinated by this spell. Roll 2d6 to determine the total number of HD worth of creatures that you fascinate. The closest targets are selected first until no more targets within range can be affected.
-  - For example, if Vadania affects 7 HD worth of animals and there are several 2 HD wolves within close range, only the three closest wolves are affected.
-  - A magical beast, a dire animal, or an an i mal trained to attack or guard is allowed a saving throw; an animal not trained to attack or guard is not.
+  - **Target Restriction & HD Limit**: Fascinates only animals or magical beasts with Intelligence `1` or `2`, up to `2d6` total HD; selects closest targets first until no more targets within range can be affected.
+  - **Saving Throw**: Magical beasts, dire animals, and animals trained to attack or guard receive a Will save; animals not trained to attack or guard receive no save.
 
 ### Animal Trick
 - **Source**: *Masters of the Wild*, p. 82
@@ -105,13 +103,11 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - This spell turns the bones or bodies of dead creatures into undead skeletons or zombies that follow your spoken commands. The undead can follow you, or they can remain in an area and attack any creature (or just a specific kind of creature) entering the place.
-    - They remain animated until they are destroyed. (A destroyed skeleton or zombie can’t be animated again.) Regardless of the kind of undead you create with this spell, you can’t create more HD of undead than twice your caster level with a single casting of animate dead. (The [desecrate](spells-dep-detectgh.md#desecrate) spell doubles this limit.) The undead you create remain under your control indefinitely.
-    - No matter how many times you use this spell, however, you can control only 4 HD worth of undead creatures per caster level.
-    - If you exceed this number, all the newly created creatures fall under your control, and any excess undead from previous castings become uncontrolled. (You choose which creatures are released.) If you are a cleric, any undead you might command by virtue of your power to command or rebuke undead do not count toward the limit.
-  - Skeletons: A skeleton can be created only from a mostly intact corpse or skeleton. The corpse must have bones, so creating a skeleton from a purple worm, for example, is not possible. If a skeleton is made from a corpse, the flesh falls off the bones.
-  - Zombies: A zombie can be created only from a mostly intact corpse. The corpse must be that of a creature with a true anatomy, so a dead gelatinous cube, for example, cannot be animated as a zombie.
-  - Material Component: You must place a black onyx gem worth at least 25 gp per Hit Die of the undead into the mouth or eye socket of each corpse you intend to animate. The magic of the spell turns these gems into worthless, burned-out shells.
+  - **Effect**: Animates dead bones or bodies into undead skeletons or zombies that follow the caster's spoken commands (can follow the caster or guard an area against all or specific creatures).
+  - **Per-Casting Limit**: Creates up to `2 × caster level` HD of undead per casting (doubled by [*desecrate*](spells-dep-detectgh.md#desecrate)); destroyed skeletons or zombies cannot be animated again.
+  - **Control Limit**: Max `4 × caster level` HD of undead controlled across all castings (undead commanded via cleric command/rebuke undead do not count); exceeding the limit keeps newly created undead under control and releases excess undead from previous castings (caster's choice).
+  - **Corpse Requirements**: Skeletons require a mostly intact corpse or skeleton with bones (flesh falls off); zombies require a mostly intact corpse with a true anatomy.
+  - **Material Component**: Black onyx gem worth at least `25 gp` per HD of undead placed in each corpse's mouth or eye socket (consumed into burned-out shells).
 
 ### Animate Dread Warrior
 - **Source**: *Unapproachable East*, p. 48
@@ -177,10 +173,9 @@
 - **Duration**: 1 round/level
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - You imbue inanimate objects with mobility and a semblance of life. Each such animated object then immediately attacks whomever or whatever you initially designate. An animated object can be of any nonmagical material—wood, metal, stone, fabric, leather, ceramic, glass, or the like You may animate one Small or smaller object (such as a chair) or an equivalent number of larger objects per caster level. A Medium object (such as a coat rack) counts as two Small or smaller objects, a Large object (such as a table) as four, a Huge object as eight, a Gargantuan object as sixteen, and a Colossal object as thirty-two. You can change the designated target or targets as a move action, as if directing an active spell.
-  - The Monster Manual has game statistics for animated objects.
-  - This spell cannot animate objects carried or worn by a creature.
-  - Animate objects can be made permanent with a permanency spell.
+  - **Target Limit & Size Equivalence**: Animates `1` Small or smaller nonmagical object per caster level (Medium = `2`, Large = `4`, Huge = `8`, Gargantuan = `16`, Colossal = `32`); cannot animate objects carried or worn by a creature.
+  - **Combat & Control**: Uses Monster Manual animated object statistics; immediately attacks designated targets (caster can redirect as a move action).
+  - **Permanency**: Can be made permanent with *permanency*.
 
 ### Animate Plants
 - **Source**: *Player's Handbook*, p. 199
@@ -192,10 +187,9 @@
 - **Duration**: 1 round/level or 1 hour/level; see text
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - You imbue inanimate plants with mobility and a semblance of life. Each animated plant then immediately attacks whomever or whatever you initially designate as though it were an animated object of the appropriate size category. You may animate one Large or smaller plant (such as a tree), or an equivalent number of larger plants, per three caster levels. A Huge plant counts as two Large or smaller plants, a Gargantuan plant as four, and a Colossal plant as eight. You can change the designated target or targets as a move action, as if directing an active spell.
-  - Use the statistics for animated objects found in the Monster Manual, except that plants smaller than Large don’t have hardness unless the DM rules otherwise for a given case.
-  - Animate plants cannot affect plant creatures (such as treants), nor does it affect nonliving vegetable material (such as a cotton tunic or hempen rope).
-  - Entangle: Alternatively, you may imbue all plants within range with a degree of mobility, which allows them to entwine around creatures in the area. This usage of the spell duplicates the effect of an entangle spell. Spell resistance does not keep creatures from being entangled. This effect lasts 1 hour per caster level.
+  - **Animate**: Animates `1` Large or smaller plant per `3` caster levels (Huge = `2`, Gargantuan = `4`, Colossal = `8`); cannot affect plant creatures (e.g., treants) or nonliving vegetable material (e.g., cotton tunic, hempen rope).
+  - **Combat & Control**: Uses Monster Manual animated object statistics (plants smaller than Large lack hardness unless DM rules otherwise); immediately attacks designated targets (caster can redirect as a move action).
+  - **Entangle (Alternate)**: Imbues all plants within range to entwine around creatures as *entangle* for `1 hour/level`; Spell Resistance does not prevent entanglement.
 
 ### Animate Rope
 - **Source**: *Player's Handbook*, p. 199
@@ -207,14 +201,11 @@
 - **Duration**: 1 round/level
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - You can animate a nonliving ropelike object, such as string, yarn, cord, line, rope, or even a cable. The maximum length assumes a rope with a 1-inch diameter. Reduce the maximum length by 50% for every additional inch of thickness, and increase it by 50% for each reduction of the rope’s diameter by half.
-  - The possible commands are “coil”
-  - (form a neat, coiled stack), “coil and knot,”
-  - “loop,” “loop and knot,” “tie and knot,” and the opposites of all of the above (“uncoil,” and so forth). You can give one command each round as a move action, as if directing an active spell.
-  - The rope can enwrap only a creature or an object within 1 foot of it—it does not snake outward—so it must be thrown near the intended target. Doing so requires a successful ranged touch attack roll (range increment 10 feet). A typical 1-inch-diameter hempen rope has 2 hit points, AC 10, and requires a DC 23 Strength check to burst it. The rope does not deal damage, but it can be used as a trip line or to cause a single opponent that fails a Reflex saving throw to become entangled. A creature capable of spellcasting that is bound by this spell must make a DC 15 Concentration check to cast a spell. An entangled creature can slip free with a DC 20 Escape Artist check.
-  - The rope itself and any knots tied in it are not magical.
-  - This spell grants a +2 bonus on any Use Rope checks you make when using the transmuted rope.
-  - The spell cannot animate objects carried or worn by a creature.
+  - **Target & Length**: Animates one nonliving ropelike object (not carried or worn by a creature) up to `50 ft. + 5 ft./level` (assumes `1-inch` diameter; `-50%` max length per additional inch of thickness; `+50%` per halving of diameter).
+  - **Commands**: `1` command per round as a move action: "coil", "coil and knot", "loop", "loop and knot", "tie and knot", or their opposites ("uncoil", etc.).
+  - **Enwrap & Trip**: Enwraps only a creature or object within `1 ft.` (must be thrown near target with a ranged touch attack, `10-ft.` range increment); deals no damage, but can act as a trip line or entangle a single opponent on a failed Reflex save.
+  - **Escape & Stats**: Typical `1-inch` hempen rope has `2 hp`, `AC 10`, burst DC `23` (Strength); entangled creature slips free with DC `20` Escape Artist check; bound spellcaster requires DC `15` Concentration check to cast. Rope and knots are nonmagical.
+  - **Skill Bonus**: Grants `+2` bonus on Use Rope checks made by the caster when using the transmuted rope.
 
 ### Animate Siege Weapon
 - **Source**: *Heroes of Battle*, p. 125

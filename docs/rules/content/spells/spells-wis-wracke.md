@@ -8,37 +8,23 @@
 - **Duration**: See text
 - **Saving Throw**: See text | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Wish is the mightiest spell a wizard or sorcerer can cast. By simply speaking aloud, you can alter reality to better suit you.
-  - Even wish, however, has its limits.
-  - A wish can produce any one of the following effects.
-  - * Duplicate any wizard or sorcerer spell
-  - of 8th level or lower, provided the spell is not of a school prohibited to you.
-  - * Duplicate any other spell of 6th level or
-  - lower, provided the spell is not of a school prohibited to you.
-  - * Duplicate any wizard or sorcerer spell
-  - of 7th level or lower even if it’s of a prohibited school.
-  - * Duplicate any other spell of 5th level or
-  - lower even if it’s of a prohibited school.
-  - * Undo the harmful effects of many
-  - other spells, such as geas/quest or insanity.
-  - * Create a nonmagical item of up to
-  - 25,000 gp in value.
-  - * Create a magic item, or add to the pow-
-  - ers of an existing magic item.
-  - * Grant a creature a +1 inherent bonus to
-  - an ability score. Two to five wish spells cast in immediate succession can grant a creature a +2 to +5 inherent bonus to an ability score (two wishes for a +2 inherent bonus, three for a +3 inherent bonus, and so on). Inherent bonuses are instantaneous, so they cannot be dispelled. Note: An inherent bonus may not exceed +5 for a single ability score, and inherent bonuses to a particular ability score do not stack, so only the best one applies.
-  - * Remove injuries and afflictions. A sin-
-  - gle wish can aid one creature per caster level, and all subjects are cured of the same kind of affliction. For example, you could heal all the damage you and your companions have taken, or remove all poison effects from everyone in the party, but not do both with the same wish. A wish can never restore the experience point loss from casting a spell or the level or Constitution loss from being raised from the dead.
-  - * Revive the dead. A wish can bring a
-  - dead creature back to life by duplicating a resurrection spell. A wish can revive a dead creature whose body has been destroyed, but the task takes two wishes, one to recreate the body and another to infuse the body with life again. A wish cannot prevent a character who was brought back to life from losing an experience level.
-  - * Transport travelers. A wish can lift one
-  - creature per caster level from anywhere on any plane and place those creatures anywhere else on any plane regardless of local conditions. An unwilling target gets a Will save to negate the effect, and spell resistance (if any) applies.
-  - * Undo misfortune. A wish can undo a
-  - single recent event. The wish forces a reroll of any roll made within the last round (including your last turn). Reality reshapes itself to accommodate the new result. For example, a wish could undo an opponent’s successful save, a foe’s successful critical hit (either the attack roll or the critical roll), a friend’s failed save, and so on. The reroll, however, may be as bad as or worse than the original roll. An unwilling target gets a Will save to negate the effect, and spell resistance (if any) applies.
-  - You may try to use a wish to produce greater effects than these, but doing so is dangerous. Such a wish gives the DM the opportunity to fulfill your request without fulfilling it completely. (The wish may pervert your intent into a literal but undesirable fulfillment or only a partial fulfillment.) For example, wishing for a staff of the magi might get you instantly transported to the presence of the staff’s current owner. Wishing to be immortal could get you imprisoned in a hidden ex-tradimensional space (as by an imprisonment spell), where you could “live” indefinitely.
-  - Duplicated spells allow saves and spell resistance as normal (but save DCs are for 9th-level spells).
-  - Material Component: When a wish duplicates a spell with a material component that costs more than 10,000 gp, you must provide that component.
-  - XP Cost: The minimum XP cost for casting wish is 5,000 XP. When a wish duplicates a spell that has an XP cost, you must pay 5,000 XP or that cost, whichever is more. When a wish creates or improves a magic item, you must pay twice the normal XP cost for crafting or improving the item, plus an additional 5,000 XP.
+  - **Standard Uses**:
+    - Duplicate any sorcerer/wizard spell of `8th` level or lower (not from a prohibited school).
+    - Duplicate any other spell of `6th` level or lower (not from a prohibited school).
+    - Duplicate any sorcerer/wizard spell of `7th` level or lower (even from a prohibited school).
+    - Duplicate any other spell of `5th` level or lower (even from a prohibited school).
+    - Undo harmful effects of many spells (e.g., *geas/quest*, *insanity*).
+    - Create a nonmagical item worth up to `25,000 gp`.
+    - Create a magic item or add to an existing magic item's powers.
+    - Grant a `+1` inherent bonus to an ability score (`2–5` *wish* spells cast in immediate succession grant `+2` to `+5`; instantaneous and cannot be dispelled; max `+5` per score, inherent bonuses do not stack).
+    - Remove injuries/afflictions from `1` creature per caster level (same affliction type for all subjects; never restores spellcasting XP loss or death-related level/Con loss).
+    - Revive the dead by duplicating *resurrection* (requires `2` wishes if the body was destroyed: one to recreate the body, one to restore life; cannot prevent level loss).
+    - Transport `1` creature per caster level from anywhere on any plane to anywhere on any plane regardless of local conditions (unwilling targets get Will save and SR).
+    - Undo misfortune by forcing a reroll of any single roll made within the last round (reroll may be worse; unwilling targets get Will save and SR).
+  - **Greater Effects**: Requests beyond the standard list risk DM perversion into literal, undesirable, or partial fulfillment.
+  - **Saves & SR**: Duplicated spells allow normal saves and SR, using `9th`-level spell save DCs.
+  - **Material Component**: Must provide any material component costing more than `10,000 gp` for a duplicated spell.
+  - **XP Cost**: Minimum `5,000 XP` (or duplicated spell's XP cost, if higher); creating/improving a magic item costs `2 × normal crafting/improving XP cost + 5,000 XP`.
 
 ### Wither
 - **Source**: *Sandstorm*, p. 128
@@ -132,7 +118,8 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: Will negates (object) | **Spell Resistance**: Yes (object)
 - **Mechanics**:
-  - Wood shape enables you to form one existing piece of wood into any shape that suits your purpose. For example, you can make a wooden weapon, fashion a special trapdoor, or sculpt a crude idol. This spell also permits you to reshape a wood door to make an exit where one didn’t exist or to seal a door shut. While it is possible to make crude coffers, doors, and so forth, fine detail isn’t possible. There is a 30% chance that any shape that includes moving parts simply doesn’t work.
+  - **Effect**: Reshapes an existing piece of wood into any desired form (e.g., wooden weapon, trapdoor, idol, or reshaping/sealing a wooden door).
+  - **Limitations**: Fine detail is not possible; any shape with moving parts has a `30%` chance of failing to work.
 
 ### Woodwisp Arrow
 - **Source**: *Champions of Ruin*, p. 37
@@ -198,14 +185,13 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: None or Will negates; see text | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Any nonchaotic creature within the area who hears the word of chaos suffers the following ill effects.
-  - The effects are cumulative and concurrent. No saving throw is allowed against these effects.
-  - Deafened: The creature is deafened for 1d4 rounds.
-  - Stunned: The creature is stunned for 1 round.
-  - Confused: The creature is confused, as by the confusion spell, for 1d10 minutes. This is a mind-affecting enchantment effect.
-  - Killed: Living creatures die. Undead creatures are destroyed.
-  - HD Effect Equal to caster level Deafened Up to caster level –1 Stunned, deafened Confused, stunned, Up to caster level –5 deafened Killed, confused, Up to caster level –10 stunned, deafened Furthermore, if you are on your home plane when you cast this spell, non-chaotic extraplanar creatures within the area are instantly banished back to their home planes. Creatures so banished cannot return for at least 24 hours. This effect takes place regardless of whether the creatures hear the word of chaos. The banishment effect allows a Will save (at a –4 penalty) to negate.
-  - Creatures whose HD exceed your caster level are unaffected by word of chaos.
+  - **Target Limit**: Affects nonchaotic creatures in the area (creatures with `HD > caster level` are unaffected).
+  - **Cumulative Effects (No Save, Hearing Required)**:
+    - `HD = caster level`: Deafened (`1d4` rounds).
+    - `HD <= caster level - 1`: Stunned (`1` round) + deafened.
+    - `HD <= caster level - 5`: *Confused* (mind-affecting enchantment, `1d10` minutes) + stunned + deafened.
+    - `HD <= caster level - 10`: Killed (living die, undead destroyed) + *confused* + stunned + deafened.
+  - **Banishment**: If cast on the caster's home plane, nonchaotic extraplanar creatures in the area (`HD <= caster level`, whether or not they hear it) are banished to their home planes for at least `24 hours` (Will `-4` negates).
 
 ### Word of Genesis
 - **Source**: *Tome of Magic*, p. 262
@@ -230,10 +216,11 @@
 - **Casting Time**: 1 standard action | **Range**: Unlimited
 - **Target**: You and touched objects or other willing creatures
 - **Duration**: Instantaneous
-- **Saving Throw**: None or Will negates (harmless, object) | **Spell Resistance**: No
+- **Saving Throw**: None or Will negates (harmless, object) | **Spell Resistance**: No or Yes (harmless, object)
 - **Mechanics**:
-  - or Yes (harmless, object) Word of recall teleports you instantly back to your sanctuary when the word is uttered. You must designate the sanctuary when you prepare the spell, and it must be a very familiar place. The actual point of arrival is a designated area no larger than 10 feet by 10 feet. You can be transported any distance within a plane but cannot travel between planes. You can transport, in addition to yourself, any objects you carry, as long as their weight doesn’t exceed your maximum load. You may also bring one additional willing Medium or smaller creature (carrying gear or objects up to its maximum load) or its equivalent per three caster levels. A Large creature counts as two Medium creatures, a Huge creature counts as two Large creatures, and so forth. All creatures to be transported must be in contact with one another, and at least one of those creatures must be in contact with you. Exceeding this limit causes the spell to fail.
-  - An unwilling creature can’t be teleported by word of recall. Likewise, a creature’s Will save (or spell resistance) pre-vents items in its possession from being teleported. Unattended, nonmagical objects receive no saving throw.
+  - **Sanctuary & Range**: Instantly teleports the caster to a very familiar sanctuary (designated at spell preparation; arrival area `<= 10 ft. × 10 ft.`) across any distance on the same plane (no interplanar travel).
+  - **Capacity**: Transports objects up to the caster's maximum load plus `1` additional willing Medium or smaller creature (with gear up to its max load) per `3` caster levels (Large = `2` Medium, Huge = `2` Large, etc.); all transported creatures must be in contact with each other, with at least one touching the caster (exceeding this limit causes the spell to fail).
+  - **Unwilling Targets & Saves**: Unwilling creatures cannot be teleported; a creature's Will save or SR prevents items in its possession from being teleported, while unattended nonmagical objects get no save.
 
 ### Words of the Kami
 - **Source**: *Oriental Adventures*, p. 120

@@ -23,12 +23,9 @@
 - **Duration**: 1 min./level
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You turn three normal-sized centipedes, two normal-sized spiders, or a single normal-sized scorpion into larger forms.
-  - Only one type of vermin can be transmuted (so a single casting cannot affect both a centipede and a spider), and all must be grown to the same size. The size to which the vermin can be grown depends on your level; see the table below.
-  - The Monster Manual has game statistics for centipedes, spiders, and scorpions, as well as other kinds of vermin.
-  - Any giant vermin created by this spell do not attempt to harm you, but your control of such creatures is limited to simple commands (“Attack,” “Defend,” “Stop,” and so forth). Orders to attack a certain creature when it appears or guard against a particular occurrence are too complex for the vermin to understand. Unless commanded to do otherwise, the giant vermin attack whoever or whatever is near them.
-  - The DM can extend this spell’s effects to other kinds of insects, arachnids, or other vermin, such as ants, bees, beetles, praying mantises, and wasps, if he so chooses.
-  - Caster Level Vermin Size 9th or lower Medium 10th–13th Large 14th–17th Huge 18th–19th Gargantuan 20th or higher Colossal
+  - **Targets**: Enlarges `3` normal centipedes, `2` normal spiders, or `1` normal scorpion (one type only per casting, all grown to the same size; DM may allow other vermin such as ants, bees, beetles, praying mantises, or wasps).
+  - **Size by Caster Level**: `9th or lower` Medium; `10th–13th` Large; `14th–17th` Huge; `18th–19th` Gargantuan; `20th+` Colossal (*Monster Manual* statistics).
+  - **Control**: Will not harm the caster, but obeys only simple commands ("Attack," "Defend," "Stop"); without commands, attacks whatever is nearby.
 
 ### Girallon's Blessing
 - **Source**: *Spell Compendium*, p. 106
@@ -131,7 +128,8 @@
 - **Target**: You
 - **Duration**: 10 min./level (D)
 - **Mechanics**:
-  - Your speech becomes fluent and more believable. You gain a +30 bonus on Bluff checks made to convince another of the truth of your words. (This bonus doesn’t apply to other uses of the Bluff skill, such as feinting in combat, creating a diversion to hide, or communicating a hidden message via innuendo.) If a magical effect is used against you that would detect your lies or force you to speak the truth (such as discern lies or zone of truth), the user of the effect must succeed on a caster level check (1d20 + caster level) against a DC of 15 + your caster level to succeed. Failure means the effect does not detect your lies or force you to speak only the truth.
+  - **Skill Bonus**: Grants a `+30` bonus on Bluff checks made to convince others of the truth of the caster's words (does not apply to feinting, creating a diversion to hide, or innuendo).
+  - **Lie Detection**: Magical effects that detect lies or compel truth (e.g., *discern lies*, *zone of truth*) fail unless the user succeeds on a caster level check (`1d20 + CL`) against `DC 15 + caster's CL`.
 
 ### Glimpse of Eternity
 - **Source**: *Faiths of Eberron*, p. 151
@@ -181,9 +179,9 @@
 - **Duration**: 1 round/level
 - **Saving Throw**: Will negates (blinding only) | **Spell Resistance**: No
 - **Mechanics**:
-  - A cloud of golden particles covers everyone and everything in the area, causing creatures to become blinded and visibly outlining invisible things for the duration of the spell. All within the area are covered by the dust, which cannot be removed and continues to sparkle until it fades.
-  - Any creature covered by the dust takes a –40 penalty on Hide checks.
-  - Material Component: Ground mica.
+  - **Effect**: Coats everyone and everything in the area with golden particles that cannot be removed until the spell ends, blinding creatures (Will negates) and visibly outlining invisible things.
+  - **Stealth Penalty**: Covered creatures take a `-40` penalty on Hide checks.
+  - **Material Component**: Ground mica.
 
 ### Globe of Invulnerability
 - **Source**: *Player's Handbook*, p. 236
@@ -202,13 +200,11 @@
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - An immobile, faintly shimmering magical sphere surrounds you and excludes all spell effects of 3rd level or lower. The area or effect of any such spells does not include the area of the lesser globe of invulnerability. Such spells fail to affect any target located within the globe. Excluded effects include spell-like abilities and spells or spell-like effects from items.
-  - However, any type of spell can be cast through or out of the magical globe.
-  - Spells of 4th level and higher are not affected by the globe, nor are spells already in effect when the globe is cast.
-  - The globe can be brought down by a targeted dispel magic spell, but not by an area dispel magic. You can leave and return to the globe without penalty.
-  - Note that spell effects are not disrupted unless their effects enter the globe, and even then they are merely suppressed, not dispelled. For example, creatures inside the globe would still see a mirror image created by a caster outside the globe. If that caster then entered the globe, the images would wink out, to reappear when the caster exited the globe. Likewise, a caster standing in the area of a light spell would still receive sufficient illumination for vision, even though that part of the light spell’s area that lies within the globe would not be luminous.
-  - If a given spell has more than one level depending on which character class is casting it, use the level appropriate to the caster to determine whether lesser globe of invulnerability stops it.
-  - Material Component: A glass or crystal bead that shatters at the expiration of the spell.
+  - **Exclusion**: Immobile spherical emanation excludes all spell effects of `3rd` level or lower (including spell-like abilities and item-based spells/SLAs); their areas/effects cannot include the globe and fail to affect targets inside.
+  - **Casting & Existing Effects**: Spells of any level may be cast through or out of the globe; `4th`-level and higher spells and spells already in effect when the globe is cast are unaffected.
+  - **Suppression & Dispelling**: Entering effects are suppressed rather than dispelled (e.g., *mirror image* winks out inside and reappears upon exiting; *light* fails to illuminate inside the globe while still illuminating outside). Caster may leave and return without penalty; brought down by targeted *dispel magic*, not area *dispel magic*.
+  - **Multi-Class Spell Level**: Uses the casting class's spell level to determine whether an incoming spell is stopped.
+  - **Material Component**: A glass or crystal bead that shatters when the spell expires.
 
 ### Glorious Master of the Elements
 - **Source**: *Dragon Magic*, p. 67

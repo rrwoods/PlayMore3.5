@@ -8,10 +8,10 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - You convert material of one sort into a product that is of the same material. Thus, you can fabricate a wooden bridge from a clump of trees, a rope from a patch of hemp, clothes from flax or wool, and so forth. Creatures or magic items cannot be created or transmuted by the fabricate spell. The quality of items made by this spell is commensurate with the quality of material used as the basis for the new fabrication. If you work with a mineral, the target is reduced to 1 cubic foot per level instead of 10 cubic feet.
-  - You must make an appropriate Craft check to fabricate articles requiring a high degree of craftsmanship (jewelry, swords, glass, crystal, and the like).
-  - Casting requires 1 round per 10 cubic feet (or 1 cubic foot) of material to be affected by the spell.
-  - Material Component: The original material, which costs the same amount as the raw materials required to craft the item to be created.
+  - **Effect**: Converts raw material into a finished product of the same material (quality matches the raw material); cannot create or transmute creatures or magic items.
+  - **Volume & Casting Time**: Up to `10 cu. ft./level` (`1 cu. ft./level` for minerals); casting time is `1 round` per `10 cu. ft.` (or `1 cu. ft.` for minerals) affected.
+  - **Craft Check**: Requires an appropriate Craft check for items requiring high craftsmanship (e.g., jewelry, swords, glass, crystal).
+  - **Material Component**: Raw material equal in cost to the raw materials required to craft the item.
 
 ### Faerie Fire
 - **Source**: *Player's Handbook*, p. 229
@@ -23,7 +23,8 @@
 - **Duration**: 1 min./level (D)
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
-  - A pale glow surrounds and outlines the subjects. Outlined subjects shed light as candles. Outlined creatures do not benefit from the concealment normally provided by darkness (though a 2nd-level or higher magical darkness effect functions normally), blur, displacement, invisibility, or similar effects. The light is too dim to have any special effect on undead or dark-dwelling creatures vulnerable to light. The faerie fire can be blue, green, or violet, according to your choice at the time of casting. The faerie fire does not cause any harm to the objects or creatures thus outlined.
+  - **Effect**: Outlines subjects in blue, green, or violet light (caster's choice at casting) shedding light as candles; causes no harm and is too dim to affect creatures vulnerable to light.
+  - **Concealment Negation**: Outlined creatures lose concealment from darkness (though 2nd-level+ magical darkness functions normally), *blur*, *displacement*, *invisibility*, or similar effects.
 
 ### Faerinaal's Hymn
 - **Source**: *Book of Exalted Deeds*, p. 99
@@ -107,9 +108,8 @@
 - **Target**: You
 - **Duration**: 1 hour/level or until discharged; see text
 - **Mechanics**:
-  - You harness the power of unlife to grant yourself a limited ability to avoid death.
-  - While this spell is in effect, you gain temporary hit points equal to 1d10 +1 per caster level (maximum +10).
-  - Material Component: A small amount of alcohol or distilled spirits, which you use to trace certain sigils on your body during casting. These sigils cannot be seen once the alcohol or spirits evaporate.
+  - **Effect**: Caster gains `1d10 + 1/CL` (max `+10`) temporary hit points.
+  - **Material Component**: A small amount of alcohol or distilled spirits used to trace sigils on the caster's body during casting (invisible once evaporated).
 
 ### False Peacebond
 - **Source**: *Cityscape*, p. 66
@@ -146,8 +146,8 @@
 - **Duration**: 1 hour/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - Any divination (scrying) spell used to view anything within the area of this spell instead receives a false image (as the major image spell), as defined by you at the time of casting. As long as the duration lasts, you can concentrate to change the image as desired. While you aren’t concentrating, the image remains static.
-  - Arcane Material Component: The ground dust of a piece of jade worth at least 250 gp, which is sprinkled into the air when the spell is cast.
+  - **Effect**: Any divination (scrying) spell viewing anything in the area instead receives a false image (as *major image*) defined at casting; caster may concentrate to alter the image (remains static when not concentrating).
+  - **Arcane Material Component**: Ground dust of a piece of jade worth at least 250 gp, sprinkled into the air.
 
 ### Familial Geas
 - **Source**: *Heroes of Horror*, p. 129

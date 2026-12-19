@@ -74,8 +74,8 @@
 - **Duration**: 1 min./level
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - You summon a number of swarms of locusts (one per three levels, to a maximum of six swarms at 18th level). The swarms must be summoned so that each one is adjacent to at least one other swarm (that is, the swarms must fill one contiguous area). You may summon the locust swarms so that they share the area of other creatures. Each swarm attacks any creatures occupying its area. The swarms are stationary after being summoned, and won’t pursue creatures that flee.
-  - See the Monster Manual for details on locust swarms.
+  - **Summoning**: Summons 1 locust swarm (*MM*) per 3 caster levels (max 6 swarms at 18th level), placed so each swarm is adjacent to at least one other swarm (contiguous area; may share spaces with other creatures).
+  - **Behavior**: Swarms are stationary after summoning, attack any creatures occupying their area, and do not pursue fleeing creatures.
 
 ### Insidious Insight
 - **Source**: *Races of Eberron*, p. 187

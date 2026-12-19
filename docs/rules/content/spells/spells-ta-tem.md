@@ -104,9 +104,9 @@
 - **Duration**: 1 round/level
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - This spell afflicts the subject with uncontrollable laughter. It collapses into gales of manic laughter, falling prone. The subject can take no actions while laughing, but is not considered helpless. After the spell ends, it can act normally.
-  - A creature with an Intelligence score of 2 or lower is not affected. A creature whose type (such as humanoid or dragon) is different from the caster’s receives a +4 bonus on its saving throw, because humor doesn’t “translate” well.
-  - Material Component: Tiny tarts that are thrown at the target and a feather that is waved in the air.
+  - **Effect**: Subject collapses prone in uncontrollable laughter and can take no actions (not considered helpless); acts normally once the spell ends.
+  - **Exclusions & Save Bonus**: Creatures with Intelligence `2` or lower are unaffected; a creature whose type differs from the caster's gains a `+4` bonus on its Will save.
+  - **Material Component**: Tiny tarts thrown at the target and a feather waved in the air.
 
 ### Taunt Dragon
 - **Source**: *Dragonmarked*, p. 154
@@ -130,16 +130,11 @@
 - **Duration**: Concentration (up to 1 round/ level) or instantaneous; see text
 - **Saving Throw**: Will negates (object) or None; see text | **Spell Resistance**: Yes (object); see text
 - **Mechanics**:
-  - Target or Targets: See text
-  - You move objects or creatures by concentrating on them. Depending on the version selected, the spell can provide a gentle, sustained force, perform a variety of combat maneuvers, or exert a single short, violent thrust.
-  - Sustained Force: A sustained force moves an object weighing no more than 25 pounds per caster level (maximum 375 pounds at 15th level) up to 20 feet per round. A creature can negate the effect on an object it possesses with a successful Will save or with spell resistance.
-  - This version of the spell can last 1 round per caster level, but it ends if you cease concentration. The weight can be moved vertically, horizontally, or in both directions. An object cannot be moved beyond your range. The spell ends if the object is forced beyond the range. If you cease concentration for any reason, the object falls or stops.
-  - An object can be telekinetically manipulated as if with one hand. For example, a lever or rope can be pulled, a key can be turned, an object rotated, and so on, if the force required is within the weight limitation. You might even be able to untie simple knots, though delicate activities such as these require Intelligence checks against a DC set by the DM.
-  - Combat Maneuver: Alternatively, once per round, you can use telekinesis to perform a bull rush, disarm, grapple (including pin), or trip. Resolve these attempts as normal, except that they don’t provoke attacks of opportunity, you use your caster level in place of your base attack bonus (for disarm and grapple), you use your Intelligence modifier (if a wizard) or Charisma modifier (if a sorcerer) in place of your Strength or Dexterity modifier, and a failed attempt doesn’t allow a reactive attempt by the target (such as for disarm or trip). No save is allowed against these attempts, but spell resistance applies normally. This version of the spell can last 1 round per caster level, but it ends if you cease concentration.
-  - Violent Thrust: Alternatively, the spell energy can be spent in a single round. You can hurl one object or creature per caster level (maximum 15) that are within range and all within 10 feet of each other toward any target within 10 feet per level of all the objects. You can hurl up to a total weight of 25 pounds per caster level (maximum 375 pounds at 15th level).
-  - You must succeed on attack rolls (one per creature or object thrown) to hit the target with the items, using your base attack bonus + your Intelligence modifier (if a wizard) or Charisma modifier (if a sorcerer). Weapons cause standard damage (with no Strength bonus; note that arrows or bolts deal damage as daggers of their size when used in this manner).
-  - Other objects cause damage ranging from 1 point per 25 pounds (for less dangerous objects such as a barrel) to 1d6 points of damage per 25 pounds (for hard, dense objects such as a boulder).
-  - Creatures who fall within the weight capacity of the spell can be hurled, but they are allowed Will saves (and spell resistance) to negate the effect, as are those whose held possessions are targeted by the spell. If a telekinesed creature is hurled against a solid surface, it takes damage as if it had fallen 10 feet (1d6 points).
+  - **Target or Targets**: See text.
+  - **Sustained Force**: Moves one object (`<= 25 lb./caster level`, max `375 lb.` at 15th level) up to `20 ft./round` horizontally, vertically, or both while concentrating (up to `1 round/caster level`); ends if concentration ceases (object falls/stops) or object exceeds range. Possessed objects allow a Will save and SR to negate.
+  - **Manipulation**: Can manipulate an object as if with one hand within the weight limit (pull lever/rope, turn key, rotate object); delicate tasks (e.g., untying knots) require Intelligence checks against a DM-set DC.
+  - **Combat Maneuver**: Once per round while concentrating (up to `1 round/caster level`), performs a bull rush, disarm, grapple (including pin), or trip without provoking AoOs or allowing reactive attempts on failure; uses caster level in place of BAB (for disarm/grapple) and Int modifier (wizard) or Cha modifier (sorcerer) in place of Str/Dex modifier (no save, SR applies).
+  - **Violent Thrust**: Instantaneously hurls up to `1` object/creature per caster level (max `15`, total weight `<= 25 lb./caster level`, max `375 lb.`) within range and within `10 ft.` of each other at any target within `10 ft./caster level` of the objects. Requires separate attack rolls (`BAB + Int/Cha modifier`); weapons deal standard damage (no Str bonus; arrows/bolts deal dagger damage for their size), and other objects deal `1` damage per `25 lb.` (soft/less dangerous) to `1d6` damage per `25 lb.` (hard/dense). Creatures within weight limit and held possessions allow Will saves and SR to negate; hurled creatures hitting a solid surface take `1d6` falling damage.
 
 ### Telepathic Aura
 - **Source**: *Spell Compendium*, p. 219
@@ -199,25 +194,18 @@
 - **Casting Time**: 1 standard action | **Range**: Personal and touch
 - **Target**: You and touched objects or other touched willing creatures
 - **Duration**: Instantaneous
-- **Saving Throw**: None and Will negates (object) | **Spell Resistance**: No
+- **Saving Throw**: None and Will negates (object) | **Spell Resistance**: No and Yes (object)
 - **Mechanics**:
-  - and Yes (object) This spell instantly transports you to a designated destination, which may be as distant as 100 miles per caster level. Interplanar travel is not possible. You can bring along objects as long as their weight doesn’t exceed your maximum load. You may also bring one additional willing Medium or smaller creature (carrying gear or objects up to its maximum load) or its equivalent (see below) per three caster levels. A Large creature counts as two Medium creatures, a Huge creature counts as two Large creatures, and so forth. All creatures to be transported must be in contact with one another, and at least one of those creatures must be in contact with you. As with all spells where the range is personal and the target is you, you need not make a saving throw, nor is spell resistance applicable to you. Only objects held or in use (attended) by another person receive saving throws and spell resistance.
-  - You must have some clear idea of the location and layout of the destination.
-  - You can’t simply teleport to the warlord’s tent if you don’t know where that tent is, what it looks like, or what’s in it. The clearer your mental image, the more likely the teleportation works. Areas of strong physical or magical energy may make teleportation more hazardous or even impossible.
-  - To see how well the teleportation works, roll d% and consult the Teleport table. Refer to the following information for definitions of the terms on the table.
-  - Familiarity: “Very familiar” is a place where you have been very often and where you feel at home. “Studied carefully” is a place you know well, either because you can currently see it, you’ve been there often, or you have used other means (such as scrying) to study the place for at least one hour. “Seen casually” is a place that you have seen more than once but with which you are not very familiar.
-  - “Viewed once” is a place that you have seen once, possibly using magic.
-  - “False destination” is a place that does not truly exist, such as if you scryed on an enemy’s sanctum but instead viewed a false vision, or if you are teleporting to an otherwise familiar location that no long-er exists as such or has been so completely altered as to no longer be familiar to you (for instance, a home that has burned to the ground). When traveling to a false destination, roll 1d20+80 to obtain results on the table, rather than rolling d%, since there is no real destination for you to hope to arrive at or even be off target from.
-  - On Target: You appear where you want to be.
-  - Off Target: You appear safely a random distance away from the destination in a random direction. Distance off target is 1d10×1d10% of the distance that was to be traveled. For example, if you tried to travel 120 miles, landed off target, and rolled 5 and 3 on the two d10s, then you would be 15% off target. That’s 18 miles, in this case.
-  - The DM determines the direction off target randomly, such as by rolling 1d8 and designating 1 as north, 2 as northeast, and so forth. If you were teleporting to a coastal city and wound up 18 miles out at sea, you could be in trouble.
-  - Similar Area: You wind up in an area that’s visually or thematically similar to
-  - On Off Similar Familiarity Target Target Area Mishap Very familiar 01–97 98–99 100 —
-  - Studied carefully 01–94 95–97 98–99 100 Seen casually 01–88 89–94 95–98 99–100 Viewed once 01–76 77–88 89–96 97–100 False destination (1d20+80) —
-  - —
-  - 81–92 93–100 the target area. A wizard heading for her home laboratory might wind up in another wizard’s laboratory or in an alchemy supply shop that has many of the same tools and implements as in her laboratory.
-  - Generally, you appear in the closest similar place within range. If the DM determines no such area exists within the spell’s range, the spell simply fails instead.
-  - Mishap: You and anyone else teleporting with you have gotten “scrambled.” You each take 1d10 points of damage, and you reroll on the chart to see where you wind up. For these rerolls, roll 1d20+80. Each time “Mishap” comes up, the characters take more damage and must reroll.
+  - **Range & Capacity**: Instantly transports the caster (plus objects up to caster's maximum load) and `1` additional willing Medium or smaller creature (with gear up to its max load) per `3` caster levels (Large = `2` Medium, Huge = `2` Large, etc.) up to `100 miles/caster level` on the same plane (no interplanar travel); all transported creatures must be in contact with each other, with at least one touching the caster, and only attended objects held/used by others get saves/SR.
+  - **Destination**: Requires a clear mental image of the destination's location and layout; strong physical or magical energy may make teleportation hazardous or impossible.
+  - **Familiarity**: *Very familiar* (visited often, feels like home); *Studied carefully* (currently visible, visited often, or studied >= 1 hour via scrying); *Seen casually* (seen more than once); *Viewed once* (seen once, e.g., via magic); *False destination* (does not exist or altered beyond recognition; roll `1d20+80` instead of `d%`).
+  - **Accuracy Table (`d%`)**:
+    - *Very familiar*: `01–97` On Target, `98–99` Off Target, `100` Similar Area, `—` Mishap.
+    - *Studied carefully*: `01–94` On Target, `95–97` Off Target, `98–99` Similar Area, `100` Mishap.
+    - *Seen casually*: `01–88` On Target, `89–94` Off Target, `95–98` Similar Area, `99–100` Mishap.
+    - *Viewed once*: `01–76` On Target, `77–88` Off Target, `89–96` Similar Area, `97–100` Mishap.
+    - *False destination* (`1d20+80`): `81–92` Similar Area, `93–100` Mishap.
+  - **Outcomes**: *On Target* arrives at intended spot; *Off Target* arrives `1d10 × 1d10%` of intended distance away in a random direction (e.g., `1d8`); *Similar Area* arrives at the closest visually/thematically similar place within range (spell fails if none exists); *Mishap* deals `1d10` damage to each traveler and forces a reroll on `1d20+80` (repeats until non-Mishap).
 
 ### Teleportation Circle
 - **Source**: *Player's Handbook*, p. 293
@@ -229,18 +217,17 @@
 - **Duration**: 10 min./level (D)
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You create a circle on the floor or other horizontal surface that teleports, as greater teleport, any creature who stands on it to a designated spot. Once you designate the destination for the circle, you can’t change it. The spell fails if you attempt to set the circle to teleport creatures into a solid object, to a place with which you are not familiar and have no clear description, or to another plane.
-  - The circle itself is subtle and nearly impossible to notice. If you intend to keep creatures from activating it accidentally, you need to mark the circle in some way, such as by placing it on a raised platform.
-  - Teleportation circle can be made permanent with a permanency spell. A permanent teleportation circle that is disabled becomes inactive for 10 minutes, then can be triggered again as normal.
-  - Note: Magic traps such as teleportation circle are hard to detect and disable. A rogue (only) can use the Search skill to find the circle and Disable Device to thwart it. The DC in each case is 25 + spell level, or 34 in the case of teleportation circle.
-  - Material Component: Amber dust to cover the area of the circle (cost 1,000 gp).
+  - **Effect**: Creates a `5-ft.`-radius circle on a horizontal surface that teleports any creature standing on it (as *greater teleport*) to a fixed destination set at casting (cannot be changed); fails if set to a solid object, an unfamiliar/undescribed location, or another plane.
+  - **Visibility & Permanency**: Nearly impossible to notice unless marked; can be made permanent with *permanency* (a disabled permanent circle is inactive for `10 minutes`, then reactivates).
+  - **Magic Trap**: Only a rogue can use Search (`DC 34`, i.e., `25 + spell level`) to find and Disable Device (`DC 34`) to thwart it.
+  - **Material Component**: Amber dust to cover the circle (`1,000 gp`).
 
 ### Teleport, Greater
 - **Source**: *Player's Handbook*, p. 293
 - **School**: Conjuration (Teleportation)
 - **Level**: Shugenja 8, Sorcerer/Wizard 7, Travel 7, Wu Jen 7
 - **Mechanics**:
-  - This spell functions like teleport, except that there is no range limit and there is no chance you arrive off target. In addition, you need not have seen the destination, but in that case you must have at least a reliable description of the place to which you are teleporting (such as a detailed description from someone else or a particularly precise map). If you attempt to teleport with insufficient information (or with misleading information), you disappear and simply reappear in your original location. Interplanar travel is not possible.
+  - **Effect**: Functions like *teleport*, except there is no range limit on the same plane (interplanar travel still not possible) and no off-target chance; requires only a reliable description (e.g., detailed description or precise map) if unseen, and insufficient or misleading information causes travelers to disappear and reappear in their original location.
 
 ### Teleport, Mass
 - **Source**: *Magic of Faerûn*, p. 107
@@ -259,9 +246,8 @@
 - **Target**: One touched object of up to 50 lb./level and 3 cu. ft./level
 - **Saving Throw**: Will negates (object) | **Spell Resistance**: Yes (object)
 - **Mechanics**:
-  - This spell functions like teleport, except that it teleports an object, not you. Creatures and magical forces (such as a delayed blast fireball bead) cannot be teleported.
-  - If desired, the target object can be sent to a distant location on the Ethereal Plane.
-  - In this case, the point from which the object was teleported remains faintly magical until the item is retrieved. A successful targeted dispel magic spell cast on that point brings the vanished item back from the Ethereal Plane.
+  - **Effect**: Functions like *teleport*, except it teleports a single object rather than the caster; creatures and magical forces (e.g., *delayed blast fireball* bead) cannot be teleported.
+  - **Ethereal Plane**: May send the object to a distant location on the Ethereal Plane; the origin point remains faintly magical until retrieval, and a targeted *dispel magic* on that point returns the object.
 
 ### Temporal Stasis
 - **Source**: *Player's Handbook*, p. 293
@@ -273,6 +259,5 @@
 - **Duration**: Permanent
 - **Saving Throw**: Fortitude negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You must succeed on a melee touch attack.
-  - You place the subject into a state of suspended animation. For the creature, time ceases to flow and its condition becomes fixed. The creature does not grow older. Its body functions virtually cease, and no force or effect can harm it. This state persists until the magic is removed (such as by a successful dispel magic spell or a freedom spell).
-  - Material Component:A powder composed of diamond, emerald, ruby, and sapphire dust with a total value of at least 5,000 gp.
+  - **Effect**: Melee touch attack places the subject in suspended animation; time ceases for the subject, its condition becomes fixed (no aging, bodily functions virtually cease, immune to all force/harm) until ended by *dispel magic*, *freedom*, or similar magic.
+  - **Material Component**: Powder of diamond, emerald, ruby, and sapphire dust worth at least `5,000 gp`.

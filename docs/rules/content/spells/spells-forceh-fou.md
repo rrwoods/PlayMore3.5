@@ -111,11 +111,11 @@
 - **Casting Time**: 1 standard action | **Range**: Personal or touch
 - **Target**: See text
 - **Duration**: 10 min./level
-- **Saving Throw**: None or Will negates (harmless) | **Spell Resistance**: No
+- **Saving Throw**: None or Will negates (harmless) | **Spell Resistance**: No or Yes (harmless)
 - **Mechanics**:
-  - or Yes (harmless) This spell grants you a powerful sixth sense in relation to yourself or another. Once foresight is cast, you receive instantaneous warnings of impending danger or harm to the subject of the spell. Thus, if you are the subject of the spell, you would be warned in advance if a rogue were about to attempt a sneak attack on you, or if a creature were about to leap out from a hiding place, or if an attacker were specifically targeting you with a spell or ranged weapon. You are never surprised or flat-footed. In addition, the spell gives you a general idea of what action you might take to best protect yourself—duck, jump right, close your eyes, and so on—and gives you a +2 insight bonus to AC and Reflex saves. This insight bonus is lost whenever you would lose a Dexterity bonus to AC.
-  - When another creature is the subject of the spell, you receive warnings about that creature. You must communicate what you learn to the other creature for the warning to be useful, and the creature can be caught unprepared in the absence of such a warning. Shouting a warning, yanking a person back, and even telepathically communicating (via an appropriate spell) can all be accomplished before some danger befalls the subject, provided you act on the warning without delay. The subject, however, does not gain the insight bonus to AC and Reflex saves.
-  - Arcane Material Component: A hummingbird’s feather.
+  - **Personal (Caster as Subject)**: Caster receives instantaneous warnings of impending danger (never surprised or flat-footed), a general sense of protective action, and a `+2` insight bonus to AC and Reflex saves (lost whenever Dexterity bonus to AC would be lost).
+  - **Other Creature as Subject**: Caster receives warnings about the subject and must communicate them (e.g., shouting, pulling back, telepathy) without delay for the subject to avoid being caught unprepared; subject does not gain the `+2` insight bonus to AC and Reflex saves.
+  - **Arcane Material Component**: A hummingbird's feather.
 
 ### Forest Child
 - **Source**: *Complete Champion*, p. 121; *Complete Champion Errata*, p. 7

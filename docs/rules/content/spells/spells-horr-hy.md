@@ -36,8 +36,8 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: Fortitude half | **Spell Resistance**: Yes
 - **Mechanics**:
-  - This spell evaporates moisture from the body of each subject living creature, dealing 1d6 points of damage per caster level (maximum 20d6). This spell is especially devastating to water elementals and plant creatures, which instead take 1d8 points of damage per caster level (maximum 20d8).
-  - Arcane Material Component: A bit of sponge.
+  - **Damage**: Deals `1d6` damage per caster level (max `20d6`) to living creatures (`1d8/CL`, max `20d8`, to water elementals and plant creatures); Fortitude half.
+  - **Arcane Material Component**: A bit of sponge.
 
 ### Horror of the Spoken Name
 - **Source**: *Tome of Magic*, p. 257
@@ -253,10 +253,10 @@
 - **Duration**: Concentration + 2 rounds
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - A twisting pattern of subtle, shifting colors weaves through the air, fascinating creatures within it. Roll 2d4 and add your caster level (maximum 10) to determine the total number of Hit Dice of creatures affected. Creatures with the fewest HD are affected first; and, among creatures with equal HD, those who are closest to the spell’s point of origin are affected first.
-  - Hit Dice that are not sufficient to affect a creature are wasted. Affected creatures become fascinated by the pattern of colors. Sightless creatures are not affected.
-  - A wizard or sorcerer need not utter a sound to cast this spell, but a bard must sing, play music, or recite a rhyme as a verbal component.
-  - Material Component: A glowing stick of incense or a crystal rod filled with phosphorescent material.
+  - **Targets**: Fascinates up to `2d4 + CL` (maximum 10) total HD of creatures; fewest HD first, then closest to origin on ties (excess HD insufficient to affect a creature are wasted).
+  - **Immunity**: Sightless creatures are unaffected.
+  - **Verbal Component**: Sorcerers and wizards need not utter a sound; bards must sing, play music, or recite a rhyme.
+  - **Material Component**: A glowing stick of incense or a crystal rod filled with phosphorescent material.
 
 ### Hypnotism
 - **Source**: *Player's Handbook*, p. 242
@@ -268,11 +268,10 @@
 - **Duration**: 2d4 rounds (D)
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Your gestures and droning incantation fascinate nearby creatures, causing them to stop and stare blankly at you. In addition, you can use their rapt attention to make your suggestions and requests seem more plausible. Roll 2d4 to see how many total Hit Dice of creatures you affect.
-  - Creatures with fewer HD are affected before creatures with more HD. Only creatures that can see or hear you are affected, but they do not need to understand you to be fascinated.
-  - If you use this spell in combat, each target gains a +2 bonus on its saving throw. If the spell affects only a single creature not in combat at the time, the saving throw has a penalty of –2.
-  - While the subject is fascinated by this spell, it reacts as though it were two steps more friendly in attitude (see Influencing NPC Attitudes, page 72). This allows you to make a single request of the affected creature (provided you can communicate with it). The request must be brief and reasonable. Even after the spell ends, the creature retains its new attitude toward you, but only with respect to that particular request.
-  - A creature that fails its saving throw does not remember that you enspelled it.
+  - **Targets**: Fascinates up to `2d4` total HD of living creatures (fewest HD first) that can see or hear the caster (need not understand).
+  - **Save Modifiers**: `+2` bonus on save if used in combat; `-2` penalty on save if targeting a single creature not in combat.
+  - **Attitude & Request**: Fascinated subject treats the caster as two steps friendlier in attitude (*PH* 72) and may be given one brief, reasonable request (if able to communicate); retains the new attitude toward the caster regarding that specific request after the spell ends.
+  - **Memory**: Creature failing its save does not remember being enspelled.
 
 ### Hypothermia
 - **Source**: *Spell Compendium*, p. 118

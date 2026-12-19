@@ -70,13 +70,11 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: See text | **Spell Resistance**: See text
 - **Mechanics**:
-  - Unhallow makes a particular site, building, or structure an unholy site. This has three major effects.
-  - First, the site or structure is guarded by a magic circle against good effect.
-  - Second, all turning checks made to turn undead take a –4 penalty, and turning checks to rebuke undead gain a +4 profane bonus. Spell resistance does not apply to this effect. (This provision does not apply to the druid version of the spell.) Finally, you may choose to fix a single spell effect to the unhallowed site. The spell effect lasts for one year and functions throughout the entire site, regardless of its normal duration and area or effect. You may designate whether the effect applies to all creatures, creatures that share your faith or alignment, or creatures that adhere to another faith or alignment. For example, you may create a bless effect that aids all creatures of like alignment or faith in the area, or a bane effect that hinders creatures of the opposite alignment or an enemy faith. At the end of the year, the chosen effect lapses, but it can be renewed or replaced simply by casting unhallow again.
-  - Spell effects that may be tied to an unhallowed site include aid, bane, bless, cause fear, darkness, daylight, death ward, deeper darkness, detect magic, detect good, dimensional anchor, discern lies, dispel magic, endure elements, freedom of movement, invisibility purge, protection from energy, remove fear, resist energy, silence, tongues, and zone of truth.
-  - Saving throws and spell resistance might apply to these spells’ effects. (See the individual spell descriptions for details.) An area can receive only one unhallow spell (and its associated spell effect) at a time.
-  - Unhallow counters but does not dispel hallow.
-  - Material Component: Herbs, oils, and incense worth at least 1,000 gp, plus 1,000 gp per level of the spell to be tied to the unhallowed area.
+  - **Ward & Turning**: Guards the site/building/structure with *magic circle against good*; imposes `-4` penalty on turning checks to turn undead and `+4` profane bonus on turning checks to rebuke undead (SR does not apply; does not apply to the druid version).
+  - **Fixed Spell Effect (1 year)**: Ties one spell from the allowed list below to the site for 1 year regardless of normal duration/area/effect, designated to apply to all creatures, creatures sharing the caster's faith/alignment, or creatures of another faith/alignment (saving throws and SR may apply per spell; lapses after 1 year, renewable/replaceable by recasting *unhallow*).
+  - **Allowed Fixed Spells**: *aid*, *bane*, *bless*, *cause fear*, *darkness*, *daylight*, *death ward*, *deeper darkness*, *detect magic*, *detect good*, *dimensional anchor*, *discern lies*, *dispel magic*, *endure elements*, *freedom of movement*, *invisibility purge*, *protection from energy*, *remove fear*, *resist energy*, *silence*, *tongues*, and *zone of truth*.
+  - **Limits & Interaction**: Only one *unhallow* (and its tied spell) can affect an area at a time; counters but does not dispel *hallow*.
+  - **Material Component**: Herbs, oils, and incense worth at least `1,000 gp`, plus `1,000 gp` per level of the tied spell.
 
 ### Unheavened
 - **Source**: *Book of Vile Darkness*, p. 107
@@ -101,12 +99,10 @@
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: See text | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - A malevolent darkness surrounds the sub-jects, protecting them from attacks, granting them resistance to spells cast by good creatures, and weakening good creatures when they strike the subjects. This abjuration has four effects.
-  - First, each warded creature gains a +4 deflection bonus to AC and a +4 resistance bonus on saves. Unlike the effect of protection from good, this benefit applies against all attacks, not just against attacks by good creatures.
-  - Second, a warded creature gains spell resistance 25 against good spells and spells cast by good creatures.
-  - Third, the abjuration blocks possession and mental influence, just as protection from good does.
-  - Finally, if a good creature succeeds on a melee attack against a warded creature, the offending attacker takes 1d6 points of temporary Strength damage (Fortitude negates).
-  - Focus: A tiny reliquary containing some sacred relic, such as a piece of parchment from an unholy text. The reliquary costs at least 500 gp.
+  - **Defenses**: Warded creatures gain a `+4` deflection bonus to AC and `+4` resistance bonus on saves against all attacks, plus `SR 25` against good spells and spells cast by good creatures.
+  - **Mental Protection**: Blocks possession and mental influence (as *protection from good*).
+  - **Retaliation**: Good creatures succeeding on a melee attack against a warded creature take `1d6` temporary Strength damage (Fortitude negates).
+  - **Focus**: A tiny reliquary containing a sacred relic (such as parchment from an unholy text), costing at least `500 gp`.
 
 ### Unholy Beast
 - **Source**: *Champions of Ruin*, p. 36
@@ -130,10 +126,9 @@
 - **Duration**: Instantaneous (1d4 rounds); see text
 - **Saving Throw**: Will partial | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You call up unholy power to smite your enemies. The power takes the form of a cold, cloying miasma of greasy darkness.
-  - Only good and neutral (not evil) creatures are harmed by the spell.
-  - The spell deals 1d8 points of damage per two caster levels (maximum 5d8) to a good creature (or 1d6 per caster level, maximum 10d6, to a good outsider) and causes it to be sickened for 1d4 rounds. A successful Will save reduces damage to half and negates the sickened effect. The effects cannot be negated by remove disease or heal, but remove curse is effective.
-  - The spell deals only half damage to creatures who are neither evil nor good, and they are not sickened. Such a creature can reduce the damage in half again (down to one-quarter) with a successful Will save.
+  - **Target Alignment**: Affects only good and neutral creatures; evil creatures are unaffected.
+  - **Vs. Good**: Deals `1d8` damage per 2 caster levels (max `5d8`) to good creatures—or `1d6` per caster level (max `10d6`) to good outsiders—and sickens them for `1d4` rounds; Will save halves damage and negates sickening (sickening cannot be negated by *remove disease* or *heal*, but *remove curse* is effective).
+  - **Vs. Neutral**: Deals half damage and does not sicken; Will save halves that damage again (to one-quarter).
 
 ### Unholy Storm
 - **Source**: *Spell Compendium*, p. 227

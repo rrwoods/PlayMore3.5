@@ -33,7 +33,8 @@
 - **Level**: Death Master 9, Sorcerer/Wizard 9, Warmage 9, Witch 9
 - **Target**: Any number of creatures, no two of which can be more than 30 ft. apart This spell functions like phantasmal killer, except it can affect more than one creature. Only the affected creatures see the phantasmal creatures attacking them, though you see the attackers as shadowy shapes.
 - **Mechanics**:
-  - If a subject’s Fortitude save succeeds, it still takes 3d6 points of damage and is stunned for 1 round. The subject also takes 1d4 points of temporary Strength damage.
+  - **Effect**: Functions like *phantasmal killer*, except affects any number of creatures (no two `> 30 ft.` apart); only affected creatures see the phantasmal attackers (caster sees shadowy shapes).
+  - **Secondary Effect**: Even on a successful Fortitude save, target takes `3d6` damage, is stunned for `1` round, and takes `1d4` temporary Strength damage.
 
 ### Were-Doom
 - **Source**: *Book of Vile Darkness*, p. 109
@@ -163,11 +164,8 @@
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: Reflex negates; see text | **Spell Resistance**: Yes
 - **Mechanics**:
-  - This spell creates a powerful cyclone of raging wind that moves through the air, along the ground, or over water at a speed of 60 feet per round. You can concentrate on controlling the cyclone’s every movement or specify a simple program, such as move straight ahead, zigzag, circle, or the like. Directing the cyclone’s movement or changing its programmed movement is a standard action for you.
-    - The cyclone always moves during your turn.
-    - If the cyclone exceeds the spell’s range, it moves in a random, uncontrolled fashion for 1d3 rounds— possibly endangering you or your allies—and then dissipates. (You can’t regain control of the cyclone, even if comes back within range.) Any Large or smaller creature that comes in contact with the spell effect must succeed on a Reflex save or take 3d6 points of damage.
-    - A Medium or smaller creature that fails its first save must succeed on a second one or be picked up bodily by the cyclone and held suspended in its powerful winds, taking 1d8 points of damage each round on your turn with no save allowed.
-    - You may direct the cyclone to eject any carried creatures whenever you wish, depositing the hapless souls wherever the cyclone happens to be when they are released.
+  - **Movement**: Cyclone moves `60 ft./round` on caster's turn (air, ground, or water); directing movement or changing a simple program (straight, zigzag, circle, etc.) is a standard action. Exceeding spell range causes random uncontrolled movement for `1d3` rounds (cannot regain control), then dissipation.
+  - **Damage & Trapping**: Large or smaller creatures contacting the cyclone take `3d6` damage (Reflex negates). Medium or smaller creatures failing the first save must make a second Reflex save or be picked up and suspended, taking `1d8` damage/round on caster's turn (no save); caster can direct the cyclone to eject carried creatures at any time at its current location.
 
 ### Whirlwind, Greater
 - **Source**: *Spell Compendium*, p. 239
@@ -232,9 +230,8 @@
 - **Duration**: No more than 1 hour/level or until discharged (destination is reached)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - You send a message or sound on the wind to a designated spot. The whispering wind travels to a specific location within range that is familiar to you, provided that it can find a way to the location. (It can’t pass through walls, for instance.) A whispering wind is as gentle and unnoticed as a zephyr until it reaches the location. It then delivers its whisper-quiet message or other sound.
-    - Note that the message is delivered regardless of whether anyone is present to hear it. The wind then dissipates. You can prepare the spell to bear a message of no more than twenty-five words, cause the spell to deliver other sounds for 1 round, or merely have the whispering wind seem to be a faint stirring of the air.
-    - You can likewise cause the whispering wind to move as slowly as 1 mile per hour or as quickly as 1 mile per 10 minutes. When the spell reaches its objective, it swirls and remains in place until the message is delivered. As with magic mouth, whispering wind cannot speak verbal components, use command words, or activate magical effects.
+  - **Delivery**: Sends a message (`<= 25` words), `1`-round sound, or faint air stirring to a familiar spot within range via an open path (cannot pass through walls); travels at `1 mph` to `1 mile per 10 minutes` (caster's choice).
+  - **Activation & Limits**: Swirls at destination until delivering its whisper-quiet message (delivers even if no one is present), then dissipates; cannot speak verbal components, use command words, or activate magical effects.
 
 ### Whiteout
 - **Source**: *Frostburn*, p. 106

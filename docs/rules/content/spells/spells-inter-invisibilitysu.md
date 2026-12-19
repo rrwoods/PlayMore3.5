@@ -213,15 +213,14 @@
 - **Casting Time**: 1 standard action | **Range**: Personal or touch
 - **Target**: You or a creature or object weighing no more than 100 lb./level
 - **Duration**: 1 min./level (D)
-- **Saving Throw**: Will negates (harmless) or Will negates (harmless, object) | **Spell Resistance**: Yes (harmless)
+- **Saving Throw**: Will negates (harmless) or Will negates (harmless, object) | **Spell Resistance**: Yes (harmless) or Yes (harmless, object)
 - **Mechanics**:
-  - or Yes (harmless, object) The creature or object touched becomes invisible, vanishing from sight, even from darkvision. If the recipient is a creature carrying gear, that vanishes, too. If you cast the spell on someone else, neither you nor your allies can see the subject, unless you can normally see invisible things or you employ magic to do so.
-  - Items dropped or put down by an invisible creature become visible; items picked up disappear if tucked into the clothing or pouches worn by the creature.
-  - Light, however, never becomes invisible, although a source of light can become so (thus, the effect is that of a light with no visible source). Any part of an item that the subject carries but that extends more than 10 feet from it becomes visible, such as a trailing rope.
-  - Of course, the subject is not magically silenced, and certain other conditions can render the recipient detectable (such as stepping in a puddle). The spell ends if the subject attacks any creature. For purposes of this spell, an attack includes any spell targeting a foe or whose area or effect includes a foe. (Exactly who is a foe depends on the invisible character’s perceptions.) Actions directed at unattended objects do not break the spell. Causing harm indirectly is not an attack. Thus, an invisible being can open doors, talk, eat, climb stairs, summon monsters and have them attack, cut the ropes holding a rope bridge while enemies are on the bridge, remotely trigger traps, open a portcullis to release attack dogs, and so forth. If the subject attacks directly, however, it immediately becomes visible along with all its gear. Spells such as bless that specifically affect allies but not foes are not attacks for this purpose, even when they include foes in their area.
-  - See Table 8–5: Attack Roll Modifiers and Table 8–6: Armor Class Modifiers, page 151, for the effects of invisibility on combat.
-  - Invisibility can be made permanent (on objects only) with a permanency spell.
-  - Arcane Material Component: An eyelash encased in a bit of gum arabic.
+  - **Effect**: Subject creature or object (plus carried gear) vanishes from sight, even from darkvision; if cast on another creature, neither the caster nor allies can see it without *see invisibility* or similar magic.
+  - **Items & Light**: Dropped/set-down items become visible; picked-up items vanish if tucked into clothing/pouches. Light itself never turns invisible (light sources can, producing light with no visible source). Parts of carried items extending >10 ft. from the subject (e.g., trailing rope) remain visible.
+  - **Detectability**: Subject is not magically silenced and remains detectable via physical cues (e.g., stepping in a puddle); see *PH* p. 151 Tables 8–5 and 8–6 for combat modifiers.
+  - **Breaking Invisibility**: Ends immediately if the subject directly attacks any creature (including any spell targeting a foe or including a foe in its area/effect, based on the invisible creature's perceptions). Actions on unattended objects, indirect harm (e.g., summoning monsters, cutting bridge ropes, triggering traps, releasing dogs), and ally-only spells (e.g., *bless*) do not break it.
+  - **Permanency**: Can be made permanent on objects only via *permanency*.
+  - **Arcane Material Component**: An eyelash encased in a bit of gum arabic.
 
 ### Invisibility, Greater
 - **Source**: *Player's Handbook*, p. 245
@@ -240,10 +239,11 @@
 - **Level**: Beguiler 7, Shugenja 7, Sorcerer/Wizard 7, Telflammar Shadowlord 3
 - **Components**: V, S, M
 - **Casting Time**: See text | **Range**: Long (400 ft. + 40 ft./level)
-- **Target**: Any number of creatures, no two of which can be more than 180 ft. apart This spell functions like invisibility, except that the effect is mobile with the group and is broken when anyone in the group attacks.
+- **Target**: Any number of creatures, no two of which can be more than 180 ft. apart
 - **Mechanics**:
-  - Individuals in the group cannot see each other. The spell is broken for any individual who moves more than 180 feet from the nearest member of the group. (If only two individuals are affected, the one moving away from the other one loses its invisibility. If both are moving away from each other, they both become visible when the distance between them exceeds 180 feet.)
-  - Material Component: An eyelash encased in a bit of gum arabic.
+  - **Effect**: Functions like *invisibility*, except the effect is mobile with the group and breaks for all when anyone in the group attacks.
+  - **Group Rules**: Individuals in the group cannot see each other; any individual moving >180 ft. from the nearest group member loses invisibility (if only 2 individuals are affected, the one moving away loses it, or both if both move apart past 180 ft.).
+  - **Material Component**: An eyelash encased in a bit of gum arabic.
 
 ### Invisibility Purge
 - **Source**: *Player's Handbook*, p. 245
@@ -254,19 +254,18 @@
 - **Target**: You
 - **Duration**: 1 min./level (D)
 - **Mechanics**:
-  - You surround yourself with a sphere of power with a radius of 5 feet per caster level that negates all forms of invisibility.
-  - Anything invisible becomes visible while in the area.
+  - **Effect**: Surrounds the caster with a `5 ft./caster level` radius sphere that negates all forms of invisibility; anything invisible becomes visible while inside the area.
 
 ### Invisibility Sphere
 - **Source**: *Player's Handbook*, p. 245
 - **School**: Illusion (Glamer)
 - **Level**: Bard 3, Beguiler 3, Hexblade 3, Jester 3, Sorcerer/Wizard 3, Vigilante 3
 - **Components**: V, S, M
-- **Area**: 10-ft.-radius emanation around the creature or object touched This spell functions like invisibility, except that this spell confers invisibility upon all creatures within 10 feet of the recipient.
+- **Area**: 10-ft.-radius emanation around the creature or object touched
 - **Mechanics**:
-  - The center of the effect is mobile with the recipient.
-  - Those affected by this spell can see each other and themselves as if unaffected by the spell. Any affected creature moving out of the area becomes visible, but creatures moving into the area after the spell is cast do not become invisible.
-  - Affected creatures (other than the recipient) who attack negate the invisibility only for themselves. If the spell recipient attacks, the invisibility sphere ends.
+  - **Effect**: Functions like *invisibility*, except confers invisibility upon all creatures within 10 ft. of the recipient (center is mobile with the recipient).
+  - **Visibility & Movement**: Affected creatures see each other and themselves normally; leaving the area ends invisibility for that creature, and entering after casting does not grant invisibility.
+  - **Attacking**: Affected creatures other than the recipient who attack break invisibility only for themselves; if the spell recipient attacks, the entire *invisibility sphere* ends.
 
 ### Invisibility, Superior
 - **Source**: *Spell Compendium*, p. 125

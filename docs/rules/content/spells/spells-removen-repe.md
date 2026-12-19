@@ -20,8 +20,8 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - You can free one or more creatures from the effects of any temporary paralysis or related magic, including a ghoul’s touch or a slow spell. If the spell is cast on one creature, the paralysis is negated. If cast on two creatures, each receives another save with a +4 resistance bonus against the effect that afflicts it. If cast on three or four creatures, each receives another save with a +2 resistance bonus.
-  - The spell does not restore ability scores reduced by penalties, damage, or drain.
+  - **Effect**: Frees targets from temporary paralysis or related magic (e.g., ghoul's touch, *slow*); does not restore ability scores reduced by penalties, damage, or drain.
+  - **Scaling by Target Count**: `1` creature = paralysis negated; `2` creatures = each gets a new save with `+4` resistance bonus; `3–4` creatures = each gets a new save with `+2` resistance bonus.
 
 ### Remove Scent
 - **Source**: *Spell Compendium*, p. 173
@@ -243,10 +243,9 @@
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - Like repel wood, this spell creates waves of invisible and intangible energy that roll forth from you. All metal or stone objects in the path of the spell are pushed away from you to the limit of the range. Fixed metal or stone objects larger than 3 inches in diameter and loose objects weighing more than 500 pounds are not affected. Anything else, including animated objects, small boulders, and creatures in metal armor, moves back. Fixed objects 3 inches in diameter or smaller bend or break, and the pieces move with the wave of energy. Objects affected by the spell are repelled at the rate of 40 feet per round.
-  - Objects such as metal armor, swords, and the like are pushed back, dragging their bearers with them. Even magic items with metal components are repelled, although an antimagic field blocks the effects.
-  - The waves of energy continue to sweep down the set path for the spell’s duration.
-  - After you cast the spell, the path is set, and you can then do other things or go elsewhere without affecting the spell’s power.
+  - **Effect**: Invisible waves sweep down the 60-ft. line (path remains fixed even if caster moves or acts elsewhere) at `40 ft./round`, pushing all metal or stone objects (including magic items with metal components, animated objects, small boulders, and creatures wearing metal armor or carrying metal items) away to the limit of the range.
+  - **Size & Weight Limits**: Fixed metal/stone objects `> 3 in.` in diameter and loose objects `> 500 lb.` are unaffected; fixed objects `<= 3 in.` in diameter bend or break and move with the wave.
+  - **Antimagic**: *Antimagic field* blocks the effect.
 
 ### Repel Vermin
 - **Source**: *Player's Handbook*, p. 271
@@ -258,7 +257,8 @@
 - **Duration**: 10 min./level (D)
 - **Saving Throw**: None or Will negates; see text | **Spell Resistance**: Yes
 - **Mechanics**:
-  - An invisible barrier holds back vermin. A vermin with Hit Dice of less than onethird your level cannot penetrate the barrier. A vermin with Hit Dice of one-third your level or more can penetrate the barrier if it succeeds on a Will save. Even so, crossing the barrier deals the vermin 2d6 points of damage, and pressing against the barrier causes pain, which deters most vermin.
+  - **Barrier**: Invisible 10-ft.-radius barrier holds back vermin.
+  - **HD Threshold**: Vermin with `< 1/3 CL` HD cannot penetrate; vermin with `>= 1/3 CL` HD may cross with a successful Will save, taking `2d6` damage upon crossing (pressing against the barrier causes pain).
 
 ### Repel Wood
 - **Source**: *Player's Handbook*, p. 271
@@ -270,7 +270,7 @@
 - **Duration**: 1 min./level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - Waves of energy roll forth from you, moving in the direction that you determine, causing all wooden objects in the path of the spell to be pushed away from you to the limit of the range. Wooden objects larger than 3 inches in diameter that are fixed firmly are not affected, but loose objects are. Objects 3 inches in diameter or smaller that are fixed in place splinter and break, and the pieces move with the wave of energy. Objects affected by the spell are repelled at the rate of 40 feet per round.
-  - Objects such as wooden shields, spears, wooden weapon shafts and hafts, and arrows and bolts are pushed back, dragging those carrying them along. (A creature being dragged by an item it is carrying can let go. A creature being dragged by a shield can loose it as a move action and drop it as a free action.) If a spear is planted (set) to prevent this forced movement, it splinters. Even magic items with wooden sections are repelled, although an antimagic field blocks the effects.
-  - The waves of energy continue to sweep down the set path for the spell’s duration.
-  - After you cast the spell, the path is set, and you can then do other things or go elsewhere without affecting the spell’s power.
+  - **Effect**: Waves of energy sweep down the 60-ft. line (path remains fixed even if caster moves or acts elsewhere) at `40 ft./round`, pushing all wooden objects (including magic items with wooden sections, shields, spears, shafts/hafts, arrows, bolts, and bearers) away to the limit of the range.
+  - **Size Limits**: Firmly fixed wooden objects `> 3 in.` in diameter are unaffected; fixed objects `<= 3 in.` splinter and break and move with the wave (planted/set spears splinter).
+  - **Dropping Gear**: Dragged creatures may drop carried items (free action) or loose a shield (move action) and drop it (free action).
+  - **Antimagic**: *Antimagic field* blocks the effect.

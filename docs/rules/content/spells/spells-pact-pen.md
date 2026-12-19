@@ -177,8 +177,9 @@
 - **Duration**: 1 hour/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - You create a passage through wooden, plaster, or stone walls, but not through metal or other harder materials. The passage is 10 feet deep plus an additional 5 feet deep per three caster levels above 9th (15 feet at 12th, 20 feet at 15th, and a maximum of 25 feet deep at 18th level). If the wall’s thickness is more than the depth of the passage created, then a single passwall simply makes a niche or short tunnel. Several passwall spells can then form a continuing passage to breach very thick walls. When passwall ends, creatures within the passage are ejected out the nearest exit. If someone dispels the passwall or you dismiss it, creatures in the passage are ejected out the far exit, if there is one, or out the sole exit if there is only one.
-  - Material Component: A pinch of sesame seeds.
+  - **Passage**: Creates a 5-ft. by 8-ft. passage through wooden, plaster, or stone walls (not metal or harder materials), `10 ft. + 5 ft./3 caster levels above 9th` deep (15 ft. at 12th, 20 ft. at 15th, max 25 ft. at 18th); if wall thickness exceeds passage depth, creates a niche or short tunnel (multiple *passwall* spells can breach thicker walls).
+  - **Ejection**: When duration expires, creatures inside are ejected out the nearest exit; if dispelled or dismissed, creatures are ejected out the far exit (or the sole exit if only one exists).
+  - **Material Component**: A pinch of sesame seeds.
 
 ### Pass without Trace
 - **Source**: *Player's Handbook*, p. 259
@@ -190,7 +191,7 @@
 - **Duration**: 1 hour/level (D)
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - The subject or subjects can move through any type of terrain—mud, snow, dust, or the like—and leave neither footprints nor scent. Tracking the subjects is impossible by nonmagical means.
+  - **Effect**: Subjects move through any terrain (mud, snow, dust, etc.) leaving neither footprints nor scent; cannot be tracked by nonmagical means.
 
 ### Path of Frost
 - **Source**: *Dragon Magic*, p. 71

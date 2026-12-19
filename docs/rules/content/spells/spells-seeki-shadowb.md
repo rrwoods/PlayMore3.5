@@ -19,10 +19,10 @@
 - **Casting Time**: 1 standard action | **Range**: Close (25 ft. + 5 ft./2 levels)
 - **Target**: One creature/two levels, no two of which can be more than 30 ft. apart
 - **Duration**: 12 hours (D)
-- **Saving Throw**: Will negates or Will disbelief (if interacted with) | **Spell Resistance**: Yes
+- **Saving Throw**: Will negates or Will disbelief (if interacted with) | **Spell Resistance**: Yes or No; see text
 - **Mechanics**:
-  - or No; see text This spell functions like disguise self, ex-cept that you can change the appearance of other people as well. Affected creatures resume their normal appearances if slain.
-  - Unwilling targets can negate the spell’s effect on them by making Will saves or with spell resistance.
+  - **Effect**: Functions like *disguise self*, except alters the appearances of multiple creatures; affected creatures resume their normal appearances if slain.
+  - **Resistance**: Unwilling targets may negate the effect on themselves with a Will save or spell resistance.
 
 ### Seething Eyebane
 - **Source**: *Book of Vile Darkness*, p. 102
@@ -59,9 +59,9 @@
 - **Duration**: 1 round; see text
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - You contact a particular creature with which you are familiar and send a short message of twenty-five words or less to the subject. The subject recognizes you if it knows you. It can answer in like manner immediately. A creature with an Intelligence score as low as 1 can understand the sending, though the subject’s ability to react is limited as normal by its Intelligence score. Even if the sending is received, the subject is not obligated to act upon it in any manner.
-  - If the creature in question is not on the same plane of existence as you are, there is a 5% chance that the sending does not arrive. (Local conditions on other planes may worsen this chance considerably, at the option of the DM.)
-  - Arcane Material Component: A short piece of fine copper wire.
+  - **Effect**: Contacts a familiar creature and sends a message of `25` words or fewer; subject recognizes the caster if known and may answer in like manner immediately (Int `1+` understands, though reaction is limited by Int; subject is not obligated to act).
+  - **Interplanar Chance**: `5%` chance of failure if the target is on another plane (DM may worsen chance based on planar conditions).
+  - **Arcane Material Component**: A short piece of fine copper wire.
 
 ### Sense Heretic
 - **Source**: *Spell Compendium*, p. 182
@@ -141,13 +141,10 @@
 - **Duration**: Permanent or until discharged; until released or 1d4 days + one day/level; see text
 - **Saving Throw**: Reflex negates | **Spell Resistance**: No
 - **Mechanics**:
-  - When you cast sepia snake sigil, a small symbol appears in the text of one written work such as a book, scroll, or map. The text containing the symbol must be at least twenty-five words long. When anyone reads the text containing the symbol, the sepia snake springs into being and strikes the reader, provided there is line of effect between the symbol and the reader.
-  - Simply seeing the enspelled text is not sufficient to trigger the spell; the subject must deliberately read it. The target is entitled to a save to evade the snake’s strike. If it succeeds, the sepia snake dissipates in a flash of brown light accompanied by a puff of dun-colored smoke and a loud noise. If the target fails its save, it is engulfed in a shimmering amber field of force and immobilized until released, either at your command or when 1d4 days + one day per caster level have elapsed.
-  - While trapped in the amber field of force, the subject does not age, breathe, grow hungry, sleep, or regain spells. It is pre-served in a state of suspended animation, unaware of its surroundings. It can be damaged by outside forces (and perhaps even killed), since the field provides no protection against physical injury. However, a dying subject does not lose hit points or become stable until the spell ends.
-  - The hidden sigil cannot be detected by normal observation, and detect magic reveals only that the entire text is magical.
-  - A dispel magic can remove the sigil. An erase spell destroys the entire page of text.
-  - Sepia snake sigil can be cast in combination with other spells that hide or garble text, such as secret page.
-  - Material Component: 500 gp worth of powdered amber, a scale from any snake, and a pinch of mushroom spores.
+  - **Trigger**: Places a hidden symbol in a written work of at least `25` words; when anyone deliberately reads the text (merely seeing it does not trigger) with line of effect, a sepia snake strikes (Reflex negates; success dissipates snake in brown light, dun smoke, and loud noise).
+  - **Suspended Animation**: Failed save traps the reader in a shimmering amber field of force until released at the caster's command or after `1d4 days + 1 day/caster level`; trapped subject does not age, breathe, grow hungry, sleep, or regain spells, and is unaware of surroundings (no protection from outside physical injury, though dying subjects do not lose hp or stabilize until spell ends).
+  - **Detection & Removal**: Undetectable by normal observation (*detect magic* reveals only that the entire text is magical); *dispel magic* removes the sigil, *erase* destroys the entire page, and *sepia snake sigil* may be combined with text-hiding spells (e.g., *secret page*).
+  - **Material Component**: `500 gp` of powdered amber, a snake scale, and a pinch of mushroom spores.
 
 ### Sequencer
 - **Source**: *Magic of Faerûn*, p. 118
@@ -164,11 +161,12 @@
 - **Casting Time**: 1 standard action | **Range**: Touch
 - **Target**: One willing creature or object (up to a 2-ft. cube/level) touched
 - **Duration**: One day/level (D)
-- **Saving Throw**: None or Will negates (object) | **Spell Resistance**: No
+- **Saving Throw**: None or Will negates (object) | **Spell Resistance**: No or Yes (object)
 - **Mechanics**:
-  - or Yes (object) When cast, this spell not only prevents divination spells from working to detect or locate the creature or object affected by sequester, it also renders the affected creature or object invisible to any form of sight or seeing (as the invisibility spell). Thus, sequester can mask a secret door, a treasure vault, or anything similar. The spell does not prevent the subject from being discovered through tactile means or through the use of devices (such as a robe of eyes or a gem of seeing). Creatures affected by sequester become comatose and are effectively in a state of suspended animation until the spell wears off or is dispelled.
-  - Note: The Will save prevents an attended or magical object from being sequestered. There is no save to see the sequestered creature or object or to detect it with a divination spell.
-  - Material Component: A basilisk eyelash, gum arabic, and a dram of whitewash.
+  - **Effect**: Blocks divination spells from detecting or locating the target and renders it invisible to all sight (as *invisibility*); affected creatures become comatose in suspended animation until the spell ends or is dispelled.
+  - **Limitations**: Does not prevent discovery by tactile means or devices (e.g., *robe of eyes*, *gem of seeing*).
+  - **Saves**: Attended or magical objects receive a Will save to resist; no save to see or detect the sequestered target.
+  - **Material Component**: A basilisk eyelash, gum arabic, and a dram of whitewash.
 
 ### Serene Visage
 - **Source**: *Spell Compendium*, p. 182
@@ -238,7 +236,8 @@
 - **School**: Illusion (Shadow)
 - **Level**: Sorcerer/Wizard 9
 - **Mechanics**:
-  - This spell functions like shadow conjuration, except that it mimics sorcerer and wizard conjuration spells of 8th level or lower. The illusory conjurations created deal four-fifths (80%) damage to nonbelievers, and nondamaging effects are 80% likely to work against nonbelievers.
+  - **Effect**: Functions like *shadow conjuration*, except mimics sorcerer/wizard conjuration spells of `8th` level or lower.
+  - **Realism**: Illusory conjurations deal `80%` (four-fifths) damage to nonbelievers, and nondamaging effects have an `80%` chance to affect nonbelievers.
 
 ### Shadow Arrow
 - **Source**: *Champions of Ruin*, p. 34

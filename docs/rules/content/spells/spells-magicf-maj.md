@@ -8,7 +8,8 @@
 - **Duration**: 1 min./level
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - Magic fang gives one natural weapon of the subject a +1 enhancement bonus on attack and damage rolls. The spell can affect a slam attack, fist, bite, or other natural weapon. (The spell does not change an unarmed strike’s damage from nonlethal damage to lethal damage.) Magic fang can be made permanent with a permanency spell.
+  - **Bonus**: `+1` enhancement bonus on attack and damage rolls for one natural weapon (slam, fist, bite, etc.; does not change unarmed strike damage from nonlethal to lethal).
+  - **Permanency**: Can be made permanent with *permanency*.
 
 ### Magic Fang, Greater
 - **Source**: *Player's Handbook*, p. 250
@@ -18,9 +19,9 @@
 - **Target**: One living creature
 - **Duration**: 1 hour/level
 - **Mechanics**:
-  - This spell functions like magic fang, ex-cept that the enhancement bonus on attack and damage rolls is +1 per four caster levels (maximum +5).
-  - Alternatively, you may imbue all of the creature’s natural weapons with a +1 enhancement bonus (regardless of your caster level).
-  - Greater magic fang can be made permanent with a permanency spell.
+  - **Single Natural Weapon**: Functions like *magic fang*, except enhancement bonus is `+1` per `4` caster levels (max `+5`).
+  - **All Natural Weapons (Alternate)**: Imbues all of the creature's natural weapons with a `+1` enhancement bonus (regardless of caster level).
+  - **Permanency**: Can be made permanent with *permanency*.
 
 ### Magic Fang, Superior
 - **Source**: *Spell Compendium*, p. 136
@@ -43,15 +44,12 @@
 - **Duration**: 1 hour/level or until you return to your body
 - **Saving Throw**: Will negates; see text | **Spell Resistance**: Yes
 - **Mechanics**:
-  - By casting magic jar, you place your soul in a gem or large crystal (known as the magic jar), leaving your body lifeless. Then you can attempt to take control of a nearby body, forcing its soul into the magic jar. You may move back to the jar (thereby returning the trapped soul to its body) and attempt to possess another body. The spell ends when you send your soul back to your own body, leaving the receptacle empty.
-  - To cast the spell, the magic jar must be within spell range and you must know where it is, though you do not need line of sight or line of effect to it. When you transfer your soul upon casting, your body is, as near as anyone can tell, dead.
-  - While in the magic jar, you can sense and attack any life force within 10 feet per caster level (and on the same plane of existence). You do need line of effect from the jar to the creatures. You cannot determine the exact creature types or positions of these creatures. In a group of life forces, you can sense a difference of 4 or more Hit Dice between one creature and another and can determine whether a life force is powered by positive or negative energy. (Undead creatures are powered by negative energy. Only sentient undead creatures have, or are, souls.) For example, if two 10th-level characters are attacking a hill giant (12 HD) and four ogres (4 HD), you could determine that there are three stronger and four weaker life forces within range, all powered by positive energy. You could choose to take over either a stronger or a weaker creature, but which particular stronger or weaker creature you attempt to possess is determined randomly.
-  - Attempting to possess a body is a full-round action. It is blocked by protection from evil or a similar ward. You possess the body and force the creature’s soul into the magic jar unless the subject succeeds on a Will save. Failure to take over the host leaves your life force in the magic jar, and the target automatically succeeds on further saving throws if you attempt to possess its body again.
-  - If you are successful, your life force occupies the host body, and the host’s life force is imprisoned in the magic jar. You keep your Intelligence, Wisdom, Charisma, level, class, base attack bonus, base save bonuses, alignment, and mental abilities. The body retains its Strength, Dexterity, Constitution, hit points, natural abilities, and automatic abilities. For example, a fish’s body breathes water and a troll’s body regenerates. A body with extra limbs does not allow you to make more attacks (or more advantageous two-weapon attacks) than normal. You can’t choose to activate the body’s extraordinary or supernatural abilities. The creature’s spells and spell-like abilities do not stay with the body.
-  - As a standard action, you can shift freely from a host to the magic jar if within range, sending the trapped soul back to its body. The spell ends when you shift from the jar to your own body.
-  - If the host body is slain, you return to the magic jar, if within range, and the life force of the host departs (it is dead). If the host body is slain beyond the range of the spell, both you and the host die. Any life force with nowhere to go is treated as slain.
-  - If the spell ends while you are in the magic jar, you return to your body (or die if your body is out of range or destroyed). If the spell ends while you are in a host, you return to your body (or die, if it is out of range of your current position), and the soul in the magic jar returns to its body (or dies if it is out of range). Destroying the receptacle ends the spell, and the spell can be dispelled at either the magic jar or at the host’s location.
-  - Focus: A gem or crystal worth at least 100 gp.
+  - **Soul Transfer**: Places caster's soul into a gem/crystal receptacle (`magic jar`, within range with known location; line of sight/effect not required), leaving caster's body apparently dead.
+  - **Sensing**: From the jar, caster senses life forces within `10 ft./caster level` on the same plane (requires line of effect from jar to creatures); detects `4+` HD differences and positive/negative energy alignment (only sentient undead have/are souls), but not exact types or positions.
+  - **Possession**: Full-round action to attempt possession of a creature in range (blocked by *protection from evil* or similar wards); Will negates (failure leaves caster in jar and target automatically succeeds on further attempts). On success, host's soul enters jar and caster occupies host body (keeps Int, Wis, Cha, level, class, BAB, base saves, alignment, and mental abilities; uses body's Str, Dex, Con, hp, natural/automatic abilities; no extra attacks from extra limbs; cannot activate Ex/Su abilities; host's spells/SLAs do not stay).
+  - **Shifting & Death**: Standard action to shift from host to jar within range (returns trapped soul to body) or from jar to own body (ends spell). If host dies within range of jar, caster returns to jar and host soul dies; if host dies beyond range, both die.
+  - **Termination**: Ending spell while in jar returns caster to own body (dies if out of range/destroyed); ending while in host returns caster to own body and jar soul to host body (dies if out of range). Destroying receptacle ends spell; dispel at jar or host location.
+  - **Focus**: Gem or crystal worth at least `100 gp`.
 
 ### Magic Miasma
 - **Source**: *Spell Compendium*, p. 137
@@ -77,9 +75,8 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
-  - A missile of magical energy darts forth from your fingertip and strikes its target, dealing 1d4+1 points of force damage.
-  - The missile strikes unerringly, even if the target is in melee combat or has less than total cover or total concealment. Specific parts of a creature can’t be singled out. Inanimate objects are not damaged by the spell.
-  - For every two caster levels beyond 1st, you gain an additional missile—two at 3rd level, three at 5th, four at 7th, and the maximum of five missiles at 9th level or higher. If you shoot multiple missiles, you can have them strike a single creature or several creatures. A single missile can strike only one creature. You must designate targets before you check for spell resistance or roll damage.
+  - **Damage**: Each missile deals `1d4+1` force damage; strikes unerringly (even in melee or with less than total cover/concealment); cannot target specific body parts or damage inanimate objects.
+  - **Missile Count**: `1` missile at CL 1st, `+1` per `2` CL beyond 1st (`2` at 3rd, `3` at 5th, `4` at 7th, max `5` at 9th+); can target one or multiple creatures (`1` creature per missile; targets must be designated before checking SR or rolling damage).
 
 ### Magic Mouth
 - **Source**: *Player's Handbook*, p. 251
@@ -91,13 +88,10 @@
 - **Duration**: Permanent until discharged
 - **Saving Throw**: Will negates (object) | **Spell Resistance**: Yes (object)
 - **Mechanics**:
-  - This spell imbues the chosen object or creature with an enchanted mouth that suddenly appears and speaks its message the next time a specified event occurs.
-  - The message, which must be twenty-five or fewer words long, can be in any language known by you and can be delivered over a period of 10 minutes. The mouth cannot utter verbal components, use command words, or activate magical effects. It does, however, move according to the words articulated; if it were placed upon a statue, the mouth of the statue would move and appear to speak. Of course, magic mouth can be placed upon a tree, rock, or any other object or creature.
-  - The spell functions when specific conditions are fulfilled according to your command as set in the spell. Commands can be as general or as detailed as desired, although only visual and audible triggers can be used, such as the following: “Speak only when a venerable female human carrying a sack sits cross-legged within a distance of one foot.” Triggers react to what appears to be the case. Disguises and illusions can fool them. Darkness does not defeat a visual trigger, but invisibility does.
-  - Silent movement or magical silence defeats audible triggers. Audible triggers can be keyed to general types of noises (footsteps, metal clanking) or to a specific noise or spoken word (when a pin drops, or when anyone says “Boo”). Actions can serve as triggers if they are visible or audible. For example, “Speak when any creature touches the statue” is an acceptable command if the creature is visible. A magic mouth cannot distinguish alignment, level, Hit Dice, or class except by external garb.
-  - The range limit of a trigger is 15 feet per caster level, so a 6th-level caster can command a magic mouth to respond to triggers as far as 90 feet away. Regardless of range, the mouth can respond only to visible or audible triggers and actions in line of sight or within hearing distance.
-  - Magic mouth can be made permanent with a permanency spell.
-  - Material Component: A small bit of honeycomb and jade dust worth 10 gp.
+  - **Effect**: Imbues target object or creature with an enchanted mouth that speaks a message (`<= 25` words, any language known by caster, delivered over up to `10 minutes`) when a specified visual or audible trigger occurs; cannot utter verbal components, use command words, or activate magical effects.
+  - **Triggers**: Range limit `15 ft./caster level` (must be in line of sight or hearing distance). Visual triggers react to appearances (fooled by disguises/illusions and invisibility, not darkness); audible triggers are defeated by silent movement or magical *silence*. Cannot distinguish alignment, level, HD, or class except by external garb.
+  - **Permanency**: Can be made permanent with *permanency*.
+  - **Material Component**: Small bit of honeycomb and jade dust worth `10 gp`.
 
 ### Magic of the Dragonheart
 - **Source**: *Dragon Magic*, p. 70
@@ -136,8 +130,8 @@
 - **Duration**: 30 minutes or until discharged
 - **Saving Throw**: Will negates (harmless, object) | **Spell Resistance**: Yes (harmless, object)
 - **Mechanics**:
-  - You transmute as many as three pebbles, which can be no larger than sling bullets, so that they strike with great force when thrown or slung. If hurled, they have a range increment of 20 feet. If slung, treat them as sling bullets (range increment 50 feet). The spell gives them a +1 enhancement bonus on attack and damage rolls.
-  - The user of the stones makes a normal ranged attack. Each stone that hits deals 1d6+1 points of damage (including the spell’s enhancement bonus), or 2d6+2 points against undead.
+  - **Effect**: Transmutes up to `3` pebbles (no larger than sling bullets), granting `+1` enhancement bonus on attack and damage rolls; hurled range increment `20 ft.`, slung range increment `50 ft.` (as sling bullets).
+  - **Damage**: Normal ranged attack deals `1d6+1` damage (including enhancement bonus), or `2d6+2` against undead.
 
 ### Magic Vestment
 - **Source**: *Player's Handbook*, p. 251
@@ -149,8 +143,7 @@
 - **Duration**: 1 hour/level
 - **Saving Throw**: Will negates (harmless, object) | **Spell Resistance**: Yes (harmless, object)
 - **Mechanics**:
-  - You imbue a suit of armor or a shield with an enhancement bonus of +1 per four caster levels (maximum +5 at 20th level).
-  - An outfit of regular clothing counts as armor that grants no AC bonus for the purpose of this spell.
+  - **Bonus**: Imbues armor or shield with `+1` enhancement bonus per `4` caster levels (max `+5` at 20th level); regular clothing counts as armor granting `+0` AC bonus.
 
 ### Magic Weapon
 - **Source**: *Player's Handbook*, p. 251
@@ -162,7 +155,8 @@
 - **Duration**: 1 min./level
 - **Saving Throw**: Will negates (harmless, object) | **Spell Resistance**: Yes (harmless, object)
 - **Mechanics**:
-  - Magic weapon gives a weapon a +1 enhancement bonus on attack and damage rolls. (An enhancement bonus does not stack with a masterwork weapon’s +1 bonus on attack rolls.) You can’t cast this spell on a natural weapon, such as an unarmed strike (instead, see magic fang). A monk’s unarmed strike is considered a weapon, and thus it can be enhanced by this spell.
+  - **Bonus**: Grants weapon `+1` enhancement bonus on attack and damage rolls (does not stack with masterwork `+1` attack bonus).
+  - **Target Restriction**: Cannot target natural weapons such as unarmed strikes (use *magic fang*); a monk's unarmed strike counts as a weapon and can be enhanced.
 
 ### Magic Weapon, Greater
 - **Source**: *Player's Handbook*, p. 251
@@ -173,10 +167,9 @@
 - **Duration**: 1 hour/level
 - **Saving Throw**: Will negates (harmless, object) | **Spell Resistance**: Yes (harmless, object)
 - **Mechanics**:
-  - Target or Targets: One weapon or fifty projectiles (all of which must be in contact with each other at the time of casting)
-  - This spell functions like magic weapon, except that it gives a weapon an enhancement bonus on attack and damage rolls of +1 per four caster levels (maximum +5).
-  - Alternatively, you can affect as many as fifty arrows, bolts, or bullets. The projectiles must be of the same kind, and they have to be together (in the same quiver or other container). Projectiles, but not thrown weapons, lose their transmutation when used. (Treat shuriken as projectiles, rather than as thrown weapons, for the purpose of this spell.)
-  - Arcane Material Component: Powdered lime and carbon.
+  - **Single Weapon**: Functions like *magic weapon*, except enhancement bonus is `+1` per `4` caster levels (max `+5`).
+  - **Projectiles (Alternate)**: Affects up to `50` arrows, bolts, or bullets of the same kind held together in the same container; projectiles (not thrown weapons) lose transmutation when used (shuriken count as projectiles).
+  - **Arcane Material Component**: Powdered lime and carbon.
 
 ### Magic Weapon, Greater Legion's
 - **Source**: *Magic of Eberron*, p. 98
@@ -259,7 +252,8 @@
 - **Casting Time**: 10 minutes | **Range**: Close (25 ft. + 5 ft./2 levels)
 - **Duration**: See text This spell functions like minor creation, ex-cept that you can also create an object of mineral nature: stone, crystal, metal, or the like. The duration of the created item varies with its relative hardness and rarity, as indicated on the following table.
 - **Mechanics**:
-  - Hardness and Rarity Examples Duration Vegetable matter 2 hr./level Stone, crystal, base metals 1 hr./level Precious metals 20 min./level Gems 10 min./level Rare metal1 1 round/level 1 Includes adamantine, alchemical silver, and mithral. You can’t use major creation to create a cold iron item. See the Dungeon Master’s Guide for details.
+  - **Effect**: Functions like *minor creation*, except can also create mineral objects (stone, crystal, metal, etc.); cannot create cold iron items.
+  - **Duration by Material**: Vegetable matter: `2 hr./level`; Stone, crystal, base metals: `1 hr./level`; Precious metals: `20 min./level`; Gems: `10 min./level`; Rare metal (adamantine, alchemical silver, mithral): `1 round/level`.
 
 ### Major Image
 - **Source**: *Player's Handbook*, p. 252
@@ -267,9 +261,8 @@
 - **Level**: Bard 3, Beguiler 3, Court Herald 3, Shugenja 3, Sorcerer/Wizard 3, Vigilante 3, Witch 3, Wu Jen 3
 - **Duration**: Concentration + 3 rounds
 - **Mechanics**:
-  - This spell functions like silent image, ex-cept that sound, smell, and thermal illusions are included in the spell effect.
-  - While concentrating, you can move the image within the range.
-  - The image disappears when struck by an opponent unless you cause the illusion to react appropriately.
+  - **Effect**: Functions like *silent image*, except includes sound, smell, and thermal illusions.
+  - **Control & Destruction**: Caster can move the image within range while concentrating; disappears when struck by an opponent unless caster causes the illusion to react appropriately.
 
 ### Major Resistance
 - **Source**: *Savage Species*, p. 68

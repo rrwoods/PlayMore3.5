@@ -63,13 +63,11 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: See text | **Spell Resistance**: See text
 - **Mechanics**:
-  - Hallow makes a particular site, building, or structure a holy site. This has four major effects.
-  - First, the site or structure is guarded by a magic circle against evil effect.
-  - Second, all Charisma checks made to turn undead gain a +4 sacred bonus, and Charisma checks to command undead take a –4 penalty. Spell resistance does not apply to this effect. (This provision does not apply to the druid version of the spell.) Third, any dead body interred in a hallowed site cannot be turned into an undead creature.
-  - Finally, you may choose to fix a single spell effect to the hallowed site. The spell effect lasts for one year and functions throughout the entire site, regardless of the normal duration and area or effect. You may designate whether the effect applies to all creatures, creatures who share your faith or alignment, or creatures who adhere to another faith or alignment. For example, you may create a bless effect that aids all creatures of your alignment or faith in the area, or a bane effect that hinders creatures of the opposed alignment or an enemy faith. At the end of the year, the chosen effect lapses, but it can be renewed or replaced simply by casting hallow again.
-  - Spell effects that may be tied to a hallowed site include aid, bane, bless, cause fear, darkness, daylight, death ward, deeper darkness, detect evil, detect magic, dimensional anchor, discern lies, dispel magic, endure elements, freedom of movement, invisibility purge, protection from energy, remove fear, resist energy, silence, tongues, and zone of truth. Saving throws and spell resistance might apply to these spells’ effects. (See the individual spell descriptions for details.) An area can receive only one hallow spell (and its associated spell effect) at a time.
-  - Hallow counters but does not dispel unhallow.
-  - Material Component: Herbs, oils, and incense worth at least 1,000 gp, plus 1,000 gp per level of the spell to be included in the hallowed area.
+  - **Holy Site**: Turns a site, building, or structure into a holy site guarded by a *magic circle against evil* effect; an area can hold only one *hallow* (and its tied spell) at a time.
+  - **Undead Modifiers**: Grants `+4` sacred bonus on Charisma checks to turn undead and `-4` penalty on Charisma checks to command undead (no SR; does not apply to the druid version); dead bodies interred in the site cannot be turned into undead.
+  - **Tied Spell Effect**: Fixes one spell effect throughout the site for 1 year (renewable/replaceable by recasting *hallow*), applying to all creatures, creatures sharing the caster's faith/alignment, or creatures of another faith/alignment (normal saves and SR apply); eligible spells are *aid*, *bane*, *bless*, *cause fear*, *darkness*, *daylight*, *death ward*, *deeper darkness*, *detect evil*, *detect magic*, *dimensional anchor*, *discern lies*, *dispel magic*, *endure elements*, *freedom of movement*, *invisibility purge*, *protection from energy*, *remove fear*, *resist energy*, *silence*, *tongues*, and *zone of truth*.
+  - **Counter**: Counters (but does not dispel) *unhallow*.
+  - **Material Component**: Herbs, oils, and incense worth at least 1,000 gp, plus 1,000 gp per level of the tied spell.
 
 ### Hallucinatory Terrain
 - **Source**: *Player's Handbook*, p. 238
@@ -81,8 +79,9 @@
 - **Duration**: 2 hours/level (D)
 - **Saving Throw**: Will disbelief (if interacted with) | **Spell Resistance**: No
 - **Mechanics**:
-  - You make natural terrain look, sound, and smell like some other sort of natural terrain. Thus, open fields or a road can be made to resemble a swamp, hill, crevasse, or some other difficult or impassable terrain. A pond can be made to seem like a grassy meadow, a precipice like a gentle slope, or a rock-strewn gully like a wide and smooth road. Structures, equipment, and creatures within the area are not hidden or changed in appearance.
-  - Material Component: A stone, a twig, and a bit of green plant.
+  - **Effect**: Makes natural terrain look, sound, and smell like another type of natural terrain (e.g., open field as swamp/hill/crevasse, pond as meadow, precipice as gentle slope, rock-strewn gully as smooth road).
+  - **Exclusions**: Structures, equipment, and creatures within the area are neither hidden nor altered in appearance.
+  - **Material Component**: A stone, a twig, and a bit of green plant.
 
 ### Halo of Sand
 - **Source**: *Sandstorm*, p. 117
@@ -128,8 +127,10 @@
 - **Duration**: 1 round/level
 - **Saving Throw**: Will negates (see text) | **Spell Resistance**: Yes
 - **Mechanics**:
-  - This spell renders as many as three undead creatures immobile. A nonintelligent undead creature (such as a skeleton or zombie) gets no saving throw; an intelligent undead creature does. If the spell is successful, it renders the undead creature immobile for the duration of the spell (as if the creature had been paralyzed). The effect is broken if the halted creatures are attacked or take damage.
-  - Material Component: A pinch of sulfur and powdered garlic.
+  - **Effect**: Renders up to three undead creatures immobile (as if paralyzed) for the duration.
+  - **Saves**: Nonintelligent undead (e.g., skeletons, zombies) get no save; intelligent undead receive a Will save to negate.
+  - **Termination**: Effect breaks if a halted creature is attacked or takes damage.
+  - **Material Component**: A pinch of sulfur and powdered garlic.
 
 ### Hamatula Barbs
 - **Source**: *Spell Compendium*, p. 109
@@ -247,8 +248,8 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: Will half; see text | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Harm charges a subject with negative energy that deals 10 points of damage per caster level (to a maximum of 150 points at 15th level). If the creature successfully saves, harm deals half this amount, but it cannot reduce the target’s hit points to less than 1.
-  - If used on an undead creature, harm acts like heal.
+  - **Damage**: Deals `10/CL` negative energy damage (max `150` at 15th level; Will half); cannot reduce the target below `1` hp.
+  - **Undead**: Functions like *heal* when used on an undead creature.
 
 ### Harm, Greater
 - **Source**: *Heroes of Horror*, p. 130

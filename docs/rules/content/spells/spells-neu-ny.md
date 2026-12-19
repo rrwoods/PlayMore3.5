@@ -8,11 +8,10 @@
 - **Duration**: 10 min./level
 - **Saving Throw**: Will negates (harmless, object) | **Spell Resistance**: Yes (harmless, object)
 - **Mechanics**:
-  - You detoxify any sort of venom in the creature or object touched. A poisoned creature suffers no additional effects from the poison, and any temporary effects are ended, but the spell does not reverse instantaneous effects, such as hit point damage, temporary ability damage, or effects that don’t go away on their own.
-  - For example, if a poison has dealt 3 points of Constitution damage to a character and threatens to deal more damage later, this spell prevents the future damage but does not repair the damage already done.
-  - The creature is immune to any poison it is exposed to during the duration of the spell. Unlike with delay poison, such effects aren’t postponed until after the duration—the creature need not make any saves against poison effects applied to it during the length of the spell.
-  - This spell can instead neutralize the poison in a poisonous creature or object for the duration of the spell, at the caster’s option.
-  - Arcane Material Component: A bit of charcoal.
+  - **Detoxification**: Neutralizes any venom in the touched creature or object; ends temporary poison effects and prevents future effects from existing poison, but does not reverse instantaneous effects (hp damage, temporary ability damage, or permanent effects).
+  - **Immunity**: Target is immune to any poison exposed to during the duration (no saves required, and effects are not postponed until expiration as with *delay poison*).
+  - **Poisonous Targets**: May instead neutralize the poison in a poisonous creature or object for the duration (caster's option).
+  - **Arcane Material Component**: A bit of charcoal.
 
 ### Nezram's Amethyst Aura
 - **Source**: *Lost Empires of Faerûn*, p. 32
@@ -60,15 +59,12 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: Will negates; see text | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You send a hideous and unsettling phantasmal vision to a specific creature that you name or otherwise specifically designate.
-  - The nightmare prevents restful sleep and causes 1d10 points of damage. The nightmare leaves the subject fatigued and unable to regain arcane spells for the next 24 hours.
-  - The difficulty of the save depends on how well you know the subject and what sort of physical connection (if any) you have to that creature.
-  - Knowledge Will Save Modifier None1 +10 Secondhand (you have heard of the +5 subject) Firsthand (you have met the subject) +0 Familiar (you know the subject well) –5 1 You must have some sort of connection to a creature you have no knowledge of.
-  - Connection Will Save Modifier Likeness or picture –2 Possession or garment –4 Body part, lock of hair, bit of nail, etc.
-  - –10 Dispel evil cast on the subject while you are casting the spell dispels the nightmare and causes you to be stunned for 10 minutes per caster level of the dispel evil.
-  - If the recipient is awake when the spell begins, you can choose to cease casting (ending the spell) or to enter a trance until the recipient goes to sleep, whereupon you become alert again and complete the casting. If you are disturbed during the trance, you must succeed on a Concentration check as if you were in the midst of casting a spell (see page 69) or the spell ends.
-  - If you choose to enter a trance, you are not aware of your surroundings or the activities around you while in the trance.
-  - You are defenseless, both physically and mentally, while in the trance. (You always fail any saving throw, for example.) Creatures who don’t sleep (such as elves, but not half-elves) or dream are immune to this spell.
+  - **Effect**: Sends a phantasmal vision to a named/designated creature; failed Will save prevents restful sleep, deals `1d10` damage, leaves the subject fatigued, and prevents regaining arcane spells for `24` hours.
+  - **Will Save Modifiers (Knowledge)**: None (requires some physical connection) `+10`; Secondhand (heard of subject) `+5`; Firsthand (met subject) `+0`; Familiar (knows subject well) `-5`.
+  - **Will Save Modifiers (Connection)**: Likeness or picture `-2`; Possession or garment `-4`; Body part, lock of hair, nail, etc. `-10`.
+  - **Dispel Evil Counter**: *Dispel evil* cast on the subject during casting dispels *nightmare* and stuns the caster for `10 minutes/caster level` of the *dispel evil*.
+  - **Awake Target & Trance**: If the target is awake when casting begins, the caster may end the spell or enter a trance until the target sleeps (requiring Concentration if disturbed; caster is unaware of surroundings and physically/mentally defenseless, failing all saves).
+  - **Immunities**: Creatures that do not sleep (e.g., elves, though not half-elves) or do not dream are immune.
 
 ### Nightmare Lullaby
 - **Source**: *Spell Compendium*, p. 147
@@ -223,9 +219,9 @@
 - **Duration**: 1 hour/level
 - **Saving Throw**: Will negates (harmless, object) | **Spell Resistance**: Yes (harmless, object)
 - **Mechanics**:
-  - The warded creature or object becomes difficult to detect by divination spells such as clairaudience/clairvoyance, locate object, and detect spells. Nondetection also prevents location by such magic items as crystal balls. If a divination is attempted against the warded creature or item, the caster of the divination must succeed on a caster level check (1d20 + caster level) against a DC of 11 + the caster level of the spellcaster who cast nondetection. If you cast nondetection on yourself or on an item currently in your possession, the DC is 15 + your caster level.
-  - If cast on a creature, nondetection wards the creature’s gear as well as the creature itself.
-  - Material Component: A pinch of diamond dust worth 50 gp.
+  - **Effect**: Wards a creature (and its gear) or object against detection by divination spells (*clairaudience/clairvoyance*, *locate object*, *detect* spells) and magic items (*crystal ball*).
+  - **Caster Level Check**: Divination caster must succeed on a CL check (`1d20 + CL`) against `DC 11 + nondetection caster's CL`, or `DC 15 + caster's CL` if cast on the caster or an item in the caster's possession.
+  - **Material Component**: A pinch of diamond dust worth `50 gp`.
 
 ### Numbing Sphere
 - **Source**: *Frostburn*, p. 102
@@ -285,9 +281,7 @@
 - **Duration**: One day/level (D)
 - **Saving Throw**: None; see text | **Spell Resistance**: No
 - **Mechanics**:
-  - You alter an item’s aura so that it registers to detect spells (and spells with similar capabilities) as though it were nonmagical, or a magic item of a kind you specify, or the subject of a spell you specify. You could make an ordinary sword register as a +2 vorpal sword as far as magical detection is concerned or make a +2 vorpal sword register as if it were a +1 sword or even a non-magical sword.
-  - If the object bearing Nystul’s magic aura has identify cast on it or is similarly examined, the examiner recognizes that the aura is false and detects the object’s actual qualities if he succeeds on a Will save.
-  - Otherwise, he believes the aura and no amount of testing reveals what the true magic is.
-  - If the targeted item’s own aura is exceptionally powerful (if it is an artifact, for instance), Nystul’s magic aura doesn’t work.
-  - Note: A magic weapon, shield, or suit of armor must be a masterwork item, so a sword of average make, for example, looks suspicious if it has a magical aura.
-  - Focus: A small square of silk that must be passed over the object that receives the aura.
+  - **Effect**: Alters an item's magical aura to register to *detect* spells (and similar effects) as nonmagical, as a specified magic item, or as the subject of a specified spell.
+  - **Identification**: *Identify* or similar examination reveals the false aura and true qualities only if the examiner succeeds on a Will save (otherwise, no testing reveals the true magic).
+  - **Restrictions**: Fails on items with exceptionally powerful auras (e.g., artifacts); non-masterwork weapons, shields, or armor appear suspicious if given a magical aura.
+  - **Focus**: A small square of silk passed over the target object.

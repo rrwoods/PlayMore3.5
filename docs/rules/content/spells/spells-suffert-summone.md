@@ -20,13 +20,10 @@
 - **Duration**: 1 hour/level or until completed
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You influence the actions of the target creature by suggesting a course of activity (limited to a sentence or two). The suggestion must be worded in such a manner as to make the activity sound reasonable.
-  - Asking the creature to stab itself, throw itself onto a spear, immolate itself, or do some other obviously harmful act automatically negates the effect of the spell.
-  - However, a suggestion that a pool of acid is actually pure water and that a quick dip would be refreshing is another matter.
-  - Urging a red dragon to stop attacking your party so that the dragon and party could jointly loot a rich treasure elsewhere is likewise a reasonable use of the spell’s power.
-  - The suggested course of activity can continue for the entire duration, such as in the case of the red dragon mentioned above. If the suggested activity can be completed in a shorter time, the spell ends when the subject finishes what it was asked to do. You can instead specify conditions that will trigger a special activity during the duration. For example, you might suggest that a noble knight give her warhorse to the first beggar she meets. If the condition is not met before the spell duration expires, the activity is not performed.
-  - A very reasonable suggestion causes the save to be made with a penalty (such as –1 or –2) at the discretion of the DM.
-  - Material Component: A snake’s tongue and either a bit of honeycomb or a drop of sweet oil.
+  - **Compulsion**: Directs the target creature to follow a suggested course of activity (1–2 sentences) worded to sound reasonable; obviously harmful acts (e.g., self-stabbing, throwing onto a spear, self-immolation) automatically negate the spell.
+  - **Completion & Triggers**: Continues for the duration or ends early if the activity is completed sooner; caster may instead specify a trigger condition during the duration (if the condition is not met before expiration, the activity is not performed).
+  - **Save Modifier**: A very reasonable suggestion imposes a `-1` or `-2` penalty on the target's Will save at DM discretion.
+  - **Material Component**: A snake's tongue and either a bit of honeycomb or a drop of sweet oil.
 
 ### Suggestion, Mass
 - **Source**: *Player's Handbook*, p. 285

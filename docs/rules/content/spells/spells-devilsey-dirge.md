@@ -80,14 +80,12 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: None or Will negates; see text | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Any nonlawful creature within the area of a dictum spell suffers the following ill effects.
-  - HD Effect Equal to caster level Deafened Slowed, deafened Up to caster level –1 Paralyzed, slowed, Up to caster level –5 deafened Up to caster level –10 Killed, paralyzed, slowed, deafened The effects are cumulative and concurrent. No saving throw is allowed against these effects.
-  - Deafened: The creature is deafened for 1d4 rounds.
-  - Slowed: The creature is slowed, as by the slow spell, for 2d4 rounds.
-  - Paralyzed: The creature is paralyzed and helpless for 1d10 minutes.
-  - Killed: Living creatures die. Undead creatures are destroyed.
-  - Furthermore, if you are on your home plane when you cast this spell, nonlawful extraplanar creatures within the area are instantly banished back to their home planes. Creatures so banished cannot return for at least 24 hours. This effect takes place regardless of whether the creatures hear the dictum. The banishment effect allows a Will save (at a –4 penalty) to negate.
-  - Creatures whose HD exceed your caster level are unaffected by dictum.
+  - **Target Threshold**: Affects nonlawful creatures in the area whose HD do not exceed the caster's caster level (effects are cumulative and concurrent; no saving throw):
+    - **Equal to CL**: Deafened (`1d4` rounds).
+    - **Up to CL − 1**: Slowed (as *slow*, `2d4` rounds) and deafened.
+    - **Up to CL − 5**: Paralyzed and helpless (`1d10` minutes), slowed, and deafened.
+    - **Up to CL − 10**: Killed (living creatures die; undead are destroyed), paralyzed, slowed, and deafened.
+  - **Banishment**: If cast on the caster's home plane, nonlawful extraplanar creatures in the area (regardless of whether they hear the *dictum*) are banished to their home planes and cannot return for at least `24` hours (Will save at `−4` penalty negates).
 
 ### Dimensional Anchor
 - **Source**: *Player's Handbook*, p. 221
@@ -99,8 +97,8 @@
 - **Duration**: 1 min./level
 - **Saving Throw**: None | **Spell Resistance**: Yes (object)
 - **Mechanics**:
-  - A green ray springs from your outstretched hand. You must make a ranged touch attack to hit the target. Any creature or object struck by the ray is covered with a shimmering emerald field that completely blocks extradimensional travel. Forms of movement barred by a dimensional anchor include astral projection, blink, dimension door, ethereal jaunt, etherealness, gate, maze, plane shift, shadow walk, teleport, and similar spell-like or psionic abilities. The spell also prevents the use of a gate or teleportation circle for the duration of the spell.
-  - A dimensional anchor does not interfere with the movement of creatures already in ethereal or astral form when the spell is cast, nor does it block extradimensional perception or attack forms such as a basilisk’s gaze. Also, dimensional anchor does not prevent summoned creatures from disappearing at the end of a summoning spell.
+  - **Attack & Effect**: Ranged touch attack; struck creature or object is covered in an emerald field that completely blocks extradimensional travel (*astral projection*, *blink*, *dimension door*, *ethereal jaunt*, *etherealness*, *gate*, *maze*, *plane shift*, *shadow walk*, *teleport*, and similar spell-like or psionic abilities) and prevents use of a *gate* or *teleportation circle*.
+  - **Exceptions**: Does not interfere with creatures already in ethereal or astral form when cast, does not block extradimensional perception or attack forms (e.g., basilisk's gaze), and does not prevent summoned creatures from disappearing when their summoning spell ends.
 
 ### Dimensional Lock
 - **Source**: *Player's Handbook*, p. 221
@@ -112,8 +110,8 @@
 - **Duration**: One day/level
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You create a shimmering emerald barrier that completely blocks extradimensional travel. Forms of movement barred include astral projection, blink, dimension door, ethereal jaunt, etherealness, gate, maze, plane shift, shadow walk, teleport, and similar spell-like or psionic abilities. Once dimensional lock is in place, extradimensional travel into or out of the area is not possible.
-  - A dimensional lock does not interfere with the movement of creatures already in ethereal or astral form when the spell is cast, nor does it block extradimensional perception or attack forms, such as a basilisk’s gaze. Also, the spell does not pre-vent summoned creatures from disappearing at the end of a summoning spell.
+  - **Effect**: Creates an emerald barrier blocking all extradimensional travel into or out of the area (*astral projection*, *blink*, *dimension door*, *ethereal jaunt*, *etherealness*, *gate*, *maze*, *plane shift*, *shadow walk*, *teleport*, and similar spell-like or psionic abilities).
+  - **Exceptions**: Does not interfere with creatures already in ethereal or astral form when cast, does not block extradimensional perception or attack forms (e.g., basilisk's gaze), and does not prevent summoned creatures from disappearing when their summoning spell ends.
 
 ### Dimension Door
 - **Source**: *Player's Handbook*, p. 221
@@ -125,9 +123,9 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: None and Will negates (object) | **Spell Resistance**: No
 - **Mechanics**:
-  - and Yes (object) You instantly transfer yourself from your current location to any other spot within range. You always arrive at exactly the spot desired—whether by simply visualizing the area or by stating direction, such as “900 feet straight downward,” or “upward to the northwest, 45-degree angle, 1,200 feet.” After using this spell, you can’t take any other actions until your next turn. You can bring along objects as long as their weight doesn’t exceed your maximum load. You may also bring one additional willing Medium or smaller creature (carrying gear or objects up to its maximum load) or its equivalent per three caster levels. A Large creature counts as two Medium creatures, a Huge creature counts as two Large creatures, and so forth. All creatures to be transported must be in contact with one another, and at least one of those creatures must be in contact with you.
-  - If you arrive in a place that is already occupied by a solid body, you and each creature traveling with you take 1d6 points of damage and are shunted to a random open space on a suitable surface within 100 feet of the intended location.
-  - If there is no free space within 100 feet, you and each creature traveling with you take an additional 2d6 points of damage and are shunted to a free space within 1,000 feet. If there is no free space within 1,000 feet, you and each creature travelling with you take an additional 4d6 points of damage and the spell simply fails.
+  - **Teleportation**: Instantly transfers the caster to any spot within range (by visualizing or stating direction/distance); caster cannot take any other actions until their next turn.
+  - **Cargo & Passengers**: May bring objects up to the caster's maximum load, plus `1` willing Medium or smaller creature (with gear up to its maximum load) or equivalent per `3` caster levels (`1` Large = `2` Medium, `1` Huge = `2` Large, etc.); all transported creatures must be in contact with one another and at least one with the caster.
+  - **Solid-Body Mishap**: If arriving in a space occupied by a solid body, all travelers take `1d6` damage and shunt to a random open space on a suitable surface within `100` ft.; if none within `100` ft., take an additional `2d6` damage and shunt within `1,000` ft.; if none within `1,000` ft., take an additional `4d6` damage and the spell fails.
 
 ### Dimension Door, Greater
 - **Source**: *Spell Compendium*, p. 64
@@ -234,13 +232,9 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - This spell has two versions.
-  - Prune Growth: This version causes normal vegetation (grasses, briars, bushes, creepers, hedges, thistles, trees, vines, and so forth) within long range (400 feet + 40 feet per level) to shrink to about one-third of their normal size, becoming untangled and less bushy. The affected vegetation appears to have been carefully pruned and trimmed.
-  - At your option, the area can be a 100-foot-radius circle, a 150-foot-radius semi-circle, or a 200-foot-radius quarter-circle.
-  - You may also designate portions of the area that are not affected.
-  - Stunt Growth: This version targets normal plants within a range of 1/2 mile, reducing their potential productivity over the course of the following year to onethird below normal.
-  - Diminish plants counters plant growth.
-  - This spell has no effect on plant creatures.
+  - **Prune Growth**: Normal vegetation within Long range (`400 ft. + 40 ft./level`) shrinks to about `1/3` normal size, becoming untangled and less bushy; area is `100-ft.-radius` circle, `150-ft.-radius` semicircle, or `200-ft.-radius` quarter-circle (caster may exclude portions).
+  - **Stunt Growth**: Targets normal plants within `1/2` mile, reducing their potential productivity over the following year to `1/3` below normal.
+  - **Restriction & Counter**: No effect on plant creatures; counters *plant growth*.
 
 ### Dinosaur Stampede
 - **Source**: *Spell Compendium*, p. 64

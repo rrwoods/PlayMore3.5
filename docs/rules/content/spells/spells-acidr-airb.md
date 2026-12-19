@@ -38,8 +38,7 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - You fire a small orb of acid at the target.
-  - You must succeed on a ranged touch attack to hit your target. The orb deals 1d3 points of acid damage.
+  - **Attack & Damage**: Ranged touch attack; deals `1d3` acid damage on a hit.
 
 ### Acid Storm
 - **Source**: *Spell Compendium*, p. 7

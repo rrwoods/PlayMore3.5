@@ -139,9 +139,9 @@
 - **Duration**: 1 hour/level (D)
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: No
 - **Mechanics**:
-  - An invisible but tangible field of force surrounds the subject of a mage armor spell, providing a +4 armor bonus to AC.
-  - Unlike mundane armor, mage armor entails no armor check penalty, arcane spell failure chance, or speed reduction. Since mage armor is made of force, incorporeal creatures can’t bypass it the way they do normal armor.
-  - Focus: A piece of cured leather.
+  - **Effect**: Surrounds the subject with an invisible, tangible field of force granting a `+4` armor bonus to AC.
+  - **Properties**: Imposes no armor check penalty, arcane spell failure chance, or speed reduction; as a force effect, incorporeal creatures cannot bypass it.
+  - **Focus**: A piece of cured leather.
 
 ### Mage Armor, Greater
 - **Source**: *Spell Compendium*, p. 136
@@ -192,8 +192,7 @@
 - **Duration**: Concentration
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - You point your finger at an object and can lift it and move it at will from a distance.
-  - As a move action, you can propel the object as far as 15 feet in any direction, though the spell ends if the distance between you and the object ever exceeds the spell’s range.
+  - **Effect**: Telekinetically lifts and propels a targeted nonmagical, unattended object (up to `5 lb.`) up to `15 ft.` in any direction as a move action; ends if distance from the caster exceeds the spell's range.
 
 ### Mage Hand, Greater
 - **Source**: *Spell Compendium*, p. 136
@@ -237,17 +236,12 @@
 - **Duration**: 10 min./level
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: No; see text
 - **Mechanics**:
-  - All creatures within the area gain the effects of a protection from evil spell, and no nongood summoned creatures can enter the area either. You must overcome a creature’s spell resistance in order to keep it at bay (as in the third function of protection from evil), but the deflection and resistance bonuses and the protection from mental control apply regardless of enemies’ spell resistance.
-  - This spell has an alternative version that you may choose when casting it. A magic circle against evil can be focused inward rather than outward. When focused inward, the spell binds a nongood called creature (such as those called by the lesser planar binding, planar binding, and greater planar binding spells) for a maximum of 24 hours per caster level, provided that you cast the spell that calls the creature within 1 round of casting the magic circle. The creature cannot cross the circle’s boundaries. If a creature too large to fit into the spell’s area is the subject of the spell, the spell acts as a normal protection from evil spell for that creature only.
-  - A magic circle leaves much to be desired as a trap. If the circle of powdered silver laid down in the process of spellcasting is broken, the effect immediately ends. The trapped creature can do nothing that disturbs the circle, directly or indirectly, but other creatures can. If the called creature has spell resistance, it can test the trap once a day.
-    - If you fail to overcome its spell resistance, the creature breaks free, destroying the circle. A creature capable of any form of dimensional travel (astral projection, blink, dimension door, etherealness, gate, plane shift, shadow walk, teleport, and similar abilities) can simply leave the circle through that means.
-    - You can prevent the creature’s extradimensional escape by casting a dimensional anchor spell on it, but you must cast the spell before the creature acts. If you are successful, the anchor effect lasts as long as the magic circle does. The creature cannot reach across the magic circle, but its ranged attacks (ranged weapons, spells, magical abilities, and the like) can.
-    - The creature can attack any target it can reach with its ranged attacks except for the circle itself.
-  - You can add a special diagram (a two-dimensional bounded figure with no gaps along its circumference, augmented with various magical sigils) to make the magic circle more secure. Drawing the diagram by hand takes 10 minutes and requires a DC 20 Spellcraft check. The DM makes this check secretly. If the check fails, the diagram is ineffective. You can take 10 (see page 65) when drawing the diagram if you are under no particular time pressure to complete the task. This task also takes 10 full minutes. If time is no factor at all, and you devote 3 hours and 20 minutes to the task, you can take 20.
-  - A successful diagram allows you to cast a dimensional anchor spell on the magic circle during the round before casting any summoning spell. The anchor holds any called creatures in the magic circle for 24 hours per caster level. A creature cannot use its spell resistance against a magic circle prepared with a diagram, and none of its abilities or attacks can cross the diagram.
-  - If the creature tries a Charisma check to break free of the trap (see the lesser planar binding spell), the DC increases by 5. The creature is immediately released if anything disturbs the diagram—even a straw laid across it. However, the creature itself cannot disturb the diagram either directly or indirectly, as noted above.
-  - This spell is not cumulative with protection from evil and vice versa.
-  - Arcane Material Component: A little powdered silver with which you trace a 3-foot-diameter circle on the floor (or ground) around the creature to be warded.
+  - **Outward Protection**: Creatures within the `10-ft.`-radius emanation gain the effects of *protection from evil*, and nongood summoned creatures cannot enter; caster must overcome a creature's SR to keep it at bay, while deflection/resistance bonuses and mental control protection apply regardless of enemies' SR.
+  - **Inward Prison**: May instead be focused inward to bind a nongood called creature (e.g., via *lesser planar binding*, *planar binding*, *greater planar binding*) for up to `24 hours/caster level` if the calling spell is cast within 1 round; trapped creature cannot cross the boundaries (if too large to fit in the area, functions as normal *protection from evil* for that creature only).
+  - **Circle Fragility & Escape**: Breaking the powdered silver circle immediately ends the effect (the trapped creature cannot disturb it directly or indirectly, but others can). A trapped creature with SR may test the trap once per day (breaks free and destroys the circle if the caster fails to overcome its SR); dimensional travel (*astral projection*, *blink*, *dimension door*, *etherealness*, *gate*, *plane shift*, *shadow walk*, *teleport*) allows escape unless the caster casts *dimensional anchor* before the creature acts (lasts as long as the circle). The trapped creature cannot reach across the circle, though its ranged attacks/spells/abilities can target anything in reach except the circle itself.
+  - **Special Diagram**: Hand-drawing a closed diagram with magical sigils takes `10 minutes` (or `3 hours 20 minutes` to take 20; taking 10 still takes `10 minutes`) and a secret `DC 20` Spellcraft check. A valid diagram allows casting *dimensional anchor* on the circle the round before calling (holding called creatures for `24 hours/caster level`), prevents SR against the circle, blocks all abilities/attacks from crossing, and increases the Charisma check DC to break free by `+5`; anything disturbing the diagram (even a straw) releases the creature (which still cannot disturb it directly or indirectly).
+  - **Stacking**: Does not stack with *protection from evil* (and vice versa).
+  - **Arcane Material Component**: Powdered silver used to trace a `3-ft.`-diameter circle around the warded creature.
 
 ### Magic Circle against Good
 - **Source**: *Player's Handbook*, p. 250

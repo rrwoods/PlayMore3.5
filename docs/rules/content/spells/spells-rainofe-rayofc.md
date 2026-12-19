@@ -60,12 +60,10 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: None; see text | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - You restore life to a deceased creature. You can raise a creature that has been dead for no longer than one day per caster level. In addition, the subject’s soul must be free and willing to return (see Bringing Back the Dead, page 171). If the subject’s soul is not willing to return, the spell does not work; therefore, a subject that wants to return receives no saving throw.
-  - Coming back from the dead is an ordeal. The subject of the spell loses one level (or 1 Hit Die) when it is raised, just as if it had lost a level or a Hit Die to an energy-draining creature. If the subject is 1st level, it loses 2 points of Constitution instead (if this would reduce its Con to 0 or less, it can’t be raised). This level/HD loss or Constitution loss cannot be repaired by any means. A character who died with spells prepared has a 50% chance of losing any given spell upon being raised, in addition to losing spells for losing a level. A spellcasting creature that doesn’t prepare spells (such as a sorcerer) has a 50% chance of losing any given unused spell slot as if it had been used to cast a spell, in addition to losing spell slots for losing a level.
-  - A raised creature has a number of hit points equal to its current Hit Dice. Any ability scores damaged to 0 are raised to 1.
-  - Normal poison and normal disease are cured in the process of raising the subject, but magical diseases and curses are not undone. While the spell closes mortal wounds and repairs lethal damage of most kinds, the body of the creature to be raised must be whole. Otherwise, missing parts are still missing when the creature is brought back to life. None of the dead creature’s equipment or possessions are affected in any way by this spell.
-  - A creature who has been turned into an undead creature or killed by a death effect can’t be raised by this spell. Constructs, elementals, outsiders, and undead creatures can’t be raised. The spell cannot bring back a creature that has died of old age.
-  - Material Component: Diamonds worth a total of least 5,000 gp.
+  - **Eligibility**: Restores life to a creature dead no longer than `1 day/CL` whose soul is free and willing to return (*PH* 171); unwilling souls receive no save and the spell fails. Cannot raise constructs, elementals, outsiders, undead, creatures turned into undead, creatures killed by death effects, or creatures dead of old age.
+  - **Penalties**: Raised subject loses `1` level (or `1` HD); 1st-level subjects instead lose `2` points of Constitution (cannot be raised if Con would drop to `0` or less). Level/HD or Con loss cannot be repaired by any means. Prepared casters have a `50%` chance of losing each prepared spell; spontaneous casters have a `50%` chance of losing each unused spell slot (in addition to level-loss slot reduction).
+  - **Condition on Return**: Subject returns with hp equal to current HD; ability scores damaged to `0` are raised to `1`. Normal poisons and normal diseases are cured (magical diseases and curses remain). Body must be whole (missing parts remain missing); equipment/possessions are unaffected.
+  - **Material Component**: Diamonds worth at least `5,000 gp`.
 
 ### Raise from the Deep
 - **Source**: *Spell Compendium*, p. 165
@@ -209,14 +207,13 @@
 - **Components**: V, S, M, F
 - **Casting Time**: 10 minutes | **Range**: Personal
 - **Target**: You
-- **Duration**: Instantaneous Casting this spell allows you to prepare additional spells or retain spells recently cast. Pick one of these two versions when the spell is cast.
+- **Duration**: Instantaneous
 - **Mechanics**:
-  - Wiz 4
-  - Prepare: You prepare up to three additional levels of spells (such as three 1st-level spells, a 2nd- and a 1st-level spell, or a 3rd-level spell). A cantrip counts as 1/2 level for this purpose. You prepare and cast these spells normally.
-  - Retain: You retain any spell of 3rd level or lower that you had cast up to 1 round before you started casting the mnemonic enhancer. This restores the previously cast spell to your mind.
-  - In either event, the spell or spells pre-pared or retained fade after 24 hours (if not cast).
-  - Material Component: A piece of string, and ink consisting of squid secretion with black dragon’s blood.
-  - Focus: An ivory plaque of at least 50 gp value.
+  - **Prepare**: Prepare up to `3` additional spell levels (cantrips count as `1/2` level), cast normally.
+  - **Retain**: Restore to mind any spell of `3rd` level or lower cast up to `1 round` before starting to cast *Rary's mnemonic enhancer*.
+  - **Expiration**: Prepared or retained spells fade after `24 hours` if not cast.
+  - **Material Component**: A piece of string and ink made of squid secretion with black dragon's blood.
+  - **Focus**: An ivory plaque worth at least `50 gp`.
 
 ### Rary's Telepathic Bond
 - **Source**: *Player's Handbook*, p. 268
@@ -228,10 +225,9 @@
 - **Duration**: 10 min./level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - You forge a telepathic bond among yourself and a number of willing creatures, each of which must have an Intelligence score of 3 or higher. Each creature included in the link is linked to all the others. The creatures can communicate telepathically through the bond regardless of language. No special power or influence is established as a result of the bond. Once the bond is formed, it works over any distance (although not from one plane to another).
-  - If desired, you may leave yourself out of the telepathic bond forged. This decision must be made at the time of casting.
-  - Rary’s telepathic bond can be made permanent with a permanency spell, though it only bonds two creatures per casting of permanency.
-  - Material Component: Pieces of eggshell from two different kinds of creatures.
+  - **Effect**: Links the caster (optional; decided at casting) and up to `1` willing creature per `3` caster levels (`Int >= 3`, no two > 30 ft. apart at casting); all linked creatures can communicate telepathically regardless of language over any distance on the same plane (does not cross planes; grants no special power or influence).
+  - **Permanency**: May be made permanent with *permanency* (bonds only `2` creatures per *permanency* casting).
+  - **Material Component**: Pieces of eggshell from two different kinds of creatures.
 
 ### Ravage
 - **Source**: *Champions of Ruin*, p. 33

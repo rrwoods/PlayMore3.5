@@ -21,11 +21,9 @@
 - **Duration**: 1 hour/level
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - An unseen servant is an invisible, mindless, shapeless force that performs simple tasks at your command. It can run and fetch things, open unstuck doors, and hold chairs, as well as clean and mend.
-  - The servant can perform only one activity at a time, but it repeats the same activity over and over again if told to do so, thus allowing you to command it to clean the floor and then turn your attention elsewhere as long as you remain within range. It can open only normal doors, drawers, lids, and the like. It has an effective Strength score of 2 (so it can lift 20 pounds or drag 100 pounds). It can trigger traps and such, but it can exert only 20 pounds of force, which is not enough to activate certain pressure plates and other devices. It can’t perform any task that requires a skill check with a DC higher than 10 or that requires a check using a skill that can’t be used untrained.
-  - Its speed is 15 feet.
-  - The servant cannot attack in any way; it is never allowed an attack roll. It cannot be killed, but it dissipates if it takes 6 points of damage from area attacks. (It gets no saves against attacks.) If you attempt to send it beyond the spell’s range (measured from your current position), the servant ceases to exist.
-  - Material Component: A piece of string and a bit of wood.
+  - **Effect**: Creates an invisible, mindless, shapeless force (speed `15 ft.`, effective `Str 2`: lifts `20 lb.`, drags `100 lb.`) that performs simple tasks at the caster's command (repeats one activity continuously within range; opens normal doors/drawers/lids; cannot perform tasks requiring a skill check `> DC 10` or trained-only skills; exerts max `20 lb.` of force for triggers/traps).
+  - **Combat & Destruction**: Cannot attack; cannot be killed, but dissipates on taking `6` damage from area attacks (no saves) or if sent beyond range from caster's current position.
+  - **Material Component**: A piece of string and a bit of wood.
 
 ### Unseen Servant, Mass
 - **Source**: *Races of Destiny*, p. 168
@@ -209,7 +207,7 @@
 - **Duration**: Instantaneous/1 hour; see text
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You must succeed on a melee touch attack. Your touch deals 1d6 points of damage per two caster levels (maximum 10d6). You gain temporary hit points equal to the damage you deal. However, you can’t gain more than the subject’s current hit points +10, which is enough to kill the subject. The temporary hit points disappear 1 hour later.
+  - **Effect**: Melee touch attack deals `1d6` damage per 2 caster levels (max `10d6`); caster gains temporary hp equal to damage dealt, capped at `subject's current hp + 10` (enough to kill the subject). Temporary hp expire after `1 hour`.
 
 ### Vanishing Weapon
 - **Source**: *Book of Exalted Deeds*, p. 111
@@ -245,8 +243,8 @@
 - **Duration**: Concentration + 1 hour/level (D)
 - **Saving Throw**: Will negates; see text | **Spell Resistance**: Yes; see text
 - **Mechanics**:
-  - You instantly change the appearance of the subjects and then maintain that appearance for the spell’s duration. You can make the subjects appear to be anything you wish. A party might be made to resemble a mixed band of sprites led by a treant. The subjects look, feel, and smell just like the creatures the spell makes them resemble. Affected creatures resume their normal appearances if slain. You must succeed on a Disguise check to duplicate the appearance of a specific individual. This spell gives you a +10 bonus on the check.
-  - Unwilling targets can negate the spell’s effect on them by making Will saves or with spell resistance. Those who interact with the subjects can attempt Will disbelief saves to see through the glamer, but spell resistance doesn’t help.
+  - **Effect**: Instantly alters subjects' appearance (look, feel, and smell) to anything desired; affected creatures revert to normal appearance if slain. Duplicating a specific individual requires a Disguise check (`+10` bonus).
+  - **Saves & Disbelief**: Unwilling targets may negate with Will save or SR; creatures interacting with veiled subjects get a Will disbelief save (SR does not apply).
 
 ### Veil of Shadow
 - **Source**: *Spell Compendium*, p. 228

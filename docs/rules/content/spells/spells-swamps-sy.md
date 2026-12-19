@@ -134,69 +134,62 @@
 - **Duration**: See text
 - **Saving Throw**: Fortitude negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - This spell allows you to scribe a potent rune of power upon a surface. When triggered, a symbol of death slays one or more creatures within 60 feet of the symbol (treat as a burst) whose combined total current hit points do not exceed 150. The symbol of death affects the closest creatures first, skipping creatures with too many hit points to affect. Once triggered, the symbol becomes active and glows, lasting for 10 minutes per caster level or until it has affected 150 hit points’ worth of creatures, whichever comes first. Any creature that enters the area while the symbol of death is active is subject to its effect, whether or not that creature was in the area when it was triggered. A creature need save against the symbol only once as long as it remains within the area, though if it leaves the area and returns while the symbol is still active, it must save again.
-  - Until it is triggered, the symbol of death is inactive (though visible and legible at a distance of 60 feet). To be effective, a symbol of death must always be placed in plain sight and in a prominent location. Covering or hiding the rune renders the symbol of death ineffective, unless a creature removes the covering, in which case the symbol of death works normally.
-  - As a default, a symbol of death is triggered whenever a creature does one or more of the following, as you select: looks at the rune; reads the rune; touches the rune; passes over the rune; or passes through a portal bearing the rune. Regardless of the trigger method or methods chosen, a creature more than 60 feet from a symbol of death can’t trigger it (even if it meets one or more of the triggering conditions, such as reading the rune). Once the spell is cast, a symbol of death’s triggering conditions cannot be changed.
-  - In this case, “reading” the rune means any attempt to study it, identify it, or fathom its meaning. Throwing a cover over a symbol of death to render it inoperative triggers it if the symbol reacts to touch. You can’t use a symbol of death offensively; for instance, a touch-triggered symbol of death remains untriggered if an item bearing the symbol of death is used to touch a creature. Likewise, a symbol of death cannot be placed on a weapon and set to activate when the weapon strikes a foe.
-  - You can also set special triggering limitations of your own. These can be as simple or elaborate as you desire. Special conditions for triggering a symbol of death can be based on a creature’s name, identity, or alignment, but otherwise must be based on observable actions or qualities. Intangibles such as level, class, Hit Dice, and hit points don’t qualify. For example, a symbol of death can be set to activate when a lawful good creature approaches, but not when a paladin approaches.
-  - When scribing a symbol of death, you can specify a password or phrase that pre-vents a creature using it from triggering the effect. Anyone using the password remains immune to that particular rune’s effects so long as the creature remains within 60 feet of the rune. If the creature leaves the radius and returns later, it must use the password again.
-  - You also can attune any number of creatures to the symbol of death,but doing this can extend the casting time. Attuning one or two creatures takes negligible time, and attuning a small group (as many as ten creatures) extends the casting time to 1 hour.
-  - Attuning a large group (as many as twentyfive creatures) takes 24 hours. Attuning larger groups takes proportionately longer, as the DM sees fit. Any creature attuned to a symbol of death cannot trigger it and is immune to its effects, even if within its radius when triggered. You are automatically considered attuned to your own symbols of death, and thus always ignore the effects and cannot inadvertently trigger them.
-  - Read magic allows you to identify a symbol of death with a DC 19 Spellcraft check.
-  - Of course, if the symbol of death is set to be triggered by reading it, this will trigger the symbol.
-  - A symbol of death can be removed by a successful dispel magic targeted solely on the rune. An erase spell has no effect on a symbol of death. Destruction of the surface where a symbol of death is inscribed destroys the symbol but also triggers it.
-  - Symbol of death can be made permanent with a permanency spell. A permanent symbol of death that is disabled or that has affected its maximum number of hit points becomes inactive for 10 minutes, then can be triggered again as normal.
-  - Note: Magic traps such as symbol of death are hard to detect and disable. A rogue (only) can use the Search skill to find a symbol of death and Disable Device to thwart it. The DC in each case is 25 + spell level, or 33 for symbol of death.
-  - Material Component: Mercury and phosphorus, plus powdered diamond and opal with a total value of at least 5,000 gp.
+  - **Effect**: Scribes an inactive rune (visible and legible within 60 ft.; must be in plain sight and prominent—covering/hiding renders it ineffective until uncovered). When triggered, slays creatures within a 60-ft.-radius burst whose combined current hp do not exceed `150` (closest creatures first, skipping those with too many hp).
+  - **Active Duration**: Glows and remains active for `10 min./CL` or until `150` hp of creatures are affected; creatures entering while active are affected (one save per stay; leaving and re-entering requires saving again).
+  - **Triggers**: Set at casting (unchangeable): looks at, reads (any attempt to study, identify, or fathom), touches (covering triggers if touch-triggered), passes over, or passes through a portal bearing the rune, all within 60 ft. Cannot be used offensively (touching a foe with an inscribed item/weapon does not trigger). Optional custom conditions by name, identity, alignment, or observable actions/qualities (not intangibles like level, class, HD, or hp).
+  - **Bypass & Attunement**: Optional password/phrase grants immunity within 60 ft. until leaving and returning. Caster is automatically attuned (immune, cannot trigger); attuning 1–2 creatures takes negligible time, up to 10 takes 1 hour, up to 25 takes 24 hours (larger groups proportionately longer).
+  - **Detection & Removal**: *Read magic* + `DC 19` Spellcraft identifies (triggers if read-triggered). Rogue-only Search and Disable Device (`DC 25 + spell level` = `33`). Removed by *dispel magic* targeted solely on the rune (unaffected by *erase*); destroying the inscribed surface destroys and triggers the symbol.
+  - **Permanency**: May be made permanent with *permanency* (becomes inactive for 10 minutes after being disabled or reaching its hp cap, then reactivates).
+  - **Material Component**: Mercury and phosphorus, plus powdered diamond and opal worth at least `5,000 gp`.
 
 ### Symbol of Fear
 - **Source**: *Player's Handbook*, p. 290
 - **School**: Necromancy \[Fear, Mind-Affecting\]
 - **Level**: Cleric 6, Court Herald 6, Death Master 6, Sorcerer/Wizard 6, Wu Jen 6
-- **Saving Throw**: Will negates This spell functions like symbol of death, except that all creatures within 60 feet of the symbol of fear instead become panicked for 1 round per caster level. | **Spell Resistance**: No
+- **Saving Throw**: Will negates | **Spell Resistance**: No
 - **Mechanics**:
-  - Note: Magic traps such as symbol of fear are hard to detect and disable. A rogue (only) can use the Search skill to find a symbol of fear and Disable Device to thwart it. The DC in each case is 25 + spell level, or 31 for symbol of fear.
-  - Material Component: Mercury and phosphorus, plus powdered diamond and opal with a total value of at least 1,000 gp.
+  - **Effect**: Functions as [*symbol of death*](#symbol-of-death), except all creatures within 60 ft. become panicked for `1 round/CL`.
+  - **Trap DC**: Rogue-only Search and Disable Device `DC 31` (`25 + spell level`).
+  - **Material Component**: Mercury and phosphorus, plus powdered diamond and opal worth at least `1,000 gp`.
 
 ### Symbol of Insanity
 - **Source**: *Player's Handbook*, p. 290
 - **School**: Enchantment (Compulsion) \[MindAffecting\]
 - **Level**: Cleric 8, Sorcerer/Wizard 8, Wu Jen 8
-- **Saving Throw**: Will negates This spell functions like symbol of death, except that all creatures within the radius of the symbol of insanity instead become permanently insane (as the insanity spell). | **Spell Resistance**: No
+- **Saving Throw**: Will negates | **Spell Resistance**: No
 - **Mechanics**:
-  - Unlike symbol of death, symbol of insanity has no hit point limit; once triggered, a symbol of insanity simply remains active for 10 minutes per caster level.
-  - Note: Magic traps such as symbol of insanity are hard to detect and disable. A rogue (only) can use the Search skill to find a symbol of insanity and Disable Device to thwart it. The DC in each case is 25 + spell level, or 33 for symbol of insanity.
-  - Material Component: Mercury and phosphorus, plus powdered diamond and opal with a total value of at least 5,000 gp.
+  - **Effect**: Functions as [*symbol of death*](#symbol-of-death), except no hp limit (remains active for `10 min./CL` once triggered) and affected creatures become permanently insane (as *insanity*).
+  - **Trap DC**: Rogue-only Search and Disable Device `DC 33` (`25 + spell level`).
+  - **Material Component**: Mercury and phosphorus, plus powdered diamond and opal worth at least `5,000 gp`.
 
 ### Symbol of Pain
 - **Source**: *Player's Handbook*, p. 290
 - **School**: Necromancy \[Evil\]
 - **Level**: Cleric 5, Court Herald 5, Death Master 5, Magewright 5, Sorcerer/Wizard 5, Wu Jen 5
 - **Mechanics**:
-  - This spell functions like symbol of death, except that each creature within the radius of a symbol of pain instead suffers wracking pains that impose a –4 penalty on attack rolls, skill checks, and ability checks. These effects last for 1 hour after the creature moves farther than 60 feet from the symbol.
-  - Unlike symbol of death, symbol of pain has no hit point limit; once triggered, a symbol of pain simply remains active for 10 minutes per caster level.
-  - Note: Magic traps such as symbol of pain are hard to detect and disable. A rogue (only) can use the Search skill to find a symbol of pain and Disable Device to thwart it. The DC in each case is 25 + spell level, or 30 for symbol of pain.
-  - Material Component: Mercury and phosphorus, plus powdered diamond and opal with a total value of at least 1,000 gp.
+  - **Effect**: Functions as [*symbol of death*](#symbol-of-death), except no hp limit (remains active for `10 min./CL` once triggered) and affected creatures suffer `-4` penalty on attack rolls, skill checks, and ability checks, lasting `1 hour` after moving farther than 60 ft. from the symbol.
+  - **Trap DC**: Rogue-only Search and Disable Device `DC 30` (`25 + spell level`).
+  - **Material Component**: Mercury and phosphorus, plus powdered diamond and opal worth at least `1,000 gp`.
 
 ### Symbol of Persuasion
 - **Source**: *Player's Handbook*, p. 290
 - **School**: Enchantment (Charm) \[Mind-Affecting\]
 - **Level**: Apostle of Peace 6, Cleric 6, Court Herald 6, Sorcerer/Wizard 6, Wu Jen 6
-- **Saving Throw**: Will negates This spell functions like symbol of death, except that all creatures within the radius of a symbol of persuasion instead become charmed by the caster (as the charm monster spell) for 1 hour per caster level. | **Spell Resistance**: No
+- **Saving Throw**: Will negates | **Spell Resistance**: No
 - **Mechanics**:
-  - Unlike symbol of death, symbol of persuasion has no hit point limit; once triggered, a symbol of persuasion simply remains active for 10 minutes per caster level.
-  - Note: Magic traps such as symbol of persuasion are hard to detect and disable. A rogue (only) can use the Search skill to find a symbol of persuasion and Disable Device to thwart it. The DC in each case is 25 + spell level, or 31 for symbol of persuasion.
-  - Material Component: Mercury and phosphorus, plus powdered diamond and opal with a total value of at least 5,000 gp.
+  - **Effect**: Functions as [*symbol of death*](#symbol-of-death), except no hp limit (remains active for `10 min./CL` once triggered) and affected creatures are charmed by the caster (as *charm monster*) for `1 hour/CL`.
+  - **Trap DC**: Rogue-only Search and Disable Device `DC 31` (`25 + spell level`).
+  - **Material Component**: Mercury and phosphorus, plus powdered diamond and opal worth at least `5,000 gp`.
 
 ### Symbol of Sleep
 - **Source**: *Player's Handbook*, p. 291
 - **School**: Enchantment (Compulsion) \[MindAffecting\]
 - **Level**: Apostle of Peace 5, Cleric 5, Court Herald 5, Magewright 5, Sorcerer/Wizard 5, Wu Jen 5
-- **Saving Throw**: Will negates This spell functions like symbol of death, except that all creatures of 10 HD or less within 60 feet of the symbol of sleep instead fall into a catatonic slumber for 3d6×10 minutes. Unlike with the sleep spell, sleeping creatures cannot be awakened by nonmagical means before this time expires. | **Spell Resistance**: No
+- **Saving Throw**: Will negates | **Spell Resistance**: No
 - **Mechanics**:
-  - Unlike symbol of death, symbol of sleep has no hit point limit; once triggered, a symbol of sleep simply remains active for 10 minutes per caster level.
-  - Note: Magic traps such as symbol of sleep are hard to detect and disable. A rogue (only) can use the Search skill to find a symbol of sleep and Disable Device to thwart it. The DC in each case is 25 + spell level, or 30 for symbol of sleep.
-  - Material Component: Mercury and phosphorus, plus powdered diamond and opal with a total value of at least 1,000 gp.
+  - **Effect**: Functions as [*symbol of death*](#symbol-of-death), except no hp limit (remains active for `10 min./CL` once triggered) and affected creatures of `<= 10 HD` within 60 ft. fall into catatonic slumber for `3d6 x 10` minutes (cannot be awakened by nonmagical means before expiration).
+  - **Trap DC**: Rogue-only Search and Disable Device `DC 30` (`25 + spell level`).
+  - **Material Component**: Mercury and phosphorus, plus powdered diamond and opal worth at least `1,000 gp`.
 
 ### Symbol of Spell Loss
 - **Source**: *Spell Compendium*, p. 218
@@ -216,11 +209,11 @@
 - **Source**: *Player's Handbook*, p. 291
 - **School**: Enchantment (Compulsion) \[Mind-Affecting\]
 - **Level**: Cleric 7, Death Master 7, Sorcerer/Wizard 7, Wu Jen 7
-- **Saving Throw**: Will negates This spell functions like symbol of death, except that all creatures within 60 feet of a symbol of stunning instead become stunned for 1d6 rounds. | **Spell Resistance**: No
+- **Saving Throw**: Will negates | **Spell Resistance**: No
 - **Mechanics**:
-  - Note: Magic traps such as symbol of stunning are hard to detect and disable. A rogue (only) can use the Search skill to find a symbol of stunning and Disable Device to thwart it. The DC in each case is Jozan casts symbol of pain.
-  - 25 + spell level, or 32 for symbol of stunning.
-  - Material Component: Mercury and phosphorus, plus powdered diamond and opal with a total value of at least 5,000 gp.
+  - **Effect**: Functions as [*symbol of death*](#symbol-of-death), except all creatures within 60 ft. are stunned for `1d6` rounds.
+  - **Trap DC**: Rogue-only Search and Disable Device `DC 32` (`25 + spell level`).
+  - **Material Component**: Mercury and phosphorus, plus powdered diamond and opal worth at least `5,000 gp`.
 
 ### Symbol of Thirst
 - **Source**: *Sandstorm*, p. 123
@@ -246,15 +239,10 @@
 - **Duration**: Up to 1 round/level
 - **Saving Throw**: None; see text | **Spell Resistance**: Yes
 - **Mechanics**:
-  - This spell functions like symbol of death, except that every creature within 60 feet of a symbol of weakness instead suffers crippling weakness that deals 3d6 points of Strength damage.
-  - Unlike symbol of death, symbol of weakness has no hit point limit; once triggered, a symbol of weakness simply remains active for 10 minutes per caster level.
-  - Note: Magic traps such as symbol of weakness are hard to detect and disable. A rogue (only) can use the Search skill to find a symbol of weakness and Disable Device to thwart it. The DC in each case is 25 + spell level, or 32 for symbol of weakness.
-  - Material Component: Mercury and phosphorus, plus powdered diamond and opal with a total value of at least 5,000 gp.
-  - Sympathetic Vibration
-  - Evocation \[Sonic\]
-  - By attuning yourself to a freestanding structure such as a building, bridge, or dam, you can create a damaging vibration within it. Once it begins, the vibration deals 2d10 points of damage per round to the target structure. (Hardness has no effect on the spell’s damage.) You can choose at the time of casting to limit the duration of the spell; otherwise it lasts for 1 round/ level. If the spell is cast upon a target that is not freestanding, such as a hillside, the surrounding stone dissipates the effect and no damage occurs.
-  - Sympathetic vibration cannot affect creatures (including constructs). Since a structure is an unattended object, it gets no saving throw to resist the effect.
-  - Focus: A tuning fork.
+  - **Effect**: Functions as [*symbol of death*](#symbol-of-death), except no hp limit (remains active for `10 min./CL` once triggered) and affected creatures within 60 ft. take `3d6` Strength damage.
+  - **Trap DC**: Rogue-only Search and Disable Device `DC 32` (`25 + spell level`).
+  - **Material Component**: Mercury and phosphorus, plus powdered diamond and opal worth at least `5,000 gp`.
+  - **Sympathetic Vibration** (Evocation \[Sonic\]): Attuning to a freestanding structure (building, bridge, dam; non-freestanding targets like hillsides dissipate the effect for no damage) deals `2d10` damage/round (hardness ignored; no save; cannot affect creatures or constructs); duration up to `1 round/CL` (chosen at casting). **Focus**: A tuning fork.
 
 ### Sympathy
 - **Source**: *Player's Handbook*, p. 292
@@ -266,11 +254,11 @@
 - **Duration**: 2 hours/level (D)
 - **Saving Throw**: Will negates; see text | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You cause an object or location to emanate magical vibrations that attract either a specific kind of intelligent creature or creatures of a particular alignment, as defined by you. The particular kind of creature to be affected must be named specifically— for example, red dragons, hill giants, wererats, lammasus, or vampires. A creature subtype (such as goblinoid) is not specific enough. Likewise, the specific alignment must be named—for example, chaotic evil, chaotic good, lawful neutral, or neutral.
-  - Creatures of the specified kind or alignment feel elated and pleased to be in the area or desire to touch or to possess the object. The compulsion to stay in the area or touch the object is overpowering. If the save is successful, the creature is released from the enchantment, but a subsequent save must be made 1d6×10 minutes later.
-  - If this save fails, the affected creature attempts to return to the area or object.
-  - Sympathy counters and dispels antipathy.
-  - Material Component: 1,500 gp worth of crushed pearls and a drop of honey.
+  - **Targeting**: Affected object or location emanates vibrations attracting either one specifically named kind of intelligent creature (e.g., red dragons, hill giants, wererats, lammasus, vampires; subtypes like "goblinoid" are not specific enough) or one specific alignment (e.g., chaotic evil, neutral).
+  - **Failed Save**: Overpowering compulsion forces designated creatures to stay in the area or touch/possess the object.
+  - **Successful Save**: Releases creature from the enchantment, but forces a new save `1d6 x 10` minutes later (failure compels return to the area/object).
+  - **Counters/Dispels**: *Antipathy*.
+  - **Material Component**: `1,500 gp` worth of crushed pearls and a drop of honey.
 
 ### Symphonic Nightmare
 - **Source**: *Spell Compendium*, p. 218

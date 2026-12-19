@@ -33,8 +33,7 @@
 - **Duration**: 1 min./level
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
-  - A coruscating ray springs from your hand. You must succeed on a ranged touch attack to strike a target. The subject takes a penalty to Strength equal to 1d6+1 per two caster levels (maximum 1d6+5).
-  - The subject’s Strength score cannot drop below 1.
+  - **Effect**: Ranged touch attack ray imposes a Strength penalty of `1d6 + 1/2 caster levels` (max `1d6+5`); cannot reduce the subject's Strength below 1.
 
 ### Ray of Entropy
 - **Source**: *Spell Compendium*, p. 167
@@ -58,10 +57,9 @@
 - **Duration**: 1 min./level
 - **Saving Throw**: Fortitude partial; see text | **Spell Resistance**: Yes
 - **Mechanics**:
-  - A black ray projects from your pointing finger. You must succeed on a ranged touch attack with the ray to strike a target.
-  - The subject is immediately exhausted for the spell’s duration. A successful Fortitude save means the creature is only fatigued. A character that is already fatigued instead becomes exhausted.
-  - This spell has no effect on a creature that is already exhausted. Unlike normal exhaustion or fatigue, the effect ends as soon as the spell’s duration expires.
-  - Material Component: A drop of sweat.
+  - **Effect**: Ranged touch attack ray makes the subject exhausted for the spell's duration (Fortitude save reduces to fatigued); a creature already fatigued becomes exhausted instead.
+  - **Limits**: No effect on a creature already exhausted; unlike normal fatigue/exhaustion, the effect ends when the spell's duration expires.
+  - **Material Component**: A drop of sweat.
 
 ### Ray of Flame
 - **Source**: *Spell Compendium*, p. 167; *Spell Compendium Errata*, p. 1
@@ -86,7 +84,7 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
-  - A ray of freezing air and ice projects from your pointing finger. You must succeed on a ranged touch attack with the ray to deal damage to a target. The ray deals 1d3 points of cold damage.
+  - **Effect**: Ranged touch attack ray deals `1d3` cold damage.
 
 ### Ray of Hope
 - **Source**: *Book of Exalted Deeds*, p. 105
@@ -244,9 +242,10 @@
 - **Target**: You
 - **Duration**: 10 min./level
 - **Mechanics**:
-  - By means of read magic, you can decipher magical inscriptions on objects—books, scrolls, weapons, and the like—that would otherwise be unintelligible. This deciphering does not normally invoke the magic contained in the writing, although it may do so in the case of a cursed scroll. Furthermore, once the spell is cast and you have read the magical inscription, you are thereafter able to read that particular writing without recourse to the use of read magic. You can read at the rate of one page (250 words) per minute. The spell allows you to identify a glyph of warding with a DC 13 Spellcraft check, a greater glyph of warding with a DC 16 Spellcraft check, or any symbol spell with a Spellcraft check (DC 10 + spell level).
-  - Read magic can be made permanent with a permanency spell.
-  - Focus: A clear crystal or mineral prism.
+  - **Effect**: Deciphers magical inscriptions on objects (books, scrolls, weapons, etc.) at 1 page (250 words)/minute without normally invoking the magic (though cursed scrolls may still trigger); once read, the caster can read that specific inscription thereafter without *read magic*.
+  - **Identification**: Allows identifying *glyph of warding* (`DC 13` Spellcraft), *greater glyph of warding* (`DC 16` Spellcraft), or any *symbol* spell (`DC 10 + spell level` Spellcraft).
+  - **Permanency**: Can be made permanent with *permanency*.
+  - **Focus**: A clear crystal or mineral prism.
 
 ### Reality Blind
 - **Source**: *Book of Vile Darkness*, p. 101

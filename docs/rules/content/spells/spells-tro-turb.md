@@ -193,12 +193,12 @@
 - **Source**: *Player's Handbook*, p. 296
 - **School**: Conjuration (Healing)
 - **Level**: Apostle of Peace 9, Cleric 9, Healer 9, Shaman 9, Shugenja 9
-- **Casting Time**: 10 minutes This spell functions like raise dead, except that you can resurrect a creature that has been dead for as long as 10 years per caster level. This spell can even bring back creatures whose bodies have been destroyed, provided that you unambiguously identify the deceased in some fashion (reciting the deceased’s time and place of birth or death is the most common method). | **Range**: See text
+- **Casting Time**: 10 minutes | **Range**: See text
 - **Mechanics**:
-  - Upon completion of the spell, the creature is immediately restored to full hit points, vigor, and health, with no loss of level (or Constitution points) or prepared spells.
-  - You can revive someone killed by a death effect or someone who has been turned into an undead creature and then destroyed. This spell can also resurrect elementals or outsiders, but it can’t resurrect constructs or undead creatures.
-  - Even true resurrection can’t restore to life a creature who has died of old age.
-  - Material Component: A sprinkle of holy water and diamonds worth a total of at least 25,000 gp.
+  - **Effect**: Functions like *raise dead*, except resurrects a creature dead up to `10 years/caster level` and can restore creatures whose bodies were destroyed, provided the caster unambiguously identifies the deceased (e.g., reciting time and place of birth or death).
+  - **Restoration**: Restores full hp, vigor, and health with no loss of level, Constitution points, or prepared spells.
+  - **Eligibility**: Can revive victims of death effects or destroyed undead, as well as elementals and outsiders; cannot resurrect constructs, undead, or creatures that died of old age.
+  - **Material Component**: A sprinkle of holy water and diamonds worth at least `25,000 gp`.
 
 ### True Seeing
 - **Source**: *Player's Handbook*, p. 296
@@ -210,9 +210,9 @@
 - **Duration**: 1 min./level
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - You confer on the subject the ability to see all things as they actually are. The subject sees through normal and magical darkness, notices secret doors hidden by magic, sees the exact locations of creatures or objects under blur or displacement effects, sees invisible creatures or objects normally, sees through illusions, and sees the true form of polymorphed, changed, or transmuted things. Further, the subject can focus its vision to see into the Ethereal Plane (but not into extradimensional spaces). The range of true seeing conferred is 120 feet.
-  - True seeing, however, does not penetrate solid objects. It in no way confers X-ray vision or its equivalent. It does not negate concealment, including that caused by fog and the like. True seeing does not help the viewer see through mundane disguises, spot creatures who are simply hiding, or notice secret doors hidden by mundane means. In addition, the spell effects cannot be further enhanced with known magic, so one cannot use true seeing through a crystal ball or in conjunction with clairaudience/clairvoyance.
-  - Material Component: An ointment for the eyes that costs 250 gp and is made from mushroom powder, saffron, and fat.
+  - **Effect**: Confers true sight out to `120 ft.`, seeing through normal and magical darkness, noticing magically hidden secret doors, seeing exact locations under *blur* or *displacement*, seeing invisible creatures/objects normally, seeing through illusions, seeing the true form of polymorphed/changed/transmuted things, and focusing vision into the Ethereal Plane (not extradimensional spaces).
+  - **Limits**: Does not penetrate solid objects (no X-ray vision), negate concealment (e.g., fog), pierce mundane disguises, spot hiding creatures, or reveal mundanely hidden secret doors; cannot be enhanced by or used through scrying/sensor magic (e.g., crystal ball, *clairaudience/clairvoyance*).
+  - **Material Component**: An eye ointment costing `250 gp` made from mushroom powder, saffron, and fat.
 
 ### True Seeing, Mass
 - **Source**: *Races of Eberron*, p. 190

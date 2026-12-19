@@ -8,9 +8,9 @@
 - **Duration**: 10 min./level
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - The warded creature is immune to the effects of one specified spell for every four levels you have. The spells must be of 4th level or lower. The warded creature effectively has unbeatable spell resistance regarding the specified spell or spells. Naturally, that immunity doesn’t protect a creature from spells for which spell resistance doesn’t apply. Spell immunity protects against spells, spell-like effects of magic items, and innate spell-like abilities of creatures. It does not protect against supernatural or extraordinary abilities, such as breath weapons or gaze attacks.
-  - Only a particular spell can be protected against, not a certain domain or school of spells or a group of spells that are similar in effect. Thus, a creature given immunity to lightning bolt is still vulnerable to shocking grasp or chain lightning.
-  - A creature can have only one spell immunity or greater spell immunity spell in effect on it at a time.
+  - **Effect**: Subject gains unbeatable spell resistance against `1` specified spell of `4th` level or lower per `4` caster levels (must name a specific spell, not a domain, school, or group of similar spells).
+  - **Scope**: Protects against spells, spell-like effects of magic items, and innate spell-like abilities; does not protect against spells that ignore SR or supernatural/extraordinary abilities (e.g., breath weapons, gaze attacks).
+  - **Stacking**: A creature can have only one *spell immunity* or *greater spell immunity* active at a time.
 
 ### Spell Immunity, Greater
 - **Source**: *Player's Handbook*, p. 282
@@ -103,7 +103,7 @@
 - **Duration**: 1 min./level
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - The creature gains spell resistance equal to 12 + your caster level.
+  - **Effect**: Subject gains spell resistance equal to `12 + caster level`.
 
 ### Spell Resistance, Mass
 - **Source**: *Spell Compendium*, p. 199
@@ -197,8 +197,9 @@
 - **Duration**: Permanent until discharged (D)
 - **Saving Throw**: Will negates (object) | **Spell Resistance**: Yes (object)
 - **Mechanics**:
-  - You store one spell that you can normally cast in a wooden quarterstaff. Only one such spell can be stored in a staff at a given time, and you cannot have more than one spellstaff at any given time. You can cast a spell stored within a staff just as though it were among those you had pre-pared, but it does not count against your normal allotment for a given day. You use up any applicable material components required to cast the spell when you store it in the spellstaff.
-  - Focus: The staff that stores the spell.
+  - **Storage**: Stores `1` spell the caster can normally cast into a wooden quarterstaff (material components are expended when storing); max `1` spell per staff and `1` active *spellstaff* per caster at a time.
+  - **Casting**: Caster can cast the stored spell as if prepared, without counting against the daily spell allotment.
+  - **Focus**: The wooden quarterstaff storing the spell.
 
 ### Spell Storing Item
 - **Source**: *Eberron Campaign Setting*, p. 115
@@ -229,17 +230,13 @@
 - **Components**: V, S, M/DF
 - **Casting Time**: 1 standard action | **Range**: Personal
 - **Target**: You
-- **Duration**: Until expended or 10 min./ level Spells and spell-like effects targeted on you are turned back upon the original caster. The abjuration turns only spells that have you as a target. Effect and area spells are not affected. Spell turning also fails to stop touch range spells. Thus, a charm person spell cast at you could be turned back upon the caster and possibly enable you to use the charm effect on that individual, but a fireball could not be turned back, and neither could inflict critical wounds.
+- **Duration**: Until expended or 10 min./level
 - **Mechanics**:
-  - From seven to ten (1d4+6) spell levels are affected by the turning. The DM secretly rolls the exact number. When a spell is turned, the DM subtracts its level from the amount of spell turning left.
-  - When you are targeted by a spell of higher level than the amount of spell turning you have left, that spell is partially turned. The DM subtracts the amount of spell turning left from the spell level of the incoming spell, then divides the result by the spell level of the incoming spell to see what fraction of the effect gets through. For damaging spells, you and the caster each take a fraction of the damage. For nondamaging spells, each of you has a proportional chance to be affected.
-  - For example, if you had three levels of spell turning left and were targeted by a magic missile spell heightened to 4th level, you would turn three-fourths of the spell back at the caster. You would take onefourth of the damage, while the caster takes three-fourths of the damage. If you were targeted by a wizard’s fear spell (also a 4th-level spell) in the same situation, you would have a one in four (25%) chance to be affected by the spell, while the caster would have a three in four (75%) chance to be affected.
-  - If you and a spellcasting attacker are both warded by spell turning effects in operation, a resonating field is created.
-  - Roll randomly to determine the result. d% Effect 01–70 Spell drains away without effect.
-  - 71–80 Spell affects both of you equally at full effect.
-  - 81–97 Both turning effects are rendered nonfunctional for 1d4 minutes.
-  - 98–100 Both of you go through a rift into another plane.
-  - Arcane Material Component: A small silver mirror.
+  - **Scope**: Turns spells and spell-like effects targeted on the caster back upon the original caster; does not affect effect spells, area spells, or touch-range spells.
+  - **Capacity**: DM secretly rolls `1d4+6` (`7–10`) spell levels of turning; each turned spell subtracts its level from the remaining capacity.
+  - **Partial Turning**: When targeted by a spell whose level exceeds remaining capacity, the turned fraction equals `remaining capacity / incoming spell level` and the penetrating fraction equals `(incoming spell level - remaining capacity) / incoming spell level`; damaging spells split damage proportionally, and nondamaging spells give each caster a proportional percentage chance to be affected.
+  - **Resonating Field**: If both target and attacker have active *spell turning*, roll `d%`: `01–70` spell drains away without effect; `71–80` spell affects both equally at full effect; `81–97` both turning effects become nonfunctional for `1d4` minutes; `98–100` both casters pass through a rift into another plane.
+  - **Arcane Material Component**: A small silver mirror.
 
 ### Spell Vulnerability
 - **Source**: *Spell Compendium*, p. 200

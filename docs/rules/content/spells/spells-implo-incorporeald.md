@@ -8,8 +8,8 @@
 - **Duration**: Concentration (up to 4 rounds)
 - **Saving Throw**: Fortitude negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You create a destructive resonance in a corporeal creature’s body. For each round you concentrate, you cause one creature to collapse in on itself, killing it. (This effect, being instantaneous, cannot be dispelled.) You can target a particular creature only once with each casting of the spell.
-  - Implosion has no effect on creatures in gaseous form or on incorporeal creatures.
+  - **Effect**: Each round of concentration, targets `1` corporeal creature and kills it on a failed Fortitude save (instantaneous effect, cannot be dispelled); each creature can be targeted only once per casting.
+  - **Exclusions**: No effect on gaseous or incorporeal creatures.
 
 ### Impotent Possessor
 - **Source**: *Book of Vile Darkness*, p. 98
@@ -33,7 +33,8 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: Will negates; see text | **Spell Resistance**: Yes
 - **Mechanics**:
-  - When you cast imprisonment and touch a creature, it is entombed in a state of suspended animation (see the temporal stasis spell) in a small sphere far beneath the surface of the earth. The subject remains there unless a freedom spell is cast at the locale where the imprisonment took place. Magical search by a crystal ball, a locate object spell, or some other similar divination does not reveal the fact that a creature is imprisoned, but discern location does. A wish or miracle spell will not free the recipient, but will reveal where it is entombed. If you know the target’s name and some facts about its life, the target takes a –4 penalty on its save.
+  - **Effect**: Touched creature is entombed in suspended animation (as *temporal stasis*) in a small sphere far beneath the earth; target takes `-4` penalty on its Will save if caster knows its name and some facts about its life.
+  - **Detection & Escape**: Hidden from *crystal ball*, *locate object*, and similar divinations, but revealed by *discern location*; *wish* or *miracle* reveals the tomb's location but cannot free the target (only *freedom* cast at the imprisonment site frees it).
 
 ### Imprison Possessor
 - **Source**: *Book of Vile Darkness*, p. 98
@@ -215,10 +216,9 @@
 - **Duration**: 1 round/level
 - **Saving Throw**: Reflex half; see text | **Spell Resistance**: No
 - **Mechanics**:
-  - An incendiary cloud spell creates a cloud of roiling smoke shot through with whitehot embers. The smoke obscures all sight as a fog cloud does. In addition, the whitehot embers within the cloud deal 4d6 points of fire damage to everything within the cloud on your turn each round. All targets can make Reflex saves each round to take half damage.
-  - As with a cloudkill spell, the smoke moves away from you at 10 feet per round.
-  - Figure out the smoke’s new spread each round based on its new point of origin, which is 10 feet farther away from where you were when you cast the spell. By concentrating, you can make the cloud (actually its point of origin) move as much as 60 feet each round. Any portion of the cloud that would extend beyond your maximum range dissipates harmlessly, reducing the remainder’s spread thereafter.
-  - As with fog cloud, wind disperses the smoke, and the spell can’t be cast underwater.
+  - **Obscurement & Damage**: Smoke obscures sight as *fog cloud*; white-hot embers deal `4d6` fire damage to everything in the cloud on the caster's turn each round (Reflex half each round).
+  - **Movement**: Origin drifts away from caster's casting position at `10 ft./round`; concentrating moves the origin up to `60 ft./round`. Any portion extending beyond max range dissipates harmlessly, reducing remaining spread thereafter.
+  - **Dispersal & Restriction**: Wind disperses smoke as *fog cloud*; cannot be cast underwater.
 
 ### Incendiary Slime
 - **Source**: *Complete Mage*, p. 108

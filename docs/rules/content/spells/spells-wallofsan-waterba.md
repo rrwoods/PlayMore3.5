@@ -49,11 +49,11 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: See text | **Spell Resistance**: No
 - **Mechanics**:
-  - This spell creates a wall of rock that merges into adjoining rock surfaces. It is typically employed to close passages, portals, and breaches against opponents. A wall of stone is 1 inch thick per four caster levels and composed of up to one 5-foot square per level. You can double the wall’s area by halving its thickness. The wall cannot be conjured so that it occupies the same space as a creature or another object.
-  - Unlike a wall of iron, you can create a wall of stone in almost any shape you desire. The wall created need not be vertical, nor rest upon any firm foundation; however, it must merge with and be solidly supported by existing stone. It can be used to bridge a chasm, for instance, or as a ramp. For this use, if the span is more than 20 feet, the wall must be arched and buttressed. This requirement reduces the spell’s area by half. Thus, a 20th-level caster can create a span with a surface area of ten 5-foot squares. The wall can be crudely shaped to allow crenellations, battlements, and so forth by likewise reducing the area.
-  - Like any other stone wall, this one can be destroyed by a disintegrate spell or by normal means such as breaking and chipping. Each 5-foot square of the wall has 15 hit points per inch of thickness and hardness 8. A section of wall whose hit points drop to 0 is breached. If a creature tries to break through the wall with a single attack, the DC for the Strength check is 20 + 2 per inch of thickness.
-  - It is possible, but difficult, to trap mobile opponents within or under a wall of stone, provided the wall is shaped so it can hold the creatures. Creatures can avoid entrapment with successful Reflex saves.
-  - Arcane Material Component: A small block of granite.
+  - **Shape & Placement**: Stone wall in any shape (need not be vertical or rest on a foundation, but must merge with and be solidly supported by existing stone; cannot occupy a creature's or object's space).
+  - **Dimensions & Modifiers**: `1` in. thick per `4` caster levels, up to `1` `5-ft.` square per caster level (area may be doubled by halving thickness); spans over `20` ft. must be arched and buttressed (halves area), and crude crenellations/battlements likewise reduce area.
+  - **Durability**: Each `5-ft.` square has `15` hp per inch of thickness and hardness `8` (break Strength DC `20 + 2/inch of thickness`); destroyed by *disintegrate* or normal breaking/chipping.
+  - **Entrapment**: Can be shaped to trap mobile opponents within or under it; creatures avoid entrapment with a successful Reflex save.
+  - **Arcane Material Component**: Small block of granite.
 
 ### Wall of Thorns
 - **Source**: *Player's Handbook*, p. 300
@@ -65,13 +65,9 @@
 - **Duration**: 10 min./level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - A wall of thorns spell creates a barrier of very tough, pliable, tangled brush bearing needle-sharp thorns as long as a human’s finger. Any creature forced into or attempting to move through a wall of thorns takes slashing damage per round of movement equal to 25 minus the creature’s AC. Dexterity and dodge bonuses to AC do not count for this calculation.
-  - (Creatures with an Armor Class of 25 or higher, without considering Dexterity and dodge bonuses, take no damage from contact with the wall.) You can make the wall as thin as 5 feet thick, which allows you to shape the wall as a number of 10-by-10-by-5-foot blocks equal to twice your caster level. This has no effect on the damage dealt by the thorns, but any creature attempting to break through takes that much less time to force its way through the barrier.
-  - Creatures can force their way slowly through the wall by making a Strength check as a full-round action. For every 5 points by which the check exceeds 20, a creature moves 5 feet (up to a maximum distance equal to its normal land speed).
-  - For example, a creature that rolled 25 on its Strength check could move 5 feet in a round. Of course, moving or attempting to move through the thorns incurs damage as described above. A creature trapped in the thorns can choose to remain motionless in order to avoid taking any more damage.
-  - Any creature within the area of the spell when it is cast takes damage as if it had moved into the wall and is caught inside. In order to escape, it must attempt to push its way free, or it can wait until the spell ends. Creatures with the ability to pass through overgrown areas unhindered can pass through a wall of thorns at normal speed without taking damage.
-  - A wall of thorns can be breached by slow work with edged weapons. Chopping away at the wall creates a safe passage 1 foot deep for every 10 minutes of work. Normal fire cannot harm the barrier, but magical fire burns it away in 10 minutes.
-  - Despite its appearance, a wall of thorns is not actually a living plant, and thus is unaffected by spells that affect plants.
+  - **Shape**: Pliable, tangled thorny brush; may be shaped as thin as `5` ft. (`2 × caster level` blocks of `10 × 10 × 5` ft., same damage, shorter breach distance). Not a living plant (unaffected by spells that affect plants).
+  - **Damage**: Any creature forced into, moving through, or inside when cast takes slashing damage per round of movement equal to `25 − creature's AC` (excluding Dexterity and dodge bonuses; AC `25+` without Dex/dodge takes `0` damage). Trapped creatures can remain motionless to avoid further damage; creatures able to pass through overgrown areas unhindered move through at normal speed without taking damage.
+  - **Breaching**: Full-round action Strength check moves `5` ft. per `5` points over `20` (up to normal land speed; still incurs thorn damage). Slow work with edged weapons clears `1` ft. of safe passage per `10` minutes; normal fire cannot harm it, but magical fire burns it away in `10` minutes.
 
 ### Wall of Vermin
 - **Source**: *Complete Scoundrel*, p. 104
@@ -224,12 +220,9 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: Will negates (object) | **Spell Resistance**: Yes (object)
 - **Mechanics**:
-  - You cause wood to bend and warp, permanently destroying its straightness, form, and strength. A warped door springs open (or becomes stuck, requiring a Strength check to open, at your option). A boat or ship springs a leak.
-  - Warped ranged weapons are useless. A warped melee weapon causes a –4 penalty on attack rolls.
-  - You may warp one Small or smaller object (such as a wagon wheel or a human’s crossbow) or its equivalent per caster level. A Medium object (such as an oar or a human’s spear) counts as two Small objects, a Large object (such as a rowboat or a hill giant’s greatclub) as four, a Huge object (such as a wagon or a cloud giant’s morningstar) as eight, a Gargantuan object (such as a keelboat) as sixteen, and a Colossal object (such as a sailing ship) as thirty-two.
-  - Alternatively, you can unwarp wood (effectively warping it back to normal) with this spell, straightening wood that has been warped by this spell or by other means. Make whole, on the other hand, does no good in repairing a warped item.
-  - You can combine multiple consecutive warp wood spells to warp (or unwarp) an object that is too large for you to warp with a single spell. For instance, an 8th-level druid could cast two warp wood spells to warp a Gargantuan object, or four warp wood spells to warp a Colossal object.
-  - Until the object is completely warped, it suffers no ill effects.
+  - **Effect**: Permanently bends and warps wood, destroying straightness, form, and strength: warped doors spring open or stick (Strength check to open, caster's choice); boats/ships spring a leak; warped ranged weapons are useless; warped melee weapons impose `−4` penalty on attack rolls.
+  - **Size Equivalence**: Affects `1` Small or smaller object per caster level (Medium = `2` Small, Large = `4`, Huge = `8`, Gargantuan = `16`, Colossal = `32`). Multiple consecutive castings combine to warp (or unwarp) an object too large for a single casting; object suffers no ill effects until completely warped.
+  - **Unwarp**: Alternatively straightens wood warped by this spell or other means (*make whole* cannot repair a warped item).
 
 ### Waste Strider
 - **Source**: *Sandstorm*, p. 128

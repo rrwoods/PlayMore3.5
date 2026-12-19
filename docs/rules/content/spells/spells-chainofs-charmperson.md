@@ -33,10 +33,9 @@
 - **Duration**: 1 hour/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - You change a specially prepared quarterstaff into a Huge treantlike creature, about 24 feet tall. When you plant the end of the staff in the ground and speak a special command to conclude the casting of the spell, your staff turns into a creature that looks and fights just like a treant (see the Monster Manual). The staff-treant defends you and obeys any spoken commands. However, it is by no means a true treant; it cannot converse with actual treants or control trees. If the staff-treant is reduced to 0 or fewer hit points, it crumbles to powder and the staff is destroyed.
-  - Otherwise, the staff returns to its normal form when the spell duration expires (or when the spell is dismissed), and it can be used as the focus for another casting of the spell. The staff-treant is always at full strength when created, despite any wounds it may have incurred the last time it appeared.
-  - Focus: The quarterstaff, which must be specially prepared. The staff must be a sound limb cut from an ash, oak, or yew, then cured, shaped, carved, and polished (a process requiring twenty-eight days).
-  - You cannot adventure or engage in other strenuous activity during the shaping and carving of the staff.
+  - **Effect**: Planting a specially prepared quarterstaff into the ground transforms it into a Huge treantlike creature (~`24 ft.` tall; Monster Manual treant statistics, but cannot converse with true treants or control trees); defends caster and obeys spoken commands.
+  - **HP & Reversion**: Appears at full strength on each casting; if reduced to `0` or fewer hp, crumbles to powder and the staff is destroyed. Otherwise reverts to normal staff form when duration expires or is dismissed.
+  - **Focus**: Quarterstaff cut from a sound limb of ash, oak, or yew, then cured, shaped, carved, and polished over `28` days (caster cannot adventure or engage in strenuous activity during shaping and carving).
 
 ### Changestones
 - **Source**: *Underdark*, p. 57
@@ -222,10 +221,9 @@
 - **Duration**: Instantaneous (1d6 rounds); see text
 - **Saving Throw**: Will partial; see text | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You unleash chaotic power to smite your enemies. The power takes the form of a multicolored explosion of leaping, ricocheting energy. Only lawful and neutral (not chaotic) creatures are harmed by the spell.
-  - The spell deals 1d8 points of damage per two caster levels (maximum 5d8) to lawful creatures (or 1d6 points of damage per caster level, maximum 10d6, to lawful outsiders) and slows them for 1d6 rounds.
-  - (See the slow spell.) A successful Will save reduces the damage by half and negates the slow effect.
-  - The spell deals only half damage against creatures who are neither lawful nor chaotic, and they are not slowed. Such a creature can reduce the damage by half again (down to one-quarter) with a successful Will save.
+  - **Targets**: Harms only lawful and neutral (not chaotic) creatures; chaotic creatures are unaffected.
+  - **Lawful Creatures**: Deals `1d8` damage per `2` caster levels (max `5d8`), or `1d6` damage per caster level (max `10d6`) to lawful outsiders, and slows them for `1d6` rounds (as *slow*). Successful Will save halves damage and negates slow.
+  - **Neutral Creatures**: Deals half damage and does not slow; successful Will save halves damage again (to `1/4` total).
 
 ### Charge of the Triceratops
 - **Source**: *Spell Compendium*, p. 45
@@ -266,7 +264,8 @@
 - **Target**: One or more creatures, no two of which can be more than 30 ft. apart
 - **Duration**: One day/level
 - **Mechanics**:
-  - This spell functions like charm monster, except that mass charm monster affects a number of creatures whose combined HD do not exceed twice your level, or at least one creature regardless of HD. If there are more potential targets than you can affect, you choose them one at a time until you choose a creature with too many HD.
+  - **Effect**: Functions like *charm monster*, except affects multiple creatures whose combined HD do not exceed `2 × caster level` (or at least `1` creature regardless of HD).
+  - **Selection**: Caster selects targets one at a time until choosing a creature whose HD would exceed the limit.
 
 ### Charm Person
 - **Source**: *Player's Handbook*, p. 209
@@ -278,5 +277,6 @@
 - **Duration**: 1 hour/level
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - This charm makes a humanoid creature regard you as its trusted friend and ally (treat the target’s attitude as friendly; see Influencing NPC Attitudes, page 72). If the creature is currently being threatened or attacked by you or your allies, however, it receives a +5 bonus on its saving throw.
-  - The spell does not enable you to control the charmed person as if it were an automaton, but it perceives your words and actions in the most favorable way. You can try to give the subject orders, but you must win an opposed Charisma check to convince it to do anything it wouldn’t ordinarily do. (Retries are not allowed.) An affected creature never obeys suicidal or obviously harmful orders, but a charmed fighter, for example, might believe you if you assured him that the only chance to save your life is for him to hold back an onrushing red dragon for “just a few seconds.” Any act by you or your apparent allies that threatens the charmed person breaks the spell. You must speak the person’s language to communicate your commands, or else be good at pantomiming.
+  - **Attitude & Save**: Target humanoid regards the caster as a trusted friend and ally (attitude treated as `friendly`); target gains `+5` bonus on its Will save if currently threatened or attacked by the caster or allies.
+  - **Commands & Limits**: Does not grant direct control, but target perceives the caster's words and actions favorably; opposed Charisma check required to convince target to do anything it wouldn't ordinarily do (no retries). Never obeys suicidal or obviously harmful orders; requires shared language or pantomime.
+  - **Termination**: Any threatening act by the caster or apparent allies breaks the spell.

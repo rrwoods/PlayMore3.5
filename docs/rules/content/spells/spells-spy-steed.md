@@ -175,11 +175,9 @@
 - **Duration**: 1 hour/level (D)
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - A statue spell turns the subject to solid stone, along with any garments and equipment worn or carried. In statue form, the subject gains hardness 8. The subject retains its own hit points.
-  - The subject can see, hear, and smell normally, but it does not need to eat or breathe.
-  - Feeling is limited to those sensations that can affect the granite-hard substance of the individual’s body. Chipping is equal to a mere scratch, but breaking off one of the statue’s arms constitutes serious damage.
-  - The subject of a statue spell can return to its normal state, act, and then return instantly to the statue state (a free action) if it so desires, as long as the spell duration is in effect.
-  - Material Component: Lime, sand, and a drop of water stirred by an iron bar, such as a nail or spike.
+  - **Effect**: Turns subject (plus worn/carried garments and equipment) into solid stone with hardness `8` while retaining own hit points; can see, hear, and smell normally, needs no food or breath, and has limited feeling (chipping = scratch; breaking off an arm = serious damage).
+  - **Toggle**: Subject can return to normal state, act, and return to statue state as a free action at any time during the duration.
+  - **Material Component**: Lime, sand, and a drop of water stirred by an iron bar (e.g., nail or spike).
 
 ### Status
 - **Source**: *Player's Handbook*, p. 284
@@ -191,7 +189,8 @@
 - **Duration**: 1 hour/level
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - When you need to keep track of comrades who may get separated, status allows you to mentally monitor their relative positions and general condition. You are aware of direction and distance to the creatures and any conditions affecting them: unharmed, wounded, disabled, staggered, unconscious, dying, nauseated, panicked, stunned, poisoned, diseased, confused, or the like. Once the spell has been cast upon the subjects, the distance between them and the caster does not affect the spell as long as they are on the same plane of existence. If a subject leaves the plane, or if it dies, the spell ceases to function for it.
+  - **Effect**: Caster mentally monitors direction, distance, and general condition (unharmed, wounded, disabled, staggered, unconscious, dying, nauseated, panicked, stunned, poisoned, diseased, confused, etc.) of each subject.
+  - **Range & Termination**: Functions at any distance as long as subjects remain on the same plane; ceases to function for any subject that leaves the plane or dies.
 
 ### Status, Greater
 - **Source**: *Heroes of Battle*, p. 128

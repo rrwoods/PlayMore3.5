@@ -36,10 +36,10 @@
 - **Duration**: 1 min./level
 - **Saving Throw**: Will negates (harmless) | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - The subject can fly at a speed of 60 feet (or 40 feet if it wears medium or heavy armor, or if it carries a medium or heavy load). It can ascend at half speed and descend at double speed, and its maneuverability is good. Using a fly spell requires only as much concentration as walking, so the subject can attack or cast spells normally.
-  - The subject of a fly spell can charge but not run, and it cannot carry aloft more weight than its maximum load, plus any armor it wears.
-  - Should the spell duration expire while the subject is still aloft, the magic fails slowly. The subject floats downward 60 feet per round for 1d6 rounds. If it reaches the ground in that amount of time, it lands safely. If not, it falls the rest of the distance, taking 1d6 points of damage per 10 feet of fall. Since dispelling a spell effectively ends it, the subject also descends in this way if the fly spell is dispelled, but not if it is negated by an antimagic field.
-  - Arcane Focus: A wing feather from any bird.
+  - **Flight**: Fly speed `60 ft.` (`40 ft.` in medium/heavy armor or medium/heavy load), good maneuverability; ascends at half speed, descends at double speed.
+  - **Actions & Load**: Requires only as much concentration as walking (can attack or cast spells normally); can charge, cannot run; max carried weight is max load plus worn armor.
+  - **Expiration / Dispel**: If duration expires or spell is dispelled while aloft, subject floats downward `60 ft./round` for `1d6` rounds (lands safely if reaching ground in time; otherwise falls remaining distance for `1d6` damage per `10 ft.`); *antimagic field* causes immediate normal falling.
+  - **Arcane Focus**: Wing feather from any bird.
 
 ### Fly, Mass
 - **Source**: *Spell Compendium*, p. 96
@@ -109,9 +109,8 @@
 - **Duration**: 10 min./level
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - A bank of fog billows out from the point you designate. The fog obscures all sight, including darkvision, beyond 5 feet. A creature within 5 feet has concealment (attacks have a 20% miss chance). Creatures farther away have total concealment (50% miss chance, and the attacker can’t use sight to locate the target).
-  - A moderate wind (11+ mph) disperses the fog in 4 rounds; a strong wind (21+ mph) disperses the fog in 1 round.
-  - The spell does not function underwater.
+  - **Obscurement**: Obscures all sight (including darkvision) beyond `5 ft.`; creatures within `5 ft.` have concealment (`20%` miss chance), and creatures farther away have total concealment (`50%` miss chance, cannot locate by sight).
+  - **Dispersal & Restriction**: Moderate wind (`11+ mph`) disperses fog in `4` rounds; strong wind (`21+ mph`) disperses it in `1` round. Does not function underwater.
 
 ### Follow the Leader
 - **Source**: *Song and Silence*, p. 90
@@ -189,15 +188,14 @@
 - **Duration**: Permanent
 - **Saving Throw**: See text | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Forbiddance seals an area against all planar travel into or within it. This includes all teleportation spells (such as dimension door and teleport), plane shifting, astral travel, ethereal travel, and all summoning spells. Such effects simply fail automatically.
-  - In addition, it damages entering creatures whose alignments are different from yours. The effect on those attempting to enter the warded area is based on their alignment relative to yours (see below). A creature inside the area when the spell is cast takes no damage unless it exits the area and attempts to reenter, at which time it is affected as normal.
-  - Alignments identical: No effect. The creature may enter the area freely (although not by planar travel).
-  - Alignments different with respect to either law/chaos or good/evil: The creature takes 6d6 points of damage. A successful Will save halves the damage, and spell resistance applies.
-  - Alignments different with respect to both law/chaos and good/evil: The creature takes 12d6 points of damage. A successful Will save halves the damage, and spell resistance applies.
-  - At your option, the abjuration can include a password, in which case creatures of alignments different from yours can avoid the damage by speaking the password as they enter the area. You must select this option (and the password) at the time of casting.
-  - Dispel magic does not dispel a forbiddance effect unless the dispeller’s level is at least as high as your caster level.
-  - You can’t have multiple overlapping forbiddance effects. In such a case, the more recent effect stops at the boundary of the older effect.
-  - Material Component: A sprinkling of holy water and rare incenses worth at least 1,500 gp, plus 1,500 gp per 60-foot cube. If a password is desired, this requires the burning of additional rare incenses worth at least 1,000 gp, plus 1,000 gp per 60-foot cube.
+  - **Planar Seal**: Seals area against all planar travel into or within it (teleportation such as *dimension door* and *teleport*, *plane shift*, astral travel, ethereal travel, and all summoning spells fail automatically).
+  - **Alignment Damage**: Entering creatures take damage based on alignment relative to the caster (creatures inside at casting take no damage unless exiting and reentering):
+    - Identical alignment: No damage.
+    - Differs on one axis (law/chaos or good/evil): `6d6` damage (Will half; SR applies).
+    - Differs on both axes: `12d6` damage (Will half; SR applies).
+  - **Password**: Optional password chosen at casting lets differing-alignment creatures enter without damage by speaking it.
+  - **Dispelling & Overlap**: Cannot be dispelled by *dispel magic* unless dispeller's CL `>= caster level`; multiple *forbiddance* effects cannot overlap (newer stops at older boundary).
+  - **Material Component**: Holy water and rare incenses worth at least `1,500 gp`, plus `1,500 gp` per `60-ft.` cube; adding a password requires additional rare incenses worth `1,000 gp`, plus `1,000 gp` per `60-ft.` cube.
 
 ### Forbidden Speech
 - **Source**: *Book of Vile Darkness*, p. 96
@@ -222,12 +220,11 @@
 - **Duration**: 2 hours/level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - This powerful spell brings into being an immobile, invisible cubical prison composed of either bars of force or solid walls of force (your choice).
-  - Creatures within the area are caught and contained unless they are too big to fit inside, in which case the spell automatically fails. Teleportation and other forms of astral travel provide a means of escape, but the force walls or bars extend into the Ethereal Plane, blocking ethereal travel.
-  - Like a wall of force spell, a forcecage resists dispel magic, but it is vulnerable to a disintegrate spell, and it can be destroyed by a sphere of annihilation or a rod of cancellation.
-  - Barred Cage: This version of the spell produces a 20-foot cube made of bands of force (similar to a wall of force spell) for bars. The bands are a half-inch wide, with half-inch gaps between them. Any creature capable of passing through such a small space can escape; others are confined. You can’t attack a creature in a barred cage with a weapon unless the weapon can fit between the gaps. Even against such weapons (including arrows and similar ranged attacks), a creature in the barred cage has cover. All spells and breath weapons can pass through the gaps in the bars.
-  - Windowless Cell: This version of the spell produces a 10-foot cube with no way in and no way out. Solid walls of force form its six sides.
-  - Material Component: Ruby dust worth 1,500 gp, which is tossed into the air and disappears when you cast the spell.
+  - **Effect**: Creates an immobile, invisible cubical prison of force containing creatures wholly inside (automatically fails if any creature is too large to fit); extends into the Ethereal Plane, blocking ethereal travel (teleportation and astral travel allow escape).
+  - **Barred Cage**: `20-ft.` cube of `1/2-inch` force bands with `1/2-inch` gaps (creatures small enough to pass through gaps escape); weapons must fit through gaps and targets have cover; all spells and breath weapons pass through gaps.
+  - **Windowless Cell**: `10-ft.` cube of solid force walls with no openings.
+  - **Immunities & Destruction**: Resists *dispel magic*; destroyed by *disintegrate*, *sphere of annihilation*, or *rod of cancellation*.
+  - **Material Component**: Ruby dust worth `1,500 gp` (consumed).
 
 ### Force Chest
 - **Source**: *Spell Compendium*, p. 97

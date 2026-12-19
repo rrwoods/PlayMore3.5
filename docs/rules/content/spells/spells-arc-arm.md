@@ -8,10 +8,11 @@
 - **Duration**: 1 min./level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - You create an invisible magical sensor that sends you visual information. You can create the arcane eye at any point you can see, but it can then travel outside your line of sight without hindrance. An arcane eye travels at 30 feet per round (300 feet per minute) if viewing an area ahead as a human would (primarily looking at the floor) or 10 feet per round (100 feet per minute) if examining the ceiling and walls as well as the floor ahead. It sees exactly as you would see if you were there.
-  - The eye can travel in any direction as long as the spell lasts. Solid barriers block its passage, but it can pass through a hole or space as small as 1 inch in diameter. The eye can’t enter another plane of existence, even through a gate or similar magical portal.
-  - You must concentrate to use an arcane eye. If you do not concentrate, the eye is inert until you again concentrate.
-  - Material Component: A bit of bat fur.
+  - **Sensor**: Creates an invisible magical sensor at any visible point, sending visual information as if the caster were present; can subsequently travel outside line of sight in any direction.
+  - **Speed**: Travels at `30 ft./round` (`300 ft./min`) when scanning ahead normally (primarily floor), or `10 ft./round` (`100 ft./min`) when also examining ceiling and walls.
+  - **Passage & Limits**: Blocked by solid barriers, but passes through openings as small as `1 inch` in diameter; cannot cross planar boundaries, even via a *gate* or magical portal.
+  - **Concentration**: Caster must concentrate to operate the eye; without concentration, the eye remains inert until concentration resumes.
+  - **Material Component**: A bit of bat fur.
 
 ### Arcane Fusion
 - **Source**: *Complete Mage*, p. 96; *Complete Mage Errata*, p. 1
@@ -45,8 +46,9 @@
 - **Duration**: Permanent
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - An arcane lock spell cast upon a door, chest, or portal magically locks it. You can freely pass your own arcane lock without affecting it; otherwise, a door or object secured with this spell can be opened only by breaking in or with a successful dispel magic or knock spell. Add 10 to the normal DC to break open a door or portal affected by this spell. (A knock spell does not remove an arcane lock; it only suppresses the effect for 10 minutes.)
-  - Material Component: Gold dust worth 25 gp.
+  - **Lock & Bypass**: Magically locks a door, chest, or portal (`+10` to break DC); the caster can freely pass their own *arcane lock* without affecting it.
+  - **Opening**: Other creatures can open the locked target only by breaking in, *dispel magic*, or *knock* (*knock* suppresses the lock for 10 minutes rather than removing it).
+  - **Material Component**: Gold dust worth 25 gp.
 
 ### Arcane Mark
 - **Source**: *Player's Handbook*, p. 201
@@ -58,9 +60,10 @@
 - **Duration**: Permanent
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - This spell allows you to inscribe your personal rune or mark, which can consist of no more than six characters. The writing can be visible or invisible. An arcane mark spell enables you to etch the rune upon any substance (even stone or metal) without harm to the material upon which it is placed. If an invisible mark is made, a detect magic spell causes it to glow and be visible, though not necessarily understandable. See invisibility, true seeing, a gem of seeing, or a robe of eyes likewise allows the user to see an invisible arcane mark. A read magic spell reveals the words, if any. The mark cannot be dispelled, but it can be removed by the caster or by an erase spell.
-  - If an arcane mark is placed on a living being, normal wear gradually causes the effect to fade in about a month.
-  - Arcane mark must be cast on an object prior to casting Drawmij’s instant summons on the same object (see that spell description for details).
+  - **Inscription**: Inscribes a personal rune or mark (up to 6 characters, visible or invisible) onto any substance without harming the material.
+  - **Detection**: Invisible marks glow visibly under *detect magic* and can be seen with *see invisibility*, *true seeing*, *gem of seeing*, or *robe of eyes*; *read magic* reveals any words.
+  - **Duration & Removal**: Cannot be dispelled, but can be removed by the caster or *erase*; on a living being, fades via normal wear in about 1 month.
+  - **Prerequisite**: Must be cast on an object before casting *Drawmij's instant summons* on it.
 
 ### Arcane Maul
 - **Source**: *Secrets of Sarlona*, p. 127
@@ -112,19 +115,18 @@
 - **Target**: You
 - **Duration**: 1 min./level (D)
 - **Mechanics**:
-  - This spell makes your eyes glow blue and allows you to see magical auras within 120 feet of you. The effect is similar to that of a detect magic spell, but arcane sight does not require concentration and discerns aura location and power more quickly.
-  - You know the location and power of all magical auras within your sight. An aura’s power depends on a spell’s functioning level or an item’s caster level, as noted in the description of the [detect magic](spells-detectgo-devilseg.md#detect-magic) spell. If the items or creatures bearing the auras are in line of sight, you can make Spellcraft skill checks to determine the school of magic involved in each.
-  - (Make one check per aura; DC 15 + spell level, or 15 + one-half caster level for a nonspell effect.) If you concentrate on a specific creature within 120 feet of you as a standard action, you can determine whether it has any spellcasting or spell-like abilities, whether these are arcane or divine (spelllike abilities register as arcane), and the strength of the most powerful spell or spell-like ability the creature currently has available for use. In some cases, arcane sight may give a deceptively low reading—for example, when you use it on a spellcaster who has used up most of his or her daily spell allotment.
-  - Arcane sight can be made permanent with a permanency spell.
+  - **Aura Detection**: Grants blue-glowing eyes that automatically perceive the location and power of all magical auras within 120 ft. in line of sight without requiring concentration (aura power follows *detect magic* rules).
+  - **School Identification**: Caster can make one Spellcraft check per aura in line of sight (`DC 15 + spell level`, or `15 + 1/2 CL` for nonspell effects) to determine its school of magic.
+  - **Creature Inspection**: Concentrating on a specific creature within 120 ft. as a standard action reveals whether it has spellcasting or spell-like abilities, whether they are arcane or divine (SLAs register as arcane), and the strength of its most powerful currently available spell or SLA (depleted daily slots yield lower readings).
+  - **Permanency**: Can be made permanent with *permanency*.
 
 ### Arcane Sight, Greater
 - **Source**: *Player's Handbook*, p. 201
 - **School**: Divination
 - **Level**: Beguiler 7, Death Master 7, Sorcerer/Wizard 7
 - **Mechanics**:
-  - This spell functions like arcane sight, except that you automatically know which spells or magical effects are active upon any individual or object you see.
-  - Greater arcane sight doesn’t let you identify magic items.
-  - Unlike arcane sight, this spell cannot be made permanent with a permanency spell.
+  - **Effect**: Functions like *arcane sight*, except the caster automatically knows which spells or magical effects are active on any visible creature or object.
+  - **Limitations**: Does not identify magic items; cannot be made permanent with *permanency*.
 
 ### Arcane Spellsurge
 - **Source**: *Dragon Magic*, p. 64

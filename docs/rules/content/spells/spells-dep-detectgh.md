@@ -23,12 +23,11 @@
 - **Duration**: 2 hours/level
 - **Saving Throw**: None | **Spell Resistance**: Yes
 - **Mechanics**:
-  - This spell imbues an area with negative energy. Each Charisma check made to turn undead within this area takes a –3 profane penalty, and every undead creature entering a desecrated area gains a +1 profane bonus on attack rolls, damage rolls, and saving throws. An undead creature created within or summoned into such an area gains +1 hit points per HD.
-  - If the desecrated area contains an altar, shrine, or other permanent fixture dedicated to your deity or aligned higher power, the modifiers given above are doubled (–6 profane penalty on turning checks, +2 profane bonus and +2 hit points per HD for undead in the area).
-  - Furthermore, anyone who casts animate dead within this area may create as many as double the normal amount of undead (that is, 4 HD per caster level rather than 2 HD per caster level).
-  - If the area contains an altar, shrine, or other permanent fixture of a deity, pantheon, or higher power other than your patron, the desecrate spell instead curses the area, cutting off its connection with the associated deity or power. This secondary function, if used, does not also grant the bonuses and penalties relating to undead, as given above.
-  - Desecrate counters and dispels consecrate.
-  - Material Component: A vial of unholy water and 25 gp worth (5 pounds) of silver dust, all of which must be sprinkled around the area.
+  - **Area Modifiers**: `-3` profane penalty on Charisma checks to turn undead; undead in the area gain `+1` profane bonus on attack rolls, damage rolls, and saves; undead created or summoned in the area gain `+1` hp/HD.
+  - **Aligned Altar/Shrine**: If containing a permanent fixture dedicated to the caster's deity or aligned higher power, modifiers double (`-6` profane penalty on turning checks, `+2` profane bonus, `+2` hp/HD); *animate dead* cast inside creates up to double normal undead (`4 HD/CL` instead of `2 HD/CL`).
+  - **Opposing Altar/Shrine**: If containing a permanent fixture of another deity/pantheon/power, instead curses the area and severs its connection to that power (no undead bonuses/penalties granted).
+  - **Counters/Dispels**: *Consecrate*.
+  - **Material Component**: A vial of unholy water and 25 gp (5 lb) of silver dust sprinkled around the area.
 
 ### Desecrate Battlefield
 - **Source**: *Heroes of Battle*, p. 126
@@ -139,8 +138,9 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: Fortitude partial | **Spell Resistance**: Yes
 - **Mechanics**:
-  - This spell instantly slays the subject and consumes its remains (but not its equipment and possessions) utterly. If the target’s Fortitude saving throw succeeds, it instead takes 10d6 points of damage. The only way to restore life to a character who has failed to save against this spell is to use true resurrection, a carefully worded wish spell followed by resurrection, or miracle.
-  - Focus: A special holy (or unholy) symbol of silver marked with verses of anathema (cost 500 gp).
+  - **Effect**: Instantly slays subject and consumes its remains (equipment/possessions unaffected); successful Fortitude save reduces effect to `10d6` damage.
+  - **Restoration**: Slain creatures can be restored only via *true resurrection*, a carefully worded *wish* followed by *resurrection*, or *miracle*.
+  - **Focus**: Special silver holy (or unholy) symbol marked with verses of anathema (500 gp).
 
 ### Detect Aberration
 - **Source**: *Lords of Madness*, p. 210
@@ -168,25 +168,18 @@
 - **Duration**: Concentration, up to 10 min./level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - You can detect a particular kind of animal or plant in a cone emanating out from you in whatever direction you face. You must think of a kind of animal or plant when using the spell, but you can change the animal or plant kind each round. The amount of information revealed depends on how long you search a particular area or focus on a specific kind of animal or plant.
-  - 1st Round: Presence or absence of that kind of animal or plant in the area.
-  - 2nd Round: Number of individuals of the specified kind in the area, and the condition of the healthiest specimen.
-  - 3rd Round: The condition (see below) and location of each individual present. If an animal or plant is outside your line of sight, then you discern its direction but not its exact location.
-  - Conditions: For purposes of this spell, the categories of condition are as follows:
-  - Normal: Has at least 90% of full normal hit points, free of disease.
-  - Fair: 30% to 90% of full normal hit points remaining.
-  - Poor: Less than 30% of full normal hit points remaining, afflicted with a disease, or suffering from a debilitating injury.
-  - Weak: 0 or fewer hit points remaining, afflicted with a disease in the terminal stage, or crippled.
-  - If a creature falls into more than one category, the spell indicates the weaker of the two.
-  - Each round you can turn to detect a kind of animal or plant in a new area. The spell can penetrate barriers, but 1 foot of stone, 1 inch of common metal, a thin sheet of lead, or 3 feet of wood or dirt blocks it.
-  - The DM decides if a specific kind of animal or plant is present.
+  - **1st Round**: Presence or absence of the chosen kind of animal or plant (chosen when casting; kind may be changed each round).
+  - **2nd Round**: Number of individuals of that kind and condition of the healthiest specimen.
+  - **3rd Round**: Condition and location of each individual (direction only if outside line of sight).
+  - **Conditions**: Normal (`>= 90%` full normal hp, disease-free); Fair (`30%–90%` full normal hp); Poor (`< 30%` full normal hp, diseased, or debilitating injury); Weak (`<= 0` hp, terminal disease, or crippled). Lower category applies if multiple match.
+  - **Barriers**: Penetrates barriers except 1 ft. of stone, 1 in. of common metal, a thin sheet of lead, or 3 ft. of wood or dirt. Caster may turn to a new area each round.
 
 ### Detect Chaos
 - **Source**: *Player's Handbook*, p. 218
 - **School**: Divination
 - **Level**: Adept 1, Cleric 1, Ebonmar Infiltrator 1, Fiend of Blasphemy 1, Knight of the Chalice 1, Sohei 1
 - **Mechanics**:
-  - This spell functions like detect evil, except that it detects the auras of chaotic creatures, clerics of chaotic deities, chaotic spells, and chaotic magic items, and you are vulnerable to an overwhelming chaotic aura if you are lawful.
+  - **Effect**: Functions as [*detect evil*](#detect-evil), except detecting auras of chaotic creatures, clerics of chaotic deities, chaotic spells, and chaotic magic items; lawful casters are vulnerable to overwhelming chaotic auras.
 
 ### Detect Crossroads
 - **Source**: *Magic of Faerûn*, p. 88
@@ -236,18 +229,17 @@
 - **Duration**: Concentration, up to 10 min./ level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - You can sense the presence of evil. The amount of information revealed depends on how long you study a particular area or subject.
-  - 1st Round: Presence or absence of evil.
-  - 2nd Round: Number of evil auras (creatures, objects, or spells) in the area and the power of the most potent evil aura present. If you are of good alignment, and the strongest evil aura’s power is overwhelming (see below), and the HD or level of the aura’s source is at least twice your character level, you are stunned for 1 round and the spell ends.
-  - 3rd Round: The power and location of each aura. If an aura is outside your line of sight, then you discern its direction but not its exact location.
-  - Aura Power: An evil aura’s power depends on the type of evil creature or object that you’re detecting and its HD, caster level, or (in the case of a cleric) class level; see the accompanying table. If an aura falls into more than one strength category, the spell indicates the stronger of the two.
-  - For example, as indicated on the table, an evil outsider with 12 HD has an overwhelming aura of evil. A good cleric who casts this spell and directs it at the location of such a creature for longer than 1 round loses the spell and is stunned for 1 round if his character level is 6th or lower.
-  - ———————— Aura Power ————————
-  - Creature/Object Faint Moderate Strong Overwhelming Evil creature1 (HD) 10 or lower 11–25 26–50 51 or higher Evil undead (HD) 2 or lower 3–8 9–20 21 or higher Evil outsider (HD) 1 or lower 2–4 5–10 11 or higher Cleric of an evil deity2 (class levels) 1 2–4 5–10 11 or higher Evil magic item or spell (caster level) 2nd or lower 3rd–8th 9th–20th 21st or higher 1 Except for undead and outsiders, which have their own entries on the table.
-  - 2 Some characters who are not clerics may radiate an aura of equivalent power. The class description will indicate whether this applies.
-  - Lingering Aura: An evil aura lingers after its original source dissipates (in the case of a spell) or is destroyed (in the case of a creature or magic item). If detect evil is cast and directed at such a location, the spell indicates an aura strength of dim (even weaker than a faint aura). How long the aura lingers at this dim level depends on its original power:
-  - Duration of Original Strength Lingering Aura Faint 1d6 rounds Moderate 1d6 minutes 1d6×10 minutes Strong Overwhelming 1d6 days Animals, traps, poisons, and other potential perils are not evil, and as such this spell does not detect them.
-  - Each round, you can turn to detect evil in a new area. The spell can penetrate barriers, but 1 foot of stone, 1 inch of common metal, a thin sheet of lead, or 3 feet of wood or dirt blocks it.
+  - **1st Round**: Presence or absence of evil.
+  - **2nd Round**: Number of evil auras (creatures, objects, or spells) and power of the most potent aura. If the caster is good-aligned, the strongest aura is overwhelming, and its source's HD or level is at least `2 * caster's character level`, the caster is stunned for 1 round and the spell ends.
+  - **3rd Round**: Power and location of each aura (direction only if outside line of sight).
+  - **Aura Power** (stronger category applies if multiple match):
+    - Evil creature (except undead/outsiders): Faint `<= 10` HD, Moderate `11–25` HD, Strong `26–50` HD, Overwhelming `51+` HD.
+    - Evil undead: Faint `<= 2` HD, Moderate `3–8` HD, Strong `9–20` HD, Overwhelming `21+` HD.
+    - Evil outsider: Faint `<= 1` HD, Moderate `2–4` HD, Strong `5–10` HD, Overwhelming `11+` HD.
+    - Cleric of an evil deity (or equivalent class): Faint `1` level, Moderate `2–4` levels, Strong `5–10` levels, Overwhelming `11+` levels.
+    - Evil magic item or spell: Faint `<= 2nd` CL, Moderate `3rd–8th` CL, Strong `9th–20th` CL, Overwhelming `21st+` CL.
+  - **Lingering Aura**: Dissipated spells or destroyed creatures/items leave a dim aura for `1d6` rounds (Faint), `1d6` minutes (Moderate), `1d6 x 10` minutes (Strong), or `1d6` days (Overwhelming).
+  - **Restrictions & Barriers**: Animals, traps, poisons, and non-evil perils do not register. Caster may turn to a new area each round; penetrates barriers except 1 ft. of stone, 1 in. of common metal, a thin sheet of lead, or 3 ft. of wood or dirt.
 
 ### Detect Favored Enemy
 - **Source**: *Spell Compendium*, p. 64

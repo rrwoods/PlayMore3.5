@@ -110,7 +110,8 @@
 - **Duration**: 24 hours; see text
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - The food that this spell creates is simple fare of your choice—highly nourishing, if rather bland. Food so created decays and becomes inedible within 24 hours, although it can be kept fresh for another 24 hours by casting a purify food and drink spell on it. The water created by this spell is just like clean rain water, and it doesn’t go bad as the food does.
+  - **Effect**: Creates simple, nourishing, bland food of the caster's choice and clean rainwater-like water to sustain 3 humans or 1 horse per caster level for 24 hours.
+  - **Decay**: Created food decays and becomes inedible after 24 hours (can be kept fresh for another 24 hours with *purify food and drink*); created water does not go bad.
 
 ### Create Greater Deathless
 - **Source**: *Eberron Campaign Setting*, p. 110
@@ -126,8 +127,7 @@
 - **School**: Necromancy \[Evil\]
 - **Level**: Cleric 8, Death 8, Death Master 6, Dread Necromancer 8, Sorcerer/Wizard 8
 - **Mechanics**:
-  - This spell functions like create undead, except that you can create more powerful and intelligent sorts of undead: shadows, wraiths, spectres, and devourers (see the Monster Manual for more information on all types of undead). The type or types of undead you can create is based on your caster level, as shown on the table below.
-  - Caster Level Undead Created 15th or lower Shadow 16th–17th Wraith 18th–19th Spectre 20th or higher Devourer
+  - **Effect**: Functions like *create undead*, except creates more powerful intelligent undead based on caster level (`CL 15th or lower`: shadow; `CL 16th–17th`: wraith; `CL 18th–19th`: spectre; `CL 20th+`: devourer).
 
 ### Create Lantern Archon
 - **Source**: *Champions of Valor*, p. 54
@@ -207,12 +207,10 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - A much more potent spell than animate dead, this evil spell allows you to create more powerful sorts of undead: ghouls, ghasts, mummies, and mohrgs (see the Monster Manual for more information on all types of undead). The type or types of undead you can create is based on your caster level, as shown on the table below.
-  - Caster Level Undead Created 11th or lower Ghoul 12th–14th Ghast 15th–17th Mummy 18th or higher Mohrg You may create less powerful undead than your level would allow if you choose. For example, at 16th level you could decide to create a ghoul or a ghast instead of a mummy. Doing this may be a good idea, because created undead are not automatically under the control of their animator.
-  - If you are capable of commanding undead, you may attempt to command the undead creature as it forms (see Turn or Rebuke Undead, page 159).
-  - This spell must be cast at night.
-  - Material Component: A clay pot filled with grave dirt and another filled with brackish water. The spell must be cast on a dead body.
-  - You must place a black onyx gem worth at least 50 gp per HD of the undead to be created into the mouth or eye socket of each corpse. The magic of the spell turns these gems into worthless shells.
+  - **Effect**: Creates undead from a corpse based on caster level (`CL 11th or lower`: ghoul; `CL 12th–14th`: ghast; `CL 15th–17th`: mummy; `CL 18th+`: mohrg); caster may choose to create a less powerful undead type than CL allows.
+  - **Control**: Created undead are not automatically under the caster's control; a caster capable of commanding undead may attempt to command the undead creature as it forms (PH p. 159).
+  - **Time Restriction**: Must be cast at night.
+  - **Material Component**: A clay pot filled with grave dirt, a clay pot filled with brackish water, and a black onyx gem worth at least 50 gp per HD of the undead placed into the mouth or eye socket of each corpse (turned into worthless shells).
 
 ### Create Water
 - **Source**: *Player's Handbook*, p. 215
@@ -275,7 +273,9 @@
 - **Duration**: 1 min./level
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - When you utter the spell of creeping doom, you call forth a mass of centipede swarms (one per two caster levels, to a maximum of ten swarms at 20th level), which need not appear adjacent to one another. (See the Monster Manual for details on centipede swarms.) You may summon the centipede swarms so that they share the area of other creatures. The swarms remain stationary, attacking any creatures in their area, unless you command the creeping doom to move (a standard action). As a standard action, you can command any number of the swarms to move toward any prey within 100 feet of you. You cannot command any swarm to move more than 100 feet away from you, and if you move more than 100 feet from any swarm, that swarm remains stationary, attacking any creatures in its area (but it can be commanded again if you move within 100 feet).
+  - **Summoning**: Calls 1 centipede swarm per 2 caster levels (max 10 swarms at 20th level; need not appear adjacent to one another; may share spaces with other creatures).
+  - **Control & Range**: Swarms remain stationary and attack any creatures in their area unless commanded; as a standard action, the caster can command any number of swarms to move toward prey within 100 ft. of the caster.
+  - **Range Limit**: Swarms cannot be commanded to move more than 100 ft. from the caster; any swarm more than 100 ft. from the caster remains stationary, attacking creatures in its area, until the caster moves back within 100 ft.
 
 ### Crescendo
 - **Source**: *Song and Silence*, p. 90

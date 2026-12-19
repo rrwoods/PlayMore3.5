@@ -139,10 +139,8 @@
 - **Duration**: Permanent
 - **Saving Throw**: Will negates | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You place a curse on the subject. Choose one of the following three effects. r –6 decrease to an ability score (minimum 1). r –4 penalty on attack rolls, saves, ability checks, and skill checks. r Each turn, the target has a 50% chance to act normally; otherwise, it takes no action.
-  - You may also invent your own curse, but it should be no more powerful than those described above, and the DM has final say on the curse’s effect.
-  - The curse bestowed by this spell cannot be dispelled, but it can be removed with a break enchantment, limited wish, miracle, remove curse, or wish spell.
-  - Bestow curse counters remove curse.
+  - **Effect**: Choose one curse: (a) `-6` decrease to one ability score (minimum 1); (b) `-4` penalty on attack rolls, saves, ability checks, and skill checks; (c) each turn, 50% chance to act normally, otherwise takes no action; or (d) a custom curse no more powerful than the above (DM's final say).
+  - **Removal & Counterspell**: Cannot be dispelled; removed by *break enchantment*, *limited wish*, *miracle*, *remove curse*, or *wish*. Counters *remove curse*.
 
 ### Bestow Curse, Greater
 - **Source**: *Spell Compendium*, p. 27
@@ -223,25 +221,24 @@
 - **Source**: *Player's Handbook*, p. 203
 - **School**: Evocation \[Force\]
 - **Level**: Duskblade 5, Sorcerer/Wizard 8, Strength 8
-- **Components**: V, S, F/DF This spell functions like Bigby’s interposing hand, except that the hand can interpose itself, push, or strike one opponent that you select. The floating hand can move as far as 60 feet and can attack in the same round. Since this hand is directed by you, its ability to notice or attack invisible or concealed creatures is no better than yours.
+- **Components**: V, S, F/DF
 - **Mechanics**:
-  - The hand attacks once per round, and its attack bonus equals your caster level + your Intelligence, Wisdom, or Charisma modifier (for a wizard, cleric, or sorcerer, respectively), +11 for the hand’s Strength score (33), –1 for being Large. The hand deals 1d8+11 points of damage on each attack, and any creature struck must make a Fortitude save (against this spell’s save DC) or be stunned for 1 round. Directing the spell to a new target is a move action.
-  - The clenched fist can also interpose itself as Bigby’s interposing hand does, or it can bull rush an opponent as Bigby’s forceful hand does, but at a +15 bonus on the Strength check.
-  - Clerics who cast this spell name it for their deities—Pelor’s clenched fist, for example.
-  - Arcane Focus: A leather glove.
+  - **Base & Movement**: Functions like *Bigby's interposing hand*, except it can interpose, push, or strike one selected opponent; moves up to 60 ft. and can attack in the same round (retargable as a move action; shares the caster's ability to notice/attack invisible or concealed creatures).
+  - **Strike**: Attacks once/round at `CL + casting stat mod (Int/Wis/Cha) + 11 (Str 33) - 1 (Large)`, dealing `1d8+11` damage; struck creature must make a Fortitude save or be stunned for 1 round.
+  - **Alternate Modes**: Can interpose as *Bigby's interposing hand* or bull rush as *Bigby's forceful hand* with a `+15` Strength check bonus.
+  - **Arcane Focus**: A leather glove.
 
 ### Bigby's Crushing Hand
 - **Source**: *Player's Handbook*, p. 203
 - **School**: Evocation \[Force\]
 - **Level**: Sorcerer/Wizard 9, Strength 9
-- **Components**: V, S, M, F/DF This spell functions like Bigby’s interposing hand, except that the hand can interpose itself, push, or crush one opponent that you select.
+- **Components**: V, S, M, F/DF
 - **Mechanics**:
-  - The crushing hand can grapple an opponent like Bigby’s grasping hand does. Its grapple bonus equals your caster level + your Intelligence, Wisdom, or Charisma modifier (for a wizard, cleric, or sorcerer, respectively), +12 for the hand’s Strength score (35), +4 for being Large. The hand deals 2d6+12 points of damage (lethal, not nonlethal) on each successful grapple check against an opponent.
-  - The crushing hand can also interpose itself as Bigby’s interposing hand does, or it can bull rush an opponent as Bigby’s forceful hand does, but at a +18 bonus.
-  - Directing the spell to a new target is a move action.
-  - Clerics who cast this spell name it for their deities—St. Cuthbert’s crushing hand, for example.
-  - Arcane Material Component: The shell of an egg.
-  - Arcane Focus: A glove of snakeskin.
+  - **Base**: Functions like *Bigby's interposing hand*, except it can interpose, push, or crush one selected opponent (retargable as a move action).
+  - **Grapple**: Grapples as *Bigby's grasping hand* with grapple bonus `CL + casting stat mod (Int/Wis/Cha) + 12 (Str 35) + 4 (Large)`, dealing `2d6+12` lethal damage on each successful grapple check.
+  - **Alternate Modes**: Can interpose as *Bigby's interposing hand* or bull rush as *Bigby's forceful hand* with a `+18` Strength check bonus.
+  - **Arcane Material Component**: An eggshell.
+  - **Arcane Focus**: A snakeskin glove.
 
 ### Bigby's Disrupting Hand
 - **Source**: *Player's Handbook II*, p. 102
@@ -262,19 +259,20 @@
 - **Source**: *Player's Handbook*, p. 204
 - **School**: Evocation \[Force\]
 - **Level**: Sorcerer/Wizard 6
-- **Components**: V, S, F This spell functions like Bigby’s interposing hand, except that the forceful hand pursues and pushes away the opponent that you designate. Treat this attack as a bull rush with a +14 bonus on the Strength check (+8 for Strength 27, +4 for being Large, and a +2 bonus for charging, which it always gets). The hand always moves with the opponent to push that target back the full distance allowed, and it has no speed limit. Directing the spell to a new target is a move action.
+- **Components**: V, S, F
 - **Mechanics**:
-  - A very strong creature could not push the hand out of its way because the latter would instantly reposition itself between the creature and you, but an opponent could push the hand up against you by successfully bull rushing it.
-  - Focus: A sturdy glove made of leather or heavy cloth.
+  - **Base**: Functions like *Bigby's interposing hand*, except it pursues and pushes away one designated opponent (retargable as a move action).
+  - **Bull Rush**: Treated as a bull rush with a `+14` Strength check bonus (`+8` Str 27, `+4` Large, `+2` charging, which it always gets); always moves with the opponent the full distance allowed with no speed limit.
+  - **Positioning**: Cannot be pushed out of the way by a strong creature (instantly repositions between target and caster), though an opponent can push the hand back against the caster by successfully bull rushing it.
+  - **Focus**: A sturdy glove of leather or heavy cloth.
 
 ### Bigby's Grasping Hand
 - **Source**: *Player's Handbook*, p. 204
 - **School**: Evocation \[Force\]
 - **Level**: Sorcerer/Wizard 7, Strength 7
-- **Components**: V, S, F/DF This spell functions like Bigby’s interposing hand, except the hand can also grapple one opponent that you select. The grasping hand gets one grapple attack per round.
+- **Components**: V, S, F/DF
 - **Mechanics**:
-  - Its attack bonus to make contact equals your caster level + your Intelligence, Wisdom, or Charisma modifier (for wizards, clerics, and sorcerers, respectively), +10 for the hand’s Strength score (31), –1 for being Large. Its grapple bonus is this same figure, except with a +4 modifier for being Large instead of –1. The hand holds but does not harm creatures it grapples.
-  - Directing the spell to a new target is a move action.
-  - The grasping hand can also bull rush an opponent as Bigby’s forceful hand does, but at a +16 bonus on the Strength check (+10 for Strength 31, +4 for being Large, and a +2 bonus for charging, which it always gets), or interpose itself as Bigby’s interposing hand does.
-  - Clerics who cast this spell name it for their deities—Kord’s grasping hand, for example.
-  - Arcane Focus: A leather glove.
+  - **Base**: Functions like *Bigby's interposing hand*, except it can grapple one selected opponent once per round (retargable as a move action).
+  - **Grapple**: Attack bonus to make contact is `CL + casting stat mod (Int/Wis/Cha) + 10 (Str 31) - 1 (Large)`; grapple check bonus replaces `-1` with `+4 (Large)`. Holds grappled creatures without dealing damage.
+  - **Alternate Modes**: Can interpose as *Bigby's interposing hand* or bull rush as *Bigby's forceful hand* with a `+16` Strength check bonus (`+10` Str 31, `+4` Large, `+2` charging).
+  - **Arcane Focus**: A leather glove.

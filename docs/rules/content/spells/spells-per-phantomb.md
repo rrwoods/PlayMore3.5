@@ -55,15 +55,14 @@
 - **Duration**: Permanent; see text
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - This spell makes certain other spells permanent. Depending on the spell, you must be of a minimum caster level and must expend a number of XP.
-  - You can make the following spells permanent in regard to yourself.
-  - Minimum Spell Caster Level XP Cost Arcane sight 11th 1,500 XP Comprehend languages 9th 500 XP Darkvision 10th 1,000 XP Detect magic 9th 500 XP Read magic 9th 500 XP See invisibility 10th 1,000 XP Tongues 11th 1,500 XP You cast the desired spell and then follow it with the permanency spell. You cannot cast these spells on other creatures. This application of permanency can be dispelled only by a caster of higher level than you were when you cast the spell.
-  - In addition to personal use, permanency can be used to make the following spells permanent on yourself, another creature, or an object (as appropriate).
-  - Minimum Spell Caster Level XP Cost Enlarge person 9th 500 XP Magic fang 9th 500 XP Magic fang, greater 11th 1,500 XP Rary’s telepathic bond1 13th 2,500 XP Reduce person 9th 500 XP Resistance 9th 500 XP 1 Only bonds two creatures per casting of permanency.
-  - Additionally, the following spells can be cast upon objects or areas only and rendered permanent.
-  - Minimum Spell Caster Level XP Cost Alarm 9th 500 XP Animate objects 14th 3,000 XP Dancing lights 9th 500 XP Ghost sound 9th 500 XP Gust of wind 11th 1,500 XP Invisibility 10th 1,000 XP Magic mouth 10th 1,000 XP Mordenkainen’s private 13th 2,500 XP sanctum Phase door 15th 3,500 XP Prismatic sphere 17th 4,500 XP Prismatic wall 16th 4,000 XP Shrink item 11th 1,500 XP Solid fog 12th 2,000 XP Stinking cloud 11th 1,500 XP Symbol of death 16th 4,000 XP Symbol of fear 14th 3,000 XP Symbol of insanity 16th 4,000 XP Symbol of pain 13th 2,500 XP Symbol of persuasion 14th 3,000 XP Symbol of sleep 16th 4,000 XP Symbol of stunning 15th 3,500 XP Symbol of weakness 15th 3,500 XP Teleportation circle 17th 4,500 XP Wall of fire 12th 2,000 XP Wall of force 13th 2,500 XP Web 10th 1,000 XP Spells cast on other creatures, objects, or locations (not on you) are vulnerable to dispel magic as normal.
-  - The DM may allow other selected spells to be made permanent. Researching this possible application of a spell costs as much time and money as independently researching the selected spell (see the Dungeon Master’s Guide for details). If the DM has already determined that the application is not possible, the research automatically fails. Note that you never learn what is possible except by the success or failure of your research.
-  - XP Cost: See tables above.
+  - **Self-Only Permanent Spells**: Cast the desired spell, then cast *permanency* (cannot be cast on other creatures; dispellable only by a caster of higher level than the caster was at casting):
+    - *Arcane sight* (min CL 11th, 1,500 XP); *comprehend languages* (min CL 9th, 500 XP); *darkvision* (min CL 10th, 1,000 XP); *detect magic* (min CL 9th, 500 XP); *read magic* (min CL 9th, 500 XP); *see invisibility* (min CL 10th, 1,000 XP); *tongues* (min CL 11th, 1,500 XP).
+  - **Self, Creature, or Object Permanent Spells** (vulnerable to *dispel magic* as normal):
+    - *Enlarge person* (min CL 9th, 500 XP); *magic fang* (min CL 9th, 500 XP); *magic fang, greater* (min CL 11th, 1,500 XP); *Rary's telepathic bond* (min CL 13th, 2,500 XP; bonds only two creatures per casting); *reduce person* (min CL 9th, 500 XP); *resistance* (min CL 9th, 500 XP).
+  - **Object or Area Only Permanent Spells** (vulnerable to *dispel magic* as normal):
+    - *Alarm* (min CL 9th, 500 XP); *animate objects* (min CL 14th, 3,000 XP); *dancing lights* (min CL 9th, 500 XP); *ghost sound* (min CL 9th, 500 XP); *gust of wind* (min CL 11th, 1,500 XP); *invisibility* (min CL 10th, 1,000 XP); *magic mouth* (min CL 10th, 1,000 XP); *Mordenkainen's private sanctum* (min CL 13th, 2,500 XP); *phase door* (min CL 15th, 3,500 XP); *prismatic sphere* (min CL 17th, 4,500 XP); *prismatic wall* (min CL 16th, 4,000 XP); *shrink item* (min CL 11th, 1,500 XP); *solid fog* (min CL 12th, 2,000 XP); *stinking cloud* (min CL 11th, 1,500 XP); *symbol of death* (min CL 16th, 4,000 XP); *symbol of fear* (min CL 14th, 3,000 XP); *symbol of insanity* (min CL 16th, 4,000 XP); *symbol of pain* (min CL 13th, 2,500 XP); *symbol of persuasion* (min CL 14th, 3,000 XP); *symbol of sleep* (min CL 16th, 4,000 XP); *symbol of stunning* (min CL 15th, 3,500 XP); *symbol of weakness* (min CL 15th, 3,500 XP); *teleportation circle* (min CL 17th, 4,500 XP); *wall of fire* (min CL 12th, 2,000 XP); *wall of force* (min CL 13th, 2,500 XP); *web* (min CL 10th, 1,000 XP).
+  - **Custom Research**: DM may allow other spells to be made permanent via independent spell research (same time/gold cost as researching the spell; automatically fails if DM rules it impossible, learned only by research outcome).
+  - **XP Cost**: Varies by spell (500–4,500 XP per tables above).
 
 ### Permanent Image
 - **Source**: *Player's Handbook*, p. 260
@@ -73,8 +72,9 @@
 - **Effect**: Figment that cannot extend beyond a 20-ft. cube + one 10-ft. cube/level (S)
 - **Duration**: Permanent (D)
 - **Mechanics**:
-  - This spell functions like silent image, ex-cept that the figment includes visual, auditory, olfactory, and thermal elements, and the spell is permanent. By concentrating, you can move the image within the limits of the range, but it is static while you are not concentrating.
-  - Material Component: A bit of fleece plus powdered jade worth 100 gp.
+  - **Effect**: Functions like *silent image*, except the figment includes visual, auditory, olfactory, and thermal elements and is permanent.
+  - **Movement**: Caster can move the image within range by concentrating; static when not concentrating.
+  - **Material Component**: A bit of fleece plus powdered jade worth 100 gp.
 
 ### Permeable Form
 - **Source**: *Lords of Madness*, p. 129
@@ -123,8 +123,9 @@
 - **Components**: V, S, M
 - **Duration**: 1 min./level (D)
 - **Mechanics**:
-  - This spell functions like silent image, except that the figment includes visual, auditory, olfactory, and thermal components, and the figment follows a script determined by you. The figment follows that script without your having to concentrate on it. The illusion can include intelligible speech if you wish. For instance, you could create the illusion of several orcs playing cards and arguing, culminating in a fistfight.
-  - Material Component: A bit of fleece and several grains of sand.
+  - **Effect**: Functions like *silent image*, except the figment includes visual, auditory, olfactory, and thermal components and can include intelligible speech.
+  - **Automation**: Follows a caster-determined script without requiring concentration.
+  - **Material Component**: A bit of fleece and several grains of sand.
 
 ### Persuade to Manifest
 - **Source**: *Ghostwalk*, p. 56
@@ -214,8 +215,9 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: Will disbelief (if interacted with), then Fortitude partial; see text | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You create a phantasmal image of the most fearsome creature imaginable to the subject simply by forming the fears of the subject’s subconscious mind into something that its conscious mind can visualize: this most horrible beast. Only the spell’s subject can see the phantasmal killer. You see only a vague shape. The target first gets a Will save to recognize the image as unreal. If that save fails, the phantasm touches the subject, and the subject must succeed on a Fortitude save or die from fear. Even if the Fortitude save is successful, the subject takes 3d6 points of damage.
-  - If the subject of a phantasmal killer attack succeeds in disbelieving and is wearing a helm of telepathy, the beast can be turned upon you. You must then disbelieve it or become subject to its deadly fear attack.
+  - **Illusion**: Creates a phantasmal beast from the target's subconscious fears, visible only to the subject (caster sees only a vague shape).
+  - **Saves**: Subject gets a Will save to disbelieve; on failure, the phantasm touches the subject, forcing a Fortitude save or die from fear (on a successful Fortitude save, target still takes `3d6` damage).
+  - **Reflection**: If the subject succeeds on the Will save while wearing a *helm of telepathy*, the phantasm can be turned back on the caster (caster must then disbelieve or face the same attack).
 
 ### Phantasmal Strangler
 - **Source**: *Complete Mage*, p. 113

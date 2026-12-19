@@ -141,10 +141,9 @@
 - **Duration**: 1 round/level
 - **Saving Throw**: Fortitude negates; see text | **Spell Resistance**: No
 - **Mechanics**:
-  - Stinking cloud creates a bank of fog like that created by fog cloud, except that the vapors are nauseating. Living creatures in the cloud become nauseated. This condition lasts as long as the creature is in the cloud and for 1d4+1 rounds after it leaves.
-  - (Roll separately for each nauseated character.) Any creature that succeeds on its save but remains in the cloud must continue to save each round on your turn.
-  - Stinking cloud can be made permanent with a permanency spell. A permanent stinking cloud dispersed by wind reforms in 10 minutes.
-  - Material Component: A rotten egg or several skunk cabbage leaves.
+  - **Effect**: Creates a fog bank (as *fog cloud*) of nauseating vapors; living creatures inside become nauseated while in the cloud and for `1d4+1` rounds after leaving (roll separately per creature), and creatures that succeed on their save must save again each round on the caster's turn while remaining inside.
+  - **Permanency**: Can be made permanent with *permanency*; a permanent cloud dispersed by wind reforms in `10 minutes`.
+  - **Material Component**: A rotten egg or several skunk cabbage leaves.
 
 ### Stolen Breath
 - **Source**: *Spell Compendium*, p. 207
@@ -264,10 +263,9 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - You can form an existing piece of stone into any shape that suits your purpose.
-  - For example, you can make a stone weapon, a special trapdoor, or a crude idol.
-  - Stone shape also permits you to reshape a stone door to make an exit where one didn’t exist or to seal a door shut. While it’s possible to make crude coffers, doors, and so forth with stone shape, fine detail isn’t possible. There is a 30% chance that any shape including moving parts simply doesn’t work.
-  - Arcane Material Component: Soft clay, which must be worked into roughly the desired shape of the stone object and then touched to the stone while the verbal component is uttered.
+  - **Effect**: Reshapes an existing piece of stone into any desired form (e.g., stone weapon, trapdoor, idol, or reshaping/sealing a stone door).
+  - **Limitations**: Fine detail is not possible; any shape with moving parts has a `30%` chance of failing to work.
+  - **Arcane Material Component**: Soft clay worked into roughly the desired shape and touched to the stone during casting.
 
 ### Stone Shape, Greater
 - **Source**: *Spell Compendium*, p. 208

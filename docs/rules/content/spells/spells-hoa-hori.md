@@ -63,8 +63,9 @@
 - **Duration**: 1 round/level (D); see text
 - **Saving Throw**: Will negates; see text | **Spell Resistance**: Yes
 - **Mechanics**:
-  - The subject becomes paralyzed and freezes in place. It is aware and breathes normally but cannot take any actions, even speech. Each round on its turn, the subject may attempt a new saving throw to end the effect. (This is a full-round action that does not provoke attacks of opportunity.) A winged creature who is paralyzed cannot flap its wings and falls. A swimmer can’t swim and may drown.
-  - Arcane Focus: A small, straight piece of iron.
+  - **Effect**: Subject is paralyzed and freezes in place (aware and breathes normally, but cannot take any actions, including speech); winged creatures cannot flap wings and fall; swimmers cannot swim and may drown.
+  - **Recurring Save**: Each round on its turn, the subject may attempt a new Will save as a full-round action (does not provoke attacks of opportunity) to end the effect.
+  - **Arcane Focus**: A small, straight piece of iron.
 
 ### Hold Person, Mass
 - **Source**: *Player's Handbook*, p. 241
@@ -90,9 +91,9 @@
 - **Duration**: 1 min./level (D)
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - Component: V
-  - This spell magically holds shut a door, gate, window, or shutter of wood, metal, or stone. The magic affects the portal just as if it were securely closed and normally locked. A knock spell or a successful dispel magic spell can negate a hold portal spell.
-  - For a portal affected by this spell, add 5 to the normal DC for forcing open the portal.
+  - **Component**: V
+  - **Effect**: Magically holds shut a wood, metal, or stone door, gate, window, or shutter as if securely closed and normally locked, adding `+5` to the DC for forcing it open.
+  - **Counter / Dispel**: Negated by *knock* or a successful *dispel magic*.
 
 ### Holy Aura
 - **Source**: *Player's Handbook*, p. 241
@@ -104,12 +105,10 @@
 - **Duration**: 1 round/level (D)
 - **Saving Throw**: See text | **Spell Resistance**: Yes (harmless)
 - **Mechanics**:
-  - A brilliant divine radiance surrounds the subjects, protecting them from attacks, granting them resistance to spells cast by evil creatures, and causing evil creatures to become blinded when they strike the subjects. This abjuration has four effects.
-  - First, each warded creature gains a +4 deflection bonus to AC and a +4 resistance bonus on saves. Unlike protection from evil, this benefit applies against all attacks, not just against attacks by evil creatures.
-  - Second, each warded creature gains spell resistance 25 against evil spells and spells cast by evil creatures.
-  - Third, the abjuration blocks possession and mental influence, just as protection from evil does.
-  - Finally, if an evil creature succeeds on a melee attack against a warded creature, the offending attacker is blinded (Fortitude save negates, as blindness/deafness, but against holy aura’s save DC).
-  - Focus: A tiny reliquary containing some sacred relic, such as a scrap of cloth from a saint’s robe or a piece of parchment from a holy text. The reliquary costs at least 500 gp.
+  - **Defenses**: Warded creatures gain a `+4` deflection bonus to AC and `+4` resistance bonus on saves against all attacks, plus `SR 25` against evil spells and spells cast by evil creatures.
+  - **Mental Protection**: Blocks possession and mental influence (as *protection from evil*).
+  - **Retaliation**: Evil creatures succeeding on a melee attack against a warded creature are blinded (Fortitude negates, as *blindness/deafness*, using *holy aura*'s save DC).
+  - **Focus**: A tiny reliquary containing a sacred relic (worth at least 500 gp).
 
 ### Holy Fire Shield
 - **Source**: *Champions of Valor*, p. 55
@@ -141,9 +140,9 @@
 - **Duration**: Instantaneous (1 round); see text
 - **Saving Throw**: Will partial; see text | **Spell Resistance**: Yes
 - **Mechanics**:
-  - You draw down holy power to smite your enemies. Only evil and neutral creatures are harmed by the spell; good creatures are unaffected.
-  - The spell deals 1d8 points of damage per two caster levels (maximum 5d8) to each evil creature in the area (or 1d6 points of damage per caster level, maximum 10d6, to an evil outsider) and causes it to become blinded for 1 round. A successful Will saving throw reduces damage to half and negates the blinded effect.
-  - The spell deals only half damage to creatures who are neither good nor evil, and they are not blinded. Such a creature can reduce that damage by half (down to one-quarter of the roll) with a successful Will save.
+  - **Target Alignment**: Affects only evil and neutral creatures; good creatures are unaffected.
+  - **Vs. Evil**: Deals `1d8` damage per 2 caster levels (max `5d8`) to evil creatures—or `1d6` per caster level (max `10d6`) to evil outsiders—and blinds them for 1 round; Will save halves damage and negates blindness.
+  - **Vs. Neutral**: Deals half damage and does not blind; Will save halves that damage again (to one-quarter of the roll).
 
 ### Holy Spurs
 - **Source**: *Spell Compendium*, p. 115
@@ -195,10 +194,9 @@
 - **Duration**: 1 round/level
 - **Saving Throw**: None | **Spell Resistance**: No
 - **Mechanics**:
-  - This spell allows you to channel holy power into your sword, or any other melee weapon you choose. The weapon acts as a +5 holy weapon (+5 enhancement bonus on attack and damage rolls, extra 2d6 damage against evil opponents). It also emits a magic circle against evil effect (as the spell). If the magic circle ends, the sword creates a new one on your turn as a free action. The spell is automatically canceled 1 round after the weapon leaves your hand. You cannot have more than one holy sword at a time.
-  - If this spell is cast on a magic weapon, the powers of the spell supersede any that the weapon normally has, rendering the normal enhancement bonus and powers of the weapon inoperative for the duration of the spell. This spell is not cumulative with bless weapon or any other spell that might modify the weapon in any way.
-  - This spell does not work on artifacts.
-  - Note: A masterwork weapon’s bonus to attack does not stack with an enhancement bonus to attack.
+  - **Weapon Enhancement**: Touched melee weapon acts as a `+5 holy` weapon (`+5` enhancement bonus on attack/damage, `+2d6` damage vs. evil) and emits *magic circle against evil* (if the circle ends, the sword creates a new one on the caster's turn as a free action).
+  - **Superseding & Stacking**: Supersedes any existing enhancement bonus and powers on a magic weapon for the duration; does not stack with *bless weapon* or any other weapon-modifying spell (masterwork attack bonus does not stack with enhancement bonus). Does not affect artifacts.
+  - **Limits**: Automatically canceled 1 round after leaving the caster's hand; caster cannot have more than one *holy sword* at a time.
 
 ### Holy Transformation
 - **Source**: *Spell Compendium*, p. 116
@@ -231,14 +229,12 @@
 - **Duration**: Instantaneous
 - **Saving Throw**: None or Will negates; see text | **Spell Resistance**: Yes
 - **Mechanics**:
-  - Any nongood creature within the area that hears the holy word suffers the following ill effects.
-  - HD Effect Equal to caster level Deafened Up to caster level –1 Blinded, deafened Up to caster level –5 Paralyzed, blinded, deafened Up to caster level –10 Killed, paralyzed, blinded, deafened The effects are cumulative and concurrent. No saving throw is allowed against these effects.
-  - Deafened: The creature is deafened for 1d4 rounds.
-  - Blinded: The creature is blinded for 2d4 rounds.
-  - Paralyzed: The creature is paralyzed and helpless for 1d10 minutes.
-  - Killed: Living creatures die. Undead creatures are destroyed.
-  - Furthermore, if you are on your home plane when you cast this spell, nongood extraplanar creatures within the area are instantly banished back to their home planes. Creatures so banished cannot return for at least 24 hours. This effect takes place regardless of whether the creatures hear the holy word. The banishment effect allows a Will save (at a –4 penalty) to negate.
-  - Creatures whose HD exceed your caster level are unaffected by holy word.
+  - **HD Threshold Effects (cumulative and concurrent; no save; affects nongood creatures in area that hear it; creatures with `HD > CL` unaffected)**:
+    - `HD == CL`: Deafened (`1d4` rounds).
+    - `HD <= CL - 1`: Blinded (`2d4` rounds) + deafened.
+    - `HD <= CL - 5`: Paralyzed and helpless (`1d10` minutes) + blinded + deafened.
+    - `HD <= CL - 10`: Killed (living die; undead destroyed) + paralyzed + blinded + deafened.
+  - **Banishment**: If cast on the caster's home plane, nongood extraplanar creatures in the area (whether or not they hear the word) are banished to their home planes and cannot return for at least 24 hours (Will save at `-4` penalty negates).
 
 ### Hood of the Cobra
 - **Source**: *Complete Mage*, p. 107
