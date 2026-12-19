@@ -382,13 +382,13 @@ _Avoid_: Wall clock time, session timestamp, real timestamp
 A subsystem-owned presentation component implementing `ISubsystemUI` that provides dedicated host tabs, instantiates composable element pickers, and reports active character status.
 _Avoid_: Subsystem UI manager, UI controller, tab provider
 
-**Composable Element Picker**:
-A reusable WinForms control implementing `ISubsystemElementPicker` that renders selectable subsystem elements, delivers choices via typed events, and remains displayed for exploration.
-_Avoid_: Element selector, picker dialog, choice modal
+**Docked Picker**:
+A reusable bottom-docked drawer (`PickerDrawerControl`) that renders selectable `Element Card`s with search and facet filtering, delivering the chosen option to the active progression slot or sub-choice.
+_Avoid_: Element selector, picker dialog, choice modal, composable element picker
 
-**Element Receptor**:
-A reusable UI control (`ElementReceptorControl`) displaying an unmade or selected subsystem element choice with visual affordances for activation, clearing, and advisory warning badges.
-_Avoid_: Slot box, choice field, selection target
+**Element Card**:
+A `UserControl` representing either a `Progression Slot` (with its current selection, inline sub-choice triggers, clear affordance, and `Warning Badge`) or a selectable option inside a `Docked Picker`.
+_Avoid_: Element receptor, slot box, choice field, selection target
 
 **Subsystem UI Host**:
 A minimal host seam (`ISubsystemUIHost`) provided by the main form to dedicated subsystem tabs for triggering recalculation, effect refreshes, and timeline refreshes without leaking form internals.

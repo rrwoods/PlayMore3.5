@@ -4,6 +4,8 @@ status: accepted
 
 # Progression Slot Key and Structured Feat Assignments
 
+> **Extended by [ADR-0031](0031-unified-choice-descriptors-and-class-feature-slots.md)**: Class-feature choices are also keyed by `ProgressionSlotKey` on `Character` and unified with feat sub-choices onto `ChoiceDescriptor`.
+
 ## Context
 
 Progression slot identity was previously stringly typed across the character session, subsystem engine, and UI dialogs:

@@ -1,8 +1,10 @@
 ---
-status: accepted
+status: accepted (partially superseded by ADR-0030)
 ---
 
 # Subsystem UI Ownership and Composable Element Pickers
+
+> **Partial Supersession**: Sections 3–5 (`ISubsystemElementPicker`, `ElementReceptorControl`, `DefaultElementPicker`, and `FallbackSubsystemUI`) are superseded by [ADR-0030](0030-docked-picker-drawer-and-element-card-contracts.md) (`PickerDrawerControl`, `ISubsystemUI.CreatePickerSpec`, and direct `UserControl` element cards). `ISubsystemUI`, `ISubsystemUIHost`, and `PactMagicTabPage` dedicated tab ownership remain in effect.
 
 ## Context
 
