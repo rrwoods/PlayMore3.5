@@ -9,6 +9,8 @@ using PlayMore35.UI.Subsystems;
 namespace PlayMore35.UI {
     public enum PickerTargetKind {
         Feat,
+        FeatChoice,
+        ClassFeatureChoice,
         SubsystemSlot
     }
 
@@ -16,6 +18,9 @@ namespace PlayMore35.UI {
         public PickerTargetKind Kind { get; }
         public int LevelIndex { get; }
         public ProgressionSlotKey? FeatSlotKey { get; }
+        public ProgressionSlotKey? ClassSlotKey { get; }
+        public string? FeatureId { get; }
+        public ChoiceDescriptor? ChoiceDescriptor { get; }
         public SubsystemProgressionSlotDescriptor? SubsystemGroup { get; }
         public int SlotIndex { get; }
         public bool IsSwap { get; }
@@ -24,6 +29,21 @@ namespace PlayMore35.UI {
             Kind = PickerTargetKind.Feat;
             LevelIndex = levelIndex;
             FeatSlotKey = featSlotKey ?? throw new ArgumentNullException(nameof(featSlotKey));
+        }
+
+        public PickerSlotTarget(int levelIndex, ProgressionSlotKey featSlotKey, ChoiceDescriptor choiceDescriptor) {
+            Kind = PickerTargetKind.FeatChoice;
+            LevelIndex = levelIndex;
+            FeatSlotKey = featSlotKey ?? throw new ArgumentNullException(nameof(featSlotKey));
+            ChoiceDescriptor = choiceDescriptor ?? throw new ArgumentNullException(nameof(choiceDescriptor));
+        }
+
+        public PickerSlotTarget(int levelIndex, ProgressionSlotKey classSlotKey, string featureId, ChoiceDescriptor choiceDescriptor) {
+            Kind = PickerTargetKind.ClassFeatureChoice;
+            LevelIndex = levelIndex;
+            ClassSlotKey = classSlotKey ?? throw new ArgumentNullException(nameof(classSlotKey));
+            FeatureId = featureId ?? throw new ArgumentNullException(nameof(featureId));
+            ChoiceDescriptor = choiceDescriptor ?? throw new ArgumentNullException(nameof(choiceDescriptor));
         }
 
         public PickerSlotTarget(int levelIndex, SubsystemProgressionSlotDescriptor group, int slotIndex, bool isSwap = false) {
@@ -110,6 +130,147 @@ namespace PlayMore35.UI {
 
             SetActiveTarget(new PickerSlotTarget(levelIndex, featSlotKey));
             _drawer.Open(new PickerSpec($"Select Feat (Level {levelNumber})", options, facetFilters, showHideInvalidToggle: true));
+        }
+
+        public void OpenFeatChoicePicker(int levelIndex, ProgressionSlotKey featSlotKey, ChoiceDescriptor descriptor) {
+            var session = RequireSession();
+            if (featSlotKey == null) throw new ArgumentNullException(nameof(featSlotKey));
+            if (descriptor == null) throw new ArgumentNullException(nameof(descriptor));
+
+            int levelNumber = levelIndex + 1;
+            string? featName = session.GetFeat(featSlotKey);
+            var nodes = ChoiceDescriptorResolver.ResolveFeatChoiceNodes(session, featSlotKey, levelNumber, featName);
+            var node = nodes.FirstOrDefault(n => string.Equals(n.Descriptor.Id, descriptor.Id, StringComparison.OrdinalIgnoreCase));
+            string currentValue = node?.Value ?? (session.GetFeatChoice(featSlotKey, descriptor.Id) ?? "");
+            string targetSource = !string.IsNullOrWhiteSpace(node?.TargetSource)
+                ? node!.TargetSource
+                : session.ResolveFeatTargetSource(featSlotKey);
+
+            var spec = BuildChoiceSpec(
+                session,
+                levelNumber,
+                ProgressionChoiceDomain.Feat,
+                featSlotKey,
+                descriptor,
+                currentValue,
+                targetSource);
+
+            SetActiveTarget(new PickerSlotTarget(levelIndex, featSlotKey, descriptor));
+            _drawer.Open(spec);
+        }
+
+        public void OpenClassFeatureChoicePicker(int levelIndex, ProgressionSlotKey classSlotKey, string featureId, ChoiceDescriptor descriptor) {
+            var session = RequireSession();
+            if (classSlotKey == null) throw new ArgumentNullException(nameof(classSlotKey));
+            if (string.IsNullOrWhiteSpace(featureId)) throw new ArgumentException("Feature ID cannot be empty.", nameof(featureId));
+            if (descriptor == null) throw new ArgumentNullException(nameof(descriptor));
+
+            int levelNumber = levelIndex + 1;
+            var cfSlot = session.GetClassFeatureSlots(levelIndex)
+                .FirstOrDefault(s => s.Slot.Equals(classSlotKey) && string.Equals(s.FeatureId, featureId, StringComparison.OrdinalIgnoreCase));
+            var nodes = cfSlot != null
+                ? ChoiceDescriptorResolver.ResolveClassFeatureChoiceNodes(session, cfSlot, levelNumber)
+                : Array.Empty<ResolvedChoiceNode>();
+            var node = nodes.FirstOrDefault(n => string.Equals(n.Descriptor.Id, descriptor.Id, StringComparison.OrdinalIgnoreCase));
+            string currentValue = node?.Value ?? (session.GetClassFeatureChoice(classSlotKey, featureId, descriptor.Id) ?? "");
+            string targetSource = !string.IsNullOrWhiteSpace(node?.TargetSource)
+                ? node!.TargetSource
+                : classSlotKey.Source;
+
+            var spec = BuildChoiceSpec(
+                session,
+                levelNumber,
+                ProgressionChoiceDomain.ClassFeature,
+                classSlotKey,
+                descriptor,
+                currentValue,
+                targetSource);
+
+            SetActiveTarget(new PickerSlotTarget(levelIndex, classSlotKey, featureId, descriptor));
+            _drawer.Open(spec);
+        }
+
+        private PickerSpec BuildChoiceSpec(
+            ICharacterSession session,
+            int levelNumber,
+            ProgressionChoiceDomain domain,
+            ProgressionSlotKey slot,
+            ChoiceDescriptor descriptor,
+            string currentValue,
+            string targetSource) {
+            string title = string.IsNullOrWhiteSpace(descriptor.Label)
+                ? $"Choose {descriptor.Id} (Level {levelNumber})"
+                : $"{descriptor.Label} (Level {levelNumber})";
+
+            if (string.Equals(descriptor.Domain, "CharacterClasses", StringComparison.OrdinalIgnoreCase)) {
+                var eligible = session.GetEligibleClassesAtLevel(levelNumber, descriptor.Filter)
+                    .OrderBy(c => c, StringComparer.OrdinalIgnoreCase)
+                    .ToList();
+                var options = eligible
+                    .Select(c => new PickerOption(c, c, c, () => new SimpleOptionCard(c, "Eligible class")))
+                    .ToList();
+                return new PickerSpec(title, options, showHideInvalidToggle: false);
+            }
+
+            if (ChoiceDescriptorResolver.IsSubsystemDescriptor(session, descriptor)) {
+                string elementType = !string.IsNullOrWhiteSpace(descriptor.Filter) ? descriptor.Filter : descriptor.Id;
+                ISubsystemUI? provider = _uiRegistry.GetByElementType(elementType);
+                if (provider == null) {
+                    throw new InvalidOperationException(
+                        $"No ISubsystemUI is registered for elementType '{elementType}' (choice '{descriptor.Id}').");
+                }
+
+                var templateContext = new ProgressionChoiceContext(
+                    domain,
+                    choiceValue: "",
+                    acquisitionLevel: levelNumber,
+                    targetSource: targetSource,
+                    descriptor: descriptor,
+                    slot: slot);
+
+                var context = new PickerContext {
+                    ElementType = elementType,
+                    Filter = descriptor.Filter,
+                    AcquisitionLevel = levelNumber,
+                    SelectedElementName = currentValue,
+                    WarningProvider = elem => {
+                        var res = session.ValidateProgressionChoices(templateContext, new[] { elem.Name });
+                        return res.TryGetValue(elem.Name, out var w) ? w : Array.Empty<ValidationWarning>();
+                    },
+                    BatchWarningProvider = elems => {
+                        var names = elems.Select(e => e.Name).Distinct(StringComparer.OrdinalIgnoreCase).ToList();
+                        var byName = session.ValidateProgressionChoices(templateContext, names);
+                        var result = new Dictionary<SubsystemElement, IReadOnlyList<ValidationWarning>>();
+                        foreach (var elem in elems) {
+                            result[elem] = byName.TryGetValue(elem.Name, out var w)
+                                ? w
+                                : Array.Empty<ValidationWarning>();
+                        }
+                        return result;
+                    }
+                };
+                return provider.CreatePickerSpec(session, context);
+            }
+
+            if (string.Equals(descriptor.Domain, "CatalogChoices", StringComparison.OrdinalIgnoreCase)) {
+                var catalogChoices = session.Catalog.ChoicesForKey(descriptor.Filter)
+                    .OrderBy(c => c, StringComparer.OrdinalIgnoreCase)
+                    .ToList();
+                if (catalogChoices.Count > 0) {
+                    var options = catalogChoices
+                        .Select(c => new PickerOption(c, c, c, () => new SimpleOptionCard(c)))
+                        .ToList();
+                    return new PickerSpec(title, options, showHideInvalidToggle: false);
+                }
+            }
+
+            // Temporary free-text fallback for uncataloged legacy "choice" feats and class-feature choices per ADR-0031.
+            return new PickerSpec(
+                title,
+                Array.Empty<PickerOption>(),
+                showHideInvalidToggle: false,
+                allowFreeText: true,
+                initialFreeText: currentValue);
         }
 
         public void OpenSubsystemSlotPicker(int levelIndex, SubsystemProgressionSlotDescriptor group, int slotIndex, bool isSwap = false) {
@@ -202,6 +363,69 @@ namespace PlayMore35.UI {
             if (target.Kind == PickerTargetKind.Feat && target.FeatSlotKey != null) {
                 session.SetFeat(target.FeatSlotKey, option.Id);
                 _tabCoordinator.NotifySessionChanged(RefreshScope.CharacterState);
+
+                var featNodes = ChoiceDescriptorResolver.ResolveFeatChoiceNodes(
+                    session, target.FeatSlotKey, target.LevelIndex + 1, option.Id);
+                var nextChild = featNodes.FirstOrDefault(n => n.IsUnfilled);
+                if (nextChild != null) {
+                    OpenFeatChoicePicker(target.LevelIndex, target.FeatSlotKey, nextChild.Descriptor);
+                    return;
+                }
+
+                ClosePicker();
+                return;
+            }
+
+            if (target.Kind == PickerTargetKind.FeatChoice && target.FeatSlotKey != null && target.ChoiceDescriptor != null) {
+                int levelNumber = target.LevelIndex + 1;
+                if (ChoiceDescriptorResolver.IsSubsystemDescriptor(session, target.ChoiceDescriptor)) {
+                    string? subsystemId = ChoiceDescriptorResolver.ResolveSubsystemId(session, target.ChoiceDescriptor, option.Id);
+                    if (!string.IsNullOrEmpty(subsystemId)) {
+                        session.EjectLaterSubsystemChoices(subsystemId!, option.Id, levelNumber);
+                    }
+                }
+                session.SetFeatChoice(target.FeatSlotKey, target.ChoiceDescriptor.Id, option.Id);
+                _tabCoordinator.NotifySessionChanged(RefreshScope.CharacterState);
+
+                string? featName = session.GetFeat(target.FeatSlotKey);
+                var featNodes = ChoiceDescriptorResolver.ResolveFeatChoiceNodes(
+                    session, target.FeatSlotKey, levelNumber, featName);
+                var nextChild = featNodes.FirstOrDefault(n => n.IsUnfilled);
+                if (nextChild != null) {
+                    OpenFeatChoicePicker(target.LevelIndex, target.FeatSlotKey, nextChild.Descriptor);
+                    return;
+                }
+
+                ClosePicker();
+                return;
+            }
+
+            if (target.Kind == PickerTargetKind.ClassFeatureChoice &&
+                target.ClassSlotKey != null &&
+                !string.IsNullOrWhiteSpace(target.FeatureId) &&
+                target.ChoiceDescriptor != null) {
+                int levelNumber = target.LevelIndex + 1;
+                if (ChoiceDescriptorResolver.IsSubsystemDescriptor(session, target.ChoiceDescriptor)) {
+                    string? subsystemId = ChoiceDescriptorResolver.ResolveSubsystemId(session, target.ChoiceDescriptor, option.Id);
+                    if (!string.IsNullOrEmpty(subsystemId)) {
+                        session.EjectLaterSubsystemChoices(subsystemId!, option.Id, levelNumber);
+                    }
+                }
+                session.SetClassFeatureChoice(target.ClassSlotKey, target.FeatureId!, target.ChoiceDescriptor.Id, option.Id);
+                _tabCoordinator.NotifySessionChanged(RefreshScope.CharacterState);
+
+                var cfSlot = session.GetClassFeatureSlots(target.LevelIndex)
+                    .FirstOrDefault(s => s.Slot.Equals(target.ClassSlotKey) &&
+                                         string.Equals(s.FeatureId, target.FeatureId, StringComparison.OrdinalIgnoreCase));
+                if (cfSlot != null) {
+                    var cfNodes = ChoiceDescriptorResolver.ResolveClassFeatureChoiceNodes(session, cfSlot, levelNumber);
+                    var nextChild = cfNodes.FirstOrDefault(n => n.IsUnfilled);
+                    if (nextChild != null) {
+                        OpenClassFeatureChoicePicker(target.LevelIndex, target.ClassSlotKey, target.FeatureId!, nextChild.Descriptor);
+                        return;
+                    }
+                }
+
                 ClosePicker();
                 return;
             }

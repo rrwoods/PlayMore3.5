@@ -31,6 +31,7 @@ namespace PlayMore35.CharacterChoices {
         public List<int> rolledHitDice = new List<int>();
         public Dictionary<string, List<int>> skillRanks = new Dictionary<string, List<int>>(); // {skill name -> ranks at each level}
         public List<FeatAssignment> feats = new List<FeatAssignment>();
+        public List<ClassFeatureAssignment> classFeatureChoices = new List<ClassFeatureAssignment>();
 
         public List<GpTransaction> transactions = new List<GpTransaction>();
         // All items available to the character that are not currently equipped
@@ -66,6 +67,7 @@ namespace PlayMore35.CharacterChoices {
                     .Select(x => new JProperty(x.Key, new JArray(x.Value)))
                 )),
                 new JProperty("feats", new JArray(feats.Select(f => f.ToJson()))),
+                new JProperty("class feature choices", new JArray(classFeatureChoices.Select(cf => cf.ToJson()))),
                 new JProperty("transactions", new JArray(transactions.Select(x => x.ToJson()))),
                 new JProperty("inventory", new JObject(
                     inventory.Select(x => new JProperty(x.Key, x.Value.ToJson()))
@@ -125,6 +127,10 @@ namespace PlayMore35.CharacterChoices {
             feats = json["feats"] is JArray featsArr
                 ? featsArr.OfType<JObject>().Select(o => new FeatAssignment(o)).ToList()
                 : new List<FeatAssignment>();
+
+            classFeatureChoices = json["class feature choices"] is JArray classFeaturesArr
+                ? classFeaturesArr.OfType<JObject>().Select(o => new ClassFeatureAssignment(o)).ToList()
+                : new List<ClassFeatureAssignment>();
 
             transactions = json["transactions"] is JArray transArr
                 ? transArr.Select(x => new GpTransaction((JObject)x)).OrderBy(t => t.GameRound).ThenBy(t => t.RealDate).ToList()

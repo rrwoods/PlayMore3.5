@@ -76,6 +76,7 @@ namespace PlayMore35.Global {
                 skillRanks = character.skillRanks
                     .ToDictionary(kvp => kvp.Key, kvp => kvp.Value.Take(level).ToList()),
                 feats = new List<FeatAssignment>(),
+                classFeatureChoices = new List<ClassFeatureAssignment>(),
                 equipped = includeEquipped ? character.equipped.Clone() : new EquippedChoices(),
                 inventory = new Dictionary<string, InventoryLocation>(),
                 transactions = new List<GpTransaction>(),
@@ -96,6 +97,17 @@ namespace PlayMore35.Global {
                         } else {
                             sliced.feats.Add(new FeatAssignment(fa.Slot, fa.Feat, fa.Choices));
                         }
+                    }
+                }
+            }
+
+            foreach (var cf in character.classFeatureChoices) {
+                int slotLevel = DynamicState.GetFeatSlotLevel(character, catalog, cf.Slot);
+                if (slotLevel > 0 && slotLevel <= level) {
+                    if (validatingSlot != null && cf.Slot.Equals(validatingSlot)) {
+                        sliced.classFeatureChoices.Add(new ClassFeatureAssignment(cf.Slot, cf.FeatureId));
+                    } else {
+                        sliced.classFeatureChoices.Add(new ClassFeatureAssignment(cf.Slot, cf.FeatureId, cf.Choices));
                     }
                 }
             }

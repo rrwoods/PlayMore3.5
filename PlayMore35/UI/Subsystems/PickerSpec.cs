@@ -59,16 +59,22 @@ namespace PlayMore35.UI.Subsystems {
         public IReadOnlyList<PickerOption> Options { get; }
         public IReadOnlyList<PickerFacetFilter> Facets { get; }
         public bool ShowHideInvalidToggle { get; }
+        public bool AllowFreeText { get; }
+        public string InitialFreeText { get; }
 
         public PickerSpec(
             string title,
             IReadOnlyList<PickerOption> options,
             IReadOnlyList<PickerFacetFilter>? facets = null,
-            bool showHideInvalidToggle = true) {
+            bool showHideInvalidToggle = true,
+            bool allowFreeText = false,
+            string? initialFreeText = null) {
             Title = title ?? "Select Option";
             Options = options ?? Array.Empty<PickerOption>();
             Facets = facets ?? Array.Empty<PickerFacetFilter>();
             ShowHideInvalidToggle = showHideInvalidToggle;
+            AllowFreeText = allowFreeText;
+            InitialFreeText = initialFreeText ?? "";
         }
     }
 }

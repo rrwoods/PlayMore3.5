@@ -6,7 +6,8 @@ namespace PlayMore35.Global {
     public enum ProgressionChoiceDomain {
         Feat,
         Subsystem,
-        Class
+        Class,
+        ClassFeature
     }
 
     public class ProgressionChoiceContext {

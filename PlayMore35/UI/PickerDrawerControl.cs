@@ -18,6 +18,9 @@ namespace PlayMore35.UI {
         private readonly CheckBox _chkHideInvalid;
         private readonly Button _btnClose;
         private readonly FlowLayoutPanel _facetsPanel;
+        private readonly Panel _freeTextPanel;
+        private readonly TextBox _txtFreeText;
+        private readonly Button _btnApplyFreeText;
         private readonly FlowLayoutPanel _cardsFlow;
         private readonly Label _lblEmpty;
 
@@ -55,6 +58,11 @@ namespace PlayMore35.UI {
         }
 
         public int VisibleCardCount => _optionCards.Count(oc => oc.Card.Visible);
+        public bool IsFreeTextVisible => _freeTextPanel.Visible;
+        public string FreeTextInput {
+            get => _txtFreeText.Text;
+            set => _txtFreeText.Text = value ?? "";
+        }
 
         public PickerDrawerControl() {
             SuspendLayout();
@@ -130,6 +138,48 @@ namespace PlayMore35.UI {
                 Visible = false
             };
 
+            // Temporary free-text fallback bar for uncataloged choices per ADR-0031.
+            _freeTextPanel = new Panel {
+                Name = "pnlPickerFreeText",
+                Dock = DockStyle.Top,
+                Height = 44,
+                BackColor = Color.White,
+                Padding = new Padding(10, 8, 10, 8),
+                Visible = false
+            };
+            var lblFreeTextHint = new Label {
+                Text = "Value (temporary free-text):",
+                ForeColor = Color.FromArgb(71, 85, 105),
+                AutoSize = true,
+                Location = new Point(10, 12)
+            };
+            _txtFreeText = new TextBox {
+                Name = "txtPickerFreeText",
+                Width = 260,
+                Location = new Point(185, 9)
+            };
+            _txtFreeText.KeyDown += (s, e) => {
+                if (e.KeyCode == Keys.Enter) {
+                    e.SuppressKeyPress = true;
+                    SubmitFreeText();
+                }
+            };
+            _btnApplyFreeText = new Button {
+                Name = "btnPickerFreeTextApply",
+                Text = "Apply",
+                Size = new Size(72, 25),
+                FlatStyle = FlatStyle.Flat,
+                BackColor = BrandBlue,
+                ForeColor = Color.White,
+                Location = new Point(455, 8),
+                Cursor = Cursors.Hand
+            };
+            _btnApplyFreeText.FlatAppearance.BorderSize = 0;
+            _btnApplyFreeText.Click += (s, e) => SubmitFreeText();
+            _freeTextPanel.Controls.Add(lblFreeTextHint);
+            _freeTextPanel.Controls.Add(_txtFreeText);
+            _freeTextPanel.Controls.Add(_btnApplyFreeText);
+
             _cardsFlow = new FlowLayoutPanel {
                 Name = "flpPickerCards",
                 Dock = DockStyle.Fill,
@@ -150,6 +200,7 @@ namespace PlayMore35.UI {
 
             // Add Fill first, then Top controls in reverse bottom-to-top order for WinForms docking.
             Controls.Add(_cardsFlow);
+            Controls.Add(_freeTextPanel);
             Controls.Add(_facetsPanel);
             Controls.Add(_headerPanel);
 
@@ -179,8 +230,12 @@ namespace PlayMore35.UI {
             try {
                 _lblTitle.Text = spec.Title;
                 _txtSearch.Text = "";
-                _chkHideInvalid.Visible = spec.ShowHideInvalidToggle;
+                _txtSearch.Visible = !spec.AllowFreeText;
+                _chkHideInvalid.Visible = !spec.AllowFreeText && spec.ShowHideInvalidToggle;
                 _chkHideInvalid.Checked = true;
+                _freeTextPanel.Visible = spec.AllowFreeText;
+                _txtFreeText.Text = spec.InitialFreeText;
+                _cardsFlow.Visible = !spec.AllowFreeText;
                 _activeFacets.Clear();
                 BuildFacetPills(spec.Facets);
                 BuildCards(spec.Options);
@@ -212,6 +267,14 @@ namespace PlayMore35.UI {
             }
             UpdateFacetPillStyles();
             ApplyFilters();
+        }
+
+        public void SubmitFreeText(string? text = null) {
+            if (text != null) {
+                _txtFreeText.Text = text;
+            }
+            string val = (_txtFreeText.Text ?? "").Trim();
+            OptionSelected?.Invoke(this, new PickerOption(val, val, val, () => new SimpleOptionCard(val)));
         }
 
         public void SelectVisibleCard(int visibleIndex) {

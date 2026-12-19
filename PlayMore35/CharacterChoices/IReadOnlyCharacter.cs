@@ -17,6 +17,7 @@ namespace PlayMore35.CharacterChoices {
         IReadOnlyList<int> rolledHitDice { get; }
         IReadOnlyDictionary<string, List<int>> skillRanks { get; }
         IReadOnlyList<FeatAssignment> feats { get; }
+        IReadOnlyList<ClassFeatureAssignment> classFeatureChoices { get; }
         IReadOnlyList<GpTransaction> transactions { get; }
         IReadOnlyDictionary<string, InventoryLocation> inventory { get; }
         EquippedChoices equipped { get; }

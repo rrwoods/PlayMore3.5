@@ -11,13 +11,15 @@ namespace PlayMore35.UI {
     public class LevelDetailsControl : UserControl {
         private readonly FlowLayoutPanel _contentFlow;
         private readonly Label _lblEmptyState;
-        private readonly List<SlotCard> _featSlotCards = new List<SlotCard>();
+        private readonly List<FeatSlotCard> _featSlotCards = new List<FeatSlotCard>();
+        private readonly List<ClassFeatureSlotCard> _classFeatureSlotCards = new List<ClassFeatureSlotCard>();
         private readonly List<SlotCard> _subsystemSlotCards = new List<SlotCard>();
 
         private CharacterTabCoordinator? _tabCoordinator;
         private PickerCoordinator? _pickerCoordinator;
 
-        public IReadOnlyList<SlotCard> FeatSlotCards => _featSlotCards;
+        public IReadOnlyList<FeatSlotCard> FeatSlotCards => _featSlotCards;
+        public IReadOnlyList<ClassFeatureSlotCard> ClassFeatureSlotCards => _classFeatureSlotCards;
         public IReadOnlyList<SlotCard> SubsystemSlotCards => _subsystemSlotCards;
 
         public LevelDetailsControl() {
@@ -91,8 +93,10 @@ namespace PlayMore35.UI {
             _contentFlow.AutoScrollPosition = Point.Empty;
 
             foreach (var c in _featSlotCards) c.Dispose();
+            foreach (var c in _classFeatureSlotCards) c.Dispose();
             foreach (var c in _subsystemSlotCards) c.Dispose();
             _featSlotCards.Clear();
+            _classFeatureSlotCards.Clear();
             _subsystemSlotCards.Clear();
 
             foreach (Control ctrl in _contentFlow.Controls) {
@@ -135,24 +139,44 @@ namespace PlayMore35.UI {
                     }
 
                     string label = FormatFeatSlotLabel(slotKey);
-                    var card = new SlotCard(
+                    var choiceNodes = ChoiceDescriptorResolver.ResolveFeatChoiceNodes(session, slotKey, levelNumber, chosenFeat);
+                    var card = new FeatSlotCard(
+                        session: session,
+                        featSlotKey: slotKey,
                         slotLabel: label,
                         value: chosenFeat,
                         placeholder: "Choose feat...",
                         warnings: warnings,
-                        featSlotKey: slotKey);
+                        choiceNodes: choiceNodes);
 
                     var capturedSlot = slotKey;
                     card.Click += (s, e) => _pickerCoordinator?.OpenFeatSlotPicker(levelIndex, capturedSlot);
-                    card.ClearRequested += (s, e) => {
-                        session.ClearFeat(capturedSlot);
-                        _tabCoordinator?.NotifySessionChanged(RefreshScope.CharacterState);
-                    };
+                    card.SubChoiceClicked += (s, desc) => _pickerCoordinator?.OpenFeatChoicePicker(levelIndex, capturedSlot, desc);
+                    card.Cleared += (s, e) => _tabCoordinator?.NotifySessionChanged(RefreshScope.CharacterState);
 
                     _featSlotCards.Add(card);
                     featFlow.Controls.Add(card);
                 }
                 _contentFlow.Controls.Add(featFlow);
+            }
+
+            var classFeatureSlots = session.GetClassFeatureSlots(levelIndex);
+            if (classFeatureSlots.Count > 0) {
+                AddSectionHeader($"Class Features (Level {levelNumber})");
+                var cfFlow = CreateCardsRow();
+                foreach (var cfSlot in classFeatureSlots) {
+                    var cfNodes = ChoiceDescriptorResolver.ResolveClassFeatureChoiceNodes(session, cfSlot, levelNumber);
+                    var cfCard = new ClassFeatureSlotCard(session, cfSlot, cfNodes);
+
+                    var capturedCf = cfSlot;
+                    cfCard.SubChoiceClicked += (s, desc) =>
+                        _pickerCoordinator?.OpenClassFeatureChoicePicker(levelIndex, capturedCf.Slot, capturedCf.FeatureId, desc);
+                    cfCard.Cleared += (s, e) => _tabCoordinator?.NotifySessionChanged(RefreshScope.CharacterState);
+
+                    _classFeatureSlotCards.Add(cfCard);
+                    cfFlow.Controls.Add(cfCard);
+                }
+                _contentFlow.Controls.Add(cfFlow);
             }
 
             var subsystemGroups = session.GetProgressionSlots(levelIndex);
@@ -220,7 +244,7 @@ namespace PlayMore35.UI {
                 _contentFlow.Controls.Add(groupFlow);
             }
 
-            if (levelFeats.Count == 0 && subsystemGroups.Count == 0) {
+            if (levelFeats.Count == 0 && classFeatureSlots.Count == 0 && subsystemGroups.Count == 0) {
                 var lblNone = new Label {
                     Text = $"No progression choices at Level {levelNumber}.",
                     ForeColor = Color.FromArgb(100, 116, 139),
@@ -259,9 +283,15 @@ namespace PlayMore35.UI {
             var target = _pickerCoordinator?.ActiveTarget;
             foreach (var card in _featSlotCards) {
                 bool isActive = target != null &&
-                    target.Kind == PickerTargetKind.Feat &&
-                    card.FeatSlotKey != null &&
+                    (target.Kind == PickerTargetKind.Feat || target.Kind == PickerTargetKind.FeatChoice) &&
                     card.FeatSlotKey.Equals(target.FeatSlotKey);
+                card.Chrome.IsActiveTarget = isActive;
+            }
+            foreach (var card in _classFeatureSlotCards) {
+                bool isActive = target != null &&
+                    target.Kind == PickerTargetKind.ClassFeatureChoice &&
+                    card.FeatureSlot.Slot.Equals(target.ClassSlotKey) &&
+                    string.Equals(card.FeatureSlot.FeatureId, target.FeatureId, StringComparison.OrdinalIgnoreCase);
                 card.Chrome.IsActiveTarget = isActive;
             }
             foreach (var card in _subsystemSlotCards) {

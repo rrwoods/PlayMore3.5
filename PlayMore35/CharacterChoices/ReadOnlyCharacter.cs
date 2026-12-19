@@ -24,6 +24,7 @@ namespace PlayMore35.CharacterChoices {
         public IReadOnlyList<int> rolledHitDice => character.rolledHitDice;
         public IReadOnlyDictionary<string, List<int>> skillRanks => character.skillRanks;
         public IReadOnlyList<FeatAssignment> feats => character.feats;
+        public IReadOnlyList<ClassFeatureAssignment> classFeatureChoices => character.classFeatureChoices;
         public IReadOnlyList<GpTransaction> transactions => character.transactions;
         public IReadOnlyDictionary<string, InventoryLocation> inventory => character.inventory;
         public EquippedChoices equipped => character.equipped;

@@ -3,6 +3,7 @@ using System.Collections.Generic;
 using System.Linq;
 using Newtonsoft.Json.Linq;
 
+using PlayMore35.CharacterChoices;
 using PlayMore35.Global;
 using PlayMore35.Items;
 using PlayMore35.Subsystems;
@@ -45,6 +46,7 @@ namespace PlayMore35.Effects {
         public readonly List<Text> Text = new List<Text>();
         public readonly List<SheetAction> associatedAction = new List<SheetAction>();
         public readonly List<SubsystemSlotGrant> Slots = new List<SubsystemSlotGrant>();
+        public readonly List<ChoiceDescriptor> Choices = new List<ChoiceDescriptor>();
 
         public override string ToString() {
             return Name;
@@ -87,6 +89,7 @@ namespace PlayMore35.Effects {
             json.AddList("text", Text);
             json.AddList("actions", associatedAction);
             json.AddList("slots", Slots);
+            json.AddList("choices", Choices);
             return json;
         }
 
@@ -200,6 +203,9 @@ namespace PlayMore35.Effects {
             if (json["slots"] != null) {
                 Slots.AddRange(json["slots"]!.Select(x => new SubsystemSlotGrant((JObject)x!)));
             }
+            if (json["choices"] != null) {
+                Choices.AddRange(json["choices"]!.Select(x => new ChoiceDescriptor((JObject)x!)));
+            }
         }
 
         public Effect ApplyChoice(string choice) {
@@ -230,6 +236,7 @@ namespace PlayMore35.Effects {
             copy.Text.AddRange(Text.Select(x => x.ApplyChoice(choice)));
             copy.associatedAction.AddRange(associatedAction);
             copy.Slots.AddRange(Slots.Select(x => x.ApplyChoice(choice)));
+            copy.Choices.AddRange(Choices);
 
             return copy;
         }

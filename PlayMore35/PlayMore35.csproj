@@ -142,6 +142,8 @@
     <Compile Include="CharacterChoices\ProgressionSlotKey.cs" />
     <Compile Include="CharacterChoices\FeatAssignment.cs" />
     <Compile Include="CharacterChoices\ChoiceDescriptor.cs" />
+    <Compile Include="CharacterChoices\ClassFeatureAssignment.cs" />
+    <Compile Include="CharacterChoices\ClassFeatureSlotDescriptor.cs" />
     <Compile Include="CharacterChoices\Race.cs" />
     <Compile Include="CharacterChoices\EquippedChoices.cs" />
     <Compile Include="CharacterChoices\InventoryLocation.cs" />
@@ -182,6 +184,14 @@
     </Compile>
     <Compile Include="UI\CharacterSheetPresenter.cs" />
     <Compile Include="UI\CharacterTabCoordinator.cs" />
+    <Compile Include="UI\ChoiceDescriptorResolver.cs" />
+    <Compile Include="UI\ClassFeatureSlotCard.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UI\FeatSlotCard.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UI\SubChoiceFlow.cs" />
     <Compile Include="UI\CharacterHeaderControl.cs">
       <SubType>UserControl</SubType>
     </Compile>

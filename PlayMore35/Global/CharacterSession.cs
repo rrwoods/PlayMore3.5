@@ -458,7 +458,7 @@ namespace PlayMore35.Global {
                     }
                 }
             }
-            if (assignment.Choices.Count == 1) {
+            if (string.IsNullOrEmpty(choiceId) && assignment.Choices.Count == 1) {
                 return assignment.Choices.Values.First();
             }
             return null;
@@ -479,6 +479,58 @@ namespace PlayMore35.Global {
             if (slot == null) return;
             character.feats.RemoveAll(fa => fa.Slot.Equals(slot));
             rememberedFeats.Remove(slot);
+            CommitMutation();
+        }
+
+        public IReadOnlyList<ClassFeatureSlotDescriptor> GetClassFeatureSlots(int levelIndex) =>
+            DynamicState.GetClassFeatureSlots(character, catalog, levelIndex);
+
+        public string? GetClassFeatureChoice(ProgressionSlotKey slot, string featureId, string choiceId) {
+            if (slot == null || string.IsNullOrWhiteSpace(featureId)) return null;
+            var assignment = character.classFeatureChoices.FirstOrDefault(cf =>
+                cf.Slot.Equals(slot) &&
+                string.Equals(cf.FeatureId, featureId, StringComparison.OrdinalIgnoreCase));
+            if (assignment == null) return null;
+            if (assignment.Choices.TryGetValue(choiceId ?? "", out var val)) {
+                return val;
+            }
+            if (assignment.Choices.Count == 1 && string.IsNullOrEmpty(choiceId)) {
+                return assignment.Choices.Values.First();
+            }
+            return null;
+        }
+
+        public void SetClassFeatureChoice(ProgressionSlotKey slot, string featureId, string choiceId, string value) {
+            if (slot == null) throw new ArgumentNullException(nameof(slot));
+            if (string.IsNullOrWhiteSpace(featureId)) throw new ArgumentException("Feature ID cannot be empty.", nameof(featureId));
+            var assignment = character.classFeatureChoices.FirstOrDefault(cf =>
+                cf.Slot.Equals(slot) &&
+                string.Equals(cf.FeatureId, featureId, StringComparison.OrdinalIgnoreCase));
+            if (assignment == null) {
+                assignment = new ClassFeatureAssignment(slot, featureId);
+                character.classFeatureChoices.Add(assignment);
+            }
+            assignment.Choices[choiceId ?? ""] = value ?? "";
+            CommitMutation();
+        }
+
+        public void ClearClassFeatureChoice(ProgressionSlotKey slot, string featureId, string? choiceId = null) {
+            if (slot == null || string.IsNullOrWhiteSpace(featureId)) return;
+            if (choiceId == null) {
+                character.classFeatureChoices.RemoveAll(cf =>
+                    cf.Slot.Equals(slot) &&
+                    string.Equals(cf.FeatureId, featureId, StringComparison.OrdinalIgnoreCase));
+            } else {
+                var assignment = character.classFeatureChoices.FirstOrDefault(cf =>
+                    cf.Slot.Equals(slot) &&
+                    string.Equals(cf.FeatureId, featureId, StringComparison.OrdinalIgnoreCase));
+                if (assignment != null) {
+                    assignment.Choices.Remove(choiceId);
+                    if (assignment.Choices.Count == 0) {
+                        character.classFeatureChoices.Remove(assignment);
+                    }
+                }
+            }
             CommitMutation();
         }
 
@@ -564,6 +616,35 @@ namespace PlayMore35.Global {
 
             if (context.Domain == ProgressionChoiceDomain.Class) {
                 return ValidateClassProgressionChoice(context);
+            }
+
+            if (context.Domain == ProgressionChoiceDomain.ClassFeature) {
+                if (context.Descriptor == null || !IsSubsystemChoiceDescriptor(context.Descriptor)) {
+                    return Array.Empty<ValidationWarning>();
+                }
+                int cfSlotLevel = context.Slot != null ? GetFeatSlotLevel(context.Slot) : 0;
+                int cfAcquisitionLevel = context.AcquisitionLevel > 0
+                    ? context.AcquisitionLevel
+                    : (cfSlotLevel > 0 ? cfSlotLevel : character.classLevels.Count);
+                return EvaluateDualPass(
+                    cfAcquisitionLevel,
+                    (p, d) => EvaluateSubsystemWarnings(
+                        p,
+                        d,
+                        context.Descriptor,
+                        context.ChoiceValue,
+                        context.TargetSource ?? context.Slot?.Source,
+                        context.Slot,
+                        context.SlotIndex),
+                    new SnapshotOverlay(
+                        validatingSlot: context.Slot,
+                        currentChoices: context.CurrentChoices,
+                        validatingSlotGroup: context.Descriptor?.SlotGroup,
+                        validatingSlotIndex: context.SlotIndex));
+            }
+
+            if (context.Domain == ProgressionChoiceDomain.Feat && context.Descriptor != null && !IsSubsystemChoiceDescriptor(context.Descriptor)) {
+                return Array.Empty<ValidationWarning>();
             }
 
             if (context.Domain == ProgressionChoiceDomain.Feat && context.Descriptor == null && catalog.TryGetFeat(context.ChoiceValue, out _)) {
@@ -764,6 +845,13 @@ namespace PlayMore35.Global {
                 }
             }
             return results.AsReadOnly();
+        }
+
+        private bool IsSubsystemChoiceDescriptor(ChoiceDescriptor desc) {
+            if (string.Equals(desc.Domain, "SubsystemElements", StringComparison.OrdinalIgnoreCase)) {
+                return true;
+            }
+            return !string.IsNullOrEmpty(desc.Domain) && GetSubsystem(desc.Domain) != null;
         }
 
         private string? FindUniqueProgressionSubsystemId(ProgressionChoiceContext context) {
