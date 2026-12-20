@@ -525,12 +525,7 @@ namespace PlayMore35.Global {
                 character.classFeatureChoices.RemoveAll(cf =>
                     cf.Slot.Equals(slot) &&
                     string.Equals(cf.FeatureId, featureId, StringComparison.OrdinalIgnoreCase));
-                if (rememberedClassFeatureChoices.TryGetValue(slot, out var byFeature)) {
-                    byFeature.Remove(featureId);
-                    if (byFeature.Count == 0) {
-                        rememberedClassFeatureChoices.Remove(slot);
-                    }
-                }
+                RemoveRememberedClassFeatureChoice(slot, featureId);
             } else {
                 var assignment = character.classFeatureChoices.FirstOrDefault(cf =>
                     cf.Slot.Equals(slot) &&
@@ -545,14 +540,20 @@ namespace PlayMore35.Global {
                     byFeature.TryGetValue(featureId, out var remembered)) {
                     remembered.Choices.Remove(choiceId);
                     if (remembered.Choices.Count == 0) {
-                        byFeature.Remove(featureId);
-                        if (byFeature.Count == 0) {
-                            rememberedClassFeatureChoices.Remove(slot);
-                        }
+                        RemoveRememberedClassFeatureChoice(slot, featureId);
                     }
                 }
             }
             CommitMutation();
+        }
+
+        private void RemoveRememberedClassFeatureChoice(ProgressionSlotKey slot, string featureId) {
+            if (rememberedClassFeatureChoices.TryGetValue(slot, out var byFeature)) {
+                byFeature.Remove(featureId);
+                if (byFeature.Count == 0) {
+                    rememberedClassFeatureChoices.Remove(slot);
+                }
+            }
         }
 
         private void ReconcileClassFeatureChoices() {
@@ -566,12 +567,7 @@ namespace PlayMore35.Global {
                 if (!hasValue) {
                     character.classFeatureChoices.Remove(cf);
                 }
-                if (rememberedClassFeatureChoices.TryGetValue(cf.Slot, out var byFeature)) {
-                    byFeature.Remove(cf.FeatureId);
-                    if (byFeature.Count == 0) {
-                        rememberedClassFeatureChoices.Remove(cf.Slot);
-                    }
-                }
+                RemoveRememberedClassFeatureChoice(cf.Slot, cf.FeatureId);
             }
 
             // 2. Deactivate: move orphaned class-feature choices from Character to session cache
@@ -596,11 +592,8 @@ namespace PlayMore35.Global {
                         string.Equals(cf.FeatureId, kvp.Key, StringComparison.OrdinalIgnoreCase));
                     if (!alreadyPresent && kvp.Value.Choices.Values.Any(v => !string.IsNullOrWhiteSpace(v))) {
                         character.classFeatureChoices.Add(kvp.Value);
-                        byFeature.Remove(kvp.Key);
+                        RemoveRememberedClassFeatureChoice(slot, kvp.Key);
                     }
-                }
-                if (byFeature.Count == 0) {
-                    rememberedClassFeatureChoices.Remove(slot);
                 }
             }
         }
@@ -691,6 +684,10 @@ namespace PlayMore35.Global {
                 : (slotLevel > 0 ? slotLevel : character.classLevels.Count);
         }
 
+        private static string? ResolveEffectiveTargetSource(ProgressionChoiceContext context) =>
+            context.TargetSource ??
+            (context.Domain == ProgressionChoiceDomain.ClassFeature ? context.Slot?.Source : null);
+
         public IReadOnlyList<ValidationWarning> ValidateProgressionChoice(ProgressionChoiceContext context) {
             if (context == null || string.IsNullOrWhiteSpace(context.ChoiceValue)) {
                 return Array.Empty<ValidationWarning>();
@@ -715,8 +712,7 @@ namespace PlayMore35.Global {
 
             // ProgressionChoiceDomain.ClassFeature (subsystem), Feat (subsystem), or Subsystem
             int acquisitionLevel = ResolveAcquisitionLevel(context);
-            string? effectiveTargetSource = context.TargetSource ??
-                (context.Domain == ProgressionChoiceDomain.ClassFeature ? context.Slot?.Source : null);
+            string? effectiveTargetSource = ResolveEffectiveTargetSource(context);
 
             List<FeatAssignment> overlayAssignments = context.OverlayAssignments != null
                 ? new List<FeatAssignment>(context.OverlayAssignments)
@@ -838,8 +834,7 @@ namespace PlayMore35.Global {
 
             int totalLevels = character.classLevels.Count;
             int acquisitionLevel = ResolveAcquisitionLevel(templateContext);
-            string? effectiveTargetSource = templateContext.TargetSource ??
-                (templateContext.Domain == ProgressionChoiceDomain.ClassFeature ? templateContext.Slot?.Source : null);
+            string? effectiveTargetSource = ResolveEffectiveTargetSource(templateContext);
 
             List<FeatAssignment> overlayAssignments = templateContext.OverlayAssignments != null
                 ? new List<FeatAssignment>(templateContext.OverlayAssignments)

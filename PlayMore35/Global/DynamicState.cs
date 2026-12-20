@@ -68,9 +68,7 @@ namespace PlayMore35.Global {
                 for (int level = 0; level < classAndLevel.Value && level < @class.ClassFeatures.Count; level++) {
                     var classSlot = ProgressionSlotKey.Class(classAndLevel.Key, level + 1);
                     foreach (ClassFeature feature in @class.ClassFeatures[level]) {
-                        var assignment = character.classFeatureChoices.FirstOrDefault(cf =>
-                            cf.Slot.Equals(classSlot) &&
-                            string.Equals(cf.FeatureId, feature.Id, StringComparison.OrdinalIgnoreCase));
+                        var assignment = FindClassFeatureAssignment(character, classSlot, feature.Id);
                         if (feature.Choices.Any() || (assignment != null && assignment.Choices.Count > 0)) {
                             var (_, choiceValues) = BuildChoiceDictionary(character, catalog, classSlot, feature.Choices, assignment?.Choices);
                             foreach (Effect effect in feature.Effects) {
@@ -530,9 +528,7 @@ namespace PlayMore35.Global {
             var slot = ProgressionSlotKey.Class(className, classLevel);
             var result = new List<GrantedClassFeature>();
             foreach (var feature in cls.ClassFeatures[idx]) {
-                var assignment = character.classFeatureChoices.FirstOrDefault(cf =>
-                    cf.Slot.Equals(slot) &&
-                    string.Equals(cf.FeatureId, feature.Id, StringComparison.OrdinalIgnoreCase));
+                var assignment = FindClassFeatureAssignment(character, slot, feature.Id);
                 result.Add(new GrantedClassFeature(
                     slot,
                     className,
@@ -542,6 +538,14 @@ namespace PlayMore35.Global {
             }
             return result.AsReadOnly();
         }
+
+        private static ClassFeatureAssignment? FindClassFeatureAssignment(
+            Character character,
+            ProgressionSlotKey classSlot,
+            string featureId) =>
+            character.classFeatureChoices.FirstOrDefault(cf =>
+                cf.Slot.Equals(classSlot) &&
+                string.Equals(cf.FeatureId, featureId, StringComparison.OrdinalIgnoreCase));
 
         private static (Dictionary<string, object> ChoicesDict, List<string> ChoiceValues) BuildChoiceDictionary(
             Character character,
@@ -641,9 +645,7 @@ namespace PlayMore35.Global {
                     foreach (ClassFeature feature in @class.ClassFeatures[level]) {
                         var slotGrants = feature.Slots.Concat(feature.Effects.SelectMany(e => e.Slots)).ToList();
                         if (slotGrants.Count == 0) continue;
-                        var assignment = character.classFeatureChoices.FirstOrDefault(cf =>
-                            cf.Slot.Equals(classSlot) &&
-                            string.Equals(cf.FeatureId, feature.Id, StringComparison.OrdinalIgnoreCase));
+                        var assignment = FindClassFeatureAssignment(character, classSlot, feature.Id);
                         var (choicesDict, _) = BuildChoiceDictionary(character, catalog, classSlot, feature.Choices, assignment?.Choices);
                         foreach (var slotGrant in slotGrants) {
                             string subsystem = catalog.ResolveTemplate(slotGrant.Subsystem, choicesDict);
