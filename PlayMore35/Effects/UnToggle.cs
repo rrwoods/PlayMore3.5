@@ -19,8 +19,8 @@ namespace PlayMore35.Effects {
             return !basis.On(pool, items);
         }
 
-        public IToggle ApplyChoice(string choice) {
-            return new UnToggle(basis.ApplyChoice(choice));
+        public IToggle ApplyChoices(string[] choices) {
+            return new UnToggle(basis.ApplyChoices(choices));
         }
     }
 }

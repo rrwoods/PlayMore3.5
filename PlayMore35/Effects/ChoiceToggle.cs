@@ -1,4 +1,5 @@
 using System;
+using System.Linq;
 using Newtonsoft.Json.Linq;
 using PlayMore35.Items;
 
@@ -21,11 +22,14 @@ namespace PlayMore35.Effects {
                    string.Equals(actual, expected, StringComparison.OrdinalIgnoreCase);
         }
 
-        public IToggle ApplyChoice(string choice) {
+        public IToggle ApplyChoices(string[] choices) {
             if (string.Equals(actual, expected, StringComparison.OrdinalIgnoreCase)) {
                 return this;
             }
-            return new ChoiceToggle(expected, choice);
+            string? match = choices?.FirstOrDefault(c =>
+                !string.IsNullOrEmpty(c) &&
+                string.Equals(c, expected, StringComparison.OrdinalIgnoreCase));
+            return new ChoiceToggle(expected, match ?? (choices != null && choices.Length > 0 ? choices[0] : null));
         }
     }
 }

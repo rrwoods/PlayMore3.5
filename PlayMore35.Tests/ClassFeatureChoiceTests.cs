@@ -170,5 +170,56 @@ namespace PlayMore35.Tests {
             var itemDependentWarnings = session.ValidateProgressionChoice(ctx);
             Assert.IsTrue(itemDependentWarnings.Any(w => w.Kind == WarningKind.ItemDependent));
         }
+
+        [TestMethod]
+        public void CharacterSession_MultiChoiceClassFeature_ProjectsAllChoicesIntoEffects() {
+            var featureJson = new JObject {
+                ["name"] = "Dual Mastery",
+                ["choices"] = new JArray {
+                    new JObject {
+                        ["id"] = "primary",
+                        ["label"] = "Primary",
+                        ["domain"] = "FreeText"
+                    },
+                    new JObject {
+                        ["id"] = "secondary",
+                        ["label"] = "Secondary",
+                        ["domain"] = "FreeText"
+                    }
+                },
+                ["text"] = new JArray {
+                    new JObject {
+                        ["category"] = "Special Attacks",
+                        ["text"] = "Primary: $1, Secondary: $2, All: $."
+                    }
+                },
+                ["flags"] = new JArray { "primary:$1", "secondary:$2" }
+            };
+            var customClass = new CharacterClass(
+                name: "DualMaster",
+                hitDie: 10,
+                classFeatures: new[] {
+                    new[] { new Effect(featureJson) }
+                });
+            var customCatalog = new FakeRulesCatalog(inner: catalog);
+            customCatalog.ClassesMap["DualMaster"] = customClass;
+
+            var character = new Character();
+            character.classLevels.Clear();
+            character.classLevels.Add("DualMaster");
+            var session = new CharacterSession(character, customCatalog);
+
+            var slot = ProgressionSlotKey.Class("DualMaster", 1);
+            session.SetClassFeatureChoice(slot, "Dual Mastery", "primary", "Longsword");
+            session.SetClassFeatureChoice(slot, "Dual Mastery", "secondary", "Shortsword");
+
+            var textEffects = session.GetTextEffects();
+            Assert.IsTrue(
+                textEffects.Values.SelectMany(x => x)
+                    .Any(t => t.Description == "Primary: Longsword, Secondary: Shortsword, All: Longsword, Shortsword."),
+                "Expected $1, $2, and $ to expand all selected choices.");
+            Assert.IsTrue(session.HasFlag("primary:Longsword"));
+            Assert.IsTrue(session.HasFlag("secondary:Shortsword"));
+        }
     }
 }

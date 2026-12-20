@@ -42,7 +42,7 @@ namespace PlayMore35.Effects {
             return false; // we should never get here...
         }
 
-        public IToggle ApplyChoice(string choice) {
+        public IToggle ApplyChoices(string[] choices) {
             return this;
         }
     }

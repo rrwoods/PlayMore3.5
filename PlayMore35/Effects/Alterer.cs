@@ -17,11 +17,11 @@ namespace PlayMore35.Effects {
             return json;
         }
 
-        public Alterer<AlterType, SubjectType> ApplyChoice(string choice) {
+        public Alterer<AlterType, SubjectType> ApplyChoices(string[] choices) {
             return new Alterer<AlterType, SubjectType> {
                 mod = mod,
-                affects = affects.ApplyChoice(choice),
-                Toggle = Toggle.ApplyChoice(choice)
+                affects = affects.ApplyChoices(choices),
+                Toggle = Toggle.ApplyChoices(choices)
             };
         }
     }

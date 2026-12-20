@@ -158,7 +158,7 @@ namespace PlayMore35.Subsystems {
                     if (featDef.Subsystems != null && featDef.Subsystems.Contains(Id)) {
                         foreach (var passiveEffect in featDef.GetEffects("passive")) {
                             if (passiveEffect != null) {
-                                allEffects.Add(passiveEffect.ApplyChoice(source ?? "Feats"));
+                                allEffects.Add(passiveEffect.ApplyChoices(new[] { source ?? "Feats" }));
                             }
                         }
                     }

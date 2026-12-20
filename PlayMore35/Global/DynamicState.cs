@@ -73,7 +73,7 @@ namespace PlayMore35.Global {
                             string.Equals(cf.FeatureId, feature.Name, StringComparison.OrdinalIgnoreCase));
                         if (feature.Choices.Any() || (assignment != null && assignment.Choices.Count > 0)) {
                             var (_, choiceValues) = BuildClassFeatureChoices(character, catalog, classSlot, feature, assignment);
-                            effects.AddEffect(choiceValues.Count > 0 ? feature.ApplyChoice(choiceValues[0]) : feature);
+                            effects.AddEffect(choiceValues.Count > 0 ? feature.ApplyChoices(choiceValues.ToArray()) : feature);
                         } else {
                             effects.AddEffect(feature);
                         }

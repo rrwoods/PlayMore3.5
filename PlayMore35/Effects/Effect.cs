@@ -1,6 +1,7 @@
 using System;
 using System.Collections.Generic;
 using System.Linq;
+using System.Text.RegularExpressions;
 using Newtonsoft.Json.Linq;
 
 using PlayMore35.CharacterChoices;
@@ -208,34 +209,67 @@ namespace PlayMore35.Effects {
             }
         }
 
-        public Effect ApplyChoice(string choice) {
+        private static readonly Regex ChoicePlaceholderRegex = new Regex(@"\$\{class\}|\$(?:(\d+)|(?!\{))", RegexOptions.Compiled);
+
+        /// <summary>
+        /// Expands <c>$1</c>, <c>$2</c>, ... (1-indexed) and <c>$</c> (comma-space joined non-empty choices)
+        /// in a single pass, preserving unrelated <c>${...}</c> subsystem placeholders.
+        /// </summary>
+        public static string ExpandChoices(string? template, string[] choices) {
+            if (string.IsNullOrEmpty(template)) {
+                return "";
+            }
+            string[] safeChoices = choices ?? Array.Empty<string>();
+            string firstNonEmpty = safeChoices.FirstOrDefault(c => !string.IsNullOrEmpty(c)) ?? "";
+            string joined = string.Join(", ", safeChoices.Where(c => !string.IsNullOrEmpty(c)));
+            return ChoicePlaceholderRegex.Replace(template, match => {
+                if (match.Groups[1].Success) {
+                    if (int.TryParse(match.Groups[1].Value, out int oneBasedIndex) &&
+                        oneBasedIndex >= 1 &&
+                        oneBasedIndex <= safeChoices.Length) {
+                        return safeChoices[oneBasedIndex - 1] ?? "";
+                    }
+                    return "";
+                }
+                if (match.Value == "${class}") {
+                    return firstNonEmpty;
+                }
+                return joined;
+            });
+        }
+
+        /// <summary>
+        /// Returns a copy of this <see cref="Effect"/> with all template placeholders expanded from <paramref name="choices"/>.
+        /// </summary>
+        public Effect ApplyChoices(string[] choices) {
+            string[] safeChoices = choices ?? Array.Empty<string>();
             Effect copy = new Effect(Name) {
-                Parameter = string.IsNullOrEmpty(Parameter) ? "" : Parameter.Replace("$", choice),
-                Toggle = Toggle.ApplyChoice(choice)
+                Parameter = ExpandChoices(Parameter, safeChoices),
+                Toggle = Toggle.ApplyChoices(safeChoices)
             };
 
-            copy.ExtraAttacks.AddRange(ExtraAttacks.Select(x => x.ApplyChoice(choice)));
-            copy.AttackModifiers.AddRange(AttackModifiers.Select(x => x.ApplyChoice(choice)));
-            copy.DamageModifiers.AddRange(DamageModifiers.Select(x => x.ApplyChoice(choice)));
-            copy.ExtraDice.AddRange(ExtraDice.Select(x => x.ApplyChoice(choice)));
-            copy.ThreatModifiers.AddRange(ThreatModifiers.Select(x => x.ApplyChoice(choice)));
-            copy.RangeMultipliers.AddRange(RangeMultipliers.Select(x => x.ApplyChoice(choice)));
-            copy.Modifiers.AddRange(Modifiers.Select(x => x.ApplyChoice(choice)));
-            copy.Multipliers.AddRange(Multipliers.Select(x => x.ApplyChoice(choice)));
+            copy.ExtraAttacks.AddRange(ExtraAttacks.Select(x => x.ApplyChoices(safeChoices)));
+            copy.AttackModifiers.AddRange(AttackModifiers.Select(x => x.ApplyChoices(safeChoices)));
+            copy.DamageModifiers.AddRange(DamageModifiers.Select(x => x.ApplyChoices(safeChoices)));
+            copy.ExtraDice.AddRange(ExtraDice.Select(x => x.ApplyChoices(safeChoices)));
+            copy.ThreatModifiers.AddRange(ThreatModifiers.Select(x => x.ApplyChoices(safeChoices)));
+            copy.RangeMultipliers.AddRange(RangeMultipliers.Select(x => x.ApplyChoices(safeChoices)));
+            copy.Modifiers.AddRange(Modifiers.Select(x => x.ApplyChoices(safeChoices)));
+            copy.Multipliers.AddRange(Multipliers.Select(x => x.ApplyChoices(safeChoices)));
 
-            copy.WeaponFamiliarity.AddRange(WeaponFamiliarity.Select(x => x.Replace("$", choice)));
-            copy.WeaponProficiencies.AddRange(WeaponProficiencies.Select(x => (AttackMatcher) x.ApplyChoice(choice)));
+            copy.WeaponFamiliarity.AddRange(WeaponFamiliarity.Select(x => ExpandChoices(x, safeChoices)));
+            copy.WeaponProficiencies.AddRange(WeaponProficiencies.Select(x => (AttackMatcher)x.ApplyChoices(safeChoices)));
 
             copy.ArmorProficiencies.AddRange(ArmorProficiencies);
-            copy.ExoticArmorProficiencies.AddRange(ExoticArmorProficiencies.Select(x => x.Replace("$", choice)));
+            copy.ExoticArmorProficiencies.AddRange(ExoticArmorProficiencies.Select(x => ExpandChoices(x, safeChoices)));
 
             copy.ShieldProficiencies.AddRange(ShieldProficiencies);
-            copy.ExoticShieldProficiencies.AddRange(ExoticShieldProficiencies.Select(x => x.Replace("$", choice)));
+            copy.ExoticShieldProficiencies.AddRange(ExoticShieldProficiencies.Select(x => ExpandChoices(x, safeChoices)));
 
-            copy.Flags.AddRange(Flags.Select(x => x.Replace("$", choice)));
-            copy.Text.AddRange(Text.Select(x => x.ApplyChoice(choice)));
+            copy.Flags.AddRange(Flags.Select(x => ExpandChoices(x, safeChoices)));
+            copy.Text.AddRange(Text.Select(x => x.ApplyChoices(safeChoices)));
             copy.associatedAction.AddRange(associatedAction);
-            copy.Slots.AddRange(Slots.Select(x => x.ApplyChoice(choice)));
+            copy.Slots.AddRange(Slots.Select(x => x.ApplyChoices(safeChoices)));
             copy.Choices.AddRange(Choices);
 
             return copy;

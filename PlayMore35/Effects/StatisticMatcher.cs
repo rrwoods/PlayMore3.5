@@ -16,8 +16,8 @@ namespace PlayMore35.Effects {
             return Tag;
         }
 
-        public ISubjectMatcher<Statistic> ApplyChoice(string choice) { 
-            return new StatisticMatcher(Tag.Replace("${class}", choice).Replace("$", choice));
+        public ISubjectMatcher<Statistic> ApplyChoices(string[] choices) {
+            return new StatisticMatcher(Effect.ExpandChoices(Tag, choices));
         }
     }
 }

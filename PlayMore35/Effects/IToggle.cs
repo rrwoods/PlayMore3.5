@@ -3,7 +3,7 @@ using Newtonsoft.Json.Linq;
 namespace PlayMore35.Effects {
     public interface IToggle : IJsonable {
         bool On(EffectPool pool, Items.Equipped items);
-        IToggle ApplyChoice(string choice);
+        IToggle ApplyChoices(string[] choices);
     }
 
     public static class Toggle {
@@ -46,7 +46,7 @@ namespace PlayMore35.Effects {
             return true;
         }
 
-        public IToggle ApplyChoice(string choice) {
+        public IToggle ApplyChoices(string[] choices) {
             return this;
         }
 

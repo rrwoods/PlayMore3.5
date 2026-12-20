@@ -61,8 +61,8 @@ namespace PlayMore35.Effects {
             return this;
         }
 
-        public Text ApplyChoice(string choice) {
-            return new Text(this).SetDescription(Description.Replace("$", choice));
+        public Text ApplyChoices(string[] choices) {
+            return new Text(this).SetDescription(Effect.ExpandChoices(Description, choices));
         }
 
         public Text FillStatValues(EffectPool effects, Equipped items, string name) {

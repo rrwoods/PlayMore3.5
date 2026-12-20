@@ -486,15 +486,12 @@ namespace PlayMore35.Effects {
             IEnumerable<FlagDefinition> flags,
             IEnumerable<ParameterDefinition> parameters,
             IEnumerable<Statistic> newStats) {
-            var activeChoices = choices?.Where(c => !string.IsNullOrEmpty(c)).ToList();
+            var activeChoices = choices?.Where(c => !string.IsNullOrEmpty(c)).ToArray();
             foreach (var rawEffect in effectsToApply) {
                 if (rawEffect == null) continue;
-                Effect applied = rawEffect;
-                if (activeChoices != null) {
-                    foreach (var choice in activeChoices) {
-                        applied = applied.ApplyChoice(choice);
-                    }
-                }
+                Effect applied = activeChoices != null && activeChoices.Length > 0
+                    ? rawEffect.ApplyChoices(activeChoices)
+                    : rawEffect;
                 AddEffect(applied);
             }
             foreach (var flag in flags) {

@@ -135,21 +135,13 @@ namespace PlayMore35.Subsystems {
             );
         }
 
-        public SubsystemSlotGrant ApplyChoice(string choice) {
+        public SubsystemSlotGrant ApplyChoices(string[] choices) {
             return new SubsystemSlotGrant(
-                ReplaceChoiceToken(Subsystem, choice),
-                ReplaceChoiceToken(SlotGroup, choice),
-                ReplaceChoiceToken(Element, choice),
-                ReplaceChoiceToken(Source, choice)
+                PlayMore35.Effects.Effect.ExpandChoices(Subsystem, choices),
+                PlayMore35.Effects.Effect.ExpandChoices(SlotGroup, choices),
+                PlayMore35.Effects.Effect.ExpandChoices(Element, choices),
+                PlayMore35.Effects.Effect.ExpandChoices(Source, choices)
             );
-        }
-
-        private static string ReplaceChoiceToken(string text, string choice) {
-            if (string.IsNullOrEmpty(text)) return "";
-            if (text.Contains("${")) {
-                return text.Replace("${class}", choice);
-            }
-            return text.Replace("$", choice);
         }
 
         public bool Equals(SubsystemSlotGrant? other) {

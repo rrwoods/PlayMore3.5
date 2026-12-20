@@ -16,7 +16,7 @@ namespace PlayMore35.Effects {
             return pool.HasFlag(flag, items);
         }
 
-        public IToggle ApplyChoice(string choice) {
+        public IToggle ApplyChoices(string[] choices) {
             return this;
         }
     }

@@ -19,7 +19,7 @@ namespace PlayMore35.Effects {
             return new JObject("proficient", Key);
         }
 
-        public IToggle ApplyChoice(string choice) {
+        public IToggle ApplyChoices(string[] choices) {
             return this;
         }
     }

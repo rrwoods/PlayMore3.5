@@ -56,9 +56,9 @@ namespace PlayMore35.Effects {
             }
         }
 
-        public ISubjectMatcher<Attack> ApplyChoice(string choice) {
+        public ISubjectMatcher<Attack> ApplyChoices(string[] choices) {
             return new AttackMatcher {
-                matchers = matchers.Select(x => x.ApplyChoice(choice)).ToList()
+                matchers = matchers.Select(x => x.ApplyChoices(choices)).ToList()
             };
         }
 
@@ -82,7 +82,7 @@ namespace PlayMore35.Effects {
 
     interface IMatcher : IJsonable {
         bool Matches(Attack attack);
-        IMatcher ApplyChoice(string choice);
+        IMatcher ApplyChoices(string[] choices);
     }
 
     class NameMatcher : IMatcher {
@@ -100,8 +100,8 @@ namespace PlayMore35.Effects {
             return Names.Contains(attack.WeaponName);
         }
 
-        public IMatcher ApplyChoice(string choice) { 
-            return new NameMatcher(Names.Select(x => x.Replace("$", choice)).ToList());
+        public IMatcher ApplyChoices(string[] choices) { 
+            return new NameMatcher(Names.Select(x => Effect.ExpandChoices(x, choices)).ToList());
         }
     }
 
@@ -120,8 +120,8 @@ namespace PlayMore35.Effects {
             return attack.WeaponTags.Contains(Tag);
         }
 
-        public IMatcher ApplyChoice(string choice) { 
-            return new TagMatcher(Tag.Replace("$", choice));
+        public IMatcher ApplyChoices(string[] choices) { 
+            return new TagMatcher(Effect.ExpandChoices(Tag, choices));
         }
     }
 
@@ -140,7 +140,7 @@ namespace PlayMore35.Effects {
             return attack.WeaponSizeCategory == SizeCategory;
         }
 
-        public IMatcher ApplyChoice(string choice) {
+        public IMatcher ApplyChoices(string[] choices) {
             return this;
         }
     }
@@ -165,7 +165,7 @@ namespace PlayMore35.Effects {
             return Proficiencies.Contains(attack.Proficiency);
         }
 
-        public IMatcher ApplyChoice(string choice) {
+        public IMatcher ApplyChoices(string[] choices) {
             return this;
         }
     }
@@ -190,7 +190,7 @@ namespace PlayMore35.Effects {
             return Efforts.Contains(attack.Effort);
         }
 
-        public IMatcher ApplyChoice(string choice) {
+        public IMatcher ApplyChoices(string[] choices) {
             return this;
         }
     }
@@ -215,7 +215,7 @@ namespace PlayMore35.Effects {
             return Hands.Contains(attack.Hand);
         }
 
-        public IMatcher ApplyChoice(string choice) {
+        public IMatcher ApplyChoices(string[] choices) {
             return this;
         }
     }
@@ -240,7 +240,7 @@ namespace PlayMore35.Effects {
             return Ranges.Contains(attack.Range);
         }
 
-        public IMatcher ApplyChoice(string choice) {
+        public IMatcher ApplyChoices(string[] choices) {
             return this;
         }
     }

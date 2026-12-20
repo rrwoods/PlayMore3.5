@@ -51,7 +51,7 @@ namespace PlayMore35.Tests {
             Assert.AreEqual(grant, deserialized);
             Assert.AreEqual(grant.GetHashCode(), deserialized.GetHashCode());
 
-            var applied = grant.ApplyChoice("Warblade");
+            var applied = grant.ApplyChoices(new[] { "Warblade" });
             Assert.AreEqual("Warblade", applied.Source);
             Assert.AreEqual("${maneuver}", applied.Element);
         }
@@ -75,7 +75,7 @@ namespace PlayMore35.Tests {
             Assert.AreEqual("${maneuver}", roundTripped.Slots[0].Element);
             Assert.AreEqual("${class}", roundTripped.Slots[0].Source);
 
-            var applied = roundTripped.ApplyChoice("Crusader");
+            var applied = roundTripped.ApplyChoices(new[] { "Crusader" });
             Assert.AreEqual(2, applied.Slots.Count);
             Assert.AreEqual("Crusader", applied.Slots[0].Source);
         }

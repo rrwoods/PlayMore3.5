@@ -23,8 +23,8 @@ namespace PlayMore35.Effects {
             return toggles.All(x => x.On(pool, items));
         }
 
-        public IToggle ApplyChoice(string choice) {
-            return new AllToggle(toggles.Select(x => x.ApplyChoice(choice)).ToArray());
+        public IToggle ApplyChoices(string[] choices) {
+            return new AllToggle(toggles.Select(x => x.ApplyChoices(choices)).ToArray());
         }
     }
 }

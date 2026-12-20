@@ -261,7 +261,7 @@ namespace PlayMore35.Tests {
             Assert.AreEqual("Trigger Counter", deserialized.associatedAction[0].Name);
             Assert.IsTrue(action.Matches(deserialized.associatedAction[0]));
 
-            var applied = deserialized.ApplyChoice("alpha");
+            var applied = deserialized.ApplyChoices(new[] { "alpha" });
             Assert.AreEqual("counter (alpha)", applied.Parameter);
             Assert.AreEqual(1, applied.associatedAction.Count);
             Assert.IsTrue(action.Matches(applied.associatedAction[0]));
