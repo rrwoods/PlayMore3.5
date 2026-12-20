@@ -12,6 +12,7 @@ namespace PlayMore35.CharacterChoices {
     public class ClassFeature : IJsonable {
         public string Id { get; }
         public string Name { get; }
+        public string Description { get; }
         public List<Effect> Effects { get; } = new List<Effect>();
         public List<FlagDefinition> Flags { get; } = new List<FlagDefinition>();
         public List<ChoiceDescriptor> Choices { get; } = new List<ChoiceDescriptor>();
@@ -22,6 +23,7 @@ namespace PlayMore35.CharacterChoices {
         public ClassFeature(
             string name = "",
             string? id = null,
+            string? description = null,
             IEnumerable<Effect>? effects = null,
             IEnumerable<FlagDefinition>? flags = null,
             IEnumerable<ChoiceDescriptor>? choices = null,
@@ -30,6 +32,7 @@ namespace PlayMore35.CharacterChoices {
             IEnumerable<SubsystemSlotGrant>? slots = null) {
             Name = name ?? "";
             Id = string.IsNullOrWhiteSpace(id) ? Name : id!;
+            Description = description ?? "";
             BonusFeat = bonusFeat;
             if (effects != null) Effects.AddRange(effects.Where(e => e != null));
             if (flags != null) Flags.AddRange(flags.Where(f => f != null));
@@ -42,6 +45,7 @@ namespace PlayMore35.CharacterChoices {
             : this(
                 name: (string?)json?["name"] ?? "",
                 id: (string?)json?["id"],
+                description: (string?)json?["description"],
                 effects: json?["effects"]?.OfType<JObject>().Select(x => new Effect(x)),
                 flags: json?["flags"]?.OfType<JObject>().Select(x => new FlagDefinition(x)),
                 choices: json?["choices"]?.OfType<JObject>().Select(x => new ChoiceDescriptor(x)),
@@ -56,6 +60,9 @@ namespace PlayMore35.CharacterChoices {
             );
             if (!string.Equals(Id, Name, StringComparison.Ordinal)) {
                 json["id"] = Id;
+            }
+            if (!string.IsNullOrWhiteSpace(Description)) {
+                json["description"] = Description;
             }
             if (Effects.Any()) {
                 json["effects"] = new JArray(Effects.Select(e => e.ToJson()));

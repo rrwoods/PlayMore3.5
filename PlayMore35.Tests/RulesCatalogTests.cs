@@ -777,5 +777,20 @@ namespace PlayMore35.Tests {
             var exEffect = Assert.ThrowsException<KeyNotFoundException>(() => new CharacterSession(charBadEffect, catalog));
             StringAssert.Contains(exEffect.Message, "WishSpellSuperBuff");
         }
+
+        // Source: Player's Handbook, pp. 25, 38; Unearthed Arcana, p. 66; Tome of Magic, p. 9; Tome of Battle, pp. 8-23
+        [TestMethod]
+        public void ClassesJson_AllClassFeaturesHaveDescriptions() {
+            var catalog = new GameRulesCatalog();
+            foreach (var cls in catalog.Classes.Values) {
+                for (int levelIdx = 0; levelIdx < cls.ClassFeatures.Count; levelIdx++) {
+                    foreach (var feature in cls.ClassFeatures[levelIdx]) {
+                        Assert.IsFalse(
+                            string.IsNullOrWhiteSpace(feature.Description),
+                            $"Class '{cls.Name}' level {levelIdx + 1} feature '{feature.Name}' is missing a description.");
+                    }
+                }
+            }
+        }
     }
 }

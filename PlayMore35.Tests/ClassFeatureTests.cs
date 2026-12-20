@@ -196,5 +196,24 @@ namespace PlayMore35.Tests {
             session.SetClassLevel(3, "HolyKnight");
             Assert.AreEqual(4, session.GetStatValue("caster_level:custom"));
         }
+
+        [TestMethod]
+        public void ClassFeature_RoundTripsDescription_AndOmitsWhenBlank() {
+            var withDesc = new ClassFeature(new JObject {
+                ["name"] = "pounce",
+                ["description"] = "Make a full attack on a charge."
+            });
+            Assert.AreEqual("Make a full attack on a charge.", withDesc.Description);
+
+            var rtWithDescJson = (JObject)withDesc.ToJson();
+            Assert.AreEqual("Make a full attack on a charge.", (string?)rtWithDescJson["description"]);
+            var rtWithDesc = new ClassFeature(rtWithDescJson);
+            Assert.AreEqual("Make a full attack on a charge.", rtWithDesc.Description);
+
+            var withoutDesc = new ClassFeature(new JObject { ["name"] = "evasion" });
+            Assert.AreEqual("", withoutDesc.Description);
+            var rtWithoutDescJson = (JObject)withoutDesc.ToJson();
+            Assert.IsNull(rtWithoutDescJson["description"]);
+        }
     }
 }

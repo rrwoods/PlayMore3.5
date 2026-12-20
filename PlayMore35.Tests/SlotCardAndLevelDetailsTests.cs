@@ -152,6 +152,41 @@ namespace PlayMore35.Tests {
         }
 
         [TestMethod]
+        public void ClassFeatureSlotCard_RendersDescriptionLabelAndGrowsVerticallyWhenPresent() {
+            const string descriptionText =
+                "Initiate martial maneuvers from Diamond Mind, Iron Heart, Stone Dragon, Tiger Claw, and White Raven. " +
+                "Ready maneuvers by exercising for 5 minutes, and recover all expended maneuvers with a swift action.";
+            var featureWithDesc = new ClassFeature(
+                name: "martial maneuvers",
+                description: descriptionText);
+            var featureWithoutDesc = new ClassFeature(name: "uncanny dodge");
+            var customClass = new CharacterClass(
+                name: "TestBlade",
+                hitDie: 12,
+                classFeatures: new[] { new[] { featureWithDesc, featureWithoutDesc } });
+            var customCatalog = new FakeRulesCatalog(inner: catalog);
+            customCatalog.ClassesMap["TestBlade"] = customClass;
+
+            var character = new Character();
+            character.classLevels.Clear();
+            character.classLevels.Add("TestBlade");
+            var session = new CharacterSession(character, customCatalog);
+
+            var granted = session.GetGrantedClassFeatures(0);
+            using var host = new Form();
+            using var cardWithDesc = new ClassFeatureSlotCard(granted[0], System.Array.Empty<ResolvedChoiceNode>());
+            using var cardWithoutDesc = new ClassFeatureSlotCard(granted[1], System.Array.Empty<ResolvedChoiceNode>());
+            host.Controls.Add(cardWithDesc);
+            host.Controls.Add(cardWithoutDesc);
+            host.Show();
+
+            Assert.AreEqual(descriptionText, cardWithDesc.DescriptionText);
+            Assert.IsTrue(cardWithDesc.Height > cardWithoutDesc.Height, "Card with description should grow vertically.");
+            Assert.AreEqual("", cardWithoutDesc.DescriptionText);
+            Assert.AreEqual(44, cardWithoutDesc.Height);
+        }
+
+        [TestMethod]
         public void LevelDetailsControl_HostsFeatAndClassFeatureSlotCards_AndCommitsSubChoicesViaPicker() {
             var featureJson = new JObject {
                 ["name"] = "Favored Enemy",

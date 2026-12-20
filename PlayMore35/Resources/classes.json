@@ -43,6 +43,7 @@
       [
         {
           "name": "pounce",
+          "description": "When you take the charge action, make a full attack in place of the single attack.",
           "effects": [
             {
               "name": "pounce",
@@ -57,6 +58,7 @@
         },
         {
           "name": "whirling frenzy",
+          "description": "Enter a whirling frenzy for 3 + Con modifier rounds, gaining +4 Strength, +2 dodge to AC and Reflex saves, and an optional extra attack each round at -2 on all attack rolls that round. Fatigued for the rest of the encounter afterward.",
           "flags": [
             {
               "name": "whirling frenzy",
@@ -227,26 +229,26 @@
       "extreme wooden shield"
     ],
     "class features": [
-      [ { "id": "Fighter 1", "name": "bonus feat", "bonus feat": true } ],
-      [ { "id": "Fighter 2", "name": "bonus feat", "bonus feat": true } ],
+      [ { "id": "Fighter 1", "name": "bonus feat", "description": "Gain a bonus combat-oriented feat with the Fighter bonus descriptor. You must still meet all prerequisites for the selected feat.", "bonus feat": true } ],
+      [ { "id": "Fighter 2", "name": "bonus feat", "description": "Gain a bonus combat-oriented feat with the Fighter bonus descriptor. You must still meet all prerequisites for the selected feat.", "bonus feat": true } ],
       [],
-      [ { "id": "Fighter 4", "name": "bonus feat", "bonus feat": true } ],
+      [ { "id": "Fighter 4", "name": "bonus feat", "description": "Gain a bonus combat-oriented feat with the Fighter bonus descriptor. You must still meet all prerequisites for the selected feat.", "bonus feat": true } ],
       [],
-      [ { "id": "Fighter 6", "name": "bonus feat", "bonus feat": true } ],
+      [ { "id": "Fighter 6", "name": "bonus feat", "description": "Gain a bonus combat-oriented feat with the Fighter bonus descriptor. You must still meet all prerequisites for the selected feat.", "bonus feat": true } ],
       [],
-      [ { "id": "Fighter 8", "name": "bonus feat", "bonus feat": true } ],
+      [ { "id": "Fighter 8", "name": "bonus feat", "description": "Gain a bonus combat-oriented feat with the Fighter bonus descriptor. You must still meet all prerequisites for the selected feat.", "bonus feat": true } ],
       [],
-      [ { "id": "Fighter 10", "name": "bonus feat", "bonus feat": true } ],
+      [ { "id": "Fighter 10", "name": "bonus feat", "description": "Gain a bonus combat-oriented feat with the Fighter bonus descriptor. You must still meet all prerequisites for the selected feat.", "bonus feat": true } ],
       [],
-      [ { "id": "Fighter 12", "name": "bonus feat", "bonus feat": true } ],
+      [ { "id": "Fighter 12", "name": "bonus feat", "description": "Gain a bonus combat-oriented feat with the Fighter bonus descriptor. You must still meet all prerequisites for the selected feat.", "bonus feat": true } ],
       [],
-      [ { "id": "Fighter 14", "name": "bonus feat", "bonus feat": true } ],
+      [ { "id": "Fighter 14", "name": "bonus feat", "description": "Gain a bonus combat-oriented feat with the Fighter bonus descriptor. You must still meet all prerequisites for the selected feat.", "bonus feat": true } ],
       [],
-      [ { "id": "Fighter 16", "name": "bonus feat", "bonus feat": true } ],
+      [ { "id": "Fighter 16", "name": "bonus feat", "description": "Gain a bonus combat-oriented feat with the Fighter bonus descriptor. You must still meet all prerequisites for the selected feat.", "bonus feat": true } ],
       [],
-      [ { "id": "Fighter 18", "name": "bonus feat", "bonus feat": true } ],
+      [ { "id": "Fighter 18", "name": "bonus feat", "description": "Gain a bonus combat-oriented feat with the Fighter bonus descriptor. You must still meet all prerequisites for the selected feat.", "bonus feat": true } ],
       [],
-      [ { "id": "Fighter 20", "name": "bonus feat", "bonus feat": true } ]
+      [ { "id": "Fighter 20", "name": "bonus feat", "description": "Gain a bonus combat-oriented feat with the Fighter bonus descriptor. You must still meet all prerequisites for the selected feat.", "bonus feat": true } ]
     ],
     "source": {
       "book": "Player's Handbook",
@@ -292,6 +294,7 @@
       [
         {
           "name": "soul binding",
+          "description": "Draw a vestige's seal, summon it, and make a binding check to form a 24-hour pact, gaining its powers and manifesting its sign (or suffering its influence on a poor pact).",
           "subsystems": [
             "pact_magic"
           ],
@@ -478,6 +481,7 @@
       [
         {
           "name": "martial maneuvers",
+          "description": "Initiate martial maneuvers from Diamond Mind, Iron Heart, Stone Dragon, Tiger Claw, and White Raven. Ready maneuvers by exercising for 5 minutes, and recover all expended maneuvers with a swift action followed by a melee attack or a standard action flourish.",
           "subsystems": [
             "martial_maneuvers"
           ],
@@ -534,6 +538,7 @@
       [
         {
           "name": "stance mastery",
+          "description": "You can have two stances active simultaneously. When you use a swift action to initiate or change your stance, you can initiate or change one or both stances.",
           "effects": [
             {
               "name": "stance mastery",
@@ -810,6 +815,7 @@
       [
         {
           "name": "martial maneuvers",
+          "description": "Initiate martial maneuvers from Devoted Spirit, Stone Dragon, and White Raven. Ready maneuvers by praying for 5 minutes; maneuvers are randomly granted and withheld each encounter and automatically recover once all withheld maneuvers are granted.",
           "subsystems": [
             "martial_maneuvers"
           ],
@@ -1192,6 +1198,7 @@
       [
         {
           "name": "martial maneuvers",
+          "description": "Initiate martial maneuvers from Desert Wind, Diamond Mind, Setting Sun, Shadow Hand, Stone Dragon, and Tiger Claw. Ready maneuvers by meditating and exercising for 5 minutes, and spend a full-round action to recover one expended maneuver.",
           "subsystems": [
             "martial_maneuvers"
           ],

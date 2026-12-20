@@ -10,11 +10,13 @@ namespace PlayMore35.UI {
         private readonly CardChrome _chrome;
         private readonly Label _lblHeader;
         private readonly Label _lblTitle;
+        private readonly Label? _lblDescription;
         private readonly FlowLayoutPanel _subChoicesFlow;
         private readonly IReadOnlyList<SubChoiceNodeControl> _subChoiceNodes;
 
         public CardChrome Chrome => _chrome;
         public GrantedClassFeature GrantedFeature { get; }
+        public string DescriptionText => _lblDescription?.Text ?? "";
         public IReadOnlyList<SubChoiceNodeControl> SubChoiceNodes => _subChoiceNodes;
 
         public event EventHandler<ChoiceDescriptor>? SubChoiceClicked;
@@ -78,7 +80,26 @@ namespace PlayMore35.UI {
             var preferred = _subChoicesFlow.GetPreferredSize(new Size(210, 0));
             bool hasInlineNodes = nodes.Any(n => n.IsPillVisible || !string.IsNullOrWhiteSpace(n.State.ForcedInlineValue));
             Width = hasInlineNodes ? Math.Max(260, 206 + preferred.Width + 28) : 240;
-            Height = Math.Max(44, preferred.Height + 16);
+            int baseHeight = Math.Max(44, preferred.Height + 16);
+
+            string description = GrantedFeature.ClassFeature.Description;
+            if (!string.IsNullOrWhiteSpace(description)) {
+                int descTop = (hasInlineNodes ? Math.Max(_lblTitle.Bottom, 8 + preferred.Height) : _lblTitle.Bottom) + 4;
+                int descWidth = Width - 20;
+                _lblDescription = new Label {
+                    Text = description,
+                    Font = AppFonts.Scala(8.25f, FontStyle.Regular),
+                    ForeColor = CharacterTabPalette.InkMuted,
+                    Location = new Point(10, descTop),
+                    AutoSize = true,
+                    MaximumSize = new Size(descWidth, 0)
+                };
+                Controls.Add(_lblDescription);
+                var descSize = _lblDescription.GetPreferredSize(new Size(descWidth, 0));
+                Height = Math.Max(baseHeight, descTop + descSize.Height + 8);
+            } else {
+                Height = baseHeight;
+            }
 
             ResumeLayout(true);
             PerformLayout();
