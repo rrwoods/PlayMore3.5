@@ -227,26 +227,26 @@
       "extreme wooden shield"
     ],
     "class features": [
-      [ { "id": "Fighter 1", "name": "Bonus Feat", "bonus feat": true } ],
-      [ { "id": "Fighter 2", "name": "Bonus Feat", "bonus feat": true } ],
+      [ { "id": "Fighter 1", "name": "bonus feat", "bonus feat": true } ],
+      [ { "id": "Fighter 2", "name": "bonus feat", "bonus feat": true } ],
       [],
-      [ { "id": "Fighter 4", "name": "Bonus Feat", "bonus feat": true } ],
+      [ { "id": "Fighter 4", "name": "bonus feat", "bonus feat": true } ],
       [],
-      [ { "id": "Fighter 6", "name": "Bonus Feat", "bonus feat": true } ],
+      [ { "id": "Fighter 6", "name": "bonus feat", "bonus feat": true } ],
       [],
-      [ { "id": "Fighter 8", "name": "Bonus Feat", "bonus feat": true } ],
+      [ { "id": "Fighter 8", "name": "bonus feat", "bonus feat": true } ],
       [],
-      [ { "id": "Fighter 10", "name": "Bonus Feat", "bonus feat": true } ],
+      [ { "id": "Fighter 10", "name": "bonus feat", "bonus feat": true } ],
       [],
-      [ { "id": "Fighter 12", "name": "Bonus Feat", "bonus feat": true } ],
+      [ { "id": "Fighter 12", "name": "bonus feat", "bonus feat": true } ],
       [],
-      [ { "id": "Fighter 14", "name": "Bonus Feat", "bonus feat": true } ],
+      [ { "id": "Fighter 14", "name": "bonus feat", "bonus feat": true } ],
       [],
-      [ { "id": "Fighter 16", "name": "Bonus Feat", "bonus feat": true } ],
+      [ { "id": "Fighter 16", "name": "bonus feat", "bonus feat": true } ],
       [],
-      [ { "id": "Fighter 18", "name": "Bonus Feat", "bonus feat": true } ],
+      [ { "id": "Fighter 18", "name": "bonus feat", "bonus feat": true } ],
       [],
-      [ { "id": "Fighter 20", "name": "Bonus Feat", "bonus feat": true } ]
+      [ { "id": "Fighter 20", "name": "bonus feat", "bonus feat": true } ]
     ],
     "source": {
       "book": "Player's Handbook",
@@ -291,13 +291,13 @@
     "class features": [
       [
         {
-          "name": "Soul binding",
+          "name": "soul binding",
           "subsystems": [
             "pact_magic"
           ],
           "effects": [
             {
-              "name": "Soul binding",
+              "name": "soul binding",
               "text": [
                 {
                   "category": "Special Qualities",
@@ -477,7 +477,7 @@
     "class features": [
       [
         {
-          "name": "Martial Maneuvers",
+          "name": "martial maneuvers",
           "subsystems": [
             "martial_maneuvers"
           ],
@@ -809,7 +809,7 @@
     "class features": [
       [
         {
-          "name": "Martial Maneuvers",
+          "name": "martial maneuvers",
           "subsystems": [
             "martial_maneuvers"
           ],
@@ -1191,7 +1191,7 @@
     "class features": [
       [
         {
-          "name": "Martial Maneuvers",
+          "name": "martial maneuvers",
           "subsystems": [
             "martial_maneuvers"
           ],
