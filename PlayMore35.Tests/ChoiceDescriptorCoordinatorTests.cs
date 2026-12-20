@@ -207,14 +207,14 @@ namespace PlayMore35.Tests {
             host.Show();
 
             using var pickerCoordinator = new PickerCoordinator(tabCoordinator, drawer, SubsystemUIRegistry.CreateDefault());
-            var cfSlot = session.GetClassFeatureSlots(0).Single();
+            var granted = session.GetGrantedClassFeatures(0).Single();
 
-            pickerCoordinator.OpenClassFeatureChoicePicker(0, cfSlot.Slot, cfSlot.FeatureId, cfSlot.Choices[0]);
+            pickerCoordinator.OpenClassFeatureChoicePicker(0, granted.Slot, granted.ClassFeature.Id, granted.ClassFeature.Choices[0]);
             Assert.IsTrue(drawer.Visible);
             Assert.IsTrue(drawer.IsFreeTextVisible);
 
             drawer.SubmitFreeText("Arcana");
-            Assert.AreEqual("Arcana", session.GetClassFeatureChoice(cfSlot.Slot, "Scholarly Focus", "field"));
+            Assert.AreEqual("Arcana", session.GetClassFeatureChoice(granted.Slot, "Scholarly Focus", "field"));
 
             // Auto-advanced to second child sub-choice "specialty"
             Assert.IsTrue(drawer.Visible);
@@ -222,7 +222,7 @@ namespace PlayMore35.Tests {
             Assert.AreEqual("specialty", pickerCoordinator.ActiveTarget?.ChoiceDescriptor?.Id);
 
             drawer.SubmitFreeText("Abjuration");
-            Assert.AreEqual("Abjuration", session.GetClassFeatureChoice(cfSlot.Slot, "Scholarly Focus", "specialty"));
+            Assert.AreEqual("Abjuration", session.GetClassFeatureChoice(granted.Slot, "Scholarly Focus", "specialty"));
             Assert.IsFalse(drawer.Visible);
         }
     }

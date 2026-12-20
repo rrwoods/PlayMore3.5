@@ -166,11 +166,7 @@ namespace PlayMore35.UI {
             if (descriptor == null) throw new ArgumentNullException(nameof(descriptor));
 
             int levelNumber = levelIndex + 1;
-            var cfSlot = session.GetClassFeatureSlots(levelIndex)
-                .FirstOrDefault(s => s.Slot.Equals(classSlotKey) && string.Equals(s.FeatureId, featureId, StringComparison.OrdinalIgnoreCase));
-            var nodes = cfSlot != null
-                ? ChoiceDescriptorResolver.ResolveClassFeatureChoiceNodes(session, cfSlot, levelNumber)
-                : Array.Empty<ResolvedChoiceNode>();
+            var nodes = ResolveClassFeatureChoiceNodes(session, levelIndex, classSlotKey, featureId);
             var node = nodes.FirstOrDefault(n => string.Equals(n.Descriptor.Id, descriptor.Id, StringComparison.OrdinalIgnoreCase));
             string currentValue = node?.Value ?? (session.GetClassFeatureChoice(classSlotKey, featureId, descriptor.Id) ?? "");
             string targetSource = !string.IsNullOrWhiteSpace(node?.TargetSource)
@@ -310,6 +306,22 @@ namespace PlayMore35.UI {
             _drawer.Open(spec);
         }
 
+        public void ClearClassFeatureChoice(ProgressionSlotKey classSlotKey, string featureId, string? choiceId = null) {
+            var session = RequireSession();
+            if (classSlotKey == null) throw new ArgumentNullException(nameof(classSlotKey));
+            if (string.IsNullOrWhiteSpace(featureId)) throw new ArgumentException("Feature ID cannot be empty.", nameof(featureId));
+
+            session.ClearClassFeatureChoice(classSlotKey, featureId, choiceId);
+            if (_activeTarget != null &&
+                _activeTarget.Kind == PickerTargetKind.ClassFeatureChoice &&
+                _activeTarget.ClassSlotKey != null &&
+                _activeTarget.ClassSlotKey.Equals(classSlotKey) &&
+                string.Equals(_activeTarget.FeatureId, featureId, StringComparison.OrdinalIgnoreCase)) {
+                ClosePicker();
+            }
+            _tabCoordinator.NotifySessionChanged(RefreshScope.CharacterState);
+        }
+
         public void ClosePicker() {
             SetActiveTarget(null);
             _drawer.Close();
@@ -371,14 +383,8 @@ namespace PlayMore35.UI {
                     target.ChoiceDescriptor,
                     option.Id,
                     commitChoice: () => session.SetClassFeatureChoice(target.ClassSlotKey, target.FeatureId!, target.ChoiceDescriptor.Id, option.Id),
-                    resolveNodes: levelNumber => {
-                        var cfSlot = session.GetClassFeatureSlots(target.LevelIndex)
-                            .FirstOrDefault(s => s.Slot.Equals(target.ClassSlotKey) &&
-                                                 string.Equals(s.FeatureId, target.FeatureId, StringComparison.OrdinalIgnoreCase));
-                        return cfSlot != null
-                            ? ChoiceDescriptorResolver.ResolveClassFeatureChoiceNodes(session, cfSlot, levelNumber)
-                            : Array.Empty<ResolvedChoiceNode>();
-                    },
+                    resolveNodes: _ => ResolveClassFeatureChoiceNodes(
+                        session, target.LevelIndex, target.ClassSlotKey, target.FeatureId!),
                     openNext: nextDesc => OpenClassFeatureChoicePicker(target.LevelIndex, target.ClassSlotKey, target.FeatureId!, nextDesc));
                 return;
             }
@@ -499,6 +505,19 @@ namespace PlayMore35.UI {
                 }
             }
             return null;
+        }
+
+        private static IReadOnlyList<ResolvedChoiceNode> ResolveClassFeatureChoiceNodes(
+            ICharacterSession session,
+            int levelIndex,
+            ProgressionSlotKey classSlotKey,
+            string featureId) {
+            var granted = session.GetGrantedClassFeatures(levelIndex)
+                .FirstOrDefault(f => f.Slot.Equals(classSlotKey) &&
+                                     string.Equals(f.ClassFeature.Id, featureId, StringComparison.OrdinalIgnoreCase));
+            return granted != null
+                ? ChoiceDescriptorResolver.ResolveClassFeatureChoiceNodes(session, granted, levelIndex + 1)
+                : Array.Empty<ResolvedChoiceNode>();
         }
 
         private void SetActiveTarget(PickerSlotTarget? target) {

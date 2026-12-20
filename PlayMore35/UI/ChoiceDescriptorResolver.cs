@@ -82,20 +82,20 @@ namespace PlayMore35.UI {
 
         public static IReadOnlyList<ResolvedChoiceNode> ResolveClassFeatureChoiceNodes(
             ICharacterSession session,
-            ClassFeatureSlotDescriptor featureSlot,
+            GrantedClassFeature grantedFeature,
             int levelNumber) {
-            if (featureSlot == null || featureSlot.Choices.Count == 0) {
+            if (grantedFeature == null || grantedFeature.ClassFeature.Choices.Count == 0) {
                 return Array.Empty<ResolvedChoiceNode>();
             }
 
             return ResolveNodes(
                 session,
                 ProgressionChoiceDomain.ClassFeature,
-                featureSlot.Slot,
+                grantedFeature.Slot,
                 levelNumber,
-                featureSlot.Choices,
-                choiceId => session.GetClassFeatureChoice(featureSlot.Slot, featureSlot.FeatureId, choiceId) ?? "",
-                () => featureSlot.ClassName);
+                grantedFeature.ClassFeature.Choices,
+                choiceId => session.GetClassFeatureChoice(grantedFeature.Slot, grantedFeature.ClassFeature.Id, choiceId) ?? "",
+                () => grantedFeature.ClassName);
         }
 
         public static bool IsSubsystemDescriptor(ICharacterSession session, ChoiceDescriptor desc) {

@@ -92,21 +92,24 @@ namespace PlayMore35.Tests {
             character.classLevels.Add("CustomRanger");
             var session = new CharacterSession(character, customCatalog);
 
-            var slots = session.GetClassFeatureSlots(0);
-            Assert.AreEqual(1, slots.Count);
-            Assert.AreEqual("Favored Enemy", slots[0].FeatureId);
-            Assert.AreEqual(ProgressionSlotKey.Class("CustomRanger", 1), slots[0].Slot);
-            Assert.AreEqual(1, slots[0].Choices.Count);
-            Assert.AreEqual("enemy", slots[0].Choices[0].Id);
+            var granted = session.GetGrantedClassFeatures(0);
+            Assert.AreEqual(1, granted.Count);
+            Assert.AreEqual("Favored Enemy", granted[0].ClassFeature.Id);
+            Assert.AreEqual(ProgressionSlotKey.Class("CustomRanger", 1), granted[0].Slot);
+            Assert.AreEqual("CustomRanger", granted[0].ClassName);
+            Assert.AreEqual(1, granted[0].ClassLevel);
+            Assert.AreEqual(1, granted[0].ClassFeature.Choices.Count);
+            Assert.AreEqual("enemy", granted[0].ClassFeature.Choices[0].Id);
 
-            session.SetClassFeatureChoice(slots[0].Slot, "Favored Enemy", "enemy", "Undead");
-            Assert.AreEqual("Undead", session.GetClassFeatureChoice(slots[0].Slot, "Favored Enemy", "enemy"));
+            session.SetClassFeatureChoice(granted[0].Slot, "Favored Enemy", "enemy", "Undead");
+            Assert.AreEqual("Undead", session.GetClassFeatureChoice(granted[0].Slot, "Favored Enemy", "enemy"));
+            Assert.AreEqual("Undead", session.GetGrantedClassFeatures(0).Single().SelectedChoices["enemy"]);
 
             var textEffects = session.GetTextEffects();
             Assert.IsTrue(textEffects.Values.SelectMany(x => x).Any(t => t.Description.Contains("Undead")));
 
-            session.ClearClassFeatureChoice(slots[0].Slot, "Favored Enemy");
-            Assert.IsNull(session.GetClassFeatureChoice(slots[0].Slot, "Favored Enemy", "enemy"));
+            session.ClearClassFeatureChoice(granted[0].Slot, "Favored Enemy");
+            Assert.IsNull(session.GetClassFeatureChoice(granted[0].Slot, "Favored Enemy", "enemy"));
             Assert.AreEqual(0, session.Character.classFeatureChoices.Count);
         }
 
@@ -142,7 +145,7 @@ namespace PlayMore35.Tests {
             var session = new CharacterSession(character, customCatalog);
 
             var slot = ProgressionSlotKey.Class("ShadowKnight", 1);
-            var desc = session.GetClassFeatureSlots(0).Single().Choices.Single();
+            var desc = session.GetGrantedClassFeatures(0).Single().ClassFeature.Choices.Single();
 
             // Island of Blades requires 1 Shadow Hand maneuver (unmet without maneuver or item)
             var ctx = new ProgressionChoiceContext(
@@ -409,6 +412,62 @@ namespace PlayMore35.Tests {
                 slot: slot);
             var freeBatch = session.ValidateProgressionChoices(freeTemplate, new[] { "Undead" });
             Assert.AreEqual(0, freeBatch["Undead"].Count);
+        }
+
+        [TestMethod]
+        public void CharacterSession_GetGrantedClassFeatures_ReturnsPassiveAndChoiceFeaturesCaseInsensitively() {
+            var passiveFeature = new ClassFeature(
+                name: "Battle Clarity",
+                effects: new[] {
+                    new Effect(new JObject {
+                        ["name"] = "Battle Clarity",
+                        ["text"] = new JArray {
+                            new JObject {
+                                ["category"] = "Saving Throws",
+                                ["text"] = "Add Int bonus to Reflex saves."
+                            }
+                        }
+                    })
+                });
+            var choiceFeature = new ClassFeature(new JObject {
+                ["name"] = "Weapon Aptitude",
+                ["choices"] = new JArray {
+                    new JObject {
+                        ["id"] = "weapon",
+                        ["label"] = "Weapon",
+                        ["domain"] = "FreeText"
+                    }
+                }
+            });
+            var customClass = new CharacterClass(
+                name: "BladeMaster",
+                hitDie: 10,
+                classFeatures: new[] {
+                    new[] { passiveFeature, choiceFeature },
+                    new[] { new ClassFeature("Uncanny Dodge") }
+                });
+            var customCatalog = new FakeRulesCatalog(inner: catalog);
+            customCatalog.ClassesMap["BladeMaster"] = customClass;
+
+            var character = new Character();
+            character.classLevels.Clear();
+            character.classLevels.Add("blademaster");
+            character.classLevels.Add("BLADEMASTER");
+            var session = new CharacterSession(character, customCatalog);
+
+            var level0 = session.GetGrantedClassFeatures(0);
+            Assert.AreEqual(2, level0.Count);
+            Assert.AreEqual("Battle Clarity", level0[0].ClassFeature.Name);
+            Assert.AreEqual(0, level0[0].SelectedChoices.Count);
+            Assert.AreEqual(1, level0[0].ClassLevel);
+
+            Assert.AreEqual("Weapon Aptitude", level0[1].ClassFeature.Name);
+            Assert.AreEqual(1, level0[1].ClassFeature.Choices.Count);
+
+            var level1 = session.GetGrantedClassFeatures(1);
+            Assert.AreEqual(1, level1.Count);
+            Assert.AreEqual("Uncanny Dodge", level1[0].ClassFeature.Name);
+            Assert.AreEqual(2, level1[0].ClassLevel);
         }
     }
 }

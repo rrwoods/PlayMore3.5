@@ -162,21 +162,25 @@ namespace PlayMore35.UI {
             } else if (grantedFeatures.Count == 0) {
                 cfCol.Controls.Add(CreateEmptySectionLabel($"No new class features at {levelSummary.ClassName} {levelSummary.ClassLevel}."));
             } else {
-                foreach (var item in grantedFeatures) {
-                    if (item.ChoiceSlot != null) {
-                        var cfSlot = item.ChoiceSlot;
-                        var cfNodes = ChoiceDescriptorResolver.ResolveClassFeatureChoiceNodes(session, cfSlot, levelNumber);
-                        var cfCard = new ClassFeatureSlotCard(session, cfSlot, cfNodes);
+                foreach (var granted in grantedFeatures) {
+                    if (granted.ClassFeature.Choices.Count > 0 || granted.SelectedChoices.Count > 0) {
+                        var cfNodes = ChoiceDescriptorResolver.ResolveClassFeatureChoiceNodes(session, granted, levelNumber);
+                        var cfCard = new ClassFeatureSlotCard(granted, cfNodes);
 
-                        var capturedCf = cfSlot;
+                        var capturedCf = granted;
                         cfCard.SubChoiceClicked += (s, desc) =>
-                            _pickerCoordinator?.OpenClassFeatureChoicePicker(levelIndex, capturedCf.Slot, capturedCf.FeatureId, desc);
-                        cfCard.Cleared += (s, e) => _tabCoordinator?.NotifySessionChanged(RefreshScope.CharacterState);
+                            _pickerCoordinator?.OpenClassFeatureChoicePicker(levelIndex, capturedCf.Slot, capturedCf.ClassFeature.Id, desc);
+                        cfCard.Cleared += (s, e) =>
+                            _pickerCoordinator?.ClearClassFeatureChoice(capturedCf.Slot, capturedCf.ClassFeature.Id);
 
                         _classFeatureSlotCards.Add(cfCard);
                         cfCol.Controls.Add(cfCard);
-                    } else {
-                        cfCol.Controls.Add(CreatePassiveClassFeaturePanel(item.FeatureName, item.Description));
+                    } else if (!string.IsNullOrWhiteSpace(granted.ClassFeature.Name)) {
+                        string desc = string.Join(" ", granted.ClassFeature.Effects
+                            .SelectMany(e => e.Text)
+                            .Select(t => t.Description)
+                            .Where(d => !string.IsNullOrWhiteSpace(d)));
+                        cfCol.Controls.Add(CreatePassiveClassFeaturePanel(granted.ClassFeature.Name, desc));
                     }
                 }
             }
@@ -430,8 +434,8 @@ namespace PlayMore35.UI {
             foreach (var card in _classFeatureSlotCards) {
                 bool isActive = target != null &&
                     target.Kind == PickerTargetKind.ClassFeatureChoice &&
-                    card.FeatureSlot.Slot.Equals(target.ClassSlotKey) &&
-                    string.Equals(card.FeatureSlot.FeatureId, target.FeatureId, StringComparison.OrdinalIgnoreCase);
+                    card.GrantedFeature.Slot.Equals(target.ClassSlotKey) &&
+                    string.Equals(card.GrantedFeature.ClassFeature.Id, target.FeatureId, StringComparison.OrdinalIgnoreCase);
                 card.Chrome.IsActiveTarget = isActive;
             }
             foreach (var card in _subsystemSlotCards) {

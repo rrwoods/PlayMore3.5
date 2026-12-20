@@ -4,11 +4,9 @@ using System.Drawing;
 using System.Linq;
 using System.Windows.Forms;
 using PlayMore35.CharacterChoices;
-using PlayMore35.Global;
 
 namespace PlayMore35.UI {
     public class ClassFeatureSlotCard : UserControl {
-        private readonly ICharacterSession _session;
         private readonly CardChrome _chrome;
         private readonly Label _lblHeader;
         private readonly Label _lblTitle;
@@ -16,18 +14,16 @@ namespace PlayMore35.UI {
         private readonly IReadOnlyList<SubChoiceNodeControl> _subChoiceNodes;
 
         public CardChrome Chrome => _chrome;
-        public ClassFeatureSlotDescriptor FeatureSlot { get; }
+        public GrantedClassFeature GrantedFeature { get; }
         public IReadOnlyList<SubChoiceNodeControl> SubChoiceNodes => _subChoiceNodes;
 
         public event EventHandler<ChoiceDescriptor>? SubChoiceClicked;
         public event EventHandler? Cleared;
 
         public ClassFeatureSlotCard(
-            ICharacterSession session,
-            ClassFeatureSlotDescriptor featureSlot,
+            GrantedClassFeature grantedFeature,
             IReadOnlyList<ResolvedChoiceNode> choiceNodes) {
-            _session = session ?? throw new ArgumentNullException(nameof(session));
-            FeatureSlot = featureSlot ?? throw new ArgumentNullException(nameof(featureSlot));
+            GrantedFeature = grantedFeature ?? throw new ArgumentNullException(nameof(grantedFeature));
 
             bool hasAnyChoice = choiceNodes != null && choiceNodes.Any(n => !n.IsForcedSingleOption && !string.IsNullOrWhiteSpace(n.Value));
 
@@ -44,13 +40,10 @@ namespace PlayMore35.UI {
                 IsSelected = hasAnyChoice,
                 IsClearButtonVisible = hasAnyChoice
             };
-            _chrome.ClearClicked += (s, e) => {
-                _session.ClearClassFeatureChoice(FeatureSlot.Slot, FeatureSlot.FeatureId);
-                Cleared?.Invoke(this, EventArgs.Empty);
-            };
+            _chrome.ClearClicked += (s, e) => Cleared?.Invoke(this, EventArgs.Empty);
 
             _lblHeader = new Label {
-                Text = $"{FeatureSlot.ClassName} {FeatureSlot.ClassLevel}".ToUpperInvariant(),
+                Text = $"{GrantedFeature.ClassName} {GrantedFeature.ClassLevel}".ToUpperInvariant(),
                 Font = AppFonts.Scala(7.5f, FontStyle.Bold),
                 ForeColor = CharacterTabPalette.InkMuted,
                 Location = new Point(10, 4),
@@ -58,8 +51,11 @@ namespace PlayMore35.UI {
                 AutoEllipsis = true
             };
 
+            string title = !string.IsNullOrWhiteSpace(GrantedFeature.ClassFeature.Name)
+                ? GrantedFeature.ClassFeature.Name
+                : GrantedFeature.ClassFeature.Id;
             _lblTitle = new Label {
-                Text = FeatureSlot.FeatureId,
+                Text = title,
                 Font = AppFonts.Scala(9.5f, FontStyle.Bold),
                 ForeColor = CharacterTabPalette.Ink,
                 Location = new Point(10, 19),

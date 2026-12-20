@@ -487,8 +487,8 @@ namespace PlayMore35.Global {
             CommitMutation();
         }
 
-        public IReadOnlyList<ClassFeatureSlotDescriptor> GetClassFeatureSlots(int levelIndex) =>
-            DynamicState.GetClassFeatureSlots(character, catalog, levelIndex);
+        public IReadOnlyList<GrantedClassFeature> GetGrantedClassFeatures(int levelIndex) =>
+            DynamicState.GetGrantedClassFeatures(character, catalog, levelIndex);
 
         public string? GetClassFeatureChoice(ProgressionSlotKey slot, string featureId, string choiceId) {
             if (slot == null || string.IsNullOrWhiteSpace(featureId)) return null;

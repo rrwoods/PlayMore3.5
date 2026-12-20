@@ -184,7 +184,7 @@ namespace PlayMore35.CharacterChoices {
 
 
         public Dictionary<string, int> SummarizeClassLevels() {
-            Dictionary<string, int> summary = new Dictionary<string, int>();
+            Dictionary<string, int> summary = new Dictionary<string, int>(StringComparer.OrdinalIgnoreCase);
             foreach (var @class in classLevels) {
                 if (!summary.ContainsKey(@class)) {
                     summary[@class] = 1;
@@ -197,7 +197,7 @@ namespace PlayMore35.CharacterChoices {
 
         public List<(string, int)> DetailClassLevels() {
             List<(string, int)> detail = new List<(string, int)>();
-            Dictionary<string, int> summary = new Dictionary<string, int>();
+            Dictionary<string, int> summary = new Dictionary<string, int>(StringComparer.OrdinalIgnoreCase);
             foreach (var @class in classLevels) {
                 if (!summary.ContainsKey(@class)) {
                     summary[@class] = 1;

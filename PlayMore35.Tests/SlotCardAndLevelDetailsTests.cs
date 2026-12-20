@@ -102,7 +102,7 @@ namespace PlayMore35.Tests {
         }
 
         [TestMethod]
-        public void ClassFeatureSlotCard_RendersSubChoicesWithWarningBadgeAndClearCallsSessionDirectly() {
+        public void ClassFeatureSlotCard_RendersSubChoicesWithWarningBadgeAndClearRaisesClearedEvent() {
             var stanceFeatureJson = new JObject {
                 ["name"] = "Shadow Stance",
                 ["choices"] = new JArray {
@@ -128,12 +128,14 @@ namespace PlayMore35.Tests {
             character.classLevels.Add("ShadowDisciple");
             var session = new CharacterSession(character, customCatalog);
 
-            var cfSlot = session.GetClassFeatureSlots(0).Single();
-            session.SetClassFeatureChoice(cfSlot.Slot, cfSlot.FeatureId, "stance", "Island of Blades");
+            var granted = session.GetGrantedClassFeatures(0).Single();
+            session.SetClassFeatureChoice(granted.Slot, granted.ClassFeature.Id, "stance", "Island of Blades");
 
-            var nodes = ChoiceDescriptorResolver.ResolveClassFeatureChoiceNodes(session, cfSlot, 1);
+            var nodes = ChoiceDescriptorResolver.ResolveClassFeatureChoiceNodes(session, granted, 1);
             using var host = new Form();
-            using var card = new ClassFeatureSlotCard(session, cfSlot, nodes);
+            using var card = new ClassFeatureSlotCard(granted, nodes);
+            bool clearedRaised = false;
+            card.Cleared += (s, e) => clearedRaised = true;
             host.Controls.Add(card);
             host.Show();
 
@@ -145,7 +147,8 @@ namespace PlayMore35.Tests {
 
             card.Chrome.ClearButton!.PerformClick();
 
-            Assert.IsNull(session.GetClassFeatureChoice(cfSlot.Slot, cfSlot.FeatureId, "stance"));
+            Assert.IsTrue(clearedRaised);
+            Assert.AreEqual("Island of Blades", session.GetClassFeatureChoice(granted.Slot, granted.ClassFeature.Id, "stance"));
         }
 
         [TestMethod]
@@ -194,9 +197,17 @@ namespace PlayMore35.Tests {
             Assert.IsTrue(drawer.IsFreeTextVisible);
             drawer.SubmitFreeText("Undead");
 
-            var cfSlot = session.GetClassFeatureSlots(0).Single();
-            Assert.AreEqual("Undead", session.GetClassFeatureChoice(cfSlot.Slot, "Favored Enemy", "enemy"));
+            var granted = session.GetGrantedClassFeatures(0).Single();
+            Assert.AreEqual("Undead", session.GetClassFeatureChoice(granted.Slot, "Favored Enemy", "enemy"));
             Assert.IsFalse(drawer.Visible);
+
+            // Click '×' clear button on the refreshed ClassFeatureSlotCard -> clears via PickerCoordinator
+            var refreshedCfCard = details.ClassFeatureSlotCards[0];
+            Assert.IsTrue(refreshedCfCard.Chrome.IsClearButtonVisible);
+            refreshedCfCard.Chrome.ClearButton!.PerformClick();
+
+            Assert.IsNull(session.GetClassFeatureChoice(granted.Slot, "Favored Enemy", "enemy"));
+            Assert.IsFalse(details.ClassFeatureSlotCards[0].Chrome.IsClearButtonVisible);
         }
 
         [TestMethod]
@@ -241,10 +252,10 @@ namespace PlayMore35.Tests {
         }
 
         [TestMethod]
-        public void LevelDetailsControl_AndCoordinator_ShowPassiveClassFeaturesForWarblade() {
+        public void LevelDetailsControl_AndCoordinator_ShowPassiveClassFeaturesForWarbladeCaseInsensitively() {
             var character = new Character();
             character.classLevels.Clear();
-            character.classLevels.Add("Warblade");
+            character.classLevels.Add("warblade");
             var session = new CharacterSession(character, catalog);
 
             using var host = new Form { Size = new Size(1100, 760) };

@@ -17,18 +17,6 @@ namespace PlayMore35.UI {
         Skills
     }
 
-    public sealed class GrantedClassFeatureItem {
-        public string FeatureName { get; }
-        public string Description { get; }
-        public ClassFeatureSlotDescriptor? ChoiceSlot { get; }
-
-        public GrantedClassFeatureItem(string featureName, string description, ClassFeatureSlotDescriptor? choiceSlot) {
-            FeatureName = featureName ?? "";
-            Description = description ?? "";
-            ChoiceSlot = choiceSlot;
-        }
-    }
-
     public sealed class LevelRowSummary {
         public int LevelIndex { get; }
         public int LevelNumber { get; }
@@ -239,43 +227,11 @@ namespace PlayMore35.UI {
             return count;
         }
 
-        public IReadOnlyList<GrantedClassFeatureItem> GetGrantedClassFeatures(int levelIndex) {
-            if (_session == null || levelIndex < 0 || levelIndex >= CurrentLevelCount) {
-                return Array.Empty<GrantedClassFeatureItem>();
+        public IReadOnlyList<GrantedClassFeature> GetGrantedClassFeatures(int levelIndex) {
+            if (_session == null) {
+                return Array.Empty<GrantedClassFeature>();
             }
-
-            string className = _session.Character.classLevels[levelIndex];
-            if (string.IsNullOrWhiteSpace(className) || !_session.Catalog.TryGetClass(className, out var cls)) {
-                return Array.Empty<GrantedClassFeatureItem>();
-            }
-
-            int classLevel = 0;
-            for (int i = 0; i <= levelIndex; i++) {
-                if (string.Equals(_session.Character.classLevels[i], className, StringComparison.Ordinal)) {
-                    classLevel++;
-                }
-            }
-
-            int idx = classLevel - 1;
-            if (idx < 0 || idx >= cls.ClassFeatures.Count) {
-                return Array.Empty<GrantedClassFeatureItem>();
-            }
-
-            var interactiveSlots = _session.GetClassFeatureSlots(levelIndex);
-            var result = new List<GrantedClassFeatureItem>();
-            foreach (ClassFeature feature in cls.ClassFeatures[idx]) {
-                if (string.IsNullOrWhiteSpace(feature.Name)) {
-                    continue;
-                }
-                string desc = string.Join(" ", feature.Effects
-                    .SelectMany(e => e.Text)
-                    .Select(t => t.Description)
-                    .Where(d => !string.IsNullOrWhiteSpace(d)));
-                var matchingSlot = interactiveSlots.FirstOrDefault(s =>
-                    string.Equals(s.FeatureId, feature.Id, StringComparison.OrdinalIgnoreCase));
-                result.Add(new GrantedClassFeatureItem(feature.Name, desc, matchingSlot));
-            }
-            return result.AsReadOnly();
+            return _session.GetGrantedClassFeatures(levelIndex);
         }
 
         public string GetClassFeatureSummary(int levelIndex) {
@@ -283,7 +239,9 @@ namespace PlayMore35.UI {
             if (features.Count == 0) {
                 return "";
             }
-            return string.Join(", ", features.Select(f => f.FeatureName));
+            return string.Join(", ", features
+                .Select(f => f.ClassFeature.Name)
+                .Where(n => !string.IsNullOrWhiteSpace(n)));
         }
 
         public string LatestXpSessionSummary {

@@ -2,26 +2,23 @@ using System;
 using System.Collections.Generic;
 
 namespace PlayMore35.CharacterChoices {
-    public sealed class ClassFeatureSlotDescriptor {
+    public sealed class GrantedClassFeature {
         public ProgressionSlotKey Slot { get; }
         public string ClassName { get; }
         public int ClassLevel { get; }
-        public string FeatureId { get; }
-        public IReadOnlyList<ChoiceDescriptor> Choices { get; }
+        public ClassFeature ClassFeature { get; }
         public IReadOnlyDictionary<string, string> SelectedChoices { get; }
 
-        public ClassFeatureSlotDescriptor(
+        public GrantedClassFeature(
             ProgressionSlotKey slot,
             string className,
             int classLevel,
-            string featureId,
-            IReadOnlyList<ChoiceDescriptor> choices,
-            IReadOnlyDictionary<string, string> selectedChoices) {
+            ClassFeature classFeature,
+            IReadOnlyDictionary<string, string>? selectedChoices = null) {
             Slot = slot ?? throw new ArgumentNullException(nameof(slot));
             ClassName = className ?? "";
             ClassLevel = classLevel;
-            FeatureId = featureId ?? "";
-            Choices = choices ?? Array.Empty<ChoiceDescriptor>();
+            ClassFeature = classFeature ?? throw new ArgumentNullException(nameof(classFeature));
             SelectedChoices = selectedChoices ?? new Dictionary<string, string>(StringComparer.OrdinalIgnoreCase);
         }
     }

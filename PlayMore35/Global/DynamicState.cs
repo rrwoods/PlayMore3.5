@@ -507,41 +507,38 @@ namespace PlayMore35.Global {
             return featDef.Choices.Where(c => c != null).Select(c => c.MinimumPrerequisiteCount).DefaultIfEmpty(0).Max();
         }
 
-        internal static IReadOnlyList<ClassFeatureSlotDescriptor> GetClassFeatureSlots(Character character, IRulesCatalog catalog, int levelIndex) {
+        internal static IReadOnlyList<GrantedClassFeature> GetGrantedClassFeatures(Character character, IRulesCatalog catalog, int levelIndex) {
             if (character == null || catalog == null || levelIndex < 0 || levelIndex >= character.classLevels.Count) {
-                return Array.Empty<ClassFeatureSlotDescriptor>();
+                return Array.Empty<GrantedClassFeature>();
             }
 
             var detailed = character.DetailClassLevels();
             if (levelIndex >= detailed.Count) {
-                return Array.Empty<ClassFeatureSlotDescriptor>();
+                return Array.Empty<GrantedClassFeature>();
             }
 
             (string className, int classLevel) = detailed[levelIndex];
             if (string.IsNullOrWhiteSpace(className) || !catalog.TryGetClass(className, out var cls)) {
-                return Array.Empty<ClassFeatureSlotDescriptor>();
+                return Array.Empty<GrantedClassFeature>();
             }
 
             int idx = classLevel - 1;
             if (idx < 0 || idx >= cls.ClassFeatures.Count) {
-                return Array.Empty<ClassFeatureSlotDescriptor>();
+                return Array.Empty<GrantedClassFeature>();
             }
 
             var slot = ProgressionSlotKey.Class(className, classLevel);
-            var result = new List<ClassFeatureSlotDescriptor>();
+            var result = new List<GrantedClassFeature>();
             foreach (var feature in cls.ClassFeatures[idx]) {
                 var assignment = character.classFeatureChoices.FirstOrDefault(cf =>
                     cf.Slot.Equals(slot) &&
                     string.Equals(cf.FeatureId, feature.Id, StringComparison.OrdinalIgnoreCase));
-                if (feature.Choices.Any() || (assignment != null && assignment.Choices.Count > 0)) {
-                    result.Add(new ClassFeatureSlotDescriptor(
-                        slot,
-                        className,
-                        classLevel,
-                        feature.Id,
-                        feature.Choices.ToList().AsReadOnly(),
-                        assignment?.Choices ?? new Dictionary<string, string>(StringComparer.OrdinalIgnoreCase)));
-                }
+                result.Add(new GrantedClassFeature(
+                    slot,
+                    className,
+                    classLevel,
+                    feature,
+                    assignment?.Choices));
             }
             return result.AsReadOnly();
         }

@@ -93,7 +93,7 @@ namespace PlayMore35.Global {
         string? GetFeatChoice(ProgressionSlotKey slot, string choiceId);
         void SetFeatChoice(ProgressionSlotKey slot, string choiceId, string value);
         void ClearFeat(ProgressionSlotKey slot);
-        IReadOnlyList<ClassFeatureSlotDescriptor> GetClassFeatureSlots(int levelIndex);
+        IReadOnlyList<GrantedClassFeature> GetGrantedClassFeatures(int levelIndex);
         string? GetClassFeatureChoice(ProgressionSlotKey slot, string featureId, string choiceId);
         void SetClassFeatureChoice(ProgressionSlotKey slot, string featureId, string choiceId, string value);
         void ClearClassFeatureChoice(ProgressionSlotKey slot, string featureId, string? choiceId = null);
