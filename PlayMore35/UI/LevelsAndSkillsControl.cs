@@ -3,6 +3,7 @@ using System.Collections.Generic;
 using System.Drawing;
 using System.Linq;
 using System.Windows.Forms;
+using PlayMore35.Global;
 using static PlayMore35.Effects.Constants;
 
 namespace PlayMore35.UI {
@@ -11,67 +12,67 @@ namespace PlayMore35.UI {
         public const string ColTrailingAddSkill = "__addSkill";
         public const int FrozenLevelColumnWidth = 398;
 
-        private static readonly Dictionary<string, (string ShortName, string Ability)> SkillDisplayMap =
-            new Dictionary<string, (string ShortName, string Ability)>(StringComparer.OrdinalIgnoreCase) {
-                { APPRAISE, ("Appr", "Int") },
-                { AUTOHYPNOSIS, ("Auto", "Wis") },
-                { BALANCE, ("Bal", "Dex") },
-                { BLUFF, ("Bluff", "Cha") },
-                { CLIMB, ("Climb", "Str") },
-                { CONCENTRATION, ("Conc", "Con") },
-                { CRAFT, ("Craft", "Int") },
-                { DECIPHER_SCRIPT, ("Decip", "Int") },
-                { DIPLOMACY, ("Dip", "Cha") },
-                { DISABLE_DEVICE, ("Disab", "Int") },
-                { DISGUISE, ("Disg", "Cha") },
-                { ESCAPE_ARTIST, ("Esc", "Dex") },
-                { FORGERY, ("Forg", "Int") },
-                { GATHER_INFORMATION, ("Gath", "Cha") },
-                { HANDLE_ANIMAL, ("Hand", "Cha") },
-                { HEAL, ("Heal", "Wis") },
-                { HIDE, ("Hide", "Dex") },
-                { IAIJUTSU_FOCUS, ("Iaij", "Cha") },
-                { INTIMIDATE, ("Intim", "Cha") },
-                { JUMP, ("Jump", "Str") },
-                { KNOWLEDGE_ARCANA, ("Kn:Arc", "Int") },
-                { KNOWLEDGE_ARCHITECTURE_AND_ENGINEERING, ("Kn:Eng", "Int") },
-                { KNOWLEDGE_DUNGEONEERING, ("Kn:Dun", "Int") },
-                { KNOWLEDGE_GEOGRAPHY, ("Kn:Geo", "Int") },
-                { KNOWLEDGE_HISTORY, ("Kn:His", "Int") },
-                { KNOWLEDGE_LOCAL, ("Kn:Loc", "Int") },
-                { KNOWLEDGE_NATURE, ("Kn:Nat", "Int") },
-                { KNOWLEDGE_NOBILITY_AND_ROYALTY, ("Kn:Nob", "Int") },
-                { KNOWLEDGE_PSIONICS, ("Kn:Psi", "Int") },
-                { KNOWLEDGE_RELIGION, ("Kn:Rel", "Int") },
-                { KNOWLEDGE_THE_PLANES, ("Kn:Pla", "Int") },
-                { LISTEN, ("Lis", "Wis") },
-                { MARTIAL_LORE, ("MLore", "Int") },
-                { MOVE_SILENTLY, ("MSil", "Dex") },
-                { OPEN_LOCK, ("Open", "Dex") },
-                { PERFORM_ACT, ("Pf:Act", "Cha") },
-                { PERFORM_COMEDY, ("Pf:Com", "Cha") },
-                { PERFORM_DANCE, ("Pf:Dan", "Cha") },
-                { PERFORM_KEYBOARD_INSTRUMENTS, ("Pf:Key", "Cha") },
-                { PERFORM_ORATORY, ("Pf:Ora", "Cha") },
-                { PERFORM_PERCUSSION_INSTRUMENTS, ("Pf:Per", "Cha") },
-                { PERFORM_STRING_INSTRUMENTS, ("Pf:Str", "Cha") },
-                { PERFORM_WIND_INSTRUMENTS, ("Pf:Wnd", "Cha") },
-                { PERFORM_SING, ("Pf:Sng", "Cha") },
-                { PROFESSION, ("Prof", "Wis") },
-                { PSICRAFT, ("Psic", "Int") },
-                { RIDE, ("Ride", "Dex") },
-                { SEARCH, ("Srch", "Int") },
-                { SENSE_MOTIVE, ("SMot", "Wis") },
-                { SLEIGHT_OF_HAND, ("Slei", "Dex") },
-                { SPELLCRAFT, ("Spl", "Int") },
-                { SPOT, ("Spot", "Wis") },
-                { SURVIVAL, ("Surv", "Wis") },
-                { SWIM, ("Swim", "Str") },
-                { TRUESPEAK, ("True", "Int") },
-                { TUMBLE, ("Tumb", "Dex") },
-                { USE_MAGIC_DEVICE, ("UMD", "Cha") },
-                { USE_PSIONIC_DEVICE, ("UPD", "Cha") },
-                { USE_ROPE, ("Rope", "Dex") }
+        private static readonly Dictionary<string, string> SkillAbilityMap =
+            new Dictionary<string, string>(StringComparer.OrdinalIgnoreCase) {
+                { APPRAISE, "Int" },
+                { AUTOHYPNOSIS, "Wis" },
+                { BALANCE, "Dex" },
+                { BLUFF, "Cha" },
+                { CLIMB, "Str" },
+                { CONCENTRATION, "Con" },
+                { CRAFT, "Int" },
+                { DECIPHER_SCRIPT, "Int" },
+                { DIPLOMACY, "Cha" },
+                { DISABLE_DEVICE, "Int" },
+                { DISGUISE, "Cha" },
+                { ESCAPE_ARTIST, "Dex" },
+                { FORGERY, "Int" },
+                { GATHER_INFORMATION, "Cha" },
+                { HANDLE_ANIMAL, "Cha" },
+                { HEAL, "Wis" },
+                { HIDE, "Dex" },
+                { IAIJUTSU_FOCUS, "Cha" },
+                { INTIMIDATE, "Cha" },
+                { JUMP, "Str" },
+                { KNOWLEDGE_ARCANA, "Int" },
+                { KNOWLEDGE_ARCHITECTURE_AND_ENGINEERING, "Int" },
+                { KNOWLEDGE_DUNGEONEERING, "Int" },
+                { KNOWLEDGE_GEOGRAPHY, "Int" },
+                { KNOWLEDGE_HISTORY, "Int" },
+                { KNOWLEDGE_LOCAL, "Int" },
+                { KNOWLEDGE_NATURE, "Int" },
+                { KNOWLEDGE_NOBILITY_AND_ROYALTY, "Int" },
+                { KNOWLEDGE_PSIONICS, "Int" },
+                { KNOWLEDGE_RELIGION, "Int" },
+                { KNOWLEDGE_THE_PLANES, "Int" },
+                { LISTEN, "Wis" },
+                { MARTIAL_LORE, "Int" },
+                { MOVE_SILENTLY, "Dex" },
+                { OPEN_LOCK, "Dex" },
+                { PERFORM_ACT, "Cha" },
+                { PERFORM_COMEDY, "Cha" },
+                { PERFORM_DANCE, "Cha" },
+                { PERFORM_KEYBOARD_INSTRUMENTS, "Cha" },
+                { PERFORM_ORATORY, "Cha" },
+                { PERFORM_PERCUSSION_INSTRUMENTS, "Cha" },
+                { PERFORM_STRING_INSTRUMENTS, "Cha" },
+                { PERFORM_WIND_INSTRUMENTS, "Cha" },
+                { PERFORM_SING, "Cha" },
+                { PROFESSION, "Wis" },
+                { PSICRAFT, "Int" },
+                { RIDE, "Dex" },
+                { SEARCH, "Int" },
+                { SENSE_MOTIVE, "Wis" },
+                { SLEIGHT_OF_HAND, "Dex" },
+                { SPELLCRAFT, "Int" },
+                { SPOT, "Wis" },
+                { SURVIVAL, "Wis" },
+                { SWIM, "Str" },
+                { TRUESPEAK, "Int" },
+                { TUMBLE, "Dex" },
+                { USE_MAGIC_DEVICE, "Cha" },
+                { USE_PSIONIC_DEVICE, "Cha" },
+                { USE_ROPE, "Dex" }
             };
 
         private readonly DataGridView grid = new DataGridView();
@@ -514,11 +515,9 @@ namespace PlayMore35.UI {
         }
 
         private static (string ShortName, string Ability) GetSkillDisplay(string skillName) {
-            if (SkillDisplayMap.TryGetValue(skillName, out var entry)) {
-                return entry;
-            }
-            string shortName = skillName.Length <= 5 ? skillName : skillName.Substring(0, 5);
-            return (shortName, "");
+            string shortName = FormUtils.ShortName(skillName);
+            string ability = SkillAbilityMap.TryGetValue(skillName, out string? ab) ? ab : "";
+            return (shortName, ability);
         }
 
         private static void ConfigureGrid(DataGridView g) {
