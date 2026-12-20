@@ -192,7 +192,7 @@ namespace PlayMore35.UI {
                 : new List<ProgressionSlotKey>();
 
             if (levelFeats.Count == 0) {
-                featCol.Controls.Add(CreateEmptySectionLabel($"No feat slots at Level {levelNumber}."));
+                featCol.Controls.Add(CreateEmptySectionLabel($"No feats at Level {levelNumber}."));
             } else {
                 foreach (var slotKey in levelFeats) {
                     string? chosenFeat = session.GetFeat(slotKey);
@@ -232,16 +232,15 @@ namespace PlayMore35.UI {
             twoColGrid.Controls.Add(cfCol, 0, 0);
             twoColGrid.Controls.Add(featCol, 1, 0);
 
-            // Row 1: Other Progression Choices (Subsystems)
-            var subCol = CreateVerticalSectionPanel();
-            subCol.Controls.Add(CreateSectionHeader("OTHER PROGRESSION CHOICES (SUBSYSTEMS)"));
-
+            // Row 1: Tailored subsystem progression sections (omitted when none exist at this level)
             var subsystemGroups = session.GetProgressionSlots(levelIndex);
-            if (subsystemGroups.Count == 0) {
-                subCol.Controls.Add(CreateEmptySectionLabel($"No subsystem choices at Level {levelNumber}."));
-            } else {
-                var cardsFlow = CreateCardsRow();
+            var subCol = CreateVerticalSectionPanel();
+            if (subsystemGroups.Count > 0) {
                 foreach (var group in subsystemGroups) {
+                    subCol.Controls.Add(CreateSectionHeader(group.Label.ToUpperInvariant()));
+                    var cardsFlow = CreateCardsRow();
+                    cardsFlow.Margin = new Padding(0, 0, 0, 12);
+
                     for (int i = 0; i < group.SlotCount; i++) {
                         string currentVal = i < group.SelectedElements.Count ? group.SelectedElements[i] : "";
                         IReadOnlyList<ValidationWarning> warnings = Array.Empty<ValidationWarning>();
@@ -302,12 +301,15 @@ namespace PlayMore35.UI {
                         _subsystemSlotCards.Add(swapCard);
                         cardsFlow.Controls.Add(swapCard);
                     }
+
+                    subCol.Controls.Add(cardsFlow);
                 }
-                subCol.Controls.Add(cardsFlow);
             }
 
             rootStack.Controls.Add(twoColGrid, 0, 0);
-            rootStack.Controls.Add(subCol, 0, 1);
+            if (subsystemGroups.Count > 0) {
+                rootStack.Controls.Add(subCol, 0, 1);
+            }
 
             _scrollHost.Controls.Add(rootStack);
 

@@ -56,17 +56,18 @@ namespace PlayMore35.UI {
                 Dock = DockStyle.Fill,
                 AutoSize = true,
                 AutoSizeMode = AutoSizeMode.GrowAndShrink,
-                ColumnCount = 5,
+                ColumnCount = 6,
                 RowCount = 2,
                 Margin = new Padding(0, 0, 14, 0),
                 Padding = new Padding(0),
                 BackColor = Color.Transparent
             };
-            identityPanel.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 32f)); // Name
-            identityPanel.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 24f)); // Race
-            identityPanel.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 24f)); // Alignment
-            identityPanel.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 20f)); // Gender
-            identityPanel.ColumnStyles.Add(new ColumnStyle(SizeType.AutoSize));    // Total HP
+            identityPanel.ColumnStyles.Add(new ColumnStyle(SizeType.Absolute, 175f)); // Name
+            identityPanel.ColumnStyles.Add(new ColumnStyle(SizeType.Absolute, 135f)); // Race
+            identityPanel.ColumnStyles.Add(new ColumnStyle(SizeType.Absolute, 125f)); // Alignment
+            identityPanel.ColumnStyles.Add(new ColumnStyle(SizeType.Absolute, 90f));  // Gender
+            identityPanel.ColumnStyles.Add(new ColumnStyle(SizeType.AutoSize));       // Total HP
+            identityPanel.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 100f));  // Spacer
             identityPanel.RowStyles.Add(new RowStyle(SizeType.AutoSize));
             identityPanel.RowStyles.Add(new RowStyle(SizeType.AutoSize));
 

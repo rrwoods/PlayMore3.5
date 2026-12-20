@@ -29,6 +29,7 @@ namespace PlayMore35.UI {
         private readonly Dictionary<(string Key, string Value), Button> _facetButtons = new Dictionary<(string, string), Button>();
 
         private CharacterTabCoordinator? _coordinator;
+        private Control? _subscribedParent;
         private int _lastLevelIndex = -1;
         private RightPaneMode _lastRightPaneMode = RightPaneMode.Details;
         private PickerSpec? _currentSpec;
@@ -243,6 +244,7 @@ namespace PlayMore35.UI {
                 _isUpdatingControls = false;
             }
 
+            UpdateDrawerHeight();
             Visible = true;
             BringToFront();
             ApplyFilters();
@@ -291,9 +293,49 @@ namespace PlayMore35.UI {
             e.Graphics.DrawLine(pen, 0, 1, Width, 1);
         }
 
+        protected override void OnParentChanged(EventArgs e) {
+            base.OnParentChanged(e);
+            if (_subscribedParent != null) {
+                _subscribedParent.Resize -= OnParentResize;
+            }
+            _subscribedParent = Parent;
+            if (_subscribedParent != null) {
+                _subscribedParent.Resize += OnParentResize;
+                if (Visible) {
+                    UpdateDrawerHeight();
+                }
+            }
+        }
+
+        private void OnParentResize(object? sender, EventArgs e) {
+            if (Visible) {
+                UpdateDrawerHeight();
+            }
+        }
+
+        private void UpdateDrawerHeight() {
+            if (Parent == null) {
+                return;
+            }
+            Control? root = Parent;
+            while (root != null && !(root is CharacterTabControl)) {
+                root = root.Parent;
+            }
+            int referenceHeight = (root ?? Parent).ClientSize.Height;
+            int targetHeight = referenceHeight / 2;
+            int maxAllowed = Math.Max(260, Parent.ClientSize.Height - 150);
+            Height = Math.Max(260, Math.Min(targetHeight, maxAllowed));
+        }
+
         protected override void Dispose(bool disposing) {
-            if (disposing && _coordinator != null) {
-                _coordinator.RefreshRequested -= OnCoordinatorRefreshRequested;
+            if (disposing) {
+                if (_subscribedParent != null) {
+                    _subscribedParent.Resize -= OnParentResize;
+                    _subscribedParent = null;
+                }
+                if (_coordinator != null) {
+                    _coordinator.RefreshRequested -= OnCoordinatorRefreshRequested;
+                }
             }
             base.Dispose(disposing);
         }

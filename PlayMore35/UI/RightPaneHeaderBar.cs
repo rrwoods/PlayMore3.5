@@ -196,8 +196,8 @@ namespace PlayMore35.UI {
                     txtHp.Text = row.RolledHp > 0 ? row.RolledHp.ToString() : "";
                     int conMod = _coordinator.ConModifier;
                     string conStr = conMod >= 0 ? $"+ {conMod}" : $"- {-conMod}";
-                    string totalStr = row.RolledHp > 0 ? (row.RolledHp + conMod).ToString() : "—";
-                    lblHitDie.Text = $"{conStr} CON = {totalStr}";
+                    string totalPart = row.RolledHp > 0 ? $"{row.RolledHp + conMod} total" : "—";
+                    lblHitDie.Text = $"{conStr} CON ({totalPart})";
 
                     bool showAbility = row.IsAbilityIncrementEligible;
                     lblAbilityIncrement.Visible = showAbility;

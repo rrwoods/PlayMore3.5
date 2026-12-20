@@ -460,7 +460,9 @@ namespace PlayMore35.UI {
                 int textWidth = Math.Max(60, e.CellBounds.Right - rightUsedWidth - textLeft - 4);
                 bool hasClass = !string.IsNullOrWhiteSpace(level.ClassName);
                 string classPart = hasClass ? $"{level.ClassName} {level.ClassLevel}" : "Choose class…";
-                string hpPart = level.RolledHp > 0 ? $" · HP {level.RolledHp}" : " · HP unrolled";
+                int conMod = _coordinator.ConModifier;
+                string conPart = conMod >= 0 ? $"+{conMod}" : conMod.ToString();
+                string hpPart = level.RolledHp > 0 ? $" · HP {level.RolledHp}{conPart}" : " · HP unrolled";
 
                 var clsFont = AppFonts.Scala(9.25f, hasClass ? FontStyle.Bold : FontStyle.Italic);
                 var hpFont = AppFonts.Scala(8.75f, FontStyle.Regular);

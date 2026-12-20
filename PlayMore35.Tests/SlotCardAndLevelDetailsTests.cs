@@ -266,5 +266,58 @@ namespace PlayMore35.Tests {
                 .ToList();
             Assert.IsFalse(labels.Any(c => c.Text.Contains("No new class features")));
         }
+
+        [TestMethod]
+        public void LevelDetailsControl_TailorsSubsystemHeadings_OmitsWhenEmpty_AndUsesNoFeatsText() {
+            var character = new Character();
+            character.classLevels.Clear();
+            character.classLevels.Add("Fighter"); // Lv 1
+            character.classLevels.Add("Warblade"); // Lv 2 (Warblade 1: no feat slots at Lv 2, has maneuvers/stances)
+            character.classLevels.Add("Fighter"); // Lv 3 (Fighter 2: has Fighter bonus feat + Lv 3 feat, no subsystems)
+            character.assignedAbilityScores[Constants.CON] = 14; // +2 CON
+            var session = new CharacterSession(character, catalog);
+            session.SetRolledHp(1, 8);
+
+            using var host = new Form { Size = new Size(1100, 900) };
+            using var tabControl = new CharacterTabControl();
+            host.Controls.Add(tabControl);
+            host.Show();
+
+            tabControl.BindSession(session);
+
+            // Level 2 (Warblade 1): no feat slots, has tailored subsystem headings
+            tabControl.Coordinator.SelectLevel(1);
+            var rightHeader = tabControl.RightPaneHeaderBar;
+            var lblHitDie = (Label)rightHeader.Controls.Find("lblLevelHitDie", true).Single();
+            Assert.AreEqual("+ 2 CON (10 total)", lblHitDie.Text);
+
+            var lv2Labels = CollectLabels(tabControl.LevelDetailsControl);
+            Assert.IsTrue(lv2Labels.Any(l => l.Text == "No feats at Level 2."));
+            Assert.IsFalse(lv2Labels.Any(l => l.Text.Contains("OTHER PROGRESSION CHOICES")));
+            Assert.IsTrue(lv2Labels.Any(l => l.Text == "MANEUVERS KNOWN"));
+
+            // Level 3 (Fighter 2): no subsystem headings at all
+            tabControl.Coordinator.SelectLevel(2);
+            var lv3Labels = CollectLabels(tabControl.LevelDetailsControl);
+            Assert.IsFalse(lv3Labels.Any(l => l.Text.Contains("OTHER PROGRESSION CHOICES")));
+            Assert.IsFalse(lv3Labels.Any(l => l.Text.Contains("No subsystem choices")));
+
+            // Open picker drawer -> should expand to ~50% of CharacterTabControl height
+            tabControl.Coordinator.SelectLevel(0);
+            tabControl.LevelDetailsControl.FeatSlotCards[0].TriggerClick();
+            Assert.IsTrue(tabControl.PickerDrawerControl.Visible);
+            Assert.IsTrue(tabControl.PickerDrawerControl.Height >= 350, $"Expected taller drawer, got {tabControl.PickerDrawerControl.Height}");
+        }
+
+        private static List<Label> CollectLabels(Control root) {
+            var result = new List<Label>();
+            foreach (Control c in root.Controls) {
+                if (c is Label lbl) {
+                    result.Add(lbl);
+                }
+                result.AddRange(CollectLabels(c));
+            }
+            return result;
+        }
     }
 }
