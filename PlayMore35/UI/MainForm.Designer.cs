@@ -25,77 +25,14 @@ namespace PlayMore35 {
         /// </summary>
         private void InitializeComponent() {
             this.menuStrip1 = new System.Windows.Forms.MenuStrip();
+            this.fileToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            this.loadCharacterToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            this.saveCharacterToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.optionsToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.configureAttackRoutinesToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.tabMain = new System.Windows.Forms.TabControl();
             this.pagCharacter = new System.Windows.Forms.TabPage();
-            this.lblClassesHeader = new System.Windows.Forms.Label();
-            this.btnLevelDetails = new System.Windows.Forms.Button();
-            this.lblTotalXp = new System.Windows.Forms.Label();
-            this.lblTotalXpHeader = new System.Windows.Forms.Label();
-            this.btnAddSession = new System.Windows.Forms.Button();
-            this.ledgerXp = new PlayMore35.UI.TabularLedgerPanel();
-            this.dtpSessionDate = new PlayMore35.UI.DateOverridePicker();
-            this.txtSessionDesc = new System.Windows.Forms.TextBox();
-            this.txtSessionXp = new System.Windows.Forms.TextBox();
-            this.cboAbilityIncrement = new System.Windows.Forms.ComboBox();
-            this.btnAddLevel = new System.Windows.Forms.Button();
-            this.lblFeatsHeader = new System.Windows.Forms.Label();
-            this.cboFeat = new System.Windows.Forms.ComboBox();
-            this.lblSkills = new System.Windows.Forms.Label();
-            this.cboAddSkill = new System.Windows.Forms.ComboBox();
-            this.lblTotalHp = new System.Windows.Forms.Label();
-            this.lblTotalRanks = new System.Windows.Forms.Label();
-            this.lblPoints = new System.Windows.Forms.Label();
-            this.lblSkill2 = new System.Windows.Forms.Label();
-            this.lblSkill1 = new System.Windows.Forms.Label();
-            this.lblRolledHp = new System.Windows.Forms.Label();
-            this.txtRanksClass = new System.Windows.Forms.TextBox();
-            this.txtRanksCrossClass = new System.Windows.Forms.TextBox();
-            this.txtRolledHp = new System.Windows.Forms.TextBox();
-            this.cboClass = new System.Windows.Forms.ComboBox();
-            this.btnLoadCharacter = new System.Windows.Forms.Button();
-            this.lblBonusLang = new System.Windows.Forms.Label();
-            this.label7 = new System.Windows.Forms.Label();
-            this.cboBonusLanguage = new System.Windows.Forms.ComboBox();
-            this.label15 = new System.Windows.Forms.Label();
-            this.txtAutomaticLanguages = new System.Windows.Forms.TextBox();
-            this.btnSaveCharacter = new System.Windows.Forms.Button();
-            this.label14 = new System.Windows.Forms.Label();
-            this.label13 = new System.Windows.Forms.Label();
-            this.label12 = new System.Windows.Forms.Label();
-            this.label11 = new System.Windows.Forms.Label();
-            this.label10 = new System.Windows.Forms.Label();
-            this.label9 = new System.Windows.Forms.Label();
-            this.txtFinalCha = new System.Windows.Forms.TextBox();
-            this.txtFinalWis = new System.Windows.Forms.TextBox();
-            this.txtFinalInt = new System.Windows.Forms.TextBox();
-            this.txtFinalCon = new System.Windows.Forms.TextBox();
-            this.txtFinalDex = new System.Windows.Forms.TextBox();
-            this.txtFinalStr = new System.Windows.Forms.TextBox();
-            this.txtRacialCha = new System.Windows.Forms.TextBox();
-            this.txtRacialWis = new System.Windows.Forms.TextBox();
-            this.txtRacialInt = new System.Windows.Forms.TextBox();
-            this.txtRacialCon = new System.Windows.Forms.TextBox();
-            this.txtRacialDex = new System.Windows.Forms.TextBox();
-            this.txtRacialStr = new System.Windows.Forms.TextBox();
-            this.txtAssignedCha = new System.Windows.Forms.TextBox();
-            this.txtAssignedWis = new System.Windows.Forms.TextBox();
-            this.txtAssignedInt = new System.Windows.Forms.TextBox();
-            this.txtAssignedCon = new System.Windows.Forms.TextBox();
-            this.txtAssignedDex = new System.Windows.Forms.TextBox();
-            this.label8 = new System.Windows.Forms.Label();
-            this.label6 = new System.Windows.Forms.Label();
-            this.label5 = new System.Windows.Forms.Label();
-            this.txtAssignedStr = new System.Windows.Forms.TextBox();
-            this.label4 = new System.Windows.Forms.Label();
-            this.cboRace = new System.Windows.Forms.ComboBox();
-            this.label3 = new System.Windows.Forms.Label();
-            this.label2 = new System.Windows.Forms.Label();
-            this.txtGender = new System.Windows.Forms.TextBox();
-            this.txtAlignment = new System.Windows.Forms.TextBox();
-            this.txtName = new System.Windows.Forms.TextBox();
-            this.label1 = new System.Windows.Forms.Label();
+            this.characterTabControl = new PlayMore35.UI.CharacterTabControl();
             this.pagInventory = new System.Windows.Forms.TabPage();
             this.ledgerGold = new PlayMore35.UI.TabularLedgerPanel();
             this.dtpTransactionDate = new PlayMore35.UI.DateOverridePicker();
@@ -214,73 +151,7 @@ namespace PlayMore35 {
             // 
             // pagCharacter
             // 
-            this.pagCharacter.Controls.Add(this.lblClassesHeader);
-            this.pagCharacter.Controls.Add(this.btnLevelDetails);
-            this.pagCharacter.Controls.Add(this.lblTotalXp);
-            this.pagCharacter.Controls.Add(this.lblTotalXpHeader);
-            this.pagCharacter.Controls.Add(this.ledgerXp);
-            this.pagCharacter.Controls.Add(this.dtpSessionDate);
-            this.pagCharacter.Controls.Add(this.btnAddSession);
-            this.pagCharacter.Controls.Add(this.txtSessionDesc);
-            this.pagCharacter.Controls.Add(this.txtSessionXp);
-            this.pagCharacter.Controls.Add(this.cboAbilityIncrement);
-            this.pagCharacter.Controls.Add(this.btnAddLevel);
-            this.pagCharacter.Controls.Add(this.lblFeatsHeader);
-            this.pagCharacter.Controls.Add(this.cboFeat);
-            this.pagCharacter.Controls.Add(this.lblSkills);
-            this.pagCharacter.Controls.Add(this.cboAddSkill);
-            this.pagCharacter.Controls.Add(this.lblTotalHp);
-            this.pagCharacter.Controls.Add(this.lblTotalRanks);
-            this.pagCharacter.Controls.Add(this.lblPoints);
-            this.pagCharacter.Controls.Add(this.lblSkill2);
-            this.pagCharacter.Controls.Add(this.lblSkill1);
-            this.pagCharacter.Controls.Add(this.lblRolledHp);
-            this.pagCharacter.Controls.Add(this.txtRanksClass);
-            this.pagCharacter.Controls.Add(this.txtRanksCrossClass);
-            this.pagCharacter.Controls.Add(this.txtRolledHp);
-            this.pagCharacter.Controls.Add(this.cboClass);
-            this.pagCharacter.Controls.Add(this.btnLoadCharacter);
-            this.pagCharacter.Controls.Add(this.lblBonusLang);
-            this.pagCharacter.Controls.Add(this.label7);
-            this.pagCharacter.Controls.Add(this.cboBonusLanguage);
-            this.pagCharacter.Controls.Add(this.label15);
-            this.pagCharacter.Controls.Add(this.txtAutomaticLanguages);
-            this.pagCharacter.Controls.Add(this.btnSaveCharacter);
-            this.pagCharacter.Controls.Add(this.label14);
-            this.pagCharacter.Controls.Add(this.label13);
-            this.pagCharacter.Controls.Add(this.label12);
-            this.pagCharacter.Controls.Add(this.label11);
-            this.pagCharacter.Controls.Add(this.label10);
-            this.pagCharacter.Controls.Add(this.label9);
-            this.pagCharacter.Controls.Add(this.txtFinalCha);
-            this.pagCharacter.Controls.Add(this.txtFinalWis);
-            this.pagCharacter.Controls.Add(this.txtFinalInt);
-            this.pagCharacter.Controls.Add(this.txtFinalCon);
-            this.pagCharacter.Controls.Add(this.txtFinalDex);
-            this.pagCharacter.Controls.Add(this.txtFinalStr);
-            this.pagCharacter.Controls.Add(this.txtRacialCha);
-            this.pagCharacter.Controls.Add(this.txtRacialWis);
-            this.pagCharacter.Controls.Add(this.txtRacialInt);
-            this.pagCharacter.Controls.Add(this.txtRacialCon);
-            this.pagCharacter.Controls.Add(this.txtRacialDex);
-            this.pagCharacter.Controls.Add(this.txtRacialStr);
-            this.pagCharacter.Controls.Add(this.txtAssignedCha);
-            this.pagCharacter.Controls.Add(this.txtAssignedWis);
-            this.pagCharacter.Controls.Add(this.txtAssignedInt);
-            this.pagCharacter.Controls.Add(this.txtAssignedCon);
-            this.pagCharacter.Controls.Add(this.txtAssignedDex);
-            this.pagCharacter.Controls.Add(this.label8);
-            this.pagCharacter.Controls.Add(this.label6);
-            this.pagCharacter.Controls.Add(this.label5);
-            this.pagCharacter.Controls.Add(this.txtAssignedStr);
-            this.pagCharacter.Controls.Add(this.label4);
-            this.pagCharacter.Controls.Add(this.cboRace);
-            this.pagCharacter.Controls.Add(this.label3);
-            this.pagCharacter.Controls.Add(this.label2);
-            this.pagCharacter.Controls.Add(this.txtGender);
-            this.pagCharacter.Controls.Add(this.txtAlignment);
-            this.pagCharacter.Controls.Add(this.txtName);
-            this.pagCharacter.Controls.Add(this.label1);
+            this.pagCharacter.Controls.Add(this.characterTabControl);
             this.pagCharacter.Location = new System.Drawing.Point(4, 26);
             this.pagCharacter.Name = "pagCharacter";
             this.pagCharacter.Size = new System.Drawing.Size(1281, 623);
@@ -289,652 +160,13 @@ namespace PlayMore35 {
             this.pagCharacter.UseVisualStyleBackColor = true;
             this.pagCharacter.Enter += new System.EventHandler(this.CharacterTab_Enter);
             // 
-            // lblClassesHeader
-            // 
-            this.lblClassesHeader.AutoSize = true;
-            this.lblClassesHeader.Location = new System.Drawing.Point(367, 94);
-            this.lblClassesHeader.Name = "lblClassesHeader";
-            this.lblClassesHeader.Size = new System.Drawing.Size(47, 22);
-            this.lblClassesHeader.TabIndex = 109;
-            this.lblClassesHeader.Text = "Classes";
-            this.lblClassesHeader.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            this.lblClassesHeader.UseCompatibleTextRendering = true;
-            // 
-            // btnLevelDetails
-            // 
-            this.btnLevelDetails.Location = new System.Drawing.Point(605, 121);
-            this.btnLevelDetails.Name = "btnLevelDetails";
-            this.btnLevelDetails.Size = new System.Drawing.Size(25, 25);
-            this.btnLevelDetails.TabIndex = 108;
-            this.btnLevelDetails.Text = "...";
-            this.btnLevelDetails.TextAlign = System.Drawing.ContentAlignment.TopCenter;
-            this.btnLevelDetails.UseVisualStyleBackColor = true;
-            this.btnLevelDetails.Visible = false;
-            // 
-            // ledgerXp
-            // 
-            this.ledgerXp.Anchor = System.Windows.Forms.AnchorStyles.Right;
-            this.ledgerXp.AmountColumnHeader = "XP";
-            this.ledgerXp.Location = new System.Drawing.Point(625, 152);
-            this.ledgerXp.Name = "ledgerXp";
-            this.ledgerXp.Size = new System.Drawing.Size(650, 403);
-            this.ledgerXp.TabIndex = 107;
-            // 
-            // dtpSessionDate
-            // 
-            this.dtpSessionDate.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Right)));
-            this.dtpSessionDate.Location = new System.Drawing.Point(745, 565);
-            this.dtpSessionDate.Name = "dtpSessionDate";
-            this.dtpSessionDate.Size = new System.Drawing.Size(110, 17);
-            this.dtpSessionDate.TabIndex = 97;
-            // 
-            // lblTotalXp
-            // 
-            this.lblTotalXp.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Right)));
-            this.lblTotalXp.Location = new System.Drawing.Point(1166, 589);
-            this.lblTotalXp.Name = "lblTotalXp";
-            this.lblTotalXp.Size = new System.Drawing.Size(78, 25);
-            this.lblTotalXp.TabIndex = 102;
-            this.lblTotalXp.Text = "0";
-            this.lblTotalXp.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
-            // 
-            // lblTotalXpHeader
-            // 
-            this.lblTotalXpHeader.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Right)));
-            this.lblTotalXpHeader.AutoSize = true;
-            this.lblTotalXpHeader.Location = new System.Drawing.Point(1065, 593);
-            this.lblTotalXpHeader.Name = "lblTotalXpHeader";
-            this.lblTotalXpHeader.Size = new System.Drawing.Size(103, 17);
-            this.lblTotalXpHeader.TabIndex = 101;
-            this.lblTotalXpHeader.Text = "Total experience";
-            // 
-            // btnAddSession
-            // 
-            this.btnAddSession.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Right)));
-            this.btnAddSession.Location = new System.Drawing.Point(1250, 561);
-            this.btnAddSession.Name = "btnAddSession";
-            this.btnAddSession.Size = new System.Drawing.Size(25, 25);
-            this.btnAddSession.TabIndex = 100;
-            this.btnAddSession.Text = "+";
-            this.btnAddSession.UseVisualStyleBackColor = true;
-            this.btnAddSession.Click += new System.EventHandler(this.AddSession_Click);
-            // 
-            // txtSessionDesc
-            // 
-            this.txtSessionDesc.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Right)));
-            this.txtSessionDesc.Location = new System.Drawing.Point(860, 561);
-            this.txtSessionDesc.Name = "txtSessionDesc";
-            this.txtSessionDesc.Size = new System.Drawing.Size(300, 25);
-            this.txtSessionDesc.TabIndex = 98;
-            this.txtSessionDesc.Text = "kill the kobold!";
-            this.txtSessionDesc.TextAlign = System.Windows.Forms.HorizontalAlignment.Right;
-            // 
-            // txtSessionXp
-            // 
-            this.txtSessionXp.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Right)));
-            this.txtSessionXp.Location = new System.Drawing.Point(1166, 561);
-            this.txtSessionXp.Name = "txtSessionXp";
-            this.txtSessionXp.Size = new System.Drawing.Size(78, 25);
-            this.txtSessionXp.TabIndex = 99;
-            this.txtSessionXp.Text = "75";
-            this.txtSessionXp.TextAlign = System.Windows.Forms.HorizontalAlignment.Center;
-            this.txtSessionXp.KeyDown += new System.Windows.Forms.KeyEventHandler(this.SessionXp_KeyDown);
-            // 
-            // cboAbilityIncrement
-            // 
-            this.cboAbilityIncrement.FormattingEnabled = true;
-            this.cboAbilityIncrement.Location = new System.Drawing.Point(309, 121);
-            this.cboAbilityIncrement.Name = "cboAbilityIncrement";
-            this.cboAbilityIncrement.Size = new System.Drawing.Size(52, 25);
-            this.cboAbilityIncrement.TabIndex = 97;
-            this.cboAbilityIncrement.Text = "CON";
-            this.cboAbilityIncrement.Visible = false;
-            // 
-            // btnAddLevel
-            // 
-            this.btnAddLevel.Location = new System.Drawing.Point(461, 152);
-            this.btnAddLevel.Name = "btnAddLevel";
-            this.btnAddLevel.Size = new System.Drawing.Size(138, 25);
-            this.btnAddLevel.TabIndex = 96;
-            this.btnAddLevel.Text = "19,000 XP to level 20";
-            this.btnAddLevel.UseVisualStyleBackColor = true;
-            this.btnAddLevel.Click += new System.EventHandler(this.AddLevel_Click);
-            // 
-            // lblFeatsHeader
-            // 
-            this.lblFeatsHeader.AutoSize = true;
-            this.lblFeatsHeader.Location = new System.Drawing.Point(636, 94);
-            this.lblFeatsHeader.Name = "lblFeatsHeader";
-            this.lblFeatsHeader.Size = new System.Drawing.Size(35, 22);
-            this.lblFeatsHeader.TabIndex = 95;
-            this.lblFeatsHeader.Text = "Feats";
-            this.lblFeatsHeader.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            this.lblFeatsHeader.UseCompatibleTextRendering = true;
-            // 
-            // cboFeat
-            // 
-            this.cboFeat.FormattingEnabled = true;
-            this.cboFeat.Location = new System.Drawing.Point(636, 121);
-            this.cboFeat.Name = "cboFeat";
-            this.cboFeat.Size = new System.Drawing.Size(186, 25);
-            this.cboFeat.TabIndex = 94;
-            this.cboFeat.Visible = false;
-            // 
-            // lblSkills
-            // 
-            this.lblSkills.AutoSize = true;
-            this.lblSkills.Location = new System.Drawing.Point(890, 44);
-            this.lblSkills.Name = "lblSkills";
-            this.lblSkills.Size = new System.Drawing.Size(34, 22);
-            this.lblSkills.TabIndex = 93;
-            this.lblSkills.Text = "Skills";
-            this.lblSkills.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            this.lblSkills.UseCompatibleTextRendering = true;
-            // 
-            // cboAddSkill
-            // 
-            this.cboAddSkill.FormattingEnabled = true;
-            this.cboAddSkill.Location = new System.Drawing.Point(890, 69);
-            this.cboAddSkill.Name = "cboAddSkill";
-            this.cboAddSkill.Size = new System.Drawing.Size(201, 25);
-            this.cboAddSkill.TabIndex = 92;
-            this.cboAddSkill.Text = "Add Skill";
-            this.cboAddSkill.SelectedIndexChanged += new System.EventHandler(this.AddSkill_SelectedValueChanged);
-            // 
-            // lblTotalHp
-            // 
-            this.lblTotalHp.Location = new System.Drawing.Point(840, 93);
-            this.lblTotalHp.Name = "lblTotalHp";
-            this.lblTotalHp.Size = new System.Drawing.Size(32, 25);
-            this.lblTotalHp.TabIndex = 91;
-            this.lblTotalHp.Text = "123";
-            this.lblTotalHp.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
-            // 
-            // lblTotalRanks
-            // 
-            this.lblTotalRanks.Location = new System.Drawing.Point(889, 93);
-            this.lblTotalRanks.Name = "lblTotalRanks";
-            this.lblTotalRanks.Size = new System.Drawing.Size(41, 25);
-            this.lblTotalRanks.TabIndex = 89;
-            this.lblTotalRanks.Text = "4";
-            this.lblTotalRanks.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
-            this.lblTotalRanks.Visible = false;
-            // 
-            // lblPoints
-            // 
-            this.lblPoints.Location = new System.Drawing.Point(982, 120);
-            this.lblPoints.Name = "lblPoints";
-            this.lblPoints.Size = new System.Drawing.Size(159, 25);
-            this.lblPoints.TabIndex = 88;
-            this.lblPoints.Text = "8 skill points remaining";
-            this.lblPoints.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
-            this.lblPoints.UseCompatibleTextRendering = true;
-            this.lblPoints.Visible = false;
-            // 
-            // lblSkill2
-            // 
-            this.lblSkill2.Location = new System.Drawing.Point(953, 72);
-            this.lblSkill2.Name = "lblSkill2";
-            this.lblSkill2.Size = new System.Drawing.Size(40, 21);
-            this.lblSkill2.TabIndex = 87;
-            this.lblSkill2.Text = "Skill";
-            this.lblSkill2.TextAlign = System.Drawing.ContentAlignment.TopCenter;
-            this.lblSkill2.Visible = false;
-            // 
-            // lblSkill1
-            // 
-            this.lblSkill1.Location = new System.Drawing.Point(907, 72);
-            this.lblSkill1.Name = "lblSkill1";
-            this.lblSkill1.Size = new System.Drawing.Size(40, 21);
-            this.lblSkill1.TabIndex = 86;
-            this.lblSkill1.Text = "Skill";
-            this.lblSkill1.TextAlign = System.Drawing.ContentAlignment.TopCenter;
-            this.lblSkill1.Visible = false;
-            // 
-            // lblRolledHp
-            // 
-            this.lblRolledHp.Location = new System.Drawing.Point(840, 72);
-            this.lblRolledHp.Name = "lblRolledHp";
-            this.lblRolledHp.Size = new System.Drawing.Size(32, 21);
-            this.lblRolledHp.TabIndex = 85;
-            this.lblRolledHp.Text = "HP";
-            this.lblRolledHp.TextAlign = System.Drawing.ContentAlignment.TopCenter;
-            // 
-            // txtRanksClass
-            // 
-            this.txtRanksClass.BackColor = System.Drawing.Color.PaleTurquoise;
-            this.txtRanksClass.Location = new System.Drawing.Point(936, 121);
-            this.txtRanksClass.Name = "txtRanksClass";
-            this.txtRanksClass.Size = new System.Drawing.Size(40, 25);
-            this.txtRanksClass.TabIndex = 84;
-            this.txtRanksClass.Text = "4";
-            this.txtRanksClass.TextAlign = System.Windows.Forms.HorizontalAlignment.Center;
-            this.txtRanksClass.Visible = false;
-            // 
-            // txtRanksCrossClass
-            // 
-            this.txtRanksCrossClass.BackColor = System.Drawing.Color.Pink;
-            this.txtRanksCrossClass.Location = new System.Drawing.Point(890, 121);
-            this.txtRanksCrossClass.Name = "txtRanksCrossClass";
-            this.txtRanksCrossClass.Size = new System.Drawing.Size(40, 25);
-            this.txtRanksCrossClass.TabIndex = 83;
-            this.txtRanksCrossClass.Text = "4";
-            this.txtRanksCrossClass.TextAlign = System.Windows.Forms.HorizontalAlignment.Center;
-            this.txtRanksCrossClass.Visible = false;
-            // 
-            // txtRolledHp
-            // 
-            this.txtRolledHp.Location = new System.Drawing.Point(840, 121);
-            this.txtRolledHp.Name = "txtRolledHp";
-            this.txtRolledHp.Size = new System.Drawing.Size(32, 25);
-            this.txtRolledHp.TabIndex = 82;
-            this.txtRolledHp.Text = "12";
-            this.txtRolledHp.TextAlign = System.Windows.Forms.HorizontalAlignment.Center;
-            this.txtRolledHp.Visible = false;
-            // 
-            // cboClass
-            // 
-            this.cboClass.FormattingEnabled = true;
-            this.cboClass.Location = new System.Drawing.Point(367, 121);
-            this.cboClass.Name = "cboClass";
-            this.cboClass.Size = new System.Drawing.Size(232, 25);
-            this.cboClass.TabIndex = 81;
-            this.cboClass.Tag = "";
-            this.cboClass.Visible = false;
-            // 
-            // btnLoadCharacter
-            // 
-            this.btnLoadCharacter.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Left)));
-            this.btnLoadCharacter.Location = new System.Drawing.Point(3, 537);
-            this.btnLoadCharacter.Name = "btnLoadCharacter";
-            this.btnLoadCharacter.Size = new System.Drawing.Size(75, 36);
-            this.btnLoadCharacter.TabIndex = 59;
-            this.btnLoadCharacter.Text = "Load";
-            this.btnLoadCharacter.UseVisualStyleBackColor = true;
-            this.btnLoadCharacter.Click += new System.EventHandler(this.LoadCharacter_Click);
-            // 
-            // lblBonusLang
-            // 
-            this.lblBonusLang.Location = new System.Drawing.Point(8, 368);
-            this.lblBonusLang.Name = "lblBonusLang";
-            this.lblBonusLang.Size = new System.Drawing.Size(87, 25);
-            this.lblBonusLang.TabIndex = 58;
-            this.lblBonusLang.Text = "Bonus";
-            this.lblBonusLang.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
-            this.lblBonusLang.Visible = false;
-            // 
-            // label7
-            // 
-            this.label7.Location = new System.Drawing.Point(8, 337);
-            this.label7.Name = "label7";
-            this.label7.Size = new System.Drawing.Size(87, 25);
-            this.label7.TabIndex = 57;
-            this.label7.Text = "Automatic";
-            this.label7.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
-            // 
-            // cboBonusLanguage
-            // 
-            this.cboBonusLanguage.FormattingEnabled = true;
-            this.cboBonusLanguage.Location = new System.Drawing.Point(101, 368);
-            this.cboBonusLanguage.Name = "cboBonusLanguage";
-            this.cboBonusLanguage.Size = new System.Drawing.Size(186, 25);
-            this.cboBonusLanguage.TabIndex = 46;
-            this.cboBonusLanguage.Visible = false;
-            // 
-            // label15
-            // 
-            this.label15.Location = new System.Drawing.Point(101, 304);
-            this.label15.Name = "label15";
-            this.label15.Size = new System.Drawing.Size(186, 30);
-            this.label15.TabIndex = 45;
-            this.label15.Text = "Languages";
-            this.label15.TextAlign = System.Drawing.ContentAlignment.BottomCenter;
-            // 
-            // txtAutomaticLanguages
-            // 
-            this.txtAutomaticLanguages.Enabled = false;
-            this.txtAutomaticLanguages.Location = new System.Drawing.Point(101, 337);
-            this.txtAutomaticLanguages.Name = "txtAutomaticLanguages";
-            this.txtAutomaticLanguages.Size = new System.Drawing.Size(186, 25);
-            this.txtAutomaticLanguages.TabIndex = 44;
-            // 
-            // btnSaveCharacter
-            // 
-            this.btnSaveCharacter.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Left)));
-            this.btnSaveCharacter.Location = new System.Drawing.Point(3, 579);
-            this.btnSaveCharacter.Name = "btnSaveCharacter";
-            this.btnSaveCharacter.Size = new System.Drawing.Size(75, 36);
-            this.btnSaveCharacter.TabIndex = 43;
-            this.btnSaveCharacter.Text = "Save";
-            this.btnSaveCharacter.UseVisualStyleBackColor = true;
-            this.btnSaveCharacter.Click += new System.EventHandler(this.SaveCharacter_Click);
-            // 
-            // label14
-            // 
-            this.label14.Location = new System.Drawing.Point(8, 276);
-            this.label14.Name = "label14";
-            this.label14.Size = new System.Drawing.Size(87, 25);
-            this.label14.TabIndex = 41;
-            this.label14.Text = "Charisma";
-            this.label14.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
-            // 
-            // label13
-            // 
-            this.label13.Location = new System.Drawing.Point(8, 245);
-            this.label13.Name = "label13";
-            this.label13.Size = new System.Drawing.Size(87, 25);
-            this.label13.TabIndex = 40;
-            this.label13.Text = "Wisdom";
-            this.label13.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
-            // 
-            // label12
-            // 
-            this.label12.Location = new System.Drawing.Point(8, 214);
-            this.label12.Name = "label12";
-            this.label12.Size = new System.Drawing.Size(87, 25);
-            this.label12.TabIndex = 39;
-            this.label12.Text = "Intelligence";
-            this.label12.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
-            // 
-            // label11
-            // 
-            this.label11.Location = new System.Drawing.Point(8, 183);
-            this.label11.Name = "label11";
-            this.label11.Size = new System.Drawing.Size(87, 25);
-            this.label11.TabIndex = 38;
-            this.label11.Text = "Constitution";
-            this.label11.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
-            // 
-            // label10
-            // 
-            this.label10.Location = new System.Drawing.Point(8, 152);
-            this.label10.Name = "label10";
-            this.label10.Size = new System.Drawing.Size(87, 25);
-            this.label10.TabIndex = 37;
-            this.label10.Text = "Dexterity";
-            this.label10.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
-            // 
-            // label9
-            // 
-            this.label9.Location = new System.Drawing.Point(8, 121);
-            this.label9.Name = "label9";
-            this.label9.Size = new System.Drawing.Size(87, 25);
-            this.label9.TabIndex = 36;
-            this.label9.Text = "Strength";
-            this.label9.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
-            // 
-            // txtFinalCha
-            // 
-            this.txtFinalCha.Enabled = false;
-            this.txtFinalCha.Location = new System.Drawing.Point(229, 276);
-            this.txtFinalCha.Name = "txtFinalCha";
-            this.txtFinalCha.Size = new System.Drawing.Size(58, 25);
-            this.txtFinalCha.TabIndex = 35;
-            this.txtFinalCha.TextAlign = System.Windows.Forms.HorizontalAlignment.Center;
-            // 
-            // txtFinalWis
-            // 
-            this.txtFinalWis.Enabled = false;
-            this.txtFinalWis.Location = new System.Drawing.Point(229, 245);
-            this.txtFinalWis.Name = "txtFinalWis";
-            this.txtFinalWis.Size = new System.Drawing.Size(58, 25);
-            this.txtFinalWis.TabIndex = 34;
-            this.txtFinalWis.TextAlign = System.Windows.Forms.HorizontalAlignment.Center;
-            // 
-            // txtFinalInt
-            // 
-            this.txtFinalInt.Enabled = false;
-            this.txtFinalInt.Location = new System.Drawing.Point(229, 214);
-            this.txtFinalInt.Name = "txtFinalInt";
-            this.txtFinalInt.Size = new System.Drawing.Size(58, 25);
-            this.txtFinalInt.TabIndex = 33;
-            this.txtFinalInt.TextAlign = System.Windows.Forms.HorizontalAlignment.Center;
-            // 
-            // txtFinalCon
-            // 
-            this.txtFinalCon.Enabled = false;
-            this.txtFinalCon.Location = new System.Drawing.Point(229, 183);
-            this.txtFinalCon.Name = "txtFinalCon";
-            this.txtFinalCon.Size = new System.Drawing.Size(58, 25);
-            this.txtFinalCon.TabIndex = 32;
-            this.txtFinalCon.TextAlign = System.Windows.Forms.HorizontalAlignment.Center;
-            // 
-            // txtFinalDex
-            // 
-            this.txtFinalDex.Enabled = false;
-            this.txtFinalDex.Location = new System.Drawing.Point(229, 152);
-            this.txtFinalDex.Name = "txtFinalDex";
-            this.txtFinalDex.Size = new System.Drawing.Size(58, 25);
-            this.txtFinalDex.TabIndex = 31;
-            this.txtFinalDex.TextAlign = System.Windows.Forms.HorizontalAlignment.Center;
-            // 
-            // txtFinalStr
-            // 
-            this.txtFinalStr.Enabled = false;
-            this.txtFinalStr.Location = new System.Drawing.Point(229, 121);
-            this.txtFinalStr.Name = "txtFinalStr";
-            this.txtFinalStr.Size = new System.Drawing.Size(58, 25);
-            this.txtFinalStr.TabIndex = 30;
-            this.txtFinalStr.TextAlign = System.Windows.Forms.HorizontalAlignment.Center;
-            // 
-            // txtRacialCha
-            // 
-            this.txtRacialCha.Enabled = false;
-            this.txtRacialCha.Location = new System.Drawing.Point(165, 276);
-            this.txtRacialCha.Name = "txtRacialCha";
-            this.txtRacialCha.Size = new System.Drawing.Size(58, 25);
-            this.txtRacialCha.TabIndex = 23;
-            this.txtRacialCha.TextAlign = System.Windows.Forms.HorizontalAlignment.Center;
-            // 
-            // txtRacialWis
-            // 
-            this.txtRacialWis.Enabled = false;
-            this.txtRacialWis.Location = new System.Drawing.Point(165, 245);
-            this.txtRacialWis.Name = "txtRacialWis";
-            this.txtRacialWis.Size = new System.Drawing.Size(58, 25);
-            this.txtRacialWis.TabIndex = 22;
-            this.txtRacialWis.TextAlign = System.Windows.Forms.HorizontalAlignment.Center;
-            // 
-            // txtRacialInt
-            // 
-            this.txtRacialInt.Enabled = false;
-            this.txtRacialInt.Location = new System.Drawing.Point(165, 214);
-            this.txtRacialInt.Name = "txtRacialInt";
-            this.txtRacialInt.Size = new System.Drawing.Size(58, 25);
-            this.txtRacialInt.TabIndex = 21;
-            this.txtRacialInt.TextAlign = System.Windows.Forms.HorizontalAlignment.Center;
-            // 
-            // txtRacialCon
-            // 
-            this.txtRacialCon.Enabled = false;
-            this.txtRacialCon.Location = new System.Drawing.Point(165, 183);
-            this.txtRacialCon.Name = "txtRacialCon";
-            this.txtRacialCon.Size = new System.Drawing.Size(58, 25);
-            this.txtRacialCon.TabIndex = 20;
-            this.txtRacialCon.TextAlign = System.Windows.Forms.HorizontalAlignment.Center;
-            // 
-            // txtRacialDex
-            // 
-            this.txtRacialDex.Enabled = false;
-            this.txtRacialDex.Location = new System.Drawing.Point(165, 152);
-            this.txtRacialDex.Name = "txtRacialDex";
-            this.txtRacialDex.Size = new System.Drawing.Size(58, 25);
-            this.txtRacialDex.TabIndex = 19;
-            this.txtRacialDex.TextAlign = System.Windows.Forms.HorizontalAlignment.Center;
-            // 
-            // txtRacialStr
-            // 
-            this.txtRacialStr.Enabled = false;
-            this.txtRacialStr.Location = new System.Drawing.Point(165, 121);
-            this.txtRacialStr.Name = "txtRacialStr";
-            this.txtRacialStr.Size = new System.Drawing.Size(58, 25);
-            this.txtRacialStr.TabIndex = 18;
-            this.txtRacialStr.TextAlign = System.Windows.Forms.HorizontalAlignment.Center;
-            // 
-            // txtAssignedCha
-            // 
-            this.txtAssignedCha.Location = new System.Drawing.Point(101, 276);
-            this.txtAssignedCha.Name = "txtAssignedCha";
-            this.txtAssignedCha.Size = new System.Drawing.Size(58, 25);
-            this.txtAssignedCha.TabIndex = 17;
-            this.txtAssignedCha.Tag = "CHA";
-            this.txtAssignedCha.TextAlign = System.Windows.Forms.HorizontalAlignment.Center;
-            this.txtAssignedCha.Enter += new System.EventHandler(this.Text_Enter);
-            this.txtAssignedCha.Leave += new System.EventHandler(this.Assigned_Leave);
-            // 
-            // txtAssignedWis
-            // 
-            this.txtAssignedWis.Location = new System.Drawing.Point(101, 245);
-            this.txtAssignedWis.Name = "txtAssignedWis";
-            this.txtAssignedWis.Size = new System.Drawing.Size(58, 25);
-            this.txtAssignedWis.TabIndex = 16;
-            this.txtAssignedWis.Tag = "WIS";
-            this.txtAssignedWis.TextAlign = System.Windows.Forms.HorizontalAlignment.Center;
-            this.txtAssignedWis.Enter += new System.EventHandler(this.Text_Enter);
-            this.txtAssignedWis.Leave += new System.EventHandler(this.Assigned_Leave);
-            // 
-            // txtAssignedInt
-            // 
-            this.txtAssignedInt.Location = new System.Drawing.Point(101, 214);
-            this.txtAssignedInt.Name = "txtAssignedInt";
-            this.txtAssignedInt.Size = new System.Drawing.Size(58, 25);
-            this.txtAssignedInt.TabIndex = 15;
-            this.txtAssignedInt.Tag = "INT";
-            this.txtAssignedInt.TextAlign = System.Windows.Forms.HorizontalAlignment.Center;
-            this.txtAssignedInt.Enter += new System.EventHandler(this.Text_Enter);
-            this.txtAssignedInt.Leave += new System.EventHandler(this.Assigned_Leave);
-            // 
-            // txtAssignedCon
-            // 
-            this.txtAssignedCon.Location = new System.Drawing.Point(101, 183);
-            this.txtAssignedCon.Name = "txtAssignedCon";
-            this.txtAssignedCon.Size = new System.Drawing.Size(58, 25);
-            this.txtAssignedCon.TabIndex = 14;
-            this.txtAssignedCon.Tag = "CON";
-            this.txtAssignedCon.TextAlign = System.Windows.Forms.HorizontalAlignment.Center;
-            this.txtAssignedCon.Enter += new System.EventHandler(this.Text_Enter);
-            this.txtAssignedCon.Leave += new System.EventHandler(this.Assigned_Leave);
-            // 
-            // txtAssignedDex
-            // 
-            this.txtAssignedDex.Location = new System.Drawing.Point(101, 152);
-            this.txtAssignedDex.Name = "txtAssignedDex";
-            this.txtAssignedDex.Size = new System.Drawing.Size(58, 25);
-            this.txtAssignedDex.TabIndex = 13;
-            this.txtAssignedDex.Tag = "DEX";
-            this.txtAssignedDex.TextAlign = System.Windows.Forms.HorizontalAlignment.Center;
-            this.txtAssignedDex.Enter += new System.EventHandler(this.Text_Enter);
-            this.txtAssignedDex.Leave += new System.EventHandler(this.Assigned_Leave);
-            // 
-            // label8
-            // 
-            this.label8.Location = new System.Drawing.Point(226, 93);
-            this.label8.Name = "label8";
-            this.label8.Size = new System.Drawing.Size(58, 25);
-            this.label8.TabIndex = 12;
-            this.label8.Text = "Total";
-            this.label8.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
-            // 
-            // label6
-            // 
-            this.label6.Location = new System.Drawing.Point(165, 93);
-            this.label6.Name = "label6";
-            this.label6.Size = new System.Drawing.Size(58, 25);
-            this.label6.TabIndex = 10;
-            this.label6.Text = "Racial";
-            this.label6.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
-            // 
-            // label5
-            // 
-            this.label5.Location = new System.Drawing.Point(101, 93);
-            this.label5.Name = "label5";
-            this.label5.Size = new System.Drawing.Size(58, 25);
-            this.label5.TabIndex = 9;
-            this.label5.Text = "Assign";
-            this.label5.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
-            // 
-            // txtAssignedStr
-            // 
-            this.txtAssignedStr.Location = new System.Drawing.Point(101, 121);
-            this.txtAssignedStr.Name = "txtAssignedStr";
-            this.txtAssignedStr.Size = new System.Drawing.Size(58, 25);
-            this.txtAssignedStr.TabIndex = 8;
-            this.txtAssignedStr.Tag = "STR";
-            this.txtAssignedStr.TextAlign = System.Windows.Forms.HorizontalAlignment.Center;
-            this.txtAssignedStr.Enter += new System.EventHandler(this.Text_Enter);
-            this.txtAssignedStr.Leave += new System.EventHandler(this.Assigned_Leave);
-            // 
-            // label4
-            // 
-            this.label4.Location = new System.Drawing.Point(8, 65);
-            this.label4.Name = "label4";
-            this.label4.Size = new System.Drawing.Size(87, 25);
-            this.label4.TabIndex = 7;
-            this.label4.Text = "Race";
-            this.label4.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
-            // 
-            // cboRace
-            // 
-            this.cboRace.FormattingEnabled = true;
-            this.cboRace.Location = new System.Drawing.Point(101, 65);
-            this.cboRace.Name = "cboRace";
-            this.cboRace.Size = new System.Drawing.Size(186, 25);
-            this.cboRace.TabIndex = 6;
-            this.cboRace.SelectedValueChanged += new System.EventHandler(this.Race_SelectedValueChanged);
-            // 
-            // label3
-            // 
-            this.label3.Location = new System.Drawing.Point(136, 34);
-            this.label3.Name = "label3";
-            this.label3.Size = new System.Drawing.Size(51, 25);
-            this.label3.TabIndex = 5;
-            this.label3.Text = "Gender";
-            this.label3.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
-            // 
-            // label2
-            // 
-            this.label2.Location = new System.Drawing.Point(8, 34);
-            this.label2.Name = "label2";
-            this.label2.Size = new System.Drawing.Size(87, 24);
-            this.label2.TabIndex = 4;
-            this.label2.Text = "Alignment";
-            this.label2.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
-            // 
-            // txtGender
-            // 
-            this.txtGender.Location = new System.Drawing.Point(193, 34);
-            this.txtGender.Name = "txtGender";
-            this.txtGender.Size = new System.Drawing.Size(94, 25);
-            this.txtGender.TabIndex = 3;
-            this.txtGender.Enter += new System.EventHandler(this.Text_Enter);
-            this.txtGender.Leave += new System.EventHandler(this.Gender_Leave);
-            // 
-            // txtAlignment
-            // 
-            this.txtAlignment.Location = new System.Drawing.Point(101, 34);
-            this.txtAlignment.Name = "txtAlignment";
-            this.txtAlignment.Size = new System.Drawing.Size(29, 25);
-            this.txtAlignment.TabIndex = 2;
-            this.txtAlignment.Enter += new System.EventHandler(this.Text_Enter);
-            this.txtAlignment.Leave += new System.EventHandler(this.Alignment_Leave);
-            // 
-            // txtName
-            // 
-            this.txtName.Location = new System.Drawing.Point(101, 3);
-            this.txtName.Name = "txtName";
-            this.txtName.Size = new System.Drawing.Size(186, 25);
-            this.txtName.TabIndex = 1;
-            this.txtName.Enter += new System.EventHandler(this.Text_Enter);
-            this.txtName.Leave += new System.EventHandler(this.Name_Leave);
-            // 
-            // label1
-            // 
-            this.label1.Location = new System.Drawing.Point(8, 3);
-            this.label1.Name = "label1";
-            this.label1.Size = new System.Drawing.Size(87, 24);
-            this.label1.TabIndex = 0;
-            this.label1.Text = "Name";
-            this.label1.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
+            // characterTabControl
+            // 
+            this.characterTabControl.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.characterTabControl.Location = new System.Drawing.Point(0, 0);
+            this.characterTabControl.Name = "characterTabControl";
+            this.characterTabControl.Size = new System.Drawing.Size(1281, 623);
+            this.characterTabControl.TabIndex = 0;
             // 
             // pagInventory
             // 
@@ -1929,12 +1161,36 @@ namespace PlayMore35 {
             // menuStrip1
             // 
             this.menuStrip1.Items.AddRange(new System.Windows.Forms.ToolStripItem[] {
+            this.fileToolStripMenuItem,
             this.optionsToolStripMenuItem});
             this.menuStrip1.Location = new System.Drawing.Point(0, 0);
             this.menuStrip1.Name = "menuStrip1";
             this.menuStrip1.Size = new System.Drawing.Size(1289, 24);
             this.menuStrip1.TabIndex = 0;
             this.menuStrip1.Text = "menuStrip1";
+            // 
+            // fileToolStripMenuItem
+            // 
+            this.fileToolStripMenuItem.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] {
+            this.loadCharacterToolStripMenuItem,
+            this.saveCharacterToolStripMenuItem});
+            this.fileToolStripMenuItem.Name = "fileToolStripMenuItem";
+            this.fileToolStripMenuItem.Size = new System.Drawing.Size(37, 20);
+            this.fileToolStripMenuItem.Text = "File";
+            // 
+            // loadCharacterToolStripMenuItem
+            // 
+            this.loadCharacterToolStripMenuItem.Name = "loadCharacterToolStripMenuItem";
+            this.loadCharacterToolStripMenuItem.Size = new System.Drawing.Size(180, 22);
+            this.loadCharacterToolStripMenuItem.Text = "Load Character...";
+            this.loadCharacterToolStripMenuItem.Click += new System.EventHandler(this.LoadCharacter_Click);
+            // 
+            // saveCharacterToolStripMenuItem
+            // 
+            this.saveCharacterToolStripMenuItem.Name = "saveCharacterToolStripMenuItem";
+            this.saveCharacterToolStripMenuItem.Size = new System.Drawing.Size(180, 22);
+            this.saveCharacterToolStripMenuItem.Text = "Save Character...";
+            this.saveCharacterToolStripMenuItem.Click += new System.EventHandler(this.SaveCharacter_Click);
             // 
             // optionsToolStripMenuItem
             // 
@@ -2027,64 +1283,7 @@ namespace PlayMore35 {
         private System.Windows.Forms.Label txtOffHandWeapon;
         private System.Windows.Forms.Label txtPrimaryWeapon;
         private System.Windows.Forms.TabPage pagCharacter;
-        private System.Windows.Forms.Button btnSaveCharacter;
-        private System.Windows.Forms.Label label14;
-        private System.Windows.Forms.Label label13;
-        private System.Windows.Forms.Label label12;
-        private System.Windows.Forms.Label label11;
-        private System.Windows.Forms.Label label10;
-        private System.Windows.Forms.Label label9;
-        private System.Windows.Forms.TextBox txtFinalCha;
-        private System.Windows.Forms.TextBox txtFinalWis;
-        private System.Windows.Forms.TextBox txtFinalInt;
-        private System.Windows.Forms.TextBox txtFinalCon;
-        private System.Windows.Forms.TextBox txtFinalDex;
-        private System.Windows.Forms.TextBox txtFinalStr;
-        private System.Windows.Forms.TextBox txtRacialCha;
-        private System.Windows.Forms.TextBox txtRacialWis;
-        private System.Windows.Forms.TextBox txtRacialInt;
-        private System.Windows.Forms.TextBox txtRacialCon;
-        private System.Windows.Forms.TextBox txtRacialDex;
-        private System.Windows.Forms.TextBox txtRacialStr;
-        private System.Windows.Forms.TextBox txtAssignedCha;
-        private System.Windows.Forms.TextBox txtAssignedWis;
-        private System.Windows.Forms.TextBox txtAssignedInt;
-        private System.Windows.Forms.TextBox txtAssignedCon;
-        private System.Windows.Forms.TextBox txtAssignedDex;
-        private System.Windows.Forms.Label label8;
-        private System.Windows.Forms.Label label6;
-        private System.Windows.Forms.Label label5;
-        private System.Windows.Forms.TextBox txtAssignedStr;
-        private System.Windows.Forms.Label label4;
-        private System.Windows.Forms.ComboBox cboRace;
-        private System.Windows.Forms.Label label3;
-        private System.Windows.Forms.Label label2;
-        private System.Windows.Forms.TextBox txtGender;
-        private System.Windows.Forms.TextBox txtAlignment;
-        private System.Windows.Forms.TextBox txtName;
-        private System.Windows.Forms.Label label1;
-        private System.Windows.Forms.ComboBox cboBonusLanguage;
-        private System.Windows.Forms.Label label15;
-        private System.Windows.Forms.TextBox txtAutomaticLanguages;
-        private System.Windows.Forms.Label label7;
-        private System.Windows.Forms.Label lblBonusLang;
-        private System.Windows.Forms.Button btnLoadCharacter;
-        private System.Windows.Forms.Label lblFeatsHeader;
-        private System.Windows.Forms.ComboBox cboFeat;
-        private System.Windows.Forms.Label lblSkills;
-        private System.Windows.Forms.ComboBox cboAddSkill;
-        private System.Windows.Forms.Label lblTotalHp;
-        private System.Windows.Forms.Label lblTotalRanks;
-        private System.Windows.Forms.Label lblPoints;
-        private System.Windows.Forms.Label lblSkill2;
-        private System.Windows.Forms.Label lblSkill1;
-        private System.Windows.Forms.Label lblRolledHp;
-        private System.Windows.Forms.TextBox txtRanksClass;
-        private System.Windows.Forms.TextBox txtRanksCrossClass;
-        private System.Windows.Forms.TextBox txtRolledHp;
-        private System.Windows.Forms.ComboBox cboClass;
-        private System.Windows.Forms.Button btnAddLevel;
-        private System.Windows.Forms.ComboBox cboAbilityIncrement;
+        private PlayMore35.UI.CharacterTabControl characterTabControl;
         private System.Windows.Forms.Label lblTransactionAmount1;
         private System.Windows.Forms.Label lblTransactionAmount2;
         private System.Windows.Forms.Label lblTransactionDescription1;
@@ -2098,16 +1297,7 @@ namespace PlayMore35 {
         private PlayMore35.UI.DateOverridePicker dtpTransactionDate;
         private System.Windows.Forms.TextBox txtLocationName;
         private System.Windows.Forms.Button btnAddLocation;
-        private System.Windows.Forms.Label lblTotalXp;
-        private System.Windows.Forms.Label lblTotalXpHeader;
-        private System.Windows.Forms.Button btnAddSession;
-        private System.Windows.Forms.TextBox txtSessionDesc;
-        private System.Windows.Forms.TextBox txtSessionXp;
-        private PlayMore35.UI.TabularLedgerPanel ledgerXp;
-        private PlayMore35.UI.DateOverridePicker dtpSessionDate;
         private System.Windows.Forms.Button btnAddItem;
-        private System.Windows.Forms.Button btnLevelDetails;
-        private System.Windows.Forms.Label lblClassesHeader;
         private System.Windows.Forms.TabPage pagStats;
         private System.Windows.Forms.TableLayoutPanel tblStatsMain;
         private System.Windows.Forms.FlowLayoutPanel floMisc;
@@ -2143,6 +1333,9 @@ namespace PlayMore35 {
         private TextEffectPanel skillEffectsPanel;
         public TimelinePanel timelinePanel;
         private System.Windows.Forms.MenuStrip menuStrip1;
+        private System.Windows.Forms.ToolStripMenuItem fileToolStripMenuItem;
+        private System.Windows.Forms.ToolStripMenuItem loadCharacterToolStripMenuItem;
+        private System.Windows.Forms.ToolStripMenuItem saveCharacterToolStripMenuItem;
         private System.Windows.Forms.ToolStripMenuItem optionsToolStripMenuItem;
         private System.Windows.Forms.ToolStripMenuItem configureAttackRoutinesToolStripMenuItem;
     }

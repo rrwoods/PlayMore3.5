@@ -370,6 +370,97 @@ namespace PlayMore35.Tests {
             }
         }
 
+        [TestMethod]
+        public void MainForm_FileMenu_RelocatedToMenuStrip_AndLegacyButtonsRemoved() {
+            var catalog = new GameRulesCatalog();
+            var session = new CharacterSession(new Character { race = "human" }, catalog);
+
+            using (var form = new MainForm(session)) {
+                form.Show();
+                Application.DoEvents();
+
+                Assert.IsNotNull(form.MainMenuStrip);
+                var fileMenu = form.MainMenuStrip!.Items.OfType<ToolStripMenuItem>()
+                    .FirstOrDefault(m => m.Text == "File");
+                Assert.IsNotNull(fileMenu, "MainForm MenuStrip must contain a File menu.");
+
+                var dropDownTexts = fileMenu!.DropDownItems.OfType<ToolStripMenuItem>()
+                    .Select(i => i.Text)
+                    .ToList();
+                CollectionAssert.Contains(dropDownTexts, "Load Character...");
+                CollectionAssert.Contains(dropDownTexts, "Save Character...");
+
+                var tabMain = GetTabControl(form);
+                var pagCharacter = tabMain.TabPages.Cast<TabPage>().First(t => t.Text == "Character");
+                Assert.IsFalse(FindDescendants<Button>(pagCharacter).Any(b => b.Name == "btnLoadCharacter" || b.Name == "btnSaveCharacter"),
+                    "Legacy Load/Save buttons must be removed from pagCharacter.");
+            }
+        }
+
+        [TestMethod]
+        public void MainForm_HostsCharacterTabControl_AndUpdatesSubsystemTabsOnCharacterStateChanged() {
+            var catalog = new GameRulesCatalog();
+            var session = new CharacterSession(new Character { race = "human" }, catalog);
+
+            using (var form = new MainForm(session)) {
+                form.Show();
+                Application.DoEvents();
+
+                var tabMain = GetTabControl(form);
+                var pagCharacter = tabMain.TabPages.Cast<TabPage>().First(t => t.Text == "Character");
+                var charTabControl = pagCharacter.Controls.OfType<CharacterTabControl>().FirstOrDefault();
+                Assert.IsNotNull(charTabControl, "pagCharacter must host CharacterTabControl.");
+                Assert.AreEqual(DockStyle.Fill, charTabControl!.Dock);
+                Assert.AreSame(session, charTabControl.Coordinator.Session);
+
+                Assert.IsNull(tabMain.TabPages.OfType<PactMagicTabPage>().FirstOrDefault());
+
+                charTabControl.Coordinator.AddLevel();
+                charTabControl.Coordinator.SetClassLevel(0, "Binder");
+                Application.DoEvents();
+
+                Assert.IsNotNull(tabMain.TabPages.OfType<PactMagicTabPage>().FirstOrDefault(),
+                    "Changing class via CharacterTabControl must update subsystem tabs on MainForm.");
+            }
+        }
+
+        [TestMethod]
+        public void ISubsystemUI_CreateDedicatedTab_ReturnsTabPage() {
+            var method = typeof(ISubsystemUI).GetMethod(nameof(ISubsystemUI.CreateDedicatedTab));
+            Assert.IsNotNull(method);
+            Assert.AreEqual(typeof(TabPage), method!.ReturnType);
+        }
+
+        [TestMethod]
+        public void MainForm_LoadCharacter_DisposesAndClearsActiveSubsystemTabsOnSessionSwitch() {
+            var catalog = new GameRulesCatalog();
+            var binder = new Character { race = "human" };
+            binder.classLevels.Add("Binder");
+            var binderSession = new CharacterSession(binder, catalog);
+            binderSession.Recalculate();
+
+            string odricPath = TestEnvironment.FindOdricJsonPath();
+
+            using (var form = new MainForm(binderSession)) {
+                form.Show();
+                Application.DoEvents();
+
+                var tabMain = GetTabControl(form);
+                var pactTab = tabMain.TabPages.OfType<PactMagicTabPage>().FirstOrDefault();
+                Assert.IsNotNull(pactTab, "Initial Binder session must inject PactMagicTabPage.");
+                Assert.IsFalse(pactTab!.IsDisposed);
+
+                Assert.IsTrue(form.LoadCharacter(odricPath));
+                Application.DoEvents();
+
+                Assert.IsTrue(pactTab.IsDisposed, "Previous subsystem tab must be disposed on session switch.");
+                var nextPactTab = tabMain.TabPages.OfType<PactMagicTabPage>().FirstOrDefault();
+                Assert.AreNotSame(pactTab, nextPactTab,
+                    "Previous subsystem tab must be removed from TabControl on session switch.");
+                Assert.AreEqual("Odric Greatshield", form.Session.Character.name);
+            }
+        }
+
         private class SpySubsystemTabPage : TabPage, ISubsystemTab {
             public int RefreshCount { get; private set; }
             public void RefreshTab() => RefreshCount++;
@@ -380,8 +471,7 @@ namespace PlayMore35.Tests {
             public SpySubsystemUI(TabPage tab) => _tab = tab;
             public string SubsystemId => "spy_subsystem";
             public bool IsActive(ICharacterSession session) => true;
-            public Control? CreateDedicatedTab(ISubsystemUIHost host) => _tab;
-            public ISubsystemElementPicker CreateElementPicker(ICharacterSession session, ElementPickerContext context) => null!;
+            public TabPage? CreateDedicatedTab(ISubsystemUIHost host) => _tab;
             public PickerSpec CreatePickerSpec(ICharacterSession session, PickerContext context) => new PickerSpec("Spy", Array.Empty<PickerOption>());
         }
 

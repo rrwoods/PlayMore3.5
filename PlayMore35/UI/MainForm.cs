@@ -23,28 +23,6 @@ namespace PlayMore35 {
 
         private int locationWidthBuffer;
 
-        private List<Label> bonusLabels = new List<Label>();
-        private List<ComboBox> bonusLanguages = new List<ComboBox>();
-
-        private List<ComboBox> feats = new List<ComboBox>();
-
-        private int? expandedProgressionLevelIndex;
-        private Panel? inlineProgressionPanel;
-        private Panel? inlinePickerHost;
-        private Control? activeProgressionReceptor;
-        private ISubsystemElementPicker? activeProgressionPicker;
-
-        private List<ComboBox> increments = new List<ComboBox>();
-        private List<ComboBox> levels = new List<ComboBox>();
-        private List<Button> levelDetails = new List<Button>();
-        private List<TextBox> hpRolls = new List<TextBox>();
-        private List<Label> skillNames = new List<Label>();
-        private Dictionary<string, List<TextBox>> skillRanks = new Dictionary<string, List<TextBox>>();
-        private List<Label> skillPoints = new List<Label>();
-        private Dictionary<string, Label> totalSkillRanks = new Dictionary<string, Label>();
-        private int levelBuffer;
-        private int skillBufferLeft, skillLabelOffset;
-
         private readonly SubsystemUIRegistry uiRegistry;
         private readonly Dictionary<string, TabPage> activeSubsystemTabs = new Dictionary<string, TabPage>(StringComparer.OrdinalIgnoreCase);
 
@@ -66,7 +44,6 @@ namespace PlayMore35 {
         private AddItemDialog addItemDialog = new AddItemDialog();
         
         private ICharacterSession session;
-        private CharacterSheetPresenter presenter;
         internal ICharacterSession Session => session;
         ICharacterSession ISubsystemUIHost.Session => session;
 
@@ -93,7 +70,7 @@ namespace PlayMore35 {
         }
 
         private void RefreshLedgerGameTimes() {
-            DisplayXp(scrollToBottom: false);
+            characterTabControl?.RefreshFromSession();
             DisplayGold(scrollToBottom: false);
         }
 
@@ -102,38 +79,21 @@ namespace PlayMore35 {
 
         public MainForm(ICharacterSession? session = null, SubsystemUIRegistry? uiRegistry = null, string? initialCharacterPath = null) {
             this.session = session;
-            if (this.session != null) {
-                this.presenter = new CharacterSheetPresenter(this.session);
-            }
             this.uiRegistry = uiRegistry ?? SubsystemUIRegistry.CreateDefault();
             this.initialCharacterPath = initialCharacterPath;
             InitializeComponent();
             Font = AppFonts.Default;
             menuStrip1.Font = AppFonts.Default;
-            Font boldScala = AppFonts.Scala(AppFonts.DefaultSize, FontStyle.Bold);
-            txtFinalStr.Font = boldScala;
-            txtFinalDex.Font = boldScala;
-            txtFinalCon.Font = boldScala;
-            txtFinalInt.Font = boldScala;
-            txtFinalWis.Font = boldScala;
-            txtFinalCha.Font = boldScala;
 
-            ledgerXp.AlignInputControls(dtpSessionDate, txtSessionDesc, txtSessionXp, btnAddSession);
-            UpdateXpLedgerBounds();
-            pagCharacter.Resize += (s, e) => UpdateXpLedgerBounds();
-            ledgerXp.ViewModel.EntriesChanged += (s, e) => {
-                lblTotalXp.Text = ledgerXp.ViewModel.FormattedTotal;
-                if (this.session != null) {
-                    UpdateNextLevelButtonText();
-                }
-            };
+            characterTabControl.CharacterStateChanged += CharacterTabControl_CharacterStateChanged;
+
             ledgerGold.AlignInputControls(dtpTransactionDate, txtTransactionDesc, txtTransactionGp, btnAddTransaction);
             ledgerGold.ViewModel.EntriesChanged += (s, e) => {
                 lblTotalGold.Text = ledgerGold.ViewModel.FormattedTotal;
             };
             if (this.session != null) {
-                ledgerXp.ViewModel.BindSession(this.session, LedgerKind.Xp);
                 ledgerGold.ViewModel.BindSession(this.session, LedgerKind.Gold);
+                characterTabControl.BindSession(this.session);
             }
             txtLocationName.Left = ledgerGold.Left - txtLocationName.Width - 12;
             btnAddLocation.Left = txtLocationName.Left;
@@ -155,981 +115,8 @@ namespace PlayMore35 {
             }
         }
 
-        private void Text_Enter(object sender, EventArgs e) {
-            BeginInvoke((Action)delegate {
-                ((TextBox)sender).SelectAll();
-            });
-        }
-
-        private void Name_Leave(object sender, EventArgs e) {
-            presenter.SetName(txtName.Text);
-        }
-
-        private void Alignment_Leave(object sender, EventArgs e) {
-            presenter.SetAlignment(txtAlignment.Text);
-        }
-
-        private void Gender_Leave(object sender, EventArgs e) {
-            presenter.SetGender(txtGender.Text);
-        }
-
-        private void Race_SelectedValueChanged(object sender, EventArgs e) {
-            presenter.SetRace(cboRace.Text);
-            DisplayRacialAbilityModifiers();
-            DisplayTotalAbilityScores();
-            HandleLanguages();
-            DisplayFeats();
-        }
-
-        private void Assigned_Leave(object sender, EventArgs e) {
-            AssignAbilityScore((TextBox)sender);
-            HandleLanguages();
-        }
-
-        private void AssignAbilityScore(TextBox txt) {
-            string scoreName = (string)txt.Tag;
-            if (!presenter.SetAssignedAbilityScore(scoreName, txt.Text)) {
-                txt.Text = "";
-            }
-            DisplayTotalAbilityScores();
-            HandleLanguages();
-            DisplayTotalHp();
-            for (int i = 0; i < session.Character.classLevels.Count; i++) {
-                DisplaySkillPoints(i);
-            }
-        }
-
-        private void DisplayAbilityScoreRow(
-            TextBox strBox, TextBox dexBox, TextBox conBox, TextBox intBox, TextBox wisBox, TextBox chaBox,
-            Func<AbilityScoreProjection, string> selector
-        ) {
-            (string Ability, TextBox Box)[] targets = {
-                (STR, strBox),
-                (DEX, dexBox),
-                (CON, conBox),
-                (INT, intBox),
-                (WIS, wisBox),
-                (CHA, chaBox),
-            };
-            foreach (var (ability, box) in targets) {
-                box.Text = selector(presenter.GetAbilityScore(ability));
-            }
-        }
-
-        private void DisplayRacialAbilityModifiers() {
-            DisplayAbilityScoreRow(
-                txtRacialStr, txtRacialDex, txtRacialCon, txtRacialInt, txtRacialWis, txtRacialCha,
-                score => score.RacialModifierText
-            );
-        }
-
-        private void DisplayTotalAbilityScores() {
-            DisplayAbilityScoreRow(
-                txtFinalStr, txtFinalDex, txtFinalCon, txtFinalInt, txtFinalWis, txtFinalCha,
-                score => score.TotalScoreText
-            );
-        }
-
-        private EventHandler SelectBonusLanguage(int i) {
-            return (object sender, EventArgs e) => {
-                presenter.SetBonusLanguage(i, ((ComboBox)sender).Text);
-            };
-        }
-
-        private EventHandler Feat_Enter(ProgressionSlotKey slot) {
-            return (object sender, EventArgs e) => {
-                ComboBox featBox = (ComboBox)sender;
-                var slotProj = presenter.GetFeatSlot(slot);
-                if (featBox.Font.Style != FontStyle.Regular || string.Equals(featBox.Text, slotProj.PlaceholderText, StringComparison.OrdinalIgnoreCase)) {
-                    if (IsHandleCreated && !IsDisposed) {
-                        BeginInvoke((Action)(() => {
-                            if (!featBox.IsDisposed && featBox.Parent != null) {
-                                featBox.SelectAll();
-                            }
-                        }));
-                    } else {
-                        featBox.SelectAll();
-                    }
-                }
-            };
-        }
-
-        private void RegularizeFeatFont(ComboBox featBox) {
-            if (featBox.Font.Style != FontStyle.Regular) {
-                if (IsHandleCreated && !IsDisposed) {
-                    BeginInvoke((Action)(() => {
-                        if (!featBox.IsDisposed && featBox.Parent != null && featBox.Font.Style != FontStyle.Regular) {
-                            featBox.Font = new Font(featBox.Font, FontStyle.Regular);
-                        }
-                    }));
-                } else {
-                    featBox.Font = new Font(featBox.Font, FontStyle.Regular);
-                }
-            }
-        }
-
-        private EventHandler Feat_Leave(ProgressionSlotKey slot) {
-            return (object sender, EventArgs e) => {
-                ComboBox featBox = (ComboBox)sender;
-                if (!presenter.SetFeat(slot, featBox.Text)) {
-                    var slotProj = presenter.GetFeatSlot(slot);
-                    featBox.SelectedIndex = -1;
-                    featBox.Text = slotProj.DisplayText;
-                    featBox.Font = new Font(featBox.Font, FontStyle.Italic);
-                } else {
-                    RegularizeFeatFont(featBox);
-                }
-            };
-        }
-
-        private EventHandler SelectFeat(ProgressionSlotKey slot) {
-            return (object sender, EventArgs e) => {
-                ComboBox featBox = (ComboBox)sender;
-                if (presenter.SetFeat(slot, featBox.Text)) {
-                    RegularizeFeatFont(featBox);
-                    if (expandedProgressionLevelIndex == slot.Level - 1) {
-                        RenderInlineProgression(expandedProgressionLevelIndex.Value);
-                    }
-                }
-            };
-        }
-
-        private void AddSkillColumn(string skill, int left) {
-            Label skillName = new Label {
-                AutoSize = false,
-                Size = lblSkill1.Size,
-                Left = left,
-                Top = lblSkill1.Top,
-                TextAlign = lblSkill1.TextAlign,
-                Text = ShortName(skill),
-                Tag = skill,
-            };
-            TOOLTIP.SetToolTip(skillName, skill);
-
-            skillNames.Add(skillName);
-            pagCharacter.Controls.Add(skillName);
-
-            skillRanks[skill] = new List<TextBox>();
-
-            Label totalRanks = new Label {
-                AutoSize = false,
-                Size = lblTotalRanks.Size,
-                Left = left,
-                Top = lblTotalRanks.Top,
-                TextAlign = lblTotalRanks.TextAlign,
-                Text = "0"
-            };
-            totalSkillRanks[skill] = totalRanks;
-            pagCharacter.Controls.Add(totalRanks);
-
-            cboAddSkill.Left = left + skillLabelOffset;
-            cboAddSkill.Items.Remove(skill);
-
-            TextBox lastBox = null;
-            for (
-                int i = 0, levelTop = txtRanksCrossClass.Top;
-                i < session.Character.classLevels.Count;
-                i++, levelTop += levelBuffer
-            ) {
-                var cell = presenter.GetSkillCell(skill, i);
-                TextBox ranksBox = new TextBox {
-                    Top = levelTop,
-                    Left = left,
-                    Size = txtRanksCrossClass.Size,
-                    TextAlign = txtRanksCrossClass.TextAlign,
-                    BackColor = cell.IsClassSkill
-                        ? txtRanksClass.BackColor
-                        : txtRanksCrossClass.BackColor,
-                    Text = cell.DisplayText
-                };
-                lastBox = ranksBox;
-
-                ranksBox.Enter += Text_Enter;
-                ranksBox.Leave += SetRanks(skill, i);
-                skillRanks[skill].Add(ranksBox);
-                pagCharacter.Controls.Add(ranksBox);
-
-                skillPoints[i].Left = left + skillLabelOffset;
-            }
-            CheckRanks(skill);
-
-            lastBox.Focus();
-            // this just ... doesn't work.  WinForms refuses to set the text to something that isn't in the list.
-            // this is despite the fact that you *can* do this in the properties menu just fine.
-            // cboAddSkill.Text = "Add Skill";
-        }
-
-        private void AddSkill_SelectedValueChanged(object sender, EventArgs e) {
-            string skill = ((ComboBox)sender).Text;
-            if (!presenter.AddSkill(skill)) {
-                return;
-            }
-
-            AddSkillColumn(
-                skill,
-                skillNames.Any() ? skillNames.Last().Left + skillLabelOffset : cboAddSkill.Left
-            );
-        }
-
-        private void AddLevel_Click(object sender, EventArgs e) {
-            presenter.AddLevel();
-            DisplayLevels();
-            DisplayFeats();
-            DisplayXp();
-        }
-
-        private EventHandler SelectAbilityIncrement(int levelIndex) {
-            return (object sender, EventArgs e) => {
-                presenter.SetAbilityIncrement(levelIndex, ((ComboBox)sender).Text);
-                DisplayTotalHp();
-                for (int i = levelIndex; i < presenter.LevelCount; i++) {
-                    DisplaySkillPoints(i);
-                }
-            };
-        }
-
-        private EventHandler SelectClassLevel(int levelIndex) {
-            return (object sender, EventArgs e) => {
-                presenter.SetClassLevel(levelIndex, ((ComboBox)sender).Text);
-
-                DisplaySkillPoints(levelIndex);
-                CheckSkillColors(levelIndex);
-                DisplayFeats();
-                if (expandedProgressionLevelIndex == levelIndex) {
-                    RenderInlineProgression(levelIndex);
-                }
-                TextBox hp = hpRolls[levelIndex];
-                if (!int.TryParse(hp.Text, out int _)) {
-                    ApplyRolledHpDisplay(hp, presenter.GetLevelRow(levelIndex));
-                }
-
-                UpdateSubsystemTabs();
-            };
-        }
-
-        private static void ApplyRolledHpDisplay(TextBox box, LevelRowProjection row) {
-            box.Text = row.RolledHpText;
-            box.Font = row.IsRolledHpPlaceholder
-                ? AppFonts.Scala(AppFonts.DefaultSize, FontStyle.Italic)
-                : AppFonts.Default;
-        }
-
-        private EventHandler SetHp(int levelIndex) {
-            return (object sender, EventArgs e) => {
-                TextBox box = (TextBox)sender;
-                presenter.SetRolledHp(levelIndex, box.Text);
-                ApplyRolledHpDisplay(box, presenter.GetLevelRow(levelIndex));
-                DisplayTotalHp();
-            };
-        }
-
-        private void CheckRanks(string skill, int levelIndex = 0) {
-            for (int i = levelIndex; i < session.Character.classLevels.Count; i++) {
-                TextBox ranksBox = skillRanks[skill][i];
-                var cell = presenter.GetSkillCell(skill, i);
-                if (cell.HasTooManyRanks) {
-                    // Adding spaces around the text makes the strikethrough more apparent, and doesn't
-                    // mess with the int.Parse at all!
-                    ranksBox.Text = cell.DisplayText;
-                    ranksBox.ForeColor = Color.Red;
-                    ranksBox.Font = AppFonts.Scala(AppFonts.DefaultSize, FontStyle.Bold | FontStyle.Strikeout);
-                } else {
-                    ranksBox.ForeColor = SystemColors.WindowText;
-                    ranksBox.Font = AppFonts.Default;
-                }
-            }
-        }
-
-        private EventHandler SetRanks(string skill, int levelIndex) {
-            return (object sender, EventArgs e) => {
-                TextBox ranksBox = ((TextBox)sender);
-                if (presenter.SetSkillRanks(skill, levelIndex, ranksBox.Text)) {
-                    CheckRanks(skill, levelIndex);
-                } else {
-                    ranksBox.Text = "";
-                }
-                DisplaySkillPoints(levelIndex);
-                DisplaySkillRanks(skill);
-            };
-        }
-
-        private void HandleLanguages() {
-            txtAutomaticLanguages.Text = presenter.AutomaticLanguagesText;
-
-            IReadOnlyList<string> bonusLanguageValues = presenter.BonusLanguages;
-            int numBonusLanguages = bonusLanguageValues.Count;
-            int curBonusLanguages = bonusLanguages.Count;
-            int langBuffer = cboBonusLanguage.Top - txtAutomaticLanguages.Top;
-            int langTop = cboBonusLanguage.Top + langBuffer * curBonusLanguages;
-            IReadOnlyList<string> availableBonusLanguages = presenter.AvailableBonusLanguages;
-            for (int i = 0; i < curBonusLanguages; i++) {
-                bonusLanguages[i].Items.Clear();
-                foreach (string language in availableBonusLanguages) {
-                    bonusLanguages[i].Items.Add(language);
-                }
-                bonusLanguages[i].Text = bonusLanguageValues[i];
-            }
-            for (int i = curBonusLanguages; i < numBonusLanguages; i++) {
-                Label bonusLabel = new Label {
-                    Size = lblBonusLang.Size,
-                    Top = langTop,
-                    Left = lblBonusLang.Left,
-                    Text = lblBonusLang.Text,
-                    TextAlign = lblBonusLang.TextAlign
-                };
-                pagCharacter.Controls.Add(bonusLabel);
-                bonusLabels.Add(bonusLabel);
-
-                ComboBox box = new ComboBox {
-                    Size = cboBonusLanguage.Size,
-                    Top = langTop,
-                    Left = cboBonusLanguage.Left
-                };
-                foreach (string language in availableBonusLanguages) {
-                    box.Items.Add(language);
-                }
-                box.Text = bonusLanguageValues[i];
-
-                box.SelectedValueChanged += SelectBonusLanguage(i);
-
-                pagCharacter.Controls.Add(box);
-                bonusLanguages.Add(box);
-
-                langTop += langBuffer;
-            }
-            for (int i = curBonusLanguages - 1; i >= numBonusLanguages; i--) {
-                pagCharacter.Controls.Remove(bonusLanguages[i]);
-                bonusLanguages.RemoveAt(i);
-                pagCharacter.Controls.Remove(bonusLabels[i]);
-                bonusLabels.RemoveAt(i);
-            }
-        }
-
-        private void DisplayFeats() {
-            // For some reason, the race-selected method gets called before the character
-            // is actually set up.
-            if (!levels.Any()) {
-                return;
-            }
-            ClearDynamicControls(pagCharacter, feats);
-            int featRight = 0;
-            IReadOnlyList<string> featOptions = presenter.AvailableFeats;
-            foreach (var levelGroup in presenter.GetFeatSlots().GroupBy(s => s.LevelIndex)) {
-                int featTop = levels[levelGroup.Key].Top;
-                int featLeft = cboFeat.Left;
-                foreach (FeatSlotProjection slotProj in levelGroup) {
-                    ComboBox featBox = new ComboBox {
-                        AutoCompleteMode = AutoCompleteMode.Append,
-                        AutoCompleteSource = AutoCompleteSource.ListItems,
-                        Top = featTop,
-                        Left = featLeft,
-                        Size = cboFeat.Size,
-                        Font = AppFonts.Default, // why do i need to do this?
-                        Tag = slotProj.Slot
-                    };
-                    featBox.Text = slotProj.DisplayText;
-                    featBox.Font = new Font(
-                        featBox.Font,
-                        slotProj.IsPlaceholder ? FontStyle.Italic : FontStyle.Regular
-                    );
-
-                    foreach (string feat in featOptions) {
-                        featBox.Items.Add(feat);
-                    }
-                    featBox.SelectedValueChanged += SelectFeat(slotProj.Slot);
-                    featBox.Enter += Feat_Enter(slotProj.Slot);
-                    featBox.Leave += Feat_Leave(slotProj.Slot);
-                    feats.Add(featBox);
-                    featLeft += featBox.Width + (cboFeat.Left - btnLevelDetails.Right);
-                    pagCharacter.Controls.Add(featBox);
-
-                    featRight = Math.Max(featRight, featBox.Right);
-                }
-            }
-            AdjustHpAndSkills(featRight + (txtRolledHp.Left - cboFeat.Right));
-        }
-
-        private void DisplayTotalHp() {
-            lblTotalHp.Text = presenter.TotalHpText;
-        }
-        
-        private void AdjustHpAndSkills(int left) {
-            lblRolledHp.Left = left;
-            lblTotalHp.Left = left;
-            foreach (TextBox roll in hpRolls) {
-                roll.Left = left;
-            }
-
-            left += skillBufferLeft;
-            lblSkills.Left = left;
-            foreach (Label skillName in skillNames) {
-                skillName.Left = left;
-                string skill = (string)skillName.Tag;
-                totalSkillRanks[skill].Left = left;
-                for (int i = 0; i < levels.Count; i++) {
-                    skillRanks[skill][i].Left = left;
-                }
-                left += skillLabelOffset;
-            }
-            cboAddSkill.Left = left;
-            for (int i = 0; i < levels.Count; i++) {
-                skillPoints[i].Left = left;
-            }
-        }
-
-        private void DisplaySkillPoints(int levelIndex) {
-            if (!skillPoints.Any()) {
-                return;
-            }
-
-            skillPoints[levelIndex].Text = presenter.GetSkillPointsRemainingText(levelIndex);
-        }
-
-        private void CheckSkillColors(int levelIndex) {
-            foreach (var skillRanks in skillRanks) {
-                skillRanks.Value[levelIndex].BackColor = presenter.GetSkillCell(skillRanks.Key, levelIndex).IsClassSkill
-                    ? txtRanksClass.BackColor
-                    : txtRanksCrossClass.BackColor;
-            };
-        }
-
-        private void DisplaySkillRanks(string skill) {
-            totalSkillRanks[skill].Text = "" + presenter.GetTotalSkillRanks(skill);
-        }
-
-        private EventHandler ToggleInlineProgression(int levelIndex) {
-            return (object sender, EventArgs e) => {
-                if (expandedProgressionLevelIndex == levelIndex) {
-                    CollapseInlineProgression();
-                } else {
-                    RenderInlineProgression(levelIndex);
-                }
-            };
-        }
-
-        private void CollapseInlineProgression() {
-            DisposeActiveProgressionPicker();
-            expandedProgressionLevelIndex = null;
-            if (inlineProgressionPanel != null) {
-                pagCharacter.Controls.Remove(inlineProgressionPanel);
-                inlineProgressionPanel.Dispose();
-                inlineProgressionPanel = null;
-                inlinePickerHost = null;
-            }
-        }
-
-        private void DisposeActiveProgressionPicker() {
-            if (activeProgressionReceptor is ElementReceptorControl single) {
-                single.IsActiveSelecting = false;
-            } else if (activeProgressionReceptor is MultiElementReceptorControl multi) {
-                multi.IsActiveSelecting = false;
-            }
-            activeProgressionReceptor = null;
-            if (activeProgressionPicker != null) {
-                try {
-                    activeProgressionPicker.Dispose();
-                } catch {
-                }
-                activeProgressionPicker = null;
-            }
-            if (inlinePickerHost != null) {
-                inlinePickerHost.Controls.Clear();
-                inlinePickerHost.Visible = false;
-                inlinePickerHost.Height = 0;
-            }
-        }
-
-        private void RenderInlineProgression(int levelIndex) {
-            DisposeActiveProgressionPicker();
-            expandedProgressionLevelIndex = levelIndex;
-
-            if (inlineProgressionPanel == null) {
-                inlineProgressionPanel = new Panel {
-                    BorderStyle = BorderStyle.FixedSingle,
-                    Padding = new Padding(8),
-                    BackColor = SystemColors.ControlLightLight
-                };
-                pagCharacter.Controls.Add(inlineProgressionPanel);
-            }
-
-            inlineProgressionPanel.SuspendLayout();
-            inlineProgressionPanel.Controls.Clear();
-
-            int panelLeft = cboClass.Left;
-            int panelTop = (btnAddLevel.Visible ? btnAddLevel.Bottom : levels.Last().Bottom) + 12;
-            int panelWidth = Math.Max(600, pagCharacter.ClientSize.Width - panelLeft - 24);
-            inlineProgressionPanel.Location = new Point(panelLeft, panelTop);
-            inlineProgressionPanel.Width = panelWidth;
-
-            int y = 8;
-            var headerLabel = new Label {
-                Location = new Point(8, y),
-                AutoSize = true,
-                Font = AppFonts.Scala(AppFonts.DefaultSize, FontStyle.Bold),
-                Text = $"Level {levelIndex + 1} Progression"
-            };
-            inlineProgressionPanel.Controls.Add(headerLabel);
-            y = headerLabel.Bottom + 8;
-
-            var choiceReceptors = new List<(ElementReceptorControl Receptor, FeatChoiceProjection Choice)>();
-            var stripBindings = new List<(MultiElementReceptorControl Strip, MultiSlotPickerCoordinator Coordinator)>();
-
-            void RefreshAllWarnings() {
-                foreach (var (receptor, choice) in choiceReceptors) {
-                    var latest = presenter.GetFeatChoices(choice.Slot)
-                        .FirstOrDefault(c => string.Equals(c.ChoiceId, choice.ChoiceId, StringComparison.OrdinalIgnoreCase));
-                    if (latest != null && latest.Warnings.Count > 0) {
-                        receptor.SetWarnings(latest.Warnings);
-                    } else {
-                        receptor.ClearWarning();
-                    }
-                }
-                foreach (var (strip, coordinator) in stripBindings) {
-                    var latestGroup = presenter.GetProgressionSlots(levelIndex)
-                        .FirstOrDefault(g => string.Equals(g.SubsystemId, coordinator.Group.SubsystemId, StringComparison.OrdinalIgnoreCase) &&
-                                             string.Equals(g.SlotGroup, coordinator.Group.SlotGroup, StringComparison.OrdinalIgnoreCase));
-                    if (latestGroup != null) {
-                        coordinator.RefreshGroup(latestGroup);
-                        SyncStripFromCoordinator(strip, coordinator);
-                    }
-                }
-            }
-
-            foreach (var featSlot in presenter.GetFeatSlots().Where(s => s.LevelIndex == levelIndex)) {
-                var choices = presenter.GetFeatChoices(featSlot.Slot);
-                if (choices.Count == 0) continue;
-
-                var featHeader = new Label {
-                    Location = new Point(8, y),
-                    AutoSize = true,
-                    Text = $"{featSlot.PlaceholderText}: {featSlot.SelectedFeat}"
-                };
-                inlineProgressionPanel.Controls.Add(featHeader);
-                y = featHeader.Bottom + 4;
-
-                foreach (var choice in choices) {
-                    if (!choice.RequiresUserSelection) continue;
-
-                    var lbl = new Label {
-                        Location = new Point(16, y),
-                        AutoSize = true,
-                        Text = choice.Label
-                    };
-                    inlineProgressionPanel.Controls.Add(lbl);
-                    y = lbl.Bottom + 2;
-
-                    if (choice.Kind == FeatChoiceKind.LegacyDropdown || choice.Kind == FeatChoiceKind.CharacterClass) {
-                        var cbo = new ComboBox {
-                            Location = new Point(16, y),
-                            Size = cboFeat.Size,
-                            Font = AppFonts.Default
-                        };
-                        foreach (var opt in choice.Options) {
-                            cbo.Items.Add(opt);
-                        }
-                        if (!string.IsNullOrEmpty(choice.SelectedValue)) {
-                            cbo.Text = choice.SelectedValue;
-                        }
-                        cbo.SelectedValueChanged += (s, e) => {
-                            presenter.SetFeatChoice(choice.Slot, choice.ChoiceId, cbo.Text);
-                            RefreshAllWarnings();
-                        };
-                        inlineProgressionPanel.Controls.Add(cbo);
-                        y = cbo.Bottom + 6;
-                    } else if (choice.Kind == FeatChoiceKind.LegacyFreeText) {
-                        var txt = new TextBox {
-                            Location = new Point(16, y),
-                            Size = cboFeat.Size,
-                            Text = choice.SelectedValue
-                        };
-                        txt.Leave += (s, e) => presenter.SetFeatChoice(choice.Slot, choice.ChoiceId, txt.Text);
-                        inlineProgressionPanel.Controls.Add(txt);
-                        y = txt.Bottom + 6;
-                    } else if (choice.Kind == FeatChoiceKind.SubsystemElement && choice.Descriptor != null) {
-                        var receptor = new ElementReceptorControl {
-                            Location = new Point(16, y),
-                            Width = cboFeat.Width,
-                            SelectedElement = choice.SelectedElement
-                        };
-                        if (choice.Warnings.Count > 0) {
-                            receptor.SetWarnings(choice.Warnings);
-                        }
-                        receptor.Activated += (s, e) => {
-                            OpenInlinePicker(
-                                receptor,
-                                choice.ElementType,
-                                choice.Filter,
-                                featSlot.LevelNumber,
-                                elem => presenter.ValidateFeatChoiceCandidate(choice.Slot, choice.Descriptor, elem.Name),
-                                picker => {
-                                    picker.ElementDelivered += elem => {
-                                        receptor.SelectedElement = elem;
-                                        presenter.SetFeatChoice(choice.Slot, choice.ChoiceId, elem?.Name ?? "");
-                                        RefreshAllWarnings();
-                                    };
-                                });
-                        };
-                        receptor.ElementCleared += (s, e) => {
-                            presenter.SetFeatChoice(choice.Slot, choice.ChoiceId, "");
-                            RefreshAllWarnings();
-                        };
-                        inlineProgressionPanel.Controls.Add(receptor);
-                        choiceReceptors.Add((receptor, choice));
-                        y = receptor.Bottom + 6;
-                    }
-                }
-            }
-
-            foreach (var group in presenter.GetProgressionSlots(levelIndex)) {
-                var coordinator = presenter.CreateMultiSlotCoordinator(levelIndex, group);
-                int stripLeft = 8;
-                ElementReceptorControl? swapOutReceptor = null;
-
-                if (group.CanSwap) {
-                    var swapHeader = new Label {
-                        Location = new Point(8, y),
-                        AutoSize = true,
-                        Text = "Swap out"
-                    };
-                    inlineProgressionPanel.Controls.Add(swapHeader);
-
-                    swapOutReceptor = new ElementReceptorControl {
-                        Location = new Point(8, swapHeader.Bottom + 4),
-                        Width = 180
-                    };
-                    if (group.HasSwappedOut) {
-                        swapOutReceptor.SelectedElement = group.SwappedOutSubsystemElement;
-                    }
-                    inlineProgressionPanel.Controls.Add(swapOutReceptor);
-                    stripLeft = swapOutReceptor.Right + 12;
-                }
-
-                var groupHeader = new Label {
-                    Location = new Point(stripLeft, y),
-                    AutoSize = true,
-                    Text = group.Label
-                };
-                inlineProgressionPanel.Controls.Add(groupHeader);
-                y = groupHeader.Bottom + 4;
-
-                var strip = new MultiElementReceptorControl {
-                    Location = new Point(stripLeft, y),
-                    Width = Math.Max(200, panelWidth - stripLeft - 16),
-                    SlotCount = group.EffectiveSlotCount
-                };
-                SyncStripFromCoordinator(strip, coordinator);
-                stripBindings.Add((strip, coordinator));
-
-                if (swapOutReceptor != null) {
-                    var capturedSwap = swapOutReceptor;
-                    void ClearSwap() {
-                        coordinator.ClearSwapOut();
-                        SyncStripFromCoordinator(strip, coordinator);
-                        strip.ActiveSlotIndex = coordinator.ActiveSlotIndex;
-                        RefreshAllWarnings();
-                    }
-                    capturedSwap.Activated += (s, e) => {
-                        var candidates = presenter.GetSwapOutCandidates(levelIndex, group);
-                        OpenInlinePicker(
-                            capturedSwap,
-                            group.ElementType,
-                            group.Filter,
-                            group.LevelNumber,
-                            _ => Array.Empty<ValidationWarning>(),
-                            picker => {
-                                picker.ElementDelivered += oldElem => {
-                                    capturedSwap.SelectedElement = oldElem;
-                                    if (oldElem != null && !string.IsNullOrEmpty(oldElem.Name)) {
-                                        coordinator.SetPendingSwapOut(oldElem.Name);
-                                        SyncStripFromCoordinator(strip, coordinator);
-                                        strip.ActiveSlotIndex = coordinator.ActiveSlotIndex;
-                                        RefreshAllWarnings();
-                                    } else {
-                                        ClearSwap();
-                                    }
-                                };
-                            },
-                            candidates);
-                    };
-                    capturedSwap.ElementCleared += (s, e) => ClearSwap();
-                }
-
-                strip.SlotActivated += (s, slotIdx) => {
-                    coordinator.ActiveSlotIndex = slotIdx;
-                    OpenInlinePicker(
-                        strip,
-                        group.ElementType,
-                        group.Filter,
-                        group.LevelNumber,
-                        elem => presenter.ValidateProgressionSlotCandidate(levelIndex, coordinator.Group, strip.ActiveSlotIndex, elem.Name),
-                        picker => coordinator.BindPicker(picker, () => {
-                            SyncStripFromCoordinator(strip, coordinator);
-                            strip.ActiveSlotIndex = coordinator.ActiveSlotIndex;
-                            RefreshAllWarnings();
-                        }),
-                        initialSelections: coordinator.RemainingElements,
-                        batchWarningProvider: elems => {
-                            var byName = presenter.ValidateProgressionSlotCandidates(
-                                levelIndex,
-                                coordinator.Group,
-                                strip.ActiveSlotIndex,
-                                elems.Select(el => el.Name));
-                            var byElem = new Dictionary<SubsystemElement, IReadOnlyList<ValidationWarning>>(elems.Count);
-                            foreach (var el in elems) {
-                                byElem[el] = byName.TryGetValue(el.Name, out var w) ? w : Array.Empty<ValidationWarning>();
-                            }
-                            return byElem;
-                        });
-                };
-                strip.SlotCleared += (s, slotIdx) => {
-                    coordinator.ClearSlot(slotIdx);
-                    if (swapOutReceptor != null && slotIdx >= group.BaseSlotCount) {
-                        swapOutReceptor.SelectedElement = coordinator.Group.SwappedOutSubsystemElement;
-                    }
-                    if (activeProgressionReceptor == strip) {
-                        strip.ActiveSlotIndex = coordinator.ActiveSlotIndex;
-                        coordinator.SyncToPicker(activeProgressionPicker);
-                    }
-                    SyncStripFromCoordinator(strip, coordinator);
-                    RefreshAllWarnings();
-                };
-
-                inlineProgressionPanel.Controls.Add(strip);
-                y = (swapOutReceptor != null ? Math.Max(strip.Bottom, swapOutReceptor.Bottom) : strip.Bottom) + 8;
-            }
-
-            inlinePickerHost = new Panel {
-                Location = new Point(8, y),
-                Width = panelWidth - 16,
-                Height = 0,
-                Visible = false
-            };
-            inlineProgressionPanel.Controls.Add(inlinePickerHost);
-            inlineProgressionPanel.Height = y + 8;
-            inlineProgressionPanel.BringToFront();
-            inlineProgressionPanel.ResumeLayout(true);
-        }
-
-        private static void SyncStripFromCoordinator(MultiElementReceptorControl strip, MultiSlotPickerCoordinator coordinator) {
-            if (strip.SlotCount != coordinator.SlotCount) {
-                strip.SlotCount = coordinator.SlotCount;
-            }
-            for (int i = 0; i < coordinator.SlotCount; i++) {
-                strip.SetSelectedElement(i, coordinator.Slots[i].Element);
-                if (coordinator.Slots[i].Warnings.Count > 0) {
-                    strip.SetSlotWarnings(i, coordinator.Slots[i].Warnings);
-                } else {
-                    strip.ClearSlotWarning(i);
-                }
-            }
-        }
-
-        private void OpenInlinePicker(
-            Control receptorControl,
-            string elementType,
-            string? filter,
-            int acquisitionLevel,
-            Func<SubsystemElement, IReadOnlyList<ValidationWarning>> warningProvider,
-            Action<ISubsystemElementPicker> wirePickerDelivery,
-            IReadOnlyList<SubsystemElement>? candidateElements = null,
-            IReadOnlyList<SubsystemElement>? initialSelections = null,
-            Func<IReadOnlyList<SubsystemElement>, IReadOnlyDictionary<SubsystemElement, IReadOnlyList<ValidationWarning>>>? batchWarningProvider = null
-        ) {
-            if (activeProgressionReceptor == receptorControl && activeProgressionPicker != null) {
-                return;
-            }
-            DisposeActiveProgressionPicker();
-
-            activeProgressionReceptor = receptorControl;
-            if (receptorControl is ElementReceptorControl single) {
-                single.IsActiveSelecting = true;
-            } else if (receptorControl is MultiElementReceptorControl multi) {
-                multi.IsActiveSelecting = true;
-            }
-
-            var provider = uiRegistry.GetByElementType(elementType);
-            var context = new ElementPickerContext {
-                ElementType = elementType,
-                Filter = filter,
-                AcquisitionLevel = acquisitionLevel,
-                CandidateElements = candidateElements,
-                InitialSelections = initialSelections,
-                WarningProvider = warningProvider,
-                BatchWarningProvider = batchWarningProvider
-            };
-
-            activeProgressionPicker = provider != null
-                ? provider.CreateElementPicker(session, context)
-                : new DefaultElementPicker(session, context);
-            wirePickerDelivery(activeProgressionPicker);
-
-            if (inlinePickerHost != null && inlineProgressionPanel != null) {
-                inlinePickerHost.SuspendLayout();
-                inlinePickerHost.Controls.Clear();
-                activeProgressionPicker.Control.Dock = DockStyle.Fill;
-                inlinePickerHost.Controls.Add(activeProgressionPicker.Control);
-                inlinePickerHost.Size = activeProgressionPicker.PreferredPickerSize;
-                inlinePickerHost.Visible = true;
-                inlinePickerHost.ResumeLayout(true);
-                inlineProgressionPanel.Height = inlinePickerHost.Bottom + 8;
-            }
-        }
-
-        private void DisplayLevels() {
-            ClearDynamicControls(pagCharacter, skillNames);
-            foreach (List<TextBox> boxes in skillRanks.Values) {
-                foreach (TextBox box in boxes) {
-                    pagCharacter.Controls.Remove(box);
-                }
-            }
-            skillRanks.Clear();
-            foreach (Label totalRanks in totalSkillRanks.Values) {
-                pagCharacter.Controls.Remove(totalRanks);
-            }
-            totalSkillRanks.Clear();
-
-            ClearDynamicControls(pagCharacter, increments);
-            ClearDynamicControls(pagCharacter, levels);
-            ClearDynamicControls(pagCharacter, levelDetails);
-            ClearDynamicControls(pagCharacter, hpRolls);
-            ClearDynamicControls(pagCharacter, skillPoints);
-
-            int levelTop = cboClass.Top;
-            IReadOnlyList<string> classOptions = presenter.AvailableClasses;
-            foreach (LevelRowProjection row in presenter.GetLevelRows()) {
-                int i = row.LevelIndex;
-                ComboBox level = new ComboBox {
-                    Top = levelTop,
-                    Left = cboClass.Left,
-                    Size = cboClass.Size
-                };
-                foreach (string className in classOptions) {
-                    level.Items.Add(className);
-                }
-                level.Text = row.ClassName;
-                level.SelectedValueChanged += SelectClassLevel(i);
-                levels.Add(level);
-                pagCharacter.Controls.Add(level);
-
-                Button details = new Button {
-                    Top = levelTop,
-                    Left = btnLevelDetails.Left,
-                    Size = btnLevelDetails.Size,
-                    Text = btnLevelDetails.Text
-                };
-                details.Click += ToggleInlineProgression(i);
-                levelDetails.Add(details);
-                pagCharacter.Controls.Add(details);
-
-                TextBox rolledHp = new TextBox {
-                    Top = levelTop,
-                    Left = txtRolledHp.Left,
-                    Size = txtRolledHp.Size,
-                    TextAlign = txtRolledHp.TextAlign,
-                };
-                ApplyRolledHpDisplay(rolledHp, row);
-
-                rolledHp.Enter += Text_Enter;
-                rolledHp.Leave += SetHp(i);
-                hpRolls.Add(rolledHp);
-                pagCharacter.Controls.Add(rolledHp);
-
-                Label points = new Label {
-                    Top = levelTop,
-                    Left = cboAddSkill.Left + (skillNames.Count() * skillLabelOffset),
-                    Size = lblPoints.Size,
-                    TextAlign = lblPoints.TextAlign,
-                };
-                skillPoints.Add(points);
-                pagCharacter.Controls.Add(points);
-                DisplaySkillPoints(i);
-
-                if (row.IsAbilityIncrementEligible) {
-                    ComboBox increment = new ComboBox {
-                        Left = cboAbilityIncrement.Left,
-                        Top = levelTop,
-                        Size = cboAbilityIncrement.Size
-                    };
-                    foreach (string s in ABILITIES) {
-                        increment.Items.Add(s);
-                    }
-                    if (!string.IsNullOrEmpty(row.AbilityIncrement)) {
-                        increment.Text = row.AbilityIncrement;
-                    }
-                    increment.SelectedValueChanged += SelectAbilityIncrement(i);
-                    increments.Add(increment);
-                    pagCharacter.Controls.Add(increment);
-                }
-
-                levelTop += levelBuffer;
-            }
-            btnAddLevel.Top = levelTop;
-            UpdateXpLedgerBounds();
-
-            int skillLeft = cboAddSkill.Left;
-            cboAddSkill.Left = skillLeft;
-            int skillIndex = 0;
-            foreach (var skill in session.Character.skillRanks) {
-                AddSkillColumn(skill.Key, skillLeft);
-
-                skillIndex++;
-                skillLeft += skillLabelOffset;
-            }
-
-            DisplayTotalHp();
-            foreach (Label skill in skillNames) {
-                DisplaySkillRanks((string)skill.Tag);
-            }
-        }
-
-        private void UpdateXpLedgerBounds() {
-            ledgerXp.UpdateVerticalBounds(btnAddLevel.Top, txtSessionDesc.Top - 6);
-        }
-
-        private void UpdateNextLevelButtonText() {
-            btnAddLevel.Text = presenter.XpToNextLevelText;
-        }
-
-        private void DisplayXp(bool scrollToBottom = true) {
-            UpdateNextLevelButtonText();
-            ledgerXp.ViewModel.BindSession(session, LedgerKind.Xp);
-            if (scrollToBottom) {
-                ledgerXp.ScrollToBottom();
-            }
-        }
-
-        private void AddSession_Click(object sender, EventArgs e) {
-            HandleLedgerAdd(ledgerXp, dtpSessionDate, txtSessionDesc, txtSessionXp);
-        }
-
-        private void SessionXp_KeyDown(object sender, KeyEventArgs e) {
-            HandleEnterKeySubmit(e, btnAddSession);
-        }
-
-        private void DisplayCharacter() {
-            txtName.Text = presenter.Name;
-            txtAlignment.Text = presenter.Alignment;
-            txtGender.Text = presenter.Gender;
-
-            DisplayAbilityScoreRow(
-                txtAssignedStr, txtAssignedDex, txtAssignedCon, txtAssignedInt, txtAssignedWis, txtAssignedCha,
-                score => score.AssignedScoreText
-            );
-
-            DisplayRacialAbilityModifiers();
-            DisplayTotalAbilityScores();
-
-            HandleLanguages();
-
-            DisplayLevels();
-            cboAddSkill.Items.Clear();
-            foreach (string skill in presenter.AvailableSkillsToAdd) {
-                cboAddSkill.Items.Add(skill);
-            }
-            DisplayFeats();
-            DisplayXp();
-
-            cboRace.Text = presenter.Race;
+        private void CharacterTabControl_CharacterStateChanged(object? sender, EventArgs e) {
+            UpdateSubsystemTabs();
         }
 
         private void CharacterTab_Enter(object sender, EventArgs e) {
@@ -1137,7 +124,7 @@ namespace PlayMore35 {
                 return;
             }
 
-            DisplayCharacter();
+            characterTabControl.RefreshFromSession();
         }
 
         public void RefreshEffects() {
@@ -1674,26 +661,14 @@ namespace PlayMore35 {
         }
 
         private void MainForm_Load(object sender, EventArgs e) {
-            UpdateXpLedgerBounds();
+            DisposeAndClearSubsystemTabs();
 
-            // this "buffer" is actually the difference between the left side of the points label and
-            // the left side of a hypothetical "extra" ranks box -- makes the math easier.
-            skillLabelOffset = lblSkill2.Left - lblSkill1.Left;
-
-            levelBuffer = cboBonusLanguage.Top - txtAutomaticLanguages.Top;
-            skillBufferLeft = lblTotalRanks.Left - lblTotalHp.Left;
-
-            // Remove all subsystem pages.  We will re-add them when the character gains access to the systems.
-            RemoveSubsystemTabs();
-
-            session = session ?? new CharacterSession(new Character(), new GameRulesCatalog());
-            presenter = new CharacterSheetPresenter(session);
-
-            foreach (string race in presenter.AvailableRaces) {
-                cboRace.Items.Add(race);
+            if (session == null) {
+                session = new CharacterSession(new Character(), new GameRulesCatalog());
+                characterTabControl.BindSession(session);
+                ledgerGold.ViewModel.BindSession(session, LedgerKind.Gold);
+                UpdateSubsystemTabs();
             }
-
-            TOOLTIP.SetToolTip(lblRolledHp, "Die roll only (do not include CON bonus)");
 
             dynamicPanels = new List<DynamicPanel> {
                 descriptionPanel, explorationPanel, socialPanel, initiativePanel, sensesPanel, evadePanel, conditionPanel,
@@ -1744,9 +719,10 @@ namespace PlayMore35 {
             }
         }
 
-        private void RemoveSubsystemTabs() {
+        private void DisposeAndClearSubsystemTabs() {
             foreach (var kvp in activeSubsystemTabs.ToList()) {
                 tabMain.TabPages.Remove(kvp.Value);
+                kvp.Value.Dispose();
                 activeSubsystemTabs.Remove(kvp.Key);
             }
         }
@@ -1762,7 +738,7 @@ namespace PlayMore35 {
                 bool hasTab = activeSubsystemTabs.TryGetValue(ui.SubsystemId, out var existingTab);
 
                 if (active && !hasTab) {
-                    var tab = ui.CreateDedicatedTab(this) as TabPage;
+                    var tab = ui.CreateDedicatedTab(this);
                     if (tab != null) {
                         tab.Font = AppFonts.Default;
                         int insertIndex = Math.Min(SUBSYSTEMS_INDEX, tabMain.TabPages.Count);
@@ -1771,6 +747,7 @@ namespace PlayMore35 {
                     }
                 } else if (!active && hasTab && existingTab != null) {
                     tabMain.TabPages.Remove(existingTab);
+                    existingTab.Dispose();
                     activeSubsystemTabs.Remove(ui.SubsystemId);
                 } else if (active && hasTab && existingTab is ISubsystemTab refreshableTab) {
                     refreshableTab.RefreshTab();
@@ -1782,12 +759,12 @@ namespace PlayMore35 {
             lastCharacterDirectory = Path.GetDirectoryName(Path.GetFullPath(filePath));
             using (StreamReader reader = new StreamReader(filePath)) {
                 Character loadedCharacter = new Character(JObject.Parse(reader.ReadToEnd()));
+                DisposeAndClearSubsystemTabs();
                 session = new CharacterSession(loadedCharacter, session.Catalog);
-                presenter = new CharacterSheetPresenter(session);
-                CollapseInlineProgression();
+                characterTabControl.BindSession(session);
+                ledgerGold.ViewModel.BindSession(session, LedgerKind.Gold);
                 UpdateSubsystemTabs();
             }
-            DisplayCharacter();
             InitializeInventory();
             timelinePanel.Initialize(session, RefreshEffects, RefreshLedgerGameTimes, RefreshActiveSubsystemTabs);
             RefreshEffects();

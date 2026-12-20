@@ -182,7 +182,6 @@
     <Compile Include="UI\TabularLedgerPanel.cs">
       <SubType>UserControl</SubType>
     </Compile>
-    <Compile Include="UI\CharacterSheetPresenter.cs" />
     <Compile Include="UI\CharacterTabCoordinator.cs" />
     <Compile Include="UI\ChoiceDescriptorResolver.cs" />
     <Compile Include="UI\ClassFeatureSlotCard.cs">
@@ -317,20 +316,8 @@
     <Compile Include="UI\Subsystems\ElementPickerContext.cs" />
     <Compile Include="UI\Subsystems\ISubsystemUI.cs" />
     <Compile Include="UI\Subsystems\ISubsystemUIHost.cs" />
-    <Compile Include="UI\Subsystems\ISubsystemElementPicker.cs" />
-    <Compile Include="UI\Subsystems\ReceptorState.cs" />
-    <Compile Include="UI\Subsystems\ElementReceptorViewModel.cs" />
     <Compile Include="UI\Subsystems\ElementPickerCore.cs" />
-    <Compile Include="UI\Subsystems\DefaultElementPickerViewModel.cs" />
-    <Compile Include="UI\Subsystems\ElementReceptorControl.cs">
-      <SubType>UserControl</SubType>
-    </Compile>
-    <Compile Include="UI\Subsystems\MultiElementReceptorControl.cs">
-      <SubType>UserControl</SubType>
-    </Compile>
-    <Compile Include="UI\Subsystems\DefaultElementPicker.cs">
-      <SubType>UserControl</SubType>
-    </Compile>
+    <Compile Include="UI\Subsystems\ElementDetailsModel.cs" />
     <Compile Include="UI\Subsystems\SubsystemUIRegistry.cs" />
     <Compile Include="UI\Subsystems\PactMagic\VestigeCardViewModel.cs" />
     <Compile Include="UI\Subsystems\PactMagic\PactMagicPickerViewModel.cs" />
@@ -351,10 +338,6 @@
       <SubType>UserControl</SubType>
     </Compile>
     <Compile Include="UI\Subsystems\SublimeWay\ManeuverDisplayHelper.cs" />
-    <Compile Include="UI\Subsystems\SublimeWay\ManeuverPicker.cs">
-      <SubType>UserControl</SubType>
-    </Compile>
-    <Compile Include="UI\Subsystems\SublimeWay\ManeuverPickerViewModel.cs" />
     <Compile Include="UI\Subsystems\SublimeWay\SublimeWayModel.cs" />
     <Compile Include="UI\Subsystems\SublimeWay\SublimeWayTabPage.cs">
       <SubType>UserControl</SubType>

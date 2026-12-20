@@ -1341,16 +1341,6 @@ namespace PlayMore35.Tests {
             CollectionAssert.Contains(lvl3Candidates, "Steel Wind");
             CollectionAssert.Contains(lvl3Candidates, "Action Before Thought");
             CollectionAssert.DoesNotContain(lvl3Candidates, "Wall of Blades");
-
-            // DefaultElementPicker respects ElementPickerContext.CandidateElements
-            var pickerContext = new PlayMore35.UI.Subsystems.ElementPickerContext {
-                ElementType = "maneuvers",
-                AcquisitionLevel = 5,
-                CandidateElements = session.GetSwapOutCandidates(4, "martial_maneuvers", "maneuvers", "Warblade")
-            };
-            var pickerVm = new PlayMore35.UI.Subsystems.DefaultElementPickerViewModel(session, pickerContext);
-            var pickerNames = pickerVm.FilteredItems.Where(i => i.Element != null).Select(i => i.Element!.Name).ToList();
-            CollectionAssert.AreEquivalent(candidates, pickerNames);
         }
 
         // Source: Tome of Battle, p. 22

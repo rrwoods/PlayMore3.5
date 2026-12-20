@@ -25,15 +25,9 @@ namespace PlayMore35.UI.Subsystems.PactMagic {
             return false;
         }
 
-        public Control? CreateDedicatedTab(ISubsystemUIHost host) {
+        public TabPage? CreateDedicatedTab(ISubsystemUIHost host) {
             if (host == null) throw new ArgumentNullException(nameof(host));
             return new PactMagicTabPage(host);
-        }
-
-        public ISubsystemElementPicker CreateElementPicker(ICharacterSession session, ElementPickerContext context) {
-            if (session == null) throw new ArgumentNullException(nameof(session));
-            if (context == null) throw new ArgumentNullException(nameof(context));
-            return new PactMagicElementPicker(session, context);
         }
 
         public PickerSpec CreatePickerSpec(ICharacterSession session, PickerContext context) {

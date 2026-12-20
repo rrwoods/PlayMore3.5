@@ -6,7 +6,7 @@ using PlayMore35.Global;
 using PlayMore35.Subsystems;
 
 namespace PlayMore35.UI.Subsystems.PactMagic {
-    public class PactMagicElementPicker : UserControl, ISubsystemElementPicker {
+    public class PactMagicElementPicker : UserControl {
         public PactMagicPickerViewModel ViewModel { get; }
         private readonly List<VestigeCardControl> _cards = new List<VestigeCardControl>();
 

@@ -215,15 +215,16 @@ namespace PlayMore35.Tests {
                 var pagInventory = tabMain.TabPages.Cast<TabPage>().Single(t => t.Name == "pagInventory");
                 var pagStats = tabMain.TabPages.Cast<TabPage>().Single(t => t.Name == "pagStats");
 
-                var ledgerXp = (PlayMore35.UI.TabularLedgerPanel)form.Controls.Find("ledgerXp", true).Single();
+                var xpOverlay = (PlayMore35.UI.XpOverlayControl)form.Controls.Find("xpOverlayControl", true).Single();
                 var ledgerGold = (PlayMore35.UI.TabularLedgerPanel)form.Controls.Find("ledgerGold", true).Single();
 
                 // 1. Log an XP session at CurrentRound = 100 on the Character tab
                 tabMain.SelectedTab = pagCharacter;
                 Application.DoEvents();
-                var txtSessionDesc = (TextBox)form.Controls.Find("txtSessionDesc", true).Single();
-                var txtSessionXp = (TextBox)form.Controls.Find("txtSessionXp", true).Single();
-                var btnAddSession = (Button)form.Controls.Find("btnAddSession", true).Single();
+                xpOverlay.ShowOverlay();
+                var txtSessionDesc = (TextBox)xpOverlay.Controls.Find("txtDescription", true).Single();
+                var txtSessionXp = (TextBox)xpOverlay.Controls.Find("txtXp", true).Single();
+                var btnAddSession = (Button)xpOverlay.Controls.Find("btnAddXp", true).Single();
                 txtSessionDesc.Text = "Prologue ambush";
                 txtSessionXp.Text = "500";
                 btnAddSession.PerformClick();
@@ -241,7 +242,7 @@ namespace PlayMore35.Tests {
 
                 Assert.AreEqual(100L, session.Character.sessions[0].GameRound);
                 Assert.AreEqual(110L, session.Character.transactions[0].GameRound);
-                Assert.AreEqual("2026-10-06 12:10", ledgerXp.ViewModel.Rows[0].GameTimeText);
+                Assert.IsTrue(GetDescendantLabels(xpOverlay).Any(l => l.Text == "2026-10-06 12:10"));
                 Assert.AreEqual("2026-10-06 12:11", ledgerGold.ViewModel.Rows[0].GameTimeText);
 
                 // 3. Switch to Stats tab and click the timeline readout link to adjust campaign setting to May 14, 612, 8:15:00 PM
@@ -257,8 +258,16 @@ namespace PlayMore35.Tests {
                 Assert.AreEqual("Thursday, May 14, 612, 8:15:00 PM", link.Text);
                 Assert.AreEqual(100L, session.Character.sessions[0].GameRound, "Ledger GameRound must remain unadjusted.");
                 Assert.AreEqual(110L, session.Character.transactions[0].GameRound, "Ledger GameRound must remain unadjusted.");
-                Assert.AreEqual("0612-05-14 20:14", ledgerXp.ViewModel.Rows[0].GameTimeText);
+                Assert.IsTrue(GetDescendantLabels(xpOverlay).Any(l => l.Text == "0612-05-14 20:14"),
+                    "XP overlay must refresh game-time timestamp on campaign setting adjustment.");
                 Assert.AreEqual("0612-05-14 20:15", ledgerGold.ViewModel.Rows[0].GameTimeText);
+            }
+        }
+
+        private static System.Collections.Generic.IEnumerable<Label> GetDescendantLabels(Control root) {
+            foreach (Control child in root.Controls) {
+                if (child is Label lbl) yield return lbl;
+                foreach (var nested in GetDescendantLabels(child)) yield return nested;
             }
         }
     }

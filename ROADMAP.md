@@ -154,9 +154,6 @@ Features tagged specifically for the character Alth, alongside high-priority cus
 ### Searchable rules reference
   - docs/rules is a big pile of organized markdown files containing pure distilled rules text for the game.  Let the player search this as a rules reference in some way.  UI to be determined (/wayfinder this)
 
-### [ALTH] Class Feature Choices
-  - Selections tied to class features (e.g., Swordsage discipline focus).
-
 ### [ALTH] Skill Tricks
   - Dedicated "tricks" skill mechanism that creates a slot for skill tricks.
   - `tricks.json` catalog modeling skill trick prerequisites and effects.

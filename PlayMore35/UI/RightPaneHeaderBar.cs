@@ -244,7 +244,7 @@ namespace PlayMore35.UI {
                 Width = 76,
                 Height = 28,
                 FlatStyle = FlatStyle.Flat,
-                Font = new Font("Segoe UI", 9f, FontStyle.Bold),
+                Font = AppFonts.Scala(9f, FontStyle.Bold),
                 Margin = new Padding(2, 1, 2, 1)
             };
         }

@@ -74,22 +74,15 @@ namespace PlayMore35.Tests {
         }
 
         [TestMethod]
-        public void EncumbrancePanelAndDefaultElementPicker_UseScalaSans() {
+        public void EncumbrancePanel_UsesScalaSans() {
             using (var host = new Form { Font = AppFonts.Default }) {
                 var encumbrance = new EncumbrancePanel();
-                var catalog = new GameRulesCatalog();
-                var session = new CharacterSession(new Character(), catalog);
-                var picker = new DefaultElementPicker(session, new ElementPickerContext {
-                    ElementType = "maneuver"
-                });
 
                 host.Controls.Add(encumbrance);
-                host.Controls.Add(picker);
                 host.Show();
                 Application.DoEvents();
 
                 AssertAllControlsUseFontFamily(encumbrance, AppFonts.ScalaFamily.Name);
-                AssertAllControlsUseFontFamily(picker, AppFonts.ScalaFamily.Name);
             }
         }
 

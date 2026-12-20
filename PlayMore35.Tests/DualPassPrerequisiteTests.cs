@@ -119,37 +119,6 @@ namespace PlayMore35.Tests {
             }
         }
 
-        [TestMethod]
-        public void ElementReceptorControl_VisualModes_UnmetAndItemDependent() {
-            using (var receptor = new ElementReceptorControl()) {
-                Assert.IsFalse(receptor.ViewModel.IsWarningBadgeVisible);
-
-                // Set Unmet
-                receptor.ViewModel.SetWarning("Missing", WarningKind.Unmet);
-                Assert.IsTrue(receptor.ViewModel.IsWarningBadgeVisible);
-                Assert.AreEqual("⚠", receptor.ViewModel.WarningBadgeText);
-                Assert.AreEqual("Missing", receptor.ViewModel.WarningTooltip);
-
-                // Set ItemDependent
-                receptor.ViewModel.SetWarning("Item reliant", WarningKind.ItemDependent);
-                Assert.IsTrue(receptor.ViewModel.IsWarningBadgeVisible);
-                Assert.AreEqual("🛈", receptor.ViewModel.WarningBadgeText);
-                StringAssert.Contains(receptor.ViewModel.WarningTooltip, "Item reliant");
-
-                // SetWarnings helper
-                receptor.SetWarnings(new[] {
-                    new ValidationWarning("Item reliant 1", WarningKind.ItemDependent),
-                    new ValidationWarning("Item reliant 2", WarningKind.ItemDependent)
-                });
-                Assert.IsTrue(receptor.ViewModel.IsWarningBadgeVisible);
-                Assert.AreEqual("🛈", receptor.ViewModel.WarningBadgeText);
-
-                // Clear
-                receptor.ClearWarning();
-                Assert.IsFalse(receptor.ViewModel.IsWarningBadgeVisible);
-            }
-        }
-
         // Source: Tome of Battle pp. 39, 44; ADR-0017
         [TestMethod]
         public void DualPass_PrerequisiteUnmetIntrinsicallyAndWithGear_ReturnsWarningKindUnmet() {
@@ -297,36 +266,6 @@ namespace PlayMore35.Tests {
                 descriptor: stanceDesc
             ));
             Assert.AreEqual(0, lvl3Warnings.Count, "Level 3 slot intrinsically satisfies Devoted Spirit requirement.");
-        }
-
-        [TestMethod]
-        public void CharacterSheetPresenter_WithItemDependentChoice_ProjectsItemDependentBadge() {
-            var itemEffect = new Effect("Crown of the White Raven")
-                .AddSlot(new SubsystemSlotGrant("martial_maneuvers", "maneuvers", "Crusader's Strike", "Item"));
-            var crownItem = new Item(Equipped.Slot.HEAD, itemEffect, weight: 1);
-
-            var fakeCatalog = new FakeRulesCatalog(inner: catalog);
-            fakeCatalog.ItemsMap["Crown of the White Raven"] = crownItem;
-
-            var character = new Character {
-                race = "human",
-                classLevels = new List<string> { "Fighter", "Fighter", "Fighter" }
-            };
-            character.equipped.SlottedItems[Equipped.Slot.HEAD] = "Crown of the White Raven";
-
-            var session = new CharacterSession(character, fakeCatalog);
-            var presenter = new CharacterSheetPresenter(session);
-
-            var slotKey = ProgressionSlotKey.Advancement(1);
-            presenter.SetFeat(slotKey, "Martial Stance");
-            var stanceChoice = presenter.GetFeatChoices(slotKey).First(c => c.Descriptor?.Id == "stance");
-
-            // Select Martial Spirit (requires 1 Devoted Spirit maneuver, satisfied by Crown of White Raven)
-            presenter.SetFeatChoice(slotKey, stanceChoice.ChoiceId, "Martial Spirit");
-
-            var updatedStance = presenter.GetFeatChoices(slotKey).First(c => c.Descriptor?.Id == "stance");
-            Assert.IsTrue(updatedStance.Warnings.Any(w => w.Kind == WarningKind.ItemDependent), "Warning on choice must be ItemDependent when requirement is met through equipped gear.");
-            StringAssert.Contains(updatedStance.Warnings.First().Message, "Requires 1 Devoted Spirit maneuver");
         }
 
         // Source: Player's Handbook 3.5, pp. 22, 58; Complete Warrior, p. 16; ADR-0017, ADR-0018

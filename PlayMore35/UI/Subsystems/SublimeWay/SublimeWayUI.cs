@@ -14,7 +14,7 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
             return session.IsSubsystemActive(SubsystemId);
         }
 
-        public Control? CreateDedicatedTab(ISubsystemUIHost host) {
+        public TabPage? CreateDedicatedTab(ISubsystemUIHost host) {
             if (host == null) throw new ArgumentNullException(nameof(host));
             return new SublimeWayHostTabPage(host);
         }
@@ -33,12 +33,6 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
             }
 
             public void RefreshTab() => _content.RefreshTab();
-        }
-
-        public ISubsystemElementPicker CreateElementPicker(ICharacterSession session, ElementPickerContext context) {
-            if (session == null) throw new ArgumentNullException(nameof(session));
-            if (context == null) throw new ArgumentNullException(nameof(context));
-            return new ManeuverPicker(session, context);
         }
 
         public PickerSpec CreatePickerSpec(ICharacterSession session, PickerContext context) {

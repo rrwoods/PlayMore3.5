@@ -57,23 +57,6 @@ namespace PlayMore35.Tests {
         }
 
         [TestMethod]
-        public void PactMagicUI_CreateElementPicker_ReturnsPactMagicElementPicker() {
-            var catalog = new GameRulesCatalog();
-            var character = new Character { race = "Human" };
-            character.classLevels.Add("Binder");
-            var session = new CharacterSession(character, catalog);
-            session.Recalculate();
-
-            var host = new MockSubsystemUIHost(session);
-            var provider = new PactMagicUI();
-
-            var context = new ElementPickerContext { ElementType = "vestige" };
-            var picker = provider.CreateElementPicker(session, context);
-            Assert.IsNotNull(picker);
-            Assert.IsInstanceOfType(picker, typeof(PactMagicElementPicker));
-        }
-
-        [TestMethod]
         public void PactMagicTabPage_LeftColumn_DisplaysDetailsPanelAndEmptyPromptInitially() {
             var catalog = new GameRulesCatalog();
             var character = new Character { race = "Human" };
