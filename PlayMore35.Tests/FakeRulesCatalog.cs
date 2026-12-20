@@ -175,7 +175,7 @@ namespace PlayMore35.Tests {
             SubsystemsMap["martial_maneuvers"] = def;
 
             if (!TryGetClass("Warblade", out _)) {
-                var wb = new CharacterClass("Warblade");
+                var wb = new CharacterClass("Warblade", classFeatures: new[] { new[] { new ClassFeature("Maneuvers", subsystems: new[] { "martial_maneuvers" }) } });
                 var wbSub = new SubsystemFeature();
                 wbSub.Verbs["ready"] = def.Verbs["ready"];
                 wbSub.Verbs["recover"] = def.Verbs["recover_all"];
@@ -184,7 +184,7 @@ namespace PlayMore35.Tests {
                 ClassesMap["Warblade"] = wb;
             }
             if (!TryGetClass("Swordsage", out _)) {
-                var ss = new CharacterClass("Swordsage");
+                var ss = new CharacterClass("Swordsage", classFeatures: new[] { new[] { new ClassFeature("Maneuvers", subsystems: new[] { "martial_maneuvers" }) } });
                 var ssSub = new SubsystemFeature();
                 ssSub.Verbs["ready"] = def.Verbs["ready"];
                 ssSub.Verbs["recover"] = def.Verbs["recover_select"];
@@ -193,7 +193,7 @@ namespace PlayMore35.Tests {
                 ClassesMap["Swordsage"] = ss;
             }
             if (!TryGetClass("Crusader", out _)) {
-                var cr = new CharacterClass("Crusader");
+                var cr = new CharacterClass("Crusader", classFeatures: new[] { new[] { new ClassFeature("Maneuvers", subsystems: new[] { "martial_maneuvers" }) } });
                 var crSub = new SubsystemFeature();
                 crSub.Verbs["ready"] = new List<SubsystemStep> {
                     new SubsystemStep(type: "transition", slotGroup: "maneuvers", selector: "invoked", fromState: "unreadied", toState: "withheld")

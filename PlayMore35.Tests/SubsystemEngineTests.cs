@@ -1382,6 +1382,7 @@ namespace PlayMore35.Tests {
                 baseFortSave: CharacterClass.BonusProgression.FAST,
                 baseRefSave: CharacterClass.BonusProgression.SLOW,
                 baseWillSave: CharacterClass.BonusProgression.SLOW,
+                classFeatures: new[] { new[] { new ClassFeature("TestSub", subsystems: new[] { "test_sub" }) } },
                 subsystems: new Dictionary<string, SubsystemFeature> {
                     ["test_sub"] = featureA
                 });
@@ -1393,6 +1394,7 @@ namespace PlayMore35.Tests {
                 baseFortSave: CharacterClass.BonusProgression.FAST,
                 baseRefSave: CharacterClass.BonusProgression.SLOW,
                 baseWillSave: CharacterClass.BonusProgression.SLOW,
+                classFeatures: new[] { new[] { new ClassFeature("TestSub", subsystems: new[] { "test_sub" }) } },
                 subsystems: new Dictionary<string, SubsystemFeature> {
                     ["test_sub"] = new SubsystemFeature()
                 });

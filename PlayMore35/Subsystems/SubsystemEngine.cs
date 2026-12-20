@@ -60,8 +60,17 @@ namespace PlayMore35.Subsystems {
                 }
 
                 foreach (var clsName in candidateClasses) {
-                    if (env.Catalog.TryGetClass(clsName, out var cls) && cls.Subsystems != null && cls.Subsystems.ContainsKey(Id)) {
-                        AddSource(cls.Name);
+                    if (env.Catalog.TryGetClass(clsName, out var cls)) {
+                        int classLevel = 0;
+                        if (env.Character != null) {
+                            classLevel = env.Character.classLevels.Count(c => string.Equals(c, cls.Name, StringComparison.OrdinalIgnoreCase));
+                        }
+                        if (classLevel == 0 && env.Effects != null) {
+                            classLevel = (int)env.Effects.GetStatValue($"{cls.Name} level", env.EquippedItems, 0);
+                        }
+                        if (cls.IsSubsystemUnlocked(Id, classLevel)) {
+                            AddSource(cls.Name);
+                        }
                     }
                 }
 

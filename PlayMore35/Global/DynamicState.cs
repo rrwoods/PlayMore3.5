@@ -67,19 +67,21 @@ namespace PlayMore35.Global {
                 effects.GenerateClassEffects(@class, classAndLevel.Value);
                 for (int level = 0; level < classAndLevel.Value && level < @class.ClassFeatures.Count; level++) {
                     var classSlot = ProgressionSlotKey.Class(classAndLevel.Key, level + 1);
-                    foreach (Effect feature in @class.ClassFeatures[level]) {
+                    foreach (ClassFeature feature in @class.ClassFeatures[level]) {
                         var assignment = character.classFeatureChoices.FirstOrDefault(cf =>
                             cf.Slot.Equals(classSlot) &&
-                            string.Equals(cf.FeatureId, feature.Name, StringComparison.OrdinalIgnoreCase));
+                            string.Equals(cf.FeatureId, feature.Id, StringComparison.OrdinalIgnoreCase));
                         if (feature.Choices.Any() || (assignment != null && assignment.Choices.Count > 0)) {
                             var (_, choiceValues) = BuildChoiceDictionary(character, catalog, classSlot, feature.Choices, assignment?.Choices);
-                            effects.AddEffect(choiceValues.Count > 0 ? feature.ApplyChoices(choiceValues.ToArray()) : feature);
+                            foreach (Effect effect in feature.Effects) {
+                                effects.AddEffect(choiceValues.Count > 0 ? effect.ApplyChoices(choiceValues.ToArray()) : effect);
+                            }
                         } else {
-                            effects.AddEffect(feature);
+                            foreach (Effect effect in feature.Effects) {
+                                effects.AddEffect(effect);
+                            }
                         }
-                    }
-                    if (level < @class.Flags.Count) {
-                        foreach (FlagDefinition flag in @class.Flags[level]) {
+                        foreach (FlagDefinition flag in feature.Flags) {
                             effects.AddFlag(flag);
                         }
                     }
@@ -351,10 +353,9 @@ namespace PlayMore35.Global {
             for (int levelIndex = 0; levelIndex < character.classLevels.Count; levelIndex++) {
                 (string @class, int classLevel) = classLevels[levelIndex];
                 var classDef = catalog.GetClass(@class);
-                foreach (var feat in classDef.BonusFeats) {
-                    if (feat.Value == classLevel) {
-                        AddFeatSlot(feats, ProgressionSlotKey.Class(@class, classLevel), levelIndex + 1);
-                    }
+                int idx = classLevel - 1;
+                if (idx >= 0 && idx < classDef.ClassFeatures.Count && classDef.ClassFeatures[idx].Any(f => f.BonusFeat)) {
+                    AddFeatSlot(feats, ProgressionSlotKey.Class(@class, classLevel), levelIndex + 1);
                 }
             }
             return feats;
@@ -531,13 +532,13 @@ namespace PlayMore35.Global {
             foreach (var feature in cls.ClassFeatures[idx]) {
                 var assignment = character.classFeatureChoices.FirstOrDefault(cf =>
                     cf.Slot.Equals(slot) &&
-                    string.Equals(cf.FeatureId, feature.Name, StringComparison.OrdinalIgnoreCase));
+                    string.Equals(cf.FeatureId, feature.Id, StringComparison.OrdinalIgnoreCase));
                 if (feature.Choices.Any() || (assignment != null && assignment.Choices.Count > 0)) {
                     result.Add(new ClassFeatureSlotDescriptor(
                         slot,
                         className,
                         classLevel,
-                        feature.Name,
+                        feature.Id,
                         feature.Choices.ToList().AsReadOnly(),
                         assignment?.Choices ?? new Dictionary<string, string>(StringComparer.OrdinalIgnoreCase)));
                 }
@@ -640,13 +641,14 @@ namespace PlayMore35.Global {
                 CharacterClass @class = catalog.GetClass(classAndLevel.Key);
                 for (int level = 0; level < classAndLevel.Value && level < @class.ClassFeatures.Count; level++) {
                     var classSlot = ProgressionSlotKey.Class(classAndLevel.Key, level + 1);
-                    foreach (Effect feature in @class.ClassFeatures[level]) {
-                        if (feature.Slots == null || feature.Slots.Count == 0) continue;
+                    foreach (ClassFeature feature in @class.ClassFeatures[level]) {
+                        var slotGrants = feature.Slots.Concat(feature.Effects.SelectMany(e => e.Slots)).ToList();
+                        if (slotGrants.Count == 0) continue;
                         var assignment = character.classFeatureChoices.FirstOrDefault(cf =>
                             cf.Slot.Equals(classSlot) &&
-                            string.Equals(cf.FeatureId, feature.Name, StringComparison.OrdinalIgnoreCase));
+                            string.Equals(cf.FeatureId, feature.Id, StringComparison.OrdinalIgnoreCase));
                         var (choicesDict, _) = BuildChoiceDictionary(character, catalog, classSlot, feature.Choices, assignment?.Choices);
-                        foreach (var slotGrant in feature.Slots) {
+                        foreach (var slotGrant in slotGrants) {
                             string subsystem = catalog.ResolveTemplate(slotGrant.Subsystem, choicesDict);
                             string slotGroup = catalog.ResolveTemplate(slotGrant.SlotGroup, choicesDict);
                             string element = catalog.ResolveTemplate(slotGrant.Element, choicesDict);
@@ -711,6 +713,7 @@ namespace PlayMore35.Global {
 
                 foreach (var (clsName, clsLvl) in detailedLevels) {
                     if (catalog.TryGetClass(clsName, out var clsDef) &&
+                        clsDef.IsSubsystemUnlocked(engine.Id, clsLvl) &&
                         clsDef.Subsystems != null &&
                         clsDef.Subsystems.TryGetValue(engine.Id, out var feature) &&
                         feature.Progression != null) {

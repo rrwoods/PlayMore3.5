@@ -454,9 +454,10 @@ namespace PlayMore35.Effects {
             }
             AddEffect(proficiencies);
 
-            foreach (var feature in @class.Subsystems.Values) {
-                AddStats(feature.Stats.Select(x => new Statistic(x)));
-                foreach (Effect e in feature.Effects) {
+            foreach (var kvp in @class.Subsystems) {
+                if (!@class.IsSubsystemUnlocked(kvp.Key, level)) continue;
+                AddStats(kvp.Value.Stats.Select(x => new Statistic(x)));
+                foreach (Effect e in kvp.Value.Effects) {
                     AddEffect(e);
                 }
             }

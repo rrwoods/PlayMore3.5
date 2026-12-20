@@ -119,7 +119,7 @@ namespace PlayMore35.Tests {
             var customClass = new CharacterClass(
                 name: "ShadowDisciple",
                 hitDie: 8,
-                classFeatures: new[] { new[] { new Effect(stanceFeatureJson) } });
+                classFeatures: new[] { new[] { new ClassFeature(stanceFeatureJson) } });
             var customCatalog = new FakeRulesCatalog(inner: catalog);
             customCatalog.ClassesMap["ShadowDisciple"] = customClass;
 
@@ -163,7 +163,7 @@ namespace PlayMore35.Tests {
             var customClass = new CharacterClass(
                 name: "Tracker",
                 hitDie: 8,
-                classFeatures: new[] { new[] { new Effect(featureJson) } });
+                classFeatures: new[] { new[] { new ClassFeature(featureJson) } });
             var customCatalog = new FakeRulesCatalog(inner: catalog);
             customCatalog.ClassesMap["Tracker"] = customClass;
 

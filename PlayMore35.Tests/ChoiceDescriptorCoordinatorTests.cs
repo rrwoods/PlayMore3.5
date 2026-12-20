@@ -190,7 +190,7 @@ namespace PlayMore35.Tests {
             var customClass = new CharacterClass(
                 name: "Scholar",
                 hitDie: 6,
-                classFeatures: new[] { new[] { new Effect(featureJson) } });
+                classFeatures: new[] { new[] { new ClassFeature(featureJson) } });
             var customCatalog = new FakeRulesCatalog(inner: catalog);
             customCatalog.ClassesMap["Scholar"] = customClass;
 

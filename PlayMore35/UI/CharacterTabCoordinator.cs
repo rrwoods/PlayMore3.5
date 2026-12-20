@@ -263,15 +263,16 @@ namespace PlayMore35.UI {
 
             var interactiveSlots = _session.GetClassFeatureSlots(levelIndex);
             var result = new List<GrantedClassFeatureItem>();
-            foreach (Effect feature in cls.ClassFeatures[idx]) {
+            foreach (ClassFeature feature in cls.ClassFeatures[idx]) {
                 if (string.IsNullOrWhiteSpace(feature.Name)) {
                     continue;
                 }
-                string desc = string.Join(" ", feature.Text
+                string desc = string.Join(" ", feature.Effects
+                    .SelectMany(e => e.Text)
                     .Select(t => t.Description)
                     .Where(d => !string.IsNullOrWhiteSpace(d)));
                 var matchingSlot = interactiveSlots.FirstOrDefault(s =>
-                    string.Equals(s.FeatureId, feature.Name, StringComparison.OrdinalIgnoreCase));
+                    string.Equals(s.FeatureId, feature.Id, StringComparison.OrdinalIgnoreCase));
                 result.Add(new GrantedClassFeatureItem(feature.Name, desc, matchingSlot));
             }
             return result.AsReadOnly();

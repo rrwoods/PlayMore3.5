@@ -143,6 +143,7 @@
     <Compile Include="CharacterChoices\FeatAssignment.cs" />
     <Compile Include="CharacterChoices\ChoiceDescriptor.cs" />
     <Compile Include="CharacterChoices\ClassFeatureAssignment.cs" />
+    <Compile Include="CharacterChoices\ClassFeature.cs" />
     <Compile Include="CharacterChoices\ClassFeatureSlotDescriptor.cs" />
     <Compile Include="CharacterChoices\Race.cs" />
     <Compile Include="CharacterChoices\EquippedChoices.cs" />

@@ -1596,7 +1596,9 @@ namespace PlayMore35.Tests {
                 subDef.Elements["Brimstone Blast"] = new SubsystemElement { Name = "Brimstone Blast", Type = "invocation" };
                 fakeCatalog.SubsystemsMap[subDef.Id] = subDef;
 
-                var warlock = new CharacterClass(name: "Warlock");
+                var warlock = new CharacterClass(
+                    name: "Warlock",
+                    classFeatures: new[] { new[] { new ClassFeature("Invocations", subsystems: new[] { "eldritch_invocations" }) } });
                 var feature = new SubsystemFeature();
                 feature.Stats.Add("invocations_known");
                 feature.Effects.Add(new Effect(new JObject { ["name"] = "invocations_known", ["amount"] = 2 }));

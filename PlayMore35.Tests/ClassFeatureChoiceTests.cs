@@ -58,7 +58,6 @@ namespace PlayMore35.Tests {
         public void CharacterSession_ClassFeatureChoices_ProjectsAppliesInDynamicStateAndClears() {
             var featureJson = new JObject {
                 ["name"] = "Favored Enemy",
-                ["parameter"] = "$",
                 ["choices"] = new JArray {
                     new JObject {
                         ["id"] = "enemy",
@@ -66,10 +65,16 @@ namespace PlayMore35.Tests {
                         ["domain"] = "FreeText"
                     }
                 },
-                ["text"] = new JArray {
+                ["effects"] = new JArray {
                     new JObject {
-                        ["category"] = "Special Attacks",
-                        ["text"] = "Bonus against $."
+                        ["name"] = "Favored Enemy",
+                        ["parameter"] = "$",
+                        ["text"] = new JArray {
+                            new JObject {
+                                ["category"] = "Special Attacks",
+                                ["text"] = "Bonus against $."
+                            }
+                        }
                     }
                 }
             };
@@ -77,7 +82,7 @@ namespace PlayMore35.Tests {
                 name: "CustomRanger",
                 hitDie: 8,
                 classFeatures: new[] {
-                    new[] { new Effect(featureJson) }
+                    new[] { new ClassFeature(featureJson) }
                 });
             var customCatalog = new FakeRulesCatalog(inner: catalog);
             customCatalog.ClassesMap["CustomRanger"] = rangerClass;
@@ -125,7 +130,7 @@ namespace PlayMore35.Tests {
                 name: "ShadowKnight",
                 hitDie: 10,
                 classFeatures: new[] {
-                    new[] { new Effect(stanceFeatureJson) }
+                    new[] { new ClassFeature(stanceFeatureJson) }
                 });
 
             var customCatalog = new FakeRulesCatalog(inner: catalog);
@@ -187,19 +192,24 @@ namespace PlayMore35.Tests {
                         ["domain"] = "FreeText"
                     }
                 },
-                ["text"] = new JArray {
+                ["effects"] = new JArray {
                     new JObject {
-                        ["category"] = "Special Attacks",
-                        ["text"] = "Primary: $1, Secondary: $2, All: $."
+                        ["name"] = "Dual Mastery",
+                        ["text"] = new JArray {
+                            new JObject {
+                                ["category"] = "Special Attacks",
+                                ["text"] = "Primary: $1, Secondary: $2, All: $."
+                            }
+                        },
+                        ["flags"] = new JArray { "primary:$1", "secondary:$2" }
                     }
-                },
-                ["flags"] = new JArray { "primary:$1", "secondary:$2" }
+                }
             };
             var customClass = new CharacterClass(
                 name: "DualMaster",
                 hitDie: 10,
                 classFeatures: new[] {
-                    new[] { new Effect(featureJson) }
+                    new[] { new ClassFeature(featureJson) }
                 });
             var customCatalog = new FakeRulesCatalog(inner: catalog);
             customCatalog.ClassesMap["DualMaster"] = customClass;
@@ -239,7 +249,7 @@ namespace PlayMore35.Tests {
                 name: "CustomRanger",
                 hitDie: 8,
                 classFeatures: new[] {
-                    new[] { new Effect(featureJson) }
+                    new[] { new ClassFeature(featureJson) }
                 });
             var customCatalog = new FakeRulesCatalog(inner: catalog);
             customCatalog.ClassesMap["CustomRanger"] = customClass;
@@ -278,7 +288,7 @@ namespace PlayMore35.Tests {
                 name: "CustomRanger",
                 hitDie: 8,
                 classFeatures: new[] {
-                    new[] { new Effect(featureJson) }
+                    new[] { new ClassFeature(featureJson) }
                 });
             var customCatalog = new FakeRulesCatalog(inner: catalog);
             customCatalog.ClassesMap["CustomRanger"] = customClass;
@@ -333,7 +343,7 @@ namespace PlayMore35.Tests {
                 hitDie: 10,
                 classFeatures: new[] {
                     new[] {
-                        new Effect(new JObject {
+                        new ClassFeature(new JObject {
                             ["name"] = "Martial Training",
                             ["choices"] = new JArray {
                                 stanceDesc.ToJson(),

@@ -1559,6 +1559,7 @@ namespace PlayMore35.Global {
 
             foreach (var kvp in classDef.Subsystems) {
                 string subsystemId = kvp.Key;
+                if (!classDef.IsSubsystemUnlocked(subsystemId, classLevel)) continue;
                 var feature = kvp.Value;
                 if (feature.Progression == null || feature.Progression.Count == 0) continue;
 

@@ -30,21 +30,25 @@ namespace PlayMore35.CharacterChoices {
         public List<string> ExoticShieldProficiencies = new List<string>();
 
         // level 1 at position 0
-        // within each level, a list of named class features, each represented as one effect
-        public List<List<Effect>> ClassFeatures = new List<List<Effect>>();
-
-        // within each level, a list of toggles required by that level's features
-        public List<List<FlagDefinition>> Flags = new List<List<FlagDefinition>>();
+        // within each level, a list of named class features
+        public List<List<ClassFeature>> ClassFeatures = new List<List<ClassFeature>>();
         public List<Statistic> NewStats = new List<Statistic>();
 
-        // { description => level }
-        // examples:
-        // "Fighter 1" => 1
-        // "Endurance" => 3
-        public Dictionary<string, int> BonusFeats = new Dictionary<string, int>();
-
         // S U B S Y S T E M S .
-        public Dictionary<string, SubsystemFeature> Subsystems = new Dictionary<string, SubsystemFeature>();
+        public Dictionary<string, SubsystemFeature> Subsystems = new Dictionary<string, SubsystemFeature>(StringComparer.OrdinalIgnoreCase);
+
+        public bool IsSubsystemUnlocked(string subsystemId, int classLevel) {
+            if (string.IsNullOrWhiteSpace(subsystemId) || classLevel <= 0) return false;
+            if (!Subsystems.ContainsKey(subsystemId)) return false;
+            for (int i = 0; i < classLevel && i < ClassFeatures.Count; i++) {
+                foreach (var feature in ClassFeatures[i]) {
+                    if (feature.Subsystems.Any(s => string.Equals(s, subsystemId, StringComparison.OrdinalIgnoreCase))) {
+                        return true;
+                    }
+                }
+            }
+            return false;
+        }
 
         public JToken ToJson() {
             JObject json = new JObject(
@@ -65,16 +69,10 @@ namespace PlayMore35.CharacterChoices {
                     new JArray(level.Select(feature => feature.ToJson()))
                 )))
             );
-            if (Flags.Any()) {
-                json["flags"] = new JArray(Flags.Select(level => new JArray(level.Select(flag => flag.ToJson()))));
-            }
             if (Tags.Any()) {
                 json["tags"] = new JArray(Tags);
             }
             json.AddList("stats", NewStats);
-            if (BonusFeats.Any()) {
-                json["bonus feats"] = new JObject(BonusFeats.Select(x => new JProperty(x.Key, x.Value)));
-            }
 
             var subsObj = new JObject();
             foreach (var kvp in Subsystems) {
@@ -122,11 +120,9 @@ namespace PlayMore35.CharacterChoices {
             IEnumerable<Armor.WeightCategory>? armorProficiencies = null,
             IEnumerable<bool>? shieldProficiencies = null,
             IEnumerable<string>? exoticShieldProficiencies = null,
-            IEnumerable<IEnumerable<Effect>>? classFeatures = null,
-            IEnumerable<IEnumerable<FlagDefinition>>? flags = null,
+            IEnumerable<IEnumerable<ClassFeature>>? classFeatures = null,
             IEnumerable<Statistic>? newStats = null,
             IEnumerable<string>? tags = null,
-            IDictionary<string, int>? bonusFeats = null,
             IDictionary<string, SubsystemFeature>? subsystems = null) {
             Name = name ?? "";
             Prerequisites = prerequisites ?? "";
@@ -143,21 +139,11 @@ namespace PlayMore35.CharacterChoices {
             if (exoticShieldProficiencies != null) ExoticShieldProficiencies.AddRange(exoticShieldProficiencies);
             if (classFeatures != null) {
                 foreach (var lvl in classFeatures) {
-                    ClassFeatures.Add(lvl != null ? lvl.ToList() : new List<Effect>());
-                }
-            }
-            if (flags != null) {
-                foreach (var lvl in flags) {
-                    Flags.Add(lvl != null ? lvl.ToList() : new List<FlagDefinition>());
+                    ClassFeatures.Add(lvl != null ? lvl.ToList() : new List<ClassFeature>());
                 }
             }
             if (newStats != null) NewStats.AddRange(newStats);
             if (tags != null) Tags.AddRange(tags);
-            if (bonusFeats != null) {
-                foreach (var kvp in bonusFeats) {
-                    BonusFeats[kvp.Key] = kvp.Value;
-                }
-            }
             if (subsystems != null) {
                 foreach (var kvp in subsystems) {
                     Subsystems[kvp.Key] = kvp.Value;
@@ -180,21 +166,10 @@ namespace PlayMore35.CharacterChoices {
                 json["armor proficiencies"]?.Select(x => (Armor.WeightCategory)Enum.Parse(typeof(Armor.WeightCategory), (string)x, false)),
                 json["shield proficiencies"]?.Select(x => x.Equals("tower") || (string)x == "tower"),
                 json["exotic shield proficiencies"]?.Select(x => (string)x),
-                json["class features"]?.Select(level => level.Select(feature => new Effect((JObject)feature))),
-                json["flags"]?.Select(level => level.Select(x => new FlagDefinition((JObject)x))),
+                json["class features"]?.Select(level => level.Select(feature => new ClassFeature((JObject)feature))),
                 json["stats"]?.Select(x => new Statistic((JObject)x)),
                 json["tags"]?.Select(x => (string)x!),
-                ParseBonusFeats(json["bonus feats"]),
                 ParseSubsystems(json["subsystems"] as JObject)) {
-        }
-
-        private static Dictionary<string, int>? ParseBonusFeats(JToken? token) {
-            if (token == null) return null;
-            var result = new Dictionary<string, int>();
-            foreach (JProperty feat in token) {
-                result[feat.Name] = (int)feat.Value;
-            }
-            return result;
         }
 
         private static Dictionary<string, SubsystemFeature>? ParseSubsystems(JObject? subsJson) {

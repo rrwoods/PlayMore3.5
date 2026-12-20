@@ -41,7 +41,9 @@ namespace PlayMore35.Tests {
                 pool.GenerateClassEffects(warblade, lvl);
                 for (int i = 0; i < lvl && i < warblade.ClassFeatures.Count; i++) {
                     foreach (var f in warblade.ClassFeatures[i]) {
-                        pool.AddEffect(f);
+                        foreach (var eff in f.Effects) {
+                            pool.AddEffect(eff);
+                        }
                     }
                 }
 
@@ -82,7 +84,9 @@ namespace PlayMore35.Tests {
                 pool.GenerateClassEffects(crusader, lvl);
                 for (int i = 0; i < lvl && i < crusader.ClassFeatures.Count; i++) {
                     foreach (var f in crusader.ClassFeatures[i]) {
-                        pool.AddEffect(f);
+                        foreach (var eff in f.Effects) {
+                            pool.AddEffect(eff);
+                        }
                     }
                 }
 
@@ -122,7 +126,9 @@ namespace PlayMore35.Tests {
                 pool.GenerateClassEffects(swordsage, lvl);
                 for (int i = 0; i < lvl && i < swordsage.ClassFeatures.Count; i++) {
                     foreach (var f in swordsage.ClassFeatures[i]) {
-                        pool.AddEffect(f);
+                        foreach (var eff in f.Effects) {
+                            pool.AddEffect(eff);
+                        }
                     }
                 }
 

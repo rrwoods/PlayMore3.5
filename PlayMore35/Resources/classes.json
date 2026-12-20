@@ -34,35 +34,6 @@
     "shield proficiencies": [
       "normal"
     ],
-    "flags": [
-      [
-        {
-          "name": "whirling frenzy",
-          "category": "Atk Options",
-          "description": "Enter a whirling frenzy for {{frenzy duration}} rounds, getting +4 Strength, and +2 dodge to AC and Reflex saves.  Afterward, you are fatigued for the rest of the encounter.",
-          "resource": {
-            "action": "free",
-            "uses": 1,
-            "recharge": "day",
-            "duration": "{{frenzy duration}} rounds",
-            "after": {
-              "adjust": {
-                "fatigue effects": 1
-              },
-              "duration": "encounter"
-            }
-          }
-        },
-        {
-          "name": "whirling frenzy (extra attack)",
-          "category": "Atk Options",
-          "description": "While in whirling frenzy, you can make an extra attack, but you take -2 on attack rolls that round.",
-          "show": {
-            "flag": "whirling frenzy"
-          }
-        }
-      ]
-    ],
     "stats": [
       {
         "name": "frenzy duration"
@@ -72,105 +43,142 @@
       [
         {
           "name": "pounce",
-          "text": [
+          "effects": [
             {
+              "name": "pounce",
+              "text": [
+                {
+                  "category": "Atk Options",
+                  "text": "When you take the charge action, make a full attack in place of the single attack."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "whirling frenzy",
+          "flags": [
+            {
+              "name": "whirling frenzy",
               "category": "Atk Options",
-              "text": "When you take the charge action, make a full attack in place of the single attack."
-            }
-          ]
-        },
-        {
-          "name": "frenzy duration",
-          "modifiers": [
-            {
-              "affects": "frenzy duration",
-              "mod": {
-                "type": "untyped",
-                "amounts": [
-                  {
-                    "fixed": 3
+              "description": "Enter a whirling frenzy for {{frenzy duration}} rounds, getting +4 Strength, and +2 dodge to AC and Reflex saves.  Afterward, you are fatigued for the rest of the encounter.",
+              "resource": {
+                "action": "free",
+                "uses": 1,
+                "recharge": "day",
+                "duration": "{{frenzy duration}} rounds",
+                "after": {
+                  "adjust": {
+                    "fatigue effects": 1
                   },
-                  {
-                    "stat value": "CON modifier"
-                  }
-                ]
-              }
-            }
-          ]
-        },
-        {
-          "name": "whirling frenzy",
-          "active": {
-            "flag": "whirling frenzy"
-          },
-          "modifiers": [
-            {
-              "affects": "STR score",
-              "mod": {
-                "type": "untyped",
-                "amounts": [
-                  {
-                    "fixed": 4
-                  }
-                ]
+                  "duration": "encounter"
+                }
               }
             },
             {
-              "affects": "AC",
-              "mod": {
-                "type": "dodge",
-                "amounts": [
-                  {
-                    "fixed": 2
-                  }
-                ]
-              }
-            },
-            {
-              "affects": "Ref saves",
-              "mod": {
-                "type": "dodge",
-                "amounts": [
-                  {
-                    "fixed": 2
-                  }
-                ]
-              }
-            }
-          ]
-        },
-        {
-          "name": "whirling frenzy",
-          "active": {
-            "flag": "whirling frenzy (extra attack)"
-          },
-          "extra attacks": [
-            {
-              "affects": {
-                "hand": [
-                  "TWO_HANDED",
-                  "ONE_HANDED",
-                  "PRIMARY_HAND_TWF",
-                  "TWO_HANDED_TWF"
-                ]
-              },
-              "mod": {
-                "attack penalty": 0,
-                "bonus type": "base"
+              "name": "whirling frenzy (extra attack)",
+              "category": "Atk Options",
+              "description": "While in whirling frenzy, you can make an extra attack, but you take -2 on attack rolls that round.",
+              "show": {
+                "flag": "whirling frenzy"
               }
             }
           ],
-          "attack": [
+          "effects": [
             {
-              "affects": {},
-              "mod": {
-                "type": "untyped",
-                "amounts": [
-                  {
-                    "fixed": -2
+              "name": "frenzy duration",
+              "modifiers": [
+                {
+                  "affects": "frenzy duration",
+                  "mod": {
+                    "type": "untyped",
+                    "amounts": [
+                      {
+                        "fixed": 3
+                      },
+                      {
+                        "stat value": "CON modifier"
+                      }
+                    ]
                   }
-                ]
-              }
+                }
+              ]
+            },
+            {
+              "name": "whirling frenzy",
+              "active": {
+                "flag": "whirling frenzy"
+              },
+              "modifiers": [
+                {
+                  "affects": "STR score",
+                  "mod": {
+                    "type": "untyped",
+                    "amounts": [
+                      {
+                        "fixed": 4
+                      }
+                    ]
+                  }
+                },
+                {
+                  "affects": "AC",
+                  "mod": {
+                    "type": "dodge",
+                    "amounts": [
+                      {
+                        "fixed": 2
+                      }
+                    ]
+                  }
+                },
+                {
+                  "affects": "Ref saves",
+                  "mod": {
+                    "type": "dodge",
+                    "amounts": [
+                      {
+                        "fixed": 2
+                      }
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "name": "whirling frenzy",
+              "active": {
+                "flag": "whirling frenzy (extra attack)"
+              },
+              "extra attacks": [
+                {
+                  "affects": {
+                    "hand": [
+                      "TWO_HANDED",
+                      "ONE_HANDED",
+                      "PRIMARY_HAND_TWF",
+                      "TWO_HANDED_TWF"
+                    ]
+                  },
+                  "mod": {
+                    "attack penalty": 0,
+                    "bonus type": "base"
+                  }
+                }
+              ],
+              "attack": [
+                {
+                  "affects": {},
+                  "mod": {
+                    "type": "untyped",
+                    "amounts": [
+                      {
+                        "fixed": -2
+                      }
+                    ]
+                  }
+                }
+              ]
             }
           ]
         }
@@ -218,40 +226,27 @@
     "exotic shield proficiencies": [
       "extreme wooden shield"
     ],
-    "bonus feats": {
-      "Fighter 1": 1,
-      "Fighter 2": 2,
-      "Fighter 4": 4,
-      "Fighter 6": 6,
-      "Fighter 8": 8,
-      "Fighter 10": 10,
-      "Fighter 12": 12,
-      "Fighter 14": 14,
-      "Fighter 16": 16,
-      "Fighter 18": 18,
-      "Fighter 20": 20
-    },
     "class features": [
+      [ { "id": "Fighter 1", "name": "Bonus Feat", "bonus feat": true } ],
+      [ { "id": "Fighter 2", "name": "Bonus Feat", "bonus feat": true } ],
       [],
+      [ { "id": "Fighter 4", "name": "Bonus Feat", "bonus feat": true } ],
       [],
+      [ { "id": "Fighter 6", "name": "Bonus Feat", "bonus feat": true } ],
       [],
+      [ { "id": "Fighter 8", "name": "Bonus Feat", "bonus feat": true } ],
       [],
+      [ { "id": "Fighter 10", "name": "Bonus Feat", "bonus feat": true } ],
       [],
+      [ { "id": "Fighter 12", "name": "Bonus Feat", "bonus feat": true } ],
       [],
+      [ { "id": "Fighter 14", "name": "Bonus Feat", "bonus feat": true } ],
       [],
+      [ { "id": "Fighter 16", "name": "Bonus Feat", "bonus feat": true } ],
       [],
+      [ { "id": "Fighter 18", "name": "Bonus Feat", "bonus feat": true } ],
       [],
-      [],
-      [],
-      [],
-      [],
-      [],
-      [],
-      [],
-      [],
-      [],
-      [],
-      []
+      [ { "id": "Fighter 20", "name": "Bonus Feat", "bonus feat": true } ]
     ],
     "source": {
       "book": "Player's Handbook",
@@ -297,10 +292,18 @@
       [
         {
           "name": "Soul binding",
-          "text": [
+          "subsystems": [
+            "pact_magic"
+          ],
+          "effects": [
             {
-              "category": "Special Qualities",
-              "text": "To contact a vestige, you must draw its unique seal visibly on a surface, making the image at least 5 feet across; this takes 1 minute of concentration and provokes attacks of opportunity.  A seal not used within 1 minute of completion becomes inert.\n\nNext, you must take a full-round action to summon the vestige, touching the seal and calling out its name and title (if you can't be heard, this ritual fails).  The vestige manifests in the seal's space.  This manifestation is a supernatural illusion that can't be dispelled, it ignores everyone but you, and it speaks in whatever language you used to call it.  If you don't address it within 1 round, it disappears.\n\nNext, you must take 1 minute to make a pact with your vestige, gaining its powers and manifesting its sign for 24 hours.  Make a binding check.  If you fail this check, you have made a \"poor pact\" and you are under the vestige's influence in addition to gaining its powers."
+              "name": "Soul binding",
+              "text": [
+                {
+                  "category": "Special Qualities",
+                  "text": "To contact a vestige, you must draw its unique seal visibly on a surface, making the image at least 5 feet across; this takes 1 minute of concentration and provokes attacks of opportunity.  A seal not used within 1 minute of completion becomes inert.\n\nNext, you must take a full-round action to summon the vestige, touching the seal and calling out its name and title (if you can't be heard, this ritual fails).  The vestige manifests in the seal's space.  This manifestation is a supernatural illusion that can't be dispelled, it ignores everyone but you, and it speaks in whatever language you used to call it.  If you don't address it within 1 round, it disappears.\n\nNext, you must take 1 minute to make a pact with your vestige, gaining its powers and manifesting its sign for 24 hours.  Make a binding check.  If you fail this check, you have made a \"poor pact\" and you are under the vestige's influence in addition to gaining its powers."
+                }
+              ]
             }
           ]
         }
@@ -474,30 +477,38 @@
     "class features": [
       [
         {
-          "name": "active stances:warblade",
-          "modifiers": [
+          "name": "Martial Maneuvers",
+          "subsystems": [
+            "martial_maneuvers"
+          ],
+          "effects": [
             {
-              "affects": "active stances",
-              "mod": {
-                "type": "internal",
-                "amounts": [
-                  {
-                    "fixed": 1
+              "name": "active stances:warblade",
+              "modifiers": [
+                {
+                  "affects": "active stances",
+                  "mod": {
+                    "type": "internal",
+                    "amounts": [
+                      {
+                        "fixed": 1
+                      }
+                    ]
                   }
-                ]
-              }
-            }
-          ]
-        },
-        {
-          "name": "maneuver recovery:warblade",
-          "actions": [
+                }
+              ]
+            },
             {
-              "name": "Recover maneuvers (Warblade)",
-              "subsystem": "martial_maneuvers",
-              "slot_group": "maneuvers",
-              "source": "Warblade",
-              "verb": "recover"
+              "name": "maneuver recovery:warblade",
+              "actions": [
+                {
+                  "name": "Recover maneuvers (Warblade)",
+                  "subsystem": "martial_maneuvers",
+                  "slot_group": "maneuvers",
+                  "source": "Warblade",
+                  "verb": "recover"
+                }
+              ]
             }
           ]
         }
@@ -523,17 +534,22 @@
       [
         {
           "name": "stance mastery",
-          "modifiers": [
+          "effects": [
             {
-              "affects": "active stances",
-              "mod": {
-                "type": "untyped",
-                "amounts": [
-                  {
-                    "fixed": 1
+              "name": "stance mastery",
+              "modifiers": [
+                {
+                  "affects": "active stances",
+                  "mod": {
+                    "type": "untyped",
+                    "amounts": [
+                      {
+                        "fixed": 1
+                      }
+                    ]
                   }
-                ]
-              }
+                }
+              ]
             }
           ]
         }
@@ -793,37 +809,45 @@
     "class features": [
       [
         {
-          "name": "active stances:crusader",
-          "modifiers": [
+          "name": "Martial Maneuvers",
+          "subsystems": [
+            "martial_maneuvers"
+          ],
+          "effects": [
             {
-              "affects": "active stances",
-              "mod": {
-                "type": "internal",
-                "amounts": [
-                  {
-                    "fixed": 1
+              "name": "active stances:crusader",
+              "modifiers": [
+                {
+                  "affects": "active stances",
+                  "mod": {
+                    "type": "internal",
+                    "amounts": [
+                      {
+                        "fixed": 1
+                      }
+                    ]
                   }
-                ]
-              }
-            }
-          ]
-        },
-        {
-          "name": "maneuver recovery:crusader",
-          "actions": [
-            {
-              "name": "Deal maneuvers (Crusader)",
-              "subsystem": "martial_maneuvers",
-              "slot_group": "maneuvers",
-              "source": "Crusader",
-              "verb": "deal"
+                }
+              ]
             },
             {
-              "name": "Advance turn (Crusader)",
-              "subsystem": "martial_maneuvers",
-              "slot_group": "maneuvers",
-              "source": "Crusader",
-              "verb": "advance_turn"
+              "name": "maneuver recovery:crusader",
+              "actions": [
+                {
+                  "name": "Deal maneuvers (Crusader)",
+                  "subsystem": "martial_maneuvers",
+                  "slot_group": "maneuvers",
+                  "source": "Crusader",
+                  "verb": "deal"
+                },
+                {
+                  "name": "Advance turn (Crusader)",
+                  "subsystem": "martial_maneuvers",
+                  "slot_group": "maneuvers",
+                  "source": "Crusader",
+                  "verb": "advance_turn"
+                }
+              ]
             }
           ]
         }
@@ -1167,30 +1191,38 @@
     "class features": [
       [
         {
-          "name": "active stances:swordsage",
-          "modifiers": [
+          "name": "Martial Maneuvers",
+          "subsystems": [
+            "martial_maneuvers"
+          ],
+          "effects": [
             {
-              "affects": "active stances",
-              "mod": {
-                "type": "internal",
-                "amounts": [
-                  {
-                    "fixed": 1
+              "name": "active stances:swordsage",
+              "modifiers": [
+                {
+                  "affects": "active stances",
+                  "mod": {
+                    "type": "internal",
+                    "amounts": [
+                      {
+                        "fixed": 1
+                      }
+                    ]
                   }
-                ]
-              }
-            }
-          ]
-        },
-        {
-          "name": "maneuver recovery:swordsage",
-          "actions": [
+                }
+              ]
+            },
             {
-              "name": "Recover maneuver (Swordsage)",
-              "subsystem": "martial_maneuvers",
-              "slot_group": "maneuvers",
-              "source": "Swordsage",
-              "verb": "recover"
+              "name": "maneuver recovery:swordsage",
+              "actions": [
+                {
+                  "name": "Recover maneuver (Swordsage)",
+                  "subsystem": "martial_maneuvers",
+                  "slot_group": "maneuvers",
+                  "source": "Swordsage",
+                  "verb": "recover"
+                }
+              ]
             }
           ]
         }
