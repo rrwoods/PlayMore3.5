@@ -29,13 +29,14 @@ namespace PlayMore35.UI {
             Cursor = Cursors.Hand;
 
             _chrome = new CardChrome(this, showClearButton: false, showWarningBadge: true) {
-                AccentColor = accentColor
+                AccentColor = accentColor ?? CharacterTabPalette.Crimson,
+                BaseBackColor = CharacterTabPalette.BgCanvas
             };
 
             _lblTitle = new Label {
                 Text = title ?? "",
                 Font = new Font(AppFonts.Default, FontStyle.Bold),
-                ForeColor = Color.FromArgb(15, 23, 42),
+                ForeColor = CharacterTabPalette.Ink,
                 Location = new Point(10, 10),
                 Size = new Size(176, 20),
                 AutoEllipsis = true
@@ -44,7 +45,7 @@ namespace PlayMore35.UI {
             _lblMetadata = new Label {
                 Text = metadata ?? "",
                 Font = AppFonts.Scala(8.25f, FontStyle.Regular),
-                ForeColor = Color.FromArgb(0, 90, 158),
+                ForeColor = CharacterTabPalette.Steel,
                 Location = new Point(10, 32),
                 Size = new Size(196, 18),
                 AutoEllipsis = true,
@@ -55,7 +56,7 @@ namespace PlayMore35.UI {
             _lblDescription = new Label {
                 Text = string.IsNullOrWhiteSpace(description) ? "No description available." : description!,
                 Font = AppFonts.Scala(8.25f, FontStyle.Regular),
-                ForeColor = Color.FromArgb(71, 85, 105),
+                ForeColor = CharacterTabPalette.InkMuted,
                 Location = new Point(10, descTop),
                 Size = new Size(198, Height - descTop - 8),
                 AutoEllipsis = true

@@ -36,10 +36,13 @@ namespace PlayMore35.UI {
     }
 
     internal static class SubChoiceFlow {
-        private static readonly Color PillBack = Color.FromArgb(241, 245, 249);
-        private static readonly Color PillBorder = Color.FromArgb(203, 213, 225);
-        private static readonly Color PillText = Color.FromArgb(15, 23, 42);
-        private static readonly Color ForcedText = Color.FromArgb(51, 65, 85);
+        private static readonly Color PillBack = CharacterTabPalette.BgTint;
+        private static readonly Color PillEmptyBack = CharacterTabPalette.AmberBg;
+        private static readonly Color PillBorder = CharacterTabPalette.RuleStrong;
+        private static readonly Color PillEmptyBorder = CharacterTabPalette.AmberBorder;
+        private static readonly Color PillText = CharacterTabPalette.Ink;
+        private static readonly Color PillEmptyText = CharacterTabPalette.Brass;
+        private static readonly Color ForcedText = CharacterTabPalette.InkMuted;
 
         public static (FlowLayoutPanel Flow, IReadOnlyList<SubChoiceNodeControl> Nodes) Build(
             IReadOnlyList<ResolvedChoiceNode> resolvedNodes,
@@ -69,7 +72,8 @@ namespace PlayMore35.UI {
                 var capturedDesc = state.Descriptor;
 
                 if (state.IsPillVisible) {
-                    string display = string.IsNullOrWhiteSpace(state.Value)
+                    bool isEmpty = string.IsNullOrWhiteSpace(state.Value);
+                    string display = isEmpty
                         ? FormatPillPrompt(state.Descriptor)
                         : state.Value;
                     pillBtn = new Button {
@@ -77,14 +81,14 @@ namespace PlayMore35.UI {
                         AutoSize = true,
                         AutoSizeMode = AutoSizeMode.GrowAndShrink,
                         FlatStyle = FlatStyle.Flat,
-                        Font = AppFonts.Scala(8.25f, string.IsNullOrWhiteSpace(state.Value) ? FontStyle.Italic : FontStyle.Regular),
-                        BackColor = PillBack,
-                        ForeColor = PillText,
+                        Font = AppFonts.Scala(8.25f, isEmpty ? FontStyle.Italic : FontStyle.Bold),
+                        BackColor = isEmpty ? PillEmptyBack : PillBack,
+                        ForeColor = isEmpty ? PillEmptyText : PillText,
                         Padding = new Padding(4, 1, 4, 1),
                         Margin = new Padding(0, 0, 2, 0),
                         Cursor = Cursors.Hand
                     };
-                    pillBtn.FlatAppearance.BorderColor = PillBorder;
+                    pillBtn.FlatAppearance.BorderColor = isEmpty ? PillEmptyBorder : PillBorder;
                     pillBtn.FlatAppearance.BorderSize = 1;
                     pillBtn.Click += (s, e) => onSubChoiceClicked(capturedDesc);
                     nodePanel.Controls.Add(pillBtn);
@@ -94,7 +98,7 @@ namespace PlayMore35.UI {
                         AutoSize = true,
                         Font = AppFonts.Scala(8.25f, FontStyle.Regular),
                         ForeColor = ForcedText,
-                        BackColor = Color.FromArgb(248, 250, 252),
+                        BackColor = CharacterTabPalette.BgCanvas,
                         Padding = new Padding(4, 3, 4, 3),
                         Margin = new Padding(0, 1, 2, 0)
                     };

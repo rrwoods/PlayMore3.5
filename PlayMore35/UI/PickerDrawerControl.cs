@@ -7,10 +7,10 @@ using PlayMore35.UI.Subsystems;
 
 namespace PlayMore35.UI {
     public class PickerDrawerControl : UserControl {
-        private static readonly Color BrandBlue = Color.FromArgb(0, 90, 158);
-        private static readonly Color HeaderBack = Color.FromArgb(248, 250, 252);
-        private static readonly Color BodyBack = Color.FromArgb(241, 245, 249);
-        private static readonly Color PillBorder = Color.FromArgb(203, 213, 225);
+        private static readonly Color AccentCrimson = CharacterTabPalette.Crimson;
+        private static readonly Color HeaderBack = CharacterTabPalette.BgTint;
+        private static readonly Color BodyBack = CharacterTabPalette.BgTint;
+        private static readonly Color PillBorder = CharacterTabPalette.RuleStrong;
 
         private readonly Panel _headerPanel;
         private readonly Label _lblTitle;
@@ -83,7 +83,7 @@ namespace PlayMore35.UI {
                 Name = "lblPickerTitle",
                 Text = "Select Option",
                 Font = AppFonts.Scala(9.5f, FontStyle.Bold),
-                ForeColor = Color.FromArgb(15, 23, 42),
+                ForeColor = AccentCrimson,
                 AutoSize = true,
                 Location = new Point(10, 9)
             };
@@ -113,7 +113,7 @@ namespace PlayMore35.UI {
                 Text = "×",
                 Size = new Size(26, 24),
                 FlatStyle = FlatStyle.Flat,
-                ForeColor = Color.FromArgb(71, 85, 105),
+                ForeColor = CharacterTabPalette.InkMuted,
                 BackColor = HeaderBack,
                 Anchor = AnchorStyles.Top | AnchorStyles.Right,
                 Location = new Point(Width - 36, 6),
@@ -133,7 +133,7 @@ namespace PlayMore35.UI {
                 AutoSize = true,
                 AutoSizeMode = AutoSizeMode.GrowAndShrink,
                 WrapContents = true,
-                BackColor = Color.White,
+                BackColor = CharacterTabPalette.BgCanvas,
                 Padding = new Padding(8, 4, 8, 4),
                 Visible = false
             };
@@ -143,13 +143,13 @@ namespace PlayMore35.UI {
                 Name = "pnlPickerFreeText",
                 Dock = DockStyle.Top,
                 Height = 44,
-                BackColor = Color.White,
+                BackColor = CharacterTabPalette.BgCanvas,
                 Padding = new Padding(10, 8, 10, 8),
                 Visible = false
             };
             var lblFreeTextHint = new Label {
                 Text = "Value (temporary free-text):",
-                ForeColor = Color.FromArgb(71, 85, 105),
+                ForeColor = CharacterTabPalette.InkMuted,
                 AutoSize = true,
                 Location = new Point(10, 12)
             };
@@ -169,7 +169,7 @@ namespace PlayMore35.UI {
                 Text = "Apply",
                 Size = new Size(72, 25),
                 FlatStyle = FlatStyle.Flat,
-                BackColor = BrandBlue,
+                BackColor = AccentCrimson,
                 ForeColor = Color.White,
                 Location = new Point(455, 8),
                 Cursor = Cursors.Hand
@@ -192,7 +192,7 @@ namespace PlayMore35.UI {
 
             _lblEmpty = new Label {
                 Text = "No matching options.",
-                ForeColor = Color.FromArgb(100, 116, 139),
+                ForeColor = CharacterTabPalette.InkMuted,
                 AutoSize = true,
                 Margin = new Padding(8),
                 Visible = false
@@ -287,8 +287,8 @@ namespace PlayMore35.UI {
 
         protected override void OnPaint(PaintEventArgs e) {
             base.OnPaint(e);
-            using var pen = new Pen(PillBorder, 1f);
-            e.Graphics.DrawLine(pen, 0, 0, Width, 0);
+            using var pen = new Pen(AccentCrimson, 2f);
+            e.Graphics.DrawLine(pen, 0, 1, Width, 1);
         }
 
         protected override void Dispose(bool disposing) {
@@ -325,7 +325,7 @@ namespace PlayMore35.UI {
                 var lbl = new Label {
                     Text = $"{facet.Label}:",
                     Font = AppFonts.Scala(8.25f, FontStyle.Bold),
-                    ForeColor = Color.FromArgb(71, 85, 105),
+                    ForeColor = CharacterTabPalette.InkMuted,
                     AutoSize = true,
                     Margin = new Padding(4, 6, 4, 2)
                 };
@@ -367,8 +367,8 @@ namespace PlayMore35.UI {
             foreach (var kvp in _facetButtons) {
                 bool isActive = _activeFacets.TryGetValue(kvp.Key.Key, out var activeVal) &&
                     string.Equals(activeVal, kvp.Key.Value, StringComparison.OrdinalIgnoreCase);
-                kvp.Value.BackColor = isActive ? BrandBlue : Color.White;
-                kvp.Value.ForeColor = isActive ? Color.White : Color.FromArgb(51, 65, 85);
+                kvp.Value.BackColor = isActive ? AccentCrimson : CharacterTabPalette.BgInput;
+                kvp.Value.ForeColor = isActive ? Color.White : CharacterTabPalette.Ink;
             }
         }
 

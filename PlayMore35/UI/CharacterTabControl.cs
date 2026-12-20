@@ -9,6 +9,8 @@ namespace PlayMore35.UI {
         private readonly CharacterTabCoordinator _coordinator;
         private readonly CharacterHeaderControl _headerControl;
         private readonly Panel _mainSplitHost;
+        private readonly Panel _splitHeaderHost;
+        private readonly XpHeaderStrip _xpHeaderStrip;
         private readonly XpOverlayControl _xpOverlay;
         private readonly RightPaneHeaderBar _rightPaneHeaderBar;
         private readonly LevelsAndSkillsControl _levelsAndSkillsControl;
@@ -22,6 +24,7 @@ namespace PlayMore35.UI {
         public CharacterTabCoordinator Coordinator => _coordinator;
         public CharacterHeaderControl HeaderControl => _headerControl;
         public Panel MainSplitHost => _mainSplitHost;
+        public XpHeaderStrip XpHeaderStrip => _xpHeaderStrip;
         public XpOverlayControl XpOverlay => _xpOverlay;
         public RightPaneHeaderBar RightPaneHeaderBar => _rightPaneHeaderBar;
         public LevelsAndSkillsControl LevelsAndSkillsControl => _levelsAndSkillsControl;
@@ -35,6 +38,7 @@ namespace PlayMore35.UI {
 
             Font = AppFonts.Default;
             Dock = DockStyle.Fill;
+            BackColor = CharacterTabPalette.BgCanvas;
 
             _coordinator = new CharacterTabCoordinator();
             _coordinator.CharacterStateChanged += OnCoordinatorCharacterStateChanged;
@@ -44,17 +48,36 @@ namespace PlayMore35.UI {
                 Dock = DockStyle.Top
             };
             _headerControl.BindCoordinator(_coordinator);
-            _headerControl.XpPillClicked += OnXpPillClicked;
 
             _mainSplitHost = new Panel {
                 Name = "pnlMainSplitHost",
-                Dock = DockStyle.Fill
+                Dock = DockStyle.Fill,
+                BackColor = CharacterTabPalette.BgCanvas
             };
 
+            _splitHeaderHost = new Panel {
+                Name = "pnlSplitHeaderHost",
+                Dock = DockStyle.Top,
+                Height = 40,
+                BackColor = CharacterTabPalette.BgTint
+            };
+
+            _xpHeaderStrip = new XpHeaderStrip {
+                Name = "xpHeaderStrip",
+                Dock = DockStyle.Left,
+                Width = LevelsAndSkillsControl.FrozenLevelColumnWidth + 2
+            };
+            _xpHeaderStrip.BindCoordinator(_coordinator);
+            _xpHeaderStrip.LedgerToggleClicked += OnXpToggleClicked;
+
             _rightPaneHeaderBar = new RightPaneHeaderBar {
-                Dock = DockStyle.Top
+                Dock = DockStyle.Fill
             };
             _rightPaneHeaderBar.BindCoordinator(_coordinator);
+
+            // Add Fill first, then Left so XpHeaderStrip aligns over the 400px Levels column and RightPaneHeaderBar fills the right.
+            _splitHeaderHost.Controls.Add(_rightPaneHeaderBar);
+            _splitHeaderHost.Controls.Add(_xpHeaderStrip);
 
             _levelsAndSkillsControl = new LevelsAndSkillsControl {
                 Dock = DockStyle.Left,
@@ -64,7 +87,8 @@ namespace PlayMore35.UI {
 
             _detailsHost = new Panel {
                 Name = "pnlDetailsHost",
-                Dock = DockStyle.Fill
+                Dock = DockStyle.Fill,
+                BackColor = CharacterTabPalette.BgCanvas
             };
 
             _pickerDrawerControl = new PickerDrawerControl {
@@ -87,16 +111,17 @@ namespace PlayMore35.UI {
             _detailsHost.Controls.Add(_pickerDrawerControl);
 
             _xpOverlay = new XpOverlayControl {
-                Location = new Point(8, 6),
+                Location = new Point(0, _splitHeaderHost.Height),
                 Visible = false
             };
             _xpOverlay.BindCoordinator(_coordinator);
-            _xpOverlay.SetToggleExclusionControl(_headerControl.XpPillControl);
+            _xpOverlay.SetToggleExclusionControl(_xpHeaderStrip);
+            _xpOverlay.OverlayVisibilityChanged += OnXpOverlayVisibilityChanged;
 
             // Add Fill first, then Left, then Top so Top spans full width and Fill takes remaining right space; XpOverlay floats on top.
             _mainSplitHost.Controls.Add(_detailsHost);
             _mainSplitHost.Controls.Add(_levelsAndSkillsControl);
-            _mainSplitHost.Controls.Add(_rightPaneHeaderBar);
+            _mainSplitHost.Controls.Add(_splitHeaderHost);
             _mainSplitHost.Controls.Add(_xpOverlay);
 
             // Add Fill host first so Top-docked header stays above it in WinForms Z-order.
@@ -121,18 +146,23 @@ namespace PlayMore35.UI {
             if (disposing) {
                 _pickerCoordinator.Dispose();
                 _coordinator.CharacterStateChanged -= OnCoordinatorCharacterStateChanged;
-                _headerControl.XpPillClicked -= OnXpPillClicked;
+                _xpHeaderStrip.LedgerToggleClicked -= OnXpToggleClicked;
+                _xpOverlay.OverlayVisibilityChanged -= OnXpOverlayVisibilityChanged;
                 _coordinator.RefreshRequested -= OnCoordinatorRefreshRequested;
             }
             base.Dispose(disposing);
         }
 
-        private void OnXpPillClicked(object? sender, EventArgs e) {
+        private void OnXpToggleClicked(object? sender, EventArgs e) {
             if (_xpOverlay.Visible) {
                 _xpOverlay.Dismiss();
             } else {
                 _xpOverlay.ShowOverlay();
             }
+        }
+
+        private void OnXpOverlayVisibilityChanged(object? sender, EventArgs e) {
+            _xpHeaderStrip.IsExpanded = _xpOverlay.Visible;
         }
 
         private void OnCoordinatorRefreshRequested(RefreshScope scope) {

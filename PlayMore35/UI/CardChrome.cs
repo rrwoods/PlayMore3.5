@@ -12,10 +12,10 @@ namespace PlayMore35.UI {
     /// without requiring inheritance from a shared base class.
     /// </summary>
     public sealed class CardChrome {
-        private static readonly Color DefaultBorder = Color.FromArgb(203, 213, 225);
-        private static readonly Color HoverBorder = Color.FromArgb(148, 163, 184);
-        private static readonly Color ActiveBorder = Color.FromArgb(0, 90, 158);
-        private static readonly Color SelectedBorder = Color.FromArgb(22, 163, 74);
+        private static readonly Color DefaultBorder = CharacterTabPalette.RuleStrong;
+        private static readonly Color HoverBorder = CharacterTabPalette.InkMuted;
+        private static readonly Color ActiveBorder = CharacterTabPalette.Crimson;
+        private static readonly Color SelectedBorder = CharacterTabPalette.Forest;
 
         private readonly UserControl _host;
         private readonly Button? _clearButton;
@@ -23,8 +23,11 @@ namespace PlayMore35.UI {
         private bool _isHovered;
         private bool _isSelected;
         private bool _isActiveTarget;
+        private bool _useLeftAccentStyle;
+        private bool _useDashedEmptyStyle;
+        private int _leftAccentWidth = 3;
         private Color? _accentColor;
-        private Color _baseBackColor = Color.White;
+        private Color _baseBackColor = CharacterTabPalette.BgCanvas;
 
         public event EventHandler? ClearClicked;
 
@@ -56,6 +59,39 @@ namespace PlayMore35.UI {
             set {
                 if (_isActiveTarget != value) {
                     _isActiveTarget = value;
+                    if (_useLeftAccentStyle) {
+                        _host.BackColor = value ? CharacterTabPalette.ActiveBg : _baseBackColor;
+                    }
+                    _host.Invalidate();
+                }
+            }
+        }
+
+        public bool UseLeftAccentStyle {
+            get => _useLeftAccentStyle;
+            set {
+                if (_useLeftAccentStyle != value) {
+                    _useLeftAccentStyle = value;
+                    _host.Invalidate();
+                }
+            }
+        }
+
+        public bool UseDashedEmptyStyle {
+            get => _useDashedEmptyStyle;
+            set {
+                if (_useDashedEmptyStyle != value) {
+                    _useDashedEmptyStyle = value;
+                    _host.Invalidate();
+                }
+            }
+        }
+
+        public int LeftAccentWidth {
+            get => _leftAccentWidth;
+            set {
+                if (_leftAccentWidth != value) {
+                    _leftAccentWidth = Math.Max(1, value);
                     _host.Invalidate();
                 }
             }
@@ -75,7 +111,7 @@ namespace PlayMore35.UI {
             get => _baseBackColor;
             set {
                 _baseBackColor = value;
-                _host.BackColor = value;
+                _host.BackColor = (_useLeftAccentStyle && _isActiveTarget) ? CharacterTabPalette.ActiveBg : value;
                 _host.Invalidate();
             }
         }
@@ -106,9 +142,9 @@ namespace PlayMore35.UI {
                 _clearButton = new Button {
                     Name = "btnCardClear",
                     Text = "×",
-                    Size = new Size(22, 22),
+                    Size = new Size(20, 20),
                     FlatStyle = FlatStyle.Flat,
-                    ForeColor = Color.FromArgb(100, 116, 139),
+                    ForeColor = CharacterTabPalette.InkMuted,
                     BackColor = Color.Transparent,
                     Cursor = Cursors.Hand,
                     Visible = false,
@@ -169,6 +205,28 @@ namespace PlayMore35.UI {
         private void OnHostPaint(object? sender, PaintEventArgs e) {
             var g = e.Graphics;
             g.SmoothingMode = SmoothingMode.AntiAlias;
+
+            if (_useLeftAccentStyle) {
+                Color leftColor = _accentColor ?? CharacterTabPalette.Crimson;
+                using var leftBrush = new SolidBrush(leftColor);
+                g.FillRectangle(leftBrush, 0, 0, _leftAccentWidth, _host.Height);
+
+                if (_isActiveTarget) {
+                    using var activePen = new Pen(ActiveBorder, 1f);
+                    g.DrawRectangle(activePen, 0, 0, Math.Max(1, _host.Width - 1), Math.Max(1, _host.Height - 1));
+                }
+                return;
+            }
+
+            if (_useDashedEmptyStyle) {
+                Color dashColor = _isActiveTarget ? ActiveBorder : CharacterTabPalette.AmberBorder;
+                using var topDashPen = new Pen(dashColor, 3f) { DashStyle = DashStyle.Dash };
+                g.DrawLine(topDashPen, 0, 1, _host.Width, 1);
+
+                using var borderDashPen = new Pen(dashColor, _isActiveTarget ? 2f : 1f) { DashStyle = DashStyle.Dash };
+                g.DrawRectangle(borderDashPen, 0, 0, Math.Max(1, _host.Width - 1), Math.Max(1, _host.Height - 1));
+                return;
+            }
 
             var rect = new Rectangle(0, 0, Math.Max(1, _host.Width - 1), Math.Max(1, _host.Height - 1));
 

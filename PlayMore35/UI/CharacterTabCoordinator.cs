@@ -197,6 +197,57 @@ namespace PlayMore35.UI {
         public int TotalExperience => _session?.Character.TotalExperience() ?? 0;
         public int ExperienceToNextLevel => _session?.ExperienceToNextLevel() ?? 0;
         public int CurrentLevelCount => _session?.Character.classLevels.Count ?? 0;
+        public int TotalHp => _session != null ? (int)_session.GetStatistic(MAX_HP).Value : 0;
+        public int ConModifier => _session != null ? (int)_session.GetStatistic(CON_MODIFIER).Value : 0;
+
+        public int GetAbilityModifier(string ability) {
+            if (_session == null) {
+                return 0;
+            }
+            return (int)_session.GetStatistic(GetModifierStatName(ability)).Value;
+        }
+
+        public string GetAbilityModifierText(string ability) {
+            int mod = GetAbilityModifier(ability);
+            return mod >= 0 ? $"+{mod}" : mod.ToString();
+        }
+
+        public int GetAbilityLevelIncrementCount(string ability) {
+            if (_session == null) {
+                return 0;
+            }
+            int count = 0;
+            int maxLevel = CurrentLevelCount;
+            foreach (var kvp in _session.Character.abilityScoreIncrements) {
+                if (kvp.Key <= maxLevel && string.Equals(kvp.Value, ability, StringComparison.OrdinalIgnoreCase)) {
+                    count++;
+                }
+            }
+            return count;
+        }
+
+        public string GetClassFeatureSummary(int levelIndex) {
+            if (_session == null || levelIndex < 0 || levelIndex >= CurrentLevelCount) {
+                return "";
+            }
+            var slots = _session.GetClassFeatureSlots(levelIndex);
+            if (slots.Count == 0) {
+                return "";
+            }
+            return string.Join(", ", slots.Select(s => s.FeatureId));
+        }
+
+        public string LatestXpSessionSummary {
+            get {
+                var sessions = XpSessions;
+                if (sessions.Count == 0) {
+                    return "";
+                }
+                var last = sessions[sessions.Count - 1];
+                string desc = string.IsNullOrWhiteSpace(last.Description) ? "Session" : last.Description;
+                return $"{desc} ({LedgerFormatters.FormatXpAmount(last.Xp)})";
+            }
+        }
 
         public IReadOnlyList<XpSessionEntry> XpSessions =>
             _session == null
@@ -383,6 +434,16 @@ namespace PlayMore35.UI {
             if (ability == INT) return INT_SCORE;
             if (ability == WIS) return WIS_SCORE;
             if (ability == CHA) return CHA_SCORE;
+            throw new ArgumentException($"Unknown ability '{ability}'.", nameof(ability));
+        }
+
+        private static string GetModifierStatName(string ability) {
+            if (ability == STR) return STR_MODIFIER;
+            if (ability == DEX) return DEX_MODIFIER;
+            if (ability == CON) return CON_MODIFIER;
+            if (ability == INT) return INT_MODIFIER;
+            if (ability == WIS) return WIS_MODIFIER;
+            if (ability == CHA) return CHA_MODIFIER;
             throw new ArgumentException($"Unknown ability '{ability}'.", nameof(ability));
         }
 

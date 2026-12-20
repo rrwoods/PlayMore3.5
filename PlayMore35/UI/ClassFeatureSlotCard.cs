@@ -33,11 +33,14 @@ namespace PlayMore35.UI {
 
             SuspendLayout();
             Font = AppFonts.Default;
-            Width = 240;
-            MinimumSize = new Size(220, 56);
-            Margin = new Padding(4);
+            MinimumSize = new Size(220, 44);
+            Margin = new Padding(0, 0, 0, 6);
 
             _chrome = new CardChrome(this, showClearButton: true, showWarningBadge: false) {
+                UseLeftAccentStyle = true,
+                LeftAccentWidth = 2,
+                BaseBackColor = CharacterTabPalette.BgCanvas,
+                AccentColor = CharacterTabPalette.RuleStrong,
                 IsSelected = hasAnyChoice,
                 IsClearButtonVisible = hasAnyChoice
             };
@@ -47,20 +50,20 @@ namespace PlayMore35.UI {
             };
 
             _lblHeader = new Label {
-                Text = $"{FeatureSlot.ClassName} {FeatureSlot.ClassLevel}",
-                Font = AppFonts.Scala(8f, FontStyle.Regular),
-                ForeColor = Color.FromArgb(100, 116, 139),
-                Location = new Point(10, 7),
-                Size = new Size(180, 16),
+                Text = $"{FeatureSlot.ClassName} {FeatureSlot.ClassLevel}".ToUpperInvariant(),
+                Font = AppFonts.Scala(7.5f, FontStyle.Bold),
+                ForeColor = CharacterTabPalette.InkMuted,
+                Location = new Point(10, 4),
+                Size = new Size(190, 14),
                 AutoEllipsis = true
             };
 
             _lblTitle = new Label {
                 Text = FeatureSlot.FeatureId,
                 Font = AppFonts.Scala(9.5f, FontStyle.Bold),
-                ForeColor = Color.FromArgb(15, 23, 42),
-                Location = new Point(10, 25),
-                Size = new Size(216, 20),
+                ForeColor = CharacterTabPalette.Ink,
+                Location = new Point(10, 19),
+                Size = new Size(190, 20),
                 AutoEllipsis = true
             };
 
@@ -69,15 +72,17 @@ namespace PlayMore35.UI {
                 desc => SubChoiceClicked?.Invoke(this, desc));
             _subChoicesFlow = flow;
             _subChoiceNodes = nodes;
-            _subChoicesFlow.Location = new Point(10, 47);
-            _subChoicesFlow.MaximumSize = new Size(Width - 20, 0);
+            _subChoicesFlow.Location = new Point(206, 8);
+            _subChoicesFlow.MaximumSize = new Size(210, 0);
 
             Controls.Add(_lblHeader);
             Controls.Add(_lblTitle);
             Controls.Add(_subChoicesFlow);
 
-            var preferred = _subChoicesFlow.GetPreferredSize(new Size(Width - 20, 0));
-            Height = Math.Max(56, 47 + preferred.Height + 8);
+            var preferred = _subChoicesFlow.GetPreferredSize(new Size(210, 0));
+            bool hasInlineNodes = nodes.Any(n => n.IsPillVisible || !string.IsNullOrWhiteSpace(n.State.ForcedInlineValue));
+            Width = hasInlineNodes ? Math.Max(260, 206 + preferred.Width + 28) : 240;
+            Height = Math.Max(44, preferred.Height + 16);
 
             ResumeLayout(false);
         }

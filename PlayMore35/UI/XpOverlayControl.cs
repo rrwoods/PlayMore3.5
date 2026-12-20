@@ -11,208 +11,112 @@ namespace PlayMore35.UI {
         private const int WM_MBUTTONDOWN = 0x0207;
         private const int WM_NCLBUTTONDOWN = 0x00A1;
 
-        private const int COL_GAMETIME_WIDTH = 112;
-        private const int COL_REALDATE_WIDTH = 88;
-        private const int COL_DESC_WIDTH = 220;
-        private const int COL_XP_WIDTH = 66;
-        private const int COL_DELETE_WIDTH = 24;
-        private const int ROW_HEIGHT = 24;
+        private const int HORIZONTAL_PADDING = 12;
+        private const int CHROME_HEIGHT = 76;
 
-        private readonly Label _lblTitle;
-        private readonly Label _lblSummary;
-        private readonly Button _btnClose;
-        private readonly Panel _rowsPanel;
-        private readonly Label _lblCurrentGameTime;
-        private readonly DateTimePicker _dtpRealDate;
+        private readonly TabularLedgerPanel _ledgerPanel;
+        private readonly DateOverridePicker _dtpRealDate;
         private readonly TextBox _txtDescription;
         private readonly TextBox _txtXp;
         private readonly Button _btnAddXp;
+        private readonly Label _lblTotalCaption;
+        private readonly Label _lblTotalValue;
 
         private CharacterTabCoordinator? _coordinator;
         private Control? _toggleExclusionControl;
-        private bool _isDatePickerDroppedDown;
         private bool _messageFilterInstalled;
+        private bool _isRefreshing;
 
-        public int RowCount => _rowsPanel.Controls.Count;
+        public int RowCount => _ledgerPanel.ViewModel.RowCount;
+        public TabularLedgerPanel LedgerPanel => _ledgerPanel;
+        public DateOverridePicker DatePicker => _dtpRealDate;
+        public string TotalExperienceText => _lblTotalValue.Text;
+
+        public event EventHandler? OverlayVisibilityChanged;
 
         public XpOverlayControl() {
             SuspendLayout();
 
             Name = "xpOverlayControl";
             Font = AppFonts.Default;
-            Size = new Size(560, 290);
-            BackColor = Color.FromArgb(250, 248, 243);
-            BorderStyle = BorderStyle.FixedSingle;
-            Padding = new Padding(8);
+            Width = TabularLedgerPanel.BASELINE_WIDTH + HORIZONTAL_PADDING * 2;
+            Height = TabularLedgerPanel.MIN_THREE_ROW_HEIGHT + CHROME_HEIGHT;
+            BackColor = CharacterTabPalette.BgCanvas;
+            BorderStyle = BorderStyle.None;
             Visible = false;
             Anchor = AnchorStyles.Top | AnchorStyles.Left;
 
-            var rootLayout = new TableLayoutPanel {
-                Dock = DockStyle.Fill,
-                ColumnCount = 1,
-                RowCount = 4,
-                Margin = new Padding(0),
-                Padding = new Padding(0)
+            _ledgerPanel = new TabularLedgerPanel {
+                Name = "ledgerXp",
+                Location = new Point(HORIZONTAL_PADDING, 10),
+                Size = new Size(TabularLedgerPanel.BASELINE_WIDTH, TabularLedgerPanel.MIN_THREE_ROW_HEIGHT),
+                AmountColumnHeader = "XP"
             };
-            rootLayout.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 100f));
-            rootLayout.RowStyles.Add(new RowStyle(SizeType.AutoSize)); // Header
-            rootLayout.RowStyles.Add(new RowStyle(SizeType.AutoSize)); // Column headers
-            rootLayout.RowStyles.Add(new RowStyle(SizeType.Percent, 100f)); // Rows
-            rootLayout.RowStyles.Add(new RowStyle(SizeType.AutoSize)); // Add bar
+            _ledgerPanel.ViewModel.EntriesChanged += OnLedgerEntriesChanged;
 
-            // Header bar
-            var headerBar = new TableLayoutPanel {
-                Dock = DockStyle.Fill,
-                AutoSize = true,
-                AutoSizeMode = AutoSizeMode.GrowAndShrink,
-                ColumnCount = 3,
-                RowCount = 1,
-                Margin = new Padding(0, 0, 0, 6)
-            };
-            headerBar.ColumnStyles.Add(new ColumnStyle(SizeType.AutoSize));
-            headerBar.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 100f));
-            headerBar.ColumnStyles.Add(new ColumnStyle(SizeType.AutoSize));
-
-            _lblTitle = new Label {
-                Text = "XP Session Log",
-                AutoSize = true,
-                Anchor = AnchorStyles.Left,
-                Font = AppFonts.Scala(9.5f, FontStyle.Bold),
-                ForeColor = Color.FromArgb(42, 36, 28),
-                Margin = new Padding(0, 2, 10, 0)
-            };
-
-            _lblSummary = new Label {
-                Name = "lblXpSummary",
-                Text = "",
-                AutoSize = true,
-                Anchor = AnchorStyles.Right,
-                Font = AppFonts.Scala(8.5f, FontStyle.Regular),
-                ForeColor = Color.FromArgb(92, 82, 70),
-                Margin = new Padding(0, 3, 8, 0)
-            };
-
-            _btnClose = new Button {
-                Name = "btnClose",
-                Text = "×",
-                Size = new Size(24, 22),
-                FlatStyle = FlatStyle.Flat,
-                Font = AppFonts.Scala(9.5f, FontStyle.Bold),
-                ForeColor = Color.FromArgb(72, 64, 54),
-                BackColor = Color.FromArgb(240, 235, 224),
-                Cursor = Cursors.Hand,
-                Margin = new Padding(0)
-            };
-            _btnClose.FlatAppearance.BorderColor = Color.FromArgb(196, 186, 168);
-            _btnClose.Click += (s, e) => Dismiss();
-
-            headerBar.Controls.Add(_lblTitle, 0, 0);
-            headerBar.Controls.Add(_lblSummary, 1, 0);
-            headerBar.Controls.Add(_btnClose, 2, 0);
-
-            // Column headers
-            var columnHeaderPanel = new Panel {
-                Dock = DockStyle.Fill,
-                Height = 20,
-                Margin = new Padding(0, 0, 0, 2),
-                BackColor = Color.FromArgb(238, 233, 221)
-            };
-            Font colHeaderFont = AppFonts.Scala(8f, FontStyle.Bold);
-            int x = 4;
-            columnHeaderPanel.Controls.Add(CreateColumnLabel("In-Game Time", x, COL_GAMETIME_WIDTH, colHeaderFont, ContentAlignment.MiddleLeft));
-            x += COL_GAMETIME_WIDTH + 4;
-            columnHeaderPanel.Controls.Add(CreateColumnLabel("Real-World Date", x, COL_REALDATE_WIDTH, colHeaderFont, ContentAlignment.MiddleLeft));
-            x += COL_REALDATE_WIDTH + 4;
-            columnHeaderPanel.Controls.Add(CreateColumnLabel("Description", x, COL_DESC_WIDTH, colHeaderFont, ContentAlignment.MiddleLeft));
-            x += COL_DESC_WIDTH + 4;
-            columnHeaderPanel.Controls.Add(CreateColumnLabel("XP", x, COL_XP_WIDTH, colHeaderFont, ContentAlignment.MiddleRight));
-
-            // Scrollable rows panel
-            _rowsPanel = new Panel {
-                Name = "pnlXpRows",
-                Dock = DockStyle.Fill,
-                AutoScroll = true,
-                BackColor = Color.White,
-                BorderStyle = BorderStyle.FixedSingle,
-                Margin = new Padding(0, 0, 0, 6)
-            };
-
-            // Add entry bar
-            var addBar = new TableLayoutPanel {
-                Dock = DockStyle.Fill,
-                AutoSize = true,
-                AutoSizeMode = AutoSizeMode.GrowAndShrink,
-                ColumnCount = 5,
-                RowCount = 1,
-                Margin = new Padding(0)
-            };
-            addBar.ColumnStyles.Add(new ColumnStyle(SizeType.Absolute, COL_GAMETIME_WIDTH));
-            addBar.ColumnStyles.Add(new ColumnStyle(SizeType.Absolute, COL_REALDATE_WIDTH + 10));
-            addBar.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 100f));
-            addBar.ColumnStyles.Add(new ColumnStyle(SizeType.Absolute, COL_XP_WIDTH));
-            addBar.ColumnStyles.Add(new ColumnStyle(SizeType.AutoSize));
-
-            _lblCurrentGameTime = new Label {
-                Name = "lblCurrentGameTime",
-                AutoSize = false,
-                Dock = DockStyle.Fill,
-                TextAlign = ContentAlignment.MiddleLeft,
-                Font = AppFonts.Scala(8f, FontStyle.Regular),
-                ForeColor = Color.FromArgb(95, 86, 74),
-                Margin = new Padding(2, 2, 4, 2)
-            };
-
-            _dtpRealDate = new DateTimePicker {
+            _dtpRealDate = new DateOverridePicker {
                 Name = "dtpRealDate",
-                Format = DateTimePickerFormat.Short,
-                Dock = DockStyle.Fill,
-                Value = DateTime.Today,
-                Margin = new Padding(0, 2, 4, 2)
+                Font = AppFonts.Scala(8.75f, FontStyle.Regular)
             };
-            _dtpRealDate.DropDown += (s, e) => _isDatePickerDroppedDown = true;
-            _dtpRealDate.CloseUp += (s, e) => _isDatePickerDroppedDown = false;
 
             _txtDescription = new TextBox {
                 Name = "txtDescription",
-                Dock = DockStyle.Fill,
-                Margin = new Padding(0, 2, 4, 2)
+                TextAlign = HorizontalAlignment.Right,
+                BackColor = CharacterTabPalette.BgInput,
+                ForeColor = CharacterTabPalette.Ink,
+                Height = 22
             };
             _txtDescription.KeyDown += OnInputKeyDown;
 
             _txtXp = new TextBox {
                 Name = "txtXp",
-                Dock = DockStyle.Fill,
-                TextAlign = HorizontalAlignment.Right,
-                Margin = new Padding(0, 2, 4, 2)
+                TextAlign = HorizontalAlignment.Center,
+                BackColor = CharacterTabPalette.BgInput,
+                ForeColor = CharacterTabPalette.Ink,
+                Height = 22
             };
             _txtXp.KeyDown += OnInputKeyDown;
 
             _btnAddXp = new Button {
                 Name = "btnAddXp",
-                Text = "Add",
-                AutoSize = true,
+                Text = "+",
+                Size = new Size(25, 22),
                 FlatStyle = FlatStyle.Flat,
-                BackColor = Color.FromArgb(234, 228, 214),
-                ForeColor = Color.FromArgb(42, 36, 28),
-                Font = AppFonts.Scala(8.5f, FontStyle.Bold),
-                Cursor = Cursors.Hand,
-                Margin = new Padding(0, 1, 0, 1)
+                BackColor = CharacterTabPalette.BgTint,
+                ForeColor = CharacterTabPalette.Ink,
+                Font = AppFonts.Scala(9.5f, FontStyle.Bold),
+                Cursor = Cursors.Hand
             };
-            _btnAddXp.FlatAppearance.BorderColor = Color.FromArgb(184, 173, 152);
+            _btnAddXp.FlatAppearance.BorderColor = CharacterTabPalette.RuleStrong;
             _btnAddXp.Click += (s, e) => TryAddEntry();
 
-            addBar.Controls.Add(_lblCurrentGameTime, 0, 0);
-            addBar.Controls.Add(_dtpRealDate, 1, 0);
-            addBar.Controls.Add(_txtDescription, 2, 0);
-            addBar.Controls.Add(_txtXp, 3, 0);
-            addBar.Controls.Add(_btnAddXp, 4, 0);
+            _lblTotalCaption = new Label {
+                Name = "lblTotalXpHeader",
+                Text = "Total experience",
+                AutoSize = true,
+                Font = AppFonts.Scala(8.75f, FontStyle.Bold),
+                ForeColor = CharacterTabPalette.InkMuted
+            };
 
-            rootLayout.Controls.Add(headerBar, 0, 0);
-            rootLayout.Controls.Add(columnHeaderPanel, 0, 1);
-            rootLayout.Controls.Add(_rowsPanel, 0, 2);
-            rootLayout.Controls.Add(addBar, 0, 3);
+            _lblTotalValue = new Label {
+                Name = "lblTotalXpValue",
+                Text = "0",
+                Size = new Size(TabularLedgerPanel.COL_AMOUNT_WIDTH, 18),
+                TextAlign = ContentAlignment.MiddleCenter,
+                Font = AppFonts.Scala(9f, FontStyle.Bold),
+                ForeColor = CharacterTabPalette.Steel
+            };
 
-            Controls.Add(rootLayout);
+            Controls.Add(_ledgerPanel);
+            Controls.Add(_dtpRealDate);
+            Controls.Add(_txtDescription);
+            Controls.Add(_txtXp);
+            Controls.Add(_btnAddXp);
+            Controls.Add(_lblTotalCaption);
+            Controls.Add(_lblTotalValue);
+
+            LayoutChildControls();
+
             ResumeLayout(false);
             PerformLayout();
         }
@@ -243,18 +147,27 @@ namespace PlayMore35.UI {
             Visible = false;
         }
 
+        protected override void OnPaint(PaintEventArgs e) {
+            base.OnPaint(e);
+            using var borderPen = new Pen(CharacterTabPalette.RuleStrong, 1f);
+            e.Graphics.DrawRectangle(borderPen, 0, 0, Width - 1, Height - 1);
+
+            using var topAccent = new SolidBrush(CharacterTabPalette.Crimson);
+            e.Graphics.FillRectangle(topAccent, 0, 0, Width, 2);
+        }
+
         protected override void OnVisibleChanged(EventArgs e) {
             base.OnVisibleChanged(e);
             if (Visible && !DesignMode) {
                 InstallMessageFilter();
             } else {
-                _isDatePickerDroppedDown = false;
                 RemoveMessageFilter();
             }
+            OverlayVisibilityChanged?.Invoke(this, EventArgs.Empty);
         }
 
         protected override bool ProcessCmdKey(ref Message msg, Keys keyData) {
-            if (Visible && keyData == Keys.Escape && !_isDatePickerDroppedDown) {
+            if (Visible && keyData == Keys.Escape) {
                 Dismiss();
                 return true;
             }
@@ -264,6 +177,7 @@ namespace PlayMore35.UI {
         protected override void Dispose(bool disposing) {
             if (disposing) {
                 RemoveMessageFilter();
+                _ledgerPanel.ViewModel.EntriesChanged -= OnLedgerEntriesChanged;
                 if (_coordinator != null) {
                     _coordinator.RefreshRequested -= OnRefreshRequested;
                 }
@@ -278,7 +192,7 @@ namespace PlayMore35.UI {
 
             if (m.Msg == WM_KEYDOWN) {
                 var key = (Keys)(int)m.WParam;
-                if (key == Keys.Escape && !_isDatePickerDroppedDown) {
+                if (key == Keys.Escape) {
                     Dismiss();
                     return true;
                 }
@@ -286,13 +200,13 @@ namespace PlayMore35.UI {
             }
 
             if (m.Msg == WM_LBUTTONDOWN || m.Msg == WM_RBUTTONDOWN || m.Msg == WM_MBUTTONDOWN || m.Msg == WM_NCLBUTTONDOWN) {
-                if (_isDatePickerDroppedDown) {
-                    return false;
-                }
                 if (IsHandleOrDescendant(this, m.HWnd)) {
                     return false;
                 }
                 if (_toggleExclusionControl != null && IsHandleOrDescendant(_toggleExclusionControl, m.HWnd)) {
+                    return false;
+                }
+                if (IsToolStripDropDownOrCalendar(m.HWnd)) {
                     return false;
                 }
                 Dismiss();
@@ -330,10 +244,33 @@ namespace PlayMore35.UI {
             return false;
         }
 
+        private static bool IsToolStripDropDownOrCalendar(IntPtr hwnd) {
+            if (hwnd == IntPtr.Zero) {
+                return false;
+            }
+            Control? current = Control.FromHandle(hwnd);
+            while (current != null) {
+                if (current is ToolStripDropDown || current is MonthCalendar) {
+                    return true;
+                }
+                current = current.Parent;
+            }
+            return false;
+        }
+
         private void OnRefreshRequested(RefreshScope scope) {
             if (scope == RefreshScope.XpOnly || scope == RefreshScope.CharacterState) {
                 RefreshEntries();
             }
+        }
+
+        private void OnLedgerEntriesChanged(object? sender, EventArgs e) {
+            if (_isRefreshing || _coordinator?.Session == null) {
+                return;
+            }
+            _lblTotalValue.Text = _ledgerPanel.ViewModel.FormattedTotal;
+            UpdateDynamicSize();
+            _coordinator.NotifySessionChanged(RefreshScope.XpOnly);
         }
 
         private void RefreshEntries() {
@@ -341,69 +278,45 @@ namespace PlayMore35.UI {
                 return;
             }
 
-            _lblSummary.Text = _coordinator.XpPillText;
-            _lblCurrentGameTime.Text = LedgerFormatters.FormatGameTime(_coordinator.CurrentGameTime);
-
-            var entries = _coordinator.XpSessions;
-            _rowsPanel.SuspendLayout();
+            _isRefreshing = true;
             try {
-                _rowsPanel.AutoScrollPosition = Point.Empty;
-                _rowsPanel.AutoScroll = false;
-                _rowsPanel.Controls.Clear();
-
-                int y = 2;
-                foreach (XpSessionEntry entry in entries) {
-                    var row = CreateEntryRow(entry, y);
-                    _rowsPanel.Controls.Add(row);
-                    y += ROW_HEIGHT;
-                }
-
-                _rowsPanel.AutoScroll = true;
+                _ledgerPanel.ViewModel.BindSession(_coordinator.Session, LedgerKind.Xp);
+                _lblTotalValue.Text = _ledgerPanel.ViewModel.FormattedTotal;
+                UpdateDynamicSize();
             } finally {
-                _rowsPanel.ResumeLayout(true);
+                _isRefreshing = false;
             }
         }
 
-        private Control CreateEntryRow(XpSessionEntry entry, int y) {
-            var row = new Panel {
-                Location = new Point(0, y),
-                Size = new Size(Math.Max(500, _rowsPanel.ClientSize.Width - 4), ROW_HEIGHT),
-                Anchor = AnchorStyles.Top | AnchorStyles.Left | AnchorStyles.Right
-            };
+        private void UpdateDynamicSize() {
+            int entryCount = _ledgerPanel.ViewModel.RowCount;
+            int desiredLedgerRows = Math.Max(3, entryCount + 3);
+            int desiredLedgerHeight = TabularLedgerPanel.HEADER_HEIGHT + desiredLedgerRows * TabularLedgerPanel.ROW_HEIGHT;
+            int desiredTotalHeight = desiredLedgerHeight + CHROME_HEIGHT;
 
-            Font rowFont = AppFonts.Scala(8.5f, FontStyle.Regular);
-            int x = 4;
+            int screenHeight = Screen.FromControl(this).WorkingArea.Height;
+            int maxOverlayHeight = Math.Max(TabularLedgerPanel.MIN_THREE_ROW_HEIGHT + CHROME_HEIGHT, screenHeight - 200);
+            int finalHeight = Math.Min(desiredTotalHeight, maxOverlayHeight);
 
-            string gameTimeText = LedgerFormatters.FormatGameTime(_coordinator!.GetGameTimeAtRound(entry.GameRound));
-            row.Controls.Add(CreateColumnLabel(gameTimeText, x, COL_GAMETIME_WIDTH, rowFont, ContentAlignment.MiddleLeft));
-            x += COL_GAMETIME_WIDTH + 4;
+            Height = finalHeight;
+            _ledgerPanel.Height = Math.Max(TabularLedgerPanel.MIN_THREE_ROW_HEIGHT, finalHeight - CHROME_HEIGHT);
+            LayoutChildControls();
+        }
 
-            string realDateText = LedgerFormatters.FormatRealDate(entry.RealDate);
-            row.Controls.Add(CreateColumnLabel(realDateText, x, COL_REALDATE_WIDTH, rowFont, ContentAlignment.MiddleLeft));
-            x += COL_REALDATE_WIDTH + 4;
+        private void LayoutChildControls() {
+            int inputTop = _ledgerPanel.Bottom + 6;
+            _btnAddXp.Location = new Point(_ledgerPanel.Right - _btnAddXp.Width, inputTop);
+            _ledgerPanel.AlignInputControls(_dtpRealDate, _txtDescription, _txtXp, _btnAddXp);
 
-            row.Controls.Add(CreateColumnLabel(entry.Description, x, COL_DESC_WIDTH, rowFont, ContentAlignment.MiddleLeft));
-            x += COL_DESC_WIDTH + 4;
+            _dtpRealDate.Top = inputTop + 2;
+            _txtDescription.Top = inputTop;
+            _txtXp.Top = inputTop;
 
-            row.Controls.Add(CreateColumnLabel(LedgerFormatters.FormatXpAmount(entry.Xp), x, COL_XP_WIDTH, rowFont, ContentAlignment.MiddleRight));
-            x += COL_XP_WIDTH + 4;
-
-            var btnDelete = new Button {
-                Name = "btnDeleteXpRow",
-                Text = "×",
-                Location = new Point(x, 2),
-                Size = new Size(COL_DELETE_WIDTH, ROW_HEIGHT - 4),
-                FlatStyle = FlatStyle.Flat,
-                ForeColor = Color.FromArgb(140, 50, 50),
-                BackColor = Color.Transparent,
-                Cursor = Cursors.Hand,
-                Tag = entry
-            };
-            btnDelete.FlatAppearance.BorderSize = 0;
-            btnDelete.Click += (s, e) => _coordinator?.RemoveXpSession(entry);
-            row.Controls.Add(btnDelete);
-
-            return row;
+            int totalTop = inputTop + 28;
+            _lblTotalValue.Location = new Point(_txtXp.Left, totalTop);
+            _lblTotalCaption.Location = new Point(
+                Math.Max(HORIZONTAL_PADDING, _lblTotalValue.Left - _lblTotalCaption.PreferredWidth - 10),
+                totalTop + 1);
         }
 
         private void OnInputKeyDown(object? sender, KeyEventArgs e) {
@@ -418,32 +331,15 @@ namespace PlayMore35.UI {
             if (_coordinator?.Session == null) {
                 return;
             }
-            if (_coordinator.TryAddXpSession(_txtXp.Text, _txtDescription.Text, _dtpRealDate.Value)) {
-                _txtXp.BackColor = SystemColors.Window;
+            if (_coordinator.TryAddXpSession(_txtXp.Text, _txtDescription.Text, _dtpRealDate.SelectedDate)) {
+                _txtXp.BackColor = CharacterTabPalette.BgInput;
                 _txtDescription.Text = "";
                 _txtXp.Text = "";
-                _dtpRealDate.Value = DateTime.Today;
+                _dtpRealDate.Reset();
                 _txtDescription.Focus();
             } else {
                 _txtXp.BackColor = Color.MistyRose;
             }
-        }
-
-        private static Label CreateColumnLabel(
-            string text,
-            int x,
-            int width,
-            Font font,
-            ContentAlignment alignment
-        ) {
-            return new Label {
-                Text = text,
-                Location = new Point(x, 2),
-                Size = new Size(width, ROW_HEIGHT - 4),
-                Font = font,
-                TextAlign = alignment,
-                AutoEllipsis = true
-            };
         }
     }
 }

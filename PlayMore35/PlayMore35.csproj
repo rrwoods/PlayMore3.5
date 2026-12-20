@@ -197,6 +197,9 @@
     <Compile Include="UI\CharacterTabControl.cs">
       <SubType>UserControl</SubType>
     </Compile>
+    <Compile Include="UI\XpHeaderStrip.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
     <Compile Include="UI\XpOverlayControl.cs">
       <SubType>UserControl</SubType>
     </Compile>
@@ -207,6 +210,7 @@
       <SubType>UserControl</SubType>
     </Compile>
     <Compile Include="UI\CardChrome.cs" />
+    <Compile Include="UI\CharacterTabPalette.cs" />
     <Compile Include="UI\SimpleOptionCard.cs">
       <SubType>UserControl</SubType>
     </Compile>

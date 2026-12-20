@@ -9,7 +9,7 @@ using PlayMore35.Subsystems;
 
 namespace PlayMore35.UI {
     public class LevelDetailsControl : UserControl {
-        private readonly FlowLayoutPanel _contentFlow;
+        private readonly Panel _scrollHost;
         private readonly Label _lblEmptyState;
         private readonly List<FeatSlotCard> _featSlotCards = new List<FeatSlotCard>();
         private readonly List<ClassFeatureSlotCard> _classFeatureSlotCards = new List<ClassFeatureSlotCard>();
@@ -26,26 +26,26 @@ namespace PlayMore35.UI {
             SuspendLayout();
             Font = AppFonts.Default;
             Dock = DockStyle.Fill;
-            BackColor = Color.FromArgb(248, 250, 252);
+            BackColor = CharacterTabPalette.BgCanvas;
 
-            _contentFlow = new FlowLayoutPanel {
+            _scrollHost = new Panel {
                 Name = "flpLevelDetails",
                 Dock = DockStyle.Fill,
                 AutoScroll = true,
-                WrapContents = true,
-                FlowDirection = FlowDirection.TopDown,
-                Padding = new Padding(12)
+                BackColor = CharacterTabPalette.BgCanvas,
+                Padding = new Padding(16, 12, 16, 12)
             };
 
             _lblEmptyState = new Label {
                 Name = "lblLevelDetailsEmpty",
                 Text = "Select or add a level to view progression choices.",
-                ForeColor = Color.FromArgb(100, 116, 139),
+                Font = AppFonts.Scala(9.5f, FontStyle.Italic),
+                ForeColor = CharacterTabPalette.InkMuted,
                 AutoSize = true,
-                Margin = new Padding(4)
+                Location = new Point(16, 16)
             };
 
-            Controls.Add(_contentFlow);
+            Controls.Add(_scrollHost);
             ResumeLayout(false);
         }
 
@@ -89,9 +89,9 @@ namespace PlayMore35.UI {
         }
 
         private void Rebuild() {
-            _contentFlow.SuspendLayout();
-            _contentFlow.AutoScrollPosition = Point.Empty;
-            _contentFlow.AutoScroll = false;
+            _scrollHost.SuspendLayout();
+            _scrollHost.AutoScrollPosition = Point.Empty;
+            _scrollHost.AutoScroll = false;
 
             foreach (var c in _featSlotCards) c.Dispose();
             foreach (var c in _classFeatureSlotCards) c.Dispose();
@@ -100,32 +100,95 @@ namespace PlayMore35.UI {
             _classFeatureSlotCards.Clear();
             _subsystemSlotCards.Clear();
 
-            foreach (Control ctrl in _contentFlow.Controls) {
+            foreach (Control ctrl in _scrollHost.Controls) {
                 if (ctrl != _lblEmptyState) {
                     ctrl.Dispose();
                 }
             }
-            _contentFlow.Controls.Clear();
+            _scrollHost.Controls.Clear();
 
             var session = _tabCoordinator?.Session;
             int levelIndex = _tabCoordinator?.SelectedLevelIndex ?? -1;
 
             if (session == null || levelIndex < 0 || levelIndex >= session.Character.classLevels.Count) {
-                _contentFlow.Controls.Add(_lblEmptyState);
-                _contentFlow.AutoScroll = true;
-                _contentFlow.ResumeLayout(true);
+                _scrollHost.Controls.Add(_lblEmptyState);
+                _scrollHost.AutoScroll = true;
+                _scrollHost.ResumeLayout(true);
                 return;
             }
 
             int levelNumber = levelIndex + 1;
+            var levelSummary = _tabCoordinator!.GetLevelRow(levelIndex);
+
+            var rootStack = new TableLayoutPanel {
+                Dock = DockStyle.Top,
+                AutoSize = true,
+                AutoSizeMode = AutoSizeMode.GrowAndShrink,
+                ColumnCount = 1,
+                RowCount = 2,
+                Margin = new Padding(0),
+                Padding = new Padding(0),
+                BackColor = Color.Transparent
+            };
+            rootStack.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 100f));
+            rootStack.RowStyles.Add(new RowStyle(SizeType.AutoSize));
+            rootStack.RowStyles.Add(new RowStyle(SizeType.AutoSize));
+
+            // Row 0: 2-column grid (Class Features Granted on left, Feats on right)
+            var twoColGrid = new TableLayoutPanel {
+                Dock = DockStyle.Top,
+                AutoSize = true,
+                AutoSizeMode = AutoSizeMode.GrowAndShrink,
+                ColumnCount = 2,
+                RowCount = 1,
+                Margin = new Padding(0, 0, 0, 14),
+                Padding = new Padding(0),
+                BackColor = Color.Transparent
+            };
+            twoColGrid.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 50f));
+            twoColGrid.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 50f));
+            twoColGrid.RowStyles.Add(new RowStyle(SizeType.AutoSize));
+
+            // Left column: Class Features Granted
+            var cfCol = CreateVerticalSectionPanel();
+            string cfHeader = string.IsNullOrWhiteSpace(levelSummary.ClassName)
+                ? "CLASS FEATURES GRANTED"
+                : $"CLASS FEATURES GRANTED ({levelSummary.ClassName.ToUpperInvariant()} {levelSummary.ClassLevel})";
+            cfCol.Controls.Add(CreateSectionHeader(cfHeader));
+
+            var classFeatureSlots = session.GetClassFeatureSlots(levelIndex);
+            if (string.IsNullOrWhiteSpace(levelSummary.ClassName)) {
+                cfCol.Controls.Add(CreateEmptySectionLabel("Select a class above to see class features."));
+            } else if (classFeatureSlots.Count == 0) {
+                cfCol.Controls.Add(CreateEmptySectionLabel($"No new class features at {levelSummary.ClassName} {levelSummary.ClassLevel}."));
+            } else {
+                foreach (var cfSlot in classFeatureSlots) {
+                    var cfNodes = ChoiceDescriptorResolver.ResolveClassFeatureChoiceNodes(session, cfSlot, levelNumber);
+                    var cfCard = new ClassFeatureSlotCard(session, cfSlot, cfNodes);
+
+                    var capturedCf = cfSlot;
+                    cfCard.SubChoiceClicked += (s, desc) =>
+                        _pickerCoordinator?.OpenClassFeatureChoicePicker(levelIndex, capturedCf.Slot, capturedCf.FeatureId, desc);
+                    cfCard.Cleared += (s, e) => _tabCoordinator?.NotifySessionChanged(RefreshScope.CharacterState);
+
+                    _classFeatureSlotCards.Add(cfCard);
+                    cfCol.Controls.Add(cfCard);
+                }
+            }
+
+            // Right column: Feats
+            var featCol = CreateVerticalSectionPanel();
+            featCol.Margin = new Padding(12, 0, 0, 0);
+            featCol.Controls.Add(CreateSectionHeader("FEATS"));
+
             var featSlotsByLevel = session.GetFeatSlots();
             List<ProgressionSlotKey> levelFeats = featSlotsByLevel.TryGetValue(levelNumber, out var feats)
                 ? feats
                 : new List<ProgressionSlotKey>();
 
-            if (levelFeats.Count > 0) {
-                AddSectionHeader($"Feats (Level {levelNumber})");
-                var featFlow = CreateCardsRow();
+            if (levelFeats.Count == 0) {
+                featCol.Controls.Add(CreateEmptySectionLabel($"No feat slots at Level {levelNumber}."));
+            } else {
                 foreach (var slotKey in levelFeats) {
                     string? chosenFeat = session.GetFeat(slotKey);
                     IReadOnlyList<ValidationWarning> warnings = Array.Empty<ValidationWarning>();
@@ -147,7 +210,7 @@ namespace PlayMore35.UI {
                         featSlotKey: slotKey,
                         slotLabel: label,
                         value: chosenFeat,
-                        placeholder: "Choose feat...",
+                        placeholder: "Choose feat…",
                         warnings: warnings,
                         choiceNodes: choiceNodes);
 
@@ -157,119 +220,144 @@ namespace PlayMore35.UI {
                     card.Cleared += (s, e) => _tabCoordinator?.NotifySessionChanged(RefreshScope.CharacterState);
 
                     _featSlotCards.Add(card);
-                    featFlow.Controls.Add(card);
+                    featCol.Controls.Add(card);
                 }
-                _contentFlow.Controls.Add(featFlow);
             }
 
-            var classFeatureSlots = session.GetClassFeatureSlots(levelIndex);
-            if (classFeatureSlots.Count > 0) {
-                AddSectionHeader($"Class Features (Level {levelNumber})");
-                var cfFlow = CreateCardsRow();
-                foreach (var cfSlot in classFeatureSlots) {
-                    var cfNodes = ChoiceDescriptorResolver.ResolveClassFeatureChoiceNodes(session, cfSlot, levelNumber);
-                    var cfCard = new ClassFeatureSlotCard(session, cfSlot, cfNodes);
+            twoColGrid.Controls.Add(cfCol, 0, 0);
+            twoColGrid.Controls.Add(featCol, 1, 0);
 
-                    var capturedCf = cfSlot;
-                    cfCard.SubChoiceClicked += (s, desc) =>
-                        _pickerCoordinator?.OpenClassFeatureChoicePicker(levelIndex, capturedCf.Slot, capturedCf.FeatureId, desc);
-                    cfCard.Cleared += (s, e) => _tabCoordinator?.NotifySessionChanged(RefreshScope.CharacterState);
-
-                    _classFeatureSlotCards.Add(cfCard);
-                    cfFlow.Controls.Add(cfCard);
-                }
-                _contentFlow.Controls.Add(cfFlow);
-            }
+            // Row 1: Other Progression Choices (Subsystems)
+            var subCol = CreateVerticalSectionPanel();
+            subCol.Controls.Add(CreateSectionHeader("OTHER PROGRESSION CHOICES (SUBSYSTEMS)"));
 
             var subsystemGroups = session.GetProgressionSlots(levelIndex);
-            foreach (var group in subsystemGroups) {
-                AddSectionHeader(group.Label);
-                var groupFlow = CreateCardsRow();
+            if (subsystemGroups.Count == 0) {
+                subCol.Controls.Add(CreateEmptySectionLabel($"No subsystem choices at Level {levelNumber}."));
+            } else {
+                var cardsFlow = CreateCardsRow();
+                foreach (var group in subsystemGroups) {
+                    for (int i = 0; i < group.SlotCount; i++) {
+                        string currentVal = i < group.SelectedElements.Count ? group.SelectedElements[i] : "";
+                        IReadOnlyList<ValidationWarning> warnings = Array.Empty<ValidationWarning>();
+                        if (!string.IsNullOrWhiteSpace(currentVal)) {
+                            var desc = new ChoiceDescriptor(group.SlotGroup, group.Label, "SubsystemElements", group.Filter, group.SlotGroup);
+                            var ctx = new ProgressionChoiceContext(
+                                ProgressionChoiceDomain.Subsystem,
+                                currentVal,
+                                levelNumber,
+                                group.Source,
+                                desc,
+                                slot: group.GrantKey,
+                                slotIndex: i);
+                            warnings = session.ValidateProgressionChoice(ctx);
+                        }
 
-                for (int i = 0; i < group.SlotCount; i++) {
-                    string currentVal = i < group.SelectedElements.Count ? group.SelectedElements[i] : "";
-                    IReadOnlyList<ValidationWarning> warnings = Array.Empty<ValidationWarning>();
-                    if (!string.IsNullOrWhiteSpace(currentVal)) {
-                        var desc = new ChoiceDescriptor(group.SlotGroup, group.Label, "SubsystemElements", group.Filter, group.SlotGroup);
-                        var ctx = new ProgressionChoiceContext(
-                            ProgressionChoiceDomain.Subsystem,
-                            currentVal,
-                            levelNumber,
-                            group.Source,
-                            desc,
-                            slot: group.GrantKey,
-                            slotIndex: i);
-                        warnings = session.ValidateProgressionChoice(ctx);
+                        SubsystemElement? element = ResolveSubsystemElement(session, group.SubsystemId, currentVal);
+                        string slotTitle = group.SlotCount > 1 ? $"{group.Label} {i + 1}" : group.Label;
+                        var card = new SlotCard(
+                            slotLabel: slotTitle,
+                            value: currentVal,
+                            placeholder: $"Choose {group.ElementType}…",
+                            warnings: warnings,
+                            subsystemGroup: group,
+                            slotIndex: i,
+                            element: element);
+
+                        var capturedGroup = group;
+                        int capturedIndex = i;
+                        card.Click += (s, e) => _pickerCoordinator?.OpenSubsystemSlotPicker(levelIndex, capturedGroup, capturedIndex);
+                        card.ClearRequested += (s, e) => {
+                            session.ClearProgressionSlot(capturedGroup.SubsystemId, capturedGroup.SlotGroup, capturedGroup.GrantKey, capturedIndex);
+                            _tabCoordinator?.NotifySessionChanged(RefreshScope.CharacterState);
+                        };
+
+                        _subsystemSlotCards.Add(card);
+                        cardsFlow.Controls.Add(card);
                     }
 
-                    string slotTitle = group.SlotCount > 1 ? $"{group.Label} {i + 1}" : group.Label;
-                    var card = new SlotCard(
-                        slotLabel: slotTitle,
-                        value: currentVal,
-                        placeholder: $"Choose {group.ElementType}...",
-                        warnings: warnings,
-                        subsystemGroup: group,
-                        slotIndex: i);
+                    if (group.CanSwap && !string.IsNullOrEmpty(group.SwappedOutElement)) {
+                        SubsystemElement? swapElement = ResolveSubsystemElement(session, group.SubsystemId, group.SwappedInElement);
+                        var swapCard = new SlotCard(
+                            slotLabel: $"Swap ({group.SwappedOutElement})",
+                            value: group.SwappedInElement,
+                            placeholder: $"Choose replacement {group.ElementType}…",
+                            subsystemGroup: group,
+                            slotIndex: group.SlotCount,
+                            isSwap: true,
+                            element: swapElement);
 
-                    var capturedGroup = group;
-                    int capturedIndex = i;
-                    card.Click += (s, e) => _pickerCoordinator?.OpenSubsystemSlotPicker(levelIndex, capturedGroup, capturedIndex);
-                    card.ClearRequested += (s, e) => {
-                        session.ClearProgressionSlot(capturedGroup.SubsystemId, capturedGroup.SlotGroup, capturedGroup.GrantKey, capturedIndex);
-                        _tabCoordinator?.NotifySessionChanged(RefreshScope.CharacterState);
-                    };
+                        var capturedGroup = group;
+                        swapCard.Click += (s, e) => _pickerCoordinator?.OpenSubsystemSlotPicker(levelIndex, capturedGroup, capturedGroup.SlotCount, isSwap: true);
+                        swapCard.ClearRequested += (s, e) => {
+                            session.ClearProgressionSwap(capturedGroup.SubsystemId, capturedGroup.SlotGroup, capturedGroup.Source, capturedGroup.GrantKey.Level);
+                            _tabCoordinator?.NotifySessionChanged(RefreshScope.CharacterState);
+                        };
 
-                    _subsystemSlotCards.Add(card);
-                    groupFlow.Controls.Add(card);
+                        _subsystemSlotCards.Add(swapCard);
+                        cardsFlow.Controls.Add(swapCard);
+                    }
                 }
-
-                if (group.CanSwap && !string.IsNullOrEmpty(group.SwappedOutElement)) {
-                    var swapCard = new SlotCard(
-                        slotLabel: $"Swap ({group.SwappedOutElement})",
-                        value: group.SwappedInElement,
-                        placeholder: $"Choose replacement {group.ElementType}...",
-                        subsystemGroup: group,
-                        slotIndex: group.SlotCount,
-                        isSwap: true);
-
-                    var capturedGroup = group;
-                    swapCard.Click += (s, e) => _pickerCoordinator?.OpenSubsystemSlotPicker(levelIndex, capturedGroup, capturedGroup.SlotCount, isSwap: true);
-                    swapCard.ClearRequested += (s, e) => {
-                        session.ClearProgressionSwap(capturedGroup.SubsystemId, capturedGroup.SlotGroup, capturedGroup.Source, capturedGroup.GrantKey.Level);
-                        _tabCoordinator?.NotifySessionChanged(RefreshScope.CharacterState);
-                    };
-
-                    _subsystemSlotCards.Add(swapCard);
-                    groupFlow.Controls.Add(swapCard);
-                }
-
-                _contentFlow.Controls.Add(groupFlow);
+                subCol.Controls.Add(cardsFlow);
             }
 
-            if (levelFeats.Count == 0 && classFeatureSlots.Count == 0 && subsystemGroups.Count == 0) {
-                var lblNone = new Label {
-                    Text = $"No progression choices at Level {levelNumber}.",
-                    ForeColor = Color.FromArgb(100, 116, 139),
-                    AutoSize = true,
-                    Margin = new Padding(4)
-                };
-                _contentFlow.Controls.Add(lblNone);
-            }
+            rootStack.Controls.Add(twoColGrid, 0, 0);
+            rootStack.Controls.Add(subCol, 0, 1);
+
+            _scrollHost.Controls.Add(rootStack);
 
             UpdateActiveTargetHighlights();
-            _contentFlow.AutoScroll = true;
-            _contentFlow.ResumeLayout(true);
+            _scrollHost.AutoScroll = true;
+            _scrollHost.ResumeLayout(true);
         }
 
-        private void AddSectionHeader(string title) {
-            var lbl = new Label {
-                Text = title,
-                Font = AppFonts.Scala(9.5f, FontStyle.Bold),
-                ForeColor = Color.FromArgb(30, 41, 59),
+        private static SubsystemElement? ResolveSubsystemElement(ICharacterSession session, string subsystemId, string? elementName) {
+            if (string.IsNullOrWhiteSpace(elementName)) {
+                return null;
+            }
+            if (session.Catalog != null && session.Catalog.TryGetSubsystem(subsystemId, out var def) &&
+                def.Elements.TryGetValue(elementName!, out var catElem)) {
+                return catElem;
+            }
+            var subState = session.GetSubsystem(subsystemId);
+            if (subState?.Definition != null &&
+                subState.Definition.Elements.TryGetValue(elementName!, out var stateElem)) {
+                return stateElem;
+            }
+            return null;
+        }
+
+        private static FlowLayoutPanel CreateVerticalSectionPanel() {
+            return new FlowLayoutPanel {
+                Dock = DockStyle.Top,
                 AutoSize = true,
-                Margin = new Padding(4, 10, 4, 4)
+                AutoSizeMode = AutoSizeMode.GrowAndShrink,
+                FlowDirection = FlowDirection.TopDown,
+                WrapContents = false,
+                Margin = new Padding(0),
+                Padding = new Padding(0),
+                BackColor = Color.Transparent
             };
-            _contentFlow.Controls.Add(lbl);
+        }
+
+        private static Label CreateSectionHeader(string title) {
+            return new Label {
+                Text = title,
+                Font = AppFonts.Scala(8f, FontStyle.Bold),
+                ForeColor = CharacterTabPalette.InkMuted,
+                AutoSize = true,
+                Margin = new Padding(0, 0, 0, 6)
+            };
+        }
+
+        private static Label CreateEmptySectionLabel(string text) {
+            return new Label {
+                Text = text,
+                Font = AppFonts.Scala(9f, FontStyle.Italic),
+                ForeColor = CharacterTabPalette.InkMuted,
+                AutoSize = true,
+                Margin = new Padding(0, 2, 0, 4)
+            };
         }
 
         private static FlowLayoutPanel CreateCardsRow() {
@@ -278,7 +366,9 @@ namespace PlayMore35.UI {
                 AutoSizeMode = AutoSizeMode.GrowAndShrink,
                 WrapContents = true,
                 FlowDirection = FlowDirection.LeftToRight,
-                Margin = new Padding(0, 0, 0, 4)
+                Margin = new Padding(0),
+                Padding = new Padding(0),
+                BackColor = Color.Transparent
             };
         }
 
@@ -313,8 +403,8 @@ namespace PlayMore35.UI {
 
         private static string FormatFeatSlotLabel(ProgressionSlotKey slotKey) {
             return string.IsNullOrWhiteSpace(slotKey.Source)
-                ? $"Level {slotKey.Level} Feat"
-                : $"{slotKey.Source} Bonus Feat";
+                ? $"Lv {slotKey.Level} Feat"
+                : $"{slotKey.Source} Feat";
         }
     }
 }

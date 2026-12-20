@@ -38,12 +38,15 @@ namespace PlayMore35.UI {
 
             SuspendLayout();
             Font = AppFonts.Default;
-            Width = 240;
-            MinimumSize = new Size(220, 56);
-            Margin = new Padding(4);
+            MinimumSize = new Size(220, 48);
+            Margin = new Padding(0, 0, 0, 6);
             Cursor = Cursors.Hand;
 
             _chrome = new CardChrome(this, showClearButton: true, showWarningBadge: true) {
+                UseLeftAccentStyle = true,
+                LeftAccentWidth = 3,
+                BaseBackColor = IsFilled ? CharacterTabPalette.BgTint : CharacterTabPalette.AmberBg,
+                AccentColor = IsFilled ? CharacterTabPalette.Crimson : CharacterTabPalette.AmberBorder,
                 IsSelected = IsFilled,
                 IsClearButtonVisible = IsFilled
             };
@@ -53,20 +56,20 @@ namespace PlayMore35.UI {
             };
 
             _lblSlotKind = new Label {
-                Text = slotLabel ?? "",
-                Font = AppFonts.Scala(8f, FontStyle.Regular),
-                ForeColor = Color.FromArgb(100, 116, 139),
-                Location = new Point(10, 7),
-                Size = new Size(180, 16),
+                Text = (slotLabel ?? "").ToUpperInvariant(),
+                Font = AppFonts.Scala(7.5f, FontStyle.Bold),
+                ForeColor = CharacterTabPalette.InkMuted,
+                Location = new Point(10, 6),
+                Size = new Size(162, 14),
                 AutoEllipsis = true
             };
 
             _lblValue = new Label {
                 Text = IsFilled ? value! : placeholder,
                 Font = IsFilled ? AppFonts.Scala(9.5f, FontStyle.Bold) : AppFonts.Scala(9f, FontStyle.Italic),
-                ForeColor = IsFilled ? Color.FromArgb(15, 23, 42) : Color.FromArgb(148, 163, 184),
-                Location = new Point(10, 26),
-                Size = new Size(216, 20),
+                ForeColor = IsFilled ? CharacterTabPalette.Ink : CharacterTabPalette.Brass,
+                Location = new Point(10, 21),
+                Size = new Size(162, 20),
                 AutoEllipsis = true
             };
 
@@ -77,15 +80,17 @@ namespace PlayMore35.UI {
                 var (flow, nodes) = SubChoiceFlow.Build(choiceNodes, desc => SubChoiceClicked?.Invoke(this, desc));
                 _subChoicesFlow = flow;
                 _subChoiceNodes = nodes;
-                _subChoicesFlow.Location = new Point(10, 48);
-                _subChoicesFlow.MaximumSize = new Size(Width - 20, 0);
+                _subChoicesFlow.Location = new Point(176, 10);
+                _subChoicesFlow.MaximumSize = new Size(220, 0);
                 Controls.Add(_subChoicesFlow);
 
-                var preferred = _subChoicesFlow.GetPreferredSize(new Size(Width - 20, 0));
-                Height = Math.Max(56, 48 + preferred.Height + 8);
+                var preferred = _subChoicesFlow.GetPreferredSize(new Size(220, 0));
+                Width = Math.Max(260, 176 + preferred.Width + 30);
+                Height = Math.Max(48, preferred.Height + 18);
             } else {
                 _subChoiceNodes = Array.Empty<SubChoiceNodeControl>();
-                Height = 56;
+                Width = 240;
+                Height = 48;
             }
 
             _chrome.SetWarnings(warnings);

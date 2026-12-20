@@ -31,10 +31,10 @@ namespace PlayMore35.UI {
             SuspendLayout();
 
             Font = AppFonts.Default;
-            Height = 44;
+            Height = 40;
             Dock = DockStyle.Top;
-            BackColor = Color.FromArgb(241, 236, 226);
-            Padding = new Padding(10, 6, 10, 6);
+            BackColor = CharacterTabPalette.BgTint;
+            Padding = new Padding(12, 5, 12, 5);
 
             var leftFlow = new FlowLayoutPanel {
                 Dock = DockStyle.Fill,
@@ -50,7 +50,7 @@ namespace PlayMore35.UI {
                 AutoSize = true,
                 TextAlign = ContentAlignment.MiddleLeft,
                 Margin = new Padding(0, 6, 4, 0),
-                ForeColor = Color.FromArgb(68, 64, 60)
+                ForeColor = CharacterTabPalette.InkMuted
             };
 
             cboClass = new ComboBox {
@@ -64,18 +64,21 @@ namespace PlayMore35.UI {
                 _coordinator!.SetClassLevel(_coordinator.SelectedLevelIndex, cboClass.SelectedItem?.ToString() ?? ""));
 
             lblHp = new Label {
-                Text = "HP",
+                Text = "HP:",
                 AutoSize = true,
                 TextAlign = ContentAlignment.MiddleLeft,
                 Margin = new Padding(0, 6, 4, 0),
-                ForeColor = Color.FromArgb(68, 64, 60)
+                ForeColor = CharacterTabPalette.InkMuted
             };
 
             txtHp = new TextBox {
                 Name = "txtLevelHp",
-                Width = 44,
+                Width = 42,
                 TextAlign = HorizontalAlignment.Center,
-                Margin = new Padding(0, 3, 4, 2)
+                BackColor = CharacterTabPalette.BgInput,
+                ForeColor = CharacterTabPalette.Ink,
+                Font = AppFonts.Scala(9.5f, FontStyle.Bold),
+                Margin = new Padding(0, 2, 4, 2)
             };
             txtHp.Leave += (s, e) => CommitIfInteractive(() =>
                 _coordinator!.SetRolledHp(_coordinator.SelectedLevelIndex, txtHp.Text));
@@ -92,7 +95,7 @@ namespace PlayMore35.UI {
                 AutoSize = true,
                 TextAlign = ContentAlignment.MiddleLeft,
                 Margin = new Padding(0, 6, 12, 0),
-                ForeColor = Color.FromArgb(100, 95, 90)
+                ForeColor = CharacterTabPalette.InkMuted
             };
 
             lblAbilityIncrement = new Label {
@@ -100,7 +103,7 @@ namespace PlayMore35.UI {
                 AutoSize = true,
                 TextAlign = ContentAlignment.MiddleLeft,
                 Margin = new Padding(0, 6, 4, 0),
-                ForeColor = Color.FromArgb(68, 64, 60)
+                ForeColor = CharacterTabPalette.InkMuted
             };
 
             cboAbilityIncrement = new ComboBox {
@@ -191,7 +194,10 @@ namespace PlayMore35.UI {
                     var row = _coordinator.GetLevelRow(idx);
                     cboClass.SelectedItem = cboClass.Items.Contains(row.ClassName) ? row.ClassName : null;
                     txtHp.Text = row.RolledHp > 0 ? row.RolledHp.ToString() : "";
-                    lblHitDie.Text = row.HitDieLabel;
+                    int conMod = _coordinator.ConModifier;
+                    string conStr = conMod >= 0 ? $"+ {conMod}" : $"- {-conMod}";
+                    string totalStr = row.RolledHp > 0 ? (row.RolledHp + conMod).ToString() : "—";
+                    lblHitDie.Text = $"{conStr} CON = {totalStr}";
 
                     bool showAbility = row.IsAbilityIncrementEligible;
                     lblAbilityIncrement.Visible = showAbility;
@@ -249,11 +255,17 @@ namespace PlayMore35.UI {
             };
         }
 
+        protected override void OnPaint(PaintEventArgs e) {
+            base.OnPaint(e);
+            using var pen = new Pen(CharacterTabPalette.RuleStrong, 1f);
+            e.Graphics.DrawLine(pen, 0, Height - 1, Width, Height - 1);
+        }
+
         private static void ApplyModeButtonStyle(Button btn, bool active) {
-            btn.BackColor = active ? Color.FromArgb(153, 27, 27) : Color.FromArgb(228, 222, 212);
-            btn.ForeColor = active ? Color.White : Color.FromArgb(41, 37, 36);
+            btn.BackColor = active ? CharacterTabPalette.Crimson : CharacterTabPalette.BgDeep;
+            btn.ForeColor = active ? Color.White : CharacterTabPalette.Ink;
             btn.FlatAppearance.BorderSize = 1;
-            btn.FlatAppearance.BorderColor = active ? Color.FromArgb(153, 27, 27) : Color.FromArgb(190, 185, 178);
+            btn.FlatAppearance.BorderColor = active ? CharacterTabPalette.CrimsonDark : CharacterTabPalette.RuleStrong;
         }
     }
 }

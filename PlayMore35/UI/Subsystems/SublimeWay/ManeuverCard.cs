@@ -19,7 +19,12 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
         public string DisciplineText => _lblDiscipline.Text;
         public string LevelTypeText => _lblLevelType.Text;
 
-        public ManeuverCard(SubsystemElement element, IReadOnlyList<ValidationWarning>? warnings = null) {
+        public event EventHandler? ClearRequested;
+
+        public ManeuverCard(
+            SubsystemElement element,
+            IReadOnlyList<ValidationWarning>? warnings = null,
+            bool showClearButton = false) {
             Element = element ?? throw new ArgumentNullException(nameof(element));
             var typeColors = ManeuverDisplayHelper.GetTypeColors(element);
 
@@ -28,9 +33,12 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
             Size = new Size(216, 152);
             Cursor = Cursors.Hand;
 
-            _chrome = new CardChrome(this, showClearButton: false, showWarningBadge: true) {
-                AccentColor = typeColors.Primary
+            _chrome = new CardChrome(this, showClearButton: showClearButton, showWarningBadge: true) {
+                AccentColor = typeColors.Primary,
+                BaseBackColor = CharacterTabPalette.BgInput,
+                IsClearButtonVisible = showClearButton
             };
+            _chrome.ClearClicked += (s, e) => ClearRequested?.Invoke(this, EventArgs.Empty);
 
             int level = ManeuverDisplayHelper.GetLevel(element);
             string typeLabel = ManeuverDisplayHelper.GetDisplayTypeLabel(element);
@@ -47,7 +55,7 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
             _lblTitle = new Label {
                 Text = element.Name,
                 Font = new Font(AppFonts.Default, FontStyle.Bold),
-                ForeColor = Color.FromArgb(15, 23, 42),
+                ForeColor = CharacterTabPalette.Ink,
                 Location = new Point(10, 32),
                 Size = new Size(192, 20),
                 AutoEllipsis = true
@@ -56,7 +64,7 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
             _lblDiscipline = new Label {
                 Text = ManeuverDisplayHelper.GetDiscipline(element),
                 Font = AppFonts.Scala(8.25f, FontStyle.Regular),
-                ForeColor = Color.FromArgb(100, 116, 139),
+                ForeColor = CharacterTabPalette.Steel,
                 Location = new Point(10, 52),
                 Size = new Size(192, 18),
                 AutoEllipsis = true
@@ -66,7 +74,7 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
             _lblDescription = new Label {
                 Text = string.IsNullOrWhiteSpace(desc) ? "No description available." : desc,
                 Font = AppFonts.Scala(8.25f, FontStyle.Regular),
-                ForeColor = Color.FromArgb(71, 85, 105),
+                ForeColor = CharacterTabPalette.InkMuted,
                 Location = new Point(10, 72),
                 Size = new Size(196, 70),
                 AutoEllipsis = true

@@ -9,7 +9,7 @@ namespace PlayMore35.UI {
     public class LevelsAndSkillsControl : UserControl {
         public const string ColLevel = "__level";
         public const string ColTrailingAddSkill = "__addSkill";
-        public const int FrozenLevelColumnWidth = 248;
+        public const int FrozenLevelColumnWidth = 398;
 
         private static readonly Dictionary<string, (string ShortName, string Ability)> SkillDisplayMap =
             new Dictionary<string, (string ShortName, string Ability)>(StringComparer.OrdinalIgnoreCase) {
@@ -414,38 +414,76 @@ namespace PlayMore35.UI {
 
             if (e.ColumnIndex == 0) {
                 bool isSelected = e.RowIndex == _coordinator.SelectedLevelIndex;
-                Color bgColor = isSelected ? Color.FromArgb(247, 238, 220) : Color.FromArgb(252, 250, 246);
+                Color bgColor = isSelected ? CharacterTabPalette.SelectedRowBg : CharacterTabPalette.BgCanvas;
                 using (var bg = new SolidBrush(bgColor)) {
                     e.Graphics.FillRectangle(bg, e.CellBounds);
                 }
                 if (isSelected) {
-                    using (var accent = new SolidBrush(Color.FromArgb(153, 27, 27))) {
+                    using (var accent = new SolidBrush(CharacterTabPalette.Crimson)) {
                         e.Graphics.FillRectangle(accent, e.CellBounds.Left, e.CellBounds.Top, 4, e.CellBounds.Height);
                     }
                 }
-                using (var border = new Pen(Color.FromArgb(214, 207, 196))) {
-                    e.Graphics.DrawLine(border, e.CellBounds.Left, e.CellBounds.Bottom - 1, e.CellBounds.Right, e.CellBounds.Bottom - 1);
-                    e.Graphics.DrawLine(border, e.CellBounds.Right - 1, e.CellBounds.Top, e.CellBounds.Right - 1, e.CellBounds.Bottom);
+                using (var bottomBorder = new Pen(CharacterTabPalette.Rule))
+                using (var rightBorder = new Pen(CharacterTabPalette.RuleStrong)) {
+                    e.Graphics.DrawLine(bottomBorder, e.CellBounds.Left, e.CellBounds.Bottom - 1, e.CellBounds.Right, e.CellBounds.Bottom - 1);
+                    e.Graphics.DrawLine(rightBorder, e.CellBounds.Right - 1, e.CellBounds.Top, e.CellBounds.Right - 1, e.CellBounds.Bottom);
                 }
 
-                using (var lvFont = new Font("Segoe UI", 10.5f, FontStyle.Bold))
-                using (var clsFont = new Font("Segoe UI", 8.5f, FontStyle.Regular)) {
-                    var lvRect = new Rectangle(e.CellBounds.Left + 10, e.CellBounds.Top + 6, 44, 20);
-                    TextRenderer.DrawText(e.Graphics, $"Lv {level.LevelNumber}", lvFont, lvRect, Color.FromArgb(41, 37, 36),
-                        TextFormatFlags.Left | TextFormatFlags.VerticalCenter);
-
-                    string classLabel = string.IsNullOrWhiteSpace(level.ClassName)
-                        ? "(No class)"
-                        : $"{level.ClassName} {level.ClassLevel}";
-                    var clsRect = new Rectangle(e.CellBounds.Left + 10, e.CellBounds.Top + 26, 132, 18);
-                    TextRenderer.DrawText(e.Graphics, classLabel, clsFont, clsRect, Color.FromArgb(100, 95, 90),
-                        TextFormatFlags.Left | TextFormatFlags.VerticalCenter);
+                // Left: large serif level number
+                using (var numFont = new Font("Georgia", 13f, FontStyle.Bold)) {
+                    var numRect = new Rectangle(e.CellBounds.Left + 8, e.CellBounds.Top + 4, 30, e.CellBounds.Height - 8);
+                    Color numColor = isSelected ? CharacterTabPalette.Crimson : CharacterTabPalette.InkMuted;
+                    TextRenderer.DrawText(e.Graphics, level.LevelNumber.ToString(), numFont, numRect, numColor,
+                        TextFormatFlags.HorizontalCenter | TextFormatFlags.VerticalCenter);
                 }
 
-                DrawRemainingPointsLabel(
-                    e.Graphics,
-                    new Rectangle(e.CellBounds.Right - 98, e.CellBounds.Top + 6, 90, e.CellBounds.Height - 12),
-                    level.RemainingSkillPoints);
+                // Right: ability increment (+STR / +1?) and remaining skill points
+                int rightUsedWidth = 8;
+                var spRect = new Rectangle(e.CellBounds.Right - 96, e.CellBounds.Top + 4, 88, e.CellBounds.Height - 8);
+                DrawRemainingPointsLabel(e.Graphics, spRect, level.RemainingSkillPoints);
+                if (level.RemainingSkillPoints != 0) {
+                    rightUsedWidth += 92;
+                }
+
+                if (level.IsAbilityIncrementEligible) {
+                    string incText = string.IsNullOrWhiteSpace(level.AbilityIncrement) ? "+1?" : $"+{level.AbilityIncrement}";
+                    Color incColor = string.IsNullOrWhiteSpace(level.AbilityIncrement) ? CharacterTabPalette.Brass : CharacterTabPalette.Steel;
+                    var incFont = AppFonts.Scala(9f, FontStyle.Bold);
+                    var incRect = new Rectangle(e.CellBounds.Right - rightUsedWidth - 46, e.CellBounds.Top + 4, 44, e.CellBounds.Height - 8);
+                    TextRenderer.DrawText(e.Graphics, incText, incFont, incRect, incColor,
+                        TextFormatFlags.Right | TextFormatFlags.VerticalCenter);
+                    rightUsedWidth += 48;
+                }
+
+                // Middle: Class Level · HP + granted features summary
+                int textLeft = e.CellBounds.Left + 44;
+                int textWidth = Math.Max(60, e.CellBounds.Right - rightUsedWidth - textLeft - 4);
+                bool hasClass = !string.IsNullOrWhiteSpace(level.ClassName);
+                string classPart = hasClass ? $"{level.ClassName} {level.ClassLevel}" : "Choose class…";
+                string hpPart = level.RolledHp > 0 ? $" · HP {level.RolledHp}" : " · HP unrolled";
+
+                var clsFont = AppFonts.Scala(9.25f, hasClass ? FontStyle.Bold : FontStyle.Italic);
+                var hpFont = AppFonts.Scala(8.75f, FontStyle.Regular);
+                var featFont = AppFonts.Scala(8f, FontStyle.Regular);
+                var clsRect = new Rectangle(textLeft, e.CellBounds.Top + 7, textWidth, 18);
+                Color clsColor = hasClass ? CharacterTabPalette.Ink : CharacterTabPalette.Brass;
+                Size clsSize = TextRenderer.MeasureText(e.Graphics, classPart, clsFont, clsRect.Size, TextFormatFlags.NoPadding);
+                TextRenderer.DrawText(e.Graphics, classPart, clsFont, clsRect, clsColor,
+                    TextFormatFlags.Left | TextFormatFlags.VerticalCenter | TextFormatFlags.EndEllipsis);
+
+                int hpLeft = textLeft + Math.Min(clsSize.Width, textWidth);
+                int hpWidth = Math.Max(0, textLeft + textWidth - hpLeft);
+                if (hpWidth > 12) {
+                    var hpRect = new Rectangle(hpLeft, e.CellBounds.Top + 7, hpWidth, 18);
+                    TextRenderer.DrawText(e.Graphics, hpPart, hpFont, hpRect, CharacterTabPalette.InkMuted,
+                        TextFormatFlags.Left | TextFormatFlags.VerticalCenter | TextFormatFlags.EndEllipsis);
+                }
+
+                string featSummary = _coordinator.GetClassFeatureSummary(e.RowIndex);
+                string line2 = !hasClass ? "—" : (string.IsNullOrWhiteSpace(featSummary) ? "No new features" : featSummary);
+                var featRect = new Rectangle(textLeft, e.CellBounds.Top + 27, textWidth, 18);
+                TextRenderer.DrawText(e.Graphics, line2, featFont, featRect, CharacterTabPalette.InkMuted,
+                    TextFormatFlags.Left | TextFormatFlags.VerticalCenter | TextFormatFlags.EndEllipsis);
 
                 e.Handled = true;
                 return;
