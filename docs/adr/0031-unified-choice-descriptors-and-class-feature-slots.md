@@ -26,7 +26,8 @@ status: accepted
 
 3. **UI Representation & Commit Seam**:
    - `FeatSlotCard` and `ClassFeatureSlotCard` are single `UserControl`s owning a wrapping flow of `→` sub-choice controls with per-node `WarningBadge`s; single-option `DependsOn` choices hide their `→` pill and show non-fallback forced values inline.
-   - `PickerCoordinator` owns picker-driven commits, `EjectLaterSubsystemChoices` cascades, `CharacterTabCoordinator` refresh, and post-selection auto-advance, while card `×` clear actions call `ICharacterSession` directly.
+   - `PickerCoordinator` owns picker-driven commits, `×` clear actions (keeping `ClassFeatureSlotCard` pure presentation), `EjectLaterSubsystemChoices` cascades, `CharacterTabCoordinator` refresh, and post-selection auto-advance.
+   - `ICharacterSession.GetGrantedClassFeatures(levelIndex)` projects a unified `GrantedClassFeature` record (carrying `ClassFeature`, `ProgressionSlotKey`, and `SelectedChoices`) for both passive and choice-bearing features, replacing `ClassFeatureSlotDescriptor` and `GrantedClassFeatureItem`.
 
 ## Considered Options
 

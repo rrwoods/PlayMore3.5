@@ -92,6 +92,10 @@ _Avoid_: Checklist stub, TODO checkbox, rules stub
 A fully populated, verified mechanical entry in `docs/rules/` providing complete environmental facts without task tracking syntax.
 _Avoid_: Checked item, populated stub, rule entry
 
+**Class Feature**:
+A named, level-indexed capability granted by a character class (encompassing passive effects, toggles, choices, subsystem grants, or bonus feats) that can be replaced by an **Alternate Class Feature** or **Substitution Level**.
+_Avoid_: Class ability, class power, feature effect
+
 **Class Variant**:
 A full-class alternative to a standard base class (such as *Unearthed Arcana* class variants) that modifies the class's core chassis, skill list, spellcasting, or progression across all levels rather than swapping an isolated feature.
 _Avoid_: Alternate class feature, substitution level, class archetype
