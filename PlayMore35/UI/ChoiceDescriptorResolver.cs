@@ -205,7 +205,7 @@ namespace PlayMore35.UI {
                 }
 
                 IReadOnlyList<ValidationWarning> warnings = Array.Empty<ValidationWarning>();
-                if (!string.IsNullOrWhiteSpace(currentValue) && IsSubsystemDescriptor(session, desc)) {
+                if (!string.IsNullOrWhiteSpace(currentValue)) {
                     var ctx = new ProgressionChoiceContext(
                         domain,
                         currentValue,

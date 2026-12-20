@@ -72,7 +72,7 @@ namespace PlayMore35.Global {
                             cf.Slot.Equals(classSlot) &&
                             string.Equals(cf.FeatureId, feature.Name, StringComparison.OrdinalIgnoreCase));
                         if (feature.Choices.Any() || (assignment != null && assignment.Choices.Count > 0)) {
-                            var (_, choiceValues) = BuildClassFeatureChoices(character, catalog, classSlot, feature, assignment);
+                            var (_, choiceValues) = BuildChoiceDictionary(character, catalog, classSlot, feature.Choices, assignment?.Choices);
                             effects.AddEffect(choiceValues.Count > 0 ? feature.ApplyChoices(choiceValues.ToArray()) : feature);
                         } else {
                             effects.AddEffect(feature);
@@ -96,12 +96,13 @@ namespace PlayMore35.Global {
                 var featDef = catalog.GetFeat(featName);
                 if (featDef == null) continue;
 
-                var (choicesDict, featChoicesList) = BuildFeatChoices(character, catalog, fa, featDef);
+                var (choicesDict, featChoicesList) = BuildChoiceDictionary(
+                    character, catalog, fa.Slot, featDef.Choices, fa.Choices, featDef.GetProperty<string>("choice", ""));
 
                 effects.GenerateFeatEffects(featDef, featChoicesList);
 
                 if (featDef.ClassSkills.Any()) {
-                    int acquisitionLevel = Math.Max(1, GetFeatSlotLevel(character, catalog, featSlot));
+                    int acquisitionLevel = Math.Max(1, GetSlotLevel(character, catalog, featSlot));
                     foreach (var template in featDef.ClassSkills) {
                         string skill = catalog.ResolveTemplate(template, choicesDict);
                         if (!string.IsNullOrEmpty(skill)) {
@@ -374,6 +375,11 @@ namespace PlayMore35.Global {
                     return levelEntry.Key;
                 }
             }
+            return 0;
+        }
+
+        internal static int GetSlotLevel(Character character, IRulesCatalog catalog, ProgressionSlotKey slot) {
+            if (slot == null) return 0;
             if (slot.Kind == SlotKind.Class) {
                 var detailed = character.DetailClassLevels();
                 for (int i = 0; i < detailed.Count; i++) {
@@ -382,8 +388,9 @@ namespace PlayMore35.Global {
                         return i + 1;
                     }
                 }
+                return 0;
             }
-            return 0;
+            return GetFeatSlotLevel(character, catalog, slot);
         }
 
         internal static object? ResolveChoiceValue(
@@ -438,7 +445,7 @@ namespace PlayMore35.Global {
             ChoiceDescriptor descriptor,
             IReadOnlyDictionary<string, string>? savedChoices = null) {
             if (descriptor == null) return "";
-            int level = GetFeatSlotLevel(character, catalog, slot);
+            int level = GetSlotLevel(character, catalog, slot);
             var eligibleClasses = GetEligibleClassesAtLevel(character, catalog, level, descriptor.Filter);
 
             string choiceKey = descriptor.Id;
@@ -538,23 +545,24 @@ namespace PlayMore35.Global {
             return result.AsReadOnly();
         }
 
-        private static (Dictionary<string, object> ChoicesDict, List<string> ChoiceValues) BuildClassFeatureChoices(
+        private static (Dictionary<string, object> ChoicesDict, List<string> ChoiceValues) BuildChoiceDictionary(
             Character character,
             IRulesCatalog catalog,
             ProgressionSlotKey slot,
-            Effect feature,
-            ClassFeatureAssignment? assignment) {
+            IReadOnlyCollection<ChoiceDescriptor>? descriptors,
+            IReadOnlyDictionary<string, string>? savedChoices,
+            string? legacyChoiceKey = null) {
             var choiceValues = new List<string>();
             var choicesDict = new Dictionary<string, object>(StringComparer.OrdinalIgnoreCase);
-            if (assignment != null) {
-                foreach (var kvp in assignment.Choices) {
+            if (savedChoices != null) {
+                foreach (var kvp in savedChoices) {
                     choicesDict[kvp.Key] = kvp.Value;
                 }
             }
 
-            if (feature.Choices.Any()) {
-                foreach (var ch in feature.Choices) {
-                    object? val = ResolveChoiceValue(character, catalog, slot, ch, assignment?.Choices);
+            if (descriptors != null && descriptors.Count > 0) {
+                foreach (var ch in descriptors) {
+                    object? val = ResolveChoiceValue(character, catalog, slot, ch, savedChoices);
                     if (val != null) {
                         string strVal = val.ToString();
                         if (!string.IsNullOrEmpty(strVal)) {
@@ -563,59 +571,25 @@ namespace PlayMore35.Global {
                         }
                     }
                 }
-            } else if (assignment != null && assignment.Choices.Count > 0) {
-                string singleChoice = assignment.Choices.Values.FirstOrDefault(v => !string.IsNullOrWhiteSpace(v)) ?? "";
+            } else if (savedChoices != null && savedChoices.Count > 0) {
+                string? singleChoice = null;
+                if (!string.IsNullOrEmpty(legacyChoiceKey) && savedChoices.TryGetValue(legacyChoiceKey!, out var namedChoice)) {
+                    singleChoice = namedChoice;
+                } else if (savedChoices.TryGetValue("", out var emptyChoice)) {
+                    singleChoice = emptyChoice;
+                } else {
+                    singleChoice = savedChoices.Values.FirstOrDefault(v => !string.IsNullOrWhiteSpace(v));
+                }
                 if (!string.IsNullOrWhiteSpace(singleChoice)) {
-                    choiceValues.Add(singleChoice);
-                    choicesDict[""] = singleChoice;
+                    choiceValues.Add(singleChoice!);
+                    choicesDict[""] = singleChoice!;
+                    if (!string.IsNullOrEmpty(legacyChoiceKey)) {
+                        choicesDict[legacyChoiceKey!] = singleChoice!;
+                    }
                 }
             }
 
             return (choicesDict, choiceValues);
-        }
-
-        private static (Dictionary<string, object> ChoicesDict, List<string> FeatChoicesList) BuildFeatChoices(
-            Character character,
-            IRulesCatalog catalog,
-            FeatAssignment fa,
-            SubsystemElement featDef) {
-            var featChoicesList = new List<string>();
-            var choicesDict = new Dictionary<string, object>(StringComparer.OrdinalIgnoreCase);
-            foreach (var kvp in fa.Choices) {
-                choicesDict[kvp.Key] = kvp.Value;
-            }
-
-            if (featDef.Choices.Any()) {
-                foreach (var ch in featDef.Choices) {
-                    object? val = ResolveFeatChoice(character, catalog, fa.Slot, ch);
-                    if (val != null) {
-                        string strVal = val.ToString();
-                        if (!string.IsNullOrEmpty(strVal)) {
-                            choicesDict[ch.Id] = val;
-                            featChoicesList.Add(strVal);
-                        }
-                    }
-                }
-            } else {
-                string? singleChoice = null;
-                string choiceDesc = featDef.GetProperty<string>("choice", "");
-                if (!string.IsNullOrEmpty(choiceDesc) && fa.Choices.TryGetValue(choiceDesc, out var namedChoice)) {
-                    singleChoice = namedChoice;
-                } else if (fa.Choices.TryGetValue("", out var emptyChoice)) {
-                    singleChoice = emptyChoice;
-                } else if (fa.Choices.Count == 1) {
-                    singleChoice = fa.Choices.Values.First();
-                }
-                if (!string.IsNullOrWhiteSpace(singleChoice)) {
-                    featChoicesList.Add(singleChoice);
-                    choicesDict[""] = singleChoice;
-                    if (!string.IsNullOrEmpty(choiceDesc)) {
-                        choicesDict[choiceDesc] = singleChoice;
-                    }
-                }
-            }
-
-            return (choicesDict, featChoicesList);
         }
 
         internal static void ReconcileSubsystems(Character character, SubsystemEnvironment env, bool trimToCapacity = false) {
@@ -631,7 +605,8 @@ namespace PlayMore35.Global {
                 if (string.IsNullOrWhiteSpace(featName)) continue;
                 var featDef = catalog.GetFeat(featName);
                 if (featDef == null) continue;
-                var (choicesDict, _) = BuildFeatChoices(character, catalog, fa, featDef);
+                var (choicesDict, _) = BuildChoiceDictionary(
+                    character, catalog, fa.Slot, featDef.Choices, fa.Choices, featDef.GetProperty<string>("choice", ""));
 
                 foreach (var passiveEffect in featDef.GetEffects("passive")) {
                     if (passiveEffect?.Slots == null) continue;
@@ -670,7 +645,7 @@ namespace PlayMore35.Global {
                         var assignment = character.classFeatureChoices.FirstOrDefault(cf =>
                             cf.Slot.Equals(classSlot) &&
                             string.Equals(cf.FeatureId, feature.Name, StringComparison.OrdinalIgnoreCase));
-                        var (choicesDict, _) = BuildClassFeatureChoices(character, catalog, classSlot, feature, assignment);
+                        var (choicesDict, _) = BuildChoiceDictionary(character, catalog, classSlot, feature.Choices, assignment?.Choices);
                         foreach (var slotGrant in feature.Slots) {
                             string subsystem = catalog.ResolveTemplate(slotGrant.Subsystem, choicesDict);
                             string slotGroup = catalog.ResolveTemplate(slotGrant.SlotGroup, choicesDict);

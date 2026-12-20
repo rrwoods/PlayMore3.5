@@ -20,6 +20,7 @@ namespace PlayMore35.Global {
         private readonly Dictionary<string, SubsystemEngine> _subsystems = new Dictionary<string, SubsystemEngine>(StringComparer.OrdinalIgnoreCase);
 
         private Dictionary<ProgressionSlotKey, FeatAssignment> rememberedFeats => physical.RememberedFeats;
+        private Dictionary<ProgressionSlotKey, Dictionary<string, ClassFeatureAssignment>> rememberedClassFeatureChoices => physical.RememberedClassFeatureChoices;
         private readonly ConcurrentDictionary<(int level, bool includeEquipped, bool includeFeats), ICharacterSession> _levelSessionCache =
             new ConcurrentDictionary<(int level, bool includeEquipped, bool includeFeats), ICharacterSession>();
         private int _batchDepth;
@@ -147,6 +148,7 @@ namespace PlayMore35.Global {
 
         private void CommitMutation() {
             SyncCollectionInvariants();
+            ReconcileClassFeatureChoices();
             if (_batchDepth > 0) {
                 _batchDirty = true;
                 return;
@@ -416,6 +418,9 @@ namespace PlayMore35.Global {
         public int GetFeatSlotLevel(ProgressionSlotKey slot) =>
             DynamicState.GetFeatSlotLevel(character, catalog, slot);
 
+        private int GetSlotLevel(ProgressionSlotKey slot) =>
+            DynamicState.GetSlotLevel(character, catalog, slot);
+
         public string? GetFeat(ProgressionSlotKey slot) {
             if (slot == null) return null;
             var assignment = character.feats.FirstOrDefault(fa => fa.Slot.Equals(slot));
@@ -520,6 +525,12 @@ namespace PlayMore35.Global {
                 character.classFeatureChoices.RemoveAll(cf =>
                     cf.Slot.Equals(slot) &&
                     string.Equals(cf.FeatureId, featureId, StringComparison.OrdinalIgnoreCase));
+                if (rememberedClassFeatureChoices.TryGetValue(slot, out var byFeature)) {
+                    byFeature.Remove(featureId);
+                    if (byFeature.Count == 0) {
+                        rememberedClassFeatureChoices.Remove(slot);
+                    }
+                }
             } else {
                 var assignment = character.classFeatureChoices.FirstOrDefault(cf =>
                     cf.Slot.Equals(slot) &&
@@ -530,8 +541,68 @@ namespace PlayMore35.Global {
                         character.classFeatureChoices.Remove(assignment);
                     }
                 }
+                if (rememberedClassFeatureChoices.TryGetValue(slot, out var byFeature) &&
+                    byFeature.TryGetValue(featureId, out var remembered)) {
+                    remembered.Choices.Remove(choiceId);
+                    if (remembered.Choices.Count == 0) {
+                        byFeature.Remove(featureId);
+                        if (byFeature.Count == 0) {
+                            rememberedClassFeatureChoices.Remove(slot);
+                        }
+                    }
+                }
             }
             CommitMutation();
+        }
+
+        private void ReconcileClassFeatureChoices() {
+            var activeSlots = new HashSet<ProgressionSlotKey>(
+                character.DetailClassLevels().Select(x => ProgressionSlotKey.Class(x.Item1, x.Item2)));
+
+            // 1. Clean up active slots: remove empty assignments and clear any stale cache entry
+            var activeAssignments = character.classFeatureChoices.Where(cf => activeSlots.Contains(cf.Slot)).ToList();
+            foreach (var cf in activeAssignments) {
+                bool hasValue = cf.Choices.Values.Any(v => !string.IsNullOrWhiteSpace(v));
+                if (!hasValue) {
+                    character.classFeatureChoices.Remove(cf);
+                }
+                if (rememberedClassFeatureChoices.TryGetValue(cf.Slot, out var byFeature)) {
+                    byFeature.Remove(cf.FeatureId);
+                    if (byFeature.Count == 0) {
+                        rememberedClassFeatureChoices.Remove(cf.Slot);
+                    }
+                }
+            }
+
+            // 2. Deactivate: move orphaned class-feature choices from Character to session cache
+            var inactiveAssignments = character.classFeatureChoices.Where(cf => !activeSlots.Contains(cf.Slot)).ToList();
+            foreach (var cf in inactiveAssignments) {
+                if (cf.Choices.Values.Any(v => !string.IsNullOrWhiteSpace(v))) {
+                    if (!rememberedClassFeatureChoices.TryGetValue(cf.Slot, out var byFeature)) {
+                        byFeature = new Dictionary<string, ClassFeatureAssignment>(StringComparer.OrdinalIgnoreCase);
+                        rememberedClassFeatureChoices[cf.Slot] = byFeature;
+                    }
+                    byFeature[cf.FeatureId] = cf;
+                }
+                character.classFeatureChoices.Remove(cf);
+            }
+
+            // 3. Restore: for active slots not currently chosen, restore from session cache if present
+            foreach (var slot in activeSlots) {
+                if (!rememberedClassFeatureChoices.TryGetValue(slot, out var byFeature)) continue;
+                foreach (var kvp in byFeature.ToList()) {
+                    bool alreadyPresent = character.classFeatureChoices.Any(cf =>
+                        cf.Slot.Equals(slot) &&
+                        string.Equals(cf.FeatureId, kvp.Key, StringComparison.OrdinalIgnoreCase));
+                    if (!alreadyPresent && kvp.Value.Choices.Values.Any(v => !string.IsNullOrWhiteSpace(v))) {
+                        character.classFeatureChoices.Add(kvp.Value);
+                        byFeature.Remove(kvp.Key);
+                    }
+                }
+                if (byFeature.Count == 0) {
+                    rememberedClassFeatureChoices.Remove(slot);
+                }
+            }
         }
 
         public string ResolveFeatTargetSource(ProgressionSlotKey? slot) {
@@ -546,7 +617,7 @@ namespace PlayMore35.Global {
                 }
             }
 
-            int level = slot != null ? GetFeatSlotLevel(slot) : 0;
+            int level = slot != null ? GetSlotLevel(slot) : 0;
             var adeptClasses = GetEligibleClassesAtLevel(level, "adept");
 
             if (slot != null) {
@@ -609,38 +680,29 @@ namespace PlayMore35.Global {
             return evaluate(physical, dynamicState);
         }
 
+        private static bool IsClassChoiceContext(ProgressionChoiceContext context) =>
+            context.Domain == ProgressionChoiceDomain.Class ||
+            (context.Descriptor != null && string.Equals(context.Descriptor.Domain, "CharacterClasses", StringComparison.OrdinalIgnoreCase));
+
+        private int ResolveAcquisitionLevel(ProgressionChoiceContext context) {
+            int slotLevel = context.Slot != null ? GetSlotLevel(context.Slot) : 0;
+            return context.AcquisitionLevel > 0
+                ? context.AcquisitionLevel
+                : (slotLevel > 0 ? slotLevel : character.classLevels.Count);
+        }
+
         public IReadOnlyList<ValidationWarning> ValidateProgressionChoice(ProgressionChoiceContext context) {
             if (context == null || string.IsNullOrWhiteSpace(context.ChoiceValue)) {
                 return Array.Empty<ValidationWarning>();
             }
 
-            if (context.Domain == ProgressionChoiceDomain.Class) {
+            if (IsClassChoiceContext(context)) {
                 return ValidateClassProgressionChoice(context);
             }
 
-            if (context.Domain == ProgressionChoiceDomain.ClassFeature) {
-                if (context.Descriptor == null || !IsSubsystemChoiceDescriptor(context.Descriptor)) {
-                    return Array.Empty<ValidationWarning>();
-                }
-                int cfSlotLevel = context.Slot != null ? GetFeatSlotLevel(context.Slot) : 0;
-                int cfAcquisitionLevel = context.AcquisitionLevel > 0
-                    ? context.AcquisitionLevel
-                    : (cfSlotLevel > 0 ? cfSlotLevel : character.classLevels.Count);
-                return EvaluateDualPass(
-                    cfAcquisitionLevel,
-                    (p, d) => EvaluateSubsystemWarnings(
-                        p,
-                        d,
-                        context.Descriptor,
-                        context.ChoiceValue,
-                        context.TargetSource ?? context.Slot?.Source,
-                        context.Slot,
-                        context.SlotIndex),
-                    new SnapshotOverlay(
-                        validatingSlot: context.Slot,
-                        currentChoices: context.CurrentChoices,
-                        validatingSlotGroup: context.Descriptor?.SlotGroup,
-                        validatingSlotIndex: context.SlotIndex));
+            if (context.Domain == ProgressionChoiceDomain.ClassFeature &&
+                (context.Descriptor == null || !IsSubsystemChoiceDescriptor(context.Descriptor))) {
+                return Array.Empty<ValidationWarning>();
             }
 
             if (context.Domain == ProgressionChoiceDomain.Feat && context.Descriptor != null && !IsSubsystemChoiceDescriptor(context.Descriptor)) {
@@ -651,12 +713,10 @@ namespace PlayMore35.Global {
                 return Array.Empty<ValidationWarning>();
             }
 
-            // ProgressionChoiceDomain.Feat or Subsystem
-            int slotLevel = context.Slot != null ? GetFeatSlotLevel(context.Slot) : 0;
-            int totalLevels = character.classLevels.Count;
-            int acquisitionLevel = context.AcquisitionLevel > 0
-                ? context.AcquisitionLevel
-                : (slotLevel > 0 ? slotLevel : totalLevels);
+            // ProgressionChoiceDomain.ClassFeature (subsystem), Feat (subsystem), or Subsystem
+            int acquisitionLevel = ResolveAcquisitionLevel(context);
+            string? effectiveTargetSource = context.TargetSource ??
+                (context.Domain == ProgressionChoiceDomain.ClassFeature ? context.Slot?.Source : null);
 
             List<FeatAssignment> overlayAssignments = context.OverlayAssignments != null
                 ? new List<FeatAssignment>(context.OverlayAssignments)
@@ -669,9 +729,9 @@ namespace PlayMore35.Global {
                     ? new FeatAssignment(assignment.Slot, assignment.Feat, assignment.Choices)
                     : new FeatAssignment(context.Slot, "");
 
-                if (context.Domain == ProgressionChoiceDomain.Feat && context.Descriptor == null) {
+                if (context.Descriptor == null) {
                     overlay.Feat = context.ChoiceValue;
-                } else if (context.Descriptor != null) {
+                } else {
                     if (string.IsNullOrEmpty(overlay.Feat)) {
                         var parentFeat = catalog.FindFeatByChoiceDescriptor(context.Descriptor);
                         if (parentFeat != null) {
@@ -691,10 +751,10 @@ namespace PlayMore35.Global {
 
             var warnings = EvaluateDualPass(
                 acquisitionLevel,
-                (p, d) => EvaluateSubsystemWarnings(p, d, context.Descriptor, context.ChoiceValue, context.TargetSource, context.Slot, context.SlotIndex),
+                (p, d) => EvaluateSubsystemWarnings(p, d, context.Descriptor, context.ChoiceValue, effectiveTargetSource, context.Slot, context.SlotIndex),
                 new SnapshotOverlay(
                     validatingSlot: context.Slot,
-                    overlayAssignments: overlayAssignments,
+                    overlayAssignments: overlayAssignments.Count > 0 ? overlayAssignments : null,
                     currentChoices: context.CurrentChoices,
                     validatingSlotGroup: context.Descriptor?.SlotGroup,
                     validatingSlotIndex: context.SlotIndex));
@@ -735,18 +795,51 @@ namespace PlayMore35.Global {
                 return results;
             }
 
-            if (templateContext.Domain != ProgressionChoiceDomain.Subsystem) {
+            if (IsClassChoiceContext(templateContext)) {
+                int evalLevel = GetClassEvalLevel(templateContext);
+                var classOverlay = new SnapshotOverlay(validatingSlot: templateContext.Slot);
+                var (classIntrinsicP, classIntrinsicD) = LevelSnapshotSlicer.DeriveSnapshot(
+                    physical, catalog, evalLevel, includeEquipped: false, includeFeats: true, classOverlay);
+                PhysicalState? classEquippedP = null;
+                DynamicState? classEquippedD = null;
+
+                foreach (var value in distinctValues) {
+                    var intrinsicWarnings = ClassPrerequisiteEvaluator.Evaluate(classIntrinsicP, classIntrinsicD, catalog, value);
+                    if (intrinsicWarnings.Count == 0) {
+                        results[value] = Array.Empty<ValidationWarning>();
+                    } else {
+                        if (classEquippedP == null || classEquippedD == null) {
+                            (classEquippedP, classEquippedD) = LevelSnapshotSlicer.DeriveSnapshot(
+                                physical, catalog, evalLevel, includeEquipped: true, includeFeats: true, classOverlay);
+                        }
+                        var equippedWarnings = ClassPrerequisiteEvaluator.Evaluate(classEquippedP, classEquippedD, catalog, value);
+                        results[value] = MergeDualPassWarnings(intrinsicWarnings, equippedWarnings);
+                    }
+                }
+                return results;
+            }
+
+            if (templateContext.Domain == ProgressionChoiceDomain.ClassFeature &&
+                (templateContext.Descriptor == null || !IsSubsystemChoiceDescriptor(templateContext.Descriptor))) {
+                return results;
+            }
+
+            bool isBatchSubsystem = templateContext.Domain == ProgressionChoiceDomain.Subsystem ||
+                (templateContext.Domain == ProgressionChoiceDomain.ClassFeature &&
+                 templateContext.Descriptor != null &&
+                 IsSubsystemChoiceDescriptor(templateContext.Descriptor));
+
+            if (!isBatchSubsystem) {
                 foreach (var value in distinctValues) {
                     results[value] = ValidateProgressionChoice(WithChoiceValue(templateContext, value));
                 }
                 return results;
             }
 
-            int slotLevel = templateContext.Slot != null ? GetFeatSlotLevel(templateContext.Slot) : 0;
             int totalLevels = character.classLevels.Count;
-            int acquisitionLevel = templateContext.AcquisitionLevel > 0
-                ? templateContext.AcquisitionLevel
-                : (slotLevel > 0 ? slotLevel : totalLevels);
+            int acquisitionLevel = ResolveAcquisitionLevel(templateContext);
+            string? effectiveTargetSource = templateContext.TargetSource ??
+                (templateContext.Domain == ProgressionChoiceDomain.ClassFeature ? templateContext.Slot?.Source : null);
 
             List<FeatAssignment> overlayAssignments = templateContext.OverlayAssignments != null
                 ? new List<FeatAssignment>(templateContext.OverlayAssignments)
@@ -780,7 +873,7 @@ namespace PlayMore35.Global {
             foreach (var value in distinctValues) {
                 var intrinsicWarnings = EvaluateSubsystemWarnings(
                     intrinsicPhysical, intrinsicDynamic, templateContext.Descriptor, value,
-                    templateContext.TargetSource, templateContext.Slot, templateContext.SlotIndex);
+                    effectiveTargetSource, templateContext.Slot, templateContext.SlotIndex);
 
                 IReadOnlyList<ValidationWarning> warnings;
                 if (intrinsicWarnings.Count == 0) {
@@ -792,7 +885,7 @@ namespace PlayMore35.Global {
                     }
                     var equippedWarnings = EvaluateSubsystemWarnings(
                         equippedPhysical, equippedDynamic, templateContext.Descriptor, value,
-                        templateContext.TargetSource, templateContext.Slot, templateContext.SlotIndex);
+                        effectiveTargetSource, templateContext.Slot, templateContext.SlotIndex);
                     warnings = MergeDualPassWarnings(intrinsicWarnings, equippedWarnings);
                 } else {
                     warnings = intrinsicWarnings;
@@ -907,7 +1000,7 @@ namespace PlayMore35.Global {
             if (character.Subsystems.TryGetValue(subsystemId, out var subState)) {
                 foreach (var swap in subState.Swaps) {
                     if (string.Equals(swap.NewElement, elementName, StringComparison.OrdinalIgnoreCase)) {
-                        int swapLevel = GetFeatSlotLevel(ProgressionSlotKey.Class(swap.Source, swap.ClassLevel));
+                        int swapLevel = GetSlotLevel(ProgressionSlotKey.Class(swap.Source, swap.ClassLevel));
                         Record(swapLevel);
                     }
                 }
@@ -915,14 +1008,14 @@ namespace PlayMore35.Global {
                     foreach (var s in grp) {
                         if (s != null && s.GrantSlot != null &&
                             string.Equals(s.Element, elementName, StringComparison.OrdinalIgnoreCase)) {
-                            Record(GetFeatSlotLevel(s.GrantSlot));
+                            Record(GetSlotLevel(s.GrantSlot));
                         }
                     }
                 }
             }
 
             foreach (var fa in character.feats) {
-                int featLevel = GetFeatSlotLevel(fa.Slot);
+                int featLevel = GetSlotLevel(fa.Slot);
                 if (featLevel <= acquisitionLevel || fa.Choices == null) continue;
                 foreach (var val in fa.Choices.Values) {
                     if (string.Equals(val, elementName, StringComparison.OrdinalIgnoreCase)) {
@@ -935,16 +1028,19 @@ namespace PlayMore35.Global {
             return earliest;
         }
 
-        private IReadOnlyList<ValidationWarning> ValidateClassProgressionChoice(ProgressionChoiceContext context) {
+        private int GetClassEvalLevel(ProgressionChoiceContext context) {
             int acquisitionLevel = context.AcquisitionLevel;
             if (acquisitionLevel <= 0 && context.Slot != null) {
-                acquisitionLevel = GetFeatSlotLevel(context.Slot);
+                acquisitionLevel = GetSlotLevel(context.Slot);
             }
             if (acquisitionLevel <= 0) {
                 acquisitionLevel = Math.Max(1, character.classLevels.Count);
             }
+            return Math.Max(0, acquisitionLevel - 1);
+        }
 
-            int evalLevel = Math.Max(0, acquisitionLevel - 1);
+        private IReadOnlyList<ValidationWarning> ValidateClassProgressionChoice(ProgressionChoiceContext context) {
+            int evalLevel = GetClassEvalLevel(context);
             return EvaluateDualPass(
                 evalLevel,
                 (p, d) => ClassPrerequisiteEvaluator.Evaluate(p, d, catalog, context.ChoiceValue),
@@ -1279,12 +1375,12 @@ namespace PlayMore35.Global {
             bool anyChanged = false;
             if (engine != null) {
                 var state = TryGetSubsystemState(engine.Id);
-                if (state != null && engine.ClearLaterProgressionSlots(state, elementName, acquisitionLevel, GetFeatSlotLevel, CurrentEnvironment)) {
+                if (state != null && engine.ClearLaterProgressionSlots(state, elementName, acquisitionLevel, GetSlotLevel, CurrentEnvironment)) {
                     anyChanged = true;
                 }
             }
             foreach (var fa in character.feats) {
-                if (GetFeatSlotLevel(fa.Slot) <= acquisitionLevel || fa.Choices == null || fa.Choices.Count == 0) {
+                if (GetSlotLevel(fa.Slot) <= acquisitionLevel || fa.Choices == null || fa.Choices.Count == 0) {
                     continue;
                 }
                 var keysToRemove = fa.Choices

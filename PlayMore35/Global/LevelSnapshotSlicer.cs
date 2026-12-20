@@ -90,7 +90,7 @@ namespace PlayMore35.Global {
 
             if (includeFeats) {
                 foreach (var fa in character.feats) {
-                    int slotLevel = DynamicState.GetFeatSlotLevel(character, catalog, fa.Slot);
+                    int slotLevel = DynamicState.GetSlotLevel(character, catalog, fa.Slot);
                     if (slotLevel > 0 && slotLevel <= level) {
                         if (validatingSlot != null && fa.Slot.Equals(validatingSlot)) {
                             sliced.feats.Add(new FeatAssignment(fa.Slot, fa.Feat));
@@ -102,7 +102,7 @@ namespace PlayMore35.Global {
             }
 
             foreach (var cf in character.classFeatureChoices) {
-                int slotLevel = DynamicState.GetFeatSlotLevel(character, catalog, cf.Slot);
+                int slotLevel = DynamicState.GetSlotLevel(character, catalog, cf.Slot);
                 if (slotLevel > 0 && slotLevel <= level) {
                     if (validatingSlot != null && cf.Slot.Equals(validatingSlot)) {
                         sliced.classFeatureChoices.Add(new ClassFeatureAssignment(cf.Slot, cf.FeatureId));
@@ -145,7 +145,7 @@ namespace PlayMore35.Global {
                                 slotsList.Add(new SubsystemSlot(s.Element, s.State, s.Source, s.GrantSlot, s.Level, s.MinimumPrerequisiteCount));
                             }
                         } else if (s.GrantSlot != null) {
-                            int slotLevel = DynamicState.GetFeatSlotLevel(character, catalog, s.GrantSlot);
+                            int slotLevel = DynamicState.GetSlotLevel(character, catalog, s.GrantSlot);
                             if (slotLevel > 0 && slotLevel <= level) {
                                 slotsList.Add(new SubsystemSlot(s.Element, s.State, s.Source, s.GrantSlot, s.Level, s.MinimumPrerequisiteCount));
                             }
@@ -197,7 +197,7 @@ namespace PlayMore35.Global {
 
             if (overlayAssignments != null && level > 0) {
                 foreach (var overlayAssignment in overlayAssignments) {
-                    int slotLevel = DynamicState.GetFeatSlotLevel(character, catalog, overlayAssignment.Slot);
+                    int slotLevel = DynamicState.GetSlotLevel(character, catalog, overlayAssignment.Slot);
                     if (slotLevel <= 0 || slotLevel <= level) {
                         var existing = sliced.feats.FirstOrDefault(fa => fa.Slot.Equals(overlayAssignment.Slot));
                         if (existing != null) {

@@ -221,5 +221,184 @@ namespace PlayMore35.Tests {
             Assert.IsTrue(session.HasFlag("primary:Longsword"));
             Assert.IsTrue(session.HasFlag("secondary:Shortsword"));
         }
+
+        [TestMethod]
+        public void SlotLevelResolution_ClassFeatureSlot_ResolvesWithoutGetFeatSlotLevel() {
+            var featureJson = new JObject {
+                ["name"] = "Favored Enemy",
+                ["parameter"] = "$",
+                ["choices"] = new JArray {
+                    new JObject {
+                        ["id"] = "enemy",
+                        ["label"] = "Favored Enemy",
+                        ["domain"] = "FreeText"
+                    }
+                }
+            };
+            var customClass = new CharacterClass(
+                name: "CustomRanger",
+                hitDie: 8,
+                classFeatures: new[] {
+                    new[] { new Effect(featureJson) }
+                });
+            var customCatalog = new FakeRulesCatalog(inner: catalog);
+            customCatalog.ClassesMap["CustomRanger"] = customClass;
+
+            var character = new Character();
+            character.classLevels.Clear();
+            character.classLevels.Add("Fighter");
+            character.classLevels.Add("CustomRanger");
+            var session = new CharacterSession(character, customCatalog);
+
+            var cfSlot = ProgressionSlotKey.Class("CustomRanger", 1);
+            session.SetClassFeatureChoice(cfSlot, "Favored Enemy", "enemy", "Undead");
+
+            // CustomRanger 1 is not a feat slot, so GetFeatSlotLevel returns 0.
+            Assert.AreEqual(0, session.GetFeatSlotLevel(cfSlot));
+
+            // Snapshot slicing and session slot-level resolution still resolve CustomRanger 1 at character level 2.
+            Assert.IsNull(session.GetSessionAtLevel(1).GetClassFeatureChoice(cfSlot, "Favored Enemy", "enemy"));
+            Assert.AreEqual("Undead", session.GetSessionAtLevel(2).GetClassFeatureChoice(cfSlot, "Favored Enemy", "enemy"));
+        }
+
+        [TestMethod]
+        public void CharacterSession_ClassLevelChangedOrRemoved_PrunesOrphanedClassFeatureChoicesAndRestoresInSession() {
+            var featureJson = new JObject {
+                ["name"] = "Favored Enemy",
+                ["parameter"] = "$",
+                ["choices"] = new JArray {
+                    new JObject {
+                        ["id"] = "enemy",
+                        ["label"] = "Favored Enemy",
+                        ["domain"] = "FreeText"
+                    }
+                }
+            };
+            var customClass = new CharacterClass(
+                name: "CustomRanger",
+                hitDie: 8,
+                classFeatures: new[] {
+                    new[] { new Effect(featureJson) }
+                });
+            var customCatalog = new FakeRulesCatalog(inner: catalog);
+            customCatalog.ClassesMap["CustomRanger"] = customClass;
+
+            var character = new Character();
+            character.classLevels.Clear();
+            character.classLevels.Add("CustomRanger");
+            var session = new CharacterSession(character, customCatalog);
+
+            var cfSlot = ProgressionSlotKey.Class("CustomRanger", 1);
+            session.SetClassFeatureChoice(cfSlot, "Favored Enemy", "enemy", "Undead");
+            Assert.AreEqual(1, session.Character.classFeatureChoices.Count);
+
+            // Replace class level with Fighter -> orphaned choice pruned from Character
+            session.SetClassLevel(0, "Fighter");
+            Assert.AreEqual(0, session.Character.classFeatureChoices.Count);
+            Assert.IsNull(session.GetClassFeatureChoice(cfSlot, "Favored Enemy", "enemy"));
+
+            // Restore CustomRanger at level 1 -> restored from in-session cache
+            session.SetClassLevel(0, "CustomRanger");
+            Assert.AreEqual(1, session.Character.classFeatureChoices.Count);
+            Assert.AreEqual("Undead", session.GetClassFeatureChoice(cfSlot, "Favored Enemy", "enemy"));
+
+            // Explicit clear removes from in-session cache so re-toggling does not resurrect
+            session.ClearClassFeatureChoice(cfSlot, "Favored Enemy");
+            session.SetClassLevel(0, "Fighter");
+            session.SetClassLevel(0, "CustomRanger");
+            Assert.AreEqual(0, session.Character.classFeatureChoices.Count);
+            Assert.IsNull(session.GetClassFeatureChoice(cfSlot, "Favored Enemy", "enemy"));
+        }
+
+        [TestMethod]
+        public void CharacterSession_ClassFeatureChoice_ValidateSingleAndBatch_HandlesSubsystemAndNonSubsystemDescriptors() {
+            var stanceDesc = new ChoiceDescriptor(
+                id: "stance",
+                label: "Choose stance",
+                domain: "SubsystemElements",
+                filter: "stance",
+                minimumPrerequisiteCount: 0,
+                slotGroup: "stances");
+            var classChoiceDesc = new ChoiceDescriptor(
+                id: "affinity",
+                label: "Class Affinity",
+                domain: "CharacterClasses");
+            var freeTextDesc = new ChoiceDescriptor(
+                id: "enemy",
+                label: "Favored Enemy",
+                domain: "FreeText");
+
+            var customClass = new CharacterClass(
+                name: "ShadowKnight",
+                hitDie: 10,
+                classFeatures: new[] {
+                    new[] {
+                        new Effect(new JObject {
+                            ["name"] = "Martial Training",
+                            ["choices"] = new JArray {
+                                stanceDesc.ToJson(),
+                                classChoiceDesc.ToJson(),
+                                freeTextDesc.ToJson()
+                            }
+                        })
+                    }
+                });
+            var prestigeClass = new CharacterClass(
+                name: "MysticBlade",
+                hitDie: 8,
+                prerequisites: "Base attack bonus +6");
+
+            var customCatalog = new FakeRulesCatalog(inner: catalog);
+            customCatalog.ClassesMap["ShadowKnight"] = customClass;
+            customCatalog.ClassesMap["MysticBlade"] = prestigeClass;
+
+            var character = new Character();
+            character.classLevels.Clear();
+            character.classLevels.Add("Warblade");
+            character.classLevels.Add("ShadowKnight");
+            var session = new CharacterSession(character, customCatalog);
+            var slot = ProgressionSlotKey.Class("ShadowKnight", 1);
+
+            // 1. Subsystem ChoiceDescriptor: batch matches single
+            var subTemplate = new ProgressionChoiceContext(
+                ProgressionChoiceDomain.ClassFeature,
+                choiceValue: "",
+                acquisitionLevel: 2,
+                targetSource: "Warblade",
+                descriptor: stanceDesc,
+                slot: slot);
+            var subBatch = session.ValidateProgressionChoices(subTemplate, new[] { "Thicket of Blades", "Stonefoot Stance" });
+            Assert.IsTrue(subBatch["Thicket of Blades"].Any(w => w.Kind == WarningKind.Unmet));
+            Assert.AreEqual(0, subBatch["Stonefoot Stance"].Count);
+
+            // 2. Non-subsystem ChoiceDescriptor (CharacterClasses): single and batch surface unmet prerequisite warnings
+            var classTemplate = new ProgressionChoiceContext(
+                ProgressionChoiceDomain.ClassFeature,
+                choiceValue: "",
+                acquisitionLevel: 1,
+                descriptor: classChoiceDesc,
+                slot: slot);
+            var singlePrestige = session.ValidateProgressionChoice(new ProgressionChoiceContext(
+                ProgressionChoiceDomain.ClassFeature,
+                choiceValue: "MysticBlade",
+                acquisitionLevel: 1,
+                descriptor: classChoiceDesc,
+                slot: slot));
+            Assert.IsTrue(singlePrestige.Any(w => w.Kind == WarningKind.Unmet && w.Category == ValidationCategory.Prerequisite));
+
+            var classBatch = session.ValidateProgressionChoices(classTemplate, new[] { "MysticBlade", "Fighter" });
+            Assert.IsTrue(classBatch["MysticBlade"].Any(w => w.Kind == WarningKind.Unmet && w.Category == ValidationCategory.Prerequisite));
+            Assert.AreEqual(0, classBatch["Fighter"].Count);
+
+            // 3. Non-subsystem ChoiceDescriptor (FreeText): single and batch return empty warnings
+            var freeTemplate = new ProgressionChoiceContext(
+                ProgressionChoiceDomain.ClassFeature,
+                choiceValue: "",
+                acquisitionLevel: 1,
+                descriptor: freeTextDesc,
+                slot: slot);
+            var freeBatch = session.ValidateProgressionChoices(freeTemplate, new[] { "Undead" });
+            Assert.AreEqual(0, freeBatch["Undead"].Count);
+        }
     }
 }
