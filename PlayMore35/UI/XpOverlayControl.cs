@@ -12,7 +12,8 @@ namespace PlayMore35.UI {
         private const int WM_NCLBUTTONDOWN = 0x00A1;
 
         private const int HORIZONTAL_PADDING = 12;
-        private const int CHROME_HEIGHT = 76;
+        private const int TOP_PADDING = 2;
+        private const int CHROME_HEIGHT = 64;
 
         private readonly TabularLedgerPanel _ledgerPanel;
         private readonly DateOverridePicker _dtpRealDate;
@@ -40,7 +41,7 @@ namespace PlayMore35.UI {
             Name = "xpOverlayControl";
             Font = AppFonts.Default;
             Width = TabularLedgerPanel.BASELINE_WIDTH + HORIZONTAL_PADDING * 2;
-            Height = TabularLedgerPanel.MIN_THREE_ROW_HEIGHT + CHROME_HEIGHT;
+            Height = TabularLedgerPanel.HEADER_HEIGHT + CHROME_HEIGHT;
             BackColor = CharacterTabPalette.BgCanvas;
             BorderStyle = BorderStyle.None;
             Visible = false;
@@ -48,8 +49,8 @@ namespace PlayMore35.UI {
 
             _ledgerPanel = new TabularLedgerPanel {
                 Name = "ledgerXp",
-                Location = new Point(HORIZONTAL_PADDING, 10),
-                Size = new Size(TabularLedgerPanel.BASELINE_WIDTH, TabularLedgerPanel.MIN_THREE_ROW_HEIGHT),
+                Location = new Point(HORIZONTAL_PADDING, TOP_PADDING),
+                Size = new Size(TabularLedgerPanel.BASELINE_WIDTH, TabularLedgerPanel.HEADER_HEIGHT),
                 AmountColumnHeader = "XP"
             };
             _ledgerPanel.ViewModel.EntriesChanged += OnLedgerEntriesChanged;
@@ -290,16 +291,15 @@ namespace PlayMore35.UI {
 
         private void UpdateDynamicSize() {
             int entryCount = _ledgerPanel.ViewModel.RowCount;
-            int desiredLedgerRows = Math.Max(3, entryCount + 3);
-            int desiredLedgerHeight = TabularLedgerPanel.HEADER_HEIGHT + desiredLedgerRows * TabularLedgerPanel.ROW_HEIGHT;
+            int desiredLedgerHeight = TabularLedgerPanel.HEADER_HEIGHT + entryCount * TabularLedgerPanel.ROW_HEIGHT;
             int desiredTotalHeight = desiredLedgerHeight + CHROME_HEIGHT;
 
             int screenHeight = Screen.FromControl(this).WorkingArea.Height;
-            int maxOverlayHeight = Math.Max(TabularLedgerPanel.MIN_THREE_ROW_HEIGHT + CHROME_HEIGHT, screenHeight - 200);
+            int maxOverlayHeight = Math.Max(TabularLedgerPanel.HEADER_HEIGHT + CHROME_HEIGHT, screenHeight - 200);
             int finalHeight = Math.Min(desiredTotalHeight, maxOverlayHeight);
 
             Height = finalHeight;
-            _ledgerPanel.Height = Math.Max(TabularLedgerPanel.MIN_THREE_ROW_HEIGHT, finalHeight - CHROME_HEIGHT);
+            _ledgerPanel.Height = Math.Max(TabularLedgerPanel.HEADER_HEIGHT, finalHeight - CHROME_HEIGHT);
             LayoutChildControls();
         }
 
