@@ -96,7 +96,8 @@ namespace PlayMore35.UI {
             _chrome.SetWarnings(warnings);
             CardChrome.WireClickForwarding(this, () => OnClick(EventArgs.Empty));
 
-            ResumeLayout(false);
+            ResumeLayout(true);
+            PerformLayout();
         }
 
         public void TriggerClick() => OnClick(EventArgs.Empty);

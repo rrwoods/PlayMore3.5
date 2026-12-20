@@ -84,7 +84,8 @@ namespace PlayMore35.UI {
             Width = hasInlineNodes ? Math.Max(260, 206 + preferred.Width + 28) : 240;
             Height = Math.Max(44, preferred.Height + 16);
 
-            ResumeLayout(false);
+            ResumeLayout(true);
+            PerformLayout();
         }
     }
 }

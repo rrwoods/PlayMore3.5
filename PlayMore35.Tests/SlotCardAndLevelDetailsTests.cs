@@ -198,5 +198,73 @@ namespace PlayMore35.Tests {
             Assert.AreEqual("Undead", session.GetClassFeatureChoice(cfSlot.Slot, "Favored Enemy", "enemy"));
             Assert.IsFalse(drawer.Visible);
         }
+
+        [TestMethod]
+        public void LevelDetailsControl_WeaponFocusChoice_UpdatesFeatSlotCardImmediatelyAfterSelection() {
+            var character = new Character();
+            character.classLevels.Clear();
+            character.classLevels.Add("Fighter");
+            var session = new CharacterSession(character, catalog);
+
+            using var host = new Form { Size = new Size(1100, 760) };
+            using var tabControl = new CharacterTabControl();
+            host.Controls.Add(tabControl);
+            host.Show();
+
+            tabControl.BindSession(session);
+            tabControl.Coordinator.SelectLevel(0);
+
+            var details = tabControl.LevelDetailsControl;
+            var drawer = tabControl.PickerDrawerControl;
+
+            // Open feat picker on first feat slot and select Weapon Focus
+            details.FeatSlotCards[0].TriggerClick();
+            Assert.IsTrue(drawer.Visible);
+            drawer.SearchText = "Weapon Focus";
+            var cardsFlow = (FlowLayoutPanel)drawer.Controls.Find("flpPickerCards", true).Single();
+            var wfCard = cardsFlow.Controls.OfType<DetailedOptionCard>().First(c => c.Visible && c.TitleText == "Weapon Focus");
+            wfCard.Chrome.GetType();
+            typeof(Control).GetMethod("OnClick", System.Reflection.BindingFlags.Instance | System.Reflection.BindingFlags.NonPublic)!
+                .Invoke(wfCard, new object[] { EventArgs.Empty });
+
+            // Drawer should auto-advance to Weapon Focus sub-choice ("Choose weapon")
+            Assert.IsTrue(drawer.Visible);
+            drawer.SearchText = "Longsword";
+            drawer.SelectVisibleCard(0);
+
+            // Drawer closes and FeatSlotCard immediately shows "longsword" without switching tabs
+            Assert.IsFalse(drawer.Visible);
+            Assert.AreEqual("Weapon Focus", details.FeatSlotCards[0].ValueText);
+            Assert.AreEqual(1, details.FeatSlotCards[0].SubChoiceNodes.Count);
+            Assert.AreEqual("→ longsword", details.FeatSlotCards[0].SubChoiceNodes[0].PillButton!.Text);
+            Assert.IsTrue(details.FeatSlotCards[0].SubChoiceNodes[0].PillButton!.Visible);
+        }
+
+        [TestMethod]
+        public void LevelDetailsControl_AndCoordinator_ShowPassiveClassFeaturesForWarblade() {
+            var character = new Character();
+            character.classLevels.Clear();
+            character.classLevels.Add("Warblade");
+            var session = new CharacterSession(character, catalog);
+
+            using var host = new Form { Size = new Size(1100, 760) };
+            using var tabControl = new CharacterTabControl();
+            host.Controls.Add(tabControl);
+            host.Show();
+
+            tabControl.BindSession(session);
+            tabControl.Coordinator.SelectLevel(0);
+
+            var granted = tabControl.Coordinator.GetGrantedClassFeatures(0);
+            Assert.IsTrue(granted.Count > 0);
+            Assert.IsFalse(string.IsNullOrWhiteSpace(tabControl.Coordinator.GetClassFeatureSummary(0)));
+
+            var details = tabControl.LevelDetailsControl;
+            var labels = details.Controls.Find("flpLevelDetails", true).Single()
+                .Controls.OfType<Control>()
+                .SelectMany(c => c.Controls.OfType<Control>())
+                .ToList();
+            Assert.IsFalse(labels.Any(c => c.Text.Contains("No new class features")));
+        }
     }
 }

@@ -156,23 +156,28 @@ namespace PlayMore35.UI {
                 : $"CLASS FEATURES GRANTED ({levelSummary.ClassName.ToUpperInvariant()} {levelSummary.ClassLevel})";
             cfCol.Controls.Add(CreateSectionHeader(cfHeader));
 
-            var classFeatureSlots = session.GetClassFeatureSlots(levelIndex);
+            var grantedFeatures = _tabCoordinator.GetGrantedClassFeatures(levelIndex);
             if (string.IsNullOrWhiteSpace(levelSummary.ClassName)) {
                 cfCol.Controls.Add(CreateEmptySectionLabel("Select a class above to see class features."));
-            } else if (classFeatureSlots.Count == 0) {
+            } else if (grantedFeatures.Count == 0) {
                 cfCol.Controls.Add(CreateEmptySectionLabel($"No new class features at {levelSummary.ClassName} {levelSummary.ClassLevel}."));
             } else {
-                foreach (var cfSlot in classFeatureSlots) {
-                    var cfNodes = ChoiceDescriptorResolver.ResolveClassFeatureChoiceNodes(session, cfSlot, levelNumber);
-                    var cfCard = new ClassFeatureSlotCard(session, cfSlot, cfNodes);
+                foreach (var item in grantedFeatures) {
+                    if (item.ChoiceSlot != null) {
+                        var cfSlot = item.ChoiceSlot;
+                        var cfNodes = ChoiceDescriptorResolver.ResolveClassFeatureChoiceNodes(session, cfSlot, levelNumber);
+                        var cfCard = new ClassFeatureSlotCard(session, cfSlot, cfNodes);
 
-                    var capturedCf = cfSlot;
-                    cfCard.SubChoiceClicked += (s, desc) =>
-                        _pickerCoordinator?.OpenClassFeatureChoicePicker(levelIndex, capturedCf.Slot, capturedCf.FeatureId, desc);
-                    cfCard.Cleared += (s, e) => _tabCoordinator?.NotifySessionChanged(RefreshScope.CharacterState);
+                        var capturedCf = cfSlot;
+                        cfCard.SubChoiceClicked += (s, desc) =>
+                            _pickerCoordinator?.OpenClassFeatureChoicePicker(levelIndex, capturedCf.Slot, capturedCf.FeatureId, desc);
+                        cfCard.Cleared += (s, e) => _tabCoordinator?.NotifySessionChanged(RefreshScope.CharacterState);
 
-                    _classFeatureSlotCards.Add(cfCard);
-                    cfCol.Controls.Add(cfCard);
+                        _classFeatureSlotCards.Add(cfCard);
+                        cfCol.Controls.Add(cfCard);
+                    } else {
+                        cfCol.Controls.Add(CreatePassiveClassFeaturePanel(item.FeatureName, item.Description));
+                    }
                 }
             }
 
@@ -325,6 +330,46 @@ namespace PlayMore35.UI {
                 return stateElem;
             }
             return null;
+        }
+
+        private static Control CreatePassiveClassFeaturePanel(string name, string description) {
+            var panel = new TableLayoutPanel {
+                AutoSize = true,
+                AutoSizeMode = AutoSizeMode.GrowAndShrink,
+                ColumnCount = 1,
+                RowCount = string.IsNullOrWhiteSpace(description) ? 1 : 2,
+                Padding = new Padding(10, 2, 4, 2),
+                Margin = new Padding(0, 0, 0, 6),
+                BackColor = CharacterTabPalette.BgCanvas
+            };
+            panel.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 100f));
+            panel.Paint += (s, e) => {
+                using var brush = new SolidBrush(CharacterTabPalette.RuleStrong);
+                e.Graphics.FillRectangle(brush, 0, 0, 2, panel.Height);
+            };
+
+            var lblName = new Label {
+                Text = name,
+                Font = AppFonts.Scala(9.5f, FontStyle.Bold),
+                ForeColor = CharacterTabPalette.Ink,
+                AutoSize = true,
+                Margin = new Padding(0)
+            };
+            panel.Controls.Add(lblName, 0, 0);
+
+            if (!string.IsNullOrWhiteSpace(description)) {
+                var lblDesc = new Label {
+                    Text = description,
+                    Font = AppFonts.Scala(8.5f, FontStyle.Regular),
+                    ForeColor = CharacterTabPalette.InkMuted,
+                    AutoSize = true,
+                    MaximumSize = new Size(340, 0),
+                    Margin = new Padding(0, 2, 0, 0)
+                };
+                panel.Controls.Add(lblDesc, 0, 1);
+            }
+
+            return panel;
         }
 
         private static FlowLayoutPanel CreateVerticalSectionPanel() {

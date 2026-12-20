@@ -2,6 +2,7 @@ using System;
 using System.Collections.Generic;
 using System.Linq;
 using PlayMore35.CharacterChoices;
+using PlayMore35.Effects;
 using PlayMore35.Global;
 using static PlayMore35.Effects.Constants;
 
@@ -14,6 +15,18 @@ namespace PlayMore35.UI {
     public enum RightPaneMode {
         Details,
         Skills
+    }
+
+    public sealed class GrantedClassFeatureItem {
+        public string FeatureName { get; }
+        public string Description { get; }
+        public ClassFeatureSlotDescriptor? ChoiceSlot { get; }
+
+        public GrantedClassFeatureItem(string featureName, string description, ClassFeatureSlotDescriptor? choiceSlot) {
+            FeatureName = featureName ?? "";
+            Description = description ?? "";
+            ChoiceSlot = choiceSlot;
+        }
     }
 
     public sealed class LevelRowSummary {
@@ -226,15 +239,50 @@ namespace PlayMore35.UI {
             return count;
         }
 
-        public string GetClassFeatureSummary(int levelIndex) {
+        public IReadOnlyList<GrantedClassFeatureItem> GetGrantedClassFeatures(int levelIndex) {
             if (_session == null || levelIndex < 0 || levelIndex >= CurrentLevelCount) {
+                return Array.Empty<GrantedClassFeatureItem>();
+            }
+
+            string className = _session.Character.classLevels[levelIndex];
+            if (string.IsNullOrWhiteSpace(className) || !_session.Catalog.TryGetClass(className, out var cls)) {
+                return Array.Empty<GrantedClassFeatureItem>();
+            }
+
+            int classLevel = 0;
+            for (int i = 0; i <= levelIndex; i++) {
+                if (string.Equals(_session.Character.classLevels[i], className, StringComparison.Ordinal)) {
+                    classLevel++;
+                }
+            }
+
+            int idx = classLevel - 1;
+            if (idx < 0 || idx >= cls.ClassFeatures.Count) {
+                return Array.Empty<GrantedClassFeatureItem>();
+            }
+
+            var interactiveSlots = _session.GetClassFeatureSlots(levelIndex);
+            var result = new List<GrantedClassFeatureItem>();
+            foreach (Effect feature in cls.ClassFeatures[idx]) {
+                if (string.IsNullOrWhiteSpace(feature.Name)) {
+                    continue;
+                }
+                string desc = string.Join(" ", feature.Text
+                    .Select(t => t.Description)
+                    .Where(d => !string.IsNullOrWhiteSpace(d)));
+                var matchingSlot = interactiveSlots.FirstOrDefault(s =>
+                    string.Equals(s.FeatureId, feature.Name, StringComparison.OrdinalIgnoreCase));
+                result.Add(new GrantedClassFeatureItem(feature.Name, desc, matchingSlot));
+            }
+            return result.AsReadOnly();
+        }
+
+        public string GetClassFeatureSummary(int levelIndex) {
+            var features = GetGrantedClassFeatures(levelIndex);
+            if (features.Count == 0) {
                 return "";
             }
-            var slots = _session.GetClassFeatureSlots(levelIndex);
-            if (slots.Count == 0) {
-                return "";
-            }
-            return string.Join(", ", slots.Select(s => s.FeatureId));
+            return string.Join(", ", features.Select(f => f.FeatureName));
         }
 
         public string LatestXpSessionSummary {
