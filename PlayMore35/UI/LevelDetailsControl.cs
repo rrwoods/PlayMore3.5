@@ -91,6 +91,7 @@ namespace PlayMore35.UI {
         private void Rebuild() {
             _contentFlow.SuspendLayout();
             _contentFlow.AutoScrollPosition = Point.Empty;
+            _contentFlow.AutoScroll = false;
 
             foreach (var c in _featSlotCards) c.Dispose();
             foreach (var c in _classFeatureSlotCards) c.Dispose();
@@ -111,6 +112,7 @@ namespace PlayMore35.UI {
 
             if (session == null || levelIndex < 0 || levelIndex >= session.Character.classLevels.Count) {
                 _contentFlow.Controls.Add(_lblEmptyState);
+                _contentFlow.AutoScroll = true;
                 _contentFlow.ResumeLayout(true);
                 return;
             }
@@ -255,6 +257,7 @@ namespace PlayMore35.UI {
             }
 
             UpdateActiveTargetHighlights();
+            _contentFlow.AutoScroll = true;
             _contentFlow.ResumeLayout(true);
         }
 

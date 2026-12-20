@@ -393,11 +393,13 @@ namespace PlayMore35.UI {
         private void ClearCards() {
             _cardsFlow.SuspendLayout();
             _cardsFlow.AutoScrollPosition = Point.Empty;
+            _cardsFlow.AutoScroll = false;
             _cardsFlow.Controls.Clear();
             foreach (var (_, card) in _optionCards) {
                 card.Dispose();
             }
             _optionCards.Clear();
+            _cardsFlow.AutoScroll = true;
             _cardsFlow.ResumeLayout(false);
         }
 
