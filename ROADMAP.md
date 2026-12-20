@@ -189,6 +189,13 @@ Universal engine improvements, usability enhancements, sanity refactors, and lon
 #### Upgrade Effects
   - "Get [benefit]; if you already had [benefit], instead get [other benefit]" (e.g. Uncanny Dodge stacking into Improved Uncanny Dodge; Leraje vestige proficiency converting to +1 competence attack bonus if already proficient).
 
+#### "Permanent Effects" tab
+  - Lots of stuff in printed source materal (plus many DM rewards) produces an unattached permanent effect on your character:
+    - Ability score tomes
+    - Magical locations
+    - DM-granted skill points/ranks, or hit points, or feats.
+  - This thing is SUPER open ended design wise.  Making it parseable while also making it complete will be a challenge.
+
 #### Variable Extra Dice
   - Variable extra damage dice scaling with level (Rogue sneak attack, Malphas sudden strike, scout skirmish).
 
@@ -267,7 +274,7 @@ Universal engine improvements, usability enhancements, sanity refactors, and lon
   - Use `TableLayoutPanel` and `FlowLayoutPanel` for class levels and feats layout.
   - Tab order and keyboard navigation across dynamic controls.
   - Lock/unlock ability score assignment (starts locked on load, clickable to unlock/respec).
-  - Support removing class levels.
+  - Support removing class levels, both by just straight removing it with no other effects, and by following the "level loss" procedure (e.g. set XP to midpoint of previous level).
 
 ### 4.3 Inventory, Equipment, & Wealth
 
