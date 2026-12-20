@@ -348,5 +348,40 @@ namespace PlayMore35.Tests {
             updatedManeuvers = session.GetProgressionSlots(0).First(g => g.ElementType == "maneuver");
             Assert.AreEqual("", updatedManeuvers.SelectedElements[0]);
         }
+
+        [TestMethod]
+        public void ManeuverPicker_PlacesLevelAfterDisciplineAndType_ShrinksLevelButtons_AndHidesInvalidLevels() {
+            var character = new Character();
+            character.classLevels.Clear();
+            character.classLevels.Add("Warblade");
+            var session = new CharacterSession(character, catalog);
+
+            using var host = new Form { Size = new Size(1100, 800) };
+            using var tabControl = new CharacterTabControl();
+            host.Controls.Add(tabControl);
+            host.Show();
+
+            tabControl.BindSession(session);
+            tabControl.Coordinator.SelectLevel(0);
+
+            var firstManeuverCard = tabControl.LevelDetailsControl.SubsystemSlotCards.First(c => c.ElementType == "maneuver");
+            firstManeuverCard.TriggerClick();
+
+            var drawer = tabControl.PickerDrawerControl;
+            var facetsPanel = (FlowLayoutPanel)drawer.Controls.Find("flpPickerFacets", true).Single();
+            var facetLabels = facetsPanel.Controls.OfType<Label>().Select(l => l.Text).ToList();
+            CollectionAssert.AreEqual(new[] { "Discipline:", "Type:", "Level:" }, facetLabels);
+
+            var lvl1Btn = facetsPanel.Controls.OfType<Button>().First(b => b.Text == "1");
+            Assert.IsTrue(lvl1Btn.Width < 50, $"Expected compact level button width, got {lvl1Btn.Width}");
+            Assert.IsTrue(lvl1Btn.Visible);
+
+            // Level 2+ maneuvers are invalid for Warblade 1 -> hidden when HideInvalidChoices is true
+            var lvl2Btn = facetsPanel.Controls.OfType<Button>().First(b => b.Text == "2");
+            Assert.IsFalse(lvl2Btn.Visible);
+
+            drawer.HideInvalidChoices = false;
+            Assert.IsTrue(lvl2Btn.Visible);
+        }
     }
 }

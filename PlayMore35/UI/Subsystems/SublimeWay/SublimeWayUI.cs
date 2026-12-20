@@ -105,9 +105,6 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
             }
 
             var facetFilters = new List<PickerFacetFilter>();
-            if (levels.Count > 0) {
-                facetFilters.Add(new PickerFacetFilter("level", "Level", levels.Select(l => l.ToString()).ToList()));
-            }
             if (disciplines.Count > 0) {
                 facetFilters.Add(new PickerFacetFilter("discipline", "Discipline", disciplines.ToList()));
             }
@@ -117,6 +114,9 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
                     .Concat(types.Where(t => !preferredOrder.Contains(t, StringComparer.OrdinalIgnoreCase)).OrderBy(t => t))
                     .ToList();
                 facetFilters.Add(new PickerFacetFilter("type", "Type", orderedTypes));
+            }
+            if (levels.Count > 0) {
+                facetFilters.Add(new PickerFacetFilter("level", "Level", levels.Select(l => l.ToString()).ToList()));
             }
 
             string title = isStanceOnly ? "Select Stance" : "Select Maneuver";

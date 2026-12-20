@@ -200,6 +200,7 @@ namespace PlayMore35.UI {
                     var skillCol = new SkillRankColumn {
                         Name = skill,
                         HeaderText = $"{shortName}\n({ability})",
+                        ToolTipText = skill,
                         Width = 64,
                         SortMode = DataGridViewColumnSortMode.NotSortable
                     };
@@ -463,12 +464,16 @@ namespace PlayMore35.UI {
                 string classPart = hasClass ? $"{level.ClassName} {level.ClassLevel}" : "Choose class…";
                 int conMod = _coordinator.ConModifier;
                 string conPart = conMod >= 0 ? $"+{conMod}" : conMod.ToString();
-                string hpPart = level.RolledHp > 0 ? $" · HP {level.RolledHp}{conPart}" : " · HP unrolled";
+                bool hasRolledHp = level.RolledHp > 0;
+                string featSummary = _coordinator.GetClassFeatureSummary(e.RowIndex);
+                string line2 = !hasClass ? "—" : featSummary;
+                bool hasLine2 = !string.IsNullOrWhiteSpace(line2);
+                int line1Top = hasLine2 ? e.CellBounds.Top + 7 : e.CellBounds.Top + (e.CellBounds.Height - 18) / 2;
 
                 var clsFont = AppFonts.Scala(9.25f, hasClass ? FontStyle.Bold : FontStyle.Italic);
                 var hpFont = AppFonts.Scala(8.75f, FontStyle.Regular);
                 var featFont = AppFonts.Scala(8f, FontStyle.Regular);
-                var clsRect = new Rectangle(textLeft, e.CellBounds.Top + 7, textWidth, 18);
+                var clsRect = new Rectangle(textLeft, line1Top, textWidth, 18);
                 Color clsColor = hasClass ? CharacterTabPalette.Ink : CharacterTabPalette.Brass;
                 Size clsSize = TextRenderer.MeasureText(e.Graphics, classPart, clsFont, clsRect.Size, TextFormatFlags.NoPadding);
                 TextRenderer.DrawText(e.Graphics, classPart, clsFont, clsRect, clsColor,
@@ -477,16 +482,32 @@ namespace PlayMore35.UI {
                 int hpLeft = textLeft + Math.Min(clsSize.Width, textWidth);
                 int hpWidth = Math.Max(0, textLeft + textWidth - hpLeft);
                 if (hpWidth > 12) {
-                    var hpRect = new Rectangle(hpLeft, e.CellBounds.Top + 7, hpWidth, 18);
-                    TextRenderer.DrawText(e.Graphics, hpPart, hpFont, hpRect, CharacterTabPalette.InkMuted,
-                        TextFormatFlags.Left | TextFormatFlags.VerticalCenter | TextFormatFlags.EndEllipsis);
+                    if (hasRolledHp) {
+                        var hpRect = new Rectangle(hpLeft, line1Top, hpWidth, 18);
+                        TextRenderer.DrawText(e.Graphics, $" · HP {level.RolledHp}{conPart}", hpFont, hpRect, CharacterTabPalette.InkMuted,
+                            TextFormatFlags.Left | TextFormatFlags.VerticalCenter | TextFormatFlags.EndEllipsis);
+                    } else {
+                        const string sep = " · ";
+                        Size sepSize = TextRenderer.MeasureText(e.Graphics, sep, hpFont, new Size(hpWidth, 18), TextFormatFlags.NoPadding);
+                        var sepRect = new Rectangle(hpLeft, line1Top, hpWidth, 18);
+                        TextRenderer.DrawText(e.Graphics, sep, hpFont, sepRect, CharacterTabPalette.InkMuted,
+                            TextFormatFlags.Left | TextFormatFlags.VerticalCenter);
+
+                        int unrolledLeft = hpLeft + sepSize.Width;
+                        int unrolledWidth = Math.Max(0, textLeft + textWidth - unrolledLeft);
+                        if (unrolledWidth > 8) {
+                            var unrolledRect = new Rectangle(unrolledLeft, line1Top, unrolledWidth, 18);
+                            TextRenderer.DrawText(e.Graphics, "HP unrolled", hpFont, unrolledRect, CharacterTabPalette.Brass,
+                                TextFormatFlags.Left | TextFormatFlags.VerticalCenter | TextFormatFlags.EndEllipsis);
+                        }
+                    }
                 }
 
-                string featSummary = _coordinator.GetClassFeatureSummary(e.RowIndex);
-                string line2 = !hasClass ? "—" : (string.IsNullOrWhiteSpace(featSummary) ? "No new features" : featSummary);
-                var featRect = new Rectangle(textLeft, e.CellBounds.Top + 27, textWidth, 18);
-                TextRenderer.DrawText(e.Graphics, line2, featFont, featRect, CharacterTabPalette.InkMuted,
-                    TextFormatFlags.Left | TextFormatFlags.VerticalCenter | TextFormatFlags.EndEllipsis);
+                if (hasLine2) {
+                    var featRect = new Rectangle(textLeft, e.CellBounds.Top + 27, textWidth, 18);
+                    TextRenderer.DrawText(e.Graphics, line2, featFont, featRect, CharacterTabPalette.InkMuted,
+                        TextFormatFlags.Left | TextFormatFlags.VerticalCenter | TextFormatFlags.EndEllipsis);
+                }
 
                 e.Handled = true;
                 return;

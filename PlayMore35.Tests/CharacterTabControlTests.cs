@@ -310,6 +310,7 @@ namespace PlayMore35.Tests {
             Assert.AreEqual(RightPaneMode.Skills, tabControl.Coordinator.RightPaneMode);
             Assert.IsTrue(grid.Columns["__level"]!.Visible);
             Assert.IsTrue(grid.Columns[Constants.CLIMB]!.Visible);
+            Assert.AreEqual(Constants.CLIMB, grid.Columns[Constants.CLIMB]!.ToolTipText);
             Assert.IsTrue(grid.Columns["__addSkill"]!.Visible);
             Assert.IsFalse(rightHeader.ClassSelector.Visible);
             Assert.IsFalse(rightHeader.HpTextBox.Visible);

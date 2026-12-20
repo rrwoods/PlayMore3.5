@@ -27,6 +27,7 @@ namespace PlayMore35.UI {
         private readonly List<(PickerOption Option, Control Card)> _optionCards = new List<(PickerOption, Control)>();
         private readonly Dictionary<string, string?> _activeFacets = new Dictionary<string, string?>(StringComparer.OrdinalIgnoreCase);
         private readonly Dictionary<(string Key, string Value), Button> _facetButtons = new Dictionary<(string, string), Button>();
+        private readonly Dictionary<string, Label> _facetLabels = new Dictionary<string, Label>(StringComparer.OrdinalIgnoreCase);
 
         private CharacterTabCoordinator? _coordinator;
         private Control? _subscribedParent;
@@ -356,6 +357,7 @@ namespace PlayMore35.UI {
             _facetsPanel.SuspendLayout();
             _facetsPanel.Controls.Clear();
             _facetButtons.Clear();
+            _facetLabels.Clear();
 
             if (facets.Count == 0) {
                 _facetsPanel.Visible = false;
@@ -369,8 +371,9 @@ namespace PlayMore35.UI {
                     Font = AppFonts.Scala(8.25f, FontStyle.Bold),
                     ForeColor = CharacterTabPalette.InkMuted,
                     AutoSize = true,
-                    Margin = new Padding(4, 6, 4, 2)
+                    Margin = new Padding(6, 6, 4, 2)
                 };
+                _facetLabels[facet.Key] = lbl;
                 _facetsPanel.Controls.Add(lbl);
 
                 foreach (var val in facet.Values) {
@@ -379,10 +382,12 @@ namespace PlayMore35.UI {
                     var btn = new Button {
                         Text = val,
                         AutoSize = true,
+                        AutoSizeMode = AutoSizeMode.GrowAndShrink,
+                        MinimumSize = new Size(24, 0),
                         FlatStyle = FlatStyle.Flat,
                         Font = AppFonts.Scala(8.25f, FontStyle.Regular),
                         Margin = new Padding(2, 2, 2, 2),
-                        Padding = new Padding(4, 1, 4, 1),
+                        Padding = new Padding(6, 1, 6, 1),
                         Cursor = Cursors.Hand
                     };
                     btn.FlatAppearance.BorderColor = PillBorder;
@@ -451,6 +456,8 @@ namespace PlayMore35.UI {
             string query = (_txtSearch.Text ?? "").Trim();
             bool hideInvalid = (_currentSpec.ShowHideInvalidToggle) && _chkHideInvalid.Checked;
 
+            UpdateFacetVisibility(hideInvalid);
+
             _cardsFlow.SuspendLayout();
             int visibleCount = 0;
 
@@ -480,6 +487,45 @@ namespace PlayMore35.UI {
 
             _lblEmpty.Visible = visibleCount == 0;
             _cardsFlow.ResumeLayout(true);
+        }
+
+        private void UpdateFacetVisibility(bool hideInvalid) {
+            if (_facetButtons.Count == 0) {
+                return;
+            }
+
+            _facetsPanel.SuspendLayout();
+            bool activeCleared = false;
+
+            foreach (var kvp in _facetButtons) {
+                bool visible = true;
+                if (hideInvalid) {
+                    visible = _optionCards.Any(oc =>
+                        !oc.Option.HasUnmetWarnings &&
+                        oc.Option.Facets.TryGetValue(kvp.Key.Key, out var optionVal) &&
+                        string.Equals(optionVal, kvp.Key.Value, StringComparison.OrdinalIgnoreCase));
+                }
+
+                kvp.Value.Visible = visible;
+                if (!visible &&
+                    _activeFacets.TryGetValue(kvp.Key.Key, out var activeVal) &&
+                    string.Equals(activeVal, kvp.Key.Value, StringComparison.OrdinalIgnoreCase)) {
+                    _activeFacets.Remove(kvp.Key.Key);
+                    activeCleared = true;
+                }
+            }
+
+            foreach (var lblKvp in _facetLabels) {
+                lblKvp.Value.Visible = _facetButtons.Any(b =>
+                    string.Equals(b.Key.Key, lblKvp.Key, StringComparison.OrdinalIgnoreCase) &&
+                    b.Value.Visible);
+            }
+
+            if (activeCleared) {
+                UpdateFacetPillStyles();
+            }
+
+            _facetsPanel.ResumeLayout(true);
         }
     }
 }

@@ -1,12 +1,17 @@
 using System;
 using System.Drawing;
 using System.Linq;
+using System.Runtime.InteropServices;
 using System.Windows.Forms;
 using static PlayMore35.Effects.Constants;
 
 namespace PlayMore35.UI {
     public class RightPaneHeaderBar : UserControl {
+        private const int EM_SETCUEBANNER = 0x1501;
         private static readonly string[] AbilityChoices = { "", STR, DEX, CON, INT, WIS, CHA };
+
+        [DllImport("user32.dll", CharSet = CharSet.Unicode)]
+        private static extern IntPtr SendMessage(IntPtr hWnd, int msg, IntPtr wParam, string lParam);
 
         private readonly Label lblClass;
         private readonly ComboBox cboClass;
@@ -19,6 +24,7 @@ namespace PlayMore35.UI {
         private readonly Button btnSkillsMode;
 
         private CharacterTabCoordinator? _coordinator;
+        private string _hpCueText = "";
         private bool _isRefreshing;
 
         public ComboBox ClassSelector => cboClass;
@@ -80,6 +86,7 @@ namespace PlayMore35.UI {
                 Font = AppFonts.Scala(9.5f, FontStyle.Bold),
                 Margin = new Padding(0, 2, 4, 2)
             };
+            txtHp.HandleCreated += (s, e) => ApplyHpCueBanner();
             txtHp.Leave += (s, e) => CommitIfInteractive(() =>
                 _coordinator!.SetRolledHp(_coordinator.SelectedLevelIndex, txtHp.Text));
             txtHp.KeyDown += (s, e) => {
@@ -194,6 +201,8 @@ namespace PlayMore35.UI {
                     var row = _coordinator.GetLevelRow(idx);
                     cboClass.SelectedItem = cboClass.Items.Contains(row.ClassName) ? row.ClassName : null;
                     txtHp.Text = row.RolledHp > 0 ? row.RolledHp.ToString() : "";
+                    _hpCueText = row.HitDieLabel ?? "";
+                    ApplyHpCueBanner();
                     int conMod = _coordinator.ConModifier;
                     string conStr = conMod >= 0 ? $"+ {conMod}" : $"- {-conMod}";
                     string totalPart = row.RolledHp > 0 ? $"{row.RolledHp + conMod} total" : "—";
@@ -213,6 +222,12 @@ namespace PlayMore35.UI {
                 }
             } finally {
                 _isRefreshing = false;
+            }
+        }
+
+        private void ApplyHpCueBanner() {
+            if (txtHp.IsHandleCreated) {
+                SendMessage(txtHp.Handle, EM_SETCUEBANNER, new IntPtr(1), _hpCueText);
             }
         }
 
