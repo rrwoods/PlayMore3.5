@@ -1,5 +1,5 @@
 ---
-status: proposed
+status: accepted
 ---
 
 # Physical vs. Dynamic State Split Inside CharacterSession

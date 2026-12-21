@@ -36,9 +36,9 @@ These core invariants govern every architecture decision, rule calculation, and 
 6. **Schema Stability & Zero Shims (ADR-0008)**:
    - Character and rules serialization formats are permanent, human-readable DSL contracts.
    - Domain entities enforce invariants at construction time via explicit constructor deserialization (`new T(JObject)`, `T.FromJson(JToken)`), strictly prohibiting CLR `TypeNameHandling`, reflection routing, and backward-compatibility adapter shims.
-7. **Declarative Subsystems & Headless Presentation (ADR-0005, ADR-0006, ADR-0016)**:
+7. **Declarative Subsystems & Headless Presentation (ADR-0005, ADR-0006, ADR-0016, ADR-0030)**:
    - Subsystems operate through a single concrete, content-blind `SubsystemEngine` driven by declarative slot state transitions, element verbs, resource pools, and effect projections.
-   - Domain logic (`Timeline`, `CharacterSession`, `SubsystemEngine`) is 100% headless. Presentation dialogs maintain zero subsystem literacy, interacting via composable element pickers (`ISubsystemElementPicker`) and minimal host seams (`ISubsystemUIHost`).
+   - Domain logic (`Timeline`, `CharacterSession`, `SubsystemEngine`) is 100% headless. Presentation controls maintain zero subsystem literacy, interacting via `ISubsystemUI.CreatePickerSpec` / `PickerDrawerControl` and minimal host seams (`ISubsystemUIHost`).
 8. **Advisory Action Economy**:
    - Action categories (standard, move, swift, immediate, full-round, free) guide the player via advisory highlighting rather than strict turn-locking state machines.
 
