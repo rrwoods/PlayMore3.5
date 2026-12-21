@@ -192,20 +192,39 @@ namespace PlayMore35.UI {
             if (_session == null) {
                 return 0;
             }
-            return (int)_session.GetStatistic(GetScoreStatName(ability)).Value;
+            return GetAssignedAbilityScore(ability)
+                + GetRacialAbilityModifier(ability)
+                + GetAbilityLevelIncrementCount(ability);
         }
 
         public int TotalExperience => _session?.Character.TotalExperience() ?? 0;
         public int ExperienceToNextLevel => _session?.ExperienceToNextLevel() ?? 0;
         public int CurrentLevelCount => _session?.Character.classLevels.Count ?? 0;
-        public int TotalHp => _session != null ? (int)_session.GetStatistic(MAX_HP).Value : 0;
-        public int ConModifier => _session != null ? (int)_session.GetStatistic(CON_MODIFIER).Value : 0;
+
+        public int TotalHp {
+            get {
+                if (_session == null) {
+                    return 0;
+                }
+                int conMod = ConModifier;
+                int hp = 0;
+                foreach (int roll in _session.Character.rolledHitDice) {
+                    if (roll <= 0) {
+                        continue;
+                    }
+                    hp += Math.Max(1, roll + conMod);
+                }
+                return hp;
+            }
+        }
+
+        public int ConModifier => GetAbilityModifier(CON);
 
         public int GetAbilityModifier(string ability) {
             if (_session == null) {
                 return 0;
             }
-            return (int)_session.GetStatistic(GetModifierStatName(ability)).Value;
+            return (int)Math.Floor((GetTotalAbilityScore(ability) - 10) / 2.0);
         }
 
         public string GetAbilityModifierText(string ability) {
@@ -431,26 +450,6 @@ namespace PlayMore35.UI {
             if (ability == INT) return race.Int;
             if (ability == WIS) return race.Wis;
             if (ability == CHA) return race.Cha;
-            throw new ArgumentException($"Unknown ability '{ability}'.", nameof(ability));
-        }
-
-        private static string GetScoreStatName(string ability) {
-            if (ability == STR) return STR_SCORE;
-            if (ability == DEX) return DEX_SCORE;
-            if (ability == CON) return CON_SCORE;
-            if (ability == INT) return INT_SCORE;
-            if (ability == WIS) return WIS_SCORE;
-            if (ability == CHA) return CHA_SCORE;
-            throw new ArgumentException($"Unknown ability '{ability}'.", nameof(ability));
-        }
-
-        private static string GetModifierStatName(string ability) {
-            if (ability == STR) return STR_MODIFIER;
-            if (ability == DEX) return DEX_MODIFIER;
-            if (ability == CON) return CON_MODIFIER;
-            if (ability == INT) return INT_MODIFIER;
-            if (ability == WIS) return WIS_MODIFIER;
-            if (ability == CHA) return CHA_MODIFIER;
             throw new ArgumentException($"Unknown ability '{ability}'.", nameof(ability));
         }
 

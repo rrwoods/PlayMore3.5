@@ -5,6 +5,7 @@ using Microsoft.VisualStudio.TestTools.UnitTesting;
 using PlayMore35.CharacterChoices;
 using PlayMore35.Effects;
 using PlayMore35.Global;
+using PlayMore35.Items;
 using PlayMore35.Rules;
 using PlayMore35.UI;
 
@@ -257,6 +258,50 @@ namespace PlayMore35.Tests {
             Assert.AreEqual(3, coordinator.GetSkillRanks(Constants.CLIMB, 0));
             Assert.IsTrue(coordinator.IsClassSkill(Constants.CLIMB, 0));
             Assert.AreEqual(initialRemaining - 3, coordinator.GetLevelRow(0).RemainingSkillPoints);
+        }
+
+        [TestMethod]
+        public void BuildTabCalculations_ComputeScoresModifiersAndTotalHpFromPhysicalStateWithoutRecalculate() {
+            var beltEffect = new Effect("Belt of Giant Strength")
+                .AddModifier(Constants.STR_SCORE, new Modifier(4, "enhancement"));
+            var fakeCatalog = new FakeRulesCatalog(inner: catalog);
+            fakeCatalog.ItemsMap["Belt of Giant Strength"] = new Item(Equipped.Slot.WAIST, beltEffect, weight: 1);
+
+            var session = new CharacterSession(new Character(), fakeCatalog);
+            session.AddLocation("Pack");
+            session.AddItem("Pack", "Belt of Giant Strength");
+            session.Equip("Pack", EquipmentSlot.Waist, "Belt of Giant Strength");
+
+            session.DeferRecalculation = true;
+            var coordinator = new BuildTabCoordinator(session);
+
+            coordinator.SetRace("elf");
+            coordinator.SetAssignedAbilityScore(Constants.STR, "14");
+            coordinator.SetAssignedAbilityScore(Constants.DEX, "16");
+            coordinator.SetAssignedAbilityScore(Constants.CON, "14");
+            coordinator.AddLevel();
+            coordinator.AddLevel();
+            coordinator.AddLevel(); // 4 levels
+            coordinator.SetAbilityIncrement(3, Constants.STR);
+            coordinator.SetRolledHp(0, "10");
+            coordinator.SetRolledHp(1, "6");
+
+            // Build tab must show base + racial + level (ignoring equipped +4 STR belt and stale DynamicState).
+            Assert.AreEqual(15, coordinator.GetTotalAbilityScore(Constants.STR));
+            Assert.AreEqual(2, coordinator.GetAbilityModifier(Constants.STR));
+            Assert.AreEqual("+2", coordinator.GetAbilityModifierText(Constants.STR));
+
+            Assert.AreEqual(18, coordinator.GetTotalAbilityScore(Constants.DEX));
+            Assert.AreEqual(4, coordinator.GetAbilityModifier(Constants.DEX));
+
+            Assert.AreEqual(12, coordinator.GetTotalAbilityScore(Constants.CON));
+            Assert.AreEqual(1, coordinator.ConModifier);
+            Assert.AreEqual(18, coordinator.TotalHp);
+
+            // Even after flushing Recalculate (so DynamicState STR is 19), Build tab still shows 15.
+            session.FlushRecalculation();
+            Assert.AreEqual(19, session.GetStatistic(Constants.STR_SCORE).Value);
+            Assert.AreEqual(15, coordinator.GetTotalAbilityScore(Constants.STR));
         }
     }
 }

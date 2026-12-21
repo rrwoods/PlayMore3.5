@@ -1946,5 +1946,51 @@ namespace PlayMore35.Tests {
                 session.GetSubsystemSlots("martial_maneuvers", "maneuvers").Any(s => s.Element == "Burning Blade"),
                 "Unequipping item must immediately prune subsystem slot on the same commit.");
         }
+
+        private sealed class CountingCharacterSession : CharacterSession {
+            public int RecalculateCallCount { get; private set; }
+
+            public CountingCharacterSession(Character character, IRulesCatalog catalog)
+                : base(character, catalog) { }
+
+            public override void Recalculate() {
+                RecalculateCallCount++;
+                base.Recalculate();
+            }
+        }
+
+        [TestMethod]
+        public void DeferRecalculation_SkipsFullRecalculateUntilFlushed_AndReconcilesSlotsOnClassOrRaceChange() {
+            var character = new Character { race = "elf" };
+            var session = new CountingCharacterSession(character, catalog);
+            Assert.AreEqual(1, session.RecalculateCallCount);
+
+            session.DeferRecalculation = true;
+
+            session.SetAssignedAbilityScore(Constants.STR, 16);
+            session.SetRolledHp(0, 10);
+            session.AddXpSession(new XpSessionEntry(500, "Goblin", 1L, new DateTime(2026, 1, 1)));
+            session.SetIdentity("Valen", "CG", "Male", "elf");
+            var level1Slot = ProgressionSlotKey.Advancement(1);
+            session.SetFeat(level1Slot, "Power Attack");
+
+            Assert.AreEqual(1, session.RecalculateCallCount, "Non-structural mutations must not trigger Recalculate while deferred.");
+
+            // Changing class or race should run lightweight slot reconciliation without full Recalculate.
+            session.SetClassLevel(0, "Fighter");
+            session.SetIdentity("Valen", "CG", "Male", "human");
+            Assert.AreEqual(1, session.RecalculateCallCount, "Class/race changes must not trigger full Recalculate while deferred.");
+
+            var slots = session.GetFeatSlots()[1];
+            Assert.IsTrue(slots.Any(s => s.Kind == SlotKind.Race), "Race change must reconcile racial feat slots.");
+            Assert.IsTrue(slots.Any(s => s.Kind == SlotKind.Class), "Class change must reconcile class bonus feat slots.");
+
+            session.FlushRecalculation();
+            Assert.AreEqual(2, session.RecalculateCallCount, "FlushRecalculation must run Recalculate once when dirty.");
+            Assert.AreEqual(16, session.GetStatistic(Constants.STR_SCORE).Value);
+
+            session.FlushRecalculation();
+            Assert.AreEqual(2, session.RecalculateCallCount, "FlushRecalculation must be a no-op when not dirty.");
+        }
     }
 }

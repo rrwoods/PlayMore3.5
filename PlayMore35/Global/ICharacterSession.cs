@@ -24,6 +24,8 @@ namespace PlayMore35.Global {
         TimelineRefreshRequirement PerformAction(SheetAction action);
 
         void Recalculate();
+        bool DeferRecalculation { get; set; }
+        void FlushRecalculation();
         IDisposable BeginBatch();
 
         void SetIdentity(string name, string alignment, string gender, string race);

@@ -112,19 +112,33 @@ namespace PlayMore35 {
 
             if (this.session != null) {
                 UpdateSubsystemTabs();
+                this.session.DeferRecalculation = (tabMain.SelectedTab == pagBuild);
             }
         }
 
         private void BuildTabControl_CharacterStateChanged(object? sender, EventArgs e) {
-            UpdateSubsystemTabs();
+            if (session != null && !session.DeferRecalculation) {
+                UpdateSubsystemTabs();
+            }
         }
 
         private void BuildTab_Enter(object sender, EventArgs e) {
+            if (session != null) {
+                session.DeferRecalculation = true;
+            }
             if (!loaded) {
                 return;
             }
 
             buildTabControl.RefreshFromSession();
+        }
+
+        private void BuildTab_Leave(object? sender, EventArgs e) {
+            if (session == null) {
+                return;
+            }
+            session.DeferRecalculation = false;
+            RefreshEffects();
         }
 
         public void RefreshEffects() {
@@ -668,6 +682,7 @@ namespace PlayMore35 {
                 buildTabControl.BindSession(session);
                 ledgerGold.ViewModel.BindSession(session, LedgerKind.Gold);
                 UpdateSubsystemTabs();
+                session.DeferRecalculation = (tabMain.SelectedTab == pagBuild);
             }
 
             dynamicPanels = new List<DynamicPanel> {
@@ -768,6 +783,7 @@ namespace PlayMore35 {
             InitializeInventory();
             timelinePanel.Initialize(session, RefreshEffects, RefreshLedgerGameTimes, RefreshActiveSubsystemTabs);
             RefreshEffects();
+            session.DeferRecalculation = (tabMain.SelectedTab == pagBuild);
             return true;
         }
 
@@ -798,6 +814,7 @@ namespace PlayMore35 {
             };
             if (saveCharacter.ShowDialog() == DialogResult.OK) {
                 lastCharacterDirectory = Path.GetDirectoryName(saveCharacter.FileName);
+                session?.FlushRecalculation();
                 File.WriteAllText(saveCharacter.FileName, session.Character.ToJson().ToString());
                 return true;
             }

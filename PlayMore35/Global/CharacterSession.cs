@@ -25,6 +25,27 @@ namespace PlayMore35.Global {
             new ConcurrentDictionary<(int level, bool includeEquipped, bool includeFeats), ICharacterSession>();
         private int _batchDepth;
         private bool _batchDirty;
+        private bool _batchReconcileSlots;
+        private bool _deferRecalculation;
+        private bool _recalculationPending;
+
+        public bool DeferRecalculation {
+            get => _deferRecalculation;
+            set {
+                _deferRecalculation = value;
+                if (!value) {
+                    FlushRecalculation();
+                }
+            }
+        }
+
+        public void FlushRecalculation() {
+            if (_batchDepth > 0 || !_recalculationPending) {
+                return;
+            }
+            _recalculationPending = false;
+            Recalculate();
+        }
 
         internal PhysicalState Physical => physical;
         internal DynamicState Dynamic => dynamicState;
@@ -141,32 +162,53 @@ namespace PlayMore35.Global {
             if (_batchDepth <= 0) return;
             _batchDepth--;
             if (_batchDepth == 0 && _batchDirty) {
+                bool reconcileSlots = _batchReconcileSlots;
                 _batchDirty = false;
-                CommitMutationCore();
+                _batchReconcileSlots = false;
+                CommitMutationCore(reconcileSlots);
             }
         }
 
-        private void CommitMutation() {
+        private void CommitMutation(bool reconcileSlots = false) {
             SyncCollectionInvariants();
             ReconcileClassFeatureChoices();
             if (_batchDepth > 0) {
                 _batchDirty = true;
+                if (reconcileSlots) {
+                    _batchReconcileSlots = true;
+                }
                 return;
             }
-            CommitMutationCore();
+            CommitMutationCore(reconcileSlots);
         }
 
-        private void CommitMutationCore() {
+        private void CommitMutationCore(bool reconcileSlots = false) {
             InvalidateLevelSnapshots();
+            if (_deferRecalculation) {
+                _recalculationPending = true;
+                if (reconcileSlots) {
+                    ReconcileSlotsLightweight();
+                }
+                return;
+            }
             Recalculate();
         }
 
+        private void ReconcileSlotsLightweight() {
+            ReconcileFeats();
+            if (catalog.Subsystems != null) {
+                DynamicState.ReconcileSubsystems(character, CurrentEnvironment);
+            }
+        }
+
         public void SetIdentity(string name, string alignment, string gender, string race) {
+            string previousRace = character.race ?? "";
             character.name = name ?? "";
             character.alignment = alignment ?? "";
             character.gender = gender ?? "";
             character.race = race ?? "";
-            CommitMutation();
+            bool raceChanged = !string.Equals(previousRace, character.race, StringComparison.OrdinalIgnoreCase);
+            CommitMutation(reconcileSlots: raceChanged);
         }
 
         public void SetAssignedAbilityScore(string ability, int score) {
@@ -188,7 +230,7 @@ namespace PlayMore35.Global {
                 throw new ArgumentOutOfRangeException(nameof(levelIndex), $"Level index {levelIndex} is out of range.");
             }
             character.classLevels[levelIndex] = className ?? "";
-            CommitMutation();
+            CommitMutation(reconcileSlots: true);
         }
 
         public void SetAbilityIncrement(int level, string ability) {
@@ -281,6 +323,7 @@ namespace PlayMore35.Global {
         }
 
         public virtual void Recalculate() {
+            _recalculationPending = false;
             ReconcileFeats();
             dynamicState = DynamicState.Derive(physical, catalog);
             if (catalog.Subsystems != null) {
@@ -1510,7 +1553,7 @@ namespace PlayMore35.Global {
 
         public void AddLevel() {
             character.classLevels.Add(character.classLevels.DefaultIfEmpty(PlayMore35.CharacterChoices.Character.DEFAULT_CLASS).Last());
-            CommitMutation();
+            CommitMutation(reconcileSlots: true);
         }
 
         public void RemoveLastLevel() {
@@ -1518,7 +1561,7 @@ namespace PlayMore35.Global {
                 throw new InvalidOperationException("Character has no levels to remove.");
             }
             character.classLevels.RemoveAt(character.classLevels.Count - 1);
-            CommitMutation();
+            CommitMutation(reconcileSlots: true);
         }
 
         public virtual ICharacterSession GetSessionAtLevel(int level, bool includeEquipped = false) {

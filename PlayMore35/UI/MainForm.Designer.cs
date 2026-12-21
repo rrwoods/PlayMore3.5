@@ -159,6 +159,7 @@ namespace PlayMore35 {
             this.pagBuild.Text = "Build";
             this.pagBuild.UseVisualStyleBackColor = true;
             this.pagBuild.Enter += new System.EventHandler(this.BuildTab_Enter);
+            this.pagBuild.Leave += new System.EventHandler(this.BuildTab_Leave);
             // 
             // buildTabControl
             // 
