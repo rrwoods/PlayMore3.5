@@ -37,8 +37,8 @@ namespace PlayMore35.UI {
             _chrome = new CardChrome(this, showClearButton: true, showWarningBadge: false) {
                 UseLeftAccentStyle = true,
                 LeftAccentWidth = 2,
-                BaseBackColor = CharacterTabPalette.BgCanvas,
-                AccentColor = CharacterTabPalette.RuleStrong,
+                BaseBackColor = BuildTabPalette.BgCanvas,
+                AccentColor = BuildTabPalette.RuleStrong,
                 IsSelected = hasAnyChoice,
                 IsClearButtonVisible = hasAnyChoice
             };
@@ -47,7 +47,7 @@ namespace PlayMore35.UI {
             _lblHeader = new Label {
                 Text = $"{GrantedFeature.ClassName} {GrantedFeature.ClassLevel}".ToUpperInvariant(),
                 Font = AppFonts.Scala(7.5f, FontStyle.Bold),
-                ForeColor = CharacterTabPalette.InkMuted,
+                ForeColor = BuildTabPalette.InkMuted,
                 Location = new Point(10, 4),
                 Size = new Size(190, 14),
                 AutoEllipsis = true
@@ -59,7 +59,7 @@ namespace PlayMore35.UI {
             _lblTitle = new Label {
                 Text = title,
                 Font = AppFonts.Scala(9.5f, FontStyle.Bold),
-                ForeColor = CharacterTabPalette.Ink,
+                ForeColor = BuildTabPalette.Ink,
                 Location = new Point(10, 19),
                 Size = new Size(190, 20),
                 AutoEllipsis = true
@@ -89,7 +89,7 @@ namespace PlayMore35.UI {
                 _lblDescription = new Label {
                     Text = description,
                     Font = AppFonts.Scala(8.25f, FontStyle.Regular),
-                    ForeColor = CharacterTabPalette.InkMuted,
+                    ForeColor = BuildTabPalette.InkMuted,
                     Location = new Point(10, descTop),
                     AutoSize = true,
                     MaximumSize = new Size(descWidth, 0)

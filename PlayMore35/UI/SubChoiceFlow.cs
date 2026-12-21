@@ -36,13 +36,13 @@ namespace PlayMore35.UI {
     }
 
     internal static class SubChoiceFlow {
-        private static readonly Color PillBack = CharacterTabPalette.BgTint;
-        private static readonly Color PillEmptyBack = CharacterTabPalette.AmberBg;
-        private static readonly Color PillBorder = CharacterTabPalette.RuleStrong;
-        private static readonly Color PillEmptyBorder = CharacterTabPalette.AmberBorder;
-        private static readonly Color PillText = CharacterTabPalette.Ink;
-        private static readonly Color PillEmptyText = CharacterTabPalette.Brass;
-        private static readonly Color ForcedText = CharacterTabPalette.InkMuted;
+        private static readonly Color PillBack = BuildTabPalette.BgTint;
+        private static readonly Color PillEmptyBack = BuildTabPalette.ForestBg;
+        private static readonly Color PillBorder = BuildTabPalette.RuleStrong;
+        private static readonly Color PillEmptyBorder = BuildTabPalette.ForestBorder;
+        private static readonly Color PillText = BuildTabPalette.Ink;
+        private static readonly Color PillEmptyText = BuildTabPalette.Forest;
+        private static readonly Color ForcedText = BuildTabPalette.InkMuted;
 
         public static (FlowLayoutPanel Flow, IReadOnlyList<SubChoiceNodeControl> Nodes) Build(
             IReadOnlyList<ResolvedChoiceNode> resolvedNodes,
@@ -98,7 +98,7 @@ namespace PlayMore35.UI {
                         AutoSize = true,
                         Font = AppFonts.Scala(8.25f, FontStyle.Regular),
                         ForeColor = ForcedText,
-                        BackColor = CharacterTabPalette.BgCanvas,
+                        BackColor = BuildTabPalette.BgCanvas,
                         Padding = new Padding(4, 3, 4, 3),
                         Margin = new Padding(0, 1, 2, 0)
                     };

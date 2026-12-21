@@ -9,7 +9,7 @@ namespace PlayMore35.UI {
         private readonly Label _lblLatestSession;
         private readonly Button _btnLedgerToggle;
 
-        private CharacterTabCoordinator? _coordinator;
+        private BuildTabCoordinator? _coordinator;
         private bool _isExpanded;
 
         public event EventHandler? LedgerToggleClicked;
@@ -35,7 +35,7 @@ namespace PlayMore35.UI {
             Font = AppFonts.Default;
             Height = 40;
             Width = 400;
-            BackColor = CharacterTabPalette.BgTint;
+            BackColor = BuildTabPalette.BgTint;
             Padding = new Padding(10, 6, 10, 6);
             Cursor = Cursors.Hand;
 
@@ -57,7 +57,7 @@ namespace PlayMore35.UI {
                 AutoSize = true,
                 Anchor = AnchorStyles.Left,
                 Font = AppFonts.Scala(8f, FontStyle.Bold),
-                ForeColor = CharacterTabPalette.InkMuted,
+                ForeColor = BuildTabPalette.InkMuted,
                 Margin = new Padding(0, 1, 6, 0)
             };
 
@@ -67,7 +67,7 @@ namespace PlayMore35.UI {
                 AutoSize = true,
                 Anchor = AnchorStyles.Left,
                 Font = AppFonts.Scala(9.5f, FontStyle.Bold),
-                ForeColor = CharacterTabPalette.Steel,
+                ForeColor = BuildTabPalette.Steel,
                 Margin = new Padding(0, 0, 8, 0)
             };
 
@@ -78,25 +78,25 @@ namespace PlayMore35.UI {
                 TextAlign = ContentAlignment.MiddleLeft,
                 AutoEllipsis = true,
                 Font = AppFonts.Scala(8.25f, FontStyle.Regular),
-                ForeColor = CharacterTabPalette.InkMuted,
+                ForeColor = BuildTabPalette.InkMuted,
                 Margin = new Padding(0, 1, 6, 0)
             };
 
             _btnLedgerToggle = new Button {
                 Name = "btnLedgerToggle",
-                Text = "▾ Ledger (0)",
+                Text = "▾ Update XP",
                 AutoSize = true,
                 AutoSizeMode = AutoSizeMode.GrowAndShrink,
                 FlatStyle = FlatStyle.Flat,
                 Font = AppFonts.Scala(8.5f, FontStyle.Bold),
-                ForeColor = CharacterTabPalette.Crimson,
+                ForeColor = BuildTabPalette.Forest,
                 BackColor = Color.Transparent,
                 Cursor = Cursors.Hand,
                 Padding = new Padding(2, 0, 2, 0),
                 Margin = new Padding(0)
             };
             _btnLedgerToggle.FlatAppearance.BorderSize = 0;
-            _btnLedgerToggle.FlatAppearance.MouseOverBackColor = CharacterTabPalette.BgDeep;
+            _btnLedgerToggle.FlatAppearance.MouseOverBackColor = BuildTabPalette.BgDeep;
             _btnLedgerToggle.Click += (s, e) => LedgerToggleClicked?.Invoke(this, EventArgs.Empty);
 
             layout.Controls.Add(_lblXpCaption, 0, 0);
@@ -116,7 +116,7 @@ namespace PlayMore35.UI {
             PerformLayout();
         }
 
-        public void BindCoordinator(CharacterTabCoordinator coordinator) {
+        public void BindCoordinator(BuildTabCoordinator coordinator) {
             if (_coordinator != null) {
                 _coordinator.RefreshRequested -= OnRefreshRequested;
             }
@@ -137,7 +137,7 @@ namespace PlayMore35.UI {
 
         protected override void OnPaint(PaintEventArgs e) {
             base.OnPaint(e);
-            using var pen = new Pen(CharacterTabPalette.RuleStrong, 1f);
+            using var pen = new Pen(BuildTabPalette.RuleStrong, 1f);
             e.Graphics.DrawLine(pen, 0, Height - 1, Width, Height - 1);
             e.Graphics.DrawLine(pen, Width - 1, 0, Width - 1, Height);
         }
@@ -162,8 +162,7 @@ namespace PlayMore35.UI {
         }
 
         private void UpdateTogglePresentation() {
-            int count = _coordinator?.XpSessions.Count ?? 0;
-            _btnLedgerToggle.Text = _isExpanded ? "▴ Ledger" : $"▾ Ledger ({count})";
+            _btnLedgerToggle.Text = _isExpanded ? "▴ Update XP" : "▾ Update XP";
             _lblLatestSession.Visible = !_isExpanded && !string.IsNullOrEmpty(_lblLatestSession.Text);
         }
     }

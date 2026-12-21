@@ -102,24 +102,24 @@ namespace PlayMore35.Tests {
                 Application.DoEvents();
 
                 var tabMain = FindControls<TabControl>(form).Single();
-                var pagStats = tabMain.TabPages.Cast<TabPage>().Single(t => t.Text == "Stats");
+                var pagCharacter = tabMain.TabPages.Cast<TabPage>().Single(t => t.Text == "Character");
                 var pagVestiges = tabMain.TabPages.Cast<TabPage>().Single(t => t.Text == "Vestiges");
 
-                tabMain.SelectedTab = pagStats;
+                tabMain.SelectedTab = pagCharacter;
                 Application.DoEvents();
 
                 AssertAllControlsUseFontFamily(form, AppFonts.ScalaFamily.Name);
 
-                var nameLabelBefore = FindControls<Label>(pagStats).First(l => l.Text.Contains("ODRIC GREATSHIELD"));
+                var nameLabelBefore = FindControls<Label>(pagCharacter).First(l => l.Text.Contains("ODRIC GREATSHIELD"));
                 int widthBefore = nameLabelBefore.Width;
 
                 tabMain.SelectedTab = pagVestiges;
                 Application.DoEvents();
 
-                tabMain.SelectedTab = pagStats;
+                tabMain.SelectedTab = pagCharacter;
                 Application.DoEvents();
 
-                var nameLabelAfter = FindControls<Label>(pagStats).First(l => l.Text.Contains("ODRIC GREATSHIELD"));
+                var nameLabelAfter = FindControls<Label>(pagCharacter).First(l => l.Text.Contains("ODRIC GREATSHIELD"));
                 Assert.AreEqual(AppFonts.ScalaFamily.Name, nameLabelAfter.Font.FontFamily.Name);
                 Assert.IsTrue(nameLabelAfter.Width >= widthBefore,
                     $"Label width shrank after tab switch: before={widthBefore}, after={nameLabelAfter.Width}.");

@@ -12,7 +12,7 @@ using PlayMore35.UI;
 
 namespace PlayMore35.Tests {
     [TestClass]
-    public class CharacterTabControlTests {
+    public class BuildTabControlTests {
         private IRulesCatalog catalog = null!;
 
         [TestInitialize]
@@ -34,7 +34,7 @@ namespace PlayMore35.Tests {
             var session = new CharacterSession(character, catalog);
 
             using var host = new Form();
-            using var tabControl = new CharacterTabControl();
+            using var tabControl = new BuildTabControl();
             host.Controls.Add(tabControl);
             host.Show();
 
@@ -44,22 +44,23 @@ namespace PlayMore35.Tests {
             tabControl.BindSession(session);
 
             var header = tabControl.HeaderControl;
+            var abilities = tabControl.AbilityRail;
             Assert.AreEqual("Valen", header.CharacterNameText);
             Assert.AreEqual("elf", header.RaceText);
             Assert.AreEqual("Chaotic Good", header.AlignmentText);
             Assert.AreEqual("Male", header.GenderText);
-            Assert.AreEqual("10", header.GetAssignedAbilityText(Constants.STR));
-            Assert.AreEqual("16", header.GetAssignedAbilityText(Constants.DEX));
-            Assert.AreEqual("+2", header.GetRacialAbilityText(Constants.DEX));
-            Assert.AreEqual("18", header.GetTotalAbilityText(Constants.DEX));
-            Assert.AreEqual("+4", header.GetAbilityModifierText(Constants.DEX));
-            Assert.AreEqual("+2 Race", header.GetAbilityBreakdownText(Constants.DEX));
-            Assert.AreEqual("–2", header.GetRacialAbilityText(Constants.CON));
-            Assert.AreEqual("10", header.GetTotalAbilityText(Constants.CON));
-            Assert.AreEqual("+0", header.GetAbilityModifierText(Constants.CON));
+            Assert.AreEqual("10", abilities.GetAssignedAbilityText(Constants.STR));
+            Assert.AreEqual("16", abilities.GetAssignedAbilityText(Constants.DEX));
+            Assert.AreEqual("+2", abilities.GetRacialAbilityText(Constants.DEX));
+            Assert.AreEqual("18", abilities.GetTotalAbilityText(Constants.DEX));
+            Assert.AreEqual("+4", abilities.GetAbilityModifierText(Constants.DEX));
+            Assert.AreEqual("+2 Race", abilities.GetAbilityBreakdownText(Constants.DEX));
+            Assert.AreEqual("–2", abilities.GetRacialAbilityText(Constants.CON));
+            Assert.AreEqual("10", abilities.GetTotalAbilityText(Constants.CON));
+            Assert.AreEqual("+0", abilities.GetAbilityModifierText(Constants.CON));
             Assert.AreEqual("0", tabControl.XpHeaderStrip.TotalXpText);
-            Assert.AreEqual("▾ Ledger (0)", tabControl.XpHeaderStrip.ToggleButtonText);
-            Assert.AreEqual(400, tabControl.LevelsAndSkillsControl.Width);
+            Assert.AreEqual("▾ Update XP", tabControl.XpHeaderStrip.ToggleButtonText);
+            Assert.AreEqual(320, tabControl.LevelsAndSkillsControl.Width);
             Assert.AreEqual(0, stateChangedCount);
         }
 
@@ -67,7 +68,7 @@ namespace PlayMore35.Tests {
         public void EditingIdentityAndAbilities_UpdatesSessionAndRaisesCharacterStateChanged() {
             var session = new CharacterSession(new Character(), catalog);
             using var host = new Form();
-            using var tabControl = new CharacterTabControl();
+            using var tabControl = new BuildTabControl();
             host.Controls.Add(tabControl);
             host.Show();
 
@@ -81,7 +82,7 @@ namespace PlayMore35.Tests {
             var cboRace = (ComboBox)header.Controls.Find("cboRace", true).Single();
             var txtAlignment = (TextBox)header.Controls.Find("txtAlignment", true).Single();
             var txtGender = (TextBox)header.Controls.Find("txtGender", true).Single();
-            var txtDex = (TextBox)header.Controls.Find("txtAssignedDEX", true).Single();
+            var txtDex = (TextBox)tabControl.AbilityRail.Controls.Find("txtAssignedDEX", true).Single();
 
             txtName.Focus();
             txtName.Text = "Kael";
@@ -99,7 +100,7 @@ namespace PlayMore35.Tests {
             Assert.AreEqual("Non-binary", session.Character.gender);
             Assert.AreEqual("elf", session.Character.race);
             Assert.AreEqual(15, session.Character.assignedAbilityScores[Constants.DEX]);
-            Assert.AreEqual("17", header.GetTotalAbilityText(Constants.DEX));
+            Assert.AreEqual("17", tabControl.AbilityRail.GetTotalAbilityText(Constants.DEX));
             Assert.IsTrue(stateChangedCount >= 5);
         }
 
@@ -107,7 +108,7 @@ namespace PlayMore35.Tests {
         public void RefreshFromSession_UpdatesHeaderWithoutRaisingCharacterStateChanged() {
             var session = new CharacterSession(new Character(), catalog);
             using var host = new Form();
-            using var tabControl = new CharacterTabControl();
+            using var tabControl = new BuildTabControl();
             host.Controls.Add(tabControl);
             host.Show();
 
@@ -128,7 +129,7 @@ namespace PlayMore35.Tests {
             Assert.AreEqual("human", header.RaceText);
             Assert.AreEqual("1,500", tabControl.XpHeaderStrip.TotalXpText);
             Assert.AreEqual("Arena (+1,500)", tabControl.XpHeaderStrip.LatestSessionText);
-            Assert.AreEqual("▾ Ledger (1)", tabControl.XpHeaderStrip.ToggleButtonText);
+            Assert.AreEqual("▾ Update XP", tabControl.XpHeaderStrip.ToggleButtonText);
             Assert.AreEqual(0, stateChangedCount);
         }
 
@@ -136,7 +137,7 @@ namespace PlayMore35.Tests {
         public void XpHeaderStrip_Click_RaisesLedgerToggleClicked() {
             var session = new CharacterSession(new Character(), catalog);
             using var host = new Form();
-            using var tabControl = new CharacterTabControl();
+            using var tabControl = new BuildTabControl();
             host.Controls.Add(tabControl);
             host.Show();
 
@@ -155,7 +156,7 @@ namespace PlayMore35.Tests {
         public void XpHeaderStrip_Click_TogglesXpOverlayInMainSplitHost() {
             var session = new CharacterSession(new Character(), catalog);
             using var host = new Form();
-            using var tabControl = new CharacterTabControl();
+            using var tabControl = new BuildTabControl();
             host.Controls.Add(tabControl);
             host.Show();
 
@@ -169,12 +170,12 @@ namespace PlayMore35.Tests {
 
             btnToggle.PerformClick();
             Assert.IsTrue(overlay.Visible);
-            Assert.AreEqual("▴ Ledger", tabControl.XpHeaderStrip.ToggleButtonText);
+            Assert.AreEqual("▴ Update XP", tabControl.XpHeaderStrip.ToggleButtonText);
             Assert.AreEqual(0, tabControl.MainSplitHost.Controls.GetChildIndex(overlay));
 
             btnToggle.PerformClick();
             Assert.IsFalse(overlay.Visible);
-            Assert.AreEqual("▾ Ledger (0)", tabControl.XpHeaderStrip.ToggleButtonText);
+            Assert.AreEqual("▾ Update XP", tabControl.XpHeaderStrip.ToggleButtonText);
         }
 
         [TestMethod]
@@ -183,7 +184,7 @@ namespace PlayMore35.Tests {
             session.AddXpSession(new XpSessionEntry(600, "Initial quest", 0L, new DateTime(2026, 2, 10)));
 
             using var host = new Form();
-            using var tabControl = new CharacterTabControl();
+            using var tabControl = new BuildTabControl();
             host.Controls.Add(tabControl);
             host.Show();
 
@@ -238,7 +239,7 @@ namespace PlayMore35.Tests {
 
             var session = new CharacterSession(new Character(), catalog);
             using var host = new Form();
-            using var tabControl = new CharacterTabControl();
+            using var tabControl = new BuildTabControl();
             using var outsideSibling = new Panel();
             tabControl.MainSplitHost.Controls.Add(outsideSibling);
             host.Controls.Add(tabControl);
@@ -284,7 +285,7 @@ namespace PlayMore35.Tests {
             session.AddLevel(); // 4 levels; level 4 (index 3) is ability increment eligible
 
             using var host = new Form { Size = new System.Drawing.Size(1100, 700) };
-            using var tabControl = new CharacterTabControl();
+            using var tabControl = new BuildTabControl();
             host.Controls.Add(tabControl);
             host.Show();
 
@@ -334,7 +335,7 @@ namespace PlayMore35.Tests {
             session.AddLevel(); // 4 levels; level 4 (index 3) is ability increment eligible
 
             using var host = new Form { Size = new System.Drawing.Size(1100, 700) };
-            using var tabControl = new CharacterTabControl();
+            using var tabControl = new BuildTabControl();
             host.Controls.Add(tabControl);
             host.Show();
 
@@ -365,7 +366,7 @@ namespace PlayMore35.Tests {
             session.SetSkillRanks(Constants.CLIMB, 0, 0);
 
             using var host = new Form { Size = new System.Drawing.Size(1100, 700) };
-            using var tabControl = new CharacterTabControl();
+            using var tabControl = new BuildTabControl();
             host.Controls.Add(tabControl);
             host.Show();
 
@@ -418,7 +419,7 @@ namespace PlayMore35.Tests {
             var session = new CharacterSession(new Character(), catalog);
             // 0 XP: ExperienceToNextLevel > 0, yet + Add Level N must still be enabled per Enable, Don't Enforce
             using var host = new Form { Size = new System.Drawing.Size(1100, 700) };
-            using var tabControl = new CharacterTabControl();
+            using var tabControl = new BuildTabControl();
             host.Controls.Add(tabControl);
             host.Show();
 
@@ -429,7 +430,7 @@ namespace PlayMore35.Tests {
             var grid = levelsControl.Grid;
             int lastRowIndex = grid.Rows.Count - 1;
 
-            Assert.AreEqual("1,000 to level 2", levelsControl.GetAddLevelRowLabel());
+            Assert.AreEqual("1,000 XP to level 2", levelsControl.GetAddLevelRowLabel());
             Assert.AreEqual(1, tabControl.Coordinator.CurrentLevelCount);
             Assert.AreEqual(0, tabControl.Coordinator.SelectedLevelIndex);
 
@@ -438,6 +439,63 @@ namespace PlayMore35.Tests {
             Assert.AreEqual(2, tabControl.Coordinator.CurrentLevelCount);
             Assert.AreEqual(1, tabControl.Coordinator.SelectedLevelIndex);
             Assert.AreEqual(RightPaneMode.Skills, tabControl.Coordinator.RightPaneMode);
+        }
+
+        [TestMethod]
+        public void SkillsButton_TurnsCtaGreen_OnlyWhenSelectedLevelHasUnspentSkillPoints() {
+            var ch = new Character { race = "human" };
+            ch.assignedAbilityScores[Constants.INT] = 10;
+            ch.classLevels.Add("Barbarian");
+            var session = new CharacterSession(ch, catalog);
+            session.Recalculate();
+
+            using var host = new Form { Size = new System.Drawing.Size(1100, 700) };
+            using var tabControl = new BuildTabControl();
+            host.Controls.Add(tabControl);
+            host.Show();
+
+            tabControl.BindSession(session);
+            var btnSkills = tabControl.RightPaneHeaderBar.SkillsModeButton;
+
+            // Level 1 Barbarian has unspent skill points -> Skills button text is CTA green
+            Assert.AreEqual(BuildTabPalette.Forest, btnSkills.ForeColor);
+
+            // Spend all skill points at level 1 -> returns to Ink
+            int remaining = tabControl.Coordinator.GetLevelRow(0).RemainingSkillPoints;
+            tabControl.Coordinator.SetSkillRanks(Constants.CLIMB, 0, remaining);
+            Assert.AreEqual(BuildTabPalette.Ink, btnSkills.ForeColor);
+
+            // Overspend skill points -> stays Ink (not green, not red)
+            tabControl.Coordinator.SetSkillRanks(Constants.JUMP, 0, 1);
+            Assert.AreEqual(BuildTabPalette.Ink, btnSkills.ForeColor);
+
+            // Active Skills mode -> White text on Crimson
+            btnSkills.PerformClick();
+            Assert.AreEqual(System.Drawing.Color.White, btnSkills.ForeColor);
+        }
+
+        [TestMethod]
+        public void LevelDetailsControl_RemainsScrollable_WhenPickerDrawerIsOpen() {
+            var ch = new Character { race = "human" };
+            ch.classLevels.Add("Warblade");
+            var session = new CharacterSession(ch, catalog);
+            session.Recalculate();
+
+            using var host = new Form { ClientSize = new System.Drawing.Size(900, 300) };
+            using var tabControl = new BuildTabControl();
+            host.Controls.Add(tabControl);
+            host.Show();
+
+            tabControl.BindSession(session);
+            tabControl.LevelDetailsControl.FeatSlotCards[0].TriggerClick();
+            Application.DoEvents();
+
+            Assert.IsTrue(tabControl.PickerDrawerControl.Visible);
+            var scrollHost = (Panel)tabControl.LevelDetailsControl.Controls.Find("flpLevelDetails", true).Single();
+            Assert.IsTrue(scrollHost.AutoScroll);
+            Assert.IsTrue(scrollHost.VerticalScroll.Visible,
+                $"Details pane must show vertical scrollbar when picker drawer reduces height. " +
+                $"scrollHost.ClientSize={scrollHost.ClientSize}, AutoScrollMinSize={scrollHost.AutoScrollMinSize}");
         }
     }
 }

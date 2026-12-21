@@ -158,7 +158,7 @@ namespace PlayMore35.Tests {
             session.SetClassLevel(0, "Warblade");
             session.AddLevel();
             session.SetClassLevel(1, "Warblade");
-            var coordinator = new CharacterTabCoordinator(session);
+            var coordinator = new BuildTabCoordinator(session);
             coordinator.SelectLevel(0);
 
             using var host = new Form { Size = new Size(800, 600) };
@@ -189,7 +189,7 @@ namespace PlayMore35.Tests {
             var character = new Character();
             character.classLevels.Add("Warblade");
             var session = new CharacterSession(character, catalog);
-            var tabCoordinator = new CharacterTabCoordinator(session);
+            var tabCoordinator = new BuildTabCoordinator(session);
             tabCoordinator.SelectLevel(0);
 
             using var host = new Form { Size = new Size(800, 600) };
@@ -233,7 +233,7 @@ namespace PlayMore35.Tests {
             session.SetProgressionSlot(l1ManeuverGroup.SubsystemId, l1ManeuverGroup.SlotGroup, l1ManeuverGroup.GrantKey, 2, "Wolf Fang Strike");
             session.SetProgressionSlot(l2ManeuverGroup.SubsystemId, l2ManeuverGroup.SlotGroup, l2ManeuverGroup.GrantKey, 0, "Moment of Perfect Mind");
 
-            var tabCoordinator = new CharacterTabCoordinator(session);
+            var tabCoordinator = new BuildTabCoordinator(session);
             tabCoordinator.SelectLevel(0);
 
             using var host = new Form { Size = new Size(800, 600) };
@@ -274,7 +274,7 @@ namespace PlayMore35.Tests {
             var character = new Character();
             character.classLevels.Add("Fighter");
             var session = new CharacterSession(character, catalog);
-            var tabCoordinator = new CharacterTabCoordinator(session);
+            var tabCoordinator = new BuildTabCoordinator(session);
             tabCoordinator.SelectLevel(0);
 
             var featSlot = session.GetFeatSlots()[1][0];
@@ -301,13 +301,13 @@ namespace PlayMore35.Tests {
         }
 
         [TestMethod]
-        public void CharacterTabControl_LevelDetailsSlots_ClickOpensPickerCommitsAndClears() {
+        public void BuildTabControl_LevelDetailsSlots_ClickOpensPickerCommitsAndClears() {
             var session = new CharacterSession(new Character(), catalog);
             session.AddLevel();
             session.SetClassLevel(0, "Warblade");
 
             using var host = new Form { Size = new Size(1100, 760) };
-            using var tabControl = new CharacterTabControl();
+            using var tabControl = new BuildTabControl();
             host.Controls.Add(tabControl);
             host.Show();
 
@@ -357,7 +357,7 @@ namespace PlayMore35.Tests {
             var session = new CharacterSession(character, catalog);
 
             using var host = new Form { Size = new Size(1100, 800) };
-            using var tabControl = new CharacterTabControl();
+            using var tabControl = new BuildTabControl();
             host.Controls.Add(tabControl);
             host.Show();
 

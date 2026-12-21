@@ -10,7 +10,7 @@ namespace PlayMore35.UI {
     public class LevelsAndSkillsControl : UserControl {
         public const string ColLevel = "__level";
         public const string ColTrailingAddSkill = "__addSkill";
-        public const int FrozenLevelColumnWidth = 398;
+        public const int FrozenLevelColumnWidth = 318;
 
         private static readonly Dictionary<string, string> SkillAbilityMap =
             new Dictionary<string, string>(StringComparer.OrdinalIgnoreCase) {
@@ -78,7 +78,7 @@ namespace PlayMore35.UI {
         private readonly DataGridView grid = new DataGridView();
         private readonly ContextMenuStrip addSkillMenu = new ContextMenuStrip();
 
-        private CharacterTabCoordinator? _coordinator;
+        private BuildTabCoordinator? _coordinator;
         private bool _isRebuilding;
         private int _renderedLevelCount = -1;
         private string[] _renderedSkills = Array.Empty<string>();
@@ -106,7 +106,7 @@ namespace PlayMore35.UI {
             PerformLayout();
         }
 
-        public void BindCoordinator(CharacterTabCoordinator coordinator) {
+        public void BindCoordinator(BuildTabCoordinator coordinator) {
             if (_coordinator != null) {
                 _coordinator.RefreshRequested -= OnRefreshRequested;
             }
@@ -139,7 +139,7 @@ namespace PlayMore35.UI {
             int xpNeeded = _coordinator.ExperienceToNextLevel;
             return xpNeeded <= 0
                 ? $"+ Add Level {nextLevel}"
-                : $"{xpNeeded:#,###} to level {nextLevel}";
+                : $"{xpNeeded:#,###} XP to level {nextLevel}";
         }
 
         public void TriggerCellClickForTest(int columnIndex, int rowIndex) {
@@ -416,17 +416,17 @@ namespace PlayMore35.UI {
 
             if (e.ColumnIndex == 0) {
                 bool isSelected = e.RowIndex == _coordinator.SelectedLevelIndex;
-                Color bgColor = isSelected ? CharacterTabPalette.SelectedRowBg : CharacterTabPalette.BgCanvas;
+                Color bgColor = isSelected ? BuildTabPalette.SelectedRowBg : BuildTabPalette.BgCanvas;
                 using (var bg = new SolidBrush(bgColor)) {
                     e.Graphics.FillRectangle(bg, e.CellBounds);
                 }
                 if (isSelected) {
-                    using (var accent = new SolidBrush(CharacterTabPalette.Crimson)) {
+                    using (var accent = new SolidBrush(BuildTabPalette.Crimson)) {
                         e.Graphics.FillRectangle(accent, e.CellBounds.Left, e.CellBounds.Top, 4, e.CellBounds.Height);
                     }
                 }
-                using (var bottomBorder = new Pen(CharacterTabPalette.Rule))
-                using (var rightBorder = new Pen(CharacterTabPalette.RuleStrong)) {
+                using (var bottomBorder = new Pen(BuildTabPalette.Rule))
+                using (var rightBorder = new Pen(BuildTabPalette.RuleStrong)) {
                     e.Graphics.DrawLine(bottomBorder, e.CellBounds.Left, e.CellBounds.Bottom - 1, e.CellBounds.Right, e.CellBounds.Bottom - 1);
                     e.Graphics.DrawLine(rightBorder, e.CellBounds.Right - 1, e.CellBounds.Top, e.CellBounds.Right - 1, e.CellBounds.Bottom);
                 }
@@ -434,7 +434,7 @@ namespace PlayMore35.UI {
                 // Left: large serif level number
                 using (var numFont = new Font("Georgia", 13f, FontStyle.Bold)) {
                     var numRect = new Rectangle(e.CellBounds.Left + 8, e.CellBounds.Top + 4, 30, e.CellBounds.Height - 8);
-                    Color numColor = isSelected ? CharacterTabPalette.Crimson : CharacterTabPalette.InkMuted;
+                    Color numColor = isSelected ? BuildTabPalette.Crimson : BuildTabPalette.InkMuted;
                     TextRenderer.DrawText(e.Graphics, level.LevelNumber.ToString(), numFont, numRect, numColor,
                         TextFormatFlags.HorizontalCenter | TextFormatFlags.VerticalCenter);
                 }
@@ -449,7 +449,7 @@ namespace PlayMore35.UI {
 
                 if (level.IsAbilityIncrementEligible) {
                     string incText = string.IsNullOrWhiteSpace(level.AbilityIncrement) ? "+1?" : $"+{level.AbilityIncrement}";
-                    Color incColor = string.IsNullOrWhiteSpace(level.AbilityIncrement) ? CharacterTabPalette.Brass : CharacterTabPalette.Steel;
+                    Color incColor = string.IsNullOrWhiteSpace(level.AbilityIncrement) ? BuildTabPalette.Forest : BuildTabPalette.Steel;
                     var incFont = AppFonts.Scala(9f, FontStyle.Bold);
                     var incRect = new Rectangle(e.CellBounds.Right - rightUsedWidth - 46, e.CellBounds.Top + 4, 44, e.CellBounds.Height - 8);
                     TextRenderer.DrawText(e.Graphics, incText, incFont, incRect, incColor,
@@ -474,7 +474,7 @@ namespace PlayMore35.UI {
                 var hpFont = AppFonts.Scala(8.75f, FontStyle.Regular);
                 var featFont = AppFonts.Scala(8f, FontStyle.Regular);
                 var clsRect = new Rectangle(textLeft, line1Top, textWidth, 18);
-                Color clsColor = hasClass ? CharacterTabPalette.Ink : CharacterTabPalette.Brass;
+                Color clsColor = hasClass ? BuildTabPalette.Ink : BuildTabPalette.Forest;
                 Size clsSize = TextRenderer.MeasureText(e.Graphics, classPart, clsFont, clsRect.Size, TextFormatFlags.NoPadding);
                 TextRenderer.DrawText(e.Graphics, classPart, clsFont, clsRect, clsColor,
                     TextFormatFlags.Left | TextFormatFlags.VerticalCenter | TextFormatFlags.EndEllipsis);
@@ -484,20 +484,20 @@ namespace PlayMore35.UI {
                 if (hpWidth > 12) {
                     if (hasRolledHp) {
                         var hpRect = new Rectangle(hpLeft, line1Top, hpWidth, 18);
-                        TextRenderer.DrawText(e.Graphics, $" · HP {level.RolledHp}{conPart}", hpFont, hpRect, CharacterTabPalette.InkMuted,
+                        TextRenderer.DrawText(e.Graphics, $" · HP {level.RolledHp}{conPart}", hpFont, hpRect, BuildTabPalette.InkMuted,
                             TextFormatFlags.Left | TextFormatFlags.VerticalCenter | TextFormatFlags.EndEllipsis);
                     } else {
                         const string sep = " · ";
                         Size sepSize = TextRenderer.MeasureText(e.Graphics, sep, hpFont, new Size(hpWidth, 18), TextFormatFlags.NoPadding);
                         var sepRect = new Rectangle(hpLeft, line1Top, hpWidth, 18);
-                        TextRenderer.DrawText(e.Graphics, sep, hpFont, sepRect, CharacterTabPalette.InkMuted,
+                        TextRenderer.DrawText(e.Graphics, sep, hpFont, sepRect, BuildTabPalette.InkMuted,
                             TextFormatFlags.Left | TextFormatFlags.VerticalCenter);
 
                         int unrolledLeft = hpLeft + sepSize.Width;
                         int unrolledWidth = Math.Max(0, textLeft + textWidth - unrolledLeft);
                         if (unrolledWidth > 8) {
                             var unrolledRect = new Rectangle(unrolledLeft, line1Top, unrolledWidth, 18);
-                            TextRenderer.DrawText(e.Graphics, "HP unrolled", hpFont, unrolledRect, CharacterTabPalette.Brass,
+                            TextRenderer.DrawText(e.Graphics, "HP unrolled", hpFont, unrolledRect, BuildTabPalette.Forest,
                                 TextFormatFlags.Left | TextFormatFlags.VerticalCenter | TextFormatFlags.EndEllipsis);
                         }
                     }
@@ -505,7 +505,7 @@ namespace PlayMore35.UI {
 
                 if (hasLine2) {
                     var featRect = new Rectangle(textLeft, e.CellBounds.Top + 27, textWidth, 18);
-                    TextRenderer.DrawText(e.Graphics, line2, featFont, featRect, CharacterTabPalette.InkMuted,
+                    TextRenderer.DrawText(e.Graphics, line2, featFont, featRect, BuildTabPalette.InkMuted,
                         TextFormatFlags.Left | TextFormatFlags.VerticalCenter | TextFormatFlags.EndEllipsis);
                 }
 
@@ -528,7 +528,7 @@ namespace PlayMore35.UI {
             }
             Color fg = remaining < 0
                 ? Color.FromArgb(185, 28, 28)
-                : Color.FromArgb(21, 128, 61);
+                : BuildTabPalette.Forest;
             using (var font = new Font("Segoe UI", 8f, FontStyle.Bold)) {
                 TextRenderer.DrawText(g, text, font, rect, fg,
                     TextFormatFlags.Right | TextFormatFlags.VerticalCenter);

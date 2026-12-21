@@ -7,10 +7,10 @@ using PlayMore35.UI.Subsystems;
 
 namespace PlayMore35.UI {
     public class PickerDrawerControl : UserControl {
-        private static readonly Color AccentCrimson = CharacterTabPalette.Crimson;
-        private static readonly Color HeaderBack = CharacterTabPalette.BgTint;
-        private static readonly Color BodyBack = CharacterTabPalette.BgTint;
-        private static readonly Color PillBorder = CharacterTabPalette.RuleStrong;
+        private static readonly Color AccentCrimson = BuildTabPalette.Crimson;
+        private static readonly Color HeaderBack = BuildTabPalette.BgTint;
+        private static readonly Color BodyBack = BuildTabPalette.BgTint;
+        private static readonly Color PillBorder = BuildTabPalette.RuleStrong;
 
         private readonly Panel _headerPanel;
         private readonly Label _lblTitle;
@@ -29,7 +29,7 @@ namespace PlayMore35.UI {
         private readonly Dictionary<(string Key, string Value), Button> _facetButtons = new Dictionary<(string, string), Button>();
         private readonly Dictionary<string, Label> _facetLabels = new Dictionary<string, Label>(StringComparer.OrdinalIgnoreCase);
 
-        private CharacterTabCoordinator? _coordinator;
+        private BuildTabCoordinator? _coordinator;
         private Control? _subscribedParent;
         private int _lastLevelIndex = -1;
         private RightPaneMode _lastRightPaneMode = RightPaneMode.Details;
@@ -115,7 +115,7 @@ namespace PlayMore35.UI {
                 Text = "×",
                 Size = new Size(26, 24),
                 FlatStyle = FlatStyle.Flat,
-                ForeColor = CharacterTabPalette.InkMuted,
+                ForeColor = BuildTabPalette.InkMuted,
                 BackColor = HeaderBack,
                 Anchor = AnchorStyles.Top | AnchorStyles.Right,
                 Location = new Point(Width - 36, 6),
@@ -135,7 +135,7 @@ namespace PlayMore35.UI {
                 AutoSize = true,
                 AutoSizeMode = AutoSizeMode.GrowAndShrink,
                 WrapContents = true,
-                BackColor = CharacterTabPalette.BgCanvas,
+                BackColor = BuildTabPalette.BgCanvas,
                 Padding = new Padding(8, 4, 8, 4),
                 Visible = false
             };
@@ -145,13 +145,13 @@ namespace PlayMore35.UI {
                 Name = "pnlPickerFreeText",
                 Dock = DockStyle.Top,
                 Height = 44,
-                BackColor = CharacterTabPalette.BgCanvas,
+                BackColor = BuildTabPalette.BgCanvas,
                 Padding = new Padding(10, 8, 10, 8),
                 Visible = false
             };
             var lblFreeTextHint = new Label {
                 Text = "Value (temporary free-text):",
-                ForeColor = CharacterTabPalette.InkMuted,
+                ForeColor = BuildTabPalette.InkMuted,
                 AutoSize = true,
                 Location = new Point(10, 12)
             };
@@ -194,7 +194,7 @@ namespace PlayMore35.UI {
 
             _lblEmpty = new Label {
                 Text = "No matching options.",
-                ForeColor = CharacterTabPalette.InkMuted,
+                ForeColor = BuildTabPalette.InkMuted,
                 AutoSize = true,
                 Margin = new Padding(8),
                 Visible = false
@@ -210,7 +210,7 @@ namespace PlayMore35.UI {
             PerformLayout();
         }
 
-        public void BindCoordinator(CharacterTabCoordinator coordinator) {
+        public void BindCoordinator(BuildTabCoordinator coordinator) {
             if (_coordinator != null) {
                 _coordinator.RefreshRequested -= OnCoordinatorRefreshRequested;
             }
@@ -319,7 +319,7 @@ namespace PlayMore35.UI {
                 return;
             }
             Control? root = Parent;
-            while (root != null && !(root is CharacterTabControl)) {
+            while (root != null && !(root is BuildTabControl)) {
                 root = root.Parent;
             }
             int referenceHeight = (root ?? Parent).ClientSize.Height;
@@ -369,7 +369,7 @@ namespace PlayMore35.UI {
                 var lbl = new Label {
                     Text = $"{facet.Label}:",
                     Font = AppFonts.Scala(8.25f, FontStyle.Bold),
-                    ForeColor = CharacterTabPalette.InkMuted,
+                    ForeColor = BuildTabPalette.InkMuted,
                     AutoSize = true,
                     Margin = new Padding(6, 6, 4, 2)
                 };
@@ -414,8 +414,8 @@ namespace PlayMore35.UI {
             foreach (var kvp in _facetButtons) {
                 bool isActive = _activeFacets.TryGetValue(kvp.Key.Key, out var activeVal) &&
                     string.Equals(activeVal, kvp.Key.Value, StringComparison.OrdinalIgnoreCase);
-                kvp.Value.BackColor = isActive ? AccentCrimson : CharacterTabPalette.BgInput;
-                kvp.Value.ForeColor = isActive ? Color.White : CharacterTabPalette.Ink;
+                kvp.Value.BackColor = isActive ? AccentCrimson : BuildTabPalette.BgInput;
+                kvp.Value.ForeColor = isActive ? Color.White : BuildTabPalette.Ink;
             }
         }
 

@@ -63,7 +63,7 @@ namespace PlayMore35.Tests {
             var maneuverGroup = session.GetProgressionSlots(0).First(g => g.ElementType == "maneuver");
             session.SetProgressionSlot(maneuverGroup.SubsystemId, maneuverGroup.SlotGroup, maneuverGroup.GrantKey, 0, "Steel Wind");
 
-            var tabCoordinator = new CharacterTabCoordinator(session);
+            var tabCoordinator = new BuildTabCoordinator(session);
             tabCoordinator.SelectLevel(0);
 
             using var host = new Form { Size = new Size(800, 600) };
@@ -102,7 +102,7 @@ namespace PlayMore35.Tests {
             character.classLevels.Add("Fighter");
             var session = new CharacterSession(character, catalog);
 
-            var tabCoordinator = new CharacterTabCoordinator(session);
+            var tabCoordinator = new BuildTabCoordinator(session);
             tabCoordinator.SelectLevel(2);
 
             using var host = new Form { Size = new Size(800, 600) };
@@ -145,7 +145,7 @@ namespace PlayMore35.Tests {
             character.classLevels.Clear();
             character.classLevels.Add("Fighter");
             var session = new CharacterSession(character, customCatalog);
-            var tabCoordinator = new CharacterTabCoordinator(session);
+            var tabCoordinator = new BuildTabCoordinator(session);
             tabCoordinator.SelectLevel(0);
 
             using var host = new Form { Size = new Size(800, 600) };
@@ -198,7 +198,7 @@ namespace PlayMore35.Tests {
             character.classLevels.Clear();
             character.classLevels.Add("Scholar");
             var session = new CharacterSession(character, customCatalog);
-            var tabCoordinator = new CharacterTabCoordinator(session);
+            var tabCoordinator = new BuildTabCoordinator(session);
             tabCoordinator.SelectLevel(0);
 
             using var host = new Form { Size = new Size(800, 600) };

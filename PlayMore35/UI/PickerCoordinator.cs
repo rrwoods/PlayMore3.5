@@ -56,7 +56,7 @@ namespace PlayMore35.UI {
     }
 
     public sealed class PickerCoordinator : IDisposable {
-        private readonly CharacterTabCoordinator _tabCoordinator;
+        private readonly BuildTabCoordinator _tabCoordinator;
         private readonly PickerDrawerControl _drawer;
         private readonly SubsystemUIRegistry _uiRegistry;
 
@@ -67,7 +67,7 @@ namespace PlayMore35.UI {
         public PickerSlotTarget? ActiveTarget => _activeTarget;
 
         public PickerCoordinator(
-            CharacterTabCoordinator tabCoordinator,
+            BuildTabCoordinator tabCoordinator,
             PickerDrawerControl drawer,
             SubsystemUIRegistry uiRegistry) {
             _tabCoordinator = tabCoordinator ?? throw new ArgumentNullException(nameof(tabCoordinator));

@@ -8,8 +8,8 @@ When starting a new feature, select the highest-priority unblocked item from thi
 
 ## Tier 0: Important and Immediate Consequences of Recently-Implemented Features, and Basic Functionality Necessary To Play The Game
 
-### Extend element picker over non-subsystem choices
-- Later, alternate class features
+### Placeholder class for blank characters
+- Named "--- Choose class ---", with a class feature named "Choose your class!" and a description of "Select a class from the dropdown above."
 
 ---
 

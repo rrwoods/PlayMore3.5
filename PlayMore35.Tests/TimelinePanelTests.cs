@@ -211,15 +211,15 @@ namespace PlayMore35.Tests {
                 Application.DoEvents();
 
                 var tabMain = (TabControl)form.Controls.Find("tabMain", true).Single();
-                var pagCharacter = tabMain.TabPages.Cast<TabPage>().Single(t => t.Name == "pagCharacter");
+                var pagBuild = tabMain.TabPages.Cast<TabPage>().Single(t => t.Name == "pagBuild");
                 var pagInventory = tabMain.TabPages.Cast<TabPage>().Single(t => t.Name == "pagInventory");
-                var pagStats = tabMain.TabPages.Cast<TabPage>().Single(t => t.Name == "pagStats");
+                var pagCharacter = tabMain.TabPages.Cast<TabPage>().Single(t => t.Name == "pagCharacter");
 
                 var xpOverlay = (PlayMore35.UI.XpOverlayControl)form.Controls.Find("xpOverlayControl", true).Single();
                 var ledgerGold = (PlayMore35.UI.TabularLedgerPanel)form.Controls.Find("ledgerGold", true).Single();
 
-                // 1. Log an XP session at CurrentRound = 100 on the Character tab
-                tabMain.SelectedTab = pagCharacter;
+                // 1. Log an XP session at CurrentRound = 100 on the Build tab
+                tabMain.SelectedTab = pagBuild;
                 Application.DoEvents();
                 xpOverlay.ShowOverlay();
                 var txtSessionDesc = (TextBox)xpOverlay.Controls.Find("txtDescription", true).Single();
@@ -245,10 +245,10 @@ namespace PlayMore35.Tests {
                 Assert.IsTrue(GetDescendantLabels(xpOverlay).Any(l => l.Text == "2026-10-06 12:10"));
                 Assert.AreEqual("2026-10-06 12:11", ledgerGold.ViewModel.Rows[0].GameTimeText);
 
-                // 3. Switch to Stats tab and click the timeline readout link to adjust campaign setting to May 14, 612, 8:15:00 PM
+                // 3. Switch to Character tab and click the timeline readout link to adjust campaign setting to May 14, 612, 8:15:00 PM
                 // CurrentRound = 110 (11 minutes) -> RoundZero becomes 0612-05-14 20:04:00
                 // Round 100 (XP) projects to 0612-05-14 20:14, Round 110 (GP) projects to 0612-05-14 20:15
-                tabMain.SelectedTab = pagStats;
+                tabMain.SelectedTab = pagCharacter;
                 Application.DoEvents();
 
                 var link = form.timelinePanel.Controls.OfType<LinkLabel>().Single();

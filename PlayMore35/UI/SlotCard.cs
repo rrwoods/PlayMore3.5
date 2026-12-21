@@ -54,7 +54,7 @@ namespace PlayMore35.UI {
 
                 _chrome = new CardChrome(this, showClearButton: true, showWarningBadge: true) {
                     AccentColor = typeColors.Primary,
-                    BaseBackColor = CharacterTabPalette.BgInput,
+                    BaseBackColor = BuildTabPalette.BgInput,
                     IsClearButtonVisible = true
                 };
                 _chrome.ClearClicked += (s, e) => ClearRequested?.Invoke(this, EventArgs.Empty);
@@ -74,7 +74,7 @@ namespace PlayMore35.UI {
                 _lblValue = new Label {
                     Text = value!,
                     Font = new Font(AppFonts.Default, FontStyle.Bold),
-                    ForeColor = CharacterTabPalette.Ink,
+                    ForeColor = BuildTabPalette.Ink,
                     Location = new Point(10, 32),
                     Size = new Size(192, 20),
                     AutoEllipsis = true
@@ -83,7 +83,7 @@ namespace PlayMore35.UI {
                 var lblDiscipline = new Label {
                     Text = ManeuverDisplayHelper.GetDiscipline(element),
                     Font = AppFonts.Scala(8.25f, FontStyle.Regular),
-                    ForeColor = CharacterTabPalette.Steel,
+                    ForeColor = BuildTabPalette.Steel,
                     Location = new Point(10, 52),
                     Size = new Size(192, 18),
                     AutoEllipsis = true
@@ -93,7 +93,7 @@ namespace PlayMore35.UI {
                 var lblDescription = new Label {
                     Text = string.IsNullOrWhiteSpace(desc) ? "No description available." : desc,
                     Font = AppFonts.Scala(8.25f, FontStyle.Regular),
-                    ForeColor = CharacterTabPalette.InkMuted,
+                    ForeColor = BuildTabPalette.InkMuted,
                     Location = new Point(10, 72),
                     Size = new Size(196, 70),
                     AutoEllipsis = true
@@ -108,7 +108,7 @@ namespace PlayMore35.UI {
 
                 _chrome = new CardChrome(this, showClearButton: true, showWarningBadge: true) {
                     UseDashedEmptyStyle = true,
-                    BaseBackColor = CharacterTabPalette.AmberBg,
+                    BaseBackColor = BuildTabPalette.ForestBg,
                     IsClearButtonVisible = false
                 };
                 _chrome.ClearClicked += (s, e) => ClearRequested?.Invoke(this, EventArgs.Empty);
@@ -116,7 +116,7 @@ namespace PlayMore35.UI {
                 _lblSlotKind = new Label {
                     Text = (slotLabel ?? "").ToUpperInvariant(),
                     Font = AppFonts.Scala(7.5f, FontStyle.Bold),
-                    ForeColor = CharacterTabPalette.InkMuted,
+                    ForeColor = BuildTabPalette.InkMuted,
                     Location = new Point(10, 16),
                     Size = new Size(188, 16),
                     AutoEllipsis = true
@@ -125,7 +125,7 @@ namespace PlayMore35.UI {
                 _lblValue = new Label {
                     Text = $"+ {placeholder}",
                     Font = AppFonts.Scala(9.5f, FontStyle.Bold | FontStyle.Italic),
-                    ForeColor = CharacterTabPalette.Brass,
+                    ForeColor = BuildTabPalette.Forest,
                     Location = new Point(10, 38),
                     Size = new Size(192, 22),
                     AutoEllipsis = true
@@ -137,8 +137,8 @@ namespace PlayMore35.UI {
                 Size = new Size(216, 62);
 
                 _chrome = new CardChrome(this, showClearButton: true, showWarningBadge: true) {
-                    AccentColor = CharacterTabPalette.Steel,
-                    BaseBackColor = CharacterTabPalette.BgInput,
+                    AccentColor = BuildTabPalette.Steel,
+                    BaseBackColor = BuildTabPalette.BgInput,
                     IsClearButtonVisible = true
                 };
                 _chrome.ClearClicked += (s, e) => ClearRequested?.Invoke(this, EventArgs.Empty);
@@ -146,7 +146,7 @@ namespace PlayMore35.UI {
                 _lblSlotKind = new Label {
                     Text = (slotLabel ?? "").ToUpperInvariant(),
                     Font = AppFonts.Scala(7.5f, FontStyle.Bold),
-                    ForeColor = CharacterTabPalette.InkMuted,
+                    ForeColor = BuildTabPalette.InkMuted,
                     Location = new Point(10, 10),
                     Size = new Size(168, 16),
                     AutoEllipsis = true
@@ -155,7 +155,7 @@ namespace PlayMore35.UI {
                 _lblValue = new Label {
                     Text = value!,
                     Font = AppFonts.Scala(9.5f, FontStyle.Bold),
-                    ForeColor = CharacterTabPalette.Ink,
+                    ForeColor = BuildTabPalette.Ink,
                     Location = new Point(10, 28),
                     Size = new Size(188, 22),
                     AutoEllipsis = true

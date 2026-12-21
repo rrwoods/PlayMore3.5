@@ -391,14 +391,14 @@ namespace PlayMore35.Tests {
                 CollectionAssert.Contains(dropDownTexts, "Save Character...");
 
                 var tabMain = GetTabControl(form);
-                var pagCharacter = tabMain.TabPages.Cast<TabPage>().First(t => t.Text == "Character");
-                Assert.IsFalse(FindDescendants<Button>(pagCharacter).Any(b => b.Name == "btnLoadCharacter" || b.Name == "btnSaveCharacter"),
-                    "Legacy Load/Save buttons must be removed from pagCharacter.");
+                var pagBuild = tabMain.TabPages.Cast<TabPage>().First(t => t.Text == "Build");
+                Assert.IsFalse(FindDescendants<Button>(pagBuild).Any(b => b.Name == "btnLoadCharacter" || b.Name == "btnSaveCharacter"),
+                    "Legacy Load/Save buttons must be removed from pagBuild.");
             }
         }
 
         [TestMethod]
-        public void MainForm_HostsCharacterTabControl_AndUpdatesSubsystemTabsOnCharacterStateChanged() {
+        public void MainForm_HostsBuildTabControl_AndUpdatesSubsystemTabsOnCharacterStateChanged() {
             var catalog = new GameRulesCatalog();
             var session = new CharacterSession(new Character { race = "human" }, catalog);
 
@@ -407,20 +407,27 @@ namespace PlayMore35.Tests {
                 Application.DoEvents();
 
                 var tabMain = GetTabControl(form);
-                var pagCharacter = tabMain.TabPages.Cast<TabPage>().First(t => t.Text == "Character");
-                var charTabControl = pagCharacter.Controls.OfType<CharacterTabControl>().FirstOrDefault();
-                Assert.IsNotNull(charTabControl, "pagCharacter must host CharacterTabControl.");
-                Assert.AreEqual(DockStyle.Fill, charTabControl!.Dock);
-                Assert.AreSame(session, charTabControl.Coordinator.Session);
+                Assert.AreEqual("Character", tabMain.TabPages[0].Text, "Character tab must be first.");
+                Assert.AreEqual("Build", tabMain.TabPages[tabMain.TabPages.Count - 1].Text, "Build tab must be last.");
+
+                var pagBuild = tabMain.TabPages.Cast<TabPage>().First(t => t.Text == "Build");
+                var buildTabControl = pagBuild.Controls.OfType<BuildTabControl>().FirstOrDefault();
+                Assert.IsNotNull(buildTabControl, "pagBuild must host BuildTabControl.");
+                Assert.AreEqual(DockStyle.Fill, buildTabControl!.Dock);
+                Assert.AreSame(session, buildTabControl.Coordinator.Session);
 
                 Assert.IsNull(tabMain.TabPages.OfType<PactMagicTabPage>().FirstOrDefault());
 
-                charTabControl.Coordinator.AddLevel();
-                charTabControl.Coordinator.SetClassLevel(0, "Binder");
+                buildTabControl.Coordinator.AddLevel();
+                buildTabControl.Coordinator.SetClassLevel(0, "Binder");
                 Application.DoEvents();
 
                 Assert.IsNotNull(tabMain.TabPages.OfType<PactMagicTabPage>().FirstOrDefault(),
-                    "Changing class via CharacterTabControl must update subsystem tabs on MainForm.");
+                    "Changing class via BuildTabControl must update subsystem tabs on MainForm.");
+                Assert.AreEqual("Character", tabMain.TabPages[0].Text);
+                Assert.IsInstanceOfType(tabMain.TabPages[1], typeof(PactMagicTabPage));
+                Assert.AreEqual("Inventory", tabMain.TabPages[2].Text);
+                Assert.AreEqual("Build", tabMain.TabPages[3].Text);
             }
         }
 

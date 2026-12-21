@@ -294,7 +294,7 @@
       [
         {
           "name": "soul binding",
-          "description": "Draw a vestige's seal, summon it, and make a binding check to form a 24-hour pact, gaining its powers and manifesting its sign (or suffering its influence on a poor pact).",
+          "description": "Draw a vestige's seal, summon it, and make a binding check to form a 24-hour pact, gaining its powers and manifesting its sign, and suffering its influence on a poor pact.",
           "subsystems": [
             "pact_magic"
           ],

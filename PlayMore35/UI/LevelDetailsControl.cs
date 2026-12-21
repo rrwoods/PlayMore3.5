@@ -15,7 +15,7 @@ namespace PlayMore35.UI {
         private readonly List<ClassFeatureSlotCard> _classFeatureSlotCards = new List<ClassFeatureSlotCard>();
         private readonly List<SlotCard> _subsystemSlotCards = new List<SlotCard>();
 
-        private CharacterTabCoordinator? _tabCoordinator;
+        private BuildTabCoordinator? _tabCoordinator;
         private PickerCoordinator? _pickerCoordinator;
 
         public IReadOnlyList<FeatSlotCard> FeatSlotCards => _featSlotCards;
@@ -26,21 +26,22 @@ namespace PlayMore35.UI {
             SuspendLayout();
             Font = AppFonts.Default;
             Dock = DockStyle.Fill;
-            BackColor = CharacterTabPalette.BgCanvas;
+            BackColor = BuildTabPalette.BgCanvas;
 
             _scrollHost = new Panel {
                 Name = "flpLevelDetails",
                 Dock = DockStyle.Fill,
                 AutoScroll = true,
-                BackColor = CharacterTabPalette.BgCanvas,
+                BackColor = BuildTabPalette.BgCanvas,
                 Padding = new Padding(16, 12, 16, 12)
             };
+            _scrollHost.SizeChanged += (s, e) => UpdateScrollAndWrapLayout();
 
             _lblEmptyState = new Label {
                 Name = "lblLevelDetailsEmpty",
                 Text = "Select or add a level to view progression choices.",
                 Font = AppFonts.Scala(9.5f, FontStyle.Italic),
-                ForeColor = CharacterTabPalette.InkMuted,
+                ForeColor = BuildTabPalette.InkMuted,
                 AutoSize = true,
                 Location = new Point(16, 16)
             };
@@ -49,7 +50,7 @@ namespace PlayMore35.UI {
             ResumeLayout(false);
         }
 
-        public void BindCoordinators(CharacterTabCoordinator tabCoordinator, PickerCoordinator pickerCoordinator) {
+        public void BindCoordinators(BuildTabCoordinator tabCoordinator, PickerCoordinator pickerCoordinator) {
             if (_tabCoordinator != null) {
                 _tabCoordinator.RefreshRequested -= OnTabRefreshRequested;
             }
@@ -126,8 +127,8 @@ namespace PlayMore35.UI {
                 AutoSizeMode = AutoSizeMode.GrowAndShrink,
                 ColumnCount = 1,
                 RowCount = 2,
-                Margin = new Padding(0),
-                Padding = new Padding(0),
+                Margin = new Padding(0, 0, 0, 12),
+                Padding = new Padding(0, 0, 0, 12),
                 BackColor = Color.Transparent
             };
             rootStack.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 100f));
@@ -152,8 +153,8 @@ namespace PlayMore35.UI {
             // Left column: Class Features Granted
             var cfCol = CreateVerticalSectionPanel();
             string cfHeader = string.IsNullOrWhiteSpace(levelSummary.ClassName)
-                ? "CLASS FEATURES GRANTED"
-                : $"CLASS FEATURES GRANTED ({levelSummary.ClassName.ToUpperInvariant()} {levelSummary.ClassLevel})";
+                ? "CLASS FEATURES"
+                : $"{levelSummary.ClassName.ToUpperInvariant()} {levelSummary.ClassLevel} FEATURES";
             cfCol.Controls.Add(CreateSectionHeader(cfHeader));
 
             var grantedFeatures = _tabCoordinator.GetGrantedClassFeatures(levelIndex);
@@ -316,6 +317,37 @@ namespace PlayMore35.UI {
             UpdateActiveTargetHighlights();
             _scrollHost.AutoScroll = true;
             _scrollHost.ResumeLayout(true);
+            UpdateScrollAndWrapLayout();
+        }
+
+        private void UpdateScrollAndWrapLayout() {
+            if (_scrollHost.IsDisposed) {
+                return;
+            }
+            UpdateCardsWrapWidth();
+            _scrollHost.PerformLayout();
+            int contentHeight = 0;
+            foreach (Control root in _scrollHost.Controls) {
+                contentHeight = Math.Max(contentHeight, root.Height + _scrollHost.Padding.Vertical);
+            }
+            _scrollHost.AutoScrollMinSize = new Size(0, contentHeight);
+        }
+
+        private void UpdateCardsWrapWidth() {
+            int maxWidth = Math.Max(220, _scrollHost.ClientSize.Width - _scrollHost.Padding.Horizontal - 4);
+            foreach (Control root in _scrollHost.Controls) {
+                if (root is TableLayoutPanel rootStack) {
+                    foreach (Control child in rootStack.Controls) {
+                        if (child is FlowLayoutPanel subCol) {
+                            foreach (Control subChild in subCol.Controls) {
+                                if (subChild is FlowLayoutPanel cardsFlow && cardsFlow.WrapContents) {
+                                    cardsFlow.MaximumSize = new Size(maxWidth, 0);
+                                }
+                            }
+                        }
+                    }
+                }
+            }
         }
 
         private static SubsystemElement? ResolveSubsystemElement(ICharacterSession session, string subsystemId, string? elementName) {
@@ -342,18 +374,18 @@ namespace PlayMore35.UI {
                 RowCount = string.IsNullOrWhiteSpace(description) ? 1 : 2,
                 Padding = new Padding(10, 2, 4, 2),
                 Margin = new Padding(0, 0, 0, 6),
-                BackColor = CharacterTabPalette.BgCanvas
+                BackColor = BuildTabPalette.BgCanvas
             };
             panel.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 100f));
             panel.Paint += (s, e) => {
-                using var brush = new SolidBrush(CharacterTabPalette.RuleStrong);
+                using var brush = new SolidBrush(BuildTabPalette.RuleStrong);
                 e.Graphics.FillRectangle(brush, 0, 0, 2, panel.Height);
             };
 
             var lblName = new Label {
                 Text = name,
                 Font = AppFonts.Scala(9.5f, FontStyle.Bold),
-                ForeColor = CharacterTabPalette.Ink,
+                ForeColor = BuildTabPalette.Ink,
                 AutoSize = true,
                 Margin = new Padding(0)
             };
@@ -363,7 +395,7 @@ namespace PlayMore35.UI {
                 var lblDesc = new Label {
                     Text = description,
                     Font = AppFonts.Scala(8.5f, FontStyle.Regular),
-                    ForeColor = CharacterTabPalette.InkMuted,
+                    ForeColor = BuildTabPalette.InkMuted,
                     AutoSize = true,
                     MaximumSize = new Size(340, 0),
                     Margin = new Padding(0, 2, 0, 0)
@@ -391,7 +423,7 @@ namespace PlayMore35.UI {
             return new Label {
                 Text = title,
                 Font = AppFonts.Scala(8f, FontStyle.Bold),
-                ForeColor = CharacterTabPalette.InkMuted,
+                ForeColor = BuildTabPalette.InkMuted,
                 AutoSize = true,
                 Margin = new Padding(0, 0, 0, 6)
             };
@@ -401,7 +433,7 @@ namespace PlayMore35.UI {
             return new Label {
                 Text = text,
                 Font = AppFonts.Scala(9f, FontStyle.Italic),
-                ForeColor = CharacterTabPalette.InkMuted,
+                ForeColor = BuildTabPalette.InkMuted,
                 AutoSize = true,
                 Margin = new Padding(0, 2, 0, 4)
             };

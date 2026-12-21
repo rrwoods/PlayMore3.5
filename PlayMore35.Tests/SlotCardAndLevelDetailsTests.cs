@@ -211,7 +211,7 @@ namespace PlayMore35.Tests {
             var session = new CharacterSession(character, customCatalog);
 
             using var host = new Form { Size = new Size(1100, 760) };
-            using var tabControl = new CharacterTabControl();
+            using var tabControl = new BuildTabControl();
             host.Controls.Add(tabControl);
             host.Show();
 
@@ -253,7 +253,7 @@ namespace PlayMore35.Tests {
             var session = new CharacterSession(character, catalog);
 
             using var host = new Form { Size = new Size(1100, 760) };
-            using var tabControl = new CharacterTabControl();
+            using var tabControl = new BuildTabControl();
             host.Controls.Add(tabControl);
             host.Show();
 
@@ -283,7 +283,7 @@ namespace PlayMore35.Tests {
             var session = new CharacterSession(character, catalog);
 
             using var host = new Form { Size = new Size(1100, 760) };
-            using var tabControl = new CharacterTabControl();
+            using var tabControl = new BuildTabControl();
             host.Controls.Add(tabControl);
             host.Show();
 
@@ -324,7 +324,7 @@ namespace PlayMore35.Tests {
             var session = new CharacterSession(character, catalog);
 
             using var host = new Form { Size = new Size(1100, 760) };
-            using var tabControl = new CharacterTabControl();
+            using var tabControl = new BuildTabControl();
             host.Controls.Add(tabControl);
             host.Show();
 
@@ -355,7 +355,7 @@ namespace PlayMore35.Tests {
             session.SetRolledHp(1, 8);
 
             using var host = new Form { Size = new Size(1100, 900) };
-            using var tabControl = new CharacterTabControl();
+            using var tabControl = new BuildTabControl();
             host.Controls.Add(tabControl);
             host.Show();
 
@@ -378,7 +378,7 @@ namespace PlayMore35.Tests {
             Assert.IsFalse(lv3Labels.Any(l => l.Text.Contains("OTHER PROGRESSION CHOICES")));
             Assert.IsFalse(lv3Labels.Any(l => l.Text.Contains("No subsystem choices")));
 
-            // Open picker drawer -> should expand to ~50% of CharacterTabControl height
+            // Open picker drawer -> should expand to ~50% of BuildTabControl height
             tabControl.Coordinator.SelectLevel(0);
             tabControl.LevelDetailsControl.FeatSlotCards[0].TriggerClick();
             Assert.IsTrue(tabControl.PickerDrawerControl.Visible);

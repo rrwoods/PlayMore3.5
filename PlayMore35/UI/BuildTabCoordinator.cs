@@ -50,7 +50,7 @@ namespace PlayMore35.UI {
         }
     }
 
-    public sealed class CharacterTabCoordinator {
+    public sealed class BuildTabCoordinator {
         private const string MODIFIER_FORMAT = "+#;–#;\"\"";
         private ICharacterSession? _session;
 
@@ -61,9 +61,9 @@ namespace PlayMore35.UI {
         public event Action<RefreshScope>? RefreshRequested;
         public event EventHandler? CharacterStateChanged;
 
-        public CharacterTabCoordinator() { }
+        public BuildTabCoordinator() { }
 
-        public CharacterTabCoordinator(ICharacterSession session) {
+        public BuildTabCoordinator(ICharacterSession session) {
             BindSession(session);
         }
 

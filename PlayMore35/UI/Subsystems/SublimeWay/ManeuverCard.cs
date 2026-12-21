@@ -35,7 +35,7 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
 
             _chrome = new CardChrome(this, showClearButton: showClearButton, showWarningBadge: true) {
                 AccentColor = typeColors.Primary,
-                BaseBackColor = CharacterTabPalette.BgInput,
+                BaseBackColor = BuildTabPalette.BgInput,
                 IsClearButtonVisible = showClearButton
             };
             _chrome.ClearClicked += (s, e) => ClearRequested?.Invoke(this, EventArgs.Empty);
@@ -55,7 +55,7 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
             _lblTitle = new Label {
                 Text = element.Name,
                 Font = new Font(AppFonts.Default, FontStyle.Bold),
-                ForeColor = CharacterTabPalette.Ink,
+                ForeColor = BuildTabPalette.Ink,
                 Location = new Point(10, 32),
                 Size = new Size(192, 20),
                 AutoEllipsis = true
@@ -64,7 +64,7 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
             _lblDiscipline = new Label {
                 Text = ManeuverDisplayHelper.GetDiscipline(element),
                 Font = AppFonts.Scala(8.25f, FontStyle.Regular),
-                ForeColor = CharacterTabPalette.Steel,
+                ForeColor = BuildTabPalette.Steel,
                 Location = new Point(10, 52),
                 Size = new Size(192, 18),
                 AutoEllipsis = true
@@ -74,7 +74,7 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
             _lblDescription = new Label {
                 Text = string.IsNullOrWhiteSpace(desc) ? "No description available." : desc,
                 Font = AppFonts.Scala(8.25f, FontStyle.Regular),
-                ForeColor = CharacterTabPalette.InkMuted,
+                ForeColor = BuildTabPalette.InkMuted,
                 Location = new Point(10, 72),
                 Size = new Size(196, 70),
                 AutoEllipsis = true

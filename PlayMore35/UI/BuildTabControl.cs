@@ -5,9 +5,10 @@ using PlayMore35.Global;
 using PlayMore35.UI.Subsystems;
 
 namespace PlayMore35.UI {
-    public class CharacterTabControl : UserControl {
-        private readonly CharacterTabCoordinator _coordinator;
+    public class BuildTabControl : UserControl {
+        private readonly BuildTabCoordinator _coordinator;
         private readonly CharacterHeaderControl _headerControl;
+        private readonly AbilityRailControl _abilityRailControl;
         private readonly Panel _mainSplitHost;
         private readonly Panel _splitHeaderHost;
         private readonly XpHeaderStrip _xpHeaderStrip;
@@ -21,8 +22,9 @@ namespace PlayMore35.UI {
 
         public event EventHandler? CharacterStateChanged;
 
-        public CharacterTabCoordinator Coordinator => _coordinator;
+        public BuildTabCoordinator Coordinator => _coordinator;
         public CharacterHeaderControl HeaderControl => _headerControl;
+        public AbilityRailControl AbilityRail => _abilityRailControl;
         public Panel MainSplitHost => _mainSplitHost;
         public XpHeaderStrip XpHeaderStrip => _xpHeaderStrip;
         public XpOverlayControl XpOverlay => _xpOverlay;
@@ -33,14 +35,14 @@ namespace PlayMore35.UI {
         public PickerDrawerControl PickerDrawerControl => _pickerDrawerControl;
         public PickerCoordinator PickerCoordinator => _pickerCoordinator;
 
-        public CharacterTabControl() {
+        public BuildTabControl() {
             SuspendLayout();
 
             Font = AppFonts.Default;
             Dock = DockStyle.Fill;
-            BackColor = CharacterTabPalette.BgCanvas;
+            BackColor = BuildTabPalette.BgCanvas;
 
-            _coordinator = new CharacterTabCoordinator();
+            _coordinator = new BuildTabCoordinator();
             _coordinator.CharacterStateChanged += OnCoordinatorCharacterStateChanged;
             _coordinator.RefreshRequested += OnCoordinatorRefreshRequested;
 
@@ -49,17 +51,23 @@ namespace PlayMore35.UI {
             };
             _headerControl.BindCoordinator(_coordinator);
 
+            _abilityRailControl = new AbilityRailControl {
+                Dock = DockStyle.Left,
+                Width = AbilityRailControl.RailWidth
+            };
+            _abilityRailControl.BindCoordinator(_coordinator);
+
             _mainSplitHost = new Panel {
                 Name = "pnlMainSplitHost",
                 Dock = DockStyle.Fill,
-                BackColor = CharacterTabPalette.BgCanvas
+                BackColor = BuildTabPalette.BgCanvas
             };
 
             _splitHeaderHost = new Panel {
                 Name = "pnlSplitHeaderHost",
                 Dock = DockStyle.Top,
                 Height = 40,
-                BackColor = CharacterTabPalette.BgTint
+                BackColor = BuildTabPalette.BgTint
             };
 
             _xpHeaderStrip = new XpHeaderStrip {
@@ -88,7 +96,7 @@ namespace PlayMore35.UI {
             _detailsHost = new Panel {
                 Name = "pnlDetailsHost",
                 Dock = DockStyle.Fill,
-                BackColor = CharacterTabPalette.BgCanvas
+                BackColor = BuildTabPalette.BgCanvas
             };
 
             _pickerDrawerControl = new PickerDrawerControl {
@@ -124,8 +132,9 @@ namespace PlayMore35.UI {
             _mainSplitHost.Controls.Add(_splitHeaderHost);
             _mainSplitHost.Controls.Add(_xpOverlay);
 
-            // Add Fill host first so Top-docked header stays above it in WinForms Z-order.
+            // Add Fill host first, then Left ability rail, then Top header so Top spans full width and Left sits below it.
             Controls.Add(_mainSplitHost);
+            Controls.Add(_abilityRailControl);
             Controls.Add(_headerControl);
 
             UpdateSplitLayout();

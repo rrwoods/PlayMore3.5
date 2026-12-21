@@ -183,7 +183,7 @@
     <Compile Include="UI\TabularLedgerPanel.cs">
       <SubType>UserControl</SubType>
     </Compile>
-    <Compile Include="UI\CharacterTabCoordinator.cs" />
+    <Compile Include="UI\BuildTabCoordinator.cs" />
     <Compile Include="UI\ChoiceDescriptorResolver.cs" />
     <Compile Include="UI\ClassFeatureSlotCard.cs">
       <SubType>UserControl</SubType>
@@ -192,10 +192,13 @@
       <SubType>UserControl</SubType>
     </Compile>
     <Compile Include="UI\SubChoiceFlow.cs" />
+    <Compile Include="UI\AbilityRailControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
     <Compile Include="UI\CharacterHeaderControl.cs">
       <SubType>UserControl</SubType>
     </Compile>
-    <Compile Include="UI\CharacterTabControl.cs">
+    <Compile Include="UI\BuildTabControl.cs">
       <SubType>UserControl</SubType>
     </Compile>
     <Compile Include="UI\XpHeaderStrip.cs">
@@ -211,7 +214,7 @@
       <SubType>UserControl</SubType>
     </Compile>
     <Compile Include="UI\CardChrome.cs" />
-    <Compile Include="UI\CharacterTabPalette.cs" />
+    <Compile Include="UI\BuildTabPalette.cs" />
     <Compile Include="UI\SimpleOptionCard.cs">
       <SubType>UserControl</SubType>
     </Compile>

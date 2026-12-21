@@ -23,7 +23,7 @@ namespace PlayMore35.UI {
         private readonly Button btnDetailsMode;
         private readonly Button btnSkillsMode;
 
-        private CharacterTabCoordinator? _coordinator;
+        private BuildTabCoordinator? _coordinator;
         private string _hpCueText = "";
         private bool _isRefreshing;
 
@@ -39,7 +39,7 @@ namespace PlayMore35.UI {
             Font = AppFonts.Default;
             Height = 40;
             Dock = DockStyle.Top;
-            BackColor = CharacterTabPalette.BgTint;
+            BackColor = BuildTabPalette.BgTint;
             Padding = new Padding(12, 5, 12, 5);
 
             var leftFlow = new FlowLayoutPanel {
@@ -56,7 +56,7 @@ namespace PlayMore35.UI {
                 AutoSize = true,
                 TextAlign = ContentAlignment.MiddleLeft,
                 Margin = new Padding(0, 6, 4, 0),
-                ForeColor = CharacterTabPalette.InkMuted
+                ForeColor = BuildTabPalette.InkMuted
             };
 
             cboClass = new ComboBox {
@@ -74,15 +74,15 @@ namespace PlayMore35.UI {
                 AutoSize = true,
                 TextAlign = ContentAlignment.MiddleLeft,
                 Margin = new Padding(0, 6, 4, 0),
-                ForeColor = CharacterTabPalette.InkMuted
+                ForeColor = BuildTabPalette.InkMuted
             };
 
             txtHp = new TextBox {
                 Name = "txtLevelHp",
                 Width = 42,
                 TextAlign = HorizontalAlignment.Center,
-                BackColor = CharacterTabPalette.BgInput,
-                ForeColor = CharacterTabPalette.Ink,
+                BackColor = BuildTabPalette.BgInput,
+                ForeColor = BuildTabPalette.Ink,
                 Font = AppFonts.Scala(9.5f, FontStyle.Bold),
                 Margin = new Padding(0, 2, 4, 2)
             };
@@ -102,7 +102,7 @@ namespace PlayMore35.UI {
                 AutoSize = true,
                 TextAlign = ContentAlignment.MiddleLeft,
                 Margin = new Padding(0, 6, 12, 0),
-                ForeColor = CharacterTabPalette.InkMuted
+                ForeColor = BuildTabPalette.InkMuted
             };
 
             lblAbilityIncrement = new Label {
@@ -110,7 +110,7 @@ namespace PlayMore35.UI {
                 AutoSize = true,
                 TextAlign = ContentAlignment.MiddleLeft,
                 Margin = new Padding(0, 6, 4, 0),
-                ForeColor = CharacterTabPalette.InkMuted
+                ForeColor = BuildTabPalette.InkMuted
             };
 
             cboAbilityIncrement = new ComboBox {
@@ -154,7 +154,7 @@ namespace PlayMore35.UI {
             PerformLayout();
         }
 
-        public void BindCoordinator(CharacterTabCoordinator coordinator) {
+        public void BindCoordinator(BuildTabCoordinator coordinator) {
             if (_coordinator != null) {
                 _coordinator.RefreshRequested -= OnRefreshRequested;
             }
@@ -184,10 +184,15 @@ namespace PlayMore35.UI {
             _isRefreshing = true;
             try {
                 bool isSkills = _coordinator.RightPaneMode == RightPaneMode.Skills;
-                ApplyModeButtonStyle(btnDetailsMode, !isSkills);
-                ApplyModeButtonStyle(btnSkillsMode, isSkills);
-
                 int idx = _coordinator.SelectedLevelIndex;
+                bool hasUnspentSkillPoints = !isSkills &&
+                    _coordinator.Session != null &&
+                    idx >= 0 &&
+                    idx < _coordinator.CurrentLevelCount &&
+                    _coordinator.GetLevelRow(idx).RemainingSkillPoints > 0;
+                ApplyModeButtonStyle(btnDetailsMode, !isSkills);
+                ApplyModeButtonStyle(btnSkillsMode, isSkills, ctaHighlight: hasUnspentSkillPoints);
+
                 bool hasLevel = !isSkills && _coordinator.Session != null && idx >= 0 && idx < _coordinator.CurrentLevelCount;
 
                 lblClass.Visible = hasLevel;
@@ -272,15 +277,15 @@ namespace PlayMore35.UI {
 
         protected override void OnPaint(PaintEventArgs e) {
             base.OnPaint(e);
-            using var pen = new Pen(CharacterTabPalette.RuleStrong, 1f);
+            using var pen = new Pen(BuildTabPalette.RuleStrong, 1f);
             e.Graphics.DrawLine(pen, 0, Height - 1, Width, Height - 1);
         }
 
-        private static void ApplyModeButtonStyle(Button btn, bool active) {
-            btn.BackColor = active ? CharacterTabPalette.Crimson : CharacterTabPalette.BgDeep;
-            btn.ForeColor = active ? Color.White : CharacterTabPalette.Ink;
+        private static void ApplyModeButtonStyle(Button btn, bool active, bool ctaHighlight = false) {
+            btn.BackColor = active ? BuildTabPalette.Crimson : BuildTabPalette.BgDeep;
+            btn.ForeColor = active ? Color.White : (ctaHighlight ? BuildTabPalette.Forest : BuildTabPalette.Ink);
             btn.FlatAppearance.BorderSize = 1;
-            btn.FlatAppearance.BorderColor = active ? CharacterTabPalette.CrimsonDark : CharacterTabPalette.RuleStrong;
+            btn.FlatAppearance.BorderColor = active ? BuildTabPalette.CrimsonDark : BuildTabPalette.RuleStrong;
         }
     }
 }

@@ -70,7 +70,7 @@ namespace PlayMore35 {
         }
 
         private void RefreshLedgerGameTimes() {
-            characterTabControl?.RefreshFromSession();
+            buildTabControl?.RefreshFromSession();
             DisplayGold(scrollToBottom: false);
         }
 
@@ -85,7 +85,7 @@ namespace PlayMore35 {
             Font = AppFonts.Default;
             menuStrip1.Font = AppFonts.Default;
 
-            characterTabControl.CharacterStateChanged += CharacterTabControl_CharacterStateChanged;
+            buildTabControl.CharacterStateChanged += BuildTabControl_CharacterStateChanged;
 
             ledgerGold.AlignInputControls(dtpTransactionDate, txtTransactionDesc, txtTransactionGp, btnAddTransaction);
             ledgerGold.ViewModel.EntriesChanged += (s, e) => {
@@ -93,7 +93,7 @@ namespace PlayMore35 {
             };
             if (this.session != null) {
                 ledgerGold.ViewModel.BindSession(this.session, LedgerKind.Gold);
-                characterTabControl.BindSession(this.session);
+                buildTabControl.BindSession(this.session);
             }
             txtLocationName.Left = ledgerGold.Left - txtLocationName.Width - 12;
             btnAddLocation.Left = txtLocationName.Left;
@@ -115,16 +115,16 @@ namespace PlayMore35 {
             }
         }
 
-        private void CharacterTabControl_CharacterStateChanged(object? sender, EventArgs e) {
+        private void BuildTabControl_CharacterStateChanged(object? sender, EventArgs e) {
             UpdateSubsystemTabs();
         }
 
-        private void CharacterTab_Enter(object sender, EventArgs e) {
+        private void BuildTab_Enter(object sender, EventArgs e) {
             if (!loaded) {
                 return;
             }
 
-            characterTabControl.RefreshFromSession();
+            buildTabControl.RefreshFromSession();
         }
 
         public void RefreshEffects() {
@@ -665,7 +665,7 @@ namespace PlayMore35 {
 
             if (session == null) {
                 session = new CharacterSession(new Character(), new GameRulesCatalog());
-                characterTabControl.BindSession(session);
+                buildTabControl.BindSession(session);
                 ledgerGold.ViewModel.BindSession(session, LedgerKind.Gold);
                 UpdateSubsystemTabs();
             }
@@ -761,7 +761,7 @@ namespace PlayMore35 {
                 Character loadedCharacter = new Character(JObject.Parse(reader.ReadToEnd()));
                 DisposeAndClearSubsystemTabs();
                 session = new CharacterSession(loadedCharacter, session.Catalog);
-                characterTabControl.BindSession(session);
+                buildTabControl.BindSession(session);
                 ledgerGold.ViewModel.BindSession(session, LedgerKind.Gold);
                 UpdateSubsystemTabs();
             }

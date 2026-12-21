@@ -23,7 +23,7 @@ namespace PlayMore35.UI {
         private readonly Label _lblTotalCaption;
         private readonly Label _lblTotalValue;
 
-        private CharacterTabCoordinator? _coordinator;
+        private BuildTabCoordinator? _coordinator;
         private Control? _toggleExclusionControl;
         private bool _messageFilterInstalled;
         private bool _isRefreshing;
@@ -42,7 +42,7 @@ namespace PlayMore35.UI {
             Font = AppFonts.Default;
             Width = TabularLedgerPanel.BASELINE_WIDTH + HORIZONTAL_PADDING * 2;
             Height = TabularLedgerPanel.HEADER_HEIGHT + CHROME_HEIGHT;
-            BackColor = CharacterTabPalette.BgCanvas;
+            BackColor = BuildTabPalette.BgCanvas;
             BorderStyle = BorderStyle.None;
             Visible = false;
             Anchor = AnchorStyles.Top | AnchorStyles.Left;
@@ -63,8 +63,8 @@ namespace PlayMore35.UI {
             _txtDescription = new TextBox {
                 Name = "txtDescription",
                 TextAlign = HorizontalAlignment.Right,
-                BackColor = CharacterTabPalette.BgInput,
-                ForeColor = CharacterTabPalette.Ink,
+                BackColor = BuildTabPalette.BgInput,
+                ForeColor = BuildTabPalette.Ink,
                 Height = 22
             };
             _txtDescription.KeyDown += OnInputKeyDown;
@@ -72,8 +72,8 @@ namespace PlayMore35.UI {
             _txtXp = new TextBox {
                 Name = "txtXp",
                 TextAlign = HorizontalAlignment.Center,
-                BackColor = CharacterTabPalette.BgInput,
-                ForeColor = CharacterTabPalette.Ink,
+                BackColor = BuildTabPalette.BgInput,
+                ForeColor = BuildTabPalette.Ink,
                 Height = 22
             };
             _txtXp.KeyDown += OnInputKeyDown;
@@ -83,12 +83,12 @@ namespace PlayMore35.UI {
                 Text = "+",
                 Size = new Size(25, 22),
                 FlatStyle = FlatStyle.Flat,
-                BackColor = CharacterTabPalette.BgTint,
-                ForeColor = CharacterTabPalette.Ink,
+                BackColor = BuildTabPalette.BgTint,
+                ForeColor = BuildTabPalette.Ink,
                 Font = AppFonts.Scala(9.5f, FontStyle.Bold),
                 Cursor = Cursors.Hand
             };
-            _btnAddXp.FlatAppearance.BorderColor = CharacterTabPalette.RuleStrong;
+            _btnAddXp.FlatAppearance.BorderColor = BuildTabPalette.RuleStrong;
             _btnAddXp.Click += (s, e) => TryAddEntry();
 
             _lblTotalCaption = new Label {
@@ -96,7 +96,7 @@ namespace PlayMore35.UI {
                 Text = "Total experience",
                 AutoSize = true,
                 Font = AppFonts.Scala(8.75f, FontStyle.Bold),
-                ForeColor = CharacterTabPalette.InkMuted
+                ForeColor = BuildTabPalette.InkMuted
             };
 
             _lblTotalValue = new Label {
@@ -105,7 +105,7 @@ namespace PlayMore35.UI {
                 Size = new Size(TabularLedgerPanel.COL_AMOUNT_WIDTH, 18),
                 TextAlign = ContentAlignment.MiddleCenter,
                 Font = AppFonts.Scala(9f, FontStyle.Bold),
-                ForeColor = CharacterTabPalette.Steel
+                ForeColor = BuildTabPalette.Steel
             };
 
             Controls.Add(_ledgerPanel);
@@ -122,7 +122,7 @@ namespace PlayMore35.UI {
             PerformLayout();
         }
 
-        public void BindCoordinator(CharacterTabCoordinator coordinator) {
+        public void BindCoordinator(BuildTabCoordinator coordinator) {
             if (_coordinator != null) {
                 _coordinator.RefreshRequested -= OnRefreshRequested;
             }
@@ -150,10 +150,10 @@ namespace PlayMore35.UI {
 
         protected override void OnPaint(PaintEventArgs e) {
             base.OnPaint(e);
-            using var borderPen = new Pen(CharacterTabPalette.RuleStrong, 1f);
+            using var borderPen = new Pen(BuildTabPalette.RuleStrong, 1f);
             e.Graphics.DrawRectangle(borderPen, 0, 0, Width - 1, Height - 1);
 
-            using var topAccent = new SolidBrush(CharacterTabPalette.Crimson);
+            using var topAccent = new SolidBrush(BuildTabPalette.Crimson);
             e.Graphics.FillRectangle(topAccent, 0, 0, Width, 2);
         }
 
@@ -332,7 +332,7 @@ namespace PlayMore35.UI {
                 return;
             }
             if (_coordinator.TryAddXpSession(_txtXp.Text, _txtDescription.Text, _dtpRealDate.SelectedDate)) {
-                _txtXp.BackColor = CharacterTabPalette.BgInput;
+                _txtXp.BackColor = BuildTabPalette.BgInput;
                 _txtDescription.Text = "";
                 _txtXp.Text = "";
                 _dtpRealDate.Reset();

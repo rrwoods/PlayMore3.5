@@ -45,8 +45,8 @@ namespace PlayMore35.UI {
             _chrome = new CardChrome(this, showClearButton: true, showWarningBadge: true) {
                 UseLeftAccentStyle = true,
                 LeftAccentWidth = 3,
-                BaseBackColor = IsFilled ? CharacterTabPalette.BgTint : CharacterTabPalette.AmberBg,
-                AccentColor = IsFilled ? CharacterTabPalette.Crimson : CharacterTabPalette.AmberBorder,
+                BaseBackColor = IsFilled ? BuildTabPalette.BgTint : BuildTabPalette.ForestBg,
+                AccentColor = IsFilled ? BuildTabPalette.Crimson : BuildTabPalette.ForestBorder,
                 IsSelected = IsFilled,
                 IsClearButtonVisible = IsFilled
             };
@@ -58,7 +58,7 @@ namespace PlayMore35.UI {
             _lblSlotKind = new Label {
                 Text = (slotLabel ?? "").ToUpperInvariant(),
                 Font = AppFonts.Scala(7.5f, FontStyle.Bold),
-                ForeColor = CharacterTabPalette.InkMuted,
+                ForeColor = BuildTabPalette.InkMuted,
                 Location = new Point(10, 6),
                 Size = new Size(162, 14),
                 AutoEllipsis = true
@@ -67,7 +67,7 @@ namespace PlayMore35.UI {
             _lblValue = new Label {
                 Text = IsFilled ? value! : placeholder,
                 Font = IsFilled ? AppFonts.Scala(9.5f, FontStyle.Bold) : AppFonts.Scala(9f, FontStyle.Italic),
-                ForeColor = IsFilled ? CharacterTabPalette.Ink : CharacterTabPalette.Brass,
+                ForeColor = IsFilled ? BuildTabPalette.Ink : BuildTabPalette.Forest,
                 Location = new Point(10, 21),
                 Size = new Size(162, 20),
                 AutoEllipsis = true

@@ -31,8 +31,8 @@ namespace PlayMore35 {
             this.optionsToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.configureAttackRoutinesToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.tabMain = new System.Windows.Forms.TabControl();
-            this.pagCharacter = new System.Windows.Forms.TabPage();
-            this.characterTabControl = new PlayMore35.UI.CharacterTabControl();
+            this.pagBuild = new System.Windows.Forms.TabPage();
+            this.buildTabControl = new PlayMore35.UI.BuildTabControl();
             this.pagInventory = new System.Windows.Forms.TabPage();
             this.ledgerGold = new PlayMore35.UI.TabularLedgerPanel();
             this.dtpTransactionDate = new PlayMore35.UI.DateOverridePicker();
@@ -87,7 +87,7 @@ namespace PlayMore35 {
             this.btnAddItem = new System.Windows.Forms.Button();
             this.lstSampleItems = new System.Windows.Forms.ListBox();
             this.chkWeightCounts = new System.Windows.Forms.CheckBox();
-            this.pagStats = new System.Windows.Forms.TabPage();
+            this.pagCharacter = new System.Windows.Forms.TabPage();
             this.timelinePanel = new PlayMore35.TimelinePanel();
             this.tblStatsMain = new System.Windows.Forms.TableLayoutPanel();
             this.floMisc = new System.Windows.Forms.FlowLayoutPanel();
@@ -122,10 +122,10 @@ namespace PlayMore35 {
             this.srPanel = new PlayMore35.TextEffectPanel();
             this.savesPanel = new PlayMore35.SavesPanel();
             this.tabMain.SuspendLayout();
-            this.pagCharacter.SuspendLayout();
+            this.pagBuild.SuspendLayout();
             this.pagInventory.SuspendLayout();
             this.grpSampleLocation.SuspendLayout();
-            this.pagStats.SuspendLayout();
+            this.pagCharacter.SuspendLayout();
             this.tblStatsMain.SuspendLayout();
             this.floMisc.SuspendLayout();
             this.floMyTurn.SuspendLayout();
@@ -141,7 +141,7 @@ namespace PlayMore35 {
             | System.Windows.Forms.AnchorStyles.Right)));
             this.tabMain.Controls.Add(this.pagCharacter);
             this.tabMain.Controls.Add(this.pagInventory);
-            this.tabMain.Controls.Add(this.pagStats);
+            this.tabMain.Controls.Add(this.pagBuild);
             this.tabMain.Location = new System.Drawing.Point(0, 24);
             this.tabMain.Name = "tabMain";
             this.tabMain.SelectedIndex = 0;
@@ -149,24 +149,24 @@ namespace PlayMore35 {
             this.tabMain.TabIndex = 1;
             this.tabMain.Selected += new System.Windows.Forms.TabControlEventHandler(this.TabSwitch);
             // 
-            // pagCharacter
+            // pagBuild
             // 
-            this.pagCharacter.Controls.Add(this.characterTabControl);
-            this.pagCharacter.Location = new System.Drawing.Point(4, 26);
-            this.pagCharacter.Name = "pagCharacter";
-            this.pagCharacter.Size = new System.Drawing.Size(1281, 623);
-            this.pagCharacter.TabIndex = 2;
-            this.pagCharacter.Text = "Character";
-            this.pagCharacter.UseVisualStyleBackColor = true;
-            this.pagCharacter.Enter += new System.EventHandler(this.CharacterTab_Enter);
+            this.pagBuild.Controls.Add(this.buildTabControl);
+            this.pagBuild.Location = new System.Drawing.Point(4, 26);
+            this.pagBuild.Name = "pagBuild";
+            this.pagBuild.Size = new System.Drawing.Size(1281, 623);
+            this.pagBuild.TabIndex = 2;
+            this.pagBuild.Text = "Build";
+            this.pagBuild.UseVisualStyleBackColor = true;
+            this.pagBuild.Enter += new System.EventHandler(this.BuildTab_Enter);
             // 
-            // characterTabControl
+            // buildTabControl
             // 
-            this.characterTabControl.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.characterTabControl.Location = new System.Drawing.Point(0, 0);
-            this.characterTabControl.Name = "characterTabControl";
-            this.characterTabControl.Size = new System.Drawing.Size(1281, 623);
-            this.characterTabControl.TabIndex = 0;
+            this.buildTabControl.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.buildTabControl.Location = new System.Drawing.Point(0, 0);
+            this.buildTabControl.Name = "buildTabControl";
+            this.buildTabControl.Size = new System.Drawing.Size(1281, 623);
+            this.buildTabControl.TabIndex = 0;
             // 
             // pagInventory
             // 
@@ -816,17 +816,17 @@ namespace PlayMore35 {
             this.chkWeightCounts.UseVisualStyleBackColor = true;
             this.chkWeightCounts.Visible = false;
             // 
-            // pagStats
+            // pagCharacter
             // 
-            this.pagStats.Controls.Add(this.timelinePanel);
-            this.pagStats.Controls.Add(this.tblStatsMain);
-            this.pagStats.Location = new System.Drawing.Point(4, 26);
-            this.pagStats.Name = "pagStats";
-            this.pagStats.Padding = new System.Windows.Forms.Padding(3);
-            this.pagStats.Size = new System.Drawing.Size(1281, 623);
-            this.pagStats.TabIndex = 0;
-            this.pagStats.Text = "Stats";
-            this.pagStats.UseVisualStyleBackColor = true;
+            this.pagCharacter.Controls.Add(this.timelinePanel);
+            this.pagCharacter.Controls.Add(this.tblStatsMain);
+            this.pagCharacter.Location = new System.Drawing.Point(4, 26);
+            this.pagCharacter.Name = "pagCharacter";
+            this.pagCharacter.Padding = new System.Windows.Forms.Padding(3);
+            this.pagCharacter.Size = new System.Drawing.Size(1281, 623);
+            this.pagCharacter.TabIndex = 0;
+            this.pagCharacter.Text = "Character";
+            this.pagCharacter.UseVisualStyleBackColor = true;
             // 
             // timelinePanel
             // 
@@ -1220,14 +1220,14 @@ namespace PlayMore35 {
             this.FormClosing += new System.Windows.Forms.FormClosingEventHandler(this.MainForm_FormClosing);
             this.Load += new System.EventHandler(this.MainForm_Load);
             this.tabMain.ResumeLayout(false);
-            this.pagCharacter.ResumeLayout(false);
-            this.pagCharacter.PerformLayout();
+            this.pagBuild.ResumeLayout(false);
+            this.pagBuild.PerformLayout();
             this.pagInventory.ResumeLayout(false);
             this.pagInventory.PerformLayout();
             this.grpSampleLocation.ResumeLayout(false);
             this.grpSampleLocation.PerformLayout();
-            this.pagStats.ResumeLayout(false);
-            this.pagStats.PerformLayout();
+            this.pagCharacter.ResumeLayout(false);
+            this.pagCharacter.PerformLayout();
             this.tblStatsMain.ResumeLayout(false);
             this.floMisc.ResumeLayout(false);
             this.floMyTurn.ResumeLayout(false);
@@ -1282,8 +1282,8 @@ namespace PlayMore35 {
         private System.Windows.Forms.Label txtArmor;
         private System.Windows.Forms.Label txtOffHandWeapon;
         private System.Windows.Forms.Label txtPrimaryWeapon;
-        private System.Windows.Forms.TabPage pagCharacter;
-        private PlayMore35.UI.CharacterTabControl characterTabControl;
+        private System.Windows.Forms.TabPage pagBuild;
+        private PlayMore35.UI.BuildTabControl buildTabControl;
         private System.Windows.Forms.Label lblTransactionAmount1;
         private System.Windows.Forms.Label lblTransactionAmount2;
         private System.Windows.Forms.Label lblTransactionDescription1;
@@ -1298,7 +1298,7 @@ namespace PlayMore35 {
         private System.Windows.Forms.TextBox txtLocationName;
         private System.Windows.Forms.Button btnAddLocation;
         private System.Windows.Forms.Button btnAddItem;
-        private System.Windows.Forms.TabPage pagStats;
+        private System.Windows.Forms.TabPage pagCharacter;
         private System.Windows.Forms.TableLayoutPanel tblStatsMain;
         private System.Windows.Forms.FlowLayoutPanel floMisc;
         private System.Windows.Forms.FlowLayoutPanel floMyTurn;

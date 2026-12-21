@@ -10,7 +10,7 @@ using PlayMore35.UI;
 
 namespace PlayMore35.Tests {
     [TestClass]
-    public class CharacterTabCoordinatorTests {
+    public class BuildTabCoordinatorTests {
         private IRulesCatalog catalog = null!;
 
         [TestInitialize]
@@ -21,7 +21,7 @@ namespace PlayMore35.Tests {
         [TestMethod]
         public void BindSession_ProjectsIdentityAndAvailableRaces_AndRoutesEditsWithCharacterStateRefresh() {
             var session = new CharacterSession(new Character(), catalog);
-            var coordinator = new CharacterTabCoordinator();
+            var coordinator = new BuildTabCoordinator();
             var refreshScopes = new List<RefreshScope>();
             int stateChangedCount = 0;
 
@@ -61,7 +61,7 @@ namespace PlayMore35.Tests {
         [TestMethod]
         public void AbilityScores_ProjectsAssignedRacialAndTotal_AndRoutesEditsThroughSession() {
             var session = new CharacterSession(new Character(), catalog);
-            var coordinator = new CharacterTabCoordinator(session);
+            var coordinator = new BuildTabCoordinator(session);
             var refreshScopes = new List<RefreshScope>();
             int stateChangedCount = 0;
 
@@ -98,7 +98,7 @@ namespace PlayMore35.Tests {
         [TestMethod]
         public void XpSummary_ProjectsTotalAndNextLevelText_AndXpOnlyScopeDoesNotEmitCharacterStateChanged() {
             var session = new CharacterSession(new Character(), catalog);
-            var coordinator = new CharacterTabCoordinator(session);
+            var coordinator = new BuildTabCoordinator(session);
             var refreshScopes = new List<RefreshScope>();
             int stateChangedCount = 0;
 
@@ -122,7 +122,7 @@ namespace PlayMore35.Tests {
         [TestMethod]
         public void RefreshFromSession_FansOutCharacterStateWithoutRaisingCharacterStateChanged() {
             var session = new CharacterSession(new Character(), catalog);
-            var coordinator = new CharacterTabCoordinator(session);
+            var coordinator = new BuildTabCoordinator(session);
             var refreshScopes = new List<RefreshScope>();
             int stateChangedCount = 0;
 
@@ -138,7 +138,7 @@ namespace PlayMore35.Tests {
         [TestMethod]
         public void XpSessionLog_AddAndRemove_UpdatesSessionAndFansOutXpOnlyWithoutCharacterStateChanged() {
             var session = new CharacterSession(new Character(), catalog);
-            var coordinator = new CharacterTabCoordinator(session);
+            var coordinator = new BuildTabCoordinator(session);
             var refreshScopes = new List<RefreshScope>();
             int stateChangedCount = 0;
 
@@ -172,7 +172,7 @@ namespace PlayMore35.Tests {
         public void RightPaneModeAndSelectedLevel_ToggleAndSelectWithoutRaisingCharacterStateChanged() {
             var session = new CharacterSession(new Character(), catalog);
             session.AddLevel();
-            var coordinator = new CharacterTabCoordinator(session);
+            var coordinator = new BuildTabCoordinator(session);
             var refreshScopes = new List<RefreshScope>();
             int stateChangedCount = 0;
 
@@ -198,7 +198,7 @@ namespace PlayMore35.Tests {
         [TestMethod]
         public void AddLevel_AutoAdvancesSelectedLevelIndexAndPreservesRightPaneMode() {
             var session = new CharacterSession(new Character(), catalog);
-            var coordinator = new CharacterTabCoordinator(session);
+            var coordinator = new BuildTabCoordinator(session);
             coordinator.SetRightPaneMode(RightPaneMode.Skills);
 
             int stateChangedCount = 0;
@@ -221,7 +221,7 @@ namespace PlayMore35.Tests {
             session.AddLevel();
             session.AddLevel();
             session.AddLevel(); // 4 levels total; level 4 (index 3) is ability increment eligible
-            var coordinator = new CharacterTabCoordinator(session);
+            var coordinator = new BuildTabCoordinator(session);
 
             coordinator.SelectLevel(3);
             coordinator.SetClassLevel(3, "Fighter");
@@ -245,7 +245,7 @@ namespace PlayMore35.Tests {
             var session = new CharacterSession(new Character(), catalog);
             session.SetAssignedAbilityScore(Constants.INT, 10);
             session.SetClassLevel(0, "Fighter");
-            var coordinator = new CharacterTabCoordinator(session);
+            var coordinator = new BuildTabCoordinator(session);
 
             Assert.IsTrue(coordinator.AddSkill(Constants.CLIMB));
             Assert.IsFalse(coordinator.AddSkill(Constants.CLIMB));
