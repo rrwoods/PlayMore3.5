@@ -176,11 +176,7 @@ namespace PlayMore35.UI {
                         _classFeatureSlotCards.Add(cfCard);
                         cfCol.Controls.Add(cfCard);
                     } else if (!string.IsNullOrWhiteSpace(granted.ClassFeature.Name)) {
-                        string desc = string.Join(" ", granted.ClassFeature.Effects
-                            .SelectMany(e => e.Text)
-                            .Select(t => t.Description)
-                            .Where(d => !string.IsNullOrWhiteSpace(d)));
-                        cfCol.Controls.Add(CreatePassiveClassFeaturePanel(granted.ClassFeature.Name, desc));
+                        cfCol.Controls.Add(CreatePassiveClassFeaturePanel(granted.ClassFeature.Name, granted.ClassFeature.Description));
                     }
                 }
             }

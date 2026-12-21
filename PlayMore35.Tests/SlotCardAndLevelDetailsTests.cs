@@ -246,6 +246,36 @@ namespace PlayMore35.Tests {
         }
 
         [TestMethod]
+        public void LevelDetailsControl_PassiveClassFeaturePanel_RendersClassFeatureDescription() {
+            var character = new Character();
+            character.classLevels.Clear();
+            character.classLevels.Add("Barbarian");
+            var session = new CharacterSession(character, catalog);
+
+            using var host = new Form { Size = new Size(1100, 760) };
+            using var tabControl = new CharacterTabControl();
+            host.Controls.Add(tabControl);
+            host.Show();
+
+            tabControl.BindSession(session);
+            tabControl.Coordinator.SelectLevel(0);
+
+            var details = tabControl.LevelDetailsControl;
+            var allLabelTexts = GetAllLabels(details).Select(l => l.Text).ToList();
+            var whirlingFrenzy = catalog.GetClass("Barbarian").ClassFeatures[0]
+                .Single(f => f.Name == "whirling frenzy");
+
+            CollectionAssert.Contains(allLabelTexts, whirlingFrenzy.Description);
+        }
+
+        private static IEnumerable<Label> GetAllLabels(Control root) {
+            foreach (Control child in root.Controls) {
+                if (child is Label lbl) yield return lbl;
+                foreach (var nested in GetAllLabels(child)) yield return nested;
+            }
+        }
+
+        [TestMethod]
         public void LevelDetailsControl_WeaponFocusChoice_UpdatesFeatSlotCardImmediatelyAfterSelection() {
             var character = new Character();
             character.classLevels.Clear();
