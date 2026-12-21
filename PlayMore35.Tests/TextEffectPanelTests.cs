@@ -248,6 +248,72 @@ namespace PlayMore35.Tests {
                 }
             }
         }
+
+        [TestMethod]
+        public void TextEffectPanel_RecycledFlagUsesLabel_UpdatesWhenMaxUsesChanges() {
+            var catalog = new GameRulesCatalog();
+            var character = new Character();
+            character.classLevels.Clear();
+            character.classLevels.Add("Fighter");
+            var session = new CharacterSession(character, catalog);
+
+            using (var form = new MainForm(session)) {
+                form.Show();
+                Application.DoEvents();
+
+                var atkOptionsPanel = (TextEffectPanel)form.Controls.Find("atkOptionsPanel", true).First();
+                Assert.IsFalse(atkOptionsPanel.Controls.OfType<CheckBox>().Any(c => c.Text == "whirling frenzy"));
+
+                // Add Barbarian 1 -> whirling frenzy appears with 1/day
+                session.AddLevel();
+                session.SetClassLevel(1, "Barbarian");
+                form.RefreshEffects();
+                Application.DoEvents();
+
+                var usesLabel = atkOptionsPanel.Controls.OfType<Label>().FirstOrDefault(l => l.Text == "free 1/day");
+                Assert.IsNotNull(usesLabel, "Expected 'free 1/day' uses label for whirling frenzy");
+
+                // Add Extra Rage-like modifier (+2 uses) -> recycled usesLabel updates to 3/day
+                var testCatalog = new FakeRulesCatalog(inner: catalog);
+                testCatalog.ExternalEffectsMap["Extra Frenzy"] = new ExternalEffect(new Newtonsoft.Json.Linq.JObject {
+                    ["effect"] = new Effect("Extra Frenzy")
+                        .AddModifier("whirling frenzy uses", new Modifier(2, ModifierTypes.UNTYPED))
+                        .ToJson()
+                });
+                character.externalEffects.Add("Extra Frenzy");
+                var session2 = new CharacterSession(character, testCatalog);
+                using (var form2 = new MainForm(session2)) {
+                    form2.Show();
+                    Application.DoEvents();
+                    var panel2 = (TextEffectPanel)form2.Controls.Find("atkOptionsPanel", true).First();
+                    Assert.IsTrue(panel2.Controls.OfType<Label>().Any(l => l.Text == "free 3/day"));
+                }
+
+                // Also verify directly on the same TextEffectPanel instance when recycled
+                var freshChar = new Character();
+                freshChar.classLevels.Clear();
+                freshChar.classLevels.Add("Barbarian");
+                var session1 = new CharacterSession(freshChar, testCatalog);
+                var dummyPanel = new TextEffectPanel {
+                    Tag = ATK_OPTIONS,
+                    DisplayStyle = TextEffectPanel.DisplayMode.MULTI_LINE_WITH_HEADER
+                };
+                using (var hostForm = new MainForm(session1)) {
+                    dummyPanel.Initialize(hostForm);
+                    dummyPanel.Update(session1.GetTextEffects());
+                    var firstUses = dummyPanel.Controls.OfType<Label>().First(l => l.Text == "free 1/day");
+
+                    // Replace session with 3/day uses and update the same panel
+                    freshChar.externalEffects.Add("Extra Frenzy");
+                    var upgradedSession = new CharacterSession(freshChar, testCatalog);
+                    using (var hostForm2 = new MainForm(upgradedSession)) {
+                        dummyPanel.Initialize(hostForm2);
+                        dummyPanel.Update(upgradedSession.GetTextEffects());
+                        Assert.AreEqual("free 3/day", firstUses.Text, "Recycled usesLabel must update its Text when MaxUses changes.");
+                    }
+                }
+            }
+        }
     }
 }
 

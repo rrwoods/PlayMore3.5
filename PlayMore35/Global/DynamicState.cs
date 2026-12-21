@@ -169,13 +169,16 @@ namespace PlayMore35.Global {
             var allRoutines = AttackRoutineEvaluator.EvaluateRoutines(effects, equippedItems, sizeChange).AsReadOnly();
 
             var controllableFlags = effects.controllableFlags.Values
-                .Select(f => new ToggleView(
-                    f.Name,
-                    f.Category,
-                    f.Description != null ? f.Description.FillStatValues(effects, equippedItems) : "",
-                    f.On,
-                    f.Show.On(effects, equippedItems),
-                    f.Resource))
+                .Select(f => {
+                    f.Resource?.ComputeUses(f.Name, effects, equippedItems);
+                    return new ToggleView(
+                        f.Name,
+                        f.Category,
+                        f.Description != null ? f.Description.FillStatValues(effects, equippedItems) : "",
+                        f.On,
+                        f.Show.On(effects, equippedItems),
+                        f.Resource);
+                })
                 .ToList()
                 .AsReadOnly();
 

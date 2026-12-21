@@ -190,6 +190,7 @@ namespace PlayMore35 {
                     if (flag.HasResource) {
                         inactiveUses.Remove(flag.Name);
                         usesLabel = usesLabels[flag.Name];
+                        usesLabel.Text = flag.ResourceDescription;
                         usesLabel.Visible = true;
                         if (!flag.IsAtWill) {
                             inactiveUsed.Remove(flag.Name);

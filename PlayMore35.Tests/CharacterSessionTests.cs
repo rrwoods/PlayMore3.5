@@ -254,6 +254,20 @@ namespace PlayMore35.Tests {
             Assert.IsFalse(session.HasFlag("Can't run or charge"));
         }
 
+        // Source: Unearthed Arcana, p. 66
+        [TestMethod]
+        public void GetControllableFlags_WhirlingFrenzy_ComputesMaxUsesWithoutCallingGetTextEffects() {
+            var character = new Character();
+            character.classLevels.Clear();
+            character.classLevels.Add("Barbarian");
+            var session = new CharacterSession(character, catalog);
+
+            var frenzyFlag = session.GetControllableFlags().First(f => f.Name == "whirling frenzy");
+            Assert.AreEqual(1, frenzyFlag.MaxUses);
+            Assert.AreEqual("free 1/day", frenzyFlag.ResourceDescription);
+            Assert.IsTrue(frenzyFlag.UsesExplanation.Any(e => e.Contains("base uses")));
+        }
+
         // Source: System Reference Document 3.5, Condition Summary — Fatigued (https://www.d20srd.org/srd/conditionSummary.htm#fatigued)
         // Source: System Reference Document 3.5, Condition Summary — Exhausted (https://www.d20srd.org/srd/conditionSummary.htm#exhausted)
         [TestMethod]
