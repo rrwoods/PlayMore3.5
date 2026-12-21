@@ -658,4 +658,54 @@ public class Program {
         Assert.IsTrue(result.DeadMethods.Any(m => m.Name == "DeadEffectHelper"), "DeadEffectHelper should be Dead");
         Assert.IsTrue(result.DeadMethods.Any(m => m.Name == "DeadViewModelHelper"), "DeadViewModelHelper should be Dead");
     }
+
+    [TestMethod]
+    public void Analyze_WinFormsDataGridViewElementOverridesAndMessageFilter_AndExplicitDomainInterfaceImpl_AreLive() {
+        string prodSource = @"
+namespace System.Windows.Forms {
+    public class DataGridViewElement {
+        protected virtual void Paint() {}
+    }
+    public class DataGridViewCell : DataGridViewElement {
+        protected override void Paint() {}
+    }
+    public interface IMessageFilter {
+        bool PreFilterMessage();
+    }
+}
+
+namespace PlayMore35 {
+    public interface ICharacterSession {
+        void GetSessionAtLevel();
+    }
+
+    public class CharacterSession : ICharacterSession {
+        void ICharacterSession.GetSessionAtLevel() {}
+    }
+
+    public class CustomCell : System.Windows.Forms.DataGridViewCell {
+        protected override void Paint() => PaintHelper();
+        private void PaintHelper() {}
+    }
+
+    public class OverlayControl : System.Windows.Forms.IMessageFilter {
+        bool System.Windows.Forms.IMessageFilter.PreFilterMessage() => FilterHelper();
+        private bool FilterHelper() => true;
+    }
+
+    public class Program {
+        public static void Main() {}
+    }
+}
+";
+        var prodCompilation = TestCompilationHelper.CreateCompilation("PlayMore35", prodSource);
+        var testCompilation = TestCompilationHelper.CreateCompilation("PlayMore35.Tests", "// empty");
+
+        var analyzer = new ReachabilityAnalyzer();
+        var result = analyzer.Analyze(prodCompilation, testCompilation);
+
+        Assert.IsTrue(result.LiveMethods.Any(m => m.Name == "PaintHelper"), "DataGridViewCell.Paint override should make PaintHelper Live");
+        Assert.IsTrue(result.LiveMethods.Any(m => m.Name == "FilterHelper"), "IMessageFilter.PreFilterMessage should make FilterHelper Live");
+        Assert.IsTrue(result.LiveMethods.Any(m => m.ContainingType.EndsWith("CharacterSession") && m.Name.EndsWith("GetSessionAtLevel")), "Explicit ICharacterSession impl on CharacterSession should be Live");
+    }
 }

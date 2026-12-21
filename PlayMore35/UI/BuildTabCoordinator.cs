@@ -18,7 +18,6 @@ namespace PlayMore35.UI {
     }
 
     public sealed class LevelRowSummary {
-        public int LevelIndex { get; }
         public int LevelNumber { get; }
         public string ClassName { get; }
         public int ClassLevel { get; }
@@ -29,7 +28,6 @@ namespace PlayMore35.UI {
         public int RemainingSkillPoints { get; }
 
         public LevelRowSummary(
-            int levelIndex,
             int levelNumber,
             string className,
             int classLevel,
@@ -38,7 +36,6 @@ namespace PlayMore35.UI {
             bool isAbilityIncrementEligible,
             string abilityIncrement,
             int remainingSkillPoints) {
-            LevelIndex = levelIndex;
             LevelNumber = levelNumber;
             ClassName = className;
             ClassLevel = classLevel;
@@ -163,12 +160,6 @@ namespace PlayMore35.UI {
             return parsed;
         }
 
-        public void SetAssignedAbilityScore(string ability, int score) {
-            var session = RequireSession();
-            session.SetAssignedAbilityScore(ability, score);
-            NotifySessionChanged(RefreshScope.CharacterState);
-        }
-
         public int GetAssignedAbilityScore(string ability) {
             if (_session == null) {
                 return 0;
@@ -283,16 +274,6 @@ namespace PlayMore35.UI {
                     .ThenBy(s => s.RealDate)
                     .ToList();
 
-        public DateTime CurrentGameTime =>
-            _session != null
-                ? _session.Timeline.GetTimeAtRound(_session.Timeline.CurrentRound)
-                : DateTime.Today;
-
-        public DateTime GetGameTimeAtRound(long round) =>
-            _session != null
-                ? _session.Timeline.GetTimeAtRound(round)
-                : DateTime.Today;
-
         public bool TryAddXpSession(string? xpText, string? description, DateTime? realDate = null) {
             var session = RequireSession();
             if (!int.TryParse(xpText, out int xpValue)) {
@@ -340,7 +321,6 @@ namespace PlayMore35.UI {
                 : "";
             int remainingPoints = session.SkillPointsRemainingAtLevel(levelIndex);
             return new LevelRowSummary(
-                levelIndex,
                 levelNumber,
                 className,
                 classLevel,

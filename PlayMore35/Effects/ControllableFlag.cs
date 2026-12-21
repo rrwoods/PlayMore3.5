@@ -4,13 +4,7 @@ using PlayMore35.CharacterChoices;
 namespace PlayMore35.Effects {
     public class ControllableFlag : FlagDefinition {
         private bool on; // not serialized, because it's tied to the character.
-        public bool On {
-            get { return on; }
-            set {
-                on = value;
-                character.flagValues[Name] = value;
-            }
-        }
+        public bool On => on;
         private readonly Character character;
 
         public ControllableFlag(

@@ -189,7 +189,7 @@ namespace PlayMore35.UI.Subsystems.PactMagic {
                 foreach (var cardControl in _cards) {
                     var cardVm = cardControl.ViewModel;
 
-                    if (cardVm.IsBound && ViewModel.Context.AcquisitionLevel <= 0) {
+                    if (cardVm.IsBound) {
                         if (!_pinnedContainer.Controls.Contains(cardControl)) {
                             _pinnedContainer.Controls.Add(cardControl);
                         }

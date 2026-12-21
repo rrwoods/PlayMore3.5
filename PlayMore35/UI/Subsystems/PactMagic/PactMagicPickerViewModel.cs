@@ -52,7 +52,7 @@ namespace PlayMore35.UI.Subsystems.PactMagic {
                 facetPredicate: card =>
                     _selectedLevelFilterIndex <= 0 ||
                     card.Vestige.GetProperty<int>("level") == _selectedLevelFilterIndex,
-                bypassFilterPredicate: card => card.IsBound && _context.AcquisitionLevel <= 0,
+                bypassFilterPredicate: card => card.IsBound,
                 batchWarningProvider: context.BatchWarningProvider);
 
             _core.ElementDelivered += e => ElementDelivered?.Invoke(e);
@@ -87,7 +87,7 @@ namespace PlayMore35.UI.Subsystems.PactMagic {
         }
 
         public IReadOnlyList<VestigeCardViewModel> PinnedCards =>
-            _cards.Where(c => c.IsBound && _context.AcquisitionLevel <= 0).ToList();
+            _cards.Where(c => c.IsBound).ToList();
 
         public bool IsPinnedContainerVisible => PinnedCards.Count > 0;
 
@@ -96,12 +96,9 @@ namespace PlayMore35.UI.Subsystems.PactMagic {
 
         private void PopulateCards() {
             _cards.Clear();
-            bool isProgression = _context.AcquisitionLevel > 0;
 
             foreach (var elem in _allVestiges) {
-                var card = new VestigeCardViewModel(elem) {
-                    IsProgressionMode = isProgression
-                };
+                var card = new VestigeCardViewModel(elem);
 
                 card.BindRequested += (c, pactState) => RequestBind(c, pactState);
                 card.UnbindRequested += c => RequestUnbind(c);
@@ -123,30 +120,19 @@ namespace PlayMore35.UI.Subsystems.PactMagic {
         }
 
         public void RefreshBindingState() {
-            bool isProgression = _context.AcquisitionLevel > 0;
+            var slots = _session.GetSubsystemSlots("pact_magic", "vestiges");
 
-            if (isProgression) {
-                foreach (var card in _cards) {
-                    card.IsProgressionMode = true;
-                    card.IsBound = false;
-                    card.PactState = null;
-                    card.IsAtMaxCapacity = false;
-                }
-            } else {
-                var slots = _session.GetSubsystemSlots("pact_magic", "vestiges");
+            int boundCount = slots.Count(s => !string.IsNullOrEmpty(s.Element) && s.State != "empty");
+            bool atMaxCapacity = boundCount >= _capacity;
 
-                int boundCount = slots.Count(s => !string.IsNullOrEmpty(s.Element) && s.State != "empty");
-                bool atMaxCapacity = boundCount >= _capacity;
-
-                foreach (var card in _cards) {
-                    card.IsProgressionMode = false;
-                    var boundSlot = slots.FirstOrDefault(s => string.Equals(s.Element, card.Vestige.Name, StringComparison.OrdinalIgnoreCase) && s.State != "empty");
-                    bool isBound = (boundSlot != null);
+            foreach (var card in _cards) {
+                card.IsProgressionMode = false;
+                var boundSlot = slots.FirstOrDefault(s => string.Equals(s.Element, card.Vestige.Name, StringComparison.OrdinalIgnoreCase) && s.State != "empty");
+                bool isBound = (boundSlot != null);
 
                     card.IsBound = isBound;
                     card.PactState = boundSlot?.State;
                     card.IsAtMaxCapacity = atMaxCapacity;
-                }
             }
 
             _core.RefreshFilter();

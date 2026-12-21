@@ -1,7 +1,6 @@
 using System;
 using System.Collections.Generic;
 using PlayMore35.CharacterChoices;
-using PlayMore35.Subsystems;
 
 namespace PlayMore35.Global {
     /// <summary>
@@ -12,8 +11,6 @@ namespace PlayMore35.Global {
         public Character Character { get; }
         public Dictionary<ProgressionSlotKey, FeatAssignment> RememberedFeats { get; }
         public Dictionary<ProgressionSlotKey, Dictionary<string, ClassFeatureAssignment>> RememberedClassFeatureChoices { get; }
-        public Dictionary<string, SubsystemState> SubsystemStates => Character.Subsystems;
-        public Timeline Timeline => Character.Timeline;
 
         public PhysicalState(Character character) {
             Character = character ?? throw new ArgumentNullException(nameof(character));

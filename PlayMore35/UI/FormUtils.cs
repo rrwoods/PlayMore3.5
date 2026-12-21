@@ -14,34 +14,8 @@ namespace PlayMore35.Global {
             AutoPopDelay = 32767 // maximum value.
         };
 
-        public static void ClearDynamicControls<T>(Control container, List<T> controls) where T : Control {
-            foreach (T control in controls) {
-                container.Controls.Remove(control);
-            }
-            controls.Clear();
-        }
-
-        public static void ClearDynamicControls<K, T>(Control container, Dictionary<K, T> controls) where T : Control {
-            foreach (var entry in controls) {
-                container.Controls.Remove(entry.Value);
-            }
-            controls.Clear();
-        }
-
         public static string ValueText(int value, bool plus) {
             return ((plus && value >= 0 ? "+" : "") + value).Replace("-", "–");
-        }
-
-        public static string FormatSlotDisplayName(ProgressionSlotKey slot) {
-            if (slot == null) return "";
-            switch (slot.Kind) {
-                case SlotKind.Advancement:
-                    return $"Level {slot.Level}";
-                case SlotKind.Class:
-                    return $"{slot.Source} {slot.Level}".Trim();
-                default:
-                    return slot.Source;
-            }
         }
 
         private static readonly Dictionary<string, string> customShortNames = new Dictionary<string, string> {

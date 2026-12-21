@@ -56,25 +56,6 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
             return BluePalette;
         }
 
-        public static Color GetTypeFilterButtonColor(string? type) {
-            if (string.IsNullOrEmpty(type) || string.Equals(type, "All", StringComparison.OrdinalIgnoreCase)) {
-                return Color.Black;
-            }
-            if (string.Equals(type, "Strike", StringComparison.OrdinalIgnoreCase)) {
-                return GreenPalette.Primary;
-            }
-            if (string.Equals(type, "Boost", StringComparison.OrdinalIgnoreCase)) {
-                return BluePalette.Primary;
-            }
-            if (string.Equals(type, "Counter", StringComparison.OrdinalIgnoreCase)) {
-                return RedPalette.Primary;
-            }
-            if (string.Equals(type, "Other", StringComparison.OrdinalIgnoreCase)) {
-                return PurplePalette.Primary;
-            }
-            return BluePalette.Primary;
-        }
-
         public static string GetDisplayTypeLabel(SubsystemElement element) {
             if (element == null) return "";
             var type = element.Type ?? "";

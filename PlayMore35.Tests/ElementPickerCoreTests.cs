@@ -168,20 +168,15 @@ namespace PlayMore35.Tests {
 
             core.DeliverSingle(alpha);
             core.DeliverSingle(null);
-            core.DeliverSelection(beta, new[] { alpha, beta });
 
-            Assert.AreEqual(3, singleDeliveries.Count);
+            Assert.AreEqual(2, singleDeliveries.Count);
             Assert.AreSame(alpha, singleDeliveries[0]);
             Assert.IsNull(singleDeliveries[1]);
-            Assert.AreSame(beta, singleDeliveries[2]);
 
-            Assert.AreEqual(3, batchDeliveries.Count);
+            Assert.AreEqual(2, batchDeliveries.Count);
             Assert.AreEqual(1, batchDeliveries[0].Count);
             Assert.AreSame(alpha, batchDeliveries[0][0]);
             Assert.AreEqual(0, batchDeliveries[1].Count);
-            Assert.AreEqual(2, batchDeliveries[2].Count);
-            Assert.AreSame(alpha, batchDeliveries[2][0]);
-            Assert.AreSame(beta, batchDeliveries[2][1]);
         }
     }
 }

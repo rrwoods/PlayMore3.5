@@ -38,8 +38,7 @@ namespace PlayMore35.Tests {
             var ui = new SublimeWayUI();
 
             var spec = ui.CreatePickerSpec(session, new PickerContext {
-                ElementType = "maneuver",
-                AcquisitionLevel = 1
+                ElementType = "maneuver"
             });
 
             Assert.IsTrue(spec.Options.Count > 0);

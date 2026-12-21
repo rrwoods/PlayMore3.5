@@ -50,7 +50,6 @@ namespace PlayMore35.UI.Subsystems {
             ApplyFilter();
         }
 
-        public IReadOnlyList<TItem> Items => _items;
         public IReadOnlyList<TItem> FilteredItems => _filteredItems;
 
         public string SearchText {
@@ -164,13 +163,6 @@ namespace PlayMore35.UI.Subsystems {
                 ? new[] { element }
                 : Array.Empty<SubsystemElement>());
         }
-
-        public void DeliverSelection(SubsystemElement? singleElement, IReadOnlyList<SubsystemElement> elements) {
-            ElementDelivered?.Invoke(singleElement);
-            ElementsDelivered?.Invoke(elements ?? Array.Empty<SubsystemElement>());
-        }
-
-        public void NotifyStateChanged() => OnStateChanged();
 
         private void OnStateChanged() => StateChanged?.Invoke(this, EventArgs.Empty);
     }

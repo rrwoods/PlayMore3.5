@@ -12,20 +12,17 @@ namespace PlayMore35.UI {
         public Button? PillButton { get; }
         public Label? ForcedValueLabel { get; }
         public WarningBadge WarningBadge { get; }
-        public Control Container { get; }
 
         private readonly Action _onTrigger;
 
         internal SubChoiceNodeControl(
             ResolvedChoiceNode state,
-            Control container,
             Button? pillButton,
             Label? forcedValueLabel,
             WarningBadge warningBadge,
             Action onTrigger) {
             State = state;
             Descriptor = state.Descriptor;
-            Container = container;
             PillButton = pillButton;
             ForcedValueLabel = forcedValueLabel;
             WarningBadge = warningBadge;
@@ -117,7 +114,6 @@ namespace PlayMore35.UI {
 
                 nodes.Add(new SubChoiceNodeControl(
                     state,
-                    nodePanel,
                     pillBtn,
                     forcedLbl,
                     badge,

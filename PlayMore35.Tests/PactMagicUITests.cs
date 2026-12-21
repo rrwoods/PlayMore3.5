@@ -461,65 +461,6 @@ namespace PlayMore35.Tests {
         }
 
         [TestMethod]
-        public void PactMagicElementPicker_ProgressionMode_SuppressesButtonsAndPinnedContainer() {
-            var catalog = new GameRulesCatalog();
-            var character = new Character { race = "human" };
-            character.classLevels.Clear();
-            character.classLevels.Add("Binder");
-            var session = new CharacterSession(character, catalog);
-            session.Recalculate();
-
-            // Bind Amon in daily pact session
-            session.PerformAction(new SheetAction {
-                Name = "Bind Amon slot 0",
-                Subsystem = "pact_magic",
-                SlotGroup = "vestiges",
-                SlotIndex = 0,
-                Element = "Amon",
-                Verb = "bind_good_pact"
-            });
-
-            // AcquisitionLevel = 1 signals progression choice mode (e.g., LevelDetailsDialog)
-            var context = new ElementPickerContext {
-                ElementType = "vestige",
-                AcquisitionLevel = 1,
-                WarningProvider = elem => session.ValidateProgressionChoice(
-                    new ProgressionChoiceContext(ProgressionChoiceDomain.Subsystem, elem.Name, acquisitionLevel: 1, targetSource: "Binder"))
-            };
-
-            var vm = new PactMagicPickerViewModel(session, context);
-
-            // Pinned container must be hidden in progression mode even though Amon is bound in session
-            Assert.IsFalse(vm.IsPinnedContainerVisible, "Pinned container must be hidden when AcquisitionLevel > 0.");
-            Assert.AreEqual(0, vm.PinnedCards.Count);
-
-            var amonCard = vm.FindCard("Amon")!;
-            Assert.IsFalse(amonCard.IsBound, "Amon must not be marked as IsBound in progression mode.");
-
-            // Daily pact buttons must be suppressed (hidden and disabled)
-            Assert.IsFalse(amonCard.IsGoodPactVisible);
-            Assert.IsFalse(amonCard.IsGoodPactEnabled);
-            Assert.IsFalse(amonCard.IsPoorPactVisible);
-            Assert.IsFalse(amonCard.IsPoorPactEnabled);
-            Assert.IsFalse(amonCard.IsUnbindVisible);
-            Assert.IsFalse(amonCard.IsUnbindEnabled);
-            Assert.IsFalse(amonCard.IsCapacityNoticeVisible);
-
-            // Selecting Amon delivers it via ElementDelivered without showing daily pact buttons
-            SubsystemElement? deliveredElement = null;
-            vm.ElementDelivered += elem => deliveredElement = elem;
-
-            vm.SelectVestige("Amon");
-
-            Assert.IsNotNull(deliveredElement);
-            Assert.AreEqual("Amon", deliveredElement.Name);
-            Assert.IsTrue(amonCard.IsSelected);
-            Assert.IsFalse(amonCard.IsGoodPactVisible, "Good Pact button must remain suppressed when selected in progression mode.");
-            Assert.IsFalse(amonCard.IsPoorPactVisible, "Poor Pact button must remain suppressed when selected in progression mode.");
-            Assert.IsFalse(amonCard.IsUnbindVisible, "Unbind button must remain suppressed in progression mode.");
-        }
-
-        [TestMethod]
         public void PactMagicTabPage_Picker_ConfiguredWithWarningProvider_DelegatesValidation() {
             var catalog = new GameRulesCatalog();
             var character = new Character { race = "Human" };

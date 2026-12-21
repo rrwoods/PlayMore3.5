@@ -6,7 +6,6 @@ using PlayMore35.Subsystems;
 namespace PlayMore35.UI.Subsystems {
     public sealed class ElementDetailsModel {
         public bool HasElement { get; }
-        public string EmptyMessage { get; }
         public string Title { get; }
         public string Subtitle { get; }
         public IReadOnlyList<ElementMetadataLine> MetadataLines { get; }
@@ -16,7 +15,6 @@ namespace PlayMore35.UI.Subsystems {
 
         private ElementDetailsModel(
             bool hasElement,
-            string emptyMessage,
             string title,
             string subtitle,
             IReadOnlyList<ElementMetadataLine> metadataLines,
@@ -24,7 +22,6 @@ namespace PlayMore35.UI.Subsystems {
             string description,
             string sourceText) {
             HasElement = hasElement;
-            EmptyMessage = emptyMessage;
             Title = title;
             Subtitle = subtitle;
             MetadataLines = metadataLines;
@@ -36,7 +33,6 @@ namespace PlayMore35.UI.Subsystems {
         public static ElementDetailsModel Empty(string message) =>
             new ElementDetailsModel(
                 hasElement: false,
-                emptyMessage: message,
                 title: "",
                 subtitle: "",
                 metadataLines: Array.Empty<ElementMetadataLine>(),
@@ -53,7 +49,6 @@ namespace PlayMore35.UI.Subsystems {
             string sourceText) =>
             new ElementDetailsModel(
                 hasElement: true,
-                emptyMessage: "",
                 title: title,
                 subtitle: subtitle,
                 metadataLines: metadataLines,

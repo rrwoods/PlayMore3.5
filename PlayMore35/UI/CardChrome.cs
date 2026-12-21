@@ -34,18 +34,14 @@ namespace PlayMore35.UI {
         public Button? ClearButton => _clearButton;
         public WarningBadge? WarningBadge => _warningBadge;
 
-        public bool IsHovered {
-            get => _isHovered;
-            private set {
-                if (_isHovered != value) {
-                    _isHovered = value;
-                    _host.Invalidate();
-                }
+        private void SetHovered(bool value) {
+            if (_isHovered != value) {
+                _isHovered = value;
+                _host.Invalidate();
             }
         }
 
         public bool IsSelected {
-            get => _isSelected;
             set {
                 if (_isSelected != value) {
                     _isSelected = value;
@@ -68,7 +64,6 @@ namespace PlayMore35.UI {
         }
 
         public bool UseLeftAccentStyle {
-            get => _useLeftAccentStyle;
             set {
                 if (_useLeftAccentStyle != value) {
                     _useLeftAccentStyle = value;
@@ -78,7 +73,6 @@ namespace PlayMore35.UI {
         }
 
         public bool UseDashedEmptyStyle {
-            get => _useDashedEmptyStyle;
             set {
                 if (_useDashedEmptyStyle != value) {
                     _useDashedEmptyStyle = value;
@@ -88,7 +82,6 @@ namespace PlayMore35.UI {
         }
 
         public int LeftAccentWidth {
-            get => _leftAccentWidth;
             set {
                 if (_leftAccentWidth != value) {
                     _leftAccentWidth = Math.Max(1, value);
@@ -98,7 +91,6 @@ namespace PlayMore35.UI {
         }
 
         public Color? AccentColor {
-            get => _accentColor;
             set {
                 if (_accentColor != value) {
                     _accentColor = value;
@@ -108,7 +100,6 @@ namespace PlayMore35.UI {
         }
 
         public Color BaseBackColor {
-            get => _baseBackColor;
             set {
                 _baseBackColor = value;
                 _host.BackColor = (_useLeftAccentStyle && _isActiveTarget) ? BuildTabPalette.ActiveBg : value;
@@ -131,10 +122,10 @@ namespace PlayMore35.UI {
             _host.BackColor = _baseBackColor;
             _host.Paint += OnHostPaint;
             _host.Resize += (s, e) => PositionChromeControls();
-            _host.MouseEnter += (s, e) => IsHovered = true;
+            _host.MouseEnter += (s, e) => SetHovered(true);
             _host.MouseLeave += (s, e) => {
                 if (!_host.ClientRectangle.Contains(_host.PointToClient(Cursor.Position))) {
-                    IsHovered = false;
+                    SetHovered(false);
                 }
             };
 
@@ -168,11 +159,6 @@ namespace PlayMore35.UI {
 
         public void SetWarnings(IEnumerable<ValidationWarning>? warnings) {
             _warningBadge?.SetWarnings(warnings);
-            PositionChromeControls();
-        }
-
-        public void ClearWarnings() {
-            _warningBadge?.ClearWarning();
             PositionChromeControls();
         }
 

@@ -533,8 +533,13 @@ public class ReachabilityAnalyzer {
                 return true;
             }
 
-            // Lifecycle overrides on Forms/Controls (e.g. OnLoad, OnClosing, Dispose)
-            if (symbol.IsOverride && (isForm || IsSubclassOf(containingType, "Control", "Component"))) {
+            // Lifecycle overrides on Forms/Controls/DataGridView elements (e.g. OnLoad, Dispose, Paint, Clone)
+            if (symbol.IsOverride && (isForm || IsSubclassOf(containingType, "Control", "Component", "DataGridViewElement"))) {
+                return true;
+            }
+
+            // WinForms IMessageFilter implementations (invoked via Application.AddMessageFilter)
+            if (symbol.ExplicitInterfaceImplementations.Any(m => m.ContainingType?.Name == "IMessageFilter")) {
                 return true;
             }
 
@@ -560,10 +565,11 @@ public class ReachabilityAnalyzer {
             }
         }
 
-        // 2. Declared on a core domain engine implementation class
-        if (CoreDomainEngineImplementations.Contains(containingType.Name) ||
-            IsSubclassOf(containingType, CoreDomainEngineImplementationNames)) {
-            return symbol.DeclaredAccessibility == Accessibility.Public;
+        // 2. Declared on a core domain engine implementation class (public API; explicit interface impls fall through to step 3)
+        if (symbol.DeclaredAccessibility == Accessibility.Public &&
+            (CoreDomainEngineImplementations.Contains(containingType.Name) ||
+             IsSubclassOf(containingType, CoreDomainEngineImplementationNames))) {
+            return true;
         }
 
         // 3. Implements a member of a core domain engine interface

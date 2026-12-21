@@ -35,13 +35,6 @@ namespace PlayMore35.Subsystems {
             Session = session;
         }
 
-        public StatView GetStatistic(string name) {
-            if (string.IsNullOrEmpty(name) || Effects == null) {
-                return new StatView(name ?? "", 0);
-            }
-            return Effects.GetStatistic(name, EquippedItems);
-        }
-
         public int GetStatValue(string name, int defaultValue = 0) {
             if (string.IsNullOrEmpty(name) || Effects == null) {
                 return defaultValue;

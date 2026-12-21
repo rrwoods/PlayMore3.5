@@ -21,7 +21,6 @@ namespace PlayMore35.Global {
         public EffectPool Effects { get; }
         public decimal TotalWeight { get; }
         public decimal EquippedWeight { get; }
-        public int NormalSizeCategory { get; }
         public CarryingCapacityStatus CarryingCapacity { get; }
         public IReadOnlyList<AttackRoutine> AllRoutines { get; }
         public IReadOnlyList<ToggleView> ControllableFlags { get; }
@@ -32,7 +31,6 @@ namespace PlayMore35.Global {
             EffectPool effects,
             decimal totalWeight,
             decimal equippedWeight,
-            int normalSizeCategory,
             CarryingCapacityStatus carryingCapacity,
             IReadOnlyList<AttackRoutine> allRoutines,
             IReadOnlyList<ToggleView> controllableFlags,
@@ -41,7 +39,6 @@ namespace PlayMore35.Global {
             Effects = effects;
             TotalWeight = totalWeight;
             EquippedWeight = equippedWeight;
-            NormalSizeCategory = normalSizeCategory;
             CarryingCapacity = carryingCapacity;
             AllRoutines = allRoutines;
             ControllableFlags = controllableFlags;
@@ -196,7 +193,6 @@ namespace PlayMore35.Global {
                 effects,
                 totalWeight,
                 equippedWeight,
-                normalSizeCategory,
                 carryingCapacity,
                 allRoutines,
                 controllableFlags,

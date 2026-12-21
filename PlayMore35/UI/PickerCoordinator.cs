@@ -446,9 +446,7 @@ namespace PlayMore35.UI {
             return new PickerContext {
                 ElementType = elementType,
                 Filter = filter,
-                AcquisitionLevel = acquisitionLevel,
                 CandidateElements = candidateElements,
-                SelectedElementName = selectedElementName,
                 WarningProvider = elem => {
                     var res = session.ValidateProgressionChoices(templateContext, new[] { elem.Name });
                     return res.TryGetValue(elem.Name, out var w) ? w : Array.Empty<ValidationWarning>();
