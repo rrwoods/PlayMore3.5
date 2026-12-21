@@ -53,7 +53,7 @@ namespace PlayMore35.Tests {
             Assert.AreEqual("+2", header.GetRacialAbilityText(Constants.DEX));
             Assert.AreEqual("18", header.GetTotalAbilityText(Constants.DEX));
             Assert.AreEqual("+4", header.GetAbilityModifierText(Constants.DEX));
-            Assert.AreEqual("R+2", header.GetAbilityBreakdownText(Constants.DEX));
+            Assert.AreEqual("+2 Race", header.GetAbilityBreakdownText(Constants.DEX));
             Assert.AreEqual("–2", header.GetRacialAbilityText(Constants.CON));
             Assert.AreEqual("10", header.GetTotalAbilityText(Constants.CON));
             Assert.AreEqual("+0", header.GetAbilityModifierText(Constants.CON));

@@ -6,7 +6,14 @@ using static PlayMore35.Effects.Constants;
 
 namespace PlayMore35.UI {
     public class CharacterHeaderControl : UserControl {
-        private static readonly Font HeadingFont = AppFonts.Scala(13.5f, FontStyle.Bold);
+        private static readonly Dictionary<string, string> FullAbilityNames = new Dictionary<string, string>(StringComparer.Ordinal) {
+            { STR, "STRENGTH" },
+            { DEX, "DEXTERITY" },
+            { CON, "CONSTITUTION" },
+            { INT, "INTELLIGENCE" },
+            { WIS, "WISDOM" },
+            { CHA, "CHARISMA" }
+        };
 
         private readonly TextBox txtName;
         private readonly ComboBox cboRace;
@@ -117,17 +124,17 @@ namespace PlayMore35.UI {
             identityPanel.Controls.Add(txtGender, 3, 1);
             identityPanel.Controls.Add(lblTotalHp, 4, 1);
 
-            // Vertical center alignment for the identity block relative to the taller ability strip.
+            // Vertical center alignment for the identity block relative to the ability strip.
             var identityWrapper = new Panel {
                 Dock = DockStyle.Fill,
                 AutoSize = true,
                 AutoSizeMode = AutoSizeMode.GrowAndShrink,
-                Padding = new Padding(0, 12, 0, 0),
+                Padding = new Padding(0, 6, 0, 0),
                 BackColor = Color.Transparent
             };
             identityWrapper.Controls.Add(identityPanel);
 
-            // Right: 6-column vertical ability strip
+            // Right: 6-column inline ability strip
             var abilitiesStrip = new TableLayoutPanel {
                 AutoSize = true,
                 AutoSizeMode = AutoSizeMode.GrowAndShrink,
@@ -140,7 +147,7 @@ namespace PlayMore35.UI {
             abilitiesStrip.RowStyles.Add(new RowStyle(SizeType.AutoSize));
 
             for (int i = 0; i < ABILITIES.Length; i++) {
-                abilitiesStrip.ColumnStyles.Add(new ColumnStyle(SizeType.Absolute, 68f));
+                abilitiesStrip.ColumnStyles.Add(new ColumnStyle(SizeType.AutoSize));
                 abilitiesStrip.Controls.Add(CreateAbilityColumn(ABILITIES[i], drawRightDivider: i < ABILITIES.Length - 1), i, 0);
             }
 
@@ -224,12 +231,12 @@ namespace PlayMore35.UI {
                     int lvInc = _coordinator.GetAbilityLevelIncrementCount(ability);
                     var parts = new List<string>(2);
                     if (racial != 0) {
-                        parts.Add(racial > 0 ? $"R+{racial}" : $"R{racial}");
+                        parts.Add(racial > 0 ? $"+{racial} Race" : $"{racial} Race");
                     }
                     if (lvInc > 0) {
-                        parts.Add($"L+{lvInc}");
+                        parts.Add($"+{lvInc} Lvl");
                     }
-                    string breakdown = string.Join(" ", parts);
+                    string breakdown = string.Join(" · ", parts);
                     _breakdownLabels[ability].Text = breakdown;
                     _breakdownLabels[ability].Visible = breakdown.Length > 0;
                 }
@@ -280,45 +287,91 @@ namespace PlayMore35.UI {
         }
 
         private Control CreateAbilityColumn(string ability, bool drawRightDivider) {
-            var col = new TableLayoutPanel {
+            var cell = new TableLayoutPanel {
                 Dock = DockStyle.Fill,
                 AutoSize = true,
                 AutoSizeMode = AutoSizeMode.GrowAndShrink,
-                ColumnCount = 1,
-                RowCount = 4,
+                MinimumSize = new Size(192, 0),
+                ColumnCount = 2,
+                RowCount = 3,
                 Margin = new Padding(0),
-                Padding = new Padding(4, 2, 4, 2),
+                Padding = new Padding(10, 2, 12, 2),
                 BackColor = Color.Transparent
             };
-            col.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 100f));
-            col.RowStyles.Add(new RowStyle(SizeType.AutoSize));
-            col.RowStyles.Add(new RowStyle(SizeType.AutoSize));
-            col.RowStyles.Add(new RowStyle(SizeType.AutoSize));
-            col.RowStyles.Add(new RowStyle(SizeType.AutoSize));
+            cell.ColumnStyles.Add(new ColumnStyle(SizeType.AutoSize));
+            cell.ColumnStyles.Add(new ColumnStyle(SizeType.AutoSize));
+            cell.RowStyles.Add(new RowStyle(SizeType.AutoSize));
+            cell.RowStyles.Add(new RowStyle(SizeType.AutoSize));
+            cell.RowStyles.Add(new RowStyle(SizeType.AutoSize));
 
             if (drawRightDivider) {
-                col.Paint += (s, e) => {
+                cell.Paint += (s, e) => {
                     using var pen = new Pen(CharacterTabPalette.Rule, 1f);
-                    e.Graphics.DrawLine(pen, col.Width - 1, 2, col.Width - 1, col.Height - 2);
+                    e.Graphics.DrawLine(pen, cell.Width - 1, 2, cell.Width - 1, cell.Height - 2);
                 };
             }
 
             var lblName = new Label {
-                Text = ability,
-                Dock = DockStyle.Fill,
+                Text = FullAbilityNames.TryGetValue(ability, out var fullName) ? fullName : ability,
                 AutoSize = true,
-                TextAlign = ContentAlignment.MiddleCenter,
-                Font = AppFonts.Scala(8f, FontStyle.Bold),
+                Anchor = AnchorStyles.Left,
+                Font = AppFonts.Scala(7.5f, FontStyle.Bold),
                 ForeColor = CharacterTabPalette.Crimson,
-                Margin = new Padding(0)
+                Margin = new Padding(0, 1, 8, 2)
             };
 
-            var scoreRow = new FlowLayoutPanel {
+            var baseRow = new FlowLayoutPanel {
                 AutoSize = true,
                 AutoSizeMode = AutoSizeMode.GrowAndShrink,
                 WrapContents = false,
-                Anchor = AnchorStyles.None,
-                Margin = new Padding(0, 1, 0, 2),
+                Anchor = AnchorStyles.Left,
+                Margin = new Padding(0),
+                Padding = new Padding(0),
+                BackColor = Color.Transparent
+            };
+
+            var lblBaseCaption = new Label {
+                Text = "Base",
+                AutoSize = true,
+                Font = AppFonts.Scala(7.5f, FontStyle.Regular),
+                ForeColor = CharacterTabPalette.InkMuted,
+                Margin = new Padding(0, 4, 4, 0)
+            };
+
+            var txtAssigned = new TextBox {
+                Name = $"txtAssigned{ability}",
+                Tag = ability,
+                Width = 34,
+                TextAlign = HorizontalAlignment.Center,
+                BackColor = CharacterTabPalette.BgInput,
+                ForeColor = CharacterTabPalette.Ink,
+                Font = AppFonts.Scala(8.5f, FontStyle.Bold),
+                BorderStyle = BorderStyle.FixedSingle,
+                Margin = new Padding(0, 1, 0, 1)
+            };
+            txtAssigned.Leave += (s, e) => CommitIfInteractive(() => _coordinator!.SetAssignedAbilityScore(ability, txtAssigned.Text));
+            txtAssigned.KeyDown += CreateEnterCommitHandler(() => _coordinator!.SetAssignedAbilityScore(ability, txtAssigned.Text));
+
+            baseRow.Controls.Add(lblBaseCaption);
+            baseRow.Controls.Add(txtAssigned);
+
+            var lblBreakdown = new Label {
+                Name = $"lblBreakdown{ability}",
+                Text = "",
+                AutoSize = true,
+                Anchor = AnchorStyles.Left,
+                Font = AppFonts.Scala(7.5f, FontStyle.Regular),
+                ForeColor = CharacterTabPalette.InkMuted,
+                Visible = false,
+                Margin = new Padding(0, 2, 0, 0)
+            };
+
+            var rightCluster = new FlowLayoutPanel {
+                AutoSize = true,
+                AutoSizeMode = AutoSizeMode.GrowAndShrink,
+                WrapContents = false,
+                Anchor = AnchorStyles.Right,
+                Margin = new Padding(6, 0, 0, 0),
                 Padding = new Padding(0),
                 BackColor = Color.Transparent
             };
@@ -327,59 +380,38 @@ namespace PlayMore35.UI {
                 Name = $"lblTotal{ability}",
                 Text = "10",
                 AutoSize = true,
-                Font = HeadingFont,
+                Anchor = AnchorStyles.Left,
+                Font = AppFonts.Scala(12.5f, FontStyle.Bold),
                 ForeColor = CharacterTabPalette.Ink,
-                Margin = new Padding(0)
+                Margin = new Padding(0, 0, 5, 0)
             };
 
             var lblMod = new Label {
                 Name = $"lblMod{ability}",
                 Text = "+0",
                 AutoSize = true,
-                Font = AppFonts.Scala(8.5f, FontStyle.Bold),
+                Anchor = AnchorStyles.Left,
+                Font = AppFonts.Scala(9f, FontStyle.Bold),
                 ForeColor = CharacterTabPalette.Steel,
-                Margin = new Padding(2, 6, 0, 0)
-            };
-
-            scoreRow.Controls.Add(lblTotal);
-            scoreRow.Controls.Add(lblMod);
-
-            var txtAssigned = new TextBox {
-                Name = $"txtAssigned{ability}",
-                Tag = ability,
-                Width = 38,
-                Anchor = AnchorStyles.None,
-                TextAlign = HorizontalAlignment.Center,
-                BackColor = CharacterTabPalette.BgInput,
-                ForeColor = CharacterTabPalette.Ink,
-                Font = AppFonts.Scala(9.5f, FontStyle.Bold),
-                Margin = new Padding(0, 1, 0, 1)
-            };
-            txtAssigned.Leave += (s, e) => CommitIfInteractive(() => _coordinator!.SetAssignedAbilityScore(ability, txtAssigned.Text));
-            txtAssigned.KeyDown += CreateEnterCommitHandler(() => _coordinator!.SetAssignedAbilityScore(ability, txtAssigned.Text));
-
-            var lblBreakdown = new Label {
-                Name = $"lblBreakdown{ability}",
-                Text = "",
-                Dock = DockStyle.Fill,
-                AutoSize = true,
-                TextAlign = ContentAlignment.MiddleCenter,
-                Font = AppFonts.Scala(7.5f, FontStyle.Regular),
-                ForeColor = CharacterTabPalette.InkMuted,
-                Visible = false,
+                BackColor = CharacterTabPalette.ActiveBg,
+                Padding = new Padding(6, 2, 6, 2),
                 Margin = new Padding(0, 1, 0, 0)
             };
+
+            rightCluster.Controls.Add(lblTotal);
+            rightCluster.Controls.Add(lblMod);
 
             _assignedBoxes[ability] = txtAssigned;
             _totalLabels[ability] = lblTotal;
             _modLabels[ability] = lblMod;
             _breakdownLabels[ability] = lblBreakdown;
 
-            col.Controls.Add(lblName, 0, 0);
-            col.Controls.Add(scoreRow, 0, 1);
-            col.Controls.Add(txtAssigned, 0, 2);
-            col.Controls.Add(lblBreakdown, 0, 3);
-            return col;
+            cell.Controls.Add(lblName, 0, 0);
+            cell.Controls.Add(baseRow, 0, 1);
+            cell.Controls.Add(lblBreakdown, 0, 2);
+            cell.Controls.Add(rightCluster, 1, 0);
+            cell.SetRowSpan(rightCluster, 3);
+            return cell;
         }
 
         private static Label CreateFieldLabel(string text) {
