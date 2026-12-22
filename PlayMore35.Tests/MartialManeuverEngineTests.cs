@@ -934,11 +934,12 @@ namespace PlayMore35.Tests {
             engine.ContributeEffects(state, wbPool, env);
             Assert.AreEqual(13, wbPool.GetStatValue("AC", null));
 
-            // Warblade switches to Absolute Steel (+10 Land speed)
+            // Warblade switches to Absolute Steel (+10 All speeds)
             engine.ExecuteVerb(state, "adopt_stance", "stances", 1, source: "Warblade", env: env);
             var wbSpeedPool = new EffectPool(new Character());
             SetStat(wbSpeedPool, "AC", 15);
             SetStat(wbSpeedPool, "Land speed", 30);
+            wbSpeedPool.stats["Land speed"].AddTag("All speeds");
             engine.ContributeEffects(state, wbSpeedPool, env);
             Assert.AreEqual(15, wbSpeedPool.GetStatValue("AC", null));
             Assert.AreEqual(40, wbSpeedPool.GetStatValue("Land speed", null));

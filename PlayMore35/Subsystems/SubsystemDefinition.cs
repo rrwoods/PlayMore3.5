@@ -821,13 +821,26 @@ namespace PlayMore35.Subsystems {
             return effect;
         }
 
-        public IReadOnlyList<Effect> GetElementEffects(SubsystemElement element, string category) {
+        public IReadOnlyList<Effect> GetElementEffects(SubsystemElement element, string category, string? normalizedSource = null) {
             if (element == null || string.IsNullOrEmpty(category)) return new List<Effect>();
             if (EffectTemplates.ContainsKey(category)) {
                 var templateEffect = ResolveEffectTemplate(category, element);
                 return templateEffect != null ? new List<Effect> { templateEffect } : new List<Effect>();
             }
-            return element.GetEffects(category);
+            var effects = element.GetEffects(category);
+            if (string.IsNullOrEmpty(normalizedSource) || effects.Count == 0) {
+                return effects;
+            }
+            var resolved = new List<Effect>(effects.Count);
+            foreach (var eff in effects) {
+                string jsonStr = eff.ToJson().ToString();
+                if (jsonStr.IndexOf("{source}", StringComparison.Ordinal) >= 0) {
+                    resolved.Add(new Effect(JObject.Parse(jsonStr.Replace("{source}", normalizedSource))));
+                } else {
+                    resolved.Add(eff);
+                }
+            }
+            return resolved;
         }
 
         public HashSet<string> GetProjectedCategories(string slotGroup, string state) {

@@ -204,6 +204,16 @@ namespace PlayMore35.CharacterChoices {
                             }
                         }
                     }
+                    if (sObj["allowed_properties"] is JObject allowedObj) {
+                        foreach (var aProp in allowedObj.Properties()) {
+                            if (aProp.Value is JArray valsArr) {
+                                feature.AllowedProperties[aProp.Name] = valsArr
+                                    .Select(x => (string?)x ?? "")
+                                    .Where(x => !string.IsNullOrEmpty(x))
+                                    .ToList();
+                            }
+                        }
+                    }
                     result[prop.Name] = feature;
                 }
             }
@@ -246,5 +256,6 @@ namespace PlayMore35.CharacterChoices {
         public Dictionary<string, List<SubsystemStep>> Verbs { get; } = new Dictionary<string, List<SubsystemStep>>(StringComparer.OrdinalIgnoreCase);
         public Dictionary<string, string> Lifecycle { get; } = new Dictionary<string, string>(StringComparer.OrdinalIgnoreCase);
         public List<SubsystemProgressionRule> Progression { get; } = new List<SubsystemProgressionRule>();
+        public Dictionary<string, List<string>> AllowedProperties { get; } = new Dictionary<string, List<string>>(StringComparer.OrdinalIgnoreCase);
     }
 }

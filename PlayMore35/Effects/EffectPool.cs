@@ -499,9 +499,15 @@ namespace PlayMore35.Effects {
                 AddFlag(flag);
             }
             foreach (var param in parameters) {
-                controllableParameters[param.Name] = new ControllableParameter(param, character);
+                AddParameter(param);
             }
             AddStats(newStats);
+        }
+
+        public void AddParameter(ParameterDefinition param) {
+            if (param != null && !string.IsNullOrEmpty(param.Name)) {
+                controllableParameters[param.Name] = new ControllableParameter(param, character);
+            }
         }
 
         public void GrantClassSkill(string skill, int minimumLevel) {

@@ -562,6 +562,15 @@
     ],
     "subsystems": {
       "martial_maneuvers": {
+        "allowed_properties": {
+          "discipline": [
+            "Diamond Mind",
+            "Iron Heart",
+            "Stone Dragon",
+            "Tiger Claw",
+            "White Raven"
+          ]
+        },
         "stats": [
           "initiator level:warblade",
           "other levels:warblade",
@@ -880,6 +889,13 @@
     ],
     "subsystems": {
       "martial_maneuvers": {
+        "allowed_properties": {
+          "discipline": [
+            "Devoted Spirit",
+            "Stone Dragon",
+            "White Raven"
+          ]
+        },
         "stats": [
           "initiator level:crusader",
           "other levels:crusader",
@@ -1256,6 +1272,16 @@
     ],
     "subsystems": {
       "martial_maneuvers": {
+        "allowed_properties": {
+          "discipline": [
+            "Desert Wind",
+            "Diamond Mind",
+            "Setting Sun",
+            "Shadow Hand",
+            "Stone Dragon",
+            "Tiger Claw"
+          ]
+        },
         "stats": [
           "initiator level:swordsage",
           "other levels:swordsage",

@@ -1376,5 +1376,158 @@ namespace PlayMore35.Tests {
             Assert.IsTrue(session.GetSubsystemSlots("martial_maneuvers", "maneuvers", "Warblade").Any(s => s.Element == "Steel Wind" && Equals(s.GrantSlot, wb1)));
             Assert.IsFalse(session.GetSubsystemSlots("martial_maneuvers", "maneuvers", "Warblade").Any(s => s.Element == "White Raven Tactics"));
         }
+
+        // Source: Tome of Battle, pp. 9, 15, 21
+        [TestMethod]
+        public void InitiatorClass_DisciplineAccess_ValidatesAllowedDisciplines() {
+            var character = new Character { race = "Human" };
+            character.classLevels.Clear();
+            character.classLevels.Add("Warblade");
+            character.classLevels.Add("Crusader");
+            character.classLevels.Add("Swordsage");
+
+            var session = new CharacterSession(character, catalog);
+
+            var wbCtx = new ProgressionChoiceContext(
+                ProgressionChoiceDomain.Subsystem,
+                choiceValue: "",
+                acquisitionLevel: 1,
+                targetSource: "Warblade",
+                descriptor: new ChoiceDescriptor("maneuvers", "Maneuvers", "SubsystemElements", "maneuver", slotGroup: "maneuvers"),
+                slot: ProgressionSlotKey.Class("Warblade", 1),
+                slotIndex: 0);
+            var wbWarnings = session.ValidateProgressionChoices(wbCtx, new[] { "Steel Wind", "Crusader's Strike", "Burning Blade" });
+            Assert.AreEqual(0, wbWarnings["Steel Wind"].Count, "Warblade should allow Iron Heart.");
+            Assert.IsTrue(wbWarnings["Crusader's Strike"].Any(w => w.Category == ValidationCategory.Invalid), "Warblade should disallow Devoted Spirit.");
+            Assert.IsTrue(wbWarnings["Burning Blade"].Any(w => w.Category == ValidationCategory.Invalid), "Warblade should disallow Desert Wind.");
+
+            var crCtx = new ProgressionChoiceContext(
+                ProgressionChoiceDomain.Subsystem,
+                choiceValue: "",
+                acquisitionLevel: 2,
+                targetSource: "Crusader",
+                descriptor: new ChoiceDescriptor("maneuvers", "Maneuvers", "SubsystemElements", "maneuver", slotGroup: "maneuvers"),
+                slot: ProgressionSlotKey.Class("Crusader", 1),
+                slotIndex: 0);
+            var crWarnings = session.ValidateProgressionChoices(crCtx, new[] { "Crusader's Strike", "Steel Wind" });
+            Assert.AreEqual(0, crWarnings["Crusader's Strike"].Count, "Crusader should allow Devoted Spirit.");
+            Assert.IsTrue(crWarnings["Steel Wind"].Any(w => w.Category == ValidationCategory.Invalid), "Crusader should disallow Iron Heart.");
+
+            var ssCtx = new ProgressionChoiceContext(
+                ProgressionChoiceDomain.Subsystem,
+                choiceValue: "",
+                acquisitionLevel: 3,
+                targetSource: "Swordsage",
+                descriptor: new ChoiceDescriptor("maneuvers", "Maneuvers", "SubsystemElements", "maneuver", slotGroup: "maneuvers"),
+                slot: ProgressionSlotKey.Class("Swordsage", 1),
+                slotIndex: 0);
+            var ssWarnings = session.ValidateProgressionChoices(ssCtx, new[] { "Burning Blade", "Leading the Attack" });
+            Assert.AreEqual(0, ssWarnings["Burning Blade"].Count, "Swordsage should allow Desert Wind.");
+            Assert.IsTrue(ssWarnings["Leading the Attack"].Any(w => w.Category == ValidationCategory.Invalid), "Swordsage should disallow White Raven.");
+        }
+
+        // Source: Tome of Battle, pp. 31–32
+        [TestMethod]
+        public void MartialStudy_And_MartialStance_BypassClassDisciplineAccess_WhenBoundToAdept() {
+            var character = new Character { race = "Human" };
+            character.classLevels.Clear();
+            character.classLevels.Add("Warblade");
+            character.feats.Add(new FeatAssignment(
+                ProgressionSlotKey.Advancement(1),
+                "Martial Study",
+                new Dictionary<string, string> { { "class", "Warblade" } }));
+
+            var session = new CharacterSession(character, catalog);
+            var martialStudy = catalog.GetFeat("Martial Study");
+            var maneuverDesc = martialStudy.Choices.First(c => c.Id == "maneuver");
+
+            var featCtx = new ProgressionChoiceContext(
+                ProgressionChoiceDomain.Feat,
+                choiceValue: "Crusader's Strike",
+                acquisitionLevel: 1,
+                targetSource: "Warblade",
+                descriptor: maneuverDesc,
+                slot: ProgressionSlotKey.Advancement(1));
+
+            var warnings = session.ValidateProgressionChoice(featCtx);
+            Assert.AreEqual(0, warnings.Count, "Martial Study bound to Warblade should allow off-discipline maneuvers.");
+        }
+
+        // Source: Tome of Battle, pp. 50–93
+        [TestMethod]
+        public void AllStancesInCatalog_HaveBenefitsDefined() {
+            var def = catalog.GetSubsystem("martial_maneuvers");
+            var stances = def.Elements.Values.Where(e => string.Equals(e.Type, "Stance", StringComparison.OrdinalIgnoreCase)).ToList();
+            Assert.AreEqual(46, stances.Count);
+            foreach (var stance in stances) {
+                var benefits = stance.GetEffects("benefits");
+                Assert.IsTrue(benefits.Count > 0, $"Stance '{stance.Name}' is missing effects.benefits.");
+            }
+        }
+
+        // Source: Tome of Battle, pp. 54, 57, 63, 69, 77, 86, 88, 90, 92, 93
+        [TestMethod]
+        public void ActiveStance_ProjectsStaticDynamicSpeedAndSourceScaledEffects() {
+            // 1. Warblade 6: Tactics of the Wolf (+floor(IL/2) = +3 damage when flanking) & Punishing Stance (-2 AC, +1d6 melee)
+            var wb = new Character { race = "Human" };
+            wb.classLevels.Clear();
+            for (int i = 0; i < 6; i++) wb.classLevels.Add("Warblade");
+            var wbSession = new CharacterSession(wb, catalog);
+            var wbStanceKey = ProgressionSlotKey.Class("Warblade", 1);
+            wbSession.SetProgressionSlot("martial_maneuvers", "stances", wbStanceKey, 0, "Punishing Stance");
+            wbSession.ExecuteSubsystemVerb("martial_maneuvers", "adopt_stance", new SubsystemTarget(slotGroup: "stances", slotIndex: 0, source: "Warblade"));
+
+            var baselineAc = wbSession.GetStatistic("AC").Value;
+            wbSession.ExecuteSubsystemVerb("martial_maneuvers", "exit_stance", new SubsystemTarget(slotGroup: "stances", slotIndex: 0, source: "Warblade"));
+            var normalAc = wbSession.GetStatistic("AC").Value;
+            Assert.AreEqual(normalAc - 2, baselineAc, "Punishing Stance should apply -2 AC.");
+
+            var dummyMelee = new Attack("Longsword", 0, new DiceGroup(1, 8));
+            wbSession.ExecuteSubsystemVerb("martial_maneuvers", "adopt_stance", new SubsystemTarget(slotGroup: "stances", slotIndex: 0, source: "Warblade"));
+            Assert.IsTrue(wbSession.Dynamic.Effects.GetExtraDice(wbSession.Dynamic.EquippedItems, dummyMelee).Any(d => d.ToString() == "1d6"), "Punishing Stance should add 1d6 melee damage.");
+            wbSession.ExecuteSubsystemVerb("martial_maneuvers", "exit_stance", new SubsystemTarget(slotGroup: "stances", slotIndex: 0, source: "Warblade"));
+
+            // Tactics of the Wolf with flanking flag
+            var wbStance4 = ProgressionSlotKey.Class("Warblade", 4);
+            wbSession.SetProgressionSlot("martial_maneuvers", "stances", wbStance4, 0, "Tactics of the Wolf");
+            wbSession.ExecuteSubsystemVerb("martial_maneuvers", "adopt_stance", new SubsystemTarget(slotGroup: "stances", slotIndex: 1, source: "Warblade"));
+            wbSession.SetFlag("flanking", true);
+            int wolfDmg = wbSession.Dynamic.Effects.GetDamageModifiers(wbSession.Dynamic.EquippedItems, dummyMelee).Sum(m => m.ComputeAmount(wbSession.Dynamic.Effects, wbSession.Dynamic.EquippedItems));
+            Assert.AreEqual(3, wolfDmg, "Tactics of the Wolf should grant +3 damage (floor(6/2)) while flanking.");
+            wbSession.SetFlag("flanking", false);
+
+            // Blood in the Water with controllable parameter
+            wbSession.SetProgressionSlot("martial_maneuvers", "stances", wbStance4, 0, "Blood in the Water");
+            wbSession.ExecuteSubsystemVerb("martial_maneuvers", "adopt_stance", new SubsystemTarget(slotGroup: "stances", slotIndex: 1, source: "Warblade"));
+            int bitwAtkBefore = wbSession.Dynamic.Effects.GetAttackModifiers(wbSession.Dynamic.EquippedItems, dummyMelee).Sum(m => m.ComputeAmount(wbSession.Dynamic.Effects, wbSession.Dynamic.EquippedItems));
+            int bitwDmgBefore = wbSession.Dynamic.Effects.GetDamageModifiers(wbSession.Dynamic.EquippedItems, dummyMelee).Sum(m => m.ComputeAmount(wbSession.Dynamic.Effects, wbSession.Dynamic.EquippedItems));
+            wbSession.SetParameter("Blood in the Water crits", 2);
+            int bitwAtkAfter = wbSession.Dynamic.Effects.GetAttackModifiers(wbSession.Dynamic.EquippedItems, dummyMelee).Sum(m => m.ComputeAmount(wbSession.Dynamic.Effects, wbSession.Dynamic.EquippedItems));
+            int bitwDmgAfter = wbSession.Dynamic.Effects.GetDamageModifiers(wbSession.Dynamic.EquippedItems, dummyMelee).Sum(m => m.ComputeAmount(wbSession.Dynamic.Effects, wbSession.Dynamic.EquippedItems));
+            Assert.AreEqual(2, bitwAtkAfter - bitwAtkBefore, "Blood in the Water should grant +2 attack at 2 crits.");
+            Assert.AreEqual(2, bitwDmgAfter - bitwDmgBefore, "Blood in the Water should grant +2 damage at 2 crits.");
+
+            // 2. Swordsage 1: Flame's Blessing Tumble ranks conditional resistance
+            var ss = new Character { race = "Human" };
+            ss.classLevels.Clear();
+            ss.classLevels.Add("Swordsage");
+            var ssSession = new CharacterSession(ss, catalog);
+            ssSession.SetProgressionSlot("martial_maneuvers", "stances", ProgressionSlotKey.Class("Swordsage", 1), 0, "Flame's Blessing");
+            ssSession.ExecuteSubsystemVerb("martial_maneuvers", "adopt_stance", new SubsystemTarget(slotGroup: "stances", slotIndex: 0, source: "Swordsage"));
+            ssSession.SetSkillRanks("Tumble", 0, 4);
+            var ssText = ssSession.GetTextEffects();
+            Assert.IsTrue(ssText.ContainsKey("Resist") && ssText["Resist"].Any(t => t.Description.IndexOf("fire 5", StringComparison.OrdinalIgnoreCase) >= 0), "Flame's Blessing should grant Resist fire 5 at 4 Tumble ranks.");
+
+            // 3. Crusader 5: Leading the Charge (+IL = +5 damage when charging)
+            var cr = new Character { race = "Human" };
+            cr.classLevels.Clear();
+            for (int i = 0; i < 5; i++) cr.classLevels.Add("Crusader");
+            var crSession = new CharacterSession(cr, catalog);
+            crSession.SetProgressionSlot("martial_maneuvers", "stances", ProgressionSlotKey.Class("Crusader", 1), 0, "Leading the Charge");
+            crSession.ExecuteSubsystemVerb("martial_maneuvers", "adopt_stance", new SubsystemTarget(slotGroup: "stances", slotIndex: 0, source: "Crusader"));
+            crSession.SetFlag("charging", true);
+            int crDmg = crSession.Dynamic.Effects.GetDamageModifiers(crSession.Dynamic.EquippedItems, dummyMelee).Sum(m => m.ComputeAmount(crSession.Dynamic.Effects, crSession.Dynamic.EquippedItems));
+            Assert.AreEqual(5, crDmg, "Leading the Charge should grant +5 damage (IL 5) while charging.");
+        }
     }
 }

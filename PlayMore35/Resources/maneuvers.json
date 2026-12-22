@@ -8,12 +8,19 @@
     "details_display": {
       "subtitle_template": "{discipline}[ · Level {level}[ {type}]][ · {actionType:cap} action]",
       "omit_values": {
-        "type": ["Other"]
+        "type": [
+          "Other"
+        ]
       },
       "metadata": [
-        { "property": "prerequisites", "label": "Prerequisites" }
+        {
+          "property": "prerequisites",
+          "label": "Prerequisites"
+        }
       ],
-      "exclude": ["prerequisiteCount"],
+      "exclude": [
+        "prerequisiteCount"
+      ],
       "include_remaining_properties": false
     },
     "prerequisite_unit": "maneuver",
@@ -443,6 +450,135 @@
       "source": {
         "book": "Tome of Battle",
         "page": 53
+      },
+      "effects": {
+        "benefits": [
+          {
+            "name": "Flame's Blessing (Fire Resistance 5)",
+            "text": [
+              {
+                "category": "Resist",
+                "text": "fire 5"
+              }
+            ],
+            "active": {
+              "all": [
+                {
+                  "conditional": {
+                    "left": {
+                      "stat value": "Tumble ranks"
+                    },
+                    "relation": "GREATER_THAN_OR_EQUAL",
+                    "right": {
+                      "fixed": 4
+                    }
+                  }
+                },
+                {
+                  "conditional": {
+                    "left": {
+                      "stat value": "Tumble ranks"
+                    },
+                    "relation": "LESS_THAN_OR_EQUAL",
+                    "right": {
+                      "fixed": 8
+                    }
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "name": "Flame's Blessing (Fire Resistance 10)",
+            "text": [
+              {
+                "category": "Resist",
+                "text": "fire 10"
+              }
+            ],
+            "active": {
+              "all": [
+                {
+                  "conditional": {
+                    "left": {
+                      "stat value": "Tumble ranks"
+                    },
+                    "relation": "GREATER_THAN_OR_EQUAL",
+                    "right": {
+                      "fixed": 9
+                    }
+                  }
+                },
+                {
+                  "conditional": {
+                    "left": {
+                      "stat value": "Tumble ranks"
+                    },
+                    "relation": "LESS_THAN_OR_EQUAL",
+                    "right": {
+                      "fixed": 13
+                    }
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "name": "Flame's Blessing (Fire Resistance 20)",
+            "text": [
+              {
+                "category": "Resist",
+                "text": "fire 20"
+              }
+            ],
+            "active": {
+              "all": [
+                {
+                  "conditional": {
+                    "left": {
+                      "stat value": "Tumble ranks"
+                    },
+                    "relation": "GREATER_THAN_OR_EQUAL",
+                    "right": {
+                      "fixed": 14
+                    }
+                  }
+                },
+                {
+                  "conditional": {
+                    "left": {
+                      "stat value": "Tumble ranks"
+                    },
+                    "relation": "LESS_THAN_OR_EQUAL",
+                    "right": {
+                      "fixed": 18
+                    }
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "name": "Flame's Blessing (Fire Immunity)",
+            "text": [
+              {
+                "category": "Immune",
+                "text": "fire"
+              }
+            ],
+            "active": {
+              "conditional": {
+                "left": {
+                  "stat value": "Tumble ranks"
+                },
+                "relation": "GREATER_THAN_OR_EQUAL",
+                "right": {
+                  "fixed": 19
+                }
+              }
+            }
+          }
+        ]
       }
     },
     {
@@ -608,6 +744,19 @@
       "source": {
         "book": "Tome of Battle",
         "page": 54
+      },
+      "effects": {
+        "benefits": [
+          {
+            "name": "Holocaust Cloak",
+            "text": [
+              {
+                "category": "React",
+                "text": "An adjacent opponent that hits you with a melee attack takes 5 fire damage (does not harm reach-weapon attackers)."
+              }
+            ]
+          }
+        ]
       }
     },
     {
@@ -767,6 +916,30 @@
       "source": {
         "book": "Tome of Battle",
         "page": 53
+      },
+      "effects": {
+        "benefits": [
+          {
+            "name": "Fiery Assault",
+            "dice": [
+              {
+                "affects": {
+                  "range": [
+                    "MELEE",
+                    "REACH_MELEE"
+                  ]
+                },
+                "mod": "1d6"
+              }
+            ],
+            "text": [
+              {
+                "category": "Atk Options",
+                "text": "Your melee attacks deal an extra 1d6 fire damage."
+              }
+            ]
+          }
+        ]
       }
     },
     {
@@ -834,6 +1007,47 @@
       "source": {
         "book": "Tome of Battle",
         "page": 55
+      },
+      "effects": {
+        "benefits": [
+          {
+            "name": "Rising Phoenix",
+            "modifiers": [
+              {
+                "affects": "Fly speed",
+                "mod": {
+                  "type": "untyped",
+                  "amounts": [
+                    {
+                      "stat value": "Land speed"
+                    }
+                  ]
+                }
+              },
+              {
+                "affects": "Maneuverability",
+                "mod": {
+                  "type": "untyped",
+                  "amounts": [
+                    {
+                      "fixed": 5
+                    }
+                  ]
+                }
+              }
+            ],
+            "text": [
+              {
+                "category": "Move Options",
+                "text": "Fly speed equal to land speed (perfect maneuverability), hovering up to 10 ft. above a solid or liquid surface. Ends and you fall if more than 10 ft. above a surface."
+              },
+              {
+                "category": "Atk Options",
+                "text": "If you hover in place and make a full attack, deal 3d6 fire damage to creatures below you in the air column."
+              }
+            ]
+          }
+        ]
       }
     },
     {
@@ -890,6 +1104,19 @@
       "source": {
         "book": "Tome of Battle",
         "page": 59
+      },
+      "effects": {
+        "benefits": [
+          {
+            "name": "Iron Guard's Glare",
+            "text": [
+              {
+                "category": "Def Options",
+                "text": "Any opponent you threaten takes a –4 penalty on attack rolls against your allies."
+              }
+            ]
+          }
+        ]
       }
     },
     {
@@ -904,6 +1131,19 @@
       "source": {
         "book": "Tome of Battle",
         "page": 60
+      },
+      "effects": {
+        "benefits": [
+          {
+            "name": "Martial Spirit",
+            "text": [
+              {
+                "category": "Atk Options",
+                "text": "Each time you make a successful melee attack, you or an ally within 30 ft. heals 2 points of damage."
+              }
+            ]
+          }
+        ]
       }
     },
     {
@@ -1010,6 +1250,19 @@
       "source": {
         "book": "Tome of Battle",
         "page": 61
+      },
+      "effects": {
+        "benefits": [
+          {
+            "name": "Thicket of Blades",
+            "text": [
+              {
+                "category": "React",
+                "text": "Any opponent you threaten that takes any movement (including a 5-ft. step or withdraw) provokes an attack of opportunity from you before leaving its square."
+              }
+            ]
+          }
+        ]
       }
     },
     {
@@ -1122,6 +1375,19 @@
       "source": {
         "book": "Tome of Battle",
         "page": 57
+      },
+      "effects": {
+        "benefits": [
+          {
+            "name": "Aura of Chaos",
+            "text": [
+              {
+                "category": "Atk Options",
+                "text": "When rolling melee damage, reroll and add any damage die showing its maximum result."
+              }
+            ]
+          }
+        ]
       }
     },
     {
@@ -1136,6 +1402,19 @@
       "source": {
         "book": "Tome of Battle",
         "page": 57
+      },
+      "effects": {
+        "benefits": [
+          {
+            "name": "Aura of Perfect Order",
+            "text": [
+              {
+                "category": "Special Actions",
+                "text": "Once per round, choose before rolling to treat any d20 roll (attack roll, saving throw, or check) as an 11."
+              }
+            ]
+          }
+        ]
       }
     },
     {
@@ -1150,6 +1429,19 @@
       "source": {
         "book": "Tome of Battle",
         "page": 57
+      },
+      "effects": {
+        "benefits": [
+          {
+            "name": "Aura of Triumph",
+            "text": [
+              {
+                "category": "Atk Options",
+                "text": "You and each ally within 10 ft. heal 4 points of damage on each successful melee attack against an evil target."
+              }
+            ]
+          }
+        ]
       }
     },
     {
@@ -1164,6 +1456,19 @@
       "source": {
         "book": "Tome of Battle",
         "page": 57
+      },
+      "effects": {
+        "benefits": [
+          {
+            "name": "Aura of Tyranny",
+            "text": [
+              {
+                "category": "Special Actions",
+                "text": "At the end of your turn, you may deal 2 damage to each willing ally within 10 ft. and heal 1 hit point per ally damaged."
+              }
+            ]
+          }
+        ]
       }
     },
     {
@@ -1245,6 +1550,19 @@
       "source": {
         "book": "Tome of Battle",
         "page": 59
+      },
+      "effects": {
+        "benefits": [
+          {
+            "name": "Immortal Fortitude",
+            "text": [
+              {
+                "category": "React",
+                "text": "When damage reduces you to 0 or fewer hit points, make a Fortitude save (DC equal to negative HP total) to stay alive and conscious at 1 HP. Ends after 3 save attempts."
+              }
+            ]
+          }
+        ]
       }
     },
     {
@@ -1312,6 +1630,19 @@
       "source": {
         "book": "Tome of Battle",
         "page": 66
+      },
+      "effects": {
+        "benefits": [
+          {
+            "name": "Stance of Clarity",
+            "text": [
+              {
+                "category": "AC",
+                "text": "+2 insight bonus to AC against one chosen opponent; –2 penalty to AC against all other opponents."
+              }
+            ]
+          }
+        ]
       }
     },
     {
@@ -1404,6 +1735,44 @@
       "source": {
         "book": "Tome of Battle",
         "page": 64
+      },
+      "parameters": [
+        {
+          "name": "Pearl of Black Doubt misses",
+          "category": "Combat",
+          "description": "Number of missed melee attacks against you since your last turn."
+        }
+      ],
+      "effects": {
+        "benefits": [
+          {
+            "name": "Pearl of Black Doubt",
+            "modifiers": [
+              {
+                "affects": "AC",
+                "mod": {
+                  "type": "dodge",
+                  "amounts": [
+                    {
+                      "multiply": {
+                        "variable": {
+                          "controllable": "Pearl of Black Doubt misses"
+                        },
+                        "scalar": 2
+                      }
+                    }
+                  ]
+                }
+              }
+            ],
+            "text": [
+              {
+                "category": "Def Options",
+                "text": "Gain a cumulative +2 dodge bonus to AC each time an opponent misses you with a melee attack until the start of your next turn."
+              }
+            ]
+          }
+        ]
       }
     },
     {
@@ -1486,6 +1855,12 @@
                     }
                   ]
                 }
+              }
+            ],
+            "text": [
+              {
+                "category": "Senses",
+                "text": "blindsense 30 ft."
               }
             ]
           }
@@ -1650,6 +2025,19 @@
       "source": {
         "book": "Tome of Battle",
         "page": 65
+      },
+      "effects": {
+        "benefits": [
+          {
+            "name": "Stance of Alacrity",
+            "text": [
+              {
+                "category": "React",
+                "text": "The first counter you initiate each round does not use your immediate action."
+              }
+            ]
+          }
+        ]
       }
     },
     {
@@ -1690,6 +2078,17 @@
                     }
                   ]
                 }
+              }
+            ],
+            "dice": [
+              {
+                "affects": {
+                  "range": [
+                    "MELEE",
+                    "REACH_MELEE"
+                  ]
+                },
+                "mod": "1d6"
               }
             ]
           }
@@ -1782,7 +2181,7 @@
             "name": "Absolute Steel",
             "modifiers": [
               {
-                "affects": "Land speed",
+                "affects": "All speeds",
                 "mod": {
                   "type": "enhancement",
                   "amounts": [
@@ -1791,6 +2190,12 @@
                     }
                   ]
                 }
+              }
+            ],
+            "text": [
+              {
+                "category": "Def Options",
+                "text": "If you move at least 10 ft. during your turn, gain a +2 dodge bonus to AC until the start of your next turn."
               }
             ]
           }
@@ -1900,6 +2305,19 @@
       "source": {
         "book": "Tome of Battle",
         "page": 67
+      },
+      "effects": {
+        "benefits": [
+          {
+            "name": "Dancing Blade Form",
+            "text": [
+              {
+                "category": "Atk Options",
+                "text": "During your turn, your reach with melee attacks increases by 5 ft. (does not stack with other reach-increasing maneuvers)."
+              }
+            ]
+          }
+        ]
       }
     },
     {
@@ -2070,6 +2488,19 @@
       "source": {
         "book": "Tome of Battle",
         "page": 70
+      },
+      "effects": {
+        "benefits": [
+          {
+            "name": "Supreme Blade Parry",
+            "text": [
+              {
+                "category": "DR",
+                "text": "5/— (against opponents that do not catch you flat-footed, while armed with a proficient weapon or Improved Unarmed Strike)."
+              }
+            ]
+          }
+        ]
       }
     },
     {
@@ -2137,6 +2568,28 @@
       "source": {
         "book": "Tome of Battle",
         "page": 74
+      },
+      "effects": {
+        "benefits": [
+          {
+            "name": "Step of the Wind (Terrain)",
+            "text": [
+              {
+                "category": "Move Options",
+                "text": "Ignore movement and skill check penalties from difficult terrain."
+              }
+            ]
+          },
+          {
+            "name": "Step of the Wind (Combat)",
+            "text": [
+              {
+                "category": "Atk Options",
+                "text": "+2 bonus on attack rolls and +4 bonus on bull rush and trip checks (to attempt or resist) against opponents in difficult terrain."
+              }
+            ]
+          }
+        ]
       }
     },
     {
@@ -2229,6 +2682,19 @@
       "source": {
         "book": "Tome of Battle",
         "page": 72
+      },
+      "effects": {
+        "benefits": [
+          {
+            "name": "Giant Killing Style",
+            "text": [
+              {
+                "category": "Atk Options",
+                "text": "+2 bonus on attack rolls and +4 bonus on damage rolls against opponents of a larger size category than yours."
+              }
+            ]
+          }
+        ]
       }
     },
     {
@@ -2296,6 +2762,19 @@
       "source": {
         "book": "Tome of Battle",
         "page": 73
+      },
+      "effects": {
+        "benefits": [
+          {
+            "name": "Shifting Defense",
+            "text": [
+              {
+                "category": "React",
+                "text": "Each time an opponent attacks you, spend an attack of opportunity to take an immediate 5-ft. step without provoking attacks of opportunity."
+              }
+            ]
+          }
+        ]
       }
     },
     {
@@ -2427,6 +2906,19 @@
       "source": {
         "book": "Tome of Battle",
         "page": 72
+      },
+      "effects": {
+        "benefits": [
+          {
+            "name": "Ghostly Defense",
+            "text": [
+              {
+                "category": "React",
+                "text": "When an opponent's attack misses you due to a miss chance (such as concealment), redirect the attack to another eligible adjacent target using the original roll (not usable if flat-footed)."
+              }
+            ]
+          }
+        ]
       }
     },
     {
@@ -2455,6 +2947,19 @@
       "source": {
         "book": "Tome of Battle",
         "page": 76
+      },
+      "effects": {
+        "benefits": [
+          {
+            "name": "Child of Shadow",
+            "text": [
+              {
+                "category": "Def Options",
+                "text": "If you move at least 10 ft. during your turn, you gain concealment against all attacks until the start of your next turn."
+              }
+            ]
+          }
+        ]
       }
     },
     {
@@ -2483,6 +2988,19 @@
       "source": {
         "book": "Tome of Battle",
         "page": 78
+      },
+      "effects": {
+        "benefits": [
+          {
+            "name": "Island of Blades",
+            "text": [
+              {
+                "category": "Atk Options",
+                "text": "While both you and an ally are adjacent to the same creature, you both gain the benefit of flanking that creature."
+              }
+            ]
+          }
+        ]
       }
     },
     {
@@ -2564,6 +3082,19 @@
       "source": {
         "book": "Tome of Battle",
         "page": 75
+      },
+      "effects": {
+        "benefits": [
+          {
+            "name": "Assassin's Stance",
+            "text": [
+              {
+                "category": "Atk Options",
+                "text": "Sneak attack +2d6 (stacks with any existing sneak attack ability)."
+              }
+            ]
+          }
+        ]
       }
     },
     {
@@ -2578,6 +3109,32 @@
       "source": {
         "book": "Tome of Battle",
         "page": 76
+      },
+      "effects": {
+        "benefits": [
+          {
+            "name": "Dance of the Spider",
+            "modifiers": [
+              {
+                "affects": "Climb speed",
+                "mod": {
+                  "type": "base",
+                  "amounts": [
+                    {
+                      "fixed": 20
+                    }
+                  ]
+                }
+              }
+            ],
+            "text": [
+              {
+                "category": "Move Options",
+                "text": "Move on vertical surfaces and ceilings with at least one hand free without Climb checks, retaining your Dexterity bonus to AC (cannot run)."
+              }
+            ]
+          }
+        ]
       }
     },
     {
@@ -2662,6 +3219,19 @@
       "source": {
         "book": "Tome of Battle",
         "page": 80
+      },
+      "effects": {
+        "benefits": [
+          {
+            "name": "Step of the Dancing Moth",
+            "text": [
+              {
+                "category": "Move Options",
+                "text": "Walk up to 5 ft. above the ground at a 20-ft. land speed (cannot run), ignoring terrain up to 5 ft. high and speed penalties to Hide and Move Silently."
+              }
+            ]
+          }
+        ]
       }
     },
     {
@@ -2760,6 +3330,19 @@
       "source": {
         "book": "Tome of Battle",
         "page": 75
+      },
+      "effects": {
+        "benefits": [
+          {
+            "name": "Balance On the Sky",
+            "text": [
+              {
+                "category": "Move Options",
+                "text": "Air walk while at least one hand is empty (moving upward costs 10 ft. of movement per 5 ft. of elevation); you fall if the stance ends in midair."
+              }
+            ]
+          }
+        ]
       }
     },
     {
@@ -2855,6 +3438,36 @@
       "source": {
         "book": "Tome of Battle",
         "page": 85
+      },
+      "effects": {
+        "benefits": [
+          {
+            "name": "Stonefoot Stance",
+            "modifiers": [
+              {
+                "affects": "STR checks",
+                "mod": {
+                  "type": "untyped",
+                  "amounts": [
+                    {
+                      "fixed": 2
+                    }
+                  ]
+                }
+              }
+            ],
+            "text": [
+              {
+                "category": "AC",
+                "text": "+2 bonus to AC against creatures larger than you."
+              },
+              {
+                "category": "Move Options",
+                "text": "Stonefoot Stance ends immediately if you move more than 5 ft."
+              }
+            ]
+          }
+        ]
       }
     },
     {
@@ -2911,6 +3524,19 @@
       "source": {
         "book": "Tome of Battle",
         "page": 82
+      },
+      "effects": {
+        "benefits": [
+          {
+            "name": "Crushing Weight of the Mountain",
+            "text": [
+              {
+                "category": "Atk Options",
+                "text": "Gain constrict for 2d6 + 1.5 × Str bonus damage on a successful grapple check. Ends immediately if you move more than 5 ft."
+              }
+            ]
+          }
+        ]
       }
     },
     {
@@ -2925,6 +3551,73 @@
       "source": {
         "book": "Tome of Battle",
         "page": 84
+      },
+      "effects": {
+        "benefits": [
+          {
+            "name": "Roots of the Mountain",
+            "modifiers": [
+              {
+                "affects": "Grapple",
+                "mod": {
+                  "type": "untyped",
+                  "amounts": [
+                    {
+                      "fixed": 10
+                    }
+                  ]
+                }
+              },
+              {
+                "affects": "STR checks vs bull rushes",
+                "mod": {
+                  "type": "untyped",
+                  "amounts": [
+                    {
+                      "fixed": 10
+                    }
+                  ]
+                }
+              },
+              {
+                "affects": "STR checks vs trips",
+                "mod": {
+                  "type": "untyped",
+                  "amounts": [
+                    {
+                      "fixed": 10
+                    }
+                  ]
+                }
+              },
+              {
+                "affects": "DEX checks vs trips",
+                "mod": {
+                  "type": "untyped",
+                  "amounts": [
+                    {
+                      "fixed": 10
+                    }
+                  ]
+                }
+              }
+            ],
+            "text": [
+              {
+                "category": "DR",
+                "text": "2/—"
+              },
+              {
+                "category": "Def Options",
+                "text": "+10 bonus on checks to resist overrun; opponents moving through your space or threatened area take a –10 penalty on Tumble checks."
+              },
+              {
+                "category": "Move Options",
+                "text": "Roots of the Mountain ends immediately if you move more than 5 ft."
+              }
+            ]
+          }
+        ]
       }
     },
     {
@@ -3020,6 +3713,19 @@
       "source": {
         "book": "Tome of Battle",
         "page": 83
+      },
+      "effects": {
+        "benefits": [
+          {
+            "name": "Giant's Stance",
+            "text": [
+              {
+                "category": "Atk Options",
+                "text": "Deal damage with weapons and unarmed strikes as if one size category larger (maximum Large). Ends immediately if you move more than 5 ft."
+              }
+            ]
+          }
+        ]
       }
     },
     {
@@ -3146,6 +3852,28 @@
       "source": {
         "book": "Tome of Battle",
         "page": 85
+      },
+      "effects": {
+        "benefits": [
+          {
+            "name": "Strength of Stone (Immunity)",
+            "text": [
+              {
+                "category": "Immune",
+                "text": "critical hits"
+              }
+            ]
+          },
+          {
+            "name": "Strength of Stone (Movement)",
+            "text": [
+              {
+                "category": "Move Options",
+                "text": "Strength of Stone ends immediately if you move more than 5 ft."
+              }
+            ]
+          }
+        ]
       }
     },
     {
@@ -3174,6 +3902,52 @@
       "source": {
         "book": "Tome of Battle",
         "page": 86
+      },
+      "parameters": [
+        {
+          "name": "Blood in the Water crits",
+          "category": "Combat",
+          "description": "Cumulative critical hits scored (until 1 minute passes without a critical hit)."
+        }
+      ],
+      "effects": {
+        "benefits": [
+          {
+            "name": "Blood in the Water",
+            "attack": [
+              {
+                "affects": {},
+                "mod": {
+                  "type": "untyped",
+                  "amounts": [
+                    {
+                      "controllable": "Blood in the Water crits"
+                    }
+                  ]
+                }
+              }
+            ],
+            "damage": [
+              {
+                "affects": {},
+                "mod": {
+                  "type": "untyped",
+                  "amounts": [
+                    {
+                      "controllable": "Blood in the Water crits"
+                    }
+                  ]
+                }
+              }
+            ],
+            "text": [
+              {
+                "category": "Atk Options",
+                "text": "Gain a cumulative +1 bonus on attack and damage rolls each time you score a critical hit (until 1 minute passes without a critical hit)."
+              }
+            ]
+          }
+        ]
       }
     },
     {
@@ -3188,6 +3962,19 @@
       "source": {
         "book": "Tome of Battle",
         "page": 88
+      },
+      "effects": {
+        "benefits": [
+          {
+            "name": "Hunter's Sense",
+            "text": [
+              {
+                "category": "Senses",
+                "text": "scent"
+              }
+            ]
+          }
+        ]
       }
     },
     {
@@ -3296,6 +4083,12 @@
                   ]
                 }
               }
+            ],
+            "text": [
+              {
+                "category": "Skills",
+                "text": "All your jumps are treated as running jumps."
+              }
             ]
           }
         ]
@@ -3331,6 +4124,19 @@
       "source": {
         "book": "Tome of Battle",
         "page": 90
+      },
+      "effects": {
+        "benefits": [
+          {
+            "name": "Wolverine Stance",
+            "text": [
+              {
+                "category": "Atk Options",
+                "text": "Attack a grappling foe with any one-handed weapon without the –4 grapple penalty, and gain a +4 bonus on damage rolls against grappling foes of a larger size category."
+              }
+            ]
+          }
+        ]
       }
     },
     {
@@ -3465,6 +4271,19 @@
       "source": {
         "book": "Tome of Battle",
         "page": 88
+      },
+      "effects": {
+        "benefits": [
+          {
+            "name": "Prey On the Weak",
+            "text": [
+              {
+                "category": "React",
+                "text": "Whenever an opponent within 10 ft. drops to –1 or fewer hit points, make an attack of opportunity against any opponent in your threatened area."
+              }
+            ]
+          }
+        ]
       }
     },
     {
@@ -3543,6 +4362,19 @@
       "source": {
         "book": "Tome of Battle",
         "page": 90
+      },
+      "effects": {
+        "benefits": [
+          {
+            "name": "Wolf Pack Tactics",
+            "text": [
+              {
+                "category": "Atk Options",
+                "text": "Each time you make a successful melee attack, move 5 ft. without provoking attacks of opportunity from that creature (up to your current speed per round)."
+              }
+            ]
+          }
+        ]
       }
     },
     {
@@ -3583,6 +4415,12 @@
                     }
                   ]
                 }
+              }
+            ],
+            "text": [
+              {
+                "category": "Def Options",
+                "text": "You and allies within 60 ft. who can hear you gain a +2 morale bonus on Will saves (+4 against fear effects)."
               }
             ]
           }
@@ -3633,6 +4471,35 @@
       "source": {
         "book": "Tome of Battle",
         "page": 92
+      },
+      "effects": {
+        "benefits": [
+          {
+            "name": "Leading the Charge",
+            "damage": [
+              {
+                "affects": {},
+                "active": {
+                  "flag": "charging"
+                },
+                "mod": {
+                  "type": "untyped",
+                  "amounts": [
+                    {
+                      "stat value": "initiator level:{source}"
+                    }
+                  ]
+                }
+              }
+            ],
+            "text": [
+              {
+                "category": "Atk Options",
+                "text": "You and allies within 60 ft. who can hear you gain a bonus on charge attack damage rolls equal to your initiator level."
+              }
+            ]
+          }
+        ]
       }
     },
     {
@@ -3700,6 +4567,40 @@
       "source": {
         "book": "Tome of Battle",
         "page": 93
+      },
+      "effects": {
+        "benefits": [
+          {
+            "name": "Tactics of the Wolf",
+            "damage": [
+              {
+                "affects": {},
+                "active": {
+                  "flag": "flanking"
+                },
+                "mod": {
+                  "type": "untyped",
+                  "amounts": [
+                    {
+                      "multiply": {
+                        "variable": {
+                          "stat value": "initiator level:{source}"
+                        },
+                        "scalar": 0.5
+                      }
+                    }
+                  ]
+                }
+              }
+            ],
+            "text": [
+              {
+                "category": "Atk Options",
+                "text": "When you flank a foe, you and allies flanking the foe with you gain a bonus on damage rolls against that opponent equal to 1/2 your initiator level."
+              }
+            ]
+          }
+        ]
       }
     },
     {
@@ -3792,6 +4693,19 @@
       "source": {
         "book": "Tome of Battle",
         "page": 93
+      },
+      "effects": {
+        "benefits": [
+          {
+            "name": "Press the Advantage",
+            "text": [
+              {
+                "category": "Move Options",
+                "text": "Take a second 5-ft. step immediately after taking your first 5-ft. step for the round (or make a single 5-ft. step into difficult terrain, which prevents the second step)."
+              }
+            ]
+          }
+        ]
       }
     },
     {
@@ -3873,6 +4787,19 @@
       "source": {
         "book": "Tome of Battle",
         "page": 93
+      },
+      "effects": {
+        "benefits": [
+          {
+            "name": "Swarm Tactics",
+            "text": [
+              {
+                "category": "Atk Options",
+                "text": "While adjacent to one or more opponents, allies within 60 ft. gain a +5 bonus on attack rolls against those opponents."
+              }
+            ]
+          }
+        ]
       }
     },
     {

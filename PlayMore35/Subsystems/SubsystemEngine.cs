@@ -1119,8 +1119,23 @@ namespace PlayMore35.Subsystems {
                         var elem = GetElement(slot.Element, env.Catalog);
                         if (elem == null) continue;
 
+                        if (elem.Flags != null) {
+                            foreach (var flag in elem.Flags) {
+                                pool.AddFlag(flag);
+                            }
+                        }
+                        if (elem.Parameters != null) {
+                            foreach (var param in elem.Parameters) {
+                                pool.AddParameter(param);
+                            }
+                        }
+
+                        string? normSource = !string.IsNullOrWhiteSpace(slot.Source)
+                            ? slot.Source.Trim().ToLowerInvariant()
+                            : null;
+
                         foreach (var effectKey in rule.Effects) {
-                            var effects = Definition.GetElementEffects(elem, effectKey);
+                            var effects = Definition.GetElementEffects(elem, effectKey, normSource);
                             if (effects != null) {
                                 foreach (var eff in effects) {
                                     pool.AddEffect(eff);
@@ -1261,7 +1276,8 @@ namespace PlayMore35.Subsystems {
             ProgressionSlotKey? excludeSlot = null,
             int? excludeSlotIndex = null,
             int? slotLevel = null,
-            SubsystemEnvironment env = default) {
+            SubsystemEnvironment env = default,
+            bool enforceSourceAccess = true) {
             if (string.IsNullOrWhiteSpace(choiceValue)) return Array.Empty<ValidationWarning>();
             if (descriptor != null) {
                 if (!string.Equals(descriptor.Domain, "SubsystemElements", StringComparison.OrdinalIgnoreCase) &&
@@ -1306,6 +1322,25 @@ namespace PlayMore35.Subsystems {
             }
 
             var warnings = new List<ValidationWarning>();
+            if (enforceSourceAccess &&
+                !string.IsNullOrWhiteSpace(effectiveSource) &&
+                env.Catalog != null &&
+                env.Catalog.TryGetClass(effectiveSource!, out var sourceClass) &&
+                sourceClass.Subsystems != null &&
+                sourceClass.Subsystems.TryGetValue(Id, out var subFeature) &&
+                subFeature.AllowedProperties.Count > 0) {
+                foreach (var kvp in subFeature.AllowedProperties) {
+                    if (kvp.Value == null || kvp.Value.Count == 0) continue;
+                    string? propVal = chosenElem.GetProperty<string>(kvp.Key);
+                    if (string.IsNullOrWhiteSpace(propVal) ||
+                        !kvp.Value.Contains(propVal!, StringComparer.OrdinalIgnoreCase)) {
+                        warnings.Add(new ValidationWarning(
+                            $"{effectiveSource} does not have access to {kvp.Key} '{propVal}'.",
+                            ValidationCategory.Invalid));
+                    }
+                }
+            }
+
             int? maxAllowed = GetMaxAllowedElementLevel(effectiveSource, descriptor?.SlotGroup, effectiveSlotLevel, env);
             if (Definition.LevelGating.IsEnabled && (maxAllowed.HasValue || effectiveSlotLevel.HasValue)) {
                 int elemLevel = chosenElem.GetStatistic(Definition.LevelGating.ElementStatistic, env.Effects, env.EquippedItems).Value;

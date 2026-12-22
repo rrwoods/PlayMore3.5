@@ -130,7 +130,7 @@ namespace PlayMore35.Effects {
             if (json["dice"] != null) {
                 ExtraDice.AddRange(json["dice"]!.Select(x => new Alterer<DiceGroup, Attack> {
                     affects = new AttackMatcher((JObject)x["affects"]!),
-                    mod = new DiceGroup((JObject)x["mod"]!) {
+                    mod = new DiceGroup(x["mod"]!) {
                         Name = Name
                     },
                     Toggle = x["active"] != null ? (Effects.Toggle.FromJson(x["active"]) ?? AlwaysOn.Instance) : AlwaysOn.Instance
