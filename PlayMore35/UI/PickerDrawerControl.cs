@@ -247,7 +247,6 @@ namespace PlayMore35.UI {
 
             UpdateDrawerHeight();
             Visible = true;
-            BringToFront();
             ApplyFilters();
         }
 

@@ -481,16 +481,21 @@ namespace PlayMore35.Tests {
             var session = new CharacterSession(ch, catalog);
             session.Recalculate();
 
-            using var host = new Form { ClientSize = new System.Drawing.Size(900, 300) };
+            using var host = new Form { ClientSize = new System.Drawing.Size(900, 520) };
             using var tabControl = new BuildTabControl();
             host.Controls.Add(tabControl);
             host.Show();
 
             tabControl.BindSession(session);
+            int closedHeight = tabControl.LevelDetailsControl.Height;
             tabControl.LevelDetailsControl.FeatSlotCards[0].TriggerClick();
             Application.DoEvents();
 
             Assert.IsTrue(tabControl.PickerDrawerControl.Visible);
+            Assert.IsTrue(tabControl.LevelDetailsControl.Height < closedHeight,
+                $"Opening picker drawer must shrink LevelDetailsControl height. closed={closedHeight}, open={tabControl.LevelDetailsControl.Height}");
+            Assert.IsTrue(tabControl.LevelDetailsControl.Bottom <= tabControl.PickerDrawerControl.Top,
+                $"Picker drawer must not occlude LevelDetailsControl. details.Bottom={tabControl.LevelDetailsControl.Bottom}, drawer.Top={tabControl.PickerDrawerControl.Top}");
             var scrollHost = (Panel)tabControl.LevelDetailsControl.Controls.Find("flpLevelDetails", true).Single();
             Assert.IsTrue(scrollHost.AutoScroll);
             Assert.IsTrue(scrollHost.VerticalScroll.Visible,
