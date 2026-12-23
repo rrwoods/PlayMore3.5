@@ -100,9 +100,6 @@ Anything in this tier that turns out not to be easy should be deferred.
 - Details panel could use some formatting love - probably separate labels for sign, influence, and granted abilities, with bold and all-caps headers
 - The user should be able to find vestiges by ability text using the search box (e.g., searching for "swap" should find Savnok, since "swap" appears in the text of Savnok's Move Ally ability)
 
-### Miscellaneous:
-  - Make "dmg" and "drn" headers for the ability damage and drain boxes
-
 ---
 
 ## Tier 2: Current Party Members

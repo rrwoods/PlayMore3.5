@@ -1,0 +1,144 @@
+using System.Drawing;
+using System.Windows.Forms;
+using PlayMore35.Global;
+
+namespace PlayMore35.UI {
+    /// <summary>
+    /// Reusable CardChrome-backed stat card with native child Labels for title, hero value, and subtitle.
+    /// </summary>
+    public class HeroStatCard : UserControl {
+        private readonly CardChrome _chrome;
+        private readonly Label _titleLabel;
+        private readonly Label _valueLabel;
+        private readonly Label _subtitleLabel;
+
+        public Label TitleLabel => _titleLabel;
+        public Label ValueLabel => _valueLabel;
+        public Label SubtitleLabel => _subtitleLabel;
+
+        public string Title {
+            get => _titleLabel.Text;
+            set => _titleLabel.Text = (value ?? "").ToUpperInvariant();
+        }
+
+        public string HeroValue {
+            get => _valueLabel.Text;
+            set => _valueLabel.Text = value ?? "";
+        }
+
+        public string Subtitle {
+            get => _subtitleLabel.Text;
+            set {
+                _subtitleLabel.Text = value ?? "";
+                _subtitleLabel.Visible = !string.IsNullOrEmpty(_subtitleLabel.Text);
+            }
+        }
+
+        public string HeroTooltip {
+            get => FormUtils.TOOLTIP.GetToolTip(_valueLabel);
+            set {
+                string text = value ?? "";
+                FormUtils.ToolTipTextLabel(_valueLabel, text);
+                FormUtils.ToolTipTextLabel(_titleLabel, text);
+            }
+        }
+
+        public Color? AccentColor {
+            set => _chrome.AccentColor = value;
+        }
+
+        public bool IsActiveTarget {
+            get => _chrome.IsActiveTarget;
+            set => _chrome.IsActiveTarget = value;
+        }
+
+        public HeroStatCard() {
+            SuspendLayout();
+            AutoSize = true;
+            AutoSizeMode = AutoSizeMode.GrowAndShrink;
+            Dock = DockStyle.Top;
+            Font = AppFonts.Default;
+            Margin = new Padding(0, 0, 0, 6);
+            Padding = new Padding(10, 7, 10, 7);
+
+            _chrome = new CardChrome(this, showClearButton: false, showWarningBadge: false) {
+                BaseBackColor = BuildTabPalette.BgTint,
+                UseLeftAccentStyle = false
+            };
+
+            var valueRow = new TableLayoutPanel {
+                Name = "tblCardValueRow",
+                Dock = DockStyle.Top,
+                AutoSize = true,
+                AutoSizeMode = AutoSizeMode.GrowAndShrink,
+                ColumnCount = 3,
+                RowCount = 1,
+                BackColor = Color.Transparent,
+                Margin = Padding.Empty,
+                Padding = Padding.Empty
+            };
+            valueRow.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 50f));
+            valueRow.ColumnStyles.Add(new ColumnStyle(SizeType.AutoSize));
+            valueRow.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 50f));
+            valueRow.RowStyles.Add(new RowStyle(SizeType.AutoSize));
+
+            var valueFlow = new FlowLayoutPanel {
+                Name = "pnlCardValueFlow",
+                AutoSize = true,
+                AutoSizeMode = AutoSizeMode.GrowAndShrink,
+                Anchor = AnchorStyles.None,
+                FlowDirection = FlowDirection.LeftToRight,
+                WrapContents = false,
+                BackColor = Color.Transparent,
+                Margin = Padding.Empty,
+                Padding = Padding.Empty
+            };
+
+            _valueLabel = new Label {
+                Name = "lblCardHeroValue",
+                AutoSize = true,
+                Anchor = AnchorStyles.None,
+                Font = AppFonts.Scala(15f, FontStyle.Bold),
+                ForeColor = BuildTabPalette.Ink,
+                BackColor = Color.Transparent,
+                Margin = Padding.Empty
+            }.Initialize();
+
+            _subtitleLabel = new Label {
+                Name = "lblCardSubtitle",
+                AutoSize = true,
+                Anchor = AnchorStyles.None,
+                Font = AppFonts.Scala(8.75f),
+                ForeColor = BuildTabPalette.InkMuted,
+                BackColor = Color.Transparent,
+                Margin = new Padding(3, 2, 0, 0),
+                Visible = false
+            }.Initialize();
+
+            valueFlow.Controls.Add(_valueLabel);
+            valueFlow.Controls.Add(_subtitleLabel);
+            valueRow.Controls.Add(valueFlow, 1, 0);
+
+            var titleFont = AppFonts.Scala(7.5f, FontStyle.Bold);
+            var titlePadding = new Padding(0, 1, 0, 0);
+            _titleLabel = new Label {
+                Name = "lblCardTitle",
+                AutoSize = false,
+                Dock = DockStyle.Top,
+                Height = TextRenderer.MeasureText("A", titleFont).Height + titlePadding.Vertical,
+                TextAlign = ContentAlignment.MiddleCenter,
+                Font = titleFont,
+                ForeColor = BuildTabPalette.InkMuted,
+                BackColor = Color.Transparent,
+                Margin = Padding.Empty,
+                Padding = titlePadding
+            };
+
+            // Add bottom-first so Dock = Top stacks ValueRow (value + optional inline secondary) above Title.
+            Controls.Add(_titleLabel);
+            Controls.Add(valueRow);
+
+            ResumeLayout(performLayout: true);
+        }
+    }
+}

@@ -81,18 +81,6 @@
     <Reference Include="System.Xml" />
   </ItemGroup>
   <ItemGroup>
-    <Compile Include="UI\AbilityScoresPanel.cs">
-      <SubType>Component</SubType>
-    </Compile>
-    <Compile Include="UI\AttacksPanel.cs">
-      <SubType>Component</SubType>
-    </Compile>
-    <Compile Include="UI\BaseCombatPanel.cs">
-      <SubType>Component</SubType>
-    </Compile>
-    <Compile Include="UI\DynamicStatPanel.cs">
-      <SubType>Component</SubType>
-    </Compile>
     <Compile Include="Effects\ActionResource.cs" />
     <Compile Include="Effects\FlagDefinition.cs" />
     <Compile Include="Effects\ParameterDefinition.cs" />
@@ -127,9 +115,6 @@
     <Compile Include="Subsystems\SubsystemSlotGroup.cs" />
     <Compile Include="Subsystems\SubsystemEnvironment.cs" />
     <Compile Include="Subsystems\SubsystemState.cs" />
-    <Compile Include="UI\HpPanel.cs">
-      <SubType>Component</SubType>
-    </Compile>
     <Compile Include="UI\AddItemDialog.cs">
       <SubType>Form</SubType>
     </Compile>
@@ -159,9 +144,6 @@
     <Compile Include="CharacterChoices\AttackRoutine.cs" />
     <Compile Include="CharacterChoices\AttackRoutineEvaluator.cs" />
     <Compile Include="CharacterChoices\AttackRoutinePreferences.cs" />
-    <Compile Include="UI\DynamicPanel.cs">
-      <SubType>Component</SubType>
-    </Compile>
     <Compile Include="Effects\Alterer.cs" />
     <Compile Include="Effects\AnyToggle.cs" />
     <Compile Include="Effects\AllToggle.cs" />
@@ -199,6 +181,60 @@
       <SubType>UserControl</SubType>
     </Compile>
     <Compile Include="UI\BuildTabControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UI\ParameterStepper.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UI\EffectListView.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UI\CharacterSectionControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UI\HeroStatCard.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UI\CharacterTabControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UI\IdentityBlockControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UI\SkillTextSectionControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UI\SensesSectionControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UI\AcSectionControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UI\HpSectionControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UI\SaveCard.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UI\SavesSectionControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UI\MovementSectionControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UI\AttackCard.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UI\AttacksSectionControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UI\AbilityCard.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UI\AbilitiesSectionControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="UI\SkillsSectionControl.cs">
       <SubType>UserControl</SubType>
     </Compile>
     <Compile Include="UI\XpHeaderStrip.cs">
@@ -260,18 +296,6 @@
     <Compile Include="Effects\Statistic.cs" />
     <Compile Include="Effects\VariableAmount.cs" />
     <Compile Include="Effects\AttackMatcher.cs" />
-    <Compile Include="UI\AcPanel.cs">
-      <SubType>Component</SubType>
-    </Compile>
-    <Compile Include="UI\SkillTextSectionPanel.cs">
-      <SubType>Component</SubType>
-    </Compile>
-    <Compile Include="UI\InitiativePanel.cs">
-      <SubType>Component</SubType>
-    </Compile>
-    <Compile Include="UI\LabeledField.cs">
-      <SubType>Component</SubType>
-    </Compile>
     <Compile Include="UI\WarningBadge.cs">
       <SubType>Component</SubType>
     </Compile>
@@ -303,21 +327,6 @@
     <Compile Include="UI\Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
     <Compile Include="Properties\NullableAttributes.cs" />
-    <Compile Include="UI\DescriptionPanel.cs">
-      <SubType>Component</SubType>
-    </Compile>
-    <Compile Include="UI\SavesPanel.cs">
-      <SubType>Component</SubType>
-    </Compile>
-    <Compile Include="UI\SkillsPanel.cs">
-      <SubType>Component</SubType>
-    </Compile>
-    <Compile Include="UI\SpeedPanel.cs">
-      <SubType>Component</SubType>
-    </Compile>
-    <Compile Include="UI\TextEffectPanel.cs">
-      <SubType>Component</SubType>
-    </Compile>
     <Compile Include="UI\TimelinePanel.cs">
       <SubType>Component</SubType>
     </Compile>

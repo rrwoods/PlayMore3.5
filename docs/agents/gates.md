@@ -32,6 +32,7 @@ When authoring an `implementation_plan.md` (include under `Proposed Changes`) or
 ### 4. Prototype promotion gate
 
 When promoting code from a prototype, specify exclusively the chosen design in tickets and specifications. Upstream descriptions and context pointers present only the selected variant so the agent works against a single definitive architecture.
+- **Preserve the accepted prototype reference**: Attach a rendered screenshot of the accepted prototype (or preserve the `prototype/<name>` branch/commit pointer for the chosen variant) in the parent spec issue before deleting the prototype from the working tree, so implementers and reviewers can verify visual layout, spacing, and hierarchy directly.
 
 ### 5. Dead code audit gate
 

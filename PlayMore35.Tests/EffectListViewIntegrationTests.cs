@@ -6,11 +6,12 @@ using PlayMore35.CharacterChoices;
 using PlayMore35.Effects;
 using PlayMore35.Global;
 using PlayMore35.Rules;
+using PlayMore35.UI;
 using static PlayMore35.Effects.Constants;
 
 namespace PlayMore35.Tests {
     [TestClass]
-    public class TextEffectPanelTests {
+    public class EffectListViewIntegrationTests {
         private IRulesCatalog catalog;
 
         [TestInitialize]
@@ -18,13 +19,23 @@ namespace PlayMore35.Tests {
             catalog = new GameRulesCatalog();
         }
 
-        [TestMethod]
-        public void TextEffectPanel_EffectWithInlineParameterAndAssociatedActions_RendersInlineLabeledFieldAndContextMenu() {
-            var panel = new TextEffectPanel {
-                Tag = SOCIAL,
-                DisplayStyle = TextEffectPanel.DisplayMode.MULTI_LINE_WITHOUT_HEADER
-            };
+        private static IEnumerable<T> FindDescendants<T>(Control root) where T : Control {
+            foreach (Control child in root.Controls) {
+                if (child is T match) {
+                    yield return match;
+                }
+                foreach (var nested in FindDescendants<T>(child)) {
+                    yield return nested;
+                }
+            }
+        }
 
+        private static EffectListView FindEffectListView(Control root, string category) {
+            return FindDescendants<EffectListView>(root).First(v => v.Category == category);
+        }
+
+        [TestMethod]
+        public void EffectListView_EffectWithInlineParameterAndAssociatedActions_RendersInlineParameterStepperAndContextMenu() {
             var namedAction = new SheetAction { Name = "Add Stack" }
                 .AdjustParam("Test Aura stacks", 1);
             var unnamedAction = new SheetAction()
@@ -45,20 +56,21 @@ namespace PlayMore35.Tests {
             character.externalEffects.Add("Test Aura");
             var session = new CharacterSession(character, fakeCatalog);
 
-            using (var form = new MainForm(session)) {
-                panel.Initialize(form);
-                panel.Update(session.GetTextEffects());
+            using (var form = new Form { StartPosition = FormStartPosition.Manual, Location = new System.Drawing.Point(-2000, -2000), ShowInTaskbar = false }) {
+                var view = new EffectListView(SOCIAL, session, null, EffectListView.DisplayMode.MultiLine);
+                form.Controls.Add(view);
+                form.Show();
+                view.Update(session.GetTextEffects());
 
-                var effectLabel = panel.Controls.OfType<Label>().FirstOrDefault(l => l.Text == FormUtils.INDENT + "Test Aura");
+                var effectLabel = FindDescendants<Label>(view).FirstOrDefault(l => l.Text == "\u2022 Test Aura");
                 Assert.IsNotNull(effectLabel, "Effect label should be rendered.");
                 Assert.IsTrue(effectLabel.Visible);
-                Assert.IsFalse(panel.GetFlowBreak(effectLabel), "Effect label should not break flow before its inline LabeledField.");
 
-                var paramField = panel.Controls.OfType<LabeledField>().FirstOrDefault(f => f.lblName.Text == "stacks");
-                Assert.IsNotNull(paramField, "Inline LabeledField with ParameterLabel should be rendered.");
-                Assert.IsTrue(paramField.Visible);
-                Assert.AreEqual(0, paramField.Value);
-                Assert.IsTrue(panel.GetFlowBreak(paramField), "Inline LabeledField should end the flow row.");
+                var paramStepper = FindDescendants<ParameterStepper>(view).FirstOrDefault(p => p.NameLabel.Text == "stacks");
+                Assert.IsNotNull(paramStepper, "Inline ParameterStepper with ParameterLabel should be rendered.");
+                Assert.IsTrue(paramStepper.Visible);
+                Assert.AreEqual(0, paramStepper.Value);
+                Assert.AreSame(effectLabel.Parent, paramStepper.Parent, "Effect label and inline ParameterStepper should share the same row container.");
 
                 Assert.IsNotNull(effectLabel.ContextMenuStrip, "Effect label should have ContextMenuStrip for associatedAction entries.");
                 Assert.AreEqual(2, effectLabel.ContextMenuStrip.Items.Count);
@@ -66,35 +78,26 @@ namespace PlayMore35.Tests {
                 Assert.AreEqual("Use Test Aura", effectLabel.ContextMenuStrip.Items[1].Text);
 
                 effectLabel.ContextMenuStrip.Items[0].PerformClick();
-                panel.Update(session.GetTextEffects());
+                view.Update(session.GetTextEffects());
                 Assert.AreEqual(1, session.Character.paramValues["Test Aura stacks"]);
-                Assert.AreEqual(1, paramField.Value);
+                Assert.AreEqual(1, paramStepper.Value);
 
                 effectLabel.ContextMenuStrip.Items[1].PerformClick();
-                panel.Update(session.GetTextEffects());
+                view.Update(session.GetTextEffects());
                 Assert.AreEqual(3, session.Character.paramValues["Test Aura stacks"]);
-                Assert.AreEqual(3, paramField.Value);
+                Assert.AreEqual(3, paramStepper.Value);
 
-                // Removing the effect hides both the label and its inline parameter field
+                // Removing the effect hides the row and clears HasContent
                 character.externalEffects.Remove("Test Aura");
                 session.Recalculate();
-                panel.Update(session.GetTextEffects());
-                Assert.IsFalse(effectLabel.Visible);
-                Assert.IsFalse(paramField.Visible);
+                view.Update(session.GetTextEffects());
+                Assert.IsFalse(effectLabel.Parent.Visible);
+                Assert.IsFalse(view.HasContent);
             }
         }
 
         [TestMethod]
-        public void TextEffectPanel_MultiCategoryEffectWithInlineParameter_SynchronizesInlineLabeledFieldsAcrossPanels() {
-            var socialPanel = new TextEffectPanel {
-                Tag = SOCIAL,
-                DisplayStyle = TextEffectPanel.DisplayMode.MULTI_LINE_WITHOUT_HEADER
-            };
-            var actionsPanel = new TextEffectPanel {
-                Tag = ACTIONS,
-                DisplayStyle = TextEffectPanel.DisplayMode.MULTI_LINE_WITH_HEADER
-            };
-
+        public void EffectListView_MultiCategoryEffectWithInlineParameter_SynchronizesInlineParameterSteppersAcrossViews() {
             var effect = new Effect("Multi Category Aura")
                 .SetParameter("counter")
                 .AddText(SOCIAL, "Social part.")
@@ -109,41 +112,38 @@ namespace PlayMore35.Tests {
             character.externalEffects.Add("Multi Category Aura");
             var session = new CharacterSession(character, fakeCatalog);
 
-            using (var form = new MainForm(session)) {
-                socialPanel.Initialize(form);
-                actionsPanel.Initialize(form);
+            using (var form = new Form()) {
+                var socialView = new EffectListView(SOCIAL, session, null, EffectListView.DisplayMode.MultiLine);
+                var actionsView = new EffectListView(ACTIONS, session, null, EffectListView.DisplayMode.MultiLine);
+                form.Controls.Add(socialView);
+                form.Controls.Add(actionsView);
 
                 var textEffects = session.GetTextEffects();
-                socialPanel.Update(textEffects);
-                actionsPanel.Update(textEffects);
+                socialView.Update(textEffects);
+                actionsView.Update(textEffects);
 
-                var socialField = socialPanel.Controls.OfType<LabeledField>().FirstOrDefault(f => f.lblName.Text == "counter");
-                var actionsField = actionsPanel.Controls.OfType<LabeledField>().FirstOrDefault(f => f.lblName.Text == "counter");
+                var socialStepper = FindDescendants<ParameterStepper>(socialView).FirstOrDefault(p => p.NameLabel.Text == "counter");
+                var actionsStepper = FindDescendants<ParameterStepper>(actionsView).FirstOrDefault(p => p.NameLabel.Text == "counter");
 
-                Assert.IsNotNull(socialField, "Social panel should render inline LabeledField.");
-                Assert.IsNotNull(actionsField, "Actions panel should render inline LabeledField.");
-                Assert.AreEqual(0, socialField.Value);
-                Assert.AreEqual(0, actionsField.Value);
+                Assert.IsNotNull(socialStepper, "Social view should render inline ParameterStepper.");
+                Assert.IsNotNull(actionsStepper, "Actions view should render inline ParameterStepper.");
+                Assert.AreEqual(0, socialStepper.Value);
+                Assert.AreEqual(0, actionsStepper.Value);
 
                 session.SetParameter("Multi Category Aura counter", 4);
                 textEffects = session.GetTextEffects();
-                socialPanel.Update(textEffects);
-                actionsPanel.Update(textEffects);
+                socialView.Update(textEffects);
+                actionsView.Update(textEffects);
 
-                Assert.AreEqual(4, socialField.Value, "Social panel inline LabeledField should synchronize with updated parameter.");
-                Assert.AreEqual(4, actionsField.Value, "Actions panel inline LabeledField should synchronize with updated parameter.");
-                Assert.AreSame(socialField, socialPanel.Controls.OfType<LabeledField>().Single(f => f.lblName.Text == "counter"), "Social panel should recycle its LabeledField.");
-                Assert.AreSame(actionsField, actionsPanel.Controls.OfType<LabeledField>().Single(f => f.lblName.Text == "counter"), "Actions panel should recycle its LabeledField.");
+                Assert.AreEqual(4, socialStepper.Value, "Social view inline ParameterStepper should synchronize with updated parameter.");
+                Assert.AreEqual(4, actionsStepper.Value, "Actions view inline ParameterStepper should synchronize with updated parameter.");
+                Assert.AreSame(socialStepper, FindDescendants<ParameterStepper>(socialView).Single(p => p.NameLabel.Text == "counter"), "Social view should recycle its ParameterStepper.");
+                Assert.AreSame(actionsStepper, FindDescendants<ParameterStepper>(actionsView).Single(p => p.NameLabel.Text == "counter"), "Actions view should recycle its ParameterStepper.");
             }
         }
 
         [TestMethod]
-        public void TextEffectPanel_RecycledEffectLabel_UpdatesContextMenuStripWhenAssociatedActionsChange() {
-            var panel = new TextEffectPanel {
-                Tag = SOCIAL,
-                DisplayStyle = TextEffectPanel.DisplayMode.MULTI_LINE_WITHOUT_HEADER
-            };
-
+        public void EffectListView_RecycledEffectLabel_UpdatesContextMenuStripWhenAssociatedActionsChange() {
             var testCatalog = new FakeRulesCatalog(inner: catalog);
             var character = new Character();
             character.externalEffects.Add("Recycled Aura");
@@ -159,11 +159,13 @@ namespace PlayMore35.Tests {
             testCatalog.ExternalEffectsMap["Recycled Aura"] = new ExternalEffect(new Newtonsoft.Json.Linq.JObject { ["effect"] = initialEffect.ToJson() });
             var session = new CharacterSession(character, testCatalog);
 
-            using (var form = new MainForm(session)) {
-                panel.Initialize(form);
-                panel.Update(session.GetTextEffects());
+            using (var form = new Form { StartPosition = FormStartPosition.Manual, Location = new System.Drawing.Point(-2000, -2000), ShowInTaskbar = false }) {
+                var view = new EffectListView(SOCIAL, session, null, EffectListView.DisplayMode.MultiLine);
+                form.Controls.Add(view);
+                form.Show();
+                view.Update(session.GetTextEffects());
 
-                var effectLabel = panel.Controls.OfType<Label>().Single(l => l.Text == FormUtils.INDENT + "Recycled Aura");
+                var effectLabel = FindDescendants<Label>(view).Single(l => l.Text == "\u2022 Recycled Aura");
                 Assert.IsNotNull(effectLabel.ContextMenuStrip);
                 Assert.AreEqual(1, effectLabel.ContextMenuStrip.Items.Count);
                 Assert.AreEqual("Initial Action", effectLabel.ContextMenuStrip.Items[0].Text);
@@ -176,9 +178,9 @@ namespace PlayMore35.Tests {
 
                 testCatalog.ExternalEffectsMap["Recycled Aura"] = new ExternalEffect(new Newtonsoft.Json.Linq.JObject { ["effect"] = updatedEffect.ToJson() });
                 session.Recalculate();
-                panel.Update(session.GetTextEffects());
+                view.Update(session.GetTextEffects());
 
-                var recycledLabel = panel.Controls.OfType<Label>().Single(l => l.Text == FormUtils.INDENT + "Recycled Aura");
+                var recycledLabel = FindDescendants<Label>(view).Single(l => l.Text == "\u2022 Recycled Aura");
                 Assert.AreSame(effectLabel, recycledLabel, "Effect label should be recycled.");
                 Assert.IsNotNull(recycledLabel.ContextMenuStrip);
                 Assert.AreEqual(2, recycledLabel.ContextMenuStrip.Items.Count);
@@ -186,10 +188,11 @@ namespace PlayMore35.Tests {
                 Assert.AreEqual("Updated Action 2", recycledLabel.ContextMenuStrip.Items[1].Text);
 
                 recycledLabel.ContextMenuStrip.Items[1].PerformClick();
-                panel.Update(session.GetTextEffects());
+                view.Update(session.GetTextEffects());
                 Assert.AreEqual(5, session.Character.paramValues["Recycled Aura stacks"]);
             }
         }
+
         [TestMethod]
         public void MainForm_LoadCharacterAfterDefaultCharacter_WhirlingFrenzyContextMenuOperatesOnLoadedSession() {
             string tempPath = System.IO.Path.Combine(System.IO.Path.GetTempPath(), $"pm35_barbarian_{System.Guid.NewGuid():N}.json");
@@ -203,9 +206,9 @@ namespace PlayMore35.Tests {
                     form.Show();
                     Application.DoEvents();
 
-                    // On default character, whirling frenzy is present in atkOptionsPanel
-                    var atkOptionsPanel = (TextEffectPanel)form.Controls.Find("atkOptionsPanel", true).First();
-                    var defaultFlagBox = atkOptionsPanel.Controls.OfType<CheckBox>().FirstOrDefault(c => c.Text == "whirling frenzy");
+                    // On default character, whirling frenzy is present in ATK_OPTIONS EffectListView
+                    var atkOptionsView = FindEffectListView(form, ATK_OPTIONS);
+                    var defaultFlagBox = FindDescendants<CheckBox>(atkOptionsView).FirstOrDefault(c => c.Text == "whirling frenzy");
                     Assert.IsNotNull(defaultFlagBox, "whirling frenzy should exist on default character");
 
                     // Right click "Use whirling frenzy" on default character works
@@ -227,7 +230,8 @@ namespace PlayMore35.Tests {
                     int initialUsed = form.Session.Character.paramValues.TryGetValue("whirling frenzy used", out int u) ? u : 0;
                     Assert.AreEqual(0, initialUsed, "Loaded character should have 0 whirling frenzy uses initially");
 
-                    var loadedFlagBox = atkOptionsPanel.Controls.OfType<CheckBox>().FirstOrDefault(c => c.Text == "whirling frenzy");
+                    var loadedAtkOptionsView = FindEffectListView(form, ATK_OPTIONS);
+                    var loadedFlagBox = FindDescendants<CheckBox>(loadedAtkOptionsView).FirstOrDefault(c => c.Text == "whirling frenzy");
                     Assert.IsNotNull(loadedFlagBox, "whirling frenzy should exist on loaded character");
                     var loadedMenuItem = loadedFlagBox.ContextMenuStrip.Items.Cast<ToolStripItem>().FirstOrDefault(i => i.Text == "Use whirling frenzy");
                     Assert.IsNotNull(loadedMenuItem, "'Use whirling frenzy' context menu item should exist on loaded character");
@@ -250,8 +254,7 @@ namespace PlayMore35.Tests {
         }
 
         [TestMethod]
-        public void TextEffectPanel_RecycledFlagUsesLabel_UpdatesWhenMaxUsesChanges() {
-            var catalog = new GameRulesCatalog();
+        public void EffectListView_RecycledFlagUsesLabel_UpdatesWhenMaxUsesChanges() {
             var character = new Character();
             character.classLevels.Clear();
             character.classLevels.Add("Fighter");
@@ -261,8 +264,8 @@ namespace PlayMore35.Tests {
                 form.Show();
                 Application.DoEvents();
 
-                var atkOptionsPanel = (TextEffectPanel)form.Controls.Find("atkOptionsPanel", true).First();
-                Assert.IsFalse(atkOptionsPanel.Controls.OfType<CheckBox>().Any(c => c.Text == "whirling frenzy"));
+                var atkOptionsView = FindEffectListView(form, ATK_OPTIONS);
+                Assert.IsFalse(FindDescendants<CheckBox>(atkOptionsView).Any(c => c.Text == "whirling frenzy"));
 
                 // Add Barbarian 1 -> whirling frenzy appears with 1/day
                 session.AddLevel();
@@ -270,7 +273,7 @@ namespace PlayMore35.Tests {
                 form.RefreshEffects();
                 Application.DoEvents();
 
-                var usesLabel = atkOptionsPanel.Controls.OfType<Label>().FirstOrDefault(l => l.Text == "free 1/day");
+                var usesLabel = FindDescendants<Label>(atkOptionsView).FirstOrDefault(l => l.Text == "free 1/day");
                 Assert.IsNotNull(usesLabel, "Expected 'free 1/day' uses label for whirling frenzy");
 
                 // Add Extra Rage-like modifier (+2 uses) -> recycled usesLabel updates to 3/day
@@ -285,35 +288,27 @@ namespace PlayMore35.Tests {
                 using (var form2 = new MainForm(session2)) {
                     form2.Show();
                     Application.DoEvents();
-                    var panel2 = (TextEffectPanel)form2.Controls.Find("atkOptionsPanel", true).First();
-                    Assert.IsTrue(panel2.Controls.OfType<Label>().Any(l => l.Text == "free 3/day"));
+                    var view2 = FindEffectListView(form2, ATK_OPTIONS);
+                    Assert.IsTrue(FindDescendants<Label>(view2).Any(l => l.Text == "free 3/day"));
                 }
 
-                // Also verify directly on the same TextEffectPanel instance when recycled
+                // Also verify directly on the same EffectListView instance when recycled
                 var freshChar = new Character();
                 freshChar.classLevels.Clear();
                 freshChar.classLevels.Add("Barbarian");
                 var session1 = new CharacterSession(freshChar, testCatalog);
-                var dummyPanel = new TextEffectPanel {
-                    Tag = ATK_OPTIONS,
-                    DisplayStyle = TextEffectPanel.DisplayMode.MULTI_LINE_WITH_HEADER
-                };
-                using (var hostForm = new MainForm(session1)) {
-                    dummyPanel.Initialize(hostForm);
-                    dummyPanel.Update(session1.GetTextEffects());
-                    var firstUses = dummyPanel.Controls.OfType<Label>().First(l => l.Text == "free 1/day");
+                using (var hostForm = new Form()) {
+                    var dummyView = new EffectListView(ATK_OPTIONS, session1, null, EffectListView.DisplayMode.MultiLine);
+                    hostForm.Controls.Add(dummyView);
+                    dummyView.Update(session1.GetTextEffects());
+                    var firstUses = FindDescendants<Label>(dummyView).First(l => l.Text == "free 1/day");
 
-                    // Replace session with 3/day uses and update the same panel
                     freshChar.externalEffects.Add("Extra Frenzy");
-                    var upgradedSession = new CharacterSession(freshChar, testCatalog);
-                    using (var hostForm2 = new MainForm(upgradedSession)) {
-                        dummyPanel.Initialize(hostForm2);
-                        dummyPanel.Update(upgradedSession.GetTextEffects());
-                        Assert.AreEqual("free 3/day", firstUses.Text, "Recycled usesLabel must update its Text when MaxUses changes.");
-                    }
+                    session1.Recalculate();
+                    dummyView.Update(session1.GetTextEffects());
+                    Assert.AreEqual("free 3/day", firstUses.Text, "Recycled usesLabel must update its Text when MaxUses changes.");
                 }
             }
         }
     }
 }
-

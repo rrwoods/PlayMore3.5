@@ -26,7 +26,7 @@ namespace PlayMore35 {
         private readonly SubsystemUIRegistry uiRegistry;
         private readonly Dictionary<string, TabPage> activeSubsystemTabs = new Dictionary<string, TabPage>(StringComparer.OrdinalIgnoreCase);
 
-        private List<DynamicPanel> dynamicPanels = new List<DynamicPanel>();
+        private CharacterTabControl? characterTabControl;
 
         private List<Label> slotBoxes;
 
@@ -98,21 +98,31 @@ namespace PlayMore35 {
             txtLocationName.Left = ledgerGold.Left - txtLocationName.Width - 12;
             btnAddLocation.Left = txtLocationName.Left;
 
-            explorationPanel.Category = EXPLORATION;
-            explorationPanel.SkillDeclarations.Add(new SkillDeclaration(SURVIVAL));
-            explorationPanel.SkillDeclarations.Add(new SkillDeclaration(SEARCH));
-
-            socialPanel.Category = SOCIAL;
-            socialPanel.SkillDeclarations.Add(new SkillDeclaration(DIPLOMACY));
-            socialPanel.SkillDeclarations.Add(new SkillDeclaration(BLUFF));
-
-            sensesPanel.Category = SENSES;
-            sensesPanel.SkillDeclarations.Add(new SkillDeclaration(LISTEN, disableCondition: "deafened", disableReason: "Deafened"));
-            sensesPanel.SkillDeclarations.Add(new SkillDeclaration(SPOT, disableCondition: "blinded", disableReason: "Blinded"));
-
             if (this.session != null) {
+                MountCharacterTabControl();
                 UpdateSubsystemTabs();
                 this.session.DeferRecalculation = (tabMain.SelectedTab == pagBuild);
+            }
+        }
+
+        private void MountCharacterTabControl() {
+            if (session == null) {
+                return;
+            }
+            pagCharacter.SuspendLayout();
+            try {
+                if (characterTabControl != null) {
+                    pagCharacter.Controls.Remove(characterTabControl);
+                    characterTabControl.Dispose();
+                }
+                characterTabControl = new CharacterTabControl(session, RefreshEffects) {
+                    Name = "characterTabControl",
+                    Dock = DockStyle.Fill
+                };
+                pagCharacter.Controls.Add(characterTabControl);
+                characterTabControl.BringToFront();
+            } finally {
+                pagCharacter.ResumeLayout(performLayout: true);
             }
         }
 
@@ -144,10 +154,7 @@ namespace PlayMore35 {
         public void RefreshEffects() {
             session.ForceHiddenFlagsOff();
 
-            Dictionary<string, List<Text>> textEffects = session.GetTextEffects();
-            foreach (DynamicPanel p in dynamicPanels) {
-                p.Update(textEffects);
-            }
+            characterTabControl?.RefreshFromSession();
 
             loaded = true;
             RefreshWeight();
@@ -685,14 +692,8 @@ namespace PlayMore35 {
                 session.DeferRecalculation = (tabMain.SelectedTab == pagBuild);
             }
 
-            dynamicPanels = new List<DynamicPanel> {
-                descriptionPanel, explorationPanel, socialPanel, initiativePanel, sensesPanel, evadePanel, conditionPanel,
-                acPanel, acTextPanel, hpPanel, hpTextPanel, reactPanel, resistPanel, immunePanel, srPanel, savesPanel,
-                speedPanel, baseCombatPanel1, attacksPanel, atkOptionsPanel, defOptionsPanel, specialActionsPanel, actionsPanel,
-                abilityScoresPanel, sqPanel, skillsPanel, skillEffectsPanel,
-            };
-            foreach (DynamicPanel p in dynamicPanels) {
-                p.Initialize(this);
+            if (characterTabControl == null) {
+                MountCharacterTabControl();
             }
             timelinePanel.Initialize(session, RefreshEffects, RefreshLedgerGameTimes, RefreshActiveSubsystemTabs);
 
@@ -776,6 +777,7 @@ namespace PlayMore35 {
                 Character loadedCharacter = new Character(JObject.Parse(reader.ReadToEnd()));
                 DisposeAndClearSubsystemTabs();
                 session = new CharacterSession(loadedCharacter, session.Catalog);
+                MountCharacterTabControl();
                 buildTabControl.BindSession(session);
                 ledgerGold.ViewModel.BindSession(session, LedgerKind.Gold);
                 UpdateSubsystemTabs();

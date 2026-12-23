@@ -48,9 +48,23 @@
 ### Half-Drow
 - **Source**: *Races of Faerûn*, p. 63
 - **Racial Traits** (as *Player's Handbook* half-elf, except as noted):
-  - **Darkvision**: 60 ft. | **Drow Blood**: Considered a drow for all race-related special abilities and effects.
+  - **Darkvision**: 60 ft.
+  - **Drow Blood**: Considered a drow for all race-related special abilities and effects.
 
 ### Half-Elf
+- **Source**: *Player's Handbook*, p. 18
+- **Size & Speed**: Medium; base land speed 30 ft.
+- **Favored Class**: Any.
+- **Languages**: Common, Elven (bonus: any except secret).
+- **Racial Traits**:
+  - Immunity to sleep
+  - Low-light vision
+  - `+2` racial bonus on saves vs. enchantment spells/effects
+  - `+1` racial Listen/Search/Spot
+  - `+2` racial Diplomacy/Gather Information
+  - **Elven Blood**: Considered an elf for all race-related special abilities and effects.
+
+### Half-Elf (Dragonlance)
 - **Source**: *Dragonlance Campaign Setting*, p. 21
 - **Favored Class**: Any.
 - **Languages**: Automatic: Common and Elven. Bonus: Any (other than secret languages).

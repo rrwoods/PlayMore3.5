@@ -661,10 +661,47 @@
       "Terran",
       "Undercommon"
     ],
+    "stats": [
+      {
+        "name": "Fort saves vs enchantments",
+        "tags": [
+          "Fort saves",
+          "All saves",
+          "Saves vs enchantments"
+        ]
+      },
+      {
+        "name": "Ref saves vs enchantments",
+        "tags": [
+          "Ref saves",
+          "All saves",
+          "Saves vs enchantments"
+        ]
+      },
+      {
+        "name": "Will saves vs enchantments",
+        "tags": [
+          "Will saves",
+          "All saves",
+          "Saves vs enchantments"
+        ]
+      }
+    ],
     "effects": [
       {
         "name": "half-elf racial traits",
         "modifiers": [
+          {
+            "affects": "Saves vs enchantments",
+            "mod": {
+              "type": "racial",
+              "amounts": [
+                {
+                  "fixed": 2
+                }
+              ]
+            }
+          },
           {
             "affects": "Listen",
             "mod": {

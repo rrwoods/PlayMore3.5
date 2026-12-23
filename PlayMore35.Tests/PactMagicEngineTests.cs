@@ -10,6 +10,7 @@ using PlayMore35.Global;
 using PlayMore35.Items;
 using PlayMore35.Rules;
 using PlayMore35.Subsystems;
+using PlayMore35.UI;
 using static PlayMore35.Effects.Constants;
 
 namespace PlayMore35.Tests {
@@ -350,52 +351,52 @@ namespace PlayMore35.Tests {
 
         // Source: Tome of Magic, p. 10
         [TestMethod]
-        public void PactMagic_PoorPactInfluence_RendersAndSynchronizesDefiedParameterInTextEffectPanels() {
+        public void PactMagic_PoorPactInfluence_RendersAndSynchronizesDefiedParameterInEffectListViews() {
             var character = new Character();
             character.classLevels.Add("Binder");
             var session = new CharacterSession(character, new PlayMore35.Rules.GameRulesCatalog());
-            var pactEngine = session.GetSubsystem("pact_magic");
 
             session.ExecuteSubsystemStep("pact_magic", SubsystemStep.Assign("vestiges", "poor_pact"), new SubsystemTarget(slotIndex: 0, element: "Savnok", source: "Binder"));
             session.Recalculate();
 
-            var socialPanel = new TextEffectPanel {
-                Tag = SOCIAL,
-                DisplayStyle = TextEffectPanel.DisplayMode.MULTI_LINE_WITHOUT_HEADER
-            };
-            var actionsPanel = new TextEffectPanel {
-                Tag = ACTIONS,
-                DisplayStyle = TextEffectPanel.DisplayMode.MULTI_LINE_WITH_HEADER
-            };
+            using (var form = new Form { StartPosition = FormStartPosition.Manual, Location = new System.Drawing.Point(-2000, -2000), ShowInTaskbar = false }) {
+                var tabControl = new CharacterTabControl(session, () => { });
+                form.Controls.Add(tabControl);
+                form.Show();
 
-            using (var form = new MainForm(session)) {
-                socialPanel.Initialize(form);
-                actionsPanel.Initialize(form);
+                var effectViews = FindDescendants<EffectListView>(tabControl).ToList();
+                var socialView = effectViews.First(v => v.Category == SOCIAL);
+                var actionsView = effectViews.First(v => v.Category == ACTIONS);
 
-                var textEffects = session.GetTextEffects();
-                socialPanel.Update(textEffects);
-                actionsPanel.Update(textEffects);
-
-                var socialLabel = socialPanel.Controls.OfType<Label>().FirstOrDefault(l => l.Text == FormUtils.INDENT + "Savnok's influence");
-                var socialField = socialPanel.Controls.OfType<LabeledField>().FirstOrDefault(f => f.lblName.Text == "defied");
-                var actionsField = actionsPanel.Controls.OfType<LabeledField>().FirstOrDefault(f => f.lblName.Text == "defied");
+                var socialLabel = FindDescendants<Label>(socialView).FirstOrDefault(l => l.Text == "\u2022 Savnok's influence");
+                var socialStepper = FindDescendants<ParameterStepper>(socialView).FirstOrDefault(p => p.NameLabel.Text == "defied");
+                var actionsStepper = FindDescendants<ParameterStepper>(actionsView).FirstOrDefault(p => p.NameLabel.Text == "defied");
 
                 Assert.IsNotNull(socialLabel);
                 Assert.IsNotNull(socialLabel.ContextMenuStrip);
                 Assert.AreEqual("Defy Savnok's influence", socialLabel.ContextMenuStrip.Items[0].Text);
-                Assert.IsNotNull(socialField);
-                Assert.IsNotNull(actionsField);
-                Assert.AreEqual(0, socialField.Value);
-                Assert.AreEqual(0, actionsField.Value);
+                Assert.IsNotNull(socialStepper);
+                Assert.IsNotNull(actionsStepper);
+                Assert.AreEqual(0, socialStepper.Value);
+                Assert.AreEqual(0, actionsStepper.Value);
 
                 socialLabel.ContextMenuStrip.Items[0].PerformClick();
-                textEffects = session.GetTextEffects();
-                socialPanel.Update(textEffects);
-                actionsPanel.Update(textEffects);
+                tabControl.RefreshFromSession();
 
-                Assert.AreEqual(1, socialField.Value);
-                Assert.AreEqual(1, actionsField.Value);
+                Assert.AreEqual(1, socialStepper.Value);
+                Assert.AreEqual(1, actionsStepper.Value);
                 Assert.IsTrue(socialLabel.Visible, "Influence text remains visible after being defied.");
+            }
+        }
+
+        private static IEnumerable<T> FindDescendants<T>(Control root) where T : Control {
+            foreach (Control child in root.Controls) {
+                if (child is T match) {
+                    yield return match;
+                }
+                foreach (var nested in FindDescendants<T>(child)) {
+                    yield return nested;
+                }
             }
         }
 
