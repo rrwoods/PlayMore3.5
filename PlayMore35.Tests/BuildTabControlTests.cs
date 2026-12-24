@@ -445,7 +445,7 @@ namespace PlayMore35.Tests {
         public void SkillsButton_TurnsCtaGreen_OnlyWhenSelectedLevelHasUnspentSkillPoints() {
             var ch = new Character { race = "human" };
             ch.assignedAbilityScores[Constants.INT] = 10;
-            ch.classLevels.Add("Barbarian");
+            ch.classLevels[0] = "Barbarian";
             var session = new CharacterSession(ch, catalog);
             session.Recalculate();
 

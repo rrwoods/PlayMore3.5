@@ -202,7 +202,10 @@ namespace PlayMore35.Tests {
                 loadedChar.classLevels.Add("Barbarian");
                 System.IO.File.WriteAllText(tempPath, loadedChar.ToJson().ToString());
 
-                using (var form = new MainForm()) {
+                var initialChar = new Character();
+                initialChar.classLevels[0] = "Barbarian";
+                var initialSession = new CharacterSession(initialChar, new GameRulesCatalog());
+                using (var form = new MainForm(initialSession)) {
                     form.Show();
                     Application.DoEvents();
 

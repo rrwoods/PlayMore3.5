@@ -76,11 +76,17 @@ namespace PlayMore35 {
 
         private readonly string? initialCharacterPath;
         private string? lastCharacterDirectory;
+        private readonly Func<string, DialogResult> promptSaveCharacter;
 
-        public MainForm(ICharacterSession? session = null, SubsystemUIRegistry? uiRegistry = null, string? initialCharacterPath = null) {
+        public MainForm(
+            ICharacterSession? session = null,
+            SubsystemUIRegistry? uiRegistry = null,
+            string? initialCharacterPath = null,
+            Func<string, DialogResult>? promptSaveCharacter = null) {
             this.session = session;
             this.uiRegistry = uiRegistry ?? SubsystemUIRegistry.CreateDefault();
             this.initialCharacterPath = initialCharacterPath;
+            this.promptSaveCharacter = promptSaveCharacter ?? (caption => MessageBox.Show("Save character first?", caption, MessageBoxButtons.YesNoCancel));
             InitializeComponent();
             Font = AppFonts.Default;
             menuStrip1.Font = AppFonts.Default;
@@ -684,6 +690,9 @@ namespace PlayMore35 {
         private void MainForm_Load(object sender, EventArgs e) {
             DisposeAndClearSubsystemTabs();
 
+            bool hasInitialFile = !string.IsNullOrEmpty(initialCharacterPath) && File.Exists(initialCharacterPath);
+            bool isNewCharacterStartup = (session == null) && !hasInitialFile;
+
             if (session == null) {
                 session = new CharacterSession(new Character(), new GameRulesCatalog());
                 buildTabControl.BindSession(session);
@@ -729,9 +738,12 @@ namespace PlayMore35 {
             });
             session.Catalog.Items.Keys.OrderBy(x => x).ToList().ForEach(x => addItemDialog.lstAddItem.Items.Add(x));
 
-            if (!string.IsNullOrEmpty(initialCharacterPath) && File.Exists(initialCharacterPath)) {
-                string pathToLoad = initialCharacterPath;
+            if (hasInitialFile) {
+                string pathToLoad = initialCharacterPath!;
                 BeginInvoke(new Action(() => LoadCharacter(pathToLoad)));
+            } else if (isNewCharacterStartup) {
+                tabMain.SelectedTab = pagBuild;
+                session.DeferRecalculation = true;
             }
         }
 
@@ -771,21 +783,52 @@ namespace PlayMore35 {
             }
         }
 
+        private void ActivateCharacterSession(Character character, TabPage targetTab) {
+            DisposeAndClearSubsystemTabs();
+            session = new CharacterSession(character, session?.Catalog ?? new GameRulesCatalog());
+            MountCharacterTabControl();
+            buildTabControl.BindSession(session);
+            ledgerGold.ViewModel.BindSession(session, LedgerKind.Gold);
+            UpdateSubsystemTabs();
+            InitializeInventory();
+            timelinePanel.Initialize(session, RefreshEffects, RefreshLedgerGameTimes, RefreshActiveSubsystemTabs);
+            RefreshEffects();
+            tabMain.SelectedTab = targetTab;
+            session.DeferRecalculation = (tabMain.SelectedTab == pagBuild);
+        }
+
+        private bool ConfirmSaveCurrentCharacter(string caption) {
+            if (!loaded) {
+                return true;
+            }
+            DialogResult r = promptSaveCharacter(caption);
+            switch (r) {
+                case DialogResult.Yes:
+                    return SaveCharacter();
+                case DialogResult.No:
+                    return true;
+                default:
+                    return false;
+            }
+        }
+
+        private void NewCharacter() {
+            ActivateCharacterSession(new Character(), pagBuild);
+        }
+
+        private void NewCharacter_Click(object sender, EventArgs e) {
+            if (!ConfirmSaveCurrentCharacter("New Character")) {
+                return;
+            }
+            NewCharacter();
+        }
+
         public bool LoadCharacter(string filePath) {
             lastCharacterDirectory = Path.GetDirectoryName(Path.GetFullPath(filePath));
             using (StreamReader reader = new StreamReader(filePath)) {
                 Character loadedCharacter = new Character(JObject.Parse(reader.ReadToEnd()));
-                DisposeAndClearSubsystemTabs();
-                session = new CharacterSession(loadedCharacter, session.Catalog);
-                MountCharacterTabControl();
-                buildTabControl.BindSession(session);
-                ledgerGold.ViewModel.BindSession(session, LedgerKind.Gold);
-                UpdateSubsystemTabs();
+                ActivateCharacterSession(loadedCharacter, pagCharacter);
             }
-            InitializeInventory();
-            timelinePanel.Initialize(session, RefreshEffects, RefreshLedgerGameTimes, RefreshActiveSubsystemTabs);
-            RefreshEffects();
-            session.DeferRecalculation = (tabMain.SelectedTab == pagBuild);
             return true;
         }
 
@@ -803,6 +846,9 @@ namespace PlayMore35 {
         }
 
         private void LoadCharacter_Click(object sender, EventArgs e) {
+            if (!ConfirmSaveCurrentCharacter("Load Character")) {
+                return;
+            }
             LoadCharacter();
         }
 
@@ -836,17 +882,8 @@ namespace PlayMore35 {
         }
 
         private void MainForm_FormClosing(object sender, FormClosingEventArgs e) {
-            if (!loaded) {
-                return;
-            }
-            DialogResult r = MessageBox.Show("Save character first?", "Exiting", MessageBoxButtons.YesNoCancel);
-            switch (r) {
-                case DialogResult.Yes:
-                    e.Cancel = !SaveCharacter();
-                    break;
-                case DialogResult.Cancel:
-                    e.Cancel = true;
-                    break;
+            if (!ConfirmSaveCurrentCharacter("Exiting")) {
+                e.Cancel = true;
             }
         }
 

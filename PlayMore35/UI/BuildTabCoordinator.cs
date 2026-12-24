@@ -308,7 +308,7 @@ namespace PlayMore35.UI {
                     classLevel++;
                 }
             }
-            string hitDieLabel = session.Catalog.TryGetClass(className, out var cls)
+            string hitDieLabel = session.Catalog.TryGetClass(className, out var cls) && cls.HitDie > 0
                 ? $"d{cls.HitDie}"
                 : "";
             int rolledHp = levelIndex < session.Character.rolledHitDice.Count

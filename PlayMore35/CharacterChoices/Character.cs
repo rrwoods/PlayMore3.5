@@ -10,7 +10,7 @@ using PlayMore35.Subsystems;
 
 namespace PlayMore35.CharacterChoices {
     public class Character : IJsonable {
-        public static readonly string DEFAULT_CLASS = "Barbarian";
+        public static readonly string DEFAULT_CLASS = "--- Choose class ---";
 
         public string name = "";
         public string gender = "";

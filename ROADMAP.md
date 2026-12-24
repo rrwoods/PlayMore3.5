@@ -8,9 +8,6 @@ When starting a new feature, select the highest-priority unblocked item from thi
 
 ## Tier 0: Important and Immediate Consequences of Recently-Implemented Features, and Basic Functionality Necessary To Play The Game
 
-### Placeholder class for blank characters
-- Named "--- Choose class ---", with a class feature named "Choose your class!" and a description of "Select a class from the dropdown above."
-
 ---
 
 ## Tier 1: Odric & Core UX Priorities
@@ -18,8 +15,6 @@ When starting a new feature, select the highest-priority unblocked item from thi
 Features required for the author's primary active character, alongside immediate core dashboard and ledger UX improvements prioritized alongside them.
 
 ### Level 7: Traditional Spellcasting
-- **Prerequisite**: Subsystem-projected effects/statistics shouldn't exist when they don't need to
-  - Once we add spellcasting, if every spell in the catalog projected its stats and effects at all times, we would have thousands of stats (because there are thousands of spells).  We need some way of only loading a stat or effect into memory when it's relevant to do so.  (this is a /wayfinder task, I don't have a design idea)
 - **[ODRIC 7] Vancian Spellcasting System**:
   - Support both prepared (Cleric, Wizard) and spontaneous (Sorcerer, Favored Soul) spellcasting.
   - Tracking spell slots per day by spell level, spells known/prepared, and casting consumption.

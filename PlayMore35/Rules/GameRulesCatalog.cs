@@ -112,6 +112,7 @@ namespace PlayMore35.Rules {
             var classes = GetResource(Properties.Resources.classes, "classes.json")
                 .Select(x => new CharacterClass((JObject)x))
                 .ToDictionary(x => x.Name);
+            classes[Character.DEFAULT_CLASS] = CreatePlaceholderClass();
             Classes = new ReadOnlyDictionary<string, CharacterClass>(classes);
 
             // 4. Feats
@@ -421,6 +422,23 @@ namespace PlayMore35.Rules {
                 default:
                     return Enumerable.Empty<string>();
             }
+        }
+
+        private static CharacterClass CreatePlaceholderClass() {
+            var promptFeature = new ClassFeature(
+                name: "Choose your class!",
+                description: "Select a class from the dropdown above."
+            );
+            return new CharacterClass(
+                name: Character.DEFAULT_CLASS,
+                hitDie: 0,
+                skillPoints: 0,
+                baseAttackBonus: CharacterClass.BonusProgression.NONE,
+                baseFortSave: CharacterClass.BonusProgression.NONE,
+                baseRefSave: CharacterClass.BonusProgression.NONE,
+                baseWillSave: CharacterClass.BonusProgression.NONE,
+                classFeatures: Enumerable.Repeat(new[] { promptFeature }, 20)
+            );
         }
     }
 }

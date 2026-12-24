@@ -1212,7 +1212,10 @@ namespace PlayMore35.Global {
                     intScore++;
                 }
             }
-            int allowed = Math.Max(1, catalog.GetClass(character.classLevels[levelIndex]).SkillPoints + ((intScore / 2) - 5));
+            var cls = catalog.GetClass(character.classLevels[levelIndex]);
+            int allowed = cls.HitDie <= 0
+                ? 0
+                : Math.Max(1, cls.SkillPoints + ((intScore / 2) - 5));
             if (levelIndex == 0) {
                 allowed *= 4;
             }
