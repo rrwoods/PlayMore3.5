@@ -124,6 +124,15 @@ namespace PlayMore35.Tests {
             AssertSectionInColumn(tab.MyTurnColumn, "SPECIAL ACTIONS", visible: true);
             AssertSectionInColumn(tab.MyTurnColumn, "ACTIONS", visible: true);
 
+            var myTurnOrder = tab.MyTurnColumn.Controls.OfType<CharacterSectionControl>()
+                .OrderBy(s => s.Top)
+                .Select(s => s.HeaderLabel.Text)
+                .ToArray();
+            CollectionAssert.AreEqual(
+                new[] { "MOVEMENT", "ATTACKS", "ATK OPTIONS", "DEF OPTIONS", "SPECIAL ACTIONS", "ACTIONS" },
+                myTurnOrder
+            );
+
             AssertSectionInColumn(tab.MiscColumn, "SPECIAL QUALITIES", visible: true);
             AssertSectionInColumn(tab.MiscColumn, "SKILL EFFECTS", visible: true);
 

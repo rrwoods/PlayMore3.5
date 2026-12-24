@@ -131,10 +131,10 @@ namespace PlayMore35.UI {
 
             AddSectionsToColumn(
                 MyTurnColumn,
-                ("Actions", ACTIONS, EffectListView.DisplayMode.MultiLine),
-                ("Special Actions", SPECIAL_ACTIONS, EffectListView.DisplayMode.MultiLine),
+                ("Atk Options", ATK_OPTIONS, EffectListView.DisplayMode.MultiLine),
                 ("Def Options", DEF_OPTIONS, EffectListView.DisplayMode.MultiLine),
-                ("Atk Options", ATK_OPTIONS, EffectListView.DisplayMode.MultiLine)
+                ("Special Actions", SPECIAL_ACTIONS, EffectListView.DisplayMode.MultiLine),
+                ("Actions", ACTIONS, EffectListView.DisplayMode.MultiLine)
             );
             AddHybridControlsToColumnTop(
                 MyTurnColumn,
