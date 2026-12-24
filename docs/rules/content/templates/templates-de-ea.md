@@ -230,7 +230,7 @@
   - **Hardy (Ex)**: +2 racial bonus on saves against disease and poison.
 - **Abilities**: Str +4, Con +4 (in addition to standard [ability score adjustments for size reduction](../../mechanics/improving-monsters.md#size-increases-tables-42-and-43)).
 - **Skills & Feats**:
-  - **Skills**: Any racial bonus on Hide or Move Silently in a specific terrain applies to underground environments instead. Adjust [Hide modifier for smaller size](../../mechanics/skills/skills-e-pr.md#hide).
+  - **Skills**: Any racial bonus on Hide or Move Silently in a specific terrain applies to underground environments instead. Adjust [Hide modifier for smaller size](../../mechanics/skills/skills-e-k.md#hide).
   - **Feats**: Gains Improved Natural Attack as a bonus feat for each natural weapon, plus Endurance as a bonus feat.
 - **Challenge Rating**: Same as base creature.
 - **Level Adjustment**: —

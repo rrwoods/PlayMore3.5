@@ -75,7 +75,7 @@
 - **Natural Healing**:
   - *Vitality Points*: Recover **1 vitality point per hour per character level**.
   - *Wound Points*: Recover **1 wound point per character level** with a full night's rest (minimum `1`), or **2x** that amount with 24 hours of complete bed rest. Significant interruption prevents healing that night.
-  - *Assisted Healing*: Long-term care ([Heal skill](../skills/skills-e-pr.md#heal)) doubles natural recovery of both vitality and wound points.
+  - *Assisted Healing*: Long-term care ([Heal skill](../skills/skills-e-k.md#heal)) doubles natural recovery of both vitality and wound points.
 - **Magical Healing**:
   - *Die-roll healing spells* (e.g., *cure moderate wounds*): The die roll restores **vitality points**, and any fixed modifier (such as caster level) restores **wound points**.
   - *Fixed-amount healing* (e.g., *heal*): Restores lost **wound points** first, then applies remaining healing to **vitality points**.

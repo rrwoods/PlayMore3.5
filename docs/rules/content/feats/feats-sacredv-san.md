@@ -131,7 +131,7 @@
 - **Prerequisites**: Hide 5 ranks, Sandskimmer
 - **Benefit**:
   - As a standard action, camouflage yourself in ash, dust, loose earth, or sand at least `1 inch` deep: gain a `+4` bonus on Hide checks (`1–11 inches` deep) or `+10` bonus on Hide checks (`12+ inches` deep).
-  - You must still have cover or concealment to make a [Hide check](../../mechanics/skills/skills-e-pr.md#hide).
+  - You must still have cover or concealment to make a [Hide check](../../mechanics/skills/skills-e-k.md#hide).
 
 ### Sand Dancer
 - **Source**: *Sandstorm*, p. 52

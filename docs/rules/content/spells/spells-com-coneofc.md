@@ -151,7 +151,7 @@
     - Level of the highest-level character in a given class
     - Type and alignment of one of the community's power centers (roll randomly if more than one)
     - A significant economic factor affecting trade within the city
-    - A [major news item](../../mechanics/skills/skills-e-pr.md#gather-information) within the city
+    - A [major news item](../../mechanics/skills/skills-e-k.md#gather-information) within the city
 
 ### Commune with Earth
 - **Source**: *Races of Faerûn*, p. 189

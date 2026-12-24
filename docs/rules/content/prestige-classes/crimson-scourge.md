@@ -51,7 +51,7 @@
 - **5th level**: Gain Improved Disarm as a bonus feat, even without meeting prerequisites.
 
 ### Threaten (Ex)
-- **7th level**: When using [Intimidate to demoralize an opponent](../../mechanics/skills/skills-e-pr.md#intimidate):
+- **7th level**: When using [Intimidate to demoralize an opponent](../../mechanics/skills/skills-e-k.md#intimidate):
   - Attempt as a move action rather than a standard action.
   - Successful attempt causes target to be shaken for `unmodified Str modifier` rounds (minimum `1` round).
   - `+2` bonus on the Intimidate check to demoralize.

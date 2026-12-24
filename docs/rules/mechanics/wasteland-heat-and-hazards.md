@@ -85,7 +85,7 @@
 
 - **Magical Dessication Damage**: A distinct damage category (not an energy type). Plants and water-subtype elementals are especially vulnerable and often take extra damage. Defenses against dessication damage apply to *horrid wilting*. Dealing dessication damage does not automatically dehydrate a creature, and becoming dehydrated does not automatically deal dessication damage.
 - **Dehydrated Condition**: Characters who take nonlethal damage from lack of water become dehydrated and fatigued. Nonlethal damage from hot conditions taken by a dehydrated character becomes lethal damage instead. Unconscious victims of thirst take lethal damage instead of nonlethal. Thirst damage (lethal or nonlethal) cannot be healed (even magically) until treated.
-- **Treating Dehydration**: Requires long-term care ([Heal](skills/skills-e-pr.md#heal)) for 24 hours with double the daily water requirement for the conditions. If the character also took lethal damage from thirst or heat, add +5 to the Heal DC and double recovery time to 48 hours. Once the Heal check succeeds, damage heals normally. The [*hydrate*](../content/spells/spells-horr-hy.md#hydrate) and *heal* spells rehydrate immediately without recovery time or Heal checks.
+- **Treating Dehydration**: Requires long-term care ([Heal](skills/skills-e-k.md#heal)) for 24 hours with double the daily water requirement for the conditions. If the character also took lethal damage from thirst or heat, add +5 to the Heal DC and double recovery time to 48 hours. Once the Heal check succeeds, damage heals normally. The [*hydrate*](../content/spells/spells-horr-hy.md#hydrate) and *heal* spells rehydrate immediately without recovery time or Heal checks.
 
 ## Sand and Wind
 

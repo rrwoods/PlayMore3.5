@@ -126,7 +126,7 @@
 - **Source**: *Stormwrack*, p. 93
 - **Prerequisites**: Cha 15, Intimidate 5 ranks.
 - **Benefit**:
-  - Make an Intimidate check opposed by the target captain's [modified level check](../../mechanics/skills/skills-e-pr.md#intimidate) to daunt the captain of another ship who can see you or [your distinctive colors](../../mechanics/maritime-naval-combat.md#sighting-another-ship--distinctive-colors) (*Stormwrack*, p. 25).
+  - Make an Intimidate check opposed by the target captain's [modified level check](../../mechanics/skills/skills-e-k.md#intimidate) to daunt the captain of another ship who can see you or [your distinctive colors](../../mechanics/maritime-naval-combat.md#sighting-another-ship--distinctive-colors) (*Stormwrack*, p. 25).
   - **Success**: Target is frightened while able to see you and for `1d6 × 10` minutes afterward (`-2` penalty on attack rolls, saving throws, skill checks, and ability checks, and flees as best it can; if escape is impossible, strikes colors and surrenders).
   - **Failure**: Target is shaken for the same duration unless your check fails by 5 or more.
 

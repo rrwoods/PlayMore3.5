@@ -128,7 +128,7 @@
 - **Benefit**:
   - **Adjust for Range**: After missing a foe with a projectile weapon, subsequent shots against that foe this round gain a +4 bonus.
   - **Pierce the Foliage**: After hitting a foe despite concealment miss chance, shots against that foe next round ignore concealment miss chance.
-  - **Moving Sniper**: After succeeding on a [sniping attack](../../mechanics/skills/skills-e-pr.md#hide), may take a single move after attacking and before hiding on the following round (and each subsequent round while unseen).
+  - **Moving Sniper**: After succeeding on a [sniping attack](../../mechanics/skills/skills-e-k.md#hide), may take a single move after attacking and before hiding on the following round (and each subsequent round while unseen).
 
 ### Woodwise
 - **Source**: *Shining South*, p. 21

@@ -142,24 +142,7 @@
 
 ---
 
-## 9. Sublime Way Skills
-- **Primary Source**: *Tome of Battle*, pp. 27–28
-- **Martial Lore (Int; Trained Only)** (p. 28):
-  - `DC 10 + maneuver level`: Identify a maneuver being initiated by a visible creature (no action, no retry).
-  - `DC 10 + maneuver level`: Identify a maneuver recorded on a martial script (full-round action, 1/day).
-  - `DC 20 + target's initiator level`: Determine all disciplines known by a creature after watching it initiate at least one maneuver (no action; retry only if it initiates another maneuver).
-  - **Special**: Swordsages gain a +2 bonus on Martial Lore checks involving disciplines in which they have Discipline Focus.
-- **Intimidate — Duel of Wills (Cha)** (p. 27):
-  - Immediately before initiative is rolled (no action, 1/encounter, 24-hour retry per target), challenge one aware enemy within 30 ft. (both must have Int 3+ and mutual line of sight).
-  - **Submit**: Target takes –2 on initiative and –1 on attack rolls against you in round 1.
-  - **Ignore**: Make a DC 15 Intimidate check; success grants +1 morale bonus on attack rolls against that foe for 1 round.
-  - **Participate**: Opposed Intimidate check; winner gains +1 morale bonus on attack and damage rolls against loser, and loser takes –1 penalty on attack and damage rolls against winner for the encounter (no effect on tie).
-- **Knowledge (Local) (Int; Trained Only)** (p. 28):
-  - Identify martial orders, discipline philosophies/teachings, or exploits of famous martial adepts.
-
----
-
-## 10. Martial Scripts
+## 9. Martial Scripts
 - **Primary Source**: *Tome of Battle*, p. 147
 - **Nature & Physical Stats**: A single-use strip of paper or cloth (`6–12 in.` long, `1–2 in.` wide, wound on a spindle/rod) holding one martial maneuver; `AC 13`, `1 hp`, break `DC 8`. Vanishes in a puff of white smoke when activated.
 - **Aura & Identification**:

@@ -63,7 +63,7 @@
 - **Prerequisites**: Elf, Dex 13, Balance 2 ranks, Move Silently 2 ranks.
 - **Benefit**:
   - Survival DC to track you increases by +5 (+10 if moving at half speed to hide trail).
-  - Ignore [Move Silently](../../mechanics/skills/skills-e-pr.md#move-silently) penalties from noisy or very noisy terrain.
+  - Ignore [Move Silently](../../mechanics/skills/skills-l-pr.md#move-silently) penalties from noisy or very noisy terrain.
 
 ### Lightning Fists
 - **Source**: *Sword and Fist*, p. 7 (Errata, p. 100)

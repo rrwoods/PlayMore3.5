@@ -35,7 +35,7 @@
 - Stacks with sneak attack damage when both apply; counts as sneak attack for qualifying for feats, prestige classes, and similar options.
 
 ### Rapid Intimidation (Ex)
-- **2nd level**: Attempt to [demoralize an opponent](../../mechanics/skills/skills-e-pr.md#intimidate) as a move action instead of a standard action.
+- **2nd level**: Attempt to [demoralize an opponent](../../mechanics/skills/skills-e-k.md#intimidate) as a move action instead of a standard action.
 - If you have the favored enemy class feature, add your favored enemy bonus to Intimidate checks to demoralize foes of the chosen type (and subtype, if applicable).
 
 ### Dread Blade (Ex)

@@ -47,7 +47,7 @@
 - **5th level**: Treated as having Quick Draw only when drawing a katana or wakizashi.
 
 ### Staredown (Ex)
-- **6th level**: Gain a `+4` bonus on Intimidate checks and can [demoralize an opponent](../../mechanics/skills/skills-e-pr.md#intimidate).
+- **6th level**: Gain a `+4` bonus on Intimidate checks and can [demoralize an opponent](../../mechanics/skills/skills-e-k.md#intimidate).
 
 ### Improved Initiative (Ex)
 - **8th level**: Gains Improved Initiative as a bonus feat.

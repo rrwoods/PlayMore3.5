@@ -60,7 +60,7 @@
 - **Benefit**:
   - You can use steal spell to siphon power points instead of spells: steal a number of power points equal to (2 × maximum level of spell you can steal) - 1, up to the target's manifester level.
   - Stolen power points can only be used to manifest a psionic power you already know and must be used within 1 hour before fading. Otherwise follows the rules for [steal spell](../classes/spellthief.md#steal-spell-su).
-  - [Knowledge (psionics)](../../mechanics/skills/skills-e-pr.md#knowledge-psionics) and [Psicraft](../../mechanics/skills/skills-ps-u.md#psicraft) become spellthief class skills for you.
+  - [Knowledge (psionics)](../../mechanics/skills/skills-e-k.md#knowledge-psionics) and [Psicraft](../../mechanics/skills/skills-ps-u.md#psicraft) become spellthief class skills for you.
 
 ### Psycarnum Blade
 - **Source**: *Magic of Incarnum*, p. 40

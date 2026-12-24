@@ -271,7 +271,7 @@
 - **Source**: *Races of the Dragon*, p. 98
 - **Prerequisites**: Dragonblood subtype, Handle Animal 4 ranks, Speak Language (Draconic) (from Table 6–3, p. 98)
 - **Benefit**:
-  - Train dragons and draconic creatures, including animals and magical beasts with the half-dragon template (Table 6–3, p. 98; [Handle Animal](../../mechanics/skills/skills-e-pr.md#handle-animal)). *(Full feat body text on pp. 98–99 is missing from the verbatim markdown archive.)*
+  - Train dragons and draconic creatures, including animals and magical beasts with the half-dragon template (Table 6–3, p. 98; [Handle Animal](../../mechanics/skills/skills-e-k.md#handle-animal)). *(Full feat body text on pp. 98–99 is missing from the verbatim markdown archive.)*
 
 ### Dragon Ward
 - **Source**: *Eyes of the Lich Queen*, p. 11

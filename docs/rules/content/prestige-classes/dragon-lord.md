@@ -42,4 +42,4 @@
 - **4th level**: Add `+2` to your Leadership score for attracting a cohort with the dragonblood subtype (applies to Leadership, Dragon Cohort from *Draconomicon*, or any other feat/benefit granting a cohort).
 
 ### Crushing Defeat (Ex)
-- **8th level**: Whenever you slay or incapacitate an opponent (reducing it to `-1` or fewer hit points), make an [Intimidate](../../mechanics/skills/skills-e-pr.md#intimidate) check as a free action to demoralize a number of foes equal to your Charisma modifier (minimum 1) within 60 feet. Mind-affecting fear effect.
+- **8th level**: Whenever you slay or incapacitate an opponent (reducing it to `-1` or fewer hit points), make an [Intimidate](../../mechanics/skills/skills-e-k.md#intimidate) check as a free action to demoralize a number of foes equal to your Charisma modifier (minimum 1) within 60 feet. Mind-affecting fear effect.

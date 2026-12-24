@@ -79,7 +79,7 @@
 - **Prerequisites**: Dex 13, Hide 5 ranks.
 - **Benefit**:
   - Gain a +2 bonus on ranged attack rolls with a weapon against flat-footed targets at least 30 ft. away.
-  - Gain a +4 bonus on [Hide](../../mechanics/skills/skills-e-pr.md#hide) checks to hide again after making an attack roll while hiding.
+  - Gain a +4 bonus on [Hide](../../mechanics/skills/skills-e-k.md#hide) checks to hide again after making an attack roll while hiding.
 
 ### Abominable Form
 - **Source**: *Fiendish Codex I: Hordes of the Abyss*, p. 83 (also appears in *Elder Evils*, p. 11, without the patron table)

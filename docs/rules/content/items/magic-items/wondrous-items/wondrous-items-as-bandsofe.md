@@ -223,7 +223,7 @@
 - **Mechanics**:
   - This small sack appears normal and empty. However, anyone reaching into the bag feels a small, fuzzy ball. If the ball is removed and tossed up to 20 feet away, it turns into an animal.
   - The animal serves the character who drew it from the bag for 10 minutes (or until slain or ordered back into the bag), at which point it disappears.
-  - It can follow any of the commands described in the [Handle Animal](../../../../mechanics/skills/skills-e-pr.md#handle-animal) skill. Each of the three kinds of a bag of tricks produces a different set of animals.
+  - It can follow any of the commands described in the [Handle Animal](../../../../mechanics/skills/skills-e-k.md#handle-animal) skill. Each of the three kinds of a bag of tricks produces a different set of animals.
   - Use the following tables to determine what animals can be drawn out of each. The heavy warhorse appears with harness and tack and accepts the character who drew it from the bag as a rider.
   - Animals produced are always random, and only one may exist at a time. Up to ten animals can be drawn from the bag each week.
 

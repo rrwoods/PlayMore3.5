@@ -81,7 +81,7 @@
     - Gains a deflection bonus to AC equal to the caster's Charisma bonus.
     - Starting hit points equal the caster's full normal hit points.
     - Uses the caster's base attack bonus instead of its own (adding its `+7` Strength bonus and `–1` size penalty as normal).
-  - Can be commanded as a move action as if fully trained in all [Handle Animal](../../mechanics/skills/skills-e-pr.md#handle-animal) tricks.
+  - Can be commanded as a move action as if fully trained in all [Handle Animal](../../mechanics/skills/skills-e-k.md#handle-animal) tricks.
   - Destroyed if reduced to `0` hp. Treated as a magical beast for spells and effects, but can also be dispelled.
   - Limit: Only one *hound of doom* may exist at a time; casting a second instantly dispels the first.
 

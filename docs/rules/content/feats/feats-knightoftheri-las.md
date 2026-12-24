@@ -63,7 +63,7 @@
 - **Prerequisites**: Knowledge (any) 5 ranks.
 - **Benefit**:
   - Upon selecting this feat, add one Knowledge skill of your choice to your list of class skills for all classes you advance in.
-  - Whenever you fight a creature, if you have at least 1 rank in the appropriate [Knowledge skill](../../mechanics/skills/skills-e-pr.md#knowledge), make one Knowledge check per creature type per combat to gain an insight bonus on attack rolls and damage rolls against that creature type for the remainder of the combat (extraordinary ability):
+  - Whenever you fight a creature, if you have at least 1 rank in the appropriate [Knowledge skill](../../mechanics/skills/skills-e-k.md#knowledge), make one Knowledge check per creature type per combat to gain an insight bonus on attack rolls and damage rolls against that creature type for the remainder of the combat (extraordinary ability):
 
 | Knowledge Check Result | Attack & Damage Bonus |
 | :--- | :--- |

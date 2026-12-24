@@ -62,7 +62,7 @@
 - Make Handle Animal checks with regard to magical beasts and aberrations with Intelligence 1 or 2 without penalty. Magical beasts and aberrations with higher Intelligence scores cannot be controlled by Handle Animal.
 
 ### Monster Lore (Ex)
-- **2nd level**: Make a monster lore check (functioning as a [Knowledge check](../../mechanics/skills/skills-e-pr.md#knowledge)) to identify any living creature or its special abilities/vulnerabilities, in addition to making the relevant Knowledge check.
+- **2nd level**: Make a monster lore check (functioning as a [Knowledge check](../../mechanics/skills/skills-e-k.md#knowledge)) to identify any living creature or its special abilities/vulnerabilities, in addition to making the relevant Knowledge check.
 - Bonus equals beast heart adept level + Int modifier; bard and loremaster levels stack with beast heart adept levels for this check.
 
 ### Monstrous Flank (Ex)

@@ -155,7 +155,7 @@
 - **Source**: *Complete Scoundrel*, p. 87
 - **Prerequisites**: Intimidate 8 ranks
 - **Benefit**:
-  - When you [use Intimidate to demoralize an opponent](../../mechanics/skills/skills-e-pr.md#intimidate), you can affect all enemies within 10 feet that can see you, rather than a single enemy you threaten.
+  - When you [use Intimidate to demoralize an opponent](../../mechanics/skills/skills-e-k.md#intimidate), you can affect all enemies within 10 feet that can see you, rather than a single enemy you threaten.
   - Each enemy rolls a separate modified level check to oppose your Intimidate check; the skill check otherwise works as normal.
 
 ### Nimble Charge

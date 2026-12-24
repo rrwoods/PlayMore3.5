@@ -22,7 +22,7 @@
 - **Benefit**:
   - Enables three tactical maneuvers:
   - *Fleet of Feet*: Move at full speed across a precarious surface without taking the `-5` penalty on your Balance check.
-  - *Graceful Drop*: If you succeed on a Jump check when [intentionally jumping down](../../mechanics/skills/skills-e-pr.md#jump), calculate falling damage as if you had dropped `20` fewer feet.
+  - *Graceful Drop*: If you succeed on a Jump check when [intentionally jumping down](../../mechanics/skills/skills-e-k.md#jump), calculate falling damage as if you had dropped `20` fewer feet.
   - *Master of the Roof*: Gain a `+1` dodge bonus to AC against any opponent at a different elevation from you.
 
 ### Roots of the Mountain

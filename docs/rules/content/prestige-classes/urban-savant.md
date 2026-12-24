@@ -36,7 +36,7 @@
 
 ### Urban Savvy
 - Applies against aberrations, animals, humanoids, monstrous humanoids, oozes, and vermin (DM may adjust list).
-- Move action: succeed on an appropriate DC 15 [Knowledge check](../../mechanics/skills/skills-e-pr.md#knowledge) while within 60 ft. and aware of the target's presence (no line of sight required; cannot take 10 or 20; cannot retry). Affects a single target or all like creatures depending on circumstances; allies benefit if you can communicate with them. Each of the four varieties can be invoked only once against a given target or group of like creatures.
+- Move action: succeed on an appropriate DC 15 [Knowledge check](../../mechanics/skills/skills-e-k.md#knowledge) while within 60 ft. and aware of the target's presence (no line of sight required; cannot take 10 or 20; cannot retry). Affects a single target or all like creatures depending on circumstances; allies benefit if you can communicate with them. Each of the four varieties can be invoked only once against a given target or group of like creatures.
 - **Strengths** (1st level): Learn target's BAB, AC, and combat-related feats (DM arbitrates; fighter bonus feats recommended as baseline). Against nonhumanoids, also learn brief descriptions of special attacks or options.
 - **Weaknesses** (4th level): Learn target's Hit Dice, damage reduction (including how to overcome it), and saving throws. Against nonhumanoids, also learn special weaknesses.
 - **Methods** (7th level): Grant self and allies `+1d6` bonus on weapon damage rolls against the target for 1 minute (`+2d6` if check succeeds by 10+, `+3d6` if by 20+).
