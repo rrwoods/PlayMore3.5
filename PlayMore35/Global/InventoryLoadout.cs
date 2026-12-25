@@ -365,6 +365,30 @@ namespace PlayMore35.Global {
             return false;
         }
 
+        public string? GetSlotBlockedReason(Character character, IRulesCatalog catalog, EquipmentSlot slot) {
+            EquippedChoices eq = character.equipped;
+            if (slot == EquipmentSlot.Body && eq.DonnedArmor != null) {
+                return $"Occupied by {eq.DonnedArmor.FullName()} (Armor)";
+            }
+            if (slot == EquipmentSlot.Armor && eq.SlottedItems.TryGetValue(Equipped.Slot.BODY, out string bodyItem)) {
+                return $"Occupied by {bodyItem} (Body)";
+            }
+            if ((slot == EquipmentSlot.OffHand || slot == EquipmentSlot.Shield)
+                && eq.PrimaryHandWeapon != null
+                && IsEffectivelyTwoHanded(character.race, catalog, eq.PrimaryHandWeapon)) {
+                return $"No free hand ({eq.PrimaryHandWeapon.FullName()} is 2H)";
+            }
+            if (slot == EquipmentSlot.Shield && eq.OffHandWeapon != null) {
+                return $"No free hand ({eq.OffHandWeapon.FullName()} in Off-Hand)";
+            }
+            if (slot == EquipmentSlot.OffHand
+                && eq.OffHandShield != null
+                && IsNonBucklerShield(eq.OffHandShield, catalog)) {
+                return $"No free hand ({eq.OffHandShield.FullName()} equipped)";
+            }
+            return null;
+        }
+
         internal static bool CanSwapWeapons(string raceName, EquippedChoices equipped, IRulesCatalog catalog) {
             if (equipped.PrimaryHandWeapon == equipped.OffHandWeapon) {
                 return false;
@@ -396,6 +420,9 @@ namespace PlayMore35.Global {
             InventoryLocation location,
             bool primary,
             WeaponChoice weaponChoice) {
+            if (!primary && IsEffectivelyTwoHanded(character.race, catalog, weaponChoice)) {
+                return false;
+            }
             location.weapons.Remove(weaponChoice);
             if (primary) {
                 if (character.equipped.PrimaryHandWeapon != null) {

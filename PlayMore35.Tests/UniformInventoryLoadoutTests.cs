@@ -515,5 +515,28 @@ namespace PlayMore35.Tests {
             loadout.Equip(rawChar, catalog, "Pack", EquipmentSlot.Shield, "buckler");
             Assert.IsTrue(loadout.SwapWeapons(rawChar, catalog));
         }
+
+        // Source: Rules Compendium, p. 150
+        [TestMethod]
+        public void Equip_TwoHandedWeaponInOffHand_ReturnsFalseAndLeavesStateUnchanged() {
+            var loadout = new InventoryLoadout();
+            var rawChar = new Character { race = "human" };
+            rawChar.inventory["Pack"] = new InventoryLocation();
+            var largeLongsword = new WeaponChoice {
+                Name = "longsword",
+                SizeCategory = 1, // Large -> ONE_HANDED + (1 - 0) = TWO_HANDED
+                MeleeProperties = new List<string>()
+            };
+            loadout.AddItem(rawChar, catalog, "Pack", "greatsword", 1, 0);
+            loadout.AddItem(rawChar, catalog, "Pack", largeLongsword, 1, 0);
+
+            Assert.IsFalse(loadout.Equip(rawChar, catalog, "Pack", EquipmentSlot.OffHand, "greatsword"));
+            Assert.IsNull(rawChar.equipped.OffHandWeapon);
+            Assert.IsTrue(rawChar.inventory["Pack"].weapons.Any(w => w.Name == "greatsword"));
+
+            Assert.IsFalse(loadout.Equip(rawChar, catalog, "Pack", EquipmentSlot.OffHand, largeLongsword));
+            Assert.IsNull(rawChar.equipped.OffHandWeapon);
+            Assert.IsTrue(rawChar.inventory["Pack"].weapons.Contains(largeLongsword));
+        }
     }
 }

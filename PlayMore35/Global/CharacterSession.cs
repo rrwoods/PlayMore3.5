@@ -398,6 +398,9 @@ namespace PlayMore35.Global {
             }
         }
 
+        public string? GetSlotBlockedReason(EquipmentSlot slot) =>
+            loadout.GetSlotBlockedReason(character, catalog, slot);
+
         public void MoveItem(string from, string to, object item, int quantity = 1) {
             if (loadout.MoveItem(character, from, to, item, quantity)) {
                 CommitMutation();

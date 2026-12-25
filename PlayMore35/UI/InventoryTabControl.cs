@@ -37,6 +37,9 @@ namespace PlayMore35.UI {
             (EquipmentSlot.Feet, "Feet")
         };
 
+        private static readonly IReadOnlyDictionary<EquipmentSlot, string> SlotLabels =
+            CombatSlots.Concat(WornSlots).ToDictionary(entry => entry.Slot, entry => entry.Label);
+
         private readonly ICharacterSession _session;
         private readonly Action? _refreshEffects;
         private readonly Func<AddItemDialog, DialogResult> _showAddItemDialog;
@@ -739,15 +742,8 @@ namespace PlayMore35.UI {
             return y + 39;
         }
 
-        private static string FormatSlotLabel(EquipmentSlot slot) {
-            switch (slot) {
-                case EquipmentSlot.PrimaryHand: return "Primary Hand";
-                case EquipmentSlot.OffHand: return "Off-Hand";
-                case EquipmentSlot.Ring1: return "Ring 1";
-                case EquipmentSlot.Ring2: return "Ring 2";
-                default: return slot.ToString();
-            }
-        }
+        private static string FormatSlotLabel(EquipmentSlot slot) =>
+            SlotLabels.TryGetValue(slot, out string label) ? label : slot.ToString();
 
         private void RenderEquippedColumn() {
             _colEquippedBody.SuspendLayout();
@@ -848,29 +844,7 @@ namespace PlayMore35.UI {
             }
         }
 
-        private string? GetBlockedReason(EquipmentSlot slot) {
-            EquippedChoices eq = _session.Character.equipped;
-            if (slot == EquipmentSlot.Body && eq.DonnedArmor != null) {
-                return $"Occupied by {eq.DonnedArmor.FullName()} (Armor)";
-            }
-            if (slot == EquipmentSlot.Armor && eq.SlottedItems.TryGetValue(Equipped.Slot.BODY, out string bodyItem)) {
-                return $"Occupied by {bodyItem} (Body)";
-            }
-            if ((slot == EquipmentSlot.OffHand || slot == EquipmentSlot.Shield)
-                && eq.PrimaryHandWeapon != null
-                && InventoryLoadout.IsEffectivelyTwoHanded(_session.Character.race, _session.Catalog, eq.PrimaryHandWeapon)) {
-                return $"No free hand ({eq.PrimaryHandWeapon.FullName()} is 2H)";
-            }
-            if (slot == EquipmentSlot.Shield && eq.OffHandWeapon != null) {
-                return $"No free hand ({eq.OffHandWeapon.FullName()} in Off-Hand)";
-            }
-            if (slot == EquipmentSlot.OffHand
-                && eq.OffHandShield != null
-                && InventoryLoadout.IsNonBucklerShield(eq.OffHandShield, _session.Catalog)) {
-                return $"No free hand ({eq.OffHandShield.FullName()} equipped)";
-            }
-            return null;
-        }
+        private string? GetBlockedReason(EquipmentSlot slot) => _session.GetSlotBlockedReason(slot);
 
         private int AddSlotRow(Panel parent, EquipmentSlot slot, string slotLabel, string? equippedName, int y, bool prominent) {
             int h = prominent ? 40 : 27;

@@ -46,6 +46,7 @@ namespace PlayMore35.Global {
         void Unequip(EquipmentSlot slot, string to);
         void Unequip(object item, string to);
         void SwapWeapons();
+        string? GetSlotBlockedReason(EquipmentSlot slot);
         void MoveItem(string from, string to, object item, int quantity = 1);
         void AddItem(string to, string itemName, int quantity = 1);
         void AddItem(string to, object item, int quantity = 1);
