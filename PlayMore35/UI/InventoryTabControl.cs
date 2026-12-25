@@ -40,6 +40,7 @@ namespace PlayMore35.UI {
         private readonly ICharacterSession _session;
         private readonly Action? _refreshEffects;
         private readonly Func<AddItemDialog, DialogResult> _showAddItemDialog;
+        private readonly Func<string, string, string, string?> _promptText;
 
         private readonly Panel _colEquippedBody;
         private readonly Panel _colCarriedBody;
@@ -47,7 +48,13 @@ namespace PlayMore35.UI {
         private readonly Panel _colMoneyBody;
 
         private readonly FlowLayoutPanel _locationPills;
+        private readonly CheckBox _chkCountsWeight;
+        private readonly Label _lblLocationWeight;
+        private readonly TextBox _txtSearch;
+        private readonly Button _btnLocMenu;
         private readonly Panel _itemsHost;
+        private bool _updatingLocationMeta;
+        private string _searchQuery = "";
 
         private readonly EncumbrancePanel _encumbrancePanel;
         private readonly Panel _loadSummaryPanel;
@@ -65,10 +72,12 @@ namespace PlayMore35.UI {
         public InventoryTabControl(
             ICharacterSession session,
             Action? refreshEffects = null,
-            Func<AddItemDialog, DialogResult>? showAddItemDialog = null) {
+            Func<AddItemDialog, DialogResult>? showAddItemDialog = null,
+            Func<string, string, string, string?>? promptText = null) {
             _session = session ?? throw new ArgumentNullException(nameof(session));
             _refreshEffects = refreshEffects;
             _showAddItemDialog = showAddItemDialog ?? (dlg => dlg.ShowDialog(FindForm()));
+            _promptText = promptText ?? ShowPromptDialog;
 
             SuspendLayout();
             Dock = DockStyle.Fill;
@@ -131,6 +140,37 @@ namespace PlayMore35.UI {
                 Padding = new Padding(0, 0, 0, 4)
             };
 
+            var locMetaBar = new Panel {
+                Dock = DockStyle.Top,
+                Height = 28,
+                BackColor = BuildTabPalette.BgTint,
+                Padding = new Padding(6, 2, 6, 2)
+            };
+            _chkCountsWeight = new CheckBox {
+                Name = "chkCountsWeight",
+                Text = "Counts toward load",
+                AutoSize = true,
+                Location = new Point(6, 4),
+                ForeColor = BuildTabPalette.Ink
+            };
+            _chkCountsWeight.CheckedChanged += (_, _) => {
+                if (_updatingLocationMeta) {
+                    return;
+                }
+                _session.CountWeight(_activeLocation, _chkCountsWeight.Checked);
+                NotifyMutated();
+            };
+            _lblLocationWeight = new Label {
+                Name = "lblLocationWeight",
+                AutoSize = true,
+                Dock = DockStyle.Right,
+                TextAlign = ContentAlignment.MiddleRight,
+                Font = AppFonts.Scala(8.75f, FontStyle.Bold),
+                ForeColor = BuildTabPalette.Brass
+            };
+            locMetaBar.Controls.Add(_chkCountsWeight);
+            locMetaBar.Controls.Add(_lblLocationWeight);
+
             var actionBar = new Panel {
                 Dock = DockStyle.Top,
                 Height = 34,
@@ -151,7 +191,40 @@ namespace PlayMore35.UI {
             btnAddCatalog.Click += (_, _) => OnAddItemClicked();
             actionBar.Controls.Add(btnAddCatalog);
 
+            _txtSearch = new TextBox {
+                Name = "txtInventorySearch",
+                Location = new Point(118, 5),
+                Width = actionBar.Width - 216,
+                Anchor = AnchorStyles.Top | AnchorStyles.Left | AnchorStyles.Right,
+                BackColor = BuildTabPalette.BgInput
+            };
+            _txtSearch.TextChanged += (_, _) => {
+                _searchQuery = _txtSearch.Text.Trim();
+                RenderCarriedItems();
+            };
+            actionBar.Controls.Add(_txtSearch);
+
+            _btnLocMenu = new Button {
+                Name = "btnLocationsMenu",
+                Text = "Locations ▾",
+                Location = new Point(actionBar.Width - 92, 4),
+                Size = new Size(92, 26),
+                Anchor = AnchorStyles.Top | AnchorStyles.Right,
+                FlatStyle = FlatStyle.Flat,
+                BackColor = BuildTabPalette.Steel,
+                ForeColor = Color.White,
+                Font = AppFonts.Scala(8.25f, FontStyle.Bold),
+                Cursor = Cursors.Hand
+            };
+            _btnLocMenu.FlatAppearance.BorderSize = 0;
+            _btnLocMenu.Click += (_, _) => {
+                UpdateLocationsMenu();
+                _btnLocMenu.ContextMenuStrip?.Show(_btnLocMenu, new Point(0, _btnLocMenu.Height));
+            };
+            actionBar.Controls.Add(_btnLocMenu);
+
             _itemsHost = new Panel {
+                Name = "itemsHost",
                 Dock = DockStyle.Fill,
                 AutoScroll = true,
                 BackColor = BuildTabPalette.BgCanvas
@@ -166,6 +239,7 @@ namespace PlayMore35.UI {
 
             _colCarriedBody.Controls.Add(_itemsHost);
             _colCarriedBody.Controls.Add(actionBar);
+            _colCarriedBody.Controls.Add(locMetaBar);
             _colCarriedBody.Controls.Add(_locationPills);
 
             _encumbrancePanel = new EncumbrancePanel {
@@ -217,6 +291,7 @@ namespace PlayMore35.UI {
                 BackColor = BuildTabPalette.BgInput
             };
             var btnMoneyAdd = new Button {
+                Name = "btnMoneyAdd",
                 Text = "Add",
                 Dock = DockStyle.Fill,
                 FlatStyle = FlatStyle.Flat,
@@ -434,6 +509,77 @@ namespace PlayMore35.UI {
             }
 
             _locationPills.ResumeLayout(true);
+
+            _updatingLocationMeta = true;
+            try {
+                bool weighs = _session.Character.inventory.TryGetValue(_activeLocation, out var activeLoc)
+                    ? activeLoc.weighs
+                    : true;
+                _chkCountsWeight.Checked = weighs;
+                _lblLocationWeight.Text = $"{_session.WeightAtLocation(_activeLocation):0.#} lbs";
+            } finally {
+                _updatingLocationMeta = false;
+            }
+            UpdateLocationsMenu();
+        }
+
+        private void UpdateLocationsMenu() {
+            var menu = new ContextMenuStrip();
+            menu.Items.Add("+ New Location...", null, (_, _) => {
+                string? name = _promptText("New Location", "Location name:", "");
+                string trimmed = name?.Trim() ?? "";
+                if (!string.IsNullOrEmpty(trimmed) && !_session.Character.inventory.ContainsKey(trimmed)) {
+                    _session.AddLocation(trimmed);
+                    _activeLocation = trimmed;
+                    NotifyMutated();
+                }
+            });
+            menu.Items.Add($"Rename \"{_activeLocation}\"...", null, (_, _) => {
+                string? renamed = _promptText("Rename Location", "New name:", _activeLocation);
+                string trimmed = renamed?.Trim() ?? "";
+                if (!string.IsNullOrEmpty(trimmed)
+                    && !string.Equals(trimmed, _activeLocation, StringComparison.Ordinal)
+                    && !_session.Character.inventory.ContainsKey(trimmed)) {
+                    _session.RenameInventoryLocation(_activeLocation, trimmed);
+                    _activeLocation = trimmed;
+                    NotifyMutated();
+                }
+            });
+            var del = menu.Items.Add($"Delete \"{_activeLocation}\"", null, (_, _) => {
+                _session.RemoveLocation(_activeLocation);
+                EnsureValidActiveLocation();
+                NotifyMutated();
+            });
+            del.Enabled = IsActiveLocationEmpty() && _session.Character.inventory.Count > 1;
+            _btnLocMenu.ContextMenuStrip = menu;
+        }
+
+        private bool IsActiveLocationEmpty() {
+            if (!_session.Character.inventory.TryGetValue(_activeLocation, out var loc)) {
+                return true;
+            }
+            return loc.IsEmpty();
+        }
+
+        private string? ShowPromptDialog(string title, string label, string initialValue) {
+            using var form = new Form {
+                Text = title,
+                Size = new Size(340, 140),
+                StartPosition = FormStartPosition.CenterParent,
+                FormBorderStyle = FormBorderStyle.FixedDialog,
+                MaximizeBox = false,
+                MinimizeBox = false,
+                BackColor = BuildTabPalette.BgTint,
+                Font = AppFonts.Default
+            };
+            var lbl = new Label { Text = label, Location = new Point(12, 12), AutoSize = true };
+            var txt = new TextBox { Text = initialValue, Location = new Point(12, 34), Width = 300 };
+            var ok = new Button { Text = "OK", Location = new Point(156, 66), Size = new Size(75, 26), DialogResult = DialogResult.OK };
+            var cancel = new Button { Text = "Cancel", Location = new Point(237, 66), Size = new Size(75, 26), DialogResult = DialogResult.Cancel };
+            form.Controls.AddRange(new Control[] { lbl, txt, ok, cancel });
+            form.AcceptButton = ok;
+            form.CancelButton = cancel;
+            return form.ShowDialog(FindForm()) == DialogResult.OK ? txt.Text : null;
         }
 
         private void RenderCarriedItems() {
@@ -450,25 +596,32 @@ namespace PlayMore35.UI {
 
             int y = 4;
             foreach (WeaponChoice weapon in loc.weapons.ToList()) {
+                string fullName = weapon.FullName();
+                if (!MatchesSearch(fullName)) continue;
                 decimal wt = DynamicState.WeaponFromChoice(weapon, _session.Catalog)?.Weight ?? 0m;
                 IReadOnlyList<EquipmentSlot> slots = InventoryLoadout.IsEffectivelyTwoHanded(_session.Character.race, _session.Catalog, weapon)
                     ? new[] { EquipmentSlot.PrimaryHand }
                     : new[] { EquipmentSlot.PrimaryHand, EquipmentSlot.OffHand };
-                y = AddCarriedItemRow(weapon.FullName(), 1, wt, weapon, slots, y);
+                y = AddCarriedItemRow(fullName, 1, wt, weapon, slots, y);
             }
             foreach (ArmorChoice armor in loc.armor.ToList()) {
+                string fullName = armor.FullName();
+                if (!MatchesSearch(fullName)) continue;
                 decimal wt = DynamicState.ArmorFromChoice(armor, _session.Catalog)?.Weight ?? 0m;
-                y = AddCarriedItemRow(armor.FullName(), 1, wt, armor, new[] { EquipmentSlot.Armor }, y);
+                y = AddCarriedItemRow(fullName, 1, wt, armor, new[] { EquipmentSlot.Armor }, y);
             }
             foreach (ArmorChoice shield in loc.shields.ToList()) {
+                string fullName = shield.FullName();
+                if (!MatchesSearch(fullName)) continue;
                 decimal wt = DynamicState.ShieldFromChoice(shield, _session.Catalog)?.Weight ?? 0m;
-                y = AddCarriedItemRow(shield.FullName(), 1, wt, shield, new[] { EquipmentSlot.Shield }, y);
+                y = AddCarriedItemRow(fullName, 1, wt, shield, new[] { EquipmentSlot.Shield }, y);
             }
             foreach (var kvp in loc.items.ToList()) {
                 if (kvp.Value <= 0) {
                     continue;
                 }
                 string itemName = kvp.Key;
+                if (!MatchesSearch(itemName)) continue;
                 int qty = kvp.Value;
                 decimal unitWt = _session.Catalog.TryGetItem(itemName, out var catItem) ? catItem.Weight : 0m;
                 IReadOnlyList<EquipmentSlot> slots = EquipmentSlotExtensions.SlotsFor(_session.SlotForItem(itemName));
@@ -477,6 +630,11 @@ namespace PlayMore35.UI {
 
             _itemsHost.AutoScroll = true;
             _itemsHost.ResumeLayout(true);
+        }
+
+        private bool MatchesSearch(string displayName) {
+            return string.IsNullOrEmpty(_searchQuery)
+                || displayName.IndexOf(_searchQuery, StringComparison.OrdinalIgnoreCase) >= 0;
         }
 
         private int AddCarriedItemRow(
@@ -507,6 +665,44 @@ namespace PlayMore35.UI {
                 ForeColor = BuildTabPalette.Ink
             };
 
+            var btnRemove = CreateMiniButton("×", BuildTabPalette.Crimson, () => {
+                _session.RemoveItem(_activeLocation, itemPayload, quantity);
+                NotifyMutated();
+            });
+            btnRemove.Location = new Point(row.Width - 30, 5);
+            btnRemove.Width = 24;
+            btnRemove.Anchor = AnchorStyles.Top | AnchorStyles.Right;
+
+            var moveMenu = new ContextMenuStrip();
+            foreach (string targetLoc in _session.Character.inventory.Keys) {
+                if (targetLoc == _activeLocation) {
+                    continue;
+                }
+                string target = targetLoc;
+                if (quantity > 1) {
+                    moveMenu.Items.Add($"Move 1 → {target}", null, (_, _) => {
+                        _session.MoveItem(_activeLocation, target, itemPayload, 1);
+                        NotifyMutated();
+                    });
+                    moveMenu.Items.Add($"Move All ({quantity}) → {target}", null, (_, _) => {
+                        _session.MoveItem(_activeLocation, target, itemPayload, quantity);
+                        NotifyMutated();
+                    });
+                } else {
+                    moveMenu.Items.Add($"Move → {target}", null, (_, _) => {
+                        _session.MoveItem(_activeLocation, target, itemPayload, 1);
+                        NotifyMutated();
+                    });
+                }
+            }
+            var btnMove = CreateMiniButton("Move ▾", BuildTabPalette.Steel, () => { });
+            btnMove.ContextMenuStrip = moveMenu;
+            btnMove.Enabled = moveMenu.Items.Count > 0;
+            btnMove.Click += (_, _) => moveMenu.Show(btnMove, new Point(0, btnMove.Height));
+            btnMove.Location = new Point(btnRemove.Left - 60, 5);
+            btnMove.Width = 56;
+            btnMove.Anchor = AnchorStyles.Top | AnchorStyles.Right;
+
             Button btnEquip;
             if (validSlots.Count > 1) {
                 var menu = new ContextMenuStrip();
@@ -531,12 +727,14 @@ namespace PlayMore35.UI {
                 });
             }
 
-            btnEquip.Location = new Point(row.Width - 70, 5);
+            btnEquip.Location = new Point(btnMove.Left - 68, 5);
             btnEquip.Width = 64;
             btnEquip.Anchor = AnchorStyles.Top | AnchorStyles.Right;
 
             row.Controls.Add(lbl);
             row.Controls.Add(btnEquip);
+            row.Controls.Add(btnMove);
+            row.Controls.Add(btnRemove);
             _itemsHost.Controls.Add(row);
             return y + 39;
         }

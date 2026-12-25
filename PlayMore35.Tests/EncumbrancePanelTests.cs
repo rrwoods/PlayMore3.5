@@ -97,12 +97,10 @@ namespace PlayMore35.Tests {
             var pagInventory = tabMain.TabPages["pagInventory"];
             Assert.IsNotNull(pagInventory);
 
-            var panel = pagInventory.Controls.OfType<EncumbrancePanel>().FirstOrDefault();
-            Assert.IsNotNull(panel, "pagInventory should host an EncumbrancePanel.");
-            Assert.IsTrue(panel.Bottom <= pagInventory.Height, $"EncumbrancePanel bottom ({panel.Bottom}) must be within pagInventory height ({pagInventory.Height}).");
-            var txtLocationName = pagInventory.Controls.Find("txtLocationName", false).FirstOrDefault();
-            Assert.IsNotNull(txtLocationName);
-            Assert.IsTrue(panel.Right <= txtLocationName.Left, $"EncumbrancePanel right ({panel.Right}) must not overlap txtLocationName left ({txtLocationName.Left}).");
+            var invControl = pagInventory.Controls.OfType<InventoryTabControl>().FirstOrDefault();
+            Assert.IsNotNull(invControl, "pagInventory should host an InventoryTabControl.");
+            var panel = invControl.Controls.Find("inventoryEncumbrancePanel", true).OfType<EncumbrancePanel>().FirstOrDefault();
+            Assert.IsNotNull(panel, "InventoryTabControl should host an EncumbrancePanel.");
             StringAssert.Contains(panel.SummaryText, "5");
             StringAssert.Contains(panel.SummaryText, "175");
             Assert.AreEqual("Light", panel.CategoryBadgeText);

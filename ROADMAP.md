@@ -270,9 +270,6 @@ Universal engine improvements, usability enhancements, sanity refactors, and lon
 
 ### 4.3 Inventory, Equipment, & Wealth
 
-#### Interchangeable Ring Slots
-  - Support items equipping to either Ring 1 or Ring 2 interchangeably; support *Hand of Glory* if needed.
-
 #### Magic Item Merging
   - Combine two same-slot items with official 1.5× surcharge (e.g., *Torc of Displacement* + *Torc of Constitution*).
 

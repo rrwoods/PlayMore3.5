@@ -216,7 +216,7 @@ namespace PlayMore35.Tests {
                 var pagCharacter = tabMain.TabPages.Cast<TabPage>().Single(t => t.Name == "pagCharacter");
 
                 var xpOverlay = (PlayMore35.UI.XpOverlayControl)form.Controls.Find("xpOverlayControl", true).Single();
-                var ledgerGold = (PlayMore35.UI.TabularLedgerPanel)form.Controls.Find("ledgerGold", true).Single();
+                var ledgerGold = (PlayMore35.UI.TabularLedgerPanel)form.Controls.Find("inventoryLedgerGold", true).Single();
 
                 // 1. Log an XP session at CurrentRound = 100 on the Build tab
                 tabMain.SelectedTab = pagBuild;
@@ -233,9 +233,9 @@ namespace PlayMore35.Tests {
                 session.AdvanceTimeline(10);
                 tabMain.SelectedTab = pagInventory;
                 Application.DoEvents();
-                var txtTransactionDesc = (TextBox)form.Controls.Find("txtTransactionDesc", true).Single();
-                var txtTransactionGp = (TextBox)form.Controls.Find("txtTransactionGp", true).Single();
-                var btnAddTransaction = (Button)form.Controls.Find("btnAddTransaction", true).Single();
+                var txtTransactionDesc = (TextBox)form.Controls.Find("txtMoneyDesc", true).Single();
+                var txtTransactionGp = (TextBox)form.Controls.Find("txtMoneyAmt", true).Single();
+                var btnAddTransaction = (Button)form.Controls.Find("btnMoneyAdd", true).Single();
                 txtTransactionDesc.Text = "Starting coin";
                 txtTransactionGp.Text = "150";
                 btnAddTransaction.PerformClick();

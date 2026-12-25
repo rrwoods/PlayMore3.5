@@ -342,6 +342,155 @@ namespace PlayMore35.Tests {
                 "CharacterTabControl should refresh Attack Routines after equipping in InventoryTabControl.");
         }
 
+        [TestMethod]
+        public void CarriedAndStored_CountsTowardLoadToggle_UpdatesSessionAndLoadSummary() {
+            var session = CreateSession();
+            session.AddLocation("Backpack");
+            session.AddItem("Backpack", "bedroll"); // 5 lb
+
+            int refreshCount = 0;
+            using var host = new Form { Size = new System.Drawing.Size(1280, 720) };
+            var inv = new InventoryTabControl(session, () => refreshCount++);
+            host.Controls.Add(inv);
+            host.Show();
+
+            var pillBackpack = GetDescendants<Button>(inv).Single(b => b.Text == "Backpack (1)");
+            pillBackpack.PerformClick();
+
+            var chkCounts = GetDescendants<CheckBox>(inv).Single(c => c.Text == "Counts toward load");
+            Assert.IsTrue(chkCounts.Checked);
+            Assert.IsTrue(session.Character.inventory["Backpack"].weighs);
+            Assert.IsTrue(GetDescendants<Label>(inv).Any(l => l.Text == "5 lbs"));
+
+            int beforeRefresh = refreshCount;
+            chkCounts.Checked = false;
+
+            Assert.IsFalse(session.Character.inventory["Backpack"].weighs);
+            Assert.AreEqual(0m, session.TotalWeight);
+            Assert.IsTrue(GetDescendants<Label>(inv).Any(l => l.Text == "Backpack: 5 lbs (excluded)"));
+            Assert.IsTrue(refreshCount > beforeRefresh);
+        }
+
+        [TestMethod]
+        public void CarriedAndStored_SearchFilter_FiltersActiveLocationItemsCaseInsensitively() {
+            var session = CreateSession();
+            session.AddItem("on person", "longsword");
+            session.AddItem("on person", "dagger");
+            session.AddItem("on person", "bedroll");
+
+            using var host = new Form { Size = new System.Drawing.Size(1280, 720) };
+            var inv = new InventoryTabControl(session);
+            host.Controls.Add(inv);
+            host.Show();
+
+            var txtSearch = GetDescendants<TextBox>(inv).Single(t => t.Name == "txtInventorySearch");
+            var itemsHost = GetDescendants<Panel>(inv).Single(p => p.Name == "itemsHost");
+
+            Assert.AreEqual(3, itemsHost.Controls.Count);
+
+            txtSearch.Text = "SWORD";
+            Assert.AreEqual(1, itemsHost.Controls.Count);
+            Assert.IsTrue(GetDescendants<Label>(itemsHost).Any(l => l.Text.StartsWith("longsword")));
+
+            txtSearch.Text = "";
+            Assert.AreEqual(3, itemsHost.Controls.Count);
+        }
+
+        [TestMethod]
+        public void CarriedAndStored_MoveAndRemove_UpdatesLocationsAndSession() {
+            var session = CreateSession();
+            session.AddLocation("Backpack");
+            session.AddItem("on person", "bedroll", 3);
+            session.AddItem("on person", "longsword");
+
+            int refreshCount = 0;
+            using var host = new Form { Size = new System.Drawing.Size(1280, 720) };
+            var inv = new InventoryTabControl(session, () => refreshCount++);
+            host.Controls.Add(inv);
+            host.Show();
+
+            Button FindRowButton(string itemPrefix, string buttonText) {
+                var lbl = GetDescendants<Label>(inv).First(l => l.Text.StartsWith(itemPrefix, StringComparison.OrdinalIgnoreCase));
+                return GetDescendants<Button>(lbl.Parent!).Single(b => b.Text == buttonText);
+            }
+
+            // Stack of 3 bedrolls -> Move 1 and Move All (3)
+            var btnMoveBedroll = FindRowButton("bedroll", "Move ▾");
+            Assert.IsTrue(btnMoveBedroll.Enabled);
+            Assert.IsNotNull(btnMoveBedroll.ContextMenuStrip);
+            CollectionAssert.AreEqual(
+                new[] { "Move 1 → Backpack", "Move All (3) → Backpack" },
+                btnMoveBedroll.ContextMenuStrip.Items.Cast<ToolStripItem>().Select(i => i.Text).ToArray());
+
+            btnMoveBedroll.ContextMenuStrip.Items[0].PerformClick(); // Move 1
+            Assert.AreEqual(2, session.Character.inventory["on person"].items["bedroll"]);
+            Assert.AreEqual(1, session.Character.inventory["Backpack"].items["bedroll"]);
+
+            btnMoveBedroll = FindRowButton("bedroll", "Move ▾");
+            btnMoveBedroll.ContextMenuStrip!.Items[1].PerformClick(); // Move All (2)
+            Assert.IsFalse(session.Character.inventory["on person"].items.ContainsKey("bedroll"));
+            Assert.AreEqual(3, session.Character.inventory["Backpack"].items["bedroll"]);
+
+            // Remove longsword via ×
+            int beforeRefresh = refreshCount;
+            var btnRemoveSword = FindRowButton("longsword", "×");
+            btnRemoveSword.PerformClick();
+            Assert.AreEqual(0, session.Character.inventory["on person"].weapons.Count);
+            Assert.IsTrue(refreshCount > beforeRefresh);
+        }
+
+        [TestMethod]
+        public void CarriedAndStored_LocationsMenu_SupportsNewRenameAndDeleteGuards() {
+            var session = CreateSession();
+            var promptResponses = new Queue<string?>(new[] { "Backpack", "Pack" });
+
+            int refreshCount = 0;
+            using var host = new Form { Size = new System.Drawing.Size(1280, 720) };
+            var inv = new InventoryTabControl(
+                session,
+                () => refreshCount++,
+                promptText: (_, _, _) => promptResponses.Dequeue());
+            host.Controls.Add(inv);
+            host.Show();
+
+            Button FindLocMenuButton() => GetDescendants<Button>(inv).Single(b => b.Text == "Locations ▾");
+
+            // 1. Only 1 location ("on person", empty) -> Delete is disabled
+            var menu = FindLocMenuButton().ContextMenuStrip!;
+            Assert.AreEqual("+ New Location...", menu.Items[0].Text);
+            Assert.AreEqual("Rename \"on person\"...", menu.Items[1].Text);
+            Assert.AreEqual("Delete \"on person\"", menu.Items[2].Text);
+            Assert.IsFalse(menu.Items[2].Enabled, "Delete should be disabled when only 1 location exists.");
+
+            // 2. "+ New Location..." -> creates "Backpack" and makes it active
+            menu.Items[0].PerformClick();
+            Assert.IsTrue(session.Character.inventory.ContainsKey("Backpack"));
+            menu = FindLocMenuButton().ContextMenuStrip!;
+            Assert.AreEqual("Rename \"Backpack\"...", menu.Items[1].Text);
+            Assert.AreEqual("Delete \"Backpack\"", menu.Items[2].Text);
+            Assert.IsTrue(menu.Items[2].Enabled, "Delete should be enabled for empty location when >1 locations exist.");
+
+            // 3. "Rename \"Backpack\"..." -> renames to "Pack"
+            menu.Items[1].PerformClick();
+            Assert.IsFalse(session.Character.inventory.ContainsKey("Backpack"));
+            Assert.IsTrue(session.Character.inventory.ContainsKey("Pack"));
+
+            // 4. Add item to "Pack" -> Delete becomes disabled
+            session.AddItem("Pack", "bedroll");
+            inv.RefreshFromSession();
+            menu = FindLocMenuButton().ContextMenuStrip!;
+            Assert.IsFalse(menu.Items[2].Enabled, "Delete should be disabled when active location is non-empty.");
+
+            // 5. Remove item from "Pack" -> Delete enabled, clicking removes "Pack"
+            session.RemoveItem("Pack", "bedroll");
+            inv.RefreshFromSession();
+            menu = FindLocMenuButton().ContextMenuStrip!;
+            Assert.IsTrue(menu.Items[2].Enabled);
+            menu.Items[2].PerformClick();
+            Assert.IsFalse(session.Character.inventory.ContainsKey("Pack"));
+            Assert.IsTrue(session.Character.inventory.ContainsKey("on person"));
+        }
+
         private static IEnumerable<T> GetDescendants<T>(Control root) where T : Control {
             foreach (Control child in root.Controls) {
                 if (child is T match) {
