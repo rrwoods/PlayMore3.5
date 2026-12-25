@@ -332,8 +332,8 @@ namespace PlayMore35.Global {
             }
         }
 
-        public Equipped.Slot SlotForItem(string itemName) {
-            return catalog.TryGetItem(itemName, out var item) ? item.ItemSlot : Equipped.Slot.SLOTLESS;
+        public ItemSlotKind SlotForItem(string itemName) {
+            return catalog.TryGetItem(itemName, out var item) ? item.ItemSlot : ItemSlotKind.SLOTLESS;
         }
 
         public void CountWeight(string locationName, bool weighs) {

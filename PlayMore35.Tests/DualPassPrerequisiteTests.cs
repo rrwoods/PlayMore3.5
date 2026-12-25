@@ -152,7 +152,7 @@ namespace PlayMore35.Tests {
             // Create a custom item that grants Crusader's Strike (Devoted Spirit maneuver)
             var itemEffect = new Effect("Crown of the White Raven")
                 .AddSlot(new SubsystemSlotGrant("martial_maneuvers", "maneuvers", "Crusader's Strike", "Item"));
-            var crownItem = new Item(Equipped.Slot.HEAD, itemEffect, weight: 1);
+            var crownItem = new Item(ItemSlotKind.HEAD, itemEffect, weight: 1);
 
             var fakeCatalog = new FakeRulesCatalog(inner: catalog);
             fakeCatalog.ItemsMap["Crown of the White Raven"] = crownItem;
@@ -190,7 +190,7 @@ namespace PlayMore35.Tests {
         public void DualPass_LevelGating_RemainsUnmetEvenIfEquippedGearProvidesStatBoosts() {
             // Create an item that boosts initiator level (or stats)
             var beltItem = new Item(
-                Equipped.Slot.WAIST,
+                ItemSlotKind.WAIST,
                 new Effect("Belt of Initiator Mastery")
                     .AddModifier("initiator level:feats", new Modifier(4, ModifierTypes.ENHANCEMENT))
                     .AddModifier("initiator level:warblade", new Modifier(4, ModifierTypes.ENHANCEMENT)),
@@ -385,7 +385,7 @@ namespace PlayMore35.Tests {
             fakeCatalog.ClassesMap["Iron Mind"] = prcClass;
 
             var gauntlets = new Item(
-                Equipped.Slot.HANDS,
+                ItemSlotKind.HANDS,
                 new Effect("Gauntlets of Ogre Power")
                     .AddModifier(Constants.STR_SCORE, new Modifier(2, ModifierTypes.ENHANCEMENT)),
                 weight: 1);
@@ -425,7 +425,7 @@ namespace PlayMore35.Tests {
             fakeCatalog.ClassesMap["Iron Mind"] = prcClass;
 
             var gauntlets = new Item(
-                Equipped.Slot.HANDS,
+                ItemSlotKind.HANDS,
                 new Effect("Gauntlets of Ogre Power")
                     .AddModifier(Constants.STR_SCORE, new Modifier(2, ModifierTypes.ENHANCEMENT)),
                 weight: 1);
@@ -463,7 +463,7 @@ namespace PlayMore35.Tests {
         public void ValidateProgressionChoice_FeatSourcedSubsystem_DualPassPrerequisiteSatisfiedByGear_CategorizesAsItemDependent() {
             var itemEffect = new Effect("Crown of the White Raven")
                 .AddSlot(new SubsystemSlotGrant("martial_maneuvers", "maneuvers", "Crusader's Strike", "Item"));
-            var crownItem = new Item(Equipped.Slot.HEAD, itemEffect, weight: 1);
+            var crownItem = new Item(ItemSlotKind.HEAD, itemEffect, weight: 1);
 
             var fakeCatalog = new FakeRulesCatalog(inner: catalog);
             fakeCatalog.ItemsMap["Crown of the White Raven"] = crownItem;
@@ -498,7 +498,7 @@ namespace PlayMore35.Tests {
         [TestMethod]
         public void ValidateProgressionChoice_FeatSourcedSubsystem_LevelGateExceeded_RemainsUnmetEvenWithStatBoostItem() {
             var beltItem = new Item(
-                Equipped.Slot.WAIST,
+                ItemSlotKind.WAIST,
                 new Effect("Belt of Initiator Mastery")
                     .AddModifier("initiator level:feats", new Modifier(4, ModifierTypes.ENHANCEMENT))
                     .AddModifier("initiator level:warblade", new Modifier(4, ModifierTypes.ENHANCEMENT)),
@@ -538,7 +538,7 @@ namespace PlayMore35.Tests {
         public void ValidateProgressionChoice_ClassGrantedSubsystem_DualPassPrerequisiteSatisfiedByGear_CategorizesAsItemDependent() {
             var itemEffect = new Effect("Iron Heart Ring")
                 .AddSlot(new SubsystemSlotGrant("martial_maneuvers", "maneuvers", "Steely Strike", "Item"));
-            var ringItem = new Item(Equipped.Slot.RING1, itemEffect, weight: 1);
+            var ringItem = new Item(ItemSlotKind.RING, itemEffect, weight: 1);
 
             var fakeCatalog = new FakeRulesCatalog(inner: catalog);
             fakeCatalog.ItemsMap["Iron Heart Ring"] = ringItem;
@@ -572,7 +572,7 @@ namespace PlayMore35.Tests {
         [TestMethod]
         public void ValidateProgressionChoice_ClassGrantedSubsystem_LevelGateExceeded_RemainsUnmetEvenWithStatBoostItem() {
             var beltItem = new Item(
-                Equipped.Slot.WAIST,
+                ItemSlotKind.WAIST,
                 new Effect("Belt of Initiator Mastery")
                     .AddModifier("initiator level:warblade", new Modifier(4, ModifierTypes.ENHANCEMENT)),
                 weight: 1);
@@ -817,7 +817,7 @@ namespace PlayMore35.Tests {
         [TestMethod]
         public void ValidateProgressionChoice_VestigeChoice_LevelGateRemainsUnmetEvenWithEquippedItem() {
             var beltItem = new Item(
-                Equipped.Slot.WAIST,
+                ItemSlotKind.WAIST,
                 new Effect("Belt of Binder Mastery")
                     .AddModifier("effective binder level", new Modifier(4, ModifierTypes.ENHANCEMENT)),
                 weight: 1);
@@ -891,7 +891,7 @@ namespace PlayMore35.Tests {
         [TestMethod]
         public void ValidateProgressionChoice_OnSnapshotSessionWithOverlay_EvaluatesDualPassItemDependency() {
             var item = new Item(
-                Equipped.Slot.HEAD,
+                ItemSlotKind.HEAD,
                 new Effect("Crown of the White Raven")
                     .AddSlot(new SubsystemSlotGrant("martial_maneuvers", "maneuvers", "Crusader's Strike", "Item")),
                 weight: 1);

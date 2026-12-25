@@ -171,7 +171,7 @@ namespace PlayMore35.Tests {
                     }
                 }
             };
-            customCatalog.ItemsMap["Shadow Crown"] = new Item(Equipped.Slot.HEAD, new Effect(grantEffectJson));
+            customCatalog.ItemsMap["Shadow Crown"] = new Item(ItemSlotKind.HEAD, new Effect(grantEffectJson));
             character.equipped.SlottedItems[Equipped.Slot.HEAD] = "Shadow Crown";
             session.Recalculate();
 

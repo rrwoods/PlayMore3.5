@@ -223,17 +223,17 @@ namespace PlayMore35.Tests {
             pool.AddStat(new Statistic(AC));
 
             var slotlessItem = new Item(
-                Equipped.Slot.SLOTLESS,
+                ItemSlotKind.SLOTLESS,
                 new Effect("Slotless Ward").AddModifier(AC, new Modifier(1, "deflection")),
                 newStats: new[] { new Statistic("Slotless Stat") },
                 newFlags: new[] { new FlagDefinition("Slotless Flag", "Misc", "Slotless flag desc", AlwaysOn.Instance, null) });
             var neckItem = new Item(
-                Equipped.Slot.NECK,
+                ItemSlotKind.NECK,
                 new Effect("Amulet of Health").AddModifier(AC, new Modifier(2, "natural armor")),
                 newStats: new[] { new Statistic("Neck Stat") },
                 newFlags: new[] { new FlagDefinition("Neck Flag", "Misc", "Neck flag desc", AlwaysOn.Instance, null) });
             var bodyItem = new Item(
-                Equipped.Slot.BODY,
+                ItemSlotKind.BODY,
                 new Effect("Magic Robe").AddModifier(AC, new Modifier(4, "armor")),
                 newStats: new[] { new Statistic("Robe Stat") },
                 newFlags: new[] { new FlagDefinition("Robe Flag", "Misc", "Robe flag desc", AlwaysOn.Instance, null) });

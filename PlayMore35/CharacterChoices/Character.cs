@@ -180,7 +180,9 @@ namespace PlayMore35.CharacterChoices {
                 : new Timeline();
         }
 
-        public Character() { }
+        public Character() {
+            inventory["on person"] = new InventoryLocation { weighs = true };
+        }
 
 
         public Dictionary<string, int> SummarizeClassLevels() {

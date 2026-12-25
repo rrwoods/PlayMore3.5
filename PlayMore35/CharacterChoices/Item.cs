@@ -8,7 +8,7 @@ using PlayMore35.Effects;
 
 namespace PlayMore35.Items {
     public class Item : IJsonable {
-        public Equipped.Slot ItemSlot;
+        public ItemSlotKind ItemSlot;
         public Effect ItemEffect;
         public decimal Weight;
 
@@ -27,7 +27,7 @@ namespace PlayMore35.Items {
         }
 
         public Item(
-            Equipped.Slot itemSlot,
+            ItemSlotKind itemSlot,
             Effect itemEffect,
             decimal weight = 0m,
             IEnumerable<Statistic>? newStats = null,
@@ -45,7 +45,7 @@ namespace PlayMore35.Items {
 
         public Item(JObject json)
             : this(
-                (Equipped.Slot) Enum.Parse(typeof(Equipped.Slot), (string)json["slot"], false),
+                (ItemSlotKind) Enum.Parse(typeof(ItemSlotKind), (string)json["slot"], false),
                 new Effect((JObject)json["effect"]),
                 (decimal)json["weight"],
                 json["stats"]?.Select(x => new Statistic((JObject)x)),

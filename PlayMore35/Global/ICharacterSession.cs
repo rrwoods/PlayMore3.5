@@ -55,7 +55,7 @@ namespace PlayMore35.Global {
         void RemoveLocation(string location);
         void CountWeight(string locationName, bool weighs);
         decimal WeightAtLocation(string location);
-        Equipped.Slot SlotForItem(string itemName);
+        ItemSlotKind SlotForItem(string itemName);
 
         void SetFlag(string flagName, bool value);
         void SetParameter(string parameterName, int value);

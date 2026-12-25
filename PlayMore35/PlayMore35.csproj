@@ -99,6 +99,7 @@
     <Compile Include="Global\ClassPrerequisiteEvaluator.cs" />
     <Compile Include="Global\InventoryLoadout.cs" />
     <Compile Include="Items\EquipmentSlot.cs" />
+    <Compile Include="Items\ItemSlotKind.cs" />
     <Compile Include="Global\CarryingCapacityStatus.cs" />
     <Compile Include="Global\StatView.cs" />
     <Compile Include="Global\ToggleView.cs" />

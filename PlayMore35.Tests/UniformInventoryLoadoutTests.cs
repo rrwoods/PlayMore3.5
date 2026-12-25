@@ -1,6 +1,7 @@
 using System.Collections.Generic;
 using System.Linq;
 using Microsoft.VisualStudio.TestTools.UnitTesting;
+using Newtonsoft.Json.Linq;
 using PlayMore35.CharacterChoices;
 using PlayMore35.Global;
 using PlayMore35.Items;
@@ -211,6 +212,62 @@ namespace PlayMore35.Tests {
             session.SwapWeapons();
             Assert.IsNull(session.Character.equipped.PrimaryHandWeapon);
             Assert.IsNull(session.Character.equipped.OffHandWeapon);
+        }
+
+        [TestMethod]
+        public void NewCharacter_SeedsOnPersonLocation_AndJsonLoadDoesNotMutateInventory() {
+            ICharacterSession newSession = new CharacterSession(new Character(), catalog);
+            Assert.IsTrue(newSession.Character.inventory.ContainsKey("on person"));
+            Assert.IsTrue(newSession.Character.inventory["on person"].weighs);
+
+            var emptySaveJson = new JObject {
+                ["inventory"] = new JObject()
+            };
+            ICharacterSession emptyLoadedSession = new CharacterSession(new Character(emptySaveJson), catalog);
+            Assert.AreEqual(0, emptyLoadedSession.Character.inventory.Count);
+            Assert.IsFalse(emptyLoadedSession.Character.inventory.ContainsKey("on person"));
+
+            var customSaveJson = new JObject {
+                ["inventory"] = new JObject {
+                    ["Pack"] = new InventoryLocation().ToJson()
+                }
+            };
+            ICharacterSession customLoadedSession = new CharacterSession(new Character(customSaveJson), catalog);
+            Assert.AreEqual(1, customLoadedSession.Character.inventory.Count);
+            Assert.IsTrue(customLoadedSession.Character.inventory.ContainsKey("Pack"));
+            Assert.IsFalse(customLoadedSession.Character.inventory.ContainsKey("on person"));
+        }
+
+        [TestMethod]
+        public void Equip_RingItem_EquipsIntoBothRing1AndRing2_ViaCharacterSession() {
+            var ringEffect = new PlayMore35.Effects.Effect("Ring of Protection +1");
+            var ringItem = new Item(ItemSlotKind.RING, ringEffect, weight: 0m);
+
+            var fakeCatalog = new FakeRulesCatalog(inner: catalog);
+            fakeCatalog.ItemsMap["ring of protection +1"] = ringItem;
+
+            ICharacterSession session = new CharacterSession(new Character(), fakeCatalog);
+            Assert.AreEqual(ItemSlotKind.RING, session.SlotForItem("ring of protection +1"));
+            CollectionAssert.AreEquivalent(
+                new[] { EquipmentSlot.Ring1, EquipmentSlot.Ring2 },
+                EquipmentSlotExtensions.SlotsFor(ItemSlotKind.RING).ToArray());
+            Assert.AreEqual(ItemSlotKind.RING, EquipmentSlot.Ring1.GetSlotKind());
+            Assert.AreEqual(ItemSlotKind.RING, EquipmentSlot.Ring2.GetSlotKind());
+
+            session.AddItem("on person", "ring of protection +1", 2);
+
+            session.Equip("on person", EquipmentSlot.Ring1, "ring of protection +1");
+            session.Equip("on person", EquipmentSlot.Ring2, "ring of protection +1");
+
+            Assert.AreEqual("ring of protection +1", session.Character.equipped.SlottedItems[Equipped.Slot.RING1]);
+            Assert.AreEqual("ring of protection +1", session.Character.equipped.SlottedItems[Equipped.Slot.RING2]);
+            Assert.IsFalse(session.Character.inventory["on person"].items.ContainsKey("ring of protection +1"));
+
+            // Reject equipping a ring into a non-ring slot
+            session.AddItem("on person", "ring of protection +1", 1);
+            session.Equip("on person", EquipmentSlot.Neck, "ring of protection +1");
+            Assert.IsFalse(session.Character.equipped.SlottedItems.ContainsKey(Equipped.Slot.NECK));
+            Assert.AreEqual(1, session.Character.inventory["on person"].items["ring of protection +1"]);
         }
     }
 }

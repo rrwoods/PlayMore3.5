@@ -223,9 +223,13 @@ namespace PlayMore35.Global {
                     if (!catalog.TryGetItem(itemName, out Item? catalogItem)) {
                         return false;
                     }
-                    EquipmentSlot targetSlot = slot ?? EquipmentSlotExtensions.FromEquippedSlot(catalogItem.ItemSlot);
+                    IReadOnlyList<EquipmentSlot> validSlots = EquipmentSlotExtensions.SlotsFor(catalogItem.ItemSlot);
+                    if (slot == null && validSlots.Count == 0) {
+                        return false;
+                    }
+                    EquipmentSlot targetSlot = slot ?? validSlots[0];
                     Equipped.Slot? equippedSlot = targetSlot.ToEquippedSlot();
-                    if (equippedSlot == null || catalogItem.ItemSlot != equippedSlot.Value) {
+                    if (equippedSlot == null || targetSlot.GetSlotKind() != catalogItem.ItemSlot) {
                         return false;
                     }
                     return EquipCatalogItem(character, location, equippedSlot.Value, itemName);

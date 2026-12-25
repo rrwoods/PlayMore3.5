@@ -63,7 +63,7 @@ namespace PlayMore35.Tests {
         [TestMethod]
         public void Item_Constructors_EnsureCollectionsAreNonNull() {
             var jsonItem = new Item(new JObject {
-                ["slot"] = "RING1",
+                ["slot"] = "RING",
                 ["effect"] = new JObject { ["name"] = "Ring of Protection" },
                 ["weight"] = 0m
             });

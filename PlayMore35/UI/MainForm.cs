@@ -445,7 +445,7 @@ namespace PlayMore35 {
                     } else if (fromSlot == txtShield) {
                         session.Unequip(EquipmentSlot.Shield, to);
                     } else {
-                        session.Unequip(EquipmentSlotExtensions.FromEquippedSlot(item.slot), to);
+                        session.Unequip(EquipmentSlotExtensions.FromEquippedSlot(item.equippedSlot.Value), to);
                     }
                 }
             });
@@ -528,22 +528,24 @@ namespace PlayMore35 {
             Control source = (Control)sender;
             BeginControlItemDrag(source, new ItemDrag {
                 item = source.Text, // is this cheating?
-                slot = (Equipped.Slot)source.Tag
+                equippedSlot = (Equipped.Slot)source.Tag
             });
         }
 
         // Drag an item into a slot
         private void Slot_DragEnter(object sender, DragEventArgs e) {
             Label targetBox = (Label)sender;
-            HandleItemDragEnter(e, item => item.slot == (Equipped.Slot)targetBox.Tag);
+            ItemSlotKind? targetKind = EquipmentSlotExtensions.FromEquippedSlot((Equipped.Slot)targetBox.Tag).GetSlotKind();
+            HandleItemDragEnter(e, item => targetKind != null && item.slotKind == targetKind.Value);
         }
 
         // Drop an item into a slot
         private void Slot_DragDrop(object sender, DragEventArgs e) {
             Equipped.Slot slot = (Equipped.Slot)((Label)sender).Tag;
+            ItemSlotKind? targetKind = EquipmentSlotExtensions.FromEquippedSlot(slot).GetSlotKind();
             DropEquippedFromLocation(
                 e,
-                itemDrag => slot == itemDrag.slot,
+                itemDrag => targetKind != null && itemDrag.slotKind == targetKind.Value,
                 (itemDrag, from) => session.Equip(from, EquipmentSlotExtensions.FromEquippedSlot(slot), (string)itemDrag.item)
             );
         }
@@ -555,7 +557,7 @@ namespace PlayMore35 {
 
         // Drag an item into slotless
         private void Slotless_DragEnter(object sender, DragEventArgs e) {
-            HandleItemDragEnter(e, item => (item.slot == Equipped.Slot.SLOTLESS) && (item.item is string));
+            HandleItemDragEnter(e, item => (item.slotKind == ItemSlotKind.SLOTLESS) && (item.item is string));
         }
 
         // Drop an item into slotless
@@ -642,7 +644,7 @@ namespace PlayMore35 {
                 locationBox.Items.Add(new ItemDrag {
                     item = item.Key,
                     qty = item.Value,
-                    slot = session.SlotForItem(item.Key)
+                    slotKind = session.SlotForItem(item.Key)
                 });
             }
         }
@@ -888,7 +890,8 @@ namespace PlayMore35 {
         }
 
         class ItemDrag {
-            public Equipped.Slot slot = Equipped.Slot.SLOTLESS;
+            public ItemSlotKind slotKind = ItemSlotKind.SLOTLESS;
+            public Equipped.Slot? equippedSlot;
             public object item;
             public int qty = 1;
 

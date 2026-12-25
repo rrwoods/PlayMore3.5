@@ -1,3 +1,6 @@
+using System;
+using System.Collections.Generic;
+
 namespace PlayMore35.Items {
     public enum EquipmentSlot {
         PrimaryHand,
@@ -19,7 +22,45 @@ namespace PlayMore35.Items {
         Slotless
     }
 
-    internal static class EquipmentSlotExtensions {
+    public static class EquipmentSlotExtensions {
+        public static ItemSlotKind? GetSlotKind(this EquipmentSlot slot) {
+            switch (slot) {
+                case EquipmentSlot.Head: return ItemSlotKind.HEAD;
+                case EquipmentSlot.Face: return ItemSlotKind.FACE;
+                case EquipmentSlot.Neck: return ItemSlotKind.NECK;
+                case EquipmentSlot.Torso: return ItemSlotKind.TORSO;
+                case EquipmentSlot.Body: return ItemSlotKind.BODY;
+                case EquipmentSlot.Waist: return ItemSlotKind.WAIST;
+                case EquipmentSlot.Shoulders: return ItemSlotKind.SHOULDERS;
+                case EquipmentSlot.Arms: return ItemSlotKind.ARMS;
+                case EquipmentSlot.Hands: return ItemSlotKind.HANDS;
+                case EquipmentSlot.Ring1:
+                case EquipmentSlot.Ring2:
+                    return ItemSlotKind.RING;
+                case EquipmentSlot.Feet: return ItemSlotKind.FEET;
+                case EquipmentSlot.Slotless: return ItemSlotKind.SLOTLESS;
+                default: return null;
+            }
+        }
+
+        public static IReadOnlyList<EquipmentSlot> SlotsFor(ItemSlotKind kind) {
+            switch (kind) {
+                case ItemSlotKind.HEAD: return new[] { EquipmentSlot.Head };
+                case ItemSlotKind.FACE: return new[] { EquipmentSlot.Face };
+                case ItemSlotKind.NECK: return new[] { EquipmentSlot.Neck };
+                case ItemSlotKind.TORSO: return new[] { EquipmentSlot.Torso };
+                case ItemSlotKind.BODY: return new[] { EquipmentSlot.Body };
+                case ItemSlotKind.WAIST: return new[] { EquipmentSlot.Waist };
+                case ItemSlotKind.SHOULDERS: return new[] { EquipmentSlot.Shoulders };
+                case ItemSlotKind.ARMS: return new[] { EquipmentSlot.Arms };
+                case ItemSlotKind.HANDS: return new[] { EquipmentSlot.Hands };
+                case ItemSlotKind.RING: return new[] { EquipmentSlot.Ring1, EquipmentSlot.Ring2 };
+                case ItemSlotKind.FEET: return new[] { EquipmentSlot.Feet };
+                case ItemSlotKind.SLOTLESS: return new[] { EquipmentSlot.Slotless };
+                default: return Array.Empty<EquipmentSlot>();
+            }
+        }
+
         public static Equipped.Slot? ToEquippedSlot(this EquipmentSlot slot) {
             switch (slot) {
                 case EquipmentSlot.Head: return Equipped.Slot.HEAD;
