@@ -16,8 +16,8 @@ namespace PlayMore35.Tests {
             var gameCatalog = new GameRulesCatalog();
             var catalog = new FakeRulesCatalog(inner: gameCatalog);
             catalog.WeaponsMap["longsword"] = gameCatalog.GetWeapon("longsword");
-            catalog.ItemsMap["robe of blending"] = new Item(ItemSlotKind.BODY, new PlayMore35.Effects.Effect("Robe of Blending"), weight: 1m);
-            catalog.ItemsMap["ring of protection +1"] = new Item(ItemSlotKind.RING, new PlayMore35.Effects.Effect("Ring of Protection +1"), weight: 0m);
+            catalog.ItemsMap["robe of blending"] = new Item(ItemSlotKind.BODY, new PlayMore35.Effects.Effect("Robe of Blending"), "Camouflage and Disguise Self", weight: 1m);
+            catalog.ItemsMap["ring of protection +1"] = new Item(ItemSlotKind.RING, new PlayMore35.Effects.Effect("Ring of Protection +1"), "+1 deflection bonus to AC", weight: 0m);
             var character = new Character { race = "human" };
             var session = new CharacterSession(character, catalog);
             session.SetIdentity("Test Hero", "Neutral", "M", "human");
@@ -44,7 +44,7 @@ namespace PlayMore35.Tests {
                 .Select(l => l.Text)
                 .ToList();
             CollectionAssert.Contains(headers, "EQUIPPED GEAR");
-            CollectionAssert.Contains(headers, "CARRIED & STORED");
+            CollectionAssert.Contains(headers, "POSSESSIONS");
             CollectionAssert.Contains(headers, "LOAD");
             CollectionAssert.Contains(headers, "MONEY");
         }
@@ -69,7 +69,7 @@ namespace PlayMore35.Tests {
 
             var headers = GetDescendants<Label>(inv).Select(l => l.Text).ToList();
             CollectionAssert.Contains(headers, "COMBAT LOADOUT");
-            CollectionAssert.Contains(headers, "WORN MAGIC SLOTS");
+            CollectionAssert.Contains(headers, "MAGIC ITEM SLOTS");
             CollectionAssert.Contains(headers, "SLOTLESS (1)");
 
             var unequipButtons = GetDescendants<Button>(inv).Where(b => b.Text == "Unequip").ToList();
@@ -506,8 +506,8 @@ namespace PlayMore35.Tests {
             Assert.AreEqual(32f, tbl.ColumnStyles[1].Width);
             Assert.AreEqual(42f, tbl.ColumnStyles[2].Width);
 
-            var carriedHeader = GetDescendants<Label>(inv).Single(l => l.Text == "CARRIED & STORED");
-            Assert.IsFalse(carriedHeader.UseMnemonic, "CARRIED & STORED header should have UseMnemonic = false.");
+            var carriedHeader = GetDescendants<Label>(inv).Single(l => l.Text == "POSSESSIONS");
+            Assert.IsFalse(carriedHeader.UseMnemonic, "POSSESSIONS header should have UseMnemonic = false.");
 
             var txtSearch = GetDescendants<TextBox>(inv).Single(t => t.Name == "txtInventorySearch");
             var btnLocMenu = GetDescendants<Button>(inv).Single(b => b.Name == "btnLocationsMenu");
@@ -539,6 +539,72 @@ namespace PlayMore35.Tests {
             var ledgerLayout = ledger.GetColumnLayout();
             Assert.AreEqual(ledgerLayout.DescriptionLeft, txtDesc.Left, "txtMoneyDesc.Left should align with Description column.");
             Assert.AreEqual(ledgerLayout.AmountLeft, txtAmt.Left, "txtMoneyAmt.Left should align with Amount column.");
+        }
+
+        [TestMethod]
+        public void InventoryTabControl_SubsectionHeaders_Use11ptBoldFont() {
+            var session = CreateSession();
+            using var host = new Form { Size = new System.Drawing.Size(1280, 720) };
+            var inv = new InventoryTabControl(session);
+            host.Controls.Add(inv);
+            host.Show();
+
+            var combatHeader = GetDescendants<Label>(inv).Single(l => l.Text == "COMBAT LOADOUT");
+            var magicHeader = GetDescendants<Label>(inv).Single(l => l.Text == "MAGIC ITEM SLOTS");
+            var slotlessHeader = GetDescendants<Label>(inv).Single(l => l.Text == "SLOTLESS (0)");
+
+            foreach (var hdr in new[] { combatHeader, magicHeader, slotlessHeader }) {
+                Assert.AreEqual(11f, hdr.Font.Size, 0.01f, $"{hdr.Text} should use 11pt font.");
+                Assert.IsTrue(hdr.Font.Bold, $"{hdr.Text} should be bold.");
+            }
+        }
+
+        [TestMethod]
+        public void InventoryTabControl_TwoLineRows_ShowStatsDescriptionsWeightsAndDimZeroWeight() {
+            var session = CreateSession();
+            session.AddItem("on person", "longsword");
+            session.AddItem("on person", "full plate");
+            session.AddItem("on person", "heavy steel shield");
+            session.AddItem("on person", "ring of protection +1");
+            session.AddItem("on person", "tindertwig", 5);
+            session.AddItem("on person", "bedroll");
+
+            session.Equip("on person", EquipmentSlot.PrimaryHand, "longsword");
+            session.Equip("on person", EquipmentSlot.Armor, "full plate");
+            session.Equip("on person", EquipmentSlot.Shield, "heavy steel shield");
+            session.Equip("on person", EquipmentSlot.Ring1, "ring of protection +1");
+            session.Equip("on person", EquipmentSlot.Slotless, "bedroll");
+
+            using var host = new Form { Size = new System.Drawing.Size(1280, 720) };
+            var inv = new InventoryTabControl(session);
+            host.Controls.Add(inv);
+            host.Show();
+
+            var allLabels = GetDescendants<Label>(inv).ToList();
+
+            // Equipped Gear: weapon, armor, shield, worn ring, slotless bedroll
+            Assert.IsTrue(allLabels.Any(l => l.Text.Contains("1d8 slashing, 19-20/x2")), "Equipped longsword should show damage/crit subtitle.");
+            Assert.IsTrue(allLabels.Any(l => l.Text.Contains("+8 AC, Max Dex +1, ACP -6")), "Equipped full plate should show AC/Max Dex/ACP subtitle.");
+            Assert.IsTrue(allLabels.Any(l => l.Text.Contains("+2 AC, ACP -2")), "Equipped heavy steel shield should show AC/ACP subtitle.");
+            Assert.IsTrue(allLabels.Any(l => l.Text.Contains("+1 deflection bonus to AC")), "Equipped ring should show Item.Description.");
+            Assert.IsTrue(allLabels.Any(l => l.Text.Contains("Bedding and thin blanket; doubles as emergency stretcher")), "Equipped slotless bedroll should show Item.Description.");
+
+            // Equipped Gear weights
+            Assert.IsTrue(allLabels.Any(l => l.Text == " • 4 lb"), "Equipped longsword should display 4 lb weight.");
+            Assert.IsTrue(allLabels.Any(l => l.Text == " • 50 lb"), "Equipped full plate should display 50 lb weight.");
+            Assert.IsTrue(allLabels.Any(l => l.Text == " • 5 lb"), "Equipped bedroll should display 5 lb weight.");
+
+            // Possessions: tindertwig (0 lb) subtitle & dimmed weight
+            Assert.IsTrue(allLabels.Any(l => l.Text.Contains("Lights torch as standard action; lights fires faster")), "Possessions item should show Item.Description.");
+
+            var zeroWeightLabels = allLabels.Where(l => l.Text == " • 0 lb").ToList();
+            Assert.IsTrue(zeroWeightLabels.Count >= 2, "Both equipped ring and carried tindertwig should display ' • 0 lb'.");
+            var nonZeroWeightLabel = allLabels.First(l => l.Text == " • 4 lb");
+            foreach (var zw in zeroWeightLabels) {
+                Assert.IsTrue(
+                    zw.ForeColor.GetBrightness() > nonZeroWeightLabel.ForeColor.GetBrightness() + 0.15f,
+                    $"0 lb label color ({zw.ForeColor}) should be significantly dimmer (lighter against parchment) than >0 lb label color ({nonZeroWeightLabel.ForeColor}).");
+            }
         }
 
         private static IEnumerable<T> GetDescendants<T>(Control root) where T : Control {

@@ -4,17 +4,19 @@ using System.Drawing;
 using System.Linq;
 using System.Windows.Forms;
 using PlayMore35.CharacterChoices;
+using PlayMore35.Effects;
 using PlayMore35.Global;
 using PlayMore35.Items;
 
 namespace PlayMore35.UI {
     /// <summary>
     /// Three-column warm-parchment Inventory tab control:
-    /// Column 0: EQUIPPED GEAR (Combat Loadout, Worn Magic Slots, Slotless)
-    /// Column 1: CARRIED &amp; STORED (Locations, Add Item, Carried items)
+    /// Column 0: EQUIPPED GEAR (Combat Loadout, Magic Item Slots, Slotless)
+    /// Column 1: POSSESSIONS (Locations, Add Item, Carried items)
     /// Column 2: LOAD (EncumbrancePanel + per-location breakdown) &amp; MONEY (Total Money + TabularLedgerPanel)
     /// </summary>
     public class InventoryTabControl : UserControl {
+        private static readonly Color ZeroWeightInk = Color.FromArgb(182, 174, 160);
         private static readonly (EquipmentSlot Slot, string Label)[] CombatSlots = {
             (EquipmentSlot.PrimaryHand, "Primary Hand"),
             (EquipmentSlot.OffHand, "Off-Hand"),
@@ -103,7 +105,7 @@ namespace PlayMore35.UI {
             columns.RowStyles.Add(new RowStyle(SizeType.Percent, 100f));
 
             var eqCard = CreateColumnCard("EQUIPPED GEAR", BuildTabPalette.Crimson, hasRightGap: true, out _colEquippedBody);
-            var carriedCard = CreateColumnCard("CARRIED & STORED", BuildTabPalette.Brass, hasRightGap: true, out _colCarriedBody);
+            var carriedCard = CreateColumnCard("POSSESSIONS", BuildTabPalette.Brass, hasRightGap: true, out _colCarriedBody);
 
             var rightStack = new TableLayoutPanel {
                 Dock = DockStyle.Fill,
@@ -628,19 +630,19 @@ namespace PlayMore35.UI {
                 IReadOnlyList<EquipmentSlot> slots = InventoryLoadout.IsEffectivelyTwoHanded(_session.Character.race, _session.Catalog, weapon)
                     ? new[] { EquipmentSlot.PrimaryHand }
                     : new[] { EquipmentSlot.PrimaryHand, EquipmentSlot.OffHand };
-                y = AddCarriedItemRow(fullName, 1, wt, weapon, slots, y);
+                y = AddCarriedItemRow(fullName, 1, wt, FormatWeaponSubtitle(weapon), weapon, slots, y);
             }
             foreach (ArmorChoice armor in loc.armor.ToList()) {
                 string fullName = armor.FullName();
                 if (!MatchesSearch(fullName)) continue;
                 decimal wt = DynamicState.ArmorFromChoice(armor, _session.Catalog)?.Weight ?? 0m;
-                y = AddCarriedItemRow(fullName, 1, wt, armor, new[] { EquipmentSlot.Armor }, y);
+                y = AddCarriedItemRow(fullName, 1, wt, FormatArmorSubtitle(armor), armor, new[] { EquipmentSlot.Armor }, y);
             }
             foreach (ArmorChoice shield in loc.shields.ToList()) {
                 string fullName = shield.FullName();
                 if (!MatchesSearch(fullName)) continue;
                 decimal wt = DynamicState.ShieldFromChoice(shield, _session.Catalog)?.Weight ?? 0m;
-                y = AddCarriedItemRow(fullName, 1, wt, shield, new[] { EquipmentSlot.Shield }, y);
+                y = AddCarriedItemRow(fullName, 1, wt, FormatShieldSubtitle(shield), shield, new[] { EquipmentSlot.Shield }, y);
             }
             foreach (var kvp in loc.items.ToList()) {
                 if (kvp.Value <= 0) {
@@ -651,7 +653,7 @@ namespace PlayMore35.UI {
                 int qty = kvp.Value;
                 decimal unitWt = _session.Catalog.TryGetItem(itemName, out var catItem) ? catItem.Weight : 0m;
                 IReadOnlyList<EquipmentSlot> slots = EquipmentSlotExtensions.SlotsFor(_session.SlotForItem(itemName));
-                y = AddCarriedItemRow(itemName, qty, unitWt * qty, itemName, slots, y);
+                y = AddCarriedItemRow(itemName, qty, unitWt * qty, FormatItemSubtitle(itemName), itemName, slots, y);
             }
 
             _itemsHost.AutoScroll = true;
@@ -667,13 +669,14 @@ namespace PlayMore35.UI {
             string displayName,
             int quantity,
             decimal totalWeight,
+            string subtitle,
             object itemPayload,
             IReadOnlyList<EquipmentSlot> validSlots,
             int y) {
             var row = new Panel {
                 Location = new Point(2, y),
                 Width = Math.Max(80, _itemsHost.ClientSize.Width - SystemInformation.VerticalScrollBarWidth - 8),
-                Height = 36,
+                Height = 42,
                 BackColor = BuildTabPalette.BgCanvas,
                 Anchor = AnchorStyles.Top | AnchorStyles.Left | AnchorStyles.Right
             };
@@ -682,20 +685,27 @@ namespace PlayMore35.UI {
                 e.Graphics.DrawRectangle(pen, 0, 0, row.Width - 1, row.Height - 1);
             };
 
-            string text = (quantity > 1 ? $"{displayName} ×{quantity}" : displayName) + $"  •  {totalWeight:0.#} lb";
-            var lbl = new Label {
-                Text = text,
-                Location = new Point(6, 8),
+            string nameText = quantity > 1 ? $"{displayName} ×{quantity}" : displayName;
+            var lblName = new Label {
+                Text = nameText,
+                Location = new Point(6, 4),
                 AutoSize = true,
                 Font = AppFonts.Scala(8.75f, FontStyle.Bold),
                 ForeColor = BuildTabPalette.Ink
+            };
+            var lblWeight = new Label {
+                Text = $" • {totalWeight:0.#} lb",
+                Location = new Point(6 + lblName.PreferredWidth, 5),
+                AutoSize = true,
+                Font = AppFonts.Scala(8f, FontStyle.Regular),
+                ForeColor = totalWeight == 0m ? ZeroWeightInk : BuildTabPalette.InkMuted
             };
 
             var btnRemove = CreateMiniButton("×", BuildTabPalette.Crimson, () => {
                 _session.RemoveItem(_activeLocation, itemPayload, quantity);
                 NotifyMutated();
             });
-            btnRemove.Location = new Point(row.Width - 30, 5);
+            btnRemove.Location = new Point(row.Width - 30, 8);
             btnRemove.Width = 24;
             btnRemove.Anchor = AnchorStyles.Top | AnchorStyles.Right;
 
@@ -725,7 +735,7 @@ namespace PlayMore35.UI {
             btnMove.ContextMenuStrip = moveMenu;
             btnMove.Enabled = moveMenu.Items.Count > 0;
             btnMove.Click += (_, _) => moveMenu.Show(btnMove, new Point(0, btnMove.Height));
-            btnMove.Location = new Point(btnRemove.Left - 60, 5);
+            btnMove.Location = new Point(btnRemove.Left - 60, 8);
             btnMove.Width = 56;
             btnMove.Anchor = AnchorStyles.Top | AnchorStyles.Right;
 
@@ -753,16 +763,28 @@ namespace PlayMore35.UI {
                 });
             }
 
-            btnEquip.Location = new Point(btnMove.Left - 68, 5);
+            btnEquip.Location = new Point(btnMove.Left - 68, 8);
             btnEquip.Width = 64;
             btnEquip.Anchor = AnchorStyles.Top | AnchorStyles.Right;
 
-            row.Controls.Add(lbl);
+            var lblSub = new Label {
+                Text = subtitle,
+                Location = new Point(6, 22),
+                Size = new Size(Math.Max(60, btnEquip.Left - 10), 16),
+                AutoEllipsis = true,
+                Anchor = AnchorStyles.Top | AnchorStyles.Left | AnchorStyles.Right,
+                Font = AppFonts.Scala(7.75f, FontStyle.Italic),
+                ForeColor = BuildTabPalette.InkMuted
+            };
+
+            row.Controls.Add(lblName);
+            row.Controls.Add(lblWeight);
+            row.Controls.Add(lblSub);
             row.Controls.Add(btnEquip);
             row.Controls.Add(btnMove);
             row.Controls.Add(btnRemove);
             _itemsHost.Controls.Add(row);
-            return y + 39;
+            return y + 45;
         }
 
         private static string FormatSlotLabel(EquipmentSlot slot) =>
@@ -796,6 +818,7 @@ namespace PlayMore35.UI {
             _colEquippedBody.Controls.Add(topStrip);
 
             int y = 4;
+            int combatHeaderY = y;
             y = AddSectionHeader(scroll, "COMBAT LOADOUT", y);
             var btnSwap = CreateMiniButton("⇄ Swap Hands", BuildTabPalette.Steel, () => {
                 _session.SwapWeapons();
@@ -804,74 +827,192 @@ namespace PlayMore35.UI {
             btnSwap.Enabled = InventoryLoadout.CanSwapWeapons(_session.Character.race, _session.Character.equipped, _session.Catalog);
             btnSwap.Width = 112;
             btnSwap.Height = 22;
-            btnSwap.Location = new Point(Math.Max(130, scroll.ClientSize.Width - btnSwap.Width - SystemInformation.VerticalScrollBarWidth - 6), 2);
+            btnSwap.Location = new Point(Math.Max(130, scroll.ClientSize.Width - btnSwap.Width - SystemInformation.VerticalScrollBarWidth - 6), combatHeaderY);
             btnSwap.Anchor = AnchorStyles.Top | AnchorStyles.Right;
             scroll.Controls.Add(btnSwap);
-            y = Math.Max(y, btnSwap.Bottom + 2);
+            y = Math.Max(y, btnSwap.Bottom + 4);
 
             foreach (var (slot, label) in CombatSlots) {
-                y = AddSlotRow(scroll, slot, label, GetEquippedDisplayName(slot), y, prominent: true);
+                var info = GetEquippedSlotInfo(slot);
+                y = AddSlotRow(scroll, slot, label, info.Name, info.Weight, info.Subtitle, y, prominent: true);
             }
 
             y += 6;
-            y = AddSectionHeader(scroll, "WORN MAGIC SLOTS", y);
+            y = AddSectionHeader(scroll, "MAGIC ITEM SLOTS", y);
             foreach (var (slot, label) in WornSlots) {
-                y = AddSlotRow(scroll, slot, label, GetEquippedDisplayName(slot), y, prominent: false);
+                var info = GetEquippedSlotInfo(slot);
+                y = AddSlotRow(scroll, slot, label, info.Name, info.Weight, info.Subtitle, y, prominent: false);
             }
 
             var slotless = _session.Character.equipped.SlotlessItems;
             y += 6;
             y = AddSectionHeader(scroll, $"SLOTLESS ({slotless.Count})", y);
             foreach (string itemName in slotless.ToList()) {
+                decimal wt = _session.Catalog.TryGetItem(itemName, out var catItem) ? catItem.Weight : 0m;
+                string subtitle = FormatItemSubtitle(itemName);
                 var row = new Panel {
                     Location = new Point(2, y),
                     Width = Math.Max(80, scroll.ClientSize.Width - SystemInformation.VerticalScrollBarWidth - 8),
-                    Height = 28,
+                    Height = 40,
                     BackColor = BuildTabPalette.BgTint,
                     Anchor = AnchorStyles.Top | AnchorStyles.Left | AnchorStyles.Right
                 };
-                row.Controls.Add(new Label {
+                var lblName = new Label {
                     Text = itemName,
-                    Dock = DockStyle.Fill,
-                    TextAlign = ContentAlignment.MiddleLeft,
-                    Padding = new Padding(6, 0, 0, 0),
+                    Location = new Point(6, 4),
+                    AutoSize = true,
                     Font = AppFonts.Scala(8.5f, FontStyle.Bold),
                     ForeColor = BuildTabPalette.Ink
-                });
+                };
+                var lblWeight = new Label {
+                    Text = $" • {wt:0.#} lb",
+                    Location = new Point(6 + lblName.PreferredWidth, 5),
+                    AutoSize = true,
+                    Font = AppFonts.Scala(7.75f, FontStyle.Regular),
+                    ForeColor = wt == 0m ? ZeroWeightInk : BuildTabPalette.InkMuted
+                };
+                var lblSub = new Label {
+                    Text = subtitle,
+                    Location = new Point(6, 21),
+                    Size = new Size(Math.Max(60, row.Width - 80), 15),
+                    AutoEllipsis = true,
+                    Anchor = AnchorStyles.Top | AnchorStyles.Left | AnchorStyles.Right,
+                    Font = AppFonts.Scala(7.75f, FontStyle.Italic),
+                    ForeColor = BuildTabPalette.InkMuted
+                };
                 var btnUnequip = CreateMiniButton("Unequip", BuildTabPalette.Crimson, () => {
                     _session.Unequip(itemName, _activeLocation);
                     NotifyMutated();
                 });
                 btnUnequip.Dock = DockStyle.Right;
                 btnUnequip.Width = 70;
+                row.Controls.Add(lblName);
+                row.Controls.Add(lblWeight);
+                row.Controls.Add(lblSub);
                 row.Controls.Add(btnUnequip);
                 scroll.Controls.Add(row);
-                y += 30;
+                y += 43;
             }
 
             _colEquippedBody.ResumeLayout(true);
         }
 
-        private string? GetEquippedDisplayName(EquipmentSlot slot) {
+        private (string? Name, decimal Weight, string Subtitle) GetEquippedSlotInfo(EquipmentSlot slot) {
             EquippedChoices eq = _session.Character.equipped;
             switch (slot) {
-                case EquipmentSlot.PrimaryHand: return eq.PrimaryHandWeapon?.FullName();
-                case EquipmentSlot.OffHand: return eq.OffHandWeapon?.FullName();
-                case EquipmentSlot.Armor: return eq.DonnedArmor?.FullName();
-                case EquipmentSlot.Shield: return eq.OffHandShield?.FullName();
+                case EquipmentSlot.PrimaryHand:
+                    return eq.PrimaryHandWeapon == null
+                        ? (null, 0m, "")
+                        : (eq.PrimaryHandWeapon.FullName(), DynamicState.WeaponFromChoice(eq.PrimaryHandWeapon, _session.Catalog)?.Weight ?? 0m, FormatWeaponSubtitle(eq.PrimaryHandWeapon));
+                case EquipmentSlot.OffHand:
+                    return eq.OffHandWeapon == null
+                        ? (null, 0m, "")
+                        : (eq.OffHandWeapon.FullName(), DynamicState.WeaponFromChoice(eq.OffHandWeapon, _session.Catalog)?.Weight ?? 0m, FormatWeaponSubtitle(eq.OffHandWeapon));
+                case EquipmentSlot.Armor:
+                    return eq.DonnedArmor == null
+                        ? (null, 0m, "")
+                        : (eq.DonnedArmor.FullName(), DynamicState.ArmorFromChoice(eq.DonnedArmor, _session.Catalog)?.Weight ?? 0m, FormatArmorSubtitle(eq.DonnedArmor));
+                case EquipmentSlot.Shield:
+                    return eq.OffHandShield == null
+                        ? (null, 0m, "")
+                        : (eq.OffHandShield.FullName(), DynamicState.ShieldFromChoice(eq.OffHandShield, _session.Catalog)?.Weight ?? 0m, FormatShieldSubtitle(eq.OffHandShield));
                 default:
                     Equipped.Slot? eqSlot = slot.ToEquippedSlot();
                     if (eqSlot != null && eq.SlottedItems.TryGetValue(eqSlot.Value, out string name)) {
-                        return name;
+                        decimal wt = _session.Catalog.TryGetItem(name, out var item) ? item.Weight : 0m;
+                        return (name, wt, FormatItemSubtitle(name));
                     }
-                    return null;
+                    return (null, 0m, "");
             }
         }
 
+        private string FormatWeaponSubtitle(WeaponChoice choice) {
+            Weapon? weapon = DynamicState.WeaponFromChoice(choice, _session.Catalog);
+            if (weapon == null) {
+                return "";
+            }
+            if (weapon.Melee != null) {
+                string primary = FormatAttackMode(weapon.Melee.Value.atk, weapon.SizeCategory);
+                if (weapon.SecondHead != null) {
+                    return $"{primary} / {FormatAttackMode(weapon.SecondHead.Value.atk, weapon.SizeCategory)}";
+                }
+                return primary;
+            }
+            if (weapon.Projectile != null) {
+                return FormatAttackMode(weapon.Projectile.Value.atk, weapon.SizeCategory);
+            }
+            if (weapon.Thrown != null) {
+                return FormatAttackMode(weapon.Thrown, weapon.SizeCategory);
+            }
+            return "";
+        }
+
+        private static string FormatAttackMode(AttackMode mode, int sizeCategory) {
+            var (qty, size) = Attack.ScaleDamageDie(sizeCategory, mode.DamageDieMedium);
+            string dice = $"{qty}d{size}";
+            string crit = mode.ThreatRange < 20
+                ? $"{mode.ThreatRange}-20/x{mode.CriticalMultiplier}"
+                : $"x{mode.CriticalMultiplier}";
+            return string.IsNullOrEmpty(mode.DamageType)
+                ? $"{dice}, {crit}"
+                : $"{dice} {mode.DamageType}, {crit}";
+        }
+
+        private static (int Ac, int MaxDex, int Acp) SumArmorPropertyModifiers(IEnumerable<ArmorProperty> properties) {
+            var list = properties as IList<ArmorProperty> ?? properties.ToList();
+            if (list.Count == 0) {
+                return (0, 0, 0);
+            }
+            var pool = new EffectPool(new Character());
+            var emptyEquipped = new Equipped();
+            int ac = StackingRules.StackModifiers(list.Select(p => p.AcModifier).Where(m => m != null), pool, emptyEquipped).mod;
+            int maxDex = StackingRules.StackModifiers(list.Select(p => p.MaxDexModifier).Where(m => m != null), pool, emptyEquipped).mod;
+            int acp = StackingRules.StackModifiers(list.Select(p => p.AcpModifier).Where(m => m != null), pool, emptyEquipped).mod;
+            return (ac, maxDex, acp);
+        }
+
+        private string FormatArmorSubtitle(ArmorChoice choice) {
+            Armor? armor = DynamicState.ArmorFromChoice(choice, _session.Catalog);
+            if (armor == null) {
+                return "";
+            }
+            var (acMod, maxDexMod, acpMod) = SumArmorPropertyModifiers(armor.Properties);
+            int ac = armor.ArmorBonus + acMod;
+            int maxDex = armor.MaxDexBonus + maxDexMod;
+            int acp = Math.Min(0, armor.ArmorCheckPenalty + acpMod);
+            return $"+{ac} AC, Max Dex +{maxDex}, ACP {acp}";
+        }
+
+        private string FormatShieldSubtitle(ArmorChoice choice) {
+            Shield? shield = DynamicState.ShieldFromChoice(choice, _session.Catalog);
+            if (shield == null) {
+                return "";
+            }
+            var (acMod, maxDexMod, acpMod) = SumArmorPropertyModifiers(shield.Properties);
+            int ac = shield.ShieldBonus + acMod;
+            int acp = Math.Min(0, shield.ArmorCheckPenalty + acpMod);
+            if (shield.MaxDexBonus.HasValue) {
+                int maxDex = shield.MaxDexBonus.Value + maxDexMod;
+                return $"+{ac} AC, Max Dex +{maxDex}, ACP {acp}";
+            }
+            return $"+{ac} AC, ACP {acp}";
+        }
+
+        private string FormatItemSubtitle(string itemName) =>
+            _session.Catalog.TryGetItem(itemName, out var item) ? item.Description : "";
+
         private string? GetBlockedReason(EquipmentSlot slot) => _session.GetSlotBlockedReason(slot);
 
-        private int AddSlotRow(Panel parent, EquipmentSlot slot, string slotLabel, string? equippedName, int y, bool prominent) {
-            int h = prominent ? 40 : 27;
+        private int AddSlotRow(
+            Panel parent,
+            EquipmentSlot slot,
+            string slotLabel,
+            string? equippedName,
+            decimal weight,
+            string subtitle,
+            int y,
+            bool prominent) {
+            int h = (prominent || equippedName != null) ? 40 : 27;
             string? blockedBy = equippedName == null ? GetBlockedReason(slot) : null;
             bool isBlocked = equippedName == null && blockedBy != null;
 
@@ -887,17 +1028,44 @@ namespace PlayMore35.UI {
                 e.Graphics.DrawRectangle(pen, 0, 0, row.Width - 1, row.Height - 1);
             };
 
-            string bodyText = isBlocked
-                ? $"🔒 {blockedBy}"
-                : (equippedName ?? "— Empty —");
+            if (equippedName != null) {
+                var lblName = new Label {
+                    Text = equippedName,
+                    Location = new Point(92, 4),
+                    AutoSize = true,
+                    Font = AppFonts.Scala(8.5f, FontStyle.Bold),
+                    ForeColor = BuildTabPalette.Ink
+                };
+                var lblWeight = new Label {
+                    Text = $" • {weight:0.#} lb",
+                    Location = new Point(92 + lblName.PreferredWidth, 5),
+                    AutoSize = true,
+                    Font = AppFonts.Scala(7.75f, FontStyle.Regular),
+                    ForeColor = weight == 0m ? ZeroWeightInk : BuildTabPalette.InkMuted
+                };
+                var lblSub = new Label {
+                    Text = subtitle,
+                    Location = new Point(92, 21),
+                    Size = new Size(Math.Max(60, row.Width - 92 - 74), 15),
+                    AutoEllipsis = true,
+                    Anchor = AnchorStyles.Top | AnchorStyles.Left | AnchorStyles.Right,
+                    Font = AppFonts.Scala(7.75f, FontStyle.Italic),
+                    ForeColor = BuildTabPalette.InkMuted
+                };
+                row.Controls.Add(lblName);
+                row.Controls.Add(lblWeight);
+                row.Controls.Add(lblSub);
+            } else {
+                string bodyText = isBlocked ? $"🔒 {blockedBy}" : "— Empty —";
+                row.Controls.Add(new Label {
+                    Text = bodyText,
+                    Dock = DockStyle.Fill,
+                    TextAlign = ContentAlignment.MiddleLeft,
+                    Font = AppFonts.Scala(isBlocked ? 7.75f : 8f, FontStyle.Italic),
+                    ForeColor = isBlocked ? BuildTabPalette.Brass : BuildTabPalette.InkFaint
+                });
+            }
 
-            row.Controls.Add(new Label {
-                Text = bodyText,
-                Dock = DockStyle.Fill,
-                TextAlign = ContentAlignment.MiddleLeft,
-                Font = isBlocked ? AppFonts.Scala(7.75f, FontStyle.Italic) : (equippedName != null ? AppFonts.Scala(8.5f, FontStyle.Bold) : AppFonts.Scala(8f, FontStyle.Italic)),
-                ForeColor = isBlocked ? BuildTabPalette.Brass : (equippedName != null ? BuildTabPalette.Ink : BuildTabPalette.InkFaint)
-            });
             row.Controls.Add(new Label {
                 Text = slotLabel.ToUpperInvariant(),
                 Width = 90,
@@ -925,10 +1093,10 @@ namespace PlayMore35.UI {
                 Text = text,
                 Location = new Point(2, y),
                 AutoSize = true,
-                Font = AppFonts.Scala(8f, FontStyle.Bold),
+                Font = AppFonts.Scala(11f, FontStyle.Bold),
                 ForeColor = BuildTabPalette.InkMuted
             });
-            return y + 18;
+            return y + 24;
         }
 
         private static Button CreateMiniButton(string text, Color fore, Action onClick) {

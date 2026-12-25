@@ -1571,7 +1571,7 @@ namespace PlayMore35.Tests {
         public void ValidateProgressionChoice_InFlightOverlay_DualPassSatisfiedByGear_CategorizesAsItemDependent() {
             var itemEffect = new Effect("Ring of the Desert Sun")
                 .AddSlot(new SubsystemSlotGrant("martial_maneuvers", "maneuvers", "Burning Blade", "Item"));
-            var ringItem = new Item(ItemSlotKind.RING, itemEffect, weight: 1);
+            var ringItem = new Item(ItemSlotKind.RING, itemEffect, "Grants Burning Blade maneuver", weight: 1);
 
             var fakeCatalog = new FakeRulesCatalog(inner: catalog);
             fakeCatalog.ItemsMap["Ring of the Desert Sun"] = ringItem;

@@ -265,7 +265,7 @@ namespace PlayMore35.Tests {
             var beltEffect = new Effect("Belt of Giant Strength")
                 .AddModifier(Constants.STR_SCORE, new Modifier(4, "enhancement"));
             var fakeCatalog = new FakeRulesCatalog(inner: catalog);
-            fakeCatalog.ItemsMap["Belt of Giant Strength"] = new Item(ItemSlotKind.WAIST, beltEffect, weight: 1);
+            fakeCatalog.ItemsMap["Belt of Giant Strength"] = new Item(ItemSlotKind.WAIST, beltEffect, "+4 enhancement bonus to Strength", weight: 1);
 
             var session = new CharacterSession(new Character(), fakeCatalog);
             session.AddLocation("Pack");

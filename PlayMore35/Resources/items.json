@@ -1,6 +1,7 @@
 [
   {
     "slot": "SLOTLESS",
+    "description": "Covers 5-ft. square; DC 15 Balance or no movement/fall",
     "weight": 2,
     "effect": {
       "name": "marbles",
@@ -23,6 +24,7 @@
   },
   {
     "slot": "SLOTLESS",
+    "description": "Splash weapon; 2d4 plant damage (1 splash), kills normal plants",
     "weight": 1,
     "effect": {
       "name": "defoliator",
@@ -55,6 +57,7 @@
       }
     ],
     "slot": "SLOTLESS",
+    "description": "Level 1 cold protection, +5 Fort vs cold; +2 ACP",
     "weight": 10,
     "effect": {
       "name": "fur clothing",
@@ -79,6 +82,7 @@
   },
   {
     "slot": "SLOTLESS",
+    "description": "Coats invisible foes: 20% miss chance, +10/+20 Hide",
     "weight": 0,
     "effect": {
       "name": "flour pouch",
@@ -111,6 +115,7 @@
       }
     ],
     "slot": "SLOTLESS",
+    "description": "Level 1 cold protection, +5 Fort vs cold exposure",
     "weight": 7,
     "effect": {
       "name": "cold weather outfit",
@@ -135,6 +140,7 @@
   },
   {
     "slot": "SLOTLESS",
+    "description": "Full-round action to light torch; slower for other fires",
     "weight": 0,
     "effect": {
       "name": "flint and steel",
@@ -152,6 +158,7 @@
   },
   {
     "slot": "SLOTLESS",
+    "description": "Lights torch as standard action; lights fires faster",
     "weight": 0,
     "effect": {
       "name": "tindertwig",
@@ -169,6 +176,7 @@
   },
   {
     "slot": "SLOTLESS",
+    "description": "Stoppered container holding 1 pint",
     "weight": 1.5,
     "effect": {
       "name": "empty flask"
@@ -180,6 +188,7 @@
   },
   {
     "slot": "SLOTLESS",
+    "description": "Heals 1d8+1 hp (standard action)",
     "weight": 1.5,
     "effect": {
       "name": "potion of cure light wounds"
@@ -191,6 +200,7 @@
   },
   {
     "slot": "SLOTLESS",
+    "description": "Burns 1 hour; nonmonstrous vermin avoid 5-ft. radius",
     "weight": 0,
     "effect": {
       "name": "insectbane candle",
@@ -208,6 +218,7 @@
   },
   {
     "slot": "SLOTLESS",
+    "description": "Purifies 1 gallon water of disease, poison, and toxins",
     "weight": 0,
     "effect": {
       "name": "clearwater tablet",
@@ -225,6 +236,7 @@
   },
   {
     "slot": "SLOTLESS",
+    "description": "2-ft. pole extends 4-12 ft. as full-round action",
     "weight": 8,
     "effect": {
       "name": "collapsible pole",
@@ -242,6 +254,7 @@
   },
   {
     "slot": "SLOTLESS",
+    "description": "50-ft. rope; 2 hp, DC 23 Strength check to burst",
     "weight": 10,
     "effect": {
       "name": "hempen rope"
@@ -253,6 +266,7 @@
   },
   {
     "slot": "SLOTLESS",
+    "description": "50-ft. rope; 4 hp, DC 24 burst, +2 Use Rope",
     "weight": 5,
     "effect": {
       "name": "silk rope",
@@ -277,6 +291,7 @@
   },
   {
     "slot": "SLOTLESS",
+    "description": "Simple tent that sleeps two",
     "weight": 20,
     "effect": {
       "name": "tent"
@@ -288,6 +303,7 @@
   },
   {
     "slot": "SLOTLESS",
+    "description": "Bedding and thin blanket; doubles as emergency stretcher",
     "weight": 5,
     "effect": {
       "name": "bedroll"
@@ -299,6 +315,7 @@
   },
   {
     "slot": "SLOTLESS",
+    "description": "Mount saddlebags for carrying gear",
     "weight": 8,
     "effect": {
       "name": "saddlebags"
@@ -310,6 +327,7 @@
   },
   {
     "slot": "SLOTLESS",
+    "description": "Hardy, surefooted pack animal willing to enter dungeons",
     "weight": 0,
     "effect": {
       "name": "mule"
@@ -321,6 +339,7 @@
   },
   {
     "slot": "SLOTLESS",
+    "description": "Holds gear/supplies up to mount's capacity, not a rider",
     "weight": 15,
     "effect": {
       "name": "pack saddle"
@@ -332,6 +351,7 @@
   },
   {
     "slot": "SLOTLESS",
+    "description": "Steel spike with eye for looping climbing rope",
     "weight": 0.5,
     "effect": {
       "name": "piton"
@@ -343,6 +363,7 @@
   },
   {
     "slot": "SLOTLESS",
+    "description": "One-handed hammer for pitons; improvised spiked-gauntlet weapon",
     "weight": 2,
     "effect": {
       "name": "hammer"
@@ -354,6 +375,7 @@
   },
   {
     "slot": "SLOTLESS",
+    "description": "30-ft. bright, 60-ft. shadowy light for 6 hours",
     "weight": 1,
     "effect": {
       "name": "sunrod",
@@ -371,6 +393,7 @@
   },
   {
     "slot": "SLOTLESS",
+    "description": "Swift-action torch; 30-ft. bright, 60-ft. shadowy for 10 min",
     "weight": 0.5,
     "effect": {
       "name": "fast torch",
@@ -393,6 +416,7 @@
   },
   {
     "slot": "SLOTLESS",
+    "description": "Paints torchlight or splash faerie fire for 1 hour",
     "weight": 0,
     "effect": {
       "name": "torch bug paste",
@@ -425,6 +449,7 @@
       }
     ],
     "slot": "SLOTLESS",
+    "description": "+2 resistance bonus on Fort saves vs. disease when carried",
     "weight": 0.25,
     "effect": {
       "name": "targath nugget",
@@ -449,6 +474,7 @@
   },
   {
     "slot": "FEET",
+    "description": "Swift teleport up to 10 ft. (2/day)",
     "weight": 0,
     "effect": {
       "name": "anklet of translocation",
@@ -471,6 +497,7 @@
   },
   {
     "slot": "NECK",
+    "description": "Immediate 1-round concealment (1-3/day: 20%/30%/40% miss)",
     "weight": 0,
     "effect": {
       "name": "torc of displacement",
@@ -493,6 +520,7 @@
   },
   {
     "slot": "NECK",
+    "description": "+2 Con; immediate 1-round concealment (1-3/day)",
     "weight": 0,
     "effect": {
       "name": "torc of displacement and Con +2",
@@ -528,6 +556,7 @@
   },
   {
     "slot": "SLOTLESS",
+    "description": "Auto feather fall up to 180 ft. once, then shatters",
     "weight": 0,
     "effect": {
       "name": "safewing emblem",

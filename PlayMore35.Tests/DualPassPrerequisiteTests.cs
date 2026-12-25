@@ -152,7 +152,7 @@ namespace PlayMore35.Tests {
             // Create a custom item that grants Crusader's Strike (Devoted Spirit maneuver)
             var itemEffect = new Effect("Crown of the White Raven")
                 .AddSlot(new SubsystemSlotGrant("martial_maneuvers", "maneuvers", "Crusader's Strike", "Item"));
-            var crownItem = new Item(ItemSlotKind.HEAD, itemEffect, weight: 1);
+            var crownItem = new Item(ItemSlotKind.HEAD, itemEffect, "Grants Crusader's Strike", weight: 1);
 
             var fakeCatalog = new FakeRulesCatalog(inner: catalog);
             fakeCatalog.ItemsMap["Crown of the White Raven"] = crownItem;
@@ -194,6 +194,7 @@ namespace PlayMore35.Tests {
                 new Effect("Belt of Initiator Mastery")
                     .AddModifier("initiator level:feats", new Modifier(4, ModifierTypes.ENHANCEMENT))
                     .AddModifier("initiator level:warblade", new Modifier(4, ModifierTypes.ENHANCEMENT)),
+                "Boosts initiator level",
                 weight: 1);
 
             var fakeCatalog = new FakeRulesCatalog(inner: catalog);
@@ -388,6 +389,7 @@ namespace PlayMore35.Tests {
                 ItemSlotKind.HANDS,
                 new Effect("Gauntlets of Ogre Power")
                     .AddModifier(Constants.STR_SCORE, new Modifier(2, ModifierTypes.ENHANCEMENT)),
+                "+2 enhancement bonus to Strength",
                 weight: 1);
             fakeCatalog.ItemsMap["Gauntlets of Ogre Power"] = gauntlets;
 
@@ -428,6 +430,7 @@ namespace PlayMore35.Tests {
                 ItemSlotKind.HANDS,
                 new Effect("Gauntlets of Ogre Power")
                     .AddModifier(Constants.STR_SCORE, new Modifier(2, ModifierTypes.ENHANCEMENT)),
+                "+2 enhancement bonus to Strength",
                 weight: 1);
             fakeCatalog.ItemsMap["Gauntlets of Ogre Power"] = gauntlets;
 
@@ -463,7 +466,7 @@ namespace PlayMore35.Tests {
         public void ValidateProgressionChoice_FeatSourcedSubsystem_DualPassPrerequisiteSatisfiedByGear_CategorizesAsItemDependent() {
             var itemEffect = new Effect("Crown of the White Raven")
                 .AddSlot(new SubsystemSlotGrant("martial_maneuvers", "maneuvers", "Crusader's Strike", "Item"));
-            var crownItem = new Item(ItemSlotKind.HEAD, itemEffect, weight: 1);
+            var crownItem = new Item(ItemSlotKind.HEAD, itemEffect, "Grants Crusader's Strike", weight: 1);
 
             var fakeCatalog = new FakeRulesCatalog(inner: catalog);
             fakeCatalog.ItemsMap["Crown of the White Raven"] = crownItem;
@@ -502,6 +505,7 @@ namespace PlayMore35.Tests {
                 new Effect("Belt of Initiator Mastery")
                     .AddModifier("initiator level:feats", new Modifier(4, ModifierTypes.ENHANCEMENT))
                     .AddModifier("initiator level:warblade", new Modifier(4, ModifierTypes.ENHANCEMENT)),
+                "Boosts initiator level",
                 weight: 1);
 
             var fakeCatalog = new FakeRulesCatalog(inner: catalog);
@@ -538,7 +542,7 @@ namespace PlayMore35.Tests {
         public void ValidateProgressionChoice_ClassGrantedSubsystem_DualPassPrerequisiteSatisfiedByGear_CategorizesAsItemDependent() {
             var itemEffect = new Effect("Iron Heart Ring")
                 .AddSlot(new SubsystemSlotGrant("martial_maneuvers", "maneuvers", "Steely Strike", "Item"));
-            var ringItem = new Item(ItemSlotKind.RING, itemEffect, weight: 1);
+            var ringItem = new Item(ItemSlotKind.RING, itemEffect, "Grants Steely Strike", weight: 1);
 
             var fakeCatalog = new FakeRulesCatalog(inner: catalog);
             fakeCatalog.ItemsMap["Iron Heart Ring"] = ringItem;
@@ -575,6 +579,7 @@ namespace PlayMore35.Tests {
                 ItemSlotKind.WAIST,
                 new Effect("Belt of Initiator Mastery")
                     .AddModifier("initiator level:warblade", new Modifier(4, ModifierTypes.ENHANCEMENT)),
+                "Boosts initiator level",
                 weight: 1);
 
             var fakeCatalog = new FakeRulesCatalog(inner: catalog);
@@ -820,6 +825,7 @@ namespace PlayMore35.Tests {
                 ItemSlotKind.WAIST,
                 new Effect("Belt of Binder Mastery")
                     .AddModifier("effective binder level", new Modifier(4, ModifierTypes.ENHANCEMENT)),
+                "Boosts effective binder level",
                 weight: 1);
 
             var fakeCatalog = new FakeRulesCatalog(inner: catalog);
@@ -894,6 +900,7 @@ namespace PlayMore35.Tests {
                 ItemSlotKind.HEAD,
                 new Effect("Crown of the White Raven")
                     .AddSlot(new SubsystemSlotGrant("martial_maneuvers", "maneuvers", "Crusader's Strike", "Item")),
+                "Grants Crusader's Strike",
                 weight: 1);
 
             var fakeCatalog = new FakeRulesCatalog(inner: catalog);

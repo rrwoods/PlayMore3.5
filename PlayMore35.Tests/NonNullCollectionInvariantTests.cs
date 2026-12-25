@@ -65,6 +65,7 @@ namespace PlayMore35.Tests {
             var jsonItem = new Item(new JObject {
                 ["slot"] = "RING",
                 ["effect"] = new JObject { ["name"] = "Ring of Protection" },
+                ["description"] = "Grants deflection bonus to AC",
                 ["weight"] = 0m
             });
             Assert.IsNotNull(jsonItem.NewStats);

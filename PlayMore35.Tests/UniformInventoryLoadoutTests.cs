@@ -241,7 +241,7 @@ namespace PlayMore35.Tests {
         [TestMethod]
         public void Equip_RingItem_EquipsIntoBothRing1AndRing2_ViaCharacterSession() {
             var ringEffect = new PlayMore35.Effects.Effect("Ring of Protection +1");
-            var ringItem = new Item(ItemSlotKind.RING, ringEffect, weight: 0m);
+            var ringItem = new Item(ItemSlotKind.RING, ringEffect, "+1 deflection bonus to AC", weight: 0m);
 
             var fakeCatalog = new FakeRulesCatalog(inner: catalog);
             fakeCatalog.ItemsMap["ring of protection +1"] = ringItem;
@@ -274,7 +274,7 @@ namespace PlayMore35.Tests {
         [TestMethod]
         public void Equip_ArmorAndBodySlot_MutuallyExcludeAndReturnDisplacedItemToSource() {
             var robeEffect = new PlayMore35.Effects.Effect("Robe of Blending");
-            var robeItem = new Item(ItemSlotKind.BODY, robeEffect, weight: 1m);
+            var robeItem = new Item(ItemSlotKind.BODY, robeEffect, "Camouflage and Disguise Self", weight: 1m);
 
             var fakeCatalog = new FakeRulesCatalog(inner: catalog);
             fakeCatalog.ItemsMap["robe of blending"] = robeItem;
@@ -306,7 +306,7 @@ namespace PlayMore35.Tests {
         [TestMethod]
         public void EquippedGetGlobalEffects_SuppressesBodySlotWhenDonnedArmorPresent_LegacySaveFallback() {
             var robeEffect = new PlayMore35.Effects.Effect("Robe of Blending");
-            var robeItem = new Item(ItemSlotKind.BODY, robeEffect, weight: 1m);
+            var robeItem = new Item(ItemSlotKind.BODY, robeEffect, "Camouflage and Disguise Self", weight: 1m);
             var armor = catalog.GetArmor("full plate");
 
             var equipped = new Equipped {

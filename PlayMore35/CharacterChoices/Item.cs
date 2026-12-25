@@ -10,6 +10,7 @@ namespace PlayMore35.Items {
     public class Item : IJsonable {
         public ItemSlotKind ItemSlot;
         public Effect ItemEffect;
+        public string Description;
         public decimal Weight;
 
         public List<Statistic> NewStats = new List<Statistic>();
@@ -19,6 +20,7 @@ namespace PlayMore35.Items {
             JObject json = new JObject(
                 new JProperty("slot", ItemSlot),
                 new JProperty("effect", ItemEffect.ToJson()),
+                new JProperty("description", Description),
                 new JProperty("weight", Weight)
             );
             json.AddList("stats", NewStats);
@@ -29,11 +31,13 @@ namespace PlayMore35.Items {
         public Item(
             ItemSlotKind itemSlot,
             Effect itemEffect,
+            string description,
             decimal weight = 0m,
             IEnumerable<Statistic>? newStats = null,
             IEnumerable<FlagDefinition>? newFlags = null) {
             ItemSlot = itemSlot;
             ItemEffect = itemEffect ?? throw new ArgumentNullException(nameof(itemEffect));
+            Description = description ?? throw new ArgumentNullException(nameof(description));
             Weight = weight;
             if (newStats != null) {
                 NewStats.AddRange(newStats);
@@ -47,6 +51,7 @@ namespace PlayMore35.Items {
             : this(
                 (ItemSlotKind) Enum.Parse(typeof(ItemSlotKind), (string)json["slot"], false),
                 new Effect((JObject)json["effect"]),
+                (string)json["description"]!,
                 (decimal)json["weight"],
                 json["stats"]?.Select(x => new Statistic((JObject)x)),
                 json["flags"]?.Select(x => new FlagDefinition((JObject)x))) {

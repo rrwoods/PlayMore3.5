@@ -239,8 +239,16 @@ namespace PlayMore35.Items {
                 rangeIncrement: 0) {
         }
 
+        public static (int qty, int size) ScaleDamageDie(int sizeCategory, (int qty, int size) damageDieMedium) {
+            if (!damageSteps.TryGetValue(damageDieMedium, out var steps)) {
+                return damageDieMedium;
+            }
+            int idx = Math.Max(0, Math.Min(steps.Count - 1, sizeCategory + 4));
+            return steps[idx];
+        }
+
         private DiceGroup BaseDamageDice(int sizeCategory, (int, int) damageDieMedium) {
-            DiceGroup dice = new DiceGroup(damageSteps[damageDieMedium][sizeCategory + 4]) {
+            DiceGroup dice = new DiceGroup(ScaleDamageDie(sizeCategory, damageDieMedium)) {
                 Name = "Base damage"
             };
             return dice;
