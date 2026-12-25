@@ -1030,7 +1030,7 @@ namespace PlayMore35.Tests {
             var spy = new RecalculateSpySession(character, catalog);
 
             var sword1 = new WeaponChoice { Name = "longsword" };
-            var sword2 = new WeaponChoice { Name = "greatsword" };
+            var sword2 = new WeaponChoice { Name = "battleaxe" };
             var offHandDagger = new WeaponChoice { Name = "dagger" };
             var armor1 = new ArmorChoice { Name = "full plate" };
             var armor2 = new ArmorChoice { Name = "breastplate" };

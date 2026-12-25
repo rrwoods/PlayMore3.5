@@ -365,9 +365,17 @@ namespace PlayMore35.Global {
             return false;
         }
 
-        public bool SwapWeapons(Character character) {
+        public bool SwapWeapons(Character character, IRulesCatalog catalog) {
             if (character.equipped.PrimaryHandWeapon == character.equipped.OffHandWeapon) {
                 return false;
+            }
+            if (character.equipped.PrimaryHandWeapon != null) {
+                if (IsEffectivelyTwoHanded(character, catalog, character.equipped.PrimaryHandWeapon)) {
+                    return false;
+                }
+                if (IsNonBucklerShield(character.equipped.OffHandShield, catalog)) {
+                    return false;
+                }
             }
             WeaponChoice swap = character.equipped.PrimaryHandWeapon;
             character.equipped.PrimaryHandWeapon = character.equipped.OffHandWeapon;
@@ -387,26 +395,61 @@ namespace PlayMore35.Global {
                     location.weapons.Add(character.equipped.PrimaryHandWeapon);
                 }
                 character.equipped.PrimaryHandWeapon = weaponChoice;
+                if (IsEffectivelyTwoHanded(character, catalog, weaponChoice)) {
+                    if (character.equipped.OffHandWeapon != null) {
+                        location.weapons.Add(character.equipped.OffHandWeapon);
+                        character.equipped.OffHandWeapon = null;
+                    }
+                    if (character.equipped.OffHandShield != null && IsNonBucklerShield(character.equipped.OffHandShield, catalog)) {
+                        location.shields.Add(character.equipped.OffHandShield);
+                        character.equipped.OffHandShield = null;
+                    }
+                }
             } else {
                 if (character.equipped.OffHandWeapon != null) {
                     location.weapons.Add(character.equipped.OffHandWeapon);
                 }
                 character.equipped.OffHandWeapon = weaponChoice;
-                if (character.equipped.OffHandShield != null) {
-                    Shield? shield = DynamicState.ShieldFromChoice(character.equipped.OffHandShield, catalog);
-                    if (shield != null && shield.AttackRollPenalty == null) {
-                        location.shields.Add(character.equipped.OffHandShield);
-                        character.equipped.OffHandShield = null;
-                    }
+                if (IsEffectivelyTwoHanded(character, catalog, character.equipped.PrimaryHandWeapon)) {
+                    location.weapons.Add(character.equipped.PrimaryHandWeapon!);
+                    character.equipped.PrimaryHandWeapon = null;
+                }
+                if (character.equipped.OffHandShield != null && IsNonBucklerShield(character.equipped.OffHandShield, catalog)) {
+                    location.shields.Add(character.equipped.OffHandShield);
+                    character.equipped.OffHandShield = null;
                 }
             }
             return true;
+        }
+
+        private static bool IsEffectivelyTwoHanded(Character character, IRulesCatalog catalog, WeaponChoice? choice) {
+            if (choice == null || !catalog.TryGetWeapon(choice.Name, out Weapon? baseWeapon)) {
+                return false;
+            }
+            if (baseWeapon.SecondHead != null) {
+                return false;
+            }
+            int playerSize = catalog.TryGetRace(character.race, out Race? race) ? race.SizeCategory : 0;
+            Weapon.Effort effectiveEffort = baseWeapon.EffortCategory + (choice.SizeCategory - playerSize);
+            return effectiveEffort >= Weapon.Effort.TWO_HANDED;
+        }
+
+        private static bool IsNonBucklerShield(ArmorChoice? shieldChoice, IRulesCatalog catalog) {
+            if (shieldChoice == null) {
+                return false;
+            }
+            Shield? shield = DynamicState.ShieldFromChoice(shieldChoice, catalog);
+            return shield != null && shield.AttackRollPenalty == null;
         }
 
         private static bool EquipArmorChoice(Character character, InventoryLocation location, ArmorChoice armorChoice) {
             location.armor.Remove(armorChoice);
             if (character.equipped.DonnedArmor != null) {
                 location.armor.Add(character.equipped.DonnedArmor);
+            }
+            if (character.equipped.SlottedItems.TryGetValue(Equipped.Slot.BODY, out string bodyItem)) {
+                character.equipped.SlottedItems.Remove(Equipped.Slot.BODY);
+                IncrementItemCount(location.items, bodyItem, 1);
             }
             character.equipped.DonnedArmor = armorChoice;
             return true;
@@ -422,10 +465,15 @@ namespace PlayMore35.Global {
                 location.shields.Add(character.equipped.OffHandShield);
             }
             character.equipped.OffHandShield = shieldChoice;
-            Shield? shield = DynamicState.ShieldFromChoice(shieldChoice, catalog);
-            if (shield != null && shield.AttackRollPenalty == null && character.equipped.OffHandWeapon != null) {
-                location.weapons.Add(character.equipped.OffHandWeapon);
-                character.equipped.OffHandWeapon = null;
+            if (IsNonBucklerShield(shieldChoice, catalog)) {
+                if (character.equipped.OffHandWeapon != null) {
+                    location.weapons.Add(character.equipped.OffHandWeapon);
+                    character.equipped.OffHandWeapon = null;
+                }
+                if (IsEffectivelyTwoHanded(character, catalog, character.equipped.PrimaryHandWeapon)) {
+                    location.weapons.Add(character.equipped.PrimaryHandWeapon!);
+                    character.equipped.PrimaryHandWeapon = null;
+                }
             }
             return true;
         }
@@ -442,6 +490,10 @@ namespace PlayMore35.Global {
             } else {
                 if (character.equipped.SlottedItems.TryGetValue(slot, out string previouslyEquipped)) {
                     IncrementItemCount(location.items, previouslyEquipped, 1);
+                }
+                if (slot == Equipped.Slot.BODY && character.equipped.DonnedArmor != null) {
+                    location.armor.Add(character.equipped.DonnedArmor);
+                    character.equipped.DonnedArmor = null;
                 }
                 character.equipped.SlottedItems[slot] = itemName;
             }

@@ -393,7 +393,7 @@ namespace PlayMore35.Global {
         }
 
         public void SwapWeapons() {
-            if (loadout.SwapWeapons(character)) {
+            if (loadout.SwapWeapons(character, catalog)) {
                 CommitMutation();
             }
         }

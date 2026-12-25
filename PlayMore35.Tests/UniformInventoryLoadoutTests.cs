@@ -269,5 +269,251 @@ namespace PlayMore35.Tests {
             Assert.IsFalse(session.Character.equipped.SlottedItems.ContainsKey(Equipped.Slot.NECK));
             Assert.AreEqual(1, session.Character.inventory["on person"].items["ring of protection +1"]);
         }
+
+        // Source: Magic Item Compendium, p. 217
+        [TestMethod]
+        public void Equip_ArmorAndBodySlot_MutuallyExcludeAndReturnDisplacedItemToSource() {
+            var robeEffect = new PlayMore35.Effects.Effect("Robe of Blending");
+            var robeItem = new Item(ItemSlotKind.BODY, robeEffect, weight: 1m);
+
+            var fakeCatalog = new FakeRulesCatalog(inner: catalog);
+            fakeCatalog.ItemsMap["robe of blending"] = robeItem;
+
+            ICharacterSession session = new CharacterSession(new Character(), fakeCatalog);
+            session.SetIdentity("Valeros", "NG", "M", "human");
+            session.AddItem("on person", "robe of blending", 1);
+            session.AddItem("on person", "full plate", 1);
+
+            // Equip Body item first, then equip Armor -> Body item returns to "on person"
+            session.Equip("on person", EquipmentSlot.Body, "robe of blending");
+            Assert.AreEqual("robe of blending", session.Character.equipped.SlottedItems[Equipped.Slot.BODY]);
+            Assert.IsFalse(session.Character.inventory["on person"].items.ContainsKey("robe of blending"));
+
+            session.Equip("on person", EquipmentSlot.Armor, "full plate");
+            Assert.AreEqual("full plate", session.Character.equipped.DonnedArmor?.Name);
+            Assert.IsFalse(session.Character.equipped.SlottedItems.ContainsKey(Equipped.Slot.BODY));
+            Assert.AreEqual(1, session.Character.inventory["on person"].items["robe of blending"]);
+
+            // Now equip Body item while Armor is donned -> Armor returns to "on person"
+            session.Equip("on person", EquipmentSlot.Body, "robe of blending");
+            Assert.AreEqual("robe of blending", session.Character.equipped.SlottedItems[Equipped.Slot.BODY]);
+            Assert.IsNull(session.Character.equipped.DonnedArmor);
+            Assert.AreEqual(1, session.Character.inventory["on person"].armor.Count);
+            Assert.AreEqual("full plate", session.Character.inventory["on person"].armor[0].Name);
+        }
+
+        // Source: Magic Item Compendium, p. 217
+        [TestMethod]
+        public void EquippedGetGlobalEffects_SuppressesBodySlotWhenDonnedArmorPresent_LegacySaveFallback() {
+            var robeEffect = new PlayMore35.Effects.Effect("Robe of Blending");
+            var robeItem = new Item(ItemSlotKind.BODY, robeEffect, weight: 1m);
+            var armor = catalog.GetArmor("full plate");
+
+            var equipped = new Equipped {
+                DonnedArmor = new Armor(armor)
+            };
+            equipped.SlottedItems[Equipped.Slot.BODY] = robeItem;
+
+            var effects = equipped.GetGlobalEffects().ToList();
+            Assert.IsFalse(effects.Contains(robeEffect));
+        }
+
+        // Source: Rules Compendium, pp. 150-151; Player's Handbook, pp. 123-124
+        [TestMethod]
+        public void Equip_TwoHandedPrimaryWeapon_AutoUnequipsOffHandAndNonBucklerShield_ButAllowsBuckler() {
+            ICharacterSession session = CreateFighterSession();
+            session.AddItem("Pack", "dagger");
+            session.AddItem("Pack", "heavy steel shield");
+            session.AddItem("Pack", "buckler");
+            session.AddItem("Pack", "greatsword");
+
+            // 1. Off-hand weapon + buckler, then equip greatsword -> dagger displaced, buckler stays
+            session.Equip("Pack", EquipmentSlot.OffHand, "dagger");
+            session.Equip("Pack", EquipmentSlot.Shield, "buckler");
+            session.Equip("Pack", EquipmentSlot.PrimaryHand, "greatsword");
+
+            Assert.AreEqual("greatsword", session.Character.equipped.PrimaryHandWeapon?.Name);
+            Assert.IsNull(session.Character.equipped.OffHandWeapon);
+            Assert.AreEqual("buckler", session.Character.equipped.OffHandShield?.Name);
+            Assert.IsTrue(session.Character.inventory["Pack"].weapons.Any(w => w.Name == "dagger"));
+
+            // 2. Equip non-buckler shield (heavy steel shield), then re-equip greatsword -> shield displaced
+            session.Unequip(EquipmentSlot.PrimaryHand, "Pack");
+            session.Equip("Pack", EquipmentSlot.Shield, "heavy steel shield");
+            Assert.AreEqual("heavy steel shield", session.Character.equipped.OffHandShield?.Name);
+
+            session.Equip("Pack", EquipmentSlot.PrimaryHand, "greatsword");
+            Assert.AreEqual("greatsword", session.Character.equipped.PrimaryHandWeapon?.Name);
+            Assert.IsNull(session.Character.equipped.OffHandShield);
+            Assert.IsTrue(session.Character.inventory["Pack"].shields.Any(s => s.Name == "heavy steel shield"));
+        }
+
+        // Source: Rules Compendium, p. 151
+        [TestMethod]
+        public void Equip_SizeAdjustedWeaponEffort_DetectsOversizedTwoHandedAndUndersizedOneHanded() {
+            ICharacterSession session = CreateFighterSession(); // Medium (SizeCategory = 0)
+            var largeLongsword = new WeaponChoice {
+                Name = "longsword",
+                SizeCategory = 1, // Large -> ONE_HANDED + (1 - 0) = TWO_HANDED
+                MeleeProperties = new List<string>()
+            };
+            var smallGreatsword = new WeaponChoice {
+                Name = "greatsword",
+                SizeCategory = -1, // Small -> TWO_HANDED + (-1 - 0) = ONE_HANDED
+                MeleeProperties = new List<string>()
+            };
+
+            session.AddItem("Pack", largeLongsword);
+            session.AddItem("Pack", smallGreatsword);
+            session.AddItem("Pack", "dagger");
+            session.AddItem("Pack", "heavy steel shield");
+
+            // Large longsword is effectively TWO_HANDED for Medium wielder -> displaces OffHandWeapon
+            session.Equip("Pack", EquipmentSlot.OffHand, "dagger");
+            session.Equip("Pack", EquipmentSlot.PrimaryHand, largeLongsword);
+            Assert.IsNull(session.Character.equipped.OffHandWeapon);
+            Assert.IsTrue(session.Character.inventory["Pack"].weapons.Any(w => w.Name == "dagger"));
+
+            // Small greatsword is effectively ONE_HANDED for Medium wielder -> does NOT displace OffHandWeapon or Shield
+            session.Unequip(EquipmentSlot.PrimaryHand, "Pack");
+            session.Equip("Pack", EquipmentSlot.Shield, "heavy steel shield");
+            session.Equip("Pack", EquipmentSlot.PrimaryHand, smallGreatsword);
+            Assert.AreEqual("greatsword", session.Character.equipped.PrimaryHandWeapon?.Name);
+            Assert.AreEqual("heavy steel shield", session.Character.equipped.OffHandShield?.Name);
+        }
+
+        // Source: Rules Compendium, pp. 150-151
+        [TestMethod]
+        public void Equip_LightOneHandedAndDoubleWeaponInPrimaryHand_DoNotUnequipOrBlockOffHandOrShield() {
+            ICharacterSession session = CreateFighterSession();
+            session.AddItem("Pack", "short sword");
+            session.AddItem("Pack", "longsword");
+            session.AddItem("Pack", "quarterstaff");
+            session.AddItem("Pack", "dagger");
+            session.AddItem("Pack", "heavy steel shield");
+
+            // With OffHandWeapon equipped, equipping LIGHT, ONE_HANDED, or double weapon does not displace OffHandWeapon
+            session.Equip("Pack", EquipmentSlot.OffHand, "dagger");
+            session.Equip("Pack", EquipmentSlot.PrimaryHand, "short sword");
+            Assert.AreEqual("dagger", session.Character.equipped.OffHandWeapon?.Name);
+
+            session.Equip("Pack", EquipmentSlot.PrimaryHand, "longsword");
+            Assert.AreEqual("dagger", session.Character.equipped.OffHandWeapon?.Name);
+
+            session.Equip("Pack", EquipmentSlot.PrimaryHand, "quarterstaff");
+            Assert.AreEqual("quarterstaff", session.Character.equipped.PrimaryHandWeapon?.Name);
+            Assert.AreEqual("dagger", session.Character.equipped.OffHandWeapon?.Name);
+
+            // With non-buckler Shield equipped, equipping double weapon or 1H weapon does not displace Shield
+            session.Equip("Pack", EquipmentSlot.Shield, "heavy steel shield");
+            Assert.AreEqual("quarterstaff", session.Character.equipped.PrimaryHandWeapon?.Name);
+            Assert.AreEqual("heavy steel shield", session.Character.equipped.OffHandShield?.Name);
+
+            session.Equip("Pack", EquipmentSlot.PrimaryHand, "longsword");
+            Assert.AreEqual("longsword", session.Character.equipped.PrimaryHandWeapon?.Name);
+            Assert.AreEqual("heavy steel shield", session.Character.equipped.OffHandShield?.Name);
+        }
+
+        // Source: Rules Compendium, pp. 150-151; Player's Handbook, pp. 123-124
+        [TestMethod]
+        public void Equip_OffHandOrNonBucklerShield_AutoUnequipsTwoHandedPrimaryWeapon_WhileBucklerDoesNot() {
+            ICharacterSession session = CreateFighterSession();
+            session.AddItem("Pack", "greatsword");
+            session.AddItem("Pack", "quarterstaff");
+            session.AddItem("Pack", "dagger");
+            session.AddItem("Pack", "heavy steel shield");
+            session.AddItem("Pack", "buckler");
+
+            // 1. Equip greatsword, then buckler -> greatsword stays equipped
+            session.Equip("Pack", EquipmentSlot.PrimaryHand, "greatsword");
+            session.Equip("Pack", EquipmentSlot.Shield, "buckler");
+            Assert.AreEqual("greatsword", session.Character.equipped.PrimaryHandWeapon?.Name);
+            Assert.AreEqual("buckler", session.Character.equipped.OffHandShield?.Name);
+
+            // 2. Equip dagger in OffHand while greatsword is in PrimaryHand -> greatsword returns to Pack
+            session.Equip("Pack", EquipmentSlot.OffHand, "dagger");
+            Assert.AreEqual("dagger", session.Character.equipped.OffHandWeapon?.Name);
+            Assert.IsNull(session.Character.equipped.PrimaryHandWeapon);
+            Assert.IsTrue(session.Character.inventory["Pack"].weapons.Any(w => w.Name == "greatsword"));
+
+            // 3. Equip greatsword in PrimaryHand (displacing dagger), then equip heavy steel shield -> greatsword returns to Pack
+            session.Equip("Pack", EquipmentSlot.PrimaryHand, "greatsword");
+            Assert.AreEqual("greatsword", session.Character.equipped.PrimaryHandWeapon?.Name);
+            session.Equip("Pack", EquipmentSlot.Shield, "heavy steel shield");
+            Assert.AreEqual("heavy steel shield", session.Character.equipped.OffHandShield?.Name);
+            Assert.IsNull(session.Character.equipped.PrimaryHandWeapon);
+            Assert.IsTrue(session.Character.inventory["Pack"].weapons.Any(w => w.Name == "greatsword"));
+
+            // 4. Equip quarterstaff (double weapon) in PrimaryHand -> heavy steel shield stays equipped
+            session.Equip("Pack", EquipmentSlot.PrimaryHand, "quarterstaff");
+            Assert.AreEqual("quarterstaff", session.Character.equipped.PrimaryHandWeapon?.Name);
+            Assert.AreEqual("heavy steel shield", session.Character.equipped.OffHandShield?.Name);
+        }
+
+        // Source: Rules Compendium, pp. 150-151; Player's Handbook, pp. 123-124
+        [TestMethod]
+        public void SwapWeapons_NoOpsWhenPrimaryIsTwoHandedOrWouldConflictWithNonBucklerShield_WhileAllowingBuckler() {
+            ICharacterSession session = CreateFighterSession();
+            session.AddItem("Pack", "greatsword");
+            session.AddItem("Pack", "longsword");
+            session.AddItem("Pack", "heavy steel shield");
+            session.AddItem("Pack", "buckler");
+
+            // 1. Two-handed PrimaryHandWeapon (even with Buckler) -> SwapWeapons is no-op
+            session.Equip("Pack", EquipmentSlot.PrimaryHand, "greatsword");
+            session.Equip("Pack", EquipmentSlot.Shield, "buckler");
+            session.SwapWeapons();
+            Assert.AreEqual("greatsword", session.Character.equipped.PrimaryHandWeapon?.Name);
+            Assert.IsNull(session.Character.equipped.OffHandWeapon);
+
+            // 2. Oversized 1H weapon (Large longsword for Medium wielder) -> SwapWeapons is no-op
+            var largeLongsword = new WeaponChoice {
+                Name = "longsword",
+                SizeCategory = 1,
+                MeleeProperties = new List<string>()
+            };
+            session.AddItem("Pack", largeLongsword);
+            session.Equip("Pack", EquipmentSlot.PrimaryHand, largeLongsword);
+            session.SwapWeapons();
+            Assert.AreSame(largeLongsword, session.Character.equipped.PrimaryHandWeapon);
+            Assert.IsNull(session.Character.equipped.OffHandWeapon);
+
+            // 3. 1H PrimaryHandWeapon + non-buckler Shield -> moving Primary to OffHand would conflict -> no-op
+            session.Equip("Pack", EquipmentSlot.PrimaryHand, "longsword");
+            session.Equip("Pack", EquipmentSlot.Shield, "heavy steel shield");
+            session.SwapWeapons();
+            Assert.AreEqual("longsword", session.Character.equipped.PrimaryHandWeapon?.Name);
+            Assert.IsNull(session.Character.equipped.OffHandWeapon);
+            Assert.AreEqual("heavy steel shield", session.Character.equipped.OffHandShield?.Name);
+
+            // 4. 1H PrimaryHandWeapon + Buckler -> SwapWeapons succeeds and moves longsword to OffHand
+            session.Equip("Pack", EquipmentSlot.Shield, "buckler");
+            session.SwapWeapons();
+            Assert.IsNull(session.Character.equipped.PrimaryHandWeapon);
+            Assert.AreEqual("longsword", session.Character.equipped.OffHandWeapon?.Name);
+            Assert.AreEqual("buckler", session.Character.equipped.OffHandShield?.Name);
+
+            // 5. OffHandWeapon + Buckler (Primary empty) -> SwapWeapons moves OffHandWeapon to PrimaryHand
+            session.SwapWeapons();
+            Assert.AreEqual("longsword", session.Character.equipped.PrimaryHandWeapon?.Name);
+            Assert.IsNull(session.Character.equipped.OffHandWeapon);
+
+            // 6. Direct InventoryLoadout.SwapWeapons return value checks
+            var loadout = new InventoryLoadout();
+            var rawChar = new Character { race = "human" };
+            rawChar.inventory["Pack"] = new InventoryLocation();
+            loadout.AddItem(rawChar, catalog, "Pack", "greatsword", 1, 0);
+            loadout.AddItem(rawChar, catalog, "Pack", "longsword", 1, 0);
+            loadout.AddItem(rawChar, catalog, "Pack", "heavy steel shield", 1, 0);
+            loadout.AddItem(rawChar, catalog, "Pack", "buckler", 1, 0);
+
+            loadout.Equip(rawChar, catalog, "Pack", EquipmentSlot.PrimaryHand, "greatsword");
+            Assert.IsFalse(loadout.SwapWeapons(rawChar, catalog));
+            loadout.Equip(rawChar, catalog, "Pack", EquipmentSlot.PrimaryHand, "longsword");
+            loadout.Equip(rawChar, catalog, "Pack", EquipmentSlot.Shield, "heavy steel shield");
+            Assert.IsFalse(loadout.SwapWeapons(rawChar, catalog));
+            loadout.Equip(rawChar, catalog, "Pack", EquipmentSlot.Shield, "buckler");
+            Assert.IsTrue(loadout.SwapWeapons(rawChar, catalog));
+        }
     }
 }
