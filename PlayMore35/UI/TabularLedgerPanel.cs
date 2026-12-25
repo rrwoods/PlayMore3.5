@@ -262,29 +262,63 @@ namespace PlayMore35.UI {
 
         private void AdjustColumns(bool isOverflow) {
             int totalWidth = ClientSize.Width;
-            int extraWidth = Math.Max(0, totalWidth - BASELINE_WIDTH);
-
-            int amountLeft = BASELINE_AMOUNT_LEFT + extraWidth;
-            if (isOverflow) {
-                int scrollBarReserved = SystemInformation.VerticalScrollBarWidth + 10;
-                int maxAmountLeft = totalWidth - scrollBarReserved - COL_AMOUNT_WIDTH;
-                if (amountLeft > maxAmountLeft) {
-                    amountLeft = Math.Max(COL_DESC_LEFT + COL_DESC_WIDTH + 6, maxAmountLeft);
-                }
-            }
-
-            int descWidth = Math.Max(COL_DESC_WIDTH, amountLeft - COL_DESC_LEFT - 6);
-
-            lblHeaderDesc.Width = descWidth;
-            lblHeaderAmount.Left = amountLeft;
-            lblHeaderAmount.Width = COL_AMOUNT_WIDTH;
-
             int rowWidth = isOverflow
                 ? Math.Max(0, totalWidth - SystemInformation.VerticalScrollBarWidth)
                 : totalWidth;
+
+            if (totalWidth > 0 && totalWidth < BASELINE_WIDTH) {
+                int scrollBarReserved = isOverflow ? SystemInformation.VerticalScrollBarWidth + 4 : 4;
+                int usable = Math.Max(120, totalWidth - scrollBarReserved);
+                const int gameW = 68;
+                const int dateW = 58;
+                const int amtW = 52;
+                const int gap = 4;
+                int realDateLeft = gameW + gap;
+                int descLeft = realDateLeft + dateW + gap;
+                int descWidth = Math.Max(36, usable - descLeft - amtW - gap);
+                int amountLeft = descLeft + descWidth + gap;
+
+                lblHeaderGameTime.Left = 0;
+                lblHeaderGameTime.Width = gameW;
+                lblHeaderRealDate.Left = realDateLeft;
+                lblHeaderRealDate.Width = dateW;
+                lblHeaderDesc.Left = descLeft;
+                lblHeaderDesc.Width = descWidth;
+                lblHeaderAmount.Left = amountLeft;
+                lblHeaderAmount.Width = amtW;
+
+                foreach (var row in rows) {
+                    row.Width = rowWidth;
+                    row.AdjustLayout(0, gameW, realDateLeft, dateW, descLeft, descWidth, amountLeft, amtW);
+                }
+                return;
+            }
+
+            int extraWidth = Math.Max(0, totalWidth - BASELINE_WIDTH);
+
+            int wideAmountLeft = BASELINE_AMOUNT_LEFT + extraWidth;
+            if (isOverflow) {
+                int scrollBarReserved = SystemInformation.VerticalScrollBarWidth + 10;
+                int maxAmountLeft = totalWidth - scrollBarReserved - COL_AMOUNT_WIDTH;
+                if (wideAmountLeft > maxAmountLeft) {
+                    wideAmountLeft = Math.Max(COL_DESC_LEFT + COL_DESC_WIDTH + 6, maxAmountLeft);
+                }
+            }
+
+            int wideDescWidth = Math.Max(COL_DESC_WIDTH, wideAmountLeft - COL_DESC_LEFT - 6);
+
+            lblHeaderGameTime.Left = COL_GAMETIME_LEFT;
+            lblHeaderGameTime.Width = COL_GAMETIME_WIDTH;
+            lblHeaderRealDate.Left = COL_REALDATE_LEFT;
+            lblHeaderRealDate.Width = COL_REALDATE_WIDTH;
+            lblHeaderDesc.Left = COL_DESC_LEFT;
+            lblHeaderDesc.Width = wideDescWidth;
+            lblHeaderAmount.Left = wideAmountLeft;
+            lblHeaderAmount.Width = COL_AMOUNT_WIDTH;
+
             foreach (var row in rows) {
                 row.Width = rowWidth;
-                row.AdjustLayout(descWidth, amountLeft);
+                row.AdjustLayout(COL_GAMETIME_LEFT, COL_GAMETIME_WIDTH, COL_REALDATE_LEFT, COL_REALDATE_WIDTH, COL_DESC_LEFT, wideDescWidth, wideAmountLeft, COL_AMOUNT_WIDTH);
             }
         }
 
@@ -399,6 +433,25 @@ namespace PlayMore35.UI {
         public void AdjustLayout(int descWidth, int amountLeft) {
             lblDescription.Width = descWidth;
             lblAmount.Left = amountLeft;
+        }
+
+        public void AdjustLayout(
+            int gameTimeLeft,
+            int gameTimeWidth,
+            int realDateLeft,
+            int realDateWidth,
+            int descLeft,
+            int descWidth,
+            int amountLeft,
+            int amountWidth) {
+            lblGameTime.Left = gameTimeLeft;
+            lblGameTime.Width = gameTimeWidth;
+            lblRealDate.Left = realDateLeft;
+            lblRealDate.Width = realDateWidth;
+            lblDescription.Left = descLeft;
+            lblDescription.Width = descWidth;
+            lblAmount.Left = amountLeft;
+            lblAmount.Width = amountWidth;
         }
 
         private void WireEvents(Control ctrl) {

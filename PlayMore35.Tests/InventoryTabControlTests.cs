@@ -1,0 +1,356 @@
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Windows.Forms;
+using Microsoft.VisualStudio.TestTools.UnitTesting;
+using PlayMore35.CharacterChoices;
+using PlayMore35.Global;
+using PlayMore35.Items;
+using PlayMore35.Rules;
+using PlayMore35.UI;
+
+namespace PlayMore35.Tests {
+    [TestClass]
+    public class InventoryTabControlTests {
+        private static CharacterSession CreateSession() {
+            var gameCatalog = new GameRulesCatalog();
+            var catalog = new FakeRulesCatalog(inner: gameCatalog);
+            catalog.WeaponsMap["longsword"] = gameCatalog.GetWeapon("longsword");
+            catalog.ItemsMap["robe of blending"] = new Item(ItemSlotKind.BODY, new PlayMore35.Effects.Effect("Robe of Blending"), weight: 1m);
+            catalog.ItemsMap["ring of protection +1"] = new Item(ItemSlotKind.RING, new PlayMore35.Effects.Effect("Ring of Protection +1"), weight: 0m);
+            var character = new Character { race = "human" };
+            var session = new CharacterSession(character, catalog);
+            session.SetIdentity("Test Hero", "Neutral", "M", "human");
+            session.SetAssignedAbilityScore("STR", 14);
+            session.Recalculate();
+            return session;
+        }
+
+        [TestMethod]
+        public void InventoryTabControl_MountsThreeColumnLayoutInMainForm() {
+            var session = CreateSession();
+            using var form = new MainForm(session);
+            form.Show();
+
+            var tabMain = form.Controls.Find("tabMain", true).OfType<TabControl>().Single();
+            var pagInventory = tabMain.TabPages["pagInventory"];
+            Assert.IsNotNull(pagInventory);
+
+            var invControl = pagInventory.Controls.OfType<InventoryTabControl>().FirstOrDefault();
+            Assert.IsNotNull(invControl, "pagInventory should host an InventoryTabControl.");
+            Assert.AreEqual(DockStyle.Fill, invControl.Dock);
+
+            var headers = GetDescendants<Label>(invControl)
+                .Select(l => l.Text)
+                .ToList();
+            CollectionAssert.Contains(headers, "EQUIPPED GEAR");
+            CollectionAssert.Contains(headers, "CARRIED & STORED");
+            CollectionAssert.Contains(headers, "LOAD");
+            CollectionAssert.Contains(headers, "MONEY");
+        }
+
+        [TestMethod]
+        public void EquippedGear_DisplaysCombatWornAndSlotless_WithUnequipReturningToActiveLocation() {
+            var session = CreateSession();
+            session.AddItem("on person", "longsword");
+            session.AddItem("on person", "full plate");
+            session.AddItem("on person", "torc of displacement and Con +2");
+            session.AddItem("on person", "cold weather outfit");
+            session.Equip("on person", EquipmentSlot.PrimaryHand, "longsword");
+            session.Equip("on person", EquipmentSlot.Armor, "full plate");
+            session.Equip("on person", EquipmentSlot.Neck, "torc of displacement and Con +2");
+            session.Equip("on person", EquipmentSlot.Slotless, "cold weather outfit");
+
+            int refreshCount = 0;
+            using var host = new Form { Size = new System.Drawing.Size(1280, 720) };
+            var inv = new InventoryTabControl(session, () => refreshCount++);
+            host.Controls.Add(inv);
+            host.Show();
+
+            var headers = GetDescendants<Label>(inv).Select(l => l.Text).ToList();
+            CollectionAssert.Contains(headers, "COMBAT LOADOUT");
+            CollectionAssert.Contains(headers, "WORN MAGIC SLOTS");
+            CollectionAssert.Contains(headers, "SLOTLESS (1)");
+
+            var unequipButtons = GetDescendants<Button>(inv).Where(b => b.Text == "Unequip").ToList();
+            Assert.AreEqual(4, unequipButtons.Count);
+            Assert.IsTrue(unequipButtons.All(b => b.Width == 70), "All Unequip buttons should have Width = 70.");
+
+            // Unequip Primary Hand (longsword)
+            var primaryUnequip = unequipButtons.First(b => GetDescendants<Label>(b.Parent!).Any(l => l.Text == "PRIMARY HAND"));
+            primaryUnequip.PerformClick();
+            Assert.IsNull(session.Character.equipped.PrimaryHandWeapon);
+            Assert.IsTrue(session.Character.inventory["on person"].weapons.Any(w => w.Name == "longsword"));
+            Assert.IsTrue(refreshCount > 0);
+
+            // Unequip Slotless item
+            var slotlessUnequip = GetDescendants<Button>(inv)
+                .First(b => b.Text == "Unequip" && GetDescendants<Label>(b.Parent!).Any(l => l.Text.Contains("cold weather outfit")));
+            slotlessUnequip.PerformClick();
+            Assert.AreEqual(0, session.Character.equipped.SlotlessItems.Count);
+            Assert.AreEqual(1, session.Character.inventory["on person"].items["cold weather outfit"]);
+        }
+
+        [TestMethod]
+        public void EquippedGear_SwapHands_DisabledWhenIllegal_AndSwapsWhenLegal() {
+            var session = CreateSession();
+            int refreshCount = 0;
+            using var host = new Form { Size = new System.Drawing.Size(1280, 720) };
+            var inv = new InventoryTabControl(session, () => refreshCount++);
+            host.Controls.Add(inv);
+            host.Show();
+
+            Button FindSwapButton() => GetDescendants<Button>(inv).Single(b => b.Text == "⇄ Swap Hands");
+
+            // Empty hands -> disabled
+            Assert.IsFalse(FindSwapButton().Enabled);
+
+            // 2H weapon in Primary Hand -> disabled
+            session.AddItem("on person", "greatsword");
+            session.Equip("on person", EquipmentSlot.PrimaryHand, "greatsword");
+            inv.RefreshFromSession();
+            Assert.IsFalse(FindSwapButton().Enabled);
+
+            // 1H weapon + non-buckler shield -> disabled
+            session.Unequip(EquipmentSlot.PrimaryHand, "on person");
+            session.AddItem("on person", "longsword");
+            session.AddItem("on person", "heavy steel shield");
+            session.Equip("on person", EquipmentSlot.PrimaryHand, "longsword");
+            session.Equip("on person", EquipmentSlot.Shield, "heavy steel shield");
+            inv.RefreshFromSession();
+            Assert.IsFalse(FindSwapButton().Enabled);
+
+            // 1H weapon + buckler -> enabled, clicking swaps to Off-Hand
+            session.AddItem("on person", "buckler");
+            session.Equip("on person", EquipmentSlot.Shield, "buckler");
+            inv.RefreshFromSession();
+            Assert.IsTrue(FindSwapButton().Enabled);
+
+            int beforeRefresh = refreshCount;
+            FindSwapButton().PerformClick();
+            Assert.IsNull(session.Character.equipped.PrimaryHandWeapon);
+            Assert.AreEqual("longsword", session.Character.equipped.OffHandWeapon?.Name);
+            Assert.IsTrue(refreshCount > beforeRefresh);
+        }
+
+        [TestMethod]
+        public void EquippedGear_LinkedBlockingBanners_ShowAmberLockForConflicts_ExceptBuckler() {
+            var session = CreateSession();
+            using var host = new Form { Size = new System.Drawing.Size(1280, 720) };
+            var inv = new InventoryTabControl(session);
+            host.Controls.Add(inv);
+            host.Show();
+
+            string? GetSlotBodyText(string slotHeader) {
+                var headerLbl = GetDescendants<Label>(inv).First(l => l.Text == slotHeader.ToUpperInvariant());
+                return GetDescendants<Label>(headerLbl.Parent!).First(l => l != headerLbl).Text;
+            }
+
+            // Armor -> Body blocked
+            session.AddItem("on person", "full plate");
+            session.Equip("on person", EquipmentSlot.Armor, "full plate");
+            inv.RefreshFromSession();
+            StringAssert.StartsWith(GetSlotBodyText("Body"), "🔒");
+
+            // Body -> Armor blocked
+            session.AddItem("on person", "robe of blending");
+            session.Equip("on person", EquipmentSlot.Body, "robe of blending");
+            inv.RefreshFromSession();
+            StringAssert.StartsWith(GetSlotBodyText("Armor"), "🔒");
+
+            // 2H Primary Hand -> Off-Hand & Shield blocked
+            session.AddItem("on person", "greatsword");
+            session.Equip("on person", EquipmentSlot.PrimaryHand, "greatsword");
+            inv.RefreshFromSession();
+            StringAssert.StartsWith(GetSlotBodyText("Off-Hand"), "🔒");
+            StringAssert.StartsWith(GetSlotBodyText("Shield"), "🔒");
+
+            // Off-Hand -> Shield blocked
+            session.Unequip(EquipmentSlot.PrimaryHand, "on person");
+            session.AddItem("on person", "dagger");
+            session.Equip("on person", EquipmentSlot.OffHand, "dagger");
+            inv.RefreshFromSession();
+            StringAssert.StartsWith(GetSlotBodyText("Shield"), "🔒");
+
+            // Non-buckler Shield -> Off-Hand blocked
+            session.AddItem("on person", "heavy steel shield");
+            session.Equip("on person", EquipmentSlot.Shield, "heavy steel shield");
+            inv.RefreshFromSession();
+            StringAssert.StartsWith(GetSlotBodyText("Off-Hand"), "🔒");
+
+            // Buckler -> Off-Hand NOT blocked
+            session.AddItem("on person", "buckler");
+            session.Equip("on person", EquipmentSlot.Shield, "buckler");
+            inv.RefreshFromSession();
+            Assert.IsFalse(GetSlotBodyText("Off-Hand")!.StartsWith("🔒"), "Buckler should not block Off-Hand.");
+        }
+
+        [TestMethod]
+        public void CarriedAndStored_LocationPillsAndAddItem_SwitchActiveLocationAndAddToActive() {
+            var session = CreateSession();
+            session.AddLocation("Backpack");
+            session.AddItem("on person", "dagger");
+
+            int refreshCount = 0;
+            using var host = new Form { Size = new System.Drawing.Size(1280, 720) };
+            var inv = new InventoryTabControl(
+                session,
+                () => refreshCount++,
+                dlg => {
+                    dlg.tabAddItem.SelectedTab = dlg.pagWeapons;
+                    dlg.lstAddWeapon.SelectedItem = "longsword";
+                    return DialogResult.OK;
+                });
+            host.Controls.Add(inv);
+            host.Show();
+
+            var pillOnPerson = GetDescendants<Button>(inv).Single(b => b.Text == "on person (1)");
+            var pillBackpack = GetDescendants<Button>(inv).Single(b => b.Text == "Backpack (0)");
+            Assert.IsNotNull(pillOnPerson);
+
+            // Switch active location to Backpack
+            pillBackpack.PerformClick();
+            StringAssert.Contains(
+                GetDescendants<Label>(inv).First(l => l.Text.Contains("Unequip →")).Text,
+                "Unequip → Backpack");
+
+            // Click "+ Add Item..." -> adds longsword to Backpack
+            var btnAdd = GetDescendants<Button>(inv).Single(b => b.Text == "+ Add Item...");
+            btnAdd.PerformClick();
+
+            Assert.AreEqual(1, session.Character.inventory["Backpack"].weapons.Count);
+            Assert.AreEqual("longsword", session.Character.inventory["Backpack"].weapons[0].Name);
+            Assert.IsNotNull(GetDescendants<Button>(inv).SingleOrDefault(b => b.Text == "Backpack (1)"));
+            Assert.IsTrue(refreshCount > 0);
+        }
+
+        [TestMethod]
+        public void CarriedAndStored_SmartEquip_UsesOneClickForSingleSlotAndDropdownForMultiSlot() {
+            var session = CreateSession();
+            session.AddItem("on person", "full plate");
+            session.AddItem("on person", "greatsword");
+            session.AddItem("on person", "longsword");
+            session.AddItem("on person", "ring of protection +1");
+
+            using var host = new Form { Size = new System.Drawing.Size(1280, 720) };
+            var inv = new InventoryTabControl(session);
+            host.Controls.Add(inv);
+            host.Show();
+
+            Button GetEquipButtonForItem(string itemName) {
+                var lbl = GetDescendants<Label>(inv).First(l => l.Text.StartsWith(itemName, StringComparison.OrdinalIgnoreCase));
+                return GetDescendants<Button>(lbl.Parent!).First(b => b.Text == "Equip" || b.Text == "Equip ▾");
+            }
+
+            // Single-slot armor -> "Equip" 1-click
+            var btnArmor = GetEquipButtonForItem("full plate");
+            Assert.AreEqual("Equip", btnArmor.Text);
+            btnArmor.PerformClick();
+            Assert.AreEqual("full plate", session.Character.equipped.DonnedArmor?.Name);
+
+            // 2H weapon -> "Equip" 1-click (Primary Hand only)
+            var btnGreatsword = GetEquipButtonForItem("greatsword");
+            Assert.AreEqual("Equip", btnGreatsword.Text);
+
+            // 1H weapon -> "Equip ▾" with Primary Hand / Off-Hand
+            var btnLongsword = GetEquipButtonForItem("longsword");
+            Assert.AreEqual("Equip ▾", btnLongsword.Text);
+            Assert.IsNotNull(btnLongsword.ContextMenuStrip);
+            CollectionAssert.AreEqual(
+                new[] { "Primary Hand", "Off-Hand" },
+                btnLongsword.ContextMenuStrip.Items.Cast<ToolStripItem>().Select(i => i.Text).ToArray());
+            btnLongsword.ContextMenuStrip.Items[1].PerformClick(); // Off-Hand
+            Assert.AreEqual("longsword", session.Character.equipped.OffHandWeapon?.Name);
+
+            // Ring -> "Equip ▾" with Ring 1 / Ring 2 driven by SlotsFor(ItemSlotKind.RING)
+            var btnRing = GetEquipButtonForItem("ring of protection +1");
+            Assert.AreEqual("Equip ▾", btnRing.Text);
+            Assert.IsNotNull(btnRing.ContextMenuStrip);
+            CollectionAssert.AreEqual(
+                new[] { "Ring 1", "Ring 2" },
+                btnRing.ContextMenuStrip.Items.Cast<ToolStripItem>().Select(i => i.Text).ToArray());
+            btnRing.ContextMenuStrip.Items[1].PerformClick(); // Ring 2
+            Assert.AreEqual("ring of protection +1", session.Character.equipped.SlottedItems[Equipped.Slot.RING2]);
+        }
+
+        [TestMethod]
+        public void LoadAndMoneyCards_ComposeEncumbrancePanelLocationBreakdownAndGoldLedger() {
+            var session = CreateSession();
+            session.AddLocation("Horse");
+            session.CountWeight("Horse", false);
+            session.AddItem("on person", "longsword"); // 4 lb
+            session.AddItem("on person", "dagger"); // 1 lb
+            session.Equip("on person", EquipmentSlot.PrimaryHand, "dagger");
+            session.AddItem("Horse", "bedroll"); // 5 lb (excluded)
+
+            using var host = new Form { Size = new System.Drawing.Size(1280, 720) };
+            var inv = new InventoryTabControl(session);
+            host.Controls.Add(inv);
+            host.Show();
+
+            var encPanel = GetDescendants<EncumbrancePanel>(inv).SingleOrDefault();
+            Assert.IsNotNull(encPanel, "LOAD card should compose EncumbrancePanel.");
+            StringAssert.Contains(encPanel.SummaryText, "5"); // 1 equipped + 4 on person
+
+            var labels = GetDescendants<Label>(inv).Select(l => l.Text).ToList();
+            CollectionAssert.Contains(labels, "Equipped Gear: 1 lbs");
+            CollectionAssert.Contains(labels, "on person: 4 lbs");
+            CollectionAssert.Contains(labels, "Horse: 5 lbs (excluded)");
+
+            var ledger = GetDescendants<TabularLedgerPanel>(inv).SingleOrDefault();
+            Assert.IsNotNull(ledger, "MONEY card should compose TabularLedgerPanel.");
+            var datePicker = GetDescendants<DateOverridePicker>(inv).SingleOrDefault();
+            Assert.IsNotNull(datePicker, "MONEY card should compose DateOverridePicker.");
+
+            var txtDesc = GetDescendants<TextBox>(inv).Single(t => t.Name == "txtMoneyDesc");
+            var txtAmt = GetDescendants<TextBox>(inv).Single(t => t.Name == "txtMoneyAmt");
+            var btnAdd = GetDescendants<Button>(inv).Single(b => b.Text == "Add");
+
+            txtDesc.Text = "Quest reward";
+            txtAmt.Text = "150";
+            btnAdd.PerformClick();
+
+            Assert.AreEqual(1, session.Character.transactions.Count);
+            Assert.AreEqual(1, ledger.ViewModel.RowCount);
+            Assert.IsTrue(
+                GetDescendants<Label>(inv).Any(l => l.Text.Contains("Total Money:") && l.Text.Contains("150") && l.Text.Contains("gp")),
+                "Total Money label should reflect updated gold total.");
+        }
+
+        [TestMethod]
+        public void MainForm_EquippingWeaponInInventoryTab_RefreshesAttackRoutinesOnCharacterTab() {
+            var session = CreateSession();
+            session.AddItem("on person", "longsword");
+
+            using var form = new MainForm(session);
+            form.Show();
+
+            var inv = GetDescendants<InventoryTabControl>(form).Single();
+            var charTab = GetDescendants<CharacterTabControl>(form).Single();
+
+            Assert.IsFalse(
+                GetDescendants<Label>(charTab).Any(l => l.Text.IndexOf("longsword", StringComparison.OrdinalIgnoreCase) >= 0),
+                "CharacterTabControl should not show longsword before equipping.");
+
+            var lbl = GetDescendants<Label>(inv).First(l => l.Text.StartsWith("longsword", StringComparison.OrdinalIgnoreCase));
+            var btnEquip = GetDescendants<Button>(lbl.Parent!).First(b => b.Text == "Equip ▾");
+            btnEquip.ContextMenuStrip!.Items[0].PerformClick(); // Primary Hand
+
+            Assert.AreEqual("longsword", session.Character.equipped.PrimaryHandWeapon?.Name);
+            Assert.IsTrue(
+                GetDescendants<Label>(charTab).Any(l => l.Text.IndexOf("longsword", StringComparison.OrdinalIgnoreCase) >= 0),
+                "CharacterTabControl should refresh Attack Routines after equipping in InventoryTabControl.");
+        }
+
+        private static IEnumerable<T> GetDescendants<T>(Control root) where T : Control {
+            foreach (Control child in root.Controls) {
+                if (child is T match) {
+                    yield return match;
+                }
+                foreach (var nested in GetDescendants<T>(child)) {
+                    yield return nested;
+                }
+            }
+        }
+    }
+}

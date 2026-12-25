@@ -365,17 +365,24 @@ namespace PlayMore35.Global {
             return false;
         }
 
-        public bool SwapWeapons(Character character, IRulesCatalog catalog) {
-            if (character.equipped.PrimaryHandWeapon == character.equipped.OffHandWeapon) {
+        internal static bool CanSwapWeapons(string raceName, EquippedChoices equipped, IRulesCatalog catalog) {
+            if (equipped.PrimaryHandWeapon == equipped.OffHandWeapon) {
                 return false;
             }
-            if (character.equipped.PrimaryHandWeapon != null) {
-                if (IsEffectivelyTwoHanded(character, catalog, character.equipped.PrimaryHandWeapon)) {
+            if (equipped.PrimaryHandWeapon != null) {
+                if (IsEffectivelyTwoHanded(raceName, catalog, equipped.PrimaryHandWeapon)) {
                     return false;
                 }
-                if (IsNonBucklerShield(character.equipped.OffHandShield, catalog)) {
+                if (IsNonBucklerShield(equipped.OffHandShield, catalog)) {
                     return false;
                 }
+            }
+            return true;
+        }
+
+        public bool SwapWeapons(Character character, IRulesCatalog catalog) {
+            if (!CanSwapWeapons(character.race, character.equipped, catalog)) {
+                return false;
             }
             WeaponChoice swap = character.equipped.PrimaryHandWeapon;
             character.equipped.PrimaryHandWeapon = character.equipped.OffHandWeapon;
@@ -395,7 +402,7 @@ namespace PlayMore35.Global {
                     location.weapons.Add(character.equipped.PrimaryHandWeapon);
                 }
                 character.equipped.PrimaryHandWeapon = weaponChoice;
-                if (IsEffectivelyTwoHanded(character, catalog, weaponChoice)) {
+                if (IsEffectivelyTwoHanded(character.race, catalog, weaponChoice)) {
                     if (character.equipped.OffHandWeapon != null) {
                         location.weapons.Add(character.equipped.OffHandWeapon);
                         character.equipped.OffHandWeapon = null;
@@ -410,7 +417,7 @@ namespace PlayMore35.Global {
                     location.weapons.Add(character.equipped.OffHandWeapon);
                 }
                 character.equipped.OffHandWeapon = weaponChoice;
-                if (IsEffectivelyTwoHanded(character, catalog, character.equipped.PrimaryHandWeapon)) {
+                if (IsEffectivelyTwoHanded(character.race, catalog, character.equipped.PrimaryHandWeapon)) {
                     location.weapons.Add(character.equipped.PrimaryHandWeapon!);
                     character.equipped.PrimaryHandWeapon = null;
                 }
@@ -422,19 +429,19 @@ namespace PlayMore35.Global {
             return true;
         }
 
-        private static bool IsEffectivelyTwoHanded(Character character, IRulesCatalog catalog, WeaponChoice? choice) {
+        internal static bool IsEffectivelyTwoHanded(string raceName, IRulesCatalog catalog, WeaponChoice? choice) {
             if (choice == null || !catalog.TryGetWeapon(choice.Name, out Weapon? baseWeapon)) {
                 return false;
             }
             if (baseWeapon.SecondHead != null) {
                 return false;
             }
-            int playerSize = catalog.TryGetRace(character.race, out Race? race) ? race.SizeCategory : 0;
+            int playerSize = catalog.TryGetRace(raceName, out Race? race) ? race.SizeCategory : 0;
             Weapon.Effort effectiveEffort = baseWeapon.EffortCategory + (choice.SizeCategory - playerSize);
             return effectiveEffort >= Weapon.Effort.TWO_HANDED;
         }
 
-        private static bool IsNonBucklerShield(ArmorChoice? shieldChoice, IRulesCatalog catalog) {
+        internal static bool IsNonBucklerShield(ArmorChoice? shieldChoice, IRulesCatalog catalog) {
             if (shieldChoice == null) {
                 return false;
             }
@@ -470,7 +477,7 @@ namespace PlayMore35.Global {
                     location.weapons.Add(character.equipped.OffHandWeapon);
                     character.equipped.OffHandWeapon = null;
                 }
-                if (IsEffectivelyTwoHanded(character, catalog, character.equipped.PrimaryHandWeapon)) {
+                if (IsEffectivelyTwoHanded(character.race, catalog, character.equipped.PrimaryHandWeapon)) {
                     location.weapons.Add(character.equipped.PrimaryHandWeapon!);
                     character.equipped.PrimaryHandWeapon = null;
                 }

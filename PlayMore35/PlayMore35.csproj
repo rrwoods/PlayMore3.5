@@ -199,6 +199,9 @@
     <Compile Include="UI\CharacterTabControl.cs">
       <SubType>UserControl</SubType>
     </Compile>
+    <Compile Include="UI\InventoryTabControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
     <Compile Include="UI\IdentityBlockControl.cs">
       <SubType>UserControl</SubType>
     </Compile>

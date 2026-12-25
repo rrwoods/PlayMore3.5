@@ -27,6 +27,7 @@ namespace PlayMore35 {
         private readonly Dictionary<string, TabPage> activeSubsystemTabs = new Dictionary<string, TabPage>(StringComparer.OrdinalIgnoreCase);
 
         private CharacterTabControl? characterTabControl;
+        private InventoryTabControl? inventoryTabControl;
 
         private List<Label> slotBoxes;
 
@@ -72,6 +73,7 @@ namespace PlayMore35 {
         private void RefreshLedgerGameTimes() {
             buildTabControl?.RefreshFromSession();
             DisplayGold(scrollToBottom: false);
+            inventoryTabControl?.RefreshMoneyOnly();
         }
 
         private readonly string? initialCharacterPath;
@@ -106,6 +108,7 @@ namespace PlayMore35 {
 
             if (this.session != null) {
                 MountCharacterTabControl();
+                MountInventoryTabControl();
                 UpdateSubsystemTabs();
                 this.session.DeferRecalculation = (tabMain.SelectedTab == pagBuild);
             }
@@ -129,6 +132,27 @@ namespace PlayMore35 {
                 characterTabControl.BringToFront();
             } finally {
                 pagCharacter.ResumeLayout(performLayout: true);
+            }
+        }
+
+        private void MountInventoryTabControl() {
+            if (session == null) {
+                return;
+            }
+            pagInventory.SuspendLayout();
+            try {
+                if (inventoryTabControl != null) {
+                    pagInventory.Controls.Remove(inventoryTabControl);
+                    inventoryTabControl.Dispose();
+                }
+                inventoryTabControl = new InventoryTabControl(session, RefreshEffects) {
+                    Name = "inventoryTabControl",
+                    Dock = DockStyle.Fill
+                };
+                pagInventory.Controls.Add(inventoryTabControl);
+                inventoryTabControl.BringToFront();
+            } finally {
+                pagInventory.ResumeLayout(performLayout: true);
             }
         }
 
@@ -161,6 +185,7 @@ namespace PlayMore35 {
             session.ForceHiddenFlagsOff();
 
             characterTabControl?.RefreshFromSession();
+            inventoryTabControl?.RefreshFromSession();
 
             loaded = true;
             RefreshWeight();
@@ -706,6 +731,9 @@ namespace PlayMore35 {
             if (characterTabControl == null) {
                 MountCharacterTabControl();
             }
+            if (inventoryTabControl == null) {
+                MountInventoryTabControl();
+            }
             timelinePanel.Initialize(session, RefreshEffects, RefreshLedgerGameTimes, RefreshActiveSubsystemTabs);
 
             (Label Box, Equipped.Slot Slot)[] slotMappings = {
@@ -789,6 +817,7 @@ namespace PlayMore35 {
             DisposeAndClearSubsystemTabs();
             session = new CharacterSession(character, session?.Catalog ?? new GameRulesCatalog());
             MountCharacterTabControl();
+            MountInventoryTabControl();
             buildTabControl.BindSession(session);
             ledgerGold.ViewModel.BindSession(session, LedgerKind.Gold);
             UpdateSubsystemTabs();
