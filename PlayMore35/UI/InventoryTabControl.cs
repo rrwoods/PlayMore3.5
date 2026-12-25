@@ -67,6 +67,7 @@ namespace PlayMore35.UI {
         private readonly DateOverridePicker _dtpMoneyDate;
         private readonly TextBox _txtMoneyDesc;
         private readonly TextBox _txtMoneyAmt;
+        private readonly Panel _moneyInputBar;
 
         private string _activeLocation = "on person";
         private int _lastEqWidth;
@@ -96,9 +97,9 @@ namespace PlayMore35.UI {
                 BackColor = BuildTabPalette.BgTint,
                 Margin = Padding.Empty
             };
-            columns.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 33f));
-            columns.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 40f));
-            columns.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 27f));
+            columns.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 26f));
+            columns.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 32f));
+            columns.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 42f));
             columns.RowStyles.Add(new RowStyle(SizeType.Percent, 100f));
 
             var eqCard = CreateColumnCard("EQUIPPED GEAR", BuildTabPalette.Crimson, hasRightGap: true, out _colEquippedBody);
@@ -174,16 +175,24 @@ namespace PlayMore35.UI {
             locMetaBar.Controls.Add(_chkCountsWeight);
             locMetaBar.Controls.Add(_lblLocationWeight);
 
-            var actionBar = new Panel {
+            var actionBar = new TableLayoutPanel {
                 Dock = DockStyle.Top,
                 Height = 34,
+                ColumnCount = 3,
+                RowCount = 1,
                 BackColor = BuildTabPalette.BgCanvas,
-                Padding = new Padding(0, 4, 0, 4)
+                Padding = new Padding(0, 4, 0, 4),
+                Margin = Padding.Empty
             };
+            actionBar.ColumnStyles.Add(new ColumnStyle(SizeType.Absolute, 104f));
+            actionBar.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 100f));
+            actionBar.ColumnStyles.Add(new ColumnStyle(SizeType.Absolute, 94f));
+            actionBar.RowStyles.Add(new RowStyle(SizeType.Percent, 100f));
+
             var btnAddCatalog = new Button {
                 Text = "+ Add Item...",
-                Location = new Point(0, 4),
-                Size = new Size(112, 26),
+                Dock = DockStyle.Fill,
+                Margin = new Padding(0, 0, 4, 0),
                 FlatStyle = FlatStyle.Flat,
                 BackColor = BuildTabPalette.Forest,
                 ForeColor = Color.White,
@@ -192,27 +201,25 @@ namespace PlayMore35.UI {
             };
             btnAddCatalog.FlatAppearance.BorderSize = 0;
             btnAddCatalog.Click += (_, _) => OnAddItemClicked();
-            actionBar.Controls.Add(btnAddCatalog);
+            actionBar.Controls.Add(btnAddCatalog, 0, 0);
 
             _txtSearch = new TextBox {
                 Name = "txtInventorySearch",
-                Location = new Point(118, 5),
-                Width = actionBar.Width - 216,
-                Anchor = AnchorStyles.Top | AnchorStyles.Left | AnchorStyles.Right,
+                Dock = DockStyle.Fill,
+                Margin = new Padding(0, 2, 4, 0),
                 BackColor = BuildTabPalette.BgInput
             };
             _txtSearch.TextChanged += (_, _) => {
                 _searchQuery = _txtSearch.Text.Trim();
                 RenderCarriedItems();
             };
-            actionBar.Controls.Add(_txtSearch);
+            actionBar.Controls.Add(_txtSearch, 1, 0);
 
             _btnLocMenu = new Button {
                 Name = "btnLocationsMenu",
                 Text = "Locations ▾",
-                Location = new Point(actionBar.Width - 92, 4),
-                Size = new Size(92, 26),
-                Anchor = AnchorStyles.Top | AnchorStyles.Right,
+                Dock = DockStyle.Fill,
+                Margin = Padding.Empty,
                 FlatStyle = FlatStyle.Flat,
                 BackColor = BuildTabPalette.Steel,
                 ForeColor = Color.White,
@@ -224,7 +231,7 @@ namespace PlayMore35.UI {
                 UpdateLocationsMenu();
                 _btnLocMenu.ContextMenuStrip?.Show(_btnLocMenu, new Point(0, _btnLocMenu.Height));
             };
-            actionBar.Controls.Add(_btnLocMenu);
+            actionBar.Controls.Add(_btnLocMenu, 2, 0);
 
             _itemsHost = new Panel {
                 Name = "itemsHost",
@@ -281,22 +288,22 @@ namespace PlayMore35.UI {
 
             _dtpMoneyDate = new DateOverridePicker {
                 Name = "dtpMoneyDate",
-                Dock = DockStyle.Left
+                Location = new Point(0, 4),
+                AutoSize = true
             };
             _txtMoneyDesc = new TextBox {
                 Name = "txtMoneyDesc",
-                Dock = DockStyle.Fill,
                 BackColor = BuildTabPalette.BgInput
             };
             _txtMoneyAmt = new TextBox {
                 Name = "txtMoneyAmt",
-                Dock = DockStyle.Fill,
                 BackColor = BuildTabPalette.BgInput
             };
             var btnMoneyAdd = new Button {
                 Name = "btnMoneyAdd",
                 Text = "Add",
-                Dock = DockStyle.Fill,
+                Size = new Size(56, 24),
+                Anchor = AnchorStyles.Top | AnchorStyles.Right,
                 FlatStyle = FlatStyle.Flat,
                 BackColor = BuildTabPalette.Brass,
                 ForeColor = Color.White,
@@ -306,28 +313,23 @@ namespace PlayMore35.UI {
             btnMoneyAdd.FlatAppearance.BorderSize = 0;
             btnMoneyAdd.Click += (_, _) => OnAddGoldClicked();
 
-            var inputBar = new TableLayoutPanel {
+            _moneyInputBar = new Panel {
                 Dock = DockStyle.Bottom,
                 Height = 56,
-                ColumnCount = 3,
-                RowCount = 2,
-                BackColor = BuildTabPalette.BgTint,
-                Padding = new Padding(2)
+                BackColor = BuildTabPalette.BgTint
             };
-            inputBar.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 100f));
-            inputBar.ColumnStyles.Add(new ColumnStyle(SizeType.Absolute, 62f));
-            inputBar.ColumnStyles.Add(new ColumnStyle(SizeType.Absolute, 48f));
-            inputBar.RowStyles.Add(new RowStyle(SizeType.Absolute, 24f));
-            inputBar.RowStyles.Add(new RowStyle(SizeType.Absolute, 26f));
+            btnMoneyAdd.Location = new Point(Math.Max(0, _moneyInputBar.ClientSize.Width - btnMoneyAdd.Width), 2);
+            _moneyInputBar.Controls.Add(_dtpMoneyDate);
+            _moneyInputBar.Controls.Add(btnMoneyAdd);
+            _moneyInputBar.Controls.Add(_txtMoneyDesc);
+            _moneyInputBar.Controls.Add(_txtMoneyAmt);
 
-            inputBar.Controls.Add(_dtpMoneyDate, 0, 0);
-            inputBar.SetColumnSpan(_dtpMoneyDate, 3);
-            inputBar.Controls.Add(_txtMoneyDesc, 0, 1);
-            inputBar.Controls.Add(_txtMoneyAmt, 1, 1);
-            inputBar.Controls.Add(btnMoneyAdd, 2, 1);
+            _ledgerGold.SizeChanged += (_, _) => AlignMoneyInputBar();
+            _ledgerGold.ViewModel.EntriesChanged += (_, _) => AlignMoneyInputBar();
+            _moneyInputBar.SizeChanged += (_, _) => AlignMoneyInputBar();
 
             _colMoneyBody.Controls.Add(_ledgerGold);
-            _colMoneyBody.Controls.Add(inputBar);
+            _colMoneyBody.Controls.Add(_moneyInputBar);
             _colMoneyBody.Controls.Add(totalBar);
 
             ResumeLayout(performLayout: true);
@@ -346,6 +348,27 @@ namespace PlayMore35.UI {
         public void RefreshMoneyOnly() {
             _ledgerGold.ViewModel.BindSession(_session, LedgerKind.Gold);
             UpdateTotalMoneyLabel();
+            AlignMoneyInputBar();
+        }
+
+        private void AlignMoneyInputBar() {
+            if (_ledgerGold == null || _txtMoneyDesc == null || _txtMoneyAmt == null || _moneyInputBar == null) {
+                return;
+            }
+            int w = _ledgerGold.ClientSize.Width;
+            if (w <= 0) {
+                w = _moneyInputBar.ClientSize.Width;
+            }
+            if (w <= 0) {
+                return;
+            }
+            var layout = TabularLedgerPanel.GetColumnLayout(w, _ledgerGold.IsOverflow);
+            if (_txtMoneyDesc.Left != layout.DescriptionLeft || _txtMoneyDesc.Width != layout.DescriptionWidth) {
+                _txtMoneyDesc.SetBounds(layout.DescriptionLeft, 28, layout.DescriptionWidth, 23);
+            }
+            if (_txtMoneyAmt.Left != layout.AmountLeft || _txtMoneyAmt.Width != layout.AmountWidth) {
+                _txtMoneyAmt.SetBounds(layout.AmountLeft, 28, layout.AmountWidth, 23);
+            }
         }
 
         private void UpdateTotalMoneyLabel() {
@@ -779,11 +802,12 @@ namespace PlayMore35.UI {
                 NotifyMutated();
             });
             btnSwap.Enabled = InventoryLoadout.CanSwapWeapons(_session.Character.race, _session.Character.equipped, _session.Catalog);
-            btnSwap.Location = new Point(Math.Max(140, scroll.ClientSize.Width - 114), y - 20);
-            btnSwap.Width = 92;
-            btnSwap.Height = 20;
+            btnSwap.Width = 112;
+            btnSwap.Height = 22;
+            btnSwap.Location = new Point(Math.Max(130, scroll.ClientSize.Width - btnSwap.Width - SystemInformation.VerticalScrollBarWidth - 6), 2);
             btnSwap.Anchor = AnchorStyles.Top | AnchorStyles.Right;
             scroll.Controls.Add(btnSwap);
+            y = Math.Max(y, btnSwap.Bottom + 2);
 
             foreach (var (slot, label) in CombatSlots) {
                 y = AddSlotRow(scroll, slot, label, GetEquippedDisplayName(slot), y, prominent: true);
@@ -936,6 +960,7 @@ namespace PlayMore35.UI {
             var header = new Panel { Dock = DockStyle.Top, Height = 28, BackColor = accent };
             header.Controls.Add(new Label {
                 Text = title,
+                UseMnemonic = false,
                 Dock = DockStyle.Fill,
                 ForeColor = Color.White,
                 Font = AppFonts.Scala(9.5f, FontStyle.Bold),

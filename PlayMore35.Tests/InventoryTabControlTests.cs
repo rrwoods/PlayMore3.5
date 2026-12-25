@@ -491,6 +491,56 @@ namespace PlayMore35.Tests {
             Assert.IsTrue(session.Character.inventory.ContainsKey("on person"));
         }
 
+        [TestMethod]
+        public void InventoryTabControl_LayoutProportionsMnemonicsAndNoOverlap() {
+            var session = CreateSession();
+            using var host = new Form { Size = new System.Drawing.Size(1280, 720) };
+            var inv = new InventoryTabControl(session);
+            host.Controls.Add(inv);
+            host.Show();
+            host.PerformLayout();
+
+            var tbl = GetDescendants<TableLayoutPanel>(inv).Single(t => t.Name == "tblInventoryColumns");
+            Assert.AreEqual(3, tbl.ColumnStyles.Count);
+            Assert.AreEqual(26f, tbl.ColumnStyles[0].Width);
+            Assert.AreEqual(32f, tbl.ColumnStyles[1].Width);
+            Assert.AreEqual(42f, tbl.ColumnStyles[2].Width);
+
+            var carriedHeader = GetDescendants<Label>(inv).Single(l => l.Text == "CARRIED & STORED");
+            Assert.IsFalse(carriedHeader.UseMnemonic, "CARRIED & STORED header should have UseMnemonic = false.");
+
+            var txtSearch = GetDescendants<TextBox>(inv).Single(t => t.Name == "txtInventorySearch");
+            var btnLocMenu = GetDescendants<Button>(inv).Single(b => b.Name == "btnLocationsMenu");
+            Assert.IsTrue(txtSearch.Right <= btnLocMenu.Left, $"txtInventorySearch.Right ({txtSearch.Right}) should be <= btnLocationsMenu.Left ({btnLocMenu.Left}).");
+
+            var btnSwap = GetDescendants<Button>(inv).Single(b => b.Text == "⇄ Swap Hands");
+            int measuredSwapWidth = TextRenderer.MeasureText(btnSwap.Text, btnSwap.Font).Width;
+            Assert.IsTrue(btnSwap.Width >= measuredSwapWidth, $"btnSwap.Width ({btnSwap.Width}) should be >= measured text width ({measuredSwapWidth}).");
+        }
+
+        [TestMethod]
+        public void TabularLedgerPanel_NarrowModeAndMoneyInputAlignment() {
+            var narrowLayout = TabularLedgerPanel.GetColumnLayout(500, isOverflow: false);
+            Assert.IsTrue(narrowLayout.GameTimeWidth >= 78, $"In-Game width {narrowLayout.GameTimeWidth} should be >= 78.");
+            Assert.IsTrue(narrowLayout.RealDateWidth >= 78, $"Real width {narrowLayout.RealDateWidth} should be >= 78.");
+            Assert.IsTrue(narrowLayout.AmountWidth >= 62, $"Amount width {narrowLayout.AmountWidth} should be >= 62.");
+
+            var session = CreateSession();
+            using var host = new Form { Size = new System.Drawing.Size(1280, 720) };
+            var inv = new InventoryTabControl(session);
+            host.Controls.Add(inv);
+            host.Show();
+            host.PerformLayout();
+
+            var ledger = GetDescendants<TabularLedgerPanel>(inv).Single(l => l.Name == "inventoryLedgerGold");
+            var txtDesc = GetDescendants<TextBox>(inv).Single(t => t.Name == "txtMoneyDesc");
+            var txtAmt = GetDescendants<TextBox>(inv).Single(t => t.Name == "txtMoneyAmt");
+
+            var ledgerLayout = ledger.GetColumnLayout();
+            Assert.AreEqual(ledgerLayout.DescriptionLeft, txtDesc.Left, "txtMoneyDesc.Left should align with Description column.");
+            Assert.AreEqual(ledgerLayout.AmountLeft, txtAmt.Left, "txtMoneyAmt.Left should align with Amount column.");
+        }
+
         private static IEnumerable<T> GetDescendants<T>(Control root) where T : Control {
             foreach (Control child in root.Controls) {
                 if (child is T match) {

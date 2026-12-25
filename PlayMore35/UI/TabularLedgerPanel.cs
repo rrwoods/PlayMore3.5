@@ -260,42 +260,50 @@ namespace PlayMore35.UI {
             Invalidate(true);
         }
 
-        private void AdjustColumns(bool isOverflow) {
-            int totalWidth = ClientSize.Width;
-            int rowWidth = isOverflow
-                ? Math.Max(0, totalWidth - SystemInformation.VerticalScrollBarWidth)
-                : totalWidth;
+        public readonly struct LedgerColumnLayout {
+            public int GameTimeLeft { get; }
+            public int GameTimeWidth { get; }
+            public int RealDateLeft { get; }
+            public int RealDateWidth { get; }
+            public int DescriptionLeft { get; }
+            public int DescriptionWidth { get; }
+            public int AmountLeft { get; }
+            public int AmountWidth { get; }
 
+            public LedgerColumnLayout(
+                int gameTimeLeft, int gameTimeWidth,
+                int realDateLeft, int realDateWidth,
+                int descriptionLeft, int descriptionWidth,
+                int amountLeft, int amountWidth) {
+                GameTimeLeft = gameTimeLeft;
+                GameTimeWidth = gameTimeWidth;
+                RealDateLeft = realDateLeft;
+                RealDateWidth = realDateWidth;
+                DescriptionLeft = descriptionLeft;
+                DescriptionWidth = descriptionWidth;
+                AmountLeft = amountLeft;
+                AmountWidth = amountWidth;
+            }
+        }
+
+        public LedgerColumnLayout GetColumnLayout() => GetColumnLayout(ClientSize.Width, IsOverflow);
+
+        public static LedgerColumnLayout GetColumnLayout(int totalWidth, bool isOverflow) {
             if (totalWidth > 0 && totalWidth < BASELINE_WIDTH) {
-                int scrollBarReserved = isOverflow ? SystemInformation.VerticalScrollBarWidth + 4 : 4;
+                int scrollBarReserved = isOverflow ? SystemInformation.VerticalScrollBarWidth + 6 : 6;
                 int usable = Math.Max(120, totalWidth - scrollBarReserved);
-                const int gameW = 68;
-                const int dateW = 58;
-                const int amtW = 52;
+                const int gameW = 78;
+                const int dateW = 78;
+                const int amtW = 62;
                 const int gap = 4;
                 int realDateLeft = gameW + gap;
                 int descLeft = realDateLeft + dateW + gap;
                 int descWidth = Math.Max(36, usable - descLeft - amtW - gap);
                 int amountLeft = descLeft + descWidth + gap;
-
-                lblHeaderGameTime.Left = 0;
-                lblHeaderGameTime.Width = gameW;
-                lblHeaderRealDate.Left = realDateLeft;
-                lblHeaderRealDate.Width = dateW;
-                lblHeaderDesc.Left = descLeft;
-                lblHeaderDesc.Width = descWidth;
-                lblHeaderAmount.Left = amountLeft;
-                lblHeaderAmount.Width = amtW;
-
-                foreach (var row in rows) {
-                    row.Width = rowWidth;
-                    row.AdjustLayout(0, gameW, realDateLeft, dateW, descLeft, descWidth, amountLeft, amtW);
-                }
-                return;
+                return new LedgerColumnLayout(0, gameW, realDateLeft, dateW, descLeft, descWidth, amountLeft, amtW);
             }
 
             int extraWidth = Math.Max(0, totalWidth - BASELINE_WIDTH);
-
             int wideAmountLeft = BASELINE_AMOUNT_LEFT + extraWidth;
             if (isOverflow) {
                 int scrollBarReserved = SystemInformation.VerticalScrollBarWidth + 10;
@@ -306,19 +314,37 @@ namespace PlayMore35.UI {
             }
 
             int wideDescWidth = Math.Max(COL_DESC_WIDTH, wideAmountLeft - COL_DESC_LEFT - 6);
+            return new LedgerColumnLayout(
+                COL_GAMETIME_LEFT, COL_GAMETIME_WIDTH,
+                COL_REALDATE_LEFT, COL_REALDATE_WIDTH,
+                COL_DESC_LEFT, wideDescWidth,
+                wideAmountLeft, COL_AMOUNT_WIDTH);
+        }
 
-            lblHeaderGameTime.Left = COL_GAMETIME_LEFT;
-            lblHeaderGameTime.Width = COL_GAMETIME_WIDTH;
-            lblHeaderRealDate.Left = COL_REALDATE_LEFT;
-            lblHeaderRealDate.Width = COL_REALDATE_WIDTH;
-            lblHeaderDesc.Left = COL_DESC_LEFT;
-            lblHeaderDesc.Width = wideDescWidth;
-            lblHeaderAmount.Left = wideAmountLeft;
-            lblHeaderAmount.Width = COL_AMOUNT_WIDTH;
+        private void AdjustColumns(bool isOverflow) {
+            int totalWidth = ClientSize.Width;
+            int rowWidth = isOverflow
+                ? Math.Max(0, totalWidth - SystemInformation.VerticalScrollBarWidth)
+                : totalWidth;
+
+            var layout = GetColumnLayout(totalWidth, isOverflow);
+
+            lblHeaderGameTime.Left = layout.GameTimeLeft;
+            lblHeaderGameTime.Width = layout.GameTimeWidth;
+            lblHeaderRealDate.Left = layout.RealDateLeft;
+            lblHeaderRealDate.Width = layout.RealDateWidth;
+            lblHeaderDesc.Left = layout.DescriptionLeft;
+            lblHeaderDesc.Width = layout.DescriptionWidth;
+            lblHeaderAmount.Left = layout.AmountLeft;
+            lblHeaderAmount.Width = layout.AmountWidth;
 
             foreach (var row in rows) {
                 row.Width = rowWidth;
-                row.AdjustLayout(COL_GAMETIME_LEFT, COL_GAMETIME_WIDTH, COL_REALDATE_LEFT, COL_REALDATE_WIDTH, COL_DESC_LEFT, wideDescWidth, wideAmountLeft, COL_AMOUNT_WIDTH);
+                row.AdjustLayout(
+                    layout.GameTimeLeft, layout.GameTimeWidth,
+                    layout.RealDateLeft, layout.RealDateWidth,
+                    layout.DescriptionLeft, layout.DescriptionWidth,
+                    layout.AmountLeft, layout.AmountWidth);
             }
         }
 
