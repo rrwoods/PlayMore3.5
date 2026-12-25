@@ -338,6 +338,14 @@ _Avoid_: Action type, maneuver category
 An item assigned to a body slot or held in hand that actively projects its effects, modifiers, and properties onto the character.
 _Avoid_: Worn gear, active item
 
+**Slot Kind**:
+A category of body or held receptacle required by an item definition (such as `Ring`, `Head`, or `Body`), independent of how many specific slots of that kind a character possesses.
+_Avoid_: Item slot, body slot, slot type
+
+**Equipment Slot**:
+A specific equippable receptacle on a character (such as `Ring 1`, `Ring 2`, `Primary Hand`, or `Armor`), mapped to a **Slot Kind** where applicable.
+_Avoid_: Specific slot, gear slot, worn slot
+
 **Carried Item**:
 An item stored in an inventory location that contributes to total encumbrance weight and wealth without projecting active effects.
 _Avoid_: Stored item, unequipped gear, packed item
