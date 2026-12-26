@@ -54,14 +54,14 @@ namespace PlayMore35.Tests {
             using (var host = CreateOffscreenHost(panel)) {
                 var link = panel.Controls.OfType<LinkLabel>().Single();
                 var btnAdvance = panel.Controls.OfType<Button>().Single(b => b.Text == "Advance to...");
-                var btnNextRound = panel.Controls.OfType<Button>().Single(b => b.Text == "Next Round");
+                var btnTurn = panel.Controls.OfType<Button>().Single(b => b.Text == "Begin Turn");
                 var btnCombat = panel.Controls.OfType<Button>().Single(b => b.Text == "Enter combat");
 
                 Assert.AreEqual("Thursday, May 14, 612, 8:15:00 PM", link.Text);
                 Assert.AreEqual(LinkBehavior.HoverUnderline, link.LinkBehavior);
                 Assert.AreEqual(link.Text.Length, link.LinkArea.Length);
                 Assert.IsTrue(btnAdvance.Visible);
-                Assert.IsFalse(btnNextRound.Visible);
+                Assert.IsFalse(btnTurn.Visible);
                 Assert.IsNotNull(btnCombat);
             }
         }
@@ -79,13 +79,13 @@ namespace PlayMore35.Tests {
             using (var host = CreateOffscreenHost(panel)) {
                 var link = panel.Controls.OfType<LinkLabel>().Single();
                 var btnAdvance = panel.Controls.OfType<Button>().Single(b => b.Text == "Advance to...");
-                var btnNextRound = panel.Controls.OfType<Button>().Single(b => b.Text == "Next Round");
+                var btnTurn = panel.Controls.OfType<Button>().Single(b => b.Text == "Begin Turn");
 
                 Assert.AreEqual("Round 7 of combat", link.Text);
                 Assert.AreEqual(0, link.LinkArea.Length, "Combat round readout must have no clickable link region.");
                 Assert.AreEqual(LinkBehavior.NeverUnderline, link.LinkBehavior);
                 Assert.IsFalse(btnAdvance.Visible);
-                Assert.IsTrue(btnNextRound.Visible);
+                Assert.IsTrue(btnTurn.Visible);
 
                 ((IButtonControl)link).PerformClick();
                 Assert.IsFalse(promptCalled, "Clicking combat readout must not open PickTime.");
@@ -261,6 +261,61 @@ namespace PlayMore35.Tests {
                 Assert.IsTrue(GetDescendantLabels(xpOverlay).Any(l => l.Text == "0612-05-14 20:14"),
                     "XP overlay must refresh game-time timestamp on campaign setting adjustment.");
                 Assert.AreEqual("0612-05-14 20:15", ledgerGold.ViewModel.Rows[0].GameTimeText);
+            }
+        }
+
+        // Source: Rules Compendium, p. 70
+        [TestMethod]
+        public void TimelinePanel_CombatTurnLifecycle_TransitionsButtonsReadoutAndFlatFooted() {
+            var session = CreateSessionAtTime(new DateTime(612, 5, 14, 20, 15, 0));
+            var panel = new TimelinePanel((_, _, _) => null);
+            int effectsRefreshCount = 0;
+            int timelineChangedCount = 0;
+            panel.Initialize(session, () => effectsRefreshCount++, null, () => timelineChangedCount++);
+
+            using (var host = CreateOffscreenHost(panel)) {
+                var link = panel.Controls.OfType<LinkLabel>().Single();
+                var btnCombat = panel.Controls.OfType<Button>().Single(b => b.Text == "Enter combat");
+                var btnTurn = panel.Controls.OfType<Button>().Single(b => b.Text == "Begin Turn");
+
+                // 1. Enter combat -> Round 0, off-turn, flat-footed, Begin Turn, Before Round 1 (off turn)
+                btnCombat.PerformClick();
+                Assert.IsTrue(session.Timeline.Combat);
+                Assert.IsFalse(session.Timeline.IsInTurn);
+                Assert.IsTrue(session.HasFlag(Constants.FLAT_FOOTED));
+                Assert.AreEqual("Leave combat", btnCombat.Text);
+                Assert.IsTrue(btnTurn.Visible);
+                Assert.AreEqual("Begin Turn", btnTurn.Text);
+                Assert.AreEqual("Before Round 1 (off turn)", link.Text);
+                Assert.AreEqual(1, effectsRefreshCount);
+                Assert.AreEqual(1, timelineChangedCount);
+
+                // 2. Begin Turn -> Round 1, in-turn, flat-footed cleared, End Turn, Round 1 of combat
+                btnTurn.PerformClick();
+                Assert.AreEqual(1L, session.Timeline.CurrentRound - session.Timeline.EncounterStartRound);
+                Assert.IsTrue(session.Timeline.IsInTurn);
+                Assert.IsFalse(session.HasFlag(Constants.FLAT_FOOTED));
+                Assert.AreEqual("End Turn", btnTurn.Text);
+                Assert.AreEqual("Round 1 of combat", link.Text);
+                Assert.AreEqual(2, effectsRefreshCount);
+                Assert.AreEqual(2, timelineChangedCount);
+
+                // 3. End Turn -> still Round 1, off-turn, Begin Turn, Round 1 of combat
+                btnTurn.PerformClick();
+                Assert.AreEqual(1L, session.Timeline.CurrentRound - session.Timeline.EncounterStartRound);
+                Assert.IsFalse(session.Timeline.IsInTurn);
+                Assert.AreEqual("Begin Turn", btnTurn.Text);
+                Assert.AreEqual("Round 1 of combat", link.Text);
+                Assert.AreEqual(3, timelineChangedCount);
+
+                // 4. Leave combat -> out of combat, off-turn, flat-footed cleared
+                session.SetFlag(Constants.FLAT_FOOTED, true);
+                btnCombat.PerformClick();
+                Assert.IsFalse(session.Timeline.Combat);
+                Assert.IsFalse(session.Timeline.IsInTurn);
+                Assert.IsFalse(session.HasFlag(Constants.FLAT_FOOTED));
+                Assert.IsFalse(btnTurn.Visible);
+                Assert.AreEqual("Enter combat", btnCombat.Text);
             }
         }
 

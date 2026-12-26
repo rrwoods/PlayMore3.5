@@ -325,5 +325,23 @@ namespace PlayMore35.Tests {
             Assert.AreEqual("ready", session.GetSubsystemSlot("lc_test", "slots", 0).State);
             Assert.AreEqual(TimelineRefreshRequirement.FullReload, ooc10.RefreshRequirement);
         }
+
+        [TestMethod]
+        public void Timeline_ToJsonAndConstructor_RoundTripsIsInTurn() {
+            var timeline = new Timeline();
+            timeline.StartCombat();
+            Assert.IsFalse(timeline.IsInTurn);
+
+            var offTurnCopy = new Timeline((JObject)timeline.ToJson());
+            Assert.IsTrue(offTurnCopy.Combat);
+            Assert.IsFalse(offTurnCopy.IsInTurn);
+
+            timeline.BeginTurn();
+            Assert.IsTrue(timeline.IsInTurn);
+
+            var inTurnCopy = new Timeline((JObject)timeline.ToJson());
+            Assert.IsTrue(inTurnCopy.Combat);
+            Assert.IsTrue(inTurnCopy.IsInTurn);
+        }
     }
 }

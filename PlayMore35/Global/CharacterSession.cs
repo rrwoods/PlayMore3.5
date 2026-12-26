@@ -1374,6 +1374,14 @@ namespace PlayMore35.Global {
             return ExecuteTimelineCommand(() => character.Timeline.StartCombat(this));
         }
 
+        public TimelineAdvanceResult BeginTurn() {
+            return ExecuteTimelineCommand(() => character.Timeline.BeginTurn(this));
+        }
+
+        public TimelineAdvanceResult EndTurn() {
+            return ExecuteTimelineCommand(() => character.Timeline.EndTurn(this));
+        }
+
         public TimelineAdvanceResult EndCombat() {
             return ExecuteTimelineCommand(() => character.Timeline.EndCombat(this));
         }

@@ -17,6 +17,7 @@ namespace PlayMore35.Global {
         public long EncounterStartRound { get; private set; }
         public long CurrentRound { get; private set; } = 0;
         public bool Combat { get; private set; } = false;
+        public bool IsInTurn { get; private set; } = false;
 
         private Dictionary<long, List<SheetAction>> scheduledActions = new Dictionary<long, List<SheetAction>>();
         private List<SheetAction> encounterActions = new List<SheetAction>();
@@ -52,6 +53,7 @@ namespace PlayMore35.Global {
                 new JProperty("encounter start round", EncounterStartRound),
                 new JProperty("current round", CurrentRound),
                 new JProperty("combat", Combat),
+                new JProperty("in turn", IsInTurn),
                 new JProperty("scheduled actions", new JObject(scheduledActions.Select(sched => new JProperty(
                     sched.Key.ToString(),
                     new JArray(sched.Value.Select(action => action.ToJson()))
@@ -68,6 +70,9 @@ namespace PlayMore35.Global {
                 EncounterStartRound = (long)json["encounter start round"];
                 CurrentRound = (long)json["current round"];
                 Combat = (bool)json["combat"];
+                if (json["in turn"] != null) {
+                    IsInTurn = (bool)json["in turn"];
+                }
                 if (json["scheduled actions"] != null) {
                     foreach (JProperty sched in json["scheduled actions"]) {
                         scheduledActions[long.Parse(sched.Name)] =
@@ -219,14 +224,44 @@ namespace PlayMore35.Global {
             }
 
             this.Combat = true;
+            this.IsInTurn = false;
             EncounterStartRound = CurrentRound;
             outOfCombatRounds = 0;
+
+            if (session != null) {
+                session.SetFlag(Constants.FLAT_FOOTED, true);
+                Schedule(new SheetAction().ClearFlag(Constants.FLAT_FOOTED), "1 round", session);
+            }
 
             var result = new TimelineAdvanceResult {
                 RefreshRequirement = TimelineRefreshRequirement.RecomputeDerived
             };
             DispatchSubsystemLifecycle(session, "on_combat_start", result);
             return result;
+        }
+
+        public TimelineAdvanceResult BeginTurn(ICharacterSession? session = null) {
+            if (!this.Combat || this.IsInTurn) {
+                return new TimelineAdvanceResult {
+                    RefreshRequirement = TimelineRefreshRequirement.None
+                };
+            }
+
+            this.IsInTurn = true;
+            return Advance(1, session);
+        }
+
+        public TimelineAdvanceResult EndTurn(ICharacterSession? session = null) {
+            if (!this.Combat || !this.IsInTurn) {
+                return new TimelineAdvanceResult {
+                    RefreshRequirement = TimelineRefreshRequirement.None
+                };
+            }
+
+            this.IsInTurn = false;
+            return new TimelineAdvanceResult {
+                RefreshRequirement = TimelineRefreshRequirement.None
+            };
         }
 
         public TimelineAdvanceResult EndCombat(ICharacterSession? session = null) {
@@ -237,12 +272,14 @@ namespace PlayMore35.Global {
             }
 
             this.Combat = false;
+            this.IsInTurn = false;
             outOfCombatRounds = 0;
             var result = new TimelineAdvanceResult {
                 RefreshRequirement = TimelineRefreshRequirement.RecomputeDerived
             };
 
             if (session != null) {
+                session.SetFlag(Constants.FLAT_FOOTED, false);
                 session.ResetParametersForUnit("encounter");
 
                 foreach (var action in encounterActions) {

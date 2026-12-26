@@ -16,8 +16,8 @@ namespace PlayMore35 {
             Text = "",
             AutoSize = true
         };
-        private readonly Button btnNextRound = new Button {
-            Text = "Next Round",
+        private readonly Button btnTurn = new Button {
+            Text = "Begin Turn",
             AutoSize = true,
             Visible = false
         };
@@ -38,12 +38,12 @@ namespace PlayMore35 {
             AutoSize = true;
 
             btnCombat.Click += Combat_Click;
-            btnNextRound.Click += NextRound_Click;
+            btnTurn.Click += Turn_Click;
             btnAdvanceTo.Click += AdvanceTo_Click;
             lblTimelineReadout.LinkClicked += TimelineReadout_LinkClicked;
 
             Controls.Add(btnCombat);
-            Controls.Add(btnNextRound);
+            Controls.Add(btnTurn);
             Controls.Add(btnAdvanceTo);
             Controls.Add(lblTimelineReadout);
         }
@@ -76,11 +76,11 @@ namespace PlayMore35 {
             CompleteTimelineUpdate();
         }
 
-        private void NextRound_Click(object? sender, EventArgs e) {
+        private void Turn_Click(object? sender, EventArgs e) {
             if (session == null) {
                 return;
             }
-            var result = session.AdvanceTimeline(1);
+            var result = session.Timeline.IsInTurn ? session.EndTurn() : session.BeginTurn();
             if (result.RefreshRequirement != TimelineRefreshRequirement.None) {
                 onEffectsChanged?.Invoke();
             }
@@ -128,12 +128,16 @@ namespace PlayMore35 {
             }
             Timeline rounds = session.Timeline;
 
-            btnNextRound.Visible = rounds.Combat;
+            btnTurn.Visible = rounds.Combat;
+            btnTurn.Text = rounds.IsInTurn ? "End Turn" : "Begin Turn";
             btnAdvanceTo.Visible = !rounds.Combat;
             btnCombat.Text = rounds.Combat ? "Leave combat" : "Enter combat";
 
             if (rounds.Combat) {
-                lblTimelineReadout.Text = $"Round {rounds.CurrentRound - rounds.EncounterStartRound} of combat";
+                long combatRound = rounds.CurrentRound - rounds.EncounterStartRound;
+                lblTimelineReadout.Text = combatRound == 0 && !rounds.IsInTurn
+                    ? "Before Round 1 (off turn)"
+                    : $"Round {combatRound} of combat";
                 lblTimelineReadout.LinkBehavior = LinkBehavior.NeverUnderline;
                 lblTimelineReadout.LinkArea = new LinkArea(0, 0);
                 lblTimelineReadout.TabStop = false;

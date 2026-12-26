@@ -281,13 +281,13 @@ namespace PlayMore35.Tests {
                 Assert.IsTrue(HasVisibleLaneHeader(page, "Available (2)"));
                 Assert.IsTrue(HasVisibleLaneHeader(page, "Withheld (3)"));
 
-                // Click "Next Round" -> Advance(1) grants 1 more Crusader maneuver
+                // Click "Begin Turn" -> BeginTurn() advances 1 round and grants 1 more Crusader maneuver
                 if (form.timelinePanel.Parent is TabPage hostTab2) {
                     tabMain.SelectedTab = hostTab2;
                     Application.DoEvents();
                 }
-                var btnNextRound = form.timelinePanel.Controls.OfType<Button>().First(b => b.Text == "Next Round");
-                btnNextRound.PerformClick();
+                var btnTurn = form.timelinePanel.Controls.OfType<Button>().First(b => b.Text == "Begin Turn");
+                btnTurn.PerformClick();
                 Application.DoEvents();
 
                 tabMain.SelectedTab = maneuversTab;
@@ -351,10 +351,10 @@ namespace PlayMore35.Tests {
                 Assert.IsTrue(HasVisibleLaneHeader(page, "Available (2)"));
                 Assert.IsTrue(HasVisibleLaneHeader(page, "Withheld (3)"));
                 Assert.AreEqual("Leave combat", statsCombatBtn.Text);
-                Assert.AreEqual("Round 0 of combat", form.timelinePanel.Controls.OfType<LinkLabel>().First().Text);
+                Assert.AreEqual("Before Round 1 (off turn)", form.timelinePanel.Controls.OfType<LinkLabel>().First().Text);
 
-                var maneuversNextRoundBtn = pageTimeline.Controls.OfType<Button>().First(b => b.Text == "Next Round");
-                maneuversNextRoundBtn.PerformClick();
+                var maneuversTurnBtn = pageTimeline.Controls.OfType<Button>().First(b => b.Text == "Begin Turn");
+                maneuversTurnBtn.PerformClick();
                 Application.DoEvents();
 
                 Assert.IsTrue(HasVisibleLaneHeader(page, "Available (3)"));

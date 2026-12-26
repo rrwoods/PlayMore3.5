@@ -222,12 +222,11 @@ namespace PlayMore35.Tests {
             session.Recalculate();
             Assert.AreEqual(40, session.GetStatistic("Land speed").Value);
 
-            // Advance timeline by 1 round (boost expires)
+            // Advance timeline by 1 round (boost expires and Round 1 clears flat-footed)
             var advanceResult = session.AdvanceTimeline(1);
             Assert.IsTrue(advanceResult.RefreshRequirement >= TimelineRefreshRequirement.RecomputeDerived);
-            Assert.AreEqual(1, advanceResult.ExpiredActions.Count);
-            Assert.IsInstanceOfType(advanceResult.ExpiredActions[0], typeof(SheetAction));
-            Assert.AreEqual("Wind Stride", advanceResult.ExpiredActions[0].Name);
+            Assert.IsTrue(advanceResult.ExpiredActions.Any(a => a.Name == "Wind Stride"));
+            Assert.IsFalse(session.HasFlag(Constants.FLAT_FOOTED));
 
             // Land speed returns to baseline 30, but slot remains Expended
             Assert.AreEqual(30, session.GetStatistic("Land speed").Value);

@@ -78,6 +78,8 @@ namespace PlayMore35.Global {
         TimelineAdvanceResult AdvanceTo(DateTime targetTime);
         void SetCampaignTime(DateTime currentCampaignTime);
         TimelineAdvanceResult StartCombat();
+        TimelineAdvanceResult BeginTurn();
+        TimelineAdvanceResult EndTurn();
         TimelineAdvanceResult EndCombat();
 
         int GetStartingIntelligence();

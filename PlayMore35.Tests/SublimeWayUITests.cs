@@ -184,8 +184,8 @@ namespace PlayMore35.Tests {
                 Assert.IsTrue(host.EffectsRefreshCount > 0);
                 Assert.IsTrue(host.TimelineRefreshCount > 0);
                 Assert.AreEqual("Leave combat", btnCombat.Text);
-                Assert.IsTrue(timelinePanel.Controls.OfType<Button>().Any(b => b.Text == "Next Round" && b.Visible));
-                Assert.IsTrue(timelinePanel.Controls.OfType<LinkLabel>().Any(l => l.Text == "Round 0 of combat"));
+                Assert.IsTrue(timelinePanel.Controls.OfType<Button>().Any(b => b.Text == "Begin Turn" && b.Visible));
+                Assert.IsTrue(timelinePanel.Controls.OfType<LinkLabel>().Any(l => l.Text == "Before Round 1 (off turn)"));
             }
         }
 
