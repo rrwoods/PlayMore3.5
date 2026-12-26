@@ -11,6 +11,7 @@ namespace PlayMore35.UI {
         private readonly Label _titleLabel;
         private readonly Label _valueLabel;
         private readonly Label _subtitleLabel;
+        private readonly Control[] _heroTooltipTargets;
 
         public Label TitleLabel => _titleLabel;
         public Label ValueLabel => _valueLabel;
@@ -38,8 +39,9 @@ namespace PlayMore35.UI {
             get => FormUtils.TOOLTIP.GetToolTip(_valueLabel);
             set {
                 string text = value ?? "";
-                FormUtils.ToolTipTextLabel(_valueLabel, text);
-                FormUtils.ToolTipTextLabel(_titleLabel, text);
+                foreach (var target in _heroTooltipTargets) {
+                    FormUtils.ToolTipTextLabel(target, text);
+                }
             }
         }
 
@@ -137,6 +139,14 @@ namespace PlayMore35.UI {
             // Add bottom-first so Dock = Top stacks ValueRow (value + optional inline secondary) above Title.
             Controls.Add(_titleLabel);
             Controls.Add(valueRow);
+
+            // Exclude _subtitleLabel so callers (e.g. HP's "/ max") can assign an independent subtitle tooltip.
+            _heroTooltipTargets = new Control[] { this, valueRow, valueFlow, _valueLabel, _titleLabel };
+            foreach (var target in _heroTooltipTargets) {
+                if (target != _valueLabel) {
+                    target.AttachTooltipResize();
+                }
+            }
 
             ResumeLayout(performLayout: true);
         }

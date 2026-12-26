@@ -96,10 +96,14 @@ namespace PlayMore35.Global {
             SendMessage(hwnd, SET_MAX_TOOLTIP_WIDTH_MSG, 0, 300);
         }
 
+        public static T AttachTooltipResize<T>(this T control) where T : Control {
+            control.MouseEnter += ResizeTooltip;
+            return control;
+        }
+
         public static T Initialize<T>(this T label) where T : Control {
             label.AutoSize = true;
-            label.MouseEnter += ResizeTooltip;
-            return label;
+            return label.AttachTooltipResize();
         }
     }
 }

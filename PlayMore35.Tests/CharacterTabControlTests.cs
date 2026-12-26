@@ -68,7 +68,14 @@ namespace PlayMore35.Tests {
             Assert.AreEqual("ARMOR CLASS", card.TitleLabel.Text);
             Assert.AreEqual("18", card.ValueLabel.Text);
             Assert.AreEqual("Touch 14 · Flat 14", card.SubtitleLabel.Text);
+            Assert.AreEqual("10 + 4 armor + 4 Dex", FormUtils.TOOLTIP.GetToolTip(card));
+            Assert.AreEqual("10 + 4 armor + 4 Dex", FormUtils.TOOLTIP.GetToolTip(card.TitleLabel));
             Assert.AreEqual("10 + 4 armor + 4 Dex", FormUtils.TOOLTIP.GetToolTip(card.ValueLabel));
+            var valueRow = card.Controls.Find("tblCardValueRow", true).Single();
+            var valueFlow = card.Controls.Find("pnlCardValueFlow", true).Single();
+            Assert.AreEqual("10 + 4 armor + 4 Dex", FormUtils.TOOLTIP.GetToolTip(valueRow));
+            Assert.AreEqual("10 + 4 armor + 4 Dex", FormUtils.TOOLTIP.GetToolTip(valueFlow));
+            Assert.AreEqual("", FormUtils.TOOLTIP.GetToolTip(card.SubtitleLabel));
         }
 
         [TestMethod]

@@ -152,6 +152,13 @@ namespace PlayMore35.Tests {
             var hpCard = hpSection.Controls.Find("cardHitPoints", true).OfType<HeroStatCard>().Single();
             Assert.AreEqual("HIT POINTS", hpCard.TitleLabel.Text);
             StringAssert.StartsWith(hpCard.SubtitleLabel.Text, "/ ");
+            string currentHpTip = FormUtils.TOOLTIP.GetToolTip(hpCard);
+            string maxHpTip = FormUtils.TOOLTIP.GetToolTip(hpCard.SubtitleLabel);
+            Assert.IsFalse(string.IsNullOrEmpty(currentHpTip));
+            Assert.IsFalse(string.IsNullOrEmpty(maxHpTip));
+            Assert.AreNotEqual(currentHpTip, maxHpTip);
+            Assert.AreEqual(currentHpTip, FormUtils.TOOLTIP.GetToolTip(hpCard.ValueLabel));
+            Assert.AreEqual(currentHpTip, FormUtils.TOOLTIP.GetToolTip(hpCard.TitleLabel));
 
             var lethalStepper = hpSection.Controls.Find($"stepperParam_{LETHAL_DAMAGE}", true).OfType<ParameterStepper>().Single();
             var nonlethalStepper = hpSection.Controls.Find($"stepperParam_{NONLETHAL_DAMAGE}", true).OfType<ParameterStepper>().Single();
