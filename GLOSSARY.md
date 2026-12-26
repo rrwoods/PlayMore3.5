@@ -223,8 +223,8 @@ An automatically generated combat sequence (such as a single attack, full iterat
 _Avoid_: Attack macro, custom attack, attack combo
 
 **Action Economy**:
-The categorization and advisory presentation of abilities by action cost (standard, move, swift, immediate, full-round, free) without turn-expenditure locks.
-_Avoid_: Action tracker, action lock, turn budget
+The categorization, advisory per-turn availability tracking, and visual highlighting of abilities by action cost (standard, move, swift, immediate, full-round, free) without turn-expenditure hard locks.
+_Avoid_: Action lock, turn budget
 
 ### Subsystems & Resources
 
