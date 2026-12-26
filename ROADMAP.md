@@ -54,11 +54,6 @@ Features required for the author's primary active character, alongside immediate
 
 Anything in this tier that turns out not to be easy should be deferred.
 
-### Column 1 skill UX
-  - If a column 1 skill (like Diplomacy) has subskill effects (like dream dwarf's bonus to checks against earth creatures):
-    - Put an asterisk next to the skill modifier in column 1
-    - Indicate in the tooltip that the player should look in the skills section for more details (or, possibly, just show the extra modifier in the tooltip)
-
 ### Action Highlighter:
   - Track the player's available actions (default to standard + move + swift at the start of each turn, if no effects are granting extra actions).
   - Highlight usable abilities and attacks (single attack if standard available, full attack if full-round available, etc.) without hard locking.  Gray out non-usable ones.
@@ -66,6 +61,9 @@ Anything in this tier that turns out not to be easy should be deferred.
   - Instead of "next round", have an "end turn" and "begin turn" button (round counters tick down at start of turn).
   - Highlight immediate actions when it's not the player's turn.
   - Using an immediate action consumes the *upcoming turn's swift action*.
+
+### Column 1 skill UX
+  - If a column 1 skill (like Diplomacy) has subskill effects (like dream dwarf's bonus to checks against earth creatures), show an indented line underneath just like we do in the skills list
 
 ### Better out-of-combat indication:
   - It's easy to forget to start combat before using up abilities.
