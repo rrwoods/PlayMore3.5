@@ -11,9 +11,7 @@ namespace PlayMore35 {
             "July", "August", "September", "October", "November", "December"
         };
 
-        private PickTimeMode mode = PickTimeMode.AdvanceTimeline;
-        private DateTime minAllowedTime = DateTime.MinValue;
-        private DateTimeKind selectedKind = DateTimeKind.Unspecified;
+        private TimePickerModel model = null!;
         private bool isUpdating;
 
         public PickTime() {
@@ -24,11 +22,11 @@ namespace PlayMore35 {
 
             cmbMonth.SelectedIndexChanged += OnMonthChanged;
             nudYear.ValueChanged += OnYearValueChanged;
-            nudDay.ValueChanged += OnTimeComponentChanged;
-            nudHour.ValueChanged += OnTimeComponentChanged;
-            nudMinute.ValueChanged += OnTimeComponentChanged;
+            nudDay.ValueChanged += OnDayValueChanged;
+            nudHour.ValueChanged += OnHourValueChanged;
+            nudMinute.ValueChanged += OnMinuteValueChanged;
             nudSecond.ValueChanged += OnSecondValueChanged;
-            cmbAmPm.SelectedIndexChanged += OnTimeComponentChanged;
+            cmbAmPm.SelectedIndexChanged += OnAmPmChanged;
 
             nudYear.TextChanged += OnSpinnerTextChanged;
             nudDay.TextChanged += OnSpinnerTextChanged;
@@ -46,62 +44,33 @@ namespace PlayMore35 {
             Configure(mode, initialTime, minAllowedTime);
         }
 
-        public DateTime SelectedTime { get; private set; }
+        public DateTime SelectedTime => model.SelectedTime;
 
-        public bool IsSelectionValid { get; private set; } = true;
+        public bool IsSelectionValid => model.IsSelectionValid;
 
         private void Configure(PickTimeMode mode, DateTime initialTime, DateTime minAllowedTime) {
-            this.mode = mode;
-            this.selectedKind = initialTime.Kind;
-            DateTime quantizedInitial = ClampMaxQuantized(Timeline.QuantizeToRound(initialTime));
-            this.minAllowedTime = minAllowedTime;
+            model = new TimePickerModel(mode, initialTime, minAllowedTime);
 
             isUpdating = true;
             try {
-                ApplyModeFraming(mode);
+                Text = model.Title;
+                lblModeDescription.Text = model.Description;
+                btnOK.Text = model.ConfirmButtonText;
 
-                nudYear.CommitValue(quantizedInitial.Year);
-                cmbMonth.SelectedIndex = quantizedInitial.Month - 1;
-                UpdateDayBoundsForMonthAndYear(quantizedInitial.Year, quantizedInitial.Month);
-                nudDay.CommitValue(quantizedInitial.Day);
+                nudYear.CommitValue(model.Year);
+                cmbMonth.SelectedIndex = model.Month - 1;
+                SyncDayBoundsFromModel();
+                nudDay.CommitValue(model.Day);
 
-                int hour24 = quantizedInitial.Hour;
-                cmbAmPm.SelectedIndex = hour24 >= 12 ? 1 : 0;
-                int hour12 = hour24 % 12;
-                nudHour.CommitValue(hour12 == 0 ? 12 : hour12);
-                nudMinute.CommitValue(quantizedInitial.Minute);
-                nudSecond.CommitValue(quantizedInitial.Second);
+                cmbAmPm.SelectedIndex = model.IsPm ? 1 : 0;
+                nudHour.CommitValue(model.Hour12);
+                nudMinute.CommitValue(model.Minute);
+                nudSecond.CommitValue(model.Second);
             } finally {
                 isUpdating = false;
             }
 
-            RecomputeSelectionAndValidation();
-        }
-
-        private static DateTime ClampMaxQuantized(DateTime time) {
-            return time > Timeline.MaxQuantizedDateTime
-                ? new DateTime(Timeline.MaxQuantizedDateTime.Ticks, time.Kind)
-                : time;
-        }
-
-        private static int QuantizeSecond(int second) {
-            return (second / Timeline.SecondsPerRound) * Timeline.SecondsPerRound;
-        }
-
-        private void ApplyModeFraming(PickTimeMode currentMode) {
-            if (currentMode == PickTimeMode.AdjustCampaignSetting) {
-                Text = "Set Campaign Date & Time";
-                lblModeDescription.Text =
-                    "Campaign setting adjustment: sets the calendar date and time of the campaign setting " +
-                    "rather than advancing play time. Active durations and resets do not advance.";
-                btnOK.Text = "Set Campaign Time";
-            } else {
-                Text = "Advance In-Game Time";
-                lblModeDescription.Text =
-                    "Advance elapsed play time forward. Active durations and periodic resets will trigger " +
-                    "across the elapsed rounds.";
-                btnOK.Text = "Advance Time";
-            }
+            SyncValidationState();
         }
 
         private void OnMonthChanged(object? sender, EventArgs e) {
@@ -109,17 +78,9 @@ namespace PlayMore35 {
                 return;
             }
 
-            if (nudYear.TryGetEffectiveValue(out int year)) {
-                isUpdating = true;
-                try {
-                    int month = Math.Max(1, cmbMonth.SelectedIndex + 1);
-                    UpdateDayBoundsForMonthAndYear(year, month);
-                } finally {
-                    isUpdating = false;
-                }
-            }
-
-            RecomputeSelectionAndValidation();
+            model.SetMonth(Math.Max(1, cmbMonth.SelectedIndex + 1));
+            SyncDayBoundsFromModel();
+            SyncValidationState();
         }
 
         private void OnYearValueChanged(object? sender, EventArgs e) {
@@ -127,16 +88,36 @@ namespace PlayMore35 {
                 return;
             }
 
-            isUpdating = true;
-            try {
-                int year = (int)nudYear.Value;
-                int month = Math.Max(1, cmbMonth.SelectedIndex + 1);
-                UpdateDayBoundsForMonthAndYear(year, month);
-            } finally {
-                isUpdating = false;
+            model.SetYear((int)nudYear.Value);
+            SyncDayBoundsFromModel();
+            SyncValidationState();
+        }
+
+        private void OnDayValueChanged(object? sender, EventArgs e) {
+            if (isUpdating) {
+                return;
             }
 
-            RecomputeSelectionAndValidation();
+            model.SetDay((int)nudDay.Value);
+            SyncValidationState();
+        }
+
+        private void OnHourValueChanged(object? sender, EventArgs e) {
+            if (isUpdating) {
+                return;
+            }
+
+            model.SetHour12((int)nudHour.Value);
+            SyncValidationState();
+        }
+
+        private void OnMinuteValueChanged(object? sender, EventArgs e) {
+            if (isUpdating) {
+                return;
+            }
+
+            model.SetMinute((int)nudMinute.Value);
+            SyncValidationState();
         }
 
         private void OnSecondValueChanged(object? sender, EventArgs e) {
@@ -144,137 +125,89 @@ namespace PlayMore35 {
                 return;
             }
 
-            int rawSecond = (int)nudSecond.Value;
-            int snappedSecond = QuantizeSecond(rawSecond);
-            if (snappedSecond != rawSecond) {
+            model.SetSecond((int)nudSecond.Value);
+            if ((int)nudSecond.Value != model.Second) {
                 isUpdating = true;
                 try {
-                    nudSecond.CommitValue(snappedSecond);
+                    nudSecond.CommitValue(model.Second);
                 } finally {
                     isUpdating = false;
                 }
             }
 
-            RecomputeSelectionAndValidation();
+            SyncValidationState();
+        }
+
+        private void OnAmPmChanged(object? sender, EventArgs e) {
+            if (isUpdating) {
+                return;
+            }
+
+            model.SetIsPm(cmbAmPm.SelectedIndex == 1);
+            SyncValidationState();
         }
 
         private void OnSpinnerTextChanged(object? sender, EventArgs e) {
-            if (isUpdating) {
+            if (isUpdating || !(sender is SpinnerNumericUpDown nud) || !nud.IsEditingText) {
                 return;
             }
 
-            RecomputeSelectionAndValidation();
-        }
-
-        private void OnTimeComponentChanged(object? sender, EventArgs e) {
-            if (isUpdating) {
-                return;
+            if (nud == nudYear) {
+                model.SetYearText(nud.Text);
+                SyncDayBoundsFromModel();
+            } else if (nud == nudDay) {
+                model.SetDayText(nud.Text);
+            } else if (nud == nudHour) {
+                model.SetHourText(nud.Text);
+            } else if (nud == nudMinute) {
+                model.SetMinuteText(nud.Text);
+            } else if (nud == nudSecond) {
+                model.SetSecondText(nud.Text);
             }
 
-            RecomputeSelectionAndValidation();
+            SyncValidationState();
         }
 
         private void BtnOK_Click(object? sender, EventArgs e) {
-            TryConfirm();
-        }
-
-        internal bool TryConfirm() {
-            if (!CommitPendingTextEdits()) {
-                RecomputeSelectionAndValidation();
-                return false;
-            }
-
-            RecomputeSelectionAndValidation();
-            if (IsSelectionValid) {
+            if (model.TryConfirm()) {
+                isUpdating = true;
+                try {
+                    nudYear.CommitValue(model.Year);
+                    SyncDayBoundsFromModel();
+                    nudDay.CommitValue(model.Day);
+                    nudHour.CommitValue(model.Hour12);
+                    nudMinute.CommitValue(model.Minute);
+                    nudSecond.CommitValue(model.Second);
+                } finally {
+                    isUpdating = false;
+                }
+                SyncValidationState();
                 DialogResult = DialogResult.OK;
-                return true;
+            } else {
+                SyncValidationState();
             }
-            return false;
         }
 
-        private bool CommitPendingTextEdits() {
-            if (!TryReadSpinnerParts(out int year, out int month, out int day, out int hour12, out int minute, out int second)) {
-                return false;
-            }
-
+        private void SyncDayBoundsFromModel() {
             isUpdating = true;
             try {
-                nudYear.CommitValue(year);
-                UpdateDayBoundsForMonthAndYear(year, month);
-                nudDay.CommitValue(day);
-                nudHour.CommitValue(hour12);
-                nudMinute.CommitValue(minute);
-                nudSecond.CommitValue(second);
+                if (model.MaxDay > nudDay.Maximum) {
+                    nudDay.Maximum = model.MaxDay;
+                } else if (!model.IsEditingDay) {
+                    if (nudDay.Value != model.Day) {
+                        nudDay.Value = model.Day;
+                    }
+                    nudDay.Maximum = model.MaxDay;
+                }
             } finally {
                 isUpdating = false;
             }
-
-            return true;
         }
 
-        private bool TryReadSpinnerParts(out int year, out int month, out int day, out int hour12, out int minute, out int second) {
-            year = month = day = hour12 = minute = second = 0;
-            if (!nudYear.TryGetEffectiveValue(out year) ||
-                !nudDay.TryGetEffectiveValue(out int rawDay) ||
-                !nudHour.TryGetEffectiveValue(out hour12) ||
-                !nudMinute.TryGetEffectiveValue(out minute) ||
-                !nudSecond.TryGetEffectiveValue(out int rawSecond)) {
-                return false;
-            }
-
-            month = Math.Max(1, cmbMonth.SelectedIndex + 1);
-            int daysInMonth = DateTime.DaysInMonth(year, month);
-            if (nudDay.IsEditingText && rawDay > daysInMonth) {
-                return false;
-            }
-
-            day = Math.Min(rawDay, daysInMonth);
-            second = QuantizeSecond(rawSecond);
-            return true;
-        }
-
-        private void UpdateDayBoundsForMonthAndYear(int year, int month) {
-            int daysInMonth = DateTime.DaysInMonth(year, month);
-            if (daysInMonth > nudDay.Maximum) {
-                nudDay.Maximum = daysInMonth;
-            } else if (!nudDay.IsEditingText) {
-                if (nudDay.Value > daysInMonth) {
-                    nudDay.Value = daysInMonth;
-                }
-                nudDay.Maximum = daysInMonth;
-            }
-        }
-
-        private void RecomputeSelectionAndValidation() {
-            if (!TryReadSpinnerParts(out int year, out int month, out int day, out int hour12, out int minute, out int second)) {
-                SetValidationState(false, "Enter a valid date and time within range.");
-                return;
-            }
-
-            bool isPm = cmbAmPm.SelectedIndex == 1;
-            int hour24 = isPm
-                ? (hour12 == 12 ? 12 : hour12 + 12)
-                : (hour12 == 12 ? 0 : hour12);
-
-            SelectedTime = new DateTime(year, month, day, hour24, minute, second, selectedKind);
-
-            if (SelectedTime < minAllowedTime) {
-                SetValidationState(
-                    false,
-                    mode == PickTimeMode.AdjustCampaignSetting
-                        ? "Campaign time would place Round Zero before January 1, Year 1."
-                        : "Target time cannot be earlier than the current in-game time."
-                );
-            } else {
-                SetValidationState(true, string.Empty);
-            }
-        }
-
-        private void SetValidationState(bool isValid, string validationMessage) {
-            IsSelectionValid = isValid;
-            btnOK.Enabled = isValid;
-            lblValidation.Text = validationMessage;
-            lblValidation.Visible = !isValid;
+        private void SyncValidationState() {
+            btnOK.Enabled = model.IsSelectionValid;
+            lblValidation.Text = model.ValidationMessage;
+            lblValidation.Visible = !model.IsSelectionValid;
         }
 
         private sealed class SpinnerNumericUpDown : NumericUpDown {
@@ -288,23 +221,6 @@ namespace PlayMore35 {
             }
 
             public bool IsEditingText => UserEdit;
-
-            public bool TryGetEffectiveValue(out int result) {
-                if (!UserEdit) {
-                    result = (int)Value;
-                    return true;
-                }
-
-                if (int.TryParse(Text.Trim(), NumberStyles.Integer, CultureInfo.InvariantCulture, out int parsed) &&
-                    parsed >= (int)Minimum &&
-                    parsed <= (int)Maximum) {
-                    result = parsed;
-                    return true;
-                }
-
-                result = 0;
-                return false;
-            }
 
             public void CommitValue(int committedValue) {
                 UserEdit = false;
@@ -339,4 +255,3 @@ namespace PlayMore35 {
         AdjustCampaignSetting
     }
 }
-
