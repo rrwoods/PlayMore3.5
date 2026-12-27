@@ -15,7 +15,7 @@ namespace PlayMore35.UI {
 
         public static readonly Color Ink = Color.FromArgb(35, 31, 26);
         public static readonly Color InkMuted = Color.FromArgb(102, 93, 78);
-        public static readonly Color InkFaint = Color.FromArgb(148, 137, 118);
+        public static readonly Color InkFaint = Color.FromArgb(182, 172, 156);
 
         public static readonly Color Crimson = Color.FromArgb(136, 28, 28);
         public static readonly Color CrimsonDark = Color.FromArgb(92, 17, 17);
