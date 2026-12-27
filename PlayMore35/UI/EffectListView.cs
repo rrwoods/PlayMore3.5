@@ -12,7 +12,7 @@ namespace PlayMore35.UI {
     /// Composable view of controllable parameters, toggle checkboxes, and bulleted text effects
     /// for a single effect category, with hover tooltips, SheetAction context menus, and exhausted-use dimming.
     /// </summary>
-    public class EffectListView : UserControl {
+    public class EffectListView : UserControl, ISectionContent {
         public enum DisplayMode {
             MultiLine,
             SingleLine

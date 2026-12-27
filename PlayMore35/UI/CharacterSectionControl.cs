@@ -4,6 +4,14 @@ using System.Windows.Forms;
 
 namespace PlayMore35.UI {
     /// <summary>
+    /// Contract for section body controls that report content presence independently of WinForms ancestor visibility.
+    /// </summary>
+    public interface ISectionContent {
+        bool HasContent { get; }
+        event EventHandler? HasContentChanged;
+    }
+
+    /// <summary>
     /// Open borderless Character tab subsection with a Rule underline, uppercase InkMuted header,
     /// optional right-side header slot, and automatic collapse when empty.
     /// </summary>
@@ -79,11 +87,9 @@ namespace PlayMore35.UI {
             Controls.Add(_content);
             Controls.Add(_headerPanel);
 
-            if (_content is EffectListView effectListView) {
-                effectListView.HasContentChanged += (s, e) => Visible = effectListView.HasContent;
-                Visible = effectListView.HasContent;
-            } else {
-                _content.VisibleChanged += (s, e) => Visible = _content.Visible;
+            if (_content is ISectionContent sectionContent) {
+                sectionContent.HasContentChanged += (s, e) => Visible = sectionContent.HasContent;
+                Visible = sectionContent.HasContent;
             }
 
             ResumeLayout(performLayout: true);

@@ -12,13 +12,16 @@ namespace PlayMore35.UI {
     /// Attacks section content rendering Standard then multi-attack FullAttack grouped AttackCards,
     /// plus a BAB · Grp header right-slot control.
     /// </summary>
-    public class AttacksSectionControl : UserControl {
+    public class AttacksSectionControl : UserControl, ISectionContent {
         private readonly ICharacterSession _session;
         private readonly Action? _refreshEffects;
         private readonly FlowLayoutPanel _babGrpHeaderControl;
         private readonly Label _babLabel;
         private readonly Label _grpLabel;
         private readonly List<Control> _renderedItems = new();
+
+        public event EventHandler? HasContentChanged;
+        public bool HasContent { get; private set; }
 
         public Control BabGrpHeaderControl => _babGrpHeaderControl;
         public Label BabLabel => _babLabel;
@@ -213,6 +216,11 @@ namespace PlayMore35.UI {
                     _renderedItems.Add(item);
                     Controls.Add(item);
                 }
+
+                bool any = items.Count > 0;
+                HasContent = any;
+                Visible = any;
+                HasContentChanged?.Invoke(this, EventArgs.Empty);
             } finally {
                 ResumeLayout(performLayout: true);
             }

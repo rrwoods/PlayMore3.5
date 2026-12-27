@@ -11,10 +11,13 @@ namespace PlayMore35.UI {
     /// Skills section rendering relevant skill totals only, indented conditional sub-stats,
     /// and rank + modifier breakdowns in native tooltips.
     /// </summary>
-    public class SkillsSectionControl : UserControl {
+    public class SkillsSectionControl : UserControl, ISectionContent {
         private readonly ICharacterSession _session;
         private readonly Dictionary<string, Label> _baseLabels = new();
         private readonly Dictionary<string, Label> _specialLabels = new();
+
+        public event EventHandler? HasContentChanged;
+        public bool HasContent { get; private set; }
 
         public SkillsSectionControl(ICharacterSession session) {
             _session = session ?? throw new ArgumentNullException(nameof(session));
@@ -81,7 +84,9 @@ namespace PlayMore35.UI {
                     _specialLabels[hiddenSpecial].Visible = false;
                 }
 
+                HasContent = anyVisible;
                 Visible = anyVisible;
+                HasContentChanged?.Invoke(this, EventArgs.Empty);
             } finally {
                 ResumeLayout(performLayout: true);
             }

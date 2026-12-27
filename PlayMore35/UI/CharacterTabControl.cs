@@ -25,8 +25,10 @@ namespace PlayMore35.UI {
         private readonly SavesSectionControl _savesSection;
         private readonly MovementSectionControl _movementSection;
         private readonly AttacksSectionControl _attacksSection;
+        private readonly CharacterSectionControl _attacksSectionWrapper;
         private readonly AbilitiesSectionControl _abilitiesSection;
         private readonly SkillsSectionControl _skillsSection;
+        private readonly CharacterSectionControl _skillsSectionWrapper;
 
         public Panel NonCombatColumn { get; }
         public Panel EnemyTurnColumn { get; }
@@ -112,22 +114,22 @@ namespace PlayMore35.UI {
 
             AddSectionsToColumn(
                 EnemyTurnColumn,
-                ("SR", SR, EffectListView.DisplayMode.SingleLine),
-                ("Immune", IMMUNE, EffectListView.DisplayMode.SingleLine),
                 ("Resist", RESIST, EffectListView.DisplayMode.SingleLine),
+                ("Immune", IMMUNE, EffectListView.DisplayMode.SingleLine),
+                ("SR", SR, EffectListView.DisplayMode.SingleLine),
                 ("React", REACT, EffectListView.DisplayMode.MultiLine)
             );
             AddHybridControlsToColumnTop(
                 EnemyTurnColumn,
-                acSectionWrapper,
                 _hpSectionWrapper,
+                acSectionWrapper,
                 new CharacterSectionControl("Saves", _savesSection)
             );
 
             _movementSection = new MovementSectionControl(_session, _refreshEffects);
             _attacksSection = new AttacksSectionControl(_session, _refreshEffects);
-            var attacksSectionWrapper = new CharacterSectionControl("Attacks", _attacksSection);
-            attacksSectionWrapper.SetHeaderRightControl(_attacksSection.BabGrpHeaderControl);
+            _attacksSectionWrapper = new CharacterSectionControl("Attacks", _attacksSection);
+            _attacksSectionWrapper.SetHeaderRightControl(_attacksSection.BabGrpHeaderControl);
 
             AddSectionsToColumn(
                 MyTurnColumn,
@@ -139,7 +141,7 @@ namespace PlayMore35.UI {
             AddHybridControlsToColumnTop(
                 MyTurnColumn,
                 new CharacterSectionControl("Movement", _movementSection),
-                attacksSectionWrapper
+                _attacksSectionWrapper
             );
 
             _abilitiesSection = new AbilitiesSectionControl(_session, _refreshEffects);
@@ -147,6 +149,8 @@ namespace PlayMore35.UI {
             abilitiesSectionWrapper.SetHeaderRightControl(_abilitiesSection.ToggleDmgDrainControl);
 
             _skillsSection = new SkillsSectionControl(_session);
+
+            _skillsSectionWrapper = new CharacterSectionControl("Skills", _skillsSection);
 
             AddSectionsToColumn(
                 MiscColumn,
@@ -156,7 +160,7 @@ namespace PlayMore35.UI {
             AddHybridControlsToColumnTop(
                 MiscColumn,
                 abilitiesSectionWrapper,
-                new CharacterSectionControl("Skills", _skillsSection)
+                _skillsSectionWrapper
             );
 
             Controls.Add(_columnsTable);
@@ -184,6 +188,8 @@ namespace PlayMore35.UI {
                 foreach (var listView in _effectListViews) {
                     listView.Update(textEffects);
                 }
+                MyTurnColumn.Controls.SetChildIndex(_attacksSectionWrapper, MyTurnColumn.Controls.Count - 2);
+                MiscColumn.Controls.SetChildIndex(_skillsSectionWrapper, MiscColumn.Controls.Count - 2);
             } finally {
                 ResumeLayout(performLayout: true);
             }
