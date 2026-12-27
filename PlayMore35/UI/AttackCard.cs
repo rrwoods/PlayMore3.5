@@ -1,6 +1,8 @@
 using System;
+using System.Collections.Generic;
 using System.Drawing;
 using System.Drawing.Drawing2D;
+using System.Linq;
 using System.Windows.Forms;
 using PlayMore35.Global;
 using PlayMore35.Items;
@@ -149,22 +151,31 @@ namespace PlayMore35.UI {
 
         public void SetAttack(Attack attack) {
             if (attack == null) throw new ArgumentNullException(nameof(attack));
+            SetAttacks(new[] { attack });
+        }
 
-            string mode = attack.RangeIncrement > 0 ? "RANGED" : "MELEE";
+        public void SetAttacks(IReadOnlyList<Attack> attacks) {
+            if (attacks == null) throw new ArgumentNullException(nameof(attacks));
+            if (attacks.Count == 0) throw new ArgumentException("At least one attack is required.", nameof(attacks));
+
+            Attack primary = attacks[0];
+            string mode = primary.RangeIncrement > 0 ? "RANGED" : "MELEE";
             _modeLabel.Text = $"{mode}:";
-            _weaponLabel.Text = (attack.WeaponName ?? "").ToUpperInvariant();
+            _weaponLabel.Text = (primary.WeaponName ?? "").ToUpperInvariant();
 
-            _attackValueLabel.Text = FormUtils.ValueText(attack.AttackBonus.bonus, true);
-            FormUtils.ToolTipStatLabel(_attackValueLabel, attack.AttackBonus.explanation);
+            _attackValueLabel.Text = string.Join(
+                "/",
+                attacks.Select(a => FormUtils.ValueText(a.AttackBonus.bonus, true)));
+            FormUtils.ToolTipStatLabel(_attackValueLabel, primary.AttackBonus.explanation);
 
-            _damageValueLabel.Text = attack.Damage.dice.ToString();
-            FormUtils.ToolTipStatLabel(_damageValueLabel, attack.Damage.explanation);
+            _damageValueLabel.Text = primary.Damage.dice.ToString();
+            FormUtils.ToolTipStatLabel(_damageValueLabel, primary.Damage.explanation);
 
-            _critValueLabel.Text = attack.CriticalDamage.dice.ToString();
-            _critTitleLabel.Text = attack.ThreatRange < 20
-                ? $"CRIT ({attack.ThreatRange}-20)"
+            _critValueLabel.Text = primary.CriticalDamage.dice.ToString();
+            _critTitleLabel.Text = primary.ThreatRange < 20
+                ? $"CRIT ({primary.ThreatRange}-20)"
                 : "CRIT";
-            FormUtils.ToolTipStatLabel(_critValueLabel, attack.CriticalDamage.explanation);
+            FormUtils.ToolTipStatLabel(_critValueLabel, primary.CriticalDamage.explanation);
         }
 
         protected override void OnContextMenuStripChanged(EventArgs e) {

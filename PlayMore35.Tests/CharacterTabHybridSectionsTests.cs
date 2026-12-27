@@ -286,20 +286,19 @@ namespace PlayMore35.Tests {
                 .OfType<AttackCard>()
                 .OrderBy(c => c.Top)
                 .ToList();
-            // 1 Standard + 2 iterative FullAttack = 3 AttackCards
-            Assert.AreEqual(3, attackCards.Count);
+            // Single weapon with iteratives collapses into 1 AttackCard with "+5/+0" (BAB +6, Str 8 -> -1)
+            Assert.AreEqual(1, attackCards.Count);
             Assert.AreEqual("MELEE:", attackCards[0].ModeLabel.Text);
             Assert.AreEqual("LONGSWORD", attackCards[0].WeaponLabel.Text);
+            Assert.AreEqual("+5/+0", attackCards[0].AttackValueLabel.Text);
             // Longsword threatens 19-20
             Assert.AreEqual("CRIT (19-20)", attackCards[0].CritTitleLabel.Text);
             Assert.IsFalse(attackCards[0].CritValueLabel.Text.Contains("/"));
             Assert.IsFalse(string.IsNullOrEmpty(FormUtils.TOOLTIP.GetToolTip(attackCards[0].AttackValueLabel)));
 
-            // Full attack header is uppercase "FULL ATTACK (...)" and consecutive cards have 4px gap
-            var fullAttackHeader = attacksSection.Controls.Find("lblFullAttackGroup", true).OfType<Label>().Single();
-            Assert.AreEqual("FULL ATTACK (LONGSWORD)", fullAttackHeader.Text);
-            Assert.AreEqual(new Padding(0, 6, 0, 4), fullAttackHeader.Padding);
-            Assert.AreEqual(4, attackCards[2].Top - attackCards[1].Bottom);
+            // No separate FULL ATTACK group for a single weapon
+            var fullAttackHeaders = attacksSection.Controls.Find("lblFullAttackGroup", true);
+            Assert.AreEqual(0, fullAttackHeaders.Length);
         }
 
         [TestMethod]
@@ -568,79 +567,160 @@ namespace PlayMore35.Tests {
                 .OfType<AttackCard>()
                 .OrderBy(c => c.Top)
                 .ToList();
-            Assert.AreEqual(3, cards.Count);
-            var stdCard = cards[0];
-            var fullCard1 = cards[1];
-            var fullCard2 = cards[2];
-            var fullHeader = attacksSection.Controls.Find("lblFullAttackGroup", true).OfType<Label>().Single();
+            Assert.AreEqual(1, cards.Count);
+            var weaponCard = cards[0];
+            Assert.AreEqual("+5/+0", weaponCard.AttackValueLabel.Text);
 
-            // Out of combat: AttackCards stay neutral NonAction
-            Assert.AreEqual(CardActionState.NonAction, stdCard.ActionState);
-            Assert.AreEqual(BuildTabPalette.BgTint, stdCard.BackColor);
-            Assert.AreEqual(BuildTabPalette.Crimson, stdCard.WeaponLabel.ForeColor);
-            Assert.AreEqual(CardActionState.NonAction, fullCard1.ActionState);
-            Assert.AreEqual(CardActionState.NonAction, fullCard2.ActionState);
-            Assert.AreEqual(BuildTabPalette.InkMuted, fullHeader.ForeColor);
+            // Out of combat: AttackCard stays neutral NonAction and both menu items are enabled
+            Assert.AreEqual(CardActionState.NonAction, weaponCard.ActionState);
+            Assert.AreEqual(BuildTabPalette.BgTint, weaponCard.BackColor);
+            Assert.AreEqual(BuildTabPalette.Crimson, weaponCard.WeaponLabel.ForeColor);
+            Assert.IsTrue(weaponCard.ContextMenuStrip!.Items.OfType<ToolStripMenuItem>().Single(i => i.Text == "Attack").Enabled);
+            Assert.IsTrue(weaponCard.ContextMenuStrip!.Items.OfType<ToolStripMenuItem>().Single(i => i.Text == "Full Attack").Enabled);
 
-            // Enter combat + begin turn -> all usable (1 std, 1 move)
+            // Enter combat + begin turn -> usable (1 std, 1 move)
             session.StartCombat();
             session.BeginTurn();
             tab.RefreshFromSession();
 
-            cards = attacksSection.Controls.Find("cardAttack", true).OfType<AttackCard>().OrderBy(c => c.Top).ToList();
-            stdCard = cards[0];
-            fullCard1 = cards[1];
-            fullCard2 = cards[2];
+            weaponCard = attacksSection.Controls.Find("cardAttack", true).OfType<AttackCard>().Single();
+            Assert.AreEqual(CardActionState.Usable, weaponCard.ActionState);
+            Assert.AreEqual(BuildTabPalette.ForestBg, weaponCard.BackColor);
 
-            Assert.AreEqual(CardActionState.Usable, stdCard.ActionState);
-            Assert.AreEqual(BuildTabPalette.ForestBg, stdCard.BackColor);
-            Assert.AreEqual(CardActionState.Usable, fullCard1.ActionState);
-            Assert.AreEqual(BuildTabPalette.ForestBg, fullCard1.BackColor);
-            Assert.AreEqual(CardActionState.Usable, fullCard2.ActionState);
-            Assert.AreEqual(BuildTabPalette.ForestBg, fullCard2.BackColor);
-
-            // Standard AttackCard Use consumes 1 standard -> std and full both become unusable
-            var stdUse = stdCard.ContextMenuStrip!.Items.OfType<ToolStripMenuItem>().Single(i => i.Text == "Use");
-            Assert.IsTrue(stdUse.Enabled);
-            stdUse.PerformClick();
+            // Attack consumes 1 standard -> card becomes unusable and both Attack / Full Attack disable
+            var attackItem = weaponCard.ContextMenuStrip!.Items.OfType<ToolStripMenuItem>().Single(i => i.Text == "Attack");
+            Assert.IsTrue(attackItem.Enabled);
+            attackItem.PerformClick();
 
             Assert.AreEqual(0, session.Timeline.StandardActions);
             Assert.AreEqual(1, session.Timeline.MoveActions);
 
-            cards = attacksSection.Controls.Find("cardAttack", true).OfType<AttackCard>().OrderBy(c => c.Top).ToList();
-            stdCard = cards[0];
-            fullCard1 = cards[1];
-            fullHeader = attacksSection.Controls.Find("lblFullAttackGroup", true).OfType<Label>().Single();
+            weaponCard = attacksSection.Controls.Find("cardAttack", true).OfType<AttackCard>().Single();
+            Assert.AreEqual(CardActionState.Unusable, weaponCard.ActionState);
+            Assert.AreEqual(BuildTabPalette.InkFaint, weaponCard.WeaponLabel.ForeColor);
+            Assert.IsFalse(weaponCard.ContextMenuStrip!.Items.OfType<ToolStripMenuItem>().Single(i => i.Text == "Attack").Enabled);
+            Assert.IsFalse(weaponCard.ContextMenuStrip!.Items.OfType<ToolStripMenuItem>().Single(i => i.Text == "Full Attack").Enabled);
 
-            Assert.AreEqual(CardActionState.Unusable, stdCard.ActionState);
-            Assert.AreEqual(BuildTabPalette.InkFaint, stdCard.WeaponLabel.ForeColor);
-            Assert.AreEqual(CardActionState.Unusable, fullCard1.ActionState);
-            Assert.AreEqual(BuildTabPalette.InkFaint, fullHeader.ForeColor);
-            Assert.IsTrue(stdCard.ContextMenuStrip!.Items.OfType<ToolStripMenuItem>().Single(i => i.Text == "Use").Enabled);
+            // EndTurn + BeginTurn refreshes actions; consuming Move disables Full Attack while Attack stays enabled
+            session.EndTurn();
+            session.BeginTurn();
+            session.ConsumeAction("move");
+            tab.RefreshFromSession();
 
-            // EndTurn + BeginTurn refreshes actions; test FULL ATTACK header Use consumes standard + move
+            weaponCard = attacksSection.Controls.Find("cardAttack", true).OfType<AttackCard>().Single();
+            Assert.AreEqual(CardActionState.Usable, weaponCard.ActionState);
+            Assert.IsTrue(weaponCard.ContextMenuStrip!.Items.OfType<ToolStripMenuItem>().Single(i => i.Text == "Attack").Enabled);
+            Assert.IsFalse(weaponCard.ContextMenuStrip!.Items.OfType<ToolStripMenuItem>().Single(i => i.Text == "Full Attack").Enabled);
+
+            // EndTurn + BeginTurn refreshes actions; Full Attack consumes standard + move
             session.EndTurn();
             session.BeginTurn();
             tab.RefreshFromSession();
 
-            fullHeader = attacksSection.Controls.Find("lblFullAttackGroup", true).OfType<Label>().Single();
-            var headerUse = fullHeader.ContextMenuStrip!.Items.OfType<ToolStripMenuItem>().Single(i => i.Text == "Use");
-            headerUse.PerformClick();
+            weaponCard = attacksSection.Controls.Find("cardAttack", true).OfType<AttackCard>().Single();
+            var fullAttackItem = weaponCard.ContextMenuStrip!.Items.OfType<ToolStripMenuItem>().Single(i => i.Text == "Full Attack");
+            Assert.IsTrue(fullAttackItem.Enabled);
+            fullAttackItem.PerformClick();
 
             Assert.AreEqual(0, session.Timeline.StandardActions);
             Assert.AreEqual(0, session.Timeline.MoveActions);
+        }
 
-            // EndTurn + BeginTurn refreshes actions; test Full Attack card Use consumes standard + move
-            session.EndTurn();
-            session.BeginTurn();
-            tab.RefreshFromSession();
+        [TestMethod]
+        public void AttackCard_SetAttacks_JoinsIterativeBonusesAndUsesPrimaryTooltip() {
+            var primary = new PlayMore35.Items.Attack(
+                "longsword",
+                (8, new System.Collections.Generic.List<string> { "+6 BAB", "+2 Str" }),
+                new PlayMore35.Effects.DiceGroup("1d8+2"),
+                criticalMultiplier: 2,
+                threatRange: 19);
+            var iterative = primary.WithIterativePenalty(-5);
 
-            cards = attacksSection.Controls.Find("cardAttack", true).OfType<AttackCard>().OrderBy(c => c.Top).ToList();
-            var fullCardUse = cards[2].ContextMenuStrip!.Items.OfType<ToolStripMenuItem>().Single(i => i.Text == "Use");
-            fullCardUse.PerformClick();
+            using var card = new AttackCard();
+            card.SetAttacks(new[] { primary, iterative });
 
-            Assert.AreEqual(0, session.Timeline.StandardActions);
-            Assert.AreEqual(0, session.Timeline.MoveActions);
+            Assert.AreEqual("MELEE:", card.ModeLabel.Text);
+            Assert.AreEqual("LONGSWORD", card.WeaponLabel.Text);
+            Assert.AreEqual("+8/+3", card.AttackValueLabel.Text);
+
+            string tooltip = FormUtils.TOOLTIP.GetToolTip(card.AttackValueLabel);
+            StringAssert.Contains(tooltip, "+6 BAB");
+            StringAssert.Contains(tooltip, "+2 Str");
+            Assert.IsFalse(tooltip.Contains("-5 iterative"), $"Expected primary tooltip only, got: {tooltip}");
+        }
+
+        [TestMethod]
+        public void AttacksSection_SingleAttackWeapon_HasOnlyAttackMenuItem() {
+            var character = new Character { name = "Novice", race = "Human" };
+            character.classLevels.Clear();
+            character.classLevels.Add("Fighter"); // BAB +1 -> no iteratives
+            var session = new CharacterSession(character, _catalog);
+            session.AddLocation("Carried");
+            session.AddItem("Carried", "Longsword", 1);
+            var longsword = session.Character.inventory["Carried"].weapons.First();
+            session.Equip("Carried", PlayMore35.Items.EquipmentSlot.PrimaryHand, longsword);
+
+            using var host = new Form { Size = new Size(1280, 800) };
+            using var tab = new CharacterTabControl(session, () => { });
+            host.Controls.Add(tab);
+            host.Show();
+
+            var attacksSection = tab.MyTurnColumn.Controls.OfType<CharacterSectionControl>()
+                .Single(s => s.HeaderLabel.Text == "ATTACKS");
+            var card = attacksSection.Controls.Find("cardAttack", true).OfType<AttackCard>().Single();
+            var menuTexts = card.ContextMenuStrip!.Items.OfType<ToolStripMenuItem>().Select(i => i.Text).ToList();
+            CollectionAssert.AreEqual(new[] { "Attack" }, menuTexts);
+        }
+
+        [TestMethod]
+        public void AttacksSection_TwoWeaponFullAttack_CollapsesIterativesPerHandAndUsesFullAttackMenu() {
+            var character = new Character { name = "Dualist", race = "Human" };
+            character.classLevels.Clear();
+            for (int i = 0; i < 6; i++) {
+                character.classLevels.Add("Fighter");
+            }
+            var session = new CharacterSession(character, _catalog);
+            session.SetAssignedAbilityScore(STR, 14);
+            session.AddLocation("Carried");
+            session.AddItem("Carried", "Longsword", 1);
+            session.AddItem("Carried", "Short sword", 1);
+            var longsword = session.Character.inventory["Carried"].weapons.Single(w => w.Name.Equals("longsword", System.StringComparison.OrdinalIgnoreCase));
+            var shortsword = session.Character.inventory["Carried"].weapons.Single(w => w.Name.Equals("short sword", System.StringComparison.OrdinalIgnoreCase));
+            session.Equip("Carried", PlayMore35.Items.EquipmentSlot.PrimaryHand, longsword);
+            session.Equip("Carried", PlayMore35.Items.EquipmentSlot.OffHand, shortsword);
+
+            using var host = new Form { Size = new Size(1280, 800) };
+            using var tab = new CharacterTabControl(session, () => { });
+            host.Controls.Add(tab);
+            host.Show();
+
+            var attacksSection = tab.MyTurnColumn.Controls.OfType<CharacterSectionControl>()
+                .Single(s => s.HeaderLabel.Text == "ATTACKS");
+            var twfHeader = attacksSection.Controls.Find("lblFullAttackGroup", true)
+                .OfType<Label>()
+                .Single(l => l.Text == "FULL ATTACK (LONGSWORD + SHORT SWORD)");
+            CollectionAssert.AreEqual(
+                new[] { "Full Attack" },
+                twfHeader.ContextMenuStrip!.Items.OfType<ToolStripMenuItem>().Select(i => i.Text).ToList());
+
+            // 1 standalone Longsword (+8/+3), 1 standalone Short sword (+8), plus 2 TWF cards (Longsword +4/-1, Short sword +0)
+            var cards = attacksSection.Controls.Find("cardAttack", true)
+                .OfType<AttackCard>()
+                .OrderBy(c => c.Top)
+                .ToList();
+            Assert.AreEqual(4, cards.Count);
+
+            var twfCards = cards.Where(c => c.Top > twfHeader.Parent!.Top).ToList();
+            Assert.AreEqual(2, twfCards.Count);
+            Assert.AreEqual("LONGSWORD", twfCards[0].WeaponLabel.Text);
+            Assert.AreEqual("+4/\u20131", twfCards[0].AttackValueLabel.Text);
+            Assert.AreEqual("SHORT SWORD", twfCards[1].WeaponLabel.Text);
+            Assert.AreEqual("+0", twfCards[1].AttackValueLabel.Text);
+            foreach (var twfCard in twfCards) {
+                CollectionAssert.AreEqual(
+                    new[] { "Full Attack" },
+                    twfCard.ContextMenuStrip!.Items.OfType<ToolStripMenuItem>().Select(i => i.Text).ToList());
+            }
         }
     }
 }

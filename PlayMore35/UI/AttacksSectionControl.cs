@@ -94,21 +94,40 @@ namespace PlayMore35.UI {
                 .Where(r => r.ActionType == RoutineActionType.FullAttack && r.Attacks.Count > 1)
                 .ToList();
 
-            bool inCombat = _session.Timeline.Combat;
-            CardActionState stdState = CardChrome.GetActionState(inCombat, _session.CanPayActionCost("std"));
-            CardActionState fullState = CardChrome.GetActionState(inCombat, _session.CanPayActionCost("full-round"));
+            var singleWeaponFullRoutines = fullRoutines
+                .Where(IsSingleWeaponFullAttack)
+                .ToList();
+            var multiWeaponFullRoutines = fullRoutines
+                .Where(r => !IsSingleWeaponFullAttack(r))
+                .ToList();
 
-            ContextMenuStrip CreateUseMenu(string actionCost) {
+            bool inCombat = _session.Timeline.Combat;
+            bool canPayStd = _session.CanPayActionCost("std");
+            bool canPayFull = _session.CanPayActionCost("full-round");
+            CardActionState stdState = CardChrome.GetActionState(inCombat, canPayStd);
+            CardActionState fullState = CardChrome.GetActionState(inCombat, canPayFull);
+
+            ContextMenuStrip CreateAttackMenu(bool includeAttack, bool includeFullAttack) {
                 var menu = new ContextMenuStrip();
-                menu.Items.Add("Use", null, (s, e) => {
-                    _session.ConsumeAction(actionCost);
-                    _refreshEffects?.Invoke();
-                });
+                void AddMenuItem(string label, string actionCost, bool canPay) {
+                    menu.Items.Add(new ToolStripMenuItem(label, null, (s, e) => {
+                        _session.ConsumeAction(actionCost);
+                        _refreshEffects?.Invoke();
+                    }) {
+                        Enabled = !inCombat || canPay
+                    });
+                }
+                if (includeAttack) {
+                    AddMenuItem("Attack", "std", canPayStd);
+                }
+                if (includeFullAttack) {
+                    AddMenuItem("Full Attack", "full-round", canPayFull);
+                }
                 return menu;
             }
 
             var items = new List<Control>();
-            void AddAttackCard(Attack attack, CardActionState actionState, string actionCost) {
+            void AddAttackCard(IReadOnlyList<Attack> attacks, CardActionState actionState, ContextMenuStrip menu) {
                 if (items.Count > 0 && items[items.Count - 1] is AttackCard) {
                     items.Add(new Panel {
                         Height = 4,
@@ -119,19 +138,26 @@ namespace PlayMore35.UI {
                     });
                 }
                 var card = new AttackCard();
-                card.SetAttack(attack);
+                card.SetAttacks(attacks);
                 card.ActionState = actionState;
-                card.ContextMenuStrip = CreateUseMenu(actionCost);
+                card.ContextMenuStrip = menu;
                 items.Add(card);
             }
 
             foreach (var routine in standardRoutines) {
-                foreach (var attack in routine.Attacks) {
-                    AddAttackCard(attack, stdState, "std");
+                if (routine.Attacks.Count == 0) {
+                    continue;
                 }
+                Attack stdAttack = routine.Attacks[0];
+                AttackRoutine? matchingFull = FindMatchingSingleWeaponFullAttack(routine, stdAttack, singleWeaponFullRoutines);
+                IReadOnlyList<Attack> cardAttacks = matchingFull != null ? matchingFull.Attacks : routine.Attacks;
+                AddAttackCard(
+                    cardAttacks,
+                    stdState,
+                    CreateAttackMenu(includeAttack: true, includeFullAttack: cardAttacks.Count > 1));
             }
 
-            foreach (var routine in fullRoutines) {
+            foreach (var routine in multiWeaponFullRoutines) {
                 var groupHeaderRow = new FlowLayoutPanel {
                     Name = "pnlFullAttackGroup",
                     AutoSize = true,
@@ -154,15 +180,18 @@ namespace PlayMore35.UI {
                     Padding = new Padding(0, 6, 0, 4)
                 };
 
-                var headerMenu = CreateUseMenu("full-round");
+                var headerMenu = CreateAttackMenu(includeAttack: false, includeFullAttack: true);
                 groupHeaderRow.ContextMenuStrip = headerMenu;
                 groupHeader.ContextMenuStrip = headerMenu;
 
                 groupHeaderRow.Controls.Add(groupHeader);
                 items.Add(groupHeaderRow);
 
-                foreach (var attack in routine.Attacks) {
-                    AddAttackCard(attack, fullState, "full-round");
+                foreach (var weaponGroup in routine.Attacks.GroupBy(GetAttackGroupKey)) {
+                    AddAttackCard(
+                        weaponGroup.ToList(),
+                        fullState,
+                        CreateAttackMenu(includeAttack: false, includeFullAttack: true));
                 }
             }
 
@@ -244,6 +273,38 @@ namespace PlayMore35.UI {
             }
 
             return $"FULL ATTACK ({core.ToUpperInvariant()})";
+        }
+
+        private static bool IsSingleWeaponFullAttack(AttackRoutine routine) {
+            return routine.Category == RoutineCategory.PrimarySolo
+                || routine.Category == RoutineCategory.ArmorSpikesSolo
+                || routine.Category == RoutineCategory.ShieldBashSolo
+                || (routine.Category == RoutineCategory.DoubleWeapon &&
+                    routine.DisplayName.IndexOf("(Two-Weapon)", StringComparison.OrdinalIgnoreCase) < 0);
+        }
+
+        private static AttackRoutine? FindMatchingSingleWeaponFullAttack(
+            AttackRoutine standardRoutine,
+            Attack standardAttack,
+            IReadOnlyList<AttackRoutine> singleWeaponFullRoutines) {
+            foreach (var full in singleWeaponFullRoutines) {
+                if (full.Attacks.Count <= 1) {
+                    continue;
+                }
+                if (ReferenceEquals(full.Attacks[0], standardAttack)) {
+                    return full;
+                }
+                if (full.Category == standardRoutine.Category &&
+                    GetAttackGroupKey(full.Attacks[0]) == GetAttackGroupKey(standardAttack) &&
+                    standardRoutine.DisplayName.IndexOf("(Second Head)", StringComparison.OrdinalIgnoreCase) < 0) {
+                    return full;
+                }
+            }
+            return null;
+        }
+
+        private static (string WeaponName, Weapon.Range Range, Weapon.Hand Hand) GetAttackGroupKey(Attack attack) {
+            return ((attack.WeaponName ?? string.Empty).ToUpperInvariant(), attack.Range, attack.Hand);
         }
 
         private static string? StripFullAttackSuffix(string? displayName) {

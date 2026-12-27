@@ -461,7 +461,7 @@ namespace PlayMore35.Tests {
                 Assert.AreEqual(BuildTabPalette.ForestBg, TotalDefenseRow().BackColor);
 
                 // Consume standard action
-                var stdUse = StdAttackCard().ContextMenuStrip!.Items.OfType<ToolStripMenuItem>().Single(i => i.Text == "Use");
+                var stdUse = StdAttackCard().ContextMenuStrip!.Items.OfType<ToolStripMenuItem>().Single(i => i.Text == "Attack");
                 stdUse.PerformClick();
                 Assert.AreEqual(CardActionState.Unusable, StdAttackCard().ActionState);
                 Assert.AreEqual(BuildTabPalette.InkFaint, TotalDefenseBox().ForeColor);
