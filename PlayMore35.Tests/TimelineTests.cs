@@ -343,5 +343,136 @@ namespace PlayMore35.Tests {
             Assert.IsTrue(inTurnCopy.Combat);
             Assert.IsTrue(inTurnCopy.IsInTurn);
         }
+
+        // Source: Rules Compendium, p. 7
+        [TestMethod]
+        public void CanPayActionCost_And_ConsumeAction_ShareCanonicalActionTypeNormalization() {
+            // Standard aliases ("std", "standard", "attack", mixed case / whitespace)
+            foreach (string alias in new[] { "std", "standard", "attack", " STD ", "Attack" }) {
+                var timeline = new Timeline();
+                timeline.StartCombat();
+                timeline.BeginTurn();
+                Assert.IsTrue(timeline.CanPayActionCost(alias), $"Expected '{alias}' to be payable on-turn.");
+                Assert.IsTrue(timeline.ConsumeAction(alias), $"Expected '{alias}' to consume standard action.");
+                Assert.AreEqual(0, timeline.StandardActions, $"Expected '{alias}' to decrement StandardActions.");
+                Assert.IsFalse(timeline.CanPayActionCost(alias), $"Expected '{alias}' to be unpayable after spending standard.");
+            }
+
+            // Immediate aliases ("imm", "immediate", mixed case / whitespace)
+            foreach (string alias in new[] { "imm", "immediate", " IMM ", "Immediate" }) {
+                var timeline = new Timeline();
+                timeline.StartCombat();
+                Assert.IsTrue(timeline.CanPayActionCost(alias), $"Expected '{alias}' to be payable off-turn when not flat-footed.");
+                Assert.IsTrue(timeline.ConsumeAction(alias), $"Expected '{alias}' to consume swift action.");
+                Assert.AreEqual(0, timeline.SwiftActions, $"Expected '{alias}' to decrement SwiftActions.");
+                Assert.IsFalse(timeline.CanPayActionCost(alias), $"Expected '{alias}' to be unpayable after spending swift.");
+            }
+
+            // Free / variable aliases (payable on-turn, non-consuming)
+            var freeTimeline = new Timeline();
+            freeTimeline.StartCombat();
+            freeTimeline.BeginTurn();
+            foreach (string alias in new[] { "free", "variable", " Free ", "VARIABLE" }) {
+                Assert.IsTrue(freeTimeline.CanPayActionCost(alias), $"Expected '{alias}' to be payable on-turn.");
+                Assert.IsFalse(freeTimeline.ConsumeAction(alias), $"Expected '{alias}' not to consume allowances.");
+            }
+            Assert.AreEqual(1, freeTimeline.StandardActions);
+            Assert.AreEqual(1, freeTimeline.MoveActions);
+            Assert.AreEqual(1, freeTimeline.SwiftActions);
+
+            // Non-cost aliases (payable even off-turn, non-consuming)
+            freeTimeline.EndTurn();
+            foreach (string? alias in new[] { null, "", "   ", "auto", "not-an-action", "AUTO", " Not-An-Action " }) {
+                Assert.IsTrue(freeTimeline.CanPayActionCost(alias), $"Expected '{alias}' to always be payable.");
+                Assert.IsFalse(freeTimeline.ConsumeAction(alias), $"Expected '{alias}' not to consume allowances.");
+            }
+        }
+
+        // Source: Rules Compendium, p. 7
+        [TestMethod]
+        public void CanPayActionCost_OffTurnImmediateAndOnTurnRules_BehaveConsistently() {
+            var catalog = new FakeRulesCatalog(inner: new PlayMore35.Rules.GameRulesCatalog());
+            var session = new CharacterSession(new Character(), catalog);
+            var timeline = session.Timeline;
+
+            // StartCombat: off-turn and flat-footed -> immediate unavailable, on-turn actions unavailable
+            session.StartCombat();
+            Assert.IsFalse(timeline.IsInTurn);
+            Assert.IsTrue(session.HasFlag(Constants.FLAT_FOOTED));
+            Assert.IsFalse(timeline.CanPayActionCost("immediate", session));
+            Assert.IsFalse(timeline.CanPayActionCost("imm", session));
+            Assert.IsFalse(timeline.CanPayActionCost("swift", session));
+            Assert.IsFalse(timeline.CanPayActionCost("standard", session));
+            Assert.IsFalse(timeline.CanPayActionCost("move", session));
+            Assert.IsFalse(timeline.CanPayActionCost("full-round", session));
+            Assert.IsFalse(timeline.CanPayActionCost("free", session));
+
+            // BeginTurn clears flat-footed; EndTurn leaves off-turn & not flat-footed
+            session.BeginTurn();
+            Assert.IsTrue(timeline.CanPayActionCost("swift", session));
+            Assert.IsTrue(timeline.CanPayActionCost("standard", session));
+            Assert.IsTrue(timeline.CanPayActionCost("move", session));
+            Assert.IsTrue(timeline.CanPayActionCost("full-round", session));
+            Assert.IsTrue(timeline.CanPayActionCost("free", session));
+            Assert.IsTrue(timeline.CanPayActionCost("immediate", session));
+
+            session.EndTurn();
+            Assert.IsFalse(timeline.IsInTurn);
+            Assert.IsFalse(session.HasFlag(Constants.FLAT_FOOTED));
+            Assert.IsTrue(timeline.SwiftActions >= 1);
+            Assert.IsTrue(timeline.CanPayActionCost("immediate", session));
+            Assert.IsFalse(timeline.CanPayActionCost("swift", session));
+            Assert.IsFalse(timeline.CanPayActionCost("standard", session));
+            Assert.IsFalse(timeline.CanPayActionCost("move", session));
+            Assert.IsFalse(timeline.CanPayActionCost("full-round", session));
+            Assert.IsFalse(timeline.CanPayActionCost("free", session));
+
+            // Spending swift/immediate makes off-turn immediate unavailable
+            Assert.IsTrue(timeline.ConsumeAction("immediate", session));
+            Assert.AreEqual(0, timeline.SwiftActions);
+            Assert.IsFalse(timeline.CanPayActionCost("immediate", session));
+        }
+
+        // Source: Rules Compendium, p. 7
+        [TestMethod]
+        public void ConsumeAction_RemainsNonBlocking_WhenCanPayActionCostIsFalse() {
+            var catalog = new FakeRulesCatalog(inner: new PlayMore35.Rules.GameRulesCatalog());
+            var session = new CharacterSession(new Character(), catalog);
+            var timeline = session.Timeline;
+
+            // 1. Flat-footed off-turn: CanPayActionCost("immediate") is false, ConsumeAction still decrements SwiftActions
+            session.StartCombat();
+            Assert.IsFalse(timeline.CanPayActionCost("immediate", session));
+            Assert.IsTrue(timeline.ConsumeAction("immediate", session));
+            Assert.AreEqual(0, timeline.SwiftActions);
+
+            // 2. Off-turn standard/move: CanPayActionCost is false, ConsumeAction still decrements available counts
+            Assert.IsFalse(timeline.CanPayActionCost("standard", session));
+            Assert.IsTrue(timeline.ConsumeAction("standard", session));
+            Assert.AreEqual(0, timeline.StandardActions);
+
+            Assert.IsFalse(timeline.CanPayActionCost("move", session));
+            Assert.IsTrue(timeline.ConsumeAction("move", session));
+            Assert.AreEqual(0, timeline.MoveActions);
+
+            // 3. Partial full-round (only MoveActions remaining): CanPayActionCost is false, ConsumeAction consumes MoveActions
+            session.BeginTurn();
+            session.EndTurn();
+            session.BeginTurn();
+            Assert.IsTrue(timeline.ConsumeAction("standard", session));
+            Assert.IsFalse(timeline.CanPayActionCost("full-round", session));
+            Assert.IsTrue(timeline.ConsumeAction("full-round", session));
+            Assert.AreEqual(0, timeline.StandardActions);
+            Assert.AreEqual(0, timeline.MoveActions);
+
+            // 4. Already spent (0 remaining): ConsumeAction returns false without throwing or going negative
+            Assert.IsTrue(timeline.ConsumeAction("swift", session));
+            Assert.IsFalse(timeline.ConsumeAction("standard", session));
+            Assert.IsFalse(timeline.ConsumeAction("move", session));
+            Assert.IsFalse(timeline.ConsumeAction("swift", session));
+            Assert.AreEqual(0, timeline.StandardActions);
+            Assert.AreEqual(0, timeline.MoveActions);
+            Assert.AreEqual(0, timeline.SwiftActions);
+        }
     }
 }

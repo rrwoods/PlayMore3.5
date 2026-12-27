@@ -329,31 +329,34 @@ namespace PlayMore35.Global {
             }
         }
 
+        private enum ActionCostType {
+            None,
+            Standard,
+            Move,
+            FullRound,
+            Swift,
+            Immediate,
+            Free
+        }
+
         public bool CanPayActionCost(string? actionType, ICharacterSession? session = null) {
-            string normalized = NormalizeActionType(actionType);
-            if (string.IsNullOrEmpty(normalized) || normalized == "auto" || normalized == "not-an-action") {
-                return true;
-            }
-            if (!Combat) {
+            ActionCostType cost = NormalizeActionType(actionType);
+            if (cost == ActionCostType.None || !Combat) {
                 return true;
             }
 
-            switch (normalized) {
-                case "std":
-                case "standard":
-                case "attack":
+            switch (cost) {
+                case ActionCostType.Standard:
                     return IsInTurn && StandardActions >= 1;
-                case "move":
+                case ActionCostType.Move:
                     return IsInTurn && (MoveActions >= 1 || StandardActions >= 1);
-                case "full-round":
+                case ActionCostType.FullRound:
                     return IsInTurn && StandardActions >= 1 && MoveActions >= 1;
-                case "swift":
+                case ActionCostType.Swift:
                     return IsInTurn && SwiftActions >= 1;
-                case "imm":
-                case "immediate":
+                case ActionCostType.Immediate:
                     return SwiftActions >= 1 && (session == null || !session.HasFlag(Constants.FLAT_FOOTED));
-                case "free":
-                case "variable":
+                case ActionCostType.Free:
                     return IsInTurn;
                 default:
                     return true;
@@ -365,17 +368,14 @@ namespace PlayMore35.Global {
                 return false;
             }
 
-            string normalized = NormalizeActionType(actionType);
-            switch (normalized) {
-                case "std":
-                case "standard":
-                case "attack":
+            switch (NormalizeActionType(actionType)) {
+                case ActionCostType.Standard:
                     if (StandardActions > 0) {
                         StandardActions--;
                         return true;
                     }
                     return false;
-                case "move":
+                case ActionCostType.Move:
                     if (MoveActions > 0) {
                         MoveActions--;
                         return true;
@@ -385,7 +385,7 @@ namespace PlayMore35.Global {
                         return true;
                     }
                     return false;
-                case "full-round": {
+                case ActionCostType.FullRound: {
                     bool consumed = false;
                     if (StandardActions > 0) {
                         StandardActions--;
@@ -397,9 +397,8 @@ namespace PlayMore35.Global {
                     }
                     return consumed;
                 }
-                case "swift":
-                case "imm":
-                case "immediate":
+                case ActionCostType.Swift:
+                case ActionCostType.Immediate:
                     if (SwiftActions > 0) {
                         SwiftActions--;
                         return true;
@@ -410,10 +409,33 @@ namespace PlayMore35.Global {
             }
         }
 
-        private static string NormalizeActionType(string? actionType) {
-            return string.IsNullOrWhiteSpace(actionType)
-                ? string.Empty
-                : actionType!.Trim().ToLowerInvariant();
+        private static ActionCostType NormalizeActionType(string? actionType) {
+            if (string.IsNullOrWhiteSpace(actionType)) {
+                return ActionCostType.None;
+            }
+
+            switch (actionType!.Trim().ToLowerInvariant()) {
+                case "std":
+                case "standard":
+                case "attack":
+                    return ActionCostType.Standard;
+                case "move":
+                    return ActionCostType.Move;
+                case "full-round":
+                    return ActionCostType.FullRound;
+                case "swift":
+                    return ActionCostType.Swift;
+                case "imm":
+                case "immediate":
+                    return ActionCostType.Immediate;
+                case "free":
+                case "variable":
+                    return ActionCostType.Free;
+                case "auto":
+                case "not-an-action":
+                default:
+                    return ActionCostType.None;
+            }
         }
 
         private static void DispatchSubsystemLifecycle(ICharacterSession? session, string eventName, TimelineAdvanceResult result) {
