@@ -810,5 +810,25 @@ namespace PlayMore35.Tests {
             Assert.AreEqual(2, session.GetStatistic("level:Savnok").Value);
             Assert.IsTrue(pactEngine.ValidateChoice(null, null, savnok.Name, "Binder", env: session.CurrentEnvironment).Any(w => w.Category == ValidationCategory.LevelGate));
         }
+
+        // Source: Tome of Magic, p. 11 (Table 1-1: The Binder), p. 74 (Improved Binding)
+        [TestMethod]
+        public void PactMagic_ImprovedBinding_BoostsEblOnlyWhenComputingMaximumVestigeLevel() {
+            var character = new Character();
+            character.classLevels[0] = "Binder";
+            character.assignedAbilityScores["CHA"] = 12; // +1 CHA modifier
+            character.feats.Add(new FeatAssignment(ProgressionSlotKey.Advancement(1), "Improved Binding"));
+
+            var session = new CharacterSession(character, new GameRulesCatalog());
+
+            Assert.IsFalse(
+                session.CurrentEnvironment.Effects.stats.ContainsKey("EBL for max vestige level"),
+                "Proxy stat 'EBL for max vestige level' must no longer exist.");
+            Assert.AreEqual(2, session.GetStatistic("maximum vestige level").Value, "Improved Binding treats EBL as 1 + 2 = 3 for maximum vestige level (level 2).");
+            Assert.AreEqual(1, session.GetStatistic("effective binder level").Value, "Direct effective binder level must not include Improved Binding.");
+            Assert.AreEqual(2, session.GetStatistic("binding check").Value, "Binding check (1 EBL + 1 CHA) must not include Improved Binding.");
+            Assert.AreEqual(1, session.GetStatistic("number of vestiges").Value, "Number of vestiges must not include Improved Binding.");
+            Assert.AreEqual(11, session.GetStatistic("vestige save DC").Value, "Vestige save DC (10 + floor(1/2) + 1 CHA) must not include Improved Binding.");
+        }
     }
 }

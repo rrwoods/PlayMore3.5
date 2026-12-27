@@ -106,40 +106,50 @@ namespace PlayMore35.Effects {
         // Used to check whether a skill has any non-ability-modifier effects on it,
         // to determine whether to display it.
         public bool Relevant(EffectPool pool, Items.Equipped items) {
-            return pool.GetModifiers(items, this)
-                .Where(x => !ignoredModifierTypes.ContainsKey(x.Type) || !ignoredModifierTypes[x.Type].On(pool, items))
-                .Where(x => x.Type.Equals(ModifierTypes.BASE) || x.ComputeAmount(pool, items) != 0)
-                .Where(x => x.Type != ModifierTypes.ABILITY_MODIFIER)
-                .Any();
+            pool.PushEvaluating(this);
+            try {
+                return pool.GetModifiers(items, this)
+                    .Where(x => !ignoredModifierTypes.ContainsKey(x.Type) || !ignoredModifierTypes[x.Type].On(pool, items))
+                    .Where(x => x.Type.Equals(ModifierTypes.BASE) || x.ComputeAmount(pool, items) != 0)
+                    .Where(x => x.Type != ModifierTypes.ABILITY_MODIFIER)
+                    .Any();
+            } finally {
+                pool.PopEvaluating();
+            }
         }
 
         public (int value, List<string> explanation) GetValue(EffectPool pool, Items.Equipped items) {
-            IEnumerable<Modifier> mods = pool.GetModifiers(items, this)
-                .Where(x => !ignoredModifierTypes.ContainsKey(x.Type) || !ignoredModifierTypes[x.Type].On(pool, items));
+            pool.PushEvaluating(this);
+            try {
+                IEnumerable<Modifier> mods = pool.GetModifiers(items, this)
+                    .Where(x => !ignoredModifierTypes.ContainsKey(x.Type) || !ignoredModifierTypes[x.Type].On(pool, items));
 
-            (decimal total, List<string> explanation) = StackingRules.StackModifiers(mods, pool, items);
+                (decimal total, List<string> explanation) = StackingRules.StackModifiers(mods, pool, items);
 
-            List<string> multiplierExpl = new List<string>();
-            foreach (Multiplier multiplier in pool.GetMultipliers(items, this)) {
-                total *= multiplier.Factor;
-                multiplierExpl.Add($"×{multiplier.Factor} {multiplier.Name}");
+                List<string> multiplierExpl = new List<string>();
+                foreach (Multiplier multiplier in pool.GetMultipliers(items, this)) {
+                    total *= multiplier.Factor;
+                    multiplierExpl.Add($"×{multiplier.Factor} {multiplier.Name}");
+                }
+
+                int roundedTotal = roundUp
+                    ? (int) (Ceiling(decimal.Divide(total, precision)) * precision)
+                    : (int)   (Floor(decimal.Divide(total, precision)) * precision);
+
+                if (minValue != null && roundedTotal < minValue) {
+                    roundedTotal = (int)minValue;
+                }
+                if (maxValue != null && roundedTotal > maxValue) {
+                    roundedTotal = (int)maxValue;
+                }
+
+
+                explanation.AddRange(multiplierExpl);
+
+                return (roundedTotal, explanation);
+            } finally {
+                pool.PopEvaluating();
             }
-
-            int roundedTotal = roundUp
-                ? (int) (Ceiling(decimal.Divide(total, precision)) * precision)
-                : (int)   (Floor(decimal.Divide(total, precision)) * precision);
-
-            if (minValue != null && roundedTotal < minValue) {
-                roundedTotal = (int)minValue;
-            }
-            if (maxValue != null && roundedTotal > maxValue) {
-                roundedTotal = (int)maxValue;
-            }
-
-            
-            explanation.AddRange(multiplierExpl);
-
-            return (roundedTotal, explanation);
         }
     }
 }

@@ -444,7 +444,7 @@ namespace PlayMore35.Tests {
                 maxLevel: new MaxLevelDefinition("maximum vestige level", 0)
             );
             var maxLevelEffect = new Effect("Max Vestige Level Progression")
-                .AddModifier("maximum vestige level", new Modifier(ModifierTypes.UNTYPED, new[] { new LookupAmount(new VariableAmount("EBL for max vestige level"), new Dictionary<int, int> { { 1, 1 }, { 3, 2 } }, -1, 0) }));
+                .AddModifier("maximum vestige level", new Modifier(ModifierTypes.UNTYPED, new[] { new LookupAmount(new VariableAmount("effective binder level"), new Dictionary<int, int> { { 1, 1 }, { 3, 2 } }, -1, 0) }));
             group.Effects.Add(maxLevelEffect);
             def.SlotGroups["vestiges"] = group;
 
@@ -452,8 +452,8 @@ namespace PlayMore35.Tests {
             var engine = new SubsystemEngine(def);
             var state = new SubsystemState();
             var pool = new EffectPool(character);
-            pool.AddStat(new Statistic("EBL for max vestige level"));
-            pool.AddEffect(new Effect("EBL").AddModifier("EBL for max vestige level", new Modifier(3, ModifierTypes.BASE)));
+            pool.AddStat(new Statistic("effective binder level"));
+            pool.AddEffect(new Effect("EBL").AddModifier("effective binder level", new Modifier(3, ModifierTypes.BASE)));
 
             engine.ContributeEffects(state, pool);
 
@@ -1836,14 +1836,14 @@ namespace PlayMore35.Tests {
         [TestMethod]
         public void EffectPool_EvaluateTransientStat_EvaluatesAgainstPoolWithoutMutating() {
             var pool = new EffectPool(new Character());
-            pool.AddStat(new Statistic("EBL for max vestige level"));
-            pool.AddEffect(new Effect("EBL").AddModifier("EBL for max vestige level", new Modifier(3, ModifierTypes.BASE)));
+            pool.AddStat(new Statistic("effective binder level"));
+            pool.AddEffect(new Effect("EBL").AddModifier("effective binder level", new Modifier(3, ModifierTypes.BASE)));
 
             string beforeJson = pool.ToJson().ToString(Newtonsoft.Json.Formatting.None);
 
             var transientEffect = new Effect("Max Vestige Level Progression")
                 .AddModifier("maximum vestige level", new Modifier(ModifierTypes.UNTYPED, new[] {
-                    new LookupAmount(new VariableAmount("EBL for max vestige level"), new Dictionary<int, int> { { 1, 1 }, { 3, 2 } }, -1, 0)
+                    new LookupAmount(new VariableAmount("effective binder level"), new Dictionary<int, int> { { 1, 1 }, { 3, 2 } }, -1, 0)
                 }));
 
             int result = pool.EvaluateTransientStat("maximum vestige level", 0, new[] { transientEffect });
@@ -1862,14 +1862,14 @@ namespace PlayMore35.Tests {
             );
             group.Effects.Add(new Effect("Max Vestige Level Progression")
                 .AddModifier("maximum vestige level", new Modifier(ModifierTypes.UNTYPED, new[] {
-                    new LookupAmount(new VariableAmount("EBL for max vestige level"), new Dictionary<int, int> { { 1, 1 }, { 3, 2 } }, -1, 0)
+                    new LookupAmount(new VariableAmount("effective binder level"), new Dictionary<int, int> { { 1, 1 }, { 3, 2 } }, -1, 0)
                 })));
             def.SlotGroups["vestiges"] = group;
 
             var character = new Character();
             var effects = new EffectPool(character);
-            effects.AddStat(new Statistic("EBL for max vestige level"));
-            effects.AddEffect(new Effect("EBL").AddModifier("EBL for max vestige level", new Modifier(3, ModifierTypes.BASE)));
+            effects.AddStat(new Statistic("effective binder level"));
+            effects.AddEffect(new Effect("EBL").AddModifier("effective binder level", new Modifier(3, ModifierTypes.BASE)));
             string beforeJson = effects.ToJson().ToString(Newtonsoft.Json.Formatting.None);
 
             var env = new SubsystemEnvironment(effects: effects, character: character);

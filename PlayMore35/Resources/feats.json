@@ -3535,7 +3535,10 @@
           "name": "Improved Binding",
           "modifiers": [
             {
-              "affects": "EBL for max vestige level",
+              "affects": "effective binder level",
+              "active": {
+                "computing": "maximum vestige level"
+              },
               "mod": {
                 "type": "untyped",
                 "amounts": [

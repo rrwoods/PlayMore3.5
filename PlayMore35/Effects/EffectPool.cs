@@ -28,6 +28,7 @@ namespace PlayMore35.Effects {
         public string CreatureType { get; private set; } = "";
         public List<string> SubTypes { get; } = new List<string>();
         private readonly List<GrantedClassSkill> grantedClassSkills = new List<GrantedClassSkill>();
+        private readonly List<Statistic> evaluationStack = new List<Statistic>();
 
         public JToken ToJson() {
             return new JObject(
@@ -87,6 +88,27 @@ namespace PlayMore35.Effects {
             CreatureType = source.CreatureType;
             SubTypes.AddRange(source.SubTypes);
             grantedClassSkills = new List<GrantedClassSkill>(source.grantedClassSkills);
+            evaluationStack = new List<Statistic>(source.evaluationStack);
+        }
+
+        internal void PushEvaluating(Statistic stat) {
+            evaluationStack.Add(stat);
+        }
+
+        internal void PopEvaluating() {
+            if (evaluationStack.Count > 0) {
+                evaluationStack.RemoveAt(evaluationStack.Count - 1);
+            }
+        }
+
+        public bool IsComputing(StatisticMatcher matcher) {
+            if (matcher == null) return false;
+            for (int i = evaluationStack.Count - 1; i >= 0; i--) {
+                if (matcher.Matches(evaluationStack[i])) {
+                    return true;
+                }
+            }
+            return false;
         }
 
         public void AddStat(Statistic stat) {

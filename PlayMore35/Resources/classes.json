@@ -317,7 +317,6 @@
         "stats": [
           "effective binder level",
           "binding check",
-          "EBL for max vestige level",
           "number of vestiges",
           "vestige save DC"
         ],
@@ -349,22 +348,6 @@
                     {
                       "stat value": "CHA modifier"
                     },
-                    {
-                      "stat value": "effective binder level"
-                    }
-                  ]
-                }
-              }
-            ]
-          },
-          {
-            "name": "EBL for max vestige level",
-            "modifiers": [
-              {
-                "affects": "EBL for max vestige level",
-                "mod": {
-                  "type": "untyped",
-                  "amounts": [
                     {
                       "stat value": "effective binder level"
                     }

@@ -243,7 +243,7 @@ namespace PlayMore35.Tests {
                 { 10, 5 }, { 12, 6 }, { 15, 7 }, { 17, 8 }
             };
             vestigesSlotGroup.Effects.Add(new Effect("maximum vestige level")
-                .AddModifier("maximum vestige level", new Modifier(ModifierTypes.UNTYPED, new[] { new LookupAmount(new VariableAmount("EBL for max vestige level"), maxVestigeTable, -1, 1) })));
+                .AddModifier("maximum vestige level", new Modifier(ModifierTypes.UNTYPED, new[] { new LookupAmount(new VariableAmount("effective binder level"), maxVestigeTable, -1, 1) })));
             def.SlotGroups["vestiges"] = vestigesSlotGroup;
 
             def.Verbs["bind_good_pact"] = new List<SubsystemStep> {

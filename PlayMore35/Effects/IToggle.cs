@@ -21,6 +21,9 @@ namespace PlayMore35.Effects {
             if (json["choice"] != null) {
                 return new ChoiceToggle((string)json["choice"]!);
             }
+            if (json["computing"] != null) {
+                return new ComputingToggle((string)json["computing"]!);
+            }
             if (json["proficient"] != null) {
                 return new ArmorProficiencyToggle((string)json["proficient"]!);
             }
