@@ -335,38 +335,33 @@ namespace PlayMore35.Tests {
             var session = CreateSessionAtTime(initialRoundZero, currentRound: 100); // +10 minutes -> 12:10:00
             var targetCampaignTime = new DateTime(612, 5, 14, 20, 15, 0);
 
-            using (var form = new MainForm(session)) {
-                form.InitializeForTest();
+            var buildTab = new BuildTabControl();
+            buildTab.BindSession(session);
+            var invTab = new InventoryTabControl(session, () => { });
+            var timelinePanel = new TimelinePanel((mode, cur, min) => targetCampaignTime);
+            timelinePanel.Initialize(
+                session,
+                () => { },
+                () => {
+                    buildTab.RefreshFromSession();
+                    invTab.RefreshMoneyOnly();
+                },
+                () => { });
 
-                var statsParent = form.timelinePanel.Parent;
-                var panelLocation = form.timelinePanel.Location;
-                var panelAnchor = form.timelinePanel.Anchor;
-                var panelSize = form.timelinePanel.Size;
-                statsParent.Controls.Remove(form.timelinePanel);
-                form.timelinePanel.Dispose();
-                form.timelinePanel = new TimelinePanel((mode, cur, min) => targetCampaignTime) {
-                    Location = panelLocation,
-                    Anchor = panelAnchor,
-                    Size = panelSize,
-                    Name = "timelinePanel"
-                };
-                statsParent.Controls.Add(form.timelinePanel);
-                form.InitializeForTest();
+            using (var host = new Panel { Size = new Size(1280, 720) }) {
+                host.Controls.Add(buildTab);
+                host.Controls.Add(invTab);
+                host.Controls.Add(timelinePanel);
 
-
-                var tabMain = (TabControl)form.Controls.Find("tabMain", true).Single();
-                var pagBuild = tabMain.TabPages.Cast<TabPage>().Single(t => t.Name == "pagBuild");
-                var pagInventory = tabMain.TabPages.Cast<TabPage>().Single(t => t.Name == "pagInventory");
-                var pagCharacter = tabMain.TabPages.Cast<TabPage>().Single(t => t.Name == "pagCharacter");
-
-                var xpOverlay = (PlayMore35.UI.XpOverlayControl)form.Controls.Find("xpOverlayControl", true).Single();
-                var ledgerGold = (PlayMore35.UI.TabularLedgerPanel)form.Controls.Find("inventoryLedgerGold", true).Single();
+                var xpOverlay = (PlayMore35.UI.XpOverlayControl)buildTab.Controls.Find("xpOverlayControl", true).Single();
+                var ledgerGold = (PlayMore35.UI.TabularLedgerPanel)invTab.Controls.Find("inventoryLedgerGold", true).Single();
 
                 // 1. Log an XP session at CurrentRound = 100 and a GP transaction at CurrentRound = 110
                 session.AddXpSession(new XpSessionEntry(500, "Prologue ambush", session.Timeline.CurrentRound, DateTime.Today));
                 session.AdvanceTimeline(10);
                 session.AddGpTransaction(new GpTransaction(150m, "Starting coin", session.Timeline.CurrentRound, DateTime.Today));
-                form.InitializeForTest();
+                buildTab.RefreshFromSession();
+                invTab.RefreshFromSession();
                 xpOverlay.ShowOverlay();
 
                 Assert.AreEqual(100L, session.Character.sessions[0].GameRound);
@@ -374,12 +369,10 @@ namespace PlayMore35.Tests {
                 Assert.IsTrue(GetDescendantLabels(xpOverlay).Any(l => l.Text == "2026-10-06 12:10"));
                 Assert.AreEqual("2026-10-06 12:11", ledgerGold.ViewModel.Rows[0].GameTimeText);
 
-                // 3. Switch to Character tab and click the timeline readout link to adjust campaign setting to May 14, 612, 8:15:00 PM
+                // 2. Click the timeline readout link to adjust campaign setting to May 14, 612, 8:15:00 PM
                 // CurrentRound = 110 (11 minutes) -> RoundZero becomes 0612-05-14 20:04:00
                 // Round 100 (XP) projects to 0612-05-14 20:14, Round 110 (GP) projects to 0612-05-14 20:15
-                tabMain.SelectedTab = pagCharacter;
-
-                var link = form.timelinePanel.Controls.OfType<LinkLabel>().Single();
+                var link = timelinePanel.Controls.OfType<LinkLabel>().Single();
                 ((IButtonControl)link).PerformClick();
 
                 Assert.AreEqual("Thursday, May 14, 612, 8:15:00 PM", link.Text);
@@ -508,8 +501,6 @@ namespace PlayMore35.Tests {
             session.BeginTurn();
 
             using (var form = new MainForm(session)) {
-                form.InitializeForTest();
-
                 var lblMove = form.timelinePanel.Controls.Find("lblMoveAction", true).OfType<Label>().Single();
                 var lblStd = form.timelinePanel.Controls.Find("lblStdAction", true).OfType<Label>().Single();
                 Assert.AreEqual("Move: 1", lblMove.Text);
@@ -547,8 +538,6 @@ namespace PlayMore35.Tests {
             session.BeginTurn();
 
             using (var form = new MainForm(session)) {
-                form.InitializeForTest();
-
                 var btnTurn = form.timelinePanel.Controls.OfType<Button>().Single(b => b.Text == "End Turn");
                 var lblStd = form.timelinePanel.Controls.OfType<Label>().Single(l => l.Name == "lblStdAction");
                 var lblMove = form.timelinePanel.Controls.OfType<Label>().Single(l => l.Name == "lblMoveAction");

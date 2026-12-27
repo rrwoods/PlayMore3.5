@@ -329,6 +329,8 @@
     <Compile Include="UI\PickTime.Designer.cs">
       <DependentUpon>PickTime.cs</DependentUpon>
     </Compile>
+    <Compile Include="UI\IShellView.cs" />
+    <Compile Include="UI\ShellCoordinator.cs" />
     <Compile Include="UI\TimePickerModel.cs" />
     <Compile Include="UI\Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
