@@ -59,7 +59,7 @@ Anything in this tier that turns out not to be easy should be deferred.
 
 ### Better out-of-combat indication:
   - It's easy to forget to start combat before using up abilities.
-  - While not in combat, gray out every toggle and text effect that has an action resource.
+  - While not in combat, remove the "use" context menu items for actions.
   - Consider a background color change for when you're in combat?
 
 ### Timeline UX:
