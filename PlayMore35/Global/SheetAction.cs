@@ -13,6 +13,7 @@ namespace PlayMore35.Global {
         }
 
         public string Name { get; set; } = null;
+        public string? ActionType { get; set; } = null;
         public string Subsystem { get; set; } = null;
         public string Verb { get; set; } = null;
         public string SlotGroup { get; set; } = null;
@@ -31,6 +32,9 @@ namespace PlayMore35.Global {
             JObject json = new JObject();
             if (!string.IsNullOrEmpty(Name)) {
                 json["name"] = Name;
+            }
+            if (!string.IsNullOrEmpty(ActionType)) {
+                json["action_type"] = ActionType;
             }
             if (duration != null) {
                 json["duration"] = duration;
@@ -59,6 +63,9 @@ namespace PlayMore35.Global {
             if (json == null) return;
             if (json["name"] != null) {
                 Name = (string)json["name"];
+            }
+            if (json["action_type"] != null) {
+                ActionType = (string?)json["action_type"];
             }
             if (json["duration"] != null) {
                 duration = (string)json["duration"];
@@ -155,6 +162,15 @@ namespace PlayMore35.Global {
             return this;
         }
 
+        public SheetAction WithActionType(string actionType) {
+            ActionType = actionType;
+            return this;
+        }
+
+        public bool IsUsable(ICharacterSession? session) {
+            return session == null || session.CanPayActionCost(ActionType);
+        }
+
         public SheetAction AndThen(SheetAction after) {
             actionsAfter.Add(after);
             return this;
@@ -162,6 +178,10 @@ namespace PlayMore35.Global {
 
         public TimelineRefreshRequirement Perform(ICharacterSession? session) {
             TimelineRefreshRequirement requirement = TimelineRefreshRequirement.None;
+
+            if (!string.IsNullOrEmpty(ActionType) && session != null) {
+                session.ConsumeAction(ActionType);
+            }
 
             if (duration == "encounter" && session != null && !session.Timeline.Combat) {
                 foreach (var after in actionsAfter) {

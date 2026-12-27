@@ -7,6 +7,7 @@ using PlayMore35.CharacterChoices;
 using PlayMore35.Effects;
 using PlayMore35.Global;
 using PlayMore35.Rules;
+using PlayMore35.UI;
 
 namespace PlayMore35.Tests {
     [TestClass]
@@ -316,6 +317,73 @@ namespace PlayMore35.Tests {
                 Assert.IsFalse(session.HasFlag(Constants.FLAT_FOOTED));
                 Assert.IsFalse(btnTurn.Visible);
                 Assert.AreEqual("Enter combat", btnCombat.Text);
+            }
+        }
+
+        // Source: Rules Compendium, p. 7
+        [TestMethod]
+        public void TimelinePanel_ActionBadges_ShowInCombat_AndDimZeroAndOffTurnStates() {
+            var session = CreateSessionAtTime(new DateTime(612, 5, 14, 20, 15, 0));
+            var panel = new TimelinePanel((_, _, _) => null);
+            panel.Initialize(session);
+
+            using (var host = CreateOffscreenHost(panel)) {
+                var btnCombat = panel.Controls.OfType<Button>().Single(b => b.Text == "Enter combat");
+                var btnTurn = panel.Controls.OfType<Button>().Single(b => b.Text == "Begin Turn");
+                var lblStd = panel.Controls.OfType<Label>().Single(l => l.Name == "lblStdAction");
+                var lblMove = panel.Controls.OfType<Label>().Single(l => l.Name == "lblMoveAction");
+                var lblSwift = panel.Controls.OfType<Label>().Single(l => l.Name == "lblSwiftAction");
+
+                // Out of combat: hidden
+                Assert.IsFalse(lblStd.Visible);
+                Assert.IsFalse(lblMove.Visible);
+                Assert.IsFalse(lblSwift.Visible);
+
+                // Enter combat (off-turn): visible, Std & Move dimmed, Swift active
+                btnCombat.PerformClick();
+                Assert.IsTrue(lblStd.Visible);
+                Assert.IsTrue(lblMove.Visible);
+                Assert.IsTrue(lblSwift.Visible);
+                Assert.AreEqual("Std: 1", lblStd.Text);
+                Assert.AreEqual("Move: 1", lblMove.Text);
+                Assert.AreEqual("Swift: 1", lblSwift.Text);
+                Assert.AreEqual(BuildTabPalette.InkFaint, lblStd.ForeColor);
+                Assert.AreEqual(BuildTabPalette.InkFaint, lblMove.ForeColor);
+                Assert.AreNotEqual(BuildTabPalette.InkFaint, lblSwift.ForeColor);
+
+                // Begin Turn (in-turn): all active
+                btnTurn.PerformClick();
+                Assert.AreNotEqual(BuildTabPalette.InkFaint, lblStd.ForeColor);
+                Assert.AreNotEqual(BuildTabPalette.InkFaint, lblMove.ForeColor);
+                Assert.AreNotEqual(BuildTabPalette.InkFaint, lblSwift.ForeColor);
+
+                // Consume std -> Std: 0 dimmed
+                session.ConsumeAction("std");
+                panel.RefreshTimeline();
+                Assert.AreEqual("Std: 0", lblStd.Text);
+                Assert.AreEqual(BuildTabPalette.InkFaint, lblStd.ForeColor);
+                Assert.AreNotEqual(BuildTabPalette.InkFaint, lblMove.ForeColor);
+
+                // End Turn -> refreshed to 1/1/1, Std & Move dimmed
+                btnTurn.PerformClick();
+                Assert.AreEqual("Std: 1", lblStd.Text);
+                Assert.AreEqual("Move: 1", lblMove.Text);
+                Assert.AreEqual("Swift: 1", lblSwift.Text);
+                Assert.AreEqual(BuildTabPalette.InkFaint, lblStd.ForeColor);
+                Assert.AreEqual(BuildTabPalette.InkFaint, lblMove.ForeColor);
+                Assert.AreNotEqual(BuildTabPalette.InkFaint, lblSwift.ForeColor);
+
+                // Consume immediate off-turn -> Swift: 0 dimmed
+                session.ConsumeAction("immediate");
+                panel.RefreshTimeline();
+                Assert.AreEqual("Swift: 0", lblSwift.Text);
+                Assert.AreEqual(BuildTabPalette.InkFaint, lblSwift.ForeColor);
+
+                // Leave combat -> hidden
+                btnCombat.PerformClick();
+                Assert.IsFalse(lblStd.Visible);
+                Assert.IsFalse(lblMove.Visible);
+                Assert.IsFalse(lblSwift.Visible);
             }
         }
 

@@ -21,6 +21,8 @@ namespace PlayMore35.Global {
         CarryingCapacityStatus GetCarryingCapacityStatus();
 
         bool HasFlag(string flag);
+        bool CanPayActionCost(string? actionType);
+        bool ConsumeAction(string? actionType);
         TimelineRefreshRequirement PerformAction(SheetAction action);
 
         void Recalculate();

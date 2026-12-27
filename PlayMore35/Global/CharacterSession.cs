@@ -1295,11 +1295,23 @@ namespace PlayMore35.Global {
             return dynamicState.Effects.HasFlag(flag, dynamicState.EquippedItems);
         }
 
+        public bool CanPayActionCost(string? actionType) {
+            return character.Timeline.CanPayActionCost(actionType, this);
+        }
+
+        public bool ConsumeAction(string? actionType) {
+            bool consumed = character.Timeline.ConsumeAction(actionType, this);
+            if (consumed) {
+                CommitMutation();
+            }
+            return consumed;
+        }
+
         public TimelineRefreshRequirement PerformAction(SheetAction? action) {
             if (action == null) return TimelineRefreshRequirement.None;
             using (BeginBatch()) {
                 var req = action.Perform(this);
-                if (req != TimelineRefreshRequirement.None) {
+                if (req != TimelineRefreshRequirement.None || !string.IsNullOrEmpty(action.ActionType)) {
                     CommitMutation();
                 }
                 return req;

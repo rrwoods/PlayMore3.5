@@ -150,5 +150,81 @@ namespace PlayMore35.Tests {
             Assert.IsFalse(session.Timeline.IsInTurn);
             Assert.IsFalse(session.HasFlag(Constants.FLAT_FOOTED));
         }
+
+        // Source: Rules Compendium, p. 7
+        [TestMethod]
+        public void ActionEconomyStatistics_EvaluateBaselineOneEach_AndRespondToDynamicModifiers() {
+            var fakeCatalog = new FakeRulesCatalog(inner: new GameRulesCatalog());
+            var extraStandard = new Effect("Extra Standard")
+                .AddModifier(Constants.STANDARD_ACTIONS, new Modifier(1, ModifierTypes.UNTYPED));
+            fakeCatalog.ExternalEffectsMap["Extra Standard"] = new ExternalEffect(new JObject { ["effect"] = extraStandard.ToJson() });
+
+            var character = new Character();
+            var session = new CharacterSession(character, fakeCatalog);
+
+            Assert.AreEqual(1, session.GetStatistic(Constants.STANDARD_ACTIONS).Value);
+            Assert.AreEqual(1, session.GetStatistic(Constants.MOVE_ACTIONS).Value);
+            Assert.AreEqual(1, session.GetStatistic(Constants.SWIFT_ACTIONS).Value);
+
+            character.externalEffects.Add("Extra Standard");
+            session.Recalculate();
+
+            Assert.AreEqual(2, session.GetStatistic(Constants.STANDARD_ACTIONS).Value);
+            Assert.AreEqual(1, session.GetStatistic(Constants.MOVE_ACTIONS).Value);
+            Assert.AreEqual(1, session.GetStatistic(Constants.SWIFT_ACTIONS).Value);
+        }
+
+        // Source: Rules Compendium, p. 7
+        [TestMethod]
+        public void ActionAllowances_RefreshAtStartCombatAndEndTurn_NotBeginTurn_AndResetOnEndCombat() {
+            var fakeCatalog = new FakeRulesCatalog(inner: new GameRulesCatalog());
+            var extraStandard = new Effect("Extra Standard")
+                .AddModifier(Constants.STANDARD_ACTIONS, new Modifier(1, ModifierTypes.UNTYPED));
+            fakeCatalog.ExternalEffectsMap["Extra Standard"] = new ExternalEffect(new JObject { ["effect"] = extraStandard.ToJson() });
+
+            var character = new Character();
+            character.externalEffects.Add("Extra Standard");
+            var session = new CharacterSession(character, fakeCatalog);
+
+            // StartCombat refreshes from statistics (2 std, 1 move, 1 swift)
+            session.StartCombat();
+            Assert.AreEqual(2, session.Timeline.StandardActions);
+            Assert.AreEqual(1, session.Timeline.MoveActions);
+            Assert.AreEqual(1, session.Timeline.SwiftActions);
+
+            // Simulate off-turn immediate action consuming swift
+            session.Timeline.ConsumeAction("immediate", session);
+            Assert.AreEqual(0, session.Timeline.SwiftActions);
+
+            // BeginTurn does NOT refresh actions (swift remains 0!)
+            session.BeginTurn();
+            Assert.AreEqual(2, session.Timeline.StandardActions);
+            Assert.AreEqual(1, session.Timeline.MoveActions);
+            Assert.AreEqual(0, session.Timeline.SwiftActions);
+
+            // Consume standard and move during turn
+            session.Timeline.ConsumeAction("std", session);
+            session.Timeline.ConsumeAction("move", session);
+            Assert.AreEqual(1, session.Timeline.StandardActions);
+            Assert.AreEqual(0, session.Timeline.MoveActions);
+
+            // Serialization round-trip preserves remaining allowances
+            var roundTripped = new Timeline((JObject)session.Timeline.ToJson());
+            Assert.AreEqual(1, roundTripped.StandardActions);
+            Assert.AreEqual(0, roundTripped.MoveActions);
+            Assert.AreEqual(0, roundTripped.SwiftActions);
+
+            // EndTurn refreshes all action allowances from statistics
+            session.EndTurn();
+            Assert.AreEqual(2, session.Timeline.StandardActions);
+            Assert.AreEqual(1, session.Timeline.MoveActions);
+            Assert.AreEqual(1, session.Timeline.SwiftActions);
+
+            // EndCombat resets allowances to 0
+            session.EndCombat();
+            Assert.AreEqual(0, session.Timeline.StandardActions);
+            Assert.AreEqual(0, session.Timeline.MoveActions);
+            Assert.AreEqual(0, session.Timeline.SwiftActions);
+        }
     }
 }

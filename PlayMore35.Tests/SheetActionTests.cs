@@ -519,6 +519,151 @@ namespace PlayMore35.Tests {
             Assert.AreEqual("consume", rechargeRevert.Step.Op);
             Assert.AreEqual(5, rechargeRevert.Step.Amount);
         }
+
+        // Source: Rules Compendium, p. 7
+        [TestMethod]
+        public void ActionEconomy_OutOfCombat_AllActionTypesUsable_AndNoConsumption() {
+            var session = CreateTestSession();
+            string[] types = { "std", "standard", "attack", "move", "full-round", "swift", "imm", "immediate", "free", "auto", "variable" };
+
+            foreach (var type in types) {
+                Assert.IsTrue(session.CanPayActionCost(type), $"Out of combat '{type}' should be usable.");
+                Assert.IsFalse(session.ConsumeAction(type), $"Out of combat '{type}' should not consume allowances.");
+            }
+        }
+
+        // Source: Rules Compendium, p. 7
+        [TestMethod]
+        public void ActionEconomy_StandardMoveFullRoundSwiftFreeAutoVariable_UsabilityAndConsumption() {
+            var session = CreateTestSession();
+            session.StartCombat();
+
+            // Off-turn: only immediate and auto are usable (and immediate is blocked while flat-footed)
+            Assert.IsFalse(session.CanPayActionCost("std"));
+            Assert.IsFalse(session.CanPayActionCost("attack"));
+            Assert.IsFalse(session.CanPayActionCost("move"));
+            Assert.IsFalse(session.CanPayActionCost("full-round"));
+            Assert.IsFalse(session.CanPayActionCost("swift"));
+            Assert.IsFalse(session.CanPayActionCost("free"));
+            Assert.IsFalse(session.CanPayActionCost("variable"));
+            Assert.IsTrue(session.CanPayActionCost("auto"));
+
+            // Enter turn 1
+            session.BeginTurn();
+            Assert.IsTrue(session.CanPayActionCost("std"));
+            Assert.IsTrue(session.CanPayActionCost("attack"));
+            Assert.IsTrue(session.CanPayActionCost("move"));
+            Assert.IsTrue(session.CanPayActionCost("full-round"));
+            Assert.IsTrue(session.CanPayActionCost("swift"));
+            Assert.IsTrue(session.CanPayActionCost("free"));
+            Assert.IsTrue(session.CanPayActionCost("auto"));
+            Assert.IsTrue(session.CanPayActionCost("variable"));
+
+            // Move-for-standard fallback: first move takes MoveActions (1->0), second move takes StandardActions (1->0)
+            Assert.IsTrue(session.ConsumeAction("move"));
+            Assert.AreEqual(0, session.Timeline.MoveActions);
+            Assert.AreEqual(1, session.Timeline.StandardActions);
+            Assert.IsFalse(session.CanPayActionCost("full-round"));
+            Assert.IsTrue(session.CanPayActionCost("move"));
+
+            Assert.IsTrue(session.ConsumeAction("move"));
+            Assert.AreEqual(0, session.Timeline.MoveActions);
+            Assert.AreEqual(0, session.Timeline.StandardActions);
+            Assert.IsFalse(session.CanPayActionCost("move"));
+            Assert.IsFalse(session.CanPayActionCost("std"));
+
+            // Non-locking execution at 0 remaining actions: ConsumeAction returns false, counts stay 0
+            Assert.IsFalse(session.ConsumeAction("std"));
+            Assert.IsFalse(session.ConsumeAction("move"));
+            Assert.AreEqual(0, session.Timeline.StandardActions);
+            Assert.AreEqual(0, session.Timeline.MoveActions);
+
+            // Free / auto / variable consume nothing
+            Assert.IsFalse(session.ConsumeAction("free"));
+            Assert.IsFalse(session.ConsumeAction("auto"));
+            Assert.IsFalse(session.ConsumeAction("variable"));
+
+            // Swift consumes 1 swift
+            Assert.IsTrue(session.ConsumeAction("swift"));
+            Assert.AreEqual(0, session.Timeline.SwiftActions);
+            Assert.IsFalse(session.CanPayActionCost("swift"));
+
+            // EndTurn refreshes; full-round consumes both standard and move
+            session.EndTurn();
+            session.BeginTurn();
+            Assert.IsTrue(session.CanPayActionCost("full-round"));
+            Assert.IsTrue(session.ConsumeAction("full-round"));
+            Assert.AreEqual(0, session.Timeline.StandardActions);
+            Assert.AreEqual(0, session.Timeline.MoveActions);
+            Assert.AreEqual(1, session.Timeline.SwiftActions);
+        }
+
+        // Source: Rules Compendium, p. 7
+        [TestMethod]
+        public void ActionEconomy_ImmediateAction_BlockedWhenFlatFooted_AndBorrowsNextTurnsSwift() {
+            var session = CreateTestSession();
+            session.StartCombat();
+
+            // Before round 1, character is flat-footed -> immediate is not usable
+            Assert.IsTrue(session.HasFlag(Constants.FLAT_FOOTED));
+            Assert.IsFalse(session.CanPayActionCost("imm"));
+            Assert.IsFalse(session.CanPayActionCost("immediate"));
+
+            // Round 1 BeginTurn clears flat-footed; EndTurn leaves character off-turn & not flat-footed
+            session.BeginTurn();
+            session.EndTurn();
+            Assert.IsFalse(session.HasFlag(Constants.FLAT_FOOTED));
+            Assert.IsFalse(session.Timeline.IsInTurn);
+            Assert.IsTrue(session.CanPayActionCost("imm"));
+            Assert.IsTrue(session.CanPayActionCost("immediate"));
+
+            // Use immediate off-turn -> consumes swift (1->0)
+            Assert.IsTrue(session.ConsumeAction("immediate"));
+            Assert.AreEqual(0, session.Timeline.SwiftActions);
+            Assert.IsFalse(session.CanPayActionCost("imm"));
+
+            // BeginTurn does not refresh -> swift & immediate remain unusable on upcoming turn
+            session.BeginTurn();
+            Assert.IsFalse(session.CanPayActionCost("swift"));
+            Assert.IsFalse(session.CanPayActionCost("imm"));
+
+            // EndTurn refreshes -> immediate usable again
+            session.EndTurn();
+            Assert.IsTrue(session.CanPayActionCost("imm"));
+        }
+
+        // Source: Rules Compendium, p. 7
+        [TestMethod]
+        public void SheetAction_ActionType_SerializesDeserializes_AndConsumesOnPerform() {
+            var action = new SheetAction()
+                .SetFlag("TestFlag")
+                .WithActionType("std");
+
+            var json = (JObject)action.ToJson();
+            Assert.AreEqual("std", (string)json["action_type"]);
+
+            var parsed = SheetAction.FromJson(json);
+            Assert.AreEqual("std", parsed.ActionType);
+
+            var session = CreateTestSession();
+            session.StartCombat();
+            session.BeginTurn();
+            Assert.IsTrue(parsed.IsUsable(session));
+
+            session.PerformAction(parsed);
+            Assert.IsTrue(session.HasFlag("TestFlag"));
+            Assert.AreEqual(0, session.Timeline.StandardActions);
+            Assert.IsFalse(parsed.IsUsable(session));
+
+            // Non-locking: PerformAction still executes even when 0 standard actions remain
+            var second = new SheetAction()
+                .AdjustParam("TestParam", 2)
+                .WithActionType("std");
+            Assert.IsFalse(second.IsUsable(session));
+            session.PerformAction(second);
+            Assert.AreEqual(2, session.GetControllableParameters().First(p => p.Name == "TestParam").Value);
+            Assert.AreEqual(0, session.Timeline.StandardActions);
+        }
     }
 }
 

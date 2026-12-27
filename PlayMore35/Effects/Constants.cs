@@ -278,5 +278,9 @@
         };
 
         public static readonly string CHARACTER_LEVEL = "character level";
+
+        public static readonly string STANDARD_ACTIONS = "standard actions";
+        public static readonly string MOVE_ACTIONS = "move actions";
+        public static readonly string SWIFT_ACTIONS = "swift actions";
     }
 }

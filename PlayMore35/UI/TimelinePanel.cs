@@ -1,4 +1,5 @@
 using PlayMore35.Global;
+using PlayMore35.UI;
 using System;
 using System.Drawing;
 using System.Globalization;
@@ -29,6 +30,21 @@ namespace PlayMore35 {
         private readonly LinkLabel lblTimelineReadout = new LinkLabel {
             Margin = new Padding(3, 5, 3, 0)
         }.Initialize();
+        private readonly Label lblStdAction = CreateActionBadge("lblStdAction");
+        private readonly Label lblMoveAction = CreateActionBadge("lblMoveAction");
+        private readonly Label lblSwiftAction = CreateActionBadge("lblSwiftAction");
+
+        private static Label CreateActionBadge(string name) {
+            return new Label {
+                Name = name,
+                AutoSize = true,
+                BorderStyle = BorderStyle.FixedSingle,
+                Padding = new Padding(4, 2, 4, 2),
+                Margin = new Padding(4, 3, 0, 0),
+                TextAlign = ContentAlignment.MiddleCenter,
+                Visible = false
+            };
+        }
 
         public TimelinePanel() : this(ShowPickTimeDialog) { }
 
@@ -46,6 +62,9 @@ namespace PlayMore35 {
             Controls.Add(btnTurn);
             Controls.Add(btnAdvanceTo);
             Controls.Add(lblTimelineReadout);
+            Controls.Add(lblStdAction);
+            Controls.Add(lblMoveAction);
+            Controls.Add(lblSwiftAction);
         }
 
         public void Initialize(ICharacterSession session, Action? onEffectsChanged = null, Action? onCampaignTimeChanged = null, Action? onTimelineChanged = null) {
@@ -132,8 +151,15 @@ namespace PlayMore35 {
             btnTurn.Text = rounds.IsInTurn ? "End Turn" : "Begin Turn";
             btnAdvanceTo.Visible = !rounds.Combat;
             btnCombat.Text = rounds.Combat ? "Leave combat" : "Enter combat";
+            lblStdAction.Visible = rounds.Combat;
+            lblMoveAction.Visible = rounds.Combat;
+            lblSwiftAction.Visible = rounds.Combat;
 
             if (rounds.Combat) {
+                UpdateActionBadge(lblStdAction, "Std", rounds.StandardActions, rounds.IsInTurn && rounds.StandardActions > 0);
+                UpdateActionBadge(lblMoveAction, "Move", rounds.MoveActions, rounds.IsInTurn && rounds.MoveActions > 0);
+                UpdateActionBadge(lblSwiftAction, "Swift", rounds.SwiftActions, rounds.SwiftActions > 0);
+
                 long combatRound = rounds.CurrentRound - rounds.EncounterStartRound;
                 lblTimelineReadout.Text = combatRound == 0 && !rounds.IsInTurn
                     ? "Before Round 1 (off turn)"
@@ -155,6 +181,12 @@ namespace PlayMore35 {
                 lblTimelineReadout.Cursor = Cursors.Hand;
                 FormUtils.ToolTipTextLabel(lblTimelineReadout, "Click to adjust campaign setting date and time");
             }
+        }
+
+        private static void UpdateActionBadge(Label badge, string label, int count, bool active) {
+            badge.Text = $"{label}: {count}";
+            badge.ForeColor = active ? BuildTabPalette.Forest : BuildTabPalette.InkFaint;
+            badge.BackColor = active ? BuildTabPalette.ForestBg : BuildTabPalette.BgTint;
         }
 
         private static string FormatTimestamp(DateTime cur) {

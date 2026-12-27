@@ -18,6 +18,9 @@ namespace PlayMore35.Global {
         public long CurrentRound { get; private set; } = 0;
         public bool Combat { get; private set; } = false;
         public bool IsInTurn { get; private set; } = false;
+        public int StandardActions { get; private set; } = 0;
+        public int MoveActions { get; private set; } = 0;
+        public int SwiftActions { get; private set; } = 0;
 
         private Dictionary<long, List<SheetAction>> scheduledActions = new Dictionary<long, List<SheetAction>>();
         private List<SheetAction> encounterActions = new List<SheetAction>();
@@ -54,6 +57,9 @@ namespace PlayMore35.Global {
                 new JProperty("current round", CurrentRound),
                 new JProperty("combat", Combat),
                 new JProperty("in turn", IsInTurn),
+                new JProperty("standard actions", StandardActions),
+                new JProperty("move actions", MoveActions),
+                new JProperty("swift actions", SwiftActions),
                 new JProperty("scheduled actions", new JObject(scheduledActions.Select(sched => new JProperty(
                     sched.Key.ToString(),
                     new JArray(sched.Value.Select(action => action.ToJson()))
@@ -72,6 +78,15 @@ namespace PlayMore35.Global {
                 Combat = (bool)json["combat"];
                 if (json["in turn"] != null) {
                     IsInTurn = (bool)json["in turn"];
+                }
+                if (json["standard actions"] != null) {
+                    StandardActions = (int)json["standard actions"]!;
+                }
+                if (json["move actions"] != null) {
+                    MoveActions = (int)json["move actions"]!;
+                }
+                if (json["swift actions"] != null) {
+                    SwiftActions = (int)json["swift actions"]!;
                 }
                 if (json["scheduled actions"] != null) {
                     foreach (JProperty sched in json["scheduled actions"]) {
@@ -232,6 +247,7 @@ namespace PlayMore35.Global {
                 session.SetFlag(Constants.FLAT_FOOTED, true);
                 Schedule(new SheetAction().ClearFlag(Constants.FLAT_FOOTED), "1 round", session);
             }
+            RefreshActionAllowances(session);
 
             var result = new TimelineAdvanceResult {
                 RefreshRequirement = TimelineRefreshRequirement.RecomputeDerived
@@ -259,6 +275,7 @@ namespace PlayMore35.Global {
             }
 
             this.IsInTurn = false;
+            RefreshActionAllowances(session);
             return new TimelineAdvanceResult {
                 RefreshRequirement = TimelineRefreshRequirement.None
             };
@@ -273,6 +290,9 @@ namespace PlayMore35.Global {
 
             this.Combat = false;
             this.IsInTurn = false;
+            StandardActions = 0;
+            MoveActions = 0;
+            SwiftActions = 0;
             outOfCombatRounds = 0;
             var result = new TimelineAdvanceResult {
                 RefreshRequirement = TimelineRefreshRequirement.RecomputeDerived
@@ -295,6 +315,105 @@ namespace PlayMore35.Global {
             DispatchSubsystemLifecycle(session, "on_combat_end", result);
 
             return result;
+        }
+
+        private void RefreshActionAllowances(ICharacterSession? session) {
+            if (session != null) {
+                StandardActions = Math.Max(0, session.GetStatistic(Constants.STANDARD_ACTIONS)?.Value ?? 1);
+                MoveActions = Math.Max(0, session.GetStatistic(Constants.MOVE_ACTIONS)?.Value ?? 1);
+                SwiftActions = Math.Max(0, session.GetStatistic(Constants.SWIFT_ACTIONS)?.Value ?? 1);
+            } else {
+                StandardActions = 1;
+                MoveActions = 1;
+                SwiftActions = 1;
+            }
+        }
+
+        public bool CanPayActionCost(string? actionType, ICharacterSession? session = null) {
+            string normalized = NormalizeActionType(actionType);
+            if (string.IsNullOrEmpty(normalized) || normalized == "auto" || normalized == "not-an-action") {
+                return true;
+            }
+            if (!Combat) {
+                return true;
+            }
+
+            switch (normalized) {
+                case "std":
+                case "standard":
+                case "attack":
+                    return IsInTurn && StandardActions >= 1;
+                case "move":
+                    return IsInTurn && (MoveActions >= 1 || StandardActions >= 1);
+                case "full-round":
+                    return IsInTurn && StandardActions >= 1 && MoveActions >= 1;
+                case "swift":
+                    return IsInTurn && SwiftActions >= 1;
+                case "imm":
+                case "immediate":
+                    return SwiftActions >= 1 && (session == null || !session.HasFlag(Constants.FLAT_FOOTED));
+                case "free":
+                case "variable":
+                    return IsInTurn;
+                default:
+                    return true;
+            }
+        }
+
+        public bool ConsumeAction(string? actionType, ICharacterSession? session = null) {
+            if (!Combat) {
+                return false;
+            }
+
+            string normalized = NormalizeActionType(actionType);
+            switch (normalized) {
+                case "std":
+                case "standard":
+                case "attack":
+                    if (StandardActions > 0) {
+                        StandardActions--;
+                        return true;
+                    }
+                    return false;
+                case "move":
+                    if (MoveActions > 0) {
+                        MoveActions--;
+                        return true;
+                    }
+                    if (StandardActions > 0) {
+                        StandardActions--;
+                        return true;
+                    }
+                    return false;
+                case "full-round": {
+                    bool consumed = false;
+                    if (StandardActions > 0) {
+                        StandardActions--;
+                        consumed = true;
+                    }
+                    if (MoveActions > 0) {
+                        MoveActions--;
+                        consumed = true;
+                    }
+                    return consumed;
+                }
+                case "swift":
+                case "imm":
+                case "immediate":
+                    if (SwiftActions > 0) {
+                        SwiftActions--;
+                        return true;
+                    }
+                    return false;
+                default:
+                    return false;
+            }
+        }
+
+        private static string NormalizeActionType(string? actionType) {
+            return string.IsNullOrWhiteSpace(actionType)
+                ? string.Empty
+                : actionType!.Trim().ToLowerInvariant();
         }
 
         private static void DispatchSubsystemLifecycle(ICharacterSession? session, string eventName, TimelineAdvanceResult result) {
