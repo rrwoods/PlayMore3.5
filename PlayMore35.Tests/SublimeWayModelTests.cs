@@ -142,8 +142,6 @@ namespace PlayMore35.Tests {
             var model = new SublimeWayModel(session);
             Assert.IsTrue(model.IsInCombat);
             Assert.IsFalse(model.HasWithheldLane);
-            Assert.IsNull(model.ActiveRoundGrantVerb);
-            Assert.IsFalse(model.CanGrantNext);
             Assert.AreEqual(SublimeWayRecoverMode.BulkAll, model.RecoverMode);
             Assert.IsFalse(model.CanRecoverAll);
             Assert.AreEqual(2, model.AvailableManeuvers.Count);
@@ -163,7 +161,7 @@ namespace PlayMore35.Tests {
 
         // Source: Tome of Battle, pp. 9, 10
         [TestMethod]
-        public void InCombat_Crusader_PartitionsWithheld_AndResolvesOnCombatRoundGrantVerb() {
+        public void InCombat_Crusader_PartitionsWithheld_DealsOnFirstBeginTurn_AndGrantsOnEndTurn() {
             var session = CreateSession("Crusader");
             var key = ProgressionSlotKey.Class("Crusader", 1);
             session.SetProgressionSlot("martial_maneuvers", "maneuvers", key, 0, "Crusader's Strike");
@@ -180,10 +178,15 @@ namespace PlayMore35.Tests {
             var model = new SublimeWayModel(session);
             Assert.IsTrue(model.IsInCombat);
             Assert.IsTrue(model.HasWithheldLane);
-            Assert.AreEqual("advance_turn", model.ActiveRoundGrantVerb);
-            Assert.IsTrue(model.CanGrantNext);
             Assert.AreEqual(SublimeWayRecoverMode.None, model.RecoverMode);
             Assert.IsFalse(model.CanRecoverAll);
+            Assert.AreEqual(0, model.AvailableManeuvers.Count);
+            Assert.AreEqual(5, model.WithheldManeuvers.Count);
+            Assert.AreEqual(0, model.ExpendedManeuvers.Count);
+
+            // First BeginTurn deals 2 granted, 3 withheld
+            session.BeginTurn();
+            model.Refresh();
             Assert.AreEqual(2, model.AvailableManeuvers.Count);
             Assert.AreEqual(3, model.WithheldManeuvers.Count);
             Assert.AreEqual(0, model.ExpendedManeuvers.Count);
@@ -193,19 +196,25 @@ namespace PlayMore35.Tests {
             Assert.AreEqual(1, model.AvailableManeuvers.Count);
             Assert.AreEqual(1, model.ExpendedManeuvers.Count);
 
-            // GrantNext draws from Withheld -> Available
-            model.GrantNext();
+            // EndTurn draws from Withheld -> Available
+            session.EndTurn();
+            model.Refresh();
             Assert.AreEqual(2, model.AvailableManeuvers.Count);
             Assert.AreEqual(2, model.WithheldManeuvers.Count);
 
-            // Exhaust remaining Withheld, then GrantNext triggers Reshuffle (deal 2 granted, 3 withheld, 0 expended)
-            model.GrantNext();
-            model.GrantNext();
+            // Exhaust remaining Withheld, then EndTurn triggers Reshuffle (deal 2 granted, 3 withheld, 0 expended)
+            session.BeginTurn();
+            session.EndTurn();
+            session.BeginTurn();
+            session.EndTurn();
+            model.Refresh();
             Assert.AreEqual(4, model.AvailableManeuvers.Count);
             Assert.AreEqual(0, model.WithheldManeuvers.Count);
             Assert.AreEqual(1, model.ExpendedManeuvers.Count);
 
-            model.GrantNext();
+            session.BeginTurn();
+            session.EndTurn();
+            model.Refresh();
             Assert.AreEqual(2, model.AvailableManeuvers.Count);
             Assert.AreEqual(3, model.WithheldManeuvers.Count);
             Assert.AreEqual(0, model.ExpendedManeuvers.Count);
@@ -265,17 +274,14 @@ namespace PlayMore35.Tests {
 
             model.SelectSource("Crusader");
             Assert.IsTrue(model.HasWithheldLane);
-            Assert.AreEqual("advance_turn", model.ActiveRoundGrantVerb);
             Assert.AreEqual(SublimeWayRecoverMode.None, model.RecoverMode);
 
             model.SelectSource("Warblade");
             Assert.IsFalse(model.HasWithheldLane);
-            Assert.IsNull(model.ActiveRoundGrantVerb);
             Assert.AreEqual(SublimeWayRecoverMode.BulkAll, model.RecoverMode);
 
             model.SelectSource("Feats");
             Assert.IsFalse(model.HasWithheldLane);
-            Assert.IsNull(model.ActiveRoundGrantVerb);
             Assert.AreEqual(SublimeWayRecoverMode.None, model.RecoverMode);
             Assert.AreEqual(1, model.AvailableManeuvers.Count);
 
@@ -358,16 +364,21 @@ namespace PlayMore35.Tests {
             Assert.AreEqual(0, model.AvailableManeuvers.Count);
             Assert.IsFalse(model.HasWithheldLane);
 
-            // Enter combat -> Crusader deals 2 granted, 3 withheld
+            // Enter combat -> Crusader withholds all 5 before first turn, then deals 2 granted, 3 withheld on first BeginTurn
             session.StartCombat();
             model.Refresh();
 
             Assert.IsTrue(model.IsInCombat);
             Assert.AreEqual("Crusader", model.SelectedSource);
             Assert.IsTrue(model.HasWithheldLane);
-            Assert.IsTrue(model.CanGrantNext);
             Assert.AreEqual(SublimeWayRecoverMode.None, model.RecoverMode);
             Assert.IsFalse(model.CanRecoverAll);
+            Assert.AreEqual(0, model.AvailableManeuvers.Count);
+            Assert.AreEqual(5, model.WithheldManeuvers.Count);
+            Assert.AreEqual(0, model.ExpendedManeuvers.Count);
+
+            session.BeginTurn();
+            model.Refresh();
             Assert.AreEqual(2, model.AvailableManeuvers.Count);
             Assert.AreEqual(3, model.WithheldManeuvers.Count);
             Assert.AreEqual(0, model.ExpendedManeuvers.Count);
@@ -375,7 +386,6 @@ namespace PlayMore35.Tests {
             // Switch to Warblade -> Available / Expended only, Recover All (BulkAll)
             model.SelectSource("Warblade");
             Assert.IsFalse(model.HasWithheldLane);
-            Assert.IsFalse(model.CanGrantNext);
             Assert.AreEqual(SublimeWayRecoverMode.BulkAll, model.RecoverMode);
             Assert.IsFalse(model.CanRecoverAll);
             Assert.AreEqual(3, model.AvailableManeuvers.Count);

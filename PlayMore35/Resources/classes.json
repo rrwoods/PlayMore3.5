@@ -1086,6 +1086,15 @@
               "to": "withheld"
             }
           ],
+          "withhold_all": [
+            {
+              "type": "transition",
+              "slot_group": "maneuvers",
+              "selector": "all",
+              "from": "!unreadied",
+              "to": "withheld"
+            }
+          ],
           "deal": [
             {
               "type": "transition",
@@ -1142,8 +1151,9 @@
           ]
         },
         "lifecycle": {
-          "on_combat_start": "deal",
-          "on_combat_round": "advance_turn",
+          "on_combat_start": "withhold_all",
+          "on_first_turn_start": "deal",
+          "on_turn_end": "advance_turn",
           "on_combat_end": "end_combat"
         },
         "progression": [

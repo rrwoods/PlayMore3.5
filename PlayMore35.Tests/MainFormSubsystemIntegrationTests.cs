@@ -61,6 +61,11 @@ namespace PlayMore35.Tests {
             pageTimeline.Coordinator.ToggleCombat();
 
             Assert.IsTrue(session.Timeline.Combat);
+            Assert.IsTrue(HasVisibleLaneHeader(page, "Available (0)"));
+            Assert.IsTrue(HasVisibleLaneHeader(page, "Withheld (5)"));
+
+            pageTimeline.Coordinator.ToggleTurn();
+
             Assert.IsTrue(HasVisibleLaneHeader(page, "Available (2)"));
             Assert.IsTrue(HasVisibleLaneHeader(page, "Withheld (3)"));
 

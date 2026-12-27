@@ -91,8 +91,6 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
         public IReadOnlyList<SublimeWayManeuverEntry> WithheldManeuvers => _withheldManeuvers;
         public IReadOnlyList<SublimeWayManeuverEntry> ExpendedManeuvers => _expendedManeuvers;
         public bool HasWithheldLane { get; private set; }
-        public string? ActiveRoundGrantVerb { get; private set; }
-        public bool CanGrantNext => IsInCombat && HasWithheldLane && !string.IsNullOrEmpty(ActiveRoundGrantVerb);
         public SublimeWayRecoverMode RecoverMode { get; private set; }
         public bool CanRecoverAll => IsInCombat && RecoverMode == SublimeWayRecoverMode.BulkAll && _expendedManeuvers.Count > 0;
         public ElementDetailsDisplayDefinition? DetailsDisplay { get; private set; }
@@ -106,11 +104,6 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
             if (string.IsNullOrEmpty(source)) return;
             _selectedSource = source;
             Refresh();
-        }
-
-        public void GrantNext() {
-            if (!CanGrantNext || string.IsNullOrEmpty(_selectedSource)) return;
-            ExecuteSourceVerb(ActiveRoundGrantVerb!, $"Grant Next ({_selectedSource})");
         }
 
         public void RecoverAll() {
@@ -243,7 +236,6 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
             _expendedManeuvers.Clear();
             ReadiedCapacity = 0;
             HasWithheldLane = false;
-            ActiveRoundGrantVerb = null;
             RecoverMode = SublimeWayRecoverMode.None;
 
             if (engine == null || string.IsNullOrEmpty(_selectedSource)) {
@@ -271,7 +263,6 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
 
             var feature = engine.GetSourceFeature(_selectedSource, _session.Catalog);
             HasWithheldLane = HasWithheldDeckBehavior(feature, slots);
-            ActiveRoundGrantVerb = engine.ResolveLifecycleVerb("on_combat_round", _selectedSource, _session.Catalog);
             RecoverMode = ResolveRecoverMode(engine.GetVerbSelector("recover", "maneuvers", _selectedSource, _session.Catalog));
 
             for (int i = 0; i < slots.Count; i++) {
@@ -296,7 +287,7 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
                 return true;
             }
             if (feature == null) return false;
-            if (feature.Lifecycle.ContainsKey("on_combat_round")) return true;
+            if (feature.Lifecycle.ContainsKey("on_turn_end")) return true;
             return feature.Verbs.Values
                 .SelectMany(steps => steps)
                 .Any(step => string.Equals(step.ToState, "withheld", StringComparison.OrdinalIgnoreCase) ||

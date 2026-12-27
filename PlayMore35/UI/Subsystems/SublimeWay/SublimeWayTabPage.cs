@@ -49,7 +49,6 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
         private readonly FlowLayoutPanel _availableCardsPanel;
         private readonly Panel _withheldHeaderRow;
         private readonly Label _lblWithheldHeader;
-        private readonly Button _btnGrantNext;
         private readonly FlowLayoutPanel _withheldCardsPanel;
         private readonly Panel _expendedHeaderRow;
         private readonly Label _lblExpendedHeader;
@@ -224,11 +223,6 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
             _availableCardsPanel = CreateLaneCardsPanel(visible: false);
 
             _withheldHeaderRow = CreateLaneHeaderRow("Withheld (0)", visible: false, out _lblWithheldHeader);
-
-            _btnGrantNext = CreateLaneActionButton("Grant Next / Reshuffle", PerformGrantNextClick);
-            _withheldHeaderRow.Controls.Add(_btnGrantNext);
-            _withheldHeaderRow.Controls.SetChildIndex(_btnGrantNext, 0);
-
             _withheldCardsPanel = CreateLaneCardsPanel(visible: false);
 
             _expendedHeaderRow = CreateLaneHeaderRow("Expended (0)", visible: false, out _lblExpendedHeader);
@@ -469,13 +463,6 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
             return $"{src.DisplayName} · IL {src.InitiatorLevel} ({src.ReadiedCount}/{src.ReadiedCapacity})";
         }
 
-        private void PerformGrantNextClick() {
-            if (_btnGrantNext.Visible && _btnGrantNext.Enabled && _model.CanGrantNext) {
-                _model.GrantNext();
-                NotifyHostAndRefresh();
-            }
-        }
-
         private void PerformRecoverAllClick() {
             if (_btnRecoverAll.Visible && _btnRecoverAll.Enabled && _model.CanRecoverAll) {
                 _model.RecoverAll();
@@ -515,7 +502,6 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
                 }
 
                 _lblReadiedWarning.Visible = hasSource && !inCombat && _model.IsReadiedOverCapacity;
-                _btnGrantNext.Visible = hasSource && inCombat && _model.CanGrantNext;
                 _btnRecoverAll.Visible = hasSource && inCombat && _model.RecoverMode == SublimeWayRecoverMode.BulkAll;
                 _btnRecoverAll.Enabled = hasSource && inCombat && _model.CanRecoverAll;
             } finally {

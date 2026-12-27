@@ -351,6 +351,79 @@ namespace PlayMore35.Tests {
             Assert.AreEqual(0, crusaderSlots.Count(s => s != null && !string.IsNullOrEmpty(s.Element) && string.Equals(s.State, "expended", StringComparison.OrdinalIgnoreCase)));
         }
 
+        // Source: Tome of Battle, pp. 8-10
+        [TestMethod]
+        public void Crusader_CombatTurnLifecycle_WithholdsBeforeFirstTurn_DealsOnFirstBeginTurn_AndGrantsOnEndTurn() {
+            var character = new Character();
+            character.classLevels.Clear();
+            character.classLevels.Add("Crusader");
+
+            var session = new CharacterSession(character, catalog);
+            var engine = session.GetSubsystem("martial_maneuvers");
+            engine.SetRandom(new Random(42));
+
+            var key = ProgressionSlotKey.Class("Crusader", 1);
+            session.SetProgressionSlot("martial_maneuvers", "maneuvers", key, 0, "Crusader's Strike");
+            session.SetProgressionSlot("martial_maneuvers", "maneuvers", key, 1, "Leading the Attack");
+            session.SetProgressionSlot("martial_maneuvers", "maneuvers", key, 2, "Douse the Flames");
+            session.SetProgressionSlot("martial_maneuvers", "maneuvers", key, 3, "Vanguard Strike");
+            session.SetProgressionSlot("martial_maneuvers", "maneuvers", key, 4, "Charging Minotaur");
+            for (int i = 0; i < 5; i++) {
+                session.ExecuteSubsystemVerb("martial_maneuvers", "ready", new SubsystemTarget(slotGroup: "maneuvers", slotIndex: i, source: "Crusader"));
+            }
+
+            static (int available, int withheld, int expended) CountStates(CharacterSession s) {
+                var slots = s.GetSubsystemSlots("martial_maneuvers", "maneuvers", "Crusader");
+                int a = slots.Count(sl => sl != null && !string.IsNullOrEmpty(sl.Element) && string.Equals(sl.State, "available", StringComparison.OrdinalIgnoreCase));
+                int w = slots.Count(sl => sl != null && !string.IsNullOrEmpty(sl.Element) && string.Equals(sl.State, "withheld", StringComparison.OrdinalIgnoreCase));
+                int e = slots.Count(sl => sl != null && !string.IsNullOrEmpty(sl.Element) && string.Equals(sl.State, "expended", StringComparison.OrdinalIgnoreCase));
+                return (a, w, e);
+            }
+
+            // StartCombat (before first turn): all 5 readied maneuvers are withheld, 0 available
+            session.StartCombat();
+            Assert.AreEqual((0, 5, 0), CountStates(session));
+
+            // Turn 1 BeginTurn: deals initial 2 granted, 3 withheld
+            session.BeginTurn();
+            Assert.AreEqual((2, 3, 0), CountStates(session));
+
+            // Expend 1 available maneuver on Turn 1
+            var slotsAfterDeal = session.GetSubsystemSlots("martial_maneuvers", "maneuvers", "Crusader");
+            int firstAvail = slotsAfterDeal.ToList().FindIndex(s => s != null && string.Equals(s.State, "available", StringComparison.OrdinalIgnoreCase));
+            session.ExecuteSubsystemVerb("martial_maneuvers", "expend", new SubsystemTarget(slotGroup: "maneuvers", slotIndex: firstAvail, source: "Crusader"));
+            Assert.AreEqual((1, 3, 1), CountStates(session));
+
+            // Turn 1 EndTurn: grants 1 withheld -> 2 available, 2 withheld, 1 expended
+            var end1 = session.EndTurn();
+            Assert.AreNotEqual(TimelineRefreshRequirement.None, end1.RefreshRequirement);
+            Assert.AreEqual((2, 2, 1), CountStates(session));
+
+            // Turn 2 BeginTurn: does not grant or re-deal
+            session.BeginTurn();
+            Assert.AreEqual((2, 2, 1), CountStates(session));
+
+            // Turn 2 EndTurn: grants 1 withheld -> 3 available, 1 withheld, 1 expended
+            session.EndTurn();
+            Assert.AreEqual((3, 1, 1), CountStates(session));
+
+            // Turn 3 BeginTurn & EndTurn: grants last withheld -> 4 available, 0 withheld, 1 expended
+            session.BeginTurn();
+            Assert.AreEqual((3, 1, 1), CountStates(session));
+            session.EndTurn();
+            Assert.AreEqual((4, 0, 1), CountStates(session));
+
+            // Turn 4 BeginTurn & EndTurn: no withheld remain -> recovers expended & deals fresh 2 available, 3 withheld
+            session.BeginTurn();
+            Assert.AreEqual((4, 0, 1), CountStates(session));
+            session.EndTurn();
+            Assert.AreEqual((2, 3, 0), CountStates(session));
+
+            // EndCombat: all readied maneuvers return to available out of combat
+            session.EndCombat();
+            Assert.AreEqual((5, 0, 0), CountStates(session));
+        }
+
         // Source: Tome of Battle, pp. 32, 52
         [TestMethod]
         public void MartialStudy_Adept_ProjectsIntoTargetKnownSlots_AsFeatBoundSlot() {
@@ -921,9 +994,9 @@ namespace PlayMore35.Tests {
             Assert.AreEqual(slot1, stanceSlots[1].GrantSlot);
         }
 
-        // Source: Tome of Battle, pp. 38, 40
+        // Source: Tome of Battle, pp. 8-10, 38, 40
         [TestMethod]
-        public void Crusader_CombatLifecycle_DealsOnStart_AdvancesPerRound_ResetsOnEndAndTenRoundOoc() {
+        public void Crusader_CombatLifecycle_WithholdsOnStart_DealsOnFirstTurn_GrantsOnEndTurn_ResetsOnEndAndTenRoundOoc() {
             var character = new Character();
             character.classLevels.Clear();
             character.classLevels.Add("Crusader"); // Level 1: 5 maneuvers known, 5 readied, 2 granted
@@ -943,21 +1016,30 @@ namespace PlayMore35.Tests {
                 session.ExecuteSubsystemStep("martial_maneuvers", SubsystemStep.Assign("maneuvers", "available"), new SubsystemTarget(slotIndex: i, element: maneuvers[i], source: "Crusader"));
             }
 
-            // Combat start: deals 2 available, 3 withheld
+            // Combat start (before first turn): withholds all 5 readied maneuvers
             var startRes = session.StartCombat();
             Assert.AreEqual(TimelineRefreshRequirement.FullReload, startRes.RefreshRequirement);
             var slots = session.GetSubsystemSlots("martial_maneuvers", "maneuvers", "Crusader").ToList();
+            Assert.AreEqual(0, slots.Count(s => s.State == "available"));
+            Assert.AreEqual(5, slots.Count(s => s.State == "withheld"));
+
+            // Turn 1 BeginTurn: deals 2 available, 3 withheld
+            session.BeginTurn();
+            slots = session.GetSubsystemSlots("martial_maneuvers", "maneuvers", "Crusader").ToList();
             Assert.AreEqual(2, slots.Count(s => s.State == "available"));
             Assert.AreEqual(3, slots.Count(s => s.State == "withheld"));
 
-            // Round 1 in combat: grants 1 withheld -> 3 available, 2 withheld
-            session.AdvanceTimeline(1);
+            // Turn 1 EndTurn: grants 1 withheld -> 3 available, 2 withheld
+            session.EndTurn();
             slots = session.GetSubsystemSlots("martial_maneuvers", "maneuvers", "Crusader").ToList();
             Assert.AreEqual(3, slots.Count(s => s.State == "available"));
             Assert.AreEqual(2, slots.Count(s => s.State == "withheld"));
 
-            // Rounds 2, 3, 4: round 2 -> 4/1, round 3 -> 5/0, round 4 -> empty withheld triggers reshuffle -> 2 available, 3 withheld
-            session.AdvanceTimeline(3);
+            // Turns 2, 3, 4: turn 2 end -> 4/1, turn 3 end -> 5/0, turn 4 end -> empty withheld triggers reshuffle -> 2 available, 3 withheld
+            for (int t = 0; t < 3; t++) {
+                session.BeginTurn();
+                session.EndTurn();
+            }
             slots = session.GetSubsystemSlots("martial_maneuvers", "maneuvers", "Crusader").ToList();
             Assert.AreEqual(2, slots.Count(s => s.State == "available"));
             Assert.AreEqual(3, slots.Count(s => s.State == "withheld"));

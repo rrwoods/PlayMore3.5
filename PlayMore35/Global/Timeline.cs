@@ -18,6 +18,7 @@ namespace PlayMore35.Global {
         public long CurrentRound { get; private set; } = 0;
         public bool Combat { get; private set; } = false;
         public bool IsInTurn { get; private set; } = false;
+        public bool HasStartedFirstTurn { get; private set; } = false;
         public int StandardActions { get; private set; } = 0;
         public int MoveActions { get; private set; } = 0;
         public int SwiftActions { get; private set; } = 0;
@@ -57,6 +58,7 @@ namespace PlayMore35.Global {
                 new JProperty("current round", CurrentRound),
                 new JProperty("combat", Combat),
                 new JProperty("in turn", IsInTurn),
+                new JProperty("has started first turn", HasStartedFirstTurn),
                 new JProperty("standard actions", StandardActions),
                 new JProperty("move actions", MoveActions),
                 new JProperty("swift actions", SwiftActions),
@@ -78,6 +80,9 @@ namespace PlayMore35.Global {
                 Combat = (bool)json["combat"];
                 if (json["in turn"] != null) {
                     IsInTurn = (bool)json["in turn"];
+                }
+                if (json["has started first turn"] != null) {
+                    HasStartedFirstTurn = (bool)json["has started first turn"];
                 }
                 if (json["standard actions"] != null) {
                     StandardActions = (int)json["standard actions"]!;
@@ -240,6 +245,7 @@ namespace PlayMore35.Global {
 
             this.Combat = true;
             this.IsInTurn = false;
+            this.HasStartedFirstTurn = false;
             EncounterStartRound = CurrentRound;
             outOfCombatRounds = 0;
 
@@ -263,8 +269,14 @@ namespace PlayMore35.Global {
                 };
             }
 
+            bool isFirstTurn = !this.HasStartedFirstTurn;
+            this.HasStartedFirstTurn = true;
             this.IsInTurn = true;
-            return Advance(1, session);
+            var result = Advance(1, session);
+            if (isFirstTurn) {
+                DispatchSubsystemLifecycle(session, "on_first_turn_start", result);
+            }
+            return result;
         }
 
         public TimelineAdvanceResult EndTurn(ICharacterSession? session = null) {
@@ -276,9 +288,11 @@ namespace PlayMore35.Global {
 
             this.IsInTurn = false;
             RefreshActionAllowances(session);
-            return new TimelineAdvanceResult {
+            var result = new TimelineAdvanceResult {
                 RefreshRequirement = TimelineRefreshRequirement.None
             };
+            DispatchSubsystemLifecycle(session, "on_turn_end", result);
+            return result;
         }
 
         public TimelineAdvanceResult EndCombat(ICharacterSession? session = null) {
@@ -290,6 +304,7 @@ namespace PlayMore35.Global {
 
             this.Combat = false;
             this.IsInTurn = false;
+            this.HasStartedFirstTurn = false;
             StandardActions = 0;
             MoveActions = 0;
             SwiftActions = 0;
