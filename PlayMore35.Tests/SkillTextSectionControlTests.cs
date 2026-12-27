@@ -70,7 +70,7 @@ namespace PlayMore35.Tests {
             character.externalEffects.Add("Test Conditions");
             var session = new CharacterSession(character, fakeCatalog);
 
-            using (var form = new Form()) {
+            using (var host = new Panel()) {
                 var control = new SkillTextSectionControl(
                     "Senses",
                     session,
@@ -78,7 +78,7 @@ namespace PlayMore35.Tests {
                     new SkillDeclaration(LISTEN, disableCondition: "deafened"),
                     new SkillDeclaration(SPOT, disableCondition: "blinded")
                 );
-                form.Controls.Add(control);
+                host.Controls.Add(control);
 
                 var textEffects = session.GetTextEffects();
 

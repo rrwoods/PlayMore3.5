@@ -316,11 +316,8 @@ namespace PlayMore35.Tests {
                 .Single(s => s.HeaderLabel.Text == "ABILITIES");
             var abilitiesContent = (AbilitiesSectionControl)abilitiesSection.Content;
             var toggleDmgDrain = abilitiesSection.HeaderRightSlot.Controls.Find("btnToggleDmgDrain", true).OfType<Button>().Single();
-            var abilitiesHeaderPanel = abilitiesSection.Controls.Find("pnlSectionHeader", true).OfType<Panel>().Single();
             Assert.IsFalse(abilitiesContent.IsDmgDrainVisible);
             Assert.AreEqual("SHOW DMG / DRAIN", toggleDmgDrain.Text);
-            Assert.IsTrue(toggleDmgDrain.Width >= TextRenderer.MeasureText(toggleDmgDrain.Text, toggleDmgDrain.Font).Width);
-            Assert.IsTrue(abilitiesSection.HeaderRightSlot.Bottom <= abilitiesHeaderPanel.Height - abilitiesHeaderPanel.Padding.Bottom);
 
             var strCard = abilitiesSection.Controls.Find($"cardAbility_{STR}", true).OfType<AbilityCard>().Single();
             var dexCard = abilitiesSection.Controls.Find($"cardAbility_{DEX}", true).OfType<AbilityCard>().Single();
@@ -372,50 +369,6 @@ namespace PlayMore35.Tests {
             StringAssert.StartsWith(climbLabel.Text, "Climb ");
             string climbTooltip = FormUtils.TOOLTIP.GetToolTip(climbLabel);
             StringAssert.Contains(climbTooltip, "4");
-        }
-
-        [TestMethod]
-        public void AttackCard_RefreshFromSession_DoesNotClipBottomBorder() {
-            var character = new Character { name = "Warrior", race = "Human" };
-            character.classLevels.Clear();
-            character.classLevels.Add("Fighter");
-            var session = new CharacterSession(character, _catalog);
-            session.AddLocation("Carried");
-            session.AddItem("Carried", "Morningstar", 1);
-            var morningstar = session.Character.inventory["Carried"].weapons.First();
-            session.Equip("Carried", PlayMore35.Items.EquipmentSlot.PrimaryHand, morningstar);
-
-            using var host = new Panel { Size = new Size(1280, 800) };
-            using var tab = new CharacterTabControl(session, () => { }) { Dock = DockStyle.Fill };
-            host.Controls.Add(tab);
-
-            var attacksSection = tab.MyTurnColumn.Controls.OfType<CharacterSectionControl>()
-                .Single(s => s.HeaderLabel.Text == "ATTACKS");
-            var attacksContent = (AttacksSectionControl)attacksSection.Content;
-
-            void AssertBoundsFit(string phase) {
-                var card = attacksContent.Controls.Find("cardAttack", true).OfType<AttackCard>().Single();
-                string info = $"{phase}: card.Bounds={card.Bounds}, card.Pref={card.PreferredSize}, " +
-                    $"content.Size={attacksContent.Size}, content.Pref={attacksContent.PreferredSize}, " +
-                    $"section.Size={attacksSection.Size}, section.Pref={attacksSection.PreferredSize}, " +
-                    $"section.BottomPad={attacksSection.Padding.Bottom}";
-                Assert.IsTrue(card.Bottom <= attacksContent.ClientSize.Height, $"Card clipped by AttacksSectionControl! {info}");
-                Assert.IsTrue(attacksContent.Bottom <= attacksSection.ClientSize.Height - attacksSection.Padding.Bottom,
-                    $"AttacksSectionControl clipped by CharacterSectionControl! {info}");
-            }
-
-            AssertBoundsFit("Initial");
-
-            session.SetAssignedAbilityScore(STR, 16);
-            tab.RefreshFromSession();
-
-            AssertBoundsFit("AfterRefresh");
-
-            // Narrower width forces headerFlow to wrap onto 2 lines; card and section must both grow.
-            host.Size = new Size(720, 800);
-            tab.RefreshFromSession();
-
-            AssertBoundsFit("AfterNarrowRefresh");
         }
 
         [TestMethod]

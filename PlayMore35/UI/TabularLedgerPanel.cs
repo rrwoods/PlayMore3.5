@@ -42,8 +42,6 @@ namespace PlayMore35.UI {
 
         public int BodyTop => bodyPanel.Top;
 
-        public int VerticalScrollValue => bodyPanel.VerticalScroll.Value;
-
         public LedgerRowControl? GetRow(int index) => index >= 0 && index < rows.Count ? rows[index] : null;
 
         public void AlignInputControls(Control datePicker, Control descInput, Control amountInput, Control addButton) {

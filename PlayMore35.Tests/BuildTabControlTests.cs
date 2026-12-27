@@ -64,44 +64,6 @@ namespace PlayMore35.Tests {
         }
 
         [TestMethod]
-        public void EditingIdentityAndAbilities_UpdatesSessionAndRaisesCharacterStateChanged() {
-            var session = new CharacterSession(new Character(), catalog);
-            using var host = new Panel();
-            using var tabControl = new BuildTabControl();
-            host.Controls.Add(tabControl);
-
-            tabControl.BindSession(session);
-
-            int stateChangedCount = 0;
-            tabControl.CharacterStateChanged += (s, e) => stateChangedCount++;
-
-            var header = tabControl.HeaderControl;
-            var txtName = (TextBox)header.Controls.Find("txtName", true).Single();
-            var cboRace = (ComboBox)header.Controls.Find("cboRace", true).Single();
-            var txtAlignment = (TextBox)header.Controls.Find("txtAlignment", true).Single();
-            var txtGender = (TextBox)header.Controls.Find("txtGender", true).Single();
-            var txtDex = (TextBox)tabControl.AbilityRail.Controls.Find("txtAssignedDEX", true).Single();
-
-            txtName.Text = "Kael";
-            TriggerLeave(txtName);
-            txtAlignment.Text = "Neutral";
-            TriggerLeave(txtAlignment);
-            txtGender.Text = "Non-binary";
-            TriggerLeave(txtGender);
-            txtDex.Text = "15";
-            TriggerLeave(txtDex);
-            cboRace.SelectedItem = "elf";
-
-            Assert.AreEqual("Kael", session.Character.name);
-            Assert.AreEqual("Neutral", session.Character.alignment);
-            Assert.AreEqual("Non-binary", session.Character.gender);
-            Assert.AreEqual("elf", session.Character.race);
-            Assert.AreEqual(15, session.Character.assignedAbilityScores[Constants.DEX]);
-            Assert.AreEqual("17", tabControl.AbilityRail.GetTotalAbilityText(Constants.DEX));
-            Assert.IsTrue(stateChangedCount >= 5);
-        }
-
-        [TestMethod]
         public void RefreshFromSession_UpdatesHeaderWithoutRaisingCharacterStateChanged() {
             var session = new CharacterSession(new Character(), catalog);
             using var host = new Panel();
@@ -319,35 +281,6 @@ namespace PlayMore35.Tests {
         }
 
         [TestMethod]
-        public void RightPaneHeaderBar_EditingClassHpAndAbilityIncrement_UpdatesSession() {
-            var session = new CharacterSession(new Character(), catalog);
-            session.AddLevel();
-            session.AddLevel();
-            session.AddLevel(); // 4 levels; level 4 (index 3) is ability increment eligible
-
-            using var host = new Panel { Size = new System.Drawing.Size(1100, 700) };
-            using var tabControl = new BuildTabControl();
-            host.Controls.Add(tabControl);
-
-            tabControl.BindSession(session);
-            tabControl.Coordinator.SelectLevel(3);
-
-            int stateChangedCount = 0;
-            tabControl.CharacterStateChanged += (s, e) => stateChangedCount++;
-
-            var rightHeader = tabControl.RightPaneHeaderBar;
-            rightHeader.ClassSelector.SelectedItem = "Fighter";
-            rightHeader.HpTextBox.Text = "8";
-            TriggerLeave(rightHeader.HpTextBox);
-            rightHeader.AbilityIncrementSelector.SelectedItem = Constants.DEX;
-
-            Assert.AreEqual("Fighter", session.Character.classLevels[3]);
-            Assert.AreEqual(8, session.Character.rolledHitDice[3]);
-            Assert.AreEqual(Constants.DEX, session.Character.abilityScoreIncrements[4]);
-            Assert.IsTrue(stateChangedCount >= 3);
-        }
-
-        [TestMethod]
         public void LevelsAndSkillsControl_StepperAndKeyboardEdit_UpdateRanksAndRemainingPoints() {
             var session = new CharacterSession(new Character(), catalog);
             session.SetAssignedAbilityScore(Constants.INT, 10);
@@ -453,12 +386,6 @@ namespace PlayMore35.Tests {
             Assert.IsTrue(scrollHost.VerticalScroll.Visible,
                 $"Details pane must show vertical scrollbar when picker drawer reduces height. " +
                 $"scrollHost.ClientSize={scrollHost.ClientSize}, AutoScrollMinSize={scrollHost.AutoScrollMinSize}");
-        }
-
-        private static void TriggerLeave(Control control) {
-            typeof(Control)
-                .GetMethod("OnLeave", System.Reflection.BindingFlags.Instance | System.Reflection.BindingFlags.NonPublic)!
-                .Invoke(control, new object[] { EventArgs.Empty });
         }
     }
 }

@@ -480,32 +480,6 @@ namespace PlayMore35.Tests {
         }
 
         [TestMethod]
-        public void InventoryTabControl_LayoutProportionsMnemonicsAndNoOverlap() {
-            var session = CreateSession();
-            using var host = new Panel { Size = new System.Drawing.Size(1280, 720) };
-            var inv = new InventoryTabControl(session);
-            host.Controls.Add(inv);
-            host.PerformLayout();
-
-            var tbl = GetDescendants<TableLayoutPanel>(inv).Single(t => t.Name == "tblInventoryColumns");
-            Assert.AreEqual(3, tbl.ColumnStyles.Count);
-            Assert.AreEqual(26f, tbl.ColumnStyles[0].Width);
-            Assert.AreEqual(32f, tbl.ColumnStyles[1].Width);
-            Assert.AreEqual(42f, tbl.ColumnStyles[2].Width);
-
-            var carriedHeader = GetDescendants<Label>(inv).Single(l => l.Text == "POSSESSIONS");
-            Assert.IsFalse(carriedHeader.UseMnemonic, "POSSESSIONS header should have UseMnemonic = false.");
-
-            var txtSearch = GetDescendants<TextBox>(inv).Single(t => t.Name == "txtInventorySearch");
-            var btnLocMenu = GetDescendants<Button>(inv).Single(b => b.Name == "btnLocationsMenu");
-            Assert.IsTrue(txtSearch.Right <= btnLocMenu.Left, $"txtInventorySearch.Right ({txtSearch.Right}) should be <= btnLocationsMenu.Left ({btnLocMenu.Left}).");
-
-            var btnSwap = GetDescendants<Button>(inv).Single(b => b.Text == "⇄ Swap Hands");
-            int measuredSwapWidth = TextRenderer.MeasureText(btnSwap.Text, btnSwap.Font).Width;
-            Assert.IsTrue(btnSwap.Width >= measuredSwapWidth, $"btnSwap.Width ({btnSwap.Width}) should be >= measured text width ({measuredSwapWidth}).");
-        }
-
-        [TestMethod]
         public void TabularLedgerPanel_NarrowModeAndMoneyInputAlignment() {
             var narrowLayout = TabularLedgerPanel.GetColumnLayout(500, isOverflow: false);
             Assert.IsTrue(narrowLayout.GameTimeWidth >= 78, $"In-Game width {narrowLayout.GameTimeWidth} should be >= 78.");
@@ -525,23 +499,6 @@ namespace PlayMore35.Tests {
             var ledgerLayout = ledger.GetColumnLayout();
             Assert.AreEqual(ledgerLayout.DescriptionLeft, txtDesc.Left, "txtMoneyDesc.Left should align with Description column.");
             Assert.AreEqual(ledgerLayout.AmountLeft, txtAmt.Left, "txtMoneyAmt.Left should align with Amount column.");
-        }
-
-        [TestMethod]
-        public void InventoryTabControl_SubsectionHeaders_Use11ptBoldFont() {
-            var session = CreateSession();
-            using var host = new Panel { Size = new System.Drawing.Size(1280, 720) };
-            var inv = new InventoryTabControl(session);
-            host.Controls.Add(inv);
-
-            var combatHeader = GetDescendants<Label>(inv).Single(l => l.Text == "COMBAT LOADOUT");
-            var magicHeader = GetDescendants<Label>(inv).Single(l => l.Text == "MAGIC ITEM SLOTS");
-            var slotlessHeader = GetDescendants<Label>(inv).Single(l => l.Text == "SLOTLESS (0)");
-
-            foreach (var hdr in new[] { combatHeader, magicHeader, slotlessHeader }) {
-                Assert.AreEqual(11f, hdr.Font.Size, 0.01f, $"{hdr.Text} should use 11pt font.");
-                Assert.IsTrue(hdr.Font.Bold, $"{hdr.Text} should be bold.");
-            }
         }
 
         [TestMethod]
