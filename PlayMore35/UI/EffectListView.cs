@@ -156,7 +156,6 @@ namespace PlayMore35.UI {
                     if (!flag.IsAtWill && row.UsedStepper != null) {
                         row.UsedStepper.Visible = true;
                         FormUtils.ToolTipTextLabel(row.UsesLabel, string.Join("\n", flag.UsesExplanation));
-                        SyncUsedStepper(row.FlagBox, row.UsesLabel, row.UsedStepper, usedName, flag.MaxUses, parameterValues);
                     } else if (row.UsedStepper != null) {
                         row.UsedStepper.Visible = false;
                     }
@@ -164,6 +163,25 @@ namespace PlayMore35.UI {
                     if (row.UsesLabel != null) row.UsesLabel.Visible = false;
                     if (row.UsedStepper != null) row.UsedStepper.Visible = false;
                 }
+
+                bool hasUsesRemaining = true;
+                if (flag.HasResource && !flag.IsAtWill && row.UsedStepper != null && parameterValues.TryGetValue(usedName, out int used)) {
+                    row.UsedStepper.Value = used;
+                    hasUsesRemaining = used < flag.MaxUses;
+                }
+
+                var actionPill = row.ActionPill;
+                ApplyRowActionVisualState(
+                    row.Container,
+                    row.FlagBox,
+                    row.UsesLabel,
+                    row.UsedStepper,
+                    ref actionPill,
+                    toggleName,
+                    flag.HasResource ? flag.ActionType : null,
+                    hasUsesRemaining
+                );
+                row.ActionPill = actionPill;
 
                 any = true;
             }
@@ -245,58 +263,54 @@ namespace PlayMore35.UI {
         }
 
         private void SyncEffectResourceControls(EffectRow row, Text text, string usedName, Dictionary<string, int> parameterValues) {
+            bool hasUsesRemaining = true;
             if (text.Resource == null) {
                 if (row.UsesLabel != null) row.UsesLabel.Visible = false;
                 if (row.UsedStepper != null) row.UsedStepper.Visible = false;
-                ApplyExhaustedStyling(row.EffectLabel, true, BuildTabPalette.Ink);
-                return;
-            }
-
-            if (row.UsesLabel == null) {
-                row.UsesLabel = new Label {
-                    Name = $"lblUses_{text.Name}",
-                    AutoSize = true,
-                    ForeColor = BuildTabPalette.InkMuted,
-                    Font = AppFonts.Scala(8.5f),
-                    Margin = new Padding(4, 2, 4, 0)
-                }.Initialize();
-                row.Container.Controls.Add(row.UsesLabel);
-            }
-            row.UsesLabel.Text = text.Resource.Description();
-            row.UsesLabel.Visible = true;
-
-            if (text.Resource.RechargeTime.unit != AT_WILL) {
-                if (row.UsedStepper == null) {
-                    row.UsedStepper = new ParameterStepper(usedName, _session, _refreshEffects, "used") {
-                        Name = $"stepperUsed_{text.Name}"
-                    };
-                    row.Container.Controls.Add(row.UsedStepper);
-                }
-                row.UsedStepper.Visible = true;
-                FormUtils.ToolTipTextLabel(row.UsesLabel, string.Join("\n", text.Resource.DynamicUsesExplanation));
-                SyncUsedStepper(row.EffectLabel, row.UsesLabel, row.UsedStepper, usedName, text.Resource.DynamicUses, parameterValues);
             } else {
-                if (row.UsedStepper != null) row.UsedStepper.Visible = false;
-                ApplyExhaustedStyling(row.EffectLabel, true, BuildTabPalette.Ink);
-                ApplyExhaustedStyling(row.UsesLabel, true, BuildTabPalette.InkMuted);
-            }
-        }
+                if (row.UsesLabel == null) {
+                    row.UsesLabel = new Label {
+                        Name = $"lblUses_{text.Name}",
+                        AutoSize = true,
+                        ForeColor = BuildTabPalette.InkMuted,
+                        Font = AppFonts.Scala(8.5f),
+                        Margin = new Padding(4, 2, 4, 0)
+                    }.Initialize();
+                    row.Container.Controls.Add(row.UsesLabel);
+                }
+                row.UsesLabel.Text = text.Resource.Description();
+                row.UsesLabel.Visible = true;
 
-        private static void SyncUsedStepper(
-            Control primaryControl,
-            Label usesLabel,
-            ParameterStepper usedStepper,
-            string usedName,
-            int maxUses,
-            Dictionary<string, int> parameterValues
-        ) {
-            if (parameterValues.TryGetValue(usedName, out int used)) {
-                usedStepper.Value = used;
-                bool anyRemaining = used < maxUses;
-                ApplyExhaustedStyling(primaryControl, anyRemaining, BuildTabPalette.Ink);
-                ApplyExhaustedStyling(usesLabel, anyRemaining, BuildTabPalette.InkMuted);
-                usedStepper.SetDimmed(!anyRemaining);
+                if (text.Resource.RechargeTime.unit != AT_WILL) {
+                    if (row.UsedStepper == null) {
+                        row.UsedStepper = new ParameterStepper(usedName, _session, _refreshEffects, "used") {
+                            Name = $"stepperUsed_{text.Name}"
+                        };
+                        row.Container.Controls.Add(row.UsedStepper);
+                    }
+                    row.UsedStepper.Visible = true;
+                    FormUtils.ToolTipTextLabel(row.UsesLabel, string.Join("\n", text.Resource.DynamicUsesExplanation));
+                    if (parameterValues.TryGetValue(usedName, out int used)) {
+                        row.UsedStepper.Value = used;
+                        hasUsesRemaining = used < text.Resource.DynamicUses;
+                    }
+                } else {
+                    if (row.UsedStepper != null) row.UsedStepper.Visible = false;
+                }
             }
+
+            var actionPill = row.ActionPill;
+            ApplyRowActionVisualState(
+                row.Container,
+                row.EffectLabel,
+                row.UsesLabel,
+                row.UsedStepper,
+                ref actionPill,
+                text.Name,
+                ResolveTextActionType(text),
+                hasUsesRemaining
+            );
+            row.ActionPill = actionPill;
         }
 
         private void SyncEffectParameterControl(EffectRow row, Text text, Dictionary<string, int> parameterValues) {
@@ -369,7 +383,7 @@ namespace PlayMore35.UI {
         }
 
         private static FlowLayoutPanel CreateRowFlowPanel(string name) {
-            return new FlowLayoutPanel {
+            var panel = new FlowLayoutPanel {
                 Name = name,
                 AutoSize = true,
                 AutoSizeMode = AutoSizeMode.GrowAndShrink,
@@ -380,6 +394,13 @@ namespace PlayMore35.UI {
                 Margin = Padding.Empty,
                 Padding = new Padding(0, 1, 0, 1)
             };
+            panel.Paint += (s, e) => {
+                if (panel.Tag as bool? == true) {
+                    using var brush = new SolidBrush(BuildTabPalette.ForestBorder);
+                    e.Graphics.FillRectangle(brush, 0, 0, 3, panel.Height);
+                }
+            };
+            return panel;
         }
 
         private void AddRowBottomFirst(Control row) {
@@ -387,8 +408,104 @@ namespace PlayMore35.UI {
             row.SendToBack();
         }
 
-        private static void ApplyExhaustedStyling(Control control, bool anyRemaining, Color normalColor) {
-            control.ForeColor = anyRemaining ? normalColor : BuildTabPalette.InkFaint;
+        private void ApplyRowActionVisualState(
+            FlowLayoutPanel container,
+            Control primaryControl,
+            Label? usesLabel,
+            ParameterStepper? usedStepper,
+            ref Label? actionPill,
+            string rowKey,
+            string? actionType,
+            bool hasUsesRemaining
+        ) {
+            bool isAction = !string.IsNullOrWhiteSpace(actionType);
+            if (!isAction) {
+                SetLeftRail(container, false);
+                container.BackColor = Color.Transparent;
+                primaryControl.ForeColor = hasUsesRemaining ? BuildTabPalette.Ink : BuildTabPalette.InkFaint;
+                if (usesLabel != null) {
+                    usesLabel.ForeColor = hasUsesRemaining ? BuildTabPalette.InkMuted : BuildTabPalette.InkFaint;
+                }
+                usedStepper?.SetDimmed(!hasUsesRemaining);
+                if (actionPill != null) {
+                    actionPill.Visible = false;
+                }
+                return;
+            }
+
+            bool isUsable = hasUsesRemaining && _session.CanPayActionCost(actionType);
+            if (actionPill == null) {
+                actionPill = new Label {
+                    Name = $"lblActionPill_{rowKey}",
+                    AutoSize = true,
+                    BorderStyle = BorderStyle.FixedSingle,
+                    Font = AppFonts.Scala(7.5f, FontStyle.Bold),
+                    Padding = new Padding(4, 1, 4, 1),
+                    Margin = new Padding(2, 2, 4, 1),
+                    TextAlign = ContentAlignment.MiddleCenter
+                }.Initialize();
+                container.Controls.Add(actionPill);
+                container.Controls.SetChildIndex(actionPill, 1);
+            }
+
+            actionPill.Text = FormatActionPill(actionType!);
+            actionPill.Visible = true;
+
+            if (isUsable) {
+                SetLeftRail(container, true);
+                container.BackColor = BuildTabPalette.ForestBg;
+                primaryControl.ForeColor = BuildTabPalette.Forest;
+                if (usesLabel != null) {
+                    usesLabel.ForeColor = BuildTabPalette.InkMuted;
+                }
+                usedStepper?.SetDimmed(false);
+                actionPill.ForeColor = BuildTabPalette.Forest;
+                actionPill.BackColor = BuildTabPalette.ForestBg;
+            } else {
+                SetLeftRail(container, false);
+                container.BackColor = Color.Transparent;
+                primaryControl.ForeColor = BuildTabPalette.InkFaint;
+                if (usesLabel != null) {
+                    usesLabel.ForeColor = BuildTabPalette.InkFaint;
+                }
+                usedStepper?.SetDimmed(true);
+                actionPill.ForeColor = BuildTabPalette.InkFaint;
+                actionPill.BackColor = BuildTabPalette.BgTint;
+            }
+        }
+
+        private static void SetLeftRail(FlowLayoutPanel container, bool showRail) {
+            bool current = container.Tag as bool? == true;
+            if (current != showRail) {
+                container.Tag = showRail;
+                container.Padding = showRail ? new Padding(6, 2, 4, 2) : new Padding(0, 1, 0, 1);
+                container.Invalidate();
+            }
+        }
+
+        private static string? ResolveTextActionType(Text text) {
+            if (text.Resource != null && !string.IsNullOrEmpty(text.Resource.ActionType)) {
+                return text.Resource.ActionType;
+            }
+            if (text.associatedAction != null) {
+                return text.associatedAction.FirstOrDefault(a => !string.IsNullOrEmpty(a.ActionType))?.ActionType;
+            }
+            return null;
+        }
+
+        private static string FormatActionPill(string actionType) {
+            return actionType.Trim().ToLowerInvariant() switch {
+                "std" or "standard" => "STD",
+                "move" => "MOVE",
+                "full-round" or "full" => "FULL",
+                "swift" => "SWIFT",
+                "imm" or "immediate" => "IMM",
+                "free" => "FREE",
+                "attack" => "ATK",
+                "auto" or "not-an-action" => "AUTO",
+                "variable" => "VAR",
+                _ => actionType.Trim().ToUpperInvariant()
+            };
         }
 
         private ToolStripMenuItem CreateActionMenuItem(string text, SheetAction action) {
@@ -402,15 +519,23 @@ namespace PlayMore35.UI {
 
         private void UpdateEffectContextMenu(Label effectLabel, Text text, string usedName) {
             var items = new List<ToolStripMenuItem>();
-            if (text.Resource != null && text.Resource.RechargeTime.unit != AT_WILL) {
-                SheetAction use = new SheetAction().AdjustParam(usedName, 1);
-                if (!text.Resource.RechargeTime.quantity.IsSingleOne()) {
-                    use.AndThen(new SheetAction()
-                        .Duration(text.Resource.RechargeTime.ToString())
-                        .AndThen(new SheetAction().AdjustParam(usedName, -1))
-                    );
+            if (text.Resource != null) {
+                if (text.Resource.RechargeTime.unit != AT_WILL) {
+                    SheetAction use = new SheetAction().AdjustParam(usedName, 1);
+                    if (!string.IsNullOrEmpty(text.Resource.ActionType)) {
+                        use.WithActionType(text.Resource.ActionType);
+                    }
+                    if (!text.Resource.RechargeTime.quantity.IsSingleOne()) {
+                        use.AndThen(new SheetAction()
+                            .Duration(text.Resource.RechargeTime.ToString())
+                            .AndThen(new SheetAction().AdjustParam(usedName, -1))
+                        );
+                    }
+                    items.Add(CreateActionMenuItem($"Use {text.Name}", use));
+                } else if (!string.IsNullOrEmpty(text.Resource.ActionType)) {
+                    SheetAction use = new SheetAction().WithActionType(text.Resource.ActionType);
+                    items.Add(CreateActionMenuItem($"Use {text.Name}", use));
                 }
-                items.Add(CreateActionMenuItem($"Use {text.Name}", use));
             }
 
             if (text.associatedAction != null && text.associatedAction.Any()) {
@@ -426,19 +551,27 @@ namespace PlayMore35.UI {
         private void UpdateFlagContextMenu(CheckBox flagBox, ToggleView flag, string usedName) {
             var items = new List<ToolStripMenuItem>();
             if (flag.HasResource) {
-                SheetAction useCharge = new SheetAction().AdjustParam(usedName, 1);
-                if (!flag.IsAtWill && !string.IsNullOrEmpty(flag.RechargeDuration)) {
-                    useCharge.Duration(flag.RechargeDuration);
+                SheetAction? useCharge = null;
+                if (!flag.IsAtWill) {
+                    useCharge = new SheetAction().AdjustParam(usedName, 1);
+                    if (!string.IsNullOrEmpty(flag.RechargeDuration)) {
+                        useCharge.Duration(flag.RechargeDuration);
+                    }
                 }
 
                 SheetAction getEffect = new SheetAction().SetFlag(flag.Name).Duration(flag.EffectDuration);
+                if (!string.IsNullOrEmpty(flag.ActionType)) {
+                    getEffect.WithActionType(flag.ActionType);
+                }
                 if (flag.ActionAfter != null) {
                     getEffect.AndThen(flag.ActionAfter);
                 }
 
                 var menuItem = new ToolStripMenuItem { Text = $"Use {flag.Name}" };
                 menuItem.Click += (s, e) => {
-                    _session.PerformAction(useCharge);
+                    if (useCharge != null) {
+                        _session.PerformAction(useCharge);
+                    }
                     _session.PerformAction(getEffect);
                     _refreshEffects?.Invoke();
                 };
@@ -463,6 +596,7 @@ namespace PlayMore35.UI {
             public CheckBox FlagBox { get; }
             public Label? UsesLabel { get; }
             public ParameterStepper? UsedStepper { get; }
+            public Label? ActionPill { get; set; }
 
             public ToggleRow(FlowLayoutPanel container, CheckBox flagBox, Label? usesLabel, ParameterStepper? usedStepper) {
                 Container = container;
@@ -478,6 +612,7 @@ namespace PlayMore35.UI {
             public Label? UsesLabel { get; set; }
             public ParameterStepper? UsedStepper { get; set; }
             public ParameterStepper? ParamStepper { get; set; }
+            public Label? ActionPill { get; set; }
 
             public EffectRow(FlowLayoutPanel container, Label effectLabel) {
                 Container = container;

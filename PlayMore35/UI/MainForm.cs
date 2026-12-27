@@ -158,6 +158,7 @@ namespace PlayMore35 {
 
             characterTabControl?.RefreshFromSession();
             inventoryTabControl?.RefreshFromSession();
+            timelinePanel?.RefreshTimeline();
 
             loaded = true;
             UpdateSubsystemTabs();

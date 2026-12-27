@@ -1038,14 +1038,19 @@
       "description": "Charging is usually a full-round action.  Choose an enemy within a distance equal to twice your speed to which you have an unobstructed straight-line path that doesn't cross difficult terrain.  Move to the square closest to your current position from which you could make a melee attack against that enemy, then do so.  You get a +2 bonus on the attack roll, and you take a -2 penalty to AC until your next turn."
     },
     {
-      "name": "defensive",
+      "name": "fighting defensively",
       "category": "Def Options",
       "description": "Until your next turn, take a -4 penalty on attacks and gain a +2 dodge bonus to AC."
     },
     {
-      "name": "defensive (total)",
+      "name": "Total defense",
       "category": "Def Options",
-      "description": "As a standard action, gain a +4 dodge bonus to AC until your next turn.  You can't make attacks of opportunity while using total defense."
+      "description": "As a standard action, gain a +4 dodge bonus to AC until your next turn.  You can't make attacks of opportunity while using total defense.",
+      "resource": {
+        "action": "std",
+        "recharge": "at-will",
+        "duration": "1 round"
+      }
     },
     {
       "name": "exhausted",
@@ -5008,7 +5013,7 @@
     {
       "name": "fighting defensively",
       "active": {
-        "flag": "defensive"
+        "flag": "fighting defensively"
       },
       "attack": [
         {
@@ -5032,7 +5037,7 @@
     {
       "name": "total defense",
       "active": {
-        "flag": "defensive (total)"
+        "flag": "Total defense"
       },
       "modifiers": [
         {

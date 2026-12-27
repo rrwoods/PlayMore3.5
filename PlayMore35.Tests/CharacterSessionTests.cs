@@ -1793,11 +1793,11 @@ namespace PlayMore35.Tests {
 
             var snapBeforeAction = session.GetSessionAtLevel(1);
             spy.RecalculateCallCount = 0;
-            var req = session.PerformAction(new SheetAction().SetFlag("defensive"));
+            var req = session.PerformAction(new SheetAction().SetFlag("fighting defensively"));
             Assert.AreEqual(TimelineRefreshRequirement.RecomputeDerived, req);
             Assert.AreEqual(1, spy.RecalculateCallCount, "PerformAction with RecomputeDerived must recalculate once.");
             Assert.AreNotSame(snapBeforeAction, session.GetSessionAtLevel(1), "PerformAction must invalidate level snapshot cache.");
-            Assert.IsTrue(session.HasFlag("defensive"));
+            Assert.IsTrue(session.HasFlag("fighting defensively"));
 
             spy.RecalculateCallCount = 0;
             session.ForceHiddenFlagsOff();

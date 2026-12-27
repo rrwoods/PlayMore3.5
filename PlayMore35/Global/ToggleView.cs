@@ -18,6 +18,7 @@ namespace PlayMore35.Global {
         public string EffectDuration { get; }
         public string RechargeDuration { get; }
         public SheetAction ActionAfter { get; }
+        public string ActionType { get; }
 
         public ToggleView(
             string name,
@@ -32,7 +33,8 @@ namespace PlayMore35.Global {
             IReadOnlyList<string> usesExplanation = null,
             string effectDuration = null,
             string rechargeDuration = null,
-            SheetAction actionAfter = null
+            SheetAction actionAfter = null,
+            string actionType = ""
         ) {
             Name = name ?? "";
             Category = category ?? "";
@@ -47,6 +49,7 @@ namespace PlayMore35.Global {
             EffectDuration = effectDuration;
             RechargeDuration = rechargeDuration;
             ActionAfter = actionAfter;
+            ActionType = actionType ?? "";
         }
 
         public ToggleView(string name, string category, string description, bool isActive, bool isVisible, ActionResource resource)
@@ -65,7 +68,8 @@ namespace PlayMore35.Global {
                 rechargeDuration: (resource != null && resource.RechargeTime != null && !resource.RechargeTime.quantity.IsSingleOne())
                     ? resource.RechargeTime.ToString()
                     : null,
-                actionAfter: resource?.ActionAfter
+                actionAfter: resource?.ActionAfter,
+                actionType: resource?.ActionType ?? ""
             ) { }
     }
 }

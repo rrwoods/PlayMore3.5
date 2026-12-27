@@ -111,7 +111,7 @@ namespace PlayMore35.Tests {
 
             var flagBox = listView.Controls.Find("chkFlag_whirling frenzy", true).OfType<CheckBox>().Single();
             var usesLabel = listView.Controls.Find("lblUses_whirling frenzy", true).OfType<Label>().Single();
-            Assert.AreEqual(BuildTabPalette.Ink, flagBox.ForeColor);
+            Assert.AreEqual(BuildTabPalette.Forest, flagBox.ForeColor);
             Assert.IsFalse(string.IsNullOrEmpty(FormUtils.TOOLTIP.GetToolTip(flagBox)));
             Assert.IsNotNull(flagBox.ContextMenuStrip);
             Assert.AreEqual("Use whirling frenzy", flagBox.ContextMenuStrip.Items[0].Text);
@@ -152,6 +152,214 @@ namespace PlayMore35.Tests {
             Assert.IsTrue(listView.HasContent);
             Assert.IsTrue(singleLineLabel.Visible);
             Assert.AreEqual("fire 10, cold 5", singleLineLabel.Text);
+        }
+
+        // Source: Rules Compendium, p. 55
+        [TestMethod]
+        public void EffectListView_TotalDefense_IsAtWillStdAction_InDefOptions() {
+            var session = new CharacterSession(new Character(), _catalog);
+            var flags = session.GetControllableFlags().Where(f => f.Category == DEF_OPTIONS).ToList();
+
+            Assert.IsTrue(flags.Any(f => f.Name == "fighting defensively"));
+            Assert.IsFalse(flags.Any(f => f.Name == "defensive"));
+            Assert.IsFalse(flags.Any(f => f.Name == "defensive (total)"));
+
+            var totalDefense = flags.Single(f => f.Name == "Total defense");
+            Assert.IsTrue(totalDefense.HasResource);
+            Assert.IsTrue(totalDefense.IsAtWill);
+            Assert.AreEqual("1 round", totalDefense.EffectDuration);
+        }
+
+        // Source: Rules Compendium, p. 7, 55
+        [TestMethod]
+        public void EffectListView_UseMenuItems_ConsumeActionCosts_AndRemainClickableWhenDimmed() {
+            var fakeCatalog = new FakeRulesCatalog(inner: _catalog);
+            var moveEffect = new Effect("Swift Stride");
+            moveEffect.Text.Add(new Text {
+                Category = ACTIONS,
+                Description = "Move up to half speed.",
+                Resource = new ActionResource(new JObject {
+                    ["action"] = "move",
+                    ["recharge"] = "day",
+                    ["uses"] = 2
+                })
+            });
+            var immEffect = new Effect("Sudden Ward");
+            immEffect.Text.Add(new Text {
+                Category = ACTIONS,
+                Description = "Immediate ward.",
+                Resource = new ActionResource(new JObject {
+                    ["action"] = "imm",
+                    ["recharge"] = "at-will"
+                })
+            });
+            fakeCatalog.ExternalEffectsMap["Swift Stride"] = new ExternalEffect(new JObject { ["effect"] = moveEffect.ToJson() });
+            fakeCatalog.ExternalEffectsMap["Sudden Ward"] = new ExternalEffect(new JObject { ["effect"] = immEffect.ToJson() });
+
+            var character = new Character();
+            character.externalEffects.Add("Swift Stride");
+            character.externalEffects.Add("Sudden Ward");
+            var session = new CharacterSession(character, fakeCatalog);
+
+            session.StartCombat();
+            session.BeginTurn();
+            Assert.AreEqual(1, session.Timeline.StandardActions);
+            Assert.AreEqual(1, session.Timeline.MoveActions);
+            Assert.AreEqual(1, session.Timeline.SwiftActions);
+
+            int refreshCount = 0;
+            using var host = new Form();
+            using var defView = new EffectListView(DEF_OPTIONS, session, () => refreshCount++);
+            using var actionsView = new EffectListView(ACTIONS, session, () => refreshCount++);
+            host.Controls.Add(defView);
+            host.Controls.Add(actionsView);
+            host.Show();
+
+            defView.Update(session.GetTextEffects());
+            actionsView.Update(session.GetTextEffects());
+
+            // 1. Toggle action: Total defense (at-will std, 1 round)
+            var totalDefenseBox = defView.Controls.Find("chkFlag_Total defense", true).OfType<CheckBox>().Single();
+            Assert.IsNotNull(totalDefenseBox.ContextMenuStrip);
+            var useTotalDefense = totalDefenseBox.ContextMenuStrip.Items.Cast<ToolStripItem>().Single(i => i.Text == "Use Total defense");
+            useTotalDefense.PerformClick();
+
+            Assert.AreEqual(0, session.Timeline.StandardActions);
+            Assert.IsTrue(session.HasFlag("Total defense"));
+            Assert.AreEqual(1, refreshCount);
+
+            // Still clickable when dimmed (0 std actions remaining)
+            session.SetFlag("Total defense", false);
+            defView.Update(session.GetTextEffects());
+            Assert.IsTrue(useTotalDefense.Enabled);
+            useTotalDefense.PerformClick();
+            Assert.IsTrue(session.HasFlag("Total defense"));
+
+            // 2. Limited-use Text action: Swift Stride (move, 2/day)
+            var moveLabel = actionsView.Controls.Find("lblEffect_Swift Stride", true).OfType<Label>().Single();
+            Assert.IsNotNull(moveLabel.ContextMenuStrip);
+            moveLabel.ContextMenuStrip.Items.Cast<ToolStripItem>().Single(i => i.Text == "Use Swift Stride").PerformClick();
+
+            Assert.AreEqual(0, session.Timeline.MoveActions);
+            Assert.AreEqual(1, session.Character.paramValues["Swift Stride used"]);
+
+            // 3. At-will Text action: Sudden Ward (imm, at-will)
+            var immLabel = actionsView.Controls.Find("lblEffect_Sudden Ward", true).OfType<Label>().Single();
+            Assert.IsNotNull(immLabel.ContextMenuStrip);
+            immLabel.ContextMenuStrip.Items.Cast<ToolStripItem>().Single(i => i.Text == "Use Sudden Ward").PerformClick();
+
+            Assert.AreEqual(0, session.Timeline.SwiftActions);
+        }
+
+        // Source: Rules Compendium, p. 7, 55, 70
+        [TestMethod]
+        public void EffectListView_ThreeStateRowVisuals_StylesUsableUnusableAndNonAction() {
+            var fakeCatalog = new FakeRulesCatalog(inner: _catalog);
+            var moveEffect = new Effect("Swift Stride");
+            moveEffect.Text.Add(new Text {
+                Category = ACTIONS,
+                Description = "Move up to half speed.",
+                Resource = new ActionResource(new JObject {
+                    ["action"] = "move",
+                    ["recharge"] = "day",
+                    ["uses"] = 2
+                })
+            });
+            var immEffect = new Effect("Sudden Ward");
+            immEffect.Text.Add(new Text {
+                Category = ACTIONS,
+                Description = "Immediate ward.",
+                Resource = new ActionResource(new JObject {
+                    ["action"] = "imm",
+                    ["recharge"] = "at-will"
+                })
+            });
+            var passiveEffect = new Effect("Passive Ward")
+                .AddText(ACTIONS, "Always-on passive ward.");
+            fakeCatalog.ExternalEffectsMap["Swift Stride"] = new ExternalEffect(new JObject { ["effect"] = moveEffect.ToJson() });
+            fakeCatalog.ExternalEffectsMap["Sudden Ward"] = new ExternalEffect(new JObject { ["effect"] = immEffect.ToJson() });
+            fakeCatalog.ExternalEffectsMap["Passive Ward"] = new ExternalEffect(new JObject { ["effect"] = passiveEffect.ToJson() });
+
+            var character = new Character();
+            character.externalEffects.Add("Swift Stride");
+            character.externalEffects.Add("Sudden Ward");
+            character.externalEffects.Add("Passive Ward");
+            var session = new CharacterSession(character, fakeCatalog);
+
+            using var host = new Form();
+            using var defView = new EffectListView(DEF_OPTIONS, session, () => { });
+            using var actionsView = new EffectListView(ACTIONS, session, () => { });
+            host.Controls.Add(defView);
+            host.Controls.Add(actionsView);
+            host.Show();
+
+            // Off-turn + flat-footed at start of combat
+            session.StartCombat();
+            defView.Update(session.GetTextEffects());
+            actionsView.Update(session.GetTextEffects());
+
+            var totalDefRow = defView.Controls.Find("rowFlag_Total defense", true).OfType<FlowLayoutPanel>().Single();
+            var totalDefBox = defView.Controls.Find("chkFlag_Total defense", true).OfType<CheckBox>().Single();
+            var totalDefPill = defView.Controls.Find("lblActionPill_Total defense", true).OfType<Label>().Single();
+            Assert.AreEqual(System.Drawing.Color.Transparent, totalDefRow.BackColor);
+            Assert.AreEqual(0, totalDefRow.Padding.Left);
+            Assert.AreEqual(BuildTabPalette.InkFaint, totalDefBox.ForeColor);
+            Assert.IsTrue(totalDefPill.Visible);
+            Assert.AreEqual("STD", totalDefPill.Text);
+            Assert.AreEqual(BuildTabPalette.InkFaint, totalDefPill.ForeColor);
+
+            var fightDefRow = defView.Controls.Find("rowFlag_fighting defensively", true).OfType<FlowLayoutPanel>().Single();
+            var fightDefBox = defView.Controls.Find("chkFlag_fighting defensively", true).OfType<CheckBox>().Single();
+            Assert.AreEqual(System.Drawing.Color.Transparent, fightDefRow.BackColor);
+            Assert.AreEqual(0, fightDefRow.Padding.Left);
+            Assert.AreEqual(BuildTabPalette.Ink, fightDefBox.ForeColor);
+            Assert.AreEqual(0, fightDefRow.Controls.Find("lblActionPill_fighting defensively", false).Length);
+
+            var immRow = actionsView.Controls.Find("rowEffect_Sudden Ward", true).OfType<FlowLayoutPanel>().Single();
+            var immLabel = actionsView.Controls.Find("lblEffect_Sudden Ward", true).OfType<Label>().Single();
+            var immPill = actionsView.Controls.Find("lblActionPill_Sudden Ward", true).OfType<Label>().Single();
+            Assert.AreEqual(System.Drawing.Color.Transparent, immRow.BackColor);
+            Assert.AreEqual(BuildTabPalette.InkFaint, immLabel.ForeColor);
+            Assert.AreEqual("IMM", immPill.Text);
+            Assert.AreEqual(BuildTabPalette.InkFaint, immPill.ForeColor);
+
+            var passiveRow = actionsView.Controls.Find("rowEffect_Passive Ward", true).OfType<FlowLayoutPanel>().Single();
+            var passiveLabel = actionsView.Controls.Find("lblEffect_Passive Ward", true).OfType<Label>().Single();
+            Assert.AreEqual(System.Drawing.Color.Transparent, passiveRow.BackColor);
+            Assert.AreEqual(BuildTabPalette.Ink, passiveLabel.ForeColor);
+            Assert.AreEqual(0, passiveRow.Controls.Find("lblActionPill_Passive Ward", false).Length);
+
+            // BeginTurn: on-turn, flat-footed cleared -> actions become usable
+            session.BeginTurn();
+            defView.Update(session.GetTextEffects());
+            actionsView.Update(session.GetTextEffects());
+
+            Assert.AreEqual(BuildTabPalette.ForestBg, totalDefRow.BackColor);
+            Assert.IsTrue(totalDefRow.Padding.Left > 0);
+            Assert.AreEqual(BuildTabPalette.Forest, totalDefBox.ForeColor);
+            Assert.AreEqual(BuildTabPalette.Forest, totalDefPill.ForeColor);
+
+            Assert.AreEqual(BuildTabPalette.ForestBg, immRow.BackColor);
+            Assert.IsTrue(immRow.Padding.Left > 0);
+            Assert.AreEqual(BuildTabPalette.Forest, immLabel.ForeColor);
+            Assert.AreEqual(BuildTabPalette.Forest, immPill.ForeColor);
+
+            var moveRow = actionsView.Controls.Find("rowEffect_Swift Stride", true).OfType<FlowLayoutPanel>().Single();
+            var moveLabel = actionsView.Controls.Find("lblEffect_Swift Stride", true).OfType<Label>().Single();
+            var movePill = actionsView.Controls.Find("lblActionPill_Swift Stride", true).OfType<Label>().Single();
+            Assert.AreEqual(BuildTabPalette.ForestBg, moveRow.BackColor);
+            Assert.AreEqual(BuildTabPalette.Forest, moveLabel.ForeColor);
+            Assert.AreEqual("MOVE", movePill.Text);
+            Assert.AreEqual(BuildTabPalette.Forest, movePill.ForeColor);
+
+            // Consume std -> Total defense dims back to Unusable
+            totalDefBox.ContextMenuStrip!.Items.Cast<ToolStripItem>().Single(i => i.Text == "Use Total defense").PerformClick();
+            defView.Update(session.GetTextEffects());
+
+            Assert.AreEqual(System.Drawing.Color.Transparent, totalDefRow.BackColor);
+            Assert.AreEqual(0, totalDefRow.Padding.Left);
+            Assert.AreEqual(BuildTabPalette.InkFaint, totalDefBox.ForeColor);
+            Assert.AreEqual(BuildTabPalette.InkFaint, totalDefPill.ForeColor);
         }
     }
 }
