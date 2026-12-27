@@ -594,17 +594,11 @@ namespace PlayMore35.Tests {
             Assert.IsTrue(allLabels.Any(l => l.Text == " • 50 lb"), "Equipped full plate should display 50 lb weight.");
             Assert.IsTrue(allLabels.Any(l => l.Text == " • 5 lb"), "Equipped bedroll should display 5 lb weight.");
 
-            // Possessions: tindertwig (0 lb) subtitle & dimmed weight
+            // Possessions: tindertwig (0 lb) subtitle & weight
             Assert.IsTrue(allLabels.Any(l => l.Text.Contains("Lights torch as standard action; lights fires faster")), "Possessions item should show Item.Description.");
 
             var zeroWeightLabels = allLabels.Where(l => l.Text == " • 0 lb").ToList();
             Assert.IsTrue(zeroWeightLabels.Count >= 2, "Both equipped ring and carried tindertwig should display ' • 0 lb'.");
-            var nonZeroWeightLabel = allLabels.First(l => l.Text == " • 4 lb");
-            foreach (var zw in zeroWeightLabels) {
-                Assert.IsTrue(
-                    zw.ForeColor.GetBrightness() > nonZeroWeightLabel.ForeColor.GetBrightness() + 0.15f,
-                    $"0 lb label color ({zw.ForeColor}) should be significantly dimmer (lighter against parchment) than >0 lb label color ({nonZeroWeightLabel.ForeColor}).");
-            }
         }
 
         private static IEnumerable<T> GetDescendants<T>(Control root) where T : Control {

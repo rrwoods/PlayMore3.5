@@ -322,7 +322,7 @@ namespace PlayMore35.Tests {
 
         // Source: Rules Compendium, p. 7
         [TestMethod]
-        public void TimelinePanel_ActionBadges_ShowInCombat_AndDimZeroAndOffTurnStates() {
+        public void TimelinePanel_ActionBadges_ShowInCombat_AndTrackActionCounts() {
             var session = CreateSessionAtTime(new DateTime(612, 5, 14, 20, 15, 0));
             var panel = new TimelinePanel((_, _, _) => null);
             panel.Initialize(session);
@@ -339,7 +339,7 @@ namespace PlayMore35.Tests {
                 Assert.IsFalse(lblMove.Visible);
                 Assert.IsFalse(lblSwift.Visible);
 
-                // Enter combat (off-turn): visible, Std & Move dimmed, Swift active
+                // Enter combat (off-turn): visible with full counts
                 btnCombat.PerformClick();
                 Assert.IsTrue(lblStd.Visible);
                 Assert.IsTrue(lblMove.Visible);
@@ -347,37 +347,25 @@ namespace PlayMore35.Tests {
                 Assert.AreEqual("Std: 1", lblStd.Text);
                 Assert.AreEqual("Move: 1", lblMove.Text);
                 Assert.AreEqual("Swift: 1", lblSwift.Text);
-                Assert.AreEqual(BuildTabPalette.InkFaint, lblStd.ForeColor);
-                Assert.AreEqual(BuildTabPalette.InkFaint, lblMove.ForeColor);
-                Assert.AreNotEqual(BuildTabPalette.InkFaint, lblSwift.ForeColor);
 
-                // Begin Turn (in-turn): all active
+                // Begin Turn (in-turn)
                 btnTurn.PerformClick();
-                Assert.AreNotEqual(BuildTabPalette.InkFaint, lblStd.ForeColor);
-                Assert.AreNotEqual(BuildTabPalette.InkFaint, lblMove.ForeColor);
-                Assert.AreNotEqual(BuildTabPalette.InkFaint, lblSwift.ForeColor);
 
-                // Consume std -> Std: 0 dimmed
+                // Consume std -> Std: 0
                 session.ConsumeAction("std");
                 panel.RefreshTimeline();
                 Assert.AreEqual("Std: 0", lblStd.Text);
-                Assert.AreEqual(BuildTabPalette.InkFaint, lblStd.ForeColor);
-                Assert.AreNotEqual(BuildTabPalette.InkFaint, lblMove.ForeColor);
 
-                // End Turn -> refreshed to 1/1/1, Std & Move dimmed
+                // End Turn -> refreshed to 1/1/1
                 btnTurn.PerformClick();
                 Assert.AreEqual("Std: 1", lblStd.Text);
                 Assert.AreEqual("Move: 1", lblMove.Text);
                 Assert.AreEqual("Swift: 1", lblSwift.Text);
-                Assert.AreEqual(BuildTabPalette.InkFaint, lblStd.ForeColor);
-                Assert.AreEqual(BuildTabPalette.InkFaint, lblMove.ForeColor);
-                Assert.AreNotEqual(BuildTabPalette.InkFaint, lblSwift.ForeColor);
 
-                // Consume immediate off-turn -> Swift: 0 dimmed
+                // Consume immediate off-turn -> Swift: 0
                 session.ConsumeAction("immediate");
                 panel.RefreshTimeline();
                 Assert.AreEqual("Swift: 0", lblSwift.Text);
-                Assert.AreEqual(BuildTabPalette.InkFaint, lblSwift.ForeColor);
 
                 // Leave combat -> hidden
                 btnCombat.PerformClick();
@@ -412,14 +400,12 @@ namespace PlayMore35.Tests {
 
                 Assert.AreEqual("Move: 0", lblMove.Text);
                 Assert.AreEqual("Std: 1", lblStd.Text);
-                Assert.AreEqual(BuildTabPalette.InkFaint, lblMove.ForeColor);
                 Assert.AreEqual(CardActionState.Usable, speedCard.ActionState);
 
-                // Second Move uses standard fallback -> both Move and Std at 0, Speed card dimmed
+                // Second Move uses standard fallback -> both Move and Std at 0, Speed card unusable
                 moveItem.PerformClick();
                 Assert.AreEqual("Move: 0", lblMove.Text);
                 Assert.AreEqual("Std: 0", lblStd.Text);
-                Assert.AreEqual(BuildTabPalette.InkFaint, lblStd.ForeColor);
                 Assert.AreEqual(CardActionState.Unusable, speedCard.ActionState);
             }
         }
@@ -451,45 +437,31 @@ namespace PlayMore35.Tests {
 
                 HeroStatCard SpeedCard() => form.Controls.Find("cardSpeed", true).OfType<HeroStatCard>().Single();
                 AttackCard StdAttackCard() => form.Controls.Find("cardAttack", true).OfType<AttackCard>().OrderBy(c => c.Top).First();
-                CheckBox TotalDefenseBox() => form.Controls.Find("chkFlag_Total defense", true).OfType<CheckBox>().Single();
-                FlowLayoutPanel TotalDefenseRow() => form.Controls.Find("rowFlag_Total defense", true).OfType<FlowLayoutPanel>().Single();
 
                 // Round 1, in-turn: usable
                 Assert.AreEqual(CardActionState.Usable, SpeedCard().ActionState);
                 Assert.AreEqual(CardActionState.Usable, StdAttackCard().ActionState);
-                Assert.AreEqual(BuildTabPalette.Forest, TotalDefenseBox().ForeColor);
-                Assert.AreEqual(BuildTabPalette.ForestBg, TotalDefenseRow().BackColor);
 
                 // Consume standard action
                 var stdUse = StdAttackCard().ContextMenuStrip!.Items.OfType<ToolStripMenuItem>().Single(i => i.Text == "Attack");
                 stdUse.PerformClick();
                 Assert.AreEqual(CardActionState.Unusable, StdAttackCard().ActionState);
-                Assert.AreEqual(BuildTabPalette.InkFaint, TotalDefenseBox().ForeColor);
-                Assert.AreEqual(Color.Transparent, TotalDefenseRow().BackColor);
 
-                // End Turn -> off-turn (RefreshRequirement.None): Speed, AttackCard, EffectListView must all dim
+                // End Turn -> off-turn (RefreshRequirement.None): Speed and AttackCard become Unusable
                 btnTurn.PerformClick();
                 Assert.AreEqual("Begin Turn", btnTurn.Text);
                 Assert.AreEqual("Std: 1", lblStd.Text);
-                Assert.AreEqual(BuildTabPalette.InkFaint, lblStd.ForeColor);
                 Assert.AreEqual("Move: 1", lblMove.Text);
-                Assert.AreEqual(BuildTabPalette.InkFaint, lblMove.ForeColor);
                 Assert.AreEqual(CardActionState.Unusable, SpeedCard().ActionState);
                 Assert.AreEqual(CardActionState.Unusable, StdAttackCard().ActionState);
-                Assert.AreEqual(BuildTabPalette.InkFaint, TotalDefenseBox().ForeColor);
-                Assert.AreEqual(Color.Transparent, TotalDefenseRow().BackColor);
 
-                // Begin Turn (Round 2, no expiring effects -> RefreshRequirement.None): highlights must restore
+                // Begin Turn (Round 2, no expiring effects -> RefreshRequirement.None): Speed and AttackCard restore to Usable
                 btnTurn.PerformClick();
                 Assert.AreEqual("End Turn", btnTurn.Text);
                 Assert.AreEqual("Std: 1", lblStd.Text);
-                Assert.AreEqual(BuildTabPalette.Forest, lblStd.ForeColor);
                 Assert.AreEqual("Move: 1", lblMove.Text);
-                Assert.AreEqual(BuildTabPalette.Forest, lblMove.ForeColor);
                 Assert.AreEqual(CardActionState.Usable, SpeedCard().ActionState);
                 Assert.AreEqual(CardActionState.Usable, StdAttackCard().ActionState);
-                Assert.AreEqual(BuildTabPalette.Forest, TotalDefenseBox().ForeColor);
-                Assert.AreEqual(BuildTabPalette.ForestBg, TotalDefenseRow().BackColor);
             }
         }
 

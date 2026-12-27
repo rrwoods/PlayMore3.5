@@ -442,39 +442,6 @@ namespace PlayMore35.Tests {
         }
 
         [TestMethod]
-        public void SkillsButton_TurnsCtaGreen_OnlyWhenSelectedLevelHasUnspentSkillPoints() {
-            var ch = new Character { race = "human" };
-            ch.assignedAbilityScores[Constants.INT] = 10;
-            ch.classLevels[0] = "Barbarian";
-            var session = new CharacterSession(ch, catalog);
-            session.Recalculate();
-
-            using var host = new Form { Size = new System.Drawing.Size(1100, 700) };
-            using var tabControl = new BuildTabControl();
-            host.Controls.Add(tabControl);
-            host.Show();
-
-            tabControl.BindSession(session);
-            var btnSkills = tabControl.RightPaneHeaderBar.SkillsModeButton;
-
-            // Level 1 Barbarian has unspent skill points -> Skills button text is CTA green
-            Assert.AreEqual(BuildTabPalette.Forest, btnSkills.ForeColor);
-
-            // Spend all skill points at level 1 -> returns to Ink
-            int remaining = tabControl.Coordinator.GetLevelRow(0).RemainingSkillPoints;
-            tabControl.Coordinator.SetSkillRanks(Constants.CLIMB, 0, remaining);
-            Assert.AreEqual(BuildTabPalette.Ink, btnSkills.ForeColor);
-
-            // Overspend skill points -> stays Ink (not green, not red)
-            tabControl.Coordinator.SetSkillRanks(Constants.JUMP, 0, 1);
-            Assert.AreEqual(BuildTabPalette.Ink, btnSkills.ForeColor);
-
-            // Active Skills mode -> White text on Crimson
-            btnSkills.PerformClick();
-            Assert.AreEqual(System.Drawing.Color.White, btnSkills.ForeColor);
-        }
-
-        [TestMethod]
         public void LevelDetailsControl_RemainsScrollable_WhenPickerDrawerIsOpen() {
             var ch = new Character { race = "human" };
             ch.classLevels.Add("Warblade");

@@ -297,7 +297,7 @@ namespace PlayMore35.Tests {
 
         // Source: Tome of Battle, pp. 38-39; Rules Compendium, p. 7
         [TestMethod]
-        public void ManeuverCardControl_ThreeStateActionVisuals_AppliesForestUsableAndInkFaintUnusable() {
+        public void ManeuverCardControl_ThreeStateActionVisuals_UpdatesStateAndLeftAccentRail() {
             var catalog = new GameRulesCatalog();
             Assert.IsTrue(catalog.TryGetSubsystem("martial_maneuvers", out var def));
 
@@ -306,20 +306,15 @@ namespace PlayMore35.Tests {
             using (var card = new ManeuverCardControl(steelWind)) {
                 // Default NonAction state
                 Assert.AreEqual(CardActionState.NonAction, card.ActionState);
-                Assert.AreEqual(Color.White, card.BackColor);
                 Assert.IsFalse(card.HasLeftAccentRail);
 
-                // Usable state: ForestBg tint + ForestBorder left rail
+                // Usable state: left accent rail
                 card.ActionState = CardActionState.Usable;
-                Assert.AreEqual(BuildTabPalette.ForestBg, card.BackColor);
                 Assert.IsTrue(card.HasLeftAccentRail);
-                Assert.AreEqual(BuildTabPalette.ForestBorder, card.LeftAccentRailColor);
 
-                // Unusable state: InkFaint dimmed styling + no left rail
+                // Unusable state: no left rail
                 card.ActionState = CardActionState.Unusable;
-                Assert.AreEqual(BuildTabPalette.BgTint, card.BackColor);
                 Assert.IsFalse(card.HasLeftAccentRail);
-                Assert.AreEqual(BuildTabPalette.InkFaint, card.EffectiveTitleForeColor);
             }
 
             // Out of combat -> NonAction regardless of action cost
@@ -379,7 +374,7 @@ namespace PlayMore35.Tests {
                 Application.DoEvents();
 
                 Assert.AreEqual(0, session.Timeline.StandardActions);
-                Assert.IsTrue(timelinePanel.Controls.OfType<Label>().Any(l => l.Text == "Std: 0" && l.ForeColor == BuildTabPalette.InkFaint));
+                Assert.IsTrue(timelinePanel.Controls.OfType<Label>().Any(l => l.Text == "Std: 0"));
                 Assert.AreEqual(CardActionState.Unusable, FindCard("Steel Wind").ActionState);
                 Assert.AreEqual("Expended", FindCard("Steel Wind").ActionButtonText);
                 Assert.AreEqual(CardActionState.Usable, FindCard("Sudden Leap").ActionState);

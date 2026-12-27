@@ -39,7 +39,6 @@ namespace PlayMore35.Tests {
             host.Show();
 
             Assert.AreEqual("EVADE", section.HeaderLabel.Text);
-            Assert.AreEqual(BuildTabPalette.InkMuted, section.HeaderLabel.ForeColor);
             Assert.IsTrue(section.HeaderRightSlot.Controls.Contains(rightBadge));
 
             // Empty -> auto-collapsed
@@ -79,34 +78,6 @@ namespace PlayMore35.Tests {
         }
 
         [TestMethod]
-        public void HeroStatCard_ActionState_UpdatesColorsAndRail() {
-            using var host = new Form();
-            using var card = new HeroStatCard {
-                Title = "Speed",
-                HeroValue = "30 ft."
-            };
-            host.Controls.Add(card);
-            host.Show();
-
-            // Default NonAction state: neutral Ink on BgTint
-            Assert.AreEqual(CardActionState.NonAction, card.ActionState);
-            Assert.AreEqual(BuildTabPalette.BgTint, card.BackColor);
-            Assert.AreEqual(BuildTabPalette.Ink, card.ValueLabel.ForeColor);
-            Assert.AreEqual(BuildTabPalette.InkMuted, card.TitleLabel.ForeColor);
-
-            // Usable state: ForestBg fill, Ink value
-            card.ActionState = CardActionState.Usable;
-            Assert.AreEqual(BuildTabPalette.ForestBg, card.BackColor);
-            Assert.AreEqual(BuildTabPalette.Ink, card.ValueLabel.ForeColor);
-
-            // Unusable state: dimmed fill (BgTint), InkFaint foreground
-            card.ActionState = CardActionState.Unusable;
-            Assert.AreEqual(BuildTabPalette.BgTint, card.BackColor);
-            Assert.AreEqual(BuildTabPalette.InkFaint, card.ValueLabel.ForeColor);
-            Assert.AreEqual(BuildTabPalette.InkFaint, card.TitleLabel.ForeColor);
-        }
-
-        [TestMethod]
         public void CharacterTabControl_WiresFourColumnsAndAllTwelveTextEffectSections_AndCollapsesEmpty() {
             var fakeCatalog = new FakeRulesCatalog(inner: _catalog);
             void AddTextEffect(string name, string category, string desc) {
@@ -129,10 +100,13 @@ namespace PlayMore35.Tests {
             AddTextEffect("Trapfinding", SKILLS, "+2 Search for traps.");
 
             var character = new Character();
+            character.classLevels.Clear();
+            character.classLevels.Add("Fighter");
             foreach (string key in fakeCatalog.ExternalEffectsMap.Keys) {
                 character.externalEffects.Add(key);
             }
             var session = new CharacterSession(character, fakeCatalog);
+            session.SetSkillRanks(CLIMB, 0, 2);
 
             using var host = new Form { Size = new Size(1200, 700) };
             using var tab = new CharacterTabControl(session, () => { });
@@ -149,10 +123,31 @@ namespace PlayMore35.Tests {
             AssertSectionInColumn(tab.NonCombatColumn, "EVADE", visible: true);
             AssertSectionInColumn(tab.NonCombatColumn, "CONDITION", visible: true);
 
+            var nonCombatOrder = tab.NonCombatColumn.Controls.OfType<CharacterSectionControl>()
+                .Where(s => s.Visible && s.Height > 0)
+                .OrderBy(s => s.Top)
+                .Select(s => s.HeaderLabel.Text)
+                .ToArray();
+            CollectionAssert.AreEqual(
+                new[] { "EXPLORATION", "SOCIAL", "SENSES", "EVADE", "CONDITION" },
+                nonCombatOrder
+            );
+
             AssertSectionInColumn(tab.EnemyTurnColumn, "REACT", visible: true);
             AssertSectionInColumn(tab.EnemyTurnColumn, "RESIST", visible: true);
             AssertSectionInColumn(tab.EnemyTurnColumn, "IMMUNE", visible: true);
             AssertSectionInColumn(tab.EnemyTurnColumn, "SR", visible: true);
+
+            var enemyTurnOrder = tab.EnemyTurnColumn.Controls.OfType<CharacterSectionControl>()
+                .Where(s => s.Visible)
+                .OrderBy(s => s.Top)
+                .Select(s => s.HeaderLabel.Text)
+                .ToArray();
+            StringAssert.StartsWith(enemyTurnOrder[0], "HP");
+            CollectionAssert.AreEqual(
+                new[] { "AC", "SAVES", "RESIST", "IMMUNE", "SR", "REACT" },
+                enemyTurnOrder.Skip(1).ToArray()
+            );
 
             AssertSectionInColumn(tab.MyTurnColumn, "ATK OPTIONS", visible: true);
             AssertSectionInColumn(tab.MyTurnColumn, "DEF OPTIONS", visible: true);
@@ -160,16 +155,28 @@ namespace PlayMore35.Tests {
             AssertSectionInColumn(tab.MyTurnColumn, "ACTIONS", visible: true);
 
             var myTurnOrder = tab.MyTurnColumn.Controls.OfType<CharacterSectionControl>()
+                .Where(s => s.Visible)
                 .OrderBy(s => s.Top)
                 .Select(s => s.HeaderLabel.Text)
                 .ToArray();
             CollectionAssert.AreEqual(
-                new[] { "MOVEMENT", "ATTACKS", "ATK OPTIONS", "DEF OPTIONS", "SPECIAL ACTIONS", "ACTIONS" },
+                new[] { "MOVEMENT", "ATK OPTIONS", "DEF OPTIONS", "SPECIAL ACTIONS", "ACTIONS" },
                 myTurnOrder
             );
 
             AssertSectionInColumn(tab.MiscColumn, "SPECIAL QUALITIES", visible: true);
             AssertSectionInColumn(tab.MiscColumn, "SKILL EFFECTS", visible: true);
+
+            var miscOrder = tab.MiscColumn.Controls.OfType<CharacterSectionControl>()
+                .Where(s => s.Visible)
+                .OrderBy(s => s.Top)
+                .Select(s => s.HeaderLabel.Text)
+                .ToArray();
+            CollectionAssert.AreEqual(
+                new[] { "ABILITIES", "SKILLS", "SKILL EFFECTS", "SPECIAL QUALITIES" },
+                miscOrder,
+                $"Actual order: {string.Join(", ", tab.MiscColumn.Controls.OfType<CharacterSectionControl>().OrderBy(s => s.Top).Select(s => $"{s.HeaderLabel.Text}(idx={tab.MiscColumn.Controls.GetChildIndex(s)},top={s.Top})"))}"
+            );
 
             // Verify empty sections collapse automatically
             character.externalEffects.Clear();

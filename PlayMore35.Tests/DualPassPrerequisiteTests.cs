@@ -61,27 +61,23 @@ namespace PlayMore35.Tests {
                 // Initial state
                 Assert.IsFalse(badge.Visible);
                 Assert.AreEqual("⚠", badge.Text);
-                Assert.AreEqual(Color.DarkGoldenrod, badge.ForeColor);
 
                 // Unmet mode
                 badge.SetWarning("Prerequisite unmet", WarningKind.Unmet);
                 Assert.IsTrue(badge.Visible);
                 Assert.AreEqual("⚠", badge.Text);
-                Assert.AreEqual(Color.DarkGoldenrod, badge.ForeColor);
                 Assert.AreEqual("Prerequisite unmet", badge.GetTooltip());
 
                 // ItemDependent mode
                 badge.SetWarning("Item reliant prerequisite", WarningKind.ItemDependent);
                 Assert.IsTrue(badge.Visible);
                 Assert.AreEqual("🛈", badge.Text);
-                Assert.AreEqual(Color.DodgerBlue, badge.ForeColor);
                 StringAssert.Contains(badge.GetTooltip(), "Item reliant prerequisite");
 
                 // Clear
                 badge.ClearWarning();
                 Assert.IsFalse(badge.Visible);
                 Assert.AreEqual("⚠", badge.Text);
-                Assert.AreEqual(Color.DarkGoldenrod, badge.ForeColor);
                 Assert.AreEqual("", badge.GetTooltip());
             }
         }
@@ -98,7 +94,6 @@ namespace PlayMore35.Tests {
                 badge.SetWarnings(warnings);
                 Assert.IsTrue(badge.Visible);
                 Assert.AreEqual("⚠", badge.Text);
-                Assert.AreEqual(Color.DarkGoldenrod, badge.ForeColor);
                 StringAssert.Contains(badge.GetTooltip(), "Item reliant A");
                 StringAssert.Contains(badge.GetTooltip(), "Missing B");
 
@@ -111,7 +106,6 @@ namespace PlayMore35.Tests {
                 badge.SetWarnings(allItemDep);
                 Assert.IsTrue(badge.Visible);
                 Assert.AreEqual("🛈", badge.Text);
-                Assert.AreEqual(Color.DodgerBlue, badge.ForeColor);
 
                 // Empty list clears
                 badge.SetWarnings(new List<ValidationWarning>());

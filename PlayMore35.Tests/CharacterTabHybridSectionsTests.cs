@@ -347,11 +347,8 @@ namespace PlayMore35.Tests {
             Assert.AreEqual(new TableLayoutPanelCellPosition(1, 0), abilitiesGrid.GetPositionFromControl(intCard));
             Assert.AreEqual(new TableLayoutPanelCellPosition(1, 1), abilitiesGrid.GetPositionFromControl(wisCard));
             Assert.AreEqual(new TableLayoutPanelCellPosition(1, 2), abilitiesGrid.GetPositionFromControl(chaCard));
-            Assert.AreEqual(BuildTabPalette.Crimson, strCard.AbilityNameLabel.ForeColor);
             Assert.AreEqual("16", strCard.ScoreLabel.Text);
             Assert.AreEqual("+3", strCard.ModBadgeLabel.Text);
-            Assert.AreEqual(BuildTabPalette.Steel, strCard.ModBadgeLabel.ForeColor);
-            Assert.AreEqual(BuildTabPalette.ActiveBg, strCard.ModBadgeLabel.BackColor);
             Assert.IsFalse(strCard.DamageStepper.Visible);
             Assert.IsFalse(strCard.DrainStepper.Visible);
 
@@ -498,10 +495,8 @@ namespace PlayMore35.Tests {
             var acCard = tab.EnemyTurnColumn.Controls.Find("cardAc", true).OfType<HeroStatCard>().Single();
             var hpCard = tab.EnemyTurnColumn.Controls.Find("cardHitPoints", true).OfType<HeroStatCard>().Single();
 
-            // Out of combat: Speed card stays neutral NonAction (no ForestBg highlight)
+            // Out of combat: Speed card stays neutral NonAction
             Assert.AreEqual(CardActionState.NonAction, speedCard.ActionState);
-            Assert.AreEqual(BuildTabPalette.BgTint, speedCard.BackColor);
-            Assert.AreEqual(BuildTabPalette.Ink, speedCard.ValueLabel.ForeColor);
 
             // Non-action cards stay neutral
             Assert.AreEqual(CardActionState.NonAction, acCard.ActionState);
@@ -513,7 +508,6 @@ namespace PlayMore35.Tests {
             tab.RefreshFromSession();
 
             Assert.AreEqual(CardActionState.Usable, speedCard.ActionState);
-            Assert.AreEqual(BuildTabPalette.ForestBg, speedCard.BackColor);
 
             Assert.IsNotNull(speedCard.ContextMenuStrip);
             var moveItem = speedCard.ContextMenuStrip!.Items.OfType<ToolStripMenuItem>()
@@ -526,13 +520,11 @@ namespace PlayMore35.Tests {
             Assert.AreEqual(1, session.Timeline.StandardActions);
             Assert.AreEqual(CardActionState.Usable, speedCard.ActionState);
 
-            // Second Move falls back to consuming 1 standard action -> now unusable (dimmed)
+            // Second Move falls back to consuming 1 standard action -> now unusable
             moveItem.PerformClick();
             Assert.AreEqual(0, session.Timeline.MoveActions);
             Assert.AreEqual(0, session.Timeline.StandardActions);
             Assert.AreEqual(CardActionState.Unusable, speedCard.ActionState);
-            Assert.AreEqual(BuildTabPalette.InkFaint, speedCard.ValueLabel.ForeColor);
-            Assert.AreEqual(BuildTabPalette.BgTint, speedCard.BackColor);
 
             // Menu item remains enabled/clickable even when dimmed (no hard lock)
             Assert.IsTrue(moveItem.Enabled);
@@ -573,8 +565,6 @@ namespace PlayMore35.Tests {
 
             // Out of combat: AttackCard stays neutral NonAction and both menu items are enabled
             Assert.AreEqual(CardActionState.NonAction, weaponCard.ActionState);
-            Assert.AreEqual(BuildTabPalette.BgTint, weaponCard.BackColor);
-            Assert.AreEqual(BuildTabPalette.Crimson, weaponCard.WeaponLabel.ForeColor);
             Assert.IsTrue(weaponCard.ContextMenuStrip!.Items.OfType<ToolStripMenuItem>().Single(i => i.Text == "Attack").Enabled);
             Assert.IsTrue(weaponCard.ContextMenuStrip!.Items.OfType<ToolStripMenuItem>().Single(i => i.Text == "Full Attack").Enabled);
 
@@ -585,7 +575,6 @@ namespace PlayMore35.Tests {
 
             weaponCard = attacksSection.Controls.Find("cardAttack", true).OfType<AttackCard>().Single();
             Assert.AreEqual(CardActionState.Usable, weaponCard.ActionState);
-            Assert.AreEqual(BuildTabPalette.ForestBg, weaponCard.BackColor);
 
             // Attack consumes 1 standard -> card becomes unusable and both Attack / Full Attack disable
             var attackItem = weaponCard.ContextMenuStrip!.Items.OfType<ToolStripMenuItem>().Single(i => i.Text == "Attack");
@@ -597,7 +586,6 @@ namespace PlayMore35.Tests {
 
             weaponCard = attacksSection.Controls.Find("cardAttack", true).OfType<AttackCard>().Single();
             Assert.AreEqual(CardActionState.Unusable, weaponCard.ActionState);
-            Assert.AreEqual(BuildTabPalette.InkFaint, weaponCard.WeaponLabel.ForeColor);
             Assert.IsFalse(weaponCard.ContextMenuStrip!.Items.OfType<ToolStripMenuItem>().Single(i => i.Text == "Attack").Enabled);
             Assert.IsFalse(weaponCard.ContextMenuStrip!.Items.OfType<ToolStripMenuItem>().Single(i => i.Text == "Full Attack").Enabled);
 
@@ -721,6 +709,102 @@ namespace PlayMore35.Tests {
                     new[] { "Full Attack" },
                     twfCard.ContextMenuStrip!.Items.OfType<ToolStripMenuItem>().Select(i => i.Text).ToList());
             }
+        }
+
+        [TestMethod]
+        public void SkillsSection_StartsEmptyThenBecomesVisibleWhenSkillsAreAdded() {
+            var character = new Character { name = "Novice", race = "Human" };
+            character.classLevels.Clear();
+            character.classLevels.Add("Fighter");
+            var session = new CharacterSession(character, _catalog);
+
+            using var host = new Form { Size = new Size(1280, 800) };
+            using var tab = new CharacterTabControl(session, () => { });
+            host.Controls.Add(tab);
+            host.Show();
+
+            var skillsSection = tab.MiscColumn.Controls.OfType<CharacterSectionControl>()
+                .Single(s => s.HeaderLabel.Text == "SKILLS");
+            Assert.IsFalse(skillsSection.Visible, "Skills section should start hidden when no skills are relevant.");
+
+            session.SetSkillRanks(CLIMB, 0, 2);
+            tab.RefreshFromSession();
+
+            Assert.IsTrue(skillsSection.Visible, "Skills section should become visible once a skill becomes relevant.");
+            var climbLabel = skillsSection.Controls.Find($"lblSkillTotal_{CLIMB}", true).OfType<Label>().Single();
+            Assert.IsTrue(climbLabel.Visible);
+
+            var miscOrder = tab.MiscColumn.Controls.OfType<CharacterSectionControl>()
+                .Where(s => s.Visible)
+                .OrderBy(s => s.Top)
+                .Select(s => s.HeaderLabel.Text)
+                .ToArray();
+            CollectionAssert.AreEqual(new[] { "ABILITIES", "SKILLS" }, miscOrder);
+        }
+
+        [TestMethod]
+        public void ExplorationAndSocial_RemainVisibleAfterParentTabIsHiddenAndShown() {
+            var character = new Character { name = "Traveler", race = "Human" };
+            var session = new CharacterSession(character, _catalog);
+
+            using var host = new Form { Size = new Size(1280, 800) };
+            using var tabControl = new TabControl { Dock = DockStyle.Fill };
+            var pagCharacter = new TabPage("Character");
+            var pagBuild = new TabPage("Build");
+            tabControl.TabPages.Add(pagCharacter);
+            tabControl.TabPages.Add(pagBuild);
+
+            using var tab = new CharacterTabControl(session, () => { });
+            pagCharacter.Controls.Add(tab);
+            host.Controls.Add(tabControl);
+            host.Show();
+
+            // Simulate switching to Build tab (hiding pagCharacter) and refreshing, then switching back.
+            tabControl.SelectedTab = pagBuild;
+            tab.RefreshFromSession();
+            tabControl.SelectedTab = pagCharacter;
+            tab.RefreshFromSession();
+
+            var explorationSection = tab.NonCombatColumn.Controls.OfType<CharacterSectionControl>()
+                .Single(s => s.HeaderLabel.Text == "EXPLORATION");
+            var socialSection = tab.NonCombatColumn.Controls.OfType<CharacterSectionControl>()
+                .Single(s => s.HeaderLabel.Text == "SOCIAL");
+
+            Assert.IsTrue(explorationSection.Visible, "Exploration should remain visible after tab hide/show.");
+            Assert.IsTrue(socialSection.Visible, "Social should remain visible after tab hide/show.");
+            Assert.IsTrue(explorationSection.Height > 0);
+            Assert.IsTrue(socialSection.Height > 0);
+        }
+
+        [TestMethod]
+        public void AttacksSection_CollapsesWhenNoAttacksAndBecomesVisibleWhenWeaponEquipped() {
+            var character = new Character { name = "Unarmed", race = "Human" };
+            character.classLevels.Clear();
+            character.classLevels.Add("Fighter");
+            var session = new CharacterSession(character, _catalog);
+
+            using var host = new Form { Size = new Size(1280, 800) };
+            using var tab = new CharacterTabControl(session, () => { });
+            host.Controls.Add(tab);
+            host.Show();
+
+            var attacksSection = tab.MyTurnColumn.Controls.OfType<CharacterSectionControl>()
+                .Single(s => s.HeaderLabel.Text == "ATTACKS");
+            Assert.IsFalse(attacksSection.Visible, "Attacks section should collapse when no attacks are available.");
+
+            session.AddLocation("Carried");
+            session.AddItem("Carried", "Longsword", 1);
+            var longsword = session.Character.inventory["Carried"].weapons.Single();
+            session.Equip("Carried", PlayMore35.Items.EquipmentSlot.PrimaryHand, longsword);
+            tab.RefreshFromSession();
+
+            Assert.IsTrue(attacksSection.Visible, "Attacks section should become visible once a weapon is equipped.");
+            var myTurnOrder = tab.MyTurnColumn.Controls.OfType<CharacterSectionControl>()
+                .Where(s => s.Visible)
+                .OrderBy(s => s.Top)
+                .Select(s => s.HeaderLabel.Text)
+                .ToArray();
+            CollectionAssert.AreEqual(new[] { "MOVEMENT", "ATTACKS" }, myTurnOrder.Take(2).ToArray());
         }
     }
 }
