@@ -1146,6 +1146,10 @@ namespace PlayMore35.Subsystems {
                 }
             }
 
+            if (state != null) {
+                ContributeSystemEffects(state, pool, env.Catalog);
+            }
+
             var activeTimeline = timeline ?? env.Character?.Timeline;
             if (activeTimeline != null) {
                 foreach (var action in activeTimeline.ActiveActions) {
@@ -1163,6 +1167,75 @@ namespace PlayMore35.Subsystems {
                     }
                 }
             }
+        }
+
+        private void ContributeSystemEffects(SubsystemState state, EffectPool pool, PlayMore35.Rules.IRulesCatalog? catalog) {
+            if (Definition.SystemEffects == null || Definition.SystemEffects.Count == 0) return;
+
+            foreach (var rule in Definition.SystemEffects) {
+                if (string.IsNullOrEmpty(rule.SlotGroup)) continue;
+                if (!state.Slots.TryGetValue(rule.SlotGroup, out var raw) || raw == null) continue;
+
+                var groups = new Dictionary<string, List<SubsystemElement>>(StringComparer.OrdinalIgnoreCase);
+                var groupOrder = new List<string>();
+
+                for (int i = 0; i < raw.Count; i++) {
+                    var slot = raw[i];
+                    if (string.IsNullOrEmpty(slot.Element)) continue;
+                    if (!string.Equals(slot.State, rule.State, StringComparison.OrdinalIgnoreCase)) continue;
+
+                    var elem = GetElement(slot.Element, catalog);
+                    if (elem == null || !MatchesSystemEffectFilter(elem, rule.Filter)) continue;
+
+                    string actionType = !string.IsNullOrEmpty(rule.ActionTypeProperty)
+                        ? elem.GetProperty<string>(rule.ActionTypeProperty, "").Trim()
+                        : "";
+
+                    if (!groups.TryGetValue(actionType, out var list)) {
+                        list = new List<SubsystemElement>();
+                        groups[actionType] = list;
+                        groupOrder.Add(actionType);
+                    }
+                    list.Add(elem);
+                }
+
+                foreach (var groupKey in groupOrder) {
+                    var elements = groups[groupKey];
+                    if (elements.Count == 0) continue;
+
+                    string elementNames = string.Join(", ", elements.Select(e => e.Name));
+                    string effectName = ExpandSystemEffectTemplate(rule.Name, elements.Count, groupKey, elementNames);
+                    string effectText = ExpandSystemEffectTemplate(rule.Text, elements.Count, groupKey, elementNames);
+
+                    var effect = new Effect(effectName);
+                    effect.Text.Add(new Text {
+                        Category = rule.Category,
+                        Description = effectText,
+                        ActionType = string.IsNullOrWhiteSpace(groupKey) ? null : groupKey
+                    });
+                    pool.AddEffect(effect);
+                }
+            }
+        }
+
+        private static bool MatchesSystemEffectFilter(SubsystemElement elem, Dictionary<string, List<string>>? filter) {
+            if (filter == null || filter.Count == 0) return true;
+            foreach (var kvp in filter) {
+                if (kvp.Value == null || kvp.Value.Count == 0) continue;
+                string actual = elem.GetProperty<string>(kvp.Key, "");
+                if (!kvp.Value.Any(v => string.Equals(v, actual, StringComparison.OrdinalIgnoreCase))) {
+                    return false;
+                }
+            }
+            return true;
+        }
+
+        private static string ExpandSystemEffectTemplate(string template, int count, string actionType, string elements) {
+            if (string.IsNullOrEmpty(template)) return "";
+            return template
+                .Replace("{count}", count.ToString())
+                .Replace("{actionType}", actionType ?? "")
+                .Replace("{elements}", elements ?? "");
         }
 
         private bool MatchesFilter(SubsystemElement elem, string? filter) {

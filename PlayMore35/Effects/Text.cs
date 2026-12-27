@@ -14,6 +14,7 @@ namespace PlayMore35.Effects {
 
         public string Category = "";
         public string Description = "";
+        public string? ActionType { get; set; }
 
         // Any given effect should only have one Text component that has this, or undefined behavior may result
         public ActionResource? Resource = null;
@@ -23,6 +24,9 @@ namespace PlayMore35.Effects {
                 new JProperty("category", Category),
                 new JProperty("text", Description)
             );
+            if (!string.IsNullOrEmpty(ActionType)) {
+                json["actionType"] = ActionType;
+            }
             if (Resource != null) {
                 json["resource"] = Resource.ToJson();
             }
@@ -32,6 +36,7 @@ namespace PlayMore35.Effects {
         public Text(JObject json) {
             Category = (string?)json["category"] ?? "";
             Description = (string?)json["text"] ?? "";
+            ActionType = (string?)json["actionType"];
             if (json["resource"] != null) {
                 Resource = new ActionResource((JObject)json["resource"]!);
             }
@@ -48,6 +53,7 @@ namespace PlayMore35.Effects {
             associatedAction = new List<SheetAction>(copy.associatedAction);
             Category = copy.Category;
             Description = copy.Description;
+            ActionType = copy.ActionType;
             Resource = copy.Resource;
         }
 

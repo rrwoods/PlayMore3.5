@@ -336,8 +336,6 @@ namespace PlayMore35.Tests {
             Assert.AreEqual(0, minimalDef.Taxonomies.Count);
             Assert.IsNotNull(minimalDef.Elements);
             Assert.AreEqual(0, minimalDef.Elements.Count);
-            Assert.IsNotNull(minimalDef.Actions);
-            Assert.AreEqual(0, minimalDef.Actions.Count);
 
             var namedDef = new SubsystemDefinition("pact_magic", "Pact Magic");
             Assert.AreEqual("pact_magic", namedDef.Id);
@@ -386,13 +384,21 @@ namespace PlayMore35.Tests {
                     ["projections"] = new JArray(
                         new JObject { ["slot_group"] = "group1", ["state"] = "ready", ["effects"] = new JArray("eff1") }
                     ),
+                    ["system_effects"] = new JArray(
+                        new JObject {
+                            ["slot_group"] = "group1",
+                            ["state"] = "ready",
+                            ["filter"] = new JObject { ["prop_a"] = new JArray("val_a") },
+                            ["action_type_property"] = "actionProp",
+                            ["category"] = "React",
+                            ["name"] = "{count} ready",
+                            ["text"] = "Ready: {elements}"
+                        }
+                    ),
                     ["required_element_properties"] = new JArray("prop_a"),
                     ["element_statistics"] = new JObject {
                         ["level"] = new JArray("tag1")
-                    },
-                    ["actions"] = new JArray(
-                        new JObject { ["name"] = "Action1", ["type"] = "Standard" }
-                    )
+                    }
                 },
                 ["elements"] = new JArray(
                     new JObject {
@@ -425,9 +431,21 @@ namespace PlayMore35.Tests {
             Assert.AreEqual(10, def.Pools["pool1"].DefaultCapacity);
             Assert.IsTrue(def.EffectTemplates.ContainsKey("tmpl1"));
             Assert.AreEqual(1, def.Projections.Count);
+            Assert.AreEqual(1, def.SystemEffects.Count);
+            Assert.AreEqual("group1", def.SystemEffects[0].SlotGroup);
+            Assert.AreEqual("ready", def.SystemEffects[0].State);
+            CollectionAssert.AreEqual(new[] { "val_a" }, def.SystemEffects[0].Filter["prop_a"]);
+            Assert.AreEqual("actionProp", def.SystemEffects[0].ActionTypeProperty);
+            Assert.AreEqual("React", def.SystemEffects[0].Category);
+            Assert.AreEqual("{count} ready", def.SystemEffects[0].Name);
+            Assert.AreEqual("Ready: {elements}", def.SystemEffects[0].Text);
+
+            var roundTripped = new SubsystemDefinition((JObject)def.ToJson());
+            Assert.AreEqual(1, roundTripped.SystemEffects.Count);
+            Assert.AreEqual("React", roundTripped.SystemEffects[0].Category);
+            CollectionAssert.AreEqual(new[] { "val_a" }, roundTripped.SystemEffects[0].Filter["prop_a"]);
             CollectionAssert.AreEqual(new[] { "prop_a" }, def.RequiredElementProperties);
             Assert.IsTrue(def.ElementStatistics.ContainsKey("level"));
-            Assert.AreEqual(1, def.Actions.Count);
             Assert.IsTrue(def.Elements.ContainsKey("Element1"));
             Assert.AreEqual("Iron Heart", def.Elements["Element1"].Properties["discipline"]?.ToString());
         }

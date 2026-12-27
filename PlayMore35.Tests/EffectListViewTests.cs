@@ -246,5 +246,77 @@ namespace PlayMore35.Tests {
 
             Assert.AreEqual(0, session.Timeline.SwiftActions);
         }
+
+        [TestMethod]
+        public void EffectListView_TextWithDirectActionType_ResolvesActionEconomyWithoutResourceOrActions() {
+            var fakeCatalog = new FakeRulesCatalog(inner: _catalog);
+            var effect = new Effect("1 available reaction");
+            effect.Text.Add(new Text {
+                Category = REACT,
+                Description = "Available: Test Reaction",
+                ActionType = "immediate"
+            });
+            fakeCatalog.ExternalEffectsMap["1 available reaction"] = new ExternalEffect(new JObject { ["effect"] = effect.ToJson() });
+
+            var character = new Character();
+            character.externalEffects.Add("1 available reaction");
+            var session = new CharacterSession(character, fakeCatalog);
+
+            // FillStatValues / GetTextEffects must preserve ActionType
+            var textEntry = session.GetTextEffects()[REACT].Single(t => t.Name == "1 available reaction");
+            Assert.AreEqual("immediate", textEntry.ActionType);
+            Assert.IsNull(textEntry.Resource);
+            Assert.AreEqual(0, textEntry.associatedAction.Count);
+
+            session.StartCombat();
+            session.BeginTurn();
+            session.EndTurn();
+            Assert.AreEqual(1, session.Timeline.SwiftActions);
+            Assert.IsFalse(session.HasFlag(FLAT_FOOTED));
+
+            using var host = new Form();
+            using var reactView = new EffectListView(REACT, session, () => { });
+            host.Controls.Add(reactView);
+            host.Show();
+
+            // Off-turn in combat with swift available: Usable (left rail active)
+            reactView.Update(session.GetTextEffects());
+            var rowPanel = reactView.Controls.Find("rowEffect_1 available reaction", true).OfType<FlowLayoutPanel>().Single();
+            var label = reactView.Controls.Find("lblEffect_1 available reaction", true).OfType<Label>().Single();
+            Assert.AreEqual(true, rowPanel.Tag);
+            Assert.IsNull(label.ContextMenuStrip);
+
+            // Flat-footed: Unusable (left rail inactive)
+            session.SetFlag(FLAT_FOOTED, true);
+            reactView.Update(session.GetTextEffects());
+            Assert.AreEqual(false, rowPanel.Tag);
+
+            // Recover from flat-footed, then spend swift action: Unusable
+            session.SetFlag(FLAT_FOOTED, false);
+            reactView.Update(session.GetTextEffects());
+            Assert.AreEqual(true, rowPanel.Tag);
+            session.ConsumeAction("immediate");
+            reactView.Update(session.GetTextEffects());
+            Assert.AreEqual(false, rowPanel.Tag);
+
+            // Text.ActionType takes precedence over Text.Resource.ActionType and Text.associatedAction
+            var overrideEffect = new Effect("Override Reaction")
+                .AddAction(new SheetAction { Name = "Spend Std", ActionType = "standard" });
+            overrideEffect.Text.Add(new Text {
+                Category = REACT,
+                Description = "Immediate override.",
+                ActionType = "immediate",
+                Resource = new ActionResource(new JObject { ["action"] = "standard", ["recharge"] = "at-will" })
+            });
+            fakeCatalog.ExternalEffectsMap["Override Reaction"] = new ExternalEffect(new JObject { ["effect"] = overrideEffect.ToJson() });
+            character.externalEffects.Add("Override Reaction");
+            session.BeginTurn();
+            session.EndTurn(); // refreshes swift/immediate and standard
+            session.BeginTurn();
+            session.ConsumeAction("standard"); // standard is 0, immediate is 1
+            reactView.Update(session.GetTextEffects());
+            var overrideRow = reactView.Controls.Find("rowEffect_Override Reaction", true).OfType<FlowLayoutPanel>().Single();
+            Assert.AreEqual(true, overrideRow.Tag);
+        }
     }
 }

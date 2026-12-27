@@ -439,5 +439,119 @@ namespace PlayMore35.Tests {
             // Complete zero content literacy verified end-to-end
             Assert.IsNotNull(engine);
         }
+
+        [TestMethod]
+        public void SystemEffects_FiltersBySlotStateAndProperties_GroupsByActionType_AndExpandsTemplates() {
+            var json = new JObject {
+                ["subsystem"] = new JObject {
+                    ["id"] = "synthetic_gadgets",
+                    ["name"] = "Synthetic Gadgets",
+                    ["slot_groups"] = new JObject {
+                        ["devices"] = new JObject {
+                            ["name"] = "devices",
+                            ["fixed_capacity"] = 6,
+                            ["allow_duplicates"] = false,
+                            ["states"] = new JArray("stowed", "ready", "spent"),
+                            ["default_state"] = "stowed"
+                        }
+                    },
+                    ["system_effects"] = new JArray(
+                        new JObject {
+                            ["slot_group"] = "devices",
+                            ["state"] = "ready",
+                            ["filter"] = new JObject {
+                                ["kind"] = new JArray("Defensive")
+                            },
+                            ["action_type_property"] = "useCost",
+                            ["category"] = Constants.REACT,
+                            ["name"] = "{count} available defensive gadgets",
+                            ["text"] = "Available: {elements}"
+                        },
+                        new JObject {
+                            ["slot_group"] = "devices",
+                            ["state"] = "ready",
+                            ["filter"] = new JObject {
+                                ["kind"] = new JArray("Offensive", "Utility")
+                            },
+                            ["action_type_property"] = "useCost",
+                            ["category"] = Constants.ATK_OPTIONS,
+                            ["name"] = "{count} available {actionType} gadgets",
+                            ["text"] = "Available: {elements}"
+                        },
+                        new JObject {
+                            ["slot_group"] = "devices",
+                            ["state"] = "stowed",
+                            ["category"] = Constants.SQ,
+                            ["name"] = "{count} stowed gadgets",
+                            ["text"] = "Stowed: {elements}"
+                        }
+                    )
+                },
+                ["elements"] = new JArray(
+                    new JObject { ["name"] = "Aegis Module", ["kind"] = "Defensive", ["useCost"] = "immediate" },
+                    new JObject { ["name"] = "Pulse Emitter", ["kind"] = "Offensive", ["useCost"] = "standard" },
+                    new JObject { ["name"] = "Arc Projector", ["kind"] = "Offensive", ["useCost"] = "standard" },
+                    new JObject { ["name"] = "Blink Thruster", ["kind"] = "Utility", ["useCost"] = "swift" },
+                    new JObject { ["name"] = "Spent Shield", ["kind"] = "Defensive", ["useCost"] = "immediate" }
+                )
+            };
+
+            var def = new SubsystemDefinition(json);
+            Assert.AreEqual(3, def.SystemEffects.Count);
+
+            var fakeCatalog = new FakeRulesCatalog(inner: new GameRulesCatalog());
+            fakeCatalog.RegisterSubsystem(def);
+            var character = new Character();
+            var session = new CharacterSession(character, fakeCatalog);
+
+            // Initially no slots assigned -> no system_effects emitted
+            var initialText = session.GetTextEffects();
+            Assert.AreEqual(0, initialText[Constants.REACT].Count(t => t.Name.Contains("gadgets")));
+            Assert.AreEqual(0, initialText[Constants.ATK_OPTIONS].Count(t => t.Name.Contains("gadgets")));
+
+            // Assign slots in various states
+            session.ExecuteSubsystemStep("synthetic_gadgets", SubsystemStep.Assign("devices", "ready"), new SubsystemTarget(slotIndex: 0, element: "Aegis Module"));
+            session.ExecuteSubsystemStep("synthetic_gadgets", SubsystemStep.Assign("devices", "ready"), new SubsystemTarget(slotIndex: 1, element: "Pulse Emitter"));
+            session.ExecuteSubsystemStep("synthetic_gadgets", SubsystemStep.Assign("devices", "ready"), new SubsystemTarget(slotIndex: 2, element: "Arc Projector"));
+            session.ExecuteSubsystemStep("synthetic_gadgets", SubsystemStep.Assign("devices", "ready"), new SubsystemTarget(slotIndex: 3, element: "Blink Thruster"));
+            session.ExecuteSubsystemStep("synthetic_gadgets", SubsystemStep.Assign("devices", "spent"), new SubsystemTarget(slotIndex: 4, element: "Spent Shield"));
+
+            var textEffects = session.GetTextEffects();
+
+            // 1. React: 1 ready Defensive gadget (Spent Shield is excluded because state is spent)
+            var reactEntry = textEffects[Constants.REACT].Single(t => t.Name.Contains("defensive gadgets"));
+            Assert.AreEqual("1 available defensive gadgets", reactEntry.Name);
+            Assert.AreEqual("Available: Aegis Module", reactEntry.Description);
+            Assert.AreEqual("immediate", reactEntry.ActionType);
+            Assert.IsNull(reactEntry.Resource);
+            Assert.AreEqual(0, reactEntry.associatedAction.Count);
+
+            // 2. Atk Options: grouped by useCost -> standard (2) and swift (1)
+            var atkEntries = textEffects[Constants.ATK_OPTIONS].Where(t => t.Name.Contains("gadgets")).ToList();
+            Assert.AreEqual(2, atkEntries.Count);
+
+            var stdEntry = atkEntries.Single(t => t.ActionType == "standard");
+            Assert.AreEqual("2 available standard gadgets", stdEntry.Name);
+            Assert.AreEqual("Available: Pulse Emitter, Arc Projector", stdEntry.Description);
+            Assert.IsNull(stdEntry.Resource);
+            Assert.AreEqual(0, stdEntry.associatedAction.Count);
+
+            var swiftEntry = atkEntries.Single(t => t.ActionType == "swift");
+            Assert.AreEqual("1 available swift gadgets", swiftEntry.Name);
+            Assert.AreEqual("Available: Blink Thruster", swiftEntry.Description);
+            Assert.IsNull(swiftEntry.Resource);
+            Assert.AreEqual(0, swiftEntry.associatedAction.Count);
+
+            // 3. Stowed rule (no stowed slots yet -> not emitted)
+            Assert.AreEqual(0, textEffects[Constants.SQ].Count(t => t.Name.Contains("stowed gadgets")));
+
+            // Assign a stowed slot and verify ungrouped rule (ActionType == null)
+            session.ExecuteSubsystemStep("synthetic_gadgets", SubsystemStep.Assign("devices", "stowed"), new SubsystemTarget(slotIndex: 5, element: "Spent Shield"));
+            textEffects = session.GetTextEffects();
+            var stowedEntry = textEffects[Constants.SQ].Single(t => t.Name.Contains("stowed gadgets"));
+            Assert.AreEqual("1 stowed gadgets", stowedEntry.Name);
+            Assert.AreEqual("Stowed: Spent Shield", stowedEntry.Description);
+            Assert.IsNull(stowedEntry.ActionType);
+        }
     }
 }

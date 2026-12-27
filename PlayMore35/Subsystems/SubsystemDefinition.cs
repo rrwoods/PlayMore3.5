@@ -428,6 +428,91 @@ namespace PlayMore35.Subsystems {
         }
     }
 
+    public class SystemEffectRule : IJsonable {
+        public string SlotGroup { get; set; } = "";
+        public string State { get; set; } = "";
+        public Dictionary<string, List<string>> Filter { get; } = new Dictionary<string, List<string>>(StringComparer.OrdinalIgnoreCase);
+        public string ActionTypeProperty { get; set; } = "";
+        public string Category { get; set; } = "";
+        public string Name { get; set; } = "";
+        public string Text { get; set; } = "";
+
+        public SystemEffectRule(
+            string slotGroup = "",
+            string state = "",
+            IDictionary<string, List<string>>? filter = null,
+            string actionTypeProperty = "",
+            string category = "",
+            string name = "",
+            string text = "") {
+            SlotGroup = slotGroup ?? "";
+            State = state ?? "";
+            if (filter != null) {
+                foreach (var kvp in filter) {
+                    if (string.IsNullOrEmpty(kvp.Key) || kvp.Value == null) continue;
+                    Filter[kvp.Key] = new List<string>(kvp.Value.Where(v => v != null));
+                }
+            }
+            ActionTypeProperty = actionTypeProperty ?? "";
+            Category = category ?? "";
+            Name = name ?? "";
+            Text = text ?? "";
+        }
+
+        public SystemEffectRule(JObject json)
+            : this(
+                (string?)(json?["slot_group"]) ?? "",
+                (string?)(json?["state"]) ?? "",
+                ParseFilter(json?["filter"] as JObject),
+                (string?)(json?["action_type_property"]) ?? "",
+                (string?)(json?["category"]) ?? "",
+                (string?)(json?["name"]) ?? "",
+                (string?)(json?["text"]) ?? "") {
+        }
+
+        private static Dictionary<string, List<string>>? ParseFilter(JObject? filterObj) {
+            if (filterObj == null) return null;
+            var result = new Dictionary<string, List<string>>(StringComparer.OrdinalIgnoreCase);
+            foreach (var prop in filterObj.Properties()) {
+                var values = new List<string>();
+                if (prop.Value is JArray arr) {
+                    foreach (var item in arr) {
+                        var s = item?.ToString();
+                        if (!string.IsNullOrEmpty(s)) values.Add(s);
+                    }
+                } else if (prop.Value != null && prop.Value.Type != JTokenType.Null) {
+                    var s = prop.Value.ToString();
+                    if (!string.IsNullOrEmpty(s)) values.Add(s);
+                }
+                if (values.Count > 0) {
+                    result[prop.Name] = values;
+                }
+            }
+            return result;
+        }
+
+        public JToken ToJson() {
+            var json = new JObject(
+                new JProperty("slot_group", SlotGroup),
+                new JProperty("state", State)
+            );
+            if (Filter.Count > 0) {
+                var filterObj = new JObject();
+                foreach (var kvp in Filter) {
+                    filterObj[kvp.Key] = new JArray(kvp.Value);
+                }
+                json["filter"] = filterObj;
+            }
+            if (!string.IsNullOrEmpty(ActionTypeProperty)) {
+                json["action_type_property"] = ActionTypeProperty;
+            }
+            json["category"] = Category;
+            json["name"] = Name;
+            json["text"] = Text;
+            return json;
+        }
+    }
+
     public class TaxonomyEntry : IJsonable, IPropertyProvider {
         private readonly Dictionary<string, object> _properties = new Dictionary<string, object>(StringComparer.OrdinalIgnoreCase);
 
@@ -520,12 +605,12 @@ namespace PlayMore35.Subsystems {
         public Dictionary<string, PoolDefinition> Pools { get; } = new Dictionary<string, PoolDefinition>(StringComparer.OrdinalIgnoreCase);
         public Dictionary<string, JObject> EffectTemplates { get; } = new Dictionary<string, JObject>(StringComparer.OrdinalIgnoreCase);
         public List<EffectProjectionRule> Projections { get; } = new List<EffectProjectionRule>();
+        public List<SystemEffectRule> SystemEffects { get; } = new List<SystemEffectRule>();
         public List<string> RequiredElementProperties { get; } = new List<string>();
         public Dictionary<string, List<string>> ElementStatistics { get; } = new Dictionary<string, List<string>>(StringComparer.OrdinalIgnoreCase);
         public LevelGatingDefinition LevelGating { get; set; } = LevelGatingDefinition.None;
         public Dictionary<string, Dictionary<string, TaxonomyEntry>> Taxonomies { get; } = new Dictionary<string, Dictionary<string, TaxonomyEntry>>(StringComparer.OrdinalIgnoreCase);
         public Dictionary<string, SubsystemElement> Elements { get; } = new Dictionary<string, SubsystemElement>(StringComparer.OrdinalIgnoreCase);
-        public List<SheetAction> Actions { get; } = new List<SheetAction>();
         public ElementDetailsDisplayDefinition DetailsDisplay { get; set; } = ElementDetailsDisplayDefinition.Default;
 
         public SubsystemDefinition(string id) : this(id, null) { }
@@ -631,6 +716,10 @@ namespace PlayMore35.Subsystems {
                 Projections.AddRange(projArr.OfType<JObject>().Select(x => new EffectProjectionRule(x)));
             }
 
+            if (subJson["system_effects"] is JArray sysEffectsArr) {
+                SystemEffects.AddRange(sysEffectsArr.OfType<JObject>().Select(x => new SystemEffectRule(x)));
+            }
+
             if (subJson["required_element_properties"] is JArray reqPropsArr) {
                 RequiredElementProperties.AddRange(reqPropsArr.Select(x => x.ToString()));
             }
@@ -649,10 +738,6 @@ namespace PlayMore35.Subsystems {
                 if (!LevelGating.IsEnabled || !ElementStatistics.ContainsKey(LevelGating.ElementStatistic)) {
                     throw new InvalidOperationException($"Subsystem '{Id}' level gating references element statistic '{LevelGating.ElementStatistic}' which is not defined in element_statistics.");
                 }
-            }
-
-            if (subJson["actions"] is JArray actionsArr) {
-                Actions.AddRange(actionsArr.OfType<JObject>().Select(x => SheetAction.FromJson(x)));
             }
 
             if (subJson["details_display"] is JObject detailsDisplayObj) {
@@ -769,6 +854,10 @@ namespace PlayMore35.Subsystems {
                 subJson["projections"] = new JArray(Projections.Select(x => x.ToJson()));
             }
 
+            if (SystemEffects.Count > 0) {
+                subJson["system_effects"] = new JArray(SystemEffects.Select(x => x.ToJson()));
+            }
+
             if (RequiredElementProperties.Count > 0) {
                 subJson["required_element_properties"] = new JArray(RequiredElementProperties);
             }
@@ -787,10 +876,6 @@ namespace PlayMore35.Subsystems {
 
             if (DetailsDisplay != null && DetailsDisplay.IsExplicit) {
                 subJson["details_display"] = DetailsDisplay.ToJson();
-            }
-
-            if (Actions.Count > 0) {
-                subJson["actions"] = new JArray(Actions.Select(x => x.ToJson()));
             }
 
             var root = new JObject(new JProperty("subsystem", subJson));

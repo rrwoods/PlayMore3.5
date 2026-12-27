@@ -412,6 +412,9 @@ namespace PlayMore35.UI {
         }
 
         private static string? ResolveTextActionType(Text text) {
+            if (!string.IsNullOrWhiteSpace(text.ActionType)) {
+                return text.ActionType;
+            }
             if (text.Resource != null && !string.IsNullOrEmpty(text.Resource.ActionType)) {
                 return text.Resource.ActionType;
             }
