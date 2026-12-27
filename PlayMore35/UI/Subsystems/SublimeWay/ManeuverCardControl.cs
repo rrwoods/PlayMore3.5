@@ -351,7 +351,7 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
 
             Color borderColor = _isSelected
                 ? _typeColors.Primary
-                : (_actionState == CardActionState.Usable ? BuildTabPalette.ForestBorder : Color.FromArgb(210, 216, 224));
+                : Color.FromArgb(210, 216, 224);
 
             using (var borderPen = new Pen(borderColor, _isSelected ? 2f : 1f)) {
                 g.DrawRectangle(borderPen, 0, 0, Width - 1, Height - 1);

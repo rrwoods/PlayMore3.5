@@ -132,7 +132,7 @@ namespace PlayMore35.UI {
             switch (state) {
                 case CardActionState.Usable:
                     BaseBackColor = BuildTabPalette.ForestBg;
-                    BorderColor = BuildTabPalette.ForestBorder;
+                    BorderColor = null;
                     LeftRailColor = BuildTabPalette.ForestBorder;
                     break;
                 case CardActionState.Unusable:
