@@ -55,11 +55,10 @@ namespace PlayMore35.Tests {
 
         [TestMethod]
         public void CardChrome_ComposesClearButtonAndWarningBadgeWithoutBaseClass() {
-            using var host = new Form();
+            using var host = new Panel();
             using var card = new UserControl { Size = new Size(200, 60) };
             var chrome = new CardChrome(card, showClearButton: true, showWarningBadge: true);
             host.Controls.Add(card);
-            host.Show();
 
             bool cleared = false;
             chrome.ClearClicked += (s, e) => cleared = true;
@@ -106,10 +105,9 @@ namespace PlayMore35.Tests {
                     new PickerFacetFilter("discipline", "Discipline", new[] { "Desert Wind", "Iron Heart" })
                 });
 
-            using var host = new Form { Size = new Size(800, 600) };
+            using var host = new Panel { Size = new Size(800, 600) };
             using var drawer = new PickerDrawerControl();
             host.Controls.Add(drawer);
-            host.Show();
 
             PickerOption? selected = null;
             bool closedFired = false;
@@ -160,11 +158,10 @@ namespace PlayMore35.Tests {
             var coordinator = new BuildTabCoordinator(session);
             coordinator.SelectLevel(0);
 
-            using var host = new Form { Size = new Size(800, 600) };
+            using var host = new Panel { Size = new Size(800, 600) };
             using var drawer = new PickerDrawerControl();
             drawer.BindCoordinator(coordinator);
             host.Controls.Add(drawer);
-            host.Show();
 
             var spec = new PickerSpec("Select Feat", new[] {
                 new PickerOption("Power Attack", "Power Attack", "Power Attack", () => new SimpleOptionCard("Power Attack"))
@@ -191,10 +188,9 @@ namespace PlayMore35.Tests {
             var tabCoordinator = new BuildTabCoordinator(session);
             tabCoordinator.SelectLevel(0);
 
-            using var host = new Form { Size = new Size(800, 600) };
+            using var host = new Panel { Size = new Size(800, 600) };
             using var drawer = new PickerDrawerControl();
             host.Controls.Add(drawer);
-            host.Show();
 
             var emptyRegistry = new SubsystemUIRegistry();
             using var pickerCoordinator = new PickerCoordinator(tabCoordinator, drawer, emptyRegistry);
@@ -235,10 +231,9 @@ namespace PlayMore35.Tests {
             var tabCoordinator = new BuildTabCoordinator(session);
             tabCoordinator.SelectLevel(0);
 
-            using var host = new Form { Size = new Size(800, 600) };
+            using var host = new Panel { Size = new Size(800, 600) };
             using var drawer = new PickerDrawerControl();
             host.Controls.Add(drawer);
-            host.Show();
 
             using var pickerCoordinator = new PickerCoordinator(tabCoordinator, drawer, SubsystemUIRegistry.CreateDefault());
 
@@ -278,10 +273,9 @@ namespace PlayMore35.Tests {
 
             var featSlot = session.GetFeatSlots()[1][0];
 
-            using var host = new Form { Size = new Size(800, 600) };
+            using var host = new Panel { Size = new Size(800, 600) };
             using var drawer = new PickerDrawerControl();
             host.Controls.Add(drawer);
-            host.Show();
 
             using var pickerCoordinator = new PickerCoordinator(tabCoordinator, drawer, SubsystemUIRegistry.CreateDefault());
 
@@ -305,10 +299,9 @@ namespace PlayMore35.Tests {
             session.AddLevel();
             session.SetClassLevel(0, "Warblade");
 
-            using var host = new Form { Size = new Size(1100, 760) };
+            using var host = new Panel { Size = new Size(1100, 760) };
             using var tabControl = new BuildTabControl();
             host.Controls.Add(tabControl);
-            host.Show();
 
             tabControl.BindSession(session);
             tabControl.Coordinator.SelectLevel(0);
@@ -355,10 +348,9 @@ namespace PlayMore35.Tests {
             character.classLevels.Add("Warblade");
             var session = new CharacterSession(character, catalog);
 
-            using var host = new Form { Size = new Size(1100, 800) };
+            using var host = new Panel { Size = new Size(1100, 800) };
             using var tabControl = new BuildTabControl();
             host.Controls.Add(tabControl);
-            host.Show();
 
             tabControl.BindSession(session);
             tabControl.Coordinator.SelectLevel(0);

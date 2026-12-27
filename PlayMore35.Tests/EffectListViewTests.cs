@@ -25,10 +25,9 @@ namespace PlayMore35.Tests {
             var session = new CharacterSession(new Character(), _catalog);
             int refreshCount = 0;
 
-            using var host = new Form();
+            using var host = new Panel();
             using var stepper = new ParameterStepper("Power Attack", session, () => refreshCount++, "PA");
             host.Controls.Add(stepper);
-            host.Show();
 
             // Programmatic assignment must not trigger SetParameter or refreshEffects
             stepper.Value = 3;
@@ -62,10 +61,9 @@ namespace PlayMore35.Tests {
             var session = new CharacterSession(character, fakeCatalog);
 
             int refreshCount = 0;
-            using var host = new Form();
+            using var host = new Panel();
             using var listView = new EffectListView(SOCIAL, session, () => refreshCount++);
             host.Controls.Add(listView);
-            host.Show();
 
             listView.Update(session.GetTextEffects());
 
@@ -102,10 +100,9 @@ namespace PlayMore35.Tests {
             character.classLevels.Add("Barbarian");
             var session = new CharacterSession(character, _catalog);
 
-            using var host = new Form();
+            using var host = new Panel();
             using var listView = new EffectListView(ATK_OPTIONS, session, () => { });
             host.Controls.Add(listView);
-            host.Show();
 
             listView.Update(session.GetTextEffects());
 
@@ -137,10 +134,9 @@ namespace PlayMore35.Tests {
             character.externalEffects.Add("Cold Resist");
             var session = new CharacterSession(character, fakeCatalog);
 
-            using var host = new Form();
+            using var host = new Panel();
             using var listView = new EffectListView(RESIST, session, () => { }, EffectListView.DisplayMode.SingleLine);
             host.Controls.Add(listView);
-            host.Show();
 
             listView.Update(session.GetTextEffects());
 
@@ -204,12 +200,11 @@ namespace PlayMore35.Tests {
             Assert.AreEqual(1, session.Timeline.SwiftActions);
 
             int refreshCount = 0;
-            using var host = new Form();
+            using var host = new Panel();
             using var defView = new EffectListView(DEF_OPTIONS, session, () => refreshCount++);
             using var actionsView = new EffectListView(ACTIONS, session, () => refreshCount++);
             host.Controls.Add(defView);
             host.Controls.Add(actionsView);
-            host.Show();
 
             defView.Update(session.GetTextEffects());
             actionsView.Update(session.GetTextEffects());

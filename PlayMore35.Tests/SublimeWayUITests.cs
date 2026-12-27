@@ -155,13 +155,11 @@ namespace PlayMore35.Tests {
             var session = CreateSession("Crusader");
             var host = new FakeSubsystemUIHost(session);
 
-            using (var form = new Form { Size = new Size(1260, 700), ShowInTaskbar = false, StartPosition = FormStartPosition.Manual, Location = new Point(-2000, -2000) })
+            using (var form = new Panel { Size = new Size(1260, 700) })
             using (var tab = new SublimeWayTabPage(host) { Dock = DockStyle.Fill }) {
                 form.Controls.Add(tab);
-                form.Show();
                 tab.RefreshTab();
                 form.PerformLayout();
-                Application.DoEvents();
 
                 var timelinePanel = FindDescendants<TimelinePanel>(tab).FirstOrDefault();
                 Assert.IsNotNull(timelinePanel);
@@ -179,7 +177,6 @@ namespace PlayMore35.Tests {
                 Assert.IsTrue(btnAdvance.Visible);
 
                 btnCombat.PerformClick();
-                Application.DoEvents();
 
                 Assert.IsTrue(session.Timeline.Combat);
                 Assert.IsTrue(host.EffectsRefreshCount > 0);
@@ -198,13 +195,11 @@ namespace PlayMore35.Tests {
             session.SetProgressionSlot("martial_maneuvers", "stances", key1, 1, "Blood in the Water");
 
             var host = new FakeSubsystemUIHost(session);
-            using (var form = new Form { Size = new Size(1260, 800), ShowInTaskbar = false, StartPosition = FormStartPosition.Manual, Location = new Point(-2000, -2000) })
+            using (var form = new Panel { Size = new Size(1260, 800) })
             using (var tab = new SublimeWayTabPage(host) { Dock = DockStyle.Fill }) {
                 host.AttachedTab = tab;
                 form.Controls.Add(tab);
-                form.Show();
                 tab.RefreshTab();
-                Application.DoEvents();
 
                 Panel FindStanceRow(string stanceName) {
                     var lbl = FindDescendants<Label>(tab).FirstOrDefault(l =>
@@ -237,7 +232,6 @@ namespace PlayMore35.Tests {
 
                 // Clicking the dedicated Initiate button activates Blood in the Water and selects it
                 bloodBtn.PerformClick();
-                Application.DoEvents();
 
                 Assert.AreEqual("STANCE DETAILS", details.KickerText);
                 Assert.AreEqual("Blood in the Water", details.TitleText);
@@ -249,7 +243,6 @@ namespace PlayMore35.Tests {
 
                 // Clicking Active button deactivates it
                 activeBloodBtn.PerformClick();
-                Application.DoEvents();
 
                 Assert.AreEqual("Active Stances (0/1)", stancesHeader.Text);
                 Assert.AreEqual("Initiate", FindStanceButton(FindStanceRow("Blood in the Water")).Text);
@@ -337,13 +330,11 @@ namespace PlayMore35.Tests {
             }
 
             var host = new FakeSubsystemUIHost(session);
-            using (var form = new Form { Size = new Size(1260, 800), ShowInTaskbar = false, StartPosition = FormStartPosition.Manual, Location = new Point(-2000, -2000) })
+            using (var form = new Panel { Size = new Size(1260, 800) })
             using (var tab = new SublimeWayTabPage(host) { Dock = DockStyle.Fill }) {
                 host.AttachedTab = tab;
                 form.Controls.Add(tab);
-                form.Show();
                 tab.RefreshTab();
-                Application.DoEvents();
 
                 ManeuverCardControl FindCard(string name) =>
                     FindDescendants<ManeuverCardControl>(tab).Single(c => c.TitleText == name);
@@ -354,7 +345,6 @@ namespace PlayMore35.Tests {
                 // Enter combat -> off-turn + flat-footed -> all Available cards Unusable, but Initiate remains enabled
                 var timelinePanel = FindDescendants<TimelinePanel>(tab).First();
                 timelinePanel.Controls.OfType<Button>().First(b => b.Text == "Enter combat").PerformClick();
-                Application.DoEvents();
 
                 Assert.AreEqual(CardActionState.Unusable, FindCard("Steel Wind").ActionState);
                 Assert.AreEqual(CardActionState.Unusable, FindCard("Moment of Perfect Mind").ActionState);
@@ -363,7 +353,6 @@ namespace PlayMore35.Tests {
 
                 // Begin Turn -> clears flat-footed, enters turn -> all Available cards Usable
                 timelinePanel.Controls.OfType<Button>().First(b => b.Text == "Begin Turn").PerformClick();
-                Application.DoEvents();
 
                 Assert.AreEqual(CardActionState.Usable, FindCard("Steel Wind").ActionState);
                 Assert.AreEqual(CardActionState.Usable, FindCard("Sudden Leap").ActionState);
@@ -371,7 +360,6 @@ namespace PlayMore35.Tests {
 
                 // Initiate Steel Wind (standard) -> expended (Unusable), Std badge becomes 0
                 FindCard("Steel Wind").PerformActionClick();
-                Application.DoEvents();
 
                 Assert.AreEqual(0, session.Timeline.StandardActions);
                 Assert.IsTrue(timelinePanel.Controls.OfType<Label>().Any(l => l.Text == "Std: 0"));
@@ -381,7 +369,6 @@ namespace PlayMore35.Tests {
 
                 // End Turn (off-turn, not flat-footed) -> Moment of Perfect Mind (immediate) is Usable, Sudden Leap (swift) is Unusable
                 timelinePanel.Controls.OfType<Button>().First(b => b.Text == "End Turn").PerformClick();
-                Application.DoEvents();
 
                 Assert.AreEqual(CardActionState.Unusable, FindCard("Sudden Leap").ActionState);
                 Assert.AreEqual(CardActionState.Usable, FindCard("Moment of Perfect Mind").ActionState);
@@ -389,7 +376,6 @@ namespace PlayMore35.Tests {
                 // Non-locking: clicking Initiate on Unusable Sudden Leap still initiates & expends it
                 Assert.IsTrue(FindCard("Sudden Leap").ActionButtonEnabled);
                 FindCard("Sudden Leap").PerformActionClick();
-                Application.DoEvents();
 
                 Assert.AreEqual("Expended", FindCard("Sudden Leap").ActionButtonText);
             }

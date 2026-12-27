@@ -72,9 +72,7 @@ namespace PlayMore35.Tests {
         [TestMethod]
         public void MainForm_StartupWithNoCharacterFile_LandsOnBuildTab_AndHasNewCharacterMenuItem() {
             using (var form = new MainForm()) {
-                form.Show();
-                Application.DoEvents();
-
+                form.InitializeForTest();
                 var tabMain = form.Controls.OfType<TabControl>().Single();
                 Assert.AreEqual("Build", tabMain.SelectedTab?.Text);
 
@@ -92,9 +90,7 @@ namespace PlayMore35.Tests {
                 File.WriteAllText(tempPath, fighter.ToJson().ToString());
 
                 using (var form = new MainForm()) {
-                    form.Show();
-                    Application.DoEvents();
-
+                    form.InitializeForTest();
                     var tabMain = form.Controls.OfType<TabControl>().Single();
                     Assert.AreEqual("Build", tabMain.SelectedTab?.Text);
 
@@ -122,20 +118,16 @@ namespace PlayMore35.Tests {
                 promptCaption = caption;
                 return nextResult;
             })) {
-                form.Show();
-                Application.DoEvents();
-
+                form.InitializeForTest();
                 var tabMain = form.Controls.OfType<TabControl>().Single();
                 Assert.AreEqual("Character", tabMain.SelectedTab?.Text);
 
-                var newItem = GetFileMenu(form).DropDownItems[0];
-
-                newItem.PerformClick();
+                form.TriggerNewCharacterForTest();
                 Assert.IsNotNull(promptCaption);
                 Assert.AreEqual("Character", tabMain.SelectedTab?.Text, "Cancel should abort New Character.");
 
                 nextResult = DialogResult.No;
-                newItem.PerformClick();
+                form.TriggerNewCharacterForTest();
                 Assert.AreEqual("Build", tabMain.SelectedTab?.Text, "Confirming New Character should switch to Build tab.");
             }
         }
@@ -150,14 +142,8 @@ namespace PlayMore35.Tests {
                 promptCaption = caption;
                 return DialogResult.Cancel;
             })) {
-                form.Show();
-                Application.DoEvents();
-
-                var loadItem = GetFileMenu(form).DropDownItems
-                    .Cast<ToolStripItem>()
-                    .Single(i => i.Text == "Load Character...");
-
-                loadItem.PerformClick();
+                form.InitializeForTest();
+                form.TriggerLoadCharacterForTest();
                 Assert.IsNotNull(promptCaption, "Load Character menu item should prompt to save first.");
             }
         }

@@ -65,15 +65,13 @@ namespace PlayMore35.Tests {
             session.Recalculate();
 
             var host = new MockSubsystemUIHost(session);
-            using (var form = new Form())
+            using (var form = new Panel())
             using (var tabControl = new TabControl()) {
                 var picker = new PactMagicElementPicker(session, new ElementPickerContext { ElementType = "vestige" });
                 var tabPage = new PactMagicTabPage(host, picker);
                 tabControl.TabPages.Add(tabPage);
                 form.Controls.Add(tabControl);
-                form.Show();
-                Application.DoEvents();
-
+                                
                 Assert.IsNull(picker.ViewModel.SelectedCard, "Initial state should have no selected card in view model.");
             }
         }
@@ -87,18 +85,15 @@ namespace PlayMore35.Tests {
             session.Recalculate();
 
             var host = new MockSubsystemUIHost(session);
-            using (var form = new Form())
+            using (var form = new Panel())
             using (var tabControl = new TabControl()) {
                 var picker = new PactMagicElementPicker(session, new ElementPickerContext { ElementType = "vestige" });
                 var tabPage = new PactMagicTabPage(host, picker);
                 tabControl.TabPages.Add(tabPage);
                 form.Controls.Add(tabControl);
-                form.Show();
-                Application.DoEvents();
-
+                                
                 picker.SelectVestige("Amon");
-                Application.DoEvents();
-
+                
                 var selected = picker.ViewModel.SelectedCard;
                 Assert.IsNotNull(selected);
                 Assert.IsTrue(tabPage.DetailsTitleText.Contains("Amon"));
@@ -118,15 +113,13 @@ namespace PlayMore35.Tests {
             session.Recalculate();
 
             var host = new MockSubsystemUIHost(session);
-            using (var form = new Form())
+            using (var form = new Panel())
             using (var tabControl = new TabControl()) {
                 var picker = new PactMagicElementPicker(session, new ElementPickerContext { ElementType = "vestige" });
                 var tabPage = new PactMagicTabPage(host, picker);
                 tabControl.TabPages.Add(tabPage);
                 form.Controls.Add(tabControl);
-                form.Show();
-                Application.DoEvents();
-
+                                
                 var vm = picker.ViewModel;
                 Assert.IsFalse(vm.IsPinnedContainerVisible, "Pinned row should be hidden when zero vestiges are bound.");
 
@@ -134,15 +127,13 @@ namespace PlayMore35.Tests {
                 var amonCard = vm.FindCard("Amon")!;
                 Assert.IsNotNull(amonCard);
                 vm.SelectVestige("Amon");
-                Application.DoEvents();
-
+                
                 Assert.IsTrue(amonCard.IsGoodPactVisible, "Selected unbound card must show Good Pact button.");
                 Assert.IsTrue(amonCard.IsPoorPactVisible, "Selected unbound card must show Poor Pact button.");
 
                 // Request Good Pact binding
                 amonCard.BindGoodPact();
-                Application.DoEvents();
-
+                
                 // Pinned container should now be visible and hold Amon card
                 Assert.IsTrue(vm.IsPinnedContainerVisible, "Pinned row must be visible when a vestige is bound.");
                 Assert.AreEqual(1, vm.PinnedCards.Count);
@@ -160,8 +151,7 @@ namespace PlayMore35.Tests {
 
                 // Unbind Amon
                 amonCard.Unbind();
-                Application.DoEvents();
-
+                
                 Assert.IsFalse(vm.IsPinnedContainerVisible, "Pinned container should be hidden once all vestiges unbind.");
                 Assert.IsFalse(amonCard.IsBound);
                 Assert.AreEqual(0, vm.PinnedCards.Count);
@@ -179,27 +169,23 @@ namespace PlayMore35.Tests {
             session.Recalculate();
 
             var host = new MockSubsystemUIHost(session);
-            using (var form = new Form())
+            using (var form = new Panel())
             using (var tabControl = new TabControl()) {
                 var picker = new PactMagicElementPicker(session, new ElementPickerContext { ElementType = "vestige" });
                 var tabPage = new PactMagicTabPage(host, picker);
                 tabControl.TabPages.Add(tabPage);
                 form.Controls.Add(tabControl);
-                form.Show();
-                Application.DoEvents();
-
+                                
                 var vm = picker.ViewModel;
                 var amonCard = vm.FindCard("Amon")!;
                 vm.SelectVestige("Amon");
                 amonCard.BindGoodPact();
-                Application.DoEvents();
-
+                
                 // Character is now at max capacity (1/1).
                 // Select Aym (unbound)
                 var aymCard = vm.FindCard("Aym")!;
                 vm.SelectVestige("Aym");
-                Application.DoEvents();
-
+                
                 Assert.IsTrue(aymCard.IsSelected);
                 Assert.IsTrue(aymCard.IsCapacityNoticeVisible, "At max capacity, unbound card must display capacity notice.");
                 Assert.IsTrue(aymCard.CapacityNoticeText.IndexOf("max vestige capacity", StringComparison.OrdinalIgnoreCase) >= 0);
@@ -221,11 +207,9 @@ namespace PlayMore35.Tests {
                 WarningProvider = elem => session.ValidateProgressionChoice(
                     new ProgressionChoiceContext(ProgressionChoiceDomain.Subsystem, elem.Name, targetSource: "pact_magic"))
             })) {
-                using (var form = new Form()) {
+                using (var form = new Panel()) {
                     form.Controls.Add(picker);
-                    form.Show();
-                    Application.DoEvents();
-
+                                        
                     var vm = picker.ViewModel;
                     Assert.IsTrue(vm.Cards.Count > 0);
                     Assert.IsTrue(vm.HideUnavailable, "Hide unavailable should be checked by default.");
@@ -234,19 +218,16 @@ namespace PlayMore35.Tests {
                     Assert.AreEqual(5, initialCount);
 
                     vm.SearchText = "Amon";
-                    Application.DoEvents();
-
+                    
                     Assert.AreEqual(1, vm.VisibleCardsCount);
                     Assert.AreEqual("Amon", vm.Cards.First(c => c.IsVisible).Vestige.Name);
 
                     vm.SearchText = "";
-                    Application.DoEvents();
-                    Assert.AreEqual(initialCount, vm.VisibleCardsCount);
+                                        Assert.AreEqual(initialCount, vm.VisibleCardsCount);
 
                     // Unchecking hide unavailable shows all 9 vestiges
                     vm.HideUnavailable = false;
-                    Application.DoEvents();
-                    Assert.IsTrue(vm.VisibleCardsCount >= 9);
+                                        Assert.IsTrue(vm.VisibleCardsCount >= 9);
                 }
             }
         }
@@ -469,7 +450,7 @@ namespace PlayMore35.Tests {
             session.Recalculate();
 
             var host = new MockSubsystemUIHost(session);
-            using (var form = new Form())
+            using (var form = new Panel())
             using (var tabControl = new TabControl()) {
                 var picker = new PactMagicElementPicker(session, new ElementPickerContext {
                     ElementType = "vestige",
@@ -479,9 +460,7 @@ namespace PlayMore35.Tests {
                 var tabPage = new PactMagicTabPage(host, picker);
                 tabControl.TabPages.Add(tabPage);
                 form.Controls.Add(tabControl);
-                form.Show();
-                Application.DoEvents();
-
+                                
                 var amonCard = picker.ViewModel.FindCard("Amon")!;
                 var savnokCard = picker.ViewModel.FindCard("Savnok")!;
 
@@ -508,14 +487,12 @@ namespace PlayMore35.Tests {
             session.Recalculate();
 
             var host = new MockSubsystemUIHost(session);
-            using (var form = new Form())
+            using (var form = new Panel())
             using (var tabControl = new TabControl()) {
                 var tabPage = new PactMagicTabPage(host);
                 tabControl.TabPages.Add(tabPage);
                 form.Controls.Add(tabControl);
-                form.Show();
-                Application.DoEvents();
-
+                                
                 var picker = tabPage.Controls.OfType<Panel>().SelectMany(p => p.Controls.OfType<PactMagicElementPicker>()).First();
                 var savnokCard = picker.ViewModel.FindCard("Savnok")!;
                 Assert.IsNotNull(savnokCard);
@@ -523,8 +500,7 @@ namespace PlayMore35.Tests {
 
                 // Unbind Savnok
                 savnokCard.Unbind();
-                Application.DoEvents();
-
+                
                 Assert.IsFalse(savnokCard.IsBound, "Savnok should not be bound after unbinding");
                 Assert.AreEqual("Available", savnokCard.StatusText, $"Expected Available after unbinding Savnok, but got '{savnokCard.StatusText}' with tooltip '{savnokCard.StatusTooltip}'");
                 Assert.AreEqual(VestigeCardStatusKind.Available, savnokCard.StatusKind);

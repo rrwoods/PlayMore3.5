@@ -224,11 +224,6 @@ namespace PlayMore35.Tests {
             var initial = new DateTime(2026, 10, 6, 20, 15, 0);
             var minCampaign = new DateTime(600, 1, 1, 0, 0, 0);
             using (var dialog = new PickTime(PickTimeMode.AdjustCampaignSetting, initial, minCampaign)) {
-                dialog.StartPosition = FormStartPosition.Manual;
-                dialog.Location = new System.Drawing.Point(-2000, -2000);
-                dialog.ShowInTaskbar = false;
-                dialog.Show();
-                Application.DoEvents();
 
                 var nudYear = FindControl<NumericUpDown>(dialog, "nudYear");
                 var nudMinute = FindControl<NumericUpDown>(dialog, "nudMinute");
@@ -267,7 +262,7 @@ namespace PlayMore35.Tests {
                 Assert.AreEqual(new DateTime(500, 10, 6, 20, 15, 12), dialog.SelectedTime);
                 Assert.IsFalse(dialog.IsSelectionValid);
                 Assert.IsFalse(btnOk.Enabled);
-                dialog.AcceptButton.PerformClick();
+                Assert.IsFalse(dialog.TryConfirm(), "Confirming an invalid typed year must fail.");
                 Assert.AreNotEqual(DialogResult.OK, dialog.DialogResult, "Enter must not confirm an invalid typed year.");
 
                 // Clear year edit box mid-typing ("")
@@ -283,7 +278,7 @@ namespace PlayMore35.Tests {
                 Assert.IsTrue(btnOk.Enabled);
                 Assert.AreEqual(new DateTime(612, 10, 6, 20, 15, 12), dialog.SelectedTime);
 
-                dialog.AcceptButton.PerformClick();
+                Assert.IsTrue(dialog.TryConfirm());
                 Assert.AreEqual(DialogResult.OK, dialog.DialogResult);
                 Assert.AreEqual(612m, nudYear.Value);
                 Assert.AreEqual(12m, nudSecond.Value);

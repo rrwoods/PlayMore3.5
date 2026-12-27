@@ -30,7 +30,6 @@ namespace PlayMore35.Tests {
         public void InventoryTabControl_MountsThreeColumnLayoutInMainForm() {
             var session = CreateSession();
             using var form = new MainForm(session);
-            form.Show();
 
             var tabMain = form.Controls.Find("tabMain", true).OfType<TabControl>().Single();
             var pagInventory = tabMain.TabPages["pagInventory"];
@@ -62,10 +61,9 @@ namespace PlayMore35.Tests {
             session.Equip("on person", EquipmentSlot.Slotless, "cold weather outfit");
 
             int refreshCount = 0;
-            using var host = new Form { Size = new System.Drawing.Size(1280, 720) };
+            using var host = new Panel { Size = new System.Drawing.Size(1280, 720) };
             var inv = new InventoryTabControl(session, () => refreshCount++);
             host.Controls.Add(inv);
-            host.Show();
 
             var headers = GetDescendants<Label>(inv).Select(l => l.Text).ToList();
             CollectionAssert.Contains(headers, "COMBAT LOADOUT");
@@ -95,10 +93,9 @@ namespace PlayMore35.Tests {
         public void EquippedGear_SwapHands_DisabledWhenIllegal_AndSwapsWhenLegal() {
             var session = CreateSession();
             int refreshCount = 0;
-            using var host = new Form { Size = new System.Drawing.Size(1280, 720) };
+            using var host = new Panel { Size = new System.Drawing.Size(1280, 720) };
             var inv = new InventoryTabControl(session, () => refreshCount++);
             host.Controls.Add(inv);
-            host.Show();
 
             Button FindSwapButton() => GetDescendants<Button>(inv).Single(b => b.Text == "⇄ Swap Hands");
 
@@ -136,10 +133,9 @@ namespace PlayMore35.Tests {
         [TestMethod]
         public void EquippedGear_LinkedBlockingBanners_ShowAmberLockForConflicts_ExceptBuckler() {
             var session = CreateSession();
-            using var host = new Form { Size = new System.Drawing.Size(1280, 720) };
+            using var host = new Panel { Size = new System.Drawing.Size(1280, 720) };
             var inv = new InventoryTabControl(session);
             host.Controls.Add(inv);
-            host.Show();
 
             string? GetSlotBodyText(string slotHeader) {
                 var headerLbl = GetDescendants<Label>(inv).First(l => l.Text == slotHeader.ToUpperInvariant());
@@ -192,7 +188,7 @@ namespace PlayMore35.Tests {
             session.AddItem("on person", "dagger");
 
             int refreshCount = 0;
-            using var host = new Form { Size = new System.Drawing.Size(1280, 720) };
+            using var host = new Panel { Size = new System.Drawing.Size(1280, 720) };
             var inv = new InventoryTabControl(
                 session,
                 () => refreshCount++,
@@ -202,7 +198,6 @@ namespace PlayMore35.Tests {
                     return DialogResult.OK;
                 });
             host.Controls.Add(inv);
-            host.Show();
 
             var pillOnPerson = GetDescendants<Button>(inv).Single(b => b.Text == "on person (1)");
             var pillBackpack = GetDescendants<Button>(inv).Single(b => b.Text == "Backpack (0)");
@@ -232,10 +227,9 @@ namespace PlayMore35.Tests {
             session.AddItem("on person", "longsword");
             session.AddItem("on person", "ring of protection +1");
 
-            using var host = new Form { Size = new System.Drawing.Size(1280, 720) };
+            using var host = new Panel { Size = new System.Drawing.Size(1280, 720) };
             var inv = new InventoryTabControl(session);
             host.Controls.Add(inv);
-            host.Show();
 
             Button GetEquipButtonForItem(string itemName) {
                 var lbl = GetDescendants<Label>(inv).First(l => l.Text.StartsWith(itemName, StringComparison.OrdinalIgnoreCase));
@@ -283,10 +277,9 @@ namespace PlayMore35.Tests {
             session.Equip("on person", EquipmentSlot.PrimaryHand, "dagger");
             session.AddItem("Horse", "bedroll"); // 5 lb (excluded)
 
-            using var host = new Form { Size = new System.Drawing.Size(1280, 720) };
+            using var host = new Panel { Size = new System.Drawing.Size(1280, 720) };
             var inv = new InventoryTabControl(session);
             host.Controls.Add(inv);
-            host.Show();
 
             var encPanel = GetDescendants<EncumbrancePanel>(inv).SingleOrDefault();
             Assert.IsNotNull(encPanel, "LOAD card should compose EncumbrancePanel.");
@@ -323,7 +316,6 @@ namespace PlayMore35.Tests {
             session.AddItem("on person", "longsword");
 
             using var form = new MainForm(session);
-            form.Show();
 
             var inv = GetDescendants<InventoryTabControl>(form).Single();
             var charTab = GetDescendants<CharacterTabControl>(form).Single();
@@ -349,10 +341,9 @@ namespace PlayMore35.Tests {
             session.AddItem("Backpack", "bedroll"); // 5 lb
 
             int refreshCount = 0;
-            using var host = new Form { Size = new System.Drawing.Size(1280, 720) };
+            using var host = new Panel { Size = new System.Drawing.Size(1280, 720) };
             var inv = new InventoryTabControl(session, () => refreshCount++);
             host.Controls.Add(inv);
-            host.Show();
 
             var pillBackpack = GetDescendants<Button>(inv).Single(b => b.Text == "Backpack (1)");
             pillBackpack.PerformClick();
@@ -378,10 +369,9 @@ namespace PlayMore35.Tests {
             session.AddItem("on person", "dagger");
             session.AddItem("on person", "bedroll");
 
-            using var host = new Form { Size = new System.Drawing.Size(1280, 720) };
+            using var host = new Panel { Size = new System.Drawing.Size(1280, 720) };
             var inv = new InventoryTabControl(session);
             host.Controls.Add(inv);
-            host.Show();
 
             var txtSearch = GetDescendants<TextBox>(inv).Single(t => t.Name == "txtInventorySearch");
             var itemsHost = GetDescendants<Panel>(inv).Single(p => p.Name == "itemsHost");
@@ -404,10 +394,9 @@ namespace PlayMore35.Tests {
             session.AddItem("on person", "longsword");
 
             int refreshCount = 0;
-            using var host = new Form { Size = new System.Drawing.Size(1280, 720) };
+            using var host = new Panel { Size = new System.Drawing.Size(1280, 720) };
             var inv = new InventoryTabControl(session, () => refreshCount++);
             host.Controls.Add(inv);
-            host.Show();
 
             Button FindRowButton(string itemPrefix, string buttonText) {
                 var lbl = GetDescendants<Label>(inv).First(l => l.Text.StartsWith(itemPrefix, StringComparison.OrdinalIgnoreCase));
@@ -445,13 +434,12 @@ namespace PlayMore35.Tests {
             var promptResponses = new Queue<string?>(new[] { "Backpack", "Pack" });
 
             int refreshCount = 0;
-            using var host = new Form { Size = new System.Drawing.Size(1280, 720) };
+            using var host = new Panel { Size = new System.Drawing.Size(1280, 720) };
             var inv = new InventoryTabControl(
                 session,
                 () => refreshCount++,
                 promptText: (_, _, _) => promptResponses.Dequeue());
             host.Controls.Add(inv);
-            host.Show();
 
             Button FindLocMenuButton() => GetDescendants<Button>(inv).Single(b => b.Text == "Locations ▾");
 
@@ -494,10 +482,9 @@ namespace PlayMore35.Tests {
         [TestMethod]
         public void InventoryTabControl_LayoutProportionsMnemonicsAndNoOverlap() {
             var session = CreateSession();
-            using var host = new Form { Size = new System.Drawing.Size(1280, 720) };
+            using var host = new Panel { Size = new System.Drawing.Size(1280, 720) };
             var inv = new InventoryTabControl(session);
             host.Controls.Add(inv);
-            host.Show();
             host.PerformLayout();
 
             var tbl = GetDescendants<TableLayoutPanel>(inv).Single(t => t.Name == "tblInventoryColumns");
@@ -526,10 +513,9 @@ namespace PlayMore35.Tests {
             Assert.IsTrue(narrowLayout.AmountWidth >= 62, $"Amount width {narrowLayout.AmountWidth} should be >= 62.");
 
             var session = CreateSession();
-            using var host = new Form { Size = new System.Drawing.Size(1280, 720) };
+            using var host = new Panel { Size = new System.Drawing.Size(1280, 720) };
             var inv = new InventoryTabControl(session);
             host.Controls.Add(inv);
-            host.Show();
             host.PerformLayout();
 
             var ledger = GetDescendants<TabularLedgerPanel>(inv).Single(l => l.Name == "inventoryLedgerGold");
@@ -544,10 +530,9 @@ namespace PlayMore35.Tests {
         [TestMethod]
         public void InventoryTabControl_SubsectionHeaders_Use11ptBoldFont() {
             var session = CreateSession();
-            using var host = new Form { Size = new System.Drawing.Size(1280, 720) };
+            using var host = new Panel { Size = new System.Drawing.Size(1280, 720) };
             var inv = new InventoryTabControl(session);
             host.Controls.Add(inv);
-            host.Show();
 
             var combatHeader = GetDescendants<Label>(inv).Single(l => l.Text == "COMBAT LOADOUT");
             var magicHeader = GetDescendants<Label>(inv).Single(l => l.Text == "MAGIC ITEM SLOTS");
@@ -575,10 +560,9 @@ namespace PlayMore35.Tests {
             session.Equip("on person", EquipmentSlot.Ring1, "ring of protection +1");
             session.Equip("on person", EquipmentSlot.Slotless, "bedroll");
 
-            using var host = new Form { Size = new System.Drawing.Size(1280, 720) };
+            using var host = new Panel { Size = new System.Drawing.Size(1280, 720) };
             var inv = new InventoryTabControl(session);
             host.Controls.Add(inv);
-            host.Show();
 
             var allLabels = GetDescendants<Label>(inv).ToList();
 

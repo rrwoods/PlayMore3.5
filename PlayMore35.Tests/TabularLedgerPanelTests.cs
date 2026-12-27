@@ -195,12 +195,12 @@ namespace PlayMore35.Tests {
 
         [TestMethod]
         public void TabularLedgerPanel_OverflowingEntries_DefaultScrollAnchoredToBottom() {
-            using (var form = new Form()) {
+            using (var form = new Panel()) {
                 var panel = new TabularLedgerPanel {
                     Size = new System.Drawing.Size(500, 200)
                 };
                 form.Controls.Add(panel);
-                form.Show();
+                _ = panel.Handle;
 
                 var items = Enumerable.Range(1, 25).Select(i =>
                     new GpTransaction(i * 10m, $"item {i}", 0L, new DateTime(2026, 10, 9))
@@ -214,7 +214,6 @@ namespace PlayMore35.Tests {
                     t => LedgerFormatters.FormatGoldAmount(t.Amount),
                     t => { }
                 );
-                Application.DoEvents();
 
                 // Default scroll position after SetEntries should be greater than 0 (anchored to bottom)
                 Assert.IsTrue(panel.VerticalScrollValue > 0, $"Default scroll position was {panel.VerticalScrollValue}, expected > 0.");
@@ -223,12 +222,12 @@ namespace PlayMore35.Tests {
 
         [TestMethod]
         public void TabularLedgerPanel_ShrinkToOverflowThenExpand_RestoresRowPositions() {
-            using (var form = new Form()) {
+            using (var form = new Panel()) {
                 var panel = new TabularLedgerPanel {
                     Size = new System.Drawing.Size(500, 400)
                 };
                 form.Controls.Add(panel);
-                form.Show();
+                _ = panel.Handle;
 
                 // 10 items => header (22) + 10 * 18 (180) = 202px total content height
                 var items = Enumerable.Range(1, 10).Select(i =>
@@ -243,21 +242,18 @@ namespace PlayMore35.Tests {
                     t => LedgerFormatters.FormatGoldAmount(t.Amount),
                     t => { }
                 );
-                Application.DoEvents();
 
                 Assert.IsFalse(panel.IsOverflow);
                 Assert.AreEqual(0, panel.GetRow(0).Top, "Row 0 should start at Top=0 before shrink");
 
                 // Shrink in one jump so it needs to scroll
                 panel.Size = new System.Drawing.Size(500, 100);
-                Application.DoEvents();
                 Assert.IsTrue(panel.IsOverflow);
                 Assert.IsTrue(panel.VerticalScrollValue > 0, $"Expected scroll > 0 when shrunk, but got {panel.VerticalScrollValue}, row[0].Top={panel.GetRow(0).Top}");
                 Assert.IsTrue(panel.GetRow(0).Top < 0, $"Expected row[0].Top < 0 when scrolled, but got {panel.GetRow(0).Top}");
 
                 // Expand in one jump back to 400 (no longer overflowing)
                 panel.Size = new System.Drawing.Size(500, 400);
-                Application.DoEvents();
                 Assert.IsFalse(panel.IsOverflow);
 
                 // Verify header and body positions, and that all rows are back at their expected positions
@@ -272,14 +268,14 @@ namespace PlayMore35.Tests {
 
         [TestMethod]
         public void TabularLedgerPanel_ShrinkToOverflow_RefreshEntriesWhileScrolled_ThenExpand_RestoresRowPositions() {
-            using (var form = new Form { ClientSize = new System.Drawing.Size(1289, 653) }) {
+            using (var form = new Panel { ClientSize = new System.Drawing.Size(1289, 653) }) {
                 var panel = new TabularLedgerPanel {
                     Location = new System.Drawing.Point(775, 10),
                     Size = new System.Drawing.Size(500, 545),
                     Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Right
                 };
                 form.Controls.Add(panel);
-                form.Show();
+                _ = panel.Handle;
 
                 var items = Enumerable.Range(1, 5).Select(i =>
                     new GpTransaction(i * 10m, $"item {i}", 0L, new DateTime(2026, 10, 9))
@@ -293,11 +289,9 @@ namespace PlayMore35.Tests {
                     t => LedgerFormatters.FormatGoldAmount(t.Amount),
                     t => { }
                 );
-                Application.DoEvents();
 
                 // Shrink window so the panel overflows and scrolls to bottom
                 form.ClientSize = new System.Drawing.Size(1289, 180);
-                Application.DoEvents();
                 Assert.IsTrue(panel.IsOverflow);
                 Assert.IsTrue(panel.VerticalScrollValue > 0);
 
@@ -310,11 +304,9 @@ namespace PlayMore35.Tests {
                     t => LedgerFormatters.FormatGoldAmount(t.Amount),
                     t => { }
                 );
-                Application.DoEvents();
 
                 // Expand window back to original size
                 form.ClientSize = new System.Drawing.Size(1289, 653);
-                Application.DoEvents();
 
                 int expectedContentHeight = TabularLedgerPanel.HEADER_HEIGHT + 5 * TabularLedgerPanel.ROW_HEIGHT;
                 Assert.AreEqual(545, panel.Height);

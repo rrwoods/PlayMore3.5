@@ -32,16 +32,11 @@ namespace PlayMore35.Tests {
             return new CharacterSession(character, SharedCatalog);
         }
 
-        private static Form CreateOffscreenHost(Control child) {
-            var host = new Form {
-                StartPosition = FormStartPosition.Manual,
-                Location = new Point(-2000, -2000),
-                ShowInTaskbar = false,
+        private static Panel CreateOffscreenHost(Control child) {
+            var host = new Panel {
                 Size = new Size(600, 120)
             };
             host.Controls.Add(child);
-            host.Show();
-            Application.DoEvents();
             return host;
         }
 
@@ -190,9 +185,7 @@ namespace PlayMore35.Tests {
             var targetCampaignTime = new DateTime(612, 5, 14, 20, 15, 0);
 
             using (var form = new MainForm(session)) {
-                form.StartPosition = FormStartPosition.Manual;
-                form.Location = new Point(-2000, -2000);
-                form.ShowInTaskbar = false;
+                form.InitializeForTest();
 
                 var statsParent = form.timelinePanel.Parent;
                 var panelLocation = form.timelinePanel.Location;
@@ -207,9 +200,8 @@ namespace PlayMore35.Tests {
                     Name = "timelinePanel"
                 };
                 statsParent.Controls.Add(form.timelinePanel);
+                form.InitializeForTest();
 
-                form.Show();
-                Application.DoEvents();
 
                 var tabMain = (TabControl)form.Controls.Find("tabMain", true).Single();
                 var pagBuild = tabMain.TabPages.Cast<TabPage>().Single(t => t.Name == "pagBuild");
@@ -221,25 +213,23 @@ namespace PlayMore35.Tests {
 
                 // 1. Log an XP session at CurrentRound = 100 on the Build tab
                 tabMain.SelectedTab = pagBuild;
-                Application.DoEvents();
                 xpOverlay.ShowOverlay();
                 var txtSessionDesc = (TextBox)xpOverlay.Controls.Find("txtDescription", true).Single();
                 var txtSessionXp = (TextBox)xpOverlay.Controls.Find("txtXp", true).Single();
                 var btnAddSession = (Button)xpOverlay.Controls.Find("btnAddXp", true).Single();
                 txtSessionDesc.Text = "Prologue ambush";
                 txtSessionXp.Text = "500";
-                btnAddSession.PerformClick();
+                InvokeClick(btnAddSession);
 
                 // 2. Advance 10 rounds (+1 minute -> 12:11:00) and log a GP transaction on the Equipment tab
                 session.AdvanceTimeline(10);
                 tabMain.SelectedTab = pagInventory;
-                Application.DoEvents();
                 var txtTransactionDesc = (TextBox)form.Controls.Find("txtMoneyDesc", true).Single();
                 var txtTransactionGp = (TextBox)form.Controls.Find("txtMoneyAmt", true).Single();
                 var btnAddTransaction = (Button)form.Controls.Find("btnMoneyAdd", true).Single();
                 txtTransactionDesc.Text = "Starting coin";
                 txtTransactionGp.Text = "150";
-                btnAddTransaction.PerformClick();
+                InvokeClick(btnAddTransaction);
 
                 Assert.AreEqual(100L, session.Character.sessions[0].GameRound);
                 Assert.AreEqual(110L, session.Character.transactions[0].GameRound);
@@ -250,11 +240,9 @@ namespace PlayMore35.Tests {
                 // CurrentRound = 110 (11 minutes) -> RoundZero becomes 0612-05-14 20:04:00
                 // Round 100 (XP) projects to 0612-05-14 20:14, Round 110 (GP) projects to 0612-05-14 20:15
                 tabMain.SelectedTab = pagCharacter;
-                Application.DoEvents();
 
                 var link = form.timelinePanel.Controls.OfType<LinkLabel>().Single();
                 ((IButtonControl)link).PerformClick();
-                Application.DoEvents();
 
                 Assert.AreEqual("Thursday, May 14, 612, 8:15:00 PM", link.Text);
                 Assert.AreEqual(100L, session.Character.sessions[0].GameRound, "Ledger GameRound must remain unadjusted.");
@@ -382,11 +370,7 @@ namespace PlayMore35.Tests {
             session.BeginTurn();
 
             using (var form = new MainForm(session)) {
-                form.StartPosition = FormStartPosition.Manual;
-                form.Location = new Point(-2000, -2000);
-                form.ShowInTaskbar = false;
-                form.Show();
-                Application.DoEvents();
+                form.InitializeForTest();
 
                 var lblMove = form.timelinePanel.Controls.Find("lblMoveAction", true).OfType<Label>().Single();
                 var lblStd = form.timelinePanel.Controls.Find("lblStdAction", true).OfType<Label>().Single();
@@ -425,11 +409,7 @@ namespace PlayMore35.Tests {
             session.BeginTurn();
 
             using (var form = new MainForm(session)) {
-                form.StartPosition = FormStartPosition.Manual;
-                form.Location = new Point(-2000, -2000);
-                form.ShowInTaskbar = false;
-                form.Show();
-                Application.DoEvents();
+                form.InitializeForTest();
 
                 var btnTurn = form.timelinePanel.Controls.OfType<Button>().Single(b => b.Text == "End Turn");
                 var lblStd = form.timelinePanel.Controls.OfType<Label>().Single(l => l.Name == "lblStdAction");
@@ -448,7 +428,7 @@ namespace PlayMore35.Tests {
                 Assert.AreEqual(CardActionState.Unusable, StdAttackCard().ActionState);
 
                 // End Turn -> off-turn (RefreshRequirement.None): Speed and AttackCard become Unusable
-                btnTurn.PerformClick();
+                form.timelinePanel.TriggerTurnToggleForTest();
                 Assert.AreEqual("Begin Turn", btnTurn.Text);
                 Assert.AreEqual("Std: 1", lblStd.Text);
                 Assert.AreEqual("Move: 1", lblMove.Text);
@@ -456,13 +436,19 @@ namespace PlayMore35.Tests {
                 Assert.AreEqual(CardActionState.Unusable, StdAttackCard().ActionState);
 
                 // Begin Turn (Round 2, no expiring effects -> RefreshRequirement.None): Speed and AttackCard restore to Usable
-                btnTurn.PerformClick();
+                form.timelinePanel.TriggerTurnToggleForTest();
                 Assert.AreEqual("End Turn", btnTurn.Text);
                 Assert.AreEqual("Std: 1", lblStd.Text);
                 Assert.AreEqual("Move: 1", lblMove.Text);
                 Assert.AreEqual(CardActionState.Usable, SpeedCard().ActionState);
                 Assert.AreEqual(CardActionState.Usable, StdAttackCard().ActionState);
             }
+        }
+
+        private static void InvokeClick(Control control) {
+            typeof(Control)
+                .GetMethod("OnClick", System.Reflection.BindingFlags.Instance | System.Reflection.BindingFlags.NonPublic)!
+                .Invoke(control, new object[] { EventArgs.Empty });
         }
 
         private static System.Collections.Generic.IEnumerable<Label> GetDescendantLabels(Control root) {

@@ -71,10 +71,9 @@ namespace PlayMore35.Tests {
             session.SetFeatChoice(slot, "stance", "Island of Blades");
 
             var nodes = ChoiceDescriptorResolver.ResolveFeatChoiceNodes(session, slot, 1, "Martial Stance");
-            using var host = new Form();
+            using var host = new Panel();
             using var card = new FeatSlotCard(session, slot, "Level 1 Feat", "Martial Stance", "Choose feat...", null, nodes);
             host.Controls.Add(card);
-            host.Show();
 
             var stanceNode = card.SubChoiceNodes.First(n => n.Descriptor.Id == "stance");
             Assert.IsTrue(stanceNode.WarningBadge.Visible);
@@ -90,10 +89,9 @@ namespace PlayMore35.Tests {
             var slot = session.GetFeatSlots()[1][0];
             session.SetFeat(slot, "Power Attack");
 
-            using var host = new Form();
+            using var host = new Panel();
             using var card = new FeatSlotCard(session, slot, "Level 1 Feat", "Power Attack", "Choose feat...", null, Array.Empty<ResolvedChoiceNode>());
             host.Controls.Add(card);
-            host.Show();
 
             Assert.IsTrue(card.Chrome.IsClearButtonVisible);
             card.Chrome.ClearButton!.PerformClick();
@@ -132,12 +130,11 @@ namespace PlayMore35.Tests {
             session.SetClassFeatureChoice(granted.Slot, granted.ClassFeature.Id, "stance", "Island of Blades");
 
             var nodes = ChoiceDescriptorResolver.ResolveClassFeatureChoiceNodes(session, granted, 1);
-            using var host = new Form();
+            using var host = new Panel();
             using var card = new ClassFeatureSlotCard(granted, nodes);
             bool clearedRaised = false;
             card.Cleared += (s, e) => clearedRaised = true;
             host.Controls.Add(card);
-            host.Show();
 
             Assert.AreEqual(1, card.SubChoiceNodes.Count);
             Assert.IsTrue(card.SubChoiceNodes[0].IsPillVisible);
@@ -173,12 +170,11 @@ namespace PlayMore35.Tests {
             var session = new CharacterSession(character, customCatalog);
 
             var granted = session.GetGrantedClassFeatures(0);
-            using var host = new Form();
+            using var host = new Panel();
             using var cardWithDesc = new ClassFeatureSlotCard(granted[0], System.Array.Empty<ResolvedChoiceNode>());
             using var cardWithoutDesc = new ClassFeatureSlotCard(granted[1], System.Array.Empty<ResolvedChoiceNode>());
             host.Controls.Add(cardWithDesc);
             host.Controls.Add(cardWithoutDesc);
-            host.Show();
 
             Assert.AreEqual(descriptionText, cardWithDesc.DescriptionText);
             Assert.IsTrue(cardWithDesc.Height > cardWithoutDesc.Height, "Card with description should grow vertically.");
@@ -210,10 +206,9 @@ namespace PlayMore35.Tests {
             character.classLevels.Add("Tracker");
             var session = new CharacterSession(character, customCatalog);
 
-            using var host = new Form { Size = new Size(1100, 760) };
+            using var host = new Panel { Size = new Size(1100, 760) };
             using var tabControl = new BuildTabControl();
             host.Controls.Add(tabControl);
-            host.Show();
 
             tabControl.BindSession(session);
             tabControl.Coordinator.SelectLevel(0);
@@ -252,10 +247,9 @@ namespace PlayMore35.Tests {
             character.classLevels.Add("Barbarian");
             var session = new CharacterSession(character, catalog);
 
-            using var host = new Form { Size = new Size(1100, 760) };
+            using var host = new Panel { Size = new Size(1100, 760) };
             using var tabControl = new BuildTabControl();
             host.Controls.Add(tabControl);
-            host.Show();
 
             tabControl.BindSession(session);
             tabControl.Coordinator.SelectLevel(0);
@@ -282,10 +276,9 @@ namespace PlayMore35.Tests {
             character.classLevels.Add("Fighter");
             var session = new CharacterSession(character, catalog);
 
-            using var host = new Form { Size = new Size(1100, 760) };
+            using var host = new Panel { Size = new Size(1100, 760) };
             using var tabControl = new BuildTabControl();
             host.Controls.Add(tabControl);
-            host.Show();
 
             tabControl.BindSession(session);
             tabControl.Coordinator.SelectLevel(0);
@@ -323,10 +316,9 @@ namespace PlayMore35.Tests {
             character.classLevels.Add("warblade");
             var session = new CharacterSession(character, catalog);
 
-            using var host = new Form { Size = new Size(1100, 760) };
+            using var host = new Panel { Size = new Size(1100, 760) };
             using var tabControl = new BuildTabControl();
             host.Controls.Add(tabControl);
-            host.Show();
 
             tabControl.BindSession(session);
             tabControl.Coordinator.SelectLevel(0);
@@ -354,10 +346,9 @@ namespace PlayMore35.Tests {
             var session = new CharacterSession(character, catalog);
             session.SetRolledHp(1, 8);
 
-            using var host = new Form { Size = new Size(1100, 900) };
+            using var host = new Panel { Size = new Size(1100, 900) };
             using var tabControl = new BuildTabControl();
             host.Controls.Add(tabControl);
-            host.Show();
 
             tabControl.BindSession(session);
 

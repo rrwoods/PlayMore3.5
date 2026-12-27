@@ -175,15 +175,21 @@ namespace PlayMore35 {
         }
 
         private void BtnOK_Click(object? sender, EventArgs e) {
+            TryConfirm();
+        }
+
+        internal bool TryConfirm() {
             if (!CommitPendingTextEdits()) {
                 RecomputeSelectionAndValidation();
-                return;
+                return false;
             }
 
             RecomputeSelectionAndValidation();
             if (IsSelectionValid) {
                 DialogResult = DialogResult.OK;
+                return true;
             }
+            return false;
         }
 
         private bool CommitPendingTextEdits() {

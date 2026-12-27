@@ -359,10 +359,9 @@ namespace PlayMore35.Tests {
             session.ExecuteSubsystemStep("pact_magic", SubsystemStep.Assign("vestiges", "poor_pact"), new SubsystemTarget(slotIndex: 0, element: "Savnok", source: "Binder"));
             session.Recalculate();
 
-            using (var form = new Form { StartPosition = FormStartPosition.Manual, Location = new System.Drawing.Point(-2000, -2000), ShowInTaskbar = false }) {
+            using (var form = new Panel()) {
                 var tabControl = new CharacterTabControl(session, () => { });
                 form.Controls.Add(tabControl);
-                form.Show();
 
                 var effectViews = FindDescendants<EffectListView>(tabControl).ToList();
                 var socialView = effectViews.First(v => v.Category == SOCIAL);

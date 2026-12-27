@@ -84,6 +84,10 @@ namespace PlayMore35 {
             }
         }
 
+        internal void TriggerCombatToggleForTest() => Combat_Click(this, EventArgs.Empty);
+
+        internal void TriggerTurnToggleForTest() => Turn_Click(this, EventArgs.Empty);
+
         private void Combat_Click(object? sender, EventArgs e) {
             if (session == null) {
                 return;

@@ -22,9 +22,10 @@
 - **`.csproj` `<SubType>` metadata**: Every `Form`, `UserControl`, or `Component` file added to `PlayMore35/PlayMore35.csproj` must include the matching `<SubType>` child element (`Form`, `UserControl`, or `Component`) so Visual Studio does not dirty the project file on open (enforced by `BaselineTests.PlayMore35Csproj_WinFormsTypesHaveExpectedSubType`).
 - **Never dispose/rebuild a `ComboBox` synchronously inside `SelectedIndexChanged`**: Destroying a `ComboBox` handle while `ComboBox.WndProc` / `ComboBoxChildNativeWindow.WndProc` is still on the native stack causes a native `AccessViolationException` in `comctl32.dll`. Update in-place or defer control teardown with `BeginInvoke`.
 
-## Testing Performance
+## Testing Performance and UI Boundaries
 
-- **Lightweight control hosts for resize/layout loops**: Instantiating `new MainForm(session)` parses `rules.json`, builds 28 `DynamicPanel`s, and loads custom fonts. Host custom `UserControl`s or `Panel`s inside a bare `new Form()` for multi-step resize or scroll unit tests; reserve `new MainForm(session)` for coarse integration assertions (1–3 resize steps).
+- **No UI-opening tests**: Never call `Form.Show()`, `Form.ShowDialog()`, or `Application.DoEvents()` in tests. Test behavioral logic in ViewModels, Coordinators, or headless `UserControl` / `Form` instances (without `.Show()`), and avoid `new MainForm(session)` except for at most 1–2 non-shown smoke tests where thin WinForms-only wiring cannot be tested otherwise.
+- **No styling or pixel-layout tests**: Do not write automated tests for fonts, DPI scaling, control overlap, or label clipping; styling and layout are verified visually.
 
 ## Rules Provenance in Code and Tests
 

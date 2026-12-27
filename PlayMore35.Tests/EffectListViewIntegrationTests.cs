@@ -56,11 +56,10 @@ namespace PlayMore35.Tests {
             character.externalEffects.Add("Test Aura");
             var session = new CharacterSession(character, fakeCatalog);
 
-            using (var form = new Form { StartPosition = FormStartPosition.Manual, Location = new System.Drawing.Point(-2000, -2000), ShowInTaskbar = false }) {
+            using (var form = new Panel()) {
                 var view = new EffectListView(SOCIAL, session, null, EffectListView.DisplayMode.MultiLine);
                 form.Controls.Add(view);
-                form.Show();
-                view.Update(session.GetTextEffects());
+                                view.Update(session.GetTextEffects());
 
                 var effectLabel = FindDescendants<Label>(view).FirstOrDefault(l => l.Text == "\u2022 Test Aura");
                 Assert.IsNotNull(effectLabel, "Effect label should be rendered.");
@@ -112,7 +111,7 @@ namespace PlayMore35.Tests {
             character.externalEffects.Add("Multi Category Aura");
             var session = new CharacterSession(character, fakeCatalog);
 
-            using (var form = new Form()) {
+            using (var form = new Panel()) {
                 var socialView = new EffectListView(SOCIAL, session, null, EffectListView.DisplayMode.MultiLine);
                 var actionsView = new EffectListView(ACTIONS, session, null, EffectListView.DisplayMode.MultiLine);
                 form.Controls.Add(socialView);
@@ -159,11 +158,10 @@ namespace PlayMore35.Tests {
             testCatalog.ExternalEffectsMap["Recycled Aura"] = new ExternalEffect(new Newtonsoft.Json.Linq.JObject { ["effect"] = initialEffect.ToJson() });
             var session = new CharacterSession(character, testCatalog);
 
-            using (var form = new Form { StartPosition = FormStartPosition.Manual, Location = new System.Drawing.Point(-2000, -2000), ShowInTaskbar = false }) {
+            using (var form = new Panel()) {
                 var view = new EffectListView(SOCIAL, session, null, EffectListView.DisplayMode.MultiLine);
                 form.Controls.Add(view);
-                form.Show();
-                view.Update(session.GetTextEffects());
+                                view.Update(session.GetTextEffects());
 
                 var effectLabel = FindDescendants<Label>(view).Single(l => l.Text == "\u2022 Recycled Aura");
                 Assert.IsNotNull(effectLabel.ContextMenuStrip);
@@ -206,9 +204,7 @@ namespace PlayMore35.Tests {
                 initialChar.classLevels[0] = "Barbarian";
                 var initialSession = new CharacterSession(initialChar, new GameRulesCatalog());
                 using (var form = new MainForm(initialSession)) {
-                    form.Show();
-                    Application.DoEvents();
-
+                                        
                     // On default character, whirling frenzy is present in ATK_OPTIONS EffectListView
                     var atkOptionsView = FindEffectListView(form, ATK_OPTIONS);
                     var defaultFlagBox = FindDescendants<CheckBox>(atkOptionsView).FirstOrDefault(c => c.Text == "whirling frenzy");
@@ -218,16 +214,14 @@ namespace PlayMore35.Tests {
                     var defaultMenuItem = defaultFlagBox.ContextMenuStrip.Items.Cast<ToolStripItem>().FirstOrDefault(i => i.Text == "Use whirling frenzy");
                     Assert.IsNotNull(defaultMenuItem, "'Use whirling frenzy' context menu item should exist");
                     defaultMenuItem.PerformClick();
-                    Application.DoEvents();
-
+                    
                     Assert.IsTrue(form.Session.HasFlag("whirling frenzy"), "Default character should enter whirling frenzy");
                     Assert.AreEqual(1, form.Session.Character.paramValues["whirling frenzy used"], "Default character should have 1 used charge");
                     var defaultSession = form.Session;
 
                     // Now load the temp Barbarian character
                     form.LoadCharacter(tempPath);
-                    Application.DoEvents();
-
+                    
                     // Loaded character should start without whirling frenzy active and 0 uses
                     Assert.IsFalse(form.Session.HasFlag("whirling frenzy"), "Loaded character should not be in whirling frenzy initially");
                     int initialUsed = form.Session.Character.paramValues.TryGetValue("whirling frenzy used", out int u) ? u : 0;
@@ -241,8 +235,7 @@ namespace PlayMore35.Tests {
 
                     // Use whirling frenzy on loaded character
                     loadedMenuItem.PerformClick();
-                    Application.DoEvents();
-
+                    
                     // Verify defaultSession is untouched
                     Assert.AreEqual(1, defaultSession.Character.paramValues["whirling frenzy used"], "Default session should not be mutated when acting on loaded character");
 
@@ -264,9 +257,7 @@ namespace PlayMore35.Tests {
             var session = new CharacterSession(character, catalog);
 
             using (var form = new MainForm(session)) {
-                form.Show();
-                Application.DoEvents();
-
+                                
                 var atkOptionsView = FindEffectListView(form, ATK_OPTIONS);
                 Assert.IsFalse(FindDescendants<CheckBox>(atkOptionsView).Any(c => c.Text == "whirling frenzy"));
 
@@ -274,8 +265,7 @@ namespace PlayMore35.Tests {
                 session.AddLevel();
                 session.SetClassLevel(1, "Barbarian");
                 form.RefreshEffects();
-                Application.DoEvents();
-
+                
                 var usesLabel = FindDescendants<Label>(atkOptionsView).FirstOrDefault(l => l.Text == "free 1/day");
                 Assert.IsNotNull(usesLabel, "Expected 'free 1/day' uses label for whirling frenzy");
 
@@ -289,9 +279,7 @@ namespace PlayMore35.Tests {
                 character.externalEffects.Add("Extra Frenzy");
                 var session2 = new CharacterSession(character, testCatalog);
                 using (var form2 = new MainForm(session2)) {
-                    form2.Show();
-                    Application.DoEvents();
-                    var view2 = FindEffectListView(form2, ATK_OPTIONS);
+                                                            var view2 = FindEffectListView(form2, ATK_OPTIONS);
                     Assert.IsTrue(FindDescendants<Label>(view2).Any(l => l.Text == "free 3/day"));
                 }
 
@@ -300,7 +288,7 @@ namespace PlayMore35.Tests {
                 freshChar.classLevels.Clear();
                 freshChar.classLevels.Add("Barbarian");
                 var session1 = new CharacterSession(freshChar, testCatalog);
-                using (var hostForm = new Form()) {
+                using (var hostForm = new Panel()) {
                     var dummyView = new EffectListView(ATK_OPTIONS, session1, null, EffectListView.DisplayMode.MultiLine);
                     hostForm.Controls.Add(dummyView);
                     dummyView.Update(session1.GetTextEffects());

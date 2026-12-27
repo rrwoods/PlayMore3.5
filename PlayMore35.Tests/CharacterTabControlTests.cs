@@ -30,13 +30,12 @@ namespace PlayMore35.Tests {
             var character = new Character();
             var session = new CharacterSession(character, fakeCatalog);
 
-            using var host = new Form();
+            using var host = new Panel();
             var listView = new EffectListView(EVADE, session, () => { });
             using var section = new CharacterSectionControl("Evade", listView);
             var rightBadge = new Label { Name = "lblRightSlot", Text = "Tag", AutoSize = true };
             section.SetHeaderRightControl(rightBadge);
             host.Controls.Add(section);
-            host.Show();
 
             Assert.AreEqual("EVADE", section.HeaderLabel.Text);
             Assert.IsTrue(section.HeaderRightSlot.Controls.Contains(rightBadge));
@@ -54,7 +53,7 @@ namespace PlayMore35.Tests {
 
         [TestMethod]
         public void HeroStatCard_RendersTitleValueSubtitleAndTooltip() {
-            using var host = new Form();
+            using var host = new Panel();
             using var card = new HeroStatCard {
                 Title = "Armor Class",
                 HeroValue = "18",
@@ -62,7 +61,6 @@ namespace PlayMore35.Tests {
                 HeroTooltip = "10 + 4 armor + 4 Dex"
             };
             host.Controls.Add(card);
-            host.Show();
 
             Assert.AreEqual("ARMOR CLASS", card.TitleLabel.Text);
             Assert.AreEqual("18", card.ValueLabel.Text);
@@ -108,10 +106,9 @@ namespace PlayMore35.Tests {
             var session = new CharacterSession(character, fakeCatalog);
             session.SetSkillRanks(CLIMB, 0, 2);
 
-            using var host = new Form { Size = new Size(1200, 700) };
+            using var host = new Panel { Size = new Size(1200, 700) };
             using var tab = new CharacterTabControl(session, () => { });
             host.Controls.Add(tab);
-            host.Show();
 
             // Verify 4 columns exist and are AutoScroll
             Assert.IsTrue(tab.NonCombatColumn.AutoScroll);
@@ -196,14 +193,12 @@ namespace PlayMore35.Tests {
             character.classLevels.Add("Barbarian");
             var session = new CharacterSession(character, _catalog);
 
-            using var host = new Form { Size = new Size(1280, 600) };
+            using var host = new Panel { Size = new Size(1280, 600) };
             using var tab = new CharacterTabControl(session, () => { });
             host.Controls.Add(tab);
-            host.Show();
 
             foreach (int width in new[] { 900, 1280, 1024, 1400 }) {
                 host.Size = new Size(width, 600);
-                Application.DoEvents();
 
                 Assert.IsFalse(tab.NonCombatColumn.HorizontalScroll.Visible, $"NonCombat horizontal scroll appeared at width {width}");
                 Assert.IsFalse(tab.EnemyTurnColumn.HorizontalScroll.Visible, $"EnemyTurn horizontal scroll appeared at width {width}");

@@ -43,10 +43,9 @@ namespace PlayMore35.Tests {
             character.externalEffects.Add("Darkvision");
             var session = new CharacterSession(character, fakeCatalog);
 
-            using var host = new Form { Size = new Size(1280, 800) };
+            using var host = new Panel { Size = new Size(1280, 800) };
             using var tab = new CharacterTabControl(session, () => { });
             host.Controls.Add(tab);
-            host.Show();
 
             // Identity block
             var nameLabel = tab.NonCombatColumn.Controls.Find("lblIdentityName", true).OfType<Label>().Single();
@@ -122,10 +121,9 @@ namespace PlayMore35.Tests {
             var session = new CharacterSession(character, fakeCatalog);
 
             int refreshCount = 0;
-            using var host = new Form { Size = new Size(1280, 800) };
+            using var host = new Panel { Size = new Size(1280, 800) };
             using var tab = new CharacterTabControl(session, () => refreshCount++);
             host.Controls.Add(tab);
-            host.Show();
 
             // AC section with flat-footed header toggle + AC & Touch cards
             var acSection = tab.EnemyTurnColumn.Controls.OfType<CharacterSectionControl>()
@@ -192,10 +190,9 @@ namespace PlayMore35.Tests {
             var firstFeatSlot = session.GetFeatSlots().Values.SelectMany(x => x).First();
             session.SetFeat(firstFeatSlot, "Endurance");
 
-            using var host = new Form { Size = new Size(400, 600) };
+            using var host = new Panel { Size = new Size(400, 600) };
             using var saves = new SavesSectionControl(session);
             host.Controls.Add(saves);
-            host.Show();
             saves.Update();
 
             // Graduated footer
@@ -229,10 +226,9 @@ namespace PlayMore35.Tests {
             var character = new Character { name = "Half-Elf Test", race = "half-elf" };
             var session = new CharacterSession(character, _catalog);
 
-            using var host = new Form { Size = new Size(400, 600) };
+            using var host = new Panel { Size = new Size(400, 600) };
             using var saves = new SavesSectionControl(session);
             host.Controls.Add(saves);
-            host.Show();
             saves.Update();
 
             Assert.IsTrue(saves.AllSavesFooter.Visible);
@@ -256,10 +252,9 @@ namespace PlayMore35.Tests {
             var longsword = session.Character.inventory["Carried"].weapons.First();
             session.Equip("Carried", PlayMore35.Items.EquipmentSlot.PrimaryHand, longsword);
 
-            using var host = new Form { Size = new Size(1280, 800) };
+            using var host = new Panel { Size = new Size(1280, 800) };
             using var tab = new CharacterTabControl(session, () => { });
             host.Controls.Add(tab);
-            host.Show();
 
             // Movement section
             var movementSection = tab.MyTurnColumn.Controls.OfType<CharacterSectionControl>()
@@ -312,10 +307,9 @@ namespace PlayMore35.Tests {
             session.SetSkillRanks(CLIMB, 0, 4);
 
             int refreshCount = 0;
-            using var host = new Form { Size = new Size(1280, 800) };
+            using var host = new Panel { Size = new Size(1280, 800) };
             using var tab = new CharacterTabControl(session, () => refreshCount++);
             host.Controls.Add(tab);
-            host.Show();
 
             // Abilities section
             var abilitiesSection = tab.MiscColumn.Controls.OfType<CharacterSectionControl>()
@@ -391,11 +385,9 @@ namespace PlayMore35.Tests {
             var morningstar = session.Character.inventory["Carried"].weapons.First();
             session.Equip("Carried", PlayMore35.Items.EquipmentSlot.PrimaryHand, morningstar);
 
-            using var host = new Form { Size = new Size(1280, 800) };
+            using var host = new Panel { Size = new Size(1280, 800) };
             using var tab = new CharacterTabControl(session, () => { }) { Dock = DockStyle.Fill };
             host.Controls.Add(tab);
-            host.Show();
-            Application.DoEvents();
 
             var attacksSection = tab.MyTurnColumn.Controls.OfType<CharacterSectionControl>()
                 .Single(s => s.HeaderLabel.Text == "ATTACKS");
@@ -416,15 +408,12 @@ namespace PlayMore35.Tests {
 
             session.SetAssignedAbilityScore(STR, 16);
             tab.RefreshFromSession();
-            Application.DoEvents();
 
             AssertBoundsFit("AfterRefresh");
 
             // Narrower width forces headerFlow to wrap onto 2 lines; card and section must both grow.
             host.Size = new Size(720, 800);
-            Application.DoEvents();
             tab.RefreshFromSession();
-            Application.DoEvents();
 
             AssertBoundsFit("AfterNarrowRefresh");
         }
@@ -464,10 +453,9 @@ namespace PlayMore35.Tests {
             session.Equip("Carried", PlayMore35.Items.EquipmentSlot.PrimaryHand, morningstar);
             session.Equip("Carried", PlayMore35.Items.EquipmentSlot.OffHand, dagger);
 
-            using var host = new Form { Size = new Size(1280, 800) };
+            using var host = new Panel { Size = new Size(1280, 800) };
             using var tab = new CharacterTabControl(session, () => { });
             host.Controls.Add(tab);
-            host.Show();
 
             var attacksSection = tab.MyTurnColumn.Controls.OfType<CharacterSectionControl>()
                 .Single(s => s.HeaderLabel.Text == "ATTACKS");
@@ -485,11 +473,10 @@ namespace PlayMore35.Tests {
             var character = new Character { name = "Runner", race = "Human" };
             var session = new CharacterSession(character, _catalog);
 
-            using var host = new Form { Size = new Size(1280, 800) };
+            using var host = new Panel { Size = new Size(1280, 800) };
             CharacterTabControl? tab = null;
             tab = new CharacterTabControl(session, () => tab?.RefreshFromSession());
             host.Controls.Add(tab);
-            host.Show();
 
             var speedCard = tab.MyTurnColumn.Controls.Find("cardSpeed", true).OfType<HeroStatCard>().Single();
             var acCard = tab.EnemyTurnColumn.Controls.Find("cardAc", true).OfType<HeroStatCard>().Single();
@@ -546,11 +533,10 @@ namespace PlayMore35.Tests {
             var longsword = session.Character.inventory["Carried"].weapons.First();
             session.Equip("Carried", PlayMore35.Items.EquipmentSlot.PrimaryHand, longsword);
 
-            using var host = new Form { Size = new Size(1280, 800) };
+            using var host = new Panel { Size = new Size(1280, 800) };
             CharacterTabControl? tab = null;
             tab = new CharacterTabControl(session, () => tab?.RefreshFromSession());
             host.Controls.Add(tab);
-            host.Show();
 
             var attacksSection = tab.MyTurnColumn.Controls.OfType<CharacterSectionControl>()
                 .Single(s => s.HeaderLabel.Text == "ATTACKS");
@@ -648,10 +634,9 @@ namespace PlayMore35.Tests {
             var longsword = session.Character.inventory["Carried"].weapons.First();
             session.Equip("Carried", PlayMore35.Items.EquipmentSlot.PrimaryHand, longsword);
 
-            using var host = new Form { Size = new Size(1280, 800) };
+            using var host = new Panel { Size = new Size(1280, 800) };
             using var tab = new CharacterTabControl(session, () => { });
             host.Controls.Add(tab);
-            host.Show();
 
             var attacksSection = tab.MyTurnColumn.Controls.OfType<CharacterSectionControl>()
                 .Single(s => s.HeaderLabel.Text == "ATTACKS");
@@ -677,10 +662,9 @@ namespace PlayMore35.Tests {
             session.Equip("Carried", PlayMore35.Items.EquipmentSlot.PrimaryHand, longsword);
             session.Equip("Carried", PlayMore35.Items.EquipmentSlot.OffHand, shortsword);
 
-            using var host = new Form { Size = new Size(1280, 800) };
+            using var host = new Panel { Size = new Size(1280, 800) };
             using var tab = new CharacterTabControl(session, () => { });
             host.Controls.Add(tab);
-            host.Show();
 
             var attacksSection = tab.MyTurnColumn.Controls.OfType<CharacterSectionControl>()
                 .Single(s => s.HeaderLabel.Text == "ATTACKS");
@@ -718,10 +702,9 @@ namespace PlayMore35.Tests {
             character.classLevels.Add("Fighter");
             var session = new CharacterSession(character, _catalog);
 
-            using var host = new Form { Size = new Size(1280, 800) };
+            using var host = new Panel { Size = new Size(1280, 800) };
             using var tab = new CharacterTabControl(session, () => { });
             host.Controls.Add(tab);
-            host.Show();
 
             var skillsSection = tab.MiscColumn.Controls.OfType<CharacterSectionControl>()
                 .Single(s => s.HeaderLabel.Text == "SKILLS");
@@ -747,22 +730,14 @@ namespace PlayMore35.Tests {
             var character = new Character { name = "Traveler", race = "Human" };
             var session = new CharacterSession(character, _catalog);
 
-            using var host = new Form { Size = new Size(1280, 800) };
-            using var tabControl = new TabControl { Dock = DockStyle.Fill };
-            var pagCharacter = new TabPage("Character");
-            var pagBuild = new TabPage("Build");
-            tabControl.TabPages.Add(pagCharacter);
-            tabControl.TabPages.Add(pagBuild);
-
+            using var host = new Panel { Size = new Size(1280, 800) };
             using var tab = new CharacterTabControl(session, () => { });
-            pagCharacter.Controls.Add(tab);
-            host.Controls.Add(tabControl);
-            host.Show();
+            host.Controls.Add(tab);
 
-            // Simulate switching to Build tab (hiding pagCharacter) and refreshing, then switching back.
-            tabControl.SelectedTab = pagBuild;
+            // Simulate hiding the tab and refreshing, then showing it again.
+            tab.Visible = false;
             tab.RefreshFromSession();
-            tabControl.SelectedTab = pagCharacter;
+            tab.Visible = true;
             tab.RefreshFromSession();
 
             var explorationSection = tab.NonCombatColumn.Controls.OfType<CharacterSectionControl>()
@@ -783,10 +758,9 @@ namespace PlayMore35.Tests {
             character.classLevels.Add("Fighter");
             var session = new CharacterSession(character, _catalog);
 
-            using var host = new Form { Size = new Size(1280, 800) };
+            using var host = new Panel { Size = new Size(1280, 800) };
             using var tab = new CharacterTabControl(session, () => { });
             host.Controls.Add(tab);
-            host.Show();
 
             var attacksSection = tab.MyTurnColumn.Controls.OfType<CharacterSectionControl>()
                 .Single(s => s.HeaderLabel.Text == "ATTACKS");

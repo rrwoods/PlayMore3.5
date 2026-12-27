@@ -110,7 +110,7 @@ namespace PlayMore35.Tests {
             var character = new Character();
             var session = new CharacterSession(character, catalog);
 
-            using (var form = new Form { StartPosition = FormStartPosition.Manual, Location = new System.Drawing.Point(-2000, -2000), ShowInTaskbar = false }) {
+            using (var form = new Panel()) {
                 var control = new SkillTextSectionControl(
                     EXPLORATION,
                     session,
@@ -120,7 +120,6 @@ namespace PlayMore35.Tests {
                 );
                 var section = new CharacterSectionControl("Exploration", control);
                 form.Controls.Add(section);
-                form.Show();
 
                 Assert.AreEqual("EXPLORATION", section.HeaderLabel.Text);
                 Assert.AreEqual(2, control.SkillLabels.Count);
@@ -162,7 +161,7 @@ namespace PlayMore35.Tests {
             character.skillRanks[BLUFF] = new List<int> { 2 };
             var session = new CharacterSession(character, catalog);
 
-            using (var form = new Form { StartPosition = FormStartPosition.Manual, Location = new System.Drawing.Point(-2000, -2000), ShowInTaskbar = false }) {
+            using (var form = new Panel()) {
                 var control = new SkillTextSectionControl(
                     SOCIAL,
                     session,
@@ -172,7 +171,6 @@ namespace PlayMore35.Tests {
                 );
                 var section = new CharacterSectionControl("Social", control);
                 form.Controls.Add(section);
-                form.Show();
 
                 Assert.AreEqual("SOCIAL", section.HeaderLabel.Text);
                 Assert.AreEqual(2, control.SkillLabels.Count);

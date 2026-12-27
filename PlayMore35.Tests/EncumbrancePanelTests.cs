@@ -11,10 +11,9 @@ namespace PlayMore35.Tests {
     public class EncumbrancePanelTests {
         [TestMethod]
         public void UpdateLoad_DisplaysWeightsLimitsAndCategoryBadge() {
-            using var host = new Form();
+            using var host = new Panel();
             using var panel = new EncumbrancePanel();
             host.Controls.Add(panel);
-            host.Show();
 
             var status = new CarryingCapacityStatus(42.5m, 28m, 58, 116, 175, LoadCategory.Light, false);
             panel.UpdateLoad(status);
@@ -31,10 +30,9 @@ namespace PlayMore35.Tests {
 
         [TestMethod]
         public void UpdateLoad_FormatsArmorEncumbranceNote_ByLoadCategory() {
-            using var host = new Form();
+            using var host = new Panel();
             using var panel = new EncumbrancePanel();
             host.Controls.Add(panel);
-            host.Show();
 
             panel.UpdateLoad(new CarryingCapacityStatus(25m, 25m, 58, 116, 175, LoadCategory.Light, true));
             Assert.IsTrue(panel.IsArmorNoteVisible);
@@ -51,10 +49,9 @@ namespace PlayMore35.Tests {
 
         [TestMethod]
         public void UpdateLoad_DisplaysOverloadedWarningBadge_WhenExceedingHeavyLoad() {
-            using var host = new Form();
+            using var host = new Panel();
             using var panel = new EncumbrancePanel();
             host.Controls.Add(panel);
-            host.Show();
 
             panel.UpdateLoad(new CarryingCapacityStatus(190m, 28m, 58, 116, 175, LoadCategory.Overloaded, false));
 
@@ -80,7 +77,7 @@ namespace PlayMore35.Tests {
         }
 
         [TestMethod]
-        public void MainForm_DisplaysEncumbrancePanelInsideVisibleInventoryBounds() {
+        public void InventoryTabControl_DisplaysEncumbrancePanelWithLoadSummary() {
             var catalog = new GameRulesCatalog();
             var character = new Character();
             character.inventory["Backpack"] = new InventoryLocation() { weighs = true };
@@ -90,15 +87,9 @@ namespace PlayMore35.Tests {
             session.AddItem("Backpack", "bedroll", 1); // 5 lbs
             session.Recalculate();
 
-            using var form = new MainForm(session);
-            form.Show();
-            var tabMain = form.Controls.Find("tabMain", true).OfType<TabControl>().FirstOrDefault();
-            Assert.IsNotNull(tabMain);
-            var pagInventory = tabMain.TabPages["pagInventory"];
-            Assert.IsNotNull(pagInventory);
-
-            var invControl = pagInventory.Controls.OfType<InventoryTabControl>().FirstOrDefault();
-            Assert.IsNotNull(invControl, "pagInventory should host an InventoryTabControl.");
+            using var host = new Panel();
+            var invControl = new InventoryTabControl(session, () => { });
+            host.Controls.Add(invControl);
             var panel = invControl.Controls.Find("inventoryEncumbrancePanel", true).OfType<EncumbrancePanel>().FirstOrDefault();
             Assert.IsNotNull(panel, "InventoryTabControl should host an EncumbrancePanel.");
             StringAssert.Contains(panel.SummaryText, "5");

@@ -175,12 +175,11 @@ namespace PlayMore35 {
         }
 
         private void MainForm_Load(object sender, EventArgs e) {
-            DisposeAndClearSubsystemTabs();
-
             bool hasInitialFile = !string.IsNullOrEmpty(initialCharacterPath) && File.Exists(initialCharacterPath);
             bool isNewCharacterStartup = (session == null) && !hasInitialFile;
 
             if (session == null) {
+                DisposeAndClearSubsystemTabs();
                 session = new CharacterSession(new Character(), new GameRulesCatalog());
                 buildTabControl.BindSession(session);
                 UpdateSubsystemTabs();
@@ -199,7 +198,11 @@ namespace PlayMore35 {
 
             if (hasInitialFile) {
                 string pathToLoad = initialCharacterPath!;
-                BeginInvoke(new Action(() => LoadCharacter(pathToLoad)));
+                if (IsHandleCreated) {
+                    BeginInvoke(new Action(() => LoadCharacter(pathToLoad)));
+                } else {
+                    LoadCharacter(pathToLoad);
+                }
             } else if (isNewCharacterStartup) {
                 tabMain.SelectedTab = pagBuild;
                 session.DeferRecalculation = true;
@@ -228,6 +231,9 @@ namespace PlayMore35 {
                     var tab = ui.CreateDedicatedTab(this);
                     if (tab != null) {
                         tab.Font = AppFonts.Default;
+                        if (!tabMain.IsHandleCreated) {
+                            _ = tabMain.Handle;
+                        }
                         int insertIndex = Math.Min(SUBSYSTEMS_INDEX, tabMain.TabPages.Count);
                         tabMain.TabPages.Insert(insertIndex, tab);
                         activeSubsystemTabs[ui.SubsystemId] = tab;
@@ -268,6 +274,18 @@ namespace PlayMore35 {
                 default:
                     return false;
             }
+        }
+
+        internal void InitializeForTest() {
+            MainForm_Load(this, EventArgs.Empty);
+        }
+
+        internal void TriggerNewCharacterForTest() {
+            NewCharacter_Click(this, EventArgs.Empty);
+        }
+
+        internal void TriggerLoadCharacterForTest() {
+            LoadCharacter_Click(this, EventArgs.Empty);
         }
 
         private void NewCharacter() {

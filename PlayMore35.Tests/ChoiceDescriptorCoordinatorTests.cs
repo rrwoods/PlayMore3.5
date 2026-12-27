@@ -25,10 +25,9 @@ namespace PlayMore35.Tests {
 
         [TestMethod]
         public void PickerDrawerControl_AllowFreeText_AcceptsInputAndRaisesOptionSelected() {
-            using var host = new Form { Size = new Size(800, 600) };
+            using var host = new Panel { Size = new Size(800, 600) };
             using var drawer = new PickerDrawerControl();
             host.Controls.Add(drawer);
-            host.Show();
 
             PickerOption? selected = null;
             drawer.OptionSelected += (_, opt) => selected = opt;
@@ -66,10 +65,9 @@ namespace PlayMore35.Tests {
             var tabCoordinator = new BuildTabCoordinator(session);
             tabCoordinator.SelectLevel(0);
 
-            using var host = new Form { Size = new Size(800, 600) };
+            using var host = new Panel { Size = new Size(800, 600) };
             using var drawer = new PickerDrawerControl();
             host.Controls.Add(drawer);
-            host.Show();
 
             using var pickerCoordinator = new PickerCoordinator(tabCoordinator, drawer, SubsystemUIRegistry.CreateDefault());
             var featSlot = session.GetFeatSlots()[1][0];
@@ -105,10 +103,9 @@ namespace PlayMore35.Tests {
             var tabCoordinator = new BuildTabCoordinator(session);
             tabCoordinator.SelectLevel(2);
 
-            using var host = new Form { Size = new Size(800, 600) };
+            using var host = new Panel { Size = new Size(800, 600) };
             using var drawer = new PickerDrawerControl();
             host.Controls.Add(drawer);
-            host.Show();
 
             using var pickerCoordinator = new PickerCoordinator(tabCoordinator, drawer, SubsystemUIRegistry.CreateDefault());
             var featSlot = session.GetFeatSlots()[3][0];
@@ -148,10 +145,9 @@ namespace PlayMore35.Tests {
             var tabCoordinator = new BuildTabCoordinator(session);
             tabCoordinator.SelectLevel(0);
 
-            using var host = new Form { Size = new Size(800, 600) };
+            using var host = new Panel { Size = new Size(800, 600) };
             using var drawer = new PickerDrawerControl();
             host.Controls.Add(drawer);
-            host.Show();
 
             using var pickerCoordinator = new PickerCoordinator(tabCoordinator, drawer, SubsystemUIRegistry.CreateDefault());
             var featSlot = session.GetFeatSlots()[1][0];
@@ -201,10 +197,9 @@ namespace PlayMore35.Tests {
             var tabCoordinator = new BuildTabCoordinator(session);
             tabCoordinator.SelectLevel(0);
 
-            using var host = new Form { Size = new Size(800, 600) };
+            using var host = new Panel { Size = new Size(800, 600) };
             using var drawer = new PickerDrawerControl();
             host.Controls.Add(drawer);
-            host.Show();
 
             using var pickerCoordinator = new PickerCoordinator(tabCoordinator, drawer, SubsystemUIRegistry.CreateDefault());
             var granted = session.GetGrantedClassFeatures(0).Single();

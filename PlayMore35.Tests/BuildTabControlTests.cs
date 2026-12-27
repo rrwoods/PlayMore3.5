@@ -33,10 +33,9 @@ namespace PlayMore35.Tests {
             character.assignedAbilityScores[Constants.CON] = 12;
             var session = new CharacterSession(character, catalog);
 
-            using var host = new Form();
+            using var host = new Panel();
             using var tabControl = new BuildTabControl();
             host.Controls.Add(tabControl);
-            host.Show();
 
             int stateChangedCount = 0;
             tabControl.CharacterStateChanged += (s, e) => stateChangedCount++;
@@ -67,10 +66,9 @@ namespace PlayMore35.Tests {
         [TestMethod]
         public void EditingIdentityAndAbilities_UpdatesSessionAndRaisesCharacterStateChanged() {
             var session = new CharacterSession(new Character(), catalog);
-            using var host = new Form();
+            using var host = new Panel();
             using var tabControl = new BuildTabControl();
             host.Controls.Add(tabControl);
-            host.Show();
 
             tabControl.BindSession(session);
 
@@ -84,15 +82,14 @@ namespace PlayMore35.Tests {
             var txtGender = (TextBox)header.Controls.Find("txtGender", true).Single();
             var txtDex = (TextBox)tabControl.AbilityRail.Controls.Find("txtAssignedDEX", true).Single();
 
-            txtName.Focus();
             txtName.Text = "Kael";
-            txtAlignment.Focus();
+            TriggerLeave(txtName);
             txtAlignment.Text = "Neutral";
-            txtGender.Focus();
+            TriggerLeave(txtAlignment);
             txtGender.Text = "Non-binary";
-            txtDex.Focus();
+            TriggerLeave(txtGender);
             txtDex.Text = "15";
-            cboRace.Focus();
+            TriggerLeave(txtDex);
             cboRace.SelectedItem = "elf";
 
             Assert.AreEqual("Kael", session.Character.name);
@@ -107,10 +104,9 @@ namespace PlayMore35.Tests {
         [TestMethod]
         public void RefreshFromSession_UpdatesHeaderWithoutRaisingCharacterStateChanged() {
             var session = new CharacterSession(new Character(), catalog);
-            using var host = new Form();
+            using var host = new Panel();
             using var tabControl = new BuildTabControl();
             host.Controls.Add(tabControl);
-            host.Show();
 
             tabControl.BindSession(session);
 
@@ -136,10 +132,9 @@ namespace PlayMore35.Tests {
         [TestMethod]
         public void XpHeaderStrip_Click_RaisesLedgerToggleClicked() {
             var session = new CharacterSession(new Character(), catalog);
-            using var host = new Form();
+            using var host = new Panel();
             using var tabControl = new BuildTabControl();
             host.Controls.Add(tabControl);
-            host.Show();
 
             tabControl.BindSession(session);
 
@@ -155,10 +150,9 @@ namespace PlayMore35.Tests {
         [TestMethod]
         public void XpHeaderStrip_Click_TogglesXpOverlayInMainSplitHost() {
             var session = new CharacterSession(new Character(), catalog);
-            using var host = new Form();
+            using var host = new Panel();
             using var tabControl = new BuildTabControl();
             host.Controls.Add(tabControl);
-            host.Show();
 
             tabControl.BindSession(session);
 
@@ -183,10 +177,9 @@ namespace PlayMore35.Tests {
             var session = new CharacterSession(new Character(), catalog);
             session.AddXpSession(new XpSessionEntry(600, "Initial quest", 0L, new DateTime(2026, 2, 10)));
 
-            using var host = new Form();
+            using var host = new Panel();
             using var tabControl = new BuildTabControl();
             host.Controls.Add(tabControl);
-            host.Show();
 
             tabControl.BindSession(session);
 
@@ -238,12 +231,11 @@ namespace PlayMore35.Tests {
             const int WM_LBUTTONDOWN = 0x0201;
 
             var session = new CharacterSession(new Character(), catalog);
-            using var host = new Form();
+            using var host = new Panel();
             using var tabControl = new BuildTabControl();
             using var outsideSibling = new Panel();
             tabControl.MainSplitHost.Controls.Add(outsideSibling);
             host.Controls.Add(tabControl);
-            host.Show();
 
             tabControl.BindSession(session);
 
@@ -284,10 +276,9 @@ namespace PlayMore35.Tests {
             session.AddLevel();
             session.AddLevel(); // 4 levels; level 4 (index 3) is ability increment eligible
 
-            using var host = new Form { Size = new System.Drawing.Size(1100, 700) };
+            using var host = new Panel { Size = new System.Drawing.Size(1100, 700) };
             using var tabControl = new BuildTabControl();
             host.Controls.Add(tabControl);
-            host.Show();
 
             tabControl.BindSession(session);
             tabControl.Coordinator.SelectLevel(3);
@@ -334,10 +325,9 @@ namespace PlayMore35.Tests {
             session.AddLevel();
             session.AddLevel(); // 4 levels; level 4 (index 3) is ability increment eligible
 
-            using var host = new Form { Size = new System.Drawing.Size(1100, 700) };
+            using var host = new Panel { Size = new System.Drawing.Size(1100, 700) };
             using var tabControl = new BuildTabControl();
             host.Controls.Add(tabControl);
-            host.Show();
 
             tabControl.BindSession(session);
             tabControl.Coordinator.SelectLevel(3);
@@ -347,9 +337,8 @@ namespace PlayMore35.Tests {
 
             var rightHeader = tabControl.RightPaneHeaderBar;
             rightHeader.ClassSelector.SelectedItem = "Fighter";
-            rightHeader.HpTextBox.Focus();
             rightHeader.HpTextBox.Text = "8";
-            rightHeader.AbilityIncrementSelector.Focus();
+            TriggerLeave(rightHeader.HpTextBox);
             rightHeader.AbilityIncrementSelector.SelectedItem = Constants.DEX;
 
             Assert.AreEqual("Fighter", session.Character.classLevels[3]);
@@ -365,10 +354,9 @@ namespace PlayMore35.Tests {
             session.SetClassLevel(0, "Fighter");
             session.SetSkillRanks(Constants.CLIMB, 0, 0);
 
-            using var host = new Form { Size = new System.Drawing.Size(1100, 700) };
+            using var host = new Panel { Size = new System.Drawing.Size(1100, 700) };
             using var tabControl = new BuildTabControl();
             host.Controls.Add(tabControl);
-            host.Show();
 
             tabControl.BindSession(session);
             tabControl.RightPaneHeaderBar.SkillsModeButton.PerformClick();
@@ -418,10 +406,9 @@ namespace PlayMore35.Tests {
         public void LevelsAndSkillsControl_AddLevelLastRow_AlwaysEnabledAndPreservesSkillsMode() {
             var session = new CharacterSession(new Character(), catalog);
             // 0 XP: ExperienceToNextLevel > 0, yet + Add Level N must still be enabled per Enable, Don't Enforce
-            using var host = new Form { Size = new System.Drawing.Size(1100, 700) };
+            using var host = new Panel { Size = new System.Drawing.Size(1100, 700) };
             using var tabControl = new BuildTabControl();
             host.Controls.Add(tabControl);
-            host.Show();
 
             tabControl.BindSession(session);
             tabControl.RightPaneHeaderBar.SkillsModeButton.PerformClick();
@@ -448,15 +435,13 @@ namespace PlayMore35.Tests {
             var session = new CharacterSession(ch, catalog);
             session.Recalculate();
 
-            using var host = new Form { ClientSize = new System.Drawing.Size(900, 520) };
+            using var host = new Panel { ClientSize = new System.Drawing.Size(900, 520) };
             using var tabControl = new BuildTabControl();
             host.Controls.Add(tabControl);
-            host.Show();
 
             tabControl.BindSession(session);
             int closedHeight = tabControl.LevelDetailsControl.Height;
             tabControl.LevelDetailsControl.FeatSlotCards[0].TriggerClick();
-            Application.DoEvents();
 
             Assert.IsTrue(tabControl.PickerDrawerControl.Visible);
             Assert.IsTrue(tabControl.LevelDetailsControl.Height < closedHeight,
@@ -468,6 +453,12 @@ namespace PlayMore35.Tests {
             Assert.IsTrue(scrollHost.VerticalScroll.Visible,
                 $"Details pane must show vertical scrollbar when picker drawer reduces height. " +
                 $"scrollHost.ClientSize={scrollHost.ClientSize}, AutoScrollMinSize={scrollHost.AutoScrollMinSize}");
+        }
+
+        private static void TriggerLeave(Control control) {
+            typeof(Control)
+                .GetMethod("OnLeave", System.Reflection.BindingFlags.Instance | System.Reflection.BindingFlags.NonPublic)!
+                .Invoke(control, new object[] { EventArgs.Empty });
         }
     }
 }
