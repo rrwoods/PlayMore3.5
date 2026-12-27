@@ -118,9 +118,19 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
             ExecuteSourceVerb("recover", $"Recover All ({_selectedSource})");
         }
 
+        public bool CanPayActionCost(SubsystemElement element) {
+            if (element == null) return true;
+            string? actionType = element.GetProperty<string>("actionType", "");
+            return _session.CanPayActionCost(actionType);
+        }
+
         public void ExecuteManeuverVerb(SublimeWayManeuverEntry entry, string verb) {
             if (entry == null) throw new ArgumentNullException(nameof(entry));
             if (string.IsNullOrEmpty(verb) || string.IsNullOrEmpty(_selectedSource)) return;
+
+            string? actionType = string.Equals(verb, "expend", StringComparison.OrdinalIgnoreCase)
+                ? entry.Element.GetProperty<string>("actionType", "")
+                : null;
 
             _session.PerformAction(new SheetAction {
                 Name = $"{verb} {entry.Element.Name}",
@@ -128,7 +138,8 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
                 SlotGroup = "maneuvers",
                 SlotIndex = entry.SlotIndex,
                 Source = _selectedSource,
-                Verb = verb
+                Verb = verb,
+                ActionType = string.IsNullOrWhiteSpace(actionType) ? null : actionType
             });
             Refresh();
         }

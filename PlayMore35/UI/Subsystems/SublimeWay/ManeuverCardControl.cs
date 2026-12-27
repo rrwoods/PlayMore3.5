@@ -7,6 +7,12 @@ using PlayMore35.Global;
 using PlayMore35.Subsystems;
 
 namespace PlayMore35.UI.Subsystems.SublimeWay {
+    public enum ManeuverCardActionState {
+        Neutral,
+        Usable,
+        Unusable
+    }
+
     public class ManeuverCardControl : UserControl {
         private static readonly Color PickedGreen = Color.FromArgb(22, 163, 74);
         private static readonly Color WarnAmber = Color.FromArgb(217, 119, 6);
@@ -22,6 +28,7 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
         private readonly string _levelTypeText;
         private readonly string _titleText;
         private readonly string _descriptionText;
+        private readonly string _actionPillText;
 
         private string _disciplineText;
         private string _warningTagText = "";
@@ -35,6 +42,7 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
         private bool _isPicked;
         private bool _isSwapMode;
         private bool _showPrerequisites;
+        private ManeuverCardActionState _actionState = ManeuverCardActionState.Neutral;
         private string? _customButtonText;
         private Color? _customTopAccent;
         private Color? _customButtonBack;
@@ -60,6 +68,23 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
         public Color LevelTypeBackColor => _typeColors.PillBack;
         public Color LevelTypeForeColor => _typeColors.Primary;
         public Color TitleForeColor => _typeColors.Primary;
+        public string ActionPillText => _actionPillText;
+        public bool ShowActionPill => _actionState != ManeuverCardActionState.Neutral && !string.IsNullOrEmpty(_actionPillText);
+        public bool HasLeftAccentRail => _actionState == ManeuverCardActionState.Usable;
+        public Color LeftAccentRailColor => _actionState == ManeuverCardActionState.Usable ? BuildTabPalette.ForestBorder : Color.Transparent;
+        public Color EffectiveTitleForeColor => _actionState == ManeuverCardActionState.Unusable ? BuildTabPalette.InkFaint : _typeColors.Primary;
+        public Color EffectiveActionPillBackColor => _actionState == ManeuverCardActionState.Usable ? BuildTabPalette.ForestBg : BuildTabPalette.BgDeep;
+        public Color EffectiveActionPillForeColor => _actionState == ManeuverCardActionState.Usable ? BuildTabPalette.Forest : BuildTabPalette.InkFaint;
+
+        public ManeuverCardActionState ActionState {
+            get => _actionState;
+            set {
+                if (_actionState != value) {
+                    _actionState = value;
+                    UpdateVisuals();
+                }
+            }
+        }
 
         public bool IsSelected {
             get => _isSelected;
@@ -135,6 +160,7 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
             _titleText = element.Name;
             _disciplineText = ManeuverDisplayHelper.GetDiscipline(element);
             _descriptionText = ManeuverDisplayHelper.GetDescription(element);
+            _actionPillText = ManeuverDisplayHelper.GetActionPillText(element);
 
             UpdateVisuals();
         }
@@ -198,7 +224,15 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
         }
 
         private void UpdateVisuals() {
-            BackColor = _isSelected ? _typeColors.SelectedTint : Color.White;
+            if (_isSelected) {
+                BackColor = _typeColors.SelectedTint;
+            } else if (_actionState == ManeuverCardActionState.Usable) {
+                BackColor = BuildTabPalette.ForestBg;
+            } else if (_actionState == ManeuverCardActionState.Unusable) {
+                BackColor = BuildTabPalette.BgTint;
+            } else {
+                BackColor = Color.White;
+            }
 
             if (_warnings.Count > 0) {
                 string? tagText = _warnings.Select(w => w.TagText).FirstOrDefault(t => !string.IsNullOrEmpty(t));
@@ -243,15 +277,17 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
             var titleFont = AppFonts.Scala(9f, FontStyle.Bold);
             var actionFont = AppFonts.Scala(8f, FontStyle.Bold);
 
-            // Top row: level/type pill + optional warning badge
+            // Top row: level/type pill + optional action-cost pill or warning badge
+            Color levelPillBack = _actionState == ManeuverCardActionState.Unusable ? BuildTabPalette.BgDeep : _typeColors.PillBack;
+            Color levelPillFore = _actionState == ManeuverCardActionState.Unusable ? BuildTabPalette.InkFaint : _typeColors.Primary;
             Size pillTextSize = TextRenderer.MeasureText(
                 g, _levelTypeText, smallBoldFont, new Size(innerWidth, 20), TextFormatFlags.NoPadding);
             var pillRect = new Rectangle(x0, y + 1, pillTextSize.Width + 10, pillTextSize.Height + 2);
-            using (var pillBrush = new SolidBrush(_typeColors.PillBack)) {
+            using (var pillBrush = new SolidBrush(levelPillBack)) {
                 g.FillRectangle(pillBrush, pillRect);
             }
             TextRenderer.DrawText(
-                g, _levelTypeText, smallBoldFont, pillRect, _typeColors.Primary,
+                g, _levelTypeText, smallBoldFont, pillRect, levelPillFore,
                 TextFormatFlags.HorizontalCenter | TextFormatFlags.VerticalCenter | TextFormatFlags.NoPadding);
 
             if (_warnings.Count > 0) {
@@ -270,6 +306,23 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
                 TextRenderer.DrawText(
                     g, _warningTagText, smallBoldFont, warnRect, WarnText,
                     TextFormatFlags.HorizontalCenter | TextFormatFlags.VerticalCenter | TextFormatFlags.NoPadding);
+            } else if (ShowActionPill) {
+                Size actionPillSize = TextRenderer.MeasureText(
+                    g, _actionPillText, smallBoldFont, new Size(innerWidth, 20), TextFormatFlags.NoPadding);
+                int w = actionPillSize.Width + 8;
+                var actionPillRect = new Rectangle(x0 + innerWidth - w, y + 1, w, actionPillSize.Height + 2);
+                using (var actionPillBrush = new SolidBrush(EffectiveActionPillBackColor)) {
+                    g.FillRectangle(actionPillBrush, actionPillRect);
+                }
+                Color actionPillBorder = _actionState == ManeuverCardActionState.Usable
+                    ? BuildTabPalette.ForestBorder
+                    : BuildTabPalette.Rule;
+                using (var actionPillPen = new Pen(actionPillBorder)) {
+                    g.DrawRectangle(actionPillPen, actionPillRect.X, actionPillRect.Y, actionPillRect.Width - 1, actionPillRect.Height - 1);
+                }
+                TextRenderer.DrawText(
+                    g, _actionPillText, smallBoldFont, actionPillRect, EffectiveActionPillForeColor,
+                    TextFormatFlags.HorizontalCenter | TextFormatFlags.VerticalCenter | TextFormatFlags.NoPadding);
             }
 
             y += 22;
@@ -280,14 +333,15 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
             Size titleSize = TextRenderer.MeasureText(g, _titleText, titleFont, new Size(innerWidth, 34), titleFlags);
             int titleHeight = Math.Min(34, titleSize.Height);
             var titleRect = new Rectangle(x0, y, innerWidth, titleHeight);
-            TextRenderer.DrawText(g, _titleText, titleFont, titleRect, _typeColors.Primary, titleFlags);
+            TextRenderer.DrawText(g, _titleText, titleFont, titleRect, EffectiveTitleForeColor, titleFlags);
             y += titleHeight + 2;
 
             // Discipline / Prerequisite (padding 0,0,0,5)
             const TextFormatFlags discFlags = TextFormatFlags.WordBreak | TextFormatFlags.NoPadding;
             Size discSize = TextRenderer.MeasureText(g, _disciplineText, smallFont, new Size(innerWidth, 32), discFlags);
             var discRect = new Rectangle(x0, y, innerWidth, discSize.Height);
-            TextRenderer.DrawText(g, _disciplineText, smallFont, discRect, TextMuted, discFlags);
+            Color discColor = _actionState == ManeuverCardActionState.Unusable ? BuildTabPalette.InkFaint : TextMuted;
+            TextRenderer.DrawText(g, _disciplineText, smallFont, discRect, discColor, discFlags);
             y += discSize.Height + 5;
 
             // Divider (1px) + spacer (5px)
@@ -313,21 +367,33 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
             int descHeight = Math.Max(0, btnRect.Top - 4 - y);
             if (descHeight > 0) {
                 var descRect = new Rectangle(x0, y, innerWidth, descHeight);
+                Color descColor = _actionState == ManeuverCardActionState.Unusable ? BuildTabPalette.InkFaint : TextSub;
                 TextRenderer.DrawText(
-                    g, _descriptionText, smallFont, descRect, TextSub,
+                    g, _descriptionText, smallFont, descRect, descColor,
                     TextFormatFlags.WordBreak | TextFormatFlags.EndEllipsis | TextFormatFlags.NoPadding);
             }
 
-            // Outer border + top accent bar
-            Color topAccent = _customTopAccent
-                ?? (_warnings.Count > 0 ? WarnAmber : _typeColors.Primary);
+            // Outer border + top accent bar + optional left accent rail
+            Color topAccent = _actionState == ManeuverCardActionState.Unusable
+                ? BuildTabPalette.Rule
+                : (_customTopAccent ?? (_warnings.Count > 0 ? WarnAmber : _typeColors.Primary));
 
-            using (var borderPen = new Pen(_isSelected ? _typeColors.Primary : Color.FromArgb(210, 216, 224), _isSelected ? 2f : 1f)) {
+            Color borderColor = _isSelected
+                ? _typeColors.Primary
+                : (_actionState == ManeuverCardActionState.Usable ? BuildTabPalette.ForestBorder : Color.FromArgb(210, 216, 224));
+
+            using (var borderPen = new Pen(borderColor, _isSelected ? 2f : 1f)) {
                 g.DrawRectangle(borderPen, 0, 0, Width - 1, Height - 1);
             }
 
             using (var accentBrush = new SolidBrush(topAccent)) {
                 g.FillRectangle(accentBrush, 0, 0, Width, 4);
+            }
+
+            if (HasLeftAccentRail) {
+                using (var railBrush = new SolidBrush(LeftAccentRailColor)) {
+                    g.FillRectangle(railBrush, 0, 0, 4, Height);
+                }
             }
         }
     }

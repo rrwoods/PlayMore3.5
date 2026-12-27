@@ -428,5 +428,127 @@ namespace PlayMore35.Tests {
 
             Assert.AreSame(fighterSession.GetSubsystem("martial_maneuvers")?.Definition?.DetailsDisplay, fighterModel.DetailsDisplay);
         }
+
+        // Source: Tome of Battle, pp. 38-39; Rules Compendium, p. 7
+        [TestMethod]
+        public void ExecuteManeuverVerb_Expend_ConsumesDeclaredActionType_AndRemainsNonLocking() {
+            var session = CreateSession(Enumerable.Repeat("Swordsage", 17).ToArray());
+            var key = ProgressionSlotKey.Class("Swordsage", 1);
+            session.SetProgressionSlot("martial_maneuvers", "maneuvers", key, 0, "Steel Wind"); // standard
+            session.SetProgressionSlot("martial_maneuvers", "maneuvers", key, 1, "Shadow Stride"); // move
+            session.SetProgressionSlot("martial_maneuvers", "maneuvers", key, 2, "Time Stands Still"); // full-round
+            session.SetProgressionSlot("martial_maneuvers", "maneuvers", key, 3, "Sudden Leap"); // swift
+            session.SetProgressionSlot("martial_maneuvers", "maneuvers", key, 4, "Moment of Perfect Mind"); // immediate
+            for (int i = 0; i < 5; i++) {
+                session.ExecuteSubsystemVerb("martial_maneuvers", "ready", new SubsystemTarget(slotGroup: "maneuvers", slotIndex: i, source: "Swordsage"));
+            }
+
+            session.StartCombat();
+            session.BeginTurn();
+
+            var model = new SublimeWayModel(session);
+            Assert.AreEqual(1, session.Timeline.StandardActions);
+            Assert.AreEqual(1, session.Timeline.MoveActions);
+            Assert.AreEqual(1, session.Timeline.SwiftActions);
+
+            // Standard maneuver consumes 1 standard action
+            model.ExecuteManeuverVerb(model.AvailableManeuvers.Single(m => m.Element.Name == "Steel Wind"), "expend");
+            Assert.AreEqual(0, session.Timeline.StandardActions);
+            Assert.AreEqual(1, session.Timeline.MoveActions);
+            Assert.AreEqual(1, session.Timeline.SwiftActions);
+
+            // Move maneuver consumes 1 move action
+            model.ExecuteManeuverVerb(model.AvailableManeuvers.Single(m => m.Element.Name == "Shadow Stride"), "expend");
+            Assert.AreEqual(0, session.Timeline.StandardActions);
+            Assert.AreEqual(0, session.Timeline.MoveActions);
+            Assert.AreEqual(1, session.Timeline.SwiftActions);
+
+            // Swift maneuver consumes 1 swift action
+            model.ExecuteManeuverVerb(model.AvailableManeuvers.Single(m => m.Element.Name == "Sudden Leap"), "expend");
+            Assert.AreEqual(0, session.Timeline.StandardActions);
+            Assert.AreEqual(0, session.Timeline.MoveActions);
+            Assert.AreEqual(0, session.Timeline.SwiftActions);
+
+            // Full-round maneuver when actions are 0 is still non-locking (expends the slot)
+            model.ExecuteManeuverVerb(model.AvailableManeuvers.Single(m => m.Element.Name == "Time Stands Still"), "expend");
+            Assert.IsTrue(model.ExpendedManeuvers.Any(m => m.Element.Name == "Time Stands Still"));
+
+            // Recover verb does NOT consume action allowances
+            session.EndTurn();
+            session.BeginTurn();
+            Assert.AreEqual(1, session.Timeline.StandardActions);
+            Assert.AreEqual(1, session.Timeline.MoveActions);
+            Assert.AreEqual(1, session.Timeline.SwiftActions);
+
+            model.ExecuteManeuverVerb(model.ExpendedManeuvers.Single(m => m.Element.Name == "Time Stands Still"), "recover");
+            Assert.AreEqual(1, session.Timeline.StandardActions);
+            Assert.AreEqual(1, session.Timeline.MoveActions);
+            Assert.AreEqual(1, session.Timeline.SwiftActions);
+
+            // Full-round maneuver consumes both standard and move
+            model.ExecuteManeuverVerb(model.AvailableManeuvers.Single(m => m.Element.Name == "Time Stands Still"), "expend");
+            Assert.AreEqual(0, session.Timeline.StandardActions);
+            Assert.AreEqual(0, session.Timeline.MoveActions);
+            Assert.AreEqual(1, session.Timeline.SwiftActions);
+
+            // Off-turn immediate maneuver consumes upcoming turn's swift action
+            session.EndTurn();
+            Assert.AreEqual(1, session.Timeline.SwiftActions);
+            model.ExecuteManeuverVerb(model.AvailableManeuvers.Single(m => m.Element.Name == "Moment of Perfect Mind"), "expend");
+            Assert.AreEqual(0, session.Timeline.SwiftActions);
+        }
+
+        // Source: Tome of Battle, pp. 38-39; Rules Compendium, pp. 7, 70
+        [TestMethod]
+        public void CanPayActionCost_ReflectsTurnStateActionBudgetAndFlatFooted() {
+            var session = CreateSession(Enumerable.Repeat("Swordsage", 17).ToArray());
+            Assert.IsTrue(session.Catalog.TryGetSubsystem("martial_maneuvers", out var def));
+            var stdElem = def.Elements["Steel Wind"];
+            var moveElem = def.Elements["Shadow Stride"];
+            var fullElem = def.Elements["Time Stands Still"];
+            var swiftElem = def.Elements["Sudden Leap"];
+            var immElem = def.Elements["Moment of Perfect Mind"];
+
+            var model = new SublimeWayModel(session);
+
+            // Out of combat -> all payable
+            Assert.IsTrue(model.CanPayActionCost(stdElem));
+            Assert.IsTrue(model.CanPayActionCost(moveElem));
+            Assert.IsTrue(model.CanPayActionCost(fullElem));
+            Assert.IsTrue(model.CanPayActionCost(swiftElem));
+            Assert.IsTrue(model.CanPayActionCost(immElem));
+
+            // Combat start (off-turn, flat-footed) -> none payable
+            session.StartCombat();
+            Assert.IsFalse(model.CanPayActionCost(stdElem));
+            Assert.IsFalse(model.CanPayActionCost(moveElem));
+            Assert.IsFalse(model.CanPayActionCost(fullElem));
+            Assert.IsFalse(model.CanPayActionCost(swiftElem));
+            Assert.IsFalse(model.CanPayActionCost(immElem));
+
+            // Begin turn (clears flat-footed) -> all payable
+            session.BeginTurn();
+            Assert.IsTrue(model.CanPayActionCost(stdElem));
+            Assert.IsTrue(model.CanPayActionCost(moveElem));
+            Assert.IsTrue(model.CanPayActionCost(fullElem));
+            Assert.IsTrue(model.CanPayActionCost(swiftElem));
+            Assert.IsTrue(model.CanPayActionCost(immElem));
+
+            // Consume standard -> standard & full-round unpayable; move, swift, immediate still payable
+            session.ConsumeAction("standard");
+            Assert.IsFalse(model.CanPayActionCost(stdElem));
+            Assert.IsFalse(model.CanPayActionCost(fullElem));
+            Assert.IsTrue(model.CanPayActionCost(moveElem));
+            Assert.IsTrue(model.CanPayActionCost(swiftElem));
+            Assert.IsTrue(model.CanPayActionCost(immElem));
+
+            // End turn (off-turn, not flat-footed) -> immediate payable, others unpayable
+            session.EndTurn();
+            Assert.IsFalse(model.CanPayActionCost(stdElem));
+            Assert.IsFalse(model.CanPayActionCost(moveElem));
+            Assert.IsFalse(model.CanPayActionCost(fullElem));
+            Assert.IsFalse(model.CanPayActionCost(swiftElem));
+            Assert.IsTrue(model.CanPayActionCost(immElem));
+        }
     }
 }

@@ -269,7 +269,18 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
                     isVisible: (inCombat, _) => inCombat,
                     getHeaderText: () => $"Available ({_model.AvailableManeuvers.Count})",
                     getEntries: () => _model.AvailableManeuvers,
-                    buildCard: entry => CreateManeuverCard(entry, "Initiate", ReadiedGreen, "expend", BrandBlue, Color.White)),
+                    buildCard: entry => {
+                        bool usable = _model.CanPayActionCost(entry.Element);
+                        return CreateManeuverCard(
+                            entry,
+                            "Initiate",
+                            ReadiedGreen,
+                            "expend",
+                            usable ? BrandBlue : BuildTabPalette.BgTint,
+                            usable ? Color.White : BuildTabPalette.InkMuted,
+                            buttonEnabled: true,
+                            actionState: usable ? ManeuverCardActionState.Usable : ManeuverCardActionState.Unusable);
+                    }),
                 new ManeuverLaneDescriptor(
                     _withheldHeaderRow,
                     _lblWithheldHeader,
@@ -279,7 +290,15 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
                     isVisible: (inCombat, hasSource) => inCombat && hasSource && _model.HasWithheldLane,
                     getHeaderText: () => $"Withheld ({_model.WithheldManeuvers.Count})",
                     getEntries: () => _model.WithheldManeuvers,
-                    buildCard: entry => CreateManeuverCard(entry, "Locked in deck", WithheldAmber, null, Color.White, TextMuted, buttonEnabled: false)),
+                    buildCard: entry => CreateManeuverCard(
+                        entry,
+                        "Locked in deck",
+                        WithheldAmber,
+                        null,
+                        Color.White,
+                        TextMuted,
+                        buttonEnabled: false,
+                        actionState: ManeuverCardActionState.Unusable)),
                 new ManeuverLaneDescriptor(
                     _expendedHeaderRow,
                     _lblExpendedHeader,
@@ -290,8 +309,8 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
                     getHeaderText: () => $"Expended ({_model.ExpendedManeuvers.Count})",
                     getEntries: () => _model.ExpendedManeuvers,
                     buildCard: entry => _model.RecoverMode == SublimeWayRecoverMode.Select
-                        ? CreateManeuverCard(entry, "Recover", ExpendedRed, "recover", WarnBg, WarnText)
-                        : CreateManeuverCard(entry, "Expended", ExpendedRed, null, Color.White, TextMuted, buttonEnabled: false))
+                        ? CreateManeuverCard(entry, "Recover", ExpendedRed, "recover", WarnBg, WarnText, actionState: ManeuverCardActionState.Unusable)
+                        : CreateManeuverCard(entry, "Expended", ExpendedRed, null, Color.White, TextMuted, buttonEnabled: false, actionState: ManeuverCardActionState.Unusable))
             };
 
             // Top-to-bottom visual order
@@ -512,9 +531,11 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
             string? verb,
             Color? buttonBackColor = null,
             Color? buttonForeColor = null,
-            bool buttonEnabled = true) {
+            bool buttonEnabled = true,
+            ManeuverCardActionState actionState = ManeuverCardActionState.Neutral) {
             var card = new ManeuverCardControl(entry.Element) {
-                IsSelected = IsElementSelected(entry.Element)
+                IsSelected = IsElementSelected(entry.Element),
+                ActionState = actionState
             };
             card.SetCustomAction(
                 buttonText: buttonText,

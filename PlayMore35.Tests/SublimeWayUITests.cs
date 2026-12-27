@@ -9,6 +9,7 @@ using PlayMore35.CharacterChoices;
 using PlayMore35.Global;
 using PlayMore35.Rules;
 using PlayMore35.Subsystems;
+using PlayMore35.UI;
 using PlayMore35.UI.Subsystems;
 using PlayMore35.UI.Subsystems.SublimeWay;
 
@@ -291,6 +292,126 @@ namespace PlayMore35.Tests {
                 card.IsPicked = true;
                 card.ShowPrerequisites = true;
                 Assert.AreEqual("✓ Selected", card.ActionButtonText);
+            }
+        }
+
+        // Source: Tome of Battle, pp. 38-39; Rules Compendium, p. 7
+        [TestMethod]
+        public void ManeuverCardControl_ThreeStateActionVisuals_AppliesForestUsableAndInkFaintUnusable() {
+            var catalog = new GameRulesCatalog();
+            Assert.IsTrue(catalog.TryGetSubsystem("martial_maneuvers", out var def));
+
+            var steelWind = def.Elements["Steel Wind"];           // standard -> STD
+            var shadowStride = def.Elements["Shadow Stride"];     // move -> MOVE
+            var timeStandsStill = def.Elements["Time Stands Still"]; // full-round -> FULL
+            var suddenLeap = def.Elements["Sudden Leap"];         // swift -> SWIFT
+            var moment = def.Elements["Moment of Perfect Mind"];  // immediate -> IMM
+
+            using (var card = new ManeuverCardControl(steelWind)) {
+                // Default Neutral state
+                Assert.AreEqual(ManeuverCardActionState.Neutral, card.ActionState);
+                Assert.AreEqual(Color.White, card.BackColor);
+                Assert.IsFalse(card.HasLeftAccentRail);
+                Assert.IsFalse(card.ShowActionPill);
+
+                // Usable state: ForestBg tint + ForestBorder left rail + action pill
+                card.ActionState = ManeuverCardActionState.Usable;
+                Assert.AreEqual(BuildTabPalette.ForestBg, card.BackColor);
+                Assert.IsTrue(card.HasLeftAccentRail);
+                Assert.AreEqual(BuildTabPalette.ForestBorder, card.LeftAccentRailColor);
+                Assert.IsTrue(card.ShowActionPill);
+                Assert.AreEqual("STD", card.ActionPillText);
+                Assert.AreEqual(BuildTabPalette.Forest, card.EffectiveActionPillForeColor);
+
+                // Unusable state: InkFaint dimmed styling + muted pill + no left rail
+                card.ActionState = ManeuverCardActionState.Unusable;
+                Assert.AreEqual(BuildTabPalette.BgTint, card.BackColor);
+                Assert.IsFalse(card.HasLeftAccentRail);
+                Assert.IsTrue(card.ShowActionPill);
+                Assert.AreEqual("STD", card.ActionPillText);
+                Assert.AreEqual(BuildTabPalette.InkFaint, card.EffectiveTitleForeColor);
+                Assert.AreEqual(BuildTabPalette.InkFaint, card.EffectiveActionPillForeColor);
+            }
+
+            using (var moveCard = new ManeuverCardControl(shadowStride) { ActionState = ManeuverCardActionState.Usable })
+            using (var fullCard = new ManeuverCardControl(timeStandsStill) { ActionState = ManeuverCardActionState.Usable })
+            using (var swiftCard = new ManeuverCardControl(suddenLeap) { ActionState = ManeuverCardActionState.Usable })
+            using (var immCard = new ManeuverCardControl(moment) { ActionState = ManeuverCardActionState.Usable }) {
+                Assert.AreEqual("MOVE", moveCard.ActionPillText);
+                Assert.AreEqual("FULL", fullCard.ActionPillText);
+                Assert.AreEqual("SWIFT", swiftCard.ActionPillText);
+                Assert.AreEqual("IMM", immCard.ActionPillText);
+            }
+        }
+
+        // Source: Tome of Battle, pp. 38-39; Rules Compendium, pp. 7, 70
+        [TestMethod]
+        public void SublimeWayTabPage_InCombat_AppliesThreeStateVisuals_ConsumesActions_AndKeepsInitiateClickable() {
+            var session = CreateSession("Warblade");
+            var key1 = ProgressionSlotKey.Class("Warblade", 1);
+            session.SetProgressionSlot("martial_maneuvers", "maneuvers", key1, 0, "Steel Wind");             // standard
+            session.SetProgressionSlot("martial_maneuvers", "maneuvers", key1, 1, "Sudden Leap");            // swift
+            session.SetProgressionSlot("martial_maneuvers", "maneuvers", key1, 2, "Moment of Perfect Mind"); // immediate
+            for (int i = 0; i < 3; i++) {
+                session.ExecuteSubsystemVerb("martial_maneuvers", "ready", new SubsystemTarget(slotGroup: "maneuvers", slotIndex: i, source: "Warblade"));
+            }
+
+            var host = new FakeSubsystemUIHost(session);
+            using (var form = new Form { Size = new Size(1260, 800), ShowInTaskbar = false, StartPosition = FormStartPosition.Manual, Location = new Point(-2000, -2000) })
+            using (var tab = new SublimeWayTabPage(host) { Dock = DockStyle.Fill }) {
+                host.AttachedTab = tab;
+                form.Controls.Add(tab);
+                form.Show();
+                tab.RefreshTab();
+                Application.DoEvents();
+
+                ManeuverCardControl FindCard(string name) =>
+                    FindDescendants<ManeuverCardControl>(tab).Single(c => c.TitleText == name);
+
+                // Out of combat -> Neutral
+                Assert.AreEqual(ManeuverCardActionState.Neutral, FindCard("Steel Wind").ActionState);
+
+                // Enter combat -> off-turn + flat-footed -> all Available cards Unusable, but Initiate remains enabled
+                var timelinePanel = FindDescendants<TimelinePanel>(tab).First();
+                timelinePanel.Controls.OfType<Button>().First(b => b.Text == "Enter combat").PerformClick();
+                Application.DoEvents();
+
+                Assert.AreEqual(ManeuverCardActionState.Unusable, FindCard("Steel Wind").ActionState);
+                Assert.AreEqual(ManeuverCardActionState.Unusable, FindCard("Moment of Perfect Mind").ActionState);
+                Assert.IsTrue(FindCard("Steel Wind").ActionButtonEnabled);
+                Assert.AreEqual("Initiate", FindCard("Steel Wind").ActionButtonText);
+
+                // Begin Turn -> clears flat-footed, enters turn -> all Available cards Usable
+                timelinePanel.Controls.OfType<Button>().First(b => b.Text == "Begin Turn").PerformClick();
+                Application.DoEvents();
+
+                Assert.AreEqual(ManeuverCardActionState.Usable, FindCard("Steel Wind").ActionState);
+                Assert.AreEqual(ManeuverCardActionState.Usable, FindCard("Sudden Leap").ActionState);
+                Assert.AreEqual(ManeuverCardActionState.Usable, FindCard("Moment of Perfect Mind").ActionState);
+
+                // Initiate Steel Wind (standard) -> expended (Unusable), Std badge becomes 0
+                FindCard("Steel Wind").PerformActionClick();
+                Application.DoEvents();
+
+                Assert.AreEqual(0, session.Timeline.StandardActions);
+                Assert.IsTrue(timelinePanel.Controls.OfType<Label>().Any(l => l.Text == "Std: 0" && l.ForeColor == BuildTabPalette.InkFaint));
+                Assert.AreEqual(ManeuverCardActionState.Unusable, FindCard("Steel Wind").ActionState);
+                Assert.AreEqual("Expended", FindCard("Steel Wind").ActionButtonText);
+                Assert.AreEqual(ManeuverCardActionState.Usable, FindCard("Sudden Leap").ActionState);
+
+                // End Turn (off-turn, not flat-footed) -> Moment of Perfect Mind (immediate) is Usable, Sudden Leap (swift) is Unusable
+                timelinePanel.Controls.OfType<Button>().First(b => b.Text == "End Turn").PerformClick();
+                Application.DoEvents();
+
+                Assert.AreEqual(ManeuverCardActionState.Unusable, FindCard("Sudden Leap").ActionState);
+                Assert.AreEqual(ManeuverCardActionState.Usable, FindCard("Moment of Perfect Mind").ActionState);
+
+                // Non-locking: clicking Initiate on Unusable Sudden Leap still initiates & expends it
+                Assert.IsTrue(FindCard("Sudden Leap").ActionButtonEnabled);
+                FindCard("Sudden Leap").PerformActionClick();
+                Application.DoEvents();
+
+                Assert.AreEqual("Expended", FindCard("Sudden Leap").ActionButtonText);
             }
         }
 

@@ -92,5 +92,27 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
 
         public static string GetDescription(SubsystemElement element) =>
             element?.GetProperty<string>("description", "") ?? "";
+
+        public static string GetActionPillText(SubsystemElement? element) {
+            if (element == null) return "";
+            string actionType = element.GetProperty<string>("actionType", "")?.Trim().ToLowerInvariant() ?? "";
+            switch (actionType) {
+                case "std":
+                case "standard":
+                case "attack":
+                    return "STD";
+                case "move":
+                    return "MOVE";
+                case "full-round":
+                    return "FULL";
+                case "swift":
+                    return "SWIFT";
+                case "imm":
+                case "immediate":
+                    return "IMM";
+                default:
+                    return "";
+            }
+        }
     }
 }
