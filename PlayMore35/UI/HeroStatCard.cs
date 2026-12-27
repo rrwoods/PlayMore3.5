@@ -1,3 +1,4 @@
+using System;
 using System.Drawing;
 using System.Windows.Forms;
 using PlayMore35.Global;
@@ -11,11 +12,37 @@ namespace PlayMore35.UI {
         private readonly Label _titleLabel;
         private readonly Label _valueLabel;
         private readonly Label _subtitleLabel;
+        private readonly Label _actionPillLabel;
+        private readonly TableLayoutPanel _valueRow;
+        private readonly FlowLayoutPanel _titleFlow;
+        private readonly TableLayoutPanel _titleRow;
         private readonly Control[] _heroTooltipTargets;
+        private CardActionState _actionState = CardActionState.NonAction;
+        private string? _actionPillText;
 
         public Label TitleLabel => _titleLabel;
         public Label ValueLabel => _valueLabel;
         public Label SubtitleLabel => _subtitleLabel;
+        public Label ActionPillLabel => _actionPillLabel;
+
+        public CardActionState ActionState {
+            get => _actionState;
+            set {
+                _actionState = value;
+                ApplyVisualState();
+            }
+        }
+
+        public string? ActionPillText {
+            get => _actionPillText;
+            set {
+                if (_actionPillText != value) {
+                    _actionPillText = value;
+                    UpdateTitleLayout();
+                }
+                ApplyVisualState();
+            }
+        }
 
         public string Title {
             get => _titleLabel.Text;
@@ -68,7 +95,7 @@ namespace PlayMore35.UI {
                 UseLeftAccentStyle = false
             };
 
-            var valueRow = new TableLayoutPanel {
+            _valueRow = new TableLayoutPanel {
                 Name = "tblCardValueRow",
                 Dock = DockStyle.Top,
                 AutoSize = true,
@@ -79,10 +106,10 @@ namespace PlayMore35.UI {
                 Margin = Padding.Empty,
                 Padding = Padding.Empty
             };
-            valueRow.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 50f));
-            valueRow.ColumnStyles.Add(new ColumnStyle(SizeType.AutoSize));
-            valueRow.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 50f));
-            valueRow.RowStyles.Add(new RowStyle(SizeType.AutoSize));
+            _valueRow.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 50f));
+            _valueRow.ColumnStyles.Add(new ColumnStyle(SizeType.AutoSize));
+            _valueRow.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 50f));
+            _valueRow.RowStyles.Add(new RowStyle(SizeType.AutoSize));
 
             var valueFlow = new FlowLayoutPanel {
                 Name = "pnlCardValueFlow",
@@ -119,7 +146,7 @@ namespace PlayMore35.UI {
 
             valueFlow.Controls.Add(_valueLabel);
             valueFlow.Controls.Add(_subtitleLabel);
-            valueRow.Controls.Add(valueFlow, 1, 0);
+            _valueRow.Controls.Add(valueFlow, 1, 0);
 
             var titleFont = AppFonts.Scala(7.5f, FontStyle.Bold);
             var titlePadding = new Padding(0, 1, 0, 0);
@@ -136,12 +163,44 @@ namespace PlayMore35.UI {
                 Padding = titlePadding
             };
 
+            _actionPillLabel = CardChrome.CreateActionPill(margin: new Padding(4, 0, 0, 0));
+
+            _titleRow = new TableLayoutPanel {
+                Name = "tblCardTitleRow",
+                Dock = DockStyle.Top,
+                AutoSize = true,
+                AutoSizeMode = AutoSizeMode.GrowAndShrink,
+                ColumnCount = 3,
+                RowCount = 1,
+                BackColor = Color.Transparent,
+                Margin = Padding.Empty,
+                Padding = Padding.Empty,
+                Visible = false
+            };
+            _titleRow.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 50f));
+            _titleRow.ColumnStyles.Add(new ColumnStyle(SizeType.AutoSize));
+            _titleRow.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 50f));
+            _titleRow.RowStyles.Add(new RowStyle(SizeType.AutoSize));
+
+            _titleFlow = new FlowLayoutPanel {
+                Name = "pnlCardTitleFlow",
+                AutoSize = true,
+                AutoSizeMode = AutoSizeMode.GrowAndShrink,
+                Anchor = AnchorStyles.None,
+                FlowDirection = FlowDirection.LeftToRight,
+                WrapContents = false,
+                BackColor = Color.Transparent,
+                Margin = Padding.Empty,
+                Padding = Padding.Empty
+            };
+            _titleRow.Controls.Add(_titleFlow, 1, 0);
+
             // Add bottom-first so Dock = Top stacks ValueRow (value + optional inline secondary) above Title.
             Controls.Add(_titleLabel);
-            Controls.Add(valueRow);
+            Controls.Add(_valueRow);
 
             // Exclude _subtitleLabel so callers (e.g. HP's "/ max") can assign an independent subtitle tooltip.
-            _heroTooltipTargets = new Control[] { this, valueRow, valueFlow, _valueLabel, _titleLabel };
+            _heroTooltipTargets = new Control[] { this, _valueRow, valueFlow, _valueLabel, _titleLabel, _titleRow, _titleFlow };
             foreach (var target in _heroTooltipTargets) {
                 if (target != _valueLabel) {
                     target.AttachTooltipResize();
@@ -149,6 +208,67 @@ namespace PlayMore35.UI {
             }
 
             ResumeLayout(performLayout: true);
+        }
+
+        protected override void OnContextMenuStripChanged(EventArgs e) {
+            base.OnContextMenuStripChanged(e);
+            ApplyContextMenuRecursive(this, ContextMenuStrip);
+        }
+
+        private static void ApplyContextMenuRecursive(Control parent, ContextMenuStrip? menu) {
+            foreach (Control child in parent.Controls) {
+                child.ContextMenuStrip = menu;
+                if (child.HasChildren) {
+                    ApplyContextMenuRecursive(child, menu);
+                }
+            }
+        }
+
+        private void UpdateTitleLayout() {
+            SuspendLayout();
+            bool hasPill = !string.IsNullOrEmpty(_actionPillText);
+            if (hasPill) {
+                if (_titleLabel.Parent != _titleFlow) {
+                    Controls.Remove(_titleLabel);
+                    _titleLabel.Dock = DockStyle.None;
+                    _titleLabel.AutoSize = true;
+                    _titleLabel.Anchor = AnchorStyles.None;
+                    _titleFlow.Controls.Clear();
+                    _titleFlow.Controls.Add(_titleLabel);
+                    _titleFlow.Controls.Add(_actionPillLabel);
+                    _titleRow.Visible = true;
+                    Controls.Add(_titleRow);
+                    Controls.SetChildIndex(_titleRow, 0);
+                }
+            } else {
+                if (_titleLabel.Parent != this) {
+                    _titleFlow.Controls.Clear();
+                    _titleRow.Visible = false;
+                    Controls.Remove(_titleRow);
+                    _titleLabel.AutoSize = false;
+                    _titleLabel.Dock = DockStyle.Top;
+                    var titleFont = _titleLabel.Font;
+                    _titleLabel.Height = TextRenderer.MeasureText("A", titleFont).Height + _titleLabel.Padding.Vertical;
+                    Controls.Add(_titleLabel);
+                    Controls.SetChildIndex(_titleLabel, 0);
+                }
+            }
+            ApplyContextMenuRecursive(this, ContextMenuStrip);
+            ResumeLayout(performLayout: true);
+        }
+
+        private void ApplyVisualState() {
+            _chrome.ApplyActionState(_actionState);
+            CardChrome.ApplyActionPillStyle(_actionPillLabel, _actionState, _actionPillText);
+            if (_actionState == CardActionState.Unusable) {
+                _valueLabel.ForeColor = BuildTabPalette.InkFaint;
+                _subtitleLabel.ForeColor = BuildTabPalette.InkFaint;
+                _titleLabel.ForeColor = BuildTabPalette.InkFaint;
+            } else {
+                _valueLabel.ForeColor = BuildTabPalette.Ink;
+                _subtitleLabel.ForeColor = BuildTabPalette.InkMuted;
+                _titleLabel.ForeColor = BuildTabPalette.InkMuted;
+            }
         }
     }
 }

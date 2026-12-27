@@ -7,6 +7,15 @@ using PlayMore35.Global;
 
 namespace PlayMore35.UI {
     /// <summary>
+    /// 3-state visual mode for action-bearing cards (Usable, Unusable, NonAction).
+    /// </summary>
+    public enum CardActionState {
+        NonAction,
+        Usable,
+        Unusable
+    }
+
+    /// <summary>
     /// Optional composition helper that provides shared border painting, hover/active/selected
     /// visual states, an optional clear ('×') button, and WarningBadge placement for UserControl cards
     /// without requiring inheritance from a shared base class.
@@ -27,6 +36,8 @@ namespace PlayMore35.UI {
         private bool _useDashedEmptyStyle;
         private int _leftAccentWidth = 3;
         private Color? _accentColor;
+        private Color? _borderColor;
+        private Color? _leftRailColor;
         private Color _baseBackColor = BuildTabPalette.BgCanvas;
 
         public event EventHandler? ClearClicked;
@@ -96,6 +107,74 @@ namespace PlayMore35.UI {
                     _accentColor = value;
                     _host.Invalidate();
                 }
+            }
+        }
+
+        public Color? BorderColor {
+            set {
+                if (_borderColor != value) {
+                    _borderColor = value;
+                    _host.Invalidate();
+                }
+            }
+        }
+
+        public Color? LeftRailColor {
+            set {
+                if (_leftRailColor != value) {
+                    _leftRailColor = value;
+                    _host.Invalidate();
+                }
+            }
+        }
+
+        public void ApplyActionState(CardActionState state) {
+            switch (state) {
+                case CardActionState.Usable:
+                    BaseBackColor = BuildTabPalette.ForestBg;
+                    BorderColor = BuildTabPalette.ForestBorder;
+                    LeftRailColor = BuildTabPalette.ForestBorder;
+                    break;
+                case CardActionState.Unusable:
+                    BaseBackColor = BuildTabPalette.BgTint;
+                    BorderColor = BuildTabPalette.Rule;
+                    LeftRailColor = null;
+                    break;
+                default:
+                    BaseBackColor = BuildTabPalette.BgTint;
+                    BorderColor = null;
+                    LeftRailColor = null;
+                    break;
+            }
+        }
+
+        public static Label CreateActionPill(string name = "lblActionPill", Padding? margin = null) {
+            return new Label {
+                Name = name,
+                AutoSize = true,
+                Font = AppFonts.Scala(6.75f, FontStyle.Bold),
+                Padding = new Padding(4, 1, 4, 1),
+                Margin = margin ?? new Padding(4, 1, 0, 0),
+                TextAlign = ContentAlignment.MiddleCenter,
+                Visible = false
+            };
+        }
+
+        public static void ApplyActionPillStyle(Label pill, CardActionState state, string? pillText) {
+            if (pill == null) throw new ArgumentNullException(nameof(pill));
+            if (state == CardActionState.NonAction || string.IsNullOrEmpty(pillText)) {
+                pill.Visible = false;
+                return;
+            }
+
+            pill.Text = pillText;
+            pill.Visible = true;
+            if (state == CardActionState.Usable) {
+                pill.BackColor = BuildTabPalette.Forest;
+                pill.ForeColor = Color.White;
+            } else {
+                pill.BackColor = BuildTabPalette.BgDeep;
+                pill.ForeColor = BuildTabPalette.InkFaint;
             }
         }
 
@@ -221,7 +300,12 @@ namespace PlayMore35.UI {
                 g.FillRectangle(accentBrush, 0, 0, _host.Width, 3);
             }
 
-            Color borderColor = DefaultBorder;
+            if (_leftRailColor.HasValue) {
+                using var railBrush = new SolidBrush(_leftRailColor.Value);
+                g.FillRectangle(railBrush, 0, 0, _leftAccentWidth, _host.Height);
+            }
+
+            Color borderColor = _borderColor ?? DefaultBorder;
             float borderWidth = 1f;
             if (_isActiveTarget) {
                 borderColor = ActiveBorder;
@@ -229,7 +313,7 @@ namespace PlayMore35.UI {
             } else if (_isSelected) {
                 borderColor = SelectedBorder;
                 borderWidth = 2f;
-            } else if (_isHovered) {
+            } else if (_isHovered && !_borderColor.HasValue) {
                 borderColor = HoverBorder;
             }
 

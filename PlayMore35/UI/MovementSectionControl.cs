@@ -13,6 +13,7 @@ namespace PlayMore35.UI {
     /// </summary>
     public class MovementSectionControl : UserControl {
         private readonly ICharacterSession _session;
+        private readonly Action? _refreshEffects;
         private readonly HeroStatCard _speedCard;
         private readonly Label _spaceLabel;
         private readonly Label _reachLabel;
@@ -25,6 +26,7 @@ namespace PlayMore35.UI {
 
         public MovementSectionControl(ICharacterSession session, Action? refreshEffects) {
             _session = session ?? throw new ArgumentNullException(nameof(session));
+            _refreshEffects = refreshEffects;
 
             SuspendLayout();
             AutoSize = true;
@@ -53,9 +55,16 @@ namespace PlayMore35.UI {
             _speedCard = new HeroStatCard {
                 Name = "cardSpeed",
                 Title = "Speed",
+                ActionPillText = "MOVE",
                 Dock = DockStyle.Fill,
                 Margin = new Padding(0, 0, 10, 0)
             };
+            var speedMenu = new ContextMenuStrip();
+            speedMenu.Items.Add("Move", null, (s, e) => {
+                _session.ConsumeAction("move");
+                _refreshEffects?.Invoke();
+            });
+            _speedCard.ContextMenuStrip = speedMenu;
 
             var spaceReachColumn = new FlowLayoutPanel {
                 Name = "pnlSpaceReach",
@@ -106,6 +115,9 @@ namespace PlayMore35.UI {
             var speedStat = _session.GetStatistic(LAND_SPEED);
             _speedCard.HeroValue = $"{FormUtils.ValueText(speedStat.Value, false)} ft.";
             _speedCard.HeroTooltip = string.Join("\n", speedStat.Explanation);
+            _speedCard.ActionState = _session.CanPayActionCost("move")
+                ? CardActionState.Usable
+                : CardActionState.Unusable;
 
             FormUtils.LabelStat(_spaceLabel, _session, SPACE, SPACE, " ft.;", false);
             FormUtils.LabelStat(_reachLabel, _session, REACH, REACH, " ft.", false);

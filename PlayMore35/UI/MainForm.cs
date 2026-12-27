@@ -156,6 +156,7 @@ namespace PlayMore35 {
         public void RefreshEffects() {
             session.ForceHiddenFlagsOff();
 
+            timelinePanel?.RefreshTimeline();
             characterTabControl?.RefreshFromSession();
             inventoryTabControl?.RefreshFromSession();
             timelinePanel?.RefreshTimeline();

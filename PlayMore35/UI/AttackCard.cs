@@ -20,7 +20,12 @@ namespace PlayMore35.UI {
         private readonly Label _attackValueLabel;
         private readonly Label _damageValueLabel;
         private readonly Label _critValueLabel;
+        private readonly Label _attackTitleLabel;
+        private readonly Label _damageTitleLabel;
         private readonly Label _critTitleLabel;
+        private readonly Label _actionPillLabel;
+        private CardActionState _actionState = CardActionState.NonAction;
+        private string? _actionPillText;
 
         public Label ModeLabel => _modeLabel;
         public Label WeaponLabel => _weaponLabel;
@@ -28,6 +33,23 @@ namespace PlayMore35.UI {
         public Label DamageValueLabel => _damageValueLabel;
         public Label CritValueLabel => _critValueLabel;
         public Label CritTitleLabel => _critTitleLabel;
+        public Label ActionPillLabel => _actionPillLabel;
+
+        public CardActionState ActionState {
+            get => _actionState;
+            set {
+                _actionState = value;
+                ApplyVisualState();
+            }
+        }
+
+        public string? ActionPillText {
+            get => _actionPillText;
+            set {
+                _actionPillText = value;
+                ApplyVisualState();
+            }
+        }
 
         public AttackCard() {
             Name = "cardAttack";
@@ -74,8 +96,11 @@ namespace PlayMore35.UI {
                 Margin = Padding.Empty
             }.Initialize();
 
+            _actionPillLabel = CardChrome.CreateActionPill(margin: new Padding(6, 1, 0, 0));
+
             _headerFlow.Controls.Add(_modeLabel);
             _headerFlow.Controls.Add(_weaponLabel);
+            _headerFlow.Controls.Add(_actionPillLabel);
 
             _dividerPanel = new Panel {
                 Name = "pnlAttackDivider",
@@ -104,8 +129,8 @@ namespace PlayMore35.UI {
             _stripTable.RowStyles.Add(new RowStyle(SizeType.AutoSize));
             _stripTable.RowStyles.Add(new RowStyle(SizeType.AutoSize));
 
-            var lblAttackTitle = CreateStripTitle("ATTACK");
-            var lblDamageTitle = CreateStripTitle("DAMAGE");
+            _attackTitleLabel = CreateStripTitle("ATTACK");
+            _damageTitleLabel = CreateStripTitle("DAMAGE");
             _critTitleLabel = CreateStripTitle("CRIT");
 
             _attackValueLabel = CreateStripValue("lblAttackBonus");
@@ -115,8 +140,8 @@ namespace PlayMore35.UI {
             _stripTable.Controls.Add(_attackValueLabel, 0, 0);
             _stripTable.Controls.Add(_damageValueLabel, 1, 0);
             _stripTable.Controls.Add(_critValueLabel, 2, 0);
-            _stripTable.Controls.Add(lblAttackTitle, 0, 1);
-            _stripTable.Controls.Add(lblDamageTitle, 1, 1);
+            _stripTable.Controls.Add(_attackTitleLabel, 0, 1);
+            _stripTable.Controls.Add(_damageTitleLabel, 1, 1);
             _stripTable.Controls.Add(_critTitleLabel, 2, 1);
 
             // Add bottom-first so Dock = Top stacks Header -> Divider -> Strip.
@@ -154,6 +179,44 @@ namespace PlayMore35.UI {
                 ? $"CRIT ({attack.ThreatRange}-20)"
                 : "CRIT";
             FormUtils.ToolTipStatLabel(_critValueLabel, attack.CriticalDamage.explanation);
+        }
+
+        protected override void OnContextMenuStripChanged(EventArgs e) {
+            base.OnContextMenuStripChanged(e);
+            ApplyContextMenuRecursive(this, ContextMenuStrip);
+        }
+
+        private static void ApplyContextMenuRecursive(Control parent, ContextMenuStrip? menu) {
+            foreach (Control child in parent.Controls) {
+                child.ContextMenuStrip = menu;
+                if (child.HasChildren) {
+                    ApplyContextMenuRecursive(child, menu);
+                }
+            }
+        }
+
+        private void ApplyVisualState() {
+            _chrome.ApplyActionState(_actionState);
+            CardChrome.ApplyActionPillStyle(_actionPillLabel, _actionState, _actionPillText);
+            if (_actionState == CardActionState.Unusable) {
+                _modeLabel.ForeColor = BuildTabPalette.InkFaint;
+                _weaponLabel.ForeColor = BuildTabPalette.InkFaint;
+                _attackValueLabel.ForeColor = BuildTabPalette.InkFaint;
+                _damageValueLabel.ForeColor = BuildTabPalette.InkFaint;
+                _critValueLabel.ForeColor = BuildTabPalette.InkFaint;
+                _attackTitleLabel.ForeColor = BuildTabPalette.InkFaint;
+                _damageTitleLabel.ForeColor = BuildTabPalette.InkFaint;
+                _critTitleLabel.ForeColor = BuildTabPalette.InkFaint;
+            } else {
+                _modeLabel.ForeColor = BuildTabPalette.InkMuted;
+                _weaponLabel.ForeColor = BuildTabPalette.Crimson;
+                _attackValueLabel.ForeColor = BuildTabPalette.Ink;
+                _damageValueLabel.ForeColor = BuildTabPalette.Ink;
+                _critValueLabel.ForeColor = BuildTabPalette.Ink;
+                _attackTitleLabel.ForeColor = BuildTabPalette.InkMuted;
+                _damageTitleLabel.ForeColor = BuildTabPalette.InkMuted;
+                _critTitleLabel.ForeColor = BuildTabPalette.InkMuted;
+            }
         }
 
         private void OnDividerPaint(object? sender, PaintEventArgs e) {

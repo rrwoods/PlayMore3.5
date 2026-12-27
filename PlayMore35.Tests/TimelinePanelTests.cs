@@ -387,6 +387,43 @@ namespace PlayMore35.Tests {
             }
         }
 
+        [TestMethod]
+        public void MainForm_SpeedMove_UpdatesTimelinePanelBadgesAndCharacterTabHighlights() {
+            var session = CreateSessionAtTime(new DateTime(2026, 10, 6, 12, 0, 0), currentRound: 0);
+            session.StartCombat();
+            session.BeginTurn();
+
+            using (var form = new MainForm(session)) {
+                form.StartPosition = FormStartPosition.Manual;
+                form.Location = new Point(-2000, -2000);
+                form.ShowInTaskbar = false;
+                form.Show();
+                Application.DoEvents();
+
+                var lblMove = form.timelinePanel.Controls.Find("lblMoveAction", true).OfType<Label>().Single();
+                var lblStd = form.timelinePanel.Controls.Find("lblStdAction", true).OfType<Label>().Single();
+                Assert.AreEqual("Move: 1", lblMove.Text);
+                Assert.AreEqual("Std: 1", lblStd.Text);
+
+                var speedCard = form.Controls.Find("cardSpeed", true).OfType<HeroStatCard>().Single();
+                var moveItem = speedCard.ContextMenuStrip!.Items.OfType<ToolStripMenuItem>()
+                    .Single(i => i.Text == "Move");
+                moveItem.PerformClick();
+
+                Assert.AreEqual("Move: 0", lblMove.Text);
+                Assert.AreEqual("Std: 1", lblStd.Text);
+                Assert.AreEqual(BuildTabPalette.InkFaint, lblMove.ForeColor);
+                Assert.AreEqual(CardActionState.Usable, speedCard.ActionState);
+
+                // Second Move uses standard fallback -> both Move and Std at 0, Speed card dimmed
+                moveItem.PerformClick();
+                Assert.AreEqual("Move: 0", lblMove.Text);
+                Assert.AreEqual("Std: 0", lblStd.Text);
+                Assert.AreEqual(BuildTabPalette.InkFaint, lblStd.ForeColor);
+                Assert.AreEqual(CardActionState.Unusable, speedCard.ActionState);
+            }
+        }
+
         private static System.Collections.Generic.IEnumerable<Label> GetDescendantLabels(Control root) {
             foreach (Control child in root.Controls) {
                 if (child is Label lbl) yield return lbl;

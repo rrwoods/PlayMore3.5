@@ -125,7 +125,7 @@ namespace PlayMore35.UI {
             );
 
             _movementSection = new MovementSectionControl(_session, _refreshEffects);
-            _attacksSection = new AttacksSectionControl(_session);
+            _attacksSection = new AttacksSectionControl(_session, _refreshEffects);
             var attacksSectionWrapper = new CharacterSectionControl("Attacks", _attacksSection);
             attacksSectionWrapper.SetHeaderRightControl(_attacksSection.BabGrpHeaderControl);
 

@@ -79,6 +79,42 @@ namespace PlayMore35.Tests {
         }
 
         [TestMethod]
+        public void HeroStatCard_ActionState_UpdatesColorsRailAndPill() {
+            using var host = new Form();
+            using var card = new HeroStatCard {
+                Title = "Speed",
+                HeroValue = "30 ft."
+            };
+            host.Controls.Add(card);
+            host.Show();
+
+            // Default NonAction state: neutral Ink on BgTint, no pill
+            Assert.AreEqual(CardActionState.NonAction, card.ActionState);
+            Assert.AreEqual(BuildTabPalette.BgTint, card.BackColor);
+            Assert.AreEqual(BuildTabPalette.Ink, card.ValueLabel.ForeColor);
+            Assert.IsFalse(card.ActionPillLabel.Visible);
+
+            // Usable state: ForestBg fill, Ink value, visible MOVE pill
+            card.ActionPillText = "MOVE";
+            card.ActionState = CardActionState.Usable;
+            Assert.AreEqual(BuildTabPalette.ForestBg, card.BackColor);
+            Assert.AreEqual(BuildTabPalette.Ink, card.ValueLabel.ForeColor);
+            Assert.IsTrue(card.ActionPillLabel.Visible);
+            Assert.AreEqual("MOVE", card.ActionPillLabel.Text);
+            Assert.AreEqual(BuildTabPalette.Forest, card.ActionPillLabel.BackColor);
+            Assert.AreEqual(Color.White, card.ActionPillLabel.ForeColor);
+
+            // Unusable state: dimmed fill (BgTint), InkFaint foreground, muted pill
+            card.ActionState = CardActionState.Unusable;
+            Assert.AreEqual(BuildTabPalette.BgTint, card.BackColor);
+            Assert.AreEqual(BuildTabPalette.InkFaint, card.ValueLabel.ForeColor);
+            Assert.AreEqual(BuildTabPalette.InkFaint, card.TitleLabel.ForeColor);
+            Assert.IsTrue(card.ActionPillLabel.Visible);
+            Assert.AreEqual(BuildTabPalette.BgDeep, card.ActionPillLabel.BackColor);
+            Assert.AreEqual(BuildTabPalette.InkFaint, card.ActionPillLabel.ForeColor);
+        }
+
+        [TestMethod]
         public void CharacterTabControl_WiresFourColumnsAndAllTwelveTextEffectSections_AndCollapsesEmpty() {
             var fakeCatalog = new FakeRulesCatalog(inner: _catalog);
             void AddTextEffect(string name, string category, string desc) {

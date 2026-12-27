@@ -14,6 +14,7 @@ namespace PlayMore35.UI {
     /// </summary>
     public class AttacksSectionControl : UserControl {
         private readonly ICharacterSession _session;
+        private readonly Action? _refreshEffects;
         private readonly FlowLayoutPanel _babGrpHeaderControl;
         private readonly Label _babLabel;
         private readonly Label _grpLabel;
@@ -23,8 +24,9 @@ namespace PlayMore35.UI {
         public Label BabLabel => _babLabel;
         public Label GrpLabel => _grpLabel;
 
-        public AttacksSectionControl(ICharacterSession session) {
+        public AttacksSectionControl(ICharacterSession session, Action? refreshEffects = null) {
             _session = session ?? throw new ArgumentNullException(nameof(session));
+            _refreshEffects = refreshEffects;
 
             SuspendLayout();
             AutoSize = true;
@@ -92,8 +94,20 @@ namespace PlayMore35.UI {
                 .Where(r => r.ActionType == RoutineActionType.FullAttack && r.Attacks.Count > 1)
                 .ToList();
 
+            bool stdUsable = _session.CanPayActionCost("std");
+            bool fullUsable = _session.CanPayActionCost("full-round");
+
+            ContextMenuStrip CreateUseMenu(string actionCost) {
+                var menu = new ContextMenuStrip();
+                menu.Items.Add("Use", null, (s, e) => {
+                    _session.ConsumeAction(actionCost);
+                    _refreshEffects?.Invoke();
+                });
+                return menu;
+            }
+
             var items = new List<Control>();
-            void AddAttackCard(Attack attack) {
+            void AddAttackCard(Attack attack, string pillText, bool usable, string actionCost) {
                 if (items.Count > 0 && items[items.Count - 1] is AttackCard) {
                     items.Add(new Panel {
                         Height = 4,
@@ -105,31 +119,55 @@ namespace PlayMore35.UI {
                 }
                 var card = new AttackCard();
                 card.SetAttack(attack);
+                card.ActionPillText = pillText;
+                card.ActionState = usable ? CardActionState.Usable : CardActionState.Unusable;
+                card.ContextMenuStrip = CreateUseMenu(actionCost);
                 items.Add(card);
             }
 
             foreach (var routine in standardRoutines) {
                 foreach (var attack in routine.Attacks) {
-                    AddAttackCard(attack);
+                    AddAttackCard(attack, "STD", stdUsable, "std");
                 }
             }
 
             foreach (var routine in fullRoutines) {
+                var fullState = fullUsable ? CardActionState.Usable : CardActionState.Unusable;
+                var groupHeaderRow = new FlowLayoutPanel {
+                    Name = "pnlFullAttackGroup",
+                    AutoSize = true,
+                    AutoSizeMode = AutoSizeMode.GrowAndShrink,
+                    Dock = DockStyle.Top,
+                    FlowDirection = FlowDirection.LeftToRight,
+                    WrapContents = false,
+                    BackColor = Color.Transparent,
+                    Margin = Padding.Empty,
+                    Padding = Padding.Empty
+                };
                 var groupHeader = new Label {
                     Name = "lblFullAttackGroup",
                     AutoSize = true,
-                    Dock = DockStyle.Top,
                     Text = FormatFullAttackHeader(routine),
                     Font = AppFonts.Scala(8.25f, FontStyle.Bold),
-                    ForeColor = BuildTabPalette.InkMuted,
+                    ForeColor = fullUsable ? BuildTabPalette.InkMuted : BuildTabPalette.InkFaint,
                     BackColor = Color.Transparent,
                     Margin = Padding.Empty,
                     Padding = new Padding(0, 6, 0, 4)
                 };
-                items.Add(groupHeader);
+                var groupPill = CardChrome.CreateActionPill(margin: new Padding(6, 5, 0, 0));
+                CardChrome.ApplyActionPillStyle(groupPill, fullState, "FULL");
+
+                var headerMenu = CreateUseMenu("full-round");
+                groupHeaderRow.ContextMenuStrip = headerMenu;
+                groupHeader.ContextMenuStrip = headerMenu;
+                groupPill.ContextMenuStrip = headerMenu;
+
+                groupHeaderRow.Controls.Add(groupHeader);
+                groupHeaderRow.Controls.Add(groupPill);
+                items.Add(groupHeaderRow);
 
                 foreach (var attack in routine.Attacks) {
-                    AddAttackCard(attack);
+                    AddAttackCard(attack, "FULL", fullUsable, "full-round");
                 }
             }
 

@@ -483,5 +483,147 @@ namespace PlayMore35.Tests {
             CollectionAssert.Contains(groupHeaders, "FULL ATTACK (MORNINGSTAR + DAGGER)");
             CollectionAssert.Contains(groupHeaders, "FULL ATTACK (MORNINGSTAR + THROWN DAGGER)");
         }
+
+        [TestMethod]
+        public void MovementSection_SpeedCard_MoveContextMenuConsumesMoveThenStandardAndUpdatesVisuals() {
+            var character = new Character { name = "Runner", race = "Human" };
+            var session = new CharacterSession(character, _catalog);
+            session.StartCombat();
+            session.BeginTurn();
+
+            using var host = new Form { Size = new Size(1280, 800) };
+            CharacterTabControl? tab = null;
+            tab = new CharacterTabControl(session, () => tab?.RefreshFromSession());
+            host.Controls.Add(tab);
+            host.Show();
+
+            var speedCard = tab.MyTurnColumn.Controls.Find("cardSpeed", true).OfType<HeroStatCard>().Single();
+            var acCard = tab.EnemyTurnColumn.Controls.Find("cardAc", true).OfType<HeroStatCard>().Single();
+            var hpCard = tab.EnemyTurnColumn.Controls.Find("cardHitPoints", true).OfType<HeroStatCard>().Single();
+
+            // Non-action cards stay neutral
+            Assert.AreEqual(CardActionState.NonAction, acCard.ActionState);
+            Assert.IsFalse(acCard.ActionPillLabel.Visible);
+            Assert.AreEqual(CardActionState.NonAction, hpCard.ActionState);
+            Assert.IsFalse(hpCard.ActionPillLabel.Visible);
+
+            // Speed card starts usable with MOVE pill and Move context menu item
+            Assert.AreEqual(CardActionState.Usable, speedCard.ActionState);
+            Assert.AreEqual(BuildTabPalette.ForestBg, speedCard.BackColor);
+            Assert.IsTrue(speedCard.ActionPillLabel.Visible);
+            Assert.AreEqual("MOVE", speedCard.ActionPillLabel.Text);
+
+            Assert.IsNotNull(speedCard.ContextMenuStrip);
+            var moveItem = speedCard.ContextMenuStrip!.Items.OfType<ToolStripMenuItem>()
+                .Single(i => i.Text == "Move");
+            Assert.IsTrue(moveItem.Enabled);
+
+            // First Move consumes 1 move action; standard remains 1 -> still usable
+            moveItem.PerformClick();
+            Assert.AreEqual(0, session.Timeline.MoveActions);
+            Assert.AreEqual(1, session.Timeline.StandardActions);
+            Assert.AreEqual(CardActionState.Usable, speedCard.ActionState);
+
+            // Second Move falls back to consuming 1 standard action -> now unusable (dimmed)
+            moveItem.PerformClick();
+            Assert.AreEqual(0, session.Timeline.MoveActions);
+            Assert.AreEqual(0, session.Timeline.StandardActions);
+            Assert.AreEqual(CardActionState.Unusable, speedCard.ActionState);
+            Assert.AreEqual(BuildTabPalette.InkFaint, speedCard.ValueLabel.ForeColor);
+            Assert.AreEqual(BuildTabPalette.BgTint, speedCard.BackColor);
+
+            // Menu item remains enabled/clickable even when dimmed (no hard lock)
+            Assert.IsTrue(moveItem.Enabled);
+            moveItem.PerformClick();
+            Assert.AreEqual(0, session.Timeline.MoveActions);
+            Assert.AreEqual(0, session.Timeline.StandardActions);
+        }
+
+        [TestMethod]
+        public void AttacksSection_UseContextMenusAndThreeStateVisuals_ConsumeStdAndFullRound() {
+            var character = new Character { name = "Warrior", race = "Human" };
+            character.classLevels.Clear();
+            for (int i = 0; i < 6; i++) {
+                character.classLevels.Add("Fighter");
+            }
+            var session = new CharacterSession(character, _catalog);
+            session.AddLocation("Carried");
+            session.AddItem("Carried", "Longsword", 1);
+            var longsword = session.Character.inventory["Carried"].weapons.First();
+            session.Equip("Carried", PlayMore35.Items.EquipmentSlot.PrimaryHand, longsword);
+
+            session.StartCombat();
+            session.BeginTurn();
+
+            using var host = new Form { Size = new Size(1280, 800) };
+            CharacterTabControl? tab = null;
+            tab = new CharacterTabControl(session, () => tab?.RefreshFromSession());
+            host.Controls.Add(tab);
+            host.Show();
+
+            var attacksSection = tab.MyTurnColumn.Controls.OfType<CharacterSectionControl>()
+                .Single(s => s.HeaderLabel.Text == "ATTACKS");
+
+            var cards = attacksSection.Controls.Find("cardAttack", true)
+                .OfType<AttackCard>()
+                .OrderBy(c => c.Top)
+                .ToList();
+            Assert.AreEqual(3, cards.Count);
+            var stdCard = cards[0];
+            var fullCard1 = cards[1];
+            var fullCard2 = cards[2];
+            var fullHeader = attacksSection.Controls.Find("lblFullAttackGroup", true).OfType<Label>().Single();
+
+            // Initially all usable (1 std, 1 move)
+            Assert.AreEqual(CardActionState.Usable, stdCard.ActionState);
+            Assert.AreEqual("STD", stdCard.ActionPillLabel.Text);
+            Assert.AreEqual(CardActionState.Usable, fullCard1.ActionState);
+            Assert.AreEqual("FULL", fullCard1.ActionPillLabel.Text);
+            Assert.AreEqual(CardActionState.Usable, fullCard2.ActionState);
+            Assert.AreEqual("FULL", fullCard2.ActionPillLabel.Text);
+
+            // Standard AttackCard Use consumes 1 standard -> std and full both become unusable
+            var stdUse = stdCard.ContextMenuStrip!.Items.OfType<ToolStripMenuItem>().Single(i => i.Text == "Use");
+            Assert.IsTrue(stdUse.Enabled);
+            stdUse.PerformClick();
+
+            Assert.AreEqual(0, session.Timeline.StandardActions);
+            Assert.AreEqual(1, session.Timeline.MoveActions);
+
+            cards = attacksSection.Controls.Find("cardAttack", true).OfType<AttackCard>().OrderBy(c => c.Top).ToList();
+            stdCard = cards[0];
+            fullCard1 = cards[1];
+            fullHeader = attacksSection.Controls.Find("lblFullAttackGroup", true).OfType<Label>().Single();
+
+            Assert.AreEqual(CardActionState.Unusable, stdCard.ActionState);
+            Assert.AreEqual(BuildTabPalette.InkFaint, stdCard.WeaponLabel.ForeColor);
+            Assert.AreEqual(CardActionState.Unusable, fullCard1.ActionState);
+            Assert.AreEqual(BuildTabPalette.InkFaint, fullHeader.ForeColor);
+            Assert.IsTrue(stdCard.ContextMenuStrip!.Items.OfType<ToolStripMenuItem>().Single(i => i.Text == "Use").Enabled);
+
+            // EndTurn + BeginTurn refreshes actions; test FULL ATTACK header Use consumes standard + move
+            session.EndTurn();
+            session.BeginTurn();
+            tab.RefreshFromSession();
+
+            fullHeader = attacksSection.Controls.Find("lblFullAttackGroup", true).OfType<Label>().Single();
+            var headerUse = fullHeader.ContextMenuStrip!.Items.OfType<ToolStripMenuItem>().Single(i => i.Text == "Use");
+            headerUse.PerformClick();
+
+            Assert.AreEqual(0, session.Timeline.StandardActions);
+            Assert.AreEqual(0, session.Timeline.MoveActions);
+
+            // EndTurn + BeginTurn refreshes actions; test Full Attack card Use consumes standard + move
+            session.EndTurn();
+            session.BeginTurn();
+            tab.RefreshFromSession();
+
+            cards = attacksSection.Controls.Find("cardAttack", true).OfType<AttackCard>().OrderBy(c => c.Top).ToList();
+            var fullCardUse = cards[2].ContextMenuStrip!.Items.OfType<ToolStripMenuItem>().Single(i => i.Text == "Use");
+            fullCardUse.PerformClick();
+
+            Assert.AreEqual(0, session.Timeline.StandardActions);
+            Assert.AreEqual(0, session.Timeline.MoveActions);
+        }
     }
 }
