@@ -7,11 +7,9 @@ using System.Windows.Forms;
 
 namespace PlayMore35 {
     public class TimelinePanel : FlowLayoutPanel {
-        private readonly Func<PickTimeMode, DateTime, DateTime, DateTime?> promptTime;
         private ICharacterSession? session;
-        private Action? onEffectsChanged;
-        private Action? onCampaignTimeChanged;
-        private Action? onTimelineChanged;
+
+        public TimelineCoordinator Coordinator { get; }
 
         private readonly Button btnCombat = new Button {
             Text = "",
@@ -49,14 +47,14 @@ namespace PlayMore35 {
         public TimelinePanel() : this(ShowPickTimeDialog) { }
 
         public TimelinePanel(Func<PickTimeMode, DateTime, DateTime, DateTime?> promptTime) {
-            this.promptTime = promptTime ?? throw new ArgumentNullException(nameof(promptTime));
+            Coordinator = new TimelineCoordinator(promptTime ?? throw new ArgumentNullException(nameof(promptTime)));
             FlowDirection = FlowDirection.LeftToRight;
             AutoSize = true;
 
-            btnCombat.Click += Combat_Click;
-            btnTurn.Click += Turn_Click;
-            btnAdvanceTo.Click += AdvanceTo_Click;
-            lblTimelineReadout.LinkClicked += TimelineReadout_LinkClicked;
+            btnCombat.Click += (s, e) => Coordinator.ToggleCombat();
+            btnTurn.Click += (s, e) => Coordinator.ToggleTurn();
+            btnAdvanceTo.Click += (s, e) => Coordinator.RequestAdvance();
+            lblTimelineReadout.LinkClicked += (s, e) => Coordinator.RequestCampaignTimeAdjust();
 
             Controls.Add(btnCombat);
             Controls.Add(btnTurn);
@@ -69,9 +67,14 @@ namespace PlayMore35 {
 
         public void Initialize(ICharacterSession session, Action? onEffectsChanged = null, Action? onCampaignTimeChanged = null, Action? onTimelineChanged = null) {
             this.session = session ?? throw new ArgumentNullException(nameof(session));
-            this.onEffectsChanged = onEffectsChanged;
-            this.onCampaignTimeChanged = onCampaignTimeChanged;
-            this.onTimelineChanged = onTimelineChanged;
+            Coordinator.BindSession(
+                this.session,
+                onEffectsChanged,
+                onCampaignTimeChanged,
+                () => {
+                    RefreshTimeline();
+                    onTimelineChanged?.Invoke();
+                });
             RefreshTimeline();
         }
 
@@ -82,67 +85,6 @@ namespace PlayMore35 {
                 }
                 return null;
             }
-        }
-
-        internal void TriggerCombatToggleForTest() => Combat_Click(this, EventArgs.Empty);
-
-        internal void TriggerTurnToggleForTest() => Turn_Click(this, EventArgs.Empty);
-
-        private void Combat_Click(object? sender, EventArgs e) {
-            if (session == null) {
-                return;
-            }
-            var result = session.Timeline.Combat ? session.EndCombat() : session.StartCombat();
-            if (result.RefreshRequirement != TimelineRefreshRequirement.None) {
-                onEffectsChanged?.Invoke();
-            }
-            CompleteTimelineUpdate();
-        }
-
-        private void Turn_Click(object? sender, EventArgs e) {
-            if (session == null) {
-                return;
-            }
-            var result = session.Timeline.IsInTurn ? session.EndTurn() : session.BeginTurn();
-            if (result.RefreshRequirement != TimelineRefreshRequirement.None) {
-                onEffectsChanged?.Invoke();
-            }
-            CompleteTimelineUpdate();
-        }
-
-        private void AdvanceTo_Click(object? sender, EventArgs e) {
-            if (session == null) {
-                return;
-            }
-            DateTime cur = session.Timeline.CurrentTime;
-            DateTime? chosen = promptTime(PickTimeMode.AdvanceTimeline, cur, cur);
-            if (!chosen.HasValue) {
-                return;
-            }
-            var result = session.AdvanceTo(chosen.Value);
-            if (result.RefreshRequirement != TimelineRefreshRequirement.None) {
-                onEffectsChanged?.Invoke();
-            }
-            CompleteTimelineUpdate();
-        }
-
-        private void TimelineReadout_LinkClicked(object? sender, LinkLabelLinkClickedEventArgs e) {
-            if (session == null || session.Timeline.Combat) {
-                return;
-            }
-            DateTime cur = session.Timeline.CurrentTime;
-            DateTime? chosen = promptTime(PickTimeMode.AdjustCampaignSetting, cur, session.Timeline.MinCampaignTime);
-            if (!chosen.HasValue) {
-                return;
-            }
-            session.SetCampaignTime(chosen.Value);
-            onCampaignTimeChanged?.Invoke();
-            CompleteTimelineUpdate();
-        }
-
-        private void CompleteTimelineUpdate() {
-            RefreshTimeline();
-            onTimelineChanged?.Invoke();
         }
 
         public void RefreshTimeline() {

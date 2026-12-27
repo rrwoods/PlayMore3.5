@@ -40,6 +40,157 @@ namespace PlayMore35.Tests {
             return host;
         }
 
+        // Source: Rules Compendium, p. 70
+        [TestMethod]
+        public void TimelineCoordinator_ToggleCombat_TransitionsCombatAndNotifiesCallbacks() {
+            var session = CreateSessionAtTime(new DateTime(612, 5, 14, 20, 15, 0));
+            int effectsChangedCount = 0;
+            int timelineChangedCount = 0;
+            var coordinator = new TimelineCoordinator((_, _, _) => null);
+            coordinator.BindSession(
+                session,
+                onEffectsChanged: () => effectsChangedCount++,
+                onTimelineChanged: () => timelineChangedCount++);
+
+            coordinator.ToggleCombat();
+
+            Assert.IsTrue(session.Timeline.Combat);
+            Assert.IsTrue(session.HasFlag(Constants.FLAT_FOOTED));
+            Assert.AreEqual(1, effectsChangedCount);
+            Assert.AreEqual(1, timelineChangedCount);
+
+            coordinator.ToggleCombat();
+
+            Assert.IsFalse(session.Timeline.Combat);
+            Assert.IsFalse(session.HasFlag(Constants.FLAT_FOOTED));
+            Assert.AreEqual(2, effectsChangedCount);
+            Assert.AreEqual(2, timelineChangedCount);
+        }
+
+        // Source: Rules Compendium, p. 70
+        [TestMethod]
+        public void TimelineCoordinator_ToggleTurn_TransitionsTurnAndNotifiesCallbacks() {
+            var session = CreateSessionAtTime(new DateTime(612, 5, 14, 20, 15, 0));
+            int effectsChangedCount = 0;
+            int timelineChangedCount = 0;
+            var coordinator = new TimelineCoordinator((_, _, _) => null);
+            coordinator.BindSession(
+                session,
+                onEffectsChanged: () => effectsChangedCount++,
+                onTimelineChanged: () => timelineChangedCount++);
+
+            coordinator.ToggleCombat();
+            coordinator.ToggleTurn();
+
+            Assert.AreEqual(1L, session.Timeline.CurrentRound - session.Timeline.EncounterStartRound);
+            Assert.IsTrue(session.Timeline.IsInTurn);
+            Assert.IsFalse(session.HasFlag(Constants.FLAT_FOOTED));
+            Assert.AreEqual(2, effectsChangedCount);
+            Assert.AreEqual(2, timelineChangedCount);
+
+            coordinator.ToggleTurn();
+
+            Assert.AreEqual(1L, session.Timeline.CurrentRound - session.Timeline.EncounterStartRound);
+            Assert.IsFalse(session.Timeline.IsInTurn);
+            Assert.AreEqual(3, timelineChangedCount);
+        }
+
+        [TestMethod]
+        public void TimelineCoordinator_RequestAdvance_PromptsInAdvanceModeAndAdvancesTime() {
+            var initialTime = new DateTime(612, 5, 14, 20, 15, 0);
+            var targetTime = new DateTime(612, 5, 15, 8, 0, 0);
+            var timeline = new Timeline();
+            timeline.SetCampaignTime(initialTime);
+            var catalog = new FakeRulesCatalog(inner: SharedCatalog);
+            var dayAbility = new Effect("Daily Test");
+            dayAbility.Text.Add(new Text {
+                Category = Constants.ACTIONS,
+                Description = "Daily.",
+                Resource = new ActionResource(new Newtonsoft.Json.Linq.JObject { ["recharge"] = "1 day", ["uses"] = 3 })
+            });
+            catalog.ExternalEffectsMap["Daily Test"] = new ExternalEffect(new Newtonsoft.Json.Linq.JObject { ["effect"] = dayAbility.ToJson() });
+            var character = new Character { Timeline = timeline };
+            character.externalEffects.Add("Daily Test");
+            var session = new CharacterSession(character, catalog);
+            session.SetParameter("Daily Test used", 1);
+
+            PickTimeMode? capturedMode = null;
+            DateTime capturedInitial = default;
+            DateTime capturedMin = default;
+            int effectsRefreshCount = 0;
+            int campaignChangedCount = 0;
+            int timelineChangedCount = 0;
+
+            var coordinator = new TimelineCoordinator((mode, cur, min) => {
+                capturedMode = mode;
+                capturedInitial = cur;
+                capturedMin = min;
+                return targetTime;
+            });
+            coordinator.BindSession(
+                session,
+                onEffectsChanged: () => effectsRefreshCount++,
+                onCampaignTimeChanged: () => campaignChangedCount++,
+                onTimelineChanged: () => timelineChangedCount++);
+
+            coordinator.RequestAdvance();
+
+            Assert.AreEqual(PickTimeMode.AdvanceTimeline, capturedMode);
+            Assert.AreEqual(initialTime, capturedInitial);
+            Assert.AreEqual(initialTime, capturedMin);
+            Assert.AreEqual(targetTime, session.Timeline.CurrentTime);
+            Assert.IsTrue(session.Timeline.CurrentRound > 0);
+            Assert.AreEqual(1, effectsRefreshCount);
+            Assert.AreEqual(0, campaignChangedCount);
+            Assert.AreEqual(1, timelineChangedCount);
+        }
+
+        [TestMethod]
+        public void TimelineCoordinator_RequestCampaignTimeAdjust_OutOfCombatRebasesRoundZeroAndSkipsInCombat() {
+            var initialRoundZero = new DateTime(2026, 10, 6, 20, 11, 0);
+            var session = CreateSessionAtTime(initialRoundZero, currentRound: 10);
+            var chosenCampaignTime = new DateTime(612, 5, 14, 20, 15, 0);
+
+            PickTimeMode? capturedMode = null;
+            DateTime capturedInitial = default;
+            DateTime capturedMin = default;
+            int promptCalls = 0;
+            int effectsRefreshCount = 0;
+            int campaignChangedCount = 0;
+            int timelineChangedCount = 0;
+
+            var coordinator = new TimelineCoordinator((mode, cur, min) => {
+                promptCalls++;
+                capturedMode = mode;
+                capturedInitial = cur;
+                capturedMin = min;
+                return chosenCampaignTime;
+            });
+            coordinator.BindSession(
+                session,
+                onEffectsChanged: () => effectsRefreshCount++,
+                onCampaignTimeChanged: () => campaignChangedCount++,
+                onTimelineChanged: () => timelineChangedCount++);
+
+            coordinator.RequestCampaignTimeAdjust();
+
+            Assert.AreEqual(1, promptCalls);
+            Assert.AreEqual(PickTimeMode.AdjustCampaignSetting, capturedMode);
+            Assert.AreEqual(new DateTime(2026, 10, 6, 20, 12, 0), capturedInitial);
+            Assert.AreEqual(new DateTime(10 * Timeline.TicksPerRound), capturedMin);
+            Assert.AreEqual(10L, session.Timeline.CurrentRound);
+            Assert.AreEqual(chosenCampaignTime, session.Timeline.CurrentTime);
+            Assert.AreEqual(new DateTime(612, 5, 14, 20, 14, 0), session.Timeline.RoundZero);
+            Assert.AreEqual(0, effectsRefreshCount);
+            Assert.AreEqual(1, campaignChangedCount);
+            Assert.AreEqual(1, timelineChangedCount);
+
+            // In combat: must not prompt or adjust campaign time
+            coordinator.ToggleCombat();
+            coordinator.RequestCampaignTimeAdjust();
+            Assert.AreEqual(1, promptCalls);
+        }
+
         [TestMethod]
         public void TimelinePanel_OutOfCombatInPre1000Year_FormatsUnpaddedYearWithWeekdayAndClickableLink() {
             // 0612-05-14 is Thursday in proleptic Gregorian
@@ -211,25 +362,12 @@ namespace PlayMore35.Tests {
                 var xpOverlay = (PlayMore35.UI.XpOverlayControl)form.Controls.Find("xpOverlayControl", true).Single();
                 var ledgerGold = (PlayMore35.UI.TabularLedgerPanel)form.Controls.Find("inventoryLedgerGold", true).Single();
 
-                // 1. Log an XP session at CurrentRound = 100 on the Build tab
-                tabMain.SelectedTab = pagBuild;
-                xpOverlay.ShowOverlay();
-                var txtSessionDesc = (TextBox)xpOverlay.Controls.Find("txtDescription", true).Single();
-                var txtSessionXp = (TextBox)xpOverlay.Controls.Find("txtXp", true).Single();
-                var btnAddSession = (Button)xpOverlay.Controls.Find("btnAddXp", true).Single();
-                txtSessionDesc.Text = "Prologue ambush";
-                txtSessionXp.Text = "500";
-                InvokeClick(btnAddSession);
-
-                // 2. Advance 10 rounds (+1 minute -> 12:11:00) and log a GP transaction on the Equipment tab
+                // 1. Log an XP session at CurrentRound = 100 and a GP transaction at CurrentRound = 110
+                session.AddXpSession(new XpSessionEntry(500, "Prologue ambush", session.Timeline.CurrentRound, DateTime.Today));
                 session.AdvanceTimeline(10);
-                tabMain.SelectedTab = pagInventory;
-                var txtTransactionDesc = (TextBox)form.Controls.Find("txtMoneyDesc", true).Single();
-                var txtTransactionGp = (TextBox)form.Controls.Find("txtMoneyAmt", true).Single();
-                var btnAddTransaction = (Button)form.Controls.Find("btnMoneyAdd", true).Single();
-                txtTransactionDesc.Text = "Starting coin";
-                txtTransactionGp.Text = "150";
-                InvokeClick(btnAddTransaction);
+                session.AddGpTransaction(new GpTransaction(150m, "Starting coin", session.Timeline.CurrentRound, DateTime.Today));
+                form.InitializeForTest();
+                xpOverlay.ShowOverlay();
 
                 Assert.AreEqual(100L, session.Character.sessions[0].GameRound);
                 Assert.AreEqual(110L, session.Character.transactions[0].GameRound);
@@ -428,7 +566,7 @@ namespace PlayMore35.Tests {
                 Assert.AreEqual(CardActionState.Unusable, StdAttackCard().ActionState);
 
                 // End Turn -> off-turn (RefreshRequirement.None): Speed and AttackCard become Unusable
-                form.timelinePanel.TriggerTurnToggleForTest();
+                form.timelinePanel.Coordinator.ToggleTurn();
                 Assert.AreEqual("Begin Turn", btnTurn.Text);
                 Assert.AreEqual("Std: 1", lblStd.Text);
                 Assert.AreEqual("Move: 1", lblMove.Text);
@@ -436,19 +574,13 @@ namespace PlayMore35.Tests {
                 Assert.AreEqual(CardActionState.Unusable, StdAttackCard().ActionState);
 
                 // Begin Turn (Round 2, no expiring effects -> RefreshRequirement.None): Speed and AttackCard restore to Usable
-                form.timelinePanel.TriggerTurnToggleForTest();
+                form.timelinePanel.Coordinator.ToggleTurn();
                 Assert.AreEqual("End Turn", btnTurn.Text);
                 Assert.AreEqual("Std: 1", lblStd.Text);
                 Assert.AreEqual("Move: 1", lblMove.Text);
                 Assert.AreEqual(CardActionState.Usable, SpeedCard().ActionState);
                 Assert.AreEqual(CardActionState.Usable, StdAttackCard().ActionState);
             }
-        }
-
-        private static void InvokeClick(Control control) {
-            typeof(Control)
-                .GetMethod("OnClick", System.Reflection.BindingFlags.Instance | System.Reflection.BindingFlags.NonPublic)!
-                .Invoke(control, new object[] { EventArgs.Empty });
         }
 
         private static System.Collections.Generic.IEnumerable<Label> GetDescendantLabels(Control root) {

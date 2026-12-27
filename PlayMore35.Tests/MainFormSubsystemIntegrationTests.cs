@@ -196,7 +196,7 @@ namespace PlayMore35.Tests {
                 int initialRefreshCount = fakeTab.RefreshCount;
 
                 // Simulate clicking "Enter combat" on TimelinePanel -> StartCombat() returns RecomputeDerived -> onEffectsChanged -> RefreshEffects -> UpdateSubsystemTabs
-                form.timelinePanel.TriggerCombatToggleForTest();
+                form.timelinePanel.Coordinator.ToggleCombat();
 
                 Assert.IsTrue(fakeTab.RefreshCount > initialRefreshCount,
                     "Active subsystem tab must be refreshed when Timeline combat transition requires refresh.");
@@ -244,18 +244,18 @@ namespace PlayMore35.Tests {
                 Assert.IsTrue(HasVisibleLaneHeader(page, "Readied (5/5)"));
                 Assert.IsTrue(FindDescendants<ManeuverCardControl>(page).Count() >= 5);
 
-                form.timelinePanel.TriggerCombatToggleForTest();
+                form.timelinePanel.Coordinator.ToggleCombat();
 
                 Assert.IsTrue(session.Timeline.Combat);
                 Assert.IsTrue(HasVisibleLaneHeader(page, "Available (2)"));
                 Assert.IsTrue(HasVisibleLaneHeader(page, "Withheld (3)"));
 
-                form.timelinePanel.TriggerTurnToggleForTest();
+                form.timelinePanel.Coordinator.ToggleTurn();
 
                 Assert.IsTrue(HasVisibleLaneHeader(page, "Available (3)"));
                 Assert.IsTrue(HasVisibleLaneHeader(page, "Withheld (2)"));
 
-                form.timelinePanel.TriggerCombatToggleForTest();
+                form.timelinePanel.Coordinator.ToggleCombat();
 
                 Assert.IsFalse(session.Timeline.Combat);
                 Assert.IsTrue(HasVisibleLaneHeader(page, "Readied (5/5)"));
@@ -294,7 +294,7 @@ namespace PlayMore35.Tests {
                 var maneuversCombatBtn = pageTimeline.Controls.OfType<Button>().First(b => b.Text == "Enter combat");
                 var statsCombatBtn = form.timelinePanel.Controls.OfType<Button>().First(b => b.Text == "Enter combat");
 
-                pageTimeline.TriggerCombatToggleForTest();
+                pageTimeline.Coordinator.ToggleCombat();
 
                 Assert.IsTrue(session.Timeline.Combat);
                 Assert.IsTrue(HasVisibleLaneHeader(page, "Available (2)"));
@@ -302,13 +302,13 @@ namespace PlayMore35.Tests {
                 Assert.AreEqual("Leave combat", statsCombatBtn.Text);
                 Assert.AreEqual("Before Round 1 (off turn)", form.timelinePanel.Controls.OfType<LinkLabel>().First().Text);
 
-                pageTimeline.TriggerTurnToggleForTest();
+                pageTimeline.Coordinator.ToggleTurn();
 
                 Assert.IsTrue(HasVisibleLaneHeader(page, "Available (3)"));
                 Assert.IsTrue(HasVisibleLaneHeader(page, "Withheld (2)"));
                 Assert.AreEqual("Round 1 of combat", form.timelinePanel.Controls.OfType<LinkLabel>().First().Text);
 
-                pageTimeline.TriggerCombatToggleForTest();
+                pageTimeline.Coordinator.ToggleCombat();
 
                 Assert.IsFalse(session.Timeline.Combat);
                 Assert.IsTrue(HasVisibleLaneHeader(page, "Readied (5/5)"));
