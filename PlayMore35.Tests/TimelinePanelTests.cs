@@ -495,18 +495,31 @@ namespace PlayMore35.Tests {
         }
 
         [TestMethod]
-        public void MainForm_SpeedMove_UpdatesTimelinePanelBadgesAndCharacterTabHighlights() {
+        public void TimelinePanel_SpeedMove_UpdatesTimelinePanelBadgesAndCharacterTabHighlights() {
             var session = CreateSessionAtTime(new DateTime(2026, 10, 6, 12, 0, 0), currentRound: 0);
             session.StartCombat();
             session.BeginTurn();
 
-            using (var form = new MainForm(session)) {
-                var lblMove = form.timelinePanel.Controls.Find("lblMoveAction", true).OfType<Label>().Single();
-                var lblStd = form.timelinePanel.Controls.Find("lblStdAction", true).OfType<Label>().Single();
+            using (var host = new Panel { Size = new System.Drawing.Size(1280, 720) }) {
+                var timelinePanel = new TimelinePanel();
+                CharacterTabControl? charTab = null;
+                void RefreshEffects() {
+                    session.ForceHiddenFlagsOff();
+                    timelinePanel.RefreshTimeline();
+                    charTab?.RefreshFromSession();
+                }
+                charTab = new CharacterTabControl(session, RefreshEffects);
+                timelinePanel.Initialize(session, RefreshEffects, () => { }, () => charTab?.RefreshFromSession());
+                host.Controls.Add(timelinePanel);
+                host.Controls.Add(charTab);
+                RefreshEffects();
+
+                var lblMove = timelinePanel.Controls.Find("lblMoveAction", true).OfType<Label>().Single();
+                var lblStd = timelinePanel.Controls.Find("lblStdAction", true).OfType<Label>().Single();
                 Assert.AreEqual("Move: 1", lblMove.Text);
                 Assert.AreEqual("Std: 1", lblStd.Text);
 
-                var speedCard = form.Controls.Find("cardSpeed", true).OfType<HeroStatCard>().Single();
+                var speedCard = charTab.Controls.Find("cardSpeed", true).OfType<HeroStatCard>().Single();
                 var moveItem = speedCard.ContextMenuStrip!.Items.OfType<ToolStripMenuItem>()
                     .Single(i => i.Text == "Move");
                 moveItem.PerformClick();
@@ -524,7 +537,7 @@ namespace PlayMore35.Tests {
         }
 
         [TestMethod]
-        public void MainForm_TurnClick_Round2BeginTurnAndEndTurn_UpdatesTimelineBadgesAndCharacterTabHighlights() {
+        public void TimelinePanel_TurnClick_Round2BeginTurnAndEndTurn_UpdatesTimelineBadgesAndCharacterTabHighlights() {
             var character = new Character { name = "Warrior", race = "Human" };
             character.classLevels.Clear();
             character.classLevels.Add("Fighter");
@@ -537,13 +550,26 @@ namespace PlayMore35.Tests {
             session.StartCombat();
             session.BeginTurn();
 
-            using (var form = new MainForm(session)) {
-                var btnTurn = form.timelinePanel.Controls.OfType<Button>().Single(b => b.Text == "End Turn");
-                var lblStd = form.timelinePanel.Controls.OfType<Label>().Single(l => l.Name == "lblStdAction");
-                var lblMove = form.timelinePanel.Controls.OfType<Label>().Single(l => l.Name == "lblMoveAction");
+            using (var host = new Panel { Size = new System.Drawing.Size(1280, 720) }) {
+                var timelinePanel = new TimelinePanel();
+                CharacterTabControl? charTab = null;
+                void RefreshEffects() {
+                    session.ForceHiddenFlagsOff();
+                    timelinePanel.RefreshTimeline();
+                    charTab?.RefreshFromSession();
+                }
+                charTab = new CharacterTabControl(session, RefreshEffects);
+                timelinePanel.Initialize(session, RefreshEffects, () => { }, () => charTab?.RefreshFromSession());
+                host.Controls.Add(timelinePanel);
+                host.Controls.Add(charTab);
+                RefreshEffects();
 
-                HeroStatCard SpeedCard() => form.Controls.Find("cardSpeed", true).OfType<HeroStatCard>().Single();
-                AttackCard StdAttackCard() => form.Controls.Find("cardAttack", true).OfType<AttackCard>().OrderBy(c => c.Top).First();
+                var btnTurn = timelinePanel.Controls.OfType<Button>().Single(b => b.Text == "End Turn");
+                var lblStd = timelinePanel.Controls.OfType<Label>().Single(l => l.Name == "lblStdAction");
+                var lblMove = timelinePanel.Controls.OfType<Label>().Single(l => l.Name == "lblMoveAction");
+
+                HeroStatCard SpeedCard() => charTab.Controls.Find("cardSpeed", true).OfType<HeroStatCard>().Single();
+                AttackCard StdAttackCard() => charTab.Controls.Find("cardAttack", true).OfType<AttackCard>().OrderBy(c => c.Top).First();
 
                 // Round 1, in-turn: usable
                 Assert.AreEqual(CardActionState.Usable, SpeedCard().ActionState);
@@ -555,7 +581,7 @@ namespace PlayMore35.Tests {
                 Assert.AreEqual(CardActionState.Unusable, StdAttackCard().ActionState);
 
                 // End Turn -> off-turn (RefreshRequirement.None): Speed and AttackCard become Unusable
-                form.timelinePanel.Coordinator.ToggleTurn();
+                timelinePanel.Coordinator.ToggleTurn();
                 Assert.AreEqual("Begin Turn", btnTurn.Text);
                 Assert.AreEqual("Std: 1", lblStd.Text);
                 Assert.AreEqual("Move: 1", lblMove.Text);
@@ -563,7 +589,7 @@ namespace PlayMore35.Tests {
                 Assert.AreEqual(CardActionState.Unusable, StdAttackCard().ActionState);
 
                 // Begin Turn (Round 2, no expiring effects -> RefreshRequirement.None): Speed and AttackCard restore to Usable
-                form.timelinePanel.Coordinator.ToggleTurn();
+                timelinePanel.Coordinator.ToggleTurn();
                 Assert.AreEqual("End Turn", btnTurn.Text);
                 Assert.AreEqual("Std: 1", lblStd.Text);
                 Assert.AreEqual("Move: 1", lblMove.Text);

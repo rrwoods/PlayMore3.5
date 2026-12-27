@@ -27,16 +27,12 @@ namespace PlayMore35.Tests {
         }
 
         [TestMethod]
-        public void InventoryTabControl_MountsThreeColumnLayoutInMainForm() {
+        public void InventoryTabControl_MountsThreeColumnLayout() {
             var session = CreateSession();
-            using var form = new MainForm(session);
+            using var host = new Panel { Size = new System.Drawing.Size(1280, 720) };
+            var invControl = new InventoryTabControl(session, () => { }) { Dock = DockStyle.Fill };
+            host.Controls.Add(invControl);
 
-            var tabMain = form.Controls.Find("tabMain", true).OfType<TabControl>().Single();
-            var pagInventory = tabMain.TabPages["pagInventory"];
-            Assert.IsNotNull(pagInventory);
-
-            var invControl = pagInventory.Controls.OfType<InventoryTabControl>().FirstOrDefault();
-            Assert.IsNotNull(invControl, "pagInventory should host an InventoryTabControl.");
             Assert.AreEqual(DockStyle.Fill, invControl.Dock);
 
             var headers = GetDescendants<Label>(invControl)
@@ -311,14 +307,16 @@ namespace PlayMore35.Tests {
         }
 
         [TestMethod]
-        public void MainForm_EquippingWeaponInInventoryTab_RefreshesAttackRoutinesOnCharacterTab() {
+        public void InventoryTabControl_EquippingWeapon_RefreshesAttackRoutinesOnCharacterTab() {
             var session = CreateSession();
             session.AddItem("on person", "longsword");
 
-            using var form = new MainForm(session);
-
-            var inv = GetDescendants<InventoryTabControl>(form).Single();
-            var charTab = GetDescendants<CharacterTabControl>(form).Single();
+            using var host = new Panel { Size = new System.Drawing.Size(1280, 720) };
+            CharacterTabControl? charTab = null;
+            var inv = new InventoryTabControl(session, () => charTab?.RefreshFromSession());
+            charTab = new CharacterTabControl(session, () => { });
+            host.Controls.Add(inv);
+            host.Controls.Add(charTab);
 
             Assert.IsFalse(
                 GetDescendants<Label>(charTab).Any(l => l.Text.IndexOf("longsword", StringComparison.OrdinalIgnoreCase) >= 0),

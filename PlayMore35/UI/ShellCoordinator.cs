@@ -36,20 +36,12 @@ namespace PlayMore35.UI {
             bool isNewCharacterStartup = (initialSession == null) && !hasInitialFile;
 
             if (initialSession != null) {
-                _session = initialSession;
-                _view.BindSession(_session, RefreshEffects, RefreshLedgerGameTimes, RefreshTimelineDependents);
-                UpdateSubsystemTabs();
-                _session.DeferRecalculation = (_view.SelectedTab == ShellTab.Build);
-                RefreshEffects();
+                BindActiveSession(initialSession);
                 return;
             }
 
             ClearSubsystemTabs();
-            _session = new CharacterSession(new Character(), new GameRulesCatalog());
-            _view.BindSession(_session, RefreshEffects, RefreshLedgerGameTimes, RefreshTimelineDependents);
-            UpdateSubsystemTabs();
-            _session.DeferRecalculation = (_view.SelectedTab == ShellTab.Build);
-            RefreshEffects();
+            BindActiveSession(new CharacterSession(new Character(), new GameRulesCatalog()));
 
             if (hasInitialFile) {
                 LoadCharacter(initialCharacterPath!);
@@ -160,12 +152,17 @@ namespace PlayMore35.UI {
 
         private void ActivateCharacterSession(Character character, ShellTab targetTab) {
             ClearSubsystemTabs();
-            _session = new CharacterSession(character, _session?.Catalog ?? new GameRulesCatalog());
+            BindActiveSession(new CharacterSession(character, _session?.Catalog ?? new GameRulesCatalog()));
+            _view.SelectTab(targetTab);
+            _session!.DeferRecalculation = (_view.SelectedTab == ShellTab.Build);
+        }
+
+        private void BindActiveSession(ICharacterSession session) {
+            _session = session;
             _view.BindSession(_session, RefreshEffects, RefreshLedgerGameTimes, RefreshTimelineDependents);
             UpdateSubsystemTabs();
-            RefreshEffects();
-            _view.SelectTab(targetTab);
             _session.DeferRecalculation = (_view.SelectedTab == ShellTab.Build);
+            RefreshEffects();
         }
 
         private bool ConfirmSaveCurrentCharacter(string caption) {

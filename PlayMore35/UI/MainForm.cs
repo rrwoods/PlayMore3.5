@@ -7,15 +7,12 @@ using PlayMore35.UI;
 using PlayMore35.UI.Subsystems;
 
 namespace PlayMore35 {
-    public partial class MainForm : Form, IShellView, ISubsystemUIHost {
+    public partial class MainForm : Form, IShellView {
         private readonly ShellCoordinator coordinator;
         private readonly Dictionary<string, TabPage> activeSubsystemTabs = new Dictionary<string, TabPage>(StringComparer.OrdinalIgnoreCase);
 
         private CharacterTabControl? characterTabControl;
         private InventoryTabControl? inventoryTabControl;
-
-        internal ICharacterSession Session => coordinator.Session;
-        ICharacterSession ISubsystemUIHost.Session => coordinator.Session;
 
         public MainForm(
             ICharacterSession? session = null,
@@ -29,12 +26,6 @@ namespace PlayMore35 {
             buildTabControl.CharacterStateChanged += (_, _) => coordinator.OnCharacterStateChanged();
             coordinator.Initialize(session, initialCharacterPath);
         }
-
-        public void RequestRecalculate() => coordinator.RequestRecalculate();
-        public void RequestEffectsRefresh() => coordinator.RequestEffectsRefresh();
-        public void RequestTimelineRefresh() => coordinator.RequestTimelineRefresh();
-        public void RefreshEffects() => coordinator.RefreshEffects();
-        public bool LoadCharacter(string filePath) => coordinator.LoadCharacter(filePath);
 
         ShellTab IShellView.SelectedTab {
             get {

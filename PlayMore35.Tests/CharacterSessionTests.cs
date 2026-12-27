@@ -779,9 +779,12 @@ namespace PlayMore35.Tests {
             spySession.EndCombat();
             Assert.AreEqual(0, spySession.GetSessionAtLevelCallCount, "EndCombat must not invoke GetSessionAtLevel.");
 
-            using (var form = new MainForm(spySession)) {
-                // MainForm constructor executes DisplayLevels()
-                Assert.AreEqual(0, spySession.GetSessionAtLevelCallCount, "DisplayLevels painting must not invoke GetSessionAtLevel.");
+            using (var host = new System.Windows.Forms.Panel()) {
+                var buildTab = new PlayMore35.UI.BuildTabControl();
+                host.Controls.Add(buildTab);
+                buildTab.BindSession(spySession);
+                buildTab.RefreshFromSession();
+                Assert.AreEqual(0, spySession.GetSessionAtLevelCallCount, "BuildTabControl binding/refresh must not invoke GetSessionAtLevel.");
             }
         }
 

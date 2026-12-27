@@ -93,6 +93,13 @@ namespace PlayMore35.Tests {
                 CollectionAssert.Contains(dropDownTexts, "Load Character...");
                 CollectionAssert.Contains(dropDownTexts, "Save Character...");
 
+                var optionsMenu = form.MainMenuStrip!.Items.OfType<ToolStripMenuItem>()
+                    .FirstOrDefault(m => m.Text == "Options");
+                Assert.IsNotNull(optionsMenu, "MainForm MenuStrip must contain an Options menu.");
+                var configItem = optionsMenu!.DropDownItems.OfType<ToolStripMenuItem>()
+                    .FirstOrDefault(i => i.Text == "Configure Attack Routines");
+                Assert.IsNotNull(configItem, "'Options' menu must contain 'Configure Attack Routines' item.");
+
                 var tabMain = GetTabControl(form);
                 var pagBuild = tabMain.TabPages.Cast<TabPage>().First(t => t.Text == "Build");
                 Assert.IsFalse(FindDescendants<Button>(pagBuild).Any(b => b.Name == "btnLoadCharacter" || b.Name == "btnSaveCharacter"),

@@ -64,16 +64,5 @@ namespace PlayMore35.Tests {
                 Assert.AreNotEqual(cat.ToString(), name, $"Category {cat} should have a friendly display name");
             }
         }
-
-        [TestMethod]
-        public void MainForm_HasOptionsConfigureAttackRoutinesMenu() {
-            using (var form = new MainForm()) {
-                Assert.IsNotNull(form.MainMenuStrip, "MainForm must have a MainMenuStrip");
-                var optionsMenu = form.MainMenuStrip.Items.OfType<ToolStripMenuItem>().FirstOrDefault(i => i.Text == "Options");
-                Assert.IsNotNull(optionsMenu, "MainMenuStrip must contain 'Options' menu item");
-                var configItem = optionsMenu.DropDownItems.OfType<ToolStripMenuItem>().FirstOrDefault(i => i.Text == "Configure Attack Routines");
-                Assert.IsNotNull(configItem, "'Options' menu must contain 'Configure Attack Routines' item");
-            }
-        }
     }
 }

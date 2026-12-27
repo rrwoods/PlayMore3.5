@@ -192,7 +192,7 @@ namespace PlayMore35.Tests {
         }
 
         [TestMethod]
-        public void MainForm_LoadCharacterAfterDefaultCharacter_WhirlingFrenzyContextMenuOperatesOnLoadedSession() {
+        public void ShellCoordinator_LoadCharacterAfterDefaultCharacter_WhirlingFrenzyContextMenuOperatesOnLoadedSession() {
             string tempPath = System.IO.Path.Combine(System.IO.Path.GetTempPath(), $"pm35_barbarian_{System.Guid.NewGuid():N}.json");
             try {
                 var loadedChar = new Character { name = "Loaded Barbarian" };
@@ -203,44 +203,46 @@ namespace PlayMore35.Tests {
                 var initialChar = new Character();
                 initialChar.classLevels[0] = "Barbarian";
                 var initialSession = new CharacterSession(initialChar, new GameRulesCatalog());
-                using (var form = new MainForm(initialSession)) {
-                                        
+                using (var view = new CharacterTabShellView()) {
+                    var coordinator = new ShellCoordinator(view, new PlayMore35.UI.Subsystems.SubsystemUIRegistry());
+                    coordinator.Initialize(initialSession);
+
                     // On default character, whirling frenzy is present in ATK_OPTIONS EffectListView
-                    var atkOptionsView = FindEffectListView(form, ATK_OPTIONS);
+                    var atkOptionsView = FindEffectListView(view.Host, ATK_OPTIONS);
                     var defaultFlagBox = FindDescendants<CheckBox>(atkOptionsView).FirstOrDefault(c => c.Text == "whirling frenzy");
                     Assert.IsNotNull(defaultFlagBox, "whirling frenzy should exist on default character");
 
                     // Right click "Use whirling frenzy" on default character works
-                    var defaultMenuItem = defaultFlagBox.ContextMenuStrip.Items.Cast<ToolStripItem>().FirstOrDefault(i => i.Text == "Use whirling frenzy");
+                    var defaultMenuItem = defaultFlagBox!.ContextMenuStrip!.Items.Cast<ToolStripItem>().FirstOrDefault(i => i.Text == "Use whirling frenzy");
                     Assert.IsNotNull(defaultMenuItem, "'Use whirling frenzy' context menu item should exist");
-                    defaultMenuItem.PerformClick();
-                    
-                    Assert.IsTrue(form.Session.HasFlag("whirling frenzy"), "Default character should enter whirling frenzy");
-                    Assert.AreEqual(1, form.Session.Character.paramValues["whirling frenzy used"], "Default character should have 1 used charge");
-                    var defaultSession = form.Session;
+                    defaultMenuItem!.PerformClick();
+
+                    Assert.IsTrue(coordinator.Session.HasFlag("whirling frenzy"), "Default character should enter whirling frenzy");
+                    Assert.AreEqual(1, coordinator.Session.Character.paramValues["whirling frenzy used"], "Default character should have 1 used charge");
+                    var defaultSession = coordinator.Session;
 
                     // Now load the temp Barbarian character
-                    form.LoadCharacter(tempPath);
-                    
+                    coordinator.LoadCharacter(tempPath);
+
                     // Loaded character should start without whirling frenzy active and 0 uses
-                    Assert.IsFalse(form.Session.HasFlag("whirling frenzy"), "Loaded character should not be in whirling frenzy initially");
-                    int initialUsed = form.Session.Character.paramValues.TryGetValue("whirling frenzy used", out int u) ? u : 0;
+                    Assert.IsFalse(coordinator.Session.HasFlag("whirling frenzy"), "Loaded character should not be in whirling frenzy initially");
+                    int initialUsed = coordinator.Session.Character.paramValues.TryGetValue("whirling frenzy used", out int u) ? u : 0;
                     Assert.AreEqual(0, initialUsed, "Loaded character should have 0 whirling frenzy uses initially");
 
-                    var loadedAtkOptionsView = FindEffectListView(form, ATK_OPTIONS);
+                    var loadedAtkOptionsView = FindEffectListView(view.Host, ATK_OPTIONS);
                     var loadedFlagBox = FindDescendants<CheckBox>(loadedAtkOptionsView).FirstOrDefault(c => c.Text == "whirling frenzy");
                     Assert.IsNotNull(loadedFlagBox, "whirling frenzy should exist on loaded character");
-                    var loadedMenuItem = loadedFlagBox.ContextMenuStrip.Items.Cast<ToolStripItem>().FirstOrDefault(i => i.Text == "Use whirling frenzy");
+                    var loadedMenuItem = loadedFlagBox!.ContextMenuStrip!.Items.Cast<ToolStripItem>().FirstOrDefault(i => i.Text == "Use whirling frenzy");
                     Assert.IsNotNull(loadedMenuItem, "'Use whirling frenzy' context menu item should exist on loaded character");
 
                     // Use whirling frenzy on loaded character
-                    loadedMenuItem.PerformClick();
-                    
+                    loadedMenuItem!.PerformClick();
+
                     // Verify defaultSession is untouched
                     Assert.AreEqual(1, defaultSession.Character.paramValues["whirling frenzy used"], "Default session should not be mutated when acting on loaded character");
 
-                    Assert.IsTrue(form.Session.HasFlag("whirling frenzy"), "Loaded character should enter whirling frenzy when 'Use whirling frenzy' is clicked");
-                    Assert.AreEqual(1, form.Session.Character.paramValues["whirling frenzy used"], "Loaded character should have 1 used charge after 'Use whirling frenzy'");
+                    Assert.IsTrue(coordinator.Session.HasFlag("whirling frenzy"), "Loaded character should enter whirling frenzy when 'Use whirling frenzy' is clicked");
+                    Assert.AreEqual(1, coordinator.Session.Character.paramValues["whirling frenzy used"], "Loaded character should have 1 used charge after 'Use whirling frenzy'");
                 }
             } finally {
                 if (System.IO.File.Exists(tempPath)) {
@@ -256,16 +258,18 @@ namespace PlayMore35.Tests {
             character.classLevels.Add("Fighter");
             var session = new CharacterSession(character, catalog);
 
-            using (var form = new MainForm(session)) {
-                                
-                var atkOptionsView = FindEffectListView(form, ATK_OPTIONS);
+            using (var host = new Panel { Size = new System.Drawing.Size(1280, 720) }) {
+                var charTab = new CharacterTabControl(session, () => { });
+                host.Controls.Add(charTab);
+
+                var atkOptionsView = FindEffectListView(charTab, ATK_OPTIONS);
                 Assert.IsFalse(FindDescendants<CheckBox>(atkOptionsView).Any(c => c.Text == "whirling frenzy"));
 
                 // Add Barbarian 1 -> whirling frenzy appears with 1/day
                 session.AddLevel();
                 session.SetClassLevel(1, "Barbarian");
-                form.RefreshEffects();
-                
+                charTab.RefreshFromSession();
+
                 var usesLabel = FindDescendants<Label>(atkOptionsView).FirstOrDefault(l => l.Text == "free 1/day");
                 Assert.IsNotNull(usesLabel, "Expected 'free 1/day' uses label for whirling frenzy");
 
@@ -278,8 +282,10 @@ namespace PlayMore35.Tests {
                 });
                 character.externalEffects.Add("Extra Frenzy");
                 var session2 = new CharacterSession(character, testCatalog);
-                using (var form2 = new MainForm(session2)) {
-                                                            var view2 = FindEffectListView(form2, ATK_OPTIONS);
+                using (var host2 = new Panel { Size = new System.Drawing.Size(1280, 720) }) {
+                    var charTab2 = new CharacterTabControl(session2, () => { });
+                    host2.Controls.Add(charTab2);
+                    var view2 = FindEffectListView(charTab2, ATK_OPTIONS);
                     Assert.IsTrue(FindDescendants<Label>(view2).Any(l => l.Text == "free 3/day"));
                 }
 
@@ -299,6 +305,43 @@ namespace PlayMore35.Tests {
                     dummyView.Update(session1.GetTextEffects());
                     Assert.AreEqual("free 3/day", firstUses.Text, "Recycled usesLabel must update its Text when MaxUses changes.");
                 }
+            }
+        }
+
+        private sealed class CharacterTabShellView : IShellView, System.IDisposable {
+            private CharacterTabControl? _characterTab;
+            public Panel Host { get; } = new Panel { Size = new System.Drawing.Size(1280, 720) };
+            public ShellTab SelectedTab { get; private set; } = ShellTab.Character;
+
+            public void SelectTab(ShellTab tab) => SelectedTab = tab;
+
+            public void BindSession(
+                ICharacterSession session,
+                System.Action onEffectsChanged,
+                System.Action onLedgerGameTimesChanged,
+                System.Action onTimelineDependentsChanged) {
+                Host.Controls.Clear();
+                _characterTab?.Dispose();
+                _characterTab = new CharacterTabControl(session, onEffectsChanged);
+                Host.Controls.Add(_characterTab);
+            }
+
+            public void RefreshBuildTab() { }
+            public void RefreshCharacterTab() => _characterTab?.RefreshFromSession();
+            public void RefreshInventoryTab() { }
+            public void RefreshInventoryMoney() { }
+            public void RefreshTimeline() { }
+            public bool AddSubsystemTab(PlayMore35.UI.Subsystems.ISubsystemUI provider, PlayMore35.UI.Subsystems.ISubsystemUIHost host) => false;
+            public void RemoveSubsystemTab(string subsystemId) { }
+            public void RefreshSubsystemTab(string subsystemId) { }
+            public void ClearSubsystemTabs() { }
+            public SavePromptResult PromptSaveCharacter(string caption) => SavePromptResult.Discard;
+            public string? PromptOpenCharacterFile(string initialDirectory) => null;
+            public string? PromptSaveCharacterFile(string initialDirectory) => null;
+
+            public void Dispose() {
+                _characterTab?.Dispose();
+                Host.Dispose();
             }
         }
     }
