@@ -186,6 +186,9 @@ namespace PlayMore35.Tests {
             // Dwarf in GameRulesCatalog has +2 vs poison and +2 vs spells on Fort/Ref/Will (graduates to All saves:).
             // Endurance feat adds +4 to Fort-only conditional saves (vs cold weather, hot weather, suffocation).
             var character = new Character { name = "Dwarf Test", race = "Dwarf" };
+            character.classLevels.Clear();
+            character.classLevels.Add("Fighter");
+            character.assignedAbilityScores[CON] = 10;
             var session = new CharacterSession(character, _catalog);
             var firstFeatSlot = session.GetFeatSlots().Values.SelectMany(x => x).First();
             session.SetFeat(firstFeatSlot, "Endurance");
@@ -208,16 +211,59 @@ namespace PlayMore35.Tests {
             Assert.AreEqual(saves.RefCard.ClientSize.Width - saves.RefCard.Padding.Horizontal, saves.RefCard.TitleLabel.Width);
             Assert.AreEqual(saves.WillCard.ClientSize.Width - saves.WillCard.Padding.Horizontal, saves.WillCard.TitleLabel.Width);
 
-            // Individual SaveCards omit graduated conditions and keep Fort-only Endurance conditions
+            // Individual SaveCards omit graduated conditions and show full totals for Fort-only Endurance conditions
+            // (Fighter 1 base Fort +2, Dwarf Con 12 mod +1 => +3 base Fort; +4 Endurance => +7 total).
+            Assert.AreEqual("+3", saves.FortCard.ValueLabel.Text);
             Assert.IsFalse(saves.FortCard.ConditionalsText.Contains("vs spells"));
             Assert.IsFalse(saves.FortCard.ConditionalsText.Contains("vs poison"));
-            Assert.IsTrue(saves.FortCard.ConditionalsText.Contains("+4 vs cold weather"));
+            Assert.IsTrue(saves.FortCard.ConditionalsText.Contains("+7 vs cold weather"));
+            Assert.IsTrue(saves.FortCard.ConditionalsText.Contains("+7 vs hot weather"));
+            Assert.IsTrue(saves.FortCard.ConditionalsText.Contains("+7 vs suffocation"));
 
             Assert.IsFalse(saves.RefCard.ConditionalsText.Contains("vs spells"));
             Assert.AreEqual("", saves.RefCard.ConditionalsText);
 
             Assert.IsFalse(saves.WillCard.ConditionalsText.Contains("vs spells"));
             Assert.AreEqual("", saves.WillCard.ConditionalsText);
+        }
+
+        [TestMethod]
+        public void SavesSection_AsymmetricMultiSaveAndNegativeBase_ShowsTotalsPerCardWithoutGraduating() {
+            var fakeCatalog = new FakeRulesCatalog(inner: _catalog);
+            fakeCatalog.ExternalEffectsMap["ExtraFortPoison"] = new ExternalEffect(new JObject {
+                ["effect"] = new Effect("ExtraFortPoison")
+                    .AddModifier("Fort saves vs poison", new Modifier(2, ModifierTypes.UNTYPED))
+                    .ToJson()
+            });
+
+            // Dwarf Fighter 1: Fort base +2, Con 10+2=12 (+1) => +3; Dex 6 (-2) => -2 Ref; Wis 8 (-1) => -1 Will.
+            // Dwarf grants +2 vs poison and +2 vs spells on all saves; ExtraFortPoison adds +2 to Fort vs poison only.
+            var character = new Character { name = "Dwarf Asymmetric", race = "Dwarf" };
+            character.classLevels.Clear();
+            character.classLevels.Add("Fighter");
+            character.assignedAbilityScores[CON] = 10;
+            character.assignedAbilityScores[DEX] = 6;
+            character.assignedAbilityScores[WIS] = 8;
+            character.externalEffects.Add("ExtraFortPoison");
+            var session = new CharacterSession(character, fakeCatalog);
+
+            using var host = new Panel { Size = new Size(400, 600) };
+            using var saves = new SavesSectionControl(session);
+            host.Controls.Add(saves);
+            saves.Update();
+
+            // vs spells stays identical (+2) and graduates; vs poison is asymmetric (+4/+2/+2) and stays on each card as totals.
+            Assert.IsTrue(saves.AllSavesFooter.Visible);
+            Assert.AreEqual("All saves: +2 vs spells", saves.AllSavesFooterLabel.Text);
+
+            Assert.AreEqual("+3", saves.FortCard.ValueLabel.Text);
+            Assert.AreEqual("+7 vs poison", saves.FortCard.ConditionalsText);
+
+            Assert.AreEqual("–2", saves.RefCard.ValueLabel.Text);
+            Assert.AreEqual("+0 vs poison", saves.RefCard.ConditionalsText);
+
+            Assert.AreEqual("–1", saves.WillCard.ValueLabel.Text);
+            Assert.AreEqual("+1 vs poison", saves.WillCard.ConditionalsText);
         }
 
         // Source: Player's Handbook, p. 18

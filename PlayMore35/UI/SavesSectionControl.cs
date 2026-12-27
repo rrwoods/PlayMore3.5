@@ -113,21 +113,21 @@ namespace PlayMore35.UI {
             var refBase = _session.GetStatistic(REF_SAVES);
             var willBase = _session.GetStatistic(WILL_SAVES);
 
-            var fortDeltas = ExtractConditionals(FORT_SAVES, fortBase.Value);
-            var refDeltas = ExtractConditionals(REF_SAVES, refBase.Value);
-            var willDeltas = ExtractConditionals(WILL_SAVES, willBase.Value);
+            var fortConditionals = ExtractConditionals(FORT_SAVES, fortBase.Value);
+            var refConditionals = ExtractConditionals(REF_SAVES, refBase.Value);
+            var willConditionals = ExtractConditionals(WILL_SAVES, willBase.Value);
 
-            var refBySuffix = refDeltas
+            var refBySuffix = refConditionals
                 .Where(c => c.IsVsCondition)
                 .ToDictionary(c => c.Suffix, c => c.Delta, StringComparer.OrdinalIgnoreCase);
-            var willBySuffix = willDeltas
+            var willBySuffix = willConditionals
                 .Where(c => c.IsVsCondition)
                 .ToDictionary(c => c.Suffix, c => c.Delta, StringComparer.OrdinalIgnoreCase);
 
             var graduated = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
             var graduatedEntries = new List<string>();
 
-            foreach (var cond in fortDeltas) {
+            foreach (var cond in fortConditionals) {
                 if (!cond.IsVsCondition) {
                     continue;
                 }
@@ -140,9 +140,9 @@ namespace PlayMore35.UI {
                 }
             }
 
-            _fortCard.SetSave(fortBase.Value, fortBase.Explanation, FilterConditionals(fortDeltas, graduated));
-            _refCard.SetSave(refBase.Value, refBase.Explanation, FilterConditionals(refDeltas, graduated));
-            _willCard.SetSave(willBase.Value, willBase.Explanation, FilterConditionals(willDeltas, graduated));
+            _fortCard.SetSave(fortBase.Value, fortBase.Explanation, FilterConditionals(fortConditionals, graduated));
+            _refCard.SetSave(refBase.Value, refBase.Explanation, FilterConditionals(refConditionals, graduated));
+            _willCard.SetSave(willBase.Value, willBase.Explanation, FilterConditionals(willConditionals, graduated));
 
             if (graduatedEntries.Count > 0) {
                 _allSavesFooterLabel.Text = $"All saves: {string.Join(", ", graduatedEntries)}";
@@ -173,7 +173,7 @@ namespace PlayMore35.UI {
                     }
                 }
 
-                result.Add(new ConditionalSave(suffix, delta, isVs, stat.Explanation));
+                result.Add(new ConditionalSave(suffix, stat.Value, delta, isVs, stat.Explanation));
             }
             return result;
         }
@@ -184,7 +184,7 @@ namespace PlayMore35.UI {
         ) {
             return conditionals
                 .Where(c => !(c.IsVsCondition && graduated.Contains(c.Suffix)))
-                .Select(c => ($"{FormUtils.ValueText(c.Delta, true)} {c.Suffix}", c.Explanation))
+                .Select(c => ($"{FormUtils.ValueText(c.Total, true)} {c.Suffix}", c.Explanation))
                 .ToList();
         }
 
@@ -195,12 +195,14 @@ namespace PlayMore35.UI {
 
         private sealed class ConditionalSave {
             public string Suffix { get; }
+            public int Total { get; }
             public int Delta { get; }
             public bool IsVsCondition { get; }
             public IReadOnlyList<string> Explanation { get; }
 
-            public ConditionalSave(string suffix, int delta, bool isVsCondition, IReadOnlyList<string> explanation) {
+            public ConditionalSave(string suffix, int total, int delta, bool isVsCondition, IReadOnlyList<string> explanation) {
                 Suffix = suffix;
+                Total = total;
                 Delta = delta;
                 IsVsCondition = isVsCondition;
                 Explanation = explanation;
