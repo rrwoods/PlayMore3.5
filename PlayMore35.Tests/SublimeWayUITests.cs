@@ -318,10 +318,10 @@ namespace PlayMore35.Tests {
             }
 
             // Out of combat -> NonAction regardless of action cost
-            Assert.AreEqual(CardActionState.NonAction, CardChrome.GetActionState(inCombat: false, usable: true));
-            Assert.AreEqual(CardActionState.Usable, CardChrome.GetActionState(inCombat: true, usable: true));
-            Assert.AreEqual(CardActionState.Unusable, CardChrome.GetActionState(inCombat: true, usable: false));
-            Assert.AreEqual(CardActionState.Unusable, CardChrome.GetActionState(inCombat: false, usable: true, depleted: true));
+            Assert.AreEqual(CardActionState.NonAction, ActionStateStyler.GetActionState(inCombat: false, usable: true));
+            Assert.AreEqual(CardActionState.Usable, ActionStateStyler.GetActionState(inCombat: true, usable: true));
+            Assert.AreEqual(CardActionState.Unusable, ActionStateStyler.GetActionState(inCombat: true, usable: false));
+            Assert.AreEqual(CardActionState.Unusable, ActionStateStyler.GetActionState(inCombat: false, usable: true, depleted: true));
         }
 
         // Source: Tome of Battle, pp. 38-39; Rules Compendium, pp. 7, 70

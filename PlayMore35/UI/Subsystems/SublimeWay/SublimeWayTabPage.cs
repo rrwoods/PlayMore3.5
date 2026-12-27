@@ -270,7 +270,7 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
                     getHeaderText: () => $"Available ({_model.AvailableManeuvers.Count})",
                     getEntries: () => _model.AvailableManeuvers,
                     buildCard: entry => {
-                        CardActionState actionState = CardChrome.GetActionState(
+                        CardActionState actionState = ActionStateStyler.GetActionState(
                             _model.IsInCombat,
                             _model.CanPayActionCost(entry.Element));
                         bool highlightUsable = actionState == CardActionState.Usable;

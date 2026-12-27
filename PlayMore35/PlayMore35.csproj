@@ -253,6 +253,7 @@
     <Compile Include="UI\RightPaneHeaderBar.cs">
       <SubType>UserControl</SubType>
     </Compile>
+    <Compile Include="UI\ActionStateStyler.cs" />
     <Compile Include="UI\CardChrome.cs" />
     <Compile Include="UI\BuildTabPalette.cs" />
     <Compile Include="UI\SimpleOptionCard.cs">

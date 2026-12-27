@@ -193,16 +193,17 @@ namespace PlayMore35.UI {
         }
 
         private void ApplyVisualState() {
-            _chrome.ApplyActionState(_actionState);
-            if (_actionState == CardActionState.Unusable) {
-                _modeLabel.ForeColor = BuildTabPalette.InkFaint;
-                _weaponLabel.ForeColor = BuildTabPalette.InkFaint;
-                _attackValueLabel.ForeColor = BuildTabPalette.InkFaint;
-                _damageValueLabel.ForeColor = BuildTabPalette.InkFaint;
-                _critValueLabel.ForeColor = BuildTabPalette.InkFaint;
-                _attackTitleLabel.ForeColor = BuildTabPalette.InkFaint;
-                _damageTitleLabel.ForeColor = BuildTabPalette.InkFaint;
-                _critTitleLabel.ForeColor = BuildTabPalette.InkFaint;
+            ActionStateStyler.ApplyToCardChrome(_chrome, _actionState);
+            ActionVisualStyle style = ActionStateStyler.ResolveStyle(_actionState);
+            if (style.IsDimmed) {
+                _modeLabel.ForeColor = style.MutedForeColor;
+                _weaponLabel.ForeColor = style.PrimaryForeColor;
+                _attackValueLabel.ForeColor = style.PrimaryForeColor;
+                _damageValueLabel.ForeColor = style.PrimaryForeColor;
+                _critValueLabel.ForeColor = style.PrimaryForeColor;
+                _attackTitleLabel.ForeColor = style.MutedForeColor;
+                _damageTitleLabel.ForeColor = style.MutedForeColor;
+                _critTitleLabel.ForeColor = style.MutedForeColor;
             } else {
                 _modeLabel.ForeColor = BuildTabPalette.InkMuted;
                 _weaponLabel.ForeColor = BuildTabPalette.Crimson;

@@ -61,9 +61,14 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
         public Color LevelTypeBackColor => _typeColors.PillBack;
         public Color LevelTypeForeColor => _typeColors.Primary;
         public Color TitleForeColor => _typeColors.Primary;
-        public bool HasLeftAccentRail => _actionState == CardActionState.Usable;
-        public Color LeftAccentRailColor => _actionState == CardActionState.Usable ? BuildTabPalette.ForestBorder : Color.Transparent;
-        public Color EffectiveTitleForeColor => _actionState == CardActionState.Unusable ? BuildTabPalette.InkFaint : _typeColors.Primary;
+        public bool HasLeftAccentRail => ActionStateStyler.ResolveStyle(_actionState).ShowLeftRail;
+        public Color LeftAccentRailColor => ActionStateStyler.ResolveStyle(_actionState).LeftRailColor ?? Color.Transparent;
+        public Color EffectiveTitleForeColor {
+            get {
+                ActionVisualStyle style = ActionStateStyler.ResolveStyle(_actionState);
+                return style.IsDimmed ? style.PrimaryForeColor : _typeColors.Primary;
+            }
+        }
 
         public CardActionState ActionState {
             get => _actionState;
@@ -212,14 +217,13 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
         }
 
         private void UpdateVisuals() {
+            ActionVisualStyle style = ActionStateStyler.ResolveStyle(_actionState);
             if (_isSelected) {
                 BackColor = _typeColors.SelectedTint;
-            } else if (_actionState == CardActionState.Usable) {
-                BackColor = BuildTabPalette.ForestBg;
-            } else if (_actionState == CardActionState.Unusable) {
-                BackColor = BuildTabPalette.BgTint;
-            } else {
+            } else if (style.State == CardActionState.NonAction) {
                 BackColor = Color.White;
+            } else {
+                BackColor = style.CardBackColor;
             }
 
             if (_warnings.Count > 0) {
@@ -265,9 +269,11 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
             var titleFont = AppFonts.Scala(9f, FontStyle.Bold);
             var actionFont = AppFonts.Scala(8f, FontStyle.Bold);
 
+            ActionVisualStyle style = ActionStateStyler.ResolveStyle(_actionState);
+
             // Top row: level/type pill + optional warning badge
-            Color levelPillBack = _actionState == CardActionState.Unusable ? BuildTabPalette.BgDeep : _typeColors.PillBack;
-            Color levelPillFore = _actionState == CardActionState.Unusable ? BuildTabPalette.InkFaint : _typeColors.Primary;
+            Color levelPillBack = style.IsDimmed ? BuildTabPalette.BgDeep : _typeColors.PillBack;
+            Color levelPillFore = style.IsDimmed ? style.PrimaryForeColor : _typeColors.Primary;
             Size pillTextSize = TextRenderer.MeasureText(
                 g, _levelTypeText, smallBoldFont, new Size(innerWidth, 20), TextFormatFlags.NoPadding);
             var pillRect = new Rectangle(x0, y + 1, pillTextSize.Width + 10, pillTextSize.Height + 2);
@@ -311,7 +317,7 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
             const TextFormatFlags discFlags = TextFormatFlags.WordBreak | TextFormatFlags.NoPadding;
             Size discSize = TextRenderer.MeasureText(g, _disciplineText, smallFont, new Size(innerWidth, 32), discFlags);
             var discRect = new Rectangle(x0, y, innerWidth, discSize.Height);
-            Color discColor = _actionState == CardActionState.Unusable ? BuildTabPalette.InkFaint : TextMuted;
+            Color discColor = style.IsDimmed ? style.PrimaryForeColor : TextMuted;
             TextRenderer.DrawText(g, _disciplineText, smallFont, discRect, discColor, discFlags);
             y += discSize.Height + 5;
 
@@ -338,15 +344,15 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
             int descHeight = Math.Max(0, btnRect.Top - 4 - y);
             if (descHeight > 0) {
                 var descRect = new Rectangle(x0, y, innerWidth, descHeight);
-                Color descColor = _actionState == CardActionState.Unusable ? BuildTabPalette.InkFaint : TextSub;
+                Color descColor = style.IsDimmed ? style.PrimaryForeColor : TextSub;
                 TextRenderer.DrawText(
                     g, _descriptionText, smallFont, descRect, descColor,
                     TextFormatFlags.WordBreak | TextFormatFlags.EndEllipsis | TextFormatFlags.NoPadding);
             }
 
             // Outer border + top accent bar + optional left accent rail
-            Color topAccent = _actionState == CardActionState.Unusable
-                ? BuildTabPalette.Rule
+            Color topAccent = style.IsDimmed
+                ? (style.CardBorderColor ?? BuildTabPalette.Rule)
                 : (_customTopAccent ?? (_warnings.Count > 0 ? WarnAmber : _typeColors.Primary));
 
             Color borderColor = _isSelected

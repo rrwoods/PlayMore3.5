@@ -107,8 +107,8 @@ namespace PlayMore35.UI {
             bool inCombat = _session.Timeline.Combat;
             bool canPayStd = _session.CanPayActionCost("std");
             bool canPayFull = _session.CanPayActionCost("full-round");
-            CardActionState stdState = CardChrome.GetActionState(inCombat, canPayStd);
-            CardActionState fullState = CardChrome.GetActionState(inCombat, canPayFull);
+            CardActionState stdState = ActionStateStyler.GetActionState(inCombat, canPayStd);
+            CardActionState fullState = ActionStateStyler.GetActionState(inCombat, canPayFull);
 
             ContextMenuStrip CreateAttackMenu(bool includeAttack, bool includeFullAttack) {
                 var menu = new ContextMenuStrip();
@@ -177,7 +177,7 @@ namespace PlayMore35.UI {
                     AutoSize = true,
                     Text = FormatFullAttackHeader(routine),
                     Font = AppFonts.Scala(8.25f, FontStyle.Bold),
-                    ForeColor = fullState == CardActionState.Unusable ? BuildTabPalette.InkFaint : BuildTabPalette.InkMuted,
+                    ForeColor = ActionStateStyler.ResolveStyle(fullState).MutedForeColor,
                     BackColor = Color.Transparent,
                     Margin = Padding.Empty,
                     Padding = new Padding(0, 6, 0, 4)

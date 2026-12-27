@@ -386,12 +386,7 @@ namespace PlayMore35.UI {
                 Margin = Padding.Empty,
                 Padding = new Padding(0, 1, 0, 1)
             };
-            panel.Paint += (s, e) => {
-                if (panel.Tag as bool? == true) {
-                    using var brush = new SolidBrush(BuildTabPalette.ForestBorder);
-                    e.Graphics.FillRectangle(brush, 0, 0, 3, panel.Height);
-                }
-            };
+            panel.Paint += (s, e) => ActionStateStyler.PaintRowLeftRail(panel, e.Graphics);
             return panel;
         }
 
@@ -410,43 +405,10 @@ namespace PlayMore35.UI {
         ) {
             bool isAction = !string.IsNullOrWhiteSpace(actionType);
             CardActionState state = isAction
-                ? CardChrome.GetActionState(_session.Timeline.Combat, _session.CanPayActionCost(actionType), depleted: !hasUsesRemaining)
+                ? ActionStateStyler.GetActionState(_session.Timeline.Combat, _session.CanPayActionCost(actionType), depleted: !hasUsesRemaining)
                 : (hasUsesRemaining ? CardActionState.NonAction : CardActionState.Unusable);
 
-            if (state == CardActionState.Usable) {
-                SetLeftRail(container, true);
-                container.BackColor = BuildTabPalette.ForestBg;
-                primaryControl.ForeColor = BuildTabPalette.Forest;
-                if (usesLabel != null) {
-                    usesLabel.ForeColor = BuildTabPalette.InkMuted;
-                }
-                usedStepper?.SetDimmed(false);
-            } else if (state == CardActionState.Unusable) {
-                SetLeftRail(container, false);
-                container.BackColor = Color.Transparent;
-                primaryControl.ForeColor = BuildTabPalette.InkFaint;
-                if (usesLabel != null) {
-                    usesLabel.ForeColor = BuildTabPalette.InkFaint;
-                }
-                usedStepper?.SetDimmed(true);
-            } else {
-                SetLeftRail(container, false);
-                container.BackColor = Color.Transparent;
-                primaryControl.ForeColor = BuildTabPalette.Ink;
-                if (usesLabel != null) {
-                    usesLabel.ForeColor = BuildTabPalette.InkMuted;
-                }
-                usedStepper?.SetDimmed(false);
-            }
-        }
-
-        private static void SetLeftRail(FlowLayoutPanel container, bool showRail) {
-            bool current = container.Tag as bool? == true;
-            if (current != showRail) {
-                container.Tag = showRail;
-                container.Padding = showRail ? new Padding(6, 2, 4, 2) : new Padding(0, 1, 0, 1);
-                container.Invalidate();
-            }
+            ActionStateStyler.ApplyToEffectRow(container, primaryControl, usesLabel, usedStepper, state);
         }
 
         private static string? ResolveTextActionType(Text text) {

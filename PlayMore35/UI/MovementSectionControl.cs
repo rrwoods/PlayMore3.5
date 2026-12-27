@@ -114,7 +114,7 @@ namespace PlayMore35.UI {
             var speedStat = _session.GetStatistic(LAND_SPEED);
             _speedCard.HeroValue = $"{FormUtils.ValueText(speedStat.Value, false)} ft.";
             _speedCard.HeroTooltip = string.Join("\n", speedStat.Explanation);
-            _speedCard.ActionState = CardChrome.GetActionState(
+            _speedCard.ActionState = ActionStateStyler.GetActionState(
                 _session.Timeline.Combat,
                 _session.CanPayActionCost("move"));
 

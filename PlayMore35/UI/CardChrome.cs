@@ -7,15 +7,6 @@ using PlayMore35.Global;
 
 namespace PlayMore35.UI {
     /// <summary>
-    /// 3-state visual mode for action-bearing cards (Usable, Unusable, NonAction).
-    /// </summary>
-    public enum CardActionState {
-        NonAction,
-        Usable,
-        Unusable
-    }
-
-    /// <summary>
     /// Optional composition helper that provides shared border painting, hover/active/selected
     /// visual states, an optional clear ('×') button, and WarningBadge placement for UserControl cards
     /// without requiring inheritance from a shared base class.
@@ -129,33 +120,7 @@ namespace PlayMore35.UI {
         }
 
         public void ApplyActionState(CardActionState state) {
-            switch (state) {
-                case CardActionState.Usable:
-                    BaseBackColor = BuildTabPalette.ForestBg;
-                    BorderColor = null;
-                    LeftRailColor = BuildTabPalette.ForestBorder;
-                    break;
-                case CardActionState.Unusable:
-                    BaseBackColor = BuildTabPalette.BgTint;
-                    BorderColor = BuildTabPalette.Rule;
-                    LeftRailColor = null;
-                    break;
-                default:
-                    BaseBackColor = BuildTabPalette.BgTint;
-                    BorderColor = null;
-                    LeftRailColor = null;
-                    break;
-            }
-        }
-
-        /// <summary>
-        /// Resolves the 3-state card action visual mode from combat state, action-cost affordability,
-        /// and resource depletion. Out of combat, non-depleted actions render neutrally as NonAction.
-        /// </summary>
-        public static CardActionState GetActionState(bool inCombat, bool usable, bool depleted = false) {
-            if (depleted) return CardActionState.Unusable;
-            if (!inCombat) return CardActionState.NonAction;
-            return usable ? CardActionState.Usable : CardActionState.Unusable;
+            ActionStateStyler.ApplyToCardChrome(this, state);
         }
 
         public Color BaseBackColor {

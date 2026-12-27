@@ -177,11 +177,12 @@ namespace PlayMore35.UI {
         }
 
         private void ApplyVisualState() {
-            _chrome.ApplyActionState(_actionState);
-            if (_actionState == CardActionState.Unusable) {
-                _valueLabel.ForeColor = BuildTabPalette.InkFaint;
-                _subtitleLabel.ForeColor = BuildTabPalette.InkFaint;
-                _titleLabel.ForeColor = BuildTabPalette.InkFaint;
+            ActionStateStyler.ApplyToCardChrome(_chrome, _actionState);
+            ActionVisualStyle style = ActionStateStyler.ResolveStyle(_actionState);
+            if (style.IsDimmed) {
+                _valueLabel.ForeColor = style.PrimaryForeColor;
+                _subtitleLabel.ForeColor = style.MutedForeColor;
+                _titleLabel.ForeColor = style.MutedForeColor;
             } else {
                 _valueLabel.ForeColor = BuildTabPalette.Ink;
                 _subtitleLabel.ForeColor = BuildTabPalette.InkMuted;
