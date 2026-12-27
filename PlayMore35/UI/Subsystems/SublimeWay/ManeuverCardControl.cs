@@ -66,8 +66,12 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
         public Color EffectiveTitleForeColor {
             get {
                 ActionVisualStyle style = ActionStateStyler.ResolveStyle(_actionState);
-                return style.IsDimmed ? style.PrimaryForeColor : _typeColors.Primary;
+                return ResolveForeColor(style, _typeColors.Primary);
             }
+        }
+
+        private static Color ResolveForeColor(ActionVisualStyle style, Color normalColor) {
+            return style.IsDimmed ? style.PrimaryForeColor : normalColor;
         }
 
         public CardActionState ActionState {
@@ -273,7 +277,7 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
 
             // Top row: level/type pill + optional warning badge
             Color levelPillBack = style.IsDimmed ? BuildTabPalette.BgDeep : _typeColors.PillBack;
-            Color levelPillFore = style.IsDimmed ? style.PrimaryForeColor : _typeColors.Primary;
+            Color levelPillFore = ResolveForeColor(style, _typeColors.Primary);
             Size pillTextSize = TextRenderer.MeasureText(
                 g, _levelTypeText, smallBoldFont, new Size(innerWidth, 20), TextFormatFlags.NoPadding);
             var pillRect = new Rectangle(x0, y + 1, pillTextSize.Width + 10, pillTextSize.Height + 2);
@@ -317,7 +321,7 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
             const TextFormatFlags discFlags = TextFormatFlags.WordBreak | TextFormatFlags.NoPadding;
             Size discSize = TextRenderer.MeasureText(g, _disciplineText, smallFont, new Size(innerWidth, 32), discFlags);
             var discRect = new Rectangle(x0, y, innerWidth, discSize.Height);
-            Color discColor = style.IsDimmed ? style.PrimaryForeColor : TextMuted;
+            Color discColor = ResolveForeColor(style, TextMuted);
             TextRenderer.DrawText(g, _disciplineText, smallFont, discRect, discColor, discFlags);
             y += discSize.Height + 5;
 
@@ -344,7 +348,7 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
             int descHeight = Math.Max(0, btnRect.Top - 4 - y);
             if (descHeight > 0) {
                 var descRect = new Rectangle(x0, y, innerWidth, descHeight);
-                Color descColor = style.IsDimmed ? style.PrimaryForeColor : TextSub;
+                Color descColor = ResolveForeColor(style, TextSub);
                 TextRenderer.DrawText(
                     g, _descriptionText, smallFont, descRect, descColor,
                     TextFormatFlags.WordBreak | TextFormatFlags.EndEllipsis | TextFormatFlags.NoPadding);

@@ -411,7 +411,7 @@ namespace PlayMore35.UI {
             ActionStateStyler.ApplyToEffectRow(container, primaryControl, usesLabel, usedStepper, state);
         }
 
-        private static string? ResolveTextActionType(Text text) {
+        internal static string? ResolveTextActionType(Text text) {
             if (!string.IsNullOrWhiteSpace(text.ActionType)) {
                 return text.ActionType;
             }

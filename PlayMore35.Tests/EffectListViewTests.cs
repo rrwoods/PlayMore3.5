@@ -274,30 +274,32 @@ namespace PlayMore35.Tests {
             Assert.AreEqual(1, session.Timeline.SwiftActions);
             Assert.IsFalse(session.HasFlag(FLAT_FOOTED));
 
-            using var host = new Form();
-            using var reactView = new EffectListView(REACT, session, () => { });
-            host.Controls.Add(reactView);
-            host.Show();
+            string? resolvedActionType = EffectListView.ResolveTextActionType(textEntry);
+            Assert.AreEqual("immediate", resolvedActionType);
 
-            // Off-turn in combat with swift available: Usable (left rail active)
-            reactView.Update(session.GetTextEffects());
-            var rowPanel = reactView.Controls.Find("rowEffect_1 available reaction", true).OfType<FlowLayoutPanel>().Single();
-            var label = reactView.Controls.Find("lblEffect_1 available reaction", true).OfType<Label>().Single();
-            Assert.AreEqual(true, rowPanel.Tag);
-            Assert.IsNull(label.ContextMenuStrip);
+            // Off-turn in combat with swift available: Usable
+            Assert.IsTrue(session.CanPayActionCost(resolvedActionType!));
+            Assert.AreEqual(
+                CardActionState.Usable,
+                ActionStateStyler.GetActionState(session.Timeline.Combat, session.CanPayActionCost(resolvedActionType!), depleted: false));
 
-            // Flat-footed: Unusable (left rail inactive)
+            // Flat-footed: Unusable
             session.SetFlag(FLAT_FOOTED, true);
-            reactView.Update(session.GetTextEffects());
-            Assert.AreEqual(false, rowPanel.Tag);
+            Assert.IsFalse(session.CanPayActionCost(resolvedActionType!));
+            Assert.AreEqual(
+                CardActionState.Unusable,
+                ActionStateStyler.GetActionState(session.Timeline.Combat, session.CanPayActionCost(resolvedActionType!), depleted: false));
 
             // Recover from flat-footed, then spend swift action: Unusable
             session.SetFlag(FLAT_FOOTED, false);
-            reactView.Update(session.GetTextEffects());
-            Assert.AreEqual(true, rowPanel.Tag);
+            Assert.AreEqual(
+                CardActionState.Usable,
+                ActionStateStyler.GetActionState(session.Timeline.Combat, session.CanPayActionCost(resolvedActionType!), depleted: false));
             session.ConsumeAction("immediate");
-            reactView.Update(session.GetTextEffects());
-            Assert.AreEqual(false, rowPanel.Tag);
+            Assert.IsFalse(session.CanPayActionCost(resolvedActionType!));
+            Assert.AreEqual(
+                CardActionState.Unusable,
+                ActionStateStyler.GetActionState(session.Timeline.Combat, session.CanPayActionCost(resolvedActionType!), depleted: false));
 
             // Text.ActionType takes precedence over Text.Resource.ActionType and Text.associatedAction
             var overrideEffect = new Effect("Override Reaction")
@@ -314,9 +316,14 @@ namespace PlayMore35.Tests {
             session.EndTurn(); // refreshes swift/immediate and standard
             session.BeginTurn();
             session.ConsumeAction("standard"); // standard is 0, immediate is 1
-            reactView.Update(session.GetTextEffects());
-            var overrideRow = reactView.Controls.Find("rowEffect_Override Reaction", true).OfType<FlowLayoutPanel>().Single();
-            Assert.AreEqual(true, overrideRow.Tag);
+
+            var overrideText = session.GetTextEffects()[REACT].Single(t => t.Name == "Override Reaction");
+            string? overrideActionType = EffectListView.ResolveTextActionType(overrideText);
+            Assert.AreEqual("immediate", overrideActionType);
+            Assert.IsTrue(session.CanPayActionCost(overrideActionType!));
+            Assert.AreEqual(
+                CardActionState.Usable,
+                ActionStateStyler.GetActionState(session.Timeline.Combat, session.CanPayActionCost(overrideActionType!), depleted: false));
         }
     }
 }

@@ -119,10 +119,6 @@ namespace PlayMore35.UI {
             }
         }
 
-        public void ApplyActionState(CardActionState state) {
-            ActionStateStyler.ApplyToCardChrome(this, state);
-        }
-
         public Color BaseBackColor {
             set {
                 _baseBackColor = value;
