@@ -1528,5 +1528,95 @@ namespace PlayMore35.Tests {
             int crDmg = crSession.Dynamic.Effects.GetDamageModifiers(crSession.Dynamic.EquippedItems, dummyMelee).Sum(m => m.ComputeAmount(crSession.Dynamic.Effects, crSession.Dynamic.EquippedItems));
             Assert.AreEqual(5, crDmg, "Leading the Charge should grant +5 damage (IL 5) while charging.");
         }
+
+        // Source: Tome of Battle, pp. 38, 64; Rules Compendium, p. 7
+        [TestMethod]
+        public void AvailableCounters_ProjectReactSummary_AndUnreadiedOrExpendedDoNot() {
+            var character = new Character { race = "Human" };
+            character.classLevels.Clear();
+            for (int i = 0; i < 5; i++) character.classLevels.Add("Warblade");
+
+            var session = new CharacterSession(character, catalog);
+
+            // Unreadied and expended counters must not project a "React" summary entry
+            session.ExecuteSubsystemStep("martial_maneuvers", SubsystemStep.Assign("maneuvers", "unreadied"), new SubsystemTarget(slotIndex: 0, element: "Moment of Perfect Mind", source: "Warblade"));
+            session.ExecuteSubsystemStep("martial_maneuvers", SubsystemStep.Assign("maneuvers", "expended"), new SubsystemTarget(slotIndex: 1, element: "Action Before Thought", source: "Warblade"));
+
+            var initialReact = session.GetTextEffects()[REACT];
+            Assert.IsFalse(initialReact.Any(t => t.Name.Contains("counters")), "Unreadied or expended counters must not project a React summary.");
+
+            // Ready Moment of Perfect Mind -> available Counter projects React with ActionType = "immediate"
+            session.ExecuteSubsystemVerb("martial_maneuvers", "ready", new SubsystemTarget(slotGroup: "maneuvers", slotIndex: 0, source: "Warblade"));
+            var reactAfterOne = session.GetTextEffects()[REACT].Single(t => t.Name.Contains("counters"));
+            Assert.AreEqual("1 available counters", reactAfterOne.Name);
+            Assert.AreEqual("immediate", reactAfterOne.ActionType);
+            Assert.AreEqual("Available: Moment of Perfect Mind", reactAfterOne.Description);
+            Assert.IsNull(reactAfterOne.Resource);
+            Assert.AreEqual(0, reactAfterOne.associatedAction.Count);
+
+            // Recover Action Before Thought -> 2 available Counters in Description
+            session.ExecuteSubsystemStep("martial_maneuvers", SubsystemStep.Assign("maneuvers", "available"), new SubsystemTarget(slotIndex: 1, element: "Action Before Thought", source: "Warblade"));
+            var reactAfterTwo = session.GetTextEffects()[REACT].Single(t => t.Name.Contains("counters"));
+            Assert.AreEqual("2 available counters", reactAfterTwo.Name);
+            Assert.AreEqual("immediate", reactAfterTwo.ActionType);
+            Assert.IsTrue(reactAfterTwo.Description.Contains("Moment of Perfect Mind"));
+            Assert.IsTrue(reactAfterTwo.Description.Contains("Action Before Thought"));
+
+            // Off-turn immediate affordability: flat-footed -> false; not flat-footed & SwiftActions >= 1 -> true; SwiftActions == 0 -> false
+            session.StartCombat();
+            Assert.IsFalse(session.CanPayActionCost(reactAfterTwo.ActionType), "Flat-footed character cannot pay immediate action cost off-turn.");
+
+            session.BeginTurn();
+            session.EndTurn();
+            Assert.IsFalse(session.Timeline.IsInTurn);
+            Assert.IsFalse(session.HasFlag(FLAT_FOOTED));
+            Assert.IsTrue(session.Timeline.SwiftActions >= 1);
+            Assert.IsTrue(session.CanPayActionCost(reactAfterTwo.ActionType), "Off-turn character with SwiftActions >= 1 and not flat-footed can pay immediate action cost.");
+
+            session.Timeline.ConsumeAction("immediate", session);
+            Assert.AreEqual(0, session.Timeline.SwiftActions);
+            Assert.IsFalse(session.CanPayActionCost(reactAfterTwo.ActionType), "Off-turn character with SwiftActions == 0 cannot pay immediate action cost.");
+        }
+
+        // Source: Tome of Battle, pp. 38, 69, 89; Rules Compendium, p. 7
+        [TestMethod]
+        public void AvailableStrikesAndBoosts_ProjectAtkOptionsGroupedByActionType_AndResolveAffordability() {
+            var character = new Character { race = "Human" };
+            character.classLevels.Clear();
+            for (int i = 0; i < 5; i++) character.classLevels.Add("Warblade");
+
+            var session = new CharacterSession(character, catalog);
+
+            session.ExecuteSubsystemStep("martial_maneuvers", SubsystemStep.Assign("maneuvers", "available"), new SubsystemTarget(slotIndex: 0, element: "Steel Wind", source: "Warblade"));
+            session.ExecuteSubsystemStep("martial_maneuvers", SubsystemStep.Assign("maneuvers", "available"), new SubsystemTarget(slotIndex: 1, element: "Steely Strike", source: "Warblade"));
+            session.ExecuteSubsystemStep("martial_maneuvers", SubsystemStep.Assign("maneuvers", "available"), new SubsystemTarget(slotIndex: 2, element: "Sudden Leap", source: "Warblade"));
+            session.ExecuteSubsystemStep("martial_maneuvers", SubsystemStep.Assign("maneuvers", "unreadied"), new SubsystemTarget(slotIndex: 3, element: "Wall of Blades", source: "Warblade"));
+
+            var atkOptions = session.GetTextEffects()[ATK_OPTIONS].Where(t => t.Name.Contains("maneuvers")).ToList();
+            Assert.AreEqual(2, atkOptions.Count, "Available Strike and Boost maneuvers should be grouped into separate standard and swift Atk Options entries.");
+
+            var stdEntry = atkOptions.Single(t => t.ActionType == "standard");
+            Assert.AreEqual("2 available standard maneuvers", stdEntry.Name);
+            Assert.IsTrue(stdEntry.Description.Contains("Steel Wind"));
+            Assert.IsTrue(stdEntry.Description.Contains("Steely Strike"));
+            Assert.IsNull(stdEntry.Resource);
+            Assert.AreEqual(0, stdEntry.associatedAction.Count);
+
+            var swiftEntry = atkOptions.Single(t => t.ActionType == "swift");
+            Assert.AreEqual("1 available swift maneuvers", swiftEntry.Name);
+            Assert.AreEqual("Available: Sudden Leap", swiftEntry.Description);
+            Assert.IsNull(swiftEntry.Resource);
+            Assert.AreEqual(0, swiftEntry.associatedAction.Count);
+
+            // Affordability resolves independently per actionType
+            session.StartCombat();
+            session.BeginTurn();
+            Assert.IsTrue(session.CanPayActionCost(stdEntry.ActionType));
+            Assert.IsTrue(session.CanPayActionCost(swiftEntry.ActionType));
+
+            session.Timeline.ConsumeAction("standard", session);
+            Assert.IsFalse(session.CanPayActionCost(stdEntry.ActionType), "Spending standard action makes standard maneuvers unaffordable.");
+            Assert.IsTrue(session.CanPayActionCost(swiftEntry.ActionType), "Swift maneuvers remain affordable after spending standard action.");
+        }
     }
 }

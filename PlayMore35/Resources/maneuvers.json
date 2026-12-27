@@ -239,6 +239,35 @@
         "default_state": "inactive"
       }
     },
+    "system_effects": [
+      {
+        "slot_group": "maneuvers",
+        "state": "available",
+        "filter": {
+          "type": [
+            "Counter"
+          ]
+        },
+        "action_type_property": "actionType",
+        "category": "React",
+        "name": "{count} available counters",
+        "text": "Available: {elements}"
+      },
+      {
+        "slot_group": "maneuvers",
+        "state": "available",
+        "filter": {
+          "type": [
+            "Strike",
+            "Boost"
+          ]
+        },
+        "action_type_property": "actionType",
+        "category": "Atk Options",
+        "name": "{count} available {actionType} maneuvers",
+        "text": "Available: {elements}"
+      }
+    ],
     "projections": [
       {
         "slot_group": "stances",
