@@ -170,18 +170,14 @@ namespace PlayMore35.UI {
                     hasUsesRemaining = used < flag.MaxUses;
                 }
 
-                var actionPill = row.ActionPill;
                 ApplyRowActionVisualState(
                     row.Container,
                     row.FlagBox,
                     row.UsesLabel,
                     row.UsedStepper,
-                    ref actionPill,
-                    toggleName,
                     flag.HasResource ? flag.ActionType : null,
                     hasUsesRemaining
                 );
-                row.ActionPill = actionPill;
 
                 any = true;
             }
@@ -299,18 +295,14 @@ namespace PlayMore35.UI {
                 }
             }
 
-            var actionPill = row.ActionPill;
             ApplyRowActionVisualState(
                 row.Container,
                 row.EffectLabel,
                 row.UsesLabel,
                 row.UsedStepper,
-                ref actionPill,
-                text.Name,
                 ResolveTextActionType(text),
                 hasUsesRemaining
             );
-            row.ActionPill = actionPill;
         }
 
         private void SyncEffectParameterControl(EffectRow row, Text text, Dictionary<string, int> parameterValues) {
@@ -413,45 +405,15 @@ namespace PlayMore35.UI {
             Control primaryControl,
             Label? usesLabel,
             ParameterStepper? usedStepper,
-            ref Label? actionPill,
-            string rowKey,
             string? actionType,
             bool hasUsesRemaining
         ) {
             bool isAction = !string.IsNullOrWhiteSpace(actionType);
-            if (!isAction) {
-                SetLeftRail(container, false);
-                container.BackColor = Color.Transparent;
-                primaryControl.ForeColor = hasUsesRemaining ? BuildTabPalette.Ink : BuildTabPalette.InkFaint;
-                if (usesLabel != null) {
-                    usesLabel.ForeColor = hasUsesRemaining ? BuildTabPalette.InkMuted : BuildTabPalette.InkFaint;
-                }
-                usedStepper?.SetDimmed(!hasUsesRemaining);
-                if (actionPill != null) {
-                    actionPill.Visible = false;
-                }
-                return;
-            }
+            CardActionState state = isAction
+                ? CardChrome.GetActionState(_session.Timeline.Combat, _session.CanPayActionCost(actionType), depleted: !hasUsesRemaining)
+                : (hasUsesRemaining ? CardActionState.NonAction : CardActionState.Unusable);
 
-            bool isUsable = hasUsesRemaining && _session.CanPayActionCost(actionType);
-            if (actionPill == null) {
-                actionPill = new Label {
-                    Name = $"lblActionPill_{rowKey}",
-                    AutoSize = true,
-                    BorderStyle = BorderStyle.FixedSingle,
-                    Font = AppFonts.Scala(7.5f, FontStyle.Bold),
-                    Padding = new Padding(4, 1, 4, 1),
-                    Margin = new Padding(2, 2, 4, 1),
-                    TextAlign = ContentAlignment.MiddleCenter
-                }.Initialize();
-                container.Controls.Add(actionPill);
-                container.Controls.SetChildIndex(actionPill, 1);
-            }
-
-            actionPill.Text = CardChrome.FormatActionPill(actionType);
-            actionPill.Visible = true;
-
-            if (isUsable) {
+            if (state == CardActionState.Usable) {
                 SetLeftRail(container, true);
                 container.BackColor = BuildTabPalette.ForestBg;
                 primaryControl.ForeColor = BuildTabPalette.Forest;
@@ -459,9 +421,7 @@ namespace PlayMore35.UI {
                     usesLabel.ForeColor = BuildTabPalette.InkMuted;
                 }
                 usedStepper?.SetDimmed(false);
-                actionPill.ForeColor = BuildTabPalette.Forest;
-                actionPill.BackColor = BuildTabPalette.ForestBg;
-            } else {
+            } else if (state == CardActionState.Unusable) {
                 SetLeftRail(container, false);
                 container.BackColor = Color.Transparent;
                 primaryControl.ForeColor = BuildTabPalette.InkFaint;
@@ -469,8 +429,14 @@ namespace PlayMore35.UI {
                     usesLabel.ForeColor = BuildTabPalette.InkFaint;
                 }
                 usedStepper?.SetDimmed(true);
-                actionPill.ForeColor = BuildTabPalette.InkFaint;
-                actionPill.BackColor = BuildTabPalette.BgTint;
+            } else {
+                SetLeftRail(container, false);
+                container.BackColor = Color.Transparent;
+                primaryControl.ForeColor = BuildTabPalette.Ink;
+                if (usesLabel != null) {
+                    usesLabel.ForeColor = BuildTabPalette.InkMuted;
+                }
+                usedStepper?.SetDimmed(false);
             }
         }
 
@@ -581,7 +547,6 @@ namespace PlayMore35.UI {
             public CheckBox FlagBox { get; }
             public Label? UsesLabel { get; }
             public ParameterStepper? UsedStepper { get; }
-            public Label? ActionPill { get; set; }
 
             public ToggleRow(FlowLayoutPanel container, CheckBox flagBox, Label? usesLabel, ParameterStepper? usedStepper) {
                 Container = container;
@@ -597,7 +562,6 @@ namespace PlayMore35.UI {
             public Label? UsesLabel { get; set; }
             public ParameterStepper? UsedStepper { get; set; }
             public ParameterStepper? ParamStepper { get; set; }
-            public Label? ActionPill { get; set; }
 
             public EffectRow(FlowLayoutPanel container, Label effectLabel) {
                 Container = container;

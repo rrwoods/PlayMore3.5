@@ -79,7 +79,7 @@ namespace PlayMore35.Tests {
         }
 
         [TestMethod]
-        public void HeroStatCard_ActionState_UpdatesColorsRailAndPill() {
+        public void HeroStatCard_ActionState_UpdatesColorsAndRail() {
             using var host = new Form();
             using var card = new HeroStatCard {
                 Title = "Speed",
@@ -88,30 +88,22 @@ namespace PlayMore35.Tests {
             host.Controls.Add(card);
             host.Show();
 
-            // Default NonAction state: neutral Ink on BgTint, no pill
+            // Default NonAction state: neutral Ink on BgTint
             Assert.AreEqual(CardActionState.NonAction, card.ActionState);
             Assert.AreEqual(BuildTabPalette.BgTint, card.BackColor);
             Assert.AreEqual(BuildTabPalette.Ink, card.ValueLabel.ForeColor);
-            Assert.IsFalse(card.ActionPillLabel.Visible);
+            Assert.AreEqual(BuildTabPalette.InkMuted, card.TitleLabel.ForeColor);
 
-            // Usable state: ForestBg fill, Ink value, visible MOVE pill
-            card.ActionPillText = "MOVE";
+            // Usable state: ForestBg fill, Ink value
             card.ActionState = CardActionState.Usable;
             Assert.AreEqual(BuildTabPalette.ForestBg, card.BackColor);
             Assert.AreEqual(BuildTabPalette.Ink, card.ValueLabel.ForeColor);
-            Assert.IsTrue(card.ActionPillLabel.Visible);
-            Assert.AreEqual("MOVE", card.ActionPillLabel.Text);
-            Assert.AreEqual(BuildTabPalette.Forest, card.ActionPillLabel.BackColor);
-            Assert.AreEqual(Color.White, card.ActionPillLabel.ForeColor);
 
-            // Unusable state: dimmed fill (BgTint), InkFaint foreground, muted pill
+            // Unusable state: dimmed fill (BgTint), InkFaint foreground
             card.ActionState = CardActionState.Unusable;
             Assert.AreEqual(BuildTabPalette.BgTint, card.BackColor);
             Assert.AreEqual(BuildTabPalette.InkFaint, card.ValueLabel.ForeColor);
             Assert.AreEqual(BuildTabPalette.InkFaint, card.TitleLabel.ForeColor);
-            Assert.IsTrue(card.ActionPillLabel.Visible);
-            Assert.AreEqual(BuildTabPalette.BgDeep, card.ActionPillLabel.BackColor);
-            Assert.AreEqual(BuildTabPalette.InkFaint, card.ActionPillLabel.ForeColor);
         }
 
         [TestMethod]

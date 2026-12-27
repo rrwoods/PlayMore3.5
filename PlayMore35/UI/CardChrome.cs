@@ -148,50 +148,14 @@ namespace PlayMore35.UI {
             }
         }
 
-        public static string FormatActionPill(string? actionType) {
-            if (string.IsNullOrWhiteSpace(actionType)) return "";
-            return actionType!.Trim().ToLowerInvariant() switch {
-                "std" or "standard" => "STD",
-                "move" => "MOVE",
-                "full-round" or "full" => "FULL",
-                "swift" => "SWIFT",
-                "imm" or "immediate" => "IMM",
-                "free" => "FREE",
-                "attack" => "ATK",
-                "auto" or "not-an-action" => "AUTO",
-                "variable" => "VAR",
-                _ => actionType.Trim().ToUpperInvariant()
-            };
-        }
-
-        public static Label CreateActionPill(string name = "lblActionPill", Padding? margin = null) {
-            return new Label {
-                Name = name,
-                AutoSize = true,
-                Font = AppFonts.Scala(6.75f, FontStyle.Bold),
-                Padding = new Padding(4, 1, 4, 1),
-                Margin = margin ?? new Padding(4, 1, 0, 0),
-                TextAlign = ContentAlignment.MiddleCenter,
-                Visible = false
-            };
-        }
-
-        public static void ApplyActionPillStyle(Label pill, CardActionState state, string? pillText) {
-            if (pill == null) throw new ArgumentNullException(nameof(pill));
-            if (state == CardActionState.NonAction || string.IsNullOrEmpty(pillText)) {
-                pill.Visible = false;
-                return;
-            }
-
-            pill.Text = pillText;
-            pill.Visible = true;
-            if (state == CardActionState.Usable) {
-                pill.BackColor = BuildTabPalette.Forest;
-                pill.ForeColor = Color.White;
-            } else {
-                pill.BackColor = BuildTabPalette.BgDeep;
-                pill.ForeColor = BuildTabPalette.InkFaint;
-            }
+        /// <summary>
+        /// Resolves the 3-state card action visual mode from combat state, action-cost affordability,
+        /// and resource depletion. Out of combat, non-depleted actions render neutrally as NonAction.
+        /// </summary>
+        public static CardActionState GetActionState(bool inCombat, bool usable, bool depleted = false) {
+            if (depleted) return CardActionState.Unusable;
+            if (!inCombat) return CardActionState.NonAction;
+            return usable ? CardActionState.Usable : CardActionState.Unusable;
         }
 
         public Color BaseBackColor {

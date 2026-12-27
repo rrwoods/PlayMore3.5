@@ -92,10 +92,5 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
 
         public static string GetDescription(SubsystemElement element) =>
             element?.GetProperty<string>("description", "") ?? "";
-
-        public static string GetActionPillText(SubsystemElement? element) {
-            if (element == null) return "";
-            return CardChrome.FormatActionPill(element.GetProperty<string>("actionType", ""));
-        }
     }
 }

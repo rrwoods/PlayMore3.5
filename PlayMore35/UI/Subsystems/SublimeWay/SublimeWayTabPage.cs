@@ -270,16 +270,19 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
                     getHeaderText: () => $"Available ({_model.AvailableManeuvers.Count})",
                     getEntries: () => _model.AvailableManeuvers,
                     buildCard: entry => {
-                        bool usable = _model.CanPayActionCost(entry.Element);
+                        CardActionState actionState = CardChrome.GetActionState(
+                            _model.IsInCombat,
+                            _model.CanPayActionCost(entry.Element));
+                        bool highlightUsable = actionState == CardActionState.Usable;
                         return CreateManeuverCard(
                             entry,
                             "Initiate",
                             ReadiedGreen,
                             "expend",
-                            usable ? BrandBlue : BuildTabPalette.BgTint,
-                            usable ? Color.White : BuildTabPalette.InkMuted,
+                            highlightUsable ? BrandBlue : BuildTabPalette.BgTint,
+                            highlightUsable ? Color.White : BuildTabPalette.InkMuted,
                             buttonEnabled: true,
-                            actionState: usable ? CardActionState.Usable : CardActionState.Unusable);
+                            actionState: actionState);
                     }),
                 new ManeuverLaneDescriptor(
                     _withheldHeaderRow,

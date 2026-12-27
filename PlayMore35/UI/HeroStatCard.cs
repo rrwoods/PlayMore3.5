@@ -12,34 +12,18 @@ namespace PlayMore35.UI {
         private readonly Label _titleLabel;
         private readonly Label _valueLabel;
         private readonly Label _subtitleLabel;
-        private readonly Label _actionPillLabel;
         private readonly TableLayoutPanel _valueRow;
-        private readonly FlowLayoutPanel _titleFlow;
-        private readonly TableLayoutPanel _titleRow;
         private readonly Control[] _heroTooltipTargets;
         private CardActionState _actionState = CardActionState.NonAction;
-        private string? _actionPillText;
 
         public Label TitleLabel => _titleLabel;
         public Label ValueLabel => _valueLabel;
         public Label SubtitleLabel => _subtitleLabel;
-        public Label ActionPillLabel => _actionPillLabel;
 
         public CardActionState ActionState {
             get => _actionState;
             set {
                 _actionState = value;
-                ApplyVisualState();
-            }
-        }
-
-        public string? ActionPillText {
-            get => _actionPillText;
-            set {
-                if (_actionPillText != value) {
-                    _actionPillText = value;
-                    UpdateTitleLayout();
-                }
                 ApplyVisualState();
             }
         }
@@ -163,44 +147,12 @@ namespace PlayMore35.UI {
                 Padding = titlePadding
             };
 
-            _actionPillLabel = CardChrome.CreateActionPill(margin: new Padding(4, 0, 0, 0));
-
-            _titleRow = new TableLayoutPanel {
-                Name = "tblCardTitleRow",
-                Dock = DockStyle.Top,
-                AutoSize = true,
-                AutoSizeMode = AutoSizeMode.GrowAndShrink,
-                ColumnCount = 3,
-                RowCount = 1,
-                BackColor = Color.Transparent,
-                Margin = Padding.Empty,
-                Padding = Padding.Empty,
-                Visible = false
-            };
-            _titleRow.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 50f));
-            _titleRow.ColumnStyles.Add(new ColumnStyle(SizeType.AutoSize));
-            _titleRow.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 50f));
-            _titleRow.RowStyles.Add(new RowStyle(SizeType.AutoSize));
-
-            _titleFlow = new FlowLayoutPanel {
-                Name = "pnlCardTitleFlow",
-                AutoSize = true,
-                AutoSizeMode = AutoSizeMode.GrowAndShrink,
-                Anchor = AnchorStyles.None,
-                FlowDirection = FlowDirection.LeftToRight,
-                WrapContents = false,
-                BackColor = Color.Transparent,
-                Margin = Padding.Empty,
-                Padding = Padding.Empty
-            };
-            _titleRow.Controls.Add(_titleFlow, 1, 0);
-
             // Add bottom-first so Dock = Top stacks ValueRow (value + optional inline secondary) above Title.
             Controls.Add(_titleLabel);
             Controls.Add(_valueRow);
 
             // Exclude _subtitleLabel so callers (e.g. HP's "/ max") can assign an independent subtitle tooltip.
-            _heroTooltipTargets = new Control[] { this, _valueRow, valueFlow, _valueLabel, _titleLabel, _titleRow, _titleFlow };
+            _heroTooltipTargets = new Control[] { this, _valueRow, valueFlow, _valueLabel, _titleLabel };
             foreach (var target in _heroTooltipTargets) {
                 if (target != _valueLabel) {
                     target.AttachTooltipResize();
@@ -224,42 +176,8 @@ namespace PlayMore35.UI {
             }
         }
 
-        private void UpdateTitleLayout() {
-            SuspendLayout();
-            bool hasPill = !string.IsNullOrEmpty(_actionPillText);
-            if (hasPill) {
-                if (_titleLabel.Parent != _titleFlow) {
-                    Controls.Remove(_titleLabel);
-                    _titleLabel.Dock = DockStyle.None;
-                    _titleLabel.AutoSize = true;
-                    _titleLabel.Anchor = AnchorStyles.None;
-                    _titleFlow.Controls.Clear();
-                    _titleFlow.Controls.Add(_titleLabel);
-                    _titleFlow.Controls.Add(_actionPillLabel);
-                    _titleRow.Visible = true;
-                    Controls.Add(_titleRow);
-                    Controls.SetChildIndex(_titleRow, 0);
-                }
-            } else {
-                if (_titleLabel.Parent != this) {
-                    _titleFlow.Controls.Clear();
-                    _titleRow.Visible = false;
-                    Controls.Remove(_titleRow);
-                    _titleLabel.AutoSize = false;
-                    _titleLabel.Dock = DockStyle.Top;
-                    var titleFont = _titleLabel.Font;
-                    _titleLabel.Height = TextRenderer.MeasureText("A", titleFont).Height + _titleLabel.Padding.Vertical;
-                    Controls.Add(_titleLabel);
-                    Controls.SetChildIndex(_titleLabel, 0);
-                }
-            }
-            ApplyContextMenuRecursive(this, ContextMenuStrip);
-            ResumeLayout(performLayout: true);
-        }
-
         private void ApplyVisualState() {
             _chrome.ApplyActionState(_actionState);
-            CardChrome.ApplyActionPillStyle(_actionPillLabel, _actionState, _actionPillText);
             if (_actionState == CardActionState.Unusable) {
                 _valueLabel.ForeColor = BuildTabPalette.InkFaint;
                 _subtitleLabel.ForeColor = BuildTabPalette.InkFaint;

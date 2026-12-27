@@ -94,8 +94,9 @@ namespace PlayMore35.UI {
                 .Where(r => r.ActionType == RoutineActionType.FullAttack && r.Attacks.Count > 1)
                 .ToList();
 
-            bool stdUsable = _session.CanPayActionCost("std");
-            bool fullUsable = _session.CanPayActionCost("full-round");
+            bool inCombat = _session.Timeline.Combat;
+            CardActionState stdState = CardChrome.GetActionState(inCombat, _session.CanPayActionCost("std"));
+            CardActionState fullState = CardChrome.GetActionState(inCombat, _session.CanPayActionCost("full-round"));
 
             ContextMenuStrip CreateUseMenu(string actionCost) {
                 var menu = new ContextMenuStrip();
@@ -107,7 +108,7 @@ namespace PlayMore35.UI {
             }
 
             var items = new List<Control>();
-            void AddAttackCard(Attack attack, string pillText, bool usable, string actionCost) {
+            void AddAttackCard(Attack attack, CardActionState actionState, string actionCost) {
                 if (items.Count > 0 && items[items.Count - 1] is AttackCard) {
                     items.Add(new Panel {
                         Height = 4,
@@ -119,20 +120,18 @@ namespace PlayMore35.UI {
                 }
                 var card = new AttackCard();
                 card.SetAttack(attack);
-                card.ActionPillText = pillText;
-                card.ActionState = usable ? CardActionState.Usable : CardActionState.Unusable;
+                card.ActionState = actionState;
                 card.ContextMenuStrip = CreateUseMenu(actionCost);
                 items.Add(card);
             }
 
             foreach (var routine in standardRoutines) {
                 foreach (var attack in routine.Attacks) {
-                    AddAttackCard(attack, "STD", stdUsable, "std");
+                    AddAttackCard(attack, stdState, "std");
                 }
             }
 
             foreach (var routine in fullRoutines) {
-                var fullState = fullUsable ? CardActionState.Usable : CardActionState.Unusable;
                 var groupHeaderRow = new FlowLayoutPanel {
                     Name = "pnlFullAttackGroup",
                     AutoSize = true,
@@ -149,25 +148,21 @@ namespace PlayMore35.UI {
                     AutoSize = true,
                     Text = FormatFullAttackHeader(routine),
                     Font = AppFonts.Scala(8.25f, FontStyle.Bold),
-                    ForeColor = fullUsable ? BuildTabPalette.InkMuted : BuildTabPalette.InkFaint,
+                    ForeColor = fullState == CardActionState.Unusable ? BuildTabPalette.InkFaint : BuildTabPalette.InkMuted,
                     BackColor = Color.Transparent,
                     Margin = Padding.Empty,
                     Padding = new Padding(0, 6, 0, 4)
                 };
-                var groupPill = CardChrome.CreateActionPill(margin: new Padding(6, 5, 0, 0));
-                CardChrome.ApplyActionPillStyle(groupPill, fullState, "FULL");
 
                 var headerMenu = CreateUseMenu("full-round");
                 groupHeaderRow.ContextMenuStrip = headerMenu;
                 groupHeader.ContextMenuStrip = headerMenu;
-                groupPill.ContextMenuStrip = headerMenu;
 
                 groupHeaderRow.Controls.Add(groupHeader);
-                groupHeaderRow.Controls.Add(groupPill);
                 items.Add(groupHeaderRow);
 
                 foreach (var attack in routine.Attacks) {
-                    AddAttackCard(attack, "FULL", fullUsable, "full-round");
+                    AddAttackCard(attack, fullState, "full-round");
                 }
             }
 

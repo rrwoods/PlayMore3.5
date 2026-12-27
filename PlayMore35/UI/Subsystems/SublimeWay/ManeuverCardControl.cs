@@ -22,7 +22,6 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
         private readonly string _levelTypeText;
         private readonly string _titleText;
         private readonly string _descriptionText;
-        private readonly string _actionPillText;
 
         private string _disciplineText;
         private string _warningTagText = "";
@@ -62,13 +61,9 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
         public Color LevelTypeBackColor => _typeColors.PillBack;
         public Color LevelTypeForeColor => _typeColors.Primary;
         public Color TitleForeColor => _typeColors.Primary;
-        public string ActionPillText => _actionPillText;
-        public bool ShowActionPill => _actionState != CardActionState.NonAction && !string.IsNullOrEmpty(_actionPillText);
         public bool HasLeftAccentRail => _actionState == CardActionState.Usable;
         public Color LeftAccentRailColor => _actionState == CardActionState.Usable ? BuildTabPalette.ForestBorder : Color.Transparent;
         public Color EffectiveTitleForeColor => _actionState == CardActionState.Unusable ? BuildTabPalette.InkFaint : _typeColors.Primary;
-        public Color EffectiveActionPillBackColor => _actionState == CardActionState.Usable ? BuildTabPalette.ForestBg : BuildTabPalette.BgDeep;
-        public Color EffectiveActionPillForeColor => _actionState == CardActionState.Usable ? BuildTabPalette.Forest : BuildTabPalette.InkFaint;
 
         public CardActionState ActionState {
             get => _actionState;
@@ -154,7 +149,6 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
             _titleText = element.Name;
             _disciplineText = ManeuverDisplayHelper.GetDiscipline(element);
             _descriptionText = ManeuverDisplayHelper.GetDescription(element);
-            _actionPillText = ManeuverDisplayHelper.GetActionPillText(element);
 
             UpdateVisuals();
         }
@@ -271,7 +265,7 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
             var titleFont = AppFonts.Scala(9f, FontStyle.Bold);
             var actionFont = AppFonts.Scala(8f, FontStyle.Bold);
 
-            // Top row: level/type pill + optional action-cost pill or warning badge
+            // Top row: level/type pill + optional warning badge
             Color levelPillBack = _actionState == CardActionState.Unusable ? BuildTabPalette.BgDeep : _typeColors.PillBack;
             Color levelPillFore = _actionState == CardActionState.Unusable ? BuildTabPalette.InkFaint : _typeColors.Primary;
             Size pillTextSize = TextRenderer.MeasureText(
@@ -299,23 +293,6 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
                 }
                 TextRenderer.DrawText(
                     g, _warningTagText, smallBoldFont, warnRect, WarnText,
-                    TextFormatFlags.HorizontalCenter | TextFormatFlags.VerticalCenter | TextFormatFlags.NoPadding);
-            } else if (ShowActionPill) {
-                Size actionPillSize = TextRenderer.MeasureText(
-                    g, _actionPillText, smallBoldFont, new Size(innerWidth, 20), TextFormatFlags.NoPadding);
-                int w = actionPillSize.Width + 8;
-                var actionPillRect = new Rectangle(x0 + innerWidth - w, y + 1, w, actionPillSize.Height + 2);
-                using (var actionPillBrush = new SolidBrush(EffectiveActionPillBackColor)) {
-                    g.FillRectangle(actionPillBrush, actionPillRect);
-                }
-                Color actionPillBorder = _actionState == CardActionState.Usable
-                    ? BuildTabPalette.ForestBorder
-                    : BuildTabPalette.Rule;
-                using (var actionPillPen = new Pen(actionPillBorder)) {
-                    g.DrawRectangle(actionPillPen, actionPillRect.X, actionPillRect.Y, actionPillRect.Width - 1, actionPillRect.Height - 1);
-                }
-                TextRenderer.DrawText(
-                    g, _actionPillText, smallBoldFont, actionPillRect, EffectiveActionPillForeColor,
                     TextFormatFlags.HorizontalCenter | TextFormatFlags.VerticalCenter | TextFormatFlags.NoPadding);
             }
 

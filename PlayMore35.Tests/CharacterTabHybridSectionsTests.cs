@@ -488,8 +488,6 @@ namespace PlayMore35.Tests {
         public void MovementSection_SpeedCard_MoveContextMenuConsumesMoveThenStandardAndUpdatesVisuals() {
             var character = new Character { name = "Runner", race = "Human" };
             var session = new CharacterSession(character, _catalog);
-            session.StartCombat();
-            session.BeginTurn();
 
             using var host = new Form { Size = new Size(1280, 800) };
             CharacterTabControl? tab = null;
@@ -501,17 +499,22 @@ namespace PlayMore35.Tests {
             var acCard = tab.EnemyTurnColumn.Controls.Find("cardAc", true).OfType<HeroStatCard>().Single();
             var hpCard = tab.EnemyTurnColumn.Controls.Find("cardHitPoints", true).OfType<HeroStatCard>().Single();
 
+            // Out of combat: Speed card stays neutral NonAction (no ForestBg highlight)
+            Assert.AreEqual(CardActionState.NonAction, speedCard.ActionState);
+            Assert.AreEqual(BuildTabPalette.BgTint, speedCard.BackColor);
+            Assert.AreEqual(BuildTabPalette.Ink, speedCard.ValueLabel.ForeColor);
+
             // Non-action cards stay neutral
             Assert.AreEqual(CardActionState.NonAction, acCard.ActionState);
-            Assert.IsFalse(acCard.ActionPillLabel.Visible);
             Assert.AreEqual(CardActionState.NonAction, hpCard.ActionState);
-            Assert.IsFalse(hpCard.ActionPillLabel.Visible);
 
-            // Speed card starts usable with MOVE pill and Move context menu item
+            // Enter combat + begin turn -> Speed card becomes Usable
+            session.StartCombat();
+            session.BeginTurn();
+            tab.RefreshFromSession();
+
             Assert.AreEqual(CardActionState.Usable, speedCard.ActionState);
             Assert.AreEqual(BuildTabPalette.ForestBg, speedCard.BackColor);
-            Assert.IsTrue(speedCard.ActionPillLabel.Visible);
-            Assert.AreEqual("MOVE", speedCard.ActionPillLabel.Text);
 
             Assert.IsNotNull(speedCard.ContextMenuStrip);
             var moveItem = speedCard.ContextMenuStrip!.Items.OfType<ToolStripMenuItem>()
@@ -552,9 +555,6 @@ namespace PlayMore35.Tests {
             var longsword = session.Character.inventory["Carried"].weapons.First();
             session.Equip("Carried", PlayMore35.Items.EquipmentSlot.PrimaryHand, longsword);
 
-            session.StartCombat();
-            session.BeginTurn();
-
             using var host = new Form { Size = new Size(1280, 800) };
             CharacterTabControl? tab = null;
             tab = new CharacterTabControl(session, () => tab?.RefreshFromSession());
@@ -574,13 +574,30 @@ namespace PlayMore35.Tests {
             var fullCard2 = cards[2];
             var fullHeader = attacksSection.Controls.Find("lblFullAttackGroup", true).OfType<Label>().Single();
 
-            // Initially all usable (1 std, 1 move)
+            // Out of combat: AttackCards stay neutral NonAction
+            Assert.AreEqual(CardActionState.NonAction, stdCard.ActionState);
+            Assert.AreEqual(BuildTabPalette.BgTint, stdCard.BackColor);
+            Assert.AreEqual(BuildTabPalette.Crimson, stdCard.WeaponLabel.ForeColor);
+            Assert.AreEqual(CardActionState.NonAction, fullCard1.ActionState);
+            Assert.AreEqual(CardActionState.NonAction, fullCard2.ActionState);
+            Assert.AreEqual(BuildTabPalette.InkMuted, fullHeader.ForeColor);
+
+            // Enter combat + begin turn -> all usable (1 std, 1 move)
+            session.StartCombat();
+            session.BeginTurn();
+            tab.RefreshFromSession();
+
+            cards = attacksSection.Controls.Find("cardAttack", true).OfType<AttackCard>().OrderBy(c => c.Top).ToList();
+            stdCard = cards[0];
+            fullCard1 = cards[1];
+            fullCard2 = cards[2];
+
             Assert.AreEqual(CardActionState.Usable, stdCard.ActionState);
-            Assert.AreEqual("STD", stdCard.ActionPillLabel.Text);
+            Assert.AreEqual(BuildTabPalette.ForestBg, stdCard.BackColor);
             Assert.AreEqual(CardActionState.Usable, fullCard1.ActionState);
-            Assert.AreEqual("FULL", fullCard1.ActionPillLabel.Text);
+            Assert.AreEqual(BuildTabPalette.ForestBg, fullCard1.BackColor);
             Assert.AreEqual(CardActionState.Usable, fullCard2.ActionState);
-            Assert.AreEqual("FULL", fullCard2.ActionPillLabel.Text);
+            Assert.AreEqual(BuildTabPalette.ForestBg, fullCard2.BackColor);
 
             // Standard AttackCard Use consumes 1 standard -> std and full both become unusable
             var stdUse = stdCard.ContextMenuStrip!.Items.OfType<ToolStripMenuItem>().Single(i => i.Text == "Use");

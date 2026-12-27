@@ -111,7 +111,7 @@ namespace PlayMore35.Tests {
 
             var flagBox = listView.Controls.Find("chkFlag_whirling frenzy", true).OfType<CheckBox>().Single();
             var usesLabel = listView.Controls.Find("lblUses_whirling frenzy", true).OfType<Label>().Single();
-            Assert.AreEqual(BuildTabPalette.Forest, flagBox.ForeColor);
+            Assert.AreEqual(BuildTabPalette.Ink, flagBox.ForeColor);
             Assert.IsFalse(string.IsNullOrEmpty(FormUtils.TOOLTIP.GetToolTip(flagBox)));
             Assert.IsNotNull(flagBox.ContextMenuStrip);
             Assert.AreEqual("Use whirling frenzy", flagBox.ContextMenuStrip.Items[0].Text);
@@ -293,41 +293,58 @@ namespace PlayMore35.Tests {
             host.Controls.Add(actionsView);
             host.Show();
 
-            // Off-turn + flat-footed at start of combat
-            session.StartCombat();
+            // Out of combat: at-will and available-use actions stay neutral (Ink, transparent bg, no left rail),
+            // while 0-use actions dim to InkFaint.
             defView.Update(session.GetTextEffects());
             actionsView.Update(session.GetTextEffects());
 
             var totalDefRow = defView.Controls.Find("rowFlag_Total defense", true).OfType<FlowLayoutPanel>().Single();
             var totalDefBox = defView.Controls.Find("chkFlag_Total defense", true).OfType<CheckBox>().Single();
-            var totalDefPill = defView.Controls.Find("lblActionPill_Total defense", true).OfType<Label>().Single();
+            Assert.AreEqual(System.Drawing.Color.Transparent, totalDefRow.BackColor);
+            Assert.AreEqual(0, totalDefRow.Padding.Left);
+            Assert.AreEqual(BuildTabPalette.Ink, totalDefBox.ForeColor);
+
+            var immRow = actionsView.Controls.Find("rowEffect_Sudden Ward", true).OfType<FlowLayoutPanel>().Single();
+            var immLabel = actionsView.Controls.Find("lblEffect_Sudden Ward", true).OfType<Label>().Single();
+            Assert.AreEqual(System.Drawing.Color.Transparent, immRow.BackColor);
+            Assert.AreEqual(0, immRow.Padding.Left);
+            Assert.AreEqual(BuildTabPalette.Ink, immLabel.ForeColor);
+
+            var moveRow = actionsView.Controls.Find("rowEffect_Swift Stride", true).OfType<FlowLayoutPanel>().Single();
+            var moveLabel = actionsView.Controls.Find("lblEffect_Swift Stride", true).OfType<Label>().Single();
+            Assert.AreEqual(System.Drawing.Color.Transparent, moveRow.BackColor);
+            Assert.AreEqual(0, moveRow.Padding.Left);
+            Assert.AreEqual(BuildTabPalette.Ink, moveLabel.ForeColor);
+
+            session.SetParameter("Swift Stride used", 2);
+            actionsView.Update(session.GetTextEffects());
+            Assert.AreEqual(System.Drawing.Color.Transparent, moveRow.BackColor);
+            Assert.AreEqual(0, moveRow.Padding.Left);
+            Assert.AreEqual(BuildTabPalette.InkFaint, moveLabel.ForeColor);
+            session.SetParameter("Swift Stride used", 0);
+
+            // Off-turn + flat-footed at start of combat
+            session.StartCombat();
+            defView.Update(session.GetTextEffects());
+            actionsView.Update(session.GetTextEffects());
+
             Assert.AreEqual(System.Drawing.Color.Transparent, totalDefRow.BackColor);
             Assert.AreEqual(0, totalDefRow.Padding.Left);
             Assert.AreEqual(BuildTabPalette.InkFaint, totalDefBox.ForeColor);
-            Assert.IsTrue(totalDefPill.Visible);
-            Assert.AreEqual("STD", totalDefPill.Text);
-            Assert.AreEqual(BuildTabPalette.InkFaint, totalDefPill.ForeColor);
 
             var fightDefRow = defView.Controls.Find("rowFlag_fighting defensively", true).OfType<FlowLayoutPanel>().Single();
             var fightDefBox = defView.Controls.Find("chkFlag_fighting defensively", true).OfType<CheckBox>().Single();
             Assert.AreEqual(System.Drawing.Color.Transparent, fightDefRow.BackColor);
             Assert.AreEqual(0, fightDefRow.Padding.Left);
             Assert.AreEqual(BuildTabPalette.Ink, fightDefBox.ForeColor);
-            Assert.AreEqual(0, fightDefRow.Controls.Find("lblActionPill_fighting defensively", false).Length);
 
-            var immRow = actionsView.Controls.Find("rowEffect_Sudden Ward", true).OfType<FlowLayoutPanel>().Single();
-            var immLabel = actionsView.Controls.Find("lblEffect_Sudden Ward", true).OfType<Label>().Single();
-            var immPill = actionsView.Controls.Find("lblActionPill_Sudden Ward", true).OfType<Label>().Single();
             Assert.AreEqual(System.Drawing.Color.Transparent, immRow.BackColor);
             Assert.AreEqual(BuildTabPalette.InkFaint, immLabel.ForeColor);
-            Assert.AreEqual("IMM", immPill.Text);
-            Assert.AreEqual(BuildTabPalette.InkFaint, immPill.ForeColor);
 
             var passiveRow = actionsView.Controls.Find("rowEffect_Passive Ward", true).OfType<FlowLayoutPanel>().Single();
             var passiveLabel = actionsView.Controls.Find("lblEffect_Passive Ward", true).OfType<Label>().Single();
             Assert.AreEqual(System.Drawing.Color.Transparent, passiveRow.BackColor);
             Assert.AreEqual(BuildTabPalette.Ink, passiveLabel.ForeColor);
-            Assert.AreEqual(0, passiveRow.Controls.Find("lblActionPill_Passive Ward", false).Length);
 
             // BeginTurn: on-turn, flat-footed cleared -> actions become usable
             session.BeginTurn();
@@ -337,20 +354,14 @@ namespace PlayMore35.Tests {
             Assert.AreEqual(BuildTabPalette.ForestBg, totalDefRow.BackColor);
             Assert.IsTrue(totalDefRow.Padding.Left > 0);
             Assert.AreEqual(BuildTabPalette.Forest, totalDefBox.ForeColor);
-            Assert.AreEqual(BuildTabPalette.Forest, totalDefPill.ForeColor);
 
             Assert.AreEqual(BuildTabPalette.ForestBg, immRow.BackColor);
             Assert.IsTrue(immRow.Padding.Left > 0);
             Assert.AreEqual(BuildTabPalette.Forest, immLabel.ForeColor);
-            Assert.AreEqual(BuildTabPalette.Forest, immPill.ForeColor);
 
-            var moveRow = actionsView.Controls.Find("rowEffect_Swift Stride", true).OfType<FlowLayoutPanel>().Single();
-            var moveLabel = actionsView.Controls.Find("lblEffect_Swift Stride", true).OfType<Label>().Single();
-            var movePill = actionsView.Controls.Find("lblActionPill_Swift Stride", true).OfType<Label>().Single();
             Assert.AreEqual(BuildTabPalette.ForestBg, moveRow.BackColor);
+            Assert.IsTrue(moveRow.Padding.Left > 0);
             Assert.AreEqual(BuildTabPalette.Forest, moveLabel.ForeColor);
-            Assert.AreEqual("MOVE", movePill.Text);
-            Assert.AreEqual(BuildTabPalette.Forest, movePill.ForeColor);
 
             // Consume std -> Total defense dims back to Unusable
             totalDefBox.ContextMenuStrip!.Items.Cast<ToolStripItem>().Single(i => i.Text == "Use Total defense").PerformClick();
@@ -359,7 +370,6 @@ namespace PlayMore35.Tests {
             Assert.AreEqual(System.Drawing.Color.Transparent, totalDefRow.BackColor);
             Assert.AreEqual(0, totalDefRow.Padding.Left);
             Assert.AreEqual(BuildTabPalette.InkFaint, totalDefBox.ForeColor);
-            Assert.AreEqual(BuildTabPalette.InkFaint, totalDefPill.ForeColor);
         }
     }
 }

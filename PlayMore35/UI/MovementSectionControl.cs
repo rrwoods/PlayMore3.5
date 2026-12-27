@@ -55,7 +55,6 @@ namespace PlayMore35.UI {
             _speedCard = new HeroStatCard {
                 Name = "cardSpeed",
                 Title = "Speed",
-                ActionPillText = "MOVE",
                 Dock = DockStyle.Fill,
                 Margin = new Padding(0, 0, 10, 0)
             };
@@ -115,9 +114,9 @@ namespace PlayMore35.UI {
             var speedStat = _session.GetStatistic(LAND_SPEED);
             _speedCard.HeroValue = $"{FormUtils.ValueText(speedStat.Value, false)} ft.";
             _speedCard.HeroTooltip = string.Join("\n", speedStat.Explanation);
-            _speedCard.ActionState = _session.CanPayActionCost("move")
-                ? CardActionState.Usable
-                : CardActionState.Unusable;
+            _speedCard.ActionState = CardChrome.GetActionState(
+                _session.Timeline.Combat,
+                _session.CanPayActionCost("move"));
 
             FormUtils.LabelStat(_spaceLabel, _session, SPACE, SPACE, " ft.;", false);
             FormUtils.LabelStat(_reachLabel, _session, REACH, REACH, " ft.", false);

@@ -301,47 +301,32 @@ namespace PlayMore35.Tests {
             var catalog = new GameRulesCatalog();
             Assert.IsTrue(catalog.TryGetSubsystem("martial_maneuvers", out var def));
 
-            var steelWind = def.Elements["Steel Wind"];           // standard -> STD
-            var shadowStride = def.Elements["Shadow Stride"];     // move -> MOVE
-            var timeStandsStill = def.Elements["Time Stands Still"]; // full-round -> FULL
-            var suddenLeap = def.Elements["Sudden Leap"];         // swift -> SWIFT
-            var moment = def.Elements["Moment of Perfect Mind"];  // immediate -> IMM
+            var steelWind = def.Elements["Steel Wind"];
 
             using (var card = new ManeuverCardControl(steelWind)) {
                 // Default NonAction state
                 Assert.AreEqual(CardActionState.NonAction, card.ActionState);
                 Assert.AreEqual(Color.White, card.BackColor);
                 Assert.IsFalse(card.HasLeftAccentRail);
-                Assert.IsFalse(card.ShowActionPill);
 
-                // Usable state: ForestBg tint + ForestBorder left rail + action pill
+                // Usable state: ForestBg tint + ForestBorder left rail
                 card.ActionState = CardActionState.Usable;
                 Assert.AreEqual(BuildTabPalette.ForestBg, card.BackColor);
                 Assert.IsTrue(card.HasLeftAccentRail);
                 Assert.AreEqual(BuildTabPalette.ForestBorder, card.LeftAccentRailColor);
-                Assert.IsTrue(card.ShowActionPill);
-                Assert.AreEqual("STD", card.ActionPillText);
-                Assert.AreEqual(BuildTabPalette.Forest, card.EffectiveActionPillForeColor);
 
-                // Unusable state: InkFaint dimmed styling + muted pill + no left rail
+                // Unusable state: InkFaint dimmed styling + no left rail
                 card.ActionState = CardActionState.Unusable;
                 Assert.AreEqual(BuildTabPalette.BgTint, card.BackColor);
                 Assert.IsFalse(card.HasLeftAccentRail);
-                Assert.IsTrue(card.ShowActionPill);
-                Assert.AreEqual("STD", card.ActionPillText);
                 Assert.AreEqual(BuildTabPalette.InkFaint, card.EffectiveTitleForeColor);
-                Assert.AreEqual(BuildTabPalette.InkFaint, card.EffectiveActionPillForeColor);
             }
 
-            using (var moveCard = new ManeuverCardControl(shadowStride) { ActionState = CardActionState.Usable })
-            using (var fullCard = new ManeuverCardControl(timeStandsStill) { ActionState = CardActionState.Usable })
-            using (var swiftCard = new ManeuverCardControl(suddenLeap) { ActionState = CardActionState.Usable })
-            using (var immCard = new ManeuverCardControl(moment) { ActionState = CardActionState.Usable }) {
-                Assert.AreEqual("MOVE", moveCard.ActionPillText);
-                Assert.AreEqual("FULL", fullCard.ActionPillText);
-                Assert.AreEqual("SWIFT", swiftCard.ActionPillText);
-                Assert.AreEqual("IMM", immCard.ActionPillText);
-            }
+            // Out of combat -> NonAction regardless of action cost
+            Assert.AreEqual(CardActionState.NonAction, CardChrome.GetActionState(inCombat: false, usable: true));
+            Assert.AreEqual(CardActionState.Usable, CardChrome.GetActionState(inCombat: true, usable: true));
+            Assert.AreEqual(CardActionState.Unusable, CardChrome.GetActionState(inCombat: true, usable: false));
+            Assert.AreEqual(CardActionState.Unusable, CardChrome.GetActionState(inCombat: false, usable: true, depleted: true));
         }
 
         // Source: Tome of Battle, pp. 38-39; Rules Compendium, pp. 7, 70

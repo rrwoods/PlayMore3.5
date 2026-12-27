@@ -451,18 +451,21 @@ namespace PlayMore35.Tests {
 
                 HeroStatCard SpeedCard() => form.Controls.Find("cardSpeed", true).OfType<HeroStatCard>().Single();
                 AttackCard StdAttackCard() => form.Controls.Find("cardAttack", true).OfType<AttackCard>().OrderBy(c => c.Top).First();
-                Label TotalDefensePill() => form.Controls.Find("lblActionPill_Total defense", true).OfType<Label>().Single();
+                CheckBox TotalDefenseBox() => form.Controls.Find("chkFlag_Total defense", true).OfType<CheckBox>().Single();
+                FlowLayoutPanel TotalDefenseRow() => form.Controls.Find("rowFlag_Total defense", true).OfType<FlowLayoutPanel>().Single();
 
                 // Round 1, in-turn: usable
                 Assert.AreEqual(CardActionState.Usable, SpeedCard().ActionState);
                 Assert.AreEqual(CardActionState.Usable, StdAttackCard().ActionState);
-                Assert.AreEqual(BuildTabPalette.Forest, TotalDefensePill().ForeColor);
+                Assert.AreEqual(BuildTabPalette.Forest, TotalDefenseBox().ForeColor);
+                Assert.AreEqual(BuildTabPalette.ForestBg, TotalDefenseRow().BackColor);
 
                 // Consume standard action
                 var stdUse = StdAttackCard().ContextMenuStrip!.Items.OfType<ToolStripMenuItem>().Single(i => i.Text == "Use");
                 stdUse.PerformClick();
                 Assert.AreEqual(CardActionState.Unusable, StdAttackCard().ActionState);
-                Assert.AreEqual(BuildTabPalette.InkFaint, TotalDefensePill().ForeColor);
+                Assert.AreEqual(BuildTabPalette.InkFaint, TotalDefenseBox().ForeColor);
+                Assert.AreEqual(Color.Transparent, TotalDefenseRow().BackColor);
 
                 // End Turn -> off-turn (RefreshRequirement.None): Speed, AttackCard, EffectListView must all dim
                 btnTurn.PerformClick();
@@ -473,7 +476,8 @@ namespace PlayMore35.Tests {
                 Assert.AreEqual(BuildTabPalette.InkFaint, lblMove.ForeColor);
                 Assert.AreEqual(CardActionState.Unusable, SpeedCard().ActionState);
                 Assert.AreEqual(CardActionState.Unusable, StdAttackCard().ActionState);
-                Assert.AreEqual(BuildTabPalette.InkFaint, TotalDefensePill().ForeColor);
+                Assert.AreEqual(BuildTabPalette.InkFaint, TotalDefenseBox().ForeColor);
+                Assert.AreEqual(Color.Transparent, TotalDefenseRow().BackColor);
 
                 // Begin Turn (Round 2, no expiring effects -> RefreshRequirement.None): highlights must restore
                 btnTurn.PerformClick();
@@ -484,7 +488,8 @@ namespace PlayMore35.Tests {
                 Assert.AreEqual(BuildTabPalette.Forest, lblMove.ForeColor);
                 Assert.AreEqual(CardActionState.Usable, SpeedCard().ActionState);
                 Assert.AreEqual(CardActionState.Usable, StdAttackCard().ActionState);
-                Assert.AreEqual(BuildTabPalette.Forest, TotalDefensePill().ForeColor);
+                Assert.AreEqual(BuildTabPalette.Forest, TotalDefenseBox().ForeColor);
+                Assert.AreEqual(BuildTabPalette.ForestBg, TotalDefenseRow().BackColor);
             }
         }
 

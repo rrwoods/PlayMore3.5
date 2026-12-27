@@ -23,9 +23,7 @@ namespace PlayMore35.UI {
         private readonly Label _attackTitleLabel;
         private readonly Label _damageTitleLabel;
         private readonly Label _critTitleLabel;
-        private readonly Label _actionPillLabel;
         private CardActionState _actionState = CardActionState.NonAction;
-        private string? _actionPillText;
 
         public Label ModeLabel => _modeLabel;
         public Label WeaponLabel => _weaponLabel;
@@ -33,20 +31,11 @@ namespace PlayMore35.UI {
         public Label DamageValueLabel => _damageValueLabel;
         public Label CritValueLabel => _critValueLabel;
         public Label CritTitleLabel => _critTitleLabel;
-        public Label ActionPillLabel => _actionPillLabel;
 
         public CardActionState ActionState {
             get => _actionState;
             set {
                 _actionState = value;
-                ApplyVisualState();
-            }
-        }
-
-        public string? ActionPillText {
-            get => _actionPillText;
-            set {
-                _actionPillText = value;
                 ApplyVisualState();
             }
         }
@@ -96,11 +85,8 @@ namespace PlayMore35.UI {
                 Margin = Padding.Empty
             }.Initialize();
 
-            _actionPillLabel = CardChrome.CreateActionPill(margin: new Padding(6, 1, 0, 0));
-
             _headerFlow.Controls.Add(_modeLabel);
             _headerFlow.Controls.Add(_weaponLabel);
-            _headerFlow.Controls.Add(_actionPillLabel);
 
             _dividerPanel = new Panel {
                 Name = "pnlAttackDivider",
@@ -197,7 +183,6 @@ namespace PlayMore35.UI {
 
         private void ApplyVisualState() {
             _chrome.ApplyActionState(_actionState);
-            CardChrome.ApplyActionPillStyle(_actionPillLabel, _actionState, _actionPillText);
             if (_actionState == CardActionState.Unusable) {
                 _modeLabel.ForeColor = BuildTabPalette.InkFaint;
                 _weaponLabel.ForeColor = BuildTabPalette.InkFaint;
