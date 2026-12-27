@@ -448,7 +448,7 @@ namespace PlayMore35.UI {
                 container.Controls.SetChildIndex(actionPill, 1);
             }
 
-            actionPill.Text = FormatActionPill(actionType!);
+            actionPill.Text = CardChrome.FormatActionPill(actionType);
             actionPill.Visible = true;
 
             if (isUsable) {
@@ -491,21 +491,6 @@ namespace PlayMore35.UI {
                 return text.associatedAction.FirstOrDefault(a => !string.IsNullOrEmpty(a.ActionType))?.ActionType;
             }
             return null;
-        }
-
-        private static string FormatActionPill(string actionType) {
-            return actionType.Trim().ToLowerInvariant() switch {
-                "std" or "standard" => "STD",
-                "move" => "MOVE",
-                "full-round" or "full" => "FULL",
-                "swift" => "SWIFT",
-                "imm" or "immediate" => "IMM",
-                "free" => "FREE",
-                "attack" => "ATK",
-                "auto" or "not-an-action" => "AUTO",
-                "variable" => "VAR",
-                _ => actionType.Trim().ToUpperInvariant()
-            };
         }
 
         private ToolStripMenuItem CreateActionMenuItem(string text, SheetAction action) {

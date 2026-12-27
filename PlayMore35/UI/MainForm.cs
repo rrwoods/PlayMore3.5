@@ -45,12 +45,9 @@ namespace PlayMore35 {
             RefreshActiveSubsystemTabs();
         }
 
-        private void RefreshActiveSubsystemTabs() {
-            foreach (var tab in activeSubsystemTabs.Values) {
-                if (tab is ISubsystemTab refreshableTab) {
-                    refreshableTab.RefreshTab();
-                }
-            }
+        private void RefreshTimelineDependents() {
+            characterTabControl?.RefreshFromSession();
+            RefreshActiveSubsystemTabs();
         }
 
         private void RefreshLedgerGameTimes() {
@@ -153,13 +150,20 @@ namespace PlayMore35 {
             RefreshEffects();
         }
 
+        private void RefreshActiveSubsystemTabs() {
+            foreach (var tab in activeSubsystemTabs.Values) {
+                if (tab is ISubsystemTab refreshableTab) {
+                    refreshableTab.RefreshTab();
+                }
+            }
+        }
+
         public void RefreshEffects() {
             session.ForceHiddenFlagsOff();
 
             timelinePanel?.RefreshTimeline();
             characterTabControl?.RefreshFromSession();
             inventoryTabControl?.RefreshFromSession();
-            timelinePanel?.RefreshTimeline();
 
             loaded = true;
             UpdateSubsystemTabs();
@@ -189,7 +193,7 @@ namespace PlayMore35 {
             if (inventoryTabControl == null) {
                 MountInventoryTabControl();
             }
-            timelinePanel.Initialize(session, RefreshEffects, RefreshLedgerGameTimes, RefreshActiveSubsystemTabs);
+            timelinePanel.Initialize(session, RefreshEffects, RefreshLedgerGameTimes, RefreshTimelineDependents);
 
             RefreshEffects();
 
@@ -245,7 +249,7 @@ namespace PlayMore35 {
             MountInventoryTabControl();
             buildTabControl.BindSession(session);
             UpdateSubsystemTabs();
-            timelinePanel.Initialize(session, RefreshEffects, RefreshLedgerGameTimes, RefreshActiveSubsystemTabs);
+            timelinePanel.Initialize(session, RefreshEffects, RefreshLedgerGameTimes, RefreshTimelineDependents);
             RefreshEffects();
             tabMain.SelectedTab = targetTab;
             session.DeferRecalculation = (tabMain.SelectedTab == pagBuild);

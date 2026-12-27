@@ -308,14 +308,14 @@ namespace PlayMore35.Tests {
             var moment = def.Elements["Moment of Perfect Mind"];  // immediate -> IMM
 
             using (var card = new ManeuverCardControl(steelWind)) {
-                // Default Neutral state
-                Assert.AreEqual(ManeuverCardActionState.Neutral, card.ActionState);
+                // Default NonAction state
+                Assert.AreEqual(CardActionState.NonAction, card.ActionState);
                 Assert.AreEqual(Color.White, card.BackColor);
                 Assert.IsFalse(card.HasLeftAccentRail);
                 Assert.IsFalse(card.ShowActionPill);
 
                 // Usable state: ForestBg tint + ForestBorder left rail + action pill
-                card.ActionState = ManeuverCardActionState.Usable;
+                card.ActionState = CardActionState.Usable;
                 Assert.AreEqual(BuildTabPalette.ForestBg, card.BackColor);
                 Assert.IsTrue(card.HasLeftAccentRail);
                 Assert.AreEqual(BuildTabPalette.ForestBorder, card.LeftAccentRailColor);
@@ -324,7 +324,7 @@ namespace PlayMore35.Tests {
                 Assert.AreEqual(BuildTabPalette.Forest, card.EffectiveActionPillForeColor);
 
                 // Unusable state: InkFaint dimmed styling + muted pill + no left rail
-                card.ActionState = ManeuverCardActionState.Unusable;
+                card.ActionState = CardActionState.Unusable;
                 Assert.AreEqual(BuildTabPalette.BgTint, card.BackColor);
                 Assert.IsFalse(card.HasLeftAccentRail);
                 Assert.IsTrue(card.ShowActionPill);
@@ -333,10 +333,10 @@ namespace PlayMore35.Tests {
                 Assert.AreEqual(BuildTabPalette.InkFaint, card.EffectiveActionPillForeColor);
             }
 
-            using (var moveCard = new ManeuverCardControl(shadowStride) { ActionState = ManeuverCardActionState.Usable })
-            using (var fullCard = new ManeuverCardControl(timeStandsStill) { ActionState = ManeuverCardActionState.Usable })
-            using (var swiftCard = new ManeuverCardControl(suddenLeap) { ActionState = ManeuverCardActionState.Usable })
-            using (var immCard = new ManeuverCardControl(moment) { ActionState = ManeuverCardActionState.Usable }) {
+            using (var moveCard = new ManeuverCardControl(shadowStride) { ActionState = CardActionState.Usable })
+            using (var fullCard = new ManeuverCardControl(timeStandsStill) { ActionState = CardActionState.Usable })
+            using (var swiftCard = new ManeuverCardControl(suddenLeap) { ActionState = CardActionState.Usable })
+            using (var immCard = new ManeuverCardControl(moment) { ActionState = CardActionState.Usable }) {
                 Assert.AreEqual("MOVE", moveCard.ActionPillText);
                 Assert.AreEqual("FULL", fullCard.ActionPillText);
                 Assert.AreEqual("SWIFT", swiftCard.ActionPillText);
@@ -368,16 +368,16 @@ namespace PlayMore35.Tests {
                 ManeuverCardControl FindCard(string name) =>
                     FindDescendants<ManeuverCardControl>(tab).Single(c => c.TitleText == name);
 
-                // Out of combat -> Neutral
-                Assert.AreEqual(ManeuverCardActionState.Neutral, FindCard("Steel Wind").ActionState);
+                // Out of combat -> NonAction
+                Assert.AreEqual(CardActionState.NonAction, FindCard("Steel Wind").ActionState);
 
                 // Enter combat -> off-turn + flat-footed -> all Available cards Unusable, but Initiate remains enabled
                 var timelinePanel = FindDescendants<TimelinePanel>(tab).First();
                 timelinePanel.Controls.OfType<Button>().First(b => b.Text == "Enter combat").PerformClick();
                 Application.DoEvents();
 
-                Assert.AreEqual(ManeuverCardActionState.Unusable, FindCard("Steel Wind").ActionState);
-                Assert.AreEqual(ManeuverCardActionState.Unusable, FindCard("Moment of Perfect Mind").ActionState);
+                Assert.AreEqual(CardActionState.Unusable, FindCard("Steel Wind").ActionState);
+                Assert.AreEqual(CardActionState.Unusable, FindCard("Moment of Perfect Mind").ActionState);
                 Assert.IsTrue(FindCard("Steel Wind").ActionButtonEnabled);
                 Assert.AreEqual("Initiate", FindCard("Steel Wind").ActionButtonText);
 
@@ -385,9 +385,9 @@ namespace PlayMore35.Tests {
                 timelinePanel.Controls.OfType<Button>().First(b => b.Text == "Begin Turn").PerformClick();
                 Application.DoEvents();
 
-                Assert.AreEqual(ManeuverCardActionState.Usable, FindCard("Steel Wind").ActionState);
-                Assert.AreEqual(ManeuverCardActionState.Usable, FindCard("Sudden Leap").ActionState);
-                Assert.AreEqual(ManeuverCardActionState.Usable, FindCard("Moment of Perfect Mind").ActionState);
+                Assert.AreEqual(CardActionState.Usable, FindCard("Steel Wind").ActionState);
+                Assert.AreEqual(CardActionState.Usable, FindCard("Sudden Leap").ActionState);
+                Assert.AreEqual(CardActionState.Usable, FindCard("Moment of Perfect Mind").ActionState);
 
                 // Initiate Steel Wind (standard) -> expended (Unusable), Std badge becomes 0
                 FindCard("Steel Wind").PerformActionClick();
@@ -395,16 +395,16 @@ namespace PlayMore35.Tests {
 
                 Assert.AreEqual(0, session.Timeline.StandardActions);
                 Assert.IsTrue(timelinePanel.Controls.OfType<Label>().Any(l => l.Text == "Std: 0" && l.ForeColor == BuildTabPalette.InkFaint));
-                Assert.AreEqual(ManeuverCardActionState.Unusable, FindCard("Steel Wind").ActionState);
+                Assert.AreEqual(CardActionState.Unusable, FindCard("Steel Wind").ActionState);
                 Assert.AreEqual("Expended", FindCard("Steel Wind").ActionButtonText);
-                Assert.AreEqual(ManeuverCardActionState.Usable, FindCard("Sudden Leap").ActionState);
+                Assert.AreEqual(CardActionState.Usable, FindCard("Sudden Leap").ActionState);
 
                 // End Turn (off-turn, not flat-footed) -> Moment of Perfect Mind (immediate) is Usable, Sudden Leap (swift) is Unusable
                 timelinePanel.Controls.OfType<Button>().First(b => b.Text == "End Turn").PerformClick();
                 Application.DoEvents();
 
-                Assert.AreEqual(ManeuverCardActionState.Unusable, FindCard("Sudden Leap").ActionState);
-                Assert.AreEqual(ManeuverCardActionState.Usable, FindCard("Moment of Perfect Mind").ActionState);
+                Assert.AreEqual(CardActionState.Unusable, FindCard("Sudden Leap").ActionState);
+                Assert.AreEqual(CardActionState.Usable, FindCard("Moment of Perfect Mind").ActionState);
 
                 // Non-locking: clicking Initiate on Unusable Sudden Leap still initiates & expends it
                 Assert.IsTrue(FindCard("Sudden Leap").ActionButtonEnabled);

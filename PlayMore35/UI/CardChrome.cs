@@ -148,6 +148,22 @@ namespace PlayMore35.UI {
             }
         }
 
+        public static string FormatActionPill(string? actionType) {
+            if (string.IsNullOrWhiteSpace(actionType)) return "";
+            return actionType!.Trim().ToLowerInvariant() switch {
+                "std" or "standard" => "STD",
+                "move" => "MOVE",
+                "full-round" or "full" => "FULL",
+                "swift" => "SWIFT",
+                "imm" or "immediate" => "IMM",
+                "free" => "FREE",
+                "attack" => "ATK",
+                "auto" or "not-an-action" => "AUTO",
+                "variable" => "VAR",
+                _ => actionType.Trim().ToUpperInvariant()
+            };
+        }
+
         public static Label CreateActionPill(string name = "lblActionPill", Padding? margin = null) {
             return new Label {
                 Name = name,

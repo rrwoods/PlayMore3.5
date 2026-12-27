@@ -424,6 +424,70 @@ namespace PlayMore35.Tests {
             }
         }
 
+        [TestMethod]
+        public void MainForm_TurnClick_Round2BeginTurnAndEndTurn_UpdatesTimelineBadgesAndCharacterTabHighlights() {
+            var character = new Character { name = "Warrior", race = "Human" };
+            character.classLevels.Clear();
+            character.classLevels.Add("Fighter");
+            var session = new CharacterSession(character, SharedCatalog);
+            session.AddLocation("Carried");
+            session.AddItem("Carried", "Longsword", 1);
+            var longsword = session.Character.inventory["Carried"].weapons.First();
+            session.Equip("Carried", PlayMore35.Items.EquipmentSlot.PrimaryHand, longsword);
+
+            session.StartCombat();
+            session.BeginTurn();
+
+            using (var form = new MainForm(session)) {
+                form.StartPosition = FormStartPosition.Manual;
+                form.Location = new Point(-2000, -2000);
+                form.ShowInTaskbar = false;
+                form.Show();
+                Application.DoEvents();
+
+                var btnTurn = form.timelinePanel.Controls.OfType<Button>().Single(b => b.Text == "End Turn");
+                var lblStd = form.timelinePanel.Controls.OfType<Label>().Single(l => l.Name == "lblStdAction");
+                var lblMove = form.timelinePanel.Controls.OfType<Label>().Single(l => l.Name == "lblMoveAction");
+
+                HeroStatCard SpeedCard() => form.Controls.Find("cardSpeed", true).OfType<HeroStatCard>().Single();
+                AttackCard StdAttackCard() => form.Controls.Find("cardAttack", true).OfType<AttackCard>().OrderBy(c => c.Top).First();
+                Label TotalDefensePill() => form.Controls.Find("lblActionPill_Total defense", true).OfType<Label>().Single();
+
+                // Round 1, in-turn: usable
+                Assert.AreEqual(CardActionState.Usable, SpeedCard().ActionState);
+                Assert.AreEqual(CardActionState.Usable, StdAttackCard().ActionState);
+                Assert.AreEqual(BuildTabPalette.Forest, TotalDefensePill().ForeColor);
+
+                // Consume standard action
+                var stdUse = StdAttackCard().ContextMenuStrip!.Items.OfType<ToolStripMenuItem>().Single(i => i.Text == "Use");
+                stdUse.PerformClick();
+                Assert.AreEqual(CardActionState.Unusable, StdAttackCard().ActionState);
+                Assert.AreEqual(BuildTabPalette.InkFaint, TotalDefensePill().ForeColor);
+
+                // End Turn -> off-turn (RefreshRequirement.None): Speed, AttackCard, EffectListView must all dim
+                btnTurn.PerformClick();
+                Assert.AreEqual("Begin Turn", btnTurn.Text);
+                Assert.AreEqual("Std: 1", lblStd.Text);
+                Assert.AreEqual(BuildTabPalette.InkFaint, lblStd.ForeColor);
+                Assert.AreEqual("Move: 1", lblMove.Text);
+                Assert.AreEqual(BuildTabPalette.InkFaint, lblMove.ForeColor);
+                Assert.AreEqual(CardActionState.Unusable, SpeedCard().ActionState);
+                Assert.AreEqual(CardActionState.Unusable, StdAttackCard().ActionState);
+                Assert.AreEqual(BuildTabPalette.InkFaint, TotalDefensePill().ForeColor);
+
+                // Begin Turn (Round 2, no expiring effects -> RefreshRequirement.None): highlights must restore
+                btnTurn.PerformClick();
+                Assert.AreEqual("End Turn", btnTurn.Text);
+                Assert.AreEqual("Std: 1", lblStd.Text);
+                Assert.AreEqual(BuildTabPalette.Forest, lblStd.ForeColor);
+                Assert.AreEqual("Move: 1", lblMove.Text);
+                Assert.AreEqual(BuildTabPalette.Forest, lblMove.ForeColor);
+                Assert.AreEqual(CardActionState.Usable, SpeedCard().ActionState);
+                Assert.AreEqual(CardActionState.Usable, StdAttackCard().ActionState);
+                Assert.AreEqual(BuildTabPalette.Forest, TotalDefensePill().ForeColor);
+            }
+        }
+
         private static System.Collections.Generic.IEnumerable<Label> GetDescendantLabels(Control root) {
             foreach (Control child in root.Controls) {
                 if (child is Label lbl) yield return lbl;

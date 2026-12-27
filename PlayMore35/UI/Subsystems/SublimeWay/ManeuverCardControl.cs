@@ -7,12 +7,6 @@ using PlayMore35.Global;
 using PlayMore35.Subsystems;
 
 namespace PlayMore35.UI.Subsystems.SublimeWay {
-    public enum ManeuverCardActionState {
-        Neutral,
-        Usable,
-        Unusable
-    }
-
     public class ManeuverCardControl : UserControl {
         private static readonly Color PickedGreen = Color.FromArgb(22, 163, 74);
         private static readonly Color WarnAmber = Color.FromArgb(217, 119, 6);
@@ -42,7 +36,7 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
         private bool _isPicked;
         private bool _isSwapMode;
         private bool _showPrerequisites;
-        private ManeuverCardActionState _actionState = ManeuverCardActionState.Neutral;
+        private CardActionState _actionState = CardActionState.NonAction;
         private string? _customButtonText;
         private Color? _customTopAccent;
         private Color? _customButtonBack;
@@ -69,14 +63,14 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
         public Color LevelTypeForeColor => _typeColors.Primary;
         public Color TitleForeColor => _typeColors.Primary;
         public string ActionPillText => _actionPillText;
-        public bool ShowActionPill => _actionState != ManeuverCardActionState.Neutral && !string.IsNullOrEmpty(_actionPillText);
-        public bool HasLeftAccentRail => _actionState == ManeuverCardActionState.Usable;
-        public Color LeftAccentRailColor => _actionState == ManeuverCardActionState.Usable ? BuildTabPalette.ForestBorder : Color.Transparent;
-        public Color EffectiveTitleForeColor => _actionState == ManeuverCardActionState.Unusable ? BuildTabPalette.InkFaint : _typeColors.Primary;
-        public Color EffectiveActionPillBackColor => _actionState == ManeuverCardActionState.Usable ? BuildTabPalette.ForestBg : BuildTabPalette.BgDeep;
-        public Color EffectiveActionPillForeColor => _actionState == ManeuverCardActionState.Usable ? BuildTabPalette.Forest : BuildTabPalette.InkFaint;
+        public bool ShowActionPill => _actionState != CardActionState.NonAction && !string.IsNullOrEmpty(_actionPillText);
+        public bool HasLeftAccentRail => _actionState == CardActionState.Usable;
+        public Color LeftAccentRailColor => _actionState == CardActionState.Usable ? BuildTabPalette.ForestBorder : Color.Transparent;
+        public Color EffectiveTitleForeColor => _actionState == CardActionState.Unusable ? BuildTabPalette.InkFaint : _typeColors.Primary;
+        public Color EffectiveActionPillBackColor => _actionState == CardActionState.Usable ? BuildTabPalette.ForestBg : BuildTabPalette.BgDeep;
+        public Color EffectiveActionPillForeColor => _actionState == CardActionState.Usable ? BuildTabPalette.Forest : BuildTabPalette.InkFaint;
 
-        public ManeuverCardActionState ActionState {
+        public CardActionState ActionState {
             get => _actionState;
             set {
                 if (_actionState != value) {
@@ -226,9 +220,9 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
         private void UpdateVisuals() {
             if (_isSelected) {
                 BackColor = _typeColors.SelectedTint;
-            } else if (_actionState == ManeuverCardActionState.Usable) {
+            } else if (_actionState == CardActionState.Usable) {
                 BackColor = BuildTabPalette.ForestBg;
-            } else if (_actionState == ManeuverCardActionState.Unusable) {
+            } else if (_actionState == CardActionState.Unusable) {
                 BackColor = BuildTabPalette.BgTint;
             } else {
                 BackColor = Color.White;
@@ -278,8 +272,8 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
             var actionFont = AppFonts.Scala(8f, FontStyle.Bold);
 
             // Top row: level/type pill + optional action-cost pill or warning badge
-            Color levelPillBack = _actionState == ManeuverCardActionState.Unusable ? BuildTabPalette.BgDeep : _typeColors.PillBack;
-            Color levelPillFore = _actionState == ManeuverCardActionState.Unusable ? BuildTabPalette.InkFaint : _typeColors.Primary;
+            Color levelPillBack = _actionState == CardActionState.Unusable ? BuildTabPalette.BgDeep : _typeColors.PillBack;
+            Color levelPillFore = _actionState == CardActionState.Unusable ? BuildTabPalette.InkFaint : _typeColors.Primary;
             Size pillTextSize = TextRenderer.MeasureText(
                 g, _levelTypeText, smallBoldFont, new Size(innerWidth, 20), TextFormatFlags.NoPadding);
             var pillRect = new Rectangle(x0, y + 1, pillTextSize.Width + 10, pillTextSize.Height + 2);
@@ -314,7 +308,7 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
                 using (var actionPillBrush = new SolidBrush(EffectiveActionPillBackColor)) {
                     g.FillRectangle(actionPillBrush, actionPillRect);
                 }
-                Color actionPillBorder = _actionState == ManeuverCardActionState.Usable
+                Color actionPillBorder = _actionState == CardActionState.Usable
                     ? BuildTabPalette.ForestBorder
                     : BuildTabPalette.Rule;
                 using (var actionPillPen = new Pen(actionPillBorder)) {
@@ -340,7 +334,7 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
             const TextFormatFlags discFlags = TextFormatFlags.WordBreak | TextFormatFlags.NoPadding;
             Size discSize = TextRenderer.MeasureText(g, _disciplineText, smallFont, new Size(innerWidth, 32), discFlags);
             var discRect = new Rectangle(x0, y, innerWidth, discSize.Height);
-            Color discColor = _actionState == ManeuverCardActionState.Unusable ? BuildTabPalette.InkFaint : TextMuted;
+            Color discColor = _actionState == CardActionState.Unusable ? BuildTabPalette.InkFaint : TextMuted;
             TextRenderer.DrawText(g, _disciplineText, smallFont, discRect, discColor, discFlags);
             y += discSize.Height + 5;
 
@@ -367,20 +361,20 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
             int descHeight = Math.Max(0, btnRect.Top - 4 - y);
             if (descHeight > 0) {
                 var descRect = new Rectangle(x0, y, innerWidth, descHeight);
-                Color descColor = _actionState == ManeuverCardActionState.Unusable ? BuildTabPalette.InkFaint : TextSub;
+                Color descColor = _actionState == CardActionState.Unusable ? BuildTabPalette.InkFaint : TextSub;
                 TextRenderer.DrawText(
                     g, _descriptionText, smallFont, descRect, descColor,
                     TextFormatFlags.WordBreak | TextFormatFlags.EndEllipsis | TextFormatFlags.NoPadding);
             }
 
             // Outer border + top accent bar + optional left accent rail
-            Color topAccent = _actionState == ManeuverCardActionState.Unusable
+            Color topAccent = _actionState == CardActionState.Unusable
                 ? BuildTabPalette.Rule
                 : (_customTopAccent ?? (_warnings.Count > 0 ? WarnAmber : _typeColors.Primary));
 
             Color borderColor = _isSelected
                 ? _typeColors.Primary
-                : (_actionState == ManeuverCardActionState.Usable ? BuildTabPalette.ForestBorder : Color.FromArgb(210, 216, 224));
+                : (_actionState == CardActionState.Usable ? BuildTabPalette.ForestBorder : Color.FromArgb(210, 216, 224));
 
             using (var borderPen = new Pen(borderColor, _isSelected ? 2f : 1f)) {
                 g.DrawRectangle(borderPen, 0, 0, Width - 1, Height - 1);

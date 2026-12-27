@@ -279,7 +279,7 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
                             usable ? BrandBlue : BuildTabPalette.BgTint,
                             usable ? Color.White : BuildTabPalette.InkMuted,
                             buttonEnabled: true,
-                            actionState: usable ? ManeuverCardActionState.Usable : ManeuverCardActionState.Unusable);
+                            actionState: usable ? CardActionState.Usable : CardActionState.Unusable);
                     }),
                 new ManeuverLaneDescriptor(
                     _withheldHeaderRow,
@@ -298,7 +298,7 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
                         Color.White,
                         TextMuted,
                         buttonEnabled: false,
-                        actionState: ManeuverCardActionState.Unusable)),
+                        actionState: CardActionState.Unusable)),
                 new ManeuverLaneDescriptor(
                     _expendedHeaderRow,
                     _lblExpendedHeader,
@@ -309,8 +309,8 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
                     getHeaderText: () => $"Expended ({_model.ExpendedManeuvers.Count})",
                     getEntries: () => _model.ExpendedManeuvers,
                     buildCard: entry => _model.RecoverMode == SublimeWayRecoverMode.Select
-                        ? CreateManeuverCard(entry, "Recover", ExpendedRed, "recover", WarnBg, WarnText, actionState: ManeuverCardActionState.Unusable)
-                        : CreateManeuverCard(entry, "Expended", ExpendedRed, null, Color.White, TextMuted, buttonEnabled: false, actionState: ManeuverCardActionState.Unusable))
+                        ? CreateManeuverCard(entry, "Recover", ExpendedRed, "recover", WarnBg, WarnText, actionState: CardActionState.Unusable)
+                        : CreateManeuverCard(entry, "Expended", ExpendedRed, null, Color.White, TextMuted, buttonEnabled: false, actionState: CardActionState.Unusable))
             };
 
             // Top-to-bottom visual order
@@ -532,7 +532,7 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
             Color? buttonBackColor = null,
             Color? buttonForeColor = null,
             bool buttonEnabled = true,
-            ManeuverCardActionState actionState = ManeuverCardActionState.Neutral) {
+            CardActionState actionState = CardActionState.NonAction) {
             var card = new ManeuverCardControl(entry.Element) {
                 IsSelected = IsElementSelected(entry.Element),
                 ActionState = actionState
