@@ -190,7 +190,7 @@ namespace PlayMore35.Tests {
         public void CharacterTabControl_ResizeAcrossWidths_AvoidsHorizontalScrollbarJitter() {
             var character = new Character { name = "Resized Barbarian" };
             character.classLevels.Clear();
-            character.classLevels.Add("Barbarian");
+            character.classLevels.Add("Barbarian w/pounce + frenzy");
             var session = new CharacterSession(character, _catalog);
 
             using var host = new Panel { Size = new Size(1280, 600) };

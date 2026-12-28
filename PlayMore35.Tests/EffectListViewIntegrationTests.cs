@@ -197,11 +197,11 @@ namespace PlayMore35.Tests {
             try {
                 var loadedChar = new Character { name = "Loaded Barbarian" };
                 loadedChar.classLevels.Clear();
-                loadedChar.classLevels.Add("Barbarian");
+                loadedChar.classLevels.Add("Barbarian w/pounce + frenzy");
                 System.IO.File.WriteAllText(tempPath, loadedChar.ToJson().ToString());
 
                 var initialChar = new Character();
-                initialChar.classLevels[0] = "Barbarian";
+                initialChar.classLevels[0] = "Barbarian w/pounce + frenzy";
                 var initialSession = new CharacterSession(initialChar, new GameRulesCatalog());
                 using (var view = new CharacterTabShellView()) {
                     var coordinator = new ShellCoordinator(view, new PlayMore35.UI.Subsystems.SubsystemUIRegistry());
@@ -267,7 +267,7 @@ namespace PlayMore35.Tests {
 
                 // Add Barbarian 1 -> whirling frenzy appears with 1/day
                 session.AddLevel();
-                session.SetClassLevel(1, "Barbarian");
+                session.SetClassLevel(1, "Barbarian w/pounce + frenzy");
                 charTab.RefreshFromSession();
 
                 var usesLabel = FindDescendants<Label>(atkOptionsView).FirstOrDefault(l => l.Text == "free 1/day");
@@ -292,7 +292,7 @@ namespace PlayMore35.Tests {
                 // Also verify directly on the same EffectListView instance when recycled
                 var freshChar = new Character();
                 freshChar.classLevels.Clear();
-                freshChar.classLevels.Add("Barbarian");
+                freshChar.classLevels.Add("Barbarian w/pounce + frenzy");
                 var session1 = new CharacterSession(freshChar, testCatalog);
                 using (var hostForm = new Panel()) {
                     var dummyView = new EffectListView(ATK_OPTIONS, session1, null, EffectListView.DisplayMode.MultiLine);

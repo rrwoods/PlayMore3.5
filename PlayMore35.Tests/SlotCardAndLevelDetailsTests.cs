@@ -244,7 +244,7 @@ namespace PlayMore35.Tests {
         public void LevelDetailsControl_PassiveClassFeaturePanel_RendersClassFeatureDescription() {
             var character = new Character();
             character.classLevels.Clear();
-            character.classLevels.Add("Barbarian");
+            character.classLevels.Add("Barbarian w/pounce + frenzy");
             var session = new CharacterSession(character, catalog);
 
             using var host = new Panel { Size = new Size(1100, 760) };
@@ -256,7 +256,7 @@ namespace PlayMore35.Tests {
 
             var details = tabControl.LevelDetailsControl;
             var allLabelTexts = GetAllLabels(details).Select(l => l.Text).ToList();
-            var whirlingFrenzy = catalog.GetClass("Barbarian").ClassFeatures[0]
+            var whirlingFrenzy = catalog.GetClass("Barbarian w/pounce + frenzy").ClassFeatures[0]
                 .Single(f => f.Name == "whirling frenzy");
 
             CollectionAssert.Contains(allLabelTexts, whirlingFrenzy.Description);

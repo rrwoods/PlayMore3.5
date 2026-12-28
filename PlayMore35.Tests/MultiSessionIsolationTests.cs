@@ -30,7 +30,7 @@ namespace PlayMore35.Tests {
             character1.assignedAbilityScores["DEX"] = 12;
 
             var character2 = new Character { name = "Monster B", race = "half-orc" };
-            character2.classLevels.Add("Barbarian");
+            character2.classLevels.Add("Barbarian w/pounce + frenzy");
             character2.assignedAbilityScores["STR"] = 18;
             character2.assignedAbilityScores["DEX"] = 14;
 
@@ -55,7 +55,7 @@ namespace PlayMore35.Tests {
 
             var character2 = new Character { name = "Sidekick" };
             character2.classLevels.Clear();
-            character2.classLevels.Add("Barbarian");
+            character2.classLevels.Add("Barbarian w/pounce + frenzy");
             character2.inventory["Pack"] = new InventoryLocation();
 
             var session1 = new CharacterSession(character1, catalog);
@@ -84,7 +84,7 @@ namespace PlayMore35.Tests {
             // Verify session 2 remains completely pristine and unaffected
             Assert.AreEqual(8, session2.GetStatistic(Constants.STR_SCORE).Value);
             Assert.AreEqual(1, session2.Character.classLevels.Count);
-            Assert.AreEqual("Barbarian", session2.Character.classLevels[0]);
+            Assert.AreEqual("Barbarian w/pounce + frenzy", session2.Character.classLevels[0]);
             Assert.IsFalse(session2.Character.RoutinePreferences.IsCategoryVisible(RoutineCategory.ArmorSpikesTWF));
             Assert.IsNull(session2.Character.equipped.PrimaryHandWeapon);
             Assert.IsFalse(session2.HasFlag("charging"));
@@ -134,7 +134,7 @@ namespace PlayMore35.Tests {
             c.assignedAbilityScores["WIS"] = 10;
             c.assignedAbilityScores["CHA"] = 14;
             c.classLevels.Clear();
-            c.classLevels.AddRange(new[] { "Binder", "Barbarian", "Fighter", "Fighter" });
+            c.classLevels.AddRange(new[] { "Binder", "Barbarian w/pounce + frenzy", "Fighter", "Fighter" });
             c.rolledHitDice.AddRange(new[] { 8, 12, 10, 10 });
             c.feats.Add(new FeatAssignment(ProgressionSlotKey.Advancement(1), "Improved Binding"));
             c.feats.Add(new FeatAssignment(ProgressionSlotKey.Advancement(3), "Constant Guardian"));
@@ -169,7 +169,7 @@ namespace PlayMore35.Tests {
             Assert.AreEqual("NG", session.Character.alignment);
             Assert.AreEqual("dream dwarf", session.Character.race);
             Assert.AreEqual(4, session.Character.classLevels.Count);
-            CollectionAssert.AreEqual(new[] { "Binder", "Barbarian", "Fighter", "Fighter" }, session.Character.classLevels.ToList());
+            CollectionAssert.AreEqual(new[] { "Binder", "Barbarian w/pounce + frenzy", "Fighter", "Fighter" }, session.Character.classLevels.ToList());
 
             // Assert feats & choices
             Assert.AreEqual("Improved Binding", session.GetFeat(ProgressionSlotKey.Advancement(1)));

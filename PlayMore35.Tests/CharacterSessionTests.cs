@@ -211,7 +211,7 @@ namespace PlayMore35.Tests {
             var character = new Character();
             var session = new CharacterSession(character, catalog);
             session.SetIdentity("", "", "", "human");
-            session.SetClassLevel(0, "Barbarian");
+            session.SetClassLevel(0, "Barbarian w/pounce + frenzy");
             session.SetAssignedAbilityScore("STR", 14);
             session.SetAssignedAbilityScore("DEX", 12);
             session.SetAssignedAbilityScore("CON", 14);
@@ -259,7 +259,7 @@ namespace PlayMore35.Tests {
         public void GetControllableFlags_WhirlingFrenzy_ComputesMaxUsesWithoutCallingGetTextEffects() {
             var character = new Character();
             character.classLevels.Clear();
-            character.classLevels.Add("Barbarian");
+            character.classLevels.Add("Barbarian w/pounce + frenzy");
             var session = new CharacterSession(character, catalog);
 
             var frenzyFlag = session.GetControllableFlags().First(f => f.Name == "whirling frenzy");
@@ -275,7 +275,7 @@ namespace PlayMore35.Tests {
             var character = new Character();
             var session = new CharacterSession(character, catalog);
             session.SetIdentity("", "", "", "human");
-            session.SetClassLevel(0, "Barbarian");
+            session.SetClassLevel(0, "Barbarian w/pounce + frenzy");
             session.SetAssignedAbilityScore("STR", 14);
             session.SetAssignedAbilityScore("DEX", 12);
             session.SetAssignedAbilityScore("CON", 14);
