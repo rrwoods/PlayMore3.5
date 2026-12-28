@@ -1,3 +1,60 @@
+### Decisive Strike
+- **Source**: *Player's Handbook II*, p. 51
+- **Class**: Monk
+- **Level**: 1st
+- **Replaces**: Flurry of blows (and all later improvements to flurry of blows).
+- **Benefit**:
+  - Extraordinary ability. As a full-round action, make one attack with an unarmed strike or a special monk weapon using your highest base attack bonus, taking a `-2` penalty on the attack roll.
+  - If the attack hits, it deals double damage (as does any other attack you make before the start of your next turn).
+  - If you use this strike to deliver a stunning attack, increase the save DC to resist the stun by `+2`.
+  - At 5th level, the attack roll penalty lessens to `-1`; at 9th level, the penalty disappears.
+  - At 11th level, you can make two attacks when using decisive strike (both at your highest base attack bonus), though no more than one attack can target a single creature.
+
+### Deity's Favor
+- **Source**: *Player's Handbook II*, p. 43
+- **Class**: Favored Soul
+- **Level**: 3rd
+- **Replaces**: Deity's Weapon Focus and Deity's Weapon Specialization class features (you still gain proficiency with your deity's favored weapon).
+- **Benefit**:
+  - Whenever you cast a favored soul spell, choose any one ally affected by that spell (including yourself) to gain temporary hit points equal to `3 × spell level`, lasting up to `1 minute per spell level`.
+  - If the spell also grants temporary hit points, use only the larger value and its duration. New temporary hit points from this ability overlap (do not stack) with remaining temporary hit points from a previous use.
+  - At 12th level, you can grant these temporary hit points to any number of allies affected by the spell.
+
+### Detect Undead (Sp)
+- **Source**: *Expedition to Castle Ravenloft*, p. 208
+- **Class**: Paladin (Lightbringer) | **Level**: 1st
+- **Replaces**: Detect evil.
+- **Benefit**: At will (2nd-level spell equivalent); immediately reveals presence, exact number, and exact location of all undead within a chosen 60-degree arc without concentration.
+
+### Disruptive Attack
+- **Source**: *Player's Handbook II*, p. 57
+- **Class**: Rogue
+- **Level**: 4th
+- **Replaces**: Uncanny dodge at 4th level; instead, you gain uncanny dodge at 8th level (when you would normally gain improved uncanny dodge).
+- **Benefit**:
+  - Extraordinary ability. Whenever you hit a target that is flat-footed against your attack or that you flank, you can choose to sacrifice your sneak attack damage to apply a `-5` penalty to that creature's AC for `1 round`.
+  - Multiple hits on the same target do not stack.
+  - Works even against creatures normally immune to extra damage from sneak attacks (such as undead).
+
+### Distracting Attack
+- **Source**: *Player's Handbook II*, p. 55
+- **Class**: Ranger
+- **Level**: 4th
+- **Replaces**: Animal companion.
+- **Benefit**:
+  - Extraordinary ability. Whenever you hit an enemy with a weapon attack (melee or ranged), that enemy is considered flanked by you for the purpose of adjudicating your allies' attacks (e.g., `+2` bonus on melee attack rolls and enabling sneak attack).
+  - This flanked condition lasts until either the enemy is attacked by one of your allies or until the start of your next turn, whichever comes first.
+  - Has no effect on creatures that cannot be flanked.
+
+### Divine Companion
+- **Source**: *Complete Champion*, p. 51
+- **Class**: Sorcerer
+- **Level**: 1st
+- **Replaces**: Summon familiar.
+- **Benefit**: Spend `100 gp` in a `ritual` to summon an invisible, intangible spirit creature that stores targeted spells cast into it (up to `arcane caster level` spell levels; stored energy is lost upon resting to recover spell slots). Cannot be affected by spells, spell-like abilities, antimagic, or dispels, though it cannot release energy within an *antimagic field*. Uses your caster level; released effect level equals spell levels released.
+  - **Healing (Su)**: As a standard action, heal `1d6` damage per stored spell level released (counts as conjuration \[healing\]).
+  - **Shielding (Su)**: As a swift action, grant a deflection bonus to AC and a resistance bonus on saves each equal to stored spell levels released, for `1 round/arcane caster level` (counts as abjuration).
+
 ### Divine Counterspell
 - **Source**: *Complete Mage*, p. 33
 - **Class**: Cleric / Paladin
@@ -126,152 +183,27 @@
   - **10th level**: Choose either to grow to Large elemental of its kind, OR remain Medium and gain `+2 HD`, `+2 Strength`, `+2 Constitution`, and `DR 5/—`.
   - **16th level**: Choose either to grow to Huge elemental of its kind, OR remain at current size and gain an additional `+4 HD`, `+4 Strength`, `+4 Constitution`, and `DR 5/—` (DR does not stack; other bonuses stack).
 
-### Favored of Bahamut / Favored of Tiamat
-- **Source**: *Dragon Magic*, p. 13
-- **Class**: Favored Soul | **Level**: 3rd
-- **Special Requirement**: Devoted to Bahamut or Tiamat.
-- **Replaces**: Deity's favored weapon Weapon Focus (3rd) and Weapon Specialization (12th), plus later features noted below.
+### Energy Affinity (Ex)
+- **Source**: *Unearthed Arcana*, p. 62
+- **Class**: Wizard (Evoker) | **Level**: 1st
+- **Replaces**: Summon familiar (permanently).
+- **Prerequisites**: Evocation specialist wizard (evoker).
 - **Benefit**:
-  - 3rd level: Gain two primary claw attacks (1d6 Medium, 1d4 Small, 1d8 Large; or one secondary claw when attacking with a melee weapon), treated as magic for DR. Choose a sorcerer spell as your newly learned 1st-level spell (treated as on your class spell list while known). Gain [Dragontouched](../feats/feats-draconict-dragonwi.md#dragontouched) as a bonus feat.
-  - 12th level: Learn one sorcerer spell (5th or 6th level, or via spell replacement) as a cleric spell.
-  - 17th level: Grow draconic wings resembling your deity's instead of batlike/feathered wings.
-  - 20th level: Gain DR 10/epic instead of DR 10/silver or DR 10/cold iron.
+  - Choose one energy type (acid, cold, electricity, fire, or sonic) at character creation; this choice cannot be changed later.
+  - Evocation spells you cast with the chosen energy descriptor are cast at `+1` caster level (affecting range, duration, damage, caster level checks, and all other caster-level-dependent variables).
 
-### Favored of the Fiends
-- **Class**: Favored Soul
-- **Source**: *Exemplars of Evil*, p. 20
-- **Level**: 3rd
-- **Replaces**: Weapon Focus (3rd level) and Weapon Specialization (12th level)
+### Energy Substitution (Ex)
+- **Source**: *Unearthed Arcana*, p. 62
+- **Class**: Wizard (Evoker) | **Level**: 5th
+- **Replaces**: Wizard bonus feats (5th, 10th, 15th, and 20th level).
+- **Prerequisites**: Evocation specialist wizard (evoker).
 - **Benefit**:
-  - Gain bite and claw natural weapons dealing damage by size:
+  - `1/day` per 5 class levels (`1/day` at 5th, `2/day` at 10th, `3/day` at 15th, `4/day` at 20th) as a free action declared before casting a spell with an energy descriptor (acid, cold, electricity, fire, or sonic), change the spell's energy descriptor and energy effects to another energy type from that list.
 
-| Size | Bite Damage | Claw Damage |
-| :--- | :--- | :--- |
-| Fine | 1 | — |
-| Diminutive | 1d2 | 1 |
-| Tiny | 1d3 | 1d2 |
-| Small | 1d4 | 1d3 |
-| Medium | 1d6 | 1d4 |
-| Large | 1d8 | 1d6 |
-| Huge | 2d6 | 1d8 |
-| Gargantuan | 3d6 | 2d6 |
-| Colossal | 4d6 | 3d6 |
-
-  - Claws are primary natural weapons (usable on an attack action when unarmed); on a full attack, use both claws and the bite.
-  - When wielding a weapon, use the weapon as the primary attack, the bite as a secondary natural attack, and one claw as an extra secondary natural attack if you have a free hand.
-  - Natural attacks count as evil-aligned for overcoming damage reduction.
-
-### Feign Death
-- **Class**: Monk
-- **Source**: *Exemplars of Evil*, p. 21
-- **Level**: 2nd (monk or rogue) or 9th (ranger)
-- **Replaces**: Evasion. If the class would later grant improved evasion, gain evasion instead.
+### Enhance Attribute (Ex)
+- **Source**: *Unearthed Arcana*, p. 64
+- **Class**: Wizard (Transmuter) | **Level**: 1st
+- **Replaces**: Summon familiar (permanently).
+- **Prerequisites**: Transmutation specialist wizard (transmuter).
 - **Benefit**:
-  - As an immediate action, enter a catatonic state indistinguishable from death; emerging from this state is a standard action.
-  - You cannot see or feel anything while feigning death, but can still smell, hear, and follow surroundings. You still require food, water, and air and can remain catatonic indefinitely.
-  - Gain immunity to mind-affecting spells and abilities, poison, sleep, paralysis, stunning, disease, ability drain, negative levels, and death effects.
-  - *Raise dead* and *reincarnation* automatically fail; *resurrection* and *true resurrection* immediately end the effect.
-  - Condition-sensing effects (*status*, *deathwatch*) register you as dead; a Heal check (DC 15 + 1/2 your level + Con modifier) discerns that you are alive.
-
-### Ferocity
-- **Source**: *Cityscape, Part 1: Urban Class Features* (web supplement), p. 1
-- **Class**: Barbarian | **Level**: 1st
-- **Replaces**: Rage (and all later improvements) and indomitable will.
-- **Benefit**:
-  - **1st**: 1/day (+1/day at 4th and every 4 levels thereafter, max 6/day at 20th; max 1/encounter), enter ferocity as an immediate action (even when flat-footed at start of combat, applying enhanced Dex mod to initiative): +4 Str, +4 Dex, –2 penalty on ranged attack rolls beyond 30 ft. Lasts 4 + Con mod (if positive) rounds (may end prematurely). Cannot use Cha or Int-based skills (except Intimidate), Concentration, abilities requiring patience/concentration, spells, command-word/spell-trigger/spell-completion items, item creation feats, or metamagic feats. Afterward, sickened (–2 on attacks, weapon damage, saves, skill checks, ability checks) for remainder of encounter (abilities granting immunity to sickened reduce penalties to –1 instead of removing them).
-  - **11th (Greater Ferocity)**: Str and Dex bonuses increase to +6; duration increases to 5 + Con mod (if positive) rounds.
-  - **14th (Shifting Stance)**: While in ferocity, gain +1 dodge bonus to AC and Reflex saves, and stand from prone as a swift action without provoking AoOs (foes threatening you with BAB >= your barbarian level + 4 still get an AoO). Replaces indomitable will.
-  - **17th (Relentless Ferocity)**: Duration increases to 6 + Con mod (if positive) rounds; no longer sickened afterward; shifting stance dodge bonus increases to +2.
-  - **20th (Unstoppable Ferocity)**: Str and Dex bonuses increase to +8.
-
-### Fiendish Flamewreath
-- **Source**: *Player's Handbook II*, p. 65
-- **Class**: Warlock
-- **Level**: 8th
-- **Replaces**: Fiendish resilience (8th level, and improvements at 13th and 18th level).
-- **Benefit**:
-  - Supernatural ability. Once per day as a free action, immolate yourself in flames that do not hurt you but deal `1d6` points of fire damage to any creature striking you with its body or a handheld weapon (creatures wielding reach weapons such as longspears are not subject to this damage).
-  - Lasts for `2 minutes` or until you take another free action to end it. Provides light equivalent to a torch and cannot be extinguished except by you.
-  - Fire damage improves to `2d6` at 13th level and `5d6` at 18th level.
-
-### Focused Specialist
-- **Source**: *Complete Mage*, p. 34
-- **Class**: Wizard
-- **Level**: 1st
-- **Special Requirement**: Must be a specialist wizard.
-- **Replaces**: Lose one wizard spell slot from each spell level you can cast (and from each new level gained later). Choose one additional prohibited school (cannot be divination).
-- **Benefit**:
-  - Prepare two additional spells of your specialty school per spell level each day (in addition to standard specialist slots). Applies only to wizard spells.
-
-### Friend's Evasion
-- **Source**: *Complete Champion*, p. 51
-- **Class**: Rogue
-- **Levels**: 10th, 13th, 16th, or 19th
-- **Replaces**: Improved evasion special ability choice.
-- **Benefit**: Every ally adjacent to you gains evasion (Ex).
-
-### Go to Ground
-- **Source**: *Cityscape, Part 1: Urban Class Features* (web supplement), p. 1
-- **Class**: Druid or Scout | **Level**: 3rd
-- **Replaces**: Trackless step.
-- **Benefit**: When laying low, all attempts to find you with [Urban Tracking](../feats/feats-underm-vae.md#urban-tracking) fail outright without magical means.
-
-### Harmonious Form
-- **Source**: *City of Stormreach*, p. 119
-- **Class**: Monk | **Level**: 5th
-- **Replaces**: Purity of body.
-- **Prerequisites**: Warforged.
-- **Benefit**: Meditate for 8 hours to recover 2 × character level hit points (cannot take other actions, but can be repaired via Craft simultaneously).
-
-### Healing Hymn
-- **Source**: *Complete Champion*, p. 47; *Complete Champion Errata*, p. 3
-- **Class**: Bard
-- **Level**: 1st
-- **Replaces**: Fascinate bardic music ability.
-- **Benefit**: Requires `3+` ranks in a Perform skill; costs one daily use of bardic music (Sp), and lasts as long as you concentrate up to a maximum of 2 minutes.
-  - Allies able to see and hear you perform gain a `+1` sacred (good/neutral) or profane (evil) bonus per Perform rank on rolls for any conjuration (healing) spell they cast while you perform and for `5` rounds thereafter (limited by the spell's maximum caster level bonus; does not apply to wands, scrolls, or other magic items).
-  - Performing for `1 full minute` before resting causes the group to heal naturally as if completing `24 hours` of bed rest (`2 × character level` hit points). Interrupted music loses the effect.
-
-### Hidden Stalker
-- **Source**: *Cityscape, Part 1: Urban Class Features* (web supplement), p. 1
-- **Class**: Ranger (13th) or Scout (8th)
-- **Replaces**: Camouflage and modifies hide in plain sight.
-- **Benefit**:
-  - **First level gained**: No –5 penalty on Hide checks when moving faster than half speed, and no –10 penalty when hiding during a brief distraction; other people within 5 ft. provide sufficient cover to hide.
-  - **Second level gained (hide in plain sight)**: Functions in any urban environment rather than natural environments.
-
-### Hit-and-Run Tactics (Ex)
-- **Source**: *Drow of the Underdark*, p. 58
-- **Class**: Fighter | **Level**: 1st
-- **Replaces**: Heavy armor proficiency and tower shield proficiency (cannot be regained by multiclassing later, only via feats).
-- **Prerequisites**: Drow.
-- **Benefit**: +2 bonus on initiative checks. When attacking a flat-footed opponent within 30 feet, add your Dexterity bonus (if any) as a competence bonus on weapon damage rolls.
-
-### Holy Stalker
-- **Source**: *Complete Champion*, p. 51; *Complete Champion Errata*, p. 4
-- **Class**: Rogue
-- **Levels**: 10th, 13th, 16th, or 19th
-- **Replaces**: Crippling strike special ability choice (non-evil rogues only).
-- **Benefit**: When damaging an undead creature in a situation where sneak attack would apply, add `+2` positive energy damage per sneak attack die you would normally roll (can be used in conjunction with *death's ruin*; Su).
-
-### Holy Strike
-- **Source**: *Complete Champion*, p. 48
-- **Class**: Monk
-- **Level**: 4th
-- **Replaces**: Ki strike (magic).
-- **Benefit**: Unarmed strikes and monk melee weapons are considered good-aligned for overcoming DR and deal `+1d6` damage against evil creatures (Su). Evil monks may select this ability; their attacks are instead considered evil-aligned for overcoming DR.
-
-### Holy Warrior
-- **Source**: *Complete Champion*, p. 49
-- **Class**: Paladin
-- **Level**: 1st
-- **Replaces**: Paladin spellcasting ability.
-- **Benefit**: Gain a bonus feat at 4th, 8th, 11th, and 14th levels from: any [divine feat](../feats/feats-divinecl-divines.md#divine-feats), Cleave, Extra Smiting, Extra Turning, Great Cleave, Improved Smiting, Mounted Combat, Mounted Archery, Power Attack, Ride-By Attack, Skill Focus (Ride), Spirited Charge, or Trample (Ex).
-- **Special**: Cannot use scrolls, wands, or magic items requiring access to a spell list unless granted by another spellcasting class.
-
-### Hymn of Fortification
-- **Source**: *Complete Champion*, p. 47
-- **Class**: Bard
-- **Level**: 3rd
-- **Replaces**: Inspire competence bardic music ability.
-- **Benefit**: Requires `6+` ranks in Perform (oratory) or Perform (sing); costs one daily use of bardic music (Sp). Mirrors *protection from evil* for you or one ally within `30 ft.` (must see and hear each other if targeting an ally). Lasts while concentrating, up to `2 minutes`.
+  - `1/day` plus `1/day` per 5 class levels as a free action (counts as casting a quickened spell; max `1/round`), gain a `+2` enhancement bonus to any one ability score for `class level` minutes.

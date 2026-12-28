@@ -47,6 +47,16 @@
   - **11th level** (or when you would gain greater rage from any class): Strength bonus improves to `+6`, save bonus improves to `+3`, and damage reduction improves to `3/—` (or existing DR of the same kind improves by `3`).
   - **20th level** (or when you would gain mighty rage from any class): Strength bonus improves to `+8`, save bonus improves to `+4`, and damage reduction improves to `4/—` (or existing DR of the same kind improves by `4`).
 
+### Bonus Feat List (Diviner)
+- **Source**: *Unearthed Arcana*, p. 60
+- **Class**: Wizard (Diviner) | **Level**: 5th, 10th, 15th, 20th
+- **Replaces**: Metamagic feat option on wizard bonus feats (5th, 10th, 15th, and 20th level).
+- **Counts As**: Wizard Bonus Feats — still grants wizard bonus feats at 5th, 10th, 15th, and 20th level with a modified eligible feat list (retains item creation feats and Spell Mastery; removes metamagic feats; adds the listed awareness feats).
+- **Prerequisites**: Divination specialist wizard (diviner).
+- **Benefit**:
+  - Cannot select metamagic feats as wizard bonus feats at 5th, 10th, 15th, and 20th level.
+  - Adds Alertness, Blind-Fight, Improved Initiative, Lightning Reflexes, and Skill Focus (Spot, Listen, or Sense Motive only) to the list of eligible wizard bonus feats at those levels.
+
 ### City-Shape
 - **Source**: *Cityscape, Part 1: Urban Class Features* (web supplement), p. 1
 - **Class**: Druid | **Level**: 5th

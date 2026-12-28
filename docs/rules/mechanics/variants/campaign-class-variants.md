@@ -1,6 +1,6 @@
 # Campaign Class Variants
 
-These are **DM-controlled campaign-wide class variants** rather than per-character opt-in class options. A DM enables them for the campaign (replacing or modifying standard class mechanics across all characters of the affected class) rather than individual players selecting them as [alternative class features](../../content/alternative-class-features/acfs-a-divinecom.md) or [class feature variants](../../content/class-feature-variants/class-feature-variants.md).
+These are **DM-controlled campaign-wide class variants** rather than per-character opt-in class options. A DM enables them for the campaign (replacing or modifying standard class mechanics across all characters of the affected class) rather than individual players selecting them as [alternative class features](../../content/alternative-class-features/acfs-a-dea.md) or [class feature variants](../../content/class-feature-variants/class-feature-variants.md).
 
 ## Druid Domains
 - **Source**: *Unearthed Arcana*, p. 68

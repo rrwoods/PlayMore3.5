@@ -74,6 +74,15 @@
   - **Mind of the Dragon**: +4 Wis, darkvision 60 ft., low-light vision, immunity to sleep effects.
   - **Wings of the Dragon**: Fly speed equal to land speed (good maneuverability); cannot fly in heavy armor or carrying a heavy load.
 
+### Aura of Protection (Ex)
+- **Source**: *Unearthed Arcana*, p. 59
+- **Class**: Wizard (Abjurer) | **Level**: 5th
+- **Replaces**: Wizard bonus feats (5th, 10th, 15th, and 20th level).
+- **Prerequisites**: Abjuration specialist wizard (abjurer).
+- **Benefit**:
+  - `1/day` at 5th level (`+1/day` per 5 class levels above 5th: `2/day` at 10th, `3/day` at 15th, `4/day` at 20th) as a standard action, gain a deflection bonus to AC and a resistance bonus on all saving throws equal to your `Int modifier`.
+  - Lasts `1` minute or until you are attacked or required to make a saving throw, whichever comes first (each use protects against one attack or spell).
+
 ### Bardic Knack
 - **Source**: *Player's Handbook II*, p. 35
 - **Class**: Bard
@@ -112,6 +121,15 @@
 
 *(See also **Feign Death** under Monk above for the 9th-level ranger option.)*
 
+### Chains of Disbelief (Ex)
+- **Source**: *Unearthed Arcana*, p. 63
+- **Class**: Wizard (Illusionist) | **Level**: 1st
+- **Replaces**: Summon familiar (permanently).
+- **Prerequisites**: Illusion specialist wizard (illusionist).
+- **Benefit**:
+  - Viewers who disbelieve your illusion and communicate its details to other creatures do not grant those creatures the normal `+4` bonus on saving throws to disbelieve.
+  - Even when presented with incontrovertible proof that your illusion is not real, creatures must still succeed on a Will saving throw (with a `+10` bonus) to see objects or creatures obscured by the illusion.
+
 ### Champion of the Wild
 - **Source**: *Complete Champion*, p. 50
 - **Class**: Ranger
@@ -130,6 +148,16 @@
 - **Benefit**:
   - Supernatural ability. If you smite evil on a charge attack, you deal an extra `2 points of damage per paladin level` to any evil creature you hit (in addition to normal smite bonus damage).
   - If the charge attack misses, the smite ability is not considered used.
+
+### Cohort (Enchanter)
+- **Source**: *Unearthed Arcana*, pp. 60–61
+- **Class**: Wizard (Enchanter) | **Level**: 6th (forfeits familiar at 1st)
+- **Replaces**: Summon familiar (permanently).
+- **Prerequisites**: Enchantment specialist wizard (enchanter).
+- **Benefit**:
+  - At 6th level, gain a loyal cohort of your choice (with DM approval), starting as a 4th-level character.
+  - Thereafter, determine cohort level using the Leadership feat rules (*Dungeon Master's Guide*, p. 106), treating your enchanter level as `2` lower than normal; you gain no followers from this ability.
+  - If you take the Leadership feat, you attract followers normally, the `-2` effective level penalty is eliminated, and you automatically qualify for the "special power" Leadership score modifier.
 
 ### Combat Replacements
 - **Source**: *Player's Handbook II*, pp. 44–45
@@ -182,60 +210,3 @@
 - **Level**: 3rd
 - **Replaces**: Trap sense (including all later increases).
 - **Benefit**: Make sneak attacks against undead creatures, rolling `1/2` your normal sneak attack dice (rounded down) for bonus damage (Ex).
-
-### Decisive Strike
-- **Source**: *Player's Handbook II*, p. 51
-- **Class**: Monk
-- **Level**: 1st
-- **Replaces**: Flurry of blows (and all later improvements to flurry of blows).
-- **Benefit**:
-  - Extraordinary ability. As a full-round action, make one attack with an unarmed strike or a special monk weapon using your highest base attack bonus, taking a `-2` penalty on the attack roll.
-  - If the attack hits, it deals double damage (as does any other attack you make before the start of your next turn).
-  - If you use this strike to deliver a stunning attack, increase the save DC to resist the stun by `+2`.
-  - At 5th level, the attack roll penalty lessens to `-1`; at 9th level, the penalty disappears.
-  - At 11th level, you can make two attacks when using decisive strike (both at your highest base attack bonus), though no more than one attack can target a single creature.
-
-### Deity's Favor
-- **Source**: *Player's Handbook II*, p. 43
-- **Class**: Favored Soul
-- **Level**: 3rd
-- **Replaces**: Deity's Weapon Focus and Deity's Weapon Specialization class features (you still gain proficiency with your deity's favored weapon).
-- **Benefit**:
-  - Whenever you cast a favored soul spell, choose any one ally affected by that spell (including yourself) to gain temporary hit points equal to `3 × spell level`, lasting up to `1 minute per spell level`.
-  - If the spell also grants temporary hit points, use only the larger value and its duration. New temporary hit points from this ability overlap (do not stack) with remaining temporary hit points from a previous use.
-  - At 12th level, you can grant these temporary hit points to any number of allies affected by the spell.
-
-### Detect Undead (Sp)
-- **Source**: *Expedition to Castle Ravenloft*, p. 208
-- **Class**: Paladin (Lightbringer) | **Level**: 1st
-- **Replaces**: Detect evil.
-- **Benefit**: At will (2nd-level spell equivalent); immediately reveals presence, exact number, and exact location of all undead within a chosen 60-degree arc without concentration.
-
-### Disruptive Attack
-- **Source**: *Player's Handbook II*, p. 57
-- **Class**: Rogue
-- **Level**: 4th
-- **Replaces**: Uncanny dodge at 4th level; instead, you gain uncanny dodge at 8th level (when you would normally gain improved uncanny dodge).
-- **Benefit**:
-  - Extraordinary ability. Whenever you hit a target that is flat-footed against your attack or that you flank, you can choose to sacrifice your sneak attack damage to apply a `-5` penalty to that creature's AC for `1 round`.
-  - Multiple hits on the same target do not stack.
-  - Works even against creatures normally immune to extra damage from sneak attacks (such as undead).
-
-### Distracting Attack
-- **Source**: *Player's Handbook II*, p. 55
-- **Class**: Ranger
-- **Level**: 4th
-- **Replaces**: Animal companion.
-- **Benefit**:
-  - Extraordinary ability. Whenever you hit an enemy with a weapon attack (melee or ranged), that enemy is considered flanked by you for the purpose of adjudicating your allies' attacks (e.g., `+2` bonus on melee attack rolls and enabling sneak attack).
-  - This flanked condition lasts until either the enemy is attacked by one of your allies or until the start of your next turn, whichever comes first.
-  - Has no effect on creatures that cannot be flanked.
-
-### Divine Companion
-- **Source**: *Complete Champion*, p. 51
-- **Class**: Sorcerer
-- **Level**: 1st
-- **Replaces**: Summon familiar.
-- **Benefit**: Spend `100 gp` in a `ritual` to summon an invisible, intangible spirit creature that stores targeted spells cast into it (up to `arcane caster level` spell levels; stored energy is lost upon resting to recover spell slots). Cannot be affected by spells, spell-like abilities, antimagic, or dispels, though it cannot release energy within an *antimagic field*. Uses your caster level; released effect level equals spell levels released.
-  - **Healing (Su)**: As a standard action, heal `1d6` damage per stored spell level released (counts as conjuration \[healing\]).
-  - **Shielding (Su)**: As a swift action, grant a deflection bonus to AC and a resistance bonus on saves each equal to stored spell levels released, for `1 round/arcane caster level` (counts as abjuration).

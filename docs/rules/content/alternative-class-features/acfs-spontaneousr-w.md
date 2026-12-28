@@ -1,85 +1,3 @@
-### Spell Reflection
-- **Source**: *Complete Mage*, p. 35
-- **Class**: Monk / Ranger / Rogue / Scout
-- **Level**: 2nd (monk, rogue), 5th (scout), or 9th (ranger)
-- **Special Requirement**: Knowledge (arcana) 1 rank.
-- **Replaces**: Evasion (if you would later gain improved evasion, gain evasion instead).
-- **Benefit**:
-  - Supernatural ability; when an enemy misses you with a spell or spell-like ability that requires an attack roll, spend an immediate action to redirect the effect back at the original caster.
-  - Caster immediately makes a new attack roll (same modifier) against their own AC (touch AC if a touch attack); on a hit, suffers normal effect.
-  - For multi-ray/multi-attack spells, redirect each portion that missed.
-  - **Uses**: `max(1, 1 + Dex modifier)` times per day.
-
-### Spell Sense
-- **Source**: *Complete Mage*, p. 35
-- **Class**: Barbarian / Rogue
-- **Level**: 3rd
-- **Special Requirement**: Knowledge (arcana) 1 rank.
-- **Replaces**: Trap sense (and all later improvements).
-- **Benefit**:
-  - Extraordinary ability; gain a `+1` dodge bonus to AC against spells and spell-like abilities at 3rd level, increasing by `+1` every 3 barbarian or rogue levels thereafter (`+2` at 6th, `+3` at 9th, ..., max `+6` at 18th).
-
-### Spell Shield
-- **Class**: Sorcerer
-- **Source**: *Dungeonscape*, p. 13
-- **Level**: 1st
-- **Replaces**: Familiar
-- **Benefit**:
-  - As an immediate action (at most once per round) when taking damage from any source, expend a spell slot and make a Concentration check (DC 15 + sacrificed spell level).
-  - On success, negate damage equal to 5 × the sacrificed spell level; on failure, the slot is still expended with no damage negated.
-  - If an attack deals damage from multiple sources (such as weapon damage plus fire damage), choose which single source to negate. Negating all damage from an attack prevents secondary effects that require dealing damage (such as poison).
-
-### Spiritual Connection
-- **Source**: *Complete Champion*, p. 50; *Complete Champion Errata*, p. 4
-- **Class**: Ranger
-- **Level**: 1st
-- **Replaces**: Wild empathy.
-- **Benefit**: Use *speak with animals* and *speak with plants* (Sp; CL = character level) in any combination up to `3/day`.
-
-### Spiritual Guide
-- **Source**: *Complete Champion*, pp. 50–51; *Complete Champion Errata*, p. 4
-- **Class**: Ranger
-- **Level**: 4th
-- **Replaces**: Animal companion.
-- **Benefit**: While in natural surroundings (including underground caverns; leaves in any civilized area larger than a hamlet), gain a divine bonus equal to `1/4 ranger level` (rounded down) on Handle Animal, Knowledge (nature), Listen, Search, Spot, and Survival checks, plus *commune with nature* `1/day` as a full-round action (Sp; CL = ranger level; may also prepare and cast normally from ranger spell list).
-
-### Spiritual Totem
-- **Source**: *Complete Champion*, p. 46
-- **Class**: Barbarian
-- **Level**: 1st
-- **Replaces**: Fast movement.
-- **Benefit**: Choose one totem animal; you are permanently bound to that spirit. All effects are supernatural abilities.
-  - **Bear Totem**: Gain the [improved grab](../../mechanics/natural-attacks.md#improved-grab) ability.
-  - **Eagle Totem**: Gain a `+4` bonus on Search and Spot checks.
-  - **Fox Totem**: Gain a `+4` bonus on Hide and Move Silently checks.
-  - **Lion Totem**: Gain the [pounce](../../mechanics/natural-attacks.md#pounce) ability.
-  - **Wolf Totem**: Gain an additional `+2` bonus on attack rolls when flanking an opponent.
-
-### Spontaneous Affliction
-- **Class**: Druid
-- **Source**: *Exemplars of Evil*, p. 21
-- **Level**: 1st
-- **Replaces**: Spontaneous casting (*summon nature's ally*)
-- **Benefit**:
-  - As a standard action, sacrifice a prepared spell to force all humanoids within 30 feet to make a Fortitude save (DC 10 + 1/2 class level + Cha modifier) or become sickened for a number of rounds equal to the level of the sacrificed spell.
-
-### Spontaneous Divination
-- **Source**: *Complete Champion*, p. 52; *Complete Champion Errata*, p. 4
-- **Class**: Wizard
-- **Level**: 5th, 10th, 15th, or 20th
-- **Replaces**: Wizard bonus feat.
-- **Benefit**: Spontaneously cast any divination spell you know by sacrificing a prepared spell of equal or greater level.
-
-### Spontaneous Domain Casting
-- **Source**: *Player's Handbook II*, p. 37
-- **Class**: Cleric
-- **Level**: 1st
-- **Replaces**: Ability to spontaneously convert prepared spells into *cure* or *inflict* spells.
-- **Benefit**:
-  - Choose one of your two domains. You can lose any prepared spell (other than a domain spell) to cast any spell of the same level or lower on that domain list.
-  - This choice is permanent unless an alignment change, deity change, or other dramatic event leaves you incapable of accessing the domain.
-  - When preparing spells, you can fill any or all of your domain spell slots with either *cure* or *inflict* spells (matching what you would normally convert prepared spells into) of the same level.
-
 ### Spontaneous Rejuvenation
 - **Source**: *Player's Handbook II*, p. 39
 - **Class**: Druid
@@ -87,6 +5,14 @@
 - **Replaces**: Ability to spontaneously cast *summon nature's ally* spells.
 - **Benefit**:
   - As a standard action, sacrifice a prepared spell so all allies within `30 ft.` (including yourself) gain fast healing equal to the spell's level for `3 rounds` (does not stack with itself or with fast healing from other sources).
+
+### Spontaneous Summoning (Ex)
+- **Source**: *Unearthed Arcana*, p. 60
+- **Class**: Wizard (Conjurer) | **Level**: 1st
+- **Replaces**: Additional spells per day from school specialization.
+- **Prerequisites**: Conjuration specialist wizard (conjurer).
+- **Benefit**:
+  - Lose any prepared spell to spontaneously cast any *summon monster* spell of a lower level (e.g., lose a 4th-level spell to cast *summon monster I*, *II*, or *III*).
 
 ### Stalwart Sorcerer
 - **Source**: *Complete Mage*, p. 36
@@ -139,6 +65,15 @@
   - **Lion Totem**: `1/day` (plus `1/day` at 10th, 13th, 16th, and 19th levels) as a standard action, loose a roar: creatures within `30 ft.` must succeed on a Will save (`DC 10 + 1/2 barbarian level + Str modifier`) or be shaken for a number of rounds equal to your barbarian level.
   - **Wolf Totem**: Gain Track as a bonus feat and a `+2` sacred bonus on Survival checks.
 
+### Transmutable Memory (Ex)
+- **Source**: *Unearthed Arcana*, p. 64
+- **Class**: Wizard (Transmuter) | **Level**: 1st
+- **Replaces**: Additional spells per day from school specialization.
+- **Prerequisites**: Transmutation specialist wizard (transmuter).
+- **Benefit**:
+  - `1/day`, give up prepared spell levels totaling up to `1/2 class level` (0-level spells do not count) and prepare different spells whose total spell levels are equal to or less than the levels given up.
+  - Requires `1` minute of concentration per spell level given up; if concentration is broken, all spells to be lost are expended with no new spells gained.
+
 ### Trap Expert
 - **Class**: Ranger
 - **Source**: *Dungeonscape*, p. 12
@@ -168,6 +103,16 @@
 - **Class**: Barbarian (5th) or Rogue (8th) | **Level**: 5th (barbarian) or 8th (rogue)
 - **Replaces**: Improved uncanny dodge.
 - **Benefit**: Immunity to the frightful presence of dragons; +4 morale bonus on saving throws against all other forms of fear.
+
+### Undead Apotheosis (Ex)
+- **Source**: *Unearthed Arcana*, p. 63
+- **Class**: Wizard (Necromancer) | **Level**: 5th
+- **Replaces**: Wizard bonus feats (5th, 10th, 15th, and 20th level).
+- **Prerequisites**: Necromancy specialist wizard (necromancer).
+- **Benefit**:
+  - **5th level**: `+2` bonus on saving throws against sleep, stun, paralysis, poison, and disease (`+4` at 15th level).
+  - **10th level**: `+4` bonus on saving throws against ability damage, ability drain, and energy drain.
+  - **20th level**: `25%` resistance to critical hits (as the *light fortification* armor special ability).
 
 ### Underdark Knight
 - **Source**: *Complete Champion*, p. 49; *Complete Champion Errata*, p. 4

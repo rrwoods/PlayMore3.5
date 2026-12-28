@@ -1,23 +1,3 @@
-### Immediate Magic
-- **Source**: *Player's Handbook II*, pp. 68–70; *Player's Handbook II Errata*, p. 1
-- **Class**: Wizard
-- **Level**: 1st
-- **Replaces**: Familiar.
-- **Prerequisite**: Must specialize in a school of magic.
-- **Benefit**:
-  - Supernatural ability. Gain an ability reflecting your chosen school, activated as an immediate action.
-  - Usable a number of times per day equal to your Intelligence bonus (minimum `1`).
-  - Equivalent spell level equals `1/2` your wizard level (minimum 1st); caster level equals your wizard level; save DC (if any) equals `10 + 1/2 wizard level + Int modifier`.
-  - Cannot be activated in response to an attack you are unaware of. Unless noted otherwise, effects last until the start of your next turn.
-  - **Abjuration — Urgent Shield**: Gain a `+2` shield bonus to AC.
-  - **Conjuration — Abrupt Jaunt**: Teleport up to `10 ft.` (cannot bring any other creature).
-  - **Divination — Glimpse Peril**: Gain a `+2` insight bonus on the next saving throw you make before your next turn.
-  - **Enchantment — Instant Daze**: When an enemy with HD `<=` your wizard level makes a melee attack against you, daze it (Will negates; compulsion, mind-affecting).
-  - **Evocation — Counterfire**: When a visible enemy within `60 ft.` targets you with a ranged attack or spell, respond with a glowing arrow of force (ranged touch attack, `1d6` damage per three wizard levels). Both attacks resolve simultaneously (neither disrupts the other).
-  - **Illusion — Brief Figment**: Create a figment double of yourself (similar to *mirror image*), lasting until struck or until the start of your next turn.
-  - **Necromancy — Cursed Glance**: When a visible enemy within `60 ft.` targets you with an attack or spell, respond with a curse; on a failed Will save, it takes a `-2` penalty to AC and on saving throws.
-  - **Transmutation — Sudden Shift**: Temporarily grant yourself a climb, fly, or swim speed equal to your current land speed. Lasts until the end of your turn if activated during your turn, otherwise until the end of your next turn.
-
 ### Inspire Awe
 - **Source**: *Dragon Magic*, p. 13
 - **Class**: Bard | **Level**: 1st
@@ -98,6 +78,15 @@
   - Spell-like ability requiring 3 or more ranks in Perform; each use consumes one daily use of bardic music.
   - Grants a +2 bonus on Move Silently checks to all allies within 30 feet (including yourself), increasing by +2 for every 5 bard levels (maximum +10 at 20th level), for as long as you continue performing.
 
+### Overcome Resistance (Ex)
+- **Source**: *Unearthed Arcana*, p. 62
+- **Class**: Wizard (Evoker) | **Level**: 1st
+- **Replaces**: Additional spells per day from school specialization.
+- **Prerequisites**: Evocation specialist wizard (evoker).
+- **Benefit**:
+  - `1/day` plus `1/day` per 2 class levels attained beyond 1st (`2/day` at 3rd, `3/day` at 5th, etc.) as a free action announced before casting an energy spell, treat every affected creature's energy resistance against that spell's energy type as `10` points lower (minimum `0`) for that spell only.
+  - Does not affect creatures immune to that energy type and has no extra effect on creatures without energy resistance.
+
 ### Pelor's Blessing (Ex)
 - **Source**: *Expedition to Castle Ravenloft*, p. 208
 - **Class**: Paladin (Lightbringer) | **Level**: 3rd
@@ -139,6 +128,14 @@
 - **Replaces**: Still mind.
 - **Benefit**: Gain a `+2` bonus on saving throws against spells and effects from chaotic-aligned creatures and creatures with a moral (good/evil) alignment component opposite to yours (Su).
 
+### Prescience (Ex)
+- **Source**: *Unearthed Arcana*, p. 60
+- **Class**: Wizard (Diviner) | **Level**: 1st
+- **Replaces**: Additional spells per day from school specialization.
+- **Prerequisites**: Divination specialist wizard (diviner).
+- **Benefit**:
+  - `1/day` plus `1/day` per 5 class levels attained, as a free action usable out of turn before the die roll is made, add an insight bonus equal to your `Int modifier` to any attack roll, saving throw, skill check, or level check you make.
+
 ### Quick Fingers
 - **Class**: Rogue
 - **Source**: *Dungeonscape*, p. 13
@@ -151,11 +148,29 @@
     - **Difficult (DC 20)**: 1 full-round action
     - **Wicked (DC 25+)**: 1d4 rounds
 
+### Rapid Summoning (Ex)
+- **Source**: *Unearthed Arcana*, p. 60
+- **Class**: Wizard (Conjurer) | **Level**: 1st
+- **Replaces**: Summon familiar (permanently).
+- **Prerequisites**: Conjuration specialist wizard (conjurer).
+- **Benefit**:
+  - Any *summon monster* spell you cast has a casting time of `1 standard action` instead of `1 full round`; creatures summoned this way can take only a standard action in the round they are summoned.
+  - You still gain the normal benefits of applying Quicken Spell to a *summon monster* spell.
+
 ### Repel Domination
 - **Source**: *Expedition to Castle Ravenloft*, p. 206
 - **Class**: Bard (Lightbringer) | **Level**: 6th
 - **Replaces**: Suggestion.
 - **Benefit**: +2 bonus on saves against mind-affecting spells or abilities from undead; whenever you succeed on such a save, the undead source is shaken for the rest of the encounter.
+
+### Resistance to Energy (Su)
+- **Source**: *Unearthed Arcana*, p. 59
+- **Class**: Wizard (Abjurer) | **Level**: 1st
+- **Replaces**: Summon familiar (permanently).
+- **Prerequisites**: Abjuration specialist wizard (abjurer).
+- **Benefit**:
+  - `1/day` as a standard action, touch yourself or any one creature to grant energy resistance `5 + 1/2 abjurer level` against a chosen energy type (acid, cold, electricity, fire, or sonic) for `1` hour.
+  - Overlaps with (does not stack with) spells such as *resist energy*.
 
 ### Resolute
 - **Source**: *Complete Champion*, p. 48
@@ -196,85 +211,3 @@
   - **1st Level**: Gain vermin empathy, functioning as [wild empathy](../classes/totemist.md#wild-empathy-ex) except that it improves the attitude of vermin instead of animals, even though vermin are usually nonintelligent.
   - **2nd Level**: Move over natural stone, rock, and earthen debris at full speed without taking damage or impairment. Magically altered surfaces (such as *soften earth and stone* or *spike stones*) affect you normally.
   - **4th Level**: Gain a +4 bonus on saving throws against the spell-like abilities of aberrations.
-
-### Sense Prey (Su)
-- **Source**: *Drow of the Underdark*, p. 58
-- **Class**: Favored Soul | **Level**: 5th
-- **Replaces**: Energy resistance at 5th, 10th, and 15th level.
-- **Prerequisites**: Drow.
-- **Benefit**: 3/day as a standard action, gain tremorsense out to 5 feet for 1 round per class level (extends to 20 ft. at 10th level and 30 ft. at 15th level).
-
-### Shamanic Invocation
-- **Source**: *Dragon Magic*, p. 14
-- **Class**: Dragon Shaman | **Level**: 5th
-- **Replaces**: Draconic aura learned at 5th level (maximum auras known caps at six at 9th level+).
-- **Benefit**: Learn one [least draconic invocation](../invocations/invocations-g-r.md#least-invocations) from the dragonfire adept list. Follows dragonfire adept rules except ignores arcane spell failure; caster level equals dragon shaman level - 4.
-
-### Shapeshift
-- **Source**: *Player's Handbook II*, pp. 39–41
-- **Class**: Druid
-- **Level**: 1st
-- **Replaces**: Animal companion at 1st level, and wild shape at 5th level (and any variation of wild shape at later levels, such as elemental wild shape at 16th level).
-- **Benefit**:
-  - Supernatural ability; requires a swift action to shapeshift at will, with no limit on uses per day or duration. If capable of multiple forms, you can shapeshift directly between forms without returning to normal form.
-  - You retain your normal Hit Dice, hit points, base attack bonus, base saving throw bonuses, skill ranks, and normal ability scores (though each form grants an enhancement bonus to Strength). You retain your type and subtype.
-  - You keep all extraordinary, supernatural, and spell-like special attacks and qualities of your normal form except those requiring a body part the new form lacks.
-  - All held, carried, or worn gear melds into your new form and becomes nonfunctional until you return to normal form.
-  - In shapeshifted form, you cannot speak, your limbs lack the precision to wield weapons or perform fine manipulation, and you cannot cast spells or activate magic items (even with Natural Spell or similar abilities).
-  - Unless noted otherwise, you retain your size and space. You gain no special attacks or qualities except as described for each form.
-  - Natural weapons gained while shapeshifted gain an enhancement bonus on attack and damage rolls equal to `1/4` your druid level, and at 4th level and higher are treated as magic weapons for overcoming damage reduction. Listed damage dice are for Medium druids (adjust for [smaller or larger druids](../../mechanics/weapons.md#4-weapon-qualities--size-scaling)).
-  - If knocked unconscious or slain in shapeshifted form, you revert to your original form.
-  - **Predator Form** (1st level): Primary bite (`1d6`), reach of a long creature of your size (`5 ft.` for Small or Medium), `+4` enhancement bonus to Strength, natural armor bonus improves by `+4`, base land speed `50 ft.`. At 4th level, gain Mobility as a bonus feat while in predator form (even without meeting prerequisites).
-  - **Aerial Form** (5th level): Primary talon (`1d6`), reach of a long creature of your size (`5 ft.` for Small or Medium), `+2` enhancement bonus to Strength, `+2` enhancement bonus on Reflex saves, natural armor bonus improves by `+2`, fly speed `40 ft.` (good maneuverability). At 7th level, gain Flyby Attack as a bonus feat while in aerial form.
-  - **Ferocious Slayer Form** (8th level): Primary bite (`1d8`) and two secondary claws (`1d6` each), size increases by one category (max Colossal), reach of a long creature of your size (`5 ft.` for Medium or Large), `+8` enhancement bonus to Strength, `+4` enhancement bonus on Fortitude saves, natural armor bonus improves by `+8`, base land speed `40 ft.`. At 10th level, gain Improved Critical (bite) and Improved Critical (claw) as bonus feats while in ferocious slayer form.
-  - **Forest Avenger Form** (12th level): Two primary slams (`1d8` each), size increases by one category (max Colossal), reach of a tall creature of your size (`5 ft.` Medium, `10 ft.` Large), `+12` enhancement bonus to Strength, `+4` enhancement bonus on Fortitude and Will saves, natural armor bonus improves by `+12`, base land speed `20 ft.`, DR `5/slashing`. At 14th level, gain Improved Overrun as a bonus feat while in forest avenger form (even without prerequisites).
-  - **Elemental Fury Form** (16th level): Choose air, earth, fire, or water each time you shapeshift. Two primary slams (`2d6` each), size increases by two categories (max Colossal), reach of a tall creature of your size (`10 ft.` Large, `15 ft.` Huge), `+16` enhancement bonus to Strength, `+4` enhancement bonus on Fortitude, Reflex, and Will saves, natural armor bonus improves by `+16`. No new movement modes; base land speed unchanged. Immunity to extra damage from critical hits, immunity to energy type matching element (`air` = electricity, `earth` = acid, `fire` = fire, `water` = cold), and no need to breathe. At 18th level, gain Great Cleave as a bonus feat while in elemental fury form (even without prerequisites).
-
-### Shield of Blades
-- **Source**: *Player's Handbook II*, p. 63
-- **Class**: Swashbuckler
-- **Level**: 5th
-- **Replaces**: Dodge bonus class feature (and its improvements at 10th, 15th, and 20th level).
-- **Benefit**:
-  - Extraordinary ability. Gain a `+2` shield bonus to AC whenever you attack with at least two light weapons during your turn (any light weapon, including unarmed strikes or natural weapons).
-  - Lasts until the start of your next turn.
-  - Bonus increases by `+1` for every five levels beyond 5th (`+3` at 10th, `+4` at 15th, `+5` at 20th).
-  - Lost when wearing medium or heavy armor or carrying a medium or heavy load.
-
-### Shifting Steel
-- **Source**: *City of Stormreach*, p. 119
-- **Class**: Monk | **Level**: 11th
-- **Replaces**: Diamond body.
-- **Prerequisites**: Warforged.
-- **Benefit**: Choose to deal slashing or piercing damage instead of bludgeoning damage with unarmed strikes.
-
-### Skilled City-Dweller
-- **Source**: *Cityscape, Part 1: Urban Class Features* (web supplement), p. 1
-- **Class**: Any class with one or more of the replaced skills on its class skill list | **Level**: 1st
-- **Replaces**: Selected class skills (cannot be changed later).
-- **Benefit**: Swap any subset of the following pairs:
-  - Gather Information replaces Handle Animal
-  - Knowledge (local) replaces Knowledge (nature)
-  - Sense Motive replaces Survival
-  - Tumble replaces Ride
-
-### Soulwarp Strike
-- **Source**: *Complete Mage*, p. 34
-- **Class**: Monk
-- **Level**: 1st
-- **Special Requirement**: Knowledge (arcana) 1 rank.
-- **Replaces**: 1st-level monk bonus feat.
-- **Benefit**:
-  - Declare before making an unarmed strike attack roll (a miss wastes the use).
-  - On a hit against a living creature (creatures immune to necromancy are unaffected), deal normal damage plus target is **nauseated** for `1` round, or **sickened** for `1` round on a successful Fortitude save (`DC 10 + 1/2 character level + Wis modifier`).
-  - **Uses**: `monk level` times per day, max once per round.
-
-### Spellbreaker Song
-- **Source**: *Complete Mage*, p. 35
-- **Class**: Bard
-- **Level**: 1st
-- **Special Requirement**: Knowledge (arcana) 1 rank, Perform (any) 3 ranks.
-- **Replaces**: Countersong.
-- **Benefit**:
-  - Costs 1 daily use of bardic music; standard action to start; lasts up to `3` rounds (follows standard bardic music rules).
-  - Enemy spellcasters within `30 ft.` suffer a `20%` spell failure chance on any spell with a verbal component (as if deafened).
