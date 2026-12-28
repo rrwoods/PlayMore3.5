@@ -1,4 +1,6 @@
-# Raptoran Cleric (pp. 160–161)
+# Raptoran Cleric
+- **Source**: *Races of the Wild*, pp. 160–161
+- **Class**: Cleric
 - **Requirements**: Raptoran about to take 1st, 3rd, or 7th level of cleric; must have Air or Sky domain.
 - **Hit Die**: d6 | **Skill Points**: 2 + Int mod (×4 at 1st) | **Class Skills**: Standard cleric.
 
@@ -8,6 +10,7 @@
 | 3rd | +2 | +3 | +1 | +3 | Air summoning talent | As standard cleric |
 | 7th | +5 | +5 | +2 | +5 | Open the wind-gate | As standard cleric |
 
+## Substitution Features
 - **Air Mastery (Ex)**: Replaces heavy armor proficiency. Airborne creatures take a –1 penalty on attack and damage rolls against the cleric.
 - **Empathy of the Winds (Ex)**: Gains Auran as a bonus language; +4 circumstance bonus on Diplomacy with natives of the Elemental Plane of Air; +4 on turning checks to bolster air creatures; allied air elementals within 60 ft. gain +1 morale bonus on attack and damage rolls.
 - **Air Summoning Talent (Ex)**: At 3rd level, removes all `[Earth]` spells (and `[Earth]` versions of spells) from cleric spell list; adds to *summon monster* lists: *II* Small air elemental, *III* air mephit, *IV* Medium air elemental, *V* Large air elemental, *VI* Huge air elemental, *VII* greater air elemental, *VIII* elder air elemental.

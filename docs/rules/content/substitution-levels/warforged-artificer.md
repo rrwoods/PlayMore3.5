@@ -1,5 +1,6 @@
 # Warforged Artificer
 - **Source**: *Races of Eberron*, pp. 129–131
+- **Class**: Artificer
 - **Hit Die**: d6
 - **Requirements**: Warforged about to take 1st, 4th, or 5th level of artificer.
 - **Class Skills**: Standard artificer skills.
@@ -11,6 +12,7 @@
 | 4th | +2 | +1 | +1 | +4 | Tools of war, bonus feat | As artificer |
 | 5th | +2 | +1 | +1 | +4 | Craft Magic Arms and Armor, craft weapon familiar | As artificer |
 
+## Substitution Features
 - **Infuse Self (Ex)**: At 1st level, +1 caster level for infusions imbued on self (applies only to effects targeting self).
 - **Tools of War (Su)**: At 4th level, infusions imbued on a construct, living construct (including self), magic weapon, magic shield, or magic armor also repair damage equal to Cha modifier (min 1). Craft reserve points spent on constructs, living constructs, magic armor, shields, or weapons are worth 2 XP each. Replaces craft homunculus.
 - **Craft Weapon Familiar (Ex)**: At 5th level, spend +1,000 gp and 1 day to imbue a crafted magic melee weapon (max 1) as an intelligent weapon familiar (sentience lost if creator dies or severs link; 1,000 gp and 1 day to restore). Replaces retain essence.

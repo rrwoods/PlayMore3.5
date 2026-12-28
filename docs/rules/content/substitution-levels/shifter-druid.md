@@ -1,5 +1,6 @@
 # Shifter Druid
 - **Source**: *Races of Eberron*, pp. 126–128
+- **Class**: Druid
 - **Hit Die**: d8
 - **Requirements**: Shifter about to take 1st, 4th, or 5th level of druid.
 - **Class Skills**: Standard druid skills plus Balance, Climb, and Jump.
@@ -11,6 +12,7 @@
 | 4th | +3 | +4 | +1 | +4 | Reckless nature | As druid |
 | 5th | +3 | +4 | +1 | +4 | Wild shifting | As druid |
 
+## Substitution Features
 - **Beast Spirit (Su)**: At 1st level, bond with an internal beast spirit (cannot be cast out like a possessing ghost). Replaces animal companion (druid levels do not stack with other classes for animal companions):
   - **1st–2nd**: +0 ability bonus; Alertness bonus feat, **Extend Shifting** (+2 rounds duration), **Feral Empathy** (+4 bonus on wild empathy and Handle Animal checks).
   - **3rd–5th**: +2 to Str, Dex, or Con (chosen when preparing spells; change takes 1 minute concentration provoking AoOs); **Will of the Spirit** (if save vs. enchantment fails, attempt second save 1 round later at same DC).

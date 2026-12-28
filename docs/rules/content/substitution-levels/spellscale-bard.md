@@ -1,4 +1,6 @@
-# Spellscale Bard (*Races of the Dragon*, p. 110)
+# Spellscale Bard
+- **Source**: *Races of the Dragon*, p. 110
+- **Class**: Bard
 - **Hit Die**: d6
 - **Requirements**: Spellscale; about to take 1st, 3rd, or 6th level of bard.
 - **Class Skills**: Standard bard class skills. **Skill Points**: `6 + Int modifier` (`×4` at 1st level).
@@ -9,6 +11,7 @@
 | 3rd | +2 | +1 | +3 | +3 | Inspire arcana | Same as bard |
 | 6th | +4 | +2 | +5 | +5 | Superior suggestion | One less 2nd-level spell |
 
+## Substitution Features
 - **Draconic Bardic Knowledge (Ex)** (1st level): Gain a `+5` competence bonus on bardic knowledge checks related to dragons, provided you maintain ranks in Knowledge (arcana) equal to or greater than your bard class level.
 - **Inspire Arcana (Su)** (3rd level):
   - **Replaces**: Inspire competence.

@@ -146,6 +146,33 @@ foreach ($file in $mdFiles) {
     }
 }
 
+# 5. Substitution-level schema invariants (docs/rules/content/substitution-levels/*.md)
+$subLevelsRoot = Join-Path $rulesRoot "content/substitution-levels"
+if (Test-Path $subLevelsRoot) {
+    $sourcePattern = '^- \*\*Source\*\*:\s+\*[^*]+\*(?:\s+\([^)]+\))?,\s+(?:p\.\s+\d+|pp\.\s+\d+(?:[–\-]\d+|,\s*\d+))\s*$'
+    foreach ($file in Get-ChildItem -Path $subLevelsRoot -Filter "*.md" -File) {
+        $rel = $file.FullName.Substring($RepoRoot.Length + 1)
+        $lines = [System.IO.File]::ReadAllLines($file.FullName)
+        $hasSource = $false
+        $hasClass = $false
+        $hasFeaturesHeading = $false
+        foreach ($line in $lines) {
+            if ($line -match $sourcePattern) { $hasSource = $true }
+            if ($line -match '^- \*\*Class\*\*:\s+\S+') { $hasClass = $true }
+            if ($line -match '^## Substitution Features\s*$') { $hasFeaturesHeading = $true }
+        }
+        if (-not $hasSource) {
+            $failures.Add("Missing or malformed '- **Source**: *<Book>*, p(p). <Page>' in substitution level: $rel")
+        }
+        if (-not $hasClass) {
+            $failures.Add("Missing '- **Class**: <Base class>' in substitution level: $rel")
+        }
+        if (-not $hasFeaturesHeading) {
+            $failures.Add("Missing '## Substitution Features' heading in substitution level: $rel")
+        }
+    }
+}
+
 if ($failures.Count -gt 0) {
     Write-Host "Rules library check failed with $($failures.Count) issue(s):" -ForegroundColor Red
     foreach ($f in $failures) {

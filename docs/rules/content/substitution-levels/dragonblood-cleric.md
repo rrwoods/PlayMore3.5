@@ -1,4 +1,6 @@
-# Dragonblood Cleric (*Races of the Dragon*, p. 106)
+# Dragonblood Cleric
+- **Source**: *Races of the Dragon*, p. 106
+- **Class**: Cleric
 - **Hit Die**: d8
 - **Requirements**: Dragonblood subtype; about to take 1st, 5th, or 9th level of cleric.
 - **Class Skills**: Standard cleric class skills. **Skill Points**: `2 + Int modifier` (`×4` at 1st level).
@@ -9,6 +11,7 @@
 | 5th | +3 | +4 | +1 | +4 | Energy barrier | One less 3rd-level spell |
 | 9th | +6/+1 | +6 | +3 | +6 | Energy sustenance | One less 5th-level spell |
 
+## Substitution Features
 - **Energy Selection**: Choose one energy type from acid, cold, electricity, fire, and sonic; it must be the same for all dragonblood cleric substitution features. A half-dragon must choose the energy type matching her breath weapon (if possible; otherwise any). A dragonblood cleric who did not take the 1st-level substitution level can expend turn undead uses in place of turn energy uses for the 5th- and 9th-level features.
 - **Turn Energy (Su)** (1st level):
   - **Replaces**: Turn or rebuke undead (counts as turn or rebuke undead for meeting prerequisites).

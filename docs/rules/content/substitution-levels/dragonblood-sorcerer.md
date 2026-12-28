@@ -1,4 +1,6 @@
-# Dragonblood Sorcerer (*Races of the Dragon*, p. 107)
+# Dragonblood Sorcerer
+- **Source**: *Races of the Dragon*, p. 107
+- **Class**: Sorcerer
 - **Hit Die**: d4
 - **Requirements**: Dragonblood subtype; about to take 1st, 4th, or 7th level of sorcerer.
 - **Class Skills**: Standard sorcerer class skills, minus Craft and Profession, plus Use Magic Device. At 1st level, also gains the class skill from his Draconic Heritage feat. **Skill Points**: `2 + Int modifier` (`×4` at 1st level).
@@ -9,6 +11,7 @@
 | 4th | +2 | +1 | +1 | +4 | Arcane insight +4, spell-like ability | See text |
 | 7th | +3 | +2 | +2 | +5 | Arcane insight +6, bonus spells known | See text |
 
+## Substitution Features
 - **Arcane Insight (Ex)** (1st, 4th, 7th levels): Cumulative `+2` insight bonus on Knowledge (arcana) checks each time a dragonblood sorcerer substitution level is taken.
 - **Draconic Heritage** (1st level):
   - **Replaces**: Familiar.

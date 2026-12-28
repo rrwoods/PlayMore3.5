@@ -1,4 +1,6 @@
-# Kobold Rogue (*Races of the Dragon*, p. 109)
+# Kobold Rogue
+- **Source**: *Races of the Dragon*, p. 109
+- **Class**: Rogue
 - **Hit Die**: d4
 - **Requirements**: Kobold; about to take 1st, 3rd, or 8th level of rogue.
 - **Class Skills**: Standard rogue class skills, plus Knowledge (dungeoneering). **Skill Points**: `8 + Int modifier` (`×4` at 1st level).
@@ -9,6 +11,7 @@
 | 3rd | +2 | +1 | +3 | +1 | Improved trap sense +2, shrewd trapfinding +4, sneak attack +2d6 |
 | 8th | +6/+1 | +2 | +6 | +2 | Evasive skitter, shrewd trapfinding +6 |
 
+## Substitution Features
 - **Rapid Retreat (Ex)** (1st level): Gain a `+5 ft.` bonus to speed whenever using the withdraw action.
 - **Shrewd Trapfinding (Ex)** (1st, 3rd, 8th levels):
   - **Alters**: Trapfinding (does not replace it).

@@ -1,4 +1,6 @@
-# Kobold Ranger (*Races of the Dragon*, p. 109)
+# Kobold Ranger
+- **Source**: *Races of the Dragon*, p. 109
+- **Class**: Ranger
 - **Hit Die**: d8
 - **Requirements**: Kobold; about to take 1st, 4th, or 7th level of ranger.
 - **Class Skills**: Standard ranger class skills. **Skill Points**: `6 + Int modifier` (`×4` at 1st level).
@@ -9,6 +11,7 @@
 | 4th | +4 | +4 | +4 | +1 | Dire weasel companion, kobold ranger spells | Same as ranger |
 | 7th | +7/+2 | +5 | +5 | +2 | Subterranean stride | Same as ranger |
 
+## Substitution Features
 - **Kobold Favored Enemy (Ex)** (1st level):
   - **Replaces**: Standard [favored enemy](../classes/ranger.md#favored-enemy-ex).
   - Favored enemy bonus applies to Hide, Listen, Move Silently, Spot, and Survival checks (instead of the standard skill list) and damage rolls.

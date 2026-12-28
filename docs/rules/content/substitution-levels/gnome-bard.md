@@ -1,4 +1,6 @@
-# Gnome Bard (pp. 147–148)
+# Gnome Bard
+- **Source**: *Races of Stone*, pp. 147–148
+- **Class**: Bard
 - **Requirements**: Gnome about to take 1st, 3rd, 6th, or 11th level of bard.
 - **Hit Die**: d6 | **Skill Points**: 6 + Int modifier (`×4` at 1st) | **Class Skills**: Standard bard.
 
@@ -9,6 +11,7 @@
 | 6th | +4 | +2 | +5 | +5 | Phantasmal song |
 | 11th | +8/+3 | +3 | +7 | +7 | Secrets of bardic trickery |
 
+## Substitution Features
 - **Gnome Cantrips (1st)**: Replaces 2 cantrips known at 1st level; adds *dancing lights*, *ghost sound*, and *prestidigitation* to bard spells known (knowing 2 chosen cantrips + these 3).
 - **Counter Fear (Su, 1st)**: Replaces countersong. Requires 3+ Perform ranks; up to 10 rounds, allies within 30 ft. may use bard's Perform check in place of Will save against fear (or gain a new save each round using Perform if already affected).
 - **Inspire Defiance (Su, 3rd)**: Replaces inspire competence. Requires 6+ Perform ranks; allies within 30 ft. gain `+2` circumstance bonus on saves against illusions and mind-affecting effects while hearing and for 5 rounds thereafter.

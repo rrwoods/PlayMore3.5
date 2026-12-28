@@ -1,5 +1,6 @@
 # Changeling Rogue
 - **Source**: *Races of Eberron*, p. 122
+- **Class**: Rogue
 - **Hit Die**: d6
 - **Requirements**: Changeling about to take 1st, 3rd, or 8th level of rogue.
 - **Class Skills**: Standard rogue skills plus one Knowledge skill (chosen at 1st substitution level; permanent).
@@ -11,6 +12,7 @@
 | 3rd | +3 | +1 | +4 | +1 | Minor lore, sneak attack +2d6 |
 | 8th | +6/+1 | +2 | +5 | +2 | Mutable anatomy |
 
+## Substitution Features
 - **Social Intuition (Ex)**: At 1st level:
   - Gather Information takes 1d4+1 × 10 minutes (instead of 1d4+1 hours).
   - Sense Motive gut assessment takes a full-round action (instead of 1 minute).
