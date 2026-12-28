@@ -2216,5 +2216,697 @@
       "book": "Tome of Battle",
       "page": 15
     }
+  },
+  {
+    "name": "Barbarian",
+    "prerequisites": "",
+    "hit die": 12,
+    "class skills": [
+      "Climb",
+      "Craft",
+      "Handle Animal",
+      "Intimidate",
+      "Jump",
+      "Listen",
+      "Ride",
+      "Survival",
+      "Swim"
+    ],
+    "skill points": 4,
+    "base attack bonus": "FAST",
+    "base fort save": "FAST",
+    "base ref save": "SLOW",
+    "base will save": "SLOW",
+    "weapon proficiencies": [
+      {
+        "proficiency": [
+          "SIMPLE",
+          "MARTIAL"
+        ]
+      }
+    ],
+    "armor proficiencies": [
+      "LIGHT",
+      "MEDIUM"
+    ],
+    "shield proficiencies": [
+      "normal"
+    ],
+    "stats": [
+      {
+        "name": "Rage duration",
+        "min": 0
+      },
+      {
+        "name": "Trap sense"
+      },
+      {
+        "name": "Ref saves vs traps",
+        "tags": [
+          "Ref saves",
+          "All saves",
+          "Saves vs traps"
+        ]
+      },
+      {
+        "name": "Barbarian DR"
+      },
+      {
+        "name": "Will saves vs enchantments",
+        "tags": [
+          "Will saves",
+          "All saves",
+          "Saves vs enchantments"
+        ]
+      }
+    ],
+    "class features": [
+      [
+        {
+          "name": "fast movement",
+          "description": "Your land speed increases by +10 feet when wearing no armor, light armor, or medium armor and not carrying a heavy load. Apply this bonus before modifying speed for load carried or armor worn.",
+          "effects": [
+            {
+              "name": "Fast movement",
+              "active": {
+                "all": [
+                  {
+                    "conditional": {
+                      "left": {
+                        "item value": "Armor weight"
+                      },
+                      "relation": "LESS_THAN_OR_EQUAL",
+                      "right": {
+                        "fixed": 1
+                      }
+                    }
+                  },
+                  {
+                    "conditional": {
+                      "left": {
+                        "item value": "Total weight"
+                      },
+                      "relation": "LESS_THAN_OR_EQUAL",
+                      "right": {
+                        "stat value": "Medium load"
+                      }
+                    }
+                  }
+                ]
+              },
+              "modifiers": [
+                {
+                  "affects": "Base speed",
+                  "mod": {
+                    "type": "untyped",
+                    "amounts": [
+                      {
+                        "fixed": 10
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "illiteracy",
+          "description": "You do not automatically know how to read and write. You may spend 2 skill points to gain literacy in all languages you can speak, or gain a level in any other class to become literate automatically.",
+          "effects": [
+            {
+              "name": "Illiteracy",
+              "text": [
+                {
+                  "category": "Languages",
+                  "text": "Illiterate"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "Rage 1",
+          "name": "rage",
+          "description": "Enter a rage once per encounter on your turn (1/day; +1/day every 4 levels) for 3 + improved Con modifier rounds: +4 Str, +4 Con, +2 morale Will, -2 AC. Fatigued for the encounter afterward (until 17th level). A barbarian who becomes lawful loses rage and cannot gain more barbarian levels.",
+          "flags": [
+            {
+              "name": "Rage",
+              "category": "Atk Options",
+              "description": "Once per encounter on your turn ({{Rage duration}} rounds). Fatigued for the encounter afterward. Cannot use Cha/Dex/Int skills (except Balance, Escape Artist, Intimidate, Ride), Concentration, spells, command-word/spell-trigger/spell-completion items, Combat Expertise, item creation, or metamagic feats. You may end the rage prematurely.",
+              "resource": {
+                "action": "free",
+                "recharge": "1 day",
+                "duration": "{{Rage duration}} rounds",
+                "after": {
+                  "name": "Rage fatigue",
+                  "duration": "encounter",
+                  "adjust": {
+                    "fatigue effects": 1
+                  }
+                }
+              }
+            }
+          ],
+          "effects": [
+            {
+              "name": "Rage uses",
+              "modifiers": [
+                {
+                  "affects": "Rage uses",
+                  "mod": {
+                    "type": "base",
+                    "amounts": [
+                      {
+                        "lookup": {
+                          "value": {
+                            "stat value": "Barbarian level"
+                          },
+                          "table": {
+                            "1": 1,
+                            "4": 2,
+                            "8": 3,
+                            "12": 4,
+                            "16": 5,
+                            "20": 6
+                          },
+                          "miss adjust": -1,
+                          "miss factor": 1
+                        }
+                      }
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "name": "Rage duration",
+              "modifiers": [
+                {
+                  "affects": "Rage duration",
+                  "mod": {
+                    "type": "base",
+                    "amounts": [
+                      {
+                        "fixed": 3
+                      },
+                      {
+                        "stat value": "CON modifier"
+                      }
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "name": "Rage",
+              "active": {
+                "all": [
+                  {
+                    "flag": "Rage"
+                  },
+                  {
+                    "conditional": {
+                      "left": {
+                        "stat value": "Barbarian level"
+                      },
+                      "relation": "LESS_THAN",
+                      "right": {
+                        "fixed": 11
+                      }
+                    }
+                  }
+                ]
+              },
+              "modifiers": [
+                {
+                  "affects": "STR score",
+                  "mod": {
+                    "type": "untyped",
+                    "amounts": [
+                      {
+                        "fixed": 4
+                      }
+                    ]
+                  }
+                },
+                {
+                  "affects": "CON score",
+                  "mod": {
+                    "type": "untyped",
+                    "amounts": [
+                      {
+                        "fixed": 4
+                      }
+                    ]
+                  }
+                },
+                {
+                  "affects": "Will saves",
+                  "mod": {
+                    "type": "morale",
+                    "amounts": [
+                      {
+                        "fixed": 2
+                      }
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "name": "Rage",
+              "active": {
+                "flag": "Rage"
+              },
+              "modifiers": [
+                {
+                  "affects": "AC",
+                  "mod": {
+                    "type": "untyped",
+                    "amounts": [
+                      {
+                        "fixed": -2
+                      }
+                    ]
+                  }
+                }
+              ],
+              "text": [
+                {
+                  "category": "Special Qualities",
+                  "text": "Raging: cannot use Cha/Dex/Int skills (except Balance, Escape Artist, Intimidate, Ride), Concentration, spells, command-word/spell-trigger/spell-completion items, Combat Expertise, item creation, or metamagic feats. HP gained from Con are lost when rage ends (not lost first like temporary hp)."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "name": "uncanny dodge",
+          "description": "Retain your Dexterity bonus to AC even if caught flat-footed or struck by an invisible attacker (still lost if immobilized). If you already have uncanny dodge from another class, you automatically gain improved uncanny dodge instead.",
+          "effects": [
+            {
+              "name": "Uncanny dodge",
+              "flags": [
+                "Uncanny dodge"
+              ],
+              "text": [
+                {
+                  "category": "Def Options",
+                  "text": "Uncanny dodge: retain Dex to AC when flat-footed or struck by an invisible attacker (still lost if immobilized)."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "id": "Trap sense 1",
+          "name": "trap sense +1",
+          "description": "Gain a +1 bonus on Reflex saves made to avoid traps and a +1 dodge bonus to AC against attacks made by traps (+1 every three barbarian levels thereafter; stacks with trap sense from other classes).",
+          "effects": [
+            {
+              "name": "Trap sense",
+              "modifiers": [
+                {
+                  "affects": "Trap sense",
+                  "mod": {
+                    "type": "untyped",
+                    "amounts": [
+                      {
+                        "lookup": {
+                          "value": {
+                            "stat value": "Barbarian level"
+                          },
+                          "table": {
+                            "3": 1,
+                            "6": 2,
+                            "9": 3,
+                            "12": 4,
+                            "15": 5,
+                            "18": 6
+                          },
+                          "miss adjust": -1,
+                          "miss factor": 1
+                        }
+                      }
+                    ]
+                  }
+                },
+                {
+                  "affects": "Ref saves vs traps",
+                  "mod": {
+                    "type": "untyped",
+                    "amounts": [
+                      {
+                        "lookup": {
+                          "value": {
+                            "stat value": "Barbarian level"
+                          },
+                          "table": {
+                            "3": 1,
+                            "6": 2,
+                            "9": 3,
+                            "12": 4,
+                            "15": 5,
+                            "18": 6
+                          },
+                          "miss adjust": -1,
+                          "miss factor": 1
+                        }
+                      }
+                    ]
+                  }
+                }
+              ],
+              "text": [
+                {
+                  "category": "AC",
+                  "text": "+{{Trap sense}} dodge vs traps"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "id": "Rage 2",
+          "name": "rage 2/day",
+          "description": "Gain an additional daily use of rage (2/day)."
+        }
+      ],
+      [
+        {
+          "name": "improved uncanny dodge",
+          "description": "You can no longer be flanked. Denies a rogue sneak attack by flanking unless the attacker has at least 4 more rogue levels than your total levels in classes granting uncanny dodge.",
+          "effects": [
+            {
+              "name": "Improved uncanny dodge",
+              "text": [
+                {
+                  "category": "Def Options",
+                  "text": "Cannot be flanked; denies flanking sneak attack unless attacker has at least 4 more rogue levels than your effective uncanny dodge level (Barbarian {{Barbarian level}} + other uncanny dodge classes)."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "id": "Trap sense 2",
+          "name": "trap sense +2",
+          "description": "Trap sense bonus on Reflex saves and dodge bonus to AC against traps increases to +2."
+        }
+      ],
+      [
+        {
+          "id": "Damage reduction 1",
+          "name": "damage reduction 1/—",
+          "description": "Subtract 1 from the damage you take each time you are dealt damage from a weapon or a natural attack (cannot reduce damage below 0). Increases by 1 every three barbarian levels thereafter.",
+          "effects": [
+            {
+              "name": "Damage reduction",
+              "modifiers": [
+                {
+                  "affects": "Barbarian DR",
+                  "mod": {
+                    "type": "untyped",
+                    "amounts": [
+                      {
+                        "lookup": {
+                          "value": {
+                            "stat value": "Barbarian level"
+                          },
+                          "table": {
+                            "7": 1,
+                            "10": 2,
+                            "13": 3,
+                            "16": 4,
+                            "19": 5
+                          },
+                          "miss adjust": -1,
+                          "miss factor": 1
+                        }
+                      }
+                    ]
+                  }
+                }
+              ],
+              "text": [
+                {
+                  "category": "DR",
+                  "text": "{{Barbarian DR}}/—"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "id": "Rage 3",
+          "name": "rage 3/day",
+          "description": "Gain an additional daily use of rage (3/day)."
+        }
+      ],
+      [
+        {
+          "id": "Trap sense 3",
+          "name": "trap sense +3",
+          "description": "Trap sense bonus on Reflex saves and dodge bonus to AC against traps increases to +3."
+        }
+      ],
+      [
+        {
+          "id": "Damage reduction 2",
+          "name": "damage reduction 2/—",
+          "description": "Damage reduction increases to 2/—."
+        }
+      ],
+      [
+        {
+          "name": "greater rage",
+          "description": "Your bonuses while raging increase to +6 Strength, +6 Constitution, and a +3 morale bonus on Will saves (AC penalty remains -2).",
+          "effects": [
+            {
+              "name": "Greater rage",
+              "active": {
+                "all": [
+                  {
+                    "flag": "Rage"
+                  },
+                  {
+                    "conditional": {
+                      "left": {
+                        "stat value": "Barbarian level"
+                      },
+                      "relation": "LESS_THAN",
+                      "right": {
+                        "fixed": 20
+                      }
+                    }
+                  }
+                ]
+              },
+              "modifiers": [
+                {
+                  "affects": "STR score",
+                  "mod": {
+                    "type": "untyped",
+                    "amounts": [
+                      {
+                        "fixed": 6
+                      }
+                    ]
+                  }
+                },
+                {
+                  "affects": "CON score",
+                  "mod": {
+                    "type": "untyped",
+                    "amounts": [
+                      {
+                        "fixed": 6
+                      }
+                    ]
+                  }
+                },
+                {
+                  "affects": "Will saves",
+                  "mod": {
+                    "type": "morale",
+                    "amounts": [
+                      {
+                        "fixed": 3
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "id": "Rage 4",
+          "name": "rage 4/day",
+          "description": "Gain an additional daily use of rage (4/day)."
+        },
+        {
+          "id": "Trap sense 4",
+          "name": "trap sense +4",
+          "description": "Trap sense bonus on Reflex saves and dodge bonus to AC against traps increases to +4."
+        }
+      ],
+      [
+        {
+          "id": "Damage reduction 3",
+          "name": "damage reduction 3/—",
+          "description": "Damage reduction increases to 3/—."
+        }
+      ],
+      [
+        {
+          "name": "indomitable will",
+          "description": "While raging, gain a +4 bonus on Will saves to resist enchantment spells (stacks with all other modifiers, including the rage morale bonus on Will saves).",
+          "effects": [
+            {
+              "name": "Indomitable will",
+              "active": {
+                "flag": "Rage"
+              },
+              "modifiers": [
+                {
+                  "affects": "Will saves vs enchantments",
+                  "mod": {
+                    "type": "untyped",
+                    "amounts": [
+                      {
+                        "fixed": 4
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "id": "Trap sense 5",
+          "name": "trap sense +5",
+          "description": "Trap sense bonus on Reflex saves and dodge bonus to AC against traps increases to +5."
+        }
+      ],
+      [
+        {
+          "id": "Damage reduction 4",
+          "name": "damage reduction 4/—",
+          "description": "Damage reduction increases to 4/—."
+        },
+        {
+          "id": "Rage 5",
+          "name": "rage 5/day",
+          "description": "Gain an additional daily use of rage (5/day)."
+        }
+      ],
+      [
+        {
+          "name": "tireless rage",
+          "description": "You no longer become fatigued at the end of a rage.",
+          "flags": [
+            {
+              "name": "Rage",
+              "category": "Atk Options",
+              "description": "Once per encounter on your turn ({{Rage duration}} rounds). No longer fatigued when rage ends. Cannot use Cha/Dex/Int skills (except Balance, Escape Artist, Intimidate, Ride), Concentration, spells, command-word/spell-trigger/spell-completion items, Combat Expertise, item creation, or metamagic feats. You may end the rage prematurely.",
+              "resource": {
+                "action": "free",
+                "recharge": "1 day",
+                "duration": "{{Rage duration}} rounds"
+              }
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "id": "Trap sense 6",
+          "name": "trap sense +6",
+          "description": "Trap sense bonus on Reflex saves and dodge bonus to AC against traps increases to +6."
+        }
+      ],
+      [
+        {
+          "id": "Damage reduction 5",
+          "name": "damage reduction 5/—",
+          "description": "Damage reduction increases to 5/—."
+        }
+      ],
+      [
+        {
+          "name": "mighty rage",
+          "description": "Your bonuses while raging increase to +8 Strength, +8 Constitution, and a +4 morale bonus on Will saves (AC penalty remains -2).",
+          "effects": [
+            {
+              "name": "Mighty rage",
+              "active": {
+                "flag": "Rage"
+              },
+              "modifiers": [
+                {
+                  "affects": "STR score",
+                  "mod": {
+                    "type": "untyped",
+                    "amounts": [
+                      {
+                        "fixed": 8
+                      }
+                    ]
+                  }
+                },
+                {
+                  "affects": "CON score",
+                  "mod": {
+                    "type": "untyped",
+                    "amounts": [
+                      {
+                        "fixed": 8
+                      }
+                    ]
+                  }
+                },
+                {
+                  "affects": "Will saves",
+                  "mod": {
+                    "type": "morale",
+                    "amounts": [
+                      {
+                        "fixed": 4
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "Rage 6",
+          "name": "rage 6/day",
+          "description": "Gain an additional daily use of rage (6/day)."
+        }
+      ]
+    ],
+    "source": {
+      "book": "Player's Handbook",
+      "page": 24
+    }
   }
 ]
