@@ -779,5 +779,104 @@ namespace PlayMore35.Tests {
                 .ToArray();
             CollectionAssert.AreEqual(new[] { "MOVEMENT", "ATTACKS" }, myTurnOrder.Take(2).ToArray());
         }
+
+        [TestMethod]
+        public void IdentityBlock_FormatsStatBlockClassSummary_WithNonBreakingSpacesAndZeroWidthSpaceAfterClassSlashes() {
+            var character = new Character {
+                name = "Odric Greatshield",
+                gender = "Male",
+                race = "dream dwarf",
+                alignment = "NG"
+            };
+            character.classLevels.Clear();
+            character.classLevels.AddRange(new[] {
+                "Binder",
+                "Barbarian w/pounce + frenzy",
+                "Fighter",
+                "Fighter",
+                "Crusader"
+            });
+            var session = new CharacterSession(character, _catalog);
+
+            using var identity = new IdentityBlockControl();
+            identity.Update(session, session.GetTextEffects());
+
+            string expected = "Male dream dwarf "
+                + "binder\u00a01/\u200b"
+                + "barbarian\u00a0w/pounce\u00a0+\u00a0frenzy\u00a01/\u200b"
+                + "fighter\u00a02/\u200b"
+                + "crusader\u00a01";
+            Assert.AreEqual(expected, identity.RaceClassLabel.Text);
+        }
+
+        [TestMethod]
+        public void IdentityBlock_CollapsesMissingGenderOrRace_WithoutExtraSpaces() {
+            var character = new Character {
+                name = "Nameless",
+                gender = "Male",
+                race = ""
+            };
+            character.classLevels.Clear();
+            character.classLevels.Add("Fighter");
+            var session = new CharacterSession(character, _catalog);
+
+            using var identity = new IdentityBlockControl();
+            identity.Update(session, session.GetTextEffects());
+            Assert.AreEqual("Male fighter\u00a01", identity.RaceClassLabel.Text);
+
+            character.gender = "";
+            identity.Update(session, session.GetTextEffects());
+            Assert.AreEqual("fighter\u00a01", identity.RaceClassLabel.Text);
+        }
+
+        [TestMethod]
+        public void IdentityBlock_WrapsLongLines_WithinAvailableWidth() {
+            var character = new Character {
+                name = "Odric Greatshield",
+                gender = "Male",
+                race = "dream dwarf",
+                alignment = "NG"
+            };
+            character.classLevels.Clear();
+            character.classLevels.AddRange(new[] {
+                "Binder",
+                "Barbarian w/pounce + frenzy",
+                "Fighter",
+                "Fighter",
+                "Crusader"
+            });
+            var session = new CharacterSession(character, _catalog);
+
+            using var host = new Panel { Size = new Size(260, 400) };
+            using var identity = new IdentityBlockControl();
+            host.Controls.Add(identity);
+            identity.Update(session, session.GetTextEffects());
+
+            int singleLineHeight = TextRenderer.MeasureText("Male", identity.RaceClassLabel.Font).Height;
+            Assert.IsFalse(identity.RaceClassLabel.UseCompatibleTextRendering,
+                "RaceClassLabel should use standard GDI rendering to match the rest of the UI.");
+            Assert.AreEqual(260, identity.NameLabel.MaximumSize.Width);
+            Assert.AreEqual(260, identity.RaceClassLabel.MaximumSize.Width);
+            Assert.AreEqual(260, identity.AlignmentSizeTypeLabel.MaximumSize.Width);
+            Assert.AreEqual(260, identity.LanguagesLabel.MaximumSize.Width);
+            Assert.IsTrue(identity.RaceClassLabel.Width <= 260, $"Expected width <= 260, got {identity.RaceClassLabel.Width}");
+            Assert.IsTrue(identity.RaceClassLabel.Height > singleLineHeight,
+                $"Expected wrapped height > {singleLineHeight}, got {identity.RaceClassLabel.Height}");
+            StringAssert.Contains(identity.RaceClassLabel.Text, "/\u200b\n");
+            Assert.IsFalse(identity.RaceClassLabel.Text.Contains("w/\n"),
+                "Slash inside class name 'w/pounce' must not be used as a line-break point.");
+
+            // At medium width (~420px), it should break after a class-separator slash rather than after "dwarf".
+            host.Size = new Size(420, 400);
+            string[] mediumLines = identity.RaceClassLabel.Text.Split('\n');
+            Assert.IsTrue(mediumLines.Length >= 2, $"Expected wrap at 420px, got: {identity.RaceClassLabel.Text}");
+            StringAssert.Contains(mediumLines[0], "binder\u00a01/");
+
+            host.Size = new Size(900, 400);
+            Assert.AreEqual(900, identity.RaceClassLabel.MaximumSize.Width);
+            Assert.IsFalse(identity.RaceClassLabel.Text.Contains("\n"));
+            Assert.IsTrue(identity.RaceClassLabel.Height <= singleLineHeight + 4,
+                $"Expected single-line height when wide, got {identity.RaceClassLabel.Height}");
+        }
     }
 }
