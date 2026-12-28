@@ -62,13 +62,13 @@
 
 ### Draconic Fist
 - **Source**: *Dragon Magic*, p. 12
-- **Class & Level**: Monk 1st
+- **Class**: Monk | **Level**: 1st
 - **Replaces**: Standard monk bonus feat at 1st level.
 - **Benefit**: Choose acid, cold, electricity, or fire. Uses/day equal to monk level. As a swift action, your next unarmed attack this round deals +1d6 damage of the chosen energy type (+2d6 at 5th level, +1d6 every 5 levels thereafter).
 
 ### Dragonscale Husk
 - **Source**: *Dragon Magic*, p. 12
-- **Class & Level**: Any standard class granting heavy armor proficiency at 1st level (or at the level heavy armor proficiency is granted).
+- **Class**: Any standard class granting heavy armor proficiency at 1st level | **Level**: 1st (or at the level heavy armor proficiency is granted)
 - **Special Requirement**: Dragonblood subtype (gaining the subtype at the same level via feat/race qualifies).
 - **Replaces**: All armor proficiencies. Gaining any armor proficiency later (multiclassing or feat) forfeits this feature if you choose to keep the proficiency; existing armor proficiencies must be lost.
 - **Benefit**:
@@ -78,24 +78,12 @@
   - Treated as medium armor for speed and class features; max Dex +2, armor check penalty -4; can sleep in it without penalty; cannot wear other armor.
   - Not treated as armor for spells or abilities (cannot receive *magic vestment* or special armor properties).
 
-### Drakken Familiar
-- **Source**: *Dragon Magic*, p. 12
-- **Class & Level**: Hexblade 4th, Sorcerer 1st, or Wizard 1st
-- **Replaces**: Standard familiar abilities noted below.
-- **Benefit**: Familiar is a [drakken animal](../templates/templates-de-ea.md#drakken-animal-classification) with the dragonblood subtype.
-  - Instead of delivering touch spells, gains a 15-ft. cone of fire breath weapon usable 1/hour dealing 1d6 + (2 × total familiar-granting class levels) damage (Reflex DC 10 + 1/2 total familiar-granting class levels half).
-  - Instead of speak with animals of its kind, gains ability to speak with creatures of the dragon type.
-
-### Drakkensteed Mount
-- **Source**: *Dragon Magic*, p. 13
-- **Class & Level**: Paladin 5th
-- **Replaces**: Standard paladin special mount.
-- **Benefit**: Gain a [drakkensteed](../monsters/monsters-dragonk-drak.md#drakkensteed-cr-3) as a special mount; functions as a normal special mount except it cannot command animals.
-
-### Drow Swashbuckler
+### Drow Swashbuckler (Ex)
 - **Source**: *Drow of the Underdark*, p. 59
-- **Level**: 7th | **Replaces**: Acrobatic Charge.
-- **Benefit (Ex)**: When wielding two weapons and hitting at least once with each in the same round, you can take a 5-foot step as a swift action (does not count against your normal 1/round 5-foot step limit, usable even if you already moved).
+- **Class**: Swashbuckler | **Level**: 7th
+- **Replaces**: Acrobatic Charge.
+- **Prerequisites**: Drow.
+- **Benefit**: When wielding two weapons and hitting at least once with each in the same round, you can take a 5-foot step as a swift action (does not count against your normal 1/round 5-foot step limit, usable even if you already moved).
 
 ### Dungeon Crasher
 - **Class**: Fighter
@@ -140,7 +128,7 @@
 
 ### Favored of Bahamut / Favored of Tiamat
 - **Source**: *Dragon Magic*, p. 13
-- **Class & Level**: Favored Soul 3rd
+- **Class**: Favored Soul | **Level**: 3rd
 - **Special Requirement**: Devoted to Bahamut or Tiamat.
 - **Replaces**: Deity's favored weapon Weapon Focus (3rd) and Weapon Specialization (12th), plus later features noted below.
 - **Benefit**:
@@ -230,8 +218,9 @@
 
 ### Harmonious Form
 - **Source**: *City of Stormreach*, p. 119
-- **Class**: Warforged Monk
-- **Prerequisites**: Warforged | **Level**: Monk 5 | **Replaces**: Purity of body
+- **Class**: Monk | **Level**: 5th
+- **Replaces**: Purity of body.
+- **Prerequisites**: Warforged.
 - **Benefit**: Meditate for 8 hours to recover 2 × character level hit points (cannot take other actions, but can be repaired via Craft simultaneously).
 
 ### Healing Hymn
@@ -251,10 +240,12 @@
   - **First level gained**: No –5 penalty on Hide checks when moving faster than half speed, and no –10 penalty when hiding during a brief distraction; other people within 5 ft. provide sufficient cover to hide.
   - **Second level gained (hide in plain sight)**: Functions in any urban environment rather than natural environments.
 
-### Hit-and-Run Tactics (Drow Fighter, p. 58)
-- **Source**: *Drow of the Underdark*
-- **Level**: 1st | **Replaces**: Heavy armor proficiency and tower shield proficiency (cannot be regained by multiclassing later, only via feats).
-- **Benefit (Ex)**: +2 bonus on initiative checks. When attacking a flat-footed opponent within 30 feet, add your Dexterity bonus (if any) as a competence bonus on weapon damage rolls.
+### Hit-and-Run Tactics (Ex)
+- **Source**: *Drow of the Underdark*, p. 58
+- **Class**: Fighter | **Level**: 1st
+- **Replaces**: Heavy armor proficiency and tower shield proficiency (cannot be regained by multiclassing later, only via feats).
+- **Prerequisites**: Drow.
+- **Benefit**: +2 bonus on initiative checks. When attacking a flat-footed opponent within 30 feet, add your Dexterity bonus (if any) as a competence bonus on weapon damage rolls.
 
 ### Holy Stalker
 - **Source**: *Complete Champion*, p. 51; *Complete Champion Errata*, p. 4

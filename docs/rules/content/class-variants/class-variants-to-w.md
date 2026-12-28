@@ -1,5 +1,6 @@
 ### Totem Barbarian
 - **Source**: *Unearthed Arcana*, pp. 48–49
+- **Base Class**: [Barbarian](../classes/barbarian.md)
 - **Rules**: Choice of totem must be made at 1st level and cannot be changed later (except under extreme circumstances). All totem class features are extraordinary abilities (`Ex`) unless otherwise indicated. Characters cannot multiclass between different totem barbarian variants (p. 48).
 
 #### Ape Totem (p. 48)
@@ -103,37 +104,44 @@
 
 ### Variant Barbarian
 - **Source**: *Unearthed Arcana*, pp. 58–59
+- **Base Class**: [Barbarian](../classes/barbarian.md)
 - **Gain**: Favored enemy (as ranger); archery combat style, improved archery combat style, and archery combat style mastery (as ranger).
 - **Lose**: Rage, greater rage, indomitable will, tireless rage, mighty rage.
 
 ### Variant Bard
 - **Source**: *Unearthed Arcana*, pp. 58–59
+- **Base Class**: [Bard](../classes/bard.md)
 - **Gain**: Animal companion (as druid), nature sense (as druid), resist nature's lure (as druid), wild empathy (as druid).
 - **Lose**: Bardic knowledge, inspire courage, inspire competence, inspire greatness, inspire heroics.
 
 ### Variant Cleric
 - **Source**: *Unearthed Arcana*, pp. 58–59
+- **Base Class**: [Cleric](../classes/cleric.md)
 - **Gain**: Smite evil (if the cleric would normally channel positive energy) or smite good (if the cleric would normally channel negative energy) (as paladin); aura of courage (as paladin).
 - **Lose**: Turn undead.
 
 ### Variant Druid
 - **Source**: *Unearthed Arcana*, pp. 58–59
+- **Base Class**: [Druid](../classes/druid.md)
 - **Gain**: Bonus to AC when unarmored (as monk, including Wisdom bonus to AC), fast movement (as monk), favored enemy (as ranger), swift tracker (as ranger), Track feat (as ranger).
 - **Lose**: Armor and shield proficiency, wild shape (all versions).
 
 ### Variant Fighter
 - **Source**: *Unearthed Arcana*, pp. 58–59
+- **Base Class**: [Fighter](../classes/fighter.md)
 - Can be combined with the [thug](class-variants-paladinofs-th.md#thug) variant.
 - **Gain**: Sneak attack (as rogue).
 - **Lose**: Bonus feats.
 
 ### Variant Monk
 - **Source**: *Unearthed Arcana*, pp. 58–59
+- **Base Class**: [Monk](../classes/monk.md)
 - **Gain**: Damage reduction (as barbarian).
 - **Lose**: Enhancement bonus to unarmored speed, bonus to AC when unarmored (retain Wisdom bonus to AC when unarmored).
 
 ### Variant Paladin (Non-Spellcasting)
 - **Source**: *Complete Warrior*, p. 13
+- **Base Class**: [Paladin](../classes/paladin.md)
 - Gains all normal paladin class features except as follows:
   - **Spells**: Loses ability to cast divine spells.
   - **Blessed Weapon (Su)** (6th level): Any melee weapon wielded is treated as good-aligned for overcoming damage reduction.
@@ -145,11 +153,13 @@
 
 ### Variant Paladin (Unearthed Arcana)
 - **Source**: *Unearthed Arcana*, pp. 58–59
+- **Base Class**: [Paladin](../classes/paladin.md)
 - **Gain**: Favored enemy (as ranger; may only select aberrations, dragons, giants, monstrous humanoids, evil outsiders, or undead).
 - **Lose**: Lay on hands, turn undead, remove disease.
 
 ### Variant Ranger (Non-Spellcasting)
 - **Source**: *Complete Warrior*, p. 13
+- **Base Class**: [Ranger](../classes/ranger.md)
 - Gains all normal ranger class features except as follows:
   - **Spells**: Loses ability to cast divine spells.
   - **Fast Movement (Ex)** (6th level): Base land speed increases by `+10 ft.` when wearing no armor, light armor, or medium armor and not carrying a heavy load.
@@ -159,31 +169,27 @@
 
 ### Variant Ranger (Unearthed Arcana)
 - **Source**: *Unearthed Arcana*, pp. 58–59
+- **Base Class**: [Ranger](../classes/ranger.md)
 - **Gain**: Wild shape (as druid; Small or Medium animals only), fast movement (as barbarian).
 - **Lose**: Combat style, improved combat style, combat style mastery.
 
 ### Variant Rogue
 - **Source**: *Unearthed Arcana*, pp. 58–59
+- **Base Class**: [Rogue](../classes/rogue.md)
 - **Gain**: Bonus feats (as fighter).
 - **Lose**: Sneak attack.
 
 ### Variant Sorcerer / Wizard (Unearthed Arcana)
 - **Source**: *Unearthed Arcana*, pp. 58–59
+- **Base Class**: [Sorcerer](../classes/sorcerer.md) / [Wizard](../classes/wizard.md)
 - **Gain**: Animal companion (as druid; treat sorcerer or wizard as a druid of `1/2` class level).
 - **Lose**: Familiar.
 
 ### Variant Wizard
 - **Source**: *Unearthed Arcana*, pp. 58–59
+- **Base Class**: [Wizard](../classes/wizard.md)
 - **Gain**: Bonus feat list (as fighter; bonus feats gained at 1st level and every `5` levels as wizard).
 - **Lose**: Scribe Scroll, wizard bonus feat list.
-
-### Whirling Frenzy
-- **Source**: *Unearthed Arcana*, pp. 65–69
-- Replaces standard **Rage** bonuses and **Indomitable Will** (no longer gained).
-- **Benefits**: Temporarily gains `+4` Strength, `+2` dodge bonus to AC, and `+2` dodge bonus on Reflex saves. May make `1` extra attack in a round at highest BAB, but that attack and all other attacks made that round take a `–2` penalty (lasts 1 round, including attacks of opportunity).
-- **Scaling**: At 11th level (Greater Rage), Strength bonus increases to `+6`, and dodge bonus to AC and Reflex saves increases to `+3`. At 20th level (Mighty Rage), Strength bonus increases to `+8`, and dodge bonus to AC and Reflex saves increases to `+4`.
-- **14th Level**: Instead of Indomitable Will, gains **Evasion**, but only while in a whirling frenzy.
-- Cannot be used simultaneously with any other form of rage.
 
 ### Wilderness Rogue
 - **Source**: *Unearthed Arcana*, p. 56

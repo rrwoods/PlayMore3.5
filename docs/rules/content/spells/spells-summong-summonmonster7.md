@@ -239,7 +239,7 @@
       - Huge [air elemental](../monsters/monsters-airdr-airm.md#air-elemental-huge-cr-7) ([Raptoran Cleric](../substitution-levels/raptoran-cleric.md), *RotW*, p. 160)
       - fire subtype only ([Fire Bloodline](../feats/feats-fiendishp-fla.md#fire-bloodline), *Dragon Compendium*, p. 99)
       - fire elementals only ([Radiant Fire](../feats/feats-quickr-rapida.md#radiant-fire))
-      - fire creatures only ([Domain Wizard](../class-variants/class-variants-a-paladinoff.md#domain-wizard), *Unearthed Arcana*, pp. 57–58)
+      - fire creatures only ([Domain Wizard](../class-variants/class-variants-b-paladinoff.md#domain-wizard), *Unearthed Arcana*, pp. 57–58)
       - [Wild Soul](../prestige-classes/wild-soul.md#summon-seelie-ally-sp) Seelie ([pixie](../monsters/monsters-pi-plagueb.md#pixie-cr-4-5-with-ottos-irresistible-dance) sleep arrows only / no *Otto's irresistible dance*, [shimmerling swarm](../monsters/monsters-sharn-shir.md#shimmerling-swarm-cr-8)) or Unseelie ([displacer beast](../monsters/monsters-direto-displacerb.md#displacer-beast-cr-4), [winter wolf](../monsters/monsters-windr-witchknife.md#winter-wolf-cr-5)) (*Complete Mage*, pp. 84–87).
 
 ### Summon Monster VII

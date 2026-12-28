@@ -29,11 +29,6 @@
   - On success, negate damage equal to 5 × the sacrificed spell level; on failure, the slot is still expended with no damage negated.
   - If an attack deals damage from multiple sources (such as weapon damage plus fire damage), choose which single source to negate. Negating all damage from an attack prevents secondary effects that require dealing damage (such as poison).
 
-### Spider Shape (Drow Druid, p. 58)
-- **Source**: *Drow of the Underdark*
-- **Level**: 5th | **Replaces**: Wild shape into an animal at 5th level (plant and elemental wild shape at 12th and 16th level unchanged).
-- **Benefit (Su)**: Wild shape into Small or Medium monstrous spider at 5th level, Large at 8th, Tiny at 11th, and Huge at 15th. You are not mindless and do not gain immunity to mind-affecting effects. (In Eberron, monstrous scorpions replace monstrous spiders.)
-
 ### Spiritual Connection
 - **Source**: *Complete Champion*, p. 50; *Complete Champion Errata*, p. 4
 - **Class**: Ranger
@@ -164,19 +159,15 @@
 
 ### True Daylight (Ex)
 - **Source**: *Expedition to Castle Ravenloft*, p. 207
-- **Class**: Cleric (Lightbringer) | **Level**: 1st | **Replaces**: One domain granted power
+- **Class**: Cleric (Lightbringer) | **Level**: 1st
+- **Replaces**: One domain granted power.
 - **Benefit**: Expend 1 turn undead use when casting *daylight* to create true sunlight in a 10-ft. radius for 1d4 rounds (affects creatures damaged or destroyed by bright light, such as vampires).
 
 ### Uncanny Bravery
 - **Source**: *Dragon Magic*, p. 14
-- **Class & Level**: Barbarian 5th or Rogue 8th
+- **Class**: Barbarian (5th) or Rogue (8th) | **Level**: 5th (barbarian) or 8th (rogue)
 - **Replaces**: Improved uncanny dodge.
 - **Benefit**: Immunity to the frightful presence of dragons; +4 morale bonus on saving throws against all other forms of fear.
-
-### Undead Bardic Knowledge
-- **Source**: *Expedition to Castle Ravenloft*, p. 206
-- **Class**: Bard (Lightbringer) | **Level**: 1st | **Replaces**: Bardic knowledge
-- **Benefit**: Functions as bardic knowledge for undead only, with a +5 circumstance bonus; can be attempted in addition to a Knowledge (religion) check.
 
 ### Underdark Knight
 - **Source**: *Complete Champion*, p. 49; *Complete Champion Errata*, p. 4
@@ -221,10 +212,12 @@
 - **Replaces**: Track bonus feat.
 - **Benefit**: Gain [Urban Tracking](../feats/feats-underm-vae.md#urban-tracking) as a bonus feat.
 
-### Venomous Blood (Warlock, p. 59)
-- **Source**: *Drow of the Underdark*
-- **Level**: 8th | **Replaces**: Fiendish resilience at 8th, 13th, and 18th level.
-- **Benefit (Ex)**:
+### Venomous Blood (Ex)
+- **Source**: *Drow of the Underdark*, p. 59
+- **Class**: Warlock | **Level**: 8th
+- **Replaces**: Fiendish resilience at 8th, 13th, and 18th level.
+- **Prerequisites**: Drow.
+- **Benefit**:
   - *8th level*: +5 bonus on saves against poison.
   - *13th level*: Blood is poisonous (contact; Fort DC 10 + 1/2 warlock level + Cha modifier; 1d3 Str/1d3 Str) to any creature that damages you with a bite attack or swallows you whole. You are immune to your own blood poison.
   - *18th level*: 3/day as a move action, apply your blood poison (1d6 Str/1d6 Str) to a held weapon or your next *eldritch blast* (usable with eldritch essence and blast shape invocations). Lasts until you attack or the start of your next turn.
@@ -261,7 +254,8 @@
 
 ### Warded Special Mount
 - **Source**: *Expedition to Castle Ravenloft*, p. 208
-- **Class**: Paladin (Lightbringer) | **Level**: 6th | **Replaces**: One weekly use of *remove disease*
+- **Class**: Paladin (Lightbringer) | **Level**: 6th
+- **Replaces**: One weekly use of *remove disease*.
 - **Benefit**: Special mount is immune to all death spells, magical death effects, energy drain, and negative energy effects.
 
 ### Wizard of Sun and Moon

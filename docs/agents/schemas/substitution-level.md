@@ -1,5 +1,10 @@
 # Substitution Level Reference Schema
 
+**Classification Boundary**: Use `docs/rules/content/substitution-levels/<name>.md` (one file per substitution-level set) when an option replaces one or more designated levels of a class (potentially changing Hit Die, skill points, class skills, and/or features at those levels) without interrupting class progression.
+- Trades a feature for an **unrelated** feature → [`alternate-class-feature.md`](alternate-class-feature.md)
+- Replaces a feature with a modified version that **counts as / inherits** the original feature → [`class-feature-variant.md`](class-feature-variant.md)
+- Full-class or path-based variant modifying chassis or multiple features across the class → [`class-variant.md`](class-variant.md)
+
 Substitution levels in `docs/rules/content/substitution-levels/<name>.md` (one file per substitution-level set) follow this structured reference format:
 
 ```markdown

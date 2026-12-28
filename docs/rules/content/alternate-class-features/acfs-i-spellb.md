@@ -20,7 +20,7 @@
 
 ### Inspire Awe
 - **Source**: *Dragon Magic*, p. 13
-- **Class & Level**: Bard 1st
+- **Class**: Bard | **Level**: 1st
 - **Replaces**: Inspire courage and all later improvements to inspire courage.
 - **Benefit**: With 3+ ranks in Perform, enemies within 30 ft. who can hear the bard must make a Will save (DC = Perform check result) or become shaken while hearing the performance and for 1 round thereafter. Mind-affecting fear effect; 24-hour immunity per target after exposure. Range increases to 60 ft. at 8th level; post-performance duration increases to 5 rounds at 14th; at 20th, failed save renders targets frightened for 1 round, then shaken for the remaining duration.
 
@@ -39,7 +39,8 @@
 
 ### Inspire Turning (Su)
 - **Source**: *Expedition to Castle Ravenloft*, p. 206
-- **Class**: Bard (Lightbringer) | **Level**: 1st | **Replaces**: Inspire competence
+- **Class**: Bard (Lightbringer) | **Level**: 1st
+- **Replaces**: Inspire competence.
 - **Benefit**: Expend 1 bardic music use; an ally within 30 ft. (seen and heard) is treated as 2 levels higher for turning or destroying undead while you concentrate (max 2 minutes; mind-affecting; cannot target self).
 
 ### Invisible Fist (Su)
@@ -65,11 +66,6 @@
 - **Benefit**:
   - Once per day as an immediate action, gain a +4 insight bonus on a single attack roll, check, or saving throw.
   - Gain one additional daily use at every odd-numbered bard level (3rd, 5th, 7th, etc.).
-
-### Master of Spiders (Drow Cleric, p. 57)
-- **Source**: *Drow of the Underdark*
-- **Level**: 1st | **Replaces**: Turn or rebuke undead.
-- **Benefit (Su)**: Rebuke or command vermin as an evil cleric rebukes or commands undead, with a +4 bonus to effective turning level when commanding spiders. Counts as turn/rebuke undead for qualifying for divine feats.
 
 ### Metamagic Specialist
 - **Source**: *Player's Handbook II*, p. 61
@@ -104,33 +100,24 @@
 
 ### Pelor's Blessing (Ex)
 - **Source**: *Expedition to Castle Ravenloft*, p. 208
-- **Class**: Paladin (Lightbringer) | **Level**: 3rd | **Replaces**: Divine health
+- **Class**: Paladin (Lightbringer) | **Level**: 3rd
+- **Replaces**: Divine health.
 - **Benefit**: When using smite evil against undead, gain an additional +2 bonus on the attack roll and deal +1 extra damage per 2 paladin levels.
 
 ### Penetrating Strike
-- **Class**: Rogue
-- **Source**: *Dungeonscape*, p. 13
-- **Level**: 3rd
-- **Replaces**: Trap sense
+- **Source**: *Dungeonscape*, p. 13; *Expedition to Castle Ravenloft*, p. 208 (Lightbringer)
+- **Class**: Rogue | **Level**: 3rd
+- **Replaces**: Trap sense.
 - **Benefit**:
   - When flanking a creature immune to extra damage from sneak attacks, still deal extra damage equal to half your normal sneak attack dice.
   - Does not apply against creatures that cannot be flanked, or foes merely denied their Dexterity bonus to AC or flat-footed without being flanked.
 
-### Penetrating Strike
-- **Source**: *Expedition to Castle Ravenloft*, p. 208
-- **Class**: Rogue (Lightbringer) | **Level**: 3rd | **Replaces**: Trap sense
-- **Benefit**: When flanking a creature immune to sneak attack damage, deal half your sneak attack dice as bonus damage (does not apply if the creature cannot be flanked or is merely flat-footed).
-
-### Phynxkin Companion
-- **Source**: *Dragon Magic*, p. 13
-- **Class & Level**: Druid 1st or Ranger 4th
-- **Replaces**: Standard animal companion and its devotion special quality.
-- **Benefit**: Gain a [phynxkin](../monsters/monsters-phi-phy.md#phynxkin-cr-1) treated as an animal for skills, feats, spells, and abilities. When it would gain devotion, both you and the phynxkin gain immunity to fear while within 30 ft. of each other. At effective druid level 7th+, may replace with a [dire phynxkin](../monsters/monsters-direp-direti.md#dire-phynxkin-cr-4) at an effective druid level penalty of -6.
-
-### Poison Use (Drow Rogue, p. 58)
-- **Source**: *Drow of the Underdark*
-- **Level**: 1st | **Replaces**: Trapfinding.
-- **Benefit (Ex)**: Never risk accidentally poisoning yourself when applying poison to a weapon.
+### Poison Use (Ex)
+- **Source**: *Drow of the Underdark*, p. 58
+- **Class**: Rogue | **Level**: 1st
+- **Replaces**: Trapfinding.
+- **Prerequisites**: Drow.
+- **Benefit**: Never risk accidentally poisoning yourself when applying poison to a weapon.
 
 ### Pool of Healing
 - **Source**: *Complete Champion*, p. 47; *Complete Champion Errata*, p. 4
@@ -141,7 +128,8 @@
 
 ### Positive Healing (Su)
 - **Source**: *Expedition to Castle Ravenloft*, p. 207
-- **Class**: Cleric (Lightbringer) | **Level**: 1st | **Replaces**: One domain granted power
+- **Class**: Cleric (Lightbringer) | **Level**: 1st
+- **Replaces**: One domain granted power.
 - **Benefit**: Expend 1 turn undead use to gain fast healing 2 for 5 rounds.
 
 ### Prayerful Meditation
@@ -163,15 +151,10 @@
     - **Difficult (DC 20)**: 1 full-round action
     - **Wicked (DC 25+)**: 1d4 rounds
 
-### Rebuke Dragons
-- **Source**: *Dragon Magic*, p. 14
-- **Class & Level**: Cleric 1st or Paladin 4th
-- **Replaces**: Turn or rebuke undead.
-- **Benefit**: Rebuke or command dragons as an evil cleric rebukes undead. Dragons sharing one alignment component have +2 turn resistance; dragons sharing both have +4 turn resistance. Can bolster a dragon sharing at least one alignment component. Counts as turn/rebuke undead for qualifying for and powering divine feats and abilities.
-
 ### Repel Domination
 - **Source**: *Expedition to Castle Ravenloft*, p. 206
-- **Class**: Bard (Lightbringer) | **Level**: 6th | **Replaces**: Suggestion
+- **Class**: Bard (Lightbringer) | **Level**: 6th
+- **Replaces**: Suggestion.
 - **Benefit**: +2 bonus on saves against mind-affecting spells or abilities from undead; whenever you succeed on such a save, the undead source is shaken for the rest of the encounter.
 
 ### Resolute
@@ -214,14 +197,16 @@
   - **2nd Level**: Move over natural stone, rock, and earthen debris at full speed without taking damage or impairment. Magically altered surfaces (such as *soften earth and stone* or *spike stones*) affect you normally.
   - **4th Level**: Gain a +4 bonus on saving throws against the spell-like abilities of aberrations.
 
-### Sense Prey (Favored Soul, p. 58)
-- **Source**: *Drow of the Underdark*
-- **Level**: 5th | **Replaces**: Energy resistance at 5th, 10th, and 15th level.
-- **Benefit (Su)**: 3/day as a standard action, gain tremorsense out to 5 feet for 1 round per class level (extends to 20 ft. at 10th level and 30 ft. at 15th level).
+### Sense Prey (Su)
+- **Source**: *Drow of the Underdark*, p. 58
+- **Class**: Favored Soul | **Level**: 5th
+- **Replaces**: Energy resistance at 5th, 10th, and 15th level.
+- **Prerequisites**: Drow.
+- **Benefit**: 3/day as a standard action, gain tremorsense out to 5 feet for 1 round per class level (extends to 20 ft. at 10th level and 30 ft. at 15th level).
 
 ### Shamanic Invocation
 - **Source**: *Dragon Magic*, p. 14
-- **Class & Level**: Dragon Shaman 5th
+- **Class**: Dragon Shaman | **Level**: 5th
 - **Replaces**: Draconic aura learned at 5th level (maximum auras known caps at six at 9th level+).
 - **Benefit**: Learn one [least draconic invocation](../invocations/invocations-g-r.md#least-invocations) from the dragonfire adept list. Follows dragonfire adept rules except ignores arcane spell failure; caster level equals dragon shaman level - 4.
 
@@ -258,8 +243,9 @@
 
 ### Shifting Steel
 - **Source**: *City of Stormreach*, p. 119
-- **Class**: Warforged Monk
-- **Prerequisites**: Warforged | **Level**: Monk 11 | **Replaces**: Diamond body
+- **Class**: Monk | **Level**: 11th
+- **Replaces**: Diamond body.
+- **Prerequisites**: Warforged.
 - **Benefit**: Choose to deal slashing or piercing damage instead of bludgeoning damage with unarmed strikes.
 
 ### Skilled City-Dweller

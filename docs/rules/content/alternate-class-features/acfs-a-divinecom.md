@@ -1,6 +1,8 @@
-### Abyssal Specialist (Drow Wizard, p. 60)
-- **Source**: *Drow of the Underdark*
-- **Level**: 1st | **Replaces**: Standard school specialization and prohibited school rules.
+### Abyssal Specialist
+- **Source**: *Drow of the Underdark*, p. 60
+- **Class**: Wizard | **Level**: 1st
+- **Replaces**: Standard school specialization and prohibited school rules.
+- **Prerequisites**: Drow.
 - **Benefit**: Specialize in Abyssal/Lolth-themed spells rather than a single school; select one prohibited school (cannot be divination) from which you cannot cast spells or use spell completion/trigger items.
 
 ### Adrenaline Boost
@@ -26,16 +28,6 @@
 - **Level**: 1st
 - **Replaces**: Trapfinding.
 - **Benefit**: Gain a bonus equal to your Wisdom modifier on Appraise checks for divine items and religious relics (Ex). `1/day` as a full-round action, examine a magic item created with a cleric or paladin spell (or of special religious significance) with a Knowledge (religion) check (`DC 10 + item's caster level`) to identify it as *identify* (CL = rogue level, no material component; Sp).
-
-### Arcane Hunter
-- **Source**: *Complete Mage*, p. 32
-- **Class**: Ranger
-- **Level**: 1st
-- **Special Requirement**: Knowledge (arcana) 1 rank.
-- **Replaces**: 1st-level favored enemy (5th, 10th, 15th, and 20th level favored enemies are chosen normally).
-- **Benefit**:
-  - Gain **favored enemy (arcanists)**, functioning as [favored enemy](../classes/ranger.md#favored-enemy-ex).
-  - Applies to any character capable of casting arcane spells or using invocations (not other spell-like abilities).
 
 ### Arcane Stunt
 - **Source**: *Complete Mage*, p. 32
@@ -69,7 +61,7 @@
 
 ### Aspect of the Dragon
 - **Source**: *Dragon Magic*, p. 11
-- **Class & Level**: Druid 5th
+- **Class**: Druid | **Level**: 5th
 - **Replaces**: Wild shape and all later improvements to wild shape, except the ability to wild shape into an elemental.
 - **Benefit**:
   - Take on draconic aspects as a swift action; duration 1 hour or until dismissed (free action).
@@ -92,20 +84,6 @@
   - You cannot take 10 on checks when using bardic knack (you must use your actual ranks to take 10).
   - If the skill does not allow untrained checks, you must have at least `1` actual rank to attempt the check.
 
-### Berserker Strength
-- **Source**: *Player's Handbook II*, p. 33
-- **Class**: Barbarian
-- **Level**: 1st
-- **Replaces**: Rage (and all later improvements to rage).
-- **Benefit**:
-  - Whenever your current hit point total is below `5 × barbarian level`, berserker strength automatically activates: `+4` bonus to Strength, `+2` bonus on saves, damage reduction `2/—` (stacks with any similar kind of damage reduction), and `-2` penalty to AC.
-  - No limit to the number of times per day berserker strength can activate.
-  - While active, you have the same limitation on actions as a barbarian in [rage](../classes/half-orc-paragon.md#rage-ex).
-  - You cannot voluntarily end berserker strength; it ends automatically when you are unconscious, helpless, or healed above the hit point threshold.
-  - Any effect that would normally apply only during rage applies whenever berserker strength is active.
-  - **11th level** (or when you would gain greater rage from any class): Strength bonus improves to `+6`, save bonus improves to `+3`, and damage reduction improves to `3/—` (or existing DR of the same kind improves by `3`).
-  - **20th level** (or when you would gain mighty rage from any class): Strength bonus improves to `+8`, save bonus improves to `+4`, and damage reduction improves to `4/—` (or existing DR of the same kind improves by `4`).
-
 ### Blasphemous Incantation (Su)
 - **Class**: Cleric
 - **Source**: *Exemplars of Evil*, p. 20
@@ -118,7 +96,7 @@
 
 ### Breathstealer
 - **Source**: *Dragon Magic*, p. 11
-- **Class & Level**: Rogue 10th, 13th, 16th, or 19th
+- **Class**: Rogue | **Level**: 10th, 13th, 16th, or 19th
 - **Replaces**: Standard rogue special ability gained at that level.
 - **Benefit**: On a sneak attack against a dragon, sacrifice 2 or more dice of sneak attack damage to delay the dragon's next breath weapon use by rounds equal to 1/2 the dice sacrificed. Replaces normal recharge time if longer; multiple uses overlap (longer delay applies). Dragons immune to sneak attack are immune.
 
@@ -153,40 +131,14 @@
   - Supernatural ability. If you smite evil on a charge attack, you deal an extra `2 points of damage per paladin level` to any evil creature you hit (in addition to normal smite bonus damage).
   - If the charge attack misses, the smite ability is not considered used.
 
-### City-Shape
-- **Source**: *Cityscape, Part 1: Urban Class Features* (web supplement), p. 1
-- **Class**: Druid | **Level**: 5th
-- **Replaces**: All aspects of standard wild shape except wild shape into an elemental (unchanged).
-- **Benefit**:
-  - **5th**: Wild shape into an animal 1/day (frequency advances per standard druid chart).
-  - **8th**: Gain Small and Medium vermin forms instead of Large animals.
-  - **11th**: Gain Tiny animals and Tiny vermin forms.
-  - **12th**: Gain animal or vermin-based swarm forms (within standard wild shape HD limits) instead of plant creatures.
-  - **15th**: Gain Large animals and Large vermin forms instead of Huge animals.
-  - **Special**: Natural Spell functions with city-shape.
-
-### City Soul
-- **Source**: *Cityscape, Part 1: Urban Class Features* (web supplement), p. 1
-- **Class**: Druid | **Level**: 16th
-- **Replaces**: Wild shape (elemental) and later improvements.
-- **Benefit**:
-  - **16th**: Wild shape into a Small, Medium, or Large animated object common to the city environment 1/day (in addition to normal wild shape uses); gain all animated object Ex abilities and construct traits (low-light vision, darkvision 60 ft., immunity to critical hits, poison, disease, paralysis, and stunning).
-  - **18th**: 2/day.
-  - **20th**: 3/day; may assume Huge animated object form.
-  - **Special**: Natural Spell functions with city soul.
-
 ### Combat Replacements
 - **Source**: *Player's Handbook II*, pp. 44–45
-- **Class**: Fighter
-- **Elusive Attack** (*Player's Handbook II*, p. 44):
-  - **Level**: 6th. **Replaces**: 6th-level fighter bonus feat.
-  - **Benefit**: As a full-round action, make one attack at your highest base attack bonus. Until the start of your next turn, gain a `+2` dodge bonus to AC (`+4` at 11th level, `+6` at 16th level).
-- **Counterattack** (*Player's Handbook II*, p. 44):
-  - **Level**: 12th. **Replaces**: 12th-level fighter bonus feat.
-  - **Benefit**: As a full-round action, make one melee attack at your highest base attack bonus. Before the start of your next turn, you can use an immediate action to make a melee attack (at your highest base attack bonus) against an enemy that attacks you in melee.
-- **Overpowering Attack** (*Player's Handbook II*, pp. 44–45):
-  - **Level**: 16th. **Replaces**: 16th-level fighter bonus feat.
-  - **Benefit**: As a full-round action, make one melee attack at your highest base attack bonus. That attack deals double damage, as do any other attacks you make before the start of your next turn.
+- **Class**: Fighter | **Level**: 6th, 12th, or 16th
+- **Replaces**: Fighter bonus feat at 6th, 12th, or 16th level (each chosen independently).
+- **Benefit**:
+  - **Elusive Attack** (6th level, p. 44): Replaces 6th-level fighter bonus feat. As a full-round action, make one attack at your highest base attack bonus. Until the start of your next turn, gain a `+2` dodge bonus to AC (`+4` at 11th level, `+6` at 16th level).
+  - **Counterattack** (12th level, p. 44): Replaces 12th-level fighter bonus feat. As a full-round action, make one melee attack at your highest base attack bonus. Before the start of your next turn, you can use an immediate action to make a melee attack (at your highest base attack bonus) against an enemy that attacks you in melee.
+  - **Overpowering Attack** (16th level, pp. 44–45): Replaces 16th-level fighter bonus feat. As a full-round action, make one melee attack at your highest base attack bonus. That attack deals double damage, as do any other attacks you make before the start of your next turn.
 
 ### Crowd-Walker
 - **Source**: *Cityscape, Part 1: Urban Class Features* (web supplement), p. 1
@@ -217,10 +169,12 @@
   - Immune to damage and other effects, except it can be dispelled or suppressed like a spell (treated as a spell of level `1/4` your hexblade level). If dispelled, it reforms adjacent to you `24 hours` later.
   - If more than `120 ft.` from you at the start of your turn, or if you lose line of effect to it, it instantly reappears adjacent to you.
 
-### Deadly Knowledge (Drow Bard, p. 57)
-- **Source**: *Drow of the Underdark*
-- **Level**: 1st | **Replaces**: Bardic knowledge; 1 fewer daily use of bardic music (minimum 1).
-- **Benefit (Ex)**: Trained in poison use; never risk poisoning yourself when applying poison to a weapon.
+### Deadly Knowledge (Ex)
+- **Source**: *Drow of the Underdark*, p. 57
+- **Class**: Bard | **Level**: 1st
+- **Replaces**: Bardic knowledge; 1 fewer daily use of bardic music (minimum 1).
+- **Prerequisites**: Drow.
+- **Benefit**: Trained in poison use; never risk poisoning yourself when applying poison to a weapon.
 
 ### Death's Ruin
 - **Source**: *Complete Champion*, p. 51; *Complete Champion Errata*, p. 4
@@ -251,14 +205,10 @@
   - If the spell also grants temporary hit points, use only the larger value and its duration. New temporary hit points from this ability overlap (do not stack) with remaining temporary hit points from a previous use.
   - At 12th level, you can grant these temporary hit points to any number of allies affected by the spell.
 
-### Destroy Undead (Su)
-- **Source**: *Expedition to Castle Ravenloft*, pp. 206–207
-- **Class**: Cleric (Lightbringer) | **Level**: 1st | **Replaces**: Turn undead (still counts as turn undead for prerequisites and feat expenditure; turning-check bonuses add to save DC)
-- **Benefit**: Standard action; deals 1d6 positive energy damage per cleric level to all undead within 30 ft. (Will DC 10 + cleric level + Cha mod half; subtract turn resistance from damage; automatically hits incorporeal undead without 50% miss chance).
-
 ### Detect Undead (Sp)
 - **Source**: *Expedition to Castle Ravenloft*, p. 208
-- **Class**: Paladin (Lightbringer) | **Level**: 1st | **Replaces**: Detect evil
+- **Class**: Paladin (Lightbringer) | **Level**: 1st
+- **Replaces**: Detect evil.
 - **Benefit**: At will (2nd-level spell equivalent); immediately reveals presence, exact number, and exact location of all undead within a chosen 60-degree arc without concentration.
 
 ### Disruptive Attack

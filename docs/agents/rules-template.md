@@ -106,6 +106,7 @@ Load only the schema matching your task from `docs/agents/schemas/`:
 | **Alternate Class Features** | `docs/rules/content/alternate-class-features/` | [`alternate-class-feature.md`](schemas/alternate-class-feature.md) |
 | **Armor & Shields** | `docs/rules/content/armor/` | [`armor.md`](schemas/armor.md) |
 | **Base & NPC Classes** | `docs/rules/content/classes/<class>.md` | [`class.md`](schemas/class.md) |
+| **Class Feature Variants** | `docs/rules/content/class-feature-variants/` | [`class-feature-variant.md`](schemas/class-feature-variant.md) |
 | **Class Variants** | `docs/rules/content/class-variants/` | [`class-variant.md`](schemas/class-variant.md) |
 | **Deities** | `docs/rules/content/deities/` | [`deity.md`](schemas/deity.md) |
 | **Domains** | `docs/rules/content/domains/` | [`domain.md`](schemas/domain.md) |

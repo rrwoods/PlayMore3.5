@@ -2,8 +2,8 @@
 
 ## Variant Class Multiclassing
 - **Source**: *Unearthed Arcana*, p. 48
-- **Path-Based Variants**: Where a single class offers multiple paths (such as totem barbarians or [monk fighting styles](../../content/class-variants/class-variants-a-paladinoff.md#monk-fighting-styles)), a character cannot multiclass between different versions of the same class (just as a character cannot multiclass between different specialist wizard schools).
-- **Separate Class Variants**: For variants that are wholly separate from the base class (such as [bardic sage](../../content/class-variants/class-variants-a-paladinoff.md#bardic-sage) or urban ranger), multiclassing—even into multiple variants of the same class—is permitted at DM discretion:
+- **Path-Based Variants**: Where a single class offers multiple paths (such as totem barbarians or [monk fighting styles](../../content/class-variants/class-variants-b-paladinoff.md#monk-fighting-styles)), a character cannot multiclass between different versions of the same class (just as a character cannot multiclass between different specialist wizard schools).
+- **Separate Class Variants**: For variants that are wholly separate from the base class (such as [bardic sage](../../content/class-variants/class-variants-b-paladinoff.md#bardic-sage) or urban ranger), multiclassing—even into multiple variants of the same class—is permitted at DM discretion:
   - Identical class features stack if gained from multiple variants.
   - Spellcasting ability never stacks (even between variants of the same class).
   - Only the first version gained counts as a favored class.

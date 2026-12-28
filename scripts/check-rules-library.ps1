@@ -173,6 +173,80 @@ if (Test-Path $subLevelsRoot) {
     }
 }
 
+# 6. Class-modification entry schema invariants (ACFs, CFVs, Class Variants)
+$classModSpecs = @(
+    @{
+        Dir = "content/alternate-class-features"
+        Label = "alternate class feature"
+        Fields = @(
+            @{ Name = "- **Source**:"; Pattern = '^- \*\*Source\*\*:\s+\S+' },
+            @{ Name = "- **Class**:"; Pattern = '^- \*\*Class\*\*:\s+\S+' },
+            @{ Name = "- **Replaces**:"; Pattern = '^- \*\*Replaces\*\*:\s+\S+' },
+            @{ Name = "- **Benefit**:"; Pattern = '^- \*\*Benefit\*\*:' }
+        )
+    },
+    @{
+        Dir = "content/class-feature-variants"
+        Label = "class feature variant"
+        Fields = @(
+            @{ Name = "- **Source**:"; Pattern = '^- \*\*Source\*\*:\s+\S+' },
+            @{ Name = "- **Class**:"; Pattern = '^- \*\*Class\*\*:\s+\S+' },
+            @{ Name = "- **Replaces**:"; Pattern = '^- \*\*Replaces\*\*:\s+\S+' },
+            @{ Name = "- **Counts As**:"; Pattern = '^- \*\*Counts As\*\*:\s+\S+' },
+            @{ Name = "- **Benefit**:"; Pattern = '^- \*\*Benefit\*\*:' }
+        )
+    },
+    @{
+        Dir = "content/class-variants"
+        Label = "class variant"
+        Fields = @(
+            @{ Name = "- **Source**:"; Pattern = '^- \*\*Source\*\*:\s+\S+' },
+            @{ Name = "- **Base Class**:"; Pattern = '^- \*\*Base Class\*\*:\s+\S+' }
+        )
+    }
+)
+
+foreach ($spec in $classModSpecs) {
+    $specRoot = Join-Path $rulesRoot $spec.Dir
+    if (-not (Test-Path $specRoot)) { continue }
+    foreach ($file in Get-ChildItem -Path $specRoot -Filter "*.md" -File) {
+        $rel = $file.FullName.Substring($RepoRoot.Length + 1)
+        $lines = [System.IO.File]::ReadAllLines($file.FullName)
+        $currentHeading = $null
+        $foundFields = @{}
+
+        for ($i = 0; $i -lt $lines.Length; $i++) {
+            $line = $lines[$i]
+            if ($line -match '^###\s+(.+)$') {
+                if ($null -ne $currentHeading) {
+                    foreach ($field in $spec.Fields) {
+                        if (-not $foundFields[$field.Name]) {
+                            $failures.Add("Missing '$($field.Name)' in $($spec.Label) '$currentHeading': $rel")
+                        }
+                    }
+                }
+                $currentHeading = $Matches[1].Trim()
+                $foundFields = @{}
+                continue
+            }
+            if ($null -ne $currentHeading) {
+                foreach ($field in $spec.Fields) {
+                    if ($line -match $field.Pattern) {
+                        $foundFields[$field.Name] = $true
+                    }
+                }
+            }
+        }
+        if ($null -ne $currentHeading) {
+            foreach ($field in $spec.Fields) {
+                if (-not $foundFields[$field.Name]) {
+                    $failures.Add("Missing '$($field.Name)' in $($spec.Label) '$currentHeading': $rel")
+                }
+            }
+        }
+    }
+}
+
 if ($failures.Count -gt 0) {
     Write-Host "Rules library check failed with $($failures.Count) issue(s):" -ForegroundColor Red
     foreach ($f in $failures) {
