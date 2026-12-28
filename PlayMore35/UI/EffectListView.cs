@@ -27,8 +27,10 @@ namespace PlayMore35.UI {
 
         private readonly Dictionary<string, ParameterStepper> _standaloneSteppers = new();
         private readonly Dictionary<string, ToggleRow> _toggleRows = new();
+        private readonly Dictionary<string, ChoiceRow> _choiceRows = new();
         private readonly Dictionary<string, EffectRow> _effectRows = new();
         private Label? _singleLineLabel;
+        private bool _suppressChoiceEvents;
 
         public event EventHandler? HasContentChanged;
 
@@ -79,6 +81,7 @@ namespace PlayMore35.UI {
 
                 any |= UpdateStandaloneParameters();
                 any |= UpdateToggles(parameterValues);
+                any |= UpdateRuntimeChoices();
                 any |= UpdateTextEffects(effects, parameterValues);
 
                 HasContent = any;
@@ -189,6 +192,156 @@ namespace PlayMore35.UI {
             }
 
             return any;
+        }
+
+        private bool UpdateRuntimeChoices() {
+            const string NoneOption = "(None)";
+            bool any = false;
+            var inactive = new HashSet<string>(_choiceRows.Keys);
+
+            foreach (var choice in _session.GetControllableChoices()) {
+                if (choice.Category != _category || !choice.IsVisible || choice.Count <= 0) {
+                    continue;
+                }
+
+                string choiceName = choice.Name;
+                if (_choiceRows.TryGetValue(choiceName, out var row)) {
+                    inactive.Remove(choiceName);
+                    row.Container.Visible = true;
+                } else {
+                    row = CreateChoiceRow(choiceName);
+                    _choiceRows[choiceName] = row;
+                    AddRowBottomFirst(row.Container);
+                }
+
+                row.HeaderLabel.Text = choiceName;
+                FormUtils.ToolTipTextLabel(row.HeaderLabel, choice.Description);
+
+                _suppressChoiceEvents = true;
+                try {
+                    while (row.Dropdowns.Count < choice.Count) {
+                        int slotIndex = row.Dropdowns.Count;
+                        var combo = new ComboBox {
+                            Name = $"cmbChoice_{choiceName}_{slotIndex}",
+                            DropDownStyle = ComboBoxStyle.DropDownList,
+                            Dock = DockStyle.Top,
+                            Font = AppFonts.Default,
+                            Margin = new Padding(0, 2, 0, 2)
+                        };
+                        combo.SelectedIndexChanged += (s, e) => {
+                            if (_suppressChoiceEvents) return;
+                            string selected = combo.SelectedIndex <= 0 ? "" : (combo.SelectedItem?.ToString() ?? "");
+                            _session.SetRuntimeChoice(choiceName, slotIndex, selected);
+                            _refreshEffects?.Invoke();
+                        };
+                        row.Dropdowns.Add(combo);
+                        row.DropdownHost.Controls.Add(combo);
+                        row.DropdownHost.Controls.SetChildIndex(combo, 0);
+                    }
+
+                    for (int i = 0; i < row.Dropdowns.Count; i++) {
+                        var combo = row.Dropdowns[i];
+                        if (i >= choice.Count) {
+                            combo.Visible = false;
+                            continue;
+                        }
+                        combo.Visible = true;
+                        var expectedItems = new List<string>(choice.Options.Count + 1) { NoneOption };
+                        expectedItems.AddRange(choice.Options);
+
+                        bool needsRebuild = combo.Items.Count != expectedItems.Count;
+                        if (!needsRebuild) {
+                            for (int j = 0; j < expectedItems.Count; j++) {
+                                if (!string.Equals(combo.Items[j]?.ToString(), expectedItems[j], StringComparison.Ordinal)) {
+                                    needsRebuild = true;
+                                    break;
+                                }
+                            }
+                        }
+                        if (needsRebuild) {
+                            combo.Items.Clear();
+                            foreach (var item in expectedItems) {
+                                combo.Items.Add(item);
+                            }
+                        }
+
+                        string current = i < choice.SelectedValues.Count ? choice.SelectedValues[i] : "";
+                        int targetIndex = 0;
+                        if (!string.IsNullOrEmpty(current)) {
+                            for (int j = 1; j < expectedItems.Count; j++) {
+                                if (string.Equals(expectedItems[j], current, StringComparison.OrdinalIgnoreCase)) {
+                                    targetIndex = j;
+                                    break;
+                                }
+                            }
+                        }
+                        if (combo.SelectedIndex != targetIndex) {
+                            combo.SelectedIndex = targetIndex;
+                        }
+                    }
+                } finally {
+                    _suppressChoiceEvents = false;
+                }
+
+                any = true;
+            }
+
+            foreach (string name in inactive) {
+                _choiceRows[name].Container.Visible = false;
+            }
+
+            return any;
+        }
+
+        private ChoiceRow CreateChoiceRow(string choiceName) {
+            var container = new Panel {
+                Name = $"rowChoice_{choiceName}",
+                Dock = DockStyle.Top,
+                AutoSize = true,
+                AutoSizeMode = AutoSizeMode.GrowAndShrink,
+                BackColor = Color.Transparent,
+                Margin = new Padding(0, 2, 0, 4),
+                Padding = Padding.Empty
+            };
+
+            var headerLabel = new Label {
+                Name = $"lblChoice_{choiceName}",
+                Dock = DockStyle.Top,
+                AutoSize = true,
+                Text = choiceName,
+                ForeColor = BuildTabPalette.Ink,
+                Font = AppFonts.Scala(9f, FontStyle.Bold),
+                BackColor = Color.Transparent,
+                Padding = new Padding(0, 2, 0, 2)
+            }.Initialize();
+
+            var dropdownHost = new Panel {
+                Name = $"pnlChoiceDropdowns_{choiceName}",
+                Dock = DockStyle.Top,
+                AutoSize = true,
+                AutoSizeMode = AutoSizeMode.GrowAndShrink,
+                BackColor = Color.Transparent,
+                Margin = Padding.Empty,
+                Padding = new Padding(0, 2, 0, 0)
+            };
+
+            container.Controls.Add(dropdownHost);
+            container.Controls.Add(headerLabel);
+
+            return new ChoiceRow(container, headerLabel, dropdownHost);
+        }
+
+        private sealed class ChoiceRow {
+            public Panel Container { get; }
+            public Label HeaderLabel { get; }
+            public Panel DropdownHost { get; }
+            public List<ComboBox> Dropdowns { get; } = new();
+
+            public ChoiceRow(Panel container, Label headerLabel, Panel dropdownHost) {
+                Container = container;
+                HeaderLabel = headerLabel;
+                DropdownHost = dropdownHost;
+            }
         }
 
         private bool UpdateTextEffects(List<Text> effects, Dictionary<string, int> parameterValues) {

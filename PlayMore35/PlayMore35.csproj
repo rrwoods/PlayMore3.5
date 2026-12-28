@@ -84,6 +84,7 @@
     <Compile Include="Effects\ActionResource.cs" />
     <Compile Include="Effects\FlagDefinition.cs" />
     <Compile Include="Effects\ParameterDefinition.cs" />
+    <Compile Include="Effects\RuntimeChoiceDefinition.cs" />
     <Compile Include="Effects\LengthOfTime.cs" />
     <Compile Include="Effects\Text.cs" />
     <Compile Include="Rules\IPropertyProvider.cs" />
@@ -104,6 +105,7 @@
     <Compile Include="Global\StatView.cs" />
     <Compile Include="Global\ToggleView.cs" />
     <Compile Include="Global\ParamView.cs" />
+    <Compile Include="Global\RuntimeChoiceView.cs" />
     <Compile Include="Global\Timeline.cs" />
     <Compile Include="Global\TimelineAdvanceResult.cs" />
     <Compile Include="Global\SheetAction.cs" />
@@ -149,7 +151,9 @@
     <Compile Include="Effects\AnyToggle.cs" />
     <Compile Include="Effects\AllToggle.cs" />
     <Compile Include="Effects\ArmorProficiencyToggle.cs" />
+    <Compile Include="Effects\ChoiceCountAmount.cs" />
     <Compile Include="Effects\ControllableAmount.cs" />
+    <Compile Include="Effects\ControllableChoice.cs" />
     <Compile Include="Effects\ControllableFlag.cs" />
     <Compile Include="Effects\ControllableParameter.cs" />
     <Compile Include="Effects\ExtraAttack.cs" />

@@ -26,6 +26,10 @@
       "vestiges": {
         "allow_duplicates": false,
         "capacity_stat": "number of vestiges",
+        "occupied_stat": "bound vestiges",
+        "state_stats": {
+          "good_pact": "good pacts"
+        },
         "max_level": {
           "stat": "maximum vestige level",
           "base": 0

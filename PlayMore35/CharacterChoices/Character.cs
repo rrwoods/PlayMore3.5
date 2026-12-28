@@ -48,6 +48,7 @@ namespace PlayMore35.CharacterChoices {
         // These are for saving and loading ONLY!
         public Dictionary<string, bool> flagValues = new Dictionary<string, bool>();
         public Dictionary<string, int> paramValues = new Dictionary<string, int>();
+        public Dictionary<string, List<string>> runtimeChoiceValues = new Dictionary<string, List<string>>();
 
         public Timeline Timeline { get; set; } = new Timeline();
         public AttackRoutinePreferences RoutinePreferences { get; set; } = new AttackRoutinePreferences();
@@ -79,6 +80,7 @@ namespace PlayMore35.CharacterChoices {
                 new JProperty("routine preferences", RoutinePreferences.ToJson()),
                 new JProperty("flag values", new JObject(flagValues.Select(x => new JProperty(x.Key, x.Value)))),
                 new JProperty("parameter values", new JObject(paramValues.Select(x => new JProperty(x.Key, x.Value)))),
+                new JProperty("runtime choice values", new JObject(runtimeChoiceValues.Select(x => new JProperty(x.Key, new JArray(x.Value))))),
                 new JProperty("time", Timeline.ToJson())
             );
         }
@@ -168,6 +170,12 @@ namespace PlayMore35.CharacterChoices {
             paramValues = json["parameter values"] is JObject paramsObj
                 ? paramsObj.Properties().ToDictionary(x => x.Name, x => (int)x.Value)
                 : new Dictionary<string, int>();
+
+            runtimeChoiceValues = json["runtime choice values"] is JObject choicesObj
+                ? choicesObj.Properties().ToDictionary(
+                    x => x.Name,
+                    x => x.Value is JArray arr ? arr.Select(v => (string?)v ?? "").ToList() : new List<string>())
+                : new Dictionary<string, List<string>>();
 
             if (json["routine preferences"] is JObject prefObj) {
                 RoutinePreferences = new AttackRoutinePreferences(prefObj);

@@ -62,6 +62,7 @@ namespace PlayMore35.Global {
 
         void SetFlag(string flagName, bool value);
         void SetParameter(string parameterName, int value);
+        void SetRuntimeChoice(string choiceName, int slotIndex, string value);
         bool AdjustParameter(string parameterName, int delta);
         bool ResetParametersForUnit(string unit);
         string FormatDurationFormula(string durationString);
@@ -72,6 +73,7 @@ namespace PlayMore35.Global {
         IEnumerable<StatView> GetRelevantStats(string tag);
         IEnumerable<ToggleView> GetControllableFlags();
         IEnumerable<ParamView> GetControllableParameters();
+        IEnumerable<RuntimeChoiceView> GetControllableChoices();
         IReadOnlyList<AttackRoutine> GetVisibleRoutines();
         Dictionary<string, List<Text>> GetTextEffects();
 

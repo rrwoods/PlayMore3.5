@@ -18,14 +18,16 @@ namespace PlayMore35.UI {
         private readonly SaveCard _willCard;
         private readonly Panel _allSavesFooter;
         private readonly Label _allSavesFooterLabel;
+        private readonly EffectListView _effectListView;
 
         public SaveCard FortCard => _fortCard;
         public SaveCard RefCard => _refCard;
         public SaveCard WillCard => _willCard;
         public Panel AllSavesFooter => _allSavesFooter;
         public Label AllSavesFooterLabel => _allSavesFooterLabel;
+        public EffectListView EffectListView => _effectListView;
 
-        public SavesSectionControl(ICharacterSession session) {
+        public SavesSectionControl(ICharacterSession session, Action? refreshEffects = null) {
             _session = session ?? throw new ArgumentNullException(nameof(session));
 
             SuspendLayout();
@@ -101,7 +103,15 @@ namespace PlayMore35.UI {
             };
             _allSavesFooter.Controls.Add(_allSavesFooterLabel);
 
-            // Add bottom-first so Dock = Top stacks cardsRow (Fort | Ref | Will) above All saves footer.
+            _effectListView = new EffectListView(
+                SAVES,
+                _session,
+                refreshEffects,
+                EffectListView.DisplayMode.MultiLine
+            );
+
+            // Add bottom-first so Dock = Top stacks cardsRow (Fort | Ref | Will) -> All saves footer -> Saves EffectListView.
+            Controls.Add(_effectListView);
             Controls.Add(_allSavesFooter);
             Controls.Add(cardsRow);
 
@@ -109,6 +119,10 @@ namespace PlayMore35.UI {
         }
 
         public new void Update() {
+            Update(_session.GetTextEffects());
+        }
+
+        public void Update(Dictionary<string, List<Effects.Text>> textEffects) {
             var fortBase = _session.GetStatistic(FORT_SAVES);
             var refBase = _session.GetStatistic(REF_SAVES);
             var willBase = _session.GetStatistic(WILL_SAVES);
@@ -150,6 +164,8 @@ namespace PlayMore35.UI {
             } else {
                 _allSavesFooter.Visible = false;
             }
+
+            _effectListView.Update(textEffects ?? new Dictionary<string, List<Effects.Text>>());
         }
 
         private List<ConditionalSave> ExtractConditionals(string saveName, int baseValue) {

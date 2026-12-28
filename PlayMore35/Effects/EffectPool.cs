@@ -20,6 +20,7 @@ namespace PlayMore35.Effects {
         public readonly Dictionary<string, Statistic> stats = new Dictionary<string, Statistic>();
         public readonly Dictionary<string, ControllableFlag> controllableFlags = new Dictionary<string, ControllableFlag>();
         public readonly Dictionary<string, ControllableParameter> controllableParameters = new Dictionary<string, ControllableParameter>();
+        public readonly Dictionary<string, ControllableChoice> controllableChoices = new Dictionary<string, ControllableChoice>();
         public readonly Dictionary<string, List<ControllableParameter>> resettableParameters;
         private readonly List<Effect> effects = new List<Effect>();
         private readonly Character character;
@@ -36,6 +37,7 @@ namespace PlayMore35.Effects {
                 new JProperty("stats", new JArray(stats.Values.Select(x => x.ToJson()))),
                 new JProperty("flags", new JArray(controllableFlags.Values.Select(x => x.ToJson()))),
                 new JProperty("parameters", new JArray(controllableParameters.Values.Select(x => x.ToJson()))),
+                new JProperty("runtime choices", new JArray(controllableChoices.Values.Select(x => x.ToJson()))),
                 new JProperty("effects", new JArray(effects.Select(x => x.ToJson())))
             );
         }
@@ -68,6 +70,11 @@ namespace PlayMore35.Effects {
                     controllableParameters[parameter.Name] = parameter;
                 }
             }
+            if (json["runtime choices"] is JArray choicesArr) {
+                foreach (JObject token in choicesArr) {
+                    AddRuntimeChoice(new ControllableChoice(token, character));
+                }
+            }
         }
 
         public EffectPool(Character character) {
@@ -83,6 +90,7 @@ namespace PlayMore35.Effects {
             stats = new Dictionary<string, Statistic>(source.stats);
             controllableFlags = new Dictionary<string, ControllableFlag>(source.controllableFlags);
             controllableParameters = new Dictionary<string, ControllableParameter>(source.controllableParameters);
+            controllableChoices = new Dictionary<string, ControllableChoice>(source.controllableChoices);
             resettableParameters = new Dictionary<string, List<ControllableParameter>>();
             effects = new List<Effect>(source.effects);
             CreatureType = source.CreatureType;
@@ -248,6 +256,16 @@ namespace PlayMore35.Effects {
         public void AddFlag(FlagDefinition def) {
             if (def == null) return;
             AddFlag(def as ControllableFlag ?? new ControllableFlag(def, character));
+        }
+
+        public void AddRuntimeChoice(ControllableChoice choice) {
+            if (choice == null || string.IsNullOrWhiteSpace(choice.Name)) return;
+            controllableChoices[choice.Name] = choice;
+        }
+
+        public void AddRuntimeChoice(RuntimeChoiceDefinition def) {
+            if (def == null) return;
+            AddRuntimeChoice(def as ControllableChoice ?? new ControllableChoice(def, character));
         }
 
         public IEnumerable<ExtraAttack> GetExtraAttacks(Equipped items, Attack affecting) {

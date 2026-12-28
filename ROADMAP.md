@@ -69,20 +69,20 @@ Anything in this tier that turns out not to be easy should be deferred.
   - When hovering a stat on the stats page, highlight other stats it affects in one color and stats affecting it in another.  E.g., when hovering Wisdom modifier, highlight Listen and Spot in the first color and Wisdom score in the second color.
 
 ### Rounding out Pact Magic:
-  - Rushed binding (Tome of Magic p10) (take -10 on the binding check to perform it as a single full-round action)
-  - Vestige signs
-  - The rest of the binder class (including Suppress Sign)
-    - Include {{vestige save DC}} in relevant Vestige abilities
-    - 24 hr pact irrevocability (adhering to enable-don't-enforce)
-    - Fully document every vestige in the game, in docs/rules/content/vestiges/ (including Zceryll).
-    - Fully document all of binder's statistics and class features.
-    - Fully implement binder's class features.
-      - For Pact Augmentation, invent a way to make game-time choices outside a subsystem.  Dropdown on the stats page in the appropriate area?
+  - Include {{vestige save DC}} in relevant Vestige abilities
+  - Requires a way to display {{}} text in subsystem cards
 
 ### Vestiges tab cleanup
 - It's not clear that "Good" and "Poor" will bind the vestige.  Add a "Binding check:" label (moving the DC information from the header to that label), and change the button text to "Succeed" and "Fail"
 - Details panel could use some formatting love - probably separate labels for sign, influence, and granted abilities, with bold and all-caps headers
 - The user should be able to find vestiges by ability text using the search box (e.g., searching for "swap" should find Savnok, since "swap" appears in the text of Savnok's Move Ally ability)
+
+### Formalize restricted bonus feats
+- Keep enable-don't-enforce, but bonus feat slots should know what can go in them.
+- Examples:
+  - Fighter bonus feats need the corresponding feat descriptor.
+  - Binder bonus feats are listed out explicitly.
+- Do docs/rules/content/classes research to see what other kinds of restrictions can apply to bonus feats.
 
 ---
 
@@ -191,9 +191,11 @@ Universal engine improvements, usability enhancements, sanity refactors, and lon
 #### Tower Shield Attack Penalty
   - Enforce official rule: Tower shields impose -2 on ALL attack rolls, not just the shield hand.
 
-#### Formalize DR, SR, and Energy Resistances
+#### Formalize Immunities, DR, SR, and Energy Resistances
   - Convert text-only displays into structured rules pools where highest value applies.
   - SR pool (greatest number applies); Energy Resistance pools per energy type; DR pools keyed by overcoming condition (e.g., DR/magic, DR/evil, DR/--).
+  - Each immunity should be listed separately instead of comma-separated.
+  - Immunities, DR, SR, and resistances should have tooltips explaining their source (and potentially overlapping sources).
 
 #### Creature Types, Subtypes, & Nonabilities
   - Formalize creature types and subtypes in the effect engine, referencing official core rules.
@@ -231,7 +233,6 @@ Universal engine improvements, usability enhancements, sanity refactors, and lon
   - *Control Shape Skill*: Model Control Shape skill checks for afflicted and natural lycanthropes.
 
 ### 4.2 Dashboard & Combat UX
-*(Note: Section 0 restructuring is prioritized in Tier 1).*
 
 #### Comprehensive Effects View
   - "All Effects" inspector displaying active, inactive, and conditional effects with toggle overrides.

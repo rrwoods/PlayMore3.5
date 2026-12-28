@@ -221,10 +221,12 @@
         // AC -- already exists
         public static readonly string HP = "hp";
         public static readonly string DR = "DR";
+        public static readonly string SAVES = "Saves";
         public static readonly string REACT = "React";
         public static readonly string RESIST = "Resist";
         public static readonly string IMMUNE = "Immune";
         public static readonly string SR = "SR";
+        public static readonly string PACT_MAGIC = "Pact Magic";
         public static readonly string MOVEMENT = "Move Options";
         public static readonly string ACTIONS = "Actions"; // for "can't act", or "no standard actions", or the like
         public static readonly string ATK_OPTIONS = "Atk Options"; // stat blocks spell it this way and i like it.
@@ -236,7 +238,7 @@
         public static readonly string UNCATEGORIZED = "uncategorized";
         // Any category not in this list will be recategorized as "uncategorized", and have its category moved into the text.
         public static readonly string[] TEXT_CATEGORIES = {
-            EXPLORATION, SOCIAL, LANGUAGES, SENSES, EVADE, AC, HP, DR, REACT, RESIST, IMMUNE, SR, MOVEMENT, ACTIONS, ATK_OPTIONS, DEF_OPTIONS, SPECIAL_ACTIONS, SQ, SKILLS, CONDITION, UNCATEGORIZED
+            EXPLORATION, SOCIAL, LANGUAGES, SENSES, EVADE, AC, HP, DR, SAVES, REACT, RESIST, IMMUNE, SR, PACT_MAGIC, MOVEMENT, ACTIONS, ATK_OPTIONS, DEF_OPTIONS, SPECIAL_ACTIONS, SQ, SKILLS, CONDITION, UNCATEGORIZED
         };
         // future supported categories
         public static readonly string METAMAGIC = "Metamagic";

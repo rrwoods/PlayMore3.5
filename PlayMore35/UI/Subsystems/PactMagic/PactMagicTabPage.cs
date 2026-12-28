@@ -5,11 +5,15 @@ using System.Windows.Forms;
 using PlayMore35.CharacterChoices;
 using PlayMore35.Global;
 using PlayMore35.Subsystems;
+using static PlayMore35.Effects.Constants;
 
 namespace PlayMore35.UI.Subsystems.PactMagic {
     public class PactMagicTabPage : TabPage, ISubsystemTab {
         private readonly ISubsystemUIHost _host;
         private readonly Panel _leftColumn;
+        private readonly Panel _detailsPanel;
+        private readonly Panel _pactMagicPanel;
+        private readonly EffectListView _pactMagicEffects;
         private readonly Panel _pickerHost;
         private readonly PactMagicElementPicker _picker;
         private readonly ElementDetailsDisplayDefinition _detailsDisplay;
@@ -25,6 +29,8 @@ namespace PlayMore35.UI.Subsystems.PactMagic {
         public string DetailsSignText => _lblDetailsSign.Text;
         public string DetailsInfluenceText => _lblDetailsInfluence.Text;
         public string DetailsAbilitiesText => _lblDetailsAbilities.Text;
+        public Panel PactMagicEffectsPanel => _pactMagicPanel;
+        public EffectListView PactMagicEffectsView => _pactMagicEffects;
 
         public PactMagicTabPage(ISubsystemUIHost host)
             : this(host, new PactMagicElementPicker(host.Session, new ElementPickerContext {
@@ -50,11 +56,18 @@ namespace PlayMore35.UI.Subsystems.PactMagic {
                 Dock = DockStyle.Left,
                 Width = 360,
                 BackColor = Color.White,
+                Padding = Padding.Empty,
+                BorderStyle = BorderStyle.FixedSingle
+            };
+
+            _detailsPanel = new Panel {
+                Name = "pnlVestigeDetails",
+                Dock = DockStyle.Fill,
+                BackColor = Color.White,
                 Padding = new Padding(12),
-                BorderStyle = BorderStyle.FixedSingle,
                 AutoScroll = true
             };
-            _leftColumn.Resize += (s, e) => UpdateDetailsLabelsWidth();
+            _detailsPanel.Resize += (s, e) => UpdateDetailsLabelsWidth();
 
             _lblEmptyPrompt = new Label {
                 Dock = DockStyle.Fill,
@@ -109,8 +122,38 @@ namespace PlayMore35.UI.Subsystems.PactMagic {
             _pnlDetailsContent.Controls.Add(_lblDetailsSign);
             _pnlDetailsContent.Controls.Add(_lblDetailsTitle);
 
-            _leftColumn.Controls.Add(_lblEmptyPrompt);
-            _leftColumn.Controls.Add(_pnlDetailsContent);
+            _detailsPanel.Controls.Add(_lblEmptyPrompt);
+            _detailsPanel.Controls.Add(_pnlDetailsContent);
+
+            _pactMagicEffects = new EffectListView(
+                PACT_MAGIC,
+                _host.Session,
+                () => {
+                    _host.RequestRecalculate();
+                    _host.RequestEffectsRefresh();
+                    RefreshPactMagicEffects();
+                },
+                EffectListView.DisplayMode.MultiLine
+            );
+
+            _pactMagicPanel = new Panel {
+                Name = "pnlPactMagicEffects",
+                Dock = DockStyle.Bottom,
+                AutoSize = true,
+                AutoSizeMode = AutoSizeMode.GrowAndShrink,
+                BackColor = BuildTabPalette.BgCanvas,
+                Padding = new Padding(12, 8, 12, 10),
+                Visible = false
+            };
+            _pactMagicPanel.Paint += (s, e) => {
+                using var pen = new Pen(BuildTabPalette.RuleStrong, 1f);
+                e.Graphics.DrawLine(pen, 0, 0, _pactMagicPanel.Width, 0);
+            };
+            var pactMagicSection = new CharacterSectionControl(PACT_MAGIC, _pactMagicEffects);
+            _pactMagicPanel.Controls.Add(pactMagicSection);
+
+            _leftColumn.Controls.Add(_detailsPanel);
+            _leftColumn.Controls.Add(_pactMagicPanel);
 
             _pickerHost = new Panel {
                 Dock = DockStyle.Fill,
@@ -133,6 +176,7 @@ namespace PlayMore35.UI.Subsystems.PactMagic {
         public void RefreshTab() {
             _picker.RefreshMaxVestigeLevel();
             _picker.RefreshBindingState();
+            RefreshPactMagicEffects();
 
             if (_picker.ViewModel.SelectedCard != null) {
                 ShowVestigeDetails(_picker.ViewModel.SelectedCard);
@@ -140,6 +184,11 @@ namespace PlayMore35.UI.Subsystems.PactMagic {
                 _pnlDetailsContent.Visible = false;
                 _lblEmptyPrompt.Visible = true;
             }
+        }
+
+        private void RefreshPactMagicEffects() {
+            _pactMagicEffects.Update(_host.Session.GetTextEffects());
+            _pactMagicPanel.Visible = _pactMagicEffects.HasContent;
         }
 
         private void OnVestigeSelected(SubsystemElement? vestige) {
@@ -190,7 +239,7 @@ namespace PlayMore35.UI.Subsystems.PactMagic {
         }
 
         private void UpdateDetailsLabelsWidth() {
-            int targetWidth = Math.Max(200, _leftColumn.ClientSize.Width - _leftColumn.Padding.Horizontal - 8);
+            int targetWidth = Math.Max(200, _detailsPanel.ClientSize.Width - _detailsPanel.Padding.Horizontal - 8);
             _lblDetailsTitle.MaximumSize = new Size(targetWidth, 0);
             _lblDetailsSign.MaximumSize = new Size(targetWidth, 0);
             _lblDetailsInfluence.MaximumSize = new Size(targetWidth, 0);
@@ -239,6 +288,7 @@ namespace PlayMore35.UI.Subsystems.PactMagic {
             _picker.RefreshMaxVestigeLevel();
             _picker.RefreshBindingState();
             _picker.SelectVestige(vestige.Name);
+            RefreshPactMagicEffects();
         }
 
         private void OnVestigeUnbindRequested(SubsystemElement vestige) {
@@ -269,6 +319,7 @@ namespace PlayMore35.UI.Subsystems.PactMagic {
 
             _picker.RefreshMaxVestigeLevel();
             _picker.RefreshBindingState();
+            RefreshPactMagicEffects();
         }
     }
 }

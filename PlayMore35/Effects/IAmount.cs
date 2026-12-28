@@ -8,6 +8,9 @@ namespace PlayMore35.Effects {
     public static class Amount {
         public static IAmount? FromJson(JToken? json) {
             if (json == null) return null;
+            if (json["choice count"] != null) {
+                return new ChoiceCountAmount((JObject)json["choice count"]!);
+            }
             if (json["controllable"] != null) {
                 return new ControllableAmount((string)json["controllable"]!);
             }

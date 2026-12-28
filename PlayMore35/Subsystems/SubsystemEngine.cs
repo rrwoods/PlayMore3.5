@@ -1076,7 +1076,32 @@ namespace PlayMore35.Subsystems {
             }
 
             if (Definition.SlotGroups != null) {
-                foreach (var groupDef in Definition.SlotGroups.Values) {
+                foreach (var kvp in Definition.SlotGroups) {
+                    string groupKey = kvp.Key;
+                    var groupDef = kvp.Value;
+                    if (!string.IsNullOrEmpty(groupDef.OccupiedStat) || groupDef.StateStats.Count > 0) {
+                        List<SubsystemSlot>? rawSlots = null;
+                        state?.Slots.TryGetValue(groupKey, out rawSlots);
+                        if (!string.IsNullOrEmpty(groupDef.OccupiedStat)) {
+                            int occupied = rawSlots == null
+                                ? 0
+                                : rawSlots.Count(s => !string.IsNullOrEmpty(s.Element) &&
+                                    !string.Equals(s.State, groupDef.DefaultState, StringComparison.OrdinalIgnoreCase));
+                            pool.AddStat(new Statistic(groupDef.OccupiedStat!));
+                            pool.AddEffect(new Effect($"{groupDef.OccupiedStat} Base")
+                                .AddModifier(groupDef.OccupiedStat!, new Modifier(occupied, ModifierTypes.BASE)));
+                        }
+                        foreach (var stateStat in groupDef.StateStats) {
+                            int stateCount = rawSlots == null
+                                ? 0
+                                : rawSlots.Count(s => !string.IsNullOrEmpty(s.Element) &&
+                                    string.Equals(s.State, stateStat.Key, StringComparison.OrdinalIgnoreCase));
+                            pool.AddStat(new Statistic(stateStat.Value));
+                            pool.AddEffect(new Effect($"{stateStat.Value} Base")
+                                .AddModifier(stateStat.Value, new Modifier(stateCount, ModifierTypes.BASE)));
+                        }
+                    }
+
                     if (groupDef.MaxLevel != null && !string.IsNullOrEmpty(groupDef.MaxLevel.Stat)) {
                         var levelsToRegister = groupDef.MaxLevel.Stat.Contains("{level}") && groupDef.Levels.Count > 0
                             ? groupDef.Levels.Select(l => (int?)l)

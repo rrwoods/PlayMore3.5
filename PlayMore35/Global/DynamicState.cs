@@ -25,6 +25,7 @@ namespace PlayMore35.Global {
         public IReadOnlyList<AttackRoutine> AllRoutines { get; }
         public IReadOnlyList<ToggleView> ControllableFlags { get; }
         public IReadOnlyList<ParamView> ControllableParameters { get; }
+        public IReadOnlyList<RuntimeChoiceView> ControllableChoices { get; }
 
         private DynamicState(
             Equipped equippedItems,
@@ -34,7 +35,8 @@ namespace PlayMore35.Global {
             CarryingCapacityStatus carryingCapacity,
             IReadOnlyList<AttackRoutine> allRoutines,
             IReadOnlyList<ToggleView> controllableFlags,
-            IReadOnlyList<ParamView> controllableParameters) {
+            IReadOnlyList<ParamView> controllableParameters,
+            IReadOnlyList<RuntimeChoiceView> controllableChoices) {
             EquippedItems = equippedItems;
             Effects = effects;
             TotalWeight = totalWeight;
@@ -43,6 +45,7 @@ namespace PlayMore35.Global {
             AllRoutines = allRoutines;
             ControllableFlags = controllableFlags;
             ControllableParameters = controllableParameters;
+            ControllableChoices = controllableChoices;
         }
 
         public static DynamicState Derive(PhysicalState physical, IRulesCatalog catalog) {
@@ -78,6 +81,9 @@ namespace PlayMore35.Global {
                         }
                         foreach (FlagDefinition flag in feature.Flags) {
                             effects.AddFlag(flag);
+                        }
+                        foreach (RuntimeChoiceDefinition choice in feature.RuntimeChoices) {
+                            effects.AddRuntimeChoice(choice);
                         }
                     }
                 }
@@ -188,6 +194,22 @@ namespace PlayMore35.Global {
                 .ToList()
                 .AsReadOnly();
 
+            var controllableChoices = effects.controllableChoices.Values
+                .Select(c => {
+                    int count = Math.Max(0, c.Count.Get(effects, equippedItems));
+                    return new RuntimeChoiceView(
+                        c.Name,
+                        c.Category,
+                        c.Description != null ? c.Description.FillStatValues(effects, equippedItems) : "",
+                        c.Show.On(effects, equippedItems),
+                        count,
+                        c.AllowDuplicates,
+                        c.Options,
+                        c.GetSelections(count));
+                })
+                .ToList()
+                .AsReadOnly();
+
             return new DynamicState(
                 equippedItems,
                 effects,
@@ -196,7 +218,8 @@ namespace PlayMore35.Global {
                 carryingCapacity,
                 allRoutines,
                 controllableFlags,
-                controllableParameters);
+                controllableParameters,
+                controllableChoices);
         }
 
         internal static Equipped HydrateEquipped(Character character, IRulesCatalog catalog) {

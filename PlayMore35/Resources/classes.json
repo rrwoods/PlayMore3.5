@@ -290,6 +290,14 @@
       "LIGHT"
     ],
     "shield proficiencies": [],
+    "stats": [
+      { "name": "pact augmentation DR" },
+      { "name": "pact augmentation acid resistance" },
+      { "name": "pact augmentation cold resistance" },
+      { "name": "pact augmentation electricity resistance" },
+      { "name": "pact augmentation fire resistance" },
+      { "name": "pact augmentation sonic resistance" }
+    ],
     "class features": [
       [
         {
@@ -309,6 +317,725 @@
               ]
             }
           ]
+        }
+      ],
+      [
+        {
+          "name": "suppress sign",
+          "description": "On a good pact, suppress or reveal a vestige's physical sign at will as a swift action. Cannot suppress the sign of a poor pact.",
+          "effects": [
+            {
+              "name": "Suppress Sign",
+              "active": {
+                "conditional": {
+                  "left": {
+                    "stat value": "good pacts"
+                  },
+                  "relation": "GREATER_THAN_OR_EQUAL",
+                  "right": {
+                    "fixed": 1
+                  }
+                }
+              },
+              "text": [
+                {
+                  "category": "Special Actions",
+                  "text": "On a good pact, suppress or reveal a vestige's physical sign at will. Cannot suppress the sign of a poor pact.",
+                  "resource": {
+                    "action": "swift",
+                    "recharge": "at-will"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "pact augmentation",
+          "description": "While bound to at least one vestige, select 1 Pact Augmentation ability (scaling to 2 at 5th, 3 at 10th, 4 at 16th, and 5 at 20th). Each option may be chosen multiple times (effects stack) and reselected whenever rebinding a vestige.",
+          "runtime choices": [
+            {
+              "name": "Pact Augmentation",
+              "category": "Pact Magic",
+              "description": "Active while bound to at least one vestige; reselected whenever rebinding a vestige. Each selection may be chosen multiple times (effects stack).",
+              "show": {
+                "conditional": {
+                  "left": {
+                    "stat value": "bound vestiges"
+                  },
+                  "relation": "GREATER_THAN_OR_EQUAL",
+                  "right": {
+                    "fixed": 1
+                  }
+                }
+              },
+              "count": {
+                "lookup": {
+                  "value": {
+                    "stat value": "Binder level"
+                  },
+                  "table": {
+                    "2": 1,
+                    "5": 2,
+                    "10": 3,
+                    "16": 4,
+                    "20": 5
+                  },
+                  "miss adjust": -1,
+                  "miss factor": 1
+                }
+              },
+              "allow_duplicates": true,
+              "options": [
+                "+5 hit points",
+                "Acid resistance 5",
+                "Cold resistance 5",
+                "Electricity resistance 5",
+                "Fire resistance 5",
+                "Sonic resistance 5",
+                "+1 insight on saves",
+                "DR 1/—",
+                "+1 insight to AC",
+                "+1 insight on attacks",
+                "+1 insight on damage",
+                "+2 insight on initiative"
+              ]
+            }
+          ],
+          "effects": [
+            {
+              "name": "Pact Augmentation",
+              "active": {
+                "conditional": {
+                  "left": {
+                    "stat value": "bound vestiges"
+                  },
+                  "relation": "GREATER_THAN_OR_EQUAL",
+                  "right": {
+                    "fixed": 1
+                  }
+                }
+              },
+              "modifiers": [
+                {
+                  "affects": "Maximum hit points",
+                  "mod": {
+                    "type": "untyped",
+                    "amounts": [
+                      {
+                        "multiply": {
+                          "variable": {
+                            "choice count": {
+                              "name": "Pact Augmentation",
+                              "option": "+5 hit points"
+                            }
+                          },
+                          "scalar": 5
+                        }
+                      }
+                    ]
+                  }
+                },
+                {
+                  "affects": "All saves",
+                  "mod": {
+                    "type": "insight",
+                    "amounts": [
+                      {
+                        "choice count": {
+                          "name": "Pact Augmentation",
+                          "option": "+1 insight on saves"
+                        }
+                      }
+                    ]
+                  }
+                },
+                {
+                  "affects": "AC",
+                  "mod": {
+                    "type": "insight",
+                    "amounts": [
+                      {
+                        "choice count": {
+                          "name": "Pact Augmentation",
+                          "option": "+1 insight to AC"
+                        }
+                      }
+                    ]
+                  }
+                },
+                {
+                  "affects": "Initiative",
+                  "mod": {
+                    "type": "insight",
+                    "amounts": [
+                      {
+                        "multiply": {
+                          "variable": {
+                            "choice count": {
+                              "name": "Pact Augmentation",
+                              "option": "+2 insight on initiative"
+                            }
+                          },
+                          "scalar": 2
+                        }
+                      }
+                    ]
+                  }
+                },
+                {
+                  "affects": "pact augmentation DR",
+                  "mod": {
+                    "type": "untyped",
+                    "amounts": [
+                      {
+                        "choice count": {
+                          "name": "Pact Augmentation",
+                          "option": "DR 1/—"
+                        }
+                      }
+                    ]
+                  }
+                },
+                {
+                  "affects": "pact augmentation acid resistance",
+                  "mod": {
+                    "type": "untyped",
+                    "amounts": [
+                      {
+                        "multiply": {
+                          "variable": {
+                            "choice count": {
+                              "name": "Pact Augmentation",
+                              "option": "Acid resistance 5"
+                            }
+                          },
+                          "scalar": 5
+                        }
+                      }
+                    ]
+                  }
+                },
+                {
+                  "affects": "pact augmentation cold resistance",
+                  "mod": {
+                    "type": "untyped",
+                    "amounts": [
+                      {
+                        "multiply": {
+                          "variable": {
+                            "choice count": {
+                              "name": "Pact Augmentation",
+                              "option": "Cold resistance 5"
+                            }
+                          },
+                          "scalar": 5
+                        }
+                      }
+                    ]
+                  }
+                },
+                {
+                  "affects": "pact augmentation electricity resistance",
+                  "mod": {
+                    "type": "untyped",
+                    "amounts": [
+                      {
+                        "multiply": {
+                          "variable": {
+                            "choice count": {
+                              "name": "Pact Augmentation",
+                              "option": "Electricity resistance 5"
+                            }
+                          },
+                          "scalar": 5
+                        }
+                      }
+                    ]
+                  }
+                },
+                {
+                  "affects": "pact augmentation fire resistance",
+                  "mod": {
+                    "type": "untyped",
+                    "amounts": [
+                      {
+                        "multiply": {
+                          "variable": {
+                            "choice count": {
+                              "name": "Pact Augmentation",
+                              "option": "Fire resistance 5"
+                            }
+                          },
+                          "scalar": 5
+                        }
+                      }
+                    ]
+                  }
+                },
+                {
+                  "affects": "pact augmentation sonic resistance",
+                  "mod": {
+                    "type": "untyped",
+                    "amounts": [
+                      {
+                        "multiply": {
+                          "variable": {
+                            "choice count": {
+                              "name": "Pact Augmentation",
+                              "option": "Sonic resistance 5"
+                            }
+                          },
+                          "scalar": 5
+                        }
+                      }
+                    ]
+                  }
+                }
+              ],
+              "attack": [
+                {
+                  "affects": {},
+                  "mod": {
+                    "type": "insight",
+                    "amounts": [
+                      {
+                        "choice count": {
+                          "name": "Pact Augmentation",
+                          "option": "+1 insight on attacks"
+                        }
+                      }
+                    ]
+                  }
+                }
+              ],
+              "damage": [
+                {
+                  "affects": {},
+                  "mod": {
+                    "type": "insight",
+                    "amounts": [
+                      {
+                        "choice count": {
+                          "name": "Pact Augmentation",
+                          "option": "+1 insight on damage"
+                        }
+                      }
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "name": "Pact Augmentation (DR)",
+              "active": {
+                "all": [
+                  {
+                    "conditional": {
+                      "left": {
+                        "stat value": "bound vestiges"
+                      },
+                      "relation": "GREATER_THAN_OR_EQUAL",
+                      "right": {
+                        "fixed": 1
+                      }
+                    }
+                  },
+                  {
+                    "conditional": {
+                      "left": {
+                        "choice count": {
+                          "name": "Pact Augmentation",
+                          "option": "DR 1/—"
+                        }
+                      },
+                      "relation": "GREATER_THAN",
+                      "right": {
+                        "fixed": 0
+                      }
+                    }
+                  }
+                ]
+              },
+              "text": [
+                {
+                  "category": "DR",
+                  "text": "{{pact augmentation DR}}/—"
+                }
+              ]
+            },
+            {
+              "name": "Pact Augmentation (Acid Resistance)",
+              "active": {
+                "all": [
+                  {
+                    "conditional": {
+                      "left": {
+                        "stat value": "bound vestiges"
+                      },
+                      "relation": "GREATER_THAN_OR_EQUAL",
+                      "right": {
+                        "fixed": 1
+                      }
+                    }
+                  },
+                  {
+                    "conditional": {
+                      "left": {
+                        "choice count": {
+                          "name": "Pact Augmentation",
+                          "option": "Acid resistance 5"
+                        }
+                      },
+                      "relation": "GREATER_THAN",
+                      "right": {
+                        "fixed": 0
+                      }
+                    }
+                  }
+                ]
+              },
+              "text": [
+                {
+                  "category": "Resist",
+                  "text": "acid {{pact augmentation acid resistance}}"
+                }
+              ]
+            },
+            {
+              "name": "Pact Augmentation (Cold Resistance)",
+              "active": {
+                "all": [
+                  {
+                    "conditional": {
+                      "left": {
+                        "stat value": "bound vestiges"
+                      },
+                      "relation": "GREATER_THAN_OR_EQUAL",
+                      "right": {
+                        "fixed": 1
+                      }
+                    }
+                  },
+                  {
+                    "conditional": {
+                      "left": {
+                        "choice count": {
+                          "name": "Pact Augmentation",
+                          "option": "Cold resistance 5"
+                        }
+                      },
+                      "relation": "GREATER_THAN",
+                      "right": {
+                        "fixed": 0
+                      }
+                    }
+                  }
+                ]
+              },
+              "text": [
+                {
+                  "category": "Resist",
+                  "text": "cold {{pact augmentation cold resistance}}"
+                }
+              ]
+            },
+            {
+              "name": "Pact Augmentation (Electricity Resistance)",
+              "active": {
+                "all": [
+                  {
+                    "conditional": {
+                      "left": {
+                        "stat value": "bound vestiges"
+                      },
+                      "relation": "GREATER_THAN_OR_EQUAL",
+                      "right": {
+                        "fixed": 1
+                      }
+                    }
+                  },
+                  {
+                    "conditional": {
+                      "left": {
+                        "choice count": {
+                          "name": "Pact Augmentation",
+                          "option": "Electricity resistance 5"
+                        }
+                      },
+                      "relation": "GREATER_THAN",
+                      "right": {
+                        "fixed": 0
+                      }
+                    }
+                  }
+                ]
+              },
+              "text": [
+                {
+                  "category": "Resist",
+                  "text": "electricity {{pact augmentation electricity resistance}}"
+                }
+              ]
+            },
+            {
+              "name": "Pact Augmentation (Fire Resistance)",
+              "active": {
+                "all": [
+                  {
+                    "conditional": {
+                      "left": {
+                        "stat value": "bound vestiges"
+                      },
+                      "relation": "GREATER_THAN_OR_EQUAL",
+                      "right": {
+                        "fixed": 1
+                      }
+                    }
+                  },
+                  {
+                    "conditional": {
+                      "left": {
+                        "choice count": {
+                          "name": "Pact Augmentation",
+                          "option": "Fire resistance 5"
+                        }
+                      },
+                      "relation": "GREATER_THAN",
+                      "right": {
+                        "fixed": 0
+                      }
+                    }
+                  }
+                ]
+              },
+              "text": [
+                {
+                  "category": "Resist",
+                  "text": "fire {{pact augmentation fire resistance}}"
+                }
+              ]
+            },
+            {
+              "name": "Pact Augmentation (Sonic Resistance)",
+              "active": {
+                "all": [
+                  {
+                    "conditional": {
+                      "left": {
+                        "stat value": "bound vestiges"
+                      },
+                      "relation": "GREATER_THAN_OR_EQUAL",
+                      "right": {
+                        "fixed": 1
+                      }
+                    }
+                  },
+                  {
+                    "conditional": {
+                      "left": {
+                        "choice count": {
+                          "name": "Pact Augmentation",
+                          "option": "Sonic resistance 5"
+                        }
+                      },
+                      "relation": "GREATER_THAN",
+                      "right": {
+                        "fixed": 0
+                      }
+                    }
+                  }
+                ]
+              },
+              "text": [
+                {
+                  "category": "Resist",
+                  "text": "sonic {{pact augmentation sonic resistance}}"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      [],
+      [
+        {
+          "id": "Binder 4",
+          "name": "bonus feat",
+          "description": "Select a bonus feat from Armor Proficiency (medium), Armor Proficiency (heavy), Diligent, Investigator, Martial Weapon Proficiency, Negotiator, Persuasive, Shield Proficiency, or any pact magic feat in Tome of Magic Chapter 1 (must meet prerequisites).",
+          "bonus feat": true
+        }
+      ],
+      [
+        {
+          "name": "pact augmentation (2 abilities)",
+          "description": "Select 2 Pact Augmentation abilities while bound to at least one vestige."
+        }
+      ],
+      [
+        {
+          "name": "soul guardian (immune to fear)",
+          "description": "While bound to at least one vestige, you are immune to fear effects.",
+          "effects": [
+            {
+              "name": "Soul Guardian (Immune to Fear)",
+              "active": {
+                "conditional": {
+                  "left": {
+                    "stat value": "bound vestiges"
+                  },
+                  "relation": "GREATER_THAN_OR_EQUAL",
+                  "right": {
+                    "fixed": 1
+                  }
+                }
+              },
+              "text": [
+                {
+                  "category": "Immune",
+                  "text": "fear"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      [],
+      [
+        {
+          "name": "soul binding (2 vestiges)",
+          "description": "You can bind up to 2 vestiges simultaneously."
+        }
+      ],
+      [
+        {
+          "name": "soul guardian (slippery mind)",
+          "description": "While bound to at least one vestige, if you fail a saving throw against an enchantment spell or effect, you can attempt a second save 1 round later at the same DC.",
+          "effects": [
+            {
+              "name": "Soul Guardian (Slippery Mind)",
+              "active": {
+                "conditional": {
+                  "left": {
+                    "stat value": "bound vestiges"
+                  },
+                  "relation": "GREATER_THAN_OR_EQUAL",
+                  "right": {
+                    "fixed": 1
+                  }
+                }
+              },
+              "text": [
+                {
+                  "category": "Saves",
+                  "text": "If you fail a saving throw against an enchantment spell or effect, you may attempt a second save 1 round later at the same DC."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "name": "pact augmentation (3 abilities)",
+          "description": "Select 3 Pact Augmentation abilities while bound to at least one vestige."
+        }
+      ],
+      [
+        {
+          "id": "Binder 11",
+          "name": "bonus feat",
+          "description": "Select a bonus feat from Armor Proficiency (medium), Armor Proficiency (heavy), Diligent, Investigator, Martial Weapon Proficiency, Negotiator, Persuasive, Shield Proficiency, or any pact magic feat in Tome of Magic Chapter 1 (must meet prerequisites).",
+          "bonus feat": true
+        }
+      ],
+      [],
+      [
+        {
+          "name": "soul guardian (immune to energy drain and negative levels)",
+          "description": "While bound to at least one vestige, you are immune to energy drain and negative levels.",
+          "effects": [
+            {
+              "name": "Soul Guardian (Immune to Energy Drain and Negative Levels)",
+              "active": {
+                "conditional": {
+                  "left": {
+                    "stat value": "bound vestiges"
+                  },
+                  "relation": "GREATER_THAN_OR_EQUAL",
+                  "right": {
+                    "fixed": 1
+                  }
+                }
+              },
+              "text": [
+                {
+                  "category": "Immune",
+                  "text": "energy drain and negative levels"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "name": "soul binding (3 vestiges)",
+          "description": "You can bind up to 3 vestiges simultaneously."
+        }
+      ],
+      [],
+      [
+        {
+          "name": "pact augmentation (4 abilities)",
+          "description": "Select 4 Pact Augmentation abilities while bound to at least one vestige."
+        }
+      ],
+      [],
+      [
+        {
+          "id": "Binder 18",
+          "name": "bonus feat",
+          "description": "Select a bonus feat from Armor Proficiency (medium), Armor Proficiency (heavy), Diligent, Investigator, Martial Weapon Proficiency, Negotiator, Persuasive, Shield Proficiency, or any pact magic feat in Tome of Magic Chapter 1 (must meet prerequisites).",
+          "bonus feat": true
+        }
+      ],
+      [
+        {
+          "name": "soul guardian (mind blank)",
+          "description": "While bound to at least one vestige, you are immune to all mind-affecting spells and abilities.",
+          "effects": [
+            {
+              "name": "Soul Guardian (Mind Blank)",
+              "active": {
+                "conditional": {
+                  "left": {
+                    "stat value": "bound vestiges"
+                  },
+                  "relation": "GREATER_THAN_OR_EQUAL",
+                  "right": {
+                    "fixed": 1
+                  }
+                }
+              },
+              "text": [
+                {
+                  "category": "Immune",
+                  "text": "mind-affecting spells and abilities"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "name": "pact augmentation (5 abilities)",
+          "description": "Select 5 Pact Augmentation abilities while bound to at least one vestige."
+        },
+        {
+          "name": "soul binding (4 vestiges)",
+          "description": "You can bind up to 4 vestiges simultaneously."
         }
       ]
     ],

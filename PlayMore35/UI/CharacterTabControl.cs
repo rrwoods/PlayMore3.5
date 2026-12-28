@@ -110,7 +110,7 @@ namespace PlayMore35.UI {
             _hpSection = new HpSectionControl(_session, _refreshEffects);
             _hpSectionWrapper = new CharacterSectionControl(_hpSection.GetSectionTitle(), _hpSection);
 
-            _savesSection = new SavesSectionControl(_session);
+            _savesSection = new SavesSectionControl(_session, _refreshEffects);
 
             AddSectionsToColumn(
                 EnemyTurnColumn,
@@ -180,7 +180,7 @@ namespace PlayMore35.UI {
                 _acSection.Update(textEffects);
                 _hpSectionWrapper.HeaderLabel.Text = _hpSection.GetSectionTitle();
                 _hpSection.Update(textEffects);
-                _savesSection.Update();
+                _savesSection.Update(textEffects);
                 _movementSection.Update(textEffects);
                 _attacksSection.Update();
                 _abilitiesSection.Update();

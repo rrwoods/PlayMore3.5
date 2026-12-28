@@ -15,6 +15,7 @@ namespace PlayMore35.CharacterChoices {
         public string Description { get; }
         public List<Effect> Effects { get; } = new List<Effect>();
         public List<FlagDefinition> Flags { get; } = new List<FlagDefinition>();
+        public List<RuntimeChoiceDefinition> RuntimeChoices { get; } = new List<RuntimeChoiceDefinition>();
         public List<ChoiceDescriptor> Choices { get; } = new List<ChoiceDescriptor>();
         public bool BonusFeat { get; }
         public List<string> Subsystems { get; } = new List<string>();
@@ -29,13 +30,15 @@ namespace PlayMore35.CharacterChoices {
             IEnumerable<ChoiceDescriptor>? choices = null,
             bool bonusFeat = false,
             IEnumerable<string>? subsystems = null,
-            IEnumerable<SubsystemSlotGrant>? slots = null) {
+            IEnumerable<SubsystemSlotGrant>? slots = null,
+            IEnumerable<RuntimeChoiceDefinition>? runtimeChoices = null) {
             Name = name ?? "";
             Id = string.IsNullOrWhiteSpace(id) ? Name : id!;
             Description = description ?? "";
             BonusFeat = bonusFeat;
             if (effects != null) Effects.AddRange(effects.Where(e => e != null));
             if (flags != null) Flags.AddRange(flags.Where(f => f != null));
+            if (runtimeChoices != null) RuntimeChoices.AddRange(runtimeChoices.Where(rc => rc != null));
             if (choices != null) Choices.AddRange(choices.Where(c => c != null));
             if (subsystems != null) Subsystems.AddRange(subsystems.Where(s => !string.IsNullOrWhiteSpace(s)));
             if (slots != null) Slots.AddRange(slots.Where(s => s != null));
@@ -51,7 +54,8 @@ namespace PlayMore35.CharacterChoices {
                 choices: json?["choices"]?.OfType<JObject>().Select(x => new ChoiceDescriptor(x)),
                 bonusFeat: (bool?)json?["bonus feat"] ?? false,
                 subsystems: json?["subsystems"]?.Select(x => (string?)x ?? "").Where(s => !string.IsNullOrWhiteSpace(s)),
-                slots: json?["slots"]?.OfType<JObject>().Select(x => new SubsystemSlotGrant(x))) {
+                slots: json?["slots"]?.OfType<JObject>().Select(x => new SubsystemSlotGrant(x)),
+                runtimeChoices: json?["runtime choices"]?.OfType<JObject>().Select(x => new RuntimeChoiceDefinition(x))) {
         }
 
         public JToken ToJson() {
@@ -69,6 +73,9 @@ namespace PlayMore35.CharacterChoices {
             }
             if (Flags.Any()) {
                 json["flags"] = new JArray(Flags.Select(f => f.ToJson()));
+            }
+            if (RuntimeChoices.Any()) {
+                json["runtime choices"] = new JArray(RuntimeChoices.Select(rc => rc.ToJson()));
             }
             if (Choices.Any()) {
                 json["choices"] = new JArray(Choices.Select(c => c.ToJson()));

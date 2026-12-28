@@ -245,6 +245,8 @@ namespace PlayMore35.Subsystems {
         public string Name { get; set; } = "";
         public string? Filter { get; set; }
         public string? CapacityStat { get; set; }
+        public string? OccupiedStat { get; set; }
+        public Dictionary<string, string> StateStats { get; } = new Dictionary<string, string>(StringComparer.OrdinalIgnoreCase);
         public List<StateCapacityDefinition> StateCapacities { get; } = new List<StateCapacityDefinition>();
         public int FixedCapacity { get; set; } = 0;
         public MaxLevelDefinition? MaxLevel { get; set; }
@@ -267,10 +269,20 @@ namespace PlayMore35.Subsystems {
             IEnumerable<string>? states = null,
             string? defaultState = null,
             bool allowDuplicates = false,
-            IEnumerable<int>? levels = null) {
+            IEnumerable<int>? levels = null,
+            string? occupiedStat = null,
+            IDictionary<string, string>? stateStats = null) {
             Name = name ?? "";
             Filter = filter;
             CapacityStat = capacityStat;
+            OccupiedStat = occupiedStat;
+            if (stateStats != null) {
+                foreach (var kvp in stateStats) {
+                    if (!string.IsNullOrWhiteSpace(kvp.Key) && !string.IsNullOrWhiteSpace(kvp.Value)) {
+                        StateStats[kvp.Key] = kvp.Value;
+                    }
+                }
+            }
             if (stateCapacities != null) {
                 StateCapacities.AddRange(stateCapacities);
             }
@@ -309,7 +321,9 @@ namespace PlayMore35.Subsystems {
                 json?["states"] is JArray arr ? arr.Select(x => (string)x) : null,
                 (string?)json?["default_state"],
                 RequireAllowDuplicates(json),
-                json?["levels"] is JArray lvlArr ? lvlArr.Select(x => (int)x) : null) {
+                json?["levels"] is JArray lvlArr ? lvlArr.Select(x => (int)x) : null,
+                (string?)json?["occupied_stat"],
+                ParseStateStats(json?["state_stats"] as JObject)) {
             if (json?["effects"] is JArray rawEffArr) {
                 _rawEffectJson.Clear();
                 foreach (var x in rawEffArr.OfType<JObject>()) {
@@ -338,11 +352,31 @@ namespace PlayMore35.Subsystems {
             return resolved;
         }
 
+        private static Dictionary<string, string>? ParseStateStats(JObject? obj) {
+            if (obj == null) return null;
+            var result = new Dictionary<string, string>(StringComparer.OrdinalIgnoreCase);
+            foreach (var prop in obj.Properties()) {
+                string? statName = (string?)prop.Value;
+                if (!string.IsNullOrWhiteSpace(prop.Name) && !string.IsNullOrWhiteSpace(statName)) {
+                    result[prop.Name] = statName!;
+                }
+            }
+            return result;
+        }
+
         public JToken ToJson() {
             var json = new JObject();
             if (!string.IsNullOrEmpty(Name)) json["name"] = Name;
             if (!string.IsNullOrEmpty(Filter)) json["filter"] = Filter;
             if (!string.IsNullOrEmpty(CapacityStat)) json["capacity_stat"] = CapacityStat;
+            if (!string.IsNullOrEmpty(OccupiedStat)) json["occupied_stat"] = OccupiedStat;
+            if (StateStats.Count > 0) {
+                var stateStatsObj = new JObject();
+                foreach (var kvp in StateStats) {
+                    stateStatsObj[kvp.Key] = kvp.Value;
+                }
+                json["state_stats"] = stateStatsObj;
+            }
             if (StateCapacities.Count > 0) json["state_capacities"] = new JArray(StateCapacities.Select(x => x.ToJson()));
             if (FixedCapacity > 0) json["fixed_capacity"] = FixedCapacity;
             if (MaxLevel != null) json["max_level"] = MaxLevel.ToJson();

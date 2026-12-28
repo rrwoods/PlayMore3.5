@@ -1242,6 +1242,19 @@ namespace PlayMore35.Global {
             CommitMutation();
         }
 
+        public void SetRuntimeChoice(string choiceName, int slotIndex, string value) {
+            if (string.IsNullOrWhiteSpace(choiceName) || slotIndex < 0) return;
+            if (!character.runtimeChoiceValues.TryGetValue(choiceName, out var list) || list == null) {
+                list = new List<string>();
+                character.runtimeChoiceValues[choiceName] = list;
+            }
+            while (list.Count <= slotIndex) {
+                list.Add("");
+            }
+            list[slotIndex] = value ?? "";
+            CommitMutation();
+        }
+
         public bool AdjustParameter(string parameterName, int delta) {
             if (string.IsNullOrEmpty(parameterName)) return false;
             int current = dynamicState.Effects.controllableParameters.TryGetValue(parameterName, out var cp)
@@ -1343,6 +1356,8 @@ namespace PlayMore35.Global {
         public IEnumerable<ToggleView> GetControllableFlags() => dynamicState.ControllableFlags;
 
         public IEnumerable<ParamView> GetControllableParameters() => dynamicState.ControllableParameters;
+
+        public IEnumerable<RuntimeChoiceView> GetControllableChoices() => dynamicState.ControllableChoices;
 
         public IReadOnlyList<AttackRoutine> GetAllRoutines() => dynamicState.AllRoutines;
 
