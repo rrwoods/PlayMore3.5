@@ -56,7 +56,7 @@
 
 ### Quick Fingers (Ex)
 - **2nd level**: Disable Device times for traps are reduced: Simple (DC 10) = 1 standard action; Tricky (DC 15) = 1 full-round action; Difficult (DC 20) = 1d4 rounds; Wicked (DC 25+) = 1d4 rounds.
-- If you also have the [quick fingers rogue alternative class feature](../alternate-class-features/acfs-i-spellb.md#quick-fingers), difficult and wicked traps take 1d3 rounds.
+- If you also have the [quick fingers rogue alternative class feature](../alternative-class-features/acfs-i-spellb.md#quick-fingers), difficult and wicked traps take 1d3 rounds.
 
 ### Unweave (Su)
 - **3rd level**: 3/day, target a magic trap as [*dispel magic*](../spells/spells-dispelli-disto.md#dispel-magic) with caster level = 5 + trapsmith level (valid targets include *alarm*, *glyph of warding*, and *symbol* spells).

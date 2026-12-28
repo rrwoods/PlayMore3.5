@@ -6,7 +6,7 @@
 
 Unlike static PDF character sheets or offline character builders that focus on character creation, PlayMore35 solves the high-cognitive-load, fluid state tracking of complex D&D 3.5e characters during live tabletop play:
 - Tracking dynamic combat stats, temporary buffs, status conditions, and action economy across real-time round progression.
-- Modeling intricate, esoteric rules subsystems (Pact Magic, Tome of Battle maneuvers, Invocations, Vancian casting, and Alternate Class Features) with full mathematical transparency.
+- Modeling intricate, esoteric rules subsystems (Pact Magic, Tome of Battle maneuvers, Invocations, Vancian casting, and Alternative Class Features) with full mathematical transparency.
 - Empowering players with a combat-first dashboard at the table, while supporting Dungeon Masters with synchronized encounter tracking, party oversight, and rule-compliant monster advancement.
 
 The product's immediate priority is supporting the characters currently played by the author, expanding next to characters played by other members of the gaming group, and ultimately scaling toward universal coverage of published 3.5e content.
@@ -82,7 +82,7 @@ These core invariants govern every architecture decision, rule calculation, and 
 *Enabling custom content authoring, house rules, and an expandable monster library.*
 - **Layered Rules Architecture (ADR-0002, ADR-0007)**: Clean separation between the immutable Shared Rules Catalog (`IRulesCatalog`, loading systems files like `rules.json` and content catalogs like `feats.json`), Campaign House Rules, and Character State.
 - **Monster Compendium & Advancer**: Pre-loaded library of printed D&D 3.5e monsters built with Racial Hit Dice, supporting size increases, template additions, and class level advancement.
-- **In-App Content Definition**: User interfaces and data schemas to define homebrew classes, feats, items, races, and Alternate Class Features without modifying engine source code.
+- **In-App Content Definition**: User interfaces and data schemas to define homebrew classes, feats, items, races, and Alternative Class Features without modifying engine source code.
 
 ---
 

@@ -176,8 +176,8 @@ if (Test-Path $subLevelsRoot) {
 # 6. Class-modification entry schema invariants (ACFs, CFVs, Class Variants)
 $classModSpecs = @(
     @{
-        Dir = "content/alternate-class-features"
-        Label = "alternate class feature"
+        Dir = "content/alternative-class-features"
+        Label = "alternative class feature"
         Fields = @(
             @{ Name = "- **Source**:"; Pattern = '^- \*\*Source\*\*:\s+\S+' },
             @{ Name = "- **Class**:"; Pattern = '^- \*\*Class\*\*:\s+\S+' },

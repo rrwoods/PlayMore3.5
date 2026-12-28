@@ -93,24 +93,24 @@ A fully populated, verified mechanical entry in `docs/rules/` providing complete
 _Avoid_: Checked item, populated stub, rule entry
 
 **Class Feature**:
-A named, level-indexed capability granted by a character class (encompassing passive effects, toggles, choices, subsystem grants, or bonus feats) that can be replaced or modified by an **Alternate Class Feature**, **Class Feature Variant**, **Class Variant**, or **Substitution Level**.
+A named, level-indexed capability granted by a character class (encompassing passive effects, toggles, choices, subsystem grants, or bonus feats) that can be replaced or modified by an **Alternative Class Feature**, **Class Feature Variant**, **Class Variant**, or **Substitution Level**.
 _Avoid_: Class ability, class power, feature effect
 
 **Class Variant**:
 A full-class or path-based alternative to a standard base class (such as *Unearthed Arcana* class variants like Cloistered Cleric or Totem Barbarian) that replaces multiple features and/or modifies the class's core chassis (Hit Die, base bonuses, skill points, class skills, proficiencies, alignment, or spell list).
-_Avoid_: Alternate class feature, class feature variant, substitution level, class archetype
+_Avoid_: Alternative class feature, class feature variant, substitution level, class archetype
 
-**Alternate Class Feature**:
+**Alternative Class Feature**:
 A modular opt-in class option (ACF) that trades one or more specific standard class features of a class for one or more unrelated features at the level(s) those features would normally be gained, without counting as the replaced feature and leaving the rest of the class unchanged.
-_Avoid_: Class variant, class feature variant, substitution level
+_Avoid_: Alternate class feature, class variant, class feature variant, substitution level
 
 **Class Feature Variant**:
 A modular class option (CFV) that replaces a specific class feature with a modified version of that same feature that inherits or counts as the original feature (for prerequisites, feats, or scaling), leaving the rest of the class unchanged.
-_Avoid_: Alternate class feature, class variant, substitution level
+_Avoid_: Alternative class feature, class variant, substitution level
 
 **Substitution Level**:
 A level-specific class option tied to a race, organization, or theme that replaces the standard Hit Die, skill points, class skills, and/or class features for one or more designated levels of a base class without interrupting its progression.
-_Avoid_: Class variant, alternate class feature, class feature variant
+_Avoid_: Class variant, alternative class feature, class feature variant
 
 **Text-Trumps-Table Variant**:
 A parallel selectable class definition created when a sourcebook's class feature text conflicts with its printed progression table (such as spellcasting advancement), allowing tables to choose either the text-as-written or table-intended progression.

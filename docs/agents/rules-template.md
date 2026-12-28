@@ -103,7 +103,7 @@ Load only the schema matching your task from `docs/agents/schemas/`:
 | Content / Domain Type | Rules Library Target | Schema |
 | :--- | :--- | :--- |
 | **Affiliations** | `docs/rules/content/affiliations/` | [`affiliation.md`](schemas/affiliation.md) |
-| **Alternate Class Features** | `docs/rules/content/alternate-class-features/` | [`alternate-class-feature.md`](schemas/alternate-class-feature.md) |
+| **Alternative Class Features** | `docs/rules/content/alternative-class-features/` | [`alternative-class-feature.md`](schemas/alternative-class-feature.md) |
 | **Armor & Shields** | `docs/rules/content/armor/` | [`armor.md`](schemas/armor.md) |
 | **Base & NPC Classes** | `docs/rules/content/classes/<class>.md` | [`class.md`](schemas/class.md) |
 | **Class Feature Variants** | `docs/rules/content/class-feature-variants/` | [`class-feature-variant.md`](schemas/class-feature-variant.md) |

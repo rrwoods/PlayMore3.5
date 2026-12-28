@@ -71,6 +71,8 @@ Anything in this tier that turns out not to be easy should be deferred.
 ### Rounding out Pact Magic:
   - Include {{vestige save DC}} in relevant Vestige abilities
   - Requires a way to display {{}} text in subsystem cards
+  - Savnok's DR should be a separate effect that checks for the Savnok's armor; not an effect of the armor
+  - Call Armor should produce the armor (requires enabling a "use" to create an item; plus it should probably go away when Savnok unbinds)
 
 ### Vestiges tab cleanup
 - It's not clear that "Good" and "Poor" will bind the vestige.  Add a "Binding check:" label (moving the DC information from the header to that label), and change the button text to "Succeed" and "Fail"
@@ -252,7 +254,7 @@ Universal engine improvements, usability enhancements, sanity refactors, and lon
 - Best I can think of here is to store the raw json alongside every instance, and use that for filtering, but this seems very icky.
 
 #### Character Building UX
-  - Alternate Class Features (ACFs) support, replacing features or feature groups.
+  - Alternative Class Features (ACFs) support, replacing features or feature groups.
   - Use `TableLayoutPanel` and `FlowLayoutPanel` for class levels and feats layout.
   - Tab order and keyboard navigation across dynamic controls.
   - Lock/unlock ability score assignment (starts locked on load, clickable to unlock/respec).

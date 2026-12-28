@@ -48,7 +48,7 @@
 ## Monk
 - **Source**: *Stormwrack*, p. 50
 - **Fast Movement (Ex)**: Monks with a racial swim speed may apply their fast movement bonus to their swim speed instead of their land speed. Choice is made when gaining the class feature and cannot be changed later. Applies only when wearing no armor and not carrying a medium or heavy load.
-- **Alternate Class Feature — Water Step (Ex)**: Replaces slow fall at 4th level.
+- **Alternative Class Feature — Water Step (Ex)**: Replaces slow fall at 4th level.
   - At 4th level, the monk can walk across short distances of water up to the slow fall distance he would otherwise have (20 ft. at 4th level, 30 ft. at 6th, 40 ft. at 8th, up to 90 ft. at 18th level).
   - Movement may be divided between two consecutive turns if the monk begins or ends every turn on solid ground.
   - Exceeding the water step distance without setting foot on solid footing, or stopping movement while still on water, causes the monk to immediately fall in.

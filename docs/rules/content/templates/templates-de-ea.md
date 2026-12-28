@@ -175,7 +175,7 @@
 - **Base Creature**: Any mundane animal with draconic ancestry.
 - **Size & Type**: Retains the animal type and gains the dragonblood subtype (any normal animal with the dragonblood subtype is considered a drakken).
 - **Special Qualities**: Possesses draconic blood and some physical characteristics, but no supernatural abilities.
-- **Animal Companion Restriction**: Under normal circumstances, drakken do not serve as animal companions (rare exceptions exist, such as the Phynxkin Companion alternate class feature).
+- **Animal Companion Restriction**: Under normal circumstances, drakken do not serve as animal companions (rare exceptions exist, such as the Phynxkin Companion alternative class feature).
 
 ### Dread Warrior (Acquired)
 - **Source**: *Lost Empires of Faerûn*, p. 170
