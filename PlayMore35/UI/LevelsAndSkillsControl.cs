@@ -245,7 +245,7 @@ namespace PlayMore35.UI {
                 for (int i = 0; i < levelCount; i++) {
                     var row = grid.Rows[i];
                     var summary = _coordinator.GetLevelRow(i);
-                    row.Cells[ColLevel].Value = $"Lv {summary.LevelNumber}  {summary.ClassName} {summary.ClassLevel}".Trim();
+                    row.Cells[ColLevel].Value = $"Lv {summary.LevelNumber}  {summary.DisplayClassName} {summary.ClassLevel}".Trim();
 
                     foreach (string skill in activeSkills) {
                         var cell = (SkillRankCell)row.Cells[skill];

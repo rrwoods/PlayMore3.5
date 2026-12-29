@@ -83,7 +83,6 @@ namespace PlayMore35.Global {
         public string ModificationId { get; }
         public string ModificationName { get; }
         public string ReplacedTraitSummary { get; }
-        public bool IsFeatureVariant { get; }
         public bool CanRestore { get; }
 
         public AppliedTopStripModification(
@@ -91,13 +90,11 @@ namespace PlayMore35.Global {
             string modificationId,
             string modificationName,
             string replacedTraitSummary,
-            bool isFeatureVariant = false,
             bool canRestore = true) {
             Slot = slot ?? throw new ArgumentNullException(nameof(slot));
             ModificationId = modificationId ?? "";
             ModificationName = string.IsNullOrWhiteSpace(modificationName) ? ModificationId : modificationName;
             ReplacedTraitSummary = replacedTraitSummary ?? "";
-            IsFeatureVariant = isFeatureVariant;
             CanRestore = canRestore;
         }
     }
@@ -210,7 +207,6 @@ namespace PlayMore35.Global {
         public IReadOnlyList<bool> ShieldProficiencies { get; }
         public IReadOnlyList<string> ExoticShieldProficiencies { get; }
         public IReadOnlyList<Statistic> NewStats { get; }
-        public IReadOnlyList<string> Tags { get; }
         public IReadOnlyDictionary<string, SubsystemFeature> Subsystems { get; }
 
         public ResolvedClassChassis(
@@ -229,7 +225,6 @@ namespace PlayMore35.Global {
             IEnumerable<bool>? shieldProficiencies,
             IEnumerable<string>? exoticShieldProficiencies,
             IEnumerable<Statistic>? newStats,
-            IEnumerable<string>? tags,
             IDictionary<string, SubsystemFeature>? subsystems,
             IEnumerable<string>? unlockedSubsystems,
             string? variantId = null) {
@@ -249,7 +244,6 @@ namespace PlayMore35.Global {
             ShieldProficiencies = (shieldProficiencies ?? Array.Empty<bool>()).ToList().AsReadOnly();
             ExoticShieldProficiencies = (exoticShieldProficiencies ?? Array.Empty<string>()).ToList().AsReadOnly();
             NewStats = (newStats ?? Array.Empty<Statistic>()).ToList().AsReadOnly();
-            Tags = (tags ?? Array.Empty<string>()).ToList().AsReadOnly();
             var subMap = new Dictionary<string, SubsystemFeature>(StringComparer.OrdinalIgnoreCase);
             if (subsystems != null) {
                 foreach (var kvp in subsystems) {
@@ -437,9 +431,8 @@ namespace PlayMore35.Global {
     /// Immutable domain eligibility options for class modifications at a specific character level.
     /// </summary>
     public sealed class LevelModificationOptions {
-        public static LevelModificationOptions Empty(int levelIndex) =>
+        public static LevelModificationOptions Empty() =>
             new LevelModificationOptions(
-                levelIndex: levelIndex,
                 baseClassName: "",
                 classLevel: 0,
                 activeVariantId: null,
@@ -450,7 +443,6 @@ namespace PlayMore35.Global {
                 activeSubstitutionLevelName: null,
                 eligibleSubstitutionLevels: Array.Empty<SubstitutionLevelSet>());
 
-        public int LevelIndex { get; }
         public string BaseClassName { get; }
         public int ClassLevel { get; }
         public string? ActiveVariantId { get; }
@@ -465,7 +457,6 @@ namespace PlayMore35.Global {
         public IReadOnlyList<FutureFeatureReservation> ReservedFutureTrades { get; }
 
         public LevelModificationOptions(
-            int levelIndex,
             string baseClassName,
             int classLevel,
             string? activeVariantId,
@@ -478,7 +469,6 @@ namespace PlayMore35.Global {
             IDictionary<string, IReadOnlyList<FeatureModification>>? perFeatureEligible = null,
             IEnumerable<FeatureModification>? topStripEligible = null,
             IEnumerable<FutureFeatureReservation>? reservedFutureTrades = null) {
-            LevelIndex = levelIndex;
             BaseClassName = baseClassName ?? "";
             ClassLevel = classLevel;
             ActiveVariantId = string.IsNullOrWhiteSpace(activeVariantId) ? null : activeVariantId;
@@ -620,7 +610,8 @@ namespace PlayMore35.Global {
                     slot,
                     levelFeatures,
                     activeReservations,
-                    reservedBonusFeatSlots);
+                    reservedBonusFeatSlots,
+                    invalidatedEntries);
 
                 // Stage 3 (ACFs, iterative in selection order) & Stage 4 (CFVs, afterward)
                 ApplySlotFeatureModifications(
@@ -715,7 +706,6 @@ namespace PlayMore35.Global {
                     shieldProficiencies: profState != null ? profState.Shields : (variant?.ShieldProficiencies ?? cls.ShieldProficiencies),
                     exoticShieldProficiencies: profState != null ? profState.ExoticShields : (variant?.ExoticShieldProficiencies ?? cls.ExoticShieldProficiencies),
                     newStats: cls.NewStats,
-                    tags: cls.Tags,
                     subsystems: cls.Subsystems,
                     unlockedSubsystems: unlockedSet,
                     variantId: variant?.Id);
@@ -734,11 +724,11 @@ namespace PlayMore35.Global {
             ResolvedClassProgression? progression,
             int levelIndex) {
             if (character == null || catalog == null || progression == null) {
-                return LevelModificationOptions.Empty(levelIndex);
+                return LevelModificationOptions.Empty();
             }
             var level = progression.GetLevel(levelIndex);
             if (level.IsEmpty || string.IsNullOrWhiteSpace(level.BaseClassName) || level.ClassLevel <= 0) {
-                return LevelModificationOptions.Empty(levelIndex);
+                return LevelModificationOptions.Empty();
             }
 
             string? activeVariantId = level.VariantId;
@@ -762,7 +752,6 @@ namespace PlayMore35.Global {
                 .ToList();
 
             return new LevelModificationOptions(
-                levelIndex: levelIndex,
                 baseClassName: level.BaseClassName,
                 classLevel: level.ClassLevel,
                 activeVariantId: activeVariantId,
@@ -955,7 +944,8 @@ namespace PlayMore35.Global {
             ProgressionSlotKey slot,
             List<ResolvedClassFeature> levelFeatures,
             List<FutureFeatureReservation> activeReservations,
-            List<FutureFeatureReservation> reservedBonusFeatSlots) {
+            List<FutureFeatureReservation> reservedBonusFeatSlots,
+            List<InvalidatedClassModification> invalidatedEntries) {
             if (activeReservations.Count == 0) {
                 return;
             }
@@ -972,6 +962,17 @@ namespace PlayMore35.Global {
                     }
                 }
                 if (matchIdx < 0) {
+                    bool alreadyInvalidated = invalidatedEntries.Any(e =>
+                        e.Kind == InvalidatedModificationKind.FeatureModification &&
+                        e.Slot.Equals(res.SourceSlot) &&
+                        string.Equals(e.ModificationId, res.SourceModificationId, StringComparison.OrdinalIgnoreCase));
+                    if (!alreadyInvalidated) {
+                        invalidatedEntries.Add(new InvalidatedClassModification(
+                            res.SourceSlot,
+                            res.SourceModificationId,
+                            $"Feature modification '{res.SourceModificationName}' requires future feature '{res.FeatureId}' at {canonicalName} {classLevel}, which is no longer available.",
+                            InvalidatedModificationKind.FeatureModification));
+                    }
                     continue;
                 }
 
@@ -1255,7 +1256,6 @@ namespace PlayMore35.Global {
                     modificationId: mod.Id,
                     modificationName: mod.Name,
                     replacedTraitSummary: mod.FormatReplacedTraitSummary(),
-                    isFeatureVariant: mod.IsFeatureVariant,
                     canRestore: true));
             }
 
@@ -1335,49 +1335,85 @@ namespace PlayMore35.Global {
                     .ToList();
             }
 
+            private enum ProficiencyTokenKind {
+                None,
+                AllArmor,
+                AllShields,
+                ArmorCategory,
+                ShieldFlag,
+                ExoticShield
+            }
+
+            private readonly struct ParsedProficiencyToken {
+                public ProficiencyTokenKind Kind { get; }
+                public Armor.WeightCategory ArmorCategory { get; }
+                public bool IsTowerShield { get; }
+                public string ExoticName { get; }
+
+                public ParsedProficiencyToken(
+                    ProficiencyTokenKind kind,
+                    Armor.WeightCategory armorCategory = default,
+                    bool isTowerShield = false,
+                    string exoticName = "") {
+                    Kind = kind;
+                    ArmorCategory = armorCategory;
+                    IsTowerShield = isTowerShield;
+                    ExoticName = exoticName;
+                }
+            }
+
             public bool HasProficiency(string token) {
-                string trimmed = (token ?? "").Trim();
-                if (string.IsNullOrEmpty(trimmed)) {
-                    return false;
-                }
-                if (IsAllArmorToken(trimmed)) {
-                    return Armor.Count > 0;
-                }
-                if (IsAllShieldsToken(trimmed)) {
-                    return Shields.Count > 0 || ExoticShields.Count > 0;
-                }
-                if (TryParseArmorCategory(trimmed, out var armorCat)) {
-                    return Armor.Contains(armorCat);
-                }
-                if (TryParseShieldFlag(trimmed, out var isTower)) {
-                    return Shields.Contains(isTower);
-                }
-                return ExoticShields.Any(e => string.Equals(e, trimmed, StringComparison.OrdinalIgnoreCase));
+                var parsed = ParseToken(token);
+                return parsed.Kind switch {
+                    ProficiencyTokenKind.AllArmor => Armor.Count > 0,
+                    ProficiencyTokenKind.AllShields => Shields.Count > 0 || ExoticShields.Count > 0,
+                    ProficiencyTokenKind.ArmorCategory => Armor.Contains(parsed.ArmorCategory),
+                    ProficiencyTokenKind.ShieldFlag => Shields.Contains(parsed.IsTowerShield),
+                    ProficiencyTokenKind.ExoticShield => ExoticShields.Any(e => string.Equals(e, parsed.ExoticName, StringComparison.OrdinalIgnoreCase)),
+                    _ => false
+                };
             }
 
             public void RemoveProficiency(string token) {
+                var parsed = ParseToken(token);
+                switch (parsed.Kind) {
+                    case ProficiencyTokenKind.AllArmor:
+                        Armor.Clear();
+                        break;
+                    case ProficiencyTokenKind.AllShields:
+                        Shields.Clear();
+                        ExoticShields.Clear();
+                        break;
+                    case ProficiencyTokenKind.ArmorCategory:
+                        Armor.RemoveAll(a => a == parsed.ArmorCategory);
+                        break;
+                    case ProficiencyTokenKind.ShieldFlag:
+                        Shields.RemoveAll(s => s == parsed.IsTowerShield);
+                        break;
+                    case ProficiencyTokenKind.ExoticShield:
+                        ExoticShields.RemoveAll(e => string.Equals(e, parsed.ExoticName, StringComparison.OrdinalIgnoreCase));
+                        break;
+                }
+            }
+
+            private static ParsedProficiencyToken ParseToken(string token) {
                 string trimmed = (token ?? "").Trim();
                 if (string.IsNullOrEmpty(trimmed)) {
-                    return;
+                    return new ParsedProficiencyToken(ProficiencyTokenKind.None);
                 }
                 if (IsAllArmorToken(trimmed)) {
-                    Armor.Clear();
-                    return;
+                    return new ParsedProficiencyToken(ProficiencyTokenKind.AllArmor);
                 }
                 if (IsAllShieldsToken(trimmed)) {
-                    Shields.Clear();
-                    ExoticShields.Clear();
-                    return;
+                    return new ParsedProficiencyToken(ProficiencyTokenKind.AllShields);
                 }
                 if (TryParseArmorCategory(trimmed, out var armorCat)) {
-                    Armor.RemoveAll(a => a == armorCat);
-                    return;
+                    return new ParsedProficiencyToken(ProficiencyTokenKind.ArmorCategory, armorCategory: armorCat);
                 }
                 if (TryParseShieldFlag(trimmed, out var isTower)) {
-                    Shields.RemoveAll(s => s == isTower);
-                    return;
+                    return new ParsedProficiencyToken(ProficiencyTokenKind.ShieldFlag, isTowerShield: isTower);
                 }
-                ExoticShields.RemoveAll(e => string.Equals(e, trimmed, StringComparison.OrdinalIgnoreCase));
+                return new ParsedProficiencyToken(ProficiencyTokenKind.ExoticShield, exoticName: trimmed);
             }
 
             private static bool IsAllArmorToken(string token) =>

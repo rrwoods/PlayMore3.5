@@ -110,6 +110,27 @@ namespace PlayMore35.Global {
                     continue;
                 }
 
+                var alignmentMatch = Regex.Match(clause, @"^alignment\s*:?\s*(.+)$", RegexOptions.IgnoreCase);
+                if (!alignmentMatch.Success) {
+                    alignmentMatch = Regex.Match(clause, @"^(.+?)\s+alignment$", RegexOptions.IgnoreCase);
+                }
+                if (alignmentMatch.Success) {
+                    string requiredAlignment = alignmentMatch.Groups[1].Value.Trim();
+                    if (!SatisfiesAlignmentPrerequisite(character.alignment, requiredAlignment)) {
+                        warnings.Add(new ValidationWarning($"Requires alignment: {requiredAlignment}.", ValidationCategory.Prerequisite));
+                    }
+                    continue;
+                }
+
+                var featureMatch = Regex.Match(clause, @"^(?:class\s+feature|feature)\s*:?\s*(.+)$", RegexOptions.IgnoreCase);
+                if (featureMatch.Success) {
+                    string requiredFeature = featureMatch.Groups[1].Value.Trim();
+                    if (!dynamic.ClassProgression.HasFeature(requiredFeature)) {
+                        warnings.Add(new ValidationWarning($"Requires class feature: {requiredFeature}.", ValidationCategory.Prerequisite));
+                    }
+                    continue;
+                }
+
                 var babMatch = Regex.Match(clause, @"^(?:base attack bonus|bab)\s*\+?(\d+)$", RegexOptions.IgnoreCase);
                 if (babMatch.Success) {
                     int requiredBab = int.Parse(babMatch.Groups[1].Value);
@@ -142,12 +163,129 @@ namespace PlayMore35.Global {
                 }
 
                 bool hasFeat = character.feats.Any(f => string.Equals(f.Feat, clause, StringComparison.OrdinalIgnoreCase));
-                if (!hasFeat) {
+                bool hasFeature = !hasFeat && dynamic.ClassProgression.HasFeature(clause);
+                if (!hasFeat && !hasFeature) {
                     warnings.Add(new ValidationWarning($"Requires {clause} feat.", ValidationCategory.Prerequisite));
                 }
             }
 
             return warnings.AsReadOnly();
+        }
+
+        private enum LawChaosAxis { Lawful, Neutral, Chaotic }
+        private enum GoodEvilAxis { Good, Neutral, Evil }
+
+        private static bool SatisfiesAlignmentPrerequisite(string? actualAlignment, string requiredSpec) {
+            string spec = Regex.Replace(requiredSpec.Trim(), @"\s+", " ");
+            if (string.Equals(spec, "any", StringComparison.OrdinalIgnoreCase)) {
+                return true;
+            }
+            if (!TryParseAlignment(actualAlignment, out var lawChaos, out var goodEvil)) {
+                return false;
+            }
+
+            if (spec.StartsWith("any ", StringComparison.OrdinalIgnoreCase)) {
+                spec = spec.Substring(4).Trim();
+            }
+
+            // Exact 2-axis alignment requirement (e.g., "lawful good", "chaotic good", "true neutral", "LG")
+            if (TryParseExactAlignmentSpec(spec, out var reqLaw, out var reqGood)) {
+                return lawChaos == reqLaw && goodEvil == reqGood;
+            }
+
+            // Negated single-axis requirement (e.g., "non-lawful", "nonlawful", "non-chaotic", "non-good", "non-evil", "non-neutral")
+            var negMatch = Regex.Match(spec, @"^non[-\s]?(lawful|chaotic|good|evil|neutral)$", RegexOptions.IgnoreCase);
+            if (negMatch.Success) {
+                return negMatch.Groups[1].Value.ToLowerInvariant() switch {
+                    "lawful" => lawChaos != LawChaosAxis.Lawful,
+                    "chaotic" => lawChaos != LawChaosAxis.Chaotic,
+                    "good" => goodEvil != GoodEvilAxis.Good,
+                    "evil" => goodEvil != GoodEvilAxis.Evil,
+                    "neutral" => lawChaos != LawChaosAxis.Neutral && goodEvil != GoodEvilAxis.Neutral,
+                    _ => false
+                };
+            }
+
+            // Positive single-axis requirement (e.g., "lawful", "chaotic", "good", "evil", "neutral")
+            return spec.ToLowerInvariant() switch {
+                "lawful" => lawChaos == LawChaosAxis.Lawful,
+                "chaotic" => lawChaos == LawChaosAxis.Chaotic,
+                "good" => goodEvil == GoodEvilAxis.Good,
+                "evil" => goodEvil == GoodEvilAxis.Evil,
+                "neutral" => lawChaos == LawChaosAxis.Neutral || goodEvil == GoodEvilAxis.Neutral,
+                _ => false
+            };
+        }
+
+        private static bool TryParseAlignment(string? text, out LawChaosAxis lawChaos, out GoodEvilAxis goodEvil) {
+            lawChaos = LawChaosAxis.Neutral;
+            goodEvil = GoodEvilAxis.Neutral;
+            if (string.IsNullOrWhiteSpace(text)) {
+                return false;
+            }
+            string normalized = Regex.Replace(text!.Trim(), @"\s+", " ").ToLowerInvariant();
+            if (normalized == "n" || normalized == "neutral") {
+                lawChaos = LawChaosAxis.Neutral;
+                goodEvil = GoodEvilAxis.Neutral;
+                return true;
+            }
+            return TryParseExactAlignmentSpec(normalized, out lawChaos, out goodEvil);
+        }
+
+        private static bool TryParseExactAlignmentSpec(string spec, out LawChaosAxis lawChaos, out GoodEvilAxis goodEvil) {
+            lawChaos = LawChaosAxis.Neutral;
+            goodEvil = GoodEvilAxis.Neutral;
+            switch (spec.ToLowerInvariant()) {
+                case "lg":
+                case "lawful good":
+                    lawChaos = LawChaosAxis.Lawful;
+                    goodEvil = GoodEvilAxis.Good;
+                    return true;
+                case "ng":
+                case "neutral good":
+                    lawChaos = LawChaosAxis.Neutral;
+                    goodEvil = GoodEvilAxis.Good;
+                    return true;
+                case "cg":
+                case "chaotic good":
+                    lawChaos = LawChaosAxis.Chaotic;
+                    goodEvil = GoodEvilAxis.Good;
+                    return true;
+                case "ln":
+                case "lawful neutral":
+                    lawChaos = LawChaosAxis.Lawful;
+                    goodEvil = GoodEvilAxis.Neutral;
+                    return true;
+                case "tn":
+                case "nn":
+                case "true neutral":
+                case "neutral neutral":
+                    lawChaos = LawChaosAxis.Neutral;
+                    goodEvil = GoodEvilAxis.Neutral;
+                    return true;
+                case "cn":
+                case "chaotic neutral":
+                    lawChaos = LawChaosAxis.Chaotic;
+                    goodEvil = GoodEvilAxis.Neutral;
+                    return true;
+                case "le":
+                case "lawful evil":
+                    lawChaos = LawChaosAxis.Lawful;
+                    goodEvil = GoodEvilAxis.Evil;
+                    return true;
+                case "ne":
+                case "neutral evil":
+                    lawChaos = LawChaosAxis.Neutral;
+                    goodEvil = GoodEvilAxis.Evil;
+                    return true;
+                case "ce":
+                case "chaotic evil":
+                    lawChaos = LawChaosAxis.Chaotic;
+                    goodEvil = GoodEvilAxis.Evil;
+                    return true;
+                default:
+                    return false;
+            }
         }
     }
 }

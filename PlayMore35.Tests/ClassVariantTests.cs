@@ -321,6 +321,7 @@ namespace PlayMore35.Tests {
             tabControl.Coordinator.SelectLevel(0);
             Assert.IsTrue(rightHeader.HeaderModificationSelector.Visible);
             Assert.IsFalse(rightHeader.LockedVariantLabel.Visible);
+            Assert.AreEqual("BARBARIAN 1 FEATURES", tabControl.LevelDetailsControl.ClassFeaturesHeaderText);
             var selected0 = rightHeader.HeaderModificationSelector.SelectedItem as HeaderModificationOption;
             Assert.IsNotNull(selected0);
             Assert.AreEqual(HeaderModificationKind.Standard, selected0.Kind);
@@ -339,17 +340,22 @@ namespace PlayMore35.Tests {
 
             Assert.IsTrue(session.Character.classVariants.TryGetValue("Barbarian", out var activeVarId));
             Assert.AreEqual("wolf_totem_barbarian", activeVarId);
+            Assert.AreEqual("Barbarian", tabControl.Coordinator.GetLevelRow(0).ClassName);
+            Assert.AreEqual("Wolf Totem Barbarian", tabControl.Coordinator.GetLevelRow(0).DisplayClassName);
+            Assert.AreEqual("WOLF TOTEM BARBARIAN (BARBARIAN) 1 FEATURES", tabControl.LevelDetailsControl.ClassFeaturesHeaderText);
 
-            // Level 1: Barbarian 2 -> selector hidden, read-only locked label visible
+            // Level 1: Barbarian 2 -> selector hidden, read-only locked label visible, header displays variant name
             tabControl.Coordinator.SelectLevel(1);
             Assert.IsFalse(rightHeader.HeaderModificationSelector.Visible);
             Assert.IsTrue(rightHeader.LockedVariantLabel.Visible);
             Assert.AreEqual("↳ Wolf Totem Barbarian", rightHeader.LockedVariantLabel.Text);
+            Assert.AreEqual("WOLF TOTEM BARBARIAN (BARBARIAN) 2 FEATURES", tabControl.LevelDetailsControl.ClassFeaturesHeaderText);
 
-            // Level 2: Fighter 1 (no variants) -> both hidden
+            // Level 2: Fighter 1 (no variants) -> both hidden, standard header
             tabControl.Coordinator.SelectLevel(2);
             Assert.IsFalse(rightHeader.HeaderModificationSelector.Visible);
             Assert.IsFalse(rightHeader.LockedVariantLabel.Visible);
+            Assert.AreEqual("FIGHTER 1 FEATURES", tabControl.LevelDetailsControl.ClassFeaturesHeaderText);
 
             // Back to Level 0, toggle Skills mode -> both hidden
             tabControl.Coordinator.SelectLevel(0);

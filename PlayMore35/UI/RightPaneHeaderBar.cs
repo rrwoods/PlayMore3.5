@@ -465,7 +465,7 @@ namespace PlayMore35.UI {
             if (item is HeaderModificationGroupHeader groupHeader) {
                 using var bgBrush = new SolidBrush(BuildTabPalette.BgTint);
                 e.Graphics.FillRectangle(bgBrush, e.Bounds);
-                using var headerFont = AppFonts.Scala(8f, FontStyle.Bold);
+                var headerFont = AppFonts.Scala(8f, FontStyle.Bold);
                 TextRenderer.DrawText(
                     e.Graphics,
                     groupHeader.Label,

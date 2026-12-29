@@ -125,6 +125,7 @@ namespace PlayMore35.UI {
         private readonly List<TopStripTradeRowView> _topStripTradeRows = new List<TopStripTradeRowView>();
         private Panel? _topStripPanel;
         private Button? _btnTopStripPicker;
+        private Label? _lblClassFeaturesHeader;
 
         private BuildTabCoordinator? _tabCoordinator;
         private PickerCoordinator? _pickerCoordinator;
@@ -136,6 +137,7 @@ namespace PlayMore35.UI {
         public bool IsTopStripVisible => _topStripPanel != null && _topStripPanel.Visible;
         public Button? TopStripPickerButton => _btnTopStripPicker;
         public IReadOnlyList<TopStripTradeRowView> TopStripTradeRows => _topStripTradeRows;
+        public string ClassFeaturesHeaderText => _lblClassFeaturesHeader?.Text ?? "";
 
         public LevelDetailsControl() {
             SuspendLayout();
@@ -224,6 +226,7 @@ namespace PlayMore35.UI {
             _topStripTradeRows.Clear();
             _topStripPanel = null;
             _btnTopStripPicker = null;
+            _lblClassFeaturesHeader = null;
 
             foreach (Control ctrl in _scrollHost.Controls) {
                 if (ctrl != _lblEmptyState) {
@@ -283,16 +286,22 @@ namespace PlayMore35.UI {
 
             // Left column: Class Features Granted
             var cfCol = CreateVerticalSectionPanel();
-            string cfHeader = string.IsNullOrWhiteSpace(levelSummary.ClassName)
-                ? "CLASS FEATURES"
-                : $"{levelSummary.ClassName.ToUpperInvariant()} {levelSummary.ClassLevel} FEATURES";
-            cfCol.Controls.Add(CreateSectionHeader(cfHeader));
+            string cfHeader;
+            if (string.IsNullOrWhiteSpace(levelSummary.ClassName)) {
+                cfHeader = "CLASS FEATURES";
+            } else if (!string.Equals(levelSummary.DisplayClassName, levelSummary.ClassName, StringComparison.OrdinalIgnoreCase)) {
+                cfHeader = $"{levelSummary.DisplayClassName.ToUpperInvariant()} ({levelSummary.ClassName.ToUpperInvariant()}) {levelSummary.ClassLevel} FEATURES";
+            } else {
+                cfHeader = $"{levelSummary.ClassName.ToUpperInvariant()} {levelSummary.ClassLevel} FEATURES";
+            }
+            _lblClassFeaturesHeader = CreateSectionHeader(cfHeader);
+            cfCol.Controls.Add(_lblClassFeaturesHeader);
 
             var featureRows = modProjection.Features;
             if (string.IsNullOrWhiteSpace(levelSummary.ClassName)) {
                 cfCol.Controls.Add(CreateEmptySectionLabel("Select a class above to see class features."));
             } else if (featureRows.Count == 0) {
-                cfCol.Controls.Add(CreateEmptySectionLabel($"No new class features at {levelSummary.ClassName} {levelSummary.ClassLevel}."));
+                cfCol.Controls.Add(CreateEmptySectionLabel($"No new class features at {levelSummary.DisplayClassName} {levelSummary.ClassLevel}."));
             } else {
                 foreach (var row in featureRows) {
                     if (string.IsNullOrWhiteSpace(row.DisplayName) && row.ChoiceNodes.Count == 0) {

@@ -164,6 +164,7 @@ namespace PlayMore35.Tests {
             Assert.IsTrue(opts5.EligibleSubstitutionLevels.Any(s => s.Id == "goliath_barbarian"));
         }
 
+        // Source: Races of Stone, pp. 150-151
         [TestMethod]
         public void Resolve_SubstitutionLevel_OverridesHitDieAndSkillPointsForThatLevelOnly() {
             var catalog = new FakeRulesCatalog(inner: SharedCatalog);
@@ -461,6 +462,69 @@ namespace PlayMore35.Tests {
             rightHeader.SkillsModeButton.PerformClick();
             Assert.IsFalse(rightHeader.HeaderModificationSelector.Visible);
             Assert.IsFalse(rightHeader.HeaderModificationWarningBadge.Visible);
+        }
+
+        [TestMethod]
+        public void ClassPrerequisiteEvaluator_AlignmentPrerequisites_WarnsWhenUnmetAndClearsWhenSatisfied() {
+            var catalog = new FakeRulesCatalog(inner: SharedCatalog);
+            catalog.SubstitutionLevelsMap["lawful_sub"] = new SubstitutionLevelSet(
+                id: "lawful_sub",
+                name: "Lawful Sub",
+                baseClass: "Barbarian",
+                prerequisites: "Alignment: Lawful",
+                levels: new[] { new SubstitutionLevelEntry(level: 1) });
+            catalog.SubstitutionLevelsMap["non_chaotic_sub"] = new SubstitutionLevelSet(
+                id: "non_chaotic_sub",
+                name: "Non-Chaotic Sub",
+                baseClass: "Barbarian",
+                prerequisites: "Alignment: any non-chaotic",
+                levels: new[] { new SubstitutionLevelEntry(level: 1) });
+            catalog.SubstitutionLevelsMap["non_good_sub"] = new SubstitutionLevelSet(
+                id: "non_good_sub",
+                name: "Non-Good Sub",
+                baseClass: "Barbarian",
+                prerequisites: "Alignment: any non-good",
+                levels: new[] { new SubstitutionLevelEntry(level: 1) });
+            catalog.SubstitutionLevelsMap["cg_sub"] = new SubstitutionLevelSet(
+                id: "cg_sub",
+                name: "Chaotic Good Sub",
+                baseClass: "Barbarian",
+                prerequisites: "Alignment: Chaotic Good",
+                levels: new[] { new SubstitutionLevelEntry(level: 1) });
+
+            var character = new Character {
+                alignment = "",
+                classLevels = new List<string> { "Barbarian" }
+            };
+            var session = new CharacterSession(character, catalog);
+            var slot1 = ProgressionSlotKey.Class("Barbarian", 1);
+
+            IReadOnlyList<ValidationWarning> Validate(string modId) =>
+                session.ValidateProgressionChoice(new ProgressionChoiceContext(
+                    ProgressionChoiceDomain.ClassModification,
+                    modId,
+                    acquisitionLevel: 1,
+                    slot: slot1));
+
+            // Empty alignment warns on alignment prerequisites (not treated as a feat)
+            var emptyWarnings = Validate("lawful_sub");
+            Assert.AreEqual(1, emptyWarnings.Count);
+            StringAssert.Contains(emptyWarnings[0].Message, "alignment");
+            Assert.IsFalse(emptyWarnings[0].Message.Contains("feat"), "Alignment prerequisite must not fall through to feat warning.");
+
+            // Chaotic Good satisfies cg_sub, fails lawful_sub, non_chaotic_sub, non_good_sub
+            session.SetIdentity("", "Chaotic Good", "", "");
+            Assert.AreEqual(0, Validate("cg_sub").Count);
+            Assert.AreEqual(1, Validate("lawful_sub").Count);
+            Assert.AreEqual(1, Validate("non_chaotic_sub").Count);
+            Assert.AreEqual(1, Validate("non_good_sub").Count);
+
+            // Lawful Neutral (abbreviated "LN") satisfies lawful_sub, non_chaotic_sub, non_good_sub; fails cg_sub
+            session.SetIdentity("", "LN", "", "");
+            Assert.AreEqual(0, Validate("lawful_sub").Count);
+            Assert.AreEqual(0, Validate("non_chaotic_sub").Count);
+            Assert.AreEqual(0, Validate("non_good_sub").Count);
+            Assert.AreEqual(1, Validate("cg_sub").Count);
         }
     }
 }

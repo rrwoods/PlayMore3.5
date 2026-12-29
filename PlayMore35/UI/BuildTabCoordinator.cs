@@ -55,16 +55,12 @@ namespace PlayMore35.UI {
             activeKind: HeaderModificationKind.Standard,
             activeModificationId: null,
             activeDisplayName: null,
-            baseClassName: "",
-            classLevel: 0,
             options: Array.Empty<HeaderModificationOption>());
 
         public HeaderModificationMode Mode { get; }
         public HeaderModificationKind ActiveKind { get; }
         public string? ActiveModificationId { get; }
         public string? ActiveDisplayName { get; }
-        public string BaseClassName { get; }
-        public int ClassLevel { get; }
         public IReadOnlyList<HeaderModificationOption> Options { get; }
         public IReadOnlyList<ValidationWarning> ActiveWarnings { get; }
 
@@ -73,16 +69,12 @@ namespace PlayMore35.UI {
             HeaderModificationKind activeKind,
             string? activeModificationId,
             string? activeDisplayName,
-            string baseClassName,
-            int classLevel,
             IEnumerable<HeaderModificationOption>? options,
             IEnumerable<ValidationWarning>? activeWarnings = null) {
             Mode = mode;
             ActiveKind = activeKind;
             ActiveModificationId = string.IsNullOrWhiteSpace(activeModificationId) ? null : activeModificationId;
             ActiveDisplayName = string.IsNullOrWhiteSpace(activeDisplayName) ? null : activeDisplayName;
-            BaseClassName = baseClassName ?? "";
-            ClassLevel = classLevel;
             Options = (options ?? Array.Empty<HeaderModificationOption>()).ToList().AsReadOnly();
             ActiveWarnings = (activeWarnings ?? Array.Empty<ValidationWarning>()).ToList().AsReadOnly();
         }
@@ -100,7 +92,6 @@ namespace PlayMore35.UI {
         public string? SourceModificationName { get; }
         public bool IsFeatureVariant { get; }
         public bool IsDeferred { get; }
-        public ProgressionSlotKey? SourceModificationSlot { get; }
         public IReadOnlyList<string> ReplacedFeatureNames { get; }
         public string SubheaderText { get; }
         public bool CanRestore { get; }
@@ -131,7 +122,6 @@ namespace PlayMore35.UI {
             SourceModificationName = string.IsNullOrWhiteSpace(sourceModificationName) ? null : sourceModificationName;
             IsFeatureVariant = isFeatureVariant;
             IsDeferred = isDeferred;
-            SourceModificationSlot = sourceModificationSlot;
             var replacedList = (replacedFeatureNames ?? Array.Empty<string>())
                 .Where(n => !string.IsNullOrWhiteSpace(n))
                 .ToList();
@@ -190,7 +180,6 @@ namespace PlayMore35.UI {
     }
 
     public sealed class ReservedFeatSlotRow {
-        public ProgressionSlotKey Slot { get; }
         public string SlotLabel { get; }
         public string SourceModificationId { get; }
         public string SourceModificationName { get; }
@@ -198,12 +187,10 @@ namespace PlayMore35.UI {
         public string ReservedByText { get; }
 
         public ReservedFeatSlotRow(
-            ProgressionSlotKey slot,
             string slotLabel,
             string sourceModificationId,
             string sourceModificationName,
             ProgressionSlotKey sourceModificationSlot) {
-            Slot = slot ?? throw new ArgumentNullException(nameof(slot));
             SlotLabel = slotLabel ?? "";
             SourceModificationId = sourceModificationId ?? "";
             SourceModificationName = string.IsNullOrWhiteSpace(sourceModificationName) ? SourceModificationId : sourceModificationName;
@@ -213,19 +200,16 @@ namespace PlayMore35.UI {
     }
 
     public sealed class LevelModificationProjection {
-        public int LevelIndex { get; }
         public HeaderModificationProjection Header { get; }
         public TopStripProjection TopStrip { get; }
         public IReadOnlyList<FeatureDisplayRow> Features { get; }
         public IReadOnlyList<ReservedFeatSlotRow> ReservedFeatSlots { get; }
 
         public LevelModificationProjection(
-            int levelIndex,
             HeaderModificationProjection header,
             IEnumerable<FeatureDisplayRow>? features = null,
             TopStripProjection? topStrip = null,
             IEnumerable<ReservedFeatSlotRow>? reservedFeatSlots = null) {
-            LevelIndex = levelIndex;
             Header = header ?? HeaderModificationProjection.Hidden;
             TopStrip = topStrip ?? TopStripProjection.Hidden;
             Features = (features ?? Array.Empty<FeatureDisplayRow>()).ToList().AsReadOnly();
@@ -236,6 +220,7 @@ namespace PlayMore35.UI {
     public sealed class LevelRowSummary {
         public int LevelNumber { get; }
         public string ClassName { get; }
+        public string DisplayClassName { get; }
         public int ClassLevel { get; }
         public string HitDieLabel { get; }
         public int RolledHp { get; }
@@ -251,9 +236,11 @@ namespace PlayMore35.UI {
             int rolledHp,
             bool isAbilityIncrementEligible,
             string abilityIncrement,
-            int remainingSkillPoints) {
+            int remainingSkillPoints,
+            string? displayClassName = null) {
             LevelNumber = levelNumber;
             ClassName = className;
+            DisplayClassName = !string.IsNullOrWhiteSpace(displayClassName) ? displayClassName! : className;
             ClassLevel = classLevel;
             HitDieLabel = hitDieLabel;
             RolledHp = rolledHp;
@@ -545,7 +532,10 @@ namespace PlayMore35.UI {
                 rolledHp,
                 isIncrementEligible,
                 increment,
-                remainingPoints
+                remainingPoints,
+                displayClassName: !resolvedLevel.IsEmpty && !string.IsNullOrWhiteSpace(resolvedLevel.DisplayName)
+                    ? resolvedLevel.DisplayName
+                    : className
             );
         }
 
@@ -564,12 +554,12 @@ namespace PlayMore35.UI {
 
         public LevelModificationProjection GetLevelModificationProjection(int levelIndex) {
             if (_session == null || levelIndex < 0 || levelIndex >= CurrentLevelCount) {
-                return new LevelModificationProjection(levelIndex, HeaderModificationProjection.Hidden);
+                return new LevelModificationProjection(HeaderModificationProjection.Hidden);
             }
 
             var opts = _session.GetLevelModificationOptions(levelIndex);
             if (string.IsNullOrWhiteSpace(opts.BaseClassName) || opts.ClassLevel <= 0) {
-                return new LevelModificationProjection(levelIndex, HeaderModificationProjection.Hidden);
+                return new LevelModificationProjection(HeaderModificationProjection.Hidden);
             }
 
             var features = BuildFeatureDisplayRows(_session, levelIndex, opts);
@@ -578,14 +568,11 @@ namespace PlayMore35.UI {
 
             if (opts.IsLockedToVariant) {
                 return new LevelModificationProjection(
-                    levelIndex,
                     new HeaderModificationProjection(
                         mode: HeaderModificationMode.LockedVariant,
                         activeKind: HeaderModificationKind.ClassVariant,
                         activeModificationId: opts.ActiveVariantId,
                         activeDisplayName: opts.ActiveVariantName,
-                        baseClassName: opts.BaseClassName,
-                        classLevel: opts.ClassLevel,
                         options: Array.Empty<HeaderModificationOption>()),
                     features,
                     topStrip,
@@ -593,7 +580,7 @@ namespace PlayMore35.UI {
             }
 
             if (opts.EligibleVariants.Count == 0 && opts.EligibleSubstitutionLevels.Count == 0) {
-                return new LevelModificationProjection(levelIndex, HeaderModificationProjection.Hidden, features, topStrip, reservedFeatSlots);
+                return new LevelModificationProjection(HeaderModificationProjection.Hidden, features, topStrip, reservedFeatSlots);
             }
 
             var options = new List<HeaderModificationOption> {
@@ -636,14 +623,11 @@ namespace PlayMore35.UI {
             }
 
             return new LevelModificationProjection(
-                levelIndex,
                 new HeaderModificationProjection(
                     mode: HeaderModificationMode.Selector,
                     activeKind: activeKind,
                     activeModificationId: activeId,
                     activeDisplayName: activeName,
-                    baseClassName: opts.BaseClassName,
-                    classLevel: opts.ClassLevel,
                     options: options,
                     activeWarnings: activeWarnings),
                 features,
@@ -662,7 +646,6 @@ namespace PlayMore35.UI {
             string slotLabel = $"{resolvedLevel.Slot.Source} Feat";
             foreach (var res in resolvedLevel.ReservedBonusFeatSlots) {
                 rows.Add(new ReservedFeatSlotRow(
-                    slot: resolvedLevel.Slot,
                     slotLabel: slotLabel,
                     sourceModificationId: res.SourceModificationId,
                     sourceModificationName: res.SourceModificationName,

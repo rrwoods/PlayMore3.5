@@ -242,6 +242,12 @@ namespace PlayMore35.Tests {
             Assert.AreEqual("shadow_shaper", lv5.ReservedBonusFeatSlots[0].SourceModificationId);
             Assert.AreEqual(slot1, lv5.ReservedBonusFeatSlots[0].SourceSlot);
 
+            // LevelModificationOptions.ReservedFutureTrades surfaces the active Wizard 5 reservation
+            var opts5 = session.GetLevelModificationOptions(4);
+            Assert.AreEqual(1, opts5.ReservedFutureTrades.Count);
+            Assert.AreEqual("shadow_shaper", opts5.ReservedFutureTrades[0].SourceModificationId);
+            Assert.AreEqual(5, opts5.ReservedFutureTrades[0].TargetClassLevel);
+
             var deferredFeature = lv5.Features.Single(f => f.Feature.Id == "Shadow Shaper (5th)");
             Assert.IsTrue(deferredFeature.IsDeferred);
             Assert.IsFalse(deferredFeature.CanRestore);
@@ -255,6 +261,7 @@ namespace PlayMore35.Tests {
             // Undo Shadow Shaper at Wizard 1 -> releases all reservations and restores Wizard 5 bonus feat slot & Social Proficiency eligibility
             session.RemoveFeatureModification(slot1, "shadow_shaper");
             Assert.AreEqual(0, session.ClassProgression.ActiveReservations.Count);
+            Assert.AreEqual(0, session.GetLevelModificationOptions(4).ReservedFutureTrades.Count);
             Assert.IsTrue(session.ClassProgression.GetClassBonusFeatSlots().Any(s => s.Slot.Equals(slot5)));
             Assert.IsTrue(session.GetFeatSlots()[5].Contains(slot5));
             Assert.AreEqual(0, session.ClassProgression.GetLevel(4).ReservedBonusFeatSlots.Count);
@@ -374,6 +381,66 @@ namespace PlayMore35.Tests {
             Assert.AreEqual(0, details.ReservedFeatSlotCards.Count);
             Assert.AreEqual(1, details.FeatSlotCards.Count);
             Assert.AreEqual("WIZARD FEAT", details.FeatSlotCards[0].SlotLabel);
+        }
+
+        // Source: Races of Stone, pp. 150-151
+        [TestMethod]
+        public void ResolverAndSession_LaterSubstitutionLevelRemovesDeferredTarget_InvalidatesAndAutoPrunesOriginatingMod() {
+            var catalog = new FakeRulesCatalog(inner: SharedCatalog);
+            catalog.RacesMap["Goliath"] = new Race { Name = "Goliath" };
+            var deferredMod = new FeatureModification(
+                id: "deferred_lv5_trade",
+                name: "Deferred Lv5 Trade",
+                classes: new[] { "Barbarian" },
+                levels: new[] { 1 },
+                replacesFeatures: new[] { "fast movement" },
+                addsFeatures: new[] { new ClassFeature("Early Trade Benefit", id: "early_trade_benefit") },
+                deferredReplacements: new[] {
+                    new DeferredFeatureReplacement(
+                        targetClassLevel: 5,
+                        replacesFeature: "improved uncanny dodge",
+                        addsFeatures: new[] { new ClassFeature("Deferred Lv5 Benefit", id: "deferred_lv5_benefit") })
+                });
+            catalog.FeatureModificationsMap[deferredMod.Id] = deferredMod;
+
+            var character = new Character {
+                race = "Goliath",
+                classLevels = Enumerable.Repeat("Barbarian", 5).ToList()
+            };
+            var slot1 = ProgressionSlotKey.Class("Barbarian", 1);
+            var slot5 = ProgressionSlotKey.Class("Barbarian", 5);
+
+            // Direct resolver check: when Goliath Barbarian 5 removes improved uncanny dodge, deferred_lv5_trade is invalidated
+            character.featureModifications.Add(new FeatureModificationAssignment(slot1, deferredMod.Id));
+            character.substitutionLevels[slot5] = "goliath_barbarian";
+
+            var resolved = ClassModificationResolver.Resolve(character, catalog);
+            Assert.IsTrue(resolved.InvalidatedEntries.Any(e =>
+                e.Kind == InvalidatedModificationKind.FeatureModification &&
+                e.Slot.Equals(slot1) &&
+                string.Equals(e.ModificationId, deferredMod.Id, StringComparison.OrdinalIgnoreCase)),
+                "Resolver must report originating deferred modification in InvalidatedEntries when its target feature is missing.");
+            Assert.IsFalse(resolved.HasFeature("Deferred Lv5 Benefit"),
+                "Orphaned deferred replacement must not be applied.");
+
+            // End-to-end session check: applying Goliath Barbarian 5 auto-prunes the earlier deferred modification
+            var sessionChar = new Character {
+                race = "Goliath",
+                classLevels = Enumerable.Repeat("Barbarian", 5).ToList()
+            };
+            var session = new CharacterSession(sessionChar, catalog);
+            session.AddFeatureModification(slot1, deferredMod.Id);
+            Assert.IsTrue(session.ClassProgression.HasFeature("Early Trade Benefit"));
+            Assert.IsTrue(session.ClassProgression.HasFeature("Deferred Lv5 Benefit"));
+
+            session.SetSubstitutionLevel(slot5, "goliath_barbarian");
+            Assert.AreEqual(0, session.Character.featureModifications.Count,
+                "CharacterSession must auto-prune the originating deferred modification.");
+            Assert.IsTrue(session.ClassProgression.HasFeature("fast movement"),
+                "Level 1 feature must be restored when originating deferred modification is pruned.");
+            Assert.IsFalse(session.ClassProgression.HasFeature("Early Trade Benefit"));
+            Assert.IsFalse(session.ClassProgression.HasFeature("Deferred Lv5 Benefit"));
+            Assert.IsTrue(session.ClassProgression.HasFeature("Fortification"));
         }
     }
 }

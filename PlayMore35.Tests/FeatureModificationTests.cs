@@ -607,5 +607,48 @@ namespace PlayMore35.Tests {
                 "Expected advisory ⚠ Warning Badge for unmet prerequisite on applied ACF.");
             Assert.AreEqual("⚠", card.Chrome.WarningBadge!.Text);
         }
+
+        // Source: Unearthed Arcana, p. 66
+        [TestMethod]
+        public void WhirlingFrenzy_CountsAsRage_SatisfiesProductionPrerequisiteEvaluator() {
+            var customCatalog = new FakeRulesCatalog(inner: SharedCatalog);
+            var ragePrereqClass = new CharacterClass(
+                name: "RagePrereqPrC",
+                hitDie: 10,
+                prerequisites: "Rage");
+            var explicitFeaturePrereqClass = new CharacterClass(
+                name: "ExplicitRagePrC",
+                hitDie: 10,
+                prerequisites: "feature: Rage");
+            customCatalog.ClassesMap[ragePrereqClass.Name] = ragePrereqClass;
+            customCatalog.ClassesMap[explicitFeaturePrereqClass.Name] = explicitFeaturePrereqClass;
+
+            // Fighter without Rage fails both prerequisites
+            var fighterChar = new Character {
+                classLevels = new List<string> { "Fighter", "Fighter" }
+            };
+            var fighterSession = new CharacterSession(fighterChar, customCatalog);
+            Assert.AreEqual(1, fighterSession.ValidateProgressionChoice(new ProgressionChoiceContext(
+                ProgressionChoiceDomain.Class, "RagePrereqPrC", acquisitionLevel: 2)).Count);
+            Assert.AreEqual(1, fighterSession.ValidateProgressionChoice(new ProgressionChoiceContext(
+                ProgressionChoiceDomain.Class, "ExplicitRagePrC", acquisitionLevel: 2)).Count);
+
+            // Barbarian with Whirling Frenzy CFV counts as having Rage through production evaluator
+            var barbChar = new Character {
+                classLevels = new List<string> { "Barbarian", "Barbarian" }
+            };
+            var barbSession = new CharacterSession(barbChar, customCatalog);
+            barbSession.AddFeatureModification(ProgressionSlotKey.Class("Barbarian", 1), "whirling_frenzy");
+
+            Assert.IsTrue(barbSession.ClassProgression.HasFeature("Whirling Frenzy"));
+            Assert.IsTrue(barbSession.ClassProgression.HasFeature("Rage"));
+
+            var bareWarnings = barbSession.ValidateProgressionChoice(new ProgressionChoiceContext(
+                ProgressionChoiceDomain.Class, "RagePrereqPrC", acquisitionLevel: 2));
+            var explicitWarnings = barbSession.ValidateProgressionChoice(new ProgressionChoiceContext(
+                ProgressionChoiceDomain.Class, "ExplicitRagePrC", acquisitionLevel: 2));
+            Assert.AreEqual(0, bareWarnings.Count, "Whirling Frenzy must satisfy bare 'Rage' prerequisite.");
+            Assert.AreEqual(0, explicitWarnings.Count, "Whirling Frenzy must satisfy 'feature: Rage' prerequisite.");
+        }
     }
 }

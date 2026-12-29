@@ -388,20 +388,32 @@ namespace PlayMore35.Global {
         }
 
         private void PruneInvalidatedClassModifications() {
-            if (character.substitutionLevels.Count == 0 && character.featureModifications.Count == 0) {
-                return;
-            }
-            var resolved = ClassModificationResolver.Resolve(character, catalog);
-            if (resolved.InvalidatedEntries.Count == 0) {
-                return;
-            }
-            foreach (var invalid in resolved.InvalidatedEntries) {
-                if (invalid.Kind == InvalidatedModificationKind.SubstitutionLevel) {
-                    character.substitutionLevels.Remove(invalid.Slot);
-                } else if (invalid.Kind == InvalidatedModificationKind.FeatureModification) {
-                    character.featureModifications.RemoveAll(fm =>
-                        fm.Slot.Equals(invalid.Slot) &&
-                        string.Equals(fm.ModificationId, invalid.ModificationId, StringComparison.OrdinalIgnoreCase));
+            const int maxPasses = 10;
+            for (int pass = 0; pass < maxPasses; pass++) {
+                if (character.substitutionLevels.Count == 0 && character.featureModifications.Count == 0) {
+                    return;
+                }
+                var resolved = ClassModificationResolver.Resolve(character, catalog);
+                if (resolved.InvalidatedEntries.Count == 0) {
+                    return;
+                }
+                bool removedAny = false;
+                foreach (var invalid in resolved.InvalidatedEntries) {
+                    if (invalid.Kind == InvalidatedModificationKind.SubstitutionLevel) {
+                        if (character.substitutionLevels.Remove(invalid.Slot)) {
+                            removedAny = true;
+                        }
+                    } else if (invalid.Kind == InvalidatedModificationKind.FeatureModification) {
+                        int removed = character.featureModifications.RemoveAll(fm =>
+                            fm.Slot.Equals(invalid.Slot) &&
+                            string.Equals(fm.ModificationId, invalid.ModificationId, StringComparison.OrdinalIgnoreCase));
+                        if (removed > 0) {
+                            removedAny = true;
+                        }
+                    }
+                }
+                if (!removedAny) {
+                    return;
                 }
             }
         }

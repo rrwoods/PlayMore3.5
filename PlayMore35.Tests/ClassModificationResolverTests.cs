@@ -238,7 +238,6 @@ namespace PlayMore35.Tests {
                 shieldProficiencies: Array.Empty<bool>(),
                 exoticShieldProficiencies: Array.Empty<string>(),
                 newStats: Array.Empty<Statistic>(),
-                tags: Array.Empty<string>(),
                 subsystems: null,
                 unlockedSubsystems: Array.Empty<string>());
 
