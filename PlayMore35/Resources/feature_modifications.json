@@ -1,0 +1,60 @@
+[
+  {
+    "id": "spiritual_totem",
+    "name": "Spiritual Totem",
+    "is_feature_variant": false,
+    "classes": [
+      "Barbarian"
+    ],
+    "levels": [
+      1
+    ],
+    "description": "Replaces fast movement. Bind to a totem animal spirit (Complete Champion, p. 46): Bear (improved grab), Eagle (+4 Search/Spot), Fox (+4 Hide/Move Silently), Lion (pounce), or Wolf (+2 attack when flanking).",
+    "replaces_features": [
+      "fast movement"
+    ],
+    "adds_features": [
+      {
+        "id": "Spiritual Totem",
+        "name": "spiritual totem",
+        "description": "Permanently bound to a totem animal spirit (Su): Bear (improved grab), Eagle (+4 Search/Spot), Fox (+4 Hide/Move Silently), Lion (pounce), or Wolf (+2 attack when flanking).",
+        "choices": [
+          {
+            "id": "totem",
+            "label": "Choose totem",
+            "domain": "Options",
+            "options": [
+              "Bear Totem",
+              "Eagle Totem",
+              "Fox Totem",
+              "Lion Totem",
+              "Wolf Totem"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "whirling_frenzy",
+    "name": "Whirling Frenzy",
+    "is_feature_variant": true,
+    "classes": [
+      "Barbarian"
+    ],
+    "levels": [
+      1
+    ],
+    "description": "Variant rage (Unearthed Arcana, p. 66): +4 Str, +2 dodge AC, +2 dodge Reflex; may make 1 extra attack at highest BAB with -2 on all attacks that round. Scales with Greater Rage (11th) and Mighty Rage (20th). Counts as rage.",
+    "replaces_features": [
+      "Rage 1"
+    ],
+    "adds_features": [
+      {
+        "id": "Whirling Frenzy",
+        "name": "whirling frenzy",
+        "description": "Enter a whirling frenzy (counts as rage): +4 Str, +2 dodge AC, +2 dodge Reflex; may make 1 extra attack at highest BAB with -2 to all attacks that round. Scales with Greater Rage (11th) and Mighty Rage (20th)."
+      }
+    ]
+  }
+]

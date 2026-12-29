@@ -66,6 +66,10 @@ namespace PlayMore35.Global {
                 return EvaluatePrerequisites(physical, dynamic, subSet.Prerequisites);
             }
 
+            if (catalog.TryGetFeatureModification(modificationId, out var featMod)) {
+                return EvaluatePrerequisites(physical, dynamic, featMod.Prerequisites);
+            }
+
             return Array.Empty<ValidationWarning>();
         }
 

@@ -130,6 +130,7 @@
     <Compile Include="CharacterChoices\CharacterClass.cs" />
     <Compile Include="CharacterChoices\ClassVariant.cs" />
     <Compile Include="CharacterChoices\SubstitutionLevel.cs" />
+    <Compile Include="CharacterChoices\FeatureModification.cs" />
     <Compile Include="CharacterChoices\ExternalEffect.cs" />
     <Compile Include="CharacterChoices\SlotKind.cs" />
     <Compile Include="CharacterChoices\ProgressionSlotKey.cs" />
@@ -418,6 +419,7 @@
     <None Include="Resources\classes.json" />
     <None Include="Resources\class_variants.json" />
     <None Include="Resources\substitution_levels.json" />
+    <None Include="Resources\feature_modifications.json" />
     <None Include="Resources\external.json" />
     <None Include="Resources\races.json" />
     <None Include="Resources\shields.json" />

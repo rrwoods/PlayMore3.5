@@ -157,29 +157,34 @@ namespace PlayMore35.UI {
                 : $"{levelSummary.ClassName.ToUpperInvariant()} {levelSummary.ClassLevel} FEATURES";
             cfCol.Controls.Add(CreateSectionHeader(cfHeader));
 
-            var grantedFeatures = _tabCoordinator.GetGrantedClassFeatures(levelIndex);
+            var modProjection = _tabCoordinator.GetLevelModificationProjection(levelIndex);
+            var featureRows = modProjection.Features;
             if (string.IsNullOrWhiteSpace(levelSummary.ClassName)) {
                 cfCol.Controls.Add(CreateEmptySectionLabel("Select a class above to see class features."));
-            } else if (grantedFeatures.Count == 0) {
+            } else if (featureRows.Count == 0) {
                 cfCol.Controls.Add(CreateEmptySectionLabel($"No new class features at {levelSummary.ClassName} {levelSummary.ClassLevel}."));
             } else {
-                foreach (var granted in grantedFeatures) {
-                    var effectiveDescriptors = session.ChoiceBindings.GetEffectiveDescriptors(granted.Slot, granted.ClassFeature);
-                    if (effectiveDescriptors.Count > 0 || granted.SelectedChoices.Count > 0) {
-                        var cfNodes = ChoiceDescriptorResolver.ResolveClassFeatureChoiceNodes(session, granted, levelNumber);
-                        var cfCard = new ClassFeatureSlotCard(granted, cfNodes);
-
-                        var capturedCf = granted;
-                        cfCard.SubChoiceClicked += (s, desc) =>
-                            _pickerCoordinator?.OpenClassFeatureChoicePicker(levelIndex, capturedCf.Slot, capturedCf.ClassFeature.Id, desc);
-                        cfCard.Cleared += (s, e) =>
-                            _pickerCoordinator?.ClearClassFeatureChoice(capturedCf.Slot, capturedCf.ClassFeature.Id);
-
-                        _classFeatureSlotCards.Add(cfCard);
-                        cfCol.Controls.Add(cfCard);
-                    } else if (!string.IsNullOrWhiteSpace(granted.ClassFeature.Name)) {
-                        cfCol.Controls.Add(CreatePassiveClassFeaturePanel(granted.ClassFeature.Name, granted.ClassFeature.Description));
+                foreach (var row in featureRows) {
+                    if (string.IsNullOrWhiteSpace(row.DisplayName) && row.ChoiceNodes.Count == 0) {
+                        continue;
                     }
+                    var cfCard = new ClassFeatureSlotCard(row);
+
+                    var capturedRow = row;
+                    cfCard.SwapClicked += (s, e) =>
+                        _pickerCoordinator?.OpenClassModificationPicker(levelIndex, capturedRow.FeatureId);
+                    cfCard.RestoreClicked += (s, e) => {
+                        if (!string.IsNullOrWhiteSpace(capturedRow.SourceModificationId)) {
+                            _tabCoordinator?.RemoveFeatureModification(levelIndex, capturedRow.SourceModificationId!);
+                        }
+                    };
+                    cfCard.SubChoiceClicked += (s, desc) =>
+                        _pickerCoordinator?.OpenClassFeatureChoicePicker(levelIndex, capturedRow.Slot, capturedRow.FeatureId, desc);
+                    cfCard.Cleared += (s, e) =>
+                        _pickerCoordinator?.ClearClassFeatureChoice(capturedRow.Slot, capturedRow.FeatureId);
+
+                    _classFeatureSlotCards.Add(cfCard);
+                    cfCol.Controls.Add(cfCard);
                 }
             }
 
@@ -367,46 +372,6 @@ namespace PlayMore35.UI {
             return null;
         }
 
-        private static Control CreatePassiveClassFeaturePanel(string name, string description) {
-            var panel = new TableLayoutPanel {
-                AutoSize = true,
-                AutoSizeMode = AutoSizeMode.GrowAndShrink,
-                ColumnCount = 1,
-                RowCount = string.IsNullOrWhiteSpace(description) ? 1 : 2,
-                Padding = new Padding(10, 2, 4, 2),
-                Margin = new Padding(0, 0, 0, 6),
-                BackColor = BuildTabPalette.BgCanvas
-            };
-            panel.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 100f));
-            panel.Paint += (s, e) => {
-                using var brush = new SolidBrush(BuildTabPalette.RuleStrong);
-                e.Graphics.FillRectangle(brush, 0, 0, 2, panel.Height);
-            };
-
-            var lblName = new Label {
-                Text = name,
-                Font = AppFonts.Scala(9.5f, FontStyle.Bold),
-                ForeColor = BuildTabPalette.Ink,
-                AutoSize = true,
-                Margin = new Padding(0)
-            };
-            panel.Controls.Add(lblName, 0, 0);
-
-            if (!string.IsNullOrWhiteSpace(description)) {
-                var lblDesc = new Label {
-                    Text = description,
-                    Font = AppFonts.Scala(8.5f, FontStyle.Regular),
-                    ForeColor = BuildTabPalette.InkMuted,
-                    AutoSize = true,
-                    MaximumSize = new Size(340, 0),
-                    Margin = new Padding(0, 2, 0, 0)
-                };
-                panel.Controls.Add(lblDesc, 0, 1);
-            }
-
-            return panel;
-        }
-
         private static FlowLayoutPanel CreateVerticalSectionPanel() {
             return new FlowLayoutPanel {
                 Dock = DockStyle.Top,
@@ -462,9 +427,9 @@ namespace PlayMore35.UI {
             }
             foreach (var card in _classFeatureSlotCards) {
                 bool isActive = target != null &&
-                    target.Kind == PickerTargetKind.ClassFeatureChoice &&
-                    card.GrantedFeature.Slot.Equals(target.ClassSlotKey) &&
-                    string.Equals(card.GrantedFeature.ClassFeature.Id, target.FeatureId, StringComparison.OrdinalIgnoreCase);
+                    (target.Kind == PickerTargetKind.ClassFeatureChoice || target.Kind == PickerTargetKind.ClassModification) &&
+                    card.Row.Slot.Equals(target.ClassSlotKey) &&
+                    string.Equals(card.Row.FeatureId, target.FeatureId, StringComparison.OrdinalIgnoreCase);
                 card.Chrome.IsActiveTarget = isActive;
             }
             foreach (var card in _subsystemSlotCards) {

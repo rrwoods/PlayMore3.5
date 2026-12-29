@@ -19,20 +19,37 @@ namespace PlayMore35.Global {
         public int ClassLevel { get; }
         public ClassFeature Feature { get; }
         public IReadOnlyList<string> CountsAsFeatureIds { get; }
+        public string? SourceModificationId { get; }
+        public string? SourceModificationName { get; }
+        public bool IsFeatureVariant { get; }
+        public IReadOnlyList<string> ReplacedFeatureNames { get; }
+        public bool CanRestore { get; }
 
         public ResolvedClassFeature(
             ProgressionSlotKey slot,
             string baseClassName,
             int classLevel,
             ClassFeature feature,
-            IEnumerable<string>? countsAsFeatureIds = null) {
+            IEnumerable<string>? countsAsFeatureIds = null,
+            string? sourceModificationId = null,
+            string? sourceModificationName = null,
+            bool isFeatureVariant = false,
+            IEnumerable<string>? replacedFeatureNames = null,
+            bool canRestore = false) {
             Slot = slot ?? throw new ArgumentNullException(nameof(slot));
             BaseClassName = baseClassName ?? "";
             ClassLevel = classLevel;
             Feature = feature ?? throw new ArgumentNullException(nameof(feature));
             CountsAsFeatureIds = countsAsFeatureIds != null
-                ? countsAsFeatureIds.Where(id => !string.IsNullOrWhiteSpace(id)).ToList().AsReadOnly()
+                ? countsAsFeatureIds.Where(id => !string.IsNullOrWhiteSpace(id)).Distinct(StringComparer.OrdinalIgnoreCase).ToList().AsReadOnly()
                 : (IReadOnlyList<string>)Array.Empty<string>();
+            SourceModificationId = string.IsNullOrWhiteSpace(sourceModificationId) ? null : sourceModificationId;
+            SourceModificationName = string.IsNullOrWhiteSpace(sourceModificationName) ? null : sourceModificationName;
+            IsFeatureVariant = isFeatureVariant;
+            ReplacedFeatureNames = replacedFeatureNames != null
+                ? replacedFeatureNames.Where(n => !string.IsNullOrWhiteSpace(n)).ToList().AsReadOnly()
+                : (IReadOnlyList<string>)Array.Empty<string>();
+            CanRestore = canRestore;
         }
 
         public bool MatchesFeatureId(string? featureId) {
@@ -234,6 +251,11 @@ namespace PlayMore35.Global {
         }
     }
 
+    public enum InvalidatedModificationKind {
+        SubstitutionLevel,
+        FeatureModification
+    }
+
     /// <summary>
     /// Immutable record of a class modification invalidated during resolution for auto-pruning.
     /// </summary>
@@ -241,14 +263,17 @@ namespace PlayMore35.Global {
         public ProgressionSlotKey Slot { get; }
         public string ModificationId { get; }
         public string Reason { get; }
+        public InvalidatedModificationKind Kind { get; }
 
         public InvalidatedClassModification(
             ProgressionSlotKey slot,
             string modificationId,
-            string reason) {
+            string reason,
+            InvalidatedModificationKind kind = InvalidatedModificationKind.SubstitutionLevel) {
             Slot = slot ?? throw new ArgumentNullException(nameof(slot));
             ModificationId = modificationId ?? "";
             Reason = reason ?? "";
+            Kind = kind;
         }
     }
 
@@ -383,6 +408,7 @@ namespace PlayMore35.Global {
         public string? ActiveSubstitutionLevelId { get; }
         public string? ActiveSubstitutionLevelName { get; }
         public IReadOnlyList<SubstitutionLevelSet> EligibleSubstitutionLevels { get; }
+        public IReadOnlyDictionary<string, IReadOnlyList<FeatureModification>> PerFeatureEligible { get; }
 
         public LevelModificationOptions(
             int levelIndex,
@@ -394,7 +420,8 @@ namespace PlayMore35.Global {
             IEnumerable<ClassVariant>? eligibleVariants,
             string? activeSubstitutionLevelId = null,
             string? activeSubstitutionLevelName = null,
-            IEnumerable<SubstitutionLevelSet>? eligibleSubstitutionLevels = null) {
+            IEnumerable<SubstitutionLevelSet>? eligibleSubstitutionLevels = null,
+            IDictionary<string, IReadOnlyList<FeatureModification>>? perFeatureEligible = null) {
             LevelIndex = levelIndex;
             BaseClassName = baseClassName ?? "";
             ClassLevel = classLevel;
@@ -405,6 +432,13 @@ namespace PlayMore35.Global {
             ActiveSubstitutionLevelId = string.IsNullOrWhiteSpace(activeSubstitutionLevelId) ? null : activeSubstitutionLevelId;
             ActiveSubstitutionLevelName = string.IsNullOrWhiteSpace(activeSubstitutionLevelName) ? null : activeSubstitutionLevelName;
             EligibleSubstitutionLevels = (eligibleSubstitutionLevels ?? Array.Empty<SubstitutionLevelSet>()).ToList().AsReadOnly();
+            var perFeatureMap = new Dictionary<string, IReadOnlyList<FeatureModification>>(StringComparer.OrdinalIgnoreCase);
+            if (perFeatureEligible != null) {
+                foreach (var kvp in perFeatureEligible) {
+                    perFeatureMap[kvp.Key] = kvp.Value;
+                }
+            }
+            PerFeatureEligible = new ReadOnlyDictionary<string, IReadOnlyList<FeatureModification>>(perFeatureMap);
         }
     }
 
@@ -506,7 +540,25 @@ namespace PlayMore35.Global {
                     : effectiveSkills;
 
                 var levelFeatures = BuildEffectiveLevelFeatures(
-                    cls, variant, activeSubEntry, canonicalName, classLevel, slot, unlockedSet);
+                    cls, variant, activeSubEntry, canonicalName, classLevel, slot);
+
+                // Stage 3 (ACFs, iterative in selection order) & Stage 4 (CFVs, afterward)
+                ApplySlotFeatureModifications(
+                    character,
+                    catalog,
+                    slot,
+                    canonicalName,
+                    classLevel,
+                    levelFeatures,
+                    invalidatedEntries);
+
+                foreach (var resolvedFeature in levelFeatures) {
+                    foreach (var subsystemId in resolvedFeature.Feature.Subsystems) {
+                        if (!string.IsNullOrWhiteSpace(subsystemId)) {
+                            unlockedSet.Add(subsystemId);
+                        }
+                    }
+                }
 
                 resolvedLevels.Add(new ResolvedClassLevel(
                     levelIndex: levelIndex,
@@ -530,7 +582,21 @@ namespace PlayMore35.Global {
                         invalidatedEntries.Add(new InvalidatedClassModification(
                             kvp.Key,
                             kvp.Value ?? "",
-                            $"Substitution level slot '{kvp.Key}' is no longer present in class progression."));
+                            $"Substitution level slot '{kvp.Key}' is no longer present in class progression.",
+                            InvalidatedModificationKind.SubstitutionLevel));
+                    }
+                }
+            }
+
+            if (character.featureModifications != null) {
+                foreach (var assignment in character.featureModifications) {
+                    if (assignment == null) continue;
+                    if (!visitedSlots.Contains(assignment.Slot)) {
+                        invalidatedEntries.Add(new InvalidatedClassModification(
+                            assignment.Slot,
+                            assignment.ModificationId,
+                            $"Feature modification slot '{assignment.Slot}' is no longer present in class progression.",
+                            InvalidatedModificationKind.FeatureModification));
                     }
                 }
             }
@@ -598,6 +664,8 @@ namespace PlayMore35.Global {
                 ? Array.Empty<SubstitutionLevelSet>()
                 : catalog.GetSubstitutionLevelsForClassAtLevel(level.BaseClassName, level.ClassLevel);
 
+            var perFeatureEligible = ComputePerFeatureEligible(character, catalog, level);
+
             return new LevelModificationOptions(
                 levelIndex: levelIndex,
                 baseClassName: level.BaseClassName,
@@ -608,7 +676,8 @@ namespace PlayMore35.Global {
                 eligibleVariants: eligibleVariants,
                 activeSubstitutionLevelId: level.SubstitutionLevelId,
                 activeSubstitutionLevelName: level.SubstitutionLevelName,
-                eligibleSubstitutionLevels: eligibleSubLevels);
+                eligibleSubstitutionLevels: eligibleSubLevels,
+                perFeatureEligible: perFeatureEligible);
         }
 
         private static ClassVariant? ResolveActiveVariant(Character character, IRulesCatalog catalog, string canonicalBaseClass) {
@@ -669,14 +738,198 @@ namespace PlayMore35.Global {
             return skills.AsReadOnly();
         }
 
+        private static Dictionary<string, IReadOnlyList<FeatureModification>> ComputePerFeatureEligible(
+            Character character,
+            IRulesCatalog catalog,
+            ResolvedClassLevel level) {
+            var result = new Dictionary<string, IReadOnlyList<FeatureModification>>(StringComparer.OrdinalIgnoreCase);
+            if (level.Slot == null || level.Features.Count == 0) {
+                return result;
+            }
+
+            var appliedIdsAtSlot = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
+            if (character.featureModifications != null) {
+                foreach (var assignment in character.featureModifications) {
+                    if (assignment != null && assignment.Slot.Equals(level.Slot)) {
+                        appliedIdsAtSlot.Add(assignment.ModificationId);
+                    }
+                }
+            }
+
+            var candidates = catalog.GetFeatureModificationsForClassAtLevel(level.BaseClassName, level.ClassLevel);
+            if (candidates.Count == 0) {
+                return result;
+            }
+
+            foreach (var resolvedFeature in level.Features) {
+                var eligibleForFeature = new List<FeatureModification>();
+                foreach (var mod in candidates) {
+                    if (appliedIdsAtSlot.Contains(mod.Id)) {
+                        continue;
+                    }
+                    if (mod.ReplacesFeatures.Count != 1) {
+                        continue;
+                    }
+                    // Stage 3 ACFs run before Stage 4 CFVs, so a Stage 3 ACF cannot target a Stage 4 CFV feature.
+                    if (resolvedFeature.IsFeatureVariant && !mod.IsFeatureVariant) {
+                        continue;
+                    }
+                    string target = mod.ReplacesFeatures[0];
+                    if (MatchesDirectFeature(resolvedFeature.Feature, target)) {
+                        eligibleForFeature.Add(mod);
+                    }
+                }
+                if (eligibleForFeature.Count > 0) {
+                    result[resolvedFeature.Feature.Id] = eligibleForFeature.AsReadOnly();
+                }
+            }
+
+            return result;
+        }
+
+        private static void ApplySlotFeatureModifications(
+            Character character,
+            IRulesCatalog catalog,
+            ProgressionSlotKey slot,
+            string canonicalName,
+            int classLevel,
+            List<ResolvedClassFeature> levelFeatures,
+            List<InvalidatedClassModification> invalidatedEntries) {
+            if (character.featureModifications == null || character.featureModifications.Count == 0) {
+                return;
+            }
+
+            var stage3Assignments = new List<(FeatureModificationAssignment Assignment, FeatureModification Mod)>();
+            var stage4Assignments = new List<(FeatureModificationAssignment Assignment, FeatureModification Mod)>();
+
+            foreach (var assignment in character.featureModifications) {
+                if (assignment == null || !assignment.Slot.Equals(slot)) {
+                    continue;
+                }
+                if (!catalog.TryGetFeatureModification(assignment.ModificationId, out var mod)) {
+                    invalidatedEntries.Add(new InvalidatedClassModification(
+                        slot,
+                        assignment.ModificationId,
+                        $"Feature modification '{assignment.ModificationId}' was not found in the rules catalog.",
+                        InvalidatedModificationKind.FeatureModification));
+                    continue;
+                }
+                if (!mod.MatchesClassAndLevel(canonicalName, classLevel)) {
+                    invalidatedEntries.Add(new InvalidatedClassModification(
+                        slot,
+                        assignment.ModificationId,
+                        $"Feature modification '{mod.Name}' is not valid for {canonicalName} {classLevel}.",
+                        InvalidatedModificationKind.FeatureModification));
+                    continue;
+                }
+                if (mod.IsFeatureVariant) {
+                    stage4Assignments.Add((assignment, mod));
+                } else {
+                    stage3Assignments.Add((assignment, mod));
+                }
+            }
+
+            // Stage 3: ACFs iteratively in persisted selection order
+            foreach (var (_, mod) in stage3Assignments) {
+                ApplySingleFeatureModification(mod, slot, canonicalName, classLevel, levelFeatures, invalidatedEntries);
+            }
+
+            // Stage 4: CFVs after Stage 3 ACFs
+            foreach (var (_, mod) in stage4Assignments) {
+                ApplySingleFeatureModification(mod, slot, canonicalName, classLevel, levelFeatures, invalidatedEntries);
+            }
+        }
+
+        private static void ApplySingleFeatureModification(
+            FeatureModification mod,
+            ProgressionSlotKey slot,
+            string canonicalName,
+            int classLevel,
+            List<ResolvedClassFeature> levelFeatures,
+            List<InvalidatedClassModification> invalidatedEntries) {
+            var matchedIndices = new List<int>(mod.ReplacesFeatures.Count);
+            var usedIndices = new HashSet<int>();
+
+            foreach (var targetId in mod.ReplacesFeatures) {
+                int matchIdx = -1;
+                for (int i = 0; i < levelFeatures.Count; i++) {
+                    if (usedIndices.Contains(i)) continue;
+                    if (MatchesDirectFeature(levelFeatures[i].Feature, targetId)) {
+                        matchIdx = i;
+                        break;
+                    }
+                }
+                if (matchIdx < 0) {
+                    invalidatedEntries.Add(new InvalidatedClassModification(
+                        slot,
+                        mod.Id,
+                        $"Feature modification '{mod.Name}' requires '{targetId}' at {canonicalName} {classLevel}, which is not available.",
+                        InvalidatedModificationKind.FeatureModification));
+                    return;
+                }
+                usedIndices.Add(matchIdx);
+                matchedIndices.Add(matchIdx);
+            }
+
+            int insertIndex = matchedIndices.Count > 0 ? matchedIndices.Min() : levelFeatures.Count;
+            var replacedNames = new List<string>(matchedIndices.Count);
+            var primaryCountsAs = new List<string>();
+
+            for (int m = 0; m < matchedIndices.Count; m++) {
+                var replaced = levelFeatures[matchedIndices[m]];
+                string displayName = !string.IsNullOrWhiteSpace(replaced.Feature.Name)
+                    ? replaced.Feature.Name
+                    : replaced.Feature.Id;
+                replacedNames.Add(displayName);
+
+                if (mod.IsFeatureVariant && m == 0) {
+                    if (!string.IsNullOrWhiteSpace(replaced.Feature.Id)) {
+                        primaryCountsAs.Add(replaced.Feature.Id);
+                    }
+                    if (!string.IsNullOrWhiteSpace(replaced.Feature.Name)) {
+                        primaryCountsAs.Add(replaced.Feature.Name);
+                    }
+                    primaryCountsAs.AddRange(replaced.CountsAsFeatureIds);
+                }
+            }
+
+            foreach (int idx in matchedIndices.OrderByDescending(i => i)) {
+                levelFeatures.RemoveAt(idx);
+            }
+
+            for (int i = 0; i < mod.AddsFeatures.Count; i++) {
+                var addedFeature = mod.AddsFeatures[i];
+                IEnumerable<string>? countsAs = (mod.IsFeatureVariant && i == 0) ? primaryCountsAs : null;
+                var resolved = new ResolvedClassFeature(
+                    slot: slot,
+                    baseClassName: canonicalName,
+                    classLevel: classLevel,
+                    feature: addedFeature,
+                    countsAsFeatureIds: countsAs,
+                    sourceModificationId: mod.Id,
+                    sourceModificationName: mod.Name,
+                    isFeatureVariant: mod.IsFeatureVariant,
+                    replacedFeatureNames: replacedNames,
+                    canRestore: true);
+                levelFeatures.Insert(insertIndex + i, resolved);
+            }
+        }
+
+        private static bool MatchesDirectFeature(ClassFeature feature, string target) {
+            if (feature == null || string.IsNullOrWhiteSpace(target)) {
+                return false;
+            }
+            return string.Equals(feature.Id, target, StringComparison.OrdinalIgnoreCase) ||
+                   string.Equals(feature.Name, target, StringComparison.OrdinalIgnoreCase);
+        }
+
         private static List<ResolvedClassFeature> BuildEffectiveLevelFeatures(
             CharacterClass cls,
             ClassVariant? variant,
             SubstitutionLevelEntry? substitutionLevel,
             string canonicalName,
             int classLevel,
-            ProgressionSlotKey slot,
-            HashSet<string> unlockedSet) {
+            ProgressionSlotKey slot) {
             var levelFeatures = new List<ResolvedClassFeature>();
 
             HashSet<string>? removedIds = null;
@@ -699,11 +952,6 @@ namespace PlayMore35.Global {
                         continue;
                     }
                     levelFeatures.Add(new ResolvedClassFeature(slot, canonicalName, classLevel, feature));
-                    foreach (var subId in feature.Subsystems) {
-                        if (!string.IsNullOrWhiteSpace(subId)) {
-                            unlockedSet.Add(subId);
-                        }
-                    }
                 }
             }
 
@@ -711,11 +959,6 @@ namespace PlayMore35.Global {
                 foreach (var feature in addList) {
                     if (feature == null) continue;
                     levelFeatures.Add(new ResolvedClassFeature(slot, canonicalName, classLevel, feature));
-                    foreach (var subId in feature.Subsystems) {
-                        if (!string.IsNullOrWhiteSpace(subId)) {
-                            unlockedSet.Add(subId);
-                        }
-                    }
                 }
             }
 
@@ -723,11 +966,6 @@ namespace PlayMore35.Global {
                 foreach (var feature in substitutionLevel.AddFeatures) {
                     if (feature == null) continue;
                     levelFeatures.Add(new ResolvedClassFeature(slot, canonicalName, classLevel, feature));
-                    foreach (var subId in feature.Subsystems) {
-                        if (!string.IsNullOrWhiteSpace(subId)) {
-                            unlockedSet.Add(subId);
-                        }
-                    }
                 }
             }
 

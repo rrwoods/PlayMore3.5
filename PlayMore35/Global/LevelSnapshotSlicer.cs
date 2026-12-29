@@ -79,6 +79,7 @@ namespace PlayMore35.Global {
                 classLevels = character.classLevels.Take(level).ToList(),
                 classVariants = new Dictionary<string, string>(StringComparer.OrdinalIgnoreCase),
                 substitutionLevels = new Dictionary<ProgressionSlotKey, string>(),
+                featureModifications = new List<FeatureModificationAssignment>(),
                 abilityScoreIncrements = character.abilityScoreIncrements
                     .Where(kvp => kvp.Key <= level)
                     .ToDictionary(kvp => kvp.Key, kvp => kvp.Value),
@@ -155,6 +156,13 @@ namespace PlayMore35.Global {
                 int slotLevel = DynamicState.GetSlotLevel(character, catalog, kvp.Key);
                 if (slotLevel > 0 && slotLevel <= level) {
                     sliced.substitutionLevels[kvp.Key] = kvp.Value;
+                }
+            }
+
+            foreach (var fm in character.featureModifications) {
+                int slotLevel = DynamicState.GetSlotLevel(character, catalog, fm.Slot);
+                if (slotLevel > 0 && slotLevel <= level) {
+                    sliced.featureModifications.Add(new FeatureModificationAssignment(fm.Slot, fm.ModificationId));
                 }
             }
 

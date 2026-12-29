@@ -26,6 +26,7 @@ namespace PlayMore35.CharacterChoices {
         public IReadOnlyList<string> DistinctFrom { get; }
         public IToggle? When { get; }
         public ChoiceUniqueScope UniqueScope { get; }
+        public IReadOnlyList<string> Options { get; }
 
         public ChoiceDescriptor(
             string id,
@@ -40,7 +41,8 @@ namespace PlayMore35.CharacterChoices {
             IEnumerable<string>? excludeValues = null,
             IEnumerable<string>? distinctFrom = null,
             IToggle? when = null,
-            ChoiceUniqueScope uniqueScope = ChoiceUniqueScope.None) {
+            ChoiceUniqueScope uniqueScope = ChoiceUniqueScope.None,
+            IEnumerable<string>? options = null) {
             Id = id ?? "";
             Key = !string.IsNullOrWhiteSpace(key) ? key! : Id;
             Label = label ?? "";
@@ -54,6 +56,7 @@ namespace PlayMore35.CharacterChoices {
             DistinctFrom = NormalizeStringList(distinctFrom);
             When = when;
             UniqueScope = uniqueScope;
+            Options = NormalizeStringList(options);
         }
 
         public ChoiceDescriptor(JObject json)
@@ -70,7 +73,8 @@ namespace PlayMore35.CharacterChoices {
                 excludeValues: ParseStringList(json?["exclude_values"]),
                 distinctFrom: ParseStringList(json?["distinct_from"]),
                 when: Toggle.FromJson(json?["when"]),
-                uniqueScope: ParseUniqueScope((string?)json?["unique_scope"])) {
+                uniqueScope: ParseUniqueScope((string?)json?["unique_scope"]),
+                options: ParseStringList(json?["options"])) {
         }
 
         public static ChoiceUniqueScope ParseUniqueScope(string? value) {
@@ -145,6 +149,9 @@ namespace PlayMore35.CharacterChoices {
             }
             if (UniqueScope != ChoiceUniqueScope.None) {
                 json.Add(new JProperty("unique_scope", UniqueScope.ToString().ToLowerInvariant()));
+            }
+            if (Options.Count > 0) {
+                json.Add(new JProperty("options", new JArray(Options)));
             }
             return json;
         }

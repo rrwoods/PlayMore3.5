@@ -21,6 +21,7 @@ namespace PlayMore35.Rules {
         public IReadOnlyDictionary<string, CharacterClass> Classes { get; private set; } = new Dictionary<string, CharacterClass>();
         public IReadOnlyDictionary<string, ClassVariant> ClassVariants { get; private set; } = new Dictionary<string, ClassVariant>(StringComparer.OrdinalIgnoreCase);
         public IReadOnlyDictionary<string, SubstitutionLevelSet> SubstitutionLevels { get; private set; } = new Dictionary<string, SubstitutionLevelSet>(StringComparer.OrdinalIgnoreCase);
+        public IReadOnlyDictionary<string, FeatureModification> FeatureModifications { get; private set; } = new Dictionary<string, FeatureModification>(StringComparer.OrdinalIgnoreCase);
         public IReadOnlyDictionary<string, SubsystemElement> Feats { get; private set; } = new Dictionary<string, SubsystemElement>();
         public IReadOnlyDictionary<string, Weapon> Weapons { get; private set; } = new Dictionary<string, Weapon>();
         public IReadOnlyDictionary<string, Armor> Armors { get; private set; } = new Dictionary<string, Armor>();
@@ -55,6 +56,7 @@ namespace PlayMore35.Rules {
                 Classes = def.Classes;
                 ClassVariants = def.ClassVariants;
                 SubstitutionLevels = def.SubstitutionLevels;
+                FeatureModifications = def.FeatureModifications;
                 Feats = def.Feats;
                 Weapons = def.Weapons;
                 Armors = def.Armors;
@@ -137,6 +139,19 @@ namespace PlayMore35.Rules {
                 }
             }
             SubstitutionLevels = new ReadOnlyDictionary<string, SubstitutionLevelSet>(subLevels);
+
+            // 3d. Feature Modifications (ACFs & CFVs)
+            var featMods = new Dictionary<string, FeatureModification>(StringComparer.OrdinalIgnoreCase);
+            var featModsToken = GetResource(Properties.Resources.feature_modifications, "feature_modifications.json");
+            if (featModsToken is JArray featModsArr) {
+                foreach (var fmObj in featModsArr.OfType<JObject>()) {
+                    var featMod = new FeatureModification(fmObj);
+                    if (!string.IsNullOrWhiteSpace(featMod.Id)) {
+                        featMods[featMod.Id] = featMod;
+                    }
+                }
+            }
+            FeatureModifications = new ReadOnlyDictionary<string, FeatureModification>(featMods);
 
             // 4. Feats
             var feats = GetResource(Properties.Resources.feats, "feats.json")
@@ -323,6 +338,33 @@ namespace PlayMore35.Rules {
                 .Where(s => string.Equals(s.BaseClass, baseClassName, StringComparison.OrdinalIgnoreCase) &&
                             s.Levels.ContainsKey(classLevel))
                 .OrderBy(s => s.Name, StringComparer.OrdinalIgnoreCase)
+                .ToList()
+                .AsReadOnly();
+        }
+
+        public bool TryGetFeatureModification(string id, [NotNullWhen(true)] out FeatureModification? result) {
+            if (!string.IsNullOrWhiteSpace(id) && FeatureModifications.TryGetValue(id, out var exact)) {
+                result = exact;
+                return true;
+            }
+            result = null;
+            return false;
+        }
+
+        public FeatureModification GetFeatureModification(string id) {
+            if (TryGetFeatureModification(id, out var mod)) {
+                return mod;
+            }
+            throw new KeyNotFoundException($"FeatureModification '{id}' was not found in the rules catalog.");
+        }
+
+        public IReadOnlyList<FeatureModification> GetFeatureModificationsForClassAtLevel(string baseClassName, int classLevel) {
+            if (string.IsNullOrWhiteSpace(baseClassName) || classLevel < 1) {
+                return Array.Empty<FeatureModification>();
+            }
+            return FeatureModifications.Values
+                .Where(m => m.MatchesClassAndLevel(baseClassName, classLevel))
+                .OrderBy(m => m.Name, StringComparer.OrdinalIgnoreCase)
                 .ToList()
                 .AsReadOnly();
         }

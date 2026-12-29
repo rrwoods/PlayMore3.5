@@ -38,6 +38,8 @@ namespace PlayMore35.Global {
         void SetClassLevel(int levelIndex, string className);
         void SetClassVariant(string baseClassName, string? variantId);
         void SetSubstitutionLevel(ProgressionSlotKey slot, string? substitutionLevelId);
+        void AddFeatureModification(ProgressionSlotKey slot, string modificationId);
+        void RemoveFeatureModification(ProgressionSlotKey slot, string modificationId);
         LevelModificationOptions GetLevelModificationOptions(int levelIndex);
         void SetAbilityIncrement(int level, string ability);
         void SetRolledHp(int levelIndex, int roll);

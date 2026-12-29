@@ -88,13 +88,68 @@ namespace PlayMore35.UI {
         }
     }
 
+    public sealed class FeatureDisplayRow {
+        public ProgressionSlotKey Slot { get; }
+        public string FeatureId { get; }
+        public string DisplayName { get; }
+        public string Description { get; }
+        public GrantedClassFeature GrantedFeature { get; }
+        public IReadOnlyList<ResolvedChoiceNode> ChoiceNodes { get; }
+        public bool CanSwap { get; }
+        public string? SourceModificationId { get; }
+        public string? SourceModificationName { get; }
+        public bool IsFeatureVariant { get; }
+        public IReadOnlyList<string> ReplacedFeatureNames { get; }
+        public string SubheaderText { get; }
+        public bool CanRestore { get; }
+        public IReadOnlyList<ValidationWarning> Warnings { get; }
+
+        public FeatureDisplayRow(
+            GrantedClassFeature grantedFeature,
+            IReadOnlyList<ResolvedChoiceNode>? choiceNodes = null,
+            bool canSwap = false,
+            string? sourceModificationId = null,
+            string? sourceModificationName = null,
+            bool isFeatureVariant = false,
+            IEnumerable<string>? replacedFeatureNames = null,
+            bool canRestore = false,
+            IEnumerable<ValidationWarning>? warnings = null) {
+            GrantedFeature = grantedFeature ?? throw new ArgumentNullException(nameof(grantedFeature));
+            Slot = grantedFeature.Slot;
+            FeatureId = grantedFeature.ClassFeature.Id;
+            DisplayName = !string.IsNullOrWhiteSpace(grantedFeature.ClassFeature.Name)
+                ? grantedFeature.ClassFeature.Name
+                : grantedFeature.ClassFeature.Id;
+            Description = grantedFeature.ClassFeature.Description ?? "";
+            ChoiceNodes = (choiceNodes ?? Array.Empty<ResolvedChoiceNode>()).ToList().AsReadOnly();
+            CanSwap = canSwap;
+            SourceModificationId = string.IsNullOrWhiteSpace(sourceModificationId) ? null : sourceModificationId;
+            SourceModificationName = string.IsNullOrWhiteSpace(sourceModificationName) ? null : sourceModificationName;
+            IsFeatureVariant = isFeatureVariant;
+            var replacedList = (replacedFeatureNames ?? Array.Empty<string>())
+                .Where(n => !string.IsNullOrWhiteSpace(n))
+                .ToList();
+            ReplacedFeatureNames = replacedList.AsReadOnly();
+            SubheaderText = (isFeatureVariant && replacedList.Count > 0)
+                ? $"Variant {string.Join(" + ", replacedList)}"
+                : "";
+            CanRestore = canRestore;
+            Warnings = (warnings ?? Array.Empty<ValidationWarning>()).ToList().AsReadOnly();
+        }
+    }
+
     public sealed class LevelModificationProjection {
         public int LevelIndex { get; }
         public HeaderModificationProjection Header { get; }
+        public IReadOnlyList<FeatureDisplayRow> Features { get; }
 
-        public LevelModificationProjection(int levelIndex, HeaderModificationProjection header) {
+        public LevelModificationProjection(
+            int levelIndex,
+            HeaderModificationProjection header,
+            IEnumerable<FeatureDisplayRow>? features = null) {
             LevelIndex = levelIndex;
             Header = header ?? HeaderModificationProjection.Hidden;
+            Features = (features ?? Array.Empty<FeatureDisplayRow>()).ToList().AsReadOnly();
         }
     }
 
@@ -437,6 +492,8 @@ namespace PlayMore35.UI {
                 return new LevelModificationProjection(levelIndex, HeaderModificationProjection.Hidden);
             }
 
+            var features = BuildFeatureDisplayRows(_session, levelIndex, opts);
+
             if (opts.IsLockedToVariant) {
                 return new LevelModificationProjection(
                     levelIndex,
@@ -447,11 +504,12 @@ namespace PlayMore35.UI {
                         activeDisplayName: opts.ActiveVariantName,
                         baseClassName: opts.BaseClassName,
                         classLevel: opts.ClassLevel,
-                        options: Array.Empty<HeaderModificationOption>()));
+                        options: Array.Empty<HeaderModificationOption>()),
+                    features);
             }
 
             if (opts.EligibleVariants.Count == 0 && opts.EligibleSubstitutionLevels.Count == 0) {
-                return new LevelModificationProjection(levelIndex, HeaderModificationProjection.Hidden);
+                return new LevelModificationProjection(levelIndex, HeaderModificationProjection.Hidden, features);
             }
 
             var options = new List<HeaderModificationOption> {
@@ -503,7 +561,78 @@ namespace PlayMore35.UI {
                     baseClassName: opts.BaseClassName,
                     classLevel: opts.ClassLevel,
                     options: options,
-                    activeWarnings: activeWarnings));
+                    activeWarnings: activeWarnings),
+                features);
+        }
+
+        private static IReadOnlyList<FeatureDisplayRow> BuildFeatureDisplayRows(
+            ICharacterSession session,
+            int levelIndex,
+            LevelModificationOptions opts) {
+            var resolvedLevel = session.ClassProgression.GetLevel(levelIndex);
+            var grantedFeatures = session.GetGrantedClassFeatures(levelIndex);
+            if (resolvedLevel.IsEmpty || grantedFeatures.Count == 0) {
+                return Array.Empty<FeatureDisplayRow>();
+            }
+
+            int levelNumber = levelIndex + 1;
+            var rows = new List<FeatureDisplayRow>(grantedFeatures.Count);
+            var warningCache = new Dictionary<string, IReadOnlyList<ValidationWarning>>(StringComparer.OrdinalIgnoreCase);
+
+            for (int i = 0; i < grantedFeatures.Count; i++) {
+                var granted = grantedFeatures[i];
+                var resolvedFeature = i < resolvedLevel.Features.Count
+                    ? resolvedLevel.Features[i]
+                    : null;
+
+                var choiceNodes = ChoiceDescriptorResolver.ResolveClassFeatureChoiceNodes(session, granted, levelNumber);
+                bool canSwap = opts.PerFeatureEligible.TryGetValue(granted.ClassFeature.Id, out var eligibleMods) &&
+                               eligibleMods.Count > 0;
+
+                string? sourceModId = resolvedFeature?.SourceModificationId;
+                IReadOnlyList<ValidationWarning> modWarnings = Array.Empty<ValidationWarning>();
+                if (!string.IsNullOrWhiteSpace(sourceModId)) {
+                    if (!warningCache.TryGetValue(sourceModId!, out modWarnings)) {
+                        modWarnings = session.ValidateProgressionChoice(new ProgressionChoiceContext(
+                            ProgressionChoiceDomain.ClassModification,
+                            sourceModId!,
+                            acquisitionLevel: levelNumber,
+                            slot: granted.Slot));
+                        warningCache[sourceModId!] = modWarnings;
+                    }
+                }
+
+                rows.Add(new FeatureDisplayRow(
+                    grantedFeature: granted,
+                    choiceNodes: choiceNodes,
+                    canSwap: canSwap,
+                    sourceModificationId: sourceModId,
+                    sourceModificationName: resolvedFeature?.SourceModificationName,
+                    isFeatureVariant: resolvedFeature?.IsFeatureVariant ?? false,
+                    replacedFeatureNames: resolvedFeature?.ReplacedFeatureNames,
+                    canRestore: resolvedFeature?.CanRestore ?? false,
+                    warnings: modWarnings));
+            }
+
+            return rows.AsReadOnly();
+        }
+
+        public void RemoveFeatureModification(int levelIndex, string modificationId) {
+            var session = RequireSession();
+            if (levelIndex < 0 || levelIndex >= CurrentLevelCount) {
+                throw new ArgumentOutOfRangeException(nameof(levelIndex), $"Level index {levelIndex} is out of range.");
+            }
+            if (string.IsNullOrWhiteSpace(modificationId)) {
+                return;
+            }
+
+            var level = session.ClassProgression.GetLevel(levelIndex);
+            if (level.IsEmpty || level.Slot == null) {
+                return;
+            }
+
+            session.RemoveFeatureModification(level.Slot, modificationId);
+            NotifySessionChanged(RefreshScope.CharacterState);
         }
 
         public void ApplyHeaderModification(int levelIndex, HeaderModificationKind kind, string? modificationId) {

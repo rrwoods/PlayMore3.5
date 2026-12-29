@@ -29,6 +29,7 @@ namespace PlayMore35.CharacterChoices {
         public List<string> classLevels = new List<string> { DEFAULT_CLASS };
         public Dictionary<string, string> classVariants = new Dictionary<string, string>(StringComparer.OrdinalIgnoreCase);
         public Dictionary<ProgressionSlotKey, string> substitutionLevels = new Dictionary<ProgressionSlotKey, string>();
+        public List<FeatureModificationAssignment> featureModifications = new List<FeatureModificationAssignment>();
         public Dictionary<int, string> abilityScoreIncrements = new Dictionary<int, string>();
         public List<int> rolledHitDice = new List<int>();
         public Dictionary<string, List<int>> skillRanks = new Dictionary<string, List<int>>(); // {skill name -> ranks at each level}
@@ -67,6 +68,7 @@ namespace PlayMore35.CharacterChoices {
                 new JProperty("substitution levels", new JArray(substitutionLevels.Select(x => new JObject(
                     new JProperty("slot", x.Key.ToJson()),
                     new JProperty("id", x.Value))))),
+                new JProperty("feature modifications", new JArray(featureModifications.Select(fm => fm.ToJson()))),
                 new JProperty("incremented", new JObject(abilityScoreIncrements.Select(x => new JProperty("" + x.Key, x.Value)))),
                 new JProperty("hit die rolls", new JArray(rolledHitDice)),
                 new JProperty("skill ranks", new JObject(skillRanks
@@ -139,6 +141,10 @@ namespace PlayMore35.CharacterChoices {
                     }
                 }
             }
+
+            featureModifications = json["feature modifications"] is JArray featModsArr
+                ? featModsArr.OfType<JObject>().Select(o => new FeatureModificationAssignment(o)).ToList()
+                : new List<FeatureModificationAssignment>();
 
             abilityScoreIncrements = json["incremented"] is JObject incObj
                 ? incObj.Properties().ToDictionary(x => int.Parse(x.Name), x => (string)x.Value!)

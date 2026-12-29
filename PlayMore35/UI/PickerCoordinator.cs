@@ -11,6 +11,7 @@ namespace PlayMore35.UI {
         Feat,
         FeatChoice,
         ClassFeatureChoice,
+        ClassModification,
         SubsystemSlot
     }
 
@@ -46,6 +47,13 @@ namespace PlayMore35.UI {
             ChoiceDescriptor = choiceDescriptor ?? throw new ArgumentNullException(nameof(choiceDescriptor));
         }
 
+        public PickerSlotTarget(int levelIndex, ProgressionSlotKey classSlotKey, string? targetFeatureId) {
+            Kind = PickerTargetKind.ClassModification;
+            LevelIndex = levelIndex;
+            ClassSlotKey = classSlotKey ?? throw new ArgumentNullException(nameof(classSlotKey));
+            FeatureId = string.IsNullOrWhiteSpace(targetFeatureId) ? null : targetFeatureId;
+        }
+
         public PickerSlotTarget(int levelIndex, SubsystemProgressionSlotDescriptor group, int slotIndex, bool isSwap = false) {
             Kind = PickerTargetKind.SubsystemSlot;
             LevelIndex = levelIndex;
@@ -76,6 +84,7 @@ namespace PlayMore35.UI {
 
             _drawer.OptionSelected += OnDrawerOptionSelected;
             _drawer.Closed += OnDrawerClosed;
+            _tabCoordinator.RefreshRequested += OnTabRefreshRequested;
         }
 
         public void OpenFeatSlotPicker(int levelIndex, ProgressionSlotKey featSlotKey) {
@@ -157,6 +166,82 @@ namespace PlayMore35.UI {
 
             SetActiveTarget(new PickerSlotTarget(levelIndex, featSlotKey, descriptor));
             _drawer.Open(spec);
+        }
+
+        public void OpenClassModificationPicker(int levelIndex, string? targetFeatureId = null) {
+            var session = RequireSession();
+            var level = session.ClassProgression.GetLevel(levelIndex);
+            if (level.IsEmpty || level.Slot == null) {
+                ClosePicker();
+                return;
+            }
+
+            var opts = session.GetLevelModificationOptions(levelIndex);
+            IReadOnlyList<FeatureModification> eligible;
+            string title;
+            int levelNumber = levelIndex + 1;
+
+            if (!string.IsNullOrWhiteSpace(targetFeatureId)) {
+                if (!opts.PerFeatureEligible.TryGetValue(targetFeatureId!, out eligible) || eligible.Count == 0) {
+                    ClosePicker();
+                    return;
+                }
+                var targetFeature = level.Features.FirstOrDefault(f =>
+                    string.Equals(f.Feature.Id, targetFeatureId, StringComparison.OrdinalIgnoreCase) ||
+                    string.Equals(f.Feature.Name, targetFeatureId, StringComparison.OrdinalIgnoreCase));
+                string targetDisplay = targetFeature != null && !string.IsNullOrWhiteSpace(targetFeature.Feature.Name)
+                    ? targetFeature.Feature.Name
+                    : targetFeatureId!;
+                title = $"Swap {targetDisplay} (Level {levelNumber})";
+            } else {
+                eligible = opts.PerFeatureEligible.Values
+                    .SelectMany(list => list)
+                    .GroupBy(m => m.Id, StringComparer.OrdinalIgnoreCase)
+                    .Select(g => g.First())
+                    .OrderBy(m => m.Name, StringComparer.OrdinalIgnoreCase)
+                    .ToList();
+                title = $"Class Modifications (Level {levelNumber})";
+            }
+
+            var templateContext = new ProgressionChoiceContext(
+                ProgressionChoiceDomain.ClassModification,
+                choiceValue: "",
+                acquisitionLevel: levelNumber,
+                slot: level.Slot);
+            var batchWarnings = session.ValidateProgressionChoices(templateContext, eligible.Select(m => m.Id));
+
+            var options = new List<PickerOption>(eligible.Count);
+            foreach (var mod in eligible) {
+                string replacedLabel = string.Join(" + ", mod.ReplacesFeatures);
+                string subheader = mod.IsFeatureVariant
+                    ? $"Variant {replacedLabel}"
+                    : $"Replaces {replacedLabel}";
+                IReadOnlyList<ValidationWarning> warnings = batchWarnings.TryGetValue(mod.Id, out var w)
+                    ? w
+                    : Array.Empty<ValidationWarning>();
+
+                string capturedId = mod.Id;
+                string capturedName = mod.Name;
+                string capturedSubheader = subheader;
+                string capturedDesc = mod.Description;
+                IReadOnlyList<ValidationWarning> capturedWarnings = warnings;
+                var capturedAccent = mod.IsFeatureVariant ? BuildTabPalette.Steel : BuildTabPalette.Brass;
+
+                options.Add(new PickerOption(
+                    id: capturedId,
+                    displayName: capturedName,
+                    searchText: $"{capturedName} {capturedSubheader} {capturedDesc}",
+                    cardFactory: () => new DetailedOptionCard(
+                        capturedName,
+                        capturedSubheader,
+                        capturedDesc,
+                        capturedWarnings,
+                        accentColor: capturedAccent),
+                    warnings: warnings));
+            }
+
+            SetActiveTarget(new PickerSlotTarget(levelIndex, level.Slot, targetFeatureId));
+            _drawer.Open(new PickerSpec(title, options, showHideInvalidToggle: true));
         }
 
         public void OpenClassFeatureChoicePicker(int levelIndex, ProgressionSlotKey classSlotKey, string featureId, ChoiceDescriptor descriptor) {
@@ -244,6 +329,19 @@ namespace PlayMore35.UI {
                 }
 
                 return BuildCatalogOnlySubsystemPickerSpec(session, title, templateContext, descriptor);
+            }
+
+            if (descriptor.Options.Count > 0) {
+                var options = new List<PickerOption>(descriptor.Options.Count);
+                foreach (var opt in descriptor.Options) {
+                    string capturedName = opt;
+                    options.Add(new PickerOption(
+                        id: capturedName,
+                        displayName: capturedName,
+                        searchText: capturedName,
+                        cardFactory: () => new SimpleOptionCard(capturedName)));
+                }
+                return new PickerSpec(title, options, showHideInvalidToggle: false);
             }
 
             if (string.Equals(descriptor.Domain, "CatalogChoices", StringComparison.OrdinalIgnoreCase)) {
@@ -436,6 +534,41 @@ namespace PlayMore35.UI {
         public void Dispose() {
             _drawer.OptionSelected -= OnDrawerOptionSelected;
             _drawer.Closed -= OnDrawerClosed;
+            _tabCoordinator.RefreshRequested -= OnTabRefreshRequested;
+        }
+
+        private void OnTabRefreshRequested(RefreshScope scope) {
+            if (scope != RefreshScope.CharacterState || _activeTarget == null) {
+                return;
+            }
+            var session = _tabCoordinator.Session;
+            if (session == null || _activeTarget.LevelIndex != _tabCoordinator.SelectedLevelIndex) {
+                ClosePicker();
+                return;
+            }
+
+            if (_activeTarget.Kind == PickerTargetKind.ClassModification) {
+                var level = session.ClassProgression.GetLevel(_activeTarget.LevelIndex);
+                if (level.IsEmpty || level.Slot == null || !level.Slot.Equals(_activeTarget.ClassSlotKey)) {
+                    ClosePicker();
+                    return;
+                }
+                if (!string.IsNullOrWhiteSpace(_activeTarget.FeatureId)) {
+                    var opts = session.GetLevelModificationOptions(_activeTarget.LevelIndex);
+                    if (!opts.PerFeatureEligible.TryGetValue(_activeTarget.FeatureId!, out var eligible) || eligible.Count == 0) {
+                        ClosePicker();
+                    }
+                }
+            } else if (_activeTarget.Kind == PickerTargetKind.ClassFeatureChoice &&
+                       _activeTarget.ClassSlotKey != null &&
+                       !string.IsNullOrWhiteSpace(_activeTarget.FeatureId)) {
+                bool stillGranted = session.GetGrantedClassFeatures(_activeTarget.LevelIndex)
+                    .Any(f => f.Slot.Equals(_activeTarget.ClassSlotKey) &&
+                              string.Equals(f.ClassFeature.Id, _activeTarget.FeatureId, StringComparison.OrdinalIgnoreCase));
+                if (!stillGranted) {
+                    ClosePicker();
+                }
+            }
         }
 
         private void OnDrawerClosed(object? sender, EventArgs e) {
@@ -476,6 +609,35 @@ namespace PlayMore35.UI {
                     resolveNodes: levelNumber => ChoiceDescriptorResolver.ResolveFeatChoiceNodes(
                         session, target.FeatSlotKey, levelNumber, session.GetFeat(target.FeatSlotKey)),
                     openNext: nextDesc => OpenFeatChoicePicker(target.LevelIndex, target.FeatSlotKey, nextDesc));
+                return;
+            }
+
+            if (target.Kind == PickerTargetKind.ClassModification && target.ClassSlotKey != null) {
+                session.AddFeatureModification(target.ClassSlotKey, option.Id);
+                _tabCoordinator.NotifySessionChanged(RefreshScope.CharacterState);
+
+                // Auto-advance into OpenClassFeatureChoicePicker if any newly granted feature has an unfilled choice
+                var level = session.ClassProgression.GetLevel(target.LevelIndex);
+                var grantedList = session.GetGrantedClassFeatures(target.LevelIndex);
+                for (int i = 0; i < level.Features.Count && i < grantedList.Count; i++) {
+                    var resolvedFeature = level.Features[i];
+                    if (!string.Equals(resolvedFeature.SourceModificationId, option.Id, StringComparison.OrdinalIgnoreCase)) {
+                        continue;
+                    }
+                    var nodes = ChoiceDescriptorResolver.ResolveClassFeatureChoiceNodes(
+                        session, grantedList[i], target.LevelIndex + 1);
+                    var nextUnfilled = nodes.FirstOrDefault(n => n.IsUnfilled);
+                    if (nextUnfilled != null) {
+                        OpenClassFeatureChoicePicker(
+                            target.LevelIndex,
+                            grantedList[i].Slot,
+                            grantedList[i].ClassFeature.Id,
+                            nextUnfilled.Descriptor);
+                        return;
+                    }
+                }
+
+                ClosePicker();
                 return;
             }
 

@@ -317,8 +317,76 @@ namespace PlayMore35.Global {
             CommitMutation(reconcileSlots: true);
         }
 
+        public void AddFeatureModification(ProgressionSlotKey slot, string modificationId) {
+            if (slot == null) {
+                throw new ArgumentNullException(nameof(slot));
+            }
+            if (slot.Kind != SlotKind.Class || string.IsNullOrWhiteSpace(slot.Source) || slot.Level < 1) {
+                throw new ArgumentException($"Feature modification slot must be a valid Class slot (got '{slot}').", nameof(slot));
+            }
+            if (string.IsNullOrWhiteSpace(modificationId)) {
+                throw new ArgumentException("Feature modification ID cannot be null or empty.", nameof(modificationId));
+            }
+
+            string canonicalBase = catalog.TryGetClass(slot.Source, out var cls) && !string.IsNullOrWhiteSpace(cls.Name)
+                ? cls.Name
+                : slot.Source;
+            var canonicalSlot = ProgressionSlotKey.Class(canonicalBase, slot.Level);
+
+            if (!catalog.TryGetFeatureModification(modificationId, out var mod)) {
+                throw new ArgumentException($"Feature modification '{modificationId}' was not found in the rules catalog.", nameof(modificationId));
+            }
+            if (!mod.MatchesClassAndLevel(canonicalBase, canonicalSlot.Level)) {
+                throw new InvalidOperationException(
+                    $"Feature modification '{mod.Name}' is not eligible for {canonicalBase} {canonicalSlot.Level}.");
+            }
+
+            bool alreadyApplied = character.featureModifications.Any(fm =>
+                fm.Slot.Equals(canonicalSlot) &&
+                string.Equals(fm.ModificationId, mod.Id, StringComparison.OrdinalIgnoreCase));
+            if (alreadyApplied) {
+                return;
+            }
+
+            // Hard-block missing trade targets: verify the modification resolves cleanly without invalidation
+            var candidateAssignment = new FeatureModificationAssignment(canonicalSlot, mod.Id);
+            character.featureModifications.Add(candidateAssignment);
+            var probe = ClassModificationResolver.Resolve(character, catalog);
+            var invalid = probe.InvalidatedEntries.FirstOrDefault(e =>
+                e.Kind == InvalidatedModificationKind.FeatureModification &&
+                e.Slot.Equals(canonicalSlot) &&
+                string.Equals(e.ModificationId, mod.Id, StringComparison.OrdinalIgnoreCase));
+            if (invalid != null) {
+                character.featureModifications.Remove(candidateAssignment);
+                throw new InvalidOperationException(invalid.Reason);
+            }
+
+            CommitMutation(reconcileSlots: true);
+        }
+
+        public void RemoveFeatureModification(ProgressionSlotKey slot, string modificationId) {
+            if (slot == null) {
+                throw new ArgumentNullException(nameof(slot));
+            }
+            if (string.IsNullOrWhiteSpace(modificationId)) {
+                return;
+            }
+
+            string canonicalBase = catalog.TryGetClass(slot.Source, out var cls) && !string.IsNullOrWhiteSpace(cls.Name)
+                ? cls.Name
+                : slot.Source;
+            var canonicalSlot = ProgressionSlotKey.Class(canonicalBase, slot.Level);
+
+            int removed = character.featureModifications.RemoveAll(fm =>
+                fm.Slot.Equals(canonicalSlot) &&
+                string.Equals(fm.ModificationId, modificationId, StringComparison.OrdinalIgnoreCase));
+            if (removed > 0) {
+                CommitMutation(reconcileSlots: true);
+            }
+        }
+
         private void PruneInvalidatedClassModifications() {
-            if (character.substitutionLevels.Count == 0) {
+            if (character.substitutionLevels.Count == 0 && character.featureModifications.Count == 0) {
                 return;
             }
             var resolved = ClassModificationResolver.Resolve(character, catalog);
@@ -326,7 +394,13 @@ namespace PlayMore35.Global {
                 return;
             }
             foreach (var invalid in resolved.InvalidatedEntries) {
-                character.substitutionLevels.Remove(invalid.Slot);
+                if (invalid.Kind == InvalidatedModificationKind.SubstitutionLevel) {
+                    character.substitutionLevels.Remove(invalid.Slot);
+                } else if (invalid.Kind == InvalidatedModificationKind.FeatureModification) {
+                    character.featureModifications.RemoveAll(fm =>
+                        fm.Slot.Equals(invalid.Slot) &&
+                        string.Equals(fm.ModificationId, invalid.ModificationId, StringComparison.OrdinalIgnoreCase));
+                }
             }
         }
 
@@ -725,9 +799,32 @@ namespace PlayMore35.Global {
             var activeSlots = new HashSet<ProgressionSlotKey>(
                 character.DetailClassLevels().Select(x => ProgressionSlotKey.Class(x.Item1, x.Item2)));
 
-            // 1. Clean up active slots: remove empty assignments and clear any remembered keys now actively chosen
+            var resolved = ClassModificationResolver.Resolve(character, catalog);
+            var grantedBySlot = new Dictionary<ProgressionSlotKey, HashSet<string>>();
+            foreach (var lvl in resolved.Levels) {
+                if (lvl.IsEmpty || lvl.Slot == null) continue;
+                if (!grantedBySlot.TryGetValue(lvl.Slot, out var ids)) {
+                    ids = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
+                    grantedBySlot[lvl.Slot] = ids;
+                }
+                foreach (var f in lvl.Features) {
+                    if (!string.IsNullOrWhiteSpace(f.Feature.Id)) {
+                        ids.Add(f.Feature.Id);
+                    }
+                }
+            }
+
+            bool IsFeatureGranted(ProgressionSlotKey slot, string featureId) =>
+                grantedBySlot.TryGetValue(slot, out var ids) && ids.Contains(featureId);
+
+            // 1. Clean up active slots: prune orphaned choices for removed/swapped features and empty assignments
             var activeAssignments = character.classFeatureChoices.Where(cf => activeSlots.Contains(cf.Slot)).ToList();
             foreach (var cf in activeAssignments) {
+                if (!IsFeatureGranted(cf.Slot, cf.FeatureId)) {
+                    character.classFeatureChoices.Remove(cf);
+                    RemoveRememberedClassFeatureChoice(cf.Slot, cf.FeatureId);
+                    continue;
+                }
                 bool hasValue = cf.Choices.Values.Any(v => !string.IsNullOrWhiteSpace(v));
                 if (!hasValue) {
                     character.classFeatureChoices.Remove(cf);
@@ -756,10 +853,13 @@ namespace PlayMore35.Global {
                 character.classFeatureChoices.Remove(cf);
             }
 
-            // 3. Restore: for active slots not currently chosen, restore from session cache if present
+            // 3. Restore: for active slots not currently chosen, restore from session cache if feature is granted
             foreach (var slot in activeSlots) {
                 if (!rememberedClassFeatureChoices.TryGetValue(slot, out var byFeature)) continue;
                 foreach (var kvp in byFeature.ToList()) {
+                    if (!IsFeatureGranted(slot, kvp.Key)) {
+                        continue;
+                    }
                     bool alreadyPresent = character.classFeatureChoices.Any(cf =>
                         cf.Slot.Equals(slot) &&
                         string.Equals(cf.FeatureId, kvp.Key, StringComparison.OrdinalIgnoreCase));
@@ -1088,23 +1188,27 @@ namespace PlayMore35.Global {
             }
 
             if (templateContext.Domain == ProgressionChoiceDomain.ClassModification) {
-                int evalLevel = GetClassEvalLevel(templateContext);
                 var modOverlay = new SnapshotOverlay(validatingSlot: templateContext.Slot);
-                var (modIntrinsicP, modIntrinsicD) = LevelSnapshotSlicer.DeriveSnapshot(
-                    physical, catalog, evalLevel, includeEquipped: false, includeFeats: true, modOverlay);
-                PhysicalState? modEquippedP = null;
-                DynamicState? modEquippedD = null;
+                var intrinsicCache = new Dictionary<int, (PhysicalState P, DynamicState D)>();
+                var equippedCache = new Dictionary<int, (PhysicalState P, DynamicState D)>();
 
                 foreach (var value in distinctValues) {
-                    var intrinsicWarnings = ClassPrerequisiteEvaluator.EvaluateModification(modIntrinsicP, modIntrinsicD, catalog, value);
+                    int evalLevel = GetClassModificationEvalLevel(templateContext, value);
+                    if (!intrinsicCache.TryGetValue(evalLevel, out var intrinsic)) {
+                        intrinsic = LevelSnapshotSlicer.DeriveSnapshot(
+                            physical, catalog, evalLevel, includeEquipped: false, includeFeats: true, modOverlay);
+                        intrinsicCache[evalLevel] = intrinsic;
+                    }
+                    var intrinsicWarnings = ClassPrerequisiteEvaluator.EvaluateModification(intrinsic.P, intrinsic.D, catalog, value);
                     if (intrinsicWarnings.Count == 0) {
                         results[value] = Array.Empty<ValidationWarning>();
                     } else {
-                        if (modEquippedP == null || modEquippedD == null) {
-                            (modEquippedP, modEquippedD) = LevelSnapshotSlicer.DeriveSnapshot(
+                        if (!equippedCache.TryGetValue(evalLevel, out var equipped)) {
+                            equipped = LevelSnapshotSlicer.DeriveSnapshot(
                                 physical, catalog, evalLevel, includeEquipped: true, includeFeats: true, modOverlay);
+                            equippedCache[evalLevel] = equipped;
                         }
-                        var equippedWarnings = ClassPrerequisiteEvaluator.EvaluateModification(modEquippedP, modEquippedD, catalog, value);
+                        var equippedWarnings = ClassPrerequisiteEvaluator.EvaluateModification(equipped.P, equipped.D, catalog, value);
                         results[value] = MergeDualPassWarnings(intrinsicWarnings, equippedWarnings);
                     }
                 }
@@ -1344,8 +1448,22 @@ namespace PlayMore35.Global {
                 new SnapshotOverlay(validatingSlot: context.Slot));
         }
 
+        private int GetClassModificationEvalLevel(ProgressionChoiceContext context, string modificationId) {
+            if (catalog.TryGetSubstitutionLevel(modificationId, out _)) {
+                return GetClassEvalLevel(context);
+            }
+            int acquisitionLevel = context.AcquisitionLevel;
+            if (acquisitionLevel <= 0 && context.Slot != null) {
+                acquisitionLevel = GetSlotLevel(context.Slot);
+            }
+            if (acquisitionLevel <= 0) {
+                acquisitionLevel = character.classLevels.Count;
+            }
+            return Math.Max(0, Math.Min(acquisitionLevel, character.classLevels.Count));
+        }
+
         private IReadOnlyList<ValidationWarning> ValidateClassModificationChoice(ProgressionChoiceContext context) {
-            int evalLevel = GetClassEvalLevel(context);
+            int evalLevel = GetClassModificationEvalLevel(context, context.ChoiceValue);
             return EvaluateDualPass(
                 evalLevel,
                 (p, d) => ClassPrerequisiteEvaluator.EvaluateModification(p, d, catalog, context.ChoiceValue),

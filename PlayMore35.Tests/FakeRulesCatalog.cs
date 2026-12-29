@@ -17,6 +17,7 @@ namespace PlayMore35.Tests {
         public Dictionary<string, CharacterClass> ClassesMap { get; } = new Dictionary<string, CharacterClass>(StringComparer.OrdinalIgnoreCase);
         public Dictionary<string, ClassVariant> ClassVariantsMap { get; } = new Dictionary<string, ClassVariant>(StringComparer.OrdinalIgnoreCase);
         public Dictionary<string, SubstitutionLevelSet> SubstitutionLevelsMap { get; } = new Dictionary<string, SubstitutionLevelSet>(StringComparer.OrdinalIgnoreCase);
+        public Dictionary<string, FeatureModification> FeatureModificationsMap { get; } = new Dictionary<string, FeatureModification>(StringComparer.OrdinalIgnoreCase);
         public Dictionary<string, SubsystemElement> FeatsMap { get; } = new Dictionary<string, SubsystemElement>(StringComparer.OrdinalIgnoreCase);
         public Dictionary<string, Weapon> WeaponsMap { get; } = new Dictionary<string, Weapon>(StringComparer.OrdinalIgnoreCase);
         public Dictionary<string, Armor> ArmorsMap { get; } = new Dictionary<string, Armor>(StringComparer.OrdinalIgnoreCase);
@@ -44,6 +45,15 @@ namespace PlayMore35.Tests {
                 var combined = new Dictionary<string, SubstitutionLevelSet>(StringComparer.OrdinalIgnoreCase);
                 foreach (var kvp in inner.SubstitutionLevels) combined[kvp.Key] = kvp.Value;
                 foreach (var kvp in SubstitutionLevelsMap) combined[kvp.Key] = kvp.Value;
+                return combined;
+            }
+        }
+        public IReadOnlyDictionary<string, FeatureModification> FeatureModifications {
+            get {
+                if (inner == null) return FeatureModificationsMap;
+                var combined = new Dictionary<string, FeatureModification>(StringComparer.OrdinalIgnoreCase);
+                foreach (var kvp in inner.FeatureModifications) combined[kvp.Key] = kvp.Value;
+                foreach (var kvp in FeatureModificationsMap) combined[kvp.Key] = kvp.Value;
                 return combined;
             }
         }
@@ -390,6 +400,36 @@ namespace PlayMore35.Tests {
                 .Where(s => string.Equals(s.BaseClass, baseClassName, StringComparison.OrdinalIgnoreCase) &&
                             s.Levels.ContainsKey(classLevel))
                 .OrderBy(s => s.Name, StringComparer.OrdinalIgnoreCase)
+                .ToList()
+                .AsReadOnly();
+        }
+
+        public bool TryGetFeatureModification(string id, [NotNullWhen(true)] out FeatureModification? result) {
+            if (!string.IsNullOrWhiteSpace(id) && FeatureModificationsMap.TryGetValue(id, out var val)) {
+                result = val;
+                return true;
+            }
+            if (inner != null) {
+                return inner.TryGetFeatureModification(id, out result);
+            }
+            result = null;
+            return false;
+        }
+
+        public FeatureModification GetFeatureModification(string id) {
+            if (TryGetFeatureModification(id, out var mod)) {
+                return mod;
+            }
+            throw new KeyNotFoundException($"FeatureModification '{id}' was not found in the rules catalog.");
+        }
+
+        public IReadOnlyList<FeatureModification> GetFeatureModificationsForClassAtLevel(string baseClassName, int classLevel) {
+            if (string.IsNullOrWhiteSpace(baseClassName) || classLevel < 1) {
+                return Array.Empty<FeatureModification>();
+            }
+            return FeatureModifications.Values
+                .Where(m => m.MatchesClassAndLevel(baseClassName, classLevel))
+                .OrderBy(m => m.Name, StringComparer.OrdinalIgnoreCase)
                 .ToList()
                 .AsReadOnly();
         }

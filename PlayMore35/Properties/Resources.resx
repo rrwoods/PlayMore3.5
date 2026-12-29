@@ -157,6 +157,9 @@
   <data name="substitution_levels" type="System.Resources.ResXFileRef, System.Windows.Forms">
     <value>..\resources\substitution_levels.json;System.Byte[], mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </data>
+  <data name="feature_modifications" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\resources\feature_modifications.json;System.Byte[], mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
   <data name="vestiges" type="System.Resources.ResXFileRef, System.Windows.Forms">
     <value>..\resources\vestiges.json;System.Byte[], mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </data>

@@ -131,7 +131,7 @@ namespace PlayMore35.Tests {
 
             var nodes = ChoiceDescriptorResolver.ResolveClassFeatureChoiceNodes(session, granted, 1);
             using var host = new Panel();
-            using var card = new ClassFeatureSlotCard(granted, nodes);
+            using var card = new ClassFeatureSlotCard(new FeatureDisplayRow(granted, nodes));
             bool clearedRaised = false;
             card.Cleared += (s, e) => clearedRaised = true;
             host.Controls.Add(card);
@@ -171,8 +171,8 @@ namespace PlayMore35.Tests {
 
             var granted = session.GetGrantedClassFeatures(0);
             using var host = new Panel();
-            using var cardWithDesc = new ClassFeatureSlotCard(granted[0], System.Array.Empty<ResolvedChoiceNode>());
-            using var cardWithoutDesc = new ClassFeatureSlotCard(granted[1], System.Array.Empty<ResolvedChoiceNode>());
+            using var cardWithDesc = new ClassFeatureSlotCard(new FeatureDisplayRow(granted[0], System.Array.Empty<ResolvedChoiceNode>()));
+            using var cardWithoutDesc = new ClassFeatureSlotCard(new FeatureDisplayRow(granted[1], System.Array.Empty<ResolvedChoiceNode>()));
             host.Controls.Add(cardWithDesc);
             host.Controls.Add(cardWithoutDesc);
 
@@ -417,7 +417,7 @@ namespace PlayMore35.Tests {
             var nodes = ChoiceDescriptorResolver.ResolveClassFeatureChoiceNodes(session, granted, 1);
 
             using var host = new Panel();
-            using var card = new ClassFeatureSlotCard(granted, nodes);
+            using var card = new ClassFeatureSlotCard(new FeatureDisplayRow(granted, nodes));
             host.Controls.Add(card);
 
             var labels = card.Controls.OfType<Label>().ToList();
