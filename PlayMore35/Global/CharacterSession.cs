@@ -68,6 +68,7 @@ namespace PlayMore35.Global {
         public IReadOnlyCharacter Character => readOnlyCharacter;
         public Timeline Timeline => character.Timeline;
         public IRulesCatalog Catalog => catalog;
+        public ResolvedClassProgression ClassProgression => dynamicState.ClassProgression;
         public ChoiceBindingIndex ChoiceBindings => dynamicState.ChoiceBindings;
         public IEnumerable<SubsystemEngine> Subsystems => _subsystems.Values;
 
@@ -541,7 +542,7 @@ namespace PlayMore35.Global {
         }
 
         public IReadOnlyList<GrantedClassFeature> GetGrantedClassFeatures(int levelIndex) =>
-            DynamicState.GetGrantedClassFeatures(character, catalog, levelIndex);
+            DynamicState.GetGrantedClassFeatures(character, catalog, levelIndex, dynamicState.ClassProgression);
 
         public string? GetClassFeatureChoice(ProgressionSlotKey slot, string featureId, string choiceId) {
             if (slot == null || string.IsNullOrWhiteSpace(featureId)) return null;
@@ -673,20 +674,16 @@ namespace PlayMore35.Global {
             }
 
             bool changed = false;
-            var detailed = character.DetailClassLevels();
-            for (int levelIndex = 0; levelIndex < detailed.Count; levelIndex++) {
-                (string className, int classLevel) = detailed[levelIndex];
-                if (string.IsNullOrWhiteSpace(className) || !catalog.TryGetClass(className, out var cls)) {
+            var progression = dynamicState.ClassProgression;
+            for (int levelIndex = 0; levelIndex < progression.Levels.Count; levelIndex++) {
+                var resolvedLevel = progression.Levels[levelIndex];
+                if (resolvedLevel.IsEmpty || resolvedLevel.Slot == null || resolvedLevel.Features.Count == 0) {
                     continue;
                 }
 
-                int featureLevelIdx = classLevel - 1;
-                if (featureLevelIdx < 0 || featureLevelIdx >= cls.ClassFeatures.Count) {
-                    continue;
-                }
-
-                var classSlot = ProgressionSlotKey.Class(className, classLevel);
-                foreach (var feature in cls.ClassFeatures[featureLevelIdx]) {
+                var classSlot = resolvedLevel.Slot;
+                foreach (var resolvedFeature in resolvedLevel.Features) {
+                    var feature = resolvedFeature.Feature;
                     if (feature == null) continue;
 
                     var effective = choiceBindings.GetEffectiveDescriptors(classSlot, feature);
@@ -1350,9 +1347,9 @@ namespace PlayMore35.Global {
         }
 
         public bool IsClassSkill(string skill, int levelIndex) {
-            if (levelIndex < character.classLevels.Count) {
-                var @class = catalog.GetClass(character.classLevels[levelIndex]);
-                if (@class.ClassSkills.Contains(skill)) {
+            if (levelIndex >= 0 && levelIndex < dynamicState.ClassProgression.Levels.Count) {
+                var level = dynamicState.ClassProgression.Levels[levelIndex];
+                if (level.HasClassSkill(skill)) {
                     return true;
                 }
             }
@@ -1377,10 +1374,10 @@ namespace PlayMore35.Global {
                     intScore++;
                 }
             }
-            var cls = catalog.GetClass(character.classLevels[levelIndex]);
-            int allowed = cls.HitDie <= 0
+            var resolvedLevel = dynamicState.ClassProgression.GetLevel(levelIndex);
+            int allowed = resolvedLevel.HitDie <= 0
                 ? 0
-                : Math.Max(1, cls.SkillPoints + ((intScore / 2) - 5));
+                : Math.Max(1, resolvedLevel.SkillPoints + ((intScore / 2) - 5));
             if (levelIndex == 0) {
                 allowed *= 4;
             }
@@ -1790,20 +1787,24 @@ namespace PlayMore35.Global {
                 return Array.Empty<SubsystemProgressionSlotDescriptor>();
             }
 
-            var detailed = character.DetailClassLevels();
-            var (className, classLevel) = detailed[levelIndex];
-            if (string.IsNullOrEmpty(className) || !catalog.TryGetClass(className, out var classDef) || classDef.Subsystems == null || classDef.Subsystems.Count == 0) {
+            var resolvedLevel = dynamicState.ClassProgression.GetLevel(levelIndex);
+            if (resolvedLevel.IsEmpty || resolvedLevel.Slot == null ||
+                !dynamicState.ClassProgression.TryGetClass(resolvedLevel.BaseClassName, out var chassis) ||
+                chassis.Subsystems.Count == 0) {
                 return Array.Empty<SubsystemProgressionSlotDescriptor>();
             }
+
+            string className = resolvedLevel.BaseClassName;
+            int classLevel = resolvedLevel.ClassLevel;
 
             var result = new List<SubsystemProgressionSlotDescriptor>();
             int charLevel = levelIndex + 1;
             (PhysicalState Physical, DynamicState Dynamic)? snapL = null;
             (PhysicalState Physical, DynamicState Dynamic)? snapPrev = null;
 
-            foreach (var kvp in classDef.Subsystems) {
+            foreach (var kvp in chassis.Subsystems) {
                 string subsystemId = kvp.Key;
-                if (!classDef.IsSubsystemUnlocked(subsystemId, classLevel)) continue;
+                if (!dynamicState.ClassProgression.IsSubsystemUnlocked(className, subsystemId, classLevel)) continue;
                 var feature = kvp.Value;
                 if (feature.Progression == null || feature.Progression.Count == 0) continue;
 

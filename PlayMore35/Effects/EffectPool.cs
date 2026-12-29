@@ -456,17 +456,21 @@ namespace PlayMore35.Effects {
 
         // Base attack and saves, proficiencies, and subsystem-related features.
         // Not other class features.
-        public void GenerateClassEffects(CharacterClass @class, int level) {
-            AddStat(new Statistic($"{@class.Name} level"));
-            AddEffect(new Effect($"{@class.Name} level")
-                .AddModifier($"{@class.Name} level", new Modifier(level, ModifierTypes.BASE))
+        public void GenerateClassEffects(ResolvedClassChassis chassis) {
+            if (chassis == null) throw new ArgumentNullException(nameof(chassis));
+            string className = chassis.BaseClassName;
+            int level = chassis.LevelCount;
+
+            AddStat(new Statistic($"{className} level"));
+            AddEffect(new Effect($"{className} level")
+                .AddModifier($"{className} level", new Modifier(level, ModifierTypes.BASE))
             );
             AddStat(new Statistic(CHARACTER_LEVEL));
-            AddEffect(new Effect($"{@class.Name} character level contribution")
+            AddEffect(new Effect($"{className} character level contribution")
                 .AddModifier(CHARACTER_LEVEL, new Modifier(level, ModifierTypes.UNTYPED))
             );
             int baseAttackBonus = 0;
-            switch (@class.BaseAttackBonus) {
+            switch (chassis.BaseAttackBonus) {
                 case CharacterClass.BonusProgression.NONE:
                     baseAttackBonus = 0;
                     break;
@@ -480,39 +484,39 @@ namespace PlayMore35.Effects {
                     baseAttackBonus = level;
                     break;
             }
-            AddEffect(new Effect($"{@class.Name} base attack bonus")
+            AddEffect(new Effect($"{className} base attack bonus")
                 .AddModifier(BASE_ATTACK_BONUS, new Modifier(baseAttackBonus, ModifierTypes.BASE))
             );
 
-            AddEffect(new Effect($"{@class.Name} base Fort save")
-                .AddModifier(FORT_SAVES, new Modifier(BaseSaveBonus(@class.BaseFortSave, level), ModifierTypes.BASE))
+            AddEffect(new Effect($"{className} base Fort save")
+                .AddModifier(FORT_SAVES, new Modifier(BaseSaveBonus(chassis.BaseFortSave, level), ModifierTypes.BASE))
             );
-            AddEffect(new Effect($"{@class.Name} base Ref save")
-                .AddModifier(REF_SAVES, new Modifier(BaseSaveBonus(@class.BaseRefSave, level), ModifierTypes.BASE))
+            AddEffect(new Effect($"{className} base Ref save")
+                .AddModifier(REF_SAVES, new Modifier(BaseSaveBonus(chassis.BaseRefSave, level), ModifierTypes.BASE))
             );
-            AddEffect(new Effect($"{@class.Name} base Will save")
-                .AddModifier(WILL_SAVES, new Modifier(BaseSaveBonus(@class.BaseWillSave, level), ModifierTypes.BASE))
+            AddEffect(new Effect($"{className} base Will save")
+                .AddModifier(WILL_SAVES, new Modifier(BaseSaveBonus(chassis.BaseWillSave, level), ModifierTypes.BASE))
             );
 
-            Effect proficiencies = new Effect($"{@class.Name} proficiencies");
-            foreach (AttackMatcher proficiency in @class.WeaponProficiencies) {
+            Effect proficiencies = new Effect($"{className} proficiencies");
+            foreach (AttackMatcher proficiency in chassis.WeaponProficiencies) {
                 proficiencies.AddProficiency(proficiency);
             }
-            foreach (Armor.WeightCategory proficiency in @class.ArmorProficiencies) {
+            foreach (Armor.WeightCategory proficiency in chassis.ArmorProficiencies) {
                 proficiencies.AddProficiency(proficiency);
             }
-            foreach (bool proficiency in @class.ShieldProficiencies) {
+            foreach (bool proficiency in chassis.ShieldProficiencies) {
                 proficiencies.AddShieldProficiency(proficiency);
             }
-            foreach (string proficiency in @class.ExoticShieldProficiencies) {
+            foreach (string proficiency in chassis.ExoticShieldProficiencies) {
                 proficiencies.AddExoticShieldProficiency(proficiency);
             }
             AddEffect(proficiencies);
 
-            foreach (var kvp in @class.Subsystems) {
-                if (!@class.IsSubsystemUnlocked(kvp.Key, level)) continue;
+            foreach (var kvp in chassis.Subsystems) {
+                if (!chassis.IsSubsystemUnlocked(kvp.Key)) continue;
                 AddStats(kvp.Value.Stats.Select(x => new Statistic(x)));
-                var sourceScope = ChoiceBindingScope.ForSource(@class.Name);
+                var sourceScope = ChoiceBindingScope.ForSource(className);
                 foreach (Effect e in kvp.Value.Effects) {
                     AddEffect(e.ApplyBindings(ChoiceBindings, sourceScope));
                 }

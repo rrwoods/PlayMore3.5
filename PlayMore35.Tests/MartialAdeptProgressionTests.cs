@@ -37,8 +37,10 @@ namespace PlayMore35.Tests {
             int[] expectedMaxLevel = { 1, 1, 2, 2, 3, 3, 4, 4, 5, 5, 6, 6, 7, 7, 8, 8, 9, 9, 9, 9 };
 
             for (int lvl = 1; lvl <= 20; lvl++) {
-                var pool = new EffectPool(new Character());
-                pool.GenerateClassEffects(warblade, lvl);
+                var character = new Character { classLevels = Enumerable.Repeat("Warblade", lvl).ToList() };
+                var progression = ClassModificationResolver.Resolve(character, catalog);
+                var pool = new EffectPool(character);
+                pool.GenerateClassEffects(progression.Classes["Warblade"]);
                 for (int i = 0; i < lvl && i < warblade.ClassFeatures.Count; i++) {
                     foreach (var f in warblade.ClassFeatures[i]) {
                         foreach (var eff in f.Effects) {
@@ -80,8 +82,10 @@ namespace PlayMore35.Tests {
             int[] expectedMaxLevel = { 1, 1, 2, 2, 3, 3, 4, 4, 5, 5, 6, 6, 7, 7, 8, 8, 9, 9, 9, 9 };
 
             for (int lvl = 1; lvl <= 20; lvl++) {
-                var pool = new EffectPool(new Character());
-                pool.GenerateClassEffects(crusader, lvl);
+                var character = new Character { classLevels = Enumerable.Repeat("Crusader", lvl).ToList() };
+                var progression = ClassModificationResolver.Resolve(character, catalog);
+                var pool = new EffectPool(character);
+                pool.GenerateClassEffects(progression.Classes["Crusader"]);
                 for (int i = 0; i < lvl && i < crusader.ClassFeatures.Count; i++) {
                     foreach (var f in crusader.ClassFeatures[i]) {
                         foreach (var eff in f.Effects) {
@@ -122,8 +126,10 @@ namespace PlayMore35.Tests {
             int[] expectedMaxLevel = { 1, 1, 2, 2, 3, 3, 4, 4, 5, 5, 6, 6, 7, 7, 8, 8, 9, 9, 9, 9 };
 
             for (int lvl = 1; lvl <= 20; lvl++) {
-                var pool = new EffectPool(new Character());
-                pool.GenerateClassEffects(swordsage, lvl);
+                var character = new Character { classLevels = Enumerable.Repeat("Swordsage", lvl).ToList() };
+                var progression = ClassModificationResolver.Resolve(character, catalog);
+                var pool = new EffectPool(character);
+                pool.GenerateClassEffects(progression.Classes["Swordsage"]);
                 for (int i = 0; i < lvl && i < swordsage.ClassFeatures.Count; i++) {
                     foreach (var f in swordsage.ClassFeatures[i]) {
                         foreach (var eff in f.Effects) {

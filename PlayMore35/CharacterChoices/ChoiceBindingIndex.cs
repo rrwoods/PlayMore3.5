@@ -328,6 +328,7 @@ namespace PlayMore35.CharacterChoices {
         private readonly IReadOnlyDictionary<ProjectionScopeKey, IReadOnlyCollection<string>> _projectedLocalKeys;
         private readonly EffectPool? _evaluationPool;
         private readonly Equipped? _evaluationEquipped;
+        private readonly ResolvedClassProgression? _classProgression;
 
         public IReadOnlyList<Effect> MaterializedEffects { get; }
         public IReadOnlyList<MaterializedClassSkill> MaterializedClassSkills { get; }
@@ -343,7 +344,8 @@ namespace PlayMore35.CharacterChoices {
             IReadOnlyList<FlagDefinition> materializedFlags,
             IReadOnlyList<MaterializedSlotGrant> materializedSlots,
             EffectPool? evaluationPool = null,
-            Equipped? evaluationEquipped = null) {
+            Equipped? evaluationEquipped = null,
+            ResolvedClassProgression? classProgression = null) {
             _bindings = bindings;
             _nestedDescriptors = nestedDescriptors;
             _projectedLocalKeys = projectedLocalKeys;
@@ -353,30 +355,32 @@ namespace PlayMore35.CharacterChoices {
             MaterializedSlots = materializedSlots;
             _evaluationPool = evaluationPool;
             _evaluationEquipped = evaluationEquipped;
+            _classProgression = classProgression;
         }
 
-        public static ChoiceBindingIndex Collect(Character? character, IRulesCatalog? catalog) {
+        public static ChoiceBindingIndex Collect(
+            Character? character,
+            IRulesCatalog? catalog,
+            ResolvedClassProgression? classProgression = null) {
             if (character == null || catalog == null) {
                 return Empty;
             }
 
+            var progression = classProgression ?? ClassModificationResolver.Resolve(character, catalog);
             var collected = new List<ChoiceBinding>();
-            var detailed = character.DetailClassLevels();
 
-            for (int levelIndex = 0; levelIndex < detailed.Count; levelIndex++) {
-                int acquisitionLevel = levelIndex + 1;
-                (string className, int classLevel) = detailed[levelIndex];
-                if (string.IsNullOrWhiteSpace(className) || !catalog.TryGetClass(className, out var cls)) {
+            for (int levelIndex = 0; levelIndex < progression.Levels.Count; levelIndex++) {
+                var resolvedLevel = progression.Levels[levelIndex];
+                if (resolvedLevel.IsEmpty || resolvedLevel.Slot == null || resolvedLevel.Features.Count == 0) {
                     continue;
                 }
 
-                int featureLevelIdx = classLevel - 1;
-                if (featureLevelIdx < 0 || featureLevelIdx >= cls.ClassFeatures.Count) {
-                    continue;
-                }
+                int acquisitionLevel = resolvedLevel.LevelIndex + 1;
+                var classSlot = resolvedLevel.Slot;
+                string className = resolvedLevel.BaseClassName;
 
-                var classSlot = ProgressionSlotKey.Class(className, classLevel);
-                foreach (var feature in cls.ClassFeatures[featureLevelIdx]) {
+                foreach (var resolvedFeature in resolvedLevel.Features) {
+                    var feature = resolvedFeature.Feature;
                     if (feature == null || feature.Choices.Count == 0) {
                         continue;
                     }
@@ -385,7 +389,7 @@ namespace PlayMore35.CharacterChoices {
                         cf.Slot.Equals(classSlot) &&
                         string.Equals(cf.FeatureId, feature.Id, StringComparison.OrdinalIgnoreCase));
 
-                    var originScope = ChoiceBindingScope.Local(classSlot, feature.Id, cls.Name);
+                    var originScope = ChoiceBindingScope.Local(classSlot, feature.Id, className);
                     for (int descIdx = 0; descIdx < feature.Choices.Count; descIdx++) {
                         var descriptor = feature.Choices[descIdx];
                         if (descriptor == null) continue;
@@ -398,7 +402,8 @@ namespace PlayMore35.CharacterChoices {
                                 Array.Empty<Effect>(),
                                 Array.Empty<MaterializedClassSkill>(),
                                 Array.Empty<FlagDefinition>(),
-                                Array.Empty<MaterializedSlotGrant>());
+                                Array.Empty<MaterializedSlotGrant>(),
+                                classProgression: progression);
                             if (!snapshotSoFar.EvaluateWhen(descriptor.When, originScope)) {
                                 continue;
                             }
@@ -412,7 +417,7 @@ namespace PlayMore35.CharacterChoices {
                             assignment?.Choices,
                             descriptor.Key,
                             descriptor.Id,
-                            cls.Name,
+                            className,
                             acquisitionLevel,
                             feature.Id,
                             descIdx,
@@ -463,7 +468,15 @@ namespace PlayMore35.CharacterChoices {
             }
 
             if (collected.Count == 0) {
-                return Empty;
+                return new ChoiceBindingIndex(
+                    Array.Empty<ChoiceBinding>(),
+                    EmptyNestedDescriptors,
+                    EmptyProjectedLocalKeys,
+                    Array.Empty<Effect>(),
+                    Array.Empty<MaterializedClassSkill>(),
+                    Array.Empty<FlagDefinition>(),
+                    Array.Empty<MaterializedSlotGrant>(),
+                    classProgression: progression);
             }
 
             collected.Sort(CompareBindings);
@@ -474,7 +487,8 @@ namespace PlayMore35.CharacterChoices {
                 Array.Empty<Effect>(),
                 Array.Empty<MaterializedClassSkill>(),
                 Array.Empty<FlagDefinition>(),
-                Array.Empty<MaterializedSlotGrant>());
+                Array.Empty<MaterializedSlotGrant>(),
+                classProgression: progression);
         }
 
         /// <summary>
@@ -487,29 +501,28 @@ namespace PlayMore35.CharacterChoices {
             Character? character,
             IRulesCatalog? catalog,
             EffectPool? effectPool,
-            Equipped? equippedItems = null) {
+            Equipped? equippedItems = null,
+            ResolvedClassProgression? classProgression = null) {
             if (character == null || catalog == null) {
                 return this;
             }
 
+            var progression = classProgression ?? _classProgression ?? ClassModificationResolver.Resolve(character, catalog);
             var safeEquipped = equippedItems ?? new Equipped();
             var context = new ProjectionContext(this, character, catalog, effectPool, safeEquipped);
 
-            var detailed = character.DetailClassLevels();
-            for (int levelIndex = 0; levelIndex < detailed.Count; levelIndex++) {
-                int acquisitionLevel = levelIndex + 1;
-                (string className, int classLevel) = detailed[levelIndex];
-                if (string.IsNullOrWhiteSpace(className) || !catalog.TryGetClass(className, out var cls)) {
+            for (int levelIndex = 0; levelIndex < progression.Levels.Count; levelIndex++) {
+                var resolvedLevel = progression.Levels[levelIndex];
+                if (resolvedLevel.IsEmpty || resolvedLevel.Slot == null || resolvedLevel.Features.Count == 0) {
                     continue;
                 }
 
-                int featureLevelIdx = classLevel - 1;
-                if (featureLevelIdx < 0 || featureLevelIdx >= cls.ClassFeatures.Count) {
-                    continue;
-                }
+                int acquisitionLevel = resolvedLevel.LevelIndex + 1;
+                var classSlot = resolvedLevel.Slot;
+                string className = resolvedLevel.BaseClassName;
 
-                var classSlot = ProgressionSlotKey.Class(className, classLevel);
-                foreach (var feature in cls.ClassFeatures[featureLevelIdx]) {
+                foreach (var resolvedFeature in resolvedLevel.Features) {
+                    var feature = resolvedFeature.Feature;
                     if (feature == null) {
                         continue;
                     }
@@ -518,7 +531,7 @@ namespace PlayMore35.CharacterChoices {
                         cf.Slot.Equals(classSlot) &&
                         string.Equals(cf.FeatureId, feature.Id, StringComparison.OrdinalIgnoreCase));
 
-                    var originScope = ChoiceBindingScope.Local(classSlot, feature.Id, cls.Name);
+                    var originScope = ChoiceBindingScope.Local(classSlot, feature.Id, className);
 
                     // Re-evaluate conditional top-level ChoiceDescriptors against the real EffectPool
                     // so non-ChoiceToggle IToggles (e.g., FlagToggle, ConditionalToggle) evaluate accurately.
@@ -556,7 +569,7 @@ namespace PlayMore35.CharacterChoices {
                                     assignment?.Choices,
                                     descriptor.Key,
                                     descriptor.Id,
-                                    cls.Name,
+                                    className,
                                     acquisitionLevel,
                                     feature.Id,
                                     descIdx,
@@ -583,7 +596,7 @@ namespace PlayMore35.CharacterChoices {
                         }
                     }
 
-                    var target = new FeatureProjectionTarget(classSlot, cls.Name, feature.Id, acquisitionLevel, assignment);
+                    var target = new FeatureProjectionTarget(classSlot, className, feature.Id, acquisitionLevel, assignment);
                     foreach (var effect in feature.Effects) {
                         if (effect?.Projection == null) {
                             continue;
@@ -629,7 +642,8 @@ namespace PlayMore35.CharacterChoices {
                 context.MaterializedFlags.AsReadOnly(),
                 context.MaterializedSlots.AsReadOnly(),
                 effectPool,
-                safeEquipped);
+                safeEquipped,
+                progression);
         }
 
         public IReadOnlyList<ChoiceDescriptor> GetEffectiveDescriptors(ProgressionSlotKey? slot, ClassFeature? feature) {
@@ -710,17 +724,29 @@ namespace PlayMore35.CharacterChoices {
             // Resolve featureId and descriptor order on the slot if available.
             string effectiveFeatureId = featureId ?? "";
             int currentDescriptorIndex = -1;
-            if (slot != null && slot.Kind == SlotKind.Class && catalog != null &&
-                catalog.TryGetClass(slot.Source, out var cls)) {
-                int lvlIdx = slot.Level - 1;
-                if (lvlIdx >= 0 && lvlIdx < cls.ClassFeatures.Count) {
+            if (slot != null && slot.Kind == SlotKind.Class) {
+                IEnumerable<ClassFeature>? slotFeatures = null;
+                if (_classProgression != null) {
+                    var matchedLevel = _classProgression.Levels.FirstOrDefault(l =>
+                        !l.IsEmpty && l.Slot != null && l.Slot.Equals(slot));
+                    if (matchedLevel != null) {
+                        slotFeatures = matchedLevel.Features.Select(f => f.Feature);
+                    }
+                } else if (catalog != null && catalog.TryGetClass(slot.Source, out var cls)) {
+                    int lvlIdx = slot.Level - 1;
+                    if (lvlIdx >= 0 && lvlIdx < cls.ClassFeatures.Count) {
+                        slotFeatures = cls.ClassFeatures[lvlIdx];
+                    }
+                }
+                if (slotFeatures != null) {
+                    var featureList = slotFeatures.ToList();
                     ClassFeature? matchedFeature = null;
                     if (!string.IsNullOrWhiteSpace(effectiveFeatureId)) {
-                        matchedFeature = cls.ClassFeatures[lvlIdx].FirstOrDefault(f =>
+                        matchedFeature = featureList.FirstOrDefault(f =>
                             f != null && string.Equals(f.Id, effectiveFeatureId, StringComparison.OrdinalIgnoreCase));
                     }
                     if (matchedFeature == null && !string.IsNullOrWhiteSpace(descriptor.Id)) {
-                        foreach (var candidate in cls.ClassFeatures[lvlIdx]) {
+                        foreach (var candidate in featureList) {
                             if (candidate == null) continue;
                             var descs = GetEffectiveDescriptors(slot, candidate);
                             if (descs.Any(d => d != null && string.Equals(d.Id, descriptor.Id, StringComparison.OrdinalIgnoreCase))) {
