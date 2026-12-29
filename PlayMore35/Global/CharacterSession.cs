@@ -149,6 +149,18 @@ namespace PlayMore35.Global {
             if (character.bonusLanguages.Count > bonusLanguageCount) {
                 character.bonusLanguages.RemoveRange(bonusLanguageCount, character.bonusLanguages.Count - bonusLanguageCount);
             }
+
+            if (character.classVariants.Count > 0) {
+                var presentClasses = new HashSet<string>(
+                    character.classLevels.Where(c => !string.IsNullOrWhiteSpace(c)),
+                    StringComparer.OrdinalIgnoreCase);
+                var staleKeys = character.classVariants.Keys
+                    .Where(k => !presentClasses.Contains(k))
+                    .ToList();
+                foreach (var key in staleKeys) {
+                    character.classVariants.Remove(key);
+                }
+            }
         }
 
         private void InvalidateLevelSnapshots() {
@@ -233,6 +245,46 @@ namespace PlayMore35.Global {
             }
             character.classLevels[levelIndex] = className ?? "";
             CommitMutation(reconcileSlots: true);
+        }
+
+        public void SetClassVariant(string baseClassName, string? variantId) {
+            if (string.IsNullOrWhiteSpace(baseClassName)) {
+                throw new ArgumentException("Base class name cannot be null or empty.", nameof(baseClassName));
+            }
+            string canonicalBase = catalog.TryGetClass(baseClassName, out var cls) && !string.IsNullOrWhiteSpace(cls.Name)
+                ? cls.Name
+                : baseClassName;
+
+            if (string.IsNullOrWhiteSpace(variantId)) {
+                var keysToRemove = character.classVariants.Keys
+                    .Where(k => string.Equals(k, canonicalBase, StringComparison.OrdinalIgnoreCase))
+                    .ToList();
+                foreach (var key in keysToRemove) {
+                    character.classVariants.Remove(key);
+                }
+                CommitMutation(reconcileSlots: true);
+                return;
+            }
+
+            if (!catalog.TryGetClassVariant(variantId!, out var variant)) {
+                throw new ArgumentException($"Class variant '{variantId}' was not found in the rules catalog.", nameof(variantId));
+            }
+            if (!string.Equals(variant.BaseClass, canonicalBase, StringComparison.OrdinalIgnoreCase)) {
+                throw new ArgumentException(
+                    $"Class variant '{variant.Id}' targets '{variant.BaseClass}', not '{canonicalBase}'.",
+                    nameof(variantId));
+            }
+
+            character.classVariants[canonicalBase] = variant.Id;
+            CommitMutation(reconcileSlots: true);
+        }
+
+        public LevelModificationOptions GetLevelModificationOptions(int levelIndex) {
+            return ClassModificationResolver.GetLevelOptions(
+                character,
+                catalog,
+                dynamicState.ClassProgression,
+                levelIndex);
         }
 
         public void SetAbilityIncrement(int level, string ability) {

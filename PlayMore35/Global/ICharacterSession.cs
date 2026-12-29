@@ -36,6 +36,8 @@ namespace PlayMore35.Global {
         void SetAssignedAbilityScore(string ability, int score);
         void SetBonusLanguage(int index, string language);
         void SetClassLevel(int levelIndex, string className);
+        void SetClassVariant(string baseClassName, string? variantId);
+        LevelModificationOptions GetLevelModificationOptions(int levelIndex);
         void SetAbilityIncrement(int level, string ability);
         void SetRolledHp(int levelIndex, int roll);
         void SetSkillRanks(string skill, int levelIndex, int ranks);

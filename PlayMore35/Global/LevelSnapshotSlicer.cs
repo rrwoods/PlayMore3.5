@@ -77,6 +77,7 @@ namespace PlayMore35.Global {
                 bonusLanguages = new List<string>(character.bonusLanguages),
                 assignedAbilityScores = new Dictionary<string, int>(character.assignedAbilityScores),
                 classLevels = character.classLevels.Take(level).ToList(),
+                classVariants = new Dictionary<string, string>(StringComparer.OrdinalIgnoreCase),
                 abilityScoreIncrements = character.abilityScoreIncrements
                     .Where(kvp => kvp.Key <= level)
                     .ToDictionary(kvp => kvp.Key, kvp => kvp.Value),
@@ -140,6 +141,12 @@ namespace PlayMore35.Global {
             foreach (var cls in sliced.classLevels) {
                 if (!string.IsNullOrEmpty(cls)) {
                     slicedClassLevelCounts[cls] = slicedClassLevelCounts.TryGetValue(cls, out int c) ? c + 1 : 1;
+                }
+            }
+
+            foreach (var kvp in character.classVariants) {
+                if (slicedClassLevelCounts.ContainsKey(kvp.Key)) {
+                    sliced.classVariants[kvp.Key] = kvp.Value;
                 }
             }
 

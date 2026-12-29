@@ -128,6 +128,7 @@
       <DependentUpon>AddItemDialog.cs</DependentUpon>
     </Compile>
     <Compile Include="CharacterChoices\CharacterClass.cs" />
+    <Compile Include="CharacterChoices\ClassVariant.cs" />
     <Compile Include="CharacterChoices\ExternalEffect.cs" />
     <Compile Include="CharacterChoices\SlotKind.cs" />
     <Compile Include="CharacterChoices\ProgressionSlotKey.cs" />
@@ -414,6 +415,7 @@
     <None Include="Resources\items.json" />
     <EmbeddedResource Include="Resources\Scala_SansRegular_LF.ttf" />
     <None Include="Resources\classes.json" />
+    <None Include="Resources\class_variants.json" />
     <None Include="Resources\external.json" />
     <None Include="Resources\races.json" />
     <None Include="Resources\shields.json" />

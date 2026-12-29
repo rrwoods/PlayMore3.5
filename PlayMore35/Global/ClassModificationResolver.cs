@@ -62,6 +62,7 @@ namespace PlayMore35.Global {
         public ProgressionSlotKey? Slot { get; }
         public string BaseClassName { get; }
         public string DisplayName { get; }
+        public string? VariantId { get; }
         public int ClassLevel { get; }
         public int HitDie { get; }
         public int SkillPoints { get; }
@@ -79,11 +80,13 @@ namespace PlayMore35.Global {
             int skillPoints,
             IEnumerable<string>? classSkills,
             IEnumerable<ResolvedClassFeature>? features,
-            bool isEmpty = false) {
+            bool isEmpty = false,
+            string? variantId = null) {
             LevelIndex = levelIndex;
             Slot = slot;
             BaseClassName = baseClassName ?? "";
             DisplayName = displayName ?? "";
+            VariantId = string.IsNullOrWhiteSpace(variantId) ? null : variantId;
             ClassLevel = classLevel;
             HitDie = hitDie;
             SkillPoints = skillPoints;
@@ -127,6 +130,7 @@ namespace PlayMore35.Global {
 
         public string BaseClassName { get; }
         public string DisplayName { get; }
+        public string? VariantId { get; }
         public int LevelCount { get; }
         public int HitDie { get; }
         public int SkillPoints { get; }
@@ -161,9 +165,11 @@ namespace PlayMore35.Global {
             IEnumerable<Statistic>? newStats,
             IEnumerable<string>? tags,
             IDictionary<string, SubsystemFeature>? subsystems,
-            IEnumerable<string>? unlockedSubsystems) {
+            IEnumerable<string>? unlockedSubsystems,
+            string? variantId = null) {
             BaseClassName = baseClassName ?? "";
             DisplayName = string.IsNullOrWhiteSpace(displayName) ? BaseClassName : displayName;
+            VariantId = string.IsNullOrWhiteSpace(variantId) ? null : variantId;
             LevelCount = levelCount;
             HitDie = hitDie;
             SkillPoints = skillPoints;
@@ -345,6 +351,46 @@ namespace PlayMore35.Global {
     }
 
     /// <summary>
+    /// Immutable domain eligibility options for class modifications at a specific character level.
+    /// </summary>
+    public sealed class LevelModificationOptions {
+        public static LevelModificationOptions Empty(int levelIndex) =>
+            new LevelModificationOptions(
+                levelIndex: levelIndex,
+                baseClassName: "",
+                classLevel: 0,
+                activeVariantId: null,
+                activeVariantName: null,
+                isLockedToVariant: false,
+                eligibleVariants: Array.Empty<ClassVariant>());
+
+        public int LevelIndex { get; }
+        public string BaseClassName { get; }
+        public int ClassLevel { get; }
+        public string? ActiveVariantId { get; }
+        public string? ActiveVariantName { get; }
+        public bool IsLockedToVariant { get; }
+        public IReadOnlyList<ClassVariant> EligibleVariants { get; }
+
+        public LevelModificationOptions(
+            int levelIndex,
+            string baseClassName,
+            int classLevel,
+            string? activeVariantId,
+            string? activeVariantName,
+            bool isLockedToVariant,
+            IEnumerable<ClassVariant>? eligibleVariants) {
+            LevelIndex = levelIndex;
+            BaseClassName = baseClassName ?? "";
+            ClassLevel = classLevel;
+            ActiveVariantId = string.IsNullOrWhiteSpace(activeVariantId) ? null : activeVariantId;
+            ActiveVariantName = string.IsNullOrWhiteSpace(activeVariantName) ? null : activeVariantName;
+            IsLockedToVariant = isLockedToVariant;
+            EligibleVariants = (eligibleVariants ?? Array.Empty<ClassVariant>()).ToList().AsReadOnly();
+        }
+    }
+
+    /// <summary>
     /// Concrete, acyclic resolver for class progression and modifications over Character and IRulesCatalog.
     /// </summary>
     public static class ClassModificationResolver {
@@ -356,6 +402,8 @@ namespace PlayMore35.Global {
             var resolvedLevels = new List<ResolvedClassLevel>(character.classLevels.Count);
             var classCounts = new Dictionary<string, int>(StringComparer.OrdinalIgnoreCase);
             var classDefs = new Dictionary<string, CharacterClass>(StringComparer.OrdinalIgnoreCase);
+            var activeVariants = new Dictionary<string, ClassVariant?>(StringComparer.OrdinalIgnoreCase);
+            var effectiveSkillsByClass = new Dictionary<string, IReadOnlyList<string>>(StringComparer.OrdinalIgnoreCase);
             var unlockedSubsystemsByClass = new Dictionary<string, HashSet<string>>(StringComparer.OrdinalIgnoreCase);
 
             for (int levelIndex = 0; levelIndex < character.classLevels.Count; levelIndex++) {
@@ -379,43 +427,40 @@ namespace PlayMore35.Global {
                 classCounts[canonicalName] = classLevel;
                 classDefs[canonicalName] = cls;
 
+                if (!activeVariants.TryGetValue(canonicalName, out var variant)) {
+                    variant = ResolveActiveVariant(character, catalog, canonicalName);
+                    activeVariants[canonicalName] = variant;
+                }
+
+                if (!effectiveSkillsByClass.TryGetValue(canonicalName, out var effectiveSkills)) {
+                    effectiveSkills = ComputeEffectiveClassSkills(cls.ClassSkills, variant);
+                    effectiveSkillsByClass[canonicalName] = effectiveSkills;
+                }
+
                 if (!unlockedSubsystemsByClass.TryGetValue(canonicalName, out var unlockedSet)) {
                     unlockedSet = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
                     unlockedSubsystemsByClass[canonicalName] = unlockedSet;
                 }
 
+                string displayName = variant != null ? variant.Name : canonicalName;
+                int hitDie = variant?.HitDie ?? cls.HitDie;
+                int skillPoints = variant?.SkillPoints ?? cls.SkillPoints;
+
                 var slot = ProgressionSlotKey.Class(canonicalName, classLevel);
-                var levelFeatures = new List<ResolvedClassFeature>();
-                int featureLevelIdx = classLevel - 1;
-                if (featureLevelIdx >= 0 && featureLevelIdx < cls.ClassFeatures.Count) {
-                    foreach (var feature in cls.ClassFeatures[featureLevelIdx]) {
-                        if (feature == null) {
-                            continue;
-                        }
-                        levelFeatures.Add(new ResolvedClassFeature(
-                            slot,
-                            canonicalName,
-                            classLevel,
-                            feature));
-                        foreach (var subId in feature.Subsystems) {
-                            if (!string.IsNullOrWhiteSpace(subId)) {
-                                unlockedSet.Add(subId);
-                            }
-                        }
-                    }
-                }
+                var levelFeatures = BuildEffectiveLevelFeatures(cls, variant, canonicalName, classLevel, slot, unlockedSet);
 
                 resolvedLevels.Add(new ResolvedClassLevel(
                     levelIndex: levelIndex,
                     slot: slot,
                     baseClassName: canonicalName,
-                    displayName: canonicalName,
+                    displayName: displayName,
                     classLevel: classLevel,
-                    hitDie: cls.HitDie,
-                    skillPoints: cls.SkillPoints,
-                    classSkills: cls.ClassSkills,
+                    hitDie: hitDie,
+                    skillPoints: skillPoints,
+                    classSkills: effectiveSkills,
                     features: levelFeatures,
-                    isEmpty: false));
+                    isEmpty: false,
+                    variantId: variant?.Id));
             }
 
             var resolvedClasses = new Dictionary<string, ResolvedClassChassis>(StringComparer.OrdinalIgnoreCase);
@@ -423,27 +468,30 @@ namespace PlayMore35.Global {
                 string canonicalName = kvp.Key;
                 int levelCount = kvp.Value;
                 CharacterClass cls = classDefs[canonicalName];
+                activeVariants.TryGetValue(canonicalName, out var variant);
+                effectiveSkillsByClass.TryGetValue(canonicalName, out var effectiveSkills);
                 unlockedSubsystemsByClass.TryGetValue(canonicalName, out var unlockedSet);
 
                 resolvedClasses[canonicalName] = new ResolvedClassChassis(
                     baseClassName: canonicalName,
-                    displayName: canonicalName,
+                    displayName: variant != null ? variant.Name : canonicalName,
                     levelCount: levelCount,
-                    hitDie: cls.HitDie,
-                    skillPoints: cls.SkillPoints,
-                    classSkills: cls.ClassSkills,
-                    baseAttackBonus: cls.BaseAttackBonus,
-                    baseFortSave: cls.BaseFortSave,
-                    baseRefSave: cls.BaseRefSave,
-                    baseWillSave: cls.BaseWillSave,
-                    weaponProficiencies: cls.WeaponProficiencies,
-                    armorProficiencies: cls.ArmorProficiencies,
-                    shieldProficiencies: cls.ShieldProficiencies,
-                    exoticShieldProficiencies: cls.ExoticShieldProficiencies,
+                    hitDie: variant?.HitDie ?? cls.HitDie,
+                    skillPoints: variant?.SkillPoints ?? cls.SkillPoints,
+                    classSkills: effectiveSkills ?? cls.ClassSkills,
+                    baseAttackBonus: variant?.BaseAttackBonus ?? cls.BaseAttackBonus,
+                    baseFortSave: variant?.BaseFortSave ?? cls.BaseFortSave,
+                    baseRefSave: variant?.BaseRefSave ?? cls.BaseRefSave,
+                    baseWillSave: variant?.BaseWillSave ?? cls.BaseWillSave,
+                    weaponProficiencies: variant?.WeaponProficiencies ?? cls.WeaponProficiencies,
+                    armorProficiencies: variant?.ArmorProficiencies ?? cls.ArmorProficiencies,
+                    shieldProficiencies: variant?.ShieldProficiencies ?? cls.ShieldProficiencies,
+                    exoticShieldProficiencies: variant?.ExoticShieldProficiencies ?? cls.ExoticShieldProficiencies,
                     newStats: cls.NewStats,
                     tags: cls.Tags,
                     subsystems: cls.Subsystems,
-                    unlockedSubsystems: unlockedSet);
+                    unlockedSubsystems: unlockedSet,
+                    variantId: variant?.Id);
             }
 
             return new ResolvedClassProgression(
@@ -451,6 +499,134 @@ namespace PlayMore35.Global {
                 resolvedLevels,
                 Array.Empty<FutureFeatureReservation>(),
                 Array.Empty<InvalidatedClassModification>());
+        }
+
+        public static LevelModificationOptions GetLevelOptions(
+            Character? character,
+            IRulesCatalog? catalog,
+            ResolvedClassProgression? progression,
+            int levelIndex) {
+            if (character == null || catalog == null || progression == null) {
+                return LevelModificationOptions.Empty(levelIndex);
+            }
+            var level = progression.GetLevel(levelIndex);
+            if (level.IsEmpty || string.IsNullOrWhiteSpace(level.BaseClassName) || level.ClassLevel <= 0) {
+                return LevelModificationOptions.Empty(levelIndex);
+            }
+
+            string? activeVariantId = level.VariantId;
+            string? activeVariantName = !string.IsNullOrWhiteSpace(activeVariantId) ? level.DisplayName : null;
+            bool isLockedToVariant = level.ClassLevel > 1 && !string.IsNullOrWhiteSpace(activeVariantId);
+
+            IReadOnlyList<ClassVariant> eligibleVariants = level.ClassLevel == 1
+                ? catalog.GetClassVariantsForClass(level.BaseClassName)
+                : Array.Empty<ClassVariant>();
+
+            return new LevelModificationOptions(
+                levelIndex: levelIndex,
+                baseClassName: level.BaseClassName,
+                classLevel: level.ClassLevel,
+                activeVariantId: activeVariantId,
+                activeVariantName: activeVariantName,
+                isLockedToVariant: isLockedToVariant,
+                eligibleVariants: eligibleVariants);
+        }
+
+        private static ClassVariant? ResolveActiveVariant(Character character, IRulesCatalog catalog, string canonicalBaseClass) {
+            if (character.classVariants == null || character.classVariants.Count == 0) {
+                return null;
+            }
+            string? variantId = null;
+            if (!character.classVariants.TryGetValue(canonicalBaseClass, out variantId)) {
+                foreach (var kvp in character.classVariants) {
+                    if (string.Equals(kvp.Key, canonicalBaseClass, StringComparison.OrdinalIgnoreCase)) {
+                        variantId = kvp.Value;
+                        break;
+                    }
+                }
+            }
+            if (string.IsNullOrWhiteSpace(variantId)) {
+                return null;
+            }
+            if (catalog.TryGetClassVariant(variantId!, out var variant) &&
+                string.Equals(variant.BaseClass, canonicalBaseClass, StringComparison.OrdinalIgnoreCase)) {
+                return variant;
+            }
+            return null;
+        }
+
+        private static IReadOnlyList<string> ComputeEffectiveClassSkills(IEnumerable<string> baseSkills, ClassVariant? variant) {
+            var skills = new List<string>();
+            var seen = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
+            HashSet<string>? removed = null;
+            if (variant != null && variant.RemoveClassSkills.Count > 0) {
+                removed = new HashSet<string>(variant.RemoveClassSkills, StringComparer.OrdinalIgnoreCase);
+            }
+
+            foreach (var skill in baseSkills) {
+                if (string.IsNullOrWhiteSpace(skill)) continue;
+                if (removed != null && removed.Contains(skill)) continue;
+                if (seen.Add(skill)) {
+                    skills.Add(skill);
+                }
+            }
+
+            if (variant != null) {
+                foreach (var skill in variant.AddClassSkills) {
+                    if (string.IsNullOrWhiteSpace(skill)) continue;
+                    if (seen.Add(skill)) {
+                        skills.Add(skill);
+                    }
+                }
+            }
+
+            return skills.AsReadOnly();
+        }
+
+        private static List<ResolvedClassFeature> BuildEffectiveLevelFeatures(
+            CharacterClass cls,
+            ClassVariant? variant,
+            string canonicalName,
+            int classLevel,
+            ProgressionSlotKey slot,
+            HashSet<string> unlockedSet) {
+            var levelFeatures = new List<ResolvedClassFeature>();
+
+            HashSet<string>? removedIds = null;
+            if (variant != null && variant.RemoveFeaturesByLevel.TryGetValue(classLevel, out var remList) && remList.Count > 0) {
+                removedIds = new HashSet<string>(remList, StringComparer.OrdinalIgnoreCase);
+            }
+
+            int featureLevelIdx = classLevel - 1;
+            if (featureLevelIdx >= 0 && featureLevelIdx < cls.ClassFeatures.Count) {
+                foreach (var feature in cls.ClassFeatures[featureLevelIdx]) {
+                    if (feature == null) continue;
+                    if (removedIds != null &&
+                        (removedIds.Contains(feature.Id) || removedIds.Contains(feature.Name))) {
+                        continue;
+                    }
+                    levelFeatures.Add(new ResolvedClassFeature(slot, canonicalName, classLevel, feature));
+                    foreach (var subId in feature.Subsystems) {
+                        if (!string.IsNullOrWhiteSpace(subId)) {
+                            unlockedSet.Add(subId);
+                        }
+                    }
+                }
+            }
+
+            if (variant != null && variant.AddFeaturesByLevel.TryGetValue(classLevel, out var addList)) {
+                foreach (var feature in addList) {
+                    if (feature == null) continue;
+                    levelFeatures.Add(new ResolvedClassFeature(slot, canonicalName, classLevel, feature));
+                    foreach (var subId in feature.Subsystems) {
+                        if (!string.IsNullOrWhiteSpace(subId)) {
+                            unlockedSet.Add(subId);
+                        }
+                    }
+                }
+            }
+
+            return levelFeatures;
         }
     }
 }

@@ -20,6 +20,7 @@ namespace PlayMore35.CharacterChoices {
         public IReadOnlyDictionary<string, int> assignedAbilityScores => character.assignedAbilityScores;
         public IReadOnlyList<string> bonusLanguages => character.bonusLanguages;
         public IReadOnlyList<string> classLevels => character.classLevels;
+        public IReadOnlyDictionary<string, string> classVariants => character.classVariants;
         public IReadOnlyDictionary<int, string> abilityScoreIncrements => character.abilityScoreIncrements;
         public IReadOnlyList<int> rolledHitDice => character.rolledHitDice;
         public IReadOnlyDictionary<string, List<int>> skillRanks => character.skillRanks;

@@ -19,6 +19,7 @@ namespace PlayMore35.Rules {
 
         public IReadOnlyDictionary<string, Race> Races { get; private set; } = new Dictionary<string, Race>();
         public IReadOnlyDictionary<string, CharacterClass> Classes { get; private set; } = new Dictionary<string, CharacterClass>();
+        public IReadOnlyDictionary<string, ClassVariant> ClassVariants { get; private set; } = new Dictionary<string, ClassVariant>(StringComparer.OrdinalIgnoreCase);
         public IReadOnlyDictionary<string, SubsystemElement> Feats { get; private set; } = new Dictionary<string, SubsystemElement>();
         public IReadOnlyDictionary<string, Weapon> Weapons { get; private set; } = new Dictionary<string, Weapon>();
         public IReadOnlyDictionary<string, Armor> Armors { get; private set; } = new Dictionary<string, Armor>();
@@ -51,6 +52,7 @@ namespace PlayMore35.Rules {
                 CoreParameters = def.CoreParameters;
                 Races = def.Races;
                 Classes = def.Classes;
+                ClassVariants = def.ClassVariants;
                 Feats = def.Feats;
                 Weapons = def.Weapons;
                 Armors = def.Armors;
@@ -107,6 +109,19 @@ namespace PlayMore35.Rules {
                 .ToDictionary(x => x.Name);
             classes[Character.DEFAULT_CLASS] = CreatePlaceholderClass();
             Classes = new ReadOnlyDictionary<string, CharacterClass>(classes);
+
+            // 3b. Class Variants
+            var variants = new Dictionary<string, ClassVariant>(StringComparer.OrdinalIgnoreCase);
+            var variantsToken = GetResource(Properties.Resources.class_variants, "class_variants.json");
+            if (variantsToken is JArray variantsArr) {
+                foreach (var vObj in variantsArr.OfType<JObject>()) {
+                    var variant = new ClassVariant(vObj);
+                    if (!string.IsNullOrWhiteSpace(variant.Id)) {
+                        variants[variant.Id] = variant;
+                    }
+                }
+            }
+            ClassVariants = new ReadOnlyDictionary<string, ClassVariant>(variants);
 
             // 4. Feats
             var feats = GetResource(Properties.Resources.feats, "feats.json")
@@ -240,6 +255,33 @@ namespace PlayMore35.Rules {
                 return cls;
             }
             throw new KeyNotFoundException($"Class '{name}' was not found in the rules catalog.");
+        }
+
+        public bool TryGetClassVariant(string id, [NotNullWhen(true)] out ClassVariant? result) {
+            if (!string.IsNullOrWhiteSpace(id) && ClassVariants.TryGetValue(id, out var exact)) {
+                result = exact;
+                return true;
+            }
+            result = null;
+            return false;
+        }
+
+        public ClassVariant GetClassVariant(string id) {
+            if (TryGetClassVariant(id, out var variant)) {
+                return variant;
+            }
+            throw new KeyNotFoundException($"ClassVariant '{id}' was not found in the rules catalog.");
+        }
+
+        public IReadOnlyList<ClassVariant> GetClassVariantsForClass(string baseClassName) {
+            if (string.IsNullOrWhiteSpace(baseClassName)) {
+                return Array.Empty<ClassVariant>();
+            }
+            return ClassVariants.Values
+                .Where(v => string.Equals(v.BaseClass, baseClassName, StringComparison.OrdinalIgnoreCase))
+                .OrderBy(v => v.Name, StringComparer.OrdinalIgnoreCase)
+                .ToList()
+                .AsReadOnly();
         }
 
         public bool TryGetFeat(string name, [NotNullWhen(true)] out SubsystemElement? result) =>

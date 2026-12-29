@@ -1,5 +1,7 @@
 using System;
+using System.Collections.Generic;
 using System.Drawing;
+using System.Drawing.Drawing2D;
 using System.Linq;
 using System.Runtime.InteropServices;
 using System.Windows.Forms;
@@ -15,6 +17,10 @@ namespace PlayMore35.UI {
 
         private readonly Label lblClass;
         private readonly ComboBox cboClass;
+        private readonly Label lblModArrow;
+        private readonly Panel pnlModSelectorFrame;
+        private readonly ComboBox cboHeaderModification;
+        private readonly Label lblLockedVariant;
         private readonly Label lblHp;
         private readonly TextBox txtHp;
         private readonly Label lblHitDie;
@@ -26,8 +32,11 @@ namespace PlayMore35.UI {
         private BuildTabCoordinator? _coordinator;
         private string _hpCueText = "";
         private bool _isRefreshing;
+        private bool _headerModActive;
 
         public ComboBox ClassSelector => cboClass;
+        public ComboBox HeaderModificationSelector => cboHeaderModification;
+        public Label LockedVariantLabel => lblLockedVariant;
         public TextBox HpTextBox => txtHp;
         public ComboBox AbilityIncrementSelector => cboAbilityIncrement;
         public Button DetailsModeButton => btnDetailsMode;
@@ -61,13 +70,65 @@ namespace PlayMore35.UI {
 
             cboClass = new ComboBox {
                 Name = "cboLevelClass",
-                Width = 150,
+                Width = 136,
                 DropDownStyle = ComboBoxStyle.DropDownList,
                 FormattingEnabled = true,
-                Margin = new Padding(0, 2, 12, 2)
+                Margin = new Padding(0, 2, 6, 2)
             };
             cboClass.SelectedIndexChanged += (s, e) => CommitIfInteractive(() =>
                 _coordinator!.SetClassLevel(_coordinator.SelectedLevelIndex, cboClass.SelectedItem?.ToString() ?? ""));
+
+            lblModArrow = new Label {
+                Name = "lblHeaderModArrow",
+                Text = "↳",
+                AutoSize = true,
+                TextAlign = ContentAlignment.MiddleLeft,
+                Margin = new Padding(0, 6, 2, 0),
+                ForeColor = BuildTabPalette.InkFaint,
+                Visible = false
+            };
+
+            cboHeaderModification = new ComboBox {
+                Name = "cboHeaderModification",
+                Width = 152,
+                DropDownStyle = ComboBoxStyle.DropDownList,
+                FlatStyle = FlatStyle.Flat,
+                FormattingEnabled = true,
+                BackColor = BuildTabPalette.BgCanvas,
+                ForeColor = BuildTabPalette.Ink,
+                Dock = DockStyle.Fill,
+                Visible = false
+            };
+            cboHeaderModification.SelectedIndexChanged += (s, e) => CommitIfInteractive(() => {
+                if (cboHeaderModification.SelectedItem is HeaderModificationOption opt) {
+                    _coordinator!.ApplyHeaderModification(
+                        _coordinator.SelectedLevelIndex,
+                        opt.Kind,
+                        opt.Kind == HeaderModificationKind.Standard ? null : opt.Id);
+                }
+            });
+
+            pnlModSelectorFrame = new Panel {
+                Name = "pnlHeaderModSelectorFrame",
+                Width = 154,
+                Height = 24,
+                Padding = new Padding(1),
+                Margin = new Padding(0, 2, 10, 2),
+                BackColor = BuildTabPalette.BgTint,
+                Visible = false
+            };
+            pnlModSelectorFrame.Paint += OnModSelectorFramePaint;
+            pnlModSelectorFrame.Controls.Add(cboHeaderModification);
+
+            lblLockedVariant = new Label {
+                Name = "lblLockedVariant",
+                AutoSize = true,
+                TextAlign = ContentAlignment.MiddleLeft,
+                Margin = new Padding(0, 6, 10, 0),
+                ForeColor = BuildTabPalette.Brass,
+                Font = AppFonts.Scala(9f, FontStyle.Bold),
+                Visible = false
+            };
 
             lblHp = new Label {
                 Text = "HP:",
@@ -124,7 +185,7 @@ namespace PlayMore35.UI {
                 _coordinator!.SetAbilityIncrement(_coordinator.SelectedLevelIndex, cboAbilityIncrement.SelectedItem?.ToString() ?? ""));
 
             leftFlow.Controls.AddRange(new Control[] {
-                lblClass, cboClass, lblHp, txtHp, lblHitDie, lblAbilityIncrement, cboAbilityIncrement
+                lblClass, cboClass, lblModArrow, pnlModSelectorFrame, lblLockedVariant, lblHp, txtHp, lblHitDie, lblAbilityIncrement, cboAbilityIncrement
             });
 
             var rightTogglePanel = new FlowLayoutPanel {
@@ -205,6 +266,10 @@ namespace PlayMore35.UI {
                     SyncClassItems();
                     var row = _coordinator.GetLevelRow(idx);
                     cboClass.SelectedItem = cboClass.Items.Contains(row.ClassName) ? row.ClassName : null;
+
+                    var modProjection = _coordinator.GetLevelModificationProjection(idx);
+                    ApplyHeaderModificationProjection(modProjection.Header);
+
                     txtHp.Text = row.RolledHp > 0 ? row.RolledHp.ToString() : "";
                     _hpCueText = row.HitDieLabel ?? "";
                     ApplyHpCueBanner();
@@ -222,12 +287,94 @@ namespace PlayMore35.UI {
                             : "";
                     }
                 } else {
+                    lblModArrow.Visible = false;
+                    pnlModSelectorFrame.Visible = false;
+                    cboHeaderModification.Visible = false;
+                    lblLockedVariant.Visible = false;
                     lblAbilityIncrement.Visible = false;
                     cboAbilityIncrement.Visible = false;
                 }
             } finally {
                 _isRefreshing = false;
             }
+        }
+
+        private void ApplyHeaderModificationProjection(HeaderModificationProjection header) {
+            if (header.Mode == HeaderModificationMode.Selector) {
+                SyncHeaderModificationItems(header.Options);
+                int matchIndex = 0;
+                for (int i = 0; i < cboHeaderModification.Items.Count; i++) {
+                    if (cboHeaderModification.Items[i] is HeaderModificationOption opt &&
+                        opt.Kind == header.ActiveKind &&
+                        string.Equals(opt.Id, header.ActiveModificationId ?? "", StringComparison.OrdinalIgnoreCase)) {
+                        matchIndex = i;
+                        break;
+                    }
+                }
+                if (cboHeaderModification.Items.Count > 0) {
+                    cboHeaderModification.SelectedIndex = matchIndex;
+                }
+
+                _headerModActive = header.ActiveKind != HeaderModificationKind.Standard;
+                cboHeaderModification.BackColor = _headerModActive ? BuildTabPalette.AmberBg : BuildTabPalette.BgCanvas;
+                cboHeaderModification.ForeColor = _headerModActive ? BuildTabPalette.Brass : BuildTabPalette.Ink;
+                cboHeaderModification.Font = _headerModActive ? AppFonts.Scala(9f, FontStyle.Bold) : AppFonts.Default;
+                pnlModSelectorFrame.Invalidate();
+
+                lblModArrow.Visible = true;
+                pnlModSelectorFrame.Visible = true;
+                cboHeaderModification.Visible = true;
+                lblLockedVariant.Visible = false;
+            } else if (header.Mode == HeaderModificationMode.LockedVariant) {
+                lblModArrow.Visible = false;
+                pnlModSelectorFrame.Visible = false;
+                cboHeaderModification.Visible = false;
+                lblLockedVariant.Text = $"↳ {header.ActiveDisplayName}";
+                lblLockedVariant.Visible = true;
+            } else {
+                lblModArrow.Visible = false;
+                pnlModSelectorFrame.Visible = false;
+                cboHeaderModification.Visible = false;
+                lblLockedVariant.Visible = false;
+            }
+        }
+
+        private void SyncHeaderModificationItems(IReadOnlyList<HeaderModificationOption> options) {
+            bool same = cboHeaderModification.Items.Count == options.Count;
+            if (same) {
+                for (int i = 0; i < options.Count; i++) {
+                    if (!(cboHeaderModification.Items[i] is HeaderModificationOption existing) ||
+                        existing.Kind != options[i].Kind ||
+                        !string.Equals(existing.Id, options[i].Id, StringComparison.OrdinalIgnoreCase) ||
+                        !string.Equals(existing.DisplayName, options[i].DisplayName, StringComparison.Ordinal)) {
+                        same = false;
+                        break;
+                    }
+                }
+            }
+            if (same) {
+                return;
+            }
+            cboHeaderModification.BeginUpdate();
+            try {
+                cboHeaderModification.Items.Clear();
+                foreach (var opt in options) {
+                    cboHeaderModification.Items.Add(opt);
+                }
+            } finally {
+                cboHeaderModification.EndUpdate();
+            }
+        }
+
+        private void OnModSelectorFramePaint(object? sender, PaintEventArgs e) {
+            var rect = new Rectangle(0, 0, pnlModSelectorFrame.Width - 1, pnlModSelectorFrame.Height - 1);
+            using var pen = new Pen(
+                _headerModActive ? BuildTabPalette.AmberBorder : BuildTabPalette.RuleStrong,
+                1f);
+            if (!_headerModActive) {
+                pen.DashStyle = DashStyle.Dash;
+            }
+            e.Graphics.DrawRectangle(pen, rect);
         }
 
         private void ApplyHpCueBanner() {

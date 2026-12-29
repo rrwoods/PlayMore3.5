@@ -27,6 +27,7 @@ namespace PlayMore35.CharacterChoices {
         public List<string> bonusLanguages = new List<string>();
         public string race = ""; // templates later
         public List<string> classLevels = new List<string> { DEFAULT_CLASS };
+        public Dictionary<string, string> classVariants = new Dictionary<string, string>(StringComparer.OrdinalIgnoreCase);
         public Dictionary<int, string> abilityScoreIncrements = new Dictionary<int, string>();
         public List<int> rolledHitDice = new List<int>();
         public Dictionary<string, List<int>> skillRanks = new Dictionary<string, List<int>>(); // {skill name -> ranks at each level}
@@ -61,6 +62,7 @@ namespace PlayMore35.CharacterChoices {
                 new JProperty("bonus languages", new JArray(bonusLanguages)),
                 new JProperty("race", race),
                 new JProperty("classes", new JArray(classLevels)),
+                new JProperty("class variants", new JObject(classVariants.Select(x => new JProperty(x.Key, x.Value)))),
                 new JProperty("incremented", new JObject(abilityScoreIncrements.Select(x => new JProperty("" + x.Key, x.Value)))),
                 new JProperty("hit die rolls", new JArray(rolledHitDice)),
                 new JProperty("skill ranks", new JObject(skillRanks
@@ -110,6 +112,16 @@ namespace PlayMore35.CharacterChoices {
             classLevels = json["classes"] is JArray classesArr
                 ? classesArr.Select(x => (string)x!).ToList()
                 : new List<string>();
+
+            classVariants = new Dictionary<string, string>(StringComparer.OrdinalIgnoreCase);
+            if (json["class variants"] is JObject variantsObj) {
+                foreach (var prop in variantsObj.Properties()) {
+                    string? val = (string?)prop.Value;
+                    if (!string.IsNullOrWhiteSpace(prop.Name) && !string.IsNullOrWhiteSpace(val)) {
+                        classVariants[prop.Name] = val!;
+                    }
+                }
+            }
 
             abilityScoreIncrements = json["incremented"] is JObject incObj
                 ? incObj.Properties().ToDictionary(x => int.Parse(x.Name), x => (string)x.Value!)

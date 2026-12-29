@@ -15,6 +15,7 @@ namespace PlayMore35.Tests {
     public class FakeRulesCatalog : IRulesCatalog {
         public Dictionary<string, Race> RacesMap { get; } = new Dictionary<string, Race>(StringComparer.OrdinalIgnoreCase);
         public Dictionary<string, CharacterClass> ClassesMap { get; } = new Dictionary<string, CharacterClass>(StringComparer.OrdinalIgnoreCase);
+        public Dictionary<string, ClassVariant> ClassVariantsMap { get; } = new Dictionary<string, ClassVariant>(StringComparer.OrdinalIgnoreCase);
         public Dictionary<string, SubsystemElement> FeatsMap { get; } = new Dictionary<string, SubsystemElement>(StringComparer.OrdinalIgnoreCase);
         public Dictionary<string, Weapon> WeaponsMap { get; } = new Dictionary<string, Weapon>(StringComparer.OrdinalIgnoreCase);
         public Dictionary<string, Armor> ArmorsMap { get; } = new Dictionary<string, Armor>(StringComparer.OrdinalIgnoreCase);
@@ -27,6 +28,15 @@ namespace PlayMore35.Tests {
 
         public IReadOnlyDictionary<string, Race> Races => RacesMap;
         public IReadOnlyDictionary<string, CharacterClass> Classes => ClassesMap;
+        public IReadOnlyDictionary<string, ClassVariant> ClassVariants {
+            get {
+                if (inner == null) return ClassVariantsMap;
+                var combined = new Dictionary<string, ClassVariant>(StringComparer.OrdinalIgnoreCase);
+                foreach (var kvp in inner.ClassVariants) combined[kvp.Key] = kvp.Value;
+                foreach (var kvp in ClassVariantsMap) combined[kvp.Key] = kvp.Value;
+                return combined;
+            }
+        }
         public IReadOnlyDictionary<string, SubsystemElement> Feats {
             get {
                 if (inner == null) return FeatsMap;
@@ -311,6 +321,36 @@ namespace PlayMore35.Tests {
                 return cls;
             }
             throw new KeyNotFoundException($"Class '{name}' was not found in the rules catalog.");
+        }
+
+        public bool TryGetClassVariant(string id, [NotNullWhen(true)] out ClassVariant? result) {
+            if (!string.IsNullOrWhiteSpace(id) && ClassVariantsMap.TryGetValue(id, out var val)) {
+                result = val;
+                return true;
+            }
+            if (inner != null) {
+                return inner.TryGetClassVariant(id, out result);
+            }
+            result = null;
+            return false;
+        }
+
+        public ClassVariant GetClassVariant(string id) {
+            if (TryGetClassVariant(id, out var variant)) {
+                return variant;
+            }
+            throw new KeyNotFoundException($"ClassVariant '{id}' was not found in the rules catalog.");
+        }
+
+        public IReadOnlyList<ClassVariant> GetClassVariantsForClass(string baseClassName) {
+            if (string.IsNullOrWhiteSpace(baseClassName)) {
+                return Array.Empty<ClassVariant>();
+            }
+            return ClassVariants.Values
+                .Where(v => string.Equals(v.BaseClass, baseClassName, StringComparison.OrdinalIgnoreCase))
+                .OrderBy(v => v.Name, StringComparer.OrdinalIgnoreCase)
+                .ToList()
+                .AsReadOnly();
         }
 
         public bool TryGetFeat(string name, [NotNullWhen(true)] out SubsystemElement? result) {

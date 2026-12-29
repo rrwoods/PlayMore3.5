@@ -11,6 +11,7 @@ namespace PlayMore35.Rules {
     public interface IRulesCatalog {
         IReadOnlyDictionary<string, Race> Races { get; }
         IReadOnlyDictionary<string, CharacterClass> Classes { get; }
+        IReadOnlyDictionary<string, ClassVariant> ClassVariants { get; }
         IReadOnlyDictionary<string, SubsystemElement> Feats { get; }
         IReadOnlyDictionary<string, Weapon> Weapons { get; }
         IReadOnlyDictionary<string, Armor> Armors { get; }
@@ -23,6 +24,7 @@ namespace PlayMore35.Rules {
 
         Race GetRace(string name);
         CharacterClass GetClass(string name);
+        ClassVariant GetClassVariant(string id);
         SubsystemElement GetFeat(string name);
         Weapon GetWeapon(string name);
         Armor GetArmor(string name);
@@ -35,6 +37,8 @@ namespace PlayMore35.Rules {
 
         bool TryGetRace(string name, [NotNullWhen(true)] out Race? result);
         bool TryGetClass(string name, [NotNullWhen(true)] out CharacterClass? result);
+        bool TryGetClassVariant(string id, [NotNullWhen(true)] out ClassVariant? result);
+        IReadOnlyList<ClassVariant> GetClassVariantsForClass(string baseClassName);
         bool TryGetFeat(string name, [NotNullWhen(true)] out SubsystemElement? result);
         bool TryGetWeapon(string name, [NotNullWhen(true)] out Weapon? result);
         bool TryGetArmor(string name, [NotNullWhen(true)] out Armor? result);
