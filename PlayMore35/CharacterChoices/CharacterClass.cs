@@ -97,6 +97,19 @@ namespace PlayMore35.CharacterChoices {
                 if (kvp.Value.Progression != null && kvp.Value.Progression.Count > 0) {
                     subJson["progression"] = new JArray(kvp.Value.Progression.Select(p => p.ToJson()));
                 }
+                if (kvp.Value.AllowedProperties != null && kvp.Value.AllowedProperties.Count > 0) {
+                    var allowedObj = new JObject();
+                    foreach (var aKvp in kvp.Value.AllowedProperties) {
+                        allowedObj[aKvp.Key] = new JArray(aKvp.Value);
+                    }
+                    subJson["allowed_properties"] = allowedObj;
+                }
+                if (kvp.Value.IncludeFilters != null && kvp.Value.IncludeFilters.Count > 0) {
+                    subJson["include"] = new JArray(kvp.Value.IncludeFilters.Select(f => f.ToJson()));
+                }
+                if (kvp.Value.ExcludeFilters != null && kvp.Value.ExcludeFilters.Count > 0) {
+                    subJson["exclude"] = new JArray(kvp.Value.ExcludeFilters.Select(f => f.ToJson()));
+                }
                 subsObj[kvp.Key] = subJson;
             }
             if (subsObj.Count > 0) {
@@ -214,6 +227,16 @@ namespace PlayMore35.CharacterChoices {
                             }
                         }
                     }
+                    if (sObj["include"] is JArray includeArr) {
+                        foreach (var item in includeArr.OfType<JObject>()) {
+                            feature.IncludeFilters.Add(new SubsystemPullFilter(item));
+                        }
+                    }
+                    if (sObj["exclude"] is JArray excludeArr) {
+                        foreach (var item in excludeArr.OfType<JObject>()) {
+                            feature.ExcludeFilters.Add(new SubsystemPullFilter(item));
+                        }
+                    }
                     result[prop.Name] = feature;
                 }
             }
@@ -257,5 +280,7 @@ namespace PlayMore35.CharacterChoices {
         public Dictionary<string, string> Lifecycle { get; } = new Dictionary<string, string>(StringComparer.OrdinalIgnoreCase);
         public List<SubsystemProgressionRule> Progression { get; } = new List<SubsystemProgressionRule>();
         public Dictionary<string, List<string>> AllowedProperties { get; } = new Dictionary<string, List<string>>(StringComparer.OrdinalIgnoreCase);
+        public List<SubsystemPullFilter> IncludeFilters { get; } = new List<SubsystemPullFilter>();
+        public List<SubsystemPullFilter> ExcludeFilters { get; } = new List<SubsystemPullFilter>();
     }
 }

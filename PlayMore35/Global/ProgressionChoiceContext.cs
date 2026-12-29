@@ -15,6 +15,7 @@ namespace PlayMore35.Global {
         public int AcquisitionLevel { get; set; }
         public ProgressionSlotKey? Slot { get; set; }
         public int? SlotIndex { get; set; }
+        public int? SlotLevel { get; set; }
         public string ChoiceValue { get; set; } = "";
         public string? TargetSource { get; set; }
         public ChoiceDescriptor? Descriptor { get; set; }
@@ -30,7 +31,8 @@ namespace PlayMore35.Global {
             IReadOnlyDictionary<string, string>? currentChoices = null,
             ProgressionSlotKey? slot = null,
             IEnumerable<FeatAssignment>? overlayAssignments = null,
-            int? slotIndex = null) {
+            int? slotIndex = null,
+            int? slotLevel = null) {
             Domain = domain;
             ChoiceValue = choiceValue;
             AcquisitionLevel = acquisitionLevel;
@@ -40,6 +42,7 @@ namespace PlayMore35.Global {
             Slot = slot;
             OverlayAssignments = overlayAssignments;
             SlotIndex = slotIndex;
+            SlotLevel = slotLevel;
         }
     }
 }

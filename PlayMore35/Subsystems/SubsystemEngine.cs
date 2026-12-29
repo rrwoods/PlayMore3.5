@@ -1,9 +1,12 @@
 using System;
+using System.Collections;
 using System.Collections.Generic;
+using System.Globalization;
 using System.Linq;
 using PlayMore35.CharacterChoices;
 using PlayMore35.Effects;
 using PlayMore35.Global;
+using PlayMore35.Rules;
 using static PlayMore35.Effects.Constants;
 
 namespace PlayMore35.Subsystems {
@@ -1425,18 +1428,47 @@ namespace PlayMore35.Subsystems {
                 env.Catalog != null &&
                 env.Catalog.TryGetClass(effectiveSource!, out var sourceClass) &&
                 sourceClass.Subsystems != null &&
-                sourceClass.Subsystems.TryGetValue(Id, out var subFeature) &&
-                subFeature.AllowedProperties.Count > 0) {
-                foreach (var kvp in subFeature.AllowedProperties) {
-                    if (kvp.Value == null || kvp.Value.Count == 0) continue;
-                    string? propVal = chosenElem.GetProperty<string>(kvp.Key);
-                    if (string.IsNullOrWhiteSpace(propVal) ||
-                        !kvp.Value.Contains(propVal!, StringComparer.OrdinalIgnoreCase)) {
-                        warnings.Add(new ValidationWarning(
-                            $"{effectiveSource} does not have access to {kvp.Key} '{propVal}'.",
-                            ValidationCategory.Invalid));
+                sourceClass.Subsystems.TryGetValue(Id, out var subFeature)) {
+                if (subFeature.AllowedProperties.Count > 0) {
+                    foreach (var kvp in subFeature.AllowedProperties) {
+                        if (kvp.Value == null || kvp.Value.Count == 0) continue;
+                        string? propVal = chosenElem.GetProperty<string>(kvp.Key);
+                        if (string.IsNullOrWhiteSpace(propVal) ||
+                            !kvp.Value.Contains(propVal!, StringComparer.OrdinalIgnoreCase)) {
+                            warnings.Add(new ValidationWarning(
+                                $"{effectiveSource} does not have access to {kvp.Key} '{propVal}'.",
+                                ValidationCategory.Invalid));
+                        }
                     }
                 }
+                if (subFeature.IncludeFilters.Count > 0 || subFeature.ExcludeFilters.Count > 0) {
+                    EvaluatePullFilters(
+                        chosenElem,
+                        subFeature.IncludeFilters,
+                        subFeature.ExcludeFilters,
+                        effectiveSource,
+                        effectiveSlotLevel,
+                        env,
+                        effectiveSource!,
+                        warnings);
+                }
+            }
+
+            if (!string.IsNullOrEmpty(descriptor?.SlotGroup) &&
+                Definition.SlotGroups.TryGetValue(descriptor!.SlotGroup!, out var slotGroupForFilters) &&
+                (slotGroupForFilters.IncludeFilters.Count > 0 || slotGroupForFilters.ExcludeFilters.Count > 0)) {
+                string groupLabel = !string.IsNullOrEmpty(slotGroupForFilters.Name)
+                    ? slotGroupForFilters.Name
+                    : descriptor!.SlotGroup!;
+                EvaluatePullFilters(
+                    chosenElem,
+                    slotGroupForFilters.IncludeFilters,
+                    slotGroupForFilters.ExcludeFilters,
+                    effectiveSource,
+                    effectiveSlotLevel,
+                    env,
+                    groupLabel,
+                    warnings);
             }
 
             int? maxAllowed = GetMaxAllowedElementLevel(effectiveSource, descriptor?.SlotGroup, effectiveSlotLevel, env);
@@ -1520,6 +1552,145 @@ namespace PlayMore35.Subsystems {
             string elemUnit = Definition.PrerequisiteUnit ?? "element";
             string plural = count == 1 ? elemUnit : $"{elemUnit}s";
             return !string.IsNullOrEmpty(propertyValue) ? $"{propertyValue} {plural}" : plural;
+        }
+
+        private void EvaluatePullFilters(
+            SubsystemElement chosenElem,
+            IReadOnlyList<SubsystemPullFilter> includeFilters,
+            IReadOnlyList<SubsystemPullFilter> excludeFilters,
+            string? effectiveSource,
+            int? effectiveSlotLevel,
+            SubsystemEnvironment env,
+            string contextLabel,
+            List<ValidationWarning> warnings) {
+            var bindings = env.ChoiceBindings;
+
+            for (int i = 0; i < includeFilters.Count; i++) {
+                var filter = includeFilters[i];
+                string? expression = ExpandPullFilterExpression(filter.Choice, chosenElem, effectiveSlotLevel, env);
+                IReadOnlyList<string> allowedValues = ResolvePullFilterValues(bindings, filter.Scope, effectiveSource, expression);
+                var elemValues = ExtractElementPropertyValues(chosenElem, filter.Property);
+
+                bool matched = allowedValues.Count > 0 && HasAnyMatch(elemValues, allowedValues, out _);
+                if (!matched) {
+                    string displayExpr = expression ?? filter.Choice;
+                    warnings.Add(new ValidationWarning(
+                        $"{contextLabel} does not permit '{chosenElem.Name}' (requires {filter.Property} matching '{displayExpr}').",
+                        ValidationCategory.Invalid));
+                }
+            }
+
+            for (int i = 0; i < excludeFilters.Count; i++) {
+                var filter = excludeFilters[i];
+                string? expression = ExpandPullFilterExpression(filter.Choice, chosenElem, effectiveSlotLevel, env);
+                IReadOnlyList<string> excludedValues = ResolvePullFilterValues(bindings, filter.Scope, effectiveSource, expression);
+                if (excludedValues.Count == 0) {
+                    continue;
+                }
+
+                var elemValues = ExtractElementPropertyValues(chosenElem, filter.Property);
+                if (HasAnyMatch(elemValues, excludedValues, out string? matchedValue)) {
+                    warnings.Add(new ValidationWarning(
+                        $"{contextLabel} excludes {filter.Property} '{matchedValue}'.",
+                        ValidationCategory.Invalid));
+                }
+            }
+        }
+
+        private string? ExpandPullFilterExpression(
+            string choiceExpression,
+            SubsystemElement chosenElem,
+            int? effectiveSlotLevel,
+            SubsystemEnvironment env) {
+            const string levelToken = "{level}";
+            int idx = choiceExpression.IndexOf(levelToken, StringComparison.OrdinalIgnoreCase);
+            if (idx < 0) {
+                return choiceExpression;
+            }
+
+            int? level = effectiveSlotLevel;
+            if (!level.HasValue && Definition.LevelGating.IsEnabled) {
+                level = chosenElem.GetStatistic(Definition.LevelGating.ElementStatistic, env.Effects, env.EquippedItems).Value;
+            }
+            if (!level.HasValue) {
+                return null;
+            }
+
+            string levelStr = level.Value.ToString(CultureInfo.InvariantCulture);
+            string result = choiceExpression;
+            while (idx >= 0) {
+                result = result.Substring(0, idx) + levelStr + result.Substring(idx + levelToken.Length);
+                idx = result.IndexOf(levelToken, idx + levelStr.Length, StringComparison.OrdinalIgnoreCase);
+            }
+            return result;
+        }
+
+        private static IReadOnlyList<string> ResolvePullFilterValues(
+            ChoiceBindingIndex bindings,
+            PullFilterScope scope,
+            string? effectiveSource,
+            string? expression) {
+            if (string.IsNullOrWhiteSpace(expression)) {
+                return Array.Empty<string>();
+            }
+            if (scope == PullFilterScope.Source) {
+                if (string.IsNullOrWhiteSpace(effectiveSource)) {
+                    return Array.Empty<string>();
+                }
+                return bindings.Resolve(expression!, ChoiceBindingScope.ForSource(effectiveSource!));
+            }
+            return bindings.Resolve(expression!, ChoiceBindingScope.Character());
+        }
+
+        private static List<string> ExtractElementPropertyValues(SubsystemElement elem, string propertyName) {
+            var values = new List<string>();
+            if (elem.Properties != null && elem.Properties.TryGetValue(propertyName, out var raw) && raw != null) {
+                if (raw is string s) {
+                    if (!string.IsNullOrWhiteSpace(s)) {
+                        values.Add(s);
+                    }
+                } else if (raw is IPropertyProvider provider) {
+                    string? str = provider.ToString();
+                    if (!string.IsNullOrWhiteSpace(str)) {
+                        values.Add(str!);
+                    }
+                } else if (raw is IEnumerable enumerable) {
+                    foreach (var item in enumerable) {
+                        string? itemStr = item?.ToString();
+                        if (!string.IsNullOrWhiteSpace(itemStr)) {
+                            values.Add(itemStr!);
+                        }
+                    }
+                } else {
+                    string? str = raw.ToString();
+                    if (!string.IsNullOrWhiteSpace(str)) {
+                        values.Add(str!);
+                    }
+                }
+            }
+
+            if (values.Count == 0) {
+                if (string.Equals(propertyName, "name", StringComparison.OrdinalIgnoreCase) && !string.IsNullOrWhiteSpace(elem.Name)) {
+                    values.Add(elem.Name);
+                } else if (string.Equals(propertyName, "type", StringComparison.OrdinalIgnoreCase) && !string.IsNullOrWhiteSpace(elem.Type)) {
+                    values.Add(elem.Type);
+                }
+            }
+            return values;
+        }
+
+        private static bool HasAnyMatch(IReadOnlyList<string> elemValues, IReadOnlyList<string> targetValues, out string? matchedValue) {
+            for (int i = 0; i < elemValues.Count; i++) {
+                string ev = elemValues[i];
+                for (int j = 0; j < targetValues.Count; j++) {
+                    if (string.Equals(ev, targetValues[j], StringComparison.OrdinalIgnoreCase)) {
+                        matchedValue = ev;
+                        return true;
+                    }
+                }
+            }
+            matchedValue = null;
+            return false;
         }
     }
 }

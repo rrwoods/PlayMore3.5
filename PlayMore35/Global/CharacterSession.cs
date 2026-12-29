@@ -795,7 +795,7 @@ namespace PlayMore35.Global {
             bool enforceSourceAccess = context.Domain == ProgressionChoiceDomain.Subsystem;
             var warnings = EvaluateDualPass(
                 acquisitionLevel,
-                (p, d) => EvaluateSubsystemWarnings(p, d, context.Descriptor, context.ChoiceValue, effectiveTargetSource, context.Slot, context.SlotIndex, enforceSourceAccess),
+                (p, d) => EvaluateSubsystemWarnings(p, d, context.Descriptor, context.ChoiceValue, effectiveTargetSource, context.Slot, context.SlotIndex, context.SlotLevel, enforceSourceAccess),
                 new SnapshotOverlay(
                     validatingSlot: context.Slot,
                     overlayAssignments: overlayAssignments.Count > 0 ? overlayAssignments : null,
@@ -917,7 +917,7 @@ namespace PlayMore35.Global {
             foreach (var value in distinctValues) {
                 var intrinsicWarnings = EvaluateSubsystemWarnings(
                     intrinsicPhysical, intrinsicDynamic, templateContext.Descriptor, value,
-                    effectiveTargetSource, templateContext.Slot, templateContext.SlotIndex, enforceSourceAccess);
+                    effectiveTargetSource, templateContext.Slot, templateContext.SlotIndex, templateContext.SlotLevel, enforceSourceAccess);
 
                 IReadOnlyList<ValidationWarning> warnings;
                 if (intrinsicWarnings.Count == 0) {
@@ -929,7 +929,7 @@ namespace PlayMore35.Global {
                     }
                     var equippedWarnings = EvaluateSubsystemWarnings(
                         equippedPhysical, equippedDynamic, templateContext.Descriptor, value,
-                        effectiveTargetSource, templateContext.Slot, templateContext.SlotIndex, enforceSourceAccess);
+                        effectiveTargetSource, templateContext.Slot, templateContext.SlotIndex, templateContext.SlotLevel, enforceSourceAccess);
                     warnings = MergeDualPassWarnings(intrinsicWarnings, equippedWarnings);
                 } else {
                     warnings = intrinsicWarnings;
@@ -967,7 +967,8 @@ namespace PlayMore35.Global {
                 currentChoices: template.CurrentChoices,
                 slot: template.Slot,
                 overlayAssignments: template.OverlayAssignments,
-                slotIndex: template.SlotIndex);
+                slotIndex: template.SlotIndex,
+                slotLevel: template.SlotLevel);
 
         private static IReadOnlyList<ValidationWarning> MergeDualPassWarnings(
             IReadOnlyList<ValidationWarning> intrinsicWarnings,
@@ -1099,6 +1100,7 @@ namespace PlayMore35.Global {
             string? targetSource,
             ProgressionSlotKey? slot = null,
             int? slotIndex = null,
+            int? slotLevel = null,
             bool enforceSourceAccess = true) {
             IEnumerable<SubsystemEngine> candidateEngines = _subsystems.Values;
 
@@ -1132,7 +1134,7 @@ namespace PlayMore35.Global {
             var allWarnings = new List<ValidationWarning>();
             foreach (var engine in targetEngines) {
                 evalCharacter.Subsystems.TryGetValue(engine.Id, out var state);
-                var warnings = engine.ValidateChoice(state, descriptor, choiceValue, targetSource, slot, slotIndex, env: env, enforceSourceAccess: enforceSourceAccess);
+                var warnings = engine.ValidateChoice(state, descriptor, choiceValue, targetSource, slot, slotIndex, slotLevel: slotLevel, env: env, enforceSourceAccess: enforceSourceAccess);
                 if (warnings != null && warnings.Count > 0) {
                     allWarnings.AddRange(warnings);
                 }

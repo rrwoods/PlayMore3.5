@@ -172,6 +172,53 @@ namespace PlayMore35.CharacterChoices {
                 }
             }
 
+            foreach (var fa in character.feats) {
+                if (fa == null || string.IsNullOrWhiteSpace(fa.Feat)) {
+                    continue;
+                }
+
+                var featDef = catalog.GetFeat(fa.Feat);
+                if (featDef == null || featDef.Choices.Count == 0) {
+                    continue;
+                }
+
+                int acquisitionLevel = Math.Max(1, DynamicState.GetSlotLevel(character, catalog, fa.Slot));
+                string source = !string.IsNullOrWhiteSpace(fa.Slot.Source) ? fa.Slot.Source : "Feats";
+
+                for (int descIdx = 0; descIdx < featDef.Choices.Count; descIdx++) {
+                    var descriptor = featDef.Choices[descIdx];
+                    if (descriptor == null) continue;
+
+                    object? resolved = DynamicState.ResolveChoiceValue(
+                        character,
+                        catalog,
+                        fa.Slot,
+                        descriptor,
+                        fa.Choices);
+
+                    if (resolved == null) continue;
+
+                    SubsystemElement? element = resolved as SubsystemElement;
+                    string valueStr = element != null ? element.Name : (resolved.ToString() ?? "");
+                    if (string.IsNullOrWhiteSpace(valueStr)) continue;
+
+                    if (element == null) {
+                        element = TryResolveCatalogElement(catalog, descriptor, valueStr);
+                    }
+
+                    collected.Add(new ChoiceBinding(
+                        key: descriptor.Key,
+                        choiceId: descriptor.Id,
+                        source: source,
+                        acquisitionLevel: acquisitionLevel,
+                        slot: fa.Slot,
+                        featureId: featDef.Name,
+                        value: valueStr,
+                        element: element,
+                        descriptorIndex: descIdx));
+                }
+            }
+
             if (collected.Count == 0) {
                 return Empty;
             }

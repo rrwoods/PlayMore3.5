@@ -257,6 +257,8 @@ namespace PlayMore35.Subsystems {
         public string DefaultState { get; set; } = "";
         public bool AllowDuplicates { get; set; }
         public IReadOnlyList<int> Levels { get; set; }
+        public List<SubsystemPullFilter> IncludeFilters { get; } = new List<SubsystemPullFilter>();
+        public List<SubsystemPullFilter> ExcludeFilters { get; } = new List<SubsystemPullFilter>();
 
         public SlotGroupDefinition(
             string name = "",
@@ -271,7 +273,9 @@ namespace PlayMore35.Subsystems {
             bool allowDuplicates = false,
             IEnumerable<int>? levels = null,
             string? occupiedStat = null,
-            IDictionary<string, string>? stateStats = null) {
+            IDictionary<string, string>? stateStats = null,
+            IEnumerable<SubsystemPullFilter>? includeFilters = null,
+            IEnumerable<SubsystemPullFilter>? excludeFilters = null) {
             Name = name ?? "";
             Filter = filter;
             CapacityStat = capacityStat;
@@ -300,6 +304,12 @@ namespace PlayMore35.Subsystems {
             DefaultState = defaultState ?? (States.Count > 0 ? States[0] : "");
             AllowDuplicates = allowDuplicates;
             Levels = levels != null ? levels.ToList().AsReadOnly() : Array.Empty<int>();
+            if (includeFilters != null) {
+                IncludeFilters.AddRange(includeFilters);
+            }
+            if (excludeFilters != null) {
+                ExcludeFilters.AddRange(excludeFilters);
+            }
         }
 
         private static bool RequireAllowDuplicates(JObject json) {
@@ -323,7 +333,9 @@ namespace PlayMore35.Subsystems {
                 RequireAllowDuplicates(json),
                 json?["levels"] is JArray lvlArr ? lvlArr.Select(x => (int)x) : null,
                 (string?)json?["occupied_stat"],
-                ParseStateStats(json?["state_stats"] as JObject)) {
+                ParseStateStats(json?["state_stats"] as JObject),
+                json?["include"] is JArray incArr ? incArr.OfType<JObject>().Select(x => new SubsystemPullFilter(x)) : null,
+                json?["exclude"] is JArray excArr ? excArr.OfType<JObject>().Select(x => new SubsystemPullFilter(x)) : null) {
             if (json?["effects"] is JArray rawEffArr) {
                 _rawEffectJson.Clear();
                 foreach (var x in rawEffArr.OfType<JObject>()) {
@@ -385,6 +397,8 @@ namespace PlayMore35.Subsystems {
             if (!string.IsNullOrEmpty(DefaultState)) json["default_state"] = DefaultState;
             json["allow_duplicates"] = AllowDuplicates;
             if (Levels.Count > 0) json["levels"] = new JArray(Levels);
+            if (IncludeFilters.Count > 0) json["include"] = new JArray(IncludeFilters.Select(x => x.ToJson()));
+            if (ExcludeFilters.Count > 0) json["exclude"] = new JArray(ExcludeFilters.Select(x => x.ToJson()));
             return json;
         }
     }
