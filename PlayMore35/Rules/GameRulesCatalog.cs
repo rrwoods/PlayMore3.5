@@ -392,7 +392,7 @@ namespace PlayMore35.Rules {
                 return Enumerable.Empty<string>();
             }
 
-            string query = NormalizeChoiceQuery(catalog, choiceDescription.Trim());
+            string query = NormalizeChoiceQuery(choiceDescription.Trim());
             if (string.Equals(query, "school of magic", StringComparison.OrdinalIgnoreCase)) {
                 return SCHOOLS_OF_MAGIC;
             }
@@ -426,7 +426,7 @@ namespace PlayMore35.Rules {
             return Enumerable.Empty<string>();
         }
 
-        private static string NormalizeChoiceQuery(IRulesCatalog catalog, string choiceDescription) {
+        private static string NormalizeChoiceQuery(string choiceDescription) {
             if (string.Equals(choiceDescription, "weapon", StringComparison.OrdinalIgnoreCase)) {
                 return "weapons";
             }
@@ -445,11 +445,26 @@ namespace PlayMore35.Rules {
             if (string.Equals(choiceDescription, "skill", StringComparison.OrdinalIgnoreCase)) {
                 return "skills";
             }
-            if (string.Equals(choiceDescription, "school of magic", StringComparison.OrdinalIgnoreCase) &&
-                catalog.TryGetSubsystem("schools_of_magic", out _)) {
-                return "subsystems:schools_of_magic";
-            }
             return choiceDescription;
+        }
+
+        private static bool TryParsePropertyFilter(
+            string filter,
+            out string propertyName,
+            out HashSet<string> allowedValues) {
+            propertyName = "";
+            allowedValues = null!;
+            int eqIdx = filter.IndexOf('=');
+            if (eqIdx <= 0) {
+                return false;
+            }
+
+            propertyName = filter.Substring(0, eqIdx).Trim();
+            string rawVal = filter.Substring(eqIdx + 1).Trim();
+            allowedValues = new HashSet<string>(
+                rawVal.Split(new[] { '|' }, StringSplitOptions.RemoveEmptyEntries).Select(v => v.Trim()),
+                StringComparer.OrdinalIgnoreCase);
+            return true;
         }
 
         private static IEnumerable<string> QueryWeapons(IRulesCatalog catalog, string filter) {
@@ -459,14 +474,7 @@ namespace PlayMore35.Rules {
 
             IEnumerable<KeyValuePair<string, Weapon>> query = catalog.Weapons;
             if (!string.IsNullOrWhiteSpace(filter)) {
-                int eqIdx = filter.IndexOf('=');
-                if (eqIdx > 0) {
-                    string prop = filter.Substring(0, eqIdx).Trim();
-                    string rawVal = filter.Substring(eqIdx + 1).Trim();
-                    var allowed = new HashSet<string>(
-                        rawVal.Split(new[] { '|' }, StringSplitOptions.RemoveEmptyEntries).Select(v => v.Trim()),
-                        StringComparer.OrdinalIgnoreCase);
-
+                if (TryParsePropertyFilter(filter, out string prop, out var allowed)) {
                     if (string.Equals(prop, "proficiency", StringComparison.OrdinalIgnoreCase)) {
                         query = query.Where(kvp => allowed.Contains(kvp.Value.GetProficiency().ToString()));
                     } else if (string.Equals(prop, "name", StringComparison.OrdinalIgnoreCase)) {
@@ -495,14 +503,7 @@ namespace PlayMore35.Rules {
                             !string.Equals(c.Name, Character.DEFAULT_CLASS, StringComparison.OrdinalIgnoreCase));
 
             if (!string.IsNullOrWhiteSpace(filter)) {
-                int eqIdx = filter.IndexOf('=');
-                if (eqIdx > 0) {
-                    string prop = filter.Substring(0, eqIdx).Trim();
-                    string rawVal = filter.Substring(eqIdx + 1).Trim();
-                    var allowed = new HashSet<string>(
-                        rawVal.Split(new[] { '|' }, StringSplitOptions.RemoveEmptyEntries).Select(v => v.Trim()),
-                        StringComparer.OrdinalIgnoreCase);
-
+                if (TryParsePropertyFilter(filter, out string prop, out var allowed)) {
                     if (string.Equals(prop, "tag", StringComparison.OrdinalIgnoreCase)) {
                         query = query.Where(c => c.Tags != null && c.Tags.Any(t => allowed.Contains(t)));
                     } else if (string.Equals(prop, "subsystem", StringComparison.OrdinalIgnoreCase)) {
@@ -538,14 +539,7 @@ namespace PlayMore35.Rules {
 
             IEnumerable<SubsystemElement> query = subDef.Elements.Values;
             if (!string.IsNullOrWhiteSpace(filter)) {
-                int eqIdx = filter.IndexOf('=');
-                if (eqIdx > 0) {
-                    string prop = filter.Substring(0, eqIdx).Trim();
-                    string rawVal = filter.Substring(eqIdx + 1).Trim();
-                    var allowed = new HashSet<string>(
-                        rawVal.Split(new[] { '|' }, StringSplitOptions.RemoveEmptyEntries).Select(v => v.Trim()),
-                        StringComparer.OrdinalIgnoreCase);
-
+                if (TryParsePropertyFilter(filter, out string prop, out var allowed)) {
                     query = query.Where(e =>
                         e.Properties.TryGetValue(prop, out var val) &&
                         val != null &&

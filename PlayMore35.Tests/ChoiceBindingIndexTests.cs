@@ -145,7 +145,7 @@ namespace PlayMore35.Tests {
             Assert.IsFalse(session.GetControllableFlags().Any(f => f.Name == "flame_auto_flag"), "Collect must not auto-project element Flags.");
 
             // Deterministic ordering: (AcquisitionLevel, Slot, FeatureId, DescriptorIndex)
-            var bindings = session.ChoiceBindings.AllBindings;
+            var bindings = session.ChoiceBindings.GetBindings("aspect", ChoiceBindingScope.Character());
             Assert.AreEqual(3, bindings.Count);
             Assert.AreEqual("aspect_1", bindings[0].ChoiceId);
             Assert.AreEqual("aspect", bindings[0].Key);

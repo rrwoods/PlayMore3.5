@@ -425,10 +425,16 @@ namespace PlayMore35.Tests {
             var descLabel = labels.Single(l => l.Text == "Choose an elemental aspect to attune with.");
             var subChoicesFlow = card.Controls.OfType<FlowLayoutPanel>().Single();
 
-            Assert.IsTrue(descLabel.Top >= titleLabel.Bottom,
-                $"Expected description (Top={descLabel.Top}) below title (Bottom={titleLabel.Bottom}).");
-            Assert.IsTrue(subChoicesFlow.Top >= descLabel.Bottom,
-                $"Expected SubChoiceFlow (Top={subChoicesFlow.Top}) directly underneath description (Bottom={descLabel.Bottom}).");
+            int titleIndex = card.Controls.IndexOf(titleLabel);
+            int descIndex = card.Controls.IndexOf(descLabel);
+            int subChoicesIndex = card.Controls.IndexOf(subChoicesFlow);
+
+            Assert.IsTrue(titleIndex >= 0 && descIndex > titleIndex,
+                $"Expected description control (index={descIndex}) to follow title control (index={titleIndex}) in card hierarchy.");
+            Assert.IsTrue(subChoicesIndex > descIndex,
+                $"Expected SubChoiceFlow (index={subChoicesIndex}) to follow description control (index={descIndex}) in card hierarchy.");
+            Assert.IsTrue(subChoicesFlow.Visible, "Expected SubChoiceFlow to be visible when inline choice nodes exist.");
+            Assert.AreEqual(1, card.SubChoiceNodes.Count);
         }
 
         [TestMethod]

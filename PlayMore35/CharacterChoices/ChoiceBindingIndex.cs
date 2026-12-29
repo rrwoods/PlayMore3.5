@@ -2,7 +2,6 @@ using System;
 using System.Collections;
 using System.Collections.Generic;
 using System.Linq;
-using Newtonsoft.Json.Linq;
 using PlayMore35.Effects;
 using PlayMore35.Global;
 using PlayMore35.Items;
@@ -187,12 +186,135 @@ namespace PlayMore35.CharacterChoices {
             }
         }
 
+        private readonly struct ProjectionScopeKey : IEquatable<ProjectionScopeKey> {
+            public FeatureSlotKey Feature { get; }
+            public string ProjectionScopeId { get; }
+
+            public ProjectionScopeKey(ProgressionSlotKey slot, string featureId, string projectionScopeId) {
+                Feature = new FeatureSlotKey(slot, featureId);
+                ProjectionScopeId = projectionScopeId ?? "";
+            }
+
+            public bool Equals(ProjectionScopeKey other) =>
+                Feature.Equals(other.Feature) &&
+                string.Equals(ProjectionScopeId, other.ProjectionScopeId, StringComparison.OrdinalIgnoreCase);
+
+            public override bool Equals(object? obj) => obj is ProjectionScopeKey other && Equals(other);
+
+            public override int GetHashCode() {
+                unchecked {
+                    int hash = Feature.GetHashCode();
+                    hash = (hash * 397) ^ StringComparer.OrdinalIgnoreCase.GetHashCode(ProjectionScopeId);
+                    return hash;
+                }
+            }
+        }
+
+        private readonly struct FeatureProjectionTarget {
+            public ProgressionSlotKey ClassSlot { get; }
+            public string ClassName { get; }
+            public string FeatureId { get; }
+            public int AcquisitionLevel { get; }
+            public ClassFeatureAssignment? Assignment { get; }
+
+            public FeatureProjectionTarget(
+                ProgressionSlotKey classSlot,
+                string className,
+                string featureId,
+                int acquisitionLevel,
+                ClassFeatureAssignment? assignment) {
+                ClassSlot = classSlot;
+                ClassName = className;
+                FeatureId = featureId;
+                AcquisitionLevel = acquisitionLevel;
+                Assignment = assignment;
+            }
+        }
+
+        private sealed class ProjectionContext {
+            public Character Character { get; }
+            public IRulesCatalog Catalog { get; }
+            public Equipped SafeEquipped { get; }
+            public EffectPool? BaseEffectPool { get; }
+            public List<ChoiceBinding> WorkingBindings { get; }
+            public ChoiceBindingIndex WorkingIndex { get; private set; }
+            public EffectPool? EvalPool { get; private set; }
+            public Dictionary<FeatureSlotKey, List<ChoiceDescriptor>> NestedDescriptors { get; } =
+                new Dictionary<FeatureSlotKey, List<ChoiceDescriptor>>();
+            public Dictionary<ProjectionScopeKey, HashSet<string>> ProjectedLocalKeys { get; } =
+                new Dictionary<ProjectionScopeKey, HashSet<string>>();
+            public List<Effect> MaterializedEffects { get; } = new List<Effect>();
+            public List<MaterializedClassSkill> MaterializedClassSkills { get; } = new List<MaterializedClassSkill>();
+            public List<FlagDefinition> MaterializedFlags { get; } = new List<FlagDefinition>();
+            public List<MaterializedSlotGrant> MaterializedSlots { get; } = new List<MaterializedSlotGrant>();
+            private int _nextNestedOrder;
+            public bool BindingsMutated { get; set; }
+
+            public int AllocateNestedDescriptorIndex() => 1000 + _nextNestedOrder++;
+
+            public ProjectionContext(
+                ChoiceBindingIndex initialIndex,
+                Character character,
+                IRulesCatalog catalog,
+                EffectPool? baseEffectPool,
+                Equipped safeEquipped) {
+                Character = character;
+                Catalog = catalog;
+                BaseEffectPool = baseEffectPool;
+                SafeEquipped = safeEquipped;
+                WorkingBindings = new List<ChoiceBinding>(initialIndex._bindings);
+                WorkingIndex = initialIndex;
+                EvalPool = baseEffectPool != null ? baseEffectPool.WithChoiceBindings(initialIndex) : null;
+            }
+
+            public void RegisterProjectedLocalKey(ProjectionScopeKey scopeKey, string? keyOrId) {
+                if (string.IsNullOrWhiteSpace(keyOrId)) {
+                    return;
+                }
+                if (!ProjectedLocalKeys.TryGetValue(scopeKey, out var set)) {
+                    set = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
+                    ProjectedLocalKeys[scopeKey] = set;
+                }
+                set.Add(keyOrId!);
+            }
+
+            public IReadOnlyDictionary<ProjectionScopeKey, IReadOnlyCollection<string>> FreezeProjectedLocalKeys() {
+                if (ProjectedLocalKeys.Count == 0) {
+                    return EmptyProjectedLocalKeys;
+                }
+                var frozen = new Dictionary<ProjectionScopeKey, IReadOnlyCollection<string>>(ProjectedLocalKeys.Count);
+                foreach (var kvp in ProjectedLocalKeys) {
+                    frozen[kvp.Key] = new HashSet<string>(kvp.Value, StringComparer.OrdinalIgnoreCase);
+                }
+                return frozen;
+            }
+
+            public void RebuildWorkingIndex() {
+                WorkingIndex = new ChoiceBindingIndex(
+                    WorkingBindings.AsReadOnly(),
+                    EmptyNestedDescriptors,
+                    FreezeProjectedLocalKeys(),
+                    Array.Empty<Effect>(),
+                    Array.Empty<MaterializedClassSkill>(),
+                    Array.Empty<FlagDefinition>(),
+                    Array.Empty<MaterializedSlotGrant>(),
+                    BaseEffectPool,
+                    SafeEquipped);
+                if (BaseEffectPool != null) {
+                    EvalPool = BaseEffectPool.WithChoiceBindings(WorkingIndex);
+                }
+            }
+        }
+
         private static readonly IReadOnlyDictionary<FeatureSlotKey, IReadOnlyList<ChoiceDescriptor>> EmptyNestedDescriptors =
             new Dictionary<FeatureSlotKey, IReadOnlyList<ChoiceDescriptor>>();
+        private static readonly IReadOnlyDictionary<ProjectionScopeKey, IReadOnlyCollection<string>> EmptyProjectedLocalKeys =
+            new Dictionary<ProjectionScopeKey, IReadOnlyCollection<string>>();
 
         public static readonly ChoiceBindingIndex Empty = new ChoiceBindingIndex(
             Array.Empty<ChoiceBinding>(),
             EmptyNestedDescriptors,
+            EmptyProjectedLocalKeys,
             Array.Empty<Effect>(),
             Array.Empty<MaterializedClassSkill>(),
             Array.Empty<FlagDefinition>(),
@@ -203,8 +325,10 @@ namespace PlayMore35.CharacterChoices {
 
         private readonly IReadOnlyList<ChoiceBinding> _bindings;
         private readonly IReadOnlyDictionary<FeatureSlotKey, IReadOnlyList<ChoiceDescriptor>> _nestedDescriptors;
+        private readonly IReadOnlyDictionary<ProjectionScopeKey, IReadOnlyCollection<string>> _projectedLocalKeys;
+        private readonly EffectPool? _evaluationPool;
+        private readonly Equipped? _evaluationEquipped;
 
-        public IReadOnlyList<ChoiceBinding> AllBindings => _bindings;
         public IReadOnlyList<Effect> MaterializedEffects { get; }
         public IReadOnlyList<MaterializedClassSkill> MaterializedClassSkills { get; }
         public IReadOnlyList<FlagDefinition> MaterializedFlags { get; }
@@ -213,16 +337,22 @@ namespace PlayMore35.CharacterChoices {
         private ChoiceBindingIndex(
             IReadOnlyList<ChoiceBinding> bindings,
             IReadOnlyDictionary<FeatureSlotKey, IReadOnlyList<ChoiceDescriptor>> nestedDescriptors,
+            IReadOnlyDictionary<ProjectionScopeKey, IReadOnlyCollection<string>> projectedLocalKeys,
             IReadOnlyList<Effect> materializedEffects,
             IReadOnlyList<MaterializedClassSkill> materializedClassSkills,
             IReadOnlyList<FlagDefinition> materializedFlags,
-            IReadOnlyList<MaterializedSlotGrant> materializedSlots) {
+            IReadOnlyList<MaterializedSlotGrant> materializedSlots,
+            EffectPool? evaluationPool = null,
+            Equipped? evaluationEquipped = null) {
             _bindings = bindings;
             _nestedDescriptors = nestedDescriptors;
+            _projectedLocalKeys = projectedLocalKeys;
             MaterializedEffects = materializedEffects;
             MaterializedClassSkills = materializedClassSkills;
             MaterializedFlags = materializedFlags;
             MaterializedSlots = materializedSlots;
+            _evaluationPool = evaluationPool;
+            _evaluationEquipped = evaluationEquipped;
         }
 
         public static ChoiceBindingIndex Collect(Character? character, IRulesCatalog? catalog) {
@@ -264,6 +394,7 @@ namespace PlayMore35.CharacterChoices {
                             var snapshotSoFar = new ChoiceBindingIndex(
                                 collected.AsReadOnly(),
                                 EmptyNestedDescriptors,
+                                EmptyProjectedLocalKeys,
                                 Array.Empty<Effect>(),
                                 Array.Empty<MaterializedClassSkill>(),
                                 Array.Empty<FlagDefinition>(),
@@ -273,33 +404,23 @@ namespace PlayMore35.CharacterChoices {
                             }
                         }
 
-                        object? resolved = DynamicState.ResolveChoiceValue(
+                        if (TryResolveDescriptorBinding(
                             character,
                             catalog,
                             classSlot,
                             descriptor,
-                            assignment?.Choices);
-
-                        if (resolved == null) continue;
-
-                        SubsystemElement? element = resolved as SubsystemElement;
-                        string valueStr = element != null ? element.Name : (resolved.ToString() ?? "");
-                        if (string.IsNullOrWhiteSpace(valueStr)) continue;
-
-                        if (element == null) {
-                            element = TryResolveCatalogElement(catalog, descriptor, valueStr);
+                            assignment?.Choices,
+                            descriptor.Key,
+                            descriptor.Id,
+                            cls.Name,
+                            acquisitionLevel,
+                            feature.Id,
+                            descIdx,
+                            projectionScopeId: null,
+                            out var binding,
+                            out _)) {
+                            collected.Add(binding!);
                         }
-
-                        collected.Add(new ChoiceBinding(
-                            key: descriptor.Key,
-                            choiceId: descriptor.Id,
-                            source: cls.Name,
-                            acquisitionLevel: acquisitionLevel,
-                            slot: classSlot,
-                            featureId: feature.Id,
-                            value: valueStr,
-                            element: element,
-                            descriptorIndex: descIdx));
                     }
                 }
             }
@@ -321,33 +442,23 @@ namespace PlayMore35.CharacterChoices {
                     var descriptor = featDef.Choices[descIdx];
                     if (descriptor == null) continue;
 
-                    object? resolved = DynamicState.ResolveChoiceValue(
+                    if (TryResolveDescriptorBinding(
                         character,
                         catalog,
                         fa.Slot,
                         descriptor,
-                        fa.Choices);
-
-                    if (resolved == null) continue;
-
-                    SubsystemElement? element = resolved as SubsystemElement;
-                    string valueStr = element != null ? element.Name : (resolved.ToString() ?? "");
-                    if (string.IsNullOrWhiteSpace(valueStr)) continue;
-
-                    if (element == null) {
-                        element = TryResolveCatalogElement(catalog, descriptor, valueStr);
+                        fa.Choices,
+                        descriptor.Key,
+                        descriptor.Id,
+                        source,
+                        acquisitionLevel,
+                        featDef.Name,
+                        descIdx,
+                        projectionScopeId: null,
+                        out var binding,
+                        out _)) {
+                        collected.Add(binding!);
                     }
-
-                    collected.Add(new ChoiceBinding(
-                        key: descriptor.Key,
-                        choiceId: descriptor.Id,
-                        source: source,
-                        acquisitionLevel: acquisitionLevel,
-                        slot: fa.Slot,
-                        featureId: featDef.Name,
-                        value: valueStr,
-                        element: element,
-                        descriptorIndex: descIdx));
                 }
             }
 
@@ -359,6 +470,7 @@ namespace PlayMore35.CharacterChoices {
             return new ChoiceBindingIndex(
                 collected.AsReadOnly(),
                 EmptyNestedDescriptors,
+                EmptyProjectedLocalKeys,
                 Array.Empty<Effect>(),
                 Array.Empty<MaterializedClassSkill>(),
                 Array.Empty<FlagDefinition>(),
@@ -381,16 +493,7 @@ namespace PlayMore35.CharacterChoices {
             }
 
             var safeEquipped = equippedItems ?? new Equipped();
-            var workingBindings = new List<ChoiceBinding>(_bindings);
-            var workingIndex = this;
-            EffectPool? evalPool = effectPool != null ? effectPool.WithChoiceBindings(workingIndex) : null;
-
-            var nestedDescriptors = new Dictionary<FeatureSlotKey, List<ChoiceDescriptor>>();
-            var materializedEffects = new List<Effect>();
-            var materializedClassSkills = new List<MaterializedClassSkill>();
-            var materializedFlags = new List<FlagDefinition>();
-            var materializedSlots = new List<MaterializedSlotGrant>();
-            int nextNestedOrder = 0;
+            var context = new ProjectionContext(this, character, catalog, effectPool, safeEquipped);
 
             var detailed = character.DetailClassLevels();
             for (int levelIndex = 0; levelIndex < detailed.Count; levelIndex++) {
@@ -407,7 +510,7 @@ namespace PlayMore35.CharacterChoices {
 
                 var classSlot = ProgressionSlotKey.Class(className, classLevel);
                 foreach (var feature in cls.ClassFeatures[featureLevelIdx]) {
-                    if (feature == null || feature.Effects.Count == 0) {
+                    if (feature == null) {
                         continue;
                     }
 
@@ -416,6 +519,61 @@ namespace PlayMore35.CharacterChoices {
                         string.Equals(cf.FeatureId, feature.Id, StringComparison.OrdinalIgnoreCase));
 
                     var originScope = ChoiceBindingScope.Local(classSlot, feature.Id, cls.Name);
+
+                    // Re-evaluate conditional top-level ChoiceDescriptors against the real EffectPool
+                    // so non-ChoiceToggle IToggles (e.g., FlagToggle, ConditionalToggle) evaluate accurately.
+                    if (context.EvalPool != null && feature.Choices.Count > 0) {
+                        for (int descIdx = 0; descIdx < feature.Choices.Count; descIdx++) {
+                            var descriptor = feature.Choices[descIdx];
+                            if (descriptor?.When == null) {
+                                continue;
+                            }
+
+                            bool isActive = context.WorkingIndex.EvaluateWhen(
+                                descriptor.When,
+                                originScope,
+                                context.EvalPool,
+                                context.SafeEquipped);
+
+                            int existingIdx = context.WorkingBindings.FindIndex(b =>
+                                b.ProjectionScopeId == null &&
+                                b.Slot.Equals(classSlot) &&
+                                string.Equals(b.FeatureId, feature.Id, StringComparison.OrdinalIgnoreCase) &&
+                                string.Equals(b.ChoiceId, descriptor.Id, StringComparison.OrdinalIgnoreCase));
+
+                            if (!isActive) {
+                                if (existingIdx >= 0) {
+                                    context.WorkingBindings.RemoveAt(existingIdx);
+                                    context.BindingsMutated = true;
+                                    context.RebuildWorkingIndex();
+                                }
+                            } else if (existingIdx < 0 &&
+                                TryResolveDescriptorBinding(
+                                    character,
+                                    catalog,
+                                    classSlot,
+                                    descriptor,
+                                    assignment?.Choices,
+                                    descriptor.Key,
+                                    descriptor.Id,
+                                    cls.Name,
+                                    acquisitionLevel,
+                                    feature.Id,
+                                    descIdx,
+                                    projectionScopeId: null,
+                                    out var binding,
+                                    out _)) {
+                                context.WorkingBindings.Add(binding!);
+                                context.BindingsMutated = true;
+                                context.RebuildWorkingIndex();
+                            }
+                        }
+                    }
+
+                    if (feature.Effects.Count == 0) {
+                        continue;
+                    }
+
                     string[]? choiceArray = null;
                     if (feature.Choices.Count > 0 || (assignment != null && assignment.Choices.Count > 0)) {
                         var (_, choiceValues) = DynamicState.BuildChoiceDictionary(
@@ -425,66 +583,53 @@ namespace PlayMore35.CharacterChoices {
                         }
                     }
 
+                    var target = new FeatureProjectionTarget(classSlot, cls.Name, feature.Id, acquisitionLevel, assignment);
                     foreach (var effect in feature.Effects) {
                         if (effect?.Projection == null) {
                             continue;
                         }
 
                         Effect applied = choiceArray != null ? effect.ApplyChoices(choiceArray) : effect;
-                        applied = applied.ApplyBindings(workingIndex, originScope);
+                        applied = applied.ApplyBindings(context.WorkingIndex, originScope);
 
-                        if (evalPool != null && !applied.Toggle.On(evalPool, safeEquipped)) {
+                        if (context.EvalPool != null && !applied.Toggle.On(context.EvalPool, safeEquipped)) {
                             continue;
                         }
 
-                        ProjectFromDirective(
-                            projection: applied.Projection!,
-                            depth: 1,
-                            character: character,
-                            catalog: catalog,
-                            classSlot: classSlot,
-                            clsName: cls.Name,
-                            featureId: feature.Id,
-                            acquisitionLevel: acquisitionLevel,
-                            assignment: assignment,
-                            originScope: originScope,
-                            safeEquipped: safeEquipped,
-                            baseEffectPool: effectPool,
-                            workingBindings: workingBindings,
-                            workingIndex: ref workingIndex,
-                            evalPool: ref evalPool,
-                            nestedDescriptors: nestedDescriptors,
-                            materializedEffects: materializedEffects,
-                            materializedClassSkills: materializedClassSkills,
-                            materializedFlags: materializedFlags,
-                            materializedSlots: materializedSlots,
-                            nextNestedOrder: ref nextNestedOrder);
+                        ProjectFromDirective(context, target, applied.Projection!, originScope, depth: 1);
                     }
                 }
             }
 
-            if (workingBindings.Count == _bindings.Count &&
-                nestedDescriptors.Count == 0 &&
-                materializedEffects.Count == 0 &&
-                materializedClassSkills.Count == 0 &&
-                materializedFlags.Count == 0 &&
-                materializedSlots.Count == 0) {
+            bool hasEvaluationPoolChange = effectPool != null && !ReferenceEquals(_evaluationPool, effectPool);
+            if (!context.BindingsMutated &&
+                context.WorkingBindings.Count == _bindings.Count &&
+                context.NestedDescriptors.Count == 0 &&
+                context.ProjectedLocalKeys.Count == 0 &&
+                context.MaterializedEffects.Count == 0 &&
+                context.MaterializedClassSkills.Count == 0 &&
+                context.MaterializedFlags.Count == 0 &&
+                context.MaterializedSlots.Count == 0 &&
+                !hasEvaluationPoolChange) {
                 return this;
             }
 
-            workingBindings.Sort(CompareBindings);
-            var frozenDescriptors = new Dictionary<FeatureSlotKey, IReadOnlyList<ChoiceDescriptor>>(nestedDescriptors.Count);
-            foreach (var kvp in nestedDescriptors) {
+            context.WorkingBindings.Sort(CompareBindings);
+            var frozenDescriptors = new Dictionary<FeatureSlotKey, IReadOnlyList<ChoiceDescriptor>>(context.NestedDescriptors.Count);
+            foreach (var kvp in context.NestedDescriptors) {
                 frozenDescriptors[kvp.Key] = kvp.Value.AsReadOnly();
             }
 
             return new ChoiceBindingIndex(
-                workingBindings.AsReadOnly(),
+                context.WorkingBindings.AsReadOnly(),
                 frozenDescriptors,
-                materializedEffects.AsReadOnly(),
-                materializedClassSkills.AsReadOnly(),
-                materializedFlags.AsReadOnly(),
-                materializedSlots.AsReadOnly());
+                context.FreezeProjectedLocalKeys(),
+                context.MaterializedEffects.AsReadOnly(),
+                context.MaterializedClassSkills.AsReadOnly(),
+                context.MaterializedFlags.AsReadOnly(),
+                context.MaterializedSlots.AsReadOnly(),
+                effectPool,
+                safeEquipped);
         }
 
         public IReadOnlyList<ChoiceDescriptor> GetEffectiveDescriptors(ProgressionSlotKey? slot, ClassFeature? feature) {
@@ -530,10 +675,12 @@ namespace PlayMore35.CharacterChoices {
                 return true;
             }
             IToggle bound = when.ApplyBindings(this, originScope);
-            EffectPool pool = evalPool != null
-                ? evalPool.WithChoiceBindings(this)
+            EffectPool? candidatePool = evalPool ?? _evaluationPool;
+            EffectPool pool = candidatePool != null
+                ? (ReferenceEquals(candidatePool.ChoiceBindings, this) ? candidatePool : candidatePool.WithChoiceBindings(this))
                 : new EffectPool(new Character(), this);
-            return bound.On(pool, equipped ?? new Equipped());
+            Equipped effectiveEquipped = equipped ?? _evaluationEquipped ?? new Equipped();
+            return bound.On(pool, effectiveEquipped);
         }
 
         public IReadOnlyList<ValidationWarning> ValidateDescriptorConstraints(
@@ -613,22 +760,11 @@ namespace PlayMore35.CharacterChoices {
                 string rawRef = descriptor.DistinctFrom[i];
                 if (string.IsNullOrWhiteSpace(rawRef)) continue;
 
-                ChoiceScopeKind refScopeKind = slot != null ? ChoiceScopeKind.Local : ChoiceScopeKind.Source;
-                string refKey = rawRef.Trim();
-                int colonIdx = refKey.IndexOf(':');
-                if (colonIdx > 0) {
-                    string prefix = refKey.Substring(0, colonIdx).Trim();
-                    if (string.Equals(prefix, "local", StringComparison.OrdinalIgnoreCase)) {
-                        refScopeKind = ChoiceScopeKind.Local;
-                        refKey = refKey.Substring(colonIdx + 1).Trim();
-                    } else if (string.Equals(prefix, "source", StringComparison.OrdinalIgnoreCase)) {
-                        refScopeKind = ChoiceScopeKind.Source;
-                        refKey = refKey.Substring(colonIdx + 1).Trim();
-                    } else if (string.Equals(prefix, "character", StringComparison.OrdinalIgnoreCase)) {
-                        refScopeKind = ChoiceScopeKind.Character;
-                        refKey = refKey.Substring(colonIdx + 1).Trim();
-                    }
-                }
+                TryParseScopePrefix(
+                    rawRef,
+                    slot != null ? ChoiceScopeKind.Local : ChoiceScopeKind.Source,
+                    out ChoiceScopeKind refScopeKind,
+                    out string refKey);
 
                 ChoiceBindingScope queryScope;
                 switch (refScopeKind) {
@@ -776,28 +912,107 @@ namespace PlayMore35.CharacterChoices {
             return inactive.Count == 0 ? (IReadOnlyList<string>)Array.Empty<string>() : inactive.AsReadOnly();
         }
 
-        private static void ProjectFromDirective(
-            EffectProjection projection,
-            int depth,
+        private static bool TryResolveDescriptorBinding(
             Character character,
             IRulesCatalog catalog,
-            ProgressionSlotKey classSlot,
-            string clsName,
-            string featureId,
+            ProgressionSlotKey slot,
+            ChoiceDescriptor descriptor,
+            IReadOnlyDictionary<string, string>? savedChoices,
+            string bindingKey,
+            string bindingChoiceId,
+            string source,
             int acquisitionLevel,
-            ClassFeatureAssignment? assignment,
+            string featureId,
+            int descriptorIndex,
+            string? projectionScopeId,
+            out ChoiceBinding? binding,
+            out object? resolvedRaw) {
+            binding = null;
+            resolvedRaw = DynamicState.ResolveChoiceValue(
+                character,
+                catalog,
+                slot,
+                descriptor,
+                savedChoices);
+
+            if (resolvedRaw == null) {
+                return false;
+            }
+
+            SubsystemElement? element = resolvedRaw as SubsystemElement;
+            string valueStr = element != null ? element.Name : (resolvedRaw.ToString() ?? "");
+            if (string.IsNullOrWhiteSpace(valueStr)) {
+                return false;
+            }
+
+            if (element == null) {
+                element = TryResolveCatalogElement(catalog, descriptor, valueStr);
+            }
+
+            binding = new ChoiceBinding(
+                key: bindingKey,
+                choiceId: bindingChoiceId,
+                source: source,
+                acquisitionLevel: acquisitionLevel,
+                slot: slot,
+                featureId: featureId,
+                value: valueStr,
+                element: element,
+                descriptorIndex: descriptorIndex,
+                projectionScopeId: projectionScopeId);
+            return true;
+        }
+
+        private static bool TryParseScopePrefix(
+            string rawExpression,
+            ChoiceScopeKind defaultKind,
+            out ChoiceScopeKind scopeKind,
+            out string innerExpression) {
+            string trimmed = rawExpression.Trim();
+            scopeKind = defaultKind;
+            innerExpression = trimmed;
+
+            int colonIdx = trimmed.IndexOf(':');
+            if (colonIdx > 0) {
+                string prefix = trimmed.Substring(0, colonIdx).Trim();
+                if (string.Equals(prefix, "local", StringComparison.OrdinalIgnoreCase)) {
+                    scopeKind = ChoiceScopeKind.Local;
+                    innerExpression = trimmed.Substring(colonIdx + 1).Trim();
+                    return true;
+                }
+                if (string.Equals(prefix, "source", StringComparison.OrdinalIgnoreCase)) {
+                    scopeKind = ChoiceScopeKind.Source;
+                    innerExpression = trimmed.Substring(colonIdx + 1).Trim();
+                    return true;
+                }
+                if (string.Equals(prefix, "character", StringComparison.OrdinalIgnoreCase)) {
+                    scopeKind = ChoiceScopeKind.Character;
+                    innerExpression = trimmed.Substring(colonIdx + 1).Trim();
+                    return true;
+                }
+            }
+
+            return false;
+        }
+
+        private bool IsDeclaredProjectedLocalKey(ChoiceBindingScope scope, string keyOrId) {
+            if (scope.Slot == null ||
+                string.IsNullOrEmpty(scope.ProjectionScopeId) ||
+                string.IsNullOrWhiteSpace(keyOrId) ||
+                _projectedLocalKeys.Count == 0) {
+                return false;
+            }
+
+            var projKey = new ProjectionScopeKey(scope.Slot, scope.FeatureId ?? "", scope.ProjectionScopeId!);
+            return _projectedLocalKeys.TryGetValue(projKey, out var declared) && declared.Contains(keyOrId);
+        }
+
+        private static void ProjectFromDirective(
+            ProjectionContext context,
+            FeatureProjectionTarget target,
+            EffectProjection projection,
             ChoiceBindingScope originScope,
-            Equipped safeEquipped,
-            EffectPool? baseEffectPool,
-            List<ChoiceBinding> workingBindings,
-            ref ChoiceBindingIndex workingIndex,
-            ref EffectPool? evalPool,
-            Dictionary<FeatureSlotKey, List<ChoiceDescriptor>> nestedDescriptors,
-            List<Effect> materializedEffects,
-            List<MaterializedClassSkill> materializedClassSkills,
-            List<FlagDefinition> materializedFlags,
-            List<MaterializedSlotGrant> materializedSlots,
-            ref int nextNestedOrder) {
+            int depth) {
             if (depth > MaxProjectionDepth ||
                 projection == null ||
                 string.IsNullOrWhiteSpace(projection.From) ||
@@ -805,12 +1020,12 @@ namespace PlayMore35.CharacterChoices {
                 return;
             }
 
-            var targets = ResolveProjectionTargets(workingIndex, catalog, projection, originScope);
+            var targets = ResolveProjectionTargets(context.WorkingIndex, context.Catalog, projection, originScope);
             if (targets.Count == 0) {
                 return;
             }
 
-            var featureKey = new FeatureSlotKey(classSlot, featureId);
+            var featureKey = new FeatureSlotKey(target.ClassSlot, target.FeatureId);
 
             foreach (var (targetElement, parentChoiceId) in targets) {
                 if (!targetElement.TryGetAspect(projection.Aspect, out var aspect) || aspect == null) {
@@ -820,17 +1035,20 @@ namespace PlayMore35.CharacterChoices {
                 var nestedChoiceValues = new List<string>();
                 var nestedChoicesDict = new Dictionary<string, object>(StringComparer.OrdinalIgnoreCase);
 
-                var aspectScope = ChoiceBindingScope.Local(classSlot, featureId, clsName, projectionScopeId: parentChoiceId);
+                var aspectScope = ChoiceBindingScope.Local(target.ClassSlot, target.FeatureId, target.ClassName, projectionScopeId: parentChoiceId);
                 if (aspect.Choices.Count > 0) {
-                    if (!nestedDescriptors.TryGetValue(featureKey, out var featureNestedList)) {
+                    if (!context.NestedDescriptors.TryGetValue(featureKey, out var featureNestedList)) {
                         featureNestedList = new List<ChoiceDescriptor>();
-                        nestedDescriptors[featureKey] = featureNestedList;
+                        context.NestedDescriptors[featureKey] = featureNestedList;
                     }
+
+                    var projKey = new ProjectionScopeKey(target.ClassSlot, target.FeatureId, parentChoiceId);
+                    bool registeredAnyDeclaredKey = false;
 
                     foreach (var subDesc in aspect.Choices) {
                         if (subDesc == null) continue;
 
-                        if (subDesc.When != null && !workingIndex.EvaluateWhen(subDesc.When, aspectScope, evalPool, safeEquipped)) {
+                        if (subDesc.When != null && !context.WorkingIndex.EvaluateWhen(subDesc.When, aspectScope, context.EvalPool, context.SafeEquipped)) {
                             continue;
                         }
 
@@ -840,6 +1058,11 @@ namespace PlayMore35.CharacterChoices {
                         string qualifiedDependsOn = !string.IsNullOrEmpty(subDesc.DependsOn)
                             ? $"{parentChoiceId}.{subDesc.DependsOn}"
                             : "";
+
+                        context.RegisterProjectedLocalKey(projKey, subDesc.Key);
+                        context.RegisterProjectedLocalKey(projKey, subDesc.Id);
+                        context.RegisterProjectedLocalKey(projKey, qualifiedId);
+                        registeredAnyDeclaredKey = true;
 
                         var emittedDesc = new ChoiceDescriptor(
                             id: qualifiedId,
@@ -860,51 +1083,45 @@ namespace PlayMore35.CharacterChoices {
                             featureNestedList.Add(emittedDesc);
                         }
 
-                        object? resolved = DynamicState.ResolveChoiceValue(
-                            character,
-                            catalog,
-                            classSlot,
+                        if (TryResolveDescriptorBinding(
+                            context.Character,
+                            context.Catalog,
+                            target.ClassSlot,
                             emittedDesc,
-                            assignment?.Choices);
-
-                        if (resolved != null) {
-                            SubsystemElement? subElement = resolved as SubsystemElement;
-                            string valueStr = subElement != null ? subElement.Name : (resolved.ToString() ?? "");
-                            if (!string.IsNullOrWhiteSpace(valueStr)) {
-                                if (subElement == null) {
-                                    subElement = TryResolveCatalogElement(catalog, emittedDesc, valueStr);
-                                }
-
-                                nestedChoiceValues.Add(valueStr);
-                                if (!string.IsNullOrEmpty(subDesc.Id)) {
-                                    nestedChoicesDict[subDesc.Id] = resolved;
-                                }
-                                nestedChoicesDict[qualifiedId] = resolved;
-
-                                workingBindings.Add(new ChoiceBinding(
-                                    key: subDesc.Key,
-                                    choiceId: qualifiedId,
-                                    source: clsName,
-                                    acquisitionLevel: acquisitionLevel,
-                                    slot: classSlot,
-                                    featureId: featureId,
-                                    value: valueStr,
-                                    element: subElement,
-                                    descriptorIndex: 1000 + nextNestedOrder++,
-                                    projectionScopeId: parentChoiceId));
-
-                                workingIndex = new ChoiceBindingIndex(
-                                    workingBindings.AsReadOnly(),
-                                    EmptyNestedDescriptors,
-                                    Array.Empty<Effect>(),
-                                    Array.Empty<MaterializedClassSkill>(),
-                                    Array.Empty<FlagDefinition>(),
-                                    Array.Empty<MaterializedSlotGrant>());
-                                if (baseEffectPool != null) {
-                                    evalPool = baseEffectPool.WithChoiceBindings(workingIndex);
-                                }
+                            target.Assignment?.Choices,
+                            subDesc.Key,
+                            qualifiedId,
+                            target.ClassName,
+                            target.AcquisitionLevel,
+                            target.FeatureId,
+                            1000,
+                            parentChoiceId,
+                            out var nestedBinding,
+                            out var resolved)) {
+                            nestedChoiceValues.Add(nestedBinding!.Value);
+                            if (!string.IsNullOrEmpty(subDesc.Id)) {
+                                nestedChoicesDict[subDesc.Id] = resolved!;
                             }
+                            nestedChoicesDict[qualifiedId] = resolved!;
+
+                            context.WorkingBindings.Add(new ChoiceBinding(
+                                key: nestedBinding.Key,
+                                choiceId: nestedBinding.ChoiceId,
+                                source: nestedBinding.Source,
+                                acquisitionLevel: nestedBinding.AcquisitionLevel,
+                                slot: nestedBinding.Slot,
+                                featureId: nestedBinding.FeatureId,
+                                value: nestedBinding.Value,
+                                element: nestedBinding.Element,
+                                descriptorIndex: context.AllocateNestedDescriptorIndex(),
+                                projectionScopeId: nestedBinding.ProjectionScopeId));
+                            context.BindingsMutated = true;
+                            context.RebuildWorkingIndex();
                         }
+                    }
+
+                    if (registeredAnyDeclaredKey) {
+                        context.RebuildWorkingIndex();
                     }
                 }
 
@@ -915,19 +1132,19 @@ namespace PlayMore35.CharacterChoices {
                     string afterPositional = nestedArray.Length > 0
                         ? Effect.ExpandChoices(skillTemplate, nestedArray)
                         : skillTemplate;
-                    foreach (var expanded in workingIndex.ExpandMultiValue(afterPositional, aspectScope)) {
+                    foreach (var expanded in context.WorkingIndex.ExpandMultiValue(afterPositional, aspectScope)) {
                         string resolvedSkill = nestedChoicesDict.Count > 0
-                            ? catalog.ResolveTemplate(expanded, nestedChoicesDict)
+                            ? context.Catalog.ResolveTemplate(expanded, nestedChoicesDict)
                             : expanded;
                         if (!string.IsNullOrWhiteSpace(resolvedSkill)) {
-                            materializedClassSkills.Add(new MaterializedClassSkill(resolvedSkill, acquisitionLevel));
+                            context.MaterializedClassSkills.Add(new MaterializedClassSkill(resolvedSkill, target.AcquisitionLevel));
                         }
                     }
                 }
 
                 foreach (var flag in aspect.Flags) {
                     if (flag != null) {
-                        materializedFlags.Add(flag);
+                        context.MaterializedFlags.Add(flag);
                     }
                 }
 
@@ -942,13 +1159,13 @@ namespace PlayMore35.CharacterChoices {
                         slotGrant,
                         nestedArray,
                         nestedChoicesDict,
-                        workingIndex,
+                        context.WorkingIndex,
                         aspectScope,
-                        catalog,
-                        classSlot,
-                        clsName,
+                        context.Catalog,
+                        target.ClassSlot,
+                        target.ClassName,
                         aspectMinPrereq,
-                        materializedSlots);
+                        context.MaterializedSlots);
                 }
 
                 foreach (var aspectEffect in aspect.Effects) {
@@ -956,49 +1173,28 @@ namespace PlayMore35.CharacterChoices {
                     Effect applied = nestedArray.Length > 0
                         ? aspectEffect.ApplyChoices(nestedArray)
                         : aspectEffect;
-                    applied = applied.ApplyBindings(workingIndex, aspectScope);
-                    materializedEffects.Add(applied);
+                    applied = applied.ApplyBindings(context.WorkingIndex, aspectScope);
+                    context.MaterializedEffects.Add(applied);
 
-                    bool effectActive = evalPool == null || applied.Toggle.On(evalPool, safeEquipped);
+                    bool effectActive = context.EvalPool == null || applied.Toggle.On(context.EvalPool, context.SafeEquipped);
                     if (effectActive && applied.Slots.Count > 0) {
                         foreach (var slotGrant in applied.Slots) {
                             AddMaterializedSlotGrant(
                                 slotGrant,
                                 Array.Empty<string>(),
                                 nestedChoicesDict,
-                                workingIndex,
+                                context.WorkingIndex,
                                 aspectScope,
-                                catalog,
-                                classSlot,
-                                clsName,
+                                context.Catalog,
+                                target.ClassSlot,
+                                target.ClassName,
                                 aspectMinPrereq,
-                                materializedSlots);
+                                context.MaterializedSlots);
                         }
                     }
 
                     if (effectActive && applied.Projection != null && depth < MaxProjectionDepth) {
-                        ProjectFromDirective(
-                            projection: applied.Projection,
-                            depth: depth + 1,
-                            character: character,
-                            catalog: catalog,
-                            classSlot: classSlot,
-                            clsName: clsName,
-                            featureId: featureId,
-                            acquisitionLevel: acquisitionLevel,
-                            assignment: assignment,
-                            originScope: aspectScope,
-                            safeEquipped: safeEquipped,
-                            baseEffectPool: baseEffectPool,
-                            workingBindings: workingBindings,
-                            workingIndex: ref workingIndex,
-                            evalPool: ref evalPool,
-                            nestedDescriptors: nestedDescriptors,
-                            materializedEffects: materializedEffects,
-                            materializedClassSkills: materializedClassSkills,
-                            materializedFlags: materializedFlags,
-                            materializedSlots: materializedSlots,
-                            nextNestedOrder: ref nextNestedOrder);
+                        ProjectFromDirective(context, target, applied.Projection, aspectScope, depth + 1);
                     }
                 }
             }
@@ -1043,24 +1239,7 @@ namespace PlayMore35.CharacterChoices {
             EffectProjection projection,
             ChoiceBindingScope originScope) {
             var results = new List<(SubsystemElement, string)>();
-            string trimmed = projection.From.Trim();
-            ChoiceScopeKind kind = ChoiceScopeKind.Local;
-            string innerExpr = trimmed;
-
-            int colonIdx = trimmed.IndexOf(':');
-            if (colonIdx > 0) {
-                string prefix = trimmed.Substring(0, colonIdx).Trim();
-                if (string.Equals(prefix, "local", StringComparison.OrdinalIgnoreCase)) {
-                    kind = ChoiceScopeKind.Local;
-                    innerExpr = trimmed.Substring(colonIdx + 1).Trim();
-                } else if (string.Equals(prefix, "source", StringComparison.OrdinalIgnoreCase)) {
-                    kind = ChoiceScopeKind.Source;
-                    innerExpr = trimmed.Substring(colonIdx + 1).Trim();
-                } else if (string.Equals(prefix, "character", StringComparison.OrdinalIgnoreCase)) {
-                    kind = ChoiceScopeKind.Character;
-                    innerExpr = trimmed.Substring(colonIdx + 1).Trim();
-                }
-            }
+            TryParseScopePrefix(projection.From, ChoiceScopeKind.Local, out ChoiceScopeKind kind, out string innerExpr);
 
             if (string.IsNullOrWhiteSpace(innerExpr)) {
                 return results;
@@ -1169,14 +1348,18 @@ namespace PlayMore35.CharacterChoices {
             List<ChoiceBinding>? exactProjectionMatches = null;
             var results = new List<ChoiceBinding>();
             bool hasProjectionScope = scope.Kind == ChoiceScopeKind.Local && !string.IsNullOrEmpty(scope.ProjectionScopeId);
+            string? qualifiedProjectedId = hasProjectionScope ? $"{scope.ProjectionScopeId}.{keyOrId}" : null;
 
             for (int i = 0; i < _bindings.Count; i++) {
                 var b = _bindings[i];
                 if (!MatchesScope(b, scope)) {
                     continue;
                 }
-                if (string.Equals(b.Key, keyOrId, StringComparison.OrdinalIgnoreCase) ||
-                    string.Equals(b.ChoiceId, keyOrId, StringComparison.OrdinalIgnoreCase)) {
+                bool matchesKeyOrId =
+                    string.Equals(b.Key, keyOrId, StringComparison.OrdinalIgnoreCase) ||
+                    string.Equals(b.ChoiceId, keyOrId, StringComparison.OrdinalIgnoreCase) ||
+                    (qualifiedProjectedId != null && string.Equals(b.ChoiceId, qualifiedProjectedId, StringComparison.OrdinalIgnoreCase));
+                if (matchesKeyOrId) {
                     if (hasProjectionScope &&
                         string.Equals(b.ProjectionScopeId, scope.ProjectionScopeId, StringComparison.OrdinalIgnoreCase)) {
                         if (exactProjectionMatches == null) exactProjectionMatches = new List<ChoiceBinding>();
@@ -1189,6 +1372,10 @@ namespace PlayMore35.CharacterChoices {
 
             if (exactProjectionMatches != null && exactProjectionMatches.Count > 0) {
                 return exactProjectionMatches.AsReadOnly();
+            }
+
+            if (hasProjectionScope && IsDeclaredProjectedLocalKey(scope, keyOrId)) {
+                return Array.Empty<ChoiceBinding>();
             }
 
             return results.Count == 0 ? (IReadOnlyList<ChoiceBinding>)Array.Empty<ChoiceBinding>() : results.AsReadOnly();
@@ -1281,27 +1468,27 @@ namespace PlayMore35.CharacterChoices {
                 return Array.Empty<string>();
             }
 
-            string trimmed = expression.Trim();
-            ChoiceScopeKind kind = ChoiceScopeKind.Character;
-            string innerExpr = trimmed;
-
-            int colonIdx = trimmed.IndexOf(':');
-            if (colonIdx > 0) {
-                string prefix = trimmed.Substring(0, colonIdx).Trim();
-                if (string.Equals(prefix, "local", StringComparison.OrdinalIgnoreCase)) {
-                    kind = ChoiceScopeKind.Local;
-                    innerExpr = trimmed.Substring(colonIdx + 1).Trim();
-                } else if (string.Equals(prefix, "source", StringComparison.OrdinalIgnoreCase)) {
-                    kind = ChoiceScopeKind.Source;
-                    innerExpr = trimmed.Substring(colonIdx + 1).Trim();
-                } else if (string.Equals(prefix, "character", StringComparison.OrdinalIgnoreCase)) {
-                    kind = ChoiceScopeKind.Character;
-                    innerExpr = trimmed.Substring(colonIdx + 1).Trim();
-                }
-            }
-
+            bool hasExplicitPrefix = TryParseScopePrefix(expression, ChoiceScopeKind.Character, out ChoiceScopeKind kind, out string innerExpr);
             if (string.IsNullOrWhiteSpace(innerExpr)) {
                 return Array.Empty<string>();
+            }
+
+            if (!hasExplicitPrefix &&
+                originScope.HasValue &&
+                !string.IsNullOrEmpty(originScope.Value.ProjectionScopeId)) {
+                ChoiceBindingScope localScope = ResolveEffectiveScope(ChoiceScopeKind.Local, originScope);
+                var localResults = Resolve(innerExpr, localScope);
+                if (localResults.Count > 0) {
+                    return localResults;
+                }
+
+                int dotIdx = innerExpr.IndexOf('.');
+                string rootKey = dotIdx >= 0 ? innerExpr.Substring(0, dotIdx).Trim() : innerExpr;
+                if (IsDeclaredProjectedLocalKey(originScope.Value, rootKey)) {
+                    return Array.Empty<string>();
+                }
+
+                return Resolve(innerExpr, ChoiceBindingScope.Character());
             }
 
             ChoiceBindingScope scope = ResolveEffectiveScope(kind, originScope);
@@ -1470,15 +1657,6 @@ namespace PlayMore35.CharacterChoices {
                 return false;
             }
 
-            if (current is JObject jObj) {
-                var token = jObj.GetValue(segment, StringComparison.OrdinalIgnoreCase);
-                if (token != null) {
-                    next = token;
-                    return true;
-                }
-                return false;
-            }
-
             if (current is IDictionary<string, object> dict) {
                 if (dict.TryGetValue(segment, out var val)) {
                     next = val;
@@ -1512,33 +1690,6 @@ namespace PlayMore35.CharacterChoices {
             if (value is string s) {
                 if (!string.IsNullOrWhiteSpace(s)) {
                     target.Add(s);
-                }
-                return;
-            }
-
-            if (value is JValue jv) {
-                string? str = jv.Value?.ToString();
-                if (!string.IsNullOrWhiteSpace(str)) {
-                    target.Add(str!);
-                }
-                return;
-            }
-
-            if (value is JArray ja) {
-                foreach (var item in ja) {
-                    FlattenValue(item, target);
-                }
-                return;
-            }
-
-            if (value is JObject jo) {
-                var props = jo.Properties().ToList();
-                bool allNumeric = props.Count > 0 && props.All(p => int.TryParse(p.Name, out _));
-                IEnumerable<JProperty> ordered = allNumeric
-                    ? props.OrderBy(p => int.Parse(p.Name))
-                    : props.OrderBy(p => p.Name, StringComparer.OrdinalIgnoreCase);
-                foreach (var prop in ordered) {
-                    FlattenValue(prop.Value, target);
                 }
                 return;
             }

@@ -422,8 +422,8 @@ namespace PlayMore35.Tests {
 
             // Pass 1 Collect remains immutable and does not contain Pass 2 nested bindings
             var pass1 = ChoiceBindingIndex.Collect(character, fake);
-            Assert.IsFalse(pass1.AllBindings.Any(b => b.ChoiceId == "domain_1.favored_weapon"));
-            Assert.IsTrue(session.ChoiceBindings.AllBindings.Any(b => b.ChoiceId == "domain_1.favored_weapon" && b.Value == "longsword"));
+            Assert.AreEqual(0, pass1.GetBindings("domain_1.favored_weapon", ChoiceBindingScope.Character()).Count);
+            Assert.IsTrue(session.ChoiceBindings.GetBindings("domain_1.favored_weapon", ChoiceBindingScope.Character()).Any(b => b.Value == "longsword"));
         }
 
         [TestMethod]
@@ -777,6 +777,184 @@ namespace PlayMore35.Tests {
             var restoredNode = restoredCard.SubChoiceNodes.FirstOrDefault(n => n.State.Descriptor.Id == "domain_1.favored_weapon");
             Assert.IsNotNull(restoredNode);
             Assert.AreEqual("longsword", restoredNode!.State.Value);
+        }
+
+        [TestMethod]
+        public void MaterializeFeatureEffects_UnqualifiedChoiceInProjectedAspect_ResolvesLocalWithoutSiblingLeak() {
+            var fake = new FakeRulesCatalog(inner: baseCatalog);
+            var aspectsDef = new SubsystemDefinition("unqualified_domains", "Unqualified Domains") {
+                ElementType = "domain"
+            };
+
+            aspectsDef.Elements["Valor"] = new SubsystemElement(new JObject {
+                ["name"] = "Valor",
+                ["type"] = "domain",
+                ["aspects"] = new JObject {
+                    ["power"] = new JObject {
+                        ["choices"] = new JArray {
+                            new JObject {
+                                ["id"] = "favored_weapon",
+                                ["label"] = "Favored Weapon",
+                                ["domain"] = "FreeText"
+                            }
+                        },
+                        ["effects"] = new JArray {
+                            new JObject {
+                                ["name"] = "Valor Power",
+                                ["text"] = new JArray {
+                                    new JObject {
+                                        ["category"] = Constants.UNCATEGORIZED,
+                                        ["text"] = "Valor weapon=${choice:favored_weapon}; oath=${choice:oath}"
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+            });
+
+            aspectsDef.Elements["Storm"] = new SubsystemElement(new JObject {
+                ["name"] = "Storm",
+                ["type"] = "domain",
+                ["aspects"] = new JObject {
+                    ["power"] = new JObject {
+                        ["choices"] = new JArray {
+                            new JObject {
+                                ["id"] = "favored_weapon",
+                                ["label"] = "Favored Weapon",
+                                ["domain"] = "FreeText"
+                            }
+                        },
+                        ["effects"] = new JArray {
+                            new JObject {
+                                ["name"] = "Storm Power",
+                                ["text"] = new JArray {
+                                    new JObject {
+                                        ["category"] = Constants.UNCATEGORIZED,
+                                        ["text"] = "Storm weapon=${choice:favored_weapon}; oath=${choice:oath}"
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+            });
+            fake.RegisterSubsystem(aspectsDef);
+
+            var oathFeature = new ClassFeature(new JObject {
+                ["name"] = "Sacred Oath",
+                ["choices"] = new JArray {
+                    new JObject {
+                        ["id"] = "oath_pick",
+                        ["key"] = "oath",
+                        ["label"] = "Oath",
+                        ["domain"] = "FreeText"
+                    }
+                }
+            });
+            var domainFeature = new ClassFeature(new JObject {
+                ["name"] = "Domains",
+                ["choices"] = new JArray {
+                    new JObject { ["id"] = "domain_1", ["key"] = "domain", ["label"] = "Domain 1", ["domain"] = "unqualified_domains" },
+                    new JObject { ["id"] = "domain_2", ["key"] = "domain", ["label"] = "Domain 2", ["domain"] = "unqualified_domains" }
+                },
+                ["effects"] = new JArray {
+                    new JObject { ["name"] = "Project Domain 1", ["projection"] = new JObject { ["from"] = "local:domain_1", ["aspect"] = "power" } },
+                    new JObject { ["name"] = "Project Domain 2", ["projection"] = new JObject { ["from"] = "local:domain_2", ["aspect"] = "power" } }
+                }
+            });
+
+            fake.ClassesMap["Templar"] = new CharacterClass(
+                name: "Templar",
+                hitDie: 8,
+                classFeatures: new[] { new[] { oathFeature, domainFeature } });
+
+            var character = new Character();
+            character.classLevels.Clear();
+            character.classLevels.Add("Templar");
+
+            var session = new CharacterSession(character, fake);
+            var slot = ProgressionSlotKey.Class("Templar", 1);
+
+            session.SetClassFeatureChoice(slot, oathFeature.Id, "oath_pick", "Justice");
+            session.SetClassFeatureChoice(slot, domainFeature.Id, "domain_1", "Valor");
+            session.SetClassFeatureChoice(slot, domainFeature.Id, "domain_2", "Storm");
+            // Select ONLY domain_1's favored_weapon; leave domain_2's unselected.
+            session.SetClassFeatureChoice(slot, domainFeature.Id, "domain_1.favored_weapon", "longsword");
+
+            var texts = session.GetTextEffects()[Constants.UNCATEGORIZED];
+            Assert.IsTrue(texts.Any(t => t.Description == "Valor weapon=longsword; oath=Justice"),
+                "Selected projected aspect must resolve unqualified ${choice:favored_weapon} locally and fall back to Character for unrelated keys.");
+            Assert.IsTrue(texts.Any(t => t.Description == "Storm weapon=; oath=Justice"),
+                "Unselected projected aspect must NOT leak sibling aspect's binding for its own declared local nested key.");
+
+            // Now select domain_2's favored_weapon -> both resolve independently without colliding/aggregating.
+            session.SetClassFeatureChoice(slot, domainFeature.Id, "domain_2.favored_weapon", "scimitar");
+
+            texts = session.GetTextEffects()[Constants.UNCATEGORIZED];
+            Assert.IsTrue(texts.Any(t => t.Description == "Valor weapon=longsword; oath=Justice"),
+                "Valor aspect must still see only longsword after Storm selects scimitar.");
+            Assert.IsTrue(texts.Any(t => t.Description == "Storm weapon=scimitar; oath=Justice"),
+                "Storm aspect must see only scimitar without aggregating Valor's longsword.");
+        }
+
+        [TestMethod]
+        public void ChoiceDescriptor_When_WithFlagToggle_EvaluatesAgainstRealEffectPool() {
+            var fake = new FakeRulesCatalog(inner: baseCatalog);
+            var tranceFeature = new ClassFeature(new JObject {
+                ["name"] = "Battle Trance",
+                ["flags"] = new JArray {
+                    new JObject {
+                        ["name"] = "Trance Active",
+                        ["category"] = "Class",
+                        ["description"] = "Enter battle trance."
+                    }
+                },
+                ["choices"] = new JArray {
+                    new JObject {
+                        ["id"] = "trance_focus",
+                        ["label"] = "Trance Focus",
+                        ["domain"] = "FreeText",
+                        ["when"] = new JObject {
+                            ["flag"] = "Trance Active"
+                        }
+                    }
+                }
+            });
+
+            fake.ClassesMap["Trancer"] = new CharacterClass(
+                name: "Trancer",
+                hitDie: 10,
+                classFeatures: new[] { new[] { tranceFeature } });
+
+            var character = new Character();
+            character.classLevels.Clear();
+            character.classLevels.Add("Trancer");
+
+            var session = new CharacterSession(character, fake);
+            var slot = ProgressionSlotKey.Class("Trancer", 1);
+
+            // Flag is initially off -> gated descriptor must be inactive
+            Assert.AreEqual(0, session.ChoiceBindings.GetEffectiveDescriptors(slot, tranceFeature).Count,
+                "FlagToggle-gated ChoiceDescriptor must be hidden when flag is off.");
+
+            // Turn flag on -> real EffectPool evaluates FlagToggle to true
+            session.SetFlag("Trance Active", true);
+            var activeDescriptors = session.ChoiceBindings.GetEffectiveDescriptors(slot, tranceFeature);
+            Assert.AreEqual(1, activeDescriptors.Count,
+                "FlagToggle-gated ChoiceDescriptor must become active when character flag is enabled.");
+            Assert.AreEqual("trance_focus", activeDescriptors[0].Id);
+
+            // Setting the choice value publishes the binding in Pass 2
+            session.SetClassFeatureChoice(slot, tranceFeature.Id, "trance_focus", "Fury");
+            var resolved = session.ChoiceBindings.Resolve("trance_focus", ChoiceBindingScope.Local(slot, tranceFeature.Id, "Trancer"));
+            Assert.AreEqual(1, resolved.Count);
+            Assert.AreEqual("Fury", resolved[0]);
+
+            // Turning flag off deactivates the descriptor again
+            session.SetFlag("Trance Active", false);
+            Assert.AreEqual(0, session.ChoiceBindings.GetEffectiveDescriptors(slot, tranceFeature).Count,
+                "FlagToggle-gated ChoiceDescriptor must hide when flag is turned off.");
         }
     }
 }

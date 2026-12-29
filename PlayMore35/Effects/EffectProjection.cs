@@ -18,14 +18,11 @@ namespace PlayMore35.Effects {
             Catalog = string.IsNullOrWhiteSpace(catalog) ? null : catalog!.Trim();
         }
 
-        public EffectProjection(JObject json) {
-            if (json == null) {
-                throw new ArgumentNullException(nameof(json));
-            }
-            From = (string?)json["from"] ?? "";
-            Aspect = (string?)json["aspect"] ?? "";
-            string? catalog = (string?)json["catalog"];
-            Catalog = string.IsNullOrWhiteSpace(catalog) ? null : catalog!.Trim();
+        public EffectProjection(JObject json)
+            : this(
+                from: (string?)(json ?? throw new ArgumentNullException(nameof(json)))["from"] ?? "",
+                aspect: (string?)json["aspect"] ?? "",
+                catalog: (string?)json["catalog"]) {
         }
 
         public JToken ToJson() {

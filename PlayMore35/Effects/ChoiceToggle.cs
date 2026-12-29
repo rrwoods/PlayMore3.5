@@ -49,27 +49,34 @@ namespace PlayMore35.Effects {
             _originScope = originScope;
         }
 
-        public ChoiceToggle(JObject json) {
-            if (json == null) {
-                throw new ArgumentNullException(nameof(json));
-            }
-            _isBindingQuery = true;
-            expected = "";
-            _bindingKey = (string?)json["key"] ?? "";
-            _scope = ChoiceBindingIndex.ParseScopeKind((string?)json["scope"]);
-            string? src = (string?)json["source"];
-            _explicitSource = string.IsNullOrWhiteSpace(src) ? null : src;
+        public ChoiceToggle(JObject json)
+            : this(
+                key: (string?)(json ?? throw new ArgumentNullException(nameof(json)))["key"] ?? "",
+                scope: ChoiceBindingIndex.ParseScopeKind((string?)json["scope"]),
+                predicate: ParsePredicate(json),
+                expectedValue: ParseExpectedValue(json),
+                explicitSource: (string?)json["source"],
+                originScope: null) {
+        }
 
+        private static ChoiceTogglePredicate ParsePredicate(JObject json) {
             if (json["equals"] != null && json["equals"]!.Type != JTokenType.Null) {
-                _predicate = ChoiceTogglePredicate.Equals;
-                _expectedValue = (string?)json["equals"] ?? "";
-            } else if (json["contains"] != null && json["contains"]!.Type != JTokenType.Null) {
-                _predicate = ChoiceTogglePredicate.Contains;
-                _expectedValue = (string?)json["contains"] ?? "";
-            } else {
-                _predicate = ChoiceTogglePredicate.Presence;
-                _expectedValue = null;
+                return ChoiceTogglePredicate.Equals;
             }
+            if (json["contains"] != null && json["contains"]!.Type != JTokenType.Null) {
+                return ChoiceTogglePredicate.Contains;
+            }
+            return ChoiceTogglePredicate.Presence;
+        }
+
+        private static string? ParseExpectedValue(JObject json) {
+            if (json["equals"] != null && json["equals"]!.Type != JTokenType.Null) {
+                return (string?)json["equals"] ?? "";
+            }
+            if (json["contains"] != null && json["contains"]!.Type != JTokenType.Null) {
+                return (string?)json["contains"] ?? "";
+            }
+            return null;
         }
 
         public JToken ToJson() {

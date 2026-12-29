@@ -274,9 +274,9 @@ namespace PlayMore35.Subsystems {
             if (element == null || !element.Properties.TryGetValue(SourceProperty, out var rawSource) || rawSource == null) {
                 return "";
             }
-            if (rawSource is JObject srcObj) {
-                var book = srcObj["book"]?.ToString()?.Trim() ?? "";
-                var page = srcObj["page"]?.ToString()?.Trim() ?? "";
+            if (rawSource is IDictionary<string, object> srcDict) {
+                var book = srcDict.TryGetValue("book", out var b) ? b?.ToString()?.Trim() ?? "" : "";
+                var page = srcDict.TryGetValue("page", out var p) ? p?.ToString()?.Trim() ?? "" : "";
                 if (!string.IsNullOrEmpty(book) && !string.IsNullOrEmpty(page)) {
                     return $"{book}, p. {page}";
                 }
@@ -292,13 +292,13 @@ namespace PlayMore35.Subsystems {
             if (!element.Properties.TryGetValue(property, out var raw) || raw == null) {
                 return "";
             }
-            if (raw is JObject) {
+            if (raw is IDictionary) {
                 return "";
             }
             if (raw is IEnumerable enumerable && !(raw is string)) {
                 var items = new List<string>();
                 foreach (var item in enumerable) {
-                    if (item == null || item is JObject || item is JArray) continue;
+                    if (item == null || item is IDictionary || (item is IEnumerable && !(item is string))) continue;
                     var s = item.ToString()?.Trim() ?? "";
                     if (!string.IsNullOrEmpty(s) && !IsOmitted(property, s)) {
                         items.Add(s);

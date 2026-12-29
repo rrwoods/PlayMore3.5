@@ -138,13 +138,7 @@ namespace PlayMore35.Subsystems {
                     continue;
                 }
 
-                if (prop.Value is JValue jv) {
-                    _properties[prop.Name] = jv.Value;
-                } else if (prop.Value is JArray ja) {
-                    _properties[prop.Name] = ja.Select(t => t is JValue v ? v.Value : (object)t).ToList();
-                } else if (prop.Value is JObject jo) {
-                    _properties[prop.Name] = jo;
-                }
+                _properties[prop.Name] = NormalizeJsonValue(prop.Value)!;
             }
 
             if (json["verbs"] is JObject verbsObj) {
@@ -177,6 +171,23 @@ namespace PlayMore35.Subsystems {
             ReadJsonArray(json, "flags", Flags, x => new FlagDefinition(x));
             ReadJsonArray(json, "parameters", Parameters, x => new ParameterDefinition(x));
             ReadJsonArray(json, "stats", NewStats, x => new Statistic(x));
+        }
+
+        private static object? NormalizeJsonValue(JToken token) {
+            if (token is JValue jv) {
+                return jv.Value;
+            }
+            if (token is JArray ja) {
+                return ja.Select(t => NormalizeJsonValue(t)!).ToList();
+            }
+            if (token is JObject jo) {
+                var dict = new Dictionary<string, object>(StringComparer.OrdinalIgnoreCase);
+                foreach (var prop in jo.Properties()) {
+                    dict[prop.Name] = NormalizeJsonValue(prop.Value)!;
+                }
+                return dict;
+            }
+            return token.ToObject<object>();
         }
 
         private static void ReadJsonArray<T>(JObject json, string key, List<T> target, Func<JObject, T> factory) {
