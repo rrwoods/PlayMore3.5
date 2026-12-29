@@ -100,7 +100,8 @@ namespace PlayMore35.UI {
                 levelNumber,
                 descriptors,
                 choiceId => session.GetClassFeatureChoice(grantedFeature.Slot, grantedFeature.ClassFeature.Id, choiceId) ?? "",
-                () => grantedFeature.ClassName);
+                () => grantedFeature.ClassName,
+                featureId: grantedFeature.ClassFeature.Id);
         }
 
         public static bool IsSubsystemDescriptor(ICharacterSession session, ChoiceDescriptor desc) {
@@ -137,7 +138,8 @@ namespace PlayMore35.UI {
             int levelNumber,
             IReadOnlyList<ChoiceDescriptor> descriptors,
             Func<string, string> getSavedValue,
-            Func<string> getDefaultTargetSource) {
+            Func<string> getDefaultTargetSource,
+            string? featureId = null) {
             var resolvedById = new Dictionary<string, string>(StringComparer.OrdinalIgnoreCase);
             var nodes = new List<ResolvedChoiceNode>(descriptors.Count);
             string? lastClassValue = null;
@@ -217,7 +219,8 @@ namespace PlayMore35.UI {
                         acquisitionLevel: levelNumber,
                         targetSource: target,
                         descriptor: desc,
-                        slot: slot);
+                        slot: slot,
+                        featureId: featureId);
                     warnings = session.ValidateProgressionChoice(ctx);
                 }
 

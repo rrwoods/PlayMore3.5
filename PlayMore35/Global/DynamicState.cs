@@ -75,8 +75,9 @@ namespace PlayMore35.Global {
                         var assignment = FindClassFeatureAssignment(character, classSlot, feature.Id);
                         var originScope = ChoiceBindingScope.Local(classSlot, feature.Id, @class.Name);
                         string[]? choiceArray = null;
-                        if (feature.Choices.Any() || (assignment != null && assignment.Choices.Count > 0)) {
-                            var (_, choiceValues) = BuildChoiceDictionary(character, catalog, classSlot, feature.Choices, assignment?.Choices);
+                        var effectiveDescriptors = pass1Bindings.GetEffectiveDescriptors(classSlot, feature);
+                        if (effectiveDescriptors.Count > 0 || (assignment != null && assignment.Choices.Count > 0)) {
+                            var (_, choiceValues) = BuildChoiceDictionary(character, catalog, classSlot, effectiveDescriptors, assignment?.Choices);
                             if (choiceValues.Count > 0) {
                                 choiceArray = choiceValues.ToArray();
                             }
@@ -688,7 +689,8 @@ namespace PlayMore35.Global {
                         var slotGrants = feature.Slots.Concat(feature.Effects.SelectMany(e => e.Slots)).ToList();
                         if (slotGrants.Count == 0) continue;
                         var assignment = FindClassFeatureAssignment(character, classSlot, feature.Id);
-                        var (choicesDict, _) = BuildChoiceDictionary(character, catalog, classSlot, feature.Choices, assignment?.Choices);
+                        var effectiveDescriptors = env.ChoiceBindings.GetEffectiveDescriptors(classSlot, feature);
+                        var (choicesDict, _) = BuildChoiceDictionary(character, catalog, classSlot, effectiveDescriptors, assignment?.Choices);
                         foreach (var slotGrant in slotGrants) {
                             string subsystem = catalog.ResolveTemplate(slotGrant.Subsystem, choicesDict);
                             string slotGroup = catalog.ResolveTemplate(slotGrant.SlotGroup, choicesDict);

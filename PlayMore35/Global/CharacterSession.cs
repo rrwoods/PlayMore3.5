@@ -327,7 +327,10 @@ namespace PlayMore35.Global {
             _recalculationPending = false;
             ReconcileFeats();
             dynamicState = DynamicState.Derive(physical, catalog);
-            if (ReconcileInactiveClassFeatureChoiceKeys(dynamicState.ChoiceBindings)) {
+            for (int pass = 0; pass < 3; pass++) {
+                if (!ReconcileInactiveClassFeatureChoiceKeys(dynamicState.ChoiceBindings)) {
+                    break;
+                }
                 dynamicState = DynamicState.Derive(physical, catalog);
             }
             if (catalog.Subsystems != null) {
@@ -852,12 +855,15 @@ namespace PlayMore35.Global {
                 return ValidateClassProgressionChoice(context);
             }
 
-            if (context.Domain == ProgressionChoiceDomain.ClassFeature &&
-                (context.Descriptor == null || !IsSubsystemChoiceDescriptor(context.Descriptor))) {
+            if (context.Domain == ProgressionChoiceDomain.ClassFeature && context.Descriptor == null) {
                 return Array.Empty<ValidationWarning>();
             }
 
-            if (context.Domain == ProgressionChoiceDomain.Feat && context.Descriptor != null && !IsSubsystemChoiceDescriptor(context.Descriptor)) {
+            if (context.Domain == ProgressionChoiceDomain.Feat && context.Descriptor != null &&
+                !IsSubsystemChoiceDescriptor(context.Descriptor) &&
+                context.Descriptor.ExcludeValues.Count == 0 &&
+                context.Descriptor.DistinctFrom.Count == 0 &&
+                context.Descriptor.UniqueScope == ChoiceUniqueScope.None) {
                 return Array.Empty<ValidationWarning>();
             }
 
@@ -901,15 +907,21 @@ namespace PlayMore35.Global {
             }
 
             bool enforceSourceAccess = context.Domain == ProgressionChoiceDomain.Subsystem;
+            string? validatingFeatureId = context.Domain == ProgressionChoiceDomain.ClassFeature ? context.FeatureId : null;
+            string? validatingChoiceId = context.Domain == ProgressionChoiceDomain.ClassFeature ? context.Descriptor?.Id : null;
             var warnings = EvaluateDualPass(
                 acquisitionLevel,
-                (p, d) => EvaluateSubsystemWarnings(p, d, context.Descriptor, context.ChoiceValue, effectiveTargetSource, context.Slot, context.SlotIndex, context.SlotLevel, enforceSourceAccess),
+                (p, d) => EvaluateProgressionWarnings(
+                    p, d, context.Descriptor, context.ChoiceValue, effectiveTargetSource,
+                    context.Slot, context.FeatureId, acquisitionLevel, context.SlotIndex, context.SlotLevel, enforceSourceAccess),
                 new SnapshotOverlay(
                     validatingSlot: context.Slot,
                     overlayAssignments: overlayAssignments.Count > 0 ? overlayAssignments : null,
                     currentChoices: context.CurrentChoices,
                     validatingSlotGroup: context.Descriptor?.SlotGroup,
-                    validatingSlotIndex: context.SlotIndex));
+                    validatingSlotIndex: context.SlotIndex,
+                    validatingFeatureId: validatingFeatureId,
+                    validatingChoiceId: validatingChoiceId));
 
             string? ejectionSubsystemId = FindUniqueProgressionSubsystemId(context);
             if (!string.IsNullOrEmpty(ejectionSubsystemId)) {
@@ -971,17 +983,14 @@ namespace PlayMore35.Global {
                 return results;
             }
 
-            if (templateContext.Domain == ProgressionChoiceDomain.ClassFeature &&
-                (templateContext.Descriptor == null || !IsSubsystemChoiceDescriptor(templateContext.Descriptor))) {
+            if (templateContext.Domain == ProgressionChoiceDomain.ClassFeature && templateContext.Descriptor == null) {
                 return results;
             }
 
-            bool isBatchSubsystem = templateContext.Domain == ProgressionChoiceDomain.Subsystem ||
-                (templateContext.Domain == ProgressionChoiceDomain.ClassFeature &&
-                 templateContext.Descriptor != null &&
-                 IsSubsystemChoiceDescriptor(templateContext.Descriptor));
+            bool isBatchEligible = templateContext.Domain == ProgressionChoiceDomain.Subsystem ||
+                (templateContext.Domain == ProgressionChoiceDomain.ClassFeature && templateContext.Descriptor != null);
 
-            if (!isBatchSubsystem) {
+            if (!isBatchEligible) {
                 foreach (var value in distinctValues) {
                     results[value] = ValidateProgressionChoice(WithChoiceValue(templateContext, value));
                 }
@@ -996,12 +1005,16 @@ namespace PlayMore35.Global {
                 ? new List<FeatAssignment>(templateContext.OverlayAssignments)
                 : new List<FeatAssignment>();
 
+            string? validatingFeatureId = templateContext.Domain == ProgressionChoiceDomain.ClassFeature ? templateContext.FeatureId : null;
+            string? validatingChoiceId = templateContext.Domain == ProgressionChoiceDomain.ClassFeature ? templateContext.Descriptor?.Id : null;
             var overlay = new SnapshotOverlay(
                 validatingSlot: templateContext.Slot,
                 overlayAssignments: overlayAssignments,
                 currentChoices: templateContext.CurrentChoices,
                 validatingSlotGroup: templateContext.Descriptor?.SlotGroup,
-                validatingSlotIndex: templateContext.SlotIndex);
+                validatingSlotIndex: templateContext.SlotIndex,
+                validatingFeatureId: validatingFeatureId,
+                validatingChoiceId: validatingChoiceId);
 
             bool hasOverlay = overlay.ValidatingSlot != null ||
                 (overlay.OverlayAssignments != null && overlay.OverlayAssignments.Any()) ||
@@ -1023,9 +1036,10 @@ namespace PlayMore35.Global {
 
             bool enforceSourceAccess = templateContext.Domain == ProgressionChoiceDomain.Subsystem;
             foreach (var value in distinctValues) {
-                var intrinsicWarnings = EvaluateSubsystemWarnings(
+                var intrinsicWarnings = EvaluateProgressionWarnings(
                     intrinsicPhysical, intrinsicDynamic, templateContext.Descriptor, value,
-                    effectiveTargetSource, templateContext.Slot, templateContext.SlotIndex, templateContext.SlotLevel, enforceSourceAccess);
+                    effectiveTargetSource, templateContext.Slot, templateContext.FeatureId, acquisitionLevel,
+                    templateContext.SlotIndex, templateContext.SlotLevel, enforceSourceAccess);
 
                 IReadOnlyList<ValidationWarning> warnings;
                 if (intrinsicWarnings.Count == 0) {
@@ -1035,9 +1049,10 @@ namespace PlayMore35.Global {
                         (equippedPhysical, equippedDynamic) = LevelSnapshotSlicer.DeriveSnapshot(
                             physical, catalog, acquisitionLevel, includeEquipped: true, includeFeats: true, effectiveOverlay);
                     }
-                    var equippedWarnings = EvaluateSubsystemWarnings(
+                    var equippedWarnings = EvaluateProgressionWarnings(
                         equippedPhysical, equippedDynamic, templateContext.Descriptor, value,
-                        effectiveTargetSource, templateContext.Slot, templateContext.SlotIndex, templateContext.SlotLevel, enforceSourceAccess);
+                        effectiveTargetSource, templateContext.Slot, templateContext.FeatureId, acquisitionLevel,
+                        templateContext.SlotIndex, templateContext.SlotLevel, enforceSourceAccess);
                     warnings = MergeDualPassWarnings(intrinsicWarnings, equippedWarnings);
                 } else {
                     warnings = intrinsicWarnings;
@@ -1076,7 +1091,8 @@ namespace PlayMore35.Global {
                 slot: template.Slot,
                 overlayAssignments: template.OverlayAssignments,
                 slotIndex: template.SlotIndex,
-                slotLevel: template.SlotLevel);
+                slotLevel: template.SlotLevel,
+                featureId: template.FeatureId);
 
         private static IReadOnlyList<ValidationWarning> MergeDualPassWarnings(
             IReadOnlyList<ValidationWarning> intrinsicWarnings,
@@ -1198,6 +1214,40 @@ namespace PlayMore35.Global {
                 evalLevel,
                 (p, d) => ClassPrerequisiteEvaluator.Evaluate(p, d, catalog, context.ChoiceValue),
                 new SnapshotOverlay(validatingSlot: context.Slot));
+        }
+
+        private IReadOnlyList<ValidationWarning> EvaluateProgressionWarnings(
+            PhysicalState evalPhysical,
+            DynamicState evalDynamic,
+            ChoiceDescriptor? descriptor,
+            string choiceValue,
+            string? targetSource,
+            ProgressionSlotKey? slot,
+            string? featureId,
+            int acquisitionLevel,
+            int? slotIndex = null,
+            int? slotLevel = null,
+            bool enforceSourceAccess = true) {
+            var descriptorWarnings = descriptor != null
+                ? evalDynamic.ChoiceBindings.ValidateDescriptorConstraints(
+                    descriptor, choiceValue, slot, featureId, targetSource, acquisitionLevel, catalog)
+                : Array.Empty<ValidationWarning>();
+
+            IReadOnlyList<ValidationWarning> subsystemWarnings = (descriptor == null || IsSubsystemChoiceDescriptor(descriptor))
+                ? EvaluateSubsystemWarnings(evalPhysical, evalDynamic, descriptor, choiceValue, targetSource, slot, slotIndex, slotLevel, enforceSourceAccess)
+                : Array.Empty<ValidationWarning>();
+
+            if (descriptorWarnings.Count == 0) {
+                return subsystemWarnings;
+            }
+            if (subsystemWarnings.Count == 0) {
+                return descriptorWarnings;
+            }
+
+            var combined = new List<ValidationWarning>(descriptorWarnings.Count + subsystemWarnings.Count);
+            combined.AddRange(descriptorWarnings);
+            combined.AddRange(subsystemWarnings);
+            return combined.AsReadOnly();
         }
 
         private IReadOnlyList<ValidationWarning> EvaluateSubsystemWarnings(

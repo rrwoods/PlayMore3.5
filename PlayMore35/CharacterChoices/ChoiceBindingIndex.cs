@@ -62,8 +62,10 @@ namespace PlayMore35.CharacterChoices {
             ProgressionSlotKey slot,
             string featureId,
             string? source = null,
-            string? projectionScopeId = null) =>
-            new ChoiceBindingScope(ChoiceScopeKind.Local, source ?? slot?.Source, slot, featureId, projectionScopeId, null, null, null);
+            string? projectionScopeId = null,
+            ProgressionSlotKey? excludeSlot = null,
+            string? excludeChoiceId = null) =>
+            new ChoiceBindingScope(ChoiceScopeKind.Local, source ?? slot?.Source, slot, featureId, projectionScopeId, null, excludeSlot, excludeChoiceId);
 
         public static ChoiceBindingScope EmptyLocal =>
             new ChoiceBindingScope(ChoiceScopeKind.Local, null, null, null, null, null, null, null);
@@ -253,9 +255,23 @@ namespace PlayMore35.CharacterChoices {
                         cf.Slot.Equals(classSlot) &&
                         string.Equals(cf.FeatureId, feature.Id, StringComparison.OrdinalIgnoreCase));
 
+                    var originScope = ChoiceBindingScope.Local(classSlot, feature.Id, cls.Name);
                     for (int descIdx = 0; descIdx < feature.Choices.Count; descIdx++) {
                         var descriptor = feature.Choices[descIdx];
                         if (descriptor == null) continue;
+
+                        if (descriptor.When != null) {
+                            var snapshotSoFar = new ChoiceBindingIndex(
+                                collected.AsReadOnly(),
+                                EmptyNestedDescriptors,
+                                Array.Empty<Effect>(),
+                                Array.Empty<MaterializedClassSkill>(),
+                                Array.Empty<FlagDefinition>(),
+                                Array.Empty<MaterializedSlotGrant>());
+                            if (!snapshotSoFar.EvaluateWhen(descriptor.When, originScope)) {
+                                continue;
+                            }
+                        }
 
                         object? resolved = DynamicState.ResolveChoiceValue(
                             character,
@@ -476,15 +492,262 @@ namespace PlayMore35.CharacterChoices {
                 return Array.Empty<ChoiceDescriptor>();
             }
 
+            var originScope = ChoiceBindingScope.Local(slot, feature.Id, slot.Source);
+            bool hasConditional = false;
+            for (int i = 0; i < feature.Choices.Count; i++) {
+                if (feature.Choices[i]?.When != null) {
+                    hasConditional = true;
+                    break;
+                }
+            }
+
             var key = new FeatureSlotKey(slot, feature.Id);
-            if (!_nestedDescriptors.TryGetValue(key, out var nested) || nested.Count == 0) {
+            bool hasNested = _nestedDescriptors.TryGetValue(key, out var nested) && nested.Count > 0;
+            if (!hasConditional && !hasNested) {
                 return feature.Choices;
             }
 
-            var combined = new List<ChoiceDescriptor>(feature.Choices.Count + nested.Count);
-            combined.AddRange(feature.Choices);
-            combined.AddRange(nested);
+            var combined = new List<ChoiceDescriptor>(feature.Choices.Count + (hasNested ? nested!.Count : 0));
+            for (int i = 0; i < feature.Choices.Count; i++) {
+                var desc = feature.Choices[i];
+                if (desc == null) continue;
+                if (desc.When == null || EvaluateWhen(desc.When, originScope)) {
+                    combined.Add(desc);
+                }
+            }
+            if (hasNested) {
+                combined.AddRange(nested!);
+            }
             return combined.AsReadOnly();
+        }
+
+        internal bool EvaluateWhen(
+            IToggle? when,
+            ChoiceBindingScope originScope,
+            EffectPool? evalPool = null,
+            Equipped? equipped = null) {
+            if (when == null) {
+                return true;
+            }
+            IToggle bound = when.ApplyBindings(this, originScope);
+            EffectPool pool = evalPool != null
+                ? evalPool.WithChoiceBindings(this)
+                : new EffectPool(new Character(), this);
+            return bound.On(pool, equipped ?? new Equipped());
+        }
+
+        public IReadOnlyList<ValidationWarning> ValidateDescriptorConstraints(
+            ChoiceDescriptor? descriptor,
+            string choiceValue,
+            ProgressionSlotKey? slot,
+            string? featureId,
+            string? targetSource,
+            int acquisitionLevel,
+            IRulesCatalog? catalog) {
+            if (descriptor == null || string.IsNullOrWhiteSpace(choiceValue)) {
+                return Array.Empty<ValidationWarning>();
+            }
+
+            if (descriptor.ExcludeValues.Count == 0 &&
+                descriptor.DistinctFrom.Count == 0 &&
+                descriptor.UniqueScope == ChoiceUniqueScope.None) {
+                return Array.Empty<ValidationWarning>();
+            }
+
+            var warnings = new List<ValidationWarning>();
+            string label = !string.IsNullOrWhiteSpace(descriptor.Label) ? descriptor.Label : descriptor.Id;
+            string effectiveSource = !string.IsNullOrWhiteSpace(targetSource)
+                ? targetSource!
+                : (slot?.Source ?? "");
+
+            // Resolve featureId and descriptor order on the slot if available.
+            string effectiveFeatureId = featureId ?? "";
+            int currentDescriptorIndex = -1;
+            if (slot != null && slot.Kind == SlotKind.Class && catalog != null &&
+                catalog.TryGetClass(slot.Source, out var cls)) {
+                int lvlIdx = slot.Level - 1;
+                if (lvlIdx >= 0 && lvlIdx < cls.ClassFeatures.Count) {
+                    ClassFeature? matchedFeature = null;
+                    if (!string.IsNullOrWhiteSpace(effectiveFeatureId)) {
+                        matchedFeature = cls.ClassFeatures[lvlIdx].FirstOrDefault(f =>
+                            f != null && string.Equals(f.Id, effectiveFeatureId, StringComparison.OrdinalIgnoreCase));
+                    }
+                    if (matchedFeature == null && !string.IsNullOrWhiteSpace(descriptor.Id)) {
+                        foreach (var candidate in cls.ClassFeatures[lvlIdx]) {
+                            if (candidate == null) continue;
+                            var descs = GetEffectiveDescriptors(slot, candidate);
+                            if (descs.Any(d => d != null && string.Equals(d.Id, descriptor.Id, StringComparison.OrdinalIgnoreCase))) {
+                                matchedFeature = candidate;
+                                effectiveFeatureId = candidate.Id;
+                                break;
+                            }
+                        }
+                    }
+                    if (matchedFeature != null) {
+                        var effectiveDescs = GetEffectiveDescriptors(slot, matchedFeature);
+                        for (int i = 0; i < effectiveDescs.Count; i++) {
+                            if (effectiveDescs[i] != null &&
+                                string.Equals(effectiveDescs[i].Id, descriptor.Id, StringComparison.OrdinalIgnoreCase)) {
+                                currentDescriptorIndex = i;
+                                break;
+                            }
+                        }
+                    }
+                }
+            }
+
+            // 1. Class-owned exclude_values
+            for (int i = 0; i < descriptor.ExcludeValues.Count; i++) {
+                if (string.Equals(descriptor.ExcludeValues[i], choiceValue, StringComparison.OrdinalIgnoreCase)) {
+                    warnings.Add(new ValidationWarning(
+                        $"'{choiceValue}' is excluded for {label}.",
+                        WarningKind.Unmet,
+                        ValidationCategory.Invalid,
+                        tagText: "Excluded"));
+                    break;
+                }
+            }
+
+            // 2. Class-owned distinct_from
+            for (int i = 0; i < descriptor.DistinctFrom.Count; i++) {
+                string rawRef = descriptor.DistinctFrom[i];
+                if (string.IsNullOrWhiteSpace(rawRef)) continue;
+
+                ChoiceScopeKind refScopeKind = slot != null ? ChoiceScopeKind.Local : ChoiceScopeKind.Source;
+                string refKey = rawRef.Trim();
+                int colonIdx = refKey.IndexOf(':');
+                if (colonIdx > 0) {
+                    string prefix = refKey.Substring(0, colonIdx).Trim();
+                    if (string.Equals(prefix, "local", StringComparison.OrdinalIgnoreCase)) {
+                        refScopeKind = ChoiceScopeKind.Local;
+                        refKey = refKey.Substring(colonIdx + 1).Trim();
+                    } else if (string.Equals(prefix, "source", StringComparison.OrdinalIgnoreCase)) {
+                        refScopeKind = ChoiceScopeKind.Source;
+                        refKey = refKey.Substring(colonIdx + 1).Trim();
+                    } else if (string.Equals(prefix, "character", StringComparison.OrdinalIgnoreCase)) {
+                        refScopeKind = ChoiceScopeKind.Character;
+                        refKey = refKey.Substring(colonIdx + 1).Trim();
+                    }
+                }
+
+                ChoiceBindingScope queryScope;
+                switch (refScopeKind) {
+                    case ChoiceScopeKind.Local:
+                        queryScope = slot != null
+                            ? ChoiceBindingScope.Local(slot, effectiveFeatureId, effectiveSource, excludeSlot: slot, excludeChoiceId: descriptor.Id)
+                            : ChoiceBindingScope.EmptyLocal;
+                        break;
+                    case ChoiceScopeKind.Source:
+                        queryScope = ChoiceBindingScope.ForSource(effectiveSource, excludeSlot: slot, excludeChoiceId: descriptor.Id);
+                        break;
+                    case ChoiceScopeKind.Character:
+                    default:
+                        queryScope = ChoiceBindingScope.Character(excludeSlot: slot, excludeChoiceId: descriptor.Id);
+                        break;
+                }
+
+                var refBindings = GetBindings(refKey, queryScope);
+                if (refBindings.Any(b => string.Equals(b.Value, choiceValue, StringComparison.OrdinalIgnoreCase))) {
+                    warnings.Add(new ValidationWarning(
+                        $"'{choiceValue}' must be distinct from '{refKey}'.",
+                        WarningKind.Unmet,
+                        ValidationCategory.Invalid,
+                        tagText: "Duplicate"));
+                    break;
+                }
+            }
+
+            // 3. Temporal cross-level / descriptor-order unique_scope
+            if (descriptor.UniqueScope != ChoiceUniqueScope.None && !string.IsNullOrWhiteSpace(descriptor.Key)) {
+                for (int i = 0; i < _bindings.Count; i++) {
+                    var b = _bindings[i];
+                    if (!string.Equals(b.Key, descriptor.Key, StringComparison.OrdinalIgnoreCase) ||
+                        !string.Equals(b.Value, choiceValue, StringComparison.OrdinalIgnoreCase)) {
+                        continue;
+                    }
+
+                    bool isSelf = slot != null &&
+                        b.Slot.Equals(slot) &&
+                        string.Equals(b.FeatureId, effectiveFeatureId, StringComparison.OrdinalIgnoreCase) &&
+                        string.Equals(b.ChoiceId, descriptor.Id, StringComparison.OrdinalIgnoreCase);
+                    if (isSelf) {
+                        continue;
+                    }
+
+                    bool isEarlierConflict = false;
+                    switch (descriptor.UniqueScope) {
+                        case ChoiceUniqueScope.Slot:
+                            isEarlierConflict = slot != null &&
+                                b.Slot.Equals(slot) &&
+                                string.Equals(b.FeatureId, effectiveFeatureId, StringComparison.OrdinalIgnoreCase) &&
+                                currentDescriptorIndex >= 0 &&
+                                b.DescriptorIndex < currentDescriptorIndex;
+                            break;
+
+                        case ChoiceUniqueScope.Source:
+                            if (!string.IsNullOrEmpty(effectiveSource) &&
+                                string.Equals(b.Source, effectiveSource, StringComparison.OrdinalIgnoreCase)) {
+                                isEarlierConflict = IsStrictlyEarlierBinding(
+                                    b, acquisitionLevel, slot, effectiveFeatureId, currentDescriptorIndex);
+                            }
+                            break;
+
+                        case ChoiceUniqueScope.Character:
+                            isEarlierConflict = IsStrictlyEarlierBinding(
+                                b, acquisitionLevel, slot, effectiveFeatureId, currentDescriptorIndex);
+                            break;
+                    }
+
+                    if (isEarlierConflict) {
+                        string msg = b.AcquisitionLevel < acquisitionLevel
+                            ? $"'{choiceValue}' was already selected at Level {b.AcquisitionLevel}."
+                            : $"'{choiceValue}' was already selected for this feature.";
+                        warnings.Add(new ValidationWarning(
+                            msg,
+                            WarningKind.Unmet,
+                            ValidationCategory.SourceConflict,
+                            tagText: "Duplicate"));
+                        break;
+                    }
+                }
+            }
+
+            return warnings.Count == 0 ? (IReadOnlyList<ValidationWarning>)Array.Empty<ValidationWarning>() : warnings.AsReadOnly();
+        }
+
+        private static bool IsStrictlyEarlierBinding(
+            ChoiceBinding binding,
+            int acquisitionLevel,
+            ProgressionSlotKey? currentSlot,
+            string currentFeatureId,
+            int currentDescriptorIndex) {
+            if (acquisitionLevel > 0) {
+                if (binding.AcquisitionLevel < acquisitionLevel) {
+                    return true;
+                }
+                if (binding.AcquisitionLevel > acquisitionLevel) {
+                    return false;
+                }
+            }
+
+            if (currentSlot == null) {
+                return false;
+            }
+
+            if (!binding.Slot.Equals(currentSlot)) {
+                int slotKindCmp = binding.Slot.Kind.CompareTo(currentSlot.Kind);
+                if (slotKindCmp != 0) return slotKindCmp < 0;
+                int srcCmp = string.Compare(binding.Slot.Source, currentSlot.Source, StringComparison.OrdinalIgnoreCase);
+                if (srcCmp != 0) return srcCmp < 0;
+                return binding.Slot.Level < currentSlot.Level;
+            }
+
+            int featCmp = string.Compare(binding.FeatureId, currentFeatureId, StringComparison.OrdinalIgnoreCase);
+            if (featCmp != 0) {
+                return featCmp < 0;
+            }
+
+            return currentDescriptorIndex >= 0 && binding.DescriptorIndex < currentDescriptorIndex;
         }
 
         public IReadOnlyList<string> GetInactiveChoiceKeys(
@@ -557,6 +820,7 @@ namespace PlayMore35.CharacterChoices {
                 var nestedChoiceValues = new List<string>();
                 var nestedChoicesDict = new Dictionary<string, object>(StringComparer.OrdinalIgnoreCase);
 
+                var aspectScope = ChoiceBindingScope.Local(classSlot, featureId, clsName, projectionScopeId: parentChoiceId);
                 if (aspect.Choices.Count > 0) {
                     if (!nestedDescriptors.TryGetValue(featureKey, out var featureNestedList)) {
                         featureNestedList = new List<ChoiceDescriptor>();
@@ -565,6 +829,10 @@ namespace PlayMore35.CharacterChoices {
 
                     foreach (var subDesc in aspect.Choices) {
                         if (subDesc == null) continue;
+
+                        if (subDesc.When != null && !workingIndex.EvaluateWhen(subDesc.When, aspectScope, evalPool, safeEquipped)) {
+                            continue;
+                        }
 
                         string qualifiedId = string.IsNullOrEmpty(subDesc.Id)
                             ? $"{parentChoiceId}.choice"
@@ -582,7 +850,11 @@ namespace PlayMore35.CharacterChoices {
                             dependsOn: qualifiedDependsOn,
                             minimumPrerequisiteCount: subDesc.MinimumPrerequisiteCount,
                             slotGroup: subDesc.SlotGroup,
-                            key: subDesc.Key);
+                            key: subDesc.Key,
+                            excludeValues: subDesc.ExcludeValues,
+                            distinctFrom: subDesc.DistinctFrom,
+                            when: subDesc.When,
+                            uniqueScope: subDesc.UniqueScope);
 
                         if (!featureNestedList.Any(d => string.Equals(d.Id, emittedDesc.Id, StringComparison.OrdinalIgnoreCase))) {
                             featureNestedList.Add(emittedDesc);
@@ -636,7 +908,6 @@ namespace PlayMore35.CharacterChoices {
                     }
                 }
 
-                var aspectScope = ChoiceBindingScope.Local(classSlot, featureId, clsName, projectionScopeId: parentChoiceId);
                 string[] nestedArray = nestedChoiceValues.ToArray();
 
                 foreach (var skillTemplate in aspect.ClassSkills) {

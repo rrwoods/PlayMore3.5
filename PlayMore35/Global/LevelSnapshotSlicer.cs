@@ -16,18 +16,24 @@ namespace PlayMore35.Global {
         public IReadOnlyDictionary<string, string>? CurrentChoices { get; }
         public string? ValidatingSlotGroup { get; }
         public int? ValidatingSlotIndex { get; }
+        public string? ValidatingFeatureId { get; }
+        public string? ValidatingChoiceId { get; }
 
         public SnapshotOverlay(
             ProgressionSlotKey? validatingSlot = null,
             IEnumerable<FeatAssignment>? overlayAssignments = null,
             IReadOnlyDictionary<string, string>? currentChoices = null,
             string? validatingSlotGroup = null,
-            int? validatingSlotIndex = null) {
+            int? validatingSlotIndex = null,
+            string? validatingFeatureId = null,
+            string? validatingChoiceId = null) {
             ValidatingSlot = validatingSlot;
             OverlayAssignments = overlayAssignments;
             CurrentChoices = currentChoices;
             ValidatingSlotGroup = validatingSlotGroup;
             ValidatingSlotIndex = validatingSlotIndex;
+            ValidatingFeatureId = validatingFeatureId;
+            ValidatingChoiceId = validatingChoiceId;
         }
     }
 
@@ -60,6 +66,8 @@ namespace PlayMore35.Global {
             IReadOnlyDictionary<string, string>? currentChoices = overlay?.CurrentChoices;
             string? validatingSlotGroup = overlay?.ValidatingSlotGroup;
             int? validatingSlotIndex = overlay?.ValidatingSlotIndex;
+            string? validatingFeatureId = overlay?.ValidatingFeatureId;
+            string? validatingChoiceId = overlay?.ValidatingChoiceId;
 
             var sliced = new Character {
                 name = character.name,
@@ -105,7 +113,23 @@ namespace PlayMore35.Global {
                 int slotLevel = DynamicState.GetSlotLevel(character, catalog, cf.Slot);
                 if (slotLevel > 0 && slotLevel <= level) {
                     if (validatingSlot != null && cf.Slot.Equals(validatingSlot)) {
-                        sliced.classFeatureChoices.Add(new ClassFeatureAssignment(cf.Slot, cf.FeatureId));
+                        if (!string.IsNullOrEmpty(validatingChoiceId)) {
+                            bool sameFeature = string.IsNullOrEmpty(validatingFeatureId) ||
+                                string.Equals(cf.FeatureId, validatingFeatureId, StringComparison.OrdinalIgnoreCase);
+                            if (sameFeature) {
+                                var filtered = new Dictionary<string, string>(StringComparer.OrdinalIgnoreCase);
+                                foreach (var kvp in cf.Choices) {
+                                    if (!string.Equals(kvp.Key, validatingChoiceId, StringComparison.OrdinalIgnoreCase)) {
+                                        filtered[kvp.Key] = kvp.Value;
+                                    }
+                                }
+                                sliced.classFeatureChoices.Add(new ClassFeatureAssignment(cf.Slot, cf.FeatureId, filtered));
+                            } else {
+                                sliced.classFeatureChoices.Add(new ClassFeatureAssignment(cf.Slot, cf.FeatureId, cf.Choices));
+                            }
+                        } else {
+                            sliced.classFeatureChoices.Add(new ClassFeatureAssignment(cf.Slot, cf.FeatureId));
+                        }
                     } else {
                         sliced.classFeatureChoices.Add(new ClassFeatureAssignment(cf.Slot, cf.FeatureId, cf.Choices));
                     }

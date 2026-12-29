@@ -180,7 +180,8 @@ namespace PlayMore35.UI {
                 classSlotKey,
                 descriptor,
                 currentValue,
-                targetSource);
+                targetSource,
+                featureId: featureId);
 
             SetActiveTarget(new PickerSlotTarget(levelIndex, classSlotKey, featureId, descriptor));
             _drawer.Open(spec);
@@ -193,7 +194,8 @@ namespace PlayMore35.UI {
             ProgressionSlotKey slot,
             ChoiceDescriptor descriptor,
             string currentValue,
-            string targetSource) {
+            string targetSource,
+            string? featureId = null) {
             string title = string.IsNullOrWhiteSpace(descriptor.Label)
                 ? $"Choose {descriptor.Id} (Level {levelNumber})"
                 : $"{descriptor.Label} (Level {levelNumber})";
@@ -227,7 +229,8 @@ namespace PlayMore35.UI {
                     acquisitionLevel: levelNumber,
                     targetSource: targetSource,
                     descriptor: descriptor,
-                    slot: slot);
+                    slot: slot,
+                    featureId: featureId);
 
                 if (provider != null) {
                     var context = BuildPickerContext(
@@ -248,10 +251,30 @@ namespace PlayMore35.UI {
                     .OrderBy(c => c, StringComparer.OrdinalIgnoreCase)
                     .ToList();
                 if (catalogChoices.Count > 0) {
-                    var options = catalogChoices
-                        .Select(c => new PickerOption(c, c, c, () => new SimpleOptionCard(c)))
-                        .ToList();
-                    return new PickerSpec(title, options, showHideInvalidToggle: false);
+                    var templateContext = new ProgressionChoiceContext(
+                        domain,
+                        choiceValue: "",
+                        acquisitionLevel: levelNumber,
+                        targetSource: targetSource,
+                        descriptor: descriptor,
+                        slot: slot,
+                        featureId: featureId);
+                    var batchWarnings = session.ValidateProgressionChoices(templateContext, catalogChoices);
+                    var options = new List<PickerOption>(catalogChoices.Count);
+                    foreach (var c in catalogChoices) {
+                        string capturedName = c;
+                        IReadOnlyList<ValidationWarning> warnings = batchWarnings.TryGetValue(c, out var w)
+                            ? w
+                            : Array.Empty<ValidationWarning>();
+                        IReadOnlyList<ValidationWarning> capturedWarnings = warnings;
+                        options.Add(new PickerOption(
+                            id: capturedName,
+                            displayName: capturedName,
+                            searchText: capturedName,
+                            cardFactory: () => new SimpleOptionCard(capturedName, warnings: capturedWarnings),
+                            warnings: warnings));
+                    }
+                    return new PickerSpec(title, options, showHideInvalidToggle: true);
                 }
             }
 
