@@ -1,6 +1,7 @@
 using System;
 using System.Collections.Generic;
 using System.Drawing;
+using System.Drawing.Drawing2D;
 using System.Linq;
 using System.Windows.Forms;
 using PlayMore35.CharacterChoices;
@@ -8,12 +9,121 @@ using PlayMore35.Global;
 using PlayMore35.Subsystems;
 
 namespace PlayMore35.UI {
+    public sealed class TopStripTradeRowView : Panel {
+        private readonly Label _lblReplaced;
+        private readonly Label _lblArrow;
+        private readonly Label _lblGained;
+        private readonly Label? _lblWarning;
+        private readonly Button? _btnRestore;
+
+        public string ModificationId { get; }
+        public string ReplacedTraitText => _lblReplaced.Text;
+        public string ModificationNameText => _lblGained.Text;
+        public Label? WarningBadge => _lblWarning;
+        public Button? RestoreButton => _btnRestore;
+
+        public event EventHandler? RestoreClicked;
+
+        public TopStripTradeRowView(TopStripTradeRow trade, ToolTip toolTip) {
+            if (trade == null) throw new ArgumentNullException(nameof(trade));
+            ModificationId = trade.ModificationId;
+
+            SuspendLayout();
+            AutoSize = true;
+            AutoSizeMode = AutoSizeMode.GrowAndShrink;
+            BackColor = Color.Transparent;
+            Margin = new Padding(0, 0, 0, 3);
+            Padding = new Padding(0);
+
+            int cursorX = 0;
+            const int textY = 2;
+
+            _lblReplaced = new Label {
+                Name = "lblTopStripReplaced",
+                Text = trade.ReplacedTraitText,
+                Font = AppFonts.Scala(8.5f, FontStyle.Strikeout),
+                ForeColor = BuildTabPalette.InkFaint,
+                AutoSize = true,
+                Location = new Point(cursorX, textY)
+            };
+            Controls.Add(_lblReplaced);
+            cursorX += _lblReplaced.PreferredSize.Width + 3;
+
+            _lblArrow = new Label {
+                Name = "lblTopStripArrow",
+                Text = "→",
+                Font = AppFonts.Scala(9f, FontStyle.Bold),
+                ForeColor = BuildTabPalette.Brass,
+                AutoSize = true,
+                Location = new Point(cursorX, textY - 1)
+            };
+            Controls.Add(_lblArrow);
+            cursorX += _lblArrow.PreferredSize.Width + 3;
+
+            _lblGained = new Label {
+                Name = "lblTopStripGained",
+                Text = trade.ModificationName,
+                Font = AppFonts.Scala(8.75f, FontStyle.Bold),
+                ForeColor = BuildTabPalette.Ink,
+                AutoSize = true,
+                Location = new Point(cursorX, textY)
+            };
+            Controls.Add(_lblGained);
+            cursorX += _lblGained.PreferredSize.Width + 6;
+
+            if (trade.Warnings.Count > 0) {
+                _lblWarning = new Label {
+                    Name = "lblTopStripWarning",
+                    Text = "⚠",
+                    Font = AppFonts.Scala(9f, FontStyle.Bold),
+                    ForeColor = BuildTabPalette.Brass,
+                    AutoSize = true,
+                    Location = new Point(cursorX, textY - 1),
+                    Visible = true
+                };
+                string tipText = string.Join("\n", trade.Warnings.Select(w => w.Message));
+                toolTip?.SetToolTip(_lblWarning, tipText);
+                Controls.Add(_lblWarning);
+                cursorX += _lblWarning.PreferredSize.Width + 4;
+            }
+
+            if (trade.CanRestore) {
+                _btnRestore = new Button {
+                    Name = "btnTopStripRestore",
+                    Text = "↩",
+                    Font = AppFonts.Scala(9f, FontStyle.Regular),
+                    ForeColor = BuildTabPalette.InkMuted,
+                    BackColor = Color.Transparent,
+                    FlatStyle = FlatStyle.Flat,
+                    AutoSize = true,
+                    AutoSizeMode = AutoSizeMode.GrowAndShrink,
+                    Padding = new Padding(2, 0, 2, 0),
+                    Margin = new Padding(0),
+                    Location = new Point(cursorX, textY - 2),
+                    Cursor = Cursors.Hand,
+                    TabStop = false
+                };
+                _btnRestore.FlatAppearance.BorderSize = 0;
+                _btnRestore.FlatAppearance.MouseOverBackColor = BuildTabPalette.SelectedOptBg;
+                toolTip?.SetToolTip(_btnRestore, $"Restore {trade.ReplacedTraitText}");
+                _btnRestore.Click += (s, e) => RestoreClicked?.Invoke(this, EventArgs.Empty);
+                Controls.Add(_btnRestore);
+            }
+
+            ResumeLayout(true);
+        }
+    }
+
     public class LevelDetailsControl : UserControl {
         private readonly Panel _scrollHost;
         private readonly Label _lblEmptyState;
+        private readonly ToolTip _toolTip;
         private readonly List<FeatSlotCard> _featSlotCards = new List<FeatSlotCard>();
         private readonly List<ClassFeatureSlotCard> _classFeatureSlotCards = new List<ClassFeatureSlotCard>();
         private readonly List<SlotCard> _subsystemSlotCards = new List<SlotCard>();
+        private readonly List<TopStripTradeRowView> _topStripTradeRows = new List<TopStripTradeRowView>();
+        private Panel? _topStripPanel;
+        private Button? _btnTopStripPicker;
 
         private BuildTabCoordinator? _tabCoordinator;
         private PickerCoordinator? _pickerCoordinator;
@@ -21,12 +131,17 @@ namespace PlayMore35.UI {
         public IReadOnlyList<FeatSlotCard> FeatSlotCards => _featSlotCards;
         public IReadOnlyList<ClassFeatureSlotCard> ClassFeatureSlotCards => _classFeatureSlotCards;
         public IReadOnlyList<SlotCard> SubsystemSlotCards => _subsystemSlotCards;
+        public bool IsTopStripVisible => _topStripPanel != null && _topStripPanel.Visible;
+        public Button? TopStripPickerButton => _btnTopStripPicker;
+        public IReadOnlyList<TopStripTradeRowView> TopStripTradeRows => _topStripTradeRows;
 
         public LevelDetailsControl() {
             SuspendLayout();
             Font = AppFonts.Default;
             Dock = DockStyle.Fill;
             BackColor = BuildTabPalette.BgCanvas;
+
+            _toolTip = new ToolTip();
 
             _scrollHost = new Panel {
                 Name = "flpLevelDetails",
@@ -75,6 +190,7 @@ namespace PlayMore35.UI {
                 if (_pickerCoordinator != null) {
                     _pickerCoordinator.ActiveTargetChanged -= OnActiveTargetChanged;
                 }
+                _toolTip.Dispose();
             }
             base.Dispose(disposing);
         }
@@ -97,9 +213,13 @@ namespace PlayMore35.UI {
             foreach (var c in _featSlotCards) c.Dispose();
             foreach (var c in _classFeatureSlotCards) c.Dispose();
             foreach (var c in _subsystemSlotCards) c.Dispose();
+            foreach (var r in _topStripTradeRows) r.Dispose();
             _featSlotCards.Clear();
             _classFeatureSlotCards.Clear();
             _subsystemSlotCards.Clear();
+            _topStripTradeRows.Clear();
+            _topStripPanel = null;
+            _btnTopStripPicker = null;
 
             foreach (Control ctrl in _scrollHost.Controls) {
                 if (ctrl != _lblEmptyState) {
@@ -120,13 +240,15 @@ namespace PlayMore35.UI {
 
             int levelNumber = levelIndex + 1;
             var levelSummary = _tabCoordinator!.GetLevelRow(levelIndex);
+            var modProjection = _tabCoordinator.GetLevelModificationProjection(levelIndex);
+            bool showTopStrip = modProjection.TopStrip.IsVisible;
 
             var rootStack = new TableLayoutPanel {
                 Dock = DockStyle.Top,
                 AutoSize = true,
                 AutoSizeMode = AutoSizeMode.GrowAndShrink,
                 ColumnCount = 1,
-                RowCount = 2,
+                RowCount = showTopStrip ? 3 : 2,
                 Margin = new Padding(0, 0, 0, 12),
                 Padding = new Padding(0, 0, 0, 12),
                 BackColor = Color.Transparent
@@ -134,8 +256,13 @@ namespace PlayMore35.UI {
             rootStack.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 100f));
             rootStack.RowStyles.Add(new RowStyle(SizeType.AutoSize));
             rootStack.RowStyles.Add(new RowStyle(SizeType.AutoSize));
+            if (showTopStrip) {
+                rootStack.RowStyles.Add(new RowStyle(SizeType.AutoSize));
+                _topStripPanel = BuildTopStripPanel(levelIndex, modProjection.TopStrip);
+                rootStack.Controls.Add(_topStripPanel, 0, 0);
+            }
 
-            // Row 0: 2-column grid (Class Features Granted on left, Feats on right)
+            // 2-column grid (Class Features Granted on left, Feats on right)
             var twoColGrid = new TableLayoutPanel {
                 Dock = DockStyle.Top,
                 AutoSize = true,
@@ -157,7 +284,6 @@ namespace PlayMore35.UI {
                 : $"{levelSummary.ClassName.ToUpperInvariant()} {levelSummary.ClassLevel} FEATURES";
             cfCol.Controls.Add(CreateSectionHeader(cfHeader));
 
-            var modProjection = _tabCoordinator.GetLevelModificationProjection(levelIndex);
             var featureRows = modProjection.Features;
             if (string.IsNullOrWhiteSpace(levelSummary.ClassName)) {
                 cfCol.Controls.Add(CreateEmptySectionLabel("Select a class above to see class features."));
@@ -313,9 +439,10 @@ namespace PlayMore35.UI {
                 }
             }
 
-            rootStack.Controls.Add(twoColGrid, 0, 0);
+            int gridRow = showTopStrip ? 1 : 0;
+            rootStack.Controls.Add(twoColGrid, 0, gridRow);
             if (subsystemGroups.Count > 0) {
-                rootStack.Controls.Add(subCol, 0, 1);
+                rootStack.Controls.Add(subCol, 0, gridRow + 1);
             }
 
             _scrollHost.Controls.Add(rootStack);
@@ -370,6 +497,57 @@ namespace PlayMore35.UI {
                 return stateElem;
             }
             return null;
+        }
+
+        private Panel BuildTopStripPanel(int levelIndex, TopStripProjection topStrip) {
+            var panel = new FlowLayoutPanel {
+                Name = "pnlLevelTopStrip",
+                Dock = DockStyle.Top,
+                AutoSize = true,
+                AutoSizeMode = AutoSizeMode.GrowAndShrink,
+                FlowDirection = FlowDirection.TopDown,
+                WrapContents = false,
+                Margin = new Padding(0, 0, 0, 10),
+                Padding = new Padding(0),
+                BackColor = Color.Transparent
+            };
+
+            foreach (var trade in topStrip.AppliedTrades) {
+                var rowView = new TopStripTradeRowView(trade, _toolTip);
+                string capturedModId = trade.ModificationId;
+                rowView.RestoreClicked += (s, e) =>
+                    _tabCoordinator?.RemoveFeatureModification(levelIndex, capturedModId);
+                _topStripTradeRows.Add(rowView);
+                panel.Controls.Add(rowView);
+            }
+
+            if (topStrip.CanOpenPicker) {
+                var btn = new Button {
+                    Name = "btnTopStripTrades",
+                    Text = "class-level trades …",
+                    Font = AppFonts.Scala(8.25f, FontStyle.Regular),
+                    ForeColor = BuildTabPalette.InkMuted,
+                    BackColor = BuildTabPalette.BgCanvas,
+                    FlatStyle = FlatStyle.Flat,
+                    AutoSize = true,
+                    AutoSizeMode = AutoSizeMode.GrowAndShrink,
+                    Padding = new Padding(6, 2, 6, 2),
+                    Margin = new Padding(0, 2, 0, 0),
+                    Cursor = Cursors.Hand,
+                    TabStop = false
+                };
+                btn.FlatAppearance.BorderSize = 0;
+                btn.FlatAppearance.MouseOverBackColor = BuildTabPalette.SelectedOptBg;
+                btn.Paint += (s, e) => {
+                    using var pen = new Pen(BuildTabPalette.RuleStrong, 1f) { DashStyle = DashStyle.Dash };
+                    e.Graphics.DrawRectangle(pen, 0, 0, btn.Width - 1, btn.Height - 1);
+                };
+                btn.Click += (s, e) => _pickerCoordinator?.OpenClassModificationPicker(levelIndex, null);
+                _btnTopStripPicker = btn;
+                panel.Controls.Add(btn);
+            }
+
+            return panel;
         }
 
         private static FlowLayoutPanel CreateVerticalSectionPanel() {

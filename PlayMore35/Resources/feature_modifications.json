@@ -56,5 +56,125 @@
         "description": "Enter a whirling frenzy (counts as rage): +4 Str, +2 dodge AC, +2 dodge Reflex; may make 1 extra attack at highest BAB with -2 to all attacks that round. Scales with Greater Rage (11th) and Mighty Rage (20th)."
       }
     ]
+  },
+  {
+    "id": "elemental_companion",
+    "name": "Elemental Companion",
+    "is_feature_variant": false,
+    "classes": [
+      "Druid"
+    ],
+    "levels": [
+      1
+    ],
+    "prerequisites": "Knowledge (the planes) 1 rank",
+    "description": "Replaces animal companion and wild empathy (Complete Mage, pp. 33-34; also requires Speak Language for the chosen elemental language). Gain a Small air, earth, fire, or water elemental companion that advances with druid level.",
+    "replaces_features": [
+      "animal companion",
+      "wild empathy"
+    ],
+    "adds_features": [
+      {
+        "id": "Elemental Companion",
+        "name": "elemental companion",
+        "description": "Gain a Small elemental companion (air, earth, fire, or water; must speak its language) that grows at 4th, 10th, and 16th level.",
+        "choices": [
+          {
+            "id": "element",
+            "label": "Choose element",
+            "domain": "Options",
+            "options": [
+              "Air Elemental",
+              "Earth Elemental",
+              "Fire Elemental",
+              "Water Elemental"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "dragonscale_husk",
+    "name": "Dragonscale Husk",
+    "is_feature_variant": false,
+    "levels": [
+      1
+    ],
+    "prerequisites": "Subtype: Dragonblood",
+    "description": "Replaces all armor proficiencies (Dragon Magic, p. 12). Grow a scaly hide granting +6 AC (+1 per 3 heavy-armor class levels, max +12 at 18th) and energy resistance 5/10/15/20 at 5th/10th/15th/20th level (acid, cold, electricity, fire); treated as medium armor (max Dex +2, ACP -4).",
+    "requires_proficiencies": [
+      "HEAVY"
+    ],
+    "replaces_proficiencies": [
+      "all armor"
+    ],
+    "adds_features": [
+      {
+        "id": "Dragonscale Husk",
+        "name": "dragonscale husk",
+        "description": "Extraordinary scaly hide: +6 AC (+1 per 3 heavy-armor class levels, max +12 at 18th) and acid/cold/electricity/fire resistance 5 at 5th (+5 per 5 levels, max 20); treated as medium armor (max Dex +2, ACP -4); cannot wear other armor."
+      }
+    ]
+  },
+  {
+    "id": "skilled_city_dweller_ride",
+    "name": "Skilled City-Dweller (Ride → Tumble)",
+    "is_feature_variant": false,
+    "levels": [
+      1
+    ],
+    "description": "Swap Ride for Tumble on your class skill list (Cityscape, Part 1: Urban Class Features, p. 1).",
+    "replaces_class_skills": [
+      "Ride"
+    ],
+    "adds_class_skills": [
+      "Tumble"
+    ]
+  },
+  {
+    "id": "skilled_city_dweller_handle_animal",
+    "name": "Skilled City-Dweller (Handle Animal → Gather Information)",
+    "is_feature_variant": false,
+    "levels": [
+      1
+    ],
+    "description": "Swap Handle Animal for Gather Information on your class skill list (Cityscape, Part 1: Urban Class Features, p. 1).",
+    "replaces_class_skills": [
+      "Handle Animal"
+    ],
+    "adds_class_skills": [
+      "Gather Information"
+    ]
+  },
+  {
+    "id": "skilled_city_dweller_knowledge_nature",
+    "name": "Skilled City-Dweller (Knowledge (nature) → Knowledge (local))",
+    "is_feature_variant": false,
+    "levels": [
+      1
+    ],
+    "description": "Swap Knowledge (nature) for Knowledge (local) on your class skill list (Cityscape, Part 1: Urban Class Features, p. 1).",
+    "replaces_class_skills": [
+      "Knowledge (nature)"
+    ],
+    "adds_class_skills": [
+      "Knowledge (local)"
+    ]
+  },
+  {
+    "id": "skilled_city_dweller_survival",
+    "name": "Skilled City-Dweller (Survival → Sense Motive)",
+    "is_feature_variant": false,
+    "levels": [
+      1
+    ],
+    "description": "Swap Survival for Sense Motive on your class skill list (Cityscape, Part 1: Urban Class Features, p. 1).",
+    "replaces_class_skills": [
+      "Survival"
+    ],
+    "adds_class_skills": [
+      "Sense Motive"
+    ]
   }
 ]

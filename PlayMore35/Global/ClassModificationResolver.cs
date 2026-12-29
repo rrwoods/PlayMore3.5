@@ -70,6 +70,33 @@ namespace PlayMore35.Global {
     }
 
     /// <summary>
+    /// Immutable record of an applied non-single-feature (top-strip) class modification at a level.
+    /// </summary>
+    public sealed class AppliedTopStripModification {
+        public ProgressionSlotKey Slot { get; }
+        public string ModificationId { get; }
+        public string ModificationName { get; }
+        public string ReplacedTraitSummary { get; }
+        public bool IsFeatureVariant { get; }
+        public bool CanRestore { get; }
+
+        public AppliedTopStripModification(
+            ProgressionSlotKey slot,
+            string modificationId,
+            string modificationName,
+            string replacedTraitSummary,
+            bool isFeatureVariant = false,
+            bool canRestore = true) {
+            Slot = slot ?? throw new ArgumentNullException(nameof(slot));
+            ModificationId = modificationId ?? "";
+            ModificationName = string.IsNullOrWhiteSpace(modificationName) ? ModificationId : modificationName;
+            ReplacedTraitSummary = replacedTraitSummary ?? "";
+            IsFeatureVariant = isFeatureVariant;
+            CanRestore = canRestore;
+        }
+    }
+
+    /// <summary>
     /// Immutable resolved per-level class data (Hit Die, skill points, class skills, and active features).
     /// </summary>
     public sealed class ResolvedClassLevel {
@@ -87,6 +114,7 @@ namespace PlayMore35.Global {
         public int SkillPoints { get; }
         public IReadOnlyList<string> ClassSkills { get; }
         public IReadOnlyList<ResolvedClassFeature> Features { get; }
+        public IReadOnlyList<AppliedTopStripModification> AppliedTopStripModifications { get; }
         public bool IsEmpty { get; }
 
         public ResolvedClassLevel(
@@ -102,7 +130,8 @@ namespace PlayMore35.Global {
             bool isEmpty = false,
             string? variantId = null,
             string? substitutionLevelId = null,
-            string? substitutionLevelName = null) {
+            string? substitutionLevelName = null,
+            IEnumerable<AppliedTopStripModification>? appliedTopStripModifications = null) {
             LevelIndex = levelIndex;
             Slot = slot;
             BaseClassName = baseClassName ?? "";
@@ -121,6 +150,9 @@ namespace PlayMore35.Global {
             Features = features != null
                 ? features.Where(f => f != null).ToList().AsReadOnly()
                 : (IReadOnlyList<ResolvedClassFeature>)Array.Empty<ResolvedClassFeature>();
+            AppliedTopStripModifications = appliedTopStripModifications != null
+                ? appliedTopStripModifications.Where(m => m != null).ToList().AsReadOnly()
+                : (IReadOnlyList<AppliedTopStripModification>)Array.Empty<AppliedTopStripModification>();
             IsEmpty = isEmpty;
         }
 
@@ -408,6 +440,7 @@ namespace PlayMore35.Global {
         public string? ActiveSubstitutionLevelId { get; }
         public string? ActiveSubstitutionLevelName { get; }
         public IReadOnlyList<SubstitutionLevelSet> EligibleSubstitutionLevels { get; }
+        public IReadOnlyList<FeatureModification> TopStripEligible { get; }
         public IReadOnlyDictionary<string, IReadOnlyList<FeatureModification>> PerFeatureEligible { get; }
 
         public LevelModificationOptions(
@@ -421,7 +454,8 @@ namespace PlayMore35.Global {
             string? activeSubstitutionLevelId = null,
             string? activeSubstitutionLevelName = null,
             IEnumerable<SubstitutionLevelSet>? eligibleSubstitutionLevels = null,
-            IDictionary<string, IReadOnlyList<FeatureModification>>? perFeatureEligible = null) {
+            IDictionary<string, IReadOnlyList<FeatureModification>>? perFeatureEligible = null,
+            IEnumerable<FeatureModification>? topStripEligible = null) {
             LevelIndex = levelIndex;
             BaseClassName = baseClassName ?? "";
             ClassLevel = classLevel;
@@ -432,6 +466,7 @@ namespace PlayMore35.Global {
             ActiveSubstitutionLevelId = string.IsNullOrWhiteSpace(activeSubstitutionLevelId) ? null : activeSubstitutionLevelId;
             ActiveSubstitutionLevelName = string.IsNullOrWhiteSpace(activeSubstitutionLevelName) ? null : activeSubstitutionLevelName;
             EligibleSubstitutionLevels = (eligibleSubstitutionLevels ?? Array.Empty<SubstitutionLevelSet>()).ToList().AsReadOnly();
+            TopStripEligible = (topStripEligible ?? Array.Empty<FeatureModification>()).ToList().AsReadOnly();
             var perFeatureMap = new Dictionary<string, IReadOnlyList<FeatureModification>>(StringComparer.OrdinalIgnoreCase);
             if (perFeatureEligible != null) {
                 foreach (var kvp in perFeatureEligible) {
@@ -456,6 +491,7 @@ namespace PlayMore35.Global {
             var classDefs = new Dictionary<string, CharacterClass>(StringComparer.OrdinalIgnoreCase);
             var activeVariants = new Dictionary<string, ClassVariant?>(StringComparer.OrdinalIgnoreCase);
             var effectiveSkillsByClass = new Dictionary<string, IReadOnlyList<string>>(StringComparer.OrdinalIgnoreCase);
+            var effectiveProfsByClass = new Dictionary<string, ClassProficiencyState>(StringComparer.OrdinalIgnoreCase);
             var unlockedSubsystemsByClass = new Dictionary<string, HashSet<string>>(StringComparer.OrdinalIgnoreCase);
             var invalidatedEntries = new List<InvalidatedClassModification>();
             var visitedSlots = new HashSet<ProgressionSlotKey>();
@@ -489,6 +525,14 @@ namespace PlayMore35.Global {
                 if (!effectiveSkillsByClass.TryGetValue(canonicalName, out var effectiveSkills)) {
                     effectiveSkills = ComputeEffectiveClassSkills(cls.ClassSkills, variant);
                     effectiveSkillsByClass[canonicalName] = effectiveSkills;
+                }
+
+                if (!effectiveProfsByClass.TryGetValue(canonicalName, out var profState)) {
+                    profState = new ClassProficiencyState(
+                        variant?.ArmorProficiencies ?? cls.ArmorProficiencies,
+                        variant?.ShieldProficiencies ?? cls.ShieldProficiencies,
+                        variant?.ExoticShieldProficiencies ?? cls.ExoticShieldProficiencies);
+                    effectiveProfsByClass[canonicalName] = profState;
                 }
 
                 if (!unlockedSubsystemsByClass.TryGetValue(canonicalName, out var unlockedSet)) {
@@ -541,6 +585,7 @@ namespace PlayMore35.Global {
 
                 var levelFeatures = BuildEffectiveLevelFeatures(
                     cls, variant, activeSubEntry, canonicalName, classLevel, slot);
+                var appliedTopStrip = new List<AppliedTopStripModification>();
 
                 // Stage 3 (ACFs, iterative in selection order) & Stage 4 (CFVs, afterward)
                 ApplySlotFeatureModifications(
@@ -550,6 +595,10 @@ namespace PlayMore35.Global {
                     canonicalName,
                     classLevel,
                     levelFeatures,
+                    profState,
+                    ref levelSkills,
+                    effectiveSkillsByClass,
+                    appliedTopStrip,
                     invalidatedEntries);
 
                 foreach (var resolvedFeature in levelFeatures) {
@@ -573,7 +622,8 @@ namespace PlayMore35.Global {
                     isEmpty: false,
                     variantId: variant?.Id,
                     substitutionLevelId: activeSubSet?.Id,
-                    substitutionLevelName: activeSubSet?.Name));
+                    substitutionLevelName: activeSubSet?.Name,
+                    appliedTopStripModifications: appliedTopStrip));
             }
 
             if (character.substitutionLevels != null) {
@@ -608,6 +658,7 @@ namespace PlayMore35.Global {
                 CharacterClass cls = classDefs[canonicalName];
                 activeVariants.TryGetValue(canonicalName, out var variant);
                 effectiveSkillsByClass.TryGetValue(canonicalName, out var effectiveSkills);
+                effectiveProfsByClass.TryGetValue(canonicalName, out var profState);
                 unlockedSubsystemsByClass.TryGetValue(canonicalName, out var unlockedSet);
 
                 resolvedClasses[canonicalName] = new ResolvedClassChassis(
@@ -622,9 +673,9 @@ namespace PlayMore35.Global {
                     baseRefSave: variant?.BaseRefSave ?? cls.BaseRefSave,
                     baseWillSave: variant?.BaseWillSave ?? cls.BaseWillSave,
                     weaponProficiencies: variant?.WeaponProficiencies ?? cls.WeaponProficiencies,
-                    armorProficiencies: variant?.ArmorProficiencies ?? cls.ArmorProficiencies,
-                    shieldProficiencies: variant?.ShieldProficiencies ?? cls.ShieldProficiencies,
-                    exoticShieldProficiencies: variant?.ExoticShieldProficiencies ?? cls.ExoticShieldProficiencies,
+                    armorProficiencies: profState != null ? profState.Armor : (variant?.ArmorProficiencies ?? cls.ArmorProficiencies),
+                    shieldProficiencies: profState != null ? profState.Shields : (variant?.ShieldProficiencies ?? cls.ShieldProficiencies),
+                    exoticShieldProficiencies: profState != null ? profState.ExoticShields : (variant?.ExoticShieldProficiencies ?? cls.ExoticShieldProficiencies),
                     newStats: cls.NewStats,
                     tags: cls.Tags,
                     subsystems: cls.Subsystems,
@@ -664,7 +715,9 @@ namespace PlayMore35.Global {
                 ? Array.Empty<SubstitutionLevelSet>()
                 : catalog.GetSubstitutionLevelsForClassAtLevel(level.BaseClassName, level.ClassLevel);
 
-            var perFeatureEligible = ComputePerFeatureEligible(character, catalog, level);
+            progression.TryGetClass(level.BaseClassName, out var chassis);
+            var perFeatureEligible = ComputePerFeatureEligible(character, catalog, level, chassis);
+            var topStripEligible = ComputeTopStripEligible(character, catalog, level, chassis);
 
             return new LevelModificationOptions(
                 levelIndex: levelIndex,
@@ -677,7 +730,8 @@ namespace PlayMore35.Global {
                 activeSubstitutionLevelId: level.SubstitutionLevelId,
                 activeSubstitutionLevelName: level.SubstitutionLevelName,
                 eligibleSubstitutionLevels: eligibleSubLevels,
-                perFeatureEligible: perFeatureEligible);
+                perFeatureEligible: perFeatureEligible,
+                topStripEligible: topStripEligible);
         }
 
         private static ClassVariant? ResolveActiveVariant(Character character, IRulesCatalog catalog, string canonicalBaseClass) {
@@ -741,50 +795,160 @@ namespace PlayMore35.Global {
         private static Dictionary<string, IReadOnlyList<FeatureModification>> ComputePerFeatureEligible(
             Character character,
             IRulesCatalog catalog,
-            ResolvedClassLevel level) {
+            ResolvedClassLevel level,
+            ResolvedClassChassis? chassis) {
             var result = new Dictionary<string, IReadOnlyList<FeatureModification>>(StringComparer.OrdinalIgnoreCase);
             if (level.Slot == null || level.Features.Count == 0) {
                 return result;
             }
 
-            var appliedIdsAtSlot = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
-            if (character.featureModifications != null) {
-                foreach (var assignment in character.featureModifications) {
-                    if (assignment != null && assignment.Slot.Equals(level.Slot)) {
-                        appliedIdsAtSlot.Add(assignment.ModificationId);
-                    }
-                }
-            }
-
+            var appliedIdsAtSlot = CollectAppliedModificationIdsAtSlot(character, level.Slot);
             var candidates = catalog.GetFeatureModificationsForClassAtLevel(level.BaseClassName, level.ClassLevel);
             if (candidates.Count == 0) {
                 return result;
             }
 
-            foreach (var resolvedFeature in level.Features) {
-                var eligibleForFeature = new List<FeatureModification>();
-                foreach (var mod in candidates) {
-                    if (appliedIdsAtSlot.Contains(mod.Id)) {
-                        continue;
+            var eligibleByFeature = new Dictionary<string, List<FeatureModification>>(StringComparer.OrdinalIgnoreCase);
+            foreach (var mod in candidates) {
+                if (appliedIdsAtSlot.Contains(mod.Id)) {
+                    continue;
+                }
+                if (mod.IsTopStripTrade) {
+                    continue;
+                }
+                if (!AreTraitTargetsAvailable(mod, chassis, level.ClassSkills)) {
+                    continue;
+                }
+                if (!AreAllFeatureTargetsAvailable(level.Features, mod, out var matchedFeatureIds)) {
+                    continue;
+                }
+                foreach (var featureId in matchedFeatureIds) {
+                    if (!eligibleByFeature.TryGetValue(featureId, out var list)) {
+                        list = new List<FeatureModification>();
+                        eligibleByFeature[featureId] = list;
                     }
-                    if (mod.ReplacesFeatures.Count != 1) {
-                        continue;
-                    }
-                    // Stage 3 ACFs run before Stage 4 CFVs, so a Stage 3 ACF cannot target a Stage 4 CFV feature.
-                    if (resolvedFeature.IsFeatureVariant && !mod.IsFeatureVariant) {
-                        continue;
-                    }
-                    string target = mod.ReplacesFeatures[0];
-                    if (MatchesDirectFeature(resolvedFeature.Feature, target)) {
-                        eligibleForFeature.Add(mod);
+                    if (!list.Any(existing => string.Equals(existing.Id, mod.Id, StringComparison.OrdinalIgnoreCase))) {
+                        list.Add(mod);
                     }
                 }
-                if (eligibleForFeature.Count > 0) {
-                    result[resolvedFeature.Feature.Id] = eligibleForFeature.AsReadOnly();
+            }
+
+            foreach (var kvp in eligibleByFeature) {
+                if (kvp.Value.Count > 0) {
+                    result[kvp.Key] = kvp.Value.AsReadOnly();
                 }
             }
 
             return result;
+        }
+
+        private static IReadOnlyList<FeatureModification> ComputeTopStripEligible(
+            Character character,
+            IRulesCatalog catalog,
+            ResolvedClassLevel level,
+            ResolvedClassChassis? chassis) {
+            if (level.Slot == null) {
+                return Array.Empty<FeatureModification>();
+            }
+
+            var appliedIdsAtSlot = CollectAppliedModificationIdsAtSlot(character, level.Slot);
+            var candidates = catalog.GetFeatureModificationsForClassAtLevel(level.BaseClassName, level.ClassLevel);
+            if (candidates.Count == 0) {
+                return Array.Empty<FeatureModification>();
+            }
+
+            var eligible = new List<FeatureModification>();
+            foreach (var mod in candidates) {
+                if (appliedIdsAtSlot.Contains(mod.Id)) {
+                    continue;
+                }
+                if (!mod.IsTopStripTrade) {
+                    continue;
+                }
+                if (!AreTraitTargetsAvailable(mod, chassis, level.ClassSkills)) {
+                    continue;
+                }
+                eligible.Add(mod);
+            }
+
+            return eligible.AsReadOnly();
+        }
+
+        private static HashSet<string> CollectAppliedModificationIdsAtSlot(Character character, ProgressionSlotKey slot) {
+            var appliedIds = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
+            if (character.featureModifications != null) {
+                foreach (var assignment in character.featureModifications) {
+                    if (assignment != null && assignment.Slot.Equals(slot)) {
+                        appliedIds.Add(assignment.ModificationId);
+                    }
+                }
+            }
+            return appliedIds;
+        }
+
+        private static bool AreTraitTargetsAvailable(
+            FeatureModification mod,
+            ResolvedClassChassis? chassis,
+            IReadOnlyList<string> levelSkills) {
+            if (mod.RequiresProficiencies.Count > 0 || mod.ReplacesProficiencies.Count > 0) {
+                if (chassis == null) {
+                    return false;
+                }
+                var profState = new ClassProficiencyState(
+                    chassis.ArmorProficiencies,
+                    chassis.ShieldProficiencies,
+                    chassis.ExoticShieldProficiencies);
+                foreach (var req in mod.RequiresProficiencies) {
+                    if (!profState.HasProficiency(req)) {
+                        return false;
+                    }
+                }
+                foreach (var rep in mod.ReplacesProficiencies) {
+                    if (!profState.HasProficiency(rep)) {
+                        return false;
+                    }
+                }
+            }
+
+            if (mod.ReplacesClassSkills.Count > 0) {
+                var skillSet = new HashSet<string>(levelSkills, StringComparer.OrdinalIgnoreCase);
+                foreach (var skill in mod.ReplacesClassSkills) {
+                    if (!skillSet.Contains(skill)) {
+                        return false;
+                    }
+                }
+            }
+
+            return true;
+        }
+
+        private static bool AreAllFeatureTargetsAvailable(
+            IReadOnlyList<ResolvedClassFeature> levelFeatures,
+            FeatureModification mod,
+            out List<string> matchedFeatureIds) {
+            matchedFeatureIds = new List<string>(mod.ReplacesFeatures.Count);
+            var usedIndices = new HashSet<int>();
+            foreach (var target in mod.ReplacesFeatures) {
+                int matchIdx = -1;
+                for (int i = 0; i < levelFeatures.Count; i++) {
+                    if (usedIndices.Contains(i)) continue;
+                    // Stage 3 ACFs run before Stage 4 CFVs, so a Stage 3 ACF cannot target a Stage 4 CFV feature.
+                    if (levelFeatures[i].IsFeatureVariant && !mod.IsFeatureVariant) {
+                        continue;
+                    }
+                    if (MatchesDirectFeature(levelFeatures[i].Feature, target)) {
+                        matchIdx = i;
+                        break;
+                    }
+                }
+                if (matchIdx < 0) {
+                    matchedFeatureIds.Clear();
+                    return false;
+                }
+                usedIndices.Add(matchIdx);
+                matchedFeatureIds.Add(levelFeatures[matchIdx].Feature.Id);
+            }
+            return matchedFeatureIds.Count == mod.ReplacesFeatures.Count;
         }
 
         private static void ApplySlotFeatureModifications(
@@ -794,6 +958,10 @@ namespace PlayMore35.Global {
             string canonicalName,
             int classLevel,
             List<ResolvedClassFeature> levelFeatures,
+            ClassProficiencyState profState,
+            ref IReadOnlyList<string> levelSkills,
+            Dictionary<string, IReadOnlyList<string>> effectiveSkillsByClass,
+            List<AppliedTopStripModification> appliedTopStrip,
             List<InvalidatedClassModification> invalidatedEntries) {
             if (character.featureModifications == null || character.featureModifications.Count == 0) {
                 return;
@@ -831,12 +999,16 @@ namespace PlayMore35.Global {
 
             // Stage 3: ACFs iteratively in persisted selection order
             foreach (var (_, mod) in stage3Assignments) {
-                ApplySingleFeatureModification(mod, slot, canonicalName, classLevel, levelFeatures, invalidatedEntries);
+                ApplySingleFeatureModification(
+                    mod, slot, canonicalName, classLevel, levelFeatures, profState,
+                    ref levelSkills, effectiveSkillsByClass, appliedTopStrip, invalidatedEntries);
             }
 
             // Stage 4: CFVs after Stage 3 ACFs
             foreach (var (_, mod) in stage4Assignments) {
-                ApplySingleFeatureModification(mod, slot, canonicalName, classLevel, levelFeatures, invalidatedEntries);
+                ApplySingleFeatureModification(
+                    mod, slot, canonicalName, classLevel, levelFeatures, profState,
+                    ref levelSkills, effectiveSkillsByClass, appliedTopStrip, invalidatedEntries);
             }
         }
 
@@ -846,7 +1018,48 @@ namespace PlayMore35.Global {
             string canonicalName,
             int classLevel,
             List<ResolvedClassFeature> levelFeatures,
+            ClassProficiencyState profState,
+            ref IReadOnlyList<string> levelSkills,
+            Dictionary<string, IReadOnlyList<string>> effectiveSkillsByClass,
+            List<AppliedTopStripModification> appliedTopStrip,
             List<InvalidatedClassModification> invalidatedEntries) {
+            // Validate required and replaced proficiencies before mutating anything
+            foreach (var reqProf in mod.RequiresProficiencies) {
+                if (!profState.HasProficiency(reqProf)) {
+                    invalidatedEntries.Add(new InvalidatedClassModification(
+                        slot,
+                        mod.Id,
+                        $"Feature modification '{mod.Name}' requires proficiency '{reqProf}' at {canonicalName} {classLevel}, which is not available.",
+                        InvalidatedModificationKind.FeatureModification));
+                    return;
+                }
+            }
+            foreach (var repProf in mod.ReplacesProficiencies) {
+                if (!profState.HasProficiency(repProf)) {
+                    invalidatedEntries.Add(new InvalidatedClassModification(
+                        slot,
+                        mod.Id,
+                        $"Feature modification '{mod.Name}' replaces proficiency '{repProf}' at {canonicalName} {classLevel}, which is not available.",
+                        InvalidatedModificationKind.FeatureModification));
+                    return;
+                }
+            }
+
+            // Validate replaced class skills before mutating anything
+            if (mod.ReplacesClassSkills.Count > 0) {
+                var currentSkillSet = new HashSet<string>(levelSkills, StringComparer.OrdinalIgnoreCase);
+                foreach (var repSkill in mod.ReplacesClassSkills) {
+                    if (!currentSkillSet.Contains(repSkill)) {
+                        invalidatedEntries.Add(new InvalidatedClassModification(
+                            slot,
+                            mod.Id,
+                            $"Feature modification '{mod.Name}' replaces class skill '{repSkill}' at {canonicalName} {classLevel}, which is not available.",
+                            InvalidatedModificationKind.FeatureModification));
+                        return;
+                    }
+                }
+            }
+
             var matchedIndices = new List<int>(mod.ReplacesFeatures.Count);
             var usedIndices = new HashSet<int>();
 
@@ -869,6 +1082,30 @@ namespace PlayMore35.Global {
                 }
                 usedIndices.Add(matchIdx);
                 matchedIndices.Add(matchIdx);
+            }
+
+            // Apply proficiency removals
+            foreach (var repProf in mod.ReplacesProficiencies) {
+                profState.RemoveProficiency(repProf);
+            }
+
+            // Apply class skill swaps (both for this level and subsequent levels of the class)
+            if (mod.ReplacesClassSkills.Count > 0 || mod.AddsClassSkills.Count > 0) {
+                levelSkills = ApplySkillDelta(levelSkills, mod.AddsClassSkills, mod.ReplacesClassSkills);
+                if (effectiveSkillsByClass.TryGetValue(canonicalName, out var baseClassSkills)) {
+                    effectiveSkillsByClass[canonicalName] = ApplySkillDelta(
+                        baseClassSkills, mod.AddsClassSkills, mod.ReplacesClassSkills);
+                }
+            }
+
+            if (mod.IsTopStripTrade) {
+                appliedTopStrip.Add(new AppliedTopStripModification(
+                    slot: slot,
+                    modificationId: mod.Id,
+                    modificationName: mod.Name,
+                    replacedTraitSummary: mod.FormatReplacedTraitSummary(),
+                    isFeatureVariant: mod.IsFeatureVariant,
+                    canRestore: true));
             }
 
             int insertIndex = matchedIndices.Count > 0 ? matchedIndices.Min() : levelFeatures.Count;
@@ -909,9 +1146,119 @@ namespace PlayMore35.Global {
                     sourceModificationId: mod.Id,
                     sourceModificationName: mod.Name,
                     isFeatureVariant: mod.IsFeatureVariant,
-                    replacedFeatureNames: replacedNames,
-                    canRestore: true);
+                    replacedFeatureNames: i == 0 ? replacedNames : null,
+                    canRestore: !mod.IsTopStripTrade);
                 levelFeatures.Insert(insertIndex + i, resolved);
+            }
+        }
+
+        private sealed class ClassProficiencyState {
+            public List<Armor.WeightCategory> Armor { get; }
+            public List<bool> Shields { get; }
+            public List<string> ExoticShields { get; }
+
+            public ClassProficiencyState(
+                IEnumerable<Armor.WeightCategory>? armor,
+                IEnumerable<bool>? shields,
+                IEnumerable<string>? exoticShields) {
+                Armor = (armor ?? Array.Empty<Armor.WeightCategory>()).Distinct().ToList();
+                Shields = (shields ?? Array.Empty<bool>()).Distinct().ToList();
+                ExoticShields = (exoticShields ?? Array.Empty<string>())
+                    .Where(s => !string.IsNullOrWhiteSpace(s))
+                    .Distinct(StringComparer.OrdinalIgnoreCase)
+                    .ToList();
+            }
+
+            public bool HasProficiency(string token) {
+                string trimmed = (token ?? "").Trim();
+                if (string.IsNullOrEmpty(trimmed)) {
+                    return false;
+                }
+                if (IsAllArmorToken(trimmed)) {
+                    return Armor.Count > 0;
+                }
+                if (IsAllShieldsToken(trimmed)) {
+                    return Shields.Count > 0 || ExoticShields.Count > 0;
+                }
+                if (TryParseArmorCategory(trimmed, out var armorCat)) {
+                    return Armor.Contains(armorCat);
+                }
+                if (TryParseShieldFlag(trimmed, out var isTower)) {
+                    return Shields.Contains(isTower);
+                }
+                return ExoticShields.Any(e => string.Equals(e, trimmed, StringComparison.OrdinalIgnoreCase));
+            }
+
+            public void RemoveProficiency(string token) {
+                string trimmed = (token ?? "").Trim();
+                if (string.IsNullOrEmpty(trimmed)) {
+                    return;
+                }
+                if (IsAllArmorToken(trimmed)) {
+                    Armor.Clear();
+                    return;
+                }
+                if (IsAllShieldsToken(trimmed)) {
+                    Shields.Clear();
+                    ExoticShields.Clear();
+                    return;
+                }
+                if (TryParseArmorCategory(trimmed, out var armorCat)) {
+                    Armor.RemoveAll(a => a == armorCat);
+                    return;
+                }
+                if (TryParseShieldFlag(trimmed, out var isTower)) {
+                    Shields.RemoveAll(s => s == isTower);
+                    return;
+                }
+                ExoticShields.RemoveAll(e => string.Equals(e, trimmed, StringComparison.OrdinalIgnoreCase));
+            }
+
+            private static bool IsAllArmorToken(string token) =>
+                string.Equals(token, "all armor", StringComparison.OrdinalIgnoreCase) ||
+                string.Equals(token, "all armor proficiencies", StringComparison.OrdinalIgnoreCase);
+
+            private static bool IsAllShieldsToken(string token) =>
+                string.Equals(token, "all shields", StringComparison.OrdinalIgnoreCase) ||
+                string.Equals(token, "all shield proficiencies", StringComparison.OrdinalIgnoreCase);
+
+            private static bool TryParseArmorCategory(string token, out Armor.WeightCategory category) {
+                if (string.Equals(token, "LIGHT", StringComparison.OrdinalIgnoreCase) ||
+                    string.Equals(token, "light armor", StringComparison.OrdinalIgnoreCase)) {
+                    category = Items.Armor.WeightCategory.LIGHT;
+                    return true;
+                }
+                if (string.Equals(token, "MEDIUM", StringComparison.OrdinalIgnoreCase) ||
+                    string.Equals(token, "medium armor", StringComparison.OrdinalIgnoreCase)) {
+                    category = Items.Armor.WeightCategory.MEDIUM;
+                    return true;
+                }
+                if (string.Equals(token, "HEAVY", StringComparison.OrdinalIgnoreCase) ||
+                    string.Equals(token, "heavy armor", StringComparison.OrdinalIgnoreCase)) {
+                    category = Items.Armor.WeightCategory.HEAVY;
+                    return true;
+                }
+                category = default;
+                return false;
+            }
+
+            private static bool TryParseShieldFlag(string token, out bool isTower) {
+                if (string.Equals(token, "normal", StringComparison.OrdinalIgnoreCase) ||
+                    string.Equals(token, "shield", StringComparison.OrdinalIgnoreCase) ||
+                    string.Equals(token, "shields", StringComparison.OrdinalIgnoreCase) ||
+                    string.Equals(token, "normal shield", StringComparison.OrdinalIgnoreCase) ||
+                    string.Equals(token, "normal shields", StringComparison.OrdinalIgnoreCase)) {
+                    isTower = false;
+                    return true;
+                }
+                if (string.Equals(token, "tower", StringComparison.OrdinalIgnoreCase) ||
+                    string.Equals(token, "tower shield", StringComparison.OrdinalIgnoreCase) ||
+                    string.Equals(token, "tower shields", StringComparison.OrdinalIgnoreCase)) {
+                    isTower = true;
+                    return true;
+                }
+                isTower = false;
+                return false;
             }
         }
 

@@ -194,13 +194,12 @@ namespace PlayMore35.UI {
                     : targetFeatureId!;
                 title = $"Swap {targetDisplay} (Level {levelNumber})";
             } else {
-                eligible = opts.PerFeatureEligible.Values
-                    .SelectMany(list => list)
-                    .GroupBy(m => m.Id, StringComparer.OrdinalIgnoreCase)
-                    .Select(g => g.First())
-                    .OrderBy(m => m.Name, StringComparer.OrdinalIgnoreCase)
-                    .ToList();
-                title = $"Class Modifications (Level {levelNumber})";
+                eligible = opts.TopStripEligible;
+                if (eligible.Count == 0) {
+                    ClosePicker();
+                    return;
+                }
+                title = $"{level.DisplayName} {level.ClassLevel} — Class-level trades";
             }
 
             var templateContext = new ProgressionChoiceContext(
@@ -212,7 +211,9 @@ namespace PlayMore35.UI {
 
             var options = new List<PickerOption>(eligible.Count);
             foreach (var mod in eligible) {
-                string replacedLabel = string.Join(" + ", mod.ReplacesFeatures);
+                string replacedLabel = mod.ReplacesFeatures.Count > 0
+                    ? string.Join(" + ", mod.ReplacesFeatures)
+                    : mod.FormatReplacedTraitSummary();
                 string subheader = mod.IsFeatureVariant
                     ? $"Variant {replacedLabel}"
                     : $"Replaces {replacedLabel}";
@@ -553,11 +554,13 @@ namespace PlayMore35.UI {
                     ClosePicker();
                     return;
                 }
+                var opts = session.GetLevelModificationOptions(_activeTarget.LevelIndex);
                 if (!string.IsNullOrWhiteSpace(_activeTarget.FeatureId)) {
-                    var opts = session.GetLevelModificationOptions(_activeTarget.LevelIndex);
                     if (!opts.PerFeatureEligible.TryGetValue(_activeTarget.FeatureId!, out var eligible) || eligible.Count == 0) {
                         ClosePicker();
                     }
+                } else if (opts.TopStripEligible.Count == 0) {
+                    ClosePicker();
                 }
             } else if (_activeTarget.Kind == PickerTargetKind.ClassFeatureChoice &&
                        _activeTarget.ClassSlotKey != null &&

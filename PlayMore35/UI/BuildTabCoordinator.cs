@@ -138,17 +138,58 @@ namespace PlayMore35.UI {
         }
     }
 
+    public sealed class TopStripTradeRow {
+        public string ModificationId { get; }
+        public string ModificationName { get; }
+        public string ReplacedTraitText { get; }
+        public bool CanRestore { get; }
+        public IReadOnlyList<ValidationWarning> Warnings { get; }
+
+        public TopStripTradeRow(
+            string modificationId,
+            string modificationName,
+            string replacedTraitText,
+            bool canRestore = true,
+            IEnumerable<ValidationWarning>? warnings = null) {
+            ModificationId = modificationId ?? "";
+            ModificationName = string.IsNullOrWhiteSpace(modificationName) ? ModificationId : modificationName;
+            ReplacedTraitText = replacedTraitText ?? "";
+            CanRestore = canRestore;
+            Warnings = (warnings ?? Array.Empty<ValidationWarning>()).ToList().AsReadOnly();
+        }
+    }
+
+    public sealed class TopStripProjection {
+        public static TopStripProjection Hidden { get; } = new TopStripProjection(
+            canOpenPicker: false,
+            appliedTrades: Array.Empty<TopStripTradeRow>());
+
+        public bool CanOpenPicker { get; }
+        public IReadOnlyList<TopStripTradeRow> AppliedTrades { get; }
+        public bool IsVisible => CanOpenPicker || AppliedTrades.Count > 0;
+
+        public TopStripProjection(
+            bool canOpenPicker,
+            IEnumerable<TopStripTradeRow>? appliedTrades = null) {
+            CanOpenPicker = canOpenPicker;
+            AppliedTrades = (appliedTrades ?? Array.Empty<TopStripTradeRow>()).ToList().AsReadOnly();
+        }
+    }
+
     public sealed class LevelModificationProjection {
         public int LevelIndex { get; }
         public HeaderModificationProjection Header { get; }
+        public TopStripProjection TopStrip { get; }
         public IReadOnlyList<FeatureDisplayRow> Features { get; }
 
         public LevelModificationProjection(
             int levelIndex,
             HeaderModificationProjection header,
-            IEnumerable<FeatureDisplayRow>? features = null) {
+            IEnumerable<FeatureDisplayRow>? features = null,
+            TopStripProjection? topStrip = null) {
             LevelIndex = levelIndex;
             Header = header ?? HeaderModificationProjection.Hidden;
+            TopStrip = topStrip ?? TopStripProjection.Hidden;
             Features = (features ?? Array.Empty<FeatureDisplayRow>()).ToList().AsReadOnly();
         }
     }
@@ -493,6 +534,7 @@ namespace PlayMore35.UI {
             }
 
             var features = BuildFeatureDisplayRows(_session, levelIndex, opts);
+            var topStrip = BuildTopStripProjection(_session, levelIndex, opts);
 
             if (opts.IsLockedToVariant) {
                 return new LevelModificationProjection(
@@ -505,11 +547,12 @@ namespace PlayMore35.UI {
                         baseClassName: opts.BaseClassName,
                         classLevel: opts.ClassLevel,
                         options: Array.Empty<HeaderModificationOption>()),
-                    features);
+                    features,
+                    topStrip);
             }
 
             if (opts.EligibleVariants.Count == 0 && opts.EligibleSubstitutionLevels.Count == 0) {
-                return new LevelModificationProjection(levelIndex, HeaderModificationProjection.Hidden, features);
+                return new LevelModificationProjection(levelIndex, HeaderModificationProjection.Hidden, features, topStrip);
             }
 
             var options = new List<HeaderModificationOption> {
@@ -562,7 +605,37 @@ namespace PlayMore35.UI {
                     classLevel: opts.ClassLevel,
                     options: options,
                     activeWarnings: activeWarnings),
-                features);
+                features,
+                topStrip);
+        }
+
+        private static TopStripProjection BuildTopStripProjection(
+            ICharacterSession session,
+            int levelIndex,
+            LevelModificationOptions opts) {
+            var resolvedLevel = session.ClassProgression.GetLevel(levelIndex);
+            bool canOpenPicker = opts.TopStripEligible.Count > 0;
+            if (resolvedLevel.IsEmpty || (resolvedLevel.AppliedTopStripModifications.Count == 0 && !canOpenPicker)) {
+                return TopStripProjection.Hidden;
+            }
+
+            int levelNumber = levelIndex + 1;
+            var appliedRows = new List<TopStripTradeRow>(resolvedLevel.AppliedTopStripModifications.Count);
+            foreach (var applied in resolvedLevel.AppliedTopStripModifications) {
+                var warnings = session.ValidateProgressionChoice(new ProgressionChoiceContext(
+                    ProgressionChoiceDomain.ClassModification,
+                    applied.ModificationId,
+                    acquisitionLevel: levelNumber,
+                    slot: applied.Slot));
+                appliedRows.Add(new TopStripTradeRow(
+                    modificationId: applied.ModificationId,
+                    modificationName: applied.ModificationName,
+                    replacedTraitText: applied.ReplacedTraitSummary,
+                    canRestore: applied.CanRestore,
+                    warnings: warnings));
+            }
+
+            return new TopStripProjection(canOpenPicker, appliedRows);
         }
 
         private static IReadOnlyList<FeatureDisplayRow> BuildFeatureDisplayRows(
