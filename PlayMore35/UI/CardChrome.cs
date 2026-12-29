@@ -24,6 +24,7 @@ namespace PlayMore35.UI {
         private bool _isSelected;
         private bool _isActiveTarget;
         private bool _useLeftAccentStyle;
+        private bool _useDashedLeftAccent;
         private bool _useDashedEmptyStyle;
         private int _leftAccentWidth = 3;
         private Color? _accentColor;
@@ -69,6 +70,16 @@ namespace PlayMore35.UI {
             set {
                 if (_useLeftAccentStyle != value) {
                     _useLeftAccentStyle = value;
+                    _host.Invalidate();
+                }
+            }
+        }
+
+        public bool UseDashedLeftAccent {
+            get => _useDashedLeftAccent;
+            set {
+                if (_useDashedLeftAccent != value) {
+                    _useDashedLeftAccent = value;
                     _host.Invalidate();
                 }
             }
@@ -214,8 +225,14 @@ namespace PlayMore35.UI {
 
             if (_useLeftAccentStyle) {
                 Color leftColor = _accentColor ?? BuildTabPalette.Crimson;
-                using var leftBrush = new SolidBrush(leftColor);
-                g.FillRectangle(leftBrush, 0, 0, _leftAccentWidth, _host.Height);
+                if (_useDashedLeftAccent) {
+                    float x = _leftAccentWidth / 2f;
+                    using var dashedPen = new Pen(leftColor, _leftAccentWidth) { DashStyle = DashStyle.Dash };
+                    g.DrawLine(dashedPen, x, 0, x, _host.Height);
+                } else {
+                    using var leftBrush = new SolidBrush(leftColor);
+                    g.FillRectangle(leftBrush, 0, 0, _leftAccentWidth, _host.Height);
+                }
 
                 if (_isActiveTarget) {
                     using var activePen = new Pen(ActiveBorder, 1f);

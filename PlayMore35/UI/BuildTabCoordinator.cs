@@ -99,6 +99,8 @@ namespace PlayMore35.UI {
         public string? SourceModificationId { get; }
         public string? SourceModificationName { get; }
         public bool IsFeatureVariant { get; }
+        public bool IsDeferred { get; }
+        public ProgressionSlotKey? SourceModificationSlot { get; }
         public IReadOnlyList<string> ReplacedFeatureNames { get; }
         public string SubheaderText { get; }
         public bool CanRestore { get; }
@@ -113,7 +115,9 @@ namespace PlayMore35.UI {
             bool isFeatureVariant = false,
             IEnumerable<string>? replacedFeatureNames = null,
             bool canRestore = false,
-            IEnumerable<ValidationWarning>? warnings = null) {
+            IEnumerable<ValidationWarning>? warnings = null,
+            bool isDeferred = false,
+            ProgressionSlotKey? sourceModificationSlot = null) {
             GrantedFeature = grantedFeature ?? throw new ArgumentNullException(nameof(grantedFeature));
             Slot = grantedFeature.Slot;
             FeatureId = grantedFeature.ClassFeature.Id;
@@ -126,14 +130,23 @@ namespace PlayMore35.UI {
             SourceModificationId = string.IsNullOrWhiteSpace(sourceModificationId) ? null : sourceModificationId;
             SourceModificationName = string.IsNullOrWhiteSpace(sourceModificationName) ? null : sourceModificationName;
             IsFeatureVariant = isFeatureVariant;
+            IsDeferred = isDeferred;
+            SourceModificationSlot = sourceModificationSlot;
             var replacedList = (replacedFeatureNames ?? Array.Empty<string>())
                 .Where(n => !string.IsNullOrWhiteSpace(n))
                 .ToList();
             ReplacedFeatureNames = replacedList.AsReadOnly();
-            SubheaderText = (isFeatureVariant && replacedList.Count > 0)
-                ? $"Variant {string.Join(" + ", replacedList)}"
-                : "";
-            CanRestore = canRestore;
+            if (isDeferred) {
+                string modName = SourceModificationName ?? SourceModificationId ?? "";
+                SubheaderText = sourceModificationSlot != null
+                    ? $"via {modName} ({sourceModificationSlot.Source} {sourceModificationSlot.Level})"
+                    : $"via {modName}";
+            } else if (isFeatureVariant && replacedList.Count > 0) {
+                SubheaderText = $"Variant {string.Join(" + ", replacedList)}";
+            } else {
+                SubheaderText = "";
+            }
+            CanRestore = isDeferred ? false : canRestore;
             Warnings = (warnings ?? Array.Empty<ValidationWarning>()).ToList().AsReadOnly();
         }
     }
@@ -176,21 +189,47 @@ namespace PlayMore35.UI {
         }
     }
 
+    public sealed class ReservedFeatSlotRow {
+        public ProgressionSlotKey Slot { get; }
+        public string SlotLabel { get; }
+        public string SourceModificationId { get; }
+        public string SourceModificationName { get; }
+        public ProgressionSlotKey SourceModificationSlot { get; }
+        public string ReservedByText { get; }
+
+        public ReservedFeatSlotRow(
+            ProgressionSlotKey slot,
+            string slotLabel,
+            string sourceModificationId,
+            string sourceModificationName,
+            ProgressionSlotKey sourceModificationSlot) {
+            Slot = slot ?? throw new ArgumentNullException(nameof(slot));
+            SlotLabel = slotLabel ?? "";
+            SourceModificationId = sourceModificationId ?? "";
+            SourceModificationName = string.IsNullOrWhiteSpace(sourceModificationName) ? SourceModificationId : sourceModificationName;
+            SourceModificationSlot = sourceModificationSlot ?? throw new ArgumentNullException(nameof(sourceModificationSlot));
+            ReservedByText = $"Reserved by {SourceModificationName} ({SourceModificationSlot.Source} {SourceModificationSlot.Level})";
+        }
+    }
+
     public sealed class LevelModificationProjection {
         public int LevelIndex { get; }
         public HeaderModificationProjection Header { get; }
         public TopStripProjection TopStrip { get; }
         public IReadOnlyList<FeatureDisplayRow> Features { get; }
+        public IReadOnlyList<ReservedFeatSlotRow> ReservedFeatSlots { get; }
 
         public LevelModificationProjection(
             int levelIndex,
             HeaderModificationProjection header,
             IEnumerable<FeatureDisplayRow>? features = null,
-            TopStripProjection? topStrip = null) {
+            TopStripProjection? topStrip = null,
+            IEnumerable<ReservedFeatSlotRow>? reservedFeatSlots = null) {
             LevelIndex = levelIndex;
             Header = header ?? HeaderModificationProjection.Hidden;
             TopStrip = topStrip ?? TopStripProjection.Hidden;
             Features = (features ?? Array.Empty<FeatureDisplayRow>()).ToList().AsReadOnly();
+            ReservedFeatSlots = (reservedFeatSlots ?? Array.Empty<ReservedFeatSlotRow>()).ToList().AsReadOnly();
         }
     }
 
@@ -535,6 +574,7 @@ namespace PlayMore35.UI {
 
             var features = BuildFeatureDisplayRows(_session, levelIndex, opts);
             var topStrip = BuildTopStripProjection(_session, levelIndex, opts);
+            var reservedFeatSlots = BuildReservedFeatSlotRows(_session, levelIndex);
 
             if (opts.IsLockedToVariant) {
                 return new LevelModificationProjection(
@@ -548,11 +588,12 @@ namespace PlayMore35.UI {
                         classLevel: opts.ClassLevel,
                         options: Array.Empty<HeaderModificationOption>()),
                     features,
-                    topStrip);
+                    topStrip,
+                    reservedFeatSlots);
             }
 
             if (opts.EligibleVariants.Count == 0 && opts.EligibleSubstitutionLevels.Count == 0) {
-                return new LevelModificationProjection(levelIndex, HeaderModificationProjection.Hidden, features, topStrip);
+                return new LevelModificationProjection(levelIndex, HeaderModificationProjection.Hidden, features, topStrip, reservedFeatSlots);
             }
 
             var options = new List<HeaderModificationOption> {
@@ -606,7 +647,28 @@ namespace PlayMore35.UI {
                     options: options,
                     activeWarnings: activeWarnings),
                 features,
-                topStrip);
+                topStrip,
+                reservedFeatSlots);
+        }
+
+        private static IReadOnlyList<ReservedFeatSlotRow> BuildReservedFeatSlotRows(
+            ICharacterSession session,
+            int levelIndex) {
+            var resolvedLevel = session.ClassProgression.GetLevel(levelIndex);
+            if (resolvedLevel.IsEmpty || resolvedLevel.Slot == null || resolvedLevel.ReservedBonusFeatSlots.Count == 0) {
+                return Array.Empty<ReservedFeatSlotRow>();
+            }
+            var rows = new List<ReservedFeatSlotRow>(resolvedLevel.ReservedBonusFeatSlots.Count);
+            string slotLabel = $"{resolvedLevel.Slot.Source} Feat";
+            foreach (var res in resolvedLevel.ReservedBonusFeatSlots) {
+                rows.Add(new ReservedFeatSlotRow(
+                    slot: resolvedLevel.Slot,
+                    slotLabel: slotLabel,
+                    sourceModificationId: res.SourceModificationId,
+                    sourceModificationName: res.SourceModificationName,
+                    sourceModificationSlot: res.SourceSlot));
+            }
+            return rows.AsReadOnly();
         }
 
         private static TopStripProjection BuildTopStripProjection(
@@ -663,8 +725,9 @@ namespace PlayMore35.UI {
                                eligibleMods.Count > 0;
 
                 string? sourceModId = resolvedFeature?.SourceModificationId;
+                bool isDeferred = resolvedFeature?.IsDeferred ?? false;
                 IReadOnlyList<ValidationWarning> modWarnings = Array.Empty<ValidationWarning>();
-                if (!string.IsNullOrWhiteSpace(sourceModId)) {
+                if (!string.IsNullOrWhiteSpace(sourceModId) && !isDeferred) {
                     if (!warningCache.TryGetValue(sourceModId!, out modWarnings)) {
                         modWarnings = session.ValidateProgressionChoice(new ProgressionChoiceContext(
                             ProgressionChoiceDomain.ClassModification,
@@ -684,7 +747,9 @@ namespace PlayMore35.UI {
                     isFeatureVariant: resolvedFeature?.IsFeatureVariant ?? false,
                     replacedFeatureNames: resolvedFeature?.ReplacedFeatureNames,
                     canRestore: resolvedFeature?.CanRestore ?? false,
-                    warnings: modWarnings));
+                    warnings: modWarnings,
+                    isDeferred: isDeferred,
+                    sourceModificationSlot: resolvedFeature?.SourceModificationSlot));
             }
 
             return rows.AsReadOnly();

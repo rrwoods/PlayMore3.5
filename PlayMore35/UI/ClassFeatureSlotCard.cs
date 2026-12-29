@@ -42,7 +42,9 @@ namespace PlayMore35.UI {
             bool isSwapped = !string.IsNullOrWhiteSpace(row.SourceModificationId);
 
             Color accentColor = BuildTabPalette.RuleStrong;
-            if (isSwapped) {
+            if (row.IsDeferred) {
+                accentColor = BuildTabPalette.Steel;
+            } else if (isSwapped) {
                 accentColor = row.IsFeatureVariant ? BuildTabPalette.Steel : BuildTabPalette.Brass;
             }
 
@@ -53,6 +55,7 @@ namespace PlayMore35.UI {
 
             _chrome = new CardChrome(this, showClearButton: true, showWarningBadge: true) {
                 UseLeftAccentStyle = true,
+                UseDashedLeftAccent = row.IsDeferred,
                 LeftAccentWidth = 2,
                 BaseBackColor = BuildTabPalette.BgCanvas,
                 AccentColor = accentColor,
@@ -83,7 +86,7 @@ namespace PlayMore35.UI {
                     Name = "lblFeatureDiffArrow",
                     Text = "→",
                     Font = AppFonts.Scala(9.5f, FontStyle.Bold),
-                    ForeColor = row.IsFeatureVariant ? BuildTabPalette.Steel : BuildTabPalette.Brass,
+                    ForeColor = (row.IsFeatureVariant || row.IsDeferred) ? BuildTabPalette.Steel : BuildTabPalette.Brass,
                     AutoSize = true,
                     Location = new Point(cursorX, titleY)
                 };

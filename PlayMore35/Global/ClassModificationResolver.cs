@@ -24,6 +24,8 @@ namespace PlayMore35.Global {
         public bool IsFeatureVariant { get; }
         public IReadOnlyList<string> ReplacedFeatureNames { get; }
         public bool CanRestore { get; }
+        public bool IsDeferred { get; }
+        public ProgressionSlotKey? SourceModificationSlot { get; }
 
         public ResolvedClassFeature(
             ProgressionSlotKey slot,
@@ -35,7 +37,9 @@ namespace PlayMore35.Global {
             string? sourceModificationName = null,
             bool isFeatureVariant = false,
             IEnumerable<string>? replacedFeatureNames = null,
-            bool canRestore = false) {
+            bool canRestore = false,
+            bool isDeferred = false,
+            ProgressionSlotKey? sourceModificationSlot = null) {
             Slot = slot ?? throw new ArgumentNullException(nameof(slot));
             BaseClassName = baseClassName ?? "";
             ClassLevel = classLevel;
@@ -50,6 +54,8 @@ namespace PlayMore35.Global {
                 ? replacedFeatureNames.Where(n => !string.IsNullOrWhiteSpace(n)).ToList().AsReadOnly()
                 : (IReadOnlyList<string>)Array.Empty<string>();
             CanRestore = canRestore;
+            IsDeferred = isDeferred;
+            SourceModificationSlot = sourceModificationSlot;
         }
 
         public bool MatchesFeatureId(string? featureId) {
@@ -115,6 +121,7 @@ namespace PlayMore35.Global {
         public IReadOnlyList<string> ClassSkills { get; }
         public IReadOnlyList<ResolvedClassFeature> Features { get; }
         public IReadOnlyList<AppliedTopStripModification> AppliedTopStripModifications { get; }
+        public IReadOnlyList<FutureFeatureReservation> ReservedBonusFeatSlots { get; }
         public bool IsEmpty { get; }
 
         public ResolvedClassLevel(
@@ -131,7 +138,8 @@ namespace PlayMore35.Global {
             string? variantId = null,
             string? substitutionLevelId = null,
             string? substitutionLevelName = null,
-            IEnumerable<AppliedTopStripModification>? appliedTopStripModifications = null) {
+            IEnumerable<AppliedTopStripModification>? appliedTopStripModifications = null,
+            IEnumerable<FutureFeatureReservation>? reservedBonusFeatSlots = null) {
             LevelIndex = levelIndex;
             Slot = slot;
             BaseClassName = baseClassName ?? "";
@@ -153,6 +161,9 @@ namespace PlayMore35.Global {
             AppliedTopStripModifications = appliedTopStripModifications != null
                 ? appliedTopStripModifications.Where(m => m != null).ToList().AsReadOnly()
                 : (IReadOnlyList<AppliedTopStripModification>)Array.Empty<AppliedTopStripModification>();
+            ReservedBonusFeatSlots = reservedBonusFeatSlots != null
+                ? reservedBonusFeatSlots.Where(r => r != null).ToList().AsReadOnly()
+                : (IReadOnlyList<FutureFeatureReservation>)Array.Empty<FutureFeatureReservation>();
             IsEmpty = isEmpty;
         }
 
@@ -267,19 +278,28 @@ namespace PlayMore35.Global {
         public int TargetClassLevel { get; }
         public string FeatureId { get; }
         public string SourceModificationId { get; }
+        public string SourceModificationName { get; }
         public ProgressionSlotKey SourceSlot { get; }
+        public IReadOnlyList<ClassFeature> AddsFeatures { get; }
 
         public FutureFeatureReservation(
             string baseClassName,
             int targetClassLevel,
             string featureId,
             string sourceModificationId,
-            ProgressionSlotKey sourceSlot) {
+            ProgressionSlotKey sourceSlot,
+            string? sourceModificationName = null,
+            IEnumerable<ClassFeature>? addsFeatures = null) {
             BaseClassName = baseClassName ?? "";
             TargetClassLevel = targetClassLevel;
             FeatureId = featureId ?? "";
             SourceModificationId = sourceModificationId ?? "";
+            SourceModificationName = string.IsNullOrWhiteSpace(sourceModificationName) ? SourceModificationId : sourceModificationName!;
             SourceSlot = sourceSlot ?? throw new ArgumentNullException(nameof(sourceSlot));
+            AddsFeatures = (addsFeatures ?? Array.Empty<ClassFeature>())
+                .Where(f => f != null)
+                .ToList()
+                .AsReadOnly();
         }
     }
 
@@ -442,6 +462,7 @@ namespace PlayMore35.Global {
         public IReadOnlyList<SubstitutionLevelSet> EligibleSubstitutionLevels { get; }
         public IReadOnlyList<FeatureModification> TopStripEligible { get; }
         public IReadOnlyDictionary<string, IReadOnlyList<FeatureModification>> PerFeatureEligible { get; }
+        public IReadOnlyList<FutureFeatureReservation> ReservedFutureTrades { get; }
 
         public LevelModificationOptions(
             int levelIndex,
@@ -455,7 +476,8 @@ namespace PlayMore35.Global {
             string? activeSubstitutionLevelName = null,
             IEnumerable<SubstitutionLevelSet>? eligibleSubstitutionLevels = null,
             IDictionary<string, IReadOnlyList<FeatureModification>>? perFeatureEligible = null,
-            IEnumerable<FeatureModification>? topStripEligible = null) {
+            IEnumerable<FeatureModification>? topStripEligible = null,
+            IEnumerable<FutureFeatureReservation>? reservedFutureTrades = null) {
             LevelIndex = levelIndex;
             BaseClassName = baseClassName ?? "";
             ClassLevel = classLevel;
@@ -474,6 +496,7 @@ namespace PlayMore35.Global {
                 }
             }
             PerFeatureEligible = new ReadOnlyDictionary<string, IReadOnlyList<FeatureModification>>(perFeatureMap);
+            ReservedFutureTrades = (reservedFutureTrades ?? Array.Empty<FutureFeatureReservation>()).ToList().AsReadOnly();
         }
     }
 
@@ -493,6 +516,8 @@ namespace PlayMore35.Global {
             var effectiveSkillsByClass = new Dictionary<string, IReadOnlyList<string>>(StringComparer.OrdinalIgnoreCase);
             var effectiveProfsByClass = new Dictionary<string, ClassProficiencyState>(StringComparer.OrdinalIgnoreCase);
             var unlockedSubsystemsByClass = new Dictionary<string, HashSet<string>>(StringComparer.OrdinalIgnoreCase);
+            var activeReservations = new List<FutureFeatureReservation>();
+            var reservationLookup = new Dictionary<string, FutureFeatureReservation>(StringComparer.OrdinalIgnoreCase);
             var invalidatedEntries = new List<InvalidatedClassModification>();
             var visitedSlots = new HashSet<ProgressionSlotKey>();
 
@@ -586,6 +611,16 @@ namespace PlayMore35.Global {
                 var levelFeatures = BuildEffectiveLevelFeatures(
                     cls, variant, activeSubEntry, canonicalName, classLevel, slot);
                 var appliedTopStrip = new List<AppliedTopStripModification>();
+                var reservedBonusFeatSlots = new List<FutureFeatureReservation>();
+
+                // Apply deferred future-level removals/replacements registered by earlier levels
+                ApplyDeferredReservationsForLevel(
+                    canonicalName,
+                    classLevel,
+                    slot,
+                    levelFeatures,
+                    activeReservations,
+                    reservedBonusFeatSlots);
 
                 // Stage 3 (ACFs, iterative in selection order) & Stage 4 (CFVs, afterward)
                 ApplySlotFeatureModifications(
@@ -599,6 +634,8 @@ namespace PlayMore35.Global {
                     ref levelSkills,
                     effectiveSkillsByClass,
                     appliedTopStrip,
+                    activeReservations,
+                    reservationLookup,
                     invalidatedEntries);
 
                 foreach (var resolvedFeature in levelFeatures) {
@@ -623,7 +660,8 @@ namespace PlayMore35.Global {
                     variantId: variant?.Id,
                     substitutionLevelId: activeSubSet?.Id,
                     substitutionLevelName: activeSubSet?.Name,
-                    appliedTopStripModifications: appliedTopStrip));
+                    appliedTopStripModifications: appliedTopStrip,
+                    reservedBonusFeatSlots: reservedBonusFeatSlots));
             }
 
             if (character.substitutionLevels != null) {
@@ -686,7 +724,7 @@ namespace PlayMore35.Global {
             return new ResolvedClassProgression(
                 resolvedClasses,
                 resolvedLevels,
-                Array.Empty<FutureFeatureReservation>(),
+                activeReservations,
                 invalidatedEntries);
         }
 
@@ -716,8 +754,12 @@ namespace PlayMore35.Global {
                 : catalog.GetSubstitutionLevelsForClassAtLevel(level.BaseClassName, level.ClassLevel);
 
             progression.TryGetClass(level.BaseClassName, out var chassis);
-            var perFeatureEligible = ComputePerFeatureEligible(character, catalog, level, chassis);
-            var topStripEligible = ComputeTopStripEligible(character, catalog, level, chassis);
+            var perFeatureEligible = ComputePerFeatureEligible(character, catalog, level, chassis, progression.ActiveReservations);
+            var topStripEligible = ComputeTopStripEligible(character, catalog, level, chassis, progression.ActiveReservations);
+            var reservedAtLevel = progression.ActiveReservations
+                .Where(r => string.Equals(r.BaseClassName, level.BaseClassName, StringComparison.OrdinalIgnoreCase) &&
+                            r.TargetClassLevel == level.ClassLevel)
+                .ToList();
 
             return new LevelModificationOptions(
                 levelIndex: levelIndex,
@@ -731,7 +773,8 @@ namespace PlayMore35.Global {
                 activeSubstitutionLevelName: level.SubstitutionLevelName,
                 eligibleSubstitutionLevels: eligibleSubLevels,
                 perFeatureEligible: perFeatureEligible,
-                topStripEligible: topStripEligible);
+                topStripEligible: topStripEligible,
+                reservedFutureTrades: reservedAtLevel);
         }
 
         private static ClassVariant? ResolveActiveVariant(Character character, IRulesCatalog catalog, string canonicalBaseClass) {
@@ -796,7 +839,8 @@ namespace PlayMore35.Global {
             Character character,
             IRulesCatalog catalog,
             ResolvedClassLevel level,
-            ResolvedClassChassis? chassis) {
+            ResolvedClassChassis? chassis,
+            IReadOnlyList<FutureFeatureReservation> activeReservations) {
             var result = new Dictionary<string, IReadOnlyList<FeatureModification>>(StringComparer.OrdinalIgnoreCase);
             if (level.Slot == null || level.Features.Count == 0) {
                 return result;
@@ -817,6 +861,9 @@ namespace PlayMore35.Global {
                     continue;
                 }
                 if (!AreTraitTargetsAvailable(mod, chassis, level.ClassSkills)) {
+                    continue;
+                }
+                if (!AreDeferredTargetsUnreserved(mod, level.BaseClassName, activeReservations)) {
                     continue;
                 }
                 if (!AreAllFeatureTargetsAvailable(level.Features, mod, out var matchedFeatureIds)) {
@@ -846,7 +893,8 @@ namespace PlayMore35.Global {
             Character character,
             IRulesCatalog catalog,
             ResolvedClassLevel level,
-            ResolvedClassChassis? chassis) {
+            ResolvedClassChassis? chassis,
+            IReadOnlyList<FutureFeatureReservation> activeReservations) {
             if (level.Slot == null) {
                 return Array.Empty<FeatureModification>();
             }
@@ -868,10 +916,94 @@ namespace PlayMore35.Global {
                 if (!AreTraitTargetsAvailable(mod, chassis, level.ClassSkills)) {
                     continue;
                 }
+                if (!AreDeferredTargetsUnreserved(mod, level.BaseClassName, activeReservations)) {
+                    continue;
+                }
                 eligible.Add(mod);
             }
 
             return eligible.AsReadOnly();
+        }
+
+        private static bool AreDeferredTargetsUnreserved(
+            FeatureModification mod,
+            string baseClassName,
+            IReadOnlyList<FutureFeatureReservation> activeReservations) {
+            if (mod.DeferredReplacements.Count == 0 || activeReservations.Count == 0) {
+                return true;
+            }
+            foreach (var deferred in mod.DeferredReplacements) {
+                for (int i = 0; i < activeReservations.Count; i++) {
+                    var res = activeReservations[i];
+                    if (res.TargetClassLevel == deferred.TargetClassLevel &&
+                        string.Equals(res.BaseClassName, baseClassName, StringComparison.OrdinalIgnoreCase) &&
+                        string.Equals(res.FeatureId, deferred.ReplacesFeature, StringComparison.OrdinalIgnoreCase)) {
+                        return false;
+                    }
+                }
+            }
+            return true;
+        }
+
+        private static string MakeReservationKey(string baseClassName, int targetClassLevel, string featureId) {
+            return $"{baseClassName}|{targetClassLevel}|{featureId}";
+        }
+
+        private static void ApplyDeferredReservationsForLevel(
+            string canonicalName,
+            int classLevel,
+            ProgressionSlotKey slot,
+            List<ResolvedClassFeature> levelFeatures,
+            List<FutureFeatureReservation> activeReservations,
+            List<FutureFeatureReservation> reservedBonusFeatSlots) {
+            if (activeReservations.Count == 0) {
+                return;
+            }
+            foreach (var res in activeReservations) {
+                if (res.TargetClassLevel != classLevel ||
+                    !string.Equals(res.BaseClassName, canonicalName, StringComparison.OrdinalIgnoreCase)) {
+                    continue;
+                }
+                int matchIdx = -1;
+                for (int i = 0; i < levelFeatures.Count; i++) {
+                    if (MatchesDirectFeature(levelFeatures[i].Feature, res.FeatureId)) {
+                        matchIdx = i;
+                        break;
+                    }
+                }
+                if (matchIdx < 0) {
+                    continue;
+                }
+
+                var replaced = levelFeatures[matchIdx];
+                string replacedDisplayName = !string.IsNullOrWhiteSpace(replaced.Feature.Name)
+                    ? replaced.Feature.Name
+                    : replaced.Feature.Id;
+                bool wasBonusFeat = replaced.Feature.BonusFeat;
+                levelFeatures.RemoveAt(matchIdx);
+
+                if (wasBonusFeat) {
+                    reservedBonusFeatSlots.Add(res);
+                }
+
+                for (int i = 0; i < res.AddsFeatures.Count; i++) {
+                    var addedFeature = res.AddsFeatures[i];
+                    var resolved = new ResolvedClassFeature(
+                        slot: slot,
+                        baseClassName: canonicalName,
+                        classLevel: classLevel,
+                        feature: addedFeature,
+                        countsAsFeatureIds: null,
+                        sourceModificationId: res.SourceModificationId,
+                        sourceModificationName: res.SourceModificationName,
+                        isFeatureVariant: false,
+                        replacedFeatureNames: i == 0 ? new[] { replacedDisplayName } : null,
+                        canRestore: false,
+                        isDeferred: true,
+                        sourceModificationSlot: res.SourceSlot);
+                    levelFeatures.Insert(matchIdx + i, resolved);
+                }
+            }
         }
 
         private static HashSet<string> CollectAppliedModificationIdsAtSlot(Character character, ProgressionSlotKey slot) {
@@ -962,6 +1094,8 @@ namespace PlayMore35.Global {
             ref IReadOnlyList<string> levelSkills,
             Dictionary<string, IReadOnlyList<string>> effectiveSkillsByClass,
             List<AppliedTopStripModification> appliedTopStrip,
+            List<FutureFeatureReservation> activeReservations,
+            Dictionary<string, FutureFeatureReservation> reservationLookup,
             List<InvalidatedClassModification> invalidatedEntries) {
             if (character.featureModifications == null || character.featureModifications.Count == 0) {
                 return;
@@ -1001,14 +1135,16 @@ namespace PlayMore35.Global {
             foreach (var (_, mod) in stage3Assignments) {
                 ApplySingleFeatureModification(
                     mod, slot, canonicalName, classLevel, levelFeatures, profState,
-                    ref levelSkills, effectiveSkillsByClass, appliedTopStrip, invalidatedEntries);
+                    ref levelSkills, effectiveSkillsByClass, appliedTopStrip,
+                    activeReservations, reservationLookup, invalidatedEntries);
             }
 
             // Stage 4: CFVs after Stage 3 ACFs
             foreach (var (_, mod) in stage4Assignments) {
                 ApplySingleFeatureModification(
                     mod, slot, canonicalName, classLevel, levelFeatures, profState,
-                    ref levelSkills, effectiveSkillsByClass, appliedTopStrip, invalidatedEntries);
+                    ref levelSkills, effectiveSkillsByClass, appliedTopStrip,
+                    activeReservations, reservationLookup, invalidatedEntries);
             }
         }
 
@@ -1022,7 +1158,22 @@ namespace PlayMore35.Global {
             ref IReadOnlyList<string> levelSkills,
             Dictionary<string, IReadOnlyList<string>> effectiveSkillsByClass,
             List<AppliedTopStripModification> appliedTopStrip,
+            List<FutureFeatureReservation> activeReservations,
+            Dictionary<string, FutureFeatureReservation> reservationLookup,
             List<InvalidatedClassModification> invalidatedEntries) {
+            // Validate deferred future-level reservations before mutating anything
+            foreach (var deferred in mod.DeferredReplacements) {
+                string key = MakeReservationKey(canonicalName, deferred.TargetClassLevel, deferred.ReplacesFeature);
+                if (reservationLookup.TryGetValue(key, out var existing)) {
+                    invalidatedEntries.Add(new InvalidatedClassModification(
+                        slot,
+                        mod.Id,
+                        $"Feature modification '{mod.Name}' requires future feature '{deferred.ReplacesFeature}' at {canonicalName} {deferred.TargetClassLevel}, which is already reserved by '{existing.SourceModificationName}'.",
+                        InvalidatedModificationKind.FeatureModification));
+                    return;
+                }
+            }
+
             // Validate required and replaced proficiencies before mutating anything
             foreach (var reqProf in mod.RequiresProficiencies) {
                 if (!profState.HasProficiency(reqProf)) {
@@ -1149,6 +1300,21 @@ namespace PlayMore35.Global {
                     replacedFeatureNames: i == 0 ? replacedNames : null,
                     canRestore: !mod.IsTopStripTrade);
                 levelFeatures.Insert(insertIndex + i, resolved);
+            }
+
+            // Register deferred future-level reservations
+            foreach (var deferred in mod.DeferredReplacements) {
+                var reservation = new FutureFeatureReservation(
+                    baseClassName: canonicalName,
+                    targetClassLevel: deferred.TargetClassLevel,
+                    featureId: deferred.ReplacesFeature,
+                    sourceModificationId: mod.Id,
+                    sourceSlot: slot,
+                    sourceModificationName: mod.Name,
+                    addsFeatures: deferred.AddsFeatures);
+                string key = MakeReservationKey(canonicalName, deferred.TargetClassLevel, deferred.ReplacesFeature);
+                reservationLookup[key] = reservation;
+                activeReservations.Add(reservation);
             }
         }
 

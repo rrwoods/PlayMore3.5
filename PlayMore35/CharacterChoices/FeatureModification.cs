@@ -33,6 +33,53 @@ namespace PlayMore35.CharacterChoices {
     }
 
     /// <summary>
+    /// Declarative future-level removal or replacement registered when a FeatureModification is acquired.
+    /// </summary>
+    public sealed class DeferredFeatureReplacement : IJsonable {
+        public int TargetClassLevel { get; }
+        public string ReplacesFeature { get; }
+        public IReadOnlyList<ClassFeature> AddsFeatures { get; }
+
+        public DeferredFeatureReplacement(
+            int targetClassLevel,
+            string replacesFeature,
+            IEnumerable<ClassFeature>? addsFeatures = null) {
+            if (targetClassLevel < 1) {
+                throw new ArgumentOutOfRangeException(nameof(targetClassLevel), "Target class level must be >= 1.");
+            }
+            if (string.IsNullOrWhiteSpace(replacesFeature)) {
+                throw new ArgumentException("Deferred replacement must specify a target feature.", nameof(replacesFeature));
+            }
+            TargetClassLevel = targetClassLevel;
+            ReplacesFeature = replacesFeature.Trim();
+            AddsFeatures = (addsFeatures ?? Array.Empty<ClassFeature>())
+                .Where(f => f != null)
+                .ToList()
+                .AsReadOnly();
+        }
+
+        public DeferredFeatureReplacement(JObject json)
+            : this(
+                targetClassLevel: (int)json["target_class_level"]!,
+                replacesFeature: (string)json["replaces_feature"]!,
+                addsFeatures: json["adds_features"] is JArray addArr
+                    ? addArr.OfType<JObject>().Select(o => new ClassFeature(o))
+                    : null) {
+        }
+
+        public JToken ToJson() {
+            var json = new JObject(
+                new JProperty("target_class_level", TargetClassLevel),
+                new JProperty("replaces_feature", ReplacesFeature)
+            );
+            if (AddsFeatures.Count > 0) {
+                json["adds_features"] = new JArray(AddsFeatures.Select(f => f.ToJson()));
+            }
+            return json;
+        }
+    }
+
+    /// <summary>
     /// Unified catalog definition for Alternative Class Features (Stage 3, is_feature_variant = false)
     /// and Class Feature Variants (Stage 4, is_feature_variant = true).
     /// </summary>
@@ -50,6 +97,7 @@ namespace PlayMore35.CharacterChoices {
         public IReadOnlyList<string> ReplacesProficiencies { get; }
         public IReadOnlyList<string> ReplacesClassSkills { get; }
         public IReadOnlyList<string> AddsClassSkills { get; }
+        public IReadOnlyList<DeferredFeatureReplacement> DeferredReplacements { get; }
 
         public bool IsTopStripTrade => ReplacesFeatures.Count == 0;
 
@@ -66,7 +114,8 @@ namespace PlayMore35.CharacterChoices {
             IEnumerable<string>? requiresProficiencies = null,
             IEnumerable<string>? replacesProficiencies = null,
             IEnumerable<string>? replacesClassSkills = null,
-            IEnumerable<string>? addsClassSkills = null) {
+            IEnumerable<string>? addsClassSkills = null,
+            IEnumerable<DeferredFeatureReplacement>? deferredReplacements = null) {
             Id = id ?? throw new ArgumentNullException(nameof(id));
             Name = string.IsNullOrWhiteSpace(name) ? id : name;
             IsFeatureVariant = isFeatureVariant;
@@ -104,6 +153,10 @@ namespace PlayMore35.CharacterChoices {
                 .Where(s => !string.IsNullOrWhiteSpace(s))
                 .ToList()
                 .AsReadOnly();
+            DeferredReplacements = (deferredReplacements ?? Array.Empty<DeferredFeatureReplacement>())
+                .Where(d => d != null)
+                .ToList()
+                .AsReadOnly();
         }
 
         public FeatureModification(JObject json)
@@ -122,7 +175,10 @@ namespace PlayMore35.CharacterChoices {
                 requiresProficiencies: json["requires_proficiencies"]?.Select(x => (string?)x ?? ""),
                 replacesProficiencies: json["replaces_proficiencies"]?.Select(x => (string?)x ?? ""),
                 replacesClassSkills: json["replaces_class_skills"]?.Select(x => (string?)x ?? ""),
-                addsClassSkills: json["adds_class_skills"]?.Select(x => (string?)x ?? "")) {
+                addsClassSkills: json["adds_class_skills"]?.Select(x => (string?)x ?? ""),
+                deferredReplacements: json["deferred_replacements"] is JArray defArr
+                    ? defArr.OfType<JObject>().Select(o => new DeferredFeatureReplacement(o))
+                    : null) {
         }
 
         public string FormatReplacedTraitSummary() {
@@ -139,7 +195,39 @@ namespace PlayMore35.CharacterChoices {
                     ? $"{skills} class skill"
                     : $"{skills} class skills");
             }
+            if (DeferredReplacements.Count > 0) {
+                parts.Add(FormatDeferredSummary());
+            }
             return string.Join(" + ", parts);
+        }
+
+        private string FormatDeferredSummary() {
+            var groups = DeferredReplacements
+                .GroupBy(d => d.ReplacesFeature, StringComparer.OrdinalIgnoreCase);
+            var groupTexts = new List<string>();
+            foreach (var group in groups) {
+                var levels = group.Select(d => FormatOrdinal(d.TargetClassLevel)).ToList();
+                string target = group.Key;
+                if (levels.Count > 1 && !target.EndsWith("s", StringComparison.OrdinalIgnoreCase)) {
+                    target += "s";
+                }
+                string prefix = Classes.Count == 1 ? $"{Classes[0]} " : "";
+                groupTexts.Add($"{prefix}{string.Join(" / ", levels)} {target}");
+            }
+            return string.Join(" + ", groupTexts);
+        }
+
+        private static string FormatOrdinal(int level) {
+            int mod100 = level % 100;
+            if (mod100 >= 11 && mod100 <= 13) {
+                return $"{level}th";
+            }
+            return (level % 10) switch {
+                1 => $"{level}st",
+                2 => $"{level}nd",
+                3 => $"{level}rd",
+                _ => $"{level}th"
+            };
         }
 
         private static string FormatProficiencyToken(string token) {
@@ -226,6 +314,9 @@ namespace PlayMore35.CharacterChoices {
             }
             if (AddsClassSkills.Count > 0) {
                 json["adds_class_skills"] = new JArray(AddsClassSkills);
+            }
+            if (DeferredReplacements.Count > 0) {
+                json["deferred_replacements"] = new JArray(DeferredReplacements.Select(d => d.ToJson()));
             }
             return json;
         }

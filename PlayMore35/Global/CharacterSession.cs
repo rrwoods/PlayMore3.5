@@ -355,7 +355,9 @@ namespace PlayMore35.Global {
             var invalid = probe.InvalidatedEntries.FirstOrDefault(e =>
                 e.Kind == InvalidatedModificationKind.FeatureModification &&
                 e.Slot.Equals(canonicalSlot) &&
-                string.Equals(e.ModificationId, mod.Id, StringComparison.OrdinalIgnoreCase));
+                string.Equals(e.ModificationId, mod.Id, StringComparison.OrdinalIgnoreCase))
+                ?? probe.InvalidatedEntries.FirstOrDefault(e =>
+                    e.Kind == InvalidatedModificationKind.FeatureModification);
             if (invalid != null) {
                 character.featureModifications.Remove(candidateAssignment);
                 throw new InvalidOperationException(invalid.Reason);

@@ -102,4 +102,60 @@ namespace PlayMore35.UI {
 
         public void TriggerClick() => OnClick(EventArgs.Empty);
     }
+
+    public class ReservedFeatSlotCard : UserControl {
+        private readonly CardChrome _chrome;
+        private readonly Label _lblSlotKind;
+        private readonly Label _lblReservedBy;
+
+        public CardChrome Chrome => _chrome;
+        public ReservedFeatSlotRow Row { get; }
+        public string SlotLabel => _lblSlotKind.Text;
+        public string ReservedByText => _lblReservedBy.Text;
+
+        public ReservedFeatSlotCard(ReservedFeatSlotRow row) {
+            Row = row ?? throw new ArgumentNullException(nameof(row));
+
+            SuspendLayout();
+            Font = AppFonts.Default;
+            MinimumSize = new Size(220, 48);
+            Size = new Size(240, 48);
+            Margin = new Padding(0, 0, 0, 6);
+            Cursor = Cursors.Default;
+
+            _chrome = new CardChrome(this, showClearButton: false, showWarningBadge: false) {
+                UseLeftAccentStyle = true,
+                UseDashedLeftAccent = true,
+                LeftAccentWidth = 3,
+                BaseBackColor = BuildTabPalette.BgTint,
+                AccentColor = BuildTabPalette.Steel
+            };
+
+            _lblSlotKind = new Label {
+                Name = "lblReservedFeatSlotKind",
+                Text = (row.SlotLabel ?? "").ToUpperInvariant(),
+                Font = AppFonts.Scala(7.5f, FontStyle.Bold | FontStyle.Strikeout),
+                ForeColor = BuildTabPalette.InkMuted,
+                Location = new Point(10, 6),
+                Size = new Size(220, 14),
+                AutoEllipsis = true
+            };
+
+            _lblReservedBy = new Label {
+                Name = "lblReservedFeatBy",
+                Text = row.ReservedByText,
+                Font = AppFonts.Scala(8.75f, FontStyle.Italic),
+                ForeColor = BuildTabPalette.InkMuted,
+                Location = new Point(10, 21),
+                Size = new Size(220, 20),
+                AutoEllipsis = true
+            };
+
+            Controls.Add(_lblSlotKind);
+            Controls.Add(_lblReservedBy);
+
+            ResumeLayout(true);
+            PerformLayout();
+        }
+    }
 }

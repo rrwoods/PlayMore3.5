@@ -119,6 +119,7 @@ namespace PlayMore35.UI {
         private readonly Label _lblEmptyState;
         private readonly ToolTip _toolTip;
         private readonly List<FeatSlotCard> _featSlotCards = new List<FeatSlotCard>();
+        private readonly List<ReservedFeatSlotCard> _reservedFeatSlotCards = new List<ReservedFeatSlotCard>();
         private readonly List<ClassFeatureSlotCard> _classFeatureSlotCards = new List<ClassFeatureSlotCard>();
         private readonly List<SlotCard> _subsystemSlotCards = new List<SlotCard>();
         private readonly List<TopStripTradeRowView> _topStripTradeRows = new List<TopStripTradeRowView>();
@@ -129,6 +130,7 @@ namespace PlayMore35.UI {
         private PickerCoordinator? _pickerCoordinator;
 
         public IReadOnlyList<FeatSlotCard> FeatSlotCards => _featSlotCards;
+        public IReadOnlyList<ReservedFeatSlotCard> ReservedFeatSlotCards => _reservedFeatSlotCards;
         public IReadOnlyList<ClassFeatureSlotCard> ClassFeatureSlotCards => _classFeatureSlotCards;
         public IReadOnlyList<SlotCard> SubsystemSlotCards => _subsystemSlotCards;
         public bool IsTopStripVisible => _topStripPanel != null && _topStripPanel.Visible;
@@ -211,10 +213,12 @@ namespace PlayMore35.UI {
             _scrollHost.AutoScroll = false;
 
             foreach (var c in _featSlotCards) c.Dispose();
+            foreach (var c in _reservedFeatSlotCards) c.Dispose();
             foreach (var c in _classFeatureSlotCards) c.Dispose();
             foreach (var c in _subsystemSlotCards) c.Dispose();
             foreach (var r in _topStripTradeRows) r.Dispose();
             _featSlotCards.Clear();
+            _reservedFeatSlotCards.Clear();
             _classFeatureSlotCards.Clear();
             _subsystemSlotCards.Clear();
             _topStripTradeRows.Clear();
@@ -323,8 +327,9 @@ namespace PlayMore35.UI {
             List<ProgressionSlotKey> levelFeats = featSlotsByLevel.TryGetValue(levelNumber, out var feats)
                 ? feats
                 : new List<ProgressionSlotKey>();
+            var reservedFeatSlots = modProjection.ReservedFeatSlots;
 
-            if (levelFeats.Count == 0) {
+            if (levelFeats.Count == 0 && reservedFeatSlots.Count == 0) {
                 featCol.Controls.Add(CreateEmptySectionLabel($"No feats at Level {levelNumber}."));
             } else {
                 foreach (var slotKey in levelFeats) {
@@ -359,6 +364,12 @@ namespace PlayMore35.UI {
 
                     _featSlotCards.Add(card);
                     featCol.Controls.Add(card);
+                }
+
+                foreach (var reserved in reservedFeatSlots) {
+                    var reservedCard = new ReservedFeatSlotCard(reserved);
+                    _reservedFeatSlotCards.Add(reservedCard);
+                    featCol.Controls.Add(reservedCard);
                 }
             }
 

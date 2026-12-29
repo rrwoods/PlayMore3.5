@@ -55,6 +55,19 @@
         "name": "whirling frenzy",
         "description": "Enter a whirling frenzy (counts as rage): +4 Str, +2 dodge AC, +2 dodge Reflex; may make 1 extra attack at highest BAB with -2 to all attacks that round. Scales with Greater Rage (11th) and Mighty Rage (20th)."
       }
+    ],
+    "deferred_replacements": [
+      {
+        "target_class_level": 14,
+        "replaces_feature": "indomitable will",
+        "adds_features": [
+          {
+            "id": "Evasion (Whirling Frenzy)",
+            "name": "evasion (while in whirling frenzy)",
+            "description": "While in a whirling frenzy, if you make a successful Reflex saving throw against an attack that normally deals half damage on a successful save, you instead take no damage."
+          }
+        ]
+      }
     ]
   },
   {
@@ -175,6 +188,132 @@
     ],
     "adds_class_skills": [
       "Sense Motive"
+    ]
+  },
+  {
+    "id": "shadow_shaper",
+    "name": "Shadow Shaper",
+    "is_feature_variant": false,
+    "classes": [
+      "Wizard"
+    ],
+    "levels": [
+      1
+    ],
+    "description": "Illusion specialist wizard (Unearthed Arcana, p. 63). Replaces 5th, 10th, 15th, and 20th-level wizard bonus feats. Adds Hide to wizard class skills at 1st; grants Int mod to Hide (5th), +1 illusion spell DC (10th), hide in plain sight (15th), and total concealment in concealment illumination (20th).",
+    "adds_class_skills": [
+      "Hide"
+    ],
+    "deferred_replacements": [
+      {
+        "target_class_level": 5,
+        "replaces_feature": "bonus feat",
+        "adds_features": [
+          {
+            "id": "Shadow Shaper (5th)",
+            "name": "shadow shaper (Int to Hide)",
+            "description": "Add your Intelligence modifier (in addition to your Dexterity modifier) to Hide checks."
+          }
+        ]
+      },
+      {
+        "target_class_level": 10,
+        "replaces_feature": "bonus feat",
+        "adds_features": [
+          {
+            "id": "Shadow Shaper (10th)",
+            "name": "shadow shaper (+1 illusion DC)",
+            "description": "Increase the saving throw DCs of your illusion spells by +1 (stacks with similar bonuses such as Spell Focus)."
+          }
+        ]
+      },
+      {
+        "target_class_level": 15,
+        "replaces_feature": "bonus feat",
+        "adds_features": [
+          {
+            "id": "Shadow Shaper (15th)",
+            "name": "hide in plain sight",
+            "description": "Gain hide in plain sight (as the ranger ability, except usable in any terrain)."
+          }
+        ]
+      },
+      {
+        "target_class_level": 20,
+        "replaces_feature": "bonus feat",
+        "adds_features": [
+          {
+            "id": "Shadow Shaper (20th)",
+            "name": "shadow shaper (total concealment)",
+            "description": "In any illumination that would normally grant you concealment, gain total concealment instead (as if invisible)."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "social_proficiency",
+    "name": "Social Proficiency",
+    "is_feature_variant": false,
+    "classes": [
+      "Wizard"
+    ],
+    "levels": [
+      1
+    ],
+    "description": "Enchantment specialist wizard (Unearthed Arcana, p. 61). Replaces 5th, 10th, 15th, and 20th-level wizard bonus feats. Adds Bluff, Diplomacy, Gather Information, Intimidate, and Sense Motive to wizard class skills at 1st; at 5th, 10th, 15th, and 20th level, gain a +2 competence bonus on one of these skills (each at most once).",
+    "adds_class_skills": [
+      "Bluff",
+      "Diplomacy",
+      "Gather Information",
+      "Intimidate",
+      "Sense Motive"
+    ],
+    "deferred_replacements": [
+      {
+        "target_class_level": 5,
+        "replaces_feature": "bonus feat",
+        "adds_features": [
+          {
+            "id": "Social Proficiency (5th)",
+            "name": "social proficiency (+2 skill bonus)",
+            "description": "Gain a +2 competence bonus on one of Bluff, Diplomacy, Gather Information, Intimidate, or Sense Motive (each chosen at most once)."
+          }
+        ]
+      },
+      {
+        "target_class_level": 10,
+        "replaces_feature": "bonus feat",
+        "adds_features": [
+          {
+            "id": "Social Proficiency (10th)",
+            "name": "social proficiency (+2 skill bonus)",
+            "description": "Gain a +2 competence bonus on one of Bluff, Diplomacy, Gather Information, Intimidate, or Sense Motive (each chosen at most once)."
+          }
+        ]
+      },
+      {
+        "target_class_level": 15,
+        "replaces_feature": "bonus feat",
+        "adds_features": [
+          {
+            "id": "Social Proficiency (15th)",
+            "name": "social proficiency (+2 skill bonus)",
+            "description": "Gain a +2 competence bonus on one of Bluff, Diplomacy, Gather Information, Intimidate, or Sense Motive (each chosen at most once)."
+          }
+        ]
+      },
+      {
+        "target_class_level": 20,
+        "replaces_feature": "bonus feat",
+        "adds_features": [
+          {
+            "id": "Social Proficiency (20th)",
+            "name": "social proficiency (+2 skill bonus)",
+            "description": "Gain a +2 competence bonus on one of Bluff, Diplomacy, Gather Information, Intimidate, or Sense Motive (each chosen at most once)."
+          }
+        ]
+      }
     ]
   }
 ]
