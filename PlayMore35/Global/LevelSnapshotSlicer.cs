@@ -268,7 +268,8 @@ namespace PlayMore35.Global {
                     derived.EquippedItems,
                     slicedPhysical.Character,
                     catalog,
-                    grantSlot => DynamicState.GetGrantMinimumPrerequisite(slicedPhysical.Character, catalog, grantSlot));
+                    grantSlot => DynamicState.GetGrantMinimumPrerequisite(slicedPhysical.Character, catalog, grantSlot),
+                    choiceBindings: derived.ChoiceBindings);
                 DynamicState.ReconcileSubsystems(slicedPhysical.Character, env, trimToCapacity: true);
                 derived = DynamicState.Derive(slicedPhysical, catalog);
             }

@@ -625,6 +625,12 @@ namespace PlayMore35.Tests {
         public string ResolveTemplate(string template, IReadOnlyDictionary<string, object> choices) =>
             GameRulesCatalog.ResolveTemplateInternal(template, choices);
 
-        public IEnumerable<string> ChoicesForKey(string choiceDescription) => inner?.ChoicesForKey(choiceDescription) ?? Enumerable.Empty<string>();
+        public IEnumerable<string> ChoicesForKey(string choiceDescription) {
+            var local = GameRulesCatalog.EvaluateChoicesForKey(this, choiceDescription).ToList();
+            if (local.Count > 0) {
+                return local;
+            }
+            return inner?.ChoicesForKey(choiceDescription) ?? Enumerable.Empty<string>();
+        }
     }
 }

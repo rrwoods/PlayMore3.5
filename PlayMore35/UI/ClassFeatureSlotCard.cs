@@ -70,36 +70,65 @@ namespace PlayMore35.UI {
                 desc => SubChoiceClicked?.Invoke(this, desc));
             _subChoicesFlow = flow;
             _subChoiceNodes = nodes;
-            _subChoicesFlow.Location = new Point(206, 8);
-            _subChoicesFlow.MaximumSize = new Size(210, 0);
+
+            bool hasInlineNodes = nodes.Any(n => n.IsPillVisible || !string.IsNullOrWhiteSpace(n.State.ForcedInlineValue));
+            Width = hasInlineNodes ? 280 : 240;
+            int contentWidth = Width - 20;
+            int headerWidth = Width - 36;
+            _lblHeader.Width = headerWidth;
+            _lblTitle.Width = headerWidth;
 
             Controls.Add(_lblHeader);
             Controls.Add(_lblTitle);
-            Controls.Add(_subChoicesFlow);
 
-            var preferred = _subChoicesFlow.GetPreferredSize(new Size(210, 0));
-            bool hasInlineNodes = nodes.Any(n => n.IsPillVisible || !string.IsNullOrWhiteSpace(n.State.ForcedInlineValue));
-            Width = hasInlineNodes ? Math.Max(260, 206 + preferred.Width + 28) : 240;
-            int baseHeight = Math.Max(44, preferred.Height + 16);
+            int currentBottom = _lblTitle.Bottom;
 
             string description = GrantedFeature.ClassFeature.Description;
             if (!string.IsNullOrWhiteSpace(description)) {
-                int descTop = (hasInlineNodes ? Math.Max(_lblTitle.Bottom, 8 + preferred.Height) : _lblTitle.Bottom) + 4;
-                int descWidth = Width - 20;
+                int descTop = currentBottom + 4;
                 _lblDescription = new Label {
                     Text = description,
                     Font = AppFonts.Scala(8.25f, FontStyle.Regular),
                     ForeColor = BuildTabPalette.InkMuted,
                     Location = new Point(10, descTop),
                     AutoSize = true,
-                    MaximumSize = new Size(descWidth, 0)
+                    MaximumSize = new Size(contentWidth, 0)
                 };
                 Controls.Add(_lblDescription);
-                var descSize = _lblDescription.GetPreferredSize(new Size(descWidth, 0));
-                Height = Math.Max(baseHeight, descTop + descSize.Height + 8);
-            } else {
-                Height = baseHeight;
+                var descSize = _lblDescription.GetPreferredSize(new Size(contentWidth, 0));
+                currentBottom = descTop + descSize.Height;
             }
+
+            _subChoicesFlow.MaximumSize = new Size(contentWidth, 0);
+            var preferred = _subChoicesFlow.GetPreferredSize(new Size(contentWidth, 0));
+            if (hasInlineNodes) {
+                if (preferred.Width + 20 > Width) {
+                    Width = preferred.Width + 20;
+                    contentWidth = Width - 20;
+                    _lblHeader.Width = Width - 36;
+                    _lblTitle.Width = Width - 36;
+                    if (_lblDescription != null) {
+                        _lblDescription.MaximumSize = new Size(contentWidth, 0);
+                        var resizedDesc = _lblDescription.GetPreferredSize(new Size(contentWidth, 0));
+                        currentBottom = _lblDescription.Top + resizedDesc.Height;
+                    }
+                    _subChoicesFlow.MaximumSize = new Size(contentWidth, 0);
+                    preferred = _subChoicesFlow.GetPreferredSize(new Size(contentWidth, 0));
+                }
+
+                int flowTop = currentBottom + 6;
+                _subChoicesFlow.Location = new Point(10, flowTop);
+                Controls.Add(_subChoicesFlow);
+                currentBottom = flowTop + preferred.Height;
+            } else {
+                _subChoicesFlow.Location = new Point(10, currentBottom + 4);
+                _subChoicesFlow.Visible = false;
+                Controls.Add(_subChoicesFlow);
+            }
+
+            Height = (hasInlineNodes || _lblDescription != null)
+                ? Math.Max(44, currentBottom + 8)
+                : 44;
 
             ResumeLayout(true);
             PerformLayout();

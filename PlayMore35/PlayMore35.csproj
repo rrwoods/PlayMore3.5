@@ -129,6 +129,7 @@
     <Compile Include="CharacterChoices\SlotKind.cs" />
     <Compile Include="CharacterChoices\ProgressionSlotKey.cs" />
     <Compile Include="CharacterChoices\FeatAssignment.cs" />
+    <Compile Include="CharacterChoices\ChoiceBindingIndex.cs" />
     <Compile Include="CharacterChoices\ChoiceDescriptor.cs" />
     <Compile Include="CharacterChoices\ClassFeatureAssignment.cs" />
     <Compile Include="CharacterChoices\ClassFeature.cs" />

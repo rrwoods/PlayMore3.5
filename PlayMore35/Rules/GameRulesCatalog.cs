@@ -36,10 +36,6 @@ namespace PlayMore35.Rules {
         public IReadOnlyDictionary<string, ParameterDefinition> CoreParameters { get; private set; } = new Dictionary<string, ParameterDefinition>();
         public JToken CoreRulesJson { get; private set; } = new JObject();
 
-        private IReadOnlyList<string> weaponNames = new List<string>();
-        private IReadOnlyList<string> martialWeaponNames = new List<string>();
-        private IReadOnlyList<string> exoticWeaponNames = new List<string>();
-        private static readonly IReadOnlyList<string> crossbows = new string[] { "hand crossbow", "light crossbow" };
         private static readonly Lazy<GameRulesCatalog> DefaultCatalog = new Lazy<GameRulesCatalog>(() => new GameRulesCatalog(null, true));
 
         public GameRulesCatalog(string? customSaveDir = null) {
@@ -57,9 +53,6 @@ namespace PlayMore35.Rules {
                 Classes = def.Classes;
                 Feats = def.Feats;
                 Weapons = def.Weapons;
-                weaponNames = def.weaponNames;
-                martialWeaponNames = def.martialWeaponNames;
-                exoticWeaponNames = def.exoticWeaponNames;
                 Armors = def.Armors;
                 Shields = def.Shields;
                 WeaponProperties = def.WeaponProperties;
@@ -126,20 +119,6 @@ namespace PlayMore35.Rules {
                 .Select(x => new Weapon((JObject)x))
                 .ToDictionary(x => x.Name);
             Weapons = new ReadOnlyDictionary<string, Weapon>(weapons);
-
-            weaponNames = Weapons.Keys.OrderBy(x => x).ToList().AsReadOnly();
-            martialWeaponNames = Weapons
-                .Where(x => x.Value.GetProficiency() == Weapon.Proficiency.MARTIAL)
-                .Select(x => x.Key)
-                .OrderBy(x => x)
-                .ToList()
-                .AsReadOnly();
-            exoticWeaponNames = Weapons
-                .Where(x => x.Value.GetProficiency() == Weapon.Proficiency.EXOTIC)
-                .Select(x => x.Key)
-                .OrderBy(x => x)
-                .ToList()
-                .AsReadOnly();
 
             // 6. Armor & Shields
             var armor = GetResource(Properties.Resources.armor, "armor.json")
@@ -405,23 +384,182 @@ namespace PlayMore35.Rules {
             });
         }
 
-        public IEnumerable<string> ChoicesForKey(string choiceDescription) {
-            switch (choiceDescription) {
-                case "hand or light crossbow":
-                    return crossbows;
-                case "school of magic":
-                    return SCHOOLS_OF_MAGIC;
-                case "skill":
-                    return SKILLS_LIST;
-                case "weapon":
-                    return weaponNames;
-                case "martial weapon":
-                    return martialWeaponNames;
-                case "exotic weapon":
-                    return exoticWeaponNames;
-                default:
-                    return Enumerable.Empty<string>();
+        public IEnumerable<string> ChoicesForKey(string choiceDescription) =>
+            EvaluateChoicesForKey(this, choiceDescription);
+
+        internal static IEnumerable<string> EvaluateChoicesForKey(IRulesCatalog catalog, string choiceDescription) {
+            if (catalog == null || string.IsNullOrWhiteSpace(choiceDescription)) {
+                return Enumerable.Empty<string>();
             }
+
+            string query = NormalizeChoiceQuery(catalog, choiceDescription.Trim());
+            if (string.Equals(query, "school of magic", StringComparison.OrdinalIgnoreCase)) {
+                return SCHOOLS_OF_MAGIC;
+            }
+
+            int colonIdx = query.IndexOf(':');
+            string root = colonIdx >= 0 ? query.Substring(0, colonIdx).Trim() : query;
+            string remainder = colonIdx >= 0 ? query.Substring(colonIdx + 1).Trim() : "";
+
+            if (string.Equals(root, "weapons", StringComparison.OrdinalIgnoreCase)) {
+                return QueryWeapons(catalog, remainder);
+            }
+
+            if (string.Equals(root, "skills", StringComparison.OrdinalIgnoreCase)) {
+                return SKILLS_LIST;
+            }
+
+            if (string.Equals(root, "classes", StringComparison.OrdinalIgnoreCase)) {
+                return QueryClasses(catalog, remainder);
+            }
+
+            if (string.Equals(root, "subsystems", StringComparison.OrdinalIgnoreCase)) {
+                return QuerySubsystems(catalog, remainder);
+            }
+
+            if (catalog.TryGetSubsystem(query, out var directSubsystem)) {
+                return directSubsystem.Elements.Keys
+                    .OrderBy(k => k, StringComparer.OrdinalIgnoreCase)
+                    .ToList();
+            }
+
+            return Enumerable.Empty<string>();
+        }
+
+        private static string NormalizeChoiceQuery(IRulesCatalog catalog, string choiceDescription) {
+            if (string.Equals(choiceDescription, "weapon", StringComparison.OrdinalIgnoreCase)) {
+                return "weapons";
+            }
+            if (string.Equals(choiceDescription, "simple weapon", StringComparison.OrdinalIgnoreCase)) {
+                return "weapons:proficiency=simple";
+            }
+            if (string.Equals(choiceDescription, "martial weapon", StringComparison.OrdinalIgnoreCase)) {
+                return "weapons:proficiency=martial";
+            }
+            if (string.Equals(choiceDescription, "exotic weapon", StringComparison.OrdinalIgnoreCase)) {
+                return "weapons:proficiency=exotic";
+            }
+            if (string.Equals(choiceDescription, "hand or light crossbow", StringComparison.OrdinalIgnoreCase)) {
+                return "weapons:name=hand crossbow|light crossbow";
+            }
+            if (string.Equals(choiceDescription, "skill", StringComparison.OrdinalIgnoreCase)) {
+                return "skills";
+            }
+            if (string.Equals(choiceDescription, "school of magic", StringComparison.OrdinalIgnoreCase) &&
+                catalog.TryGetSubsystem("schools_of_magic", out _)) {
+                return "subsystems:schools_of_magic";
+            }
+            return choiceDescription;
+        }
+
+        private static IEnumerable<string> QueryWeapons(IRulesCatalog catalog, string filter) {
+            if (catalog.Weapons == null || catalog.Weapons.Count == 0) {
+                return Enumerable.Empty<string>();
+            }
+
+            IEnumerable<KeyValuePair<string, Weapon>> query = catalog.Weapons;
+            if (!string.IsNullOrWhiteSpace(filter)) {
+                int eqIdx = filter.IndexOf('=');
+                if (eqIdx > 0) {
+                    string prop = filter.Substring(0, eqIdx).Trim();
+                    string rawVal = filter.Substring(eqIdx + 1).Trim();
+                    var allowed = new HashSet<string>(
+                        rawVal.Split(new[] { '|' }, StringSplitOptions.RemoveEmptyEntries).Select(v => v.Trim()),
+                        StringComparer.OrdinalIgnoreCase);
+
+                    if (string.Equals(prop, "proficiency", StringComparison.OrdinalIgnoreCase)) {
+                        query = query.Where(kvp => allowed.Contains(kvp.Value.GetProficiency().ToString()));
+                    } else if (string.Equals(prop, "name", StringComparison.OrdinalIgnoreCase)) {
+                        query = query.Where(kvp => allowed.Contains(kvp.Key) || allowed.Contains(kvp.Value.Name));
+                    } else {
+                        return Enumerable.Empty<string>();
+                    }
+                } else {
+                    return Enumerable.Empty<string>();
+                }
+            }
+
+            return query
+                .Select(kvp => kvp.Key)
+                .OrderBy(k => k, StringComparer.OrdinalIgnoreCase)
+                .ToList();
+        }
+
+        private static IEnumerable<string> QueryClasses(IRulesCatalog catalog, string filter) {
+            if (catalog.Classes == null || catalog.Classes.Count == 0) {
+                return Enumerable.Empty<string>();
+            }
+
+            IEnumerable<CharacterClass> query = catalog.Classes.Values
+                .Where(c => !string.IsNullOrWhiteSpace(c.Name) &&
+                            !string.Equals(c.Name, Character.DEFAULT_CLASS, StringComparison.OrdinalIgnoreCase));
+
+            if (!string.IsNullOrWhiteSpace(filter)) {
+                int eqIdx = filter.IndexOf('=');
+                if (eqIdx > 0) {
+                    string prop = filter.Substring(0, eqIdx).Trim();
+                    string rawVal = filter.Substring(eqIdx + 1).Trim();
+                    var allowed = new HashSet<string>(
+                        rawVal.Split(new[] { '|' }, StringSplitOptions.RemoveEmptyEntries).Select(v => v.Trim()),
+                        StringComparer.OrdinalIgnoreCase);
+
+                    if (string.Equals(prop, "tag", StringComparison.OrdinalIgnoreCase)) {
+                        query = query.Where(c => c.Tags != null && c.Tags.Any(t => allowed.Contains(t)));
+                    } else if (string.Equals(prop, "subsystem", StringComparison.OrdinalIgnoreCase)) {
+                        query = query.Where(c => c.Subsystems != null && allowed.Any(a => c.Subsystems.ContainsKey(a)));
+                    } else {
+                        return Enumerable.Empty<string>();
+                    }
+                } else {
+                    query = query.Where(c =>
+                        (c.Tags != null && c.Tags.Any(t => string.Equals(t, filter, StringComparison.OrdinalIgnoreCase))) ||
+                        (c.Subsystems != null && c.Subsystems.ContainsKey(filter)));
+                }
+            }
+
+            return query
+                .Select(c => c.Name)
+                .OrderBy(n => n, StringComparer.OrdinalIgnoreCase)
+                .ToList();
+        }
+
+        private static IEnumerable<string> QuerySubsystems(IRulesCatalog catalog, string remainder) {
+            if (string.IsNullOrWhiteSpace(remainder)) {
+                return Enumerable.Empty<string>();
+            }
+
+            int colonIdx = remainder.IndexOf(':');
+            string subsystemId = colonIdx >= 0 ? remainder.Substring(0, colonIdx).Trim() : remainder;
+            string filter = colonIdx >= 0 ? remainder.Substring(colonIdx + 1).Trim() : "";
+
+            if (!catalog.TryGetSubsystem(subsystemId, out var subDef) || subDef.Elements == null) {
+                return Enumerable.Empty<string>();
+            }
+
+            IEnumerable<SubsystemElement> query = subDef.Elements.Values;
+            if (!string.IsNullOrWhiteSpace(filter)) {
+                int eqIdx = filter.IndexOf('=');
+                if (eqIdx > 0) {
+                    string prop = filter.Substring(0, eqIdx).Trim();
+                    string rawVal = filter.Substring(eqIdx + 1).Trim();
+                    var allowed = new HashSet<string>(
+                        rawVal.Split(new[] { '|' }, StringSplitOptions.RemoveEmptyEntries).Select(v => v.Trim()),
+                        StringComparer.OrdinalIgnoreCase);
+
+                    query = query.Where(e =>
+                        e.Properties.TryGetValue(prop, out var val) &&
+                        val != null &&
+                        allowed.Contains(val.ToString() ?? ""));
+                } else {
+                    query = query.Where(e => e.MatchesFilter(filter, subDef));
+                }
+            }
+
+            return query
+                .Select(e => e.Name)
+                .Where(n => !string.IsNullOrWhiteSpace(n))
+                .OrderBy(n => n, StringComparer.OrdinalIgnoreCase)
+                .ToList();
         }
 
         private static CharacterClass CreatePlaceholderClass() {

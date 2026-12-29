@@ -386,5 +386,126 @@ namespace PlayMore35.Tests {
             }
             return result;
         }
+
+        [TestMethod]
+        public void ClassFeatureSlotCard_PlacesDescriptionBelowTitleAndSubChoicesBelowDescription() {
+            var featureJson = new JObject {
+                ["name"] = "Elemental Attunement",
+                ["description"] = "Choose an elemental aspect to attune with.",
+                ["choices"] = new JArray {
+                    new JObject {
+                        ["id"] = "aspect_1",
+                        ["key"] = "aspect",
+                        ["label"] = "Choose Aspect",
+                        ["domain"] = "FreeText"
+                    }
+                }
+            };
+            var customClass = new CharacterClass(
+                name: "Attuner",
+                hitDie: 8,
+                classFeatures: new[] { new[] { new ClassFeature(featureJson) } });
+            var customCatalog = new FakeRulesCatalog(inner: catalog);
+            customCatalog.ClassesMap["Attuner"] = customClass;
+
+            var character = new Character();
+            character.classLevels.Clear();
+            character.classLevels.Add("Attuner");
+            var session = new CharacterSession(character, customCatalog);
+
+            var granted = session.GetGrantedClassFeatures(0).Single();
+            var nodes = ChoiceDescriptorResolver.ResolveClassFeatureChoiceNodes(session, granted, 1);
+
+            using var host = new Panel();
+            using var card = new ClassFeatureSlotCard(granted, nodes);
+            host.Controls.Add(card);
+
+            var labels = card.Controls.OfType<Label>().ToList();
+            var titleLabel = labels.Single(l => l.Text == "Elemental Attunement");
+            var descLabel = labels.Single(l => l.Text == "Choose an elemental aspect to attune with.");
+            var subChoicesFlow = card.Controls.OfType<FlowLayoutPanel>().Single();
+
+            Assert.IsTrue(descLabel.Top >= titleLabel.Bottom,
+                $"Expected description (Top={descLabel.Top}) below title (Bottom={titleLabel.Bottom}).");
+            Assert.IsTrue(subChoicesFlow.Top >= descLabel.Bottom,
+                $"Expected SubChoiceFlow (Top={subChoicesFlow.Top}) directly underneath description (Bottom={descLabel.Bottom}).");
+        }
+
+        [TestMethod]
+        public void LevelDetailsControl_CatalogOnlySubsystemClassFeatureChoice_PicksViaDockedPickerAndPublishesChoiceBinding() {
+            var aspectsDef = new PlayMore35.Subsystems.SubsystemDefinition("synthetic_aspects", "Synthetic Aspects") {
+                ElementType = "aspect"
+            };
+            var flame = new PlayMore35.Subsystems.SubsystemElement(new JObject {
+                ["name"] = "Flame",
+                ["type"] = "aspect",
+                ["description"] = "Attune to fire.",
+                ["favored_weapon"] = "scimitar"
+            });
+            var frost = new PlayMore35.Subsystems.SubsystemElement(new JObject {
+                ["name"] = "Frost",
+                ["type"] = "aspect",
+                ["description"] = "Attune to ice.",
+                ["favored_weapon"] = "halberd"
+            });
+            aspectsDef.Elements["Flame"] = flame;
+            aspectsDef.Elements["Frost"] = frost;
+
+            var featureJson = new JObject {
+                ["name"] = "Elemental Attunement",
+                ["description"] = "Select an elemental aspect.",
+                ["choices"] = new JArray {
+                    new JObject {
+                        ["id"] = "aspect_1",
+                        ["key"] = "aspect",
+                        ["label"] = "Aspect",
+                        ["domain"] = "synthetic_aspects"
+                    }
+                }
+            };
+            var customClass = new CharacterClass(
+                name: "Attuner",
+                hitDie: 8,
+                classFeatures: new[] { new[] { new ClassFeature(featureJson) } });
+
+            var customCatalog = new FakeRulesCatalog(inner: catalog);
+            customCatalog.RegisterSubsystem(aspectsDef);
+            customCatalog.ClassesMap["Attuner"] = customClass;
+
+            var character = new Character();
+            character.classLevels.Clear();
+            character.classLevels.Add("Attuner");
+            var session = new CharacterSession(character, customCatalog);
+
+            using var host = new Panel { Size = new Size(1100, 760) };
+            using var tabControl = new BuildTabControl();
+            host.Controls.Add(tabControl);
+
+            tabControl.BindSession(session);
+            tabControl.Coordinator.SelectLevel(0);
+
+            var details = tabControl.LevelDetailsControl;
+            var drawer = tabControl.PickerDrawerControl;
+
+            Assert.AreEqual(1, details.ClassFeatureSlotCards.Count);
+            var cfCard = details.ClassFeatureSlotCards[0];
+
+            // Clicking the sub-choice pill opens PickerDrawerControl with catalog-only SubsystemElements (no ISubsystemUI required)
+            cfCard.SubChoiceNodes[0].TriggerClick();
+            Assert.IsTrue(drawer.Visible);
+            Assert.IsFalse(drawer.IsFreeTextVisible);
+
+            drawer.SearchText = "Flame";
+            drawer.SelectVisibleCard(0);
+
+            Assert.IsFalse(drawer.Visible);
+            var granted = session.GetGrantedClassFeatures(0).Single();
+            Assert.AreEqual("Flame", session.GetClassFeatureChoice(granted.Slot, "Elemental Attunement", "aspect_1"));
+            Assert.AreEqual("→ Flame", details.ClassFeatureSlotCards[0].SubChoiceNodes[0].PillButton!.Text);
+
+            CollectionAssert.AreEqual(
+                new[] { "scimitar" },
+                session.ChoiceBindings.Resolve("aspect.favored_weapon", ChoiceBindingScope.Character()).ToList());
+        }
     }
 }

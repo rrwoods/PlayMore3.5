@@ -28,6 +28,7 @@ namespace PlayMore35.Effects {
 
         public string CreatureType { get; private set; } = "";
         public List<string> SubTypes { get; } = new List<string>();
+        public ChoiceBindingIndex ChoiceBindings { get; }
         private readonly List<GrantedClassSkill> grantedClassSkills = new List<GrantedClassSkill>();
         private readonly List<Statistic> evaluationStack = new List<Statistic>();
 
@@ -77,8 +78,9 @@ namespace PlayMore35.Effects {
             }
         }
 
-        public EffectPool(Character character) {
+        public EffectPool(Character character, ChoiceBindingIndex? choiceBindings = null) {
             this.character = character ?? throw new ArgumentNullException(nameof(character));
+            ChoiceBindings = choiceBindings ?? ChoiceBindingIndex.Empty;
             resettableParameters = LengthOfTime.UNIT_ROUNDS.Keys.ToDictionary(k => k, k => new List<ControllableParameter>());
             resettableParameters["encounter"] = new List<ControllableParameter>();
             effects.Add(baseUses);
@@ -86,6 +88,7 @@ namespace PlayMore35.Effects {
 
         private EffectPool(EffectPool source) {
             character = source.character;
+            ChoiceBindings = source.ChoiceBindings;
             featSlots = new Dictionary<string, int>(source.featSlots);
             stats = new Dictionary<string, Statistic>(source.stats);
             controllableFlags = new Dictionary<string, ControllableFlag>(source.controllableFlags);

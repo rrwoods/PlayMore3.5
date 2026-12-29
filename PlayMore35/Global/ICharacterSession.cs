@@ -11,6 +11,7 @@ namespace PlayMore35.Global {
         IReadOnlyCharacter Character { get; }
         Timeline Timeline { get; }
         IRulesCatalog Catalog { get; }
+        ChoiceBindingIndex ChoiceBindings { get; }
         IEnumerable<SubsystemEngine> Subsystems { get; }
         SubsystemEngine? GetSubsystem(string? id);
 

@@ -19,6 +19,7 @@ namespace PlayMore35.Global {
 
         public Equipped EquippedItems { get; }
         public EffectPool Effects { get; }
+        public ChoiceBindingIndex ChoiceBindings { get; }
         public decimal TotalWeight { get; }
         public decimal EquippedWeight { get; }
         public CarryingCapacityStatus CarryingCapacity { get; }
@@ -30,6 +31,7 @@ namespace PlayMore35.Global {
         private DynamicState(
             Equipped equippedItems,
             EffectPool effects,
+            ChoiceBindingIndex choiceBindings,
             decimal totalWeight,
             decimal equippedWeight,
             CarryingCapacityStatus carryingCapacity,
@@ -39,6 +41,7 @@ namespace PlayMore35.Global {
             IReadOnlyList<RuntimeChoiceView> controllableChoices) {
             EquippedItems = equippedItems;
             Effects = effects;
+            ChoiceBindings = choiceBindings;
             TotalWeight = totalWeight;
             EquippedWeight = equippedWeight;
             CarryingCapacity = carryingCapacity;
@@ -53,7 +56,8 @@ namespace PlayMore35.Global {
             if (catalog == null) throw new ArgumentNullException(nameof(catalog));
 
             Character character = physical.Character;
-            var effects = new EffectPool(character);
+            var choiceBindings = ChoiceBindingIndex.Collect(character, catalog);
+            var effects = new EffectPool(character, choiceBindings);
             effects.ReadJson(catalog.CoreRulesJson);
             effects.GenerateCharacterEffects();
 
@@ -116,7 +120,7 @@ namespace PlayMore35.Global {
             }
 
             if (catalog.Subsystems != null) {
-                var env = new SubsystemEnvironment(effects, equippedItems, character, catalog);
+                var env = new SubsystemEnvironment(effects, equippedItems, character, catalog, choiceBindings: choiceBindings);
                 foreach (var subDef in catalog.Subsystems.Values) {
                     var engine = new SubsystemEngine(subDef);
                     character.Subsystems.TryGetValue(subDef.Id, out var state);
@@ -213,6 +217,7 @@ namespace PlayMore35.Global {
             return new DynamicState(
                 equippedItems,
                 effects,
+                choiceBindings,
                 totalWeight,
                 equippedWeight,
                 carryingCapacity,

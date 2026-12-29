@@ -68,6 +68,7 @@ namespace PlayMore35.Global {
         public IReadOnlyCharacter Character => readOnlyCharacter;
         public Timeline Timeline => character.Timeline;
         public IRulesCatalog Catalog => catalog;
+        public ChoiceBindingIndex ChoiceBindings => dynamicState.ChoiceBindings;
         public IEnumerable<SubsystemEngine> Subsystems => _subsystems.Values;
 
         public SubsystemEngine? GetSubsystem(string? id) {
@@ -83,7 +84,7 @@ namespace PlayMore35.Global {
         public CarryingCapacityStatus GetCarryingCapacityStatus() => dynamicState.CarryingCapacity;
 
         internal SubsystemEnvironment CurrentEnvironment =>
-            new SubsystemEnvironment(dynamicState.Effects, dynamicState.EquippedItems, character, catalog, GetGrantMinimumPrerequisite, this);
+            new SubsystemEnvironment(dynamicState.Effects, dynamicState.EquippedItems, character, catalog, GetGrantMinimumPrerequisite, this, dynamicState.ChoiceBindings);
 
         private SubsystemState? TryGetSubsystemState(string? id) {
             if (string.IsNullOrEmpty(id)) return null;
@@ -1126,7 +1127,8 @@ namespace PlayMore35.Global {
                 evalDynamic.EquippedItems,
                 evalCharacter,
                 catalog,
-                grantSlot => DynamicState.GetGrantMinimumPrerequisite(evalCharacter, catalog, grantSlot));
+                grantSlot => DynamicState.GetGrantMinimumPrerequisite(evalCharacter, catalog, grantSlot),
+                choiceBindings: evalDynamic.ChoiceBindings);
             var allWarnings = new List<ValidationWarning>();
             foreach (var engine in targetEngines) {
                 evalCharacter.Subsystems.TryGetValue(engine.Id, out var state);

@@ -19,6 +19,8 @@ namespace PlayMore35.Subsystems {
         public IRulesCatalog? Catalog { get; }
         public Func<ProgressionSlotKey?, int>? GrantMinimumPrerequisiteResolver { get; }
         public ICharacterSession? Session { get; }
+        private readonly ChoiceBindingIndex? _choiceBindings;
+        public ChoiceBindingIndex ChoiceBindings => _choiceBindings ?? ChoiceBindingIndex.Empty;
 
         public SubsystemEnvironment(
             EffectPool? effects = null,
@@ -26,13 +28,15 @@ namespace PlayMore35.Subsystems {
             Character? character = null,
             IRulesCatalog? catalog = null,
             Func<ProgressionSlotKey?, int>? grantMinimumPrerequisiteResolver = null,
-            ICharacterSession? session = null) {
+            ICharacterSession? session = null,
+            ChoiceBindingIndex? choiceBindings = null) {
             Effects = effects;
             EquippedItems = equippedItems;
             Character = character;
             Catalog = catalog;
             GrantMinimumPrerequisiteResolver = grantMinimumPrerequisiteResolver;
             Session = session;
+            _choiceBindings = choiceBindings ?? effects?.ChoiceBindings;
         }
 
         public int GetStatValue(string name, int defaultValue = 0) {

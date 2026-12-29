@@ -1047,7 +1047,7 @@ namespace PlayMore35.Subsystems {
         public void ContributeEffects(SubsystemState? state, EffectPool pool, SubsystemEnvironment env = default, Timeline? timeline = null) {
             if (pool == null) return;
 
-            var activeEnv = new SubsystemEnvironment(pool, env.EquippedItems, env.Character, env.Catalog, env.GrantMinimumPrerequisiteResolver, env.Session);
+            var activeEnv = new SubsystemEnvironment(pool, env.EquippedItems, env.Character, env.Catalog, env.GrantMinimumPrerequisiteResolver, env.Session, env.ChoiceBindings);
             var activeSources = GetActiveSources(activeEnv);
 
             if ((activeSources.Count > 0 || IsActive(state, activeEnv)) && Definition.ElementStatistics != null && Definition.Elements != null) {

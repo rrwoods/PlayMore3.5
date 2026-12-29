@@ -211,9 +211,14 @@ namespace PlayMore35.UI {
             if (ChoiceDescriptorResolver.IsSubsystemDescriptor(session, descriptor)) {
                 string elementType = !string.IsNullOrWhiteSpace(descriptor.Filter) ? descriptor.Filter : descriptor.Id;
                 ISubsystemUI? provider = _uiRegistry.GetByElementType(elementType);
-                if (provider == null) {
-                    throw new InvalidOperationException(
-                        $"No ISubsystemUI is registered for elementType '{elementType}' (choice '{descriptor.Id}').");
+                if (provider == null &&
+                    !string.IsNullOrWhiteSpace(descriptor.Domain) &&
+                    session.Catalog.TryGetSubsystem(descriptor.Domain, out var domainSubDef) &&
+                    !string.IsNullOrWhiteSpace(domainSubDef.ElementType)) {
+                    provider = _uiRegistry.GetByElementType(domainSubDef.ElementType);
+                    if (provider != null) {
+                        elementType = domainSubDef.ElementType;
+                    }
                 }
 
                 var templateContext = new ProgressionChoiceContext(
@@ -224,14 +229,18 @@ namespace PlayMore35.UI {
                     descriptor: descriptor,
                     slot: slot);
 
-                var context = BuildPickerContext(
-                    session,
-                    templateContext,
-                    elementType,
-                    descriptor.Filter,
-                    levelNumber,
-                    currentValue);
-                return provider.CreatePickerSpec(session, context);
+                if (provider != null) {
+                    var context = BuildPickerContext(
+                        session,
+                        templateContext,
+                        elementType,
+                        descriptor.Filter,
+                        levelNumber,
+                        currentValue);
+                    return provider.CreatePickerSpec(session, context);
+                }
+
+                return BuildCatalogOnlySubsystemPickerSpec(session, title, templateContext, descriptor);
             }
 
             if (string.Equals(descriptor.Domain, "CatalogChoices", StringComparison.OrdinalIgnoreCase)) {
@@ -253,6 +262,80 @@ namespace PlayMore35.UI {
                 showHideInvalidToggle: false,
                 allowFreeText: true,
                 initialFreeText: currentValue);
+        }
+
+        private static PickerSpec BuildCatalogOnlySubsystemPickerSpec(
+            ICharacterSession session,
+            string title,
+            ProgressionChoiceContext templateContext,
+            ChoiceDescriptor descriptor) {
+            var matched = new List<(SubsystemDefinition SubDef, SubsystemElement Element)>();
+            if (session.Catalog.Subsystems != null) {
+                if (!string.IsNullOrWhiteSpace(descriptor.Domain) &&
+                    session.Catalog.TryGetSubsystem(descriptor.Domain, out var directDef) &&
+                    directDef.Elements != null) {
+                    foreach (var elem in directDef.Elements.Values) {
+                        if (string.IsNullOrWhiteSpace(descriptor.Filter) || elem.MatchesFilter(descriptor.Filter, directDef)) {
+                            matched.Add((directDef, elem));
+                        }
+                    }
+                } else {
+                    foreach (var subDef in session.Catalog.Subsystems.Values) {
+                        if (subDef.Elements == null) continue;
+                        foreach (var elem in subDef.Elements.Values) {
+                            if (string.IsNullOrWhiteSpace(descriptor.Filter) || elem.MatchesFilter(descriptor.Filter, subDef)) {
+                                matched.Add((subDef, elem));
+                            }
+                        }
+                    }
+                }
+            }
+
+            matched = matched
+                .OrderBy(m => m.Element.Name, StringComparer.OrdinalIgnoreCase)
+                .ToList();
+
+            var names = matched.Select(m => m.Element.Name).Distinct(StringComparer.OrdinalIgnoreCase).ToList();
+            var batchWarnings = session.ValidateProgressionChoices(templateContext, names);
+
+            var options = new List<PickerOption>(matched.Count);
+            var types = new SortedSet<string>(StringComparer.OrdinalIgnoreCase);
+
+            foreach (var (subDef, elem) in matched) {
+                string subtitle = subDef.DetailsDisplay.IsExplicit
+                    ? subDef.DetailsDisplay.FormatSubtitle(elem)
+                    : (elem.Type ?? "");
+                string desc = elem.GetProperty<string>("description", "") ?? "";
+                IReadOnlyList<ValidationWarning> warnings = batchWarnings.TryGetValue(elem.Name, out var w)
+                    ? w
+                    : Array.Empty<ValidationWarning>();
+
+                var facets = new Dictionary<string, string>(StringComparer.OrdinalIgnoreCase);
+                if (!string.IsNullOrWhiteSpace(elem.Type)) {
+                    types.Add(elem.Type);
+                    facets["type"] = elem.Type;
+                }
+
+                string capturedName = elem.Name;
+                string capturedSubtitle = subtitle;
+                string capturedDesc = desc;
+                IReadOnlyList<ValidationWarning> capturedWarnings = warnings;
+
+                options.Add(new PickerOption(
+                    id: capturedName,
+                    displayName: capturedName,
+                    searchText: $"{capturedName} {capturedSubtitle} {capturedDesc}",
+                    cardFactory: () => new DetailedOptionCard(capturedName, capturedSubtitle, capturedDesc, capturedWarnings),
+                    facets: facets,
+                    warnings: warnings));
+            }
+
+            var facetFilters = new List<PickerFacetFilter>();
+            if (types.Count > 1) {
+                facetFilters.Add(new PickerFacetFilter("type", "Type", types.ToList()));
+            }
+
+            return new PickerSpec(title, options, facetFilters, showHideInvalidToggle: true);
         }
 
         public void OpenSubsystemSlotPicker(int levelIndex, SubsystemProgressionSlotDescriptor group, int slotIndex, bool isSwap = false) {

@@ -792,5 +792,67 @@ namespace PlayMore35.Tests {
                 }
             }
         }
+
+        [TestMethod]
+        public void GameRulesCatalog_ChoicesForKey_SupportsDeclarativeCatalogQueries() {
+            var catalog = new GameRulesCatalog();
+
+            // Weapons queries
+            var allWeapons = catalog.ChoicesForKey("weapons").ToList();
+            CollectionAssert.Contains(allWeapons, "longsword");
+            CollectionAssert.Contains(allWeapons, "dagger");
+
+            var martial = catalog.ChoicesForKey("weapons:proficiency=martial").ToList();
+            CollectionAssert.Contains(martial, "longsword");
+            CollectionAssert.DoesNotContain(martial, "dagger");
+
+            var exotic = catalog.ChoicesForKey("weapons:proficiency=exotic").ToList();
+            CollectionAssert.Contains(exotic, "bastard sword");
+            CollectionAssert.DoesNotContain(exotic, "longsword");
+
+            var namedWeapons = catalog.ChoicesForKey("weapons:name=hand crossbow|light crossbow").ToList();
+            CollectionAssert.AreEquivalent(new[] { "hand crossbow", "light crossbow" }, namedWeapons);
+
+            // Skills query
+            var skills = catalog.ChoicesForKey("skills").ToList();
+            CollectionAssert.Contains(skills, "Jump");
+            CollectionAssert.Contains(skills, "Listen");
+
+            // Classes queries
+            var classes = catalog.ChoicesForKey("classes").ToList();
+            CollectionAssert.Contains(classes, "Fighter");
+            CollectionAssert.DoesNotContain(classes, Character.DEFAULT_CLASS);
+
+            var adeptClasses = catalog.ChoicesForKey("classes:tag=adept").ToList();
+            CollectionAssert.Contains(adeptClasses, "Warblade");
+            CollectionAssert.DoesNotContain(adeptClasses, "Fighter");
+
+            var maneuverClasses = catalog.ChoicesForKey("classes:subsystem=martial_maneuvers").ToList();
+            CollectionAssert.Contains(maneuverClasses, "Warblade");
+            CollectionAssert.DoesNotContain(maneuverClasses, "Fighter");
+
+            // Catalog-only subsystem queries
+            var syntheticDef = new SubsystemDefinition("synthetic_aspects", "Synthetic Aspects") {
+                ElementType = "aspect"
+            };
+            syntheticDef.Elements["Flame"] = new SubsystemElement { Name = "Flame", Type = "minor" };
+            syntheticDef.Elements["Frost"] = new SubsystemElement { Name = "Frost", Type = "major" };
+
+            var fake = new FakeRulesCatalog(inner: catalog);
+            fake.RegisterSubsystem(syntheticDef);
+
+            CollectionAssert.AreEqual(
+                new[] { "Flame", "Frost" },
+                fake.ChoicesForKey("subsystems:synthetic_aspects").ToList());
+            CollectionAssert.AreEqual(
+                new[] { "Flame" },
+                fake.ChoicesForKey("subsystems:synthetic_aspects:type=minor").ToList());
+            CollectionAssert.AreEqual(
+                new[] { "Frost" },
+                fake.ChoicesForKey("subsystems:synthetic_aspects:major").ToList());
+            CollectionAssert.AreEqual(
+                new[] { "Flame", "Frost" },
+                fake.ChoicesForKey("synthetic_aspects").ToList());
+        }
     }
 }

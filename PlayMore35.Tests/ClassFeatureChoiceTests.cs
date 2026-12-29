@@ -469,5 +469,35 @@ namespace PlayMore35.Tests {
             Assert.AreEqual("Uncanny Dodge", level1[0].ClassFeature.Name);
             Assert.AreEqual(2, level1[0].ClassLevel);
         }
+
+        [TestMethod]
+        public void ChoiceDescriptor_Key_DefaultsToIdAndRoundTripsWhenDistinct() {
+            var defaultKeyJson = new JObject {
+                ["id"] = "domain",
+                ["label"] = "Domain",
+                ["domain"] = "domains"
+            };
+            var defaultDesc = new ChoiceDescriptor(defaultKeyJson);
+            Assert.AreEqual("domain", defaultDesc.Id);
+            Assert.AreEqual("domain", defaultDesc.Key);
+            var defaultRoundTrip = (JObject)defaultDesc.ToJson();
+            Assert.IsNull(defaultRoundTrip["key"], "ToJson should omit 'key' when it equals 'id'.");
+
+            var distinctKeyJson = new JObject {
+                ["id"] = "domain_1",
+                ["key"] = "domain",
+                ["label"] = "First Domain",
+                ["domain"] = "domains"
+            };
+            var distinctDesc = new ChoiceDescriptor(distinctKeyJson);
+            Assert.AreEqual("domain_1", distinctDesc.Id);
+            Assert.AreEqual("domain", distinctDesc.Key);
+            var distinctRoundTrip = (JObject)distinctDesc.ToJson();
+            Assert.AreEqual("domain", (string?)distinctRoundTrip["key"]);
+
+            var deserialized = new ChoiceDescriptor(distinctRoundTrip);
+            Assert.AreEqual("domain_1", deserialized.Id);
+            Assert.AreEqual("domain", deserialized.Key);
+        }
     }
 }
