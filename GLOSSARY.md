@@ -144,6 +144,14 @@ _Avoid_: Physical state, character document, mutable cache
 A character build selection made at a specific acquisition level (such as a feat, class level, martial maneuver, spell, or vestige) subject to level gating and prerequisite validation.
 _Avoid_: Build choice, character option, level selection, build decision
 
+**Class Feature Choice**:
+A **Progression Choice** declared directly on a **Class Feature** (such as a cleric's domain, a wizard's school specialization, or a swordsage's discipline focus), whose selection can be referenced by effects and subsystem access rules.
+_Avoid_: Feature option, class option, class pick
+
+**Choice Binding**:
+A semantic key-value entry published into **Dynamic State** by a resolved **Progression Choice**, recording the choice key, selected value, originating **Subsystem Source**, and **Acquisition Level** so effects, prerequisites, and subsystem access filters can query it either source-scoped or character-wide.
+_Avoid_: Choice tag, global choice, choice variable, choice bucket
+
 **Progression Slot**:
 A named capacity receptacle during character progression (such as an advancement feat, racial bonus feat, class bonus feat, or gear grant) that holds a progression choice.
 _Avoid_: Feat slot, build slot, bonus feat slot

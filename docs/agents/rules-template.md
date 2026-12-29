@@ -91,7 +91,7 @@ Retain `- **Status**: Unarbitrated Domain Specification` even if sourcebook and 
 
 ### Positive Grilling Protocol
 
-When framing frontier questions in `/grilling` or chat, focus on **engine representation and software architecture**. Whenever a decision hinges on an unarbitrated Rules Skeleton or absent rule, use:
+When framing frontier questions in `/grilling` or chat, focus on **engine representation and software architecture**. Before citing or reasoning from 3.5e mechanics for any class, feature, feat, or spell named as a design example, look up its `docs/rules/` entry in the initial research batch (following the workflow above). Whenever a decision hinges on an unarbitrated Rules Skeleton or absent rule, use:
 `➡️ Recommendation: Defer until human arbitration provides the primary source citation for [Rule].`
 
 ---
