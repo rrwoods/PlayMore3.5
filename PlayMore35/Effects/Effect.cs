@@ -21,6 +21,7 @@ namespace PlayMore35.Effects {
         public string ParameterName => string.IsNullOrEmpty(Parameter) ? "" : $"{Name} {Parameter}";
         public IToggle Toggle = AlwaysOn.Instance;
         public ChoiceBindingScope? OriginScope { get; private set; }
+        public EffectProjection? Projection { get; set; }
 
         private readonly List<Alterer<ExtraAttack, Attack>> ExtraAttacks = new List<Alterer<ExtraAttack, Attack>>();
         private readonly List<Alterer<Modifier, Attack>> AttackModifiers = new List<Alterer<Modifier, Attack>>();
@@ -92,6 +93,9 @@ namespace PlayMore35.Effects {
             json.AddList("actions", associatedAction);
             json.AddList("slots", Slots);
             json.AddList("choices", Choices);
+            if (Projection != null) {
+                json.Add("projection", Projection.ToJson());
+            }
             return json;
         }
 
@@ -208,6 +212,9 @@ namespace PlayMore35.Effects {
             if (json["choices"] != null) {
                 Choices.AddRange(json["choices"]!.Select(x => new ChoiceDescriptor((JObject)x!)));
             }
+            if (json["projection"] is JObject projectionObj) {
+                Projection = new EffectProjection(projectionObj);
+            }
         }
 
         private static readonly Regex ChoicePlaceholderRegex = new Regex(@"\$\{class\}|\$(?:(\d+)|(?!\{))", RegexOptions.Compiled);
@@ -247,7 +254,8 @@ namespace PlayMore35.Effects {
             Effect copy = new Effect(Name) {
                 Parameter = ExpandChoices(Parameter, safeChoices),
                 Toggle = Toggle.ApplyChoices(safeChoices),
-                OriginScope = OriginScope
+                OriginScope = OriginScope,
+                Projection = Projection
             };
 
             copy.ExtraAttacks.AddRange(ExtraAttacks.Select(x => x.ApplyChoices(safeChoices)));
@@ -288,7 +296,8 @@ namespace PlayMore35.Effects {
             Effect copy = new Effect(Name) {
                 Parameter = safeBindings.ExpandTemplate(Parameter, effectiveOrigin),
                 Toggle = Toggle.ApplyBindings(safeBindings, effectiveOrigin),
-                OriginScope = effectiveOrigin
+                OriginScope = effectiveOrigin,
+                Projection = Projection
             };
 
             copy.ExtraAttacks.AddRange(ExtraAttacks.Select(x => x.ApplyBindings(safeBindings, effectiveOrigin)));

@@ -84,7 +84,12 @@ namespace PlayMore35.UI {
             ICharacterSession session,
             GrantedClassFeature grantedFeature,
             int levelNumber) {
-            if (grantedFeature == null || grantedFeature.ClassFeature.Choices.Count == 0) {
+            if (session == null || grantedFeature == null) {
+                return Array.Empty<ResolvedChoiceNode>();
+            }
+
+            var descriptors = session.ChoiceBindings.GetEffectiveDescriptors(grantedFeature.Slot, grantedFeature.ClassFeature);
+            if (descriptors.Count == 0) {
                 return Array.Empty<ResolvedChoiceNode>();
             }
 
@@ -93,7 +98,7 @@ namespace PlayMore35.UI {
                 ProgressionChoiceDomain.ClassFeature,
                 grantedFeature.Slot,
                 levelNumber,
-                grantedFeature.ClassFeature.Choices,
+                descriptors,
                 choiceId => session.GetClassFeatureChoice(grantedFeature.Slot, grantedFeature.ClassFeature.Id, choiceId) ?? "",
                 () => grantedFeature.ClassName);
         }

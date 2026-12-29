@@ -56,8 +56,8 @@ namespace PlayMore35.Global {
             if (catalog == null) throw new ArgumentNullException(nameof(catalog));
 
             Character character = physical.Character;
-            var choiceBindings = ChoiceBindingIndex.Collect(character, catalog);
-            var effects = new EffectPool(character, choiceBindings);
+            var pass1Bindings = ChoiceBindingIndex.Collect(character, catalog);
+            var effects = new EffectPool(character, pass1Bindings);
             effects.ReadJson(catalog.CoreRulesJson);
             effects.GenerateCharacterEffects();
 
@@ -83,7 +83,7 @@ namespace PlayMore35.Global {
                         }
                         foreach (Effect effect in feature.Effects) {
                             Effect applied = choiceArray != null ? effect.ApplyChoices(choiceArray) : effect;
-                            applied = applied.ApplyBindings(choiceBindings, originScope);
+                            applied = applied.ApplyBindings(pass1Bindings, originScope);
                             effects.AddEffect(applied);
                         }
                         foreach (FlagDefinition flag in feature.Flags) {
@@ -120,6 +120,18 @@ namespace PlayMore35.Global {
                         }
                     }
                 }
+            }
+
+            var choiceBindings = pass1Bindings.MaterializeFeatureEffects(character, catalog, effects, equippedItems);
+            effects.SetChoiceBindings(choiceBindings);
+            foreach (var projectedEffect in choiceBindings.MaterializedEffects) {
+                effects.AddEffect(projectedEffect);
+            }
+            foreach (var projectedSkill in choiceBindings.MaterializedClassSkills) {
+                effects.GrantClassSkill(projectedSkill.Skill, projectedSkill.AcquisitionLevel);
+            }
+            foreach (var projectedFlag in choiceBindings.MaterializedFlags) {
+                effects.AddFlag(projectedFlag);
             }
 
             if (catalog.Subsystems != null) {
@@ -577,7 +589,7 @@ namespace PlayMore35.Global {
                 cf.Slot.Equals(classSlot) &&
                 string.Equals(cf.FeatureId, featureId, StringComparison.OrdinalIgnoreCase));
 
-        private static (Dictionary<string, object> ChoicesDict, List<string> ChoiceValues) BuildChoiceDictionary(
+        internal static (Dictionary<string, object> ChoicesDict, List<string> ChoiceValues) BuildChoiceDictionary(
             Character character,
             IRulesCatalog catalog,
             ProgressionSlotKey slot,
@@ -696,6 +708,16 @@ namespace PlayMore35.Global {
                         }
                     }
                 }
+            }
+
+            foreach (var projectedSlot in env.ChoiceBindings.MaterializedSlots) {
+                activeGrants.Add((
+                    projectedSlot.Subsystem,
+                    projectedSlot.SlotGroup,
+                    projectedSlot.Element,
+                    projectedSlot.Source,
+                    projectedSlot.GrantSlot,
+                    projectedSlot.MinimumPrerequisiteCount));
             }
 
             var activeSlottedItems = hydratedEquipped.DonnedArmor == null

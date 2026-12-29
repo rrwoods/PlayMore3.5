@@ -327,6 +327,9 @@ namespace PlayMore35.Global {
             _recalculationPending = false;
             ReconcileFeats();
             dynamicState = DynamicState.Derive(physical, catalog);
+            if (ReconcileInactiveClassFeatureChoiceKeys(dynamicState.ChoiceBindings)) {
+                dynamicState = DynamicState.Derive(physical, catalog);
+            }
             if (catalog.Subsystems != null) {
                 DynamicState.ReconcileSubsystems(character, CurrentEnvironment);
                 dynamicState = DynamicState.Derive(physical, catalog);
@@ -562,7 +565,15 @@ namespace PlayMore35.Global {
                 assignment = new ClassFeatureAssignment(slot, featureId);
                 character.classFeatureChoices.Add(assignment);
             }
-            assignment.Choices[choiceId ?? ""] = value ?? "";
+            string normalizedChoiceId = choiceId ?? "";
+            assignment.Choices[normalizedChoiceId] = value ?? "";
+            if (rememberedClassFeatureChoices.TryGetValue(slot, out var byFeature) &&
+                byFeature.TryGetValue(featureId, out var remembered)) {
+                remembered.Choices.Remove(normalizedChoiceId);
+                if (remembered.Choices.Count == 0) {
+                    RemoveRememberedClassFeatureChoice(slot, featureId);
+                }
+            }
             CommitMutation();
         }
 
@@ -607,14 +618,22 @@ namespace PlayMore35.Global {
             var activeSlots = new HashSet<ProgressionSlotKey>(
                 character.DetailClassLevels().Select(x => ProgressionSlotKey.Class(x.Item1, x.Item2)));
 
-            // 1. Clean up active slots: remove empty assignments and clear any stale cache entry
+            // 1. Clean up active slots: remove empty assignments and clear any remembered keys now actively chosen
             var activeAssignments = character.classFeatureChoices.Where(cf => activeSlots.Contains(cf.Slot)).ToList();
             foreach (var cf in activeAssignments) {
                 bool hasValue = cf.Choices.Values.Any(v => !string.IsNullOrWhiteSpace(v));
                 if (!hasValue) {
                     character.classFeatureChoices.Remove(cf);
                 }
-                RemoveRememberedClassFeatureChoice(cf.Slot, cf.FeatureId);
+                if (rememberedClassFeatureChoices.TryGetValue(cf.Slot, out var byFeature) &&
+                    byFeature.TryGetValue(cf.FeatureId, out var remembered)) {
+                    foreach (var activeKey in cf.Choices.Keys) {
+                        remembered.Choices.Remove(activeKey);
+                    }
+                    if (remembered.Choices.Count == 0) {
+                        RemoveRememberedClassFeatureChoice(cf.Slot, cf.FeatureId);
+                    }
+                }
             }
 
             // 2. Deactivate: move orphaned class-feature choices from Character to session cache
@@ -643,6 +662,95 @@ namespace PlayMore35.Global {
                     }
                 }
             }
+        }
+
+        private bool ReconcileInactiveClassFeatureChoiceKeys(ChoiceBindingIndex choiceBindings) {
+            if (choiceBindings == null) {
+                return false;
+            }
+
+            bool changed = false;
+            var detailed = character.DetailClassLevels();
+            for (int levelIndex = 0; levelIndex < detailed.Count; levelIndex++) {
+                (string className, int classLevel) = detailed[levelIndex];
+                if (string.IsNullOrWhiteSpace(className) || !catalog.TryGetClass(className, out var cls)) {
+                    continue;
+                }
+
+                int featureLevelIdx = classLevel - 1;
+                if (featureLevelIdx < 0 || featureLevelIdx >= cls.ClassFeatures.Count) {
+                    continue;
+                }
+
+                var classSlot = ProgressionSlotKey.Class(className, classLevel);
+                foreach (var feature in cls.ClassFeatures[featureLevelIdx]) {
+                    if (feature == null) continue;
+
+                    var effective = choiceBindings.GetEffectiveDescriptors(classSlot, feature);
+                    var assignment = character.classFeatureChoices.FirstOrDefault(cf =>
+                        cf.Slot.Equals(classSlot) &&
+                        string.Equals(cf.FeatureId, feature.Id, StringComparison.OrdinalIgnoreCase));
+
+                    // 1. Restore any remembered keys that are now active and currently unset
+                    if (rememberedClassFeatureChoices.TryGetValue(classSlot, out var byFeature) &&
+                        byFeature.TryGetValue(feature.Id, out var remembered)) {
+                        for (int i = 0; i < effective.Count; i++) {
+                            var desc = effective[i];
+                            if (desc == null) continue;
+                            if (remembered.Choices.TryGetValue(desc.Id, out var rememberedVal) &&
+                                !string.IsNullOrWhiteSpace(rememberedVal)) {
+                                bool hasActiveVal = assignment != null &&
+                                    assignment.Choices.TryGetValue(desc.Id, out var curVal) &&
+                                    !string.IsNullOrWhiteSpace(curVal);
+                                if (!hasActiveVal) {
+                                    if (assignment == null) {
+                                        assignment = new ClassFeatureAssignment(classSlot, feature.Id);
+                                        character.classFeatureChoices.Add(assignment);
+                                    }
+                                    assignment.Choices[desc.Id] = rememberedVal;
+                                    remembered.Choices.Remove(desc.Id);
+                                    changed = true;
+                                }
+                            }
+                        }
+
+                        if (remembered.Choices.Count == 0) {
+                            RemoveRememberedClassFeatureChoice(classSlot, feature.Id);
+                        }
+                    }
+
+                    // 2. Prune any saved keys that are no longer active into RememberedClassFeatureChoices
+                    if (assignment != null && assignment.Choices.Count > 0) {
+                        var inactiveKeys = choiceBindings.GetInactiveChoiceKeys(classSlot, feature, assignment);
+                        if (inactiveKeys.Count > 0) {
+                            for (int i = 0; i < inactiveKeys.Count; i++) {
+                                string inactiveKey = inactiveKeys[i];
+                                if (assignment.Choices.TryGetValue(inactiveKey, out var val)) {
+                                    if (!string.IsNullOrWhiteSpace(val)) {
+                                        if (!rememberedClassFeatureChoices.TryGetValue(classSlot, out var rememberedByFeature)) {
+                                            rememberedByFeature = new Dictionary<string, ClassFeatureAssignment>(StringComparer.OrdinalIgnoreCase);
+                                            rememberedClassFeatureChoices[classSlot] = rememberedByFeature;
+                                        }
+                                        if (!rememberedByFeature.TryGetValue(feature.Id, out var rememberedEntry)) {
+                                            rememberedEntry = new ClassFeatureAssignment(classSlot, feature.Id);
+                                            rememberedByFeature[feature.Id] = rememberedEntry;
+                                        }
+                                        rememberedEntry.Choices[inactiveKey] = val;
+                                    }
+                                    assignment.Choices.Remove(inactiveKey);
+                                    changed = true;
+                                }
+                            }
+
+                            if (assignment.Choices.Count == 0) {
+                                character.classFeatureChoices.Remove(assignment);
+                            }
+                        }
+                    }
+                }
+            }
+
+            return changed;
         }
 
         public string ResolveFeatTargetSource(ProgressionSlotKey? slot) {

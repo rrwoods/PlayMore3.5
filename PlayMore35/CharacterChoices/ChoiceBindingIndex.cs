@@ -3,7 +3,9 @@ using System.Collections;
 using System.Collections.Generic;
 using System.Linq;
 using Newtonsoft.Json.Linq;
+using PlayMore35.Effects;
 using PlayMore35.Global;
+using PlayMore35.Items;
 using PlayMore35.Rules;
 using PlayMore35.Subsystems;
 
@@ -19,6 +21,7 @@ namespace PlayMore35.CharacterChoices {
         public string? Source { get; }
         public ProgressionSlotKey? Slot { get; }
         public string? FeatureId { get; }
+        public string? ProjectionScopeId { get; }
         public int? AsOfLevel { get; }
         public ProgressionSlotKey? ExcludeSlot { get; }
         public string? ExcludeChoiceId { get; }
@@ -28,6 +31,7 @@ namespace PlayMore35.CharacterChoices {
             string? source,
             ProgressionSlotKey? slot,
             string? featureId,
+            string? projectionScopeId,
             int? asOfLevel,
             ProgressionSlotKey? excludeSlot,
             string? excludeChoiceId) {
@@ -35,6 +39,7 @@ namespace PlayMore35.CharacterChoices {
             Source = source;
             Slot = slot;
             FeatureId = featureId;
+            ProjectionScopeId = string.IsNullOrWhiteSpace(projectionScopeId) ? null : projectionScopeId;
             AsOfLevel = asOfLevel;
             ExcludeSlot = excludeSlot;
             ExcludeChoiceId = excludeChoiceId;
@@ -44,36 +49,37 @@ namespace PlayMore35.CharacterChoices {
             int? asOfLevel = null,
             ProgressionSlotKey? excludeSlot = null,
             string? excludeChoiceId = null) =>
-            new ChoiceBindingScope(ChoiceScopeKind.Character, null, null, null, asOfLevel, excludeSlot, excludeChoiceId);
+            new ChoiceBindingScope(ChoiceScopeKind.Character, null, null, null, null, asOfLevel, excludeSlot, excludeChoiceId);
 
         public static ChoiceBindingScope ForSource(
             string source,
             int? asOfLevel = null,
             ProgressionSlotKey? excludeSlot = null,
             string? excludeChoiceId = null) =>
-            new ChoiceBindingScope(ChoiceScopeKind.Source, source, null, null, asOfLevel, excludeSlot, excludeChoiceId);
+            new ChoiceBindingScope(ChoiceScopeKind.Source, source, null, null, null, asOfLevel, excludeSlot, excludeChoiceId);
 
         public static ChoiceBindingScope Local(
             ProgressionSlotKey slot,
             string featureId,
-            string? source = null) =>
-            new ChoiceBindingScope(ChoiceScopeKind.Local, source ?? slot?.Source, slot, featureId, null, null, null);
+            string? source = null,
+            string? projectionScopeId = null) =>
+            new ChoiceBindingScope(ChoiceScopeKind.Local, source ?? slot?.Source, slot, featureId, projectionScopeId, null, null, null);
 
         public static ChoiceBindingScope EmptyLocal =>
-            new ChoiceBindingScope(ChoiceScopeKind.Local, null, null, null, null, null, null);
+            new ChoiceBindingScope(ChoiceScopeKind.Local, null, null, null, null, null, null, null);
 
         public ChoiceBindingScope ToScopeKind(ChoiceScopeKind kind, string? explicitSource = null) {
             switch (kind) {
                 case ChoiceScopeKind.Local:
                     return Slot != null
-                        ? new ChoiceBindingScope(ChoiceScopeKind.Local, Source ?? Slot.Source, Slot, FeatureId, AsOfLevel, ExcludeSlot, ExcludeChoiceId)
+                        ? new ChoiceBindingScope(ChoiceScopeKind.Local, Source ?? Slot.Source, Slot, FeatureId, ProjectionScopeId, AsOfLevel, ExcludeSlot, ExcludeChoiceId)
                         : EmptyLocal;
                 case ChoiceScopeKind.Source:
                     string? src = !string.IsNullOrEmpty(explicitSource) ? explicitSource : Source;
-                    return new ChoiceBindingScope(ChoiceScopeKind.Source, src, null, null, AsOfLevel, ExcludeSlot, ExcludeChoiceId);
+                    return new ChoiceBindingScope(ChoiceScopeKind.Source, src, null, null, null, AsOfLevel, ExcludeSlot, ExcludeChoiceId);
                 case ChoiceScopeKind.Character:
                 default:
-                    return new ChoiceBindingScope(ChoiceScopeKind.Character, null, null, null, AsOfLevel, ExcludeSlot, ExcludeChoiceId);
+                    return new ChoiceBindingScope(ChoiceScopeKind.Character, null, null, null, null, AsOfLevel, ExcludeSlot, ExcludeChoiceId);
             }
         }
     }
@@ -88,6 +94,7 @@ namespace PlayMore35.CharacterChoices {
         public string Value { get; }
         public SubsystemElement? Element { get; }
         public int DescriptorIndex { get; }
+        public string? ProjectionScopeId { get; }
 
         public ChoiceBinding(
             string key,
@@ -98,7 +105,8 @@ namespace PlayMore35.CharacterChoices {
             string featureId,
             string value,
             SubsystemElement? element,
-            int descriptorIndex) {
+            int descriptorIndex,
+            string? projectionScopeId = null) {
             Key = key ?? "";
             ChoiceId = choiceId ?? "";
             Source = source ?? "";
@@ -108,24 +116,111 @@ namespace PlayMore35.CharacterChoices {
             Value = value ?? "";
             Element = element;
             DescriptorIndex = descriptorIndex;
+            ProjectionScopeId = string.IsNullOrWhiteSpace(projectionScopeId) ? null : projectionScopeId;
+        }
+    }
+
+    public readonly struct MaterializedClassSkill {
+        public string Skill { get; }
+        public int AcquisitionLevel { get; }
+
+        public MaterializedClassSkill(string skill, int acquisitionLevel) {
+            Skill = skill ?? "";
+            AcquisitionLevel = acquisitionLevel;
+        }
+    }
+
+    public sealed class MaterializedSlotGrant {
+        public string Subsystem { get; }
+        public string SlotGroup { get; }
+        public string Element { get; }
+        public string Source { get; }
+        public ProgressionSlotKey GrantSlot { get; }
+        public int MinimumPrerequisiteCount { get; }
+
+        public MaterializedSlotGrant(
+            string subsystem,
+            string slotGroup,
+            string element,
+            string source,
+            ProgressionSlotKey grantSlot,
+            int minimumPrerequisiteCount) {
+            Subsystem = subsystem ?? "";
+            SlotGroup = slotGroup ?? "";
+            Element = element ?? "";
+            Source = source ?? "";
+            GrantSlot = grantSlot ?? throw new ArgumentNullException(nameof(grantSlot));
+            MinimumPrerequisiteCount = minimumPrerequisiteCount;
         }
     }
 
     /// <summary>
-    /// Immutable index of pure-value Choice Bindings collected from PhysicalState against IRulesCatalog.
+    /// Immutable two-pass index of pure-value Choice Bindings (Pass 1) and materialized Effect projections
+    /// with active nested ChoiceDescriptors and nested Choice Bindings (Pass 2).
     /// </summary>
     public sealed class ChoiceBindingIndex {
-        public static readonly ChoiceBindingIndex Empty = new ChoiceBindingIndex(Array.Empty<ChoiceBinding>());
+        public const int MaxProjectionDepth = 2;
+
+        private readonly struct FeatureSlotKey : IEquatable<FeatureSlotKey> {
+            public ProgressionSlotKey Slot { get; }
+            public string FeatureId { get; }
+
+            public FeatureSlotKey(ProgressionSlotKey slot, string featureId) {
+                Slot = slot;
+                FeatureId = featureId ?? "";
+            }
+
+            public bool Equals(FeatureSlotKey other) =>
+                Equals(Slot, other.Slot) &&
+                string.Equals(FeatureId, other.FeatureId, StringComparison.OrdinalIgnoreCase);
+
+            public override bool Equals(object? obj) => obj is FeatureSlotKey other && Equals(other);
+
+            public override int GetHashCode() {
+                unchecked {
+                    int hash = Slot != null ? Slot.GetHashCode() : 0;
+                    hash = (hash * 397) ^ StringComparer.OrdinalIgnoreCase.GetHashCode(FeatureId);
+                    return hash;
+                }
+            }
+        }
+
+        private static readonly IReadOnlyDictionary<FeatureSlotKey, IReadOnlyList<ChoiceDescriptor>> EmptyNestedDescriptors =
+            new Dictionary<FeatureSlotKey, IReadOnlyList<ChoiceDescriptor>>();
+
+        public static readonly ChoiceBindingIndex Empty = new ChoiceBindingIndex(
+            Array.Empty<ChoiceBinding>(),
+            EmptyNestedDescriptors,
+            Array.Empty<Effect>(),
+            Array.Empty<MaterializedClassSkill>(),
+            Array.Empty<FlagDefinition>(),
+            Array.Empty<MaterializedSlotGrant>());
 
         private static readonly System.Text.RegularExpressions.Regex ChoiceExpressionRegex =
             new System.Text.RegularExpressions.Regex(@"\$\{choice:([^}]+)\}", System.Text.RegularExpressions.RegexOptions.Compiled);
 
         private readonly IReadOnlyList<ChoiceBinding> _bindings;
+        private readonly IReadOnlyDictionary<FeatureSlotKey, IReadOnlyList<ChoiceDescriptor>> _nestedDescriptors;
 
         public IReadOnlyList<ChoiceBinding> AllBindings => _bindings;
+        public IReadOnlyList<Effect> MaterializedEffects { get; }
+        public IReadOnlyList<MaterializedClassSkill> MaterializedClassSkills { get; }
+        public IReadOnlyList<FlagDefinition> MaterializedFlags { get; }
+        public IReadOnlyList<MaterializedSlotGrant> MaterializedSlots { get; }
 
-        private ChoiceBindingIndex(IReadOnlyList<ChoiceBinding> bindings) {
+        private ChoiceBindingIndex(
+            IReadOnlyList<ChoiceBinding> bindings,
+            IReadOnlyDictionary<FeatureSlotKey, IReadOnlyList<ChoiceDescriptor>> nestedDescriptors,
+            IReadOnlyList<Effect> materializedEffects,
+            IReadOnlyList<MaterializedClassSkill> materializedClassSkills,
+            IReadOnlyList<FlagDefinition> materializedFlags,
+            IReadOnlyList<MaterializedSlotGrant> materializedSlots) {
             _bindings = bindings;
+            _nestedDescriptors = nestedDescriptors;
+            MaterializedEffects = materializedEffects;
+            MaterializedClassSkills = materializedClassSkills;
+            MaterializedFlags = materializedFlags;
+            MaterializedSlots = materializedSlots;
         }
 
         public static ChoiceBindingIndex Collect(Character? character, IRulesCatalog? catalog) {
@@ -245,7 +340,554 @@ namespace PlayMore35.CharacterChoices {
             }
 
             collected.Sort(CompareBindings);
-            return new ChoiceBindingIndex(collected.AsReadOnly());
+            return new ChoiceBindingIndex(
+                collected.AsReadOnly(),
+                EmptyNestedDescriptors,
+                Array.Empty<Effect>(),
+                Array.Empty<MaterializedClassSkill>(),
+                Array.Empty<FlagDefinition>(),
+                Array.Empty<MaterializedSlotGrant>());
+        }
+
+        /// <summary>
+        /// Pure Pass 2: evaluates <see cref="ClassFeature"/> effects carrying <see cref="EffectProjection"/>
+        /// against <paramref name="effectPool"/>, returning a new immutable <see cref="ChoiceBindingIndex"/>
+        /// containing active nested bindings, active nested <see cref="ChoiceDescriptor"/>s, and materialized
+        /// projected effects, class skills, flags, and slots (capped at depth 2).
+        /// </summary>
+        public ChoiceBindingIndex MaterializeFeatureEffects(
+            Character? character,
+            IRulesCatalog? catalog,
+            EffectPool? effectPool,
+            Equipped? equippedItems = null) {
+            if (character == null || catalog == null) {
+                return this;
+            }
+
+            var safeEquipped = equippedItems ?? new Equipped();
+            var workingBindings = new List<ChoiceBinding>(_bindings);
+            var workingIndex = this;
+            EffectPool? evalPool = effectPool != null ? effectPool.WithChoiceBindings(workingIndex) : null;
+
+            var nestedDescriptors = new Dictionary<FeatureSlotKey, List<ChoiceDescriptor>>();
+            var materializedEffects = new List<Effect>();
+            var materializedClassSkills = new List<MaterializedClassSkill>();
+            var materializedFlags = new List<FlagDefinition>();
+            var materializedSlots = new List<MaterializedSlotGrant>();
+            int nextNestedOrder = 0;
+
+            var detailed = character.DetailClassLevels();
+            for (int levelIndex = 0; levelIndex < detailed.Count; levelIndex++) {
+                int acquisitionLevel = levelIndex + 1;
+                (string className, int classLevel) = detailed[levelIndex];
+                if (string.IsNullOrWhiteSpace(className) || !catalog.TryGetClass(className, out var cls)) {
+                    continue;
+                }
+
+                int featureLevelIdx = classLevel - 1;
+                if (featureLevelIdx < 0 || featureLevelIdx >= cls.ClassFeatures.Count) {
+                    continue;
+                }
+
+                var classSlot = ProgressionSlotKey.Class(className, classLevel);
+                foreach (var feature in cls.ClassFeatures[featureLevelIdx]) {
+                    if (feature == null || feature.Effects.Count == 0) {
+                        continue;
+                    }
+
+                    var assignment = character.classFeatureChoices.FirstOrDefault(cf =>
+                        cf.Slot.Equals(classSlot) &&
+                        string.Equals(cf.FeatureId, feature.Id, StringComparison.OrdinalIgnoreCase));
+
+                    var originScope = ChoiceBindingScope.Local(classSlot, feature.Id, cls.Name);
+                    string[]? choiceArray = null;
+                    if (feature.Choices.Count > 0 || (assignment != null && assignment.Choices.Count > 0)) {
+                        var (_, choiceValues) = DynamicState.BuildChoiceDictionary(
+                            character, catalog, classSlot, feature.Choices, assignment?.Choices);
+                        if (choiceValues.Count > 0) {
+                            choiceArray = choiceValues.ToArray();
+                        }
+                    }
+
+                    foreach (var effect in feature.Effects) {
+                        if (effect?.Projection == null) {
+                            continue;
+                        }
+
+                        Effect applied = choiceArray != null ? effect.ApplyChoices(choiceArray) : effect;
+                        applied = applied.ApplyBindings(workingIndex, originScope);
+
+                        if (evalPool != null && !applied.Toggle.On(evalPool, safeEquipped)) {
+                            continue;
+                        }
+
+                        ProjectFromDirective(
+                            projection: applied.Projection!,
+                            depth: 1,
+                            character: character,
+                            catalog: catalog,
+                            classSlot: classSlot,
+                            clsName: cls.Name,
+                            featureId: feature.Id,
+                            acquisitionLevel: acquisitionLevel,
+                            assignment: assignment,
+                            originScope: originScope,
+                            safeEquipped: safeEquipped,
+                            baseEffectPool: effectPool,
+                            workingBindings: workingBindings,
+                            workingIndex: ref workingIndex,
+                            evalPool: ref evalPool,
+                            nestedDescriptors: nestedDescriptors,
+                            materializedEffects: materializedEffects,
+                            materializedClassSkills: materializedClassSkills,
+                            materializedFlags: materializedFlags,
+                            materializedSlots: materializedSlots,
+                            nextNestedOrder: ref nextNestedOrder);
+                    }
+                }
+            }
+
+            if (workingBindings.Count == _bindings.Count &&
+                nestedDescriptors.Count == 0 &&
+                materializedEffects.Count == 0 &&
+                materializedClassSkills.Count == 0 &&
+                materializedFlags.Count == 0 &&
+                materializedSlots.Count == 0) {
+                return this;
+            }
+
+            workingBindings.Sort(CompareBindings);
+            var frozenDescriptors = new Dictionary<FeatureSlotKey, IReadOnlyList<ChoiceDescriptor>>(nestedDescriptors.Count);
+            foreach (var kvp in nestedDescriptors) {
+                frozenDescriptors[kvp.Key] = kvp.Value.AsReadOnly();
+            }
+
+            return new ChoiceBindingIndex(
+                workingBindings.AsReadOnly(),
+                frozenDescriptors,
+                materializedEffects.AsReadOnly(),
+                materializedClassSkills.AsReadOnly(),
+                materializedFlags.AsReadOnly(),
+                materializedSlots.AsReadOnly());
+        }
+
+        public IReadOnlyList<ChoiceDescriptor> GetEffectiveDescriptors(ProgressionSlotKey? slot, ClassFeature? feature) {
+            if (slot == null || feature == null) {
+                return Array.Empty<ChoiceDescriptor>();
+            }
+
+            var key = new FeatureSlotKey(slot, feature.Id);
+            if (!_nestedDescriptors.TryGetValue(key, out var nested) || nested.Count == 0) {
+                return feature.Choices;
+            }
+
+            var combined = new List<ChoiceDescriptor>(feature.Choices.Count + nested.Count);
+            combined.AddRange(feature.Choices);
+            combined.AddRange(nested);
+            return combined.AsReadOnly();
+        }
+
+        public IReadOnlyList<string> GetInactiveChoiceKeys(
+            ProgressionSlotKey? slot,
+            ClassFeature? feature,
+            ClassFeatureAssignment? assignment) {
+            if (slot == null || feature == null || assignment == null || assignment.Choices.Count == 0) {
+                return Array.Empty<string>();
+            }
+
+            var effective = GetEffectiveDescriptors(slot, feature);
+            var activeIds = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
+            for (int i = 0; i < effective.Count; i++) {
+                if (effective[i] != null) {
+                    activeIds.Add(effective[i].Id);
+                }
+            }
+
+            var inactive = new List<string>();
+            foreach (var choiceKey in assignment.Choices.Keys) {
+                if (!activeIds.Contains(choiceKey)) {
+                    inactive.Add(choiceKey);
+                }
+            }
+
+            return inactive.Count == 0 ? (IReadOnlyList<string>)Array.Empty<string>() : inactive.AsReadOnly();
+        }
+
+        private static void ProjectFromDirective(
+            EffectProjection projection,
+            int depth,
+            Character character,
+            IRulesCatalog catalog,
+            ProgressionSlotKey classSlot,
+            string clsName,
+            string featureId,
+            int acquisitionLevel,
+            ClassFeatureAssignment? assignment,
+            ChoiceBindingScope originScope,
+            Equipped safeEquipped,
+            EffectPool? baseEffectPool,
+            List<ChoiceBinding> workingBindings,
+            ref ChoiceBindingIndex workingIndex,
+            ref EffectPool? evalPool,
+            Dictionary<FeatureSlotKey, List<ChoiceDescriptor>> nestedDescriptors,
+            List<Effect> materializedEffects,
+            List<MaterializedClassSkill> materializedClassSkills,
+            List<FlagDefinition> materializedFlags,
+            List<MaterializedSlotGrant> materializedSlots,
+            ref int nextNestedOrder) {
+            if (depth > MaxProjectionDepth ||
+                projection == null ||
+                string.IsNullOrWhiteSpace(projection.From) ||
+                string.IsNullOrWhiteSpace(projection.Aspect)) {
+                return;
+            }
+
+            var targets = ResolveProjectionTargets(workingIndex, catalog, projection, originScope);
+            if (targets.Count == 0) {
+                return;
+            }
+
+            var featureKey = new FeatureSlotKey(classSlot, featureId);
+
+            foreach (var (targetElement, parentChoiceId) in targets) {
+                if (!targetElement.TryGetAspect(projection.Aspect, out var aspect) || aspect == null) {
+                    continue;
+                }
+
+                var nestedChoiceValues = new List<string>();
+                var nestedChoicesDict = new Dictionary<string, object>(StringComparer.OrdinalIgnoreCase);
+
+                if (aspect.Choices.Count > 0) {
+                    if (!nestedDescriptors.TryGetValue(featureKey, out var featureNestedList)) {
+                        featureNestedList = new List<ChoiceDescriptor>();
+                        nestedDescriptors[featureKey] = featureNestedList;
+                    }
+
+                    foreach (var subDesc in aspect.Choices) {
+                        if (subDesc == null) continue;
+
+                        string qualifiedId = string.IsNullOrEmpty(subDesc.Id)
+                            ? $"{parentChoiceId}.choice"
+                            : $"{parentChoiceId}.{subDesc.Id}";
+                        string qualifiedDependsOn = !string.IsNullOrEmpty(subDesc.DependsOn)
+                            ? $"{parentChoiceId}.{subDesc.DependsOn}"
+                            : "";
+
+                        var emittedDesc = new ChoiceDescriptor(
+                            id: qualifiedId,
+                            label: subDesc.Label,
+                            domain: subDesc.Domain,
+                            filter: subDesc.Filter,
+                            fallback: subDesc.Fallback,
+                            dependsOn: qualifiedDependsOn,
+                            minimumPrerequisiteCount: subDesc.MinimumPrerequisiteCount,
+                            slotGroup: subDesc.SlotGroup,
+                            key: subDesc.Key);
+
+                        if (!featureNestedList.Any(d => string.Equals(d.Id, emittedDesc.Id, StringComparison.OrdinalIgnoreCase))) {
+                            featureNestedList.Add(emittedDesc);
+                        }
+
+                        object? resolved = DynamicState.ResolveChoiceValue(
+                            character,
+                            catalog,
+                            classSlot,
+                            emittedDesc,
+                            assignment?.Choices);
+
+                        if (resolved != null) {
+                            SubsystemElement? subElement = resolved as SubsystemElement;
+                            string valueStr = subElement != null ? subElement.Name : (resolved.ToString() ?? "");
+                            if (!string.IsNullOrWhiteSpace(valueStr)) {
+                                if (subElement == null) {
+                                    subElement = TryResolveCatalogElement(catalog, emittedDesc, valueStr);
+                                }
+
+                                nestedChoiceValues.Add(valueStr);
+                                if (!string.IsNullOrEmpty(subDesc.Id)) {
+                                    nestedChoicesDict[subDesc.Id] = resolved;
+                                }
+                                nestedChoicesDict[qualifiedId] = resolved;
+
+                                workingBindings.Add(new ChoiceBinding(
+                                    key: subDesc.Key,
+                                    choiceId: qualifiedId,
+                                    source: clsName,
+                                    acquisitionLevel: acquisitionLevel,
+                                    slot: classSlot,
+                                    featureId: featureId,
+                                    value: valueStr,
+                                    element: subElement,
+                                    descriptorIndex: 1000 + nextNestedOrder++,
+                                    projectionScopeId: parentChoiceId));
+
+                                workingIndex = new ChoiceBindingIndex(
+                                    workingBindings.AsReadOnly(),
+                                    EmptyNestedDescriptors,
+                                    Array.Empty<Effect>(),
+                                    Array.Empty<MaterializedClassSkill>(),
+                                    Array.Empty<FlagDefinition>(),
+                                    Array.Empty<MaterializedSlotGrant>());
+                                if (baseEffectPool != null) {
+                                    evalPool = baseEffectPool.WithChoiceBindings(workingIndex);
+                                }
+                            }
+                        }
+                    }
+                }
+
+                var aspectScope = ChoiceBindingScope.Local(classSlot, featureId, clsName, projectionScopeId: parentChoiceId);
+                string[] nestedArray = nestedChoiceValues.ToArray();
+
+                foreach (var skillTemplate in aspect.ClassSkills) {
+                    if (string.IsNullOrWhiteSpace(skillTemplate)) continue;
+                    string afterPositional = nestedArray.Length > 0
+                        ? Effect.ExpandChoices(skillTemplate, nestedArray)
+                        : skillTemplate;
+                    foreach (var expanded in workingIndex.ExpandMultiValue(afterPositional, aspectScope)) {
+                        string resolvedSkill = nestedChoicesDict.Count > 0
+                            ? catalog.ResolveTemplate(expanded, nestedChoicesDict)
+                            : expanded;
+                        if (!string.IsNullOrWhiteSpace(resolvedSkill)) {
+                            materializedClassSkills.Add(new MaterializedClassSkill(resolvedSkill, acquisitionLevel));
+                        }
+                    }
+                }
+
+                foreach (var flag in aspect.Flags) {
+                    if (flag != null) {
+                        materializedFlags.Add(flag);
+                    }
+                }
+
+                int aspectMinPrereq = aspect.Choices
+                    .Where(c => c != null)
+                    .Select(c => c.MinimumPrerequisiteCount)
+                    .DefaultIfEmpty(0)
+                    .Max();
+
+                foreach (var slotGrant in aspect.Slots) {
+                    AddMaterializedSlotGrant(
+                        slotGrant,
+                        nestedArray,
+                        nestedChoicesDict,
+                        workingIndex,
+                        aspectScope,
+                        catalog,
+                        classSlot,
+                        clsName,
+                        aspectMinPrereq,
+                        materializedSlots);
+                }
+
+                foreach (var aspectEffect in aspect.Effects) {
+                    if (aspectEffect == null) continue;
+                    Effect applied = nestedArray.Length > 0
+                        ? aspectEffect.ApplyChoices(nestedArray)
+                        : aspectEffect;
+                    applied = applied.ApplyBindings(workingIndex, aspectScope);
+                    materializedEffects.Add(applied);
+
+                    bool effectActive = evalPool == null || applied.Toggle.On(evalPool, safeEquipped);
+                    if (effectActive && applied.Slots.Count > 0) {
+                        foreach (var slotGrant in applied.Slots) {
+                            AddMaterializedSlotGrant(
+                                slotGrant,
+                                Array.Empty<string>(),
+                                nestedChoicesDict,
+                                workingIndex,
+                                aspectScope,
+                                catalog,
+                                classSlot,
+                                clsName,
+                                aspectMinPrereq,
+                                materializedSlots);
+                        }
+                    }
+
+                    if (effectActive && applied.Projection != null && depth < MaxProjectionDepth) {
+                        ProjectFromDirective(
+                            projection: applied.Projection,
+                            depth: depth + 1,
+                            character: character,
+                            catalog: catalog,
+                            classSlot: classSlot,
+                            clsName: clsName,
+                            featureId: featureId,
+                            acquisitionLevel: acquisitionLevel,
+                            assignment: assignment,
+                            originScope: aspectScope,
+                            safeEquipped: safeEquipped,
+                            baseEffectPool: baseEffectPool,
+                            workingBindings: workingBindings,
+                            workingIndex: ref workingIndex,
+                            evalPool: ref evalPool,
+                            nestedDescriptors: nestedDescriptors,
+                            materializedEffects: materializedEffects,
+                            materializedClassSkills: materializedClassSkills,
+                            materializedFlags: materializedFlags,
+                            materializedSlots: materializedSlots,
+                            nextNestedOrder: ref nextNestedOrder);
+                    }
+                }
+            }
+        }
+
+        private static void AddMaterializedSlotGrant(
+            SubsystemSlotGrant? slotGrant,
+            string[] positionalChoices,
+            IReadOnlyDictionary<string, object> choicesDict,
+            ChoiceBindingIndex bindings,
+            ChoiceBindingScope scope,
+            IRulesCatalog catalog,
+            ProgressionSlotKey classSlot,
+            string defaultSource,
+            int minPrereq,
+            List<MaterializedSlotGrant> target) {
+            if (slotGrant == null) return;
+            var expanded = positionalChoices.Length > 0
+                ? slotGrant.ApplyChoices(positionalChoices)
+                : slotGrant;
+            expanded = expanded.ApplyBindings(bindings, scope);
+
+            string subsystem = choicesDict.Count > 0 ? catalog.ResolveTemplate(expanded.Subsystem, choicesDict) : expanded.Subsystem;
+            string slotGroup = choicesDict.Count > 0 ? catalog.ResolveTemplate(expanded.SlotGroup, choicesDict) : expanded.SlotGroup;
+            string element = choicesDict.Count > 0 ? catalog.ResolveTemplate(expanded.Element, choicesDict) : expanded.Element;
+            string source = choicesDict.Count > 0 ? catalog.ResolveTemplate(expanded.Source, choicesDict) : expanded.Source;
+            if (string.IsNullOrWhiteSpace(source)) {
+                source = defaultSource;
+            }
+
+            if (!string.IsNullOrWhiteSpace(subsystem) &&
+                !string.IsNullOrWhiteSpace(slotGroup) &&
+                !string.IsNullOrWhiteSpace(element) &&
+                !string.IsNullOrWhiteSpace(source)) {
+                target.Add(new MaterializedSlotGrant(subsystem, slotGroup, element, source, classSlot, minPrereq));
+            }
+        }
+
+        private static List<(SubsystemElement Element, string ParentChoiceId)> ResolveProjectionTargets(
+            ChoiceBindingIndex index,
+            IRulesCatalog catalog,
+            EffectProjection projection,
+            ChoiceBindingScope originScope) {
+            var results = new List<(SubsystemElement, string)>();
+            string trimmed = projection.From.Trim();
+            ChoiceScopeKind kind = ChoiceScopeKind.Local;
+            string innerExpr = trimmed;
+
+            int colonIdx = trimmed.IndexOf(':');
+            if (colonIdx > 0) {
+                string prefix = trimmed.Substring(0, colonIdx).Trim();
+                if (string.Equals(prefix, "local", StringComparison.OrdinalIgnoreCase)) {
+                    kind = ChoiceScopeKind.Local;
+                    innerExpr = trimmed.Substring(colonIdx + 1).Trim();
+                } else if (string.Equals(prefix, "source", StringComparison.OrdinalIgnoreCase)) {
+                    kind = ChoiceScopeKind.Source;
+                    innerExpr = trimmed.Substring(colonIdx + 1).Trim();
+                } else if (string.Equals(prefix, "character", StringComparison.OrdinalIgnoreCase)) {
+                    kind = ChoiceScopeKind.Character;
+                    innerExpr = trimmed.Substring(colonIdx + 1).Trim();
+                }
+            }
+
+            if (string.IsNullOrWhiteSpace(innerExpr)) {
+                return results;
+            }
+
+            string[] parts = innerExpr.Split('.');
+            if (parts.Length == 0 || string.IsNullOrWhiteSpace(parts[0])) {
+                return results;
+            }
+
+            ChoiceBindingScope queryScope = ResolveEffectiveScope(kind, originScope);
+            var matching = index.GetBindings(parts[0], queryScope);
+            if (matching.Count == 0) {
+                return results;
+            }
+
+            if (parts.Length == 1) {
+                for (int i = 0; i < matching.Count; i++) {
+                    var b = matching[i];
+                    SubsystemElement? target = string.IsNullOrEmpty(projection.Catalog)
+                        ? (b.Element ?? LookupCatalogElement(catalog, null, b.Value))
+                        : LookupCatalogElement(catalog, projection.Catalog, b.Value);
+                    if (target != null) {
+                        results.Add((target, b.ChoiceId));
+                    }
+                }
+                return results;
+            }
+
+            for (int i = 0; i < matching.Count; i++) {
+                var b = matching[i];
+                if (b.Element == null) {
+                    continue;
+                }
+
+                object? current = b.Element;
+                bool found = true;
+                for (int p = 1; p < parts.Length; p++) {
+                    if (!TryTraverse(current, parts[p], out current)) {
+                        found = false;
+                        break;
+                    }
+                }
+
+                if (!found || current == null) {
+                    continue;
+                }
+
+                var names = new List<string>();
+                FlattenValue(current, names);
+                for (int n = 0; n < names.Count; n++) {
+                    var target = LookupCatalogElement(catalog, projection.Catalog, names[n]);
+                    if (target != null) {
+                        results.Add((target, b.ChoiceId));
+                    }
+                }
+            }
+
+            return results;
+        }
+
+        private static SubsystemElement? LookupCatalogElement(IRulesCatalog catalog, string? catalogName, string elementName) {
+            if (catalog == null || string.IsNullOrWhiteSpace(elementName)) {
+                return null;
+            }
+
+            if (!string.IsNullOrWhiteSpace(catalogName)) {
+                string key = catalogName!.Trim();
+                if (string.Equals(key, "feats", StringComparison.OrdinalIgnoreCase)) {
+                    return catalog.TryGetFeat(elementName, out var feat) ? feat : null;
+                }
+
+                const string subPrefix = "subsystems:";
+                if (key.StartsWith(subPrefix, StringComparison.OrdinalIgnoreCase)) {
+                    key = key.Substring(subPrefix.Length).Trim();
+                }
+
+                if (catalog.Subsystems != null &&
+                    catalog.TryGetSubsystem(key, out var subDef) &&
+                    subDef.Elements.TryGetValue(elementName, out var elem)) {
+                    return elem;
+                }
+                return null;
+            }
+
+            if (catalog.TryGetFeat(elementName, out var fallbackFeat)) {
+                return fallbackFeat;
+            }
+
+            if (catalog.Subsystems != null) {
+                foreach (var subDef in catalog.Subsystems.Values) {
+                    if (subDef.Elements.TryGetValue(elementName, out var elem)) {
+                        return elem;
+                    }
+                }
+            }
+
+            return null;
         }
 
         public IReadOnlyList<ChoiceBinding> GetBindings(string keyOrId, ChoiceBindingScope scope) {
@@ -253,7 +895,10 @@ namespace PlayMore35.CharacterChoices {
                 return Array.Empty<ChoiceBinding>();
             }
 
+            List<ChoiceBinding>? exactProjectionMatches = null;
             var results = new List<ChoiceBinding>();
+            bool hasProjectionScope = scope.Kind == ChoiceScopeKind.Local && !string.IsNullOrEmpty(scope.ProjectionScopeId);
+
             for (int i = 0; i < _bindings.Count; i++) {
                 var b = _bindings[i];
                 if (!MatchesScope(b, scope)) {
@@ -261,8 +906,18 @@ namespace PlayMore35.CharacterChoices {
                 }
                 if (string.Equals(b.Key, keyOrId, StringComparison.OrdinalIgnoreCase) ||
                     string.Equals(b.ChoiceId, keyOrId, StringComparison.OrdinalIgnoreCase)) {
-                    results.Add(b);
+                    if (hasProjectionScope &&
+                        string.Equals(b.ProjectionScopeId, scope.ProjectionScopeId, StringComparison.OrdinalIgnoreCase)) {
+                        if (exactProjectionMatches == null) exactProjectionMatches = new List<ChoiceBinding>();
+                        exactProjectionMatches.Add(b);
+                    } else {
+                        results.Add(b);
+                    }
                 }
+            }
+
+            if (exactProjectionMatches != null && exactProjectionMatches.Count > 0) {
+                return exactProjectionMatches.AsReadOnly();
             }
 
             return results.Count == 0 ? (IReadOnlyList<ChoiceBinding>)Array.Empty<ChoiceBinding>() : results.AsReadOnly();
@@ -458,9 +1113,16 @@ namespace PlayMore35.CharacterChoices {
 
             switch (scope.Kind) {
                 case ChoiceScopeKind.Local:
-                    return scope.Slot != null &&
-                           binding.Slot.Equals(scope.Slot) &&
-                           string.Equals(binding.FeatureId, scope.FeatureId ?? "", StringComparison.OrdinalIgnoreCase);
+                    if (scope.Slot == null ||
+                        !binding.Slot.Equals(scope.Slot) ||
+                        !string.Equals(binding.FeatureId, scope.FeatureId ?? "", StringComparison.OrdinalIgnoreCase)) {
+                        return false;
+                    }
+                    if (!string.IsNullOrEmpty(scope.ProjectionScopeId)) {
+                        return string.IsNullOrEmpty(binding.ProjectionScopeId) ||
+                               string.Equals(binding.ProjectionScopeId, scope.ProjectionScopeId, StringComparison.OrdinalIgnoreCase);
+                    }
+                    return true;
 
                 case ChoiceScopeKind.Source:
                     return !string.IsNullOrEmpty(scope.Source) &&

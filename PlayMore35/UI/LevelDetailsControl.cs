@@ -164,7 +164,8 @@ namespace PlayMore35.UI {
                 cfCol.Controls.Add(CreateEmptySectionLabel($"No new class features at {levelSummary.ClassName} {levelSummary.ClassLevel}."));
             } else {
                 foreach (var granted in grantedFeatures) {
-                    if (granted.ClassFeature.Choices.Count > 0 || granted.SelectedChoices.Count > 0) {
+                    var effectiveDescriptors = session.ChoiceBindings.GetEffectiveDescriptors(granted.Slot, granted.ClassFeature);
+                    if (effectiveDescriptors.Count > 0 || granted.SelectedChoices.Count > 0) {
                         var cfNodes = ChoiceDescriptorResolver.ResolveClassFeatureChoiceNodes(session, granted, levelNumber);
                         var cfCard = new ClassFeatureSlotCard(granted, cfNodes);
 

@@ -116,11 +116,12 @@ namespace PlayMore35.Subsystems {
             new StatView(GetStatisticName(propertyName), GetProperty<int>(propertyName));
 
         private static readonly HashSet<string> DedicatedJsonKeys = new HashSet<string>(StringComparer.OrdinalIgnoreCase) {
-            "verbs", "effects", "choices", "class skills", "subsystems", "flags", "parameters", "stats"
+            "verbs", "effects", "choices", "class skills", "subsystems", "flags", "parameters", "stats", "aspects"
         };
 
         public Dictionary<string, List<SubsystemStep>> Verbs { get; } = new Dictionary<string, List<SubsystemStep>>(StringComparer.OrdinalIgnoreCase);
         public Dictionary<string, List<Effect>> Effects { get; } = new Dictionary<string, List<Effect>>(StringComparer.OrdinalIgnoreCase);
+        public Dictionary<string, SubsystemElementAspect> Aspects { get; } = new Dictionary<string, SubsystemElementAspect>(StringComparer.OrdinalIgnoreCase);
         public List<ChoiceDescriptor> Choices { get; } = new List<ChoiceDescriptor>();
         public List<string> ClassSkills { get; } = new List<string>();
         public List<string> Subsystems { get; } = new List<string>();
@@ -162,6 +163,14 @@ namespace PlayMore35.Subsystems {
                 }
             }
 
+            if (json["aspects"] is JObject aspectsObj) {
+                foreach (var prop in aspectsObj.Properties()) {
+                    if (prop.Value is JObject aspectObj) {
+                        Aspects[prop.Name] = new SubsystemElementAspect(aspectObj);
+                    }
+                }
+            }
+
             ClassSkills.ReadJson("class skills", json);
             Subsystems.ReadJson("subsystems", json);
             ReadJsonArray(json, "choices", Choices, x => new ChoiceDescriptor(x));
@@ -188,6 +197,39 @@ namespace PlayMore35.Subsystems {
         public IReadOnlyList<Effect> GetEffects(string category) {
             if (string.IsNullOrEmpty(category)) return new List<Effect>();
             return Effects.TryGetValue(category, out var list) ? list : (IReadOnlyList<Effect>)new List<Effect>();
+        }
+
+        public bool TryGetAspect(string? aspectName, out SubsystemElementAspect? aspect) {
+            aspect = null;
+            if (string.IsNullOrWhiteSpace(aspectName)) {
+                return false;
+            }
+
+            if (Aspects.TryGetValue(aspectName!, out var explicitAspect)) {
+                aspect = explicitAspect;
+                return true;
+            }
+
+            bool isPassive = string.Equals(aspectName, "passive", StringComparison.OrdinalIgnoreCase);
+            Effects.TryGetValue(aspectName!, out var categoryEffects);
+            bool hasCategoryEffects = categoryEffects != null && categoryEffects.Count > 0;
+            bool hasPassiveTopLevel = isPassive && (ClassSkills.Count > 0 || Flags.Count > 0 || Choices.Count > 0);
+
+            if (!hasCategoryEffects && !hasPassiveTopLevel) {
+                return false;
+            }
+
+            var synthesized = new SubsystemElementAspect();
+            if (categoryEffects != null) {
+                synthesized.Effects.AddRange(categoryEffects);
+            }
+            if (isPassive) {
+                synthesized.ClassSkills.AddRange(ClassSkills);
+                synthesized.Flags.AddRange(Flags);
+                synthesized.Choices.AddRange(Choices);
+            }
+            aspect = synthesized;
+            return true;
         }
 
         public JToken ToJson() {
@@ -221,6 +263,14 @@ namespace PlayMore35.Subsystems {
                     effectsObj[kvp.Key] = new JArray(kvp.Value.Select(x => x.ToJson()));
                 }
                 json["effects"] = effectsObj;
+            }
+
+            if (Aspects.Count > 0) {
+                var aspectsObj = new JObject();
+                foreach (var kvp in Aspects) {
+                    aspectsObj[kvp.Key] = kvp.Value.ToJson();
+                }
+                json["aspects"] = aspectsObj;
             }
 
             json.AddList("choices", Choices);

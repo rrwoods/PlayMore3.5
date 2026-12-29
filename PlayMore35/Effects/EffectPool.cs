@@ -28,7 +28,7 @@ namespace PlayMore35.Effects {
 
         public string CreatureType { get; private set; } = "";
         public List<string> SubTypes { get; } = new List<string>();
-        public ChoiceBindingIndex ChoiceBindings { get; }
+        public ChoiceBindingIndex ChoiceBindings { get; private set; }
         private readonly List<GrantedClassSkill> grantedClassSkills = new List<GrantedClassSkill>();
         private readonly List<Statistic> evaluationStack = new List<Statistic>();
 
@@ -86,9 +86,13 @@ namespace PlayMore35.Effects {
             effects.Add(baseUses);
         }
 
-        private EffectPool(EffectPool source) {
+        private EffectPool(EffectPool source)
+            : this(source, source.ChoiceBindings) {
+        }
+
+        private EffectPool(EffectPool source, ChoiceBindingIndex choiceBindings) {
             character = source.character;
-            ChoiceBindings = source.ChoiceBindings;
+            ChoiceBindings = choiceBindings ?? ChoiceBindingIndex.Empty;
             featSlots = new Dictionary<string, int>(source.featSlots);
             stats = new Dictionary<string, Statistic>(source.stats);
             controllableFlags = new Dictionary<string, ControllableFlag>(source.controllableFlags);
@@ -100,6 +104,14 @@ namespace PlayMore35.Effects {
             SubTypes.AddRange(source.SubTypes);
             grantedClassSkills = new List<GrantedClassSkill>(source.grantedClassSkills);
             evaluationStack = new List<Statistic>(source.evaluationStack);
+        }
+
+        internal void SetChoiceBindings(ChoiceBindingIndex choiceBindings) {
+            ChoiceBindings = choiceBindings ?? ChoiceBindingIndex.Empty;
+        }
+
+        internal EffectPool WithChoiceBindings(ChoiceBindingIndex choiceBindings) {
+            return new EffectPool(this, choiceBindings);
         }
 
         internal void PushEvaluating(Statistic stat) {
