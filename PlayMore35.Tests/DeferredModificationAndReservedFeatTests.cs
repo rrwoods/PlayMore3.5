@@ -40,7 +40,7 @@ namespace PlayMore35.Tests {
         [TestMethod]
         public void Catalog_LoadsShadowShaperAndSocialProficiencyAsFutureOnlyTopStripAcfsAndRoundTrips() {
             Assert.IsTrue(SharedCatalog.TryGetFeatureModification("shadow_shaper", out var shadow));
-            Assert.AreEqual("Shadow Shaper", shadow.Name);
+            Assert.AreEqual("shadow shaper", shadow.Name);
             Assert.IsFalse(shadow.IsFeatureVariant);
             Assert.IsTrue(shadow.IsTopStripTrade);
             CollectionAssert.AreEqual(new[] { "Wizard" }, shadow.Classes.ToList());
@@ -53,7 +53,7 @@ namespace PlayMore35.Tests {
                 string.Equals(d.ReplacesFeature, "bonus feat", StringComparison.OrdinalIgnoreCase)));
 
             Assert.IsTrue(SharedCatalog.TryGetFeatureModification("social_proficiency", out var social));
-            Assert.AreEqual("Social Proficiency", social.Name);
+            Assert.AreEqual("social proficiency", social.Name);
             Assert.IsFalse(social.IsFeatureVariant);
             Assert.IsTrue(social.IsTopStripTrade);
             CollectionAssert.AreEqual(new[] { "Wizard" }, social.Classes.ToList());
@@ -166,7 +166,7 @@ namespace PlayMore35.Tests {
             Assert.IsTrue(evasion.IsDeferred);
             Assert.IsFalse(evasion.CanRestore);
             Assert.AreEqual("whirling_frenzy", evasion.SourceModificationId);
-            Assert.AreEqual("Whirling Frenzy", evasion.SourceModificationName);
+            Assert.AreEqual("whirling frenzy", evasion.SourceModificationName);
             Assert.AreEqual(slot1, evasion.SourceModificationSlot);
             CollectionAssert.AreEqual(new[] { "indomitable will" }, evasion.ReplacedFeatureNames.ToList());
 
@@ -290,14 +290,14 @@ namespace PlayMore35.Tests {
             var evasionRow = proj14.Features.Single(f => f.FeatureId == "Evasion (Whirling Frenzy)");
             Assert.IsTrue(evasionRow.IsDeferred);
             Assert.IsFalse(evasionRow.CanRestore);
-            Assert.AreEqual("via Whirling Frenzy (Barbarian 1)", evasionRow.SubheaderText);
+            Assert.AreEqual("via whirling frenzy (Barbarian 1)", evasionRow.SubheaderText);
             CollectionAssert.AreEqual(new[] { "indomitable will" }, evasionRow.ReplacedFeatureNames.ToList());
 
             var details = tabControl.LevelDetailsControl;
             var evasionCard = details.ClassFeatureSlotCards.Single(c => c.Row.FeatureId == "Evasion (Whirling Frenzy)");
             Assert.AreEqual("indomitable will", evasionCard.ReplacedHeaderText);
             Assert.AreEqual("evasion (while in whirling frenzy)", evasionCard.TitleText);
-            Assert.AreEqual("via Whirling Frenzy (Barbarian 1)", evasionCard.SubheaderText);
+            Assert.AreEqual("via whirling frenzy (Barbarian 1)", evasionCard.SubheaderText);
             Assert.IsNull(evasionCard.RestoreButton, "Deferred replacements must not expose a local undo button.");
             Assert.IsTrue(evasionCard.Chrome.UseDashedLeftAccent);
 
@@ -349,7 +349,7 @@ namespace PlayMore35.Tests {
             // Top strip at Wizard 1 shows applied Shadow Shaper diff with restore button
             Assert.AreEqual(1, details.TopStripTradeRows.Count);
             Assert.AreEqual("shadow_shaper", details.TopStripTradeRows[0].ModificationId);
-            Assert.AreEqual("Shadow Shaper", details.TopStripTradeRows[0].ModificationNameText);
+            Assert.AreEqual("shadow shaper", details.TopStripTradeRows[0].ModificationNameText);
             Assert.IsNotNull(details.TopStripTradeRows[0].RestoreButton);
 
             // Navigate to Wizard 5
@@ -357,19 +357,19 @@ namespace PlayMore35.Tests {
             var proj5 = tabControl.Coordinator.GetLevelModificationProjection(4);
             Assert.AreEqual(1, proj5.ReservedFeatSlots.Count);
             Assert.AreEqual("Wizard Feat", proj5.ReservedFeatSlots[0].SlotLabel);
-            Assert.AreEqual("Reserved by Shadow Shaper (Wizard 1)", proj5.ReservedFeatSlots[0].ReservedByText);
+            Assert.AreEqual("Reserved by shadow shaper (Wizard 1)", proj5.ReservedFeatSlots[0].ReservedByText);
 
             // Feats column has no active Wizard Feat card and 1 struck-through reserved feat card
             Assert.AreEqual(0, details.FeatSlotCards.Count);
             Assert.AreEqual(1, details.ReservedFeatSlotCards.Count);
             var reservedCard = details.ReservedFeatSlotCards[0];
             Assert.AreEqual("WIZARD FEAT", reservedCard.SlotLabel);
-            Assert.AreEqual("Reserved by Shadow Shaper (Wizard 1)", reservedCard.ReservedByText);
+            Assert.AreEqual("Reserved by shadow shaper (Wizard 1)", reservedCard.ReservedByText);
             Assert.IsTrue(reservedCard.Chrome.UseDashedLeftAccent);
 
             // Features column shows deferred Shadow Shaper (5th) card with dashed steel accent and no local undo
             var deferredCard = details.ClassFeatureSlotCards.Single(c => c.Row.FeatureId == "Shadow Shaper (5th)");
-            Assert.AreEqual("via Shadow Shaper (Wizard 1)", deferredCard.SubheaderText);
+            Assert.AreEqual("via shadow shaper (Wizard 1)", deferredCard.SubheaderText);
             Assert.IsNull(deferredCard.RestoreButton);
             Assert.IsTrue(deferredCard.Chrome.UseDashedLeftAccent);
 

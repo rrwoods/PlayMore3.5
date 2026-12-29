@@ -325,7 +325,7 @@
           "description": "On a good pact, suppress or reveal a vestige's physical sign at will as a swift action. Cannot suppress the sign of a poor pact.",
           "effects": [
             {
-              "name": "Suppress Sign",
+              "name": "suppress sign",
               "active": {
                 "conditional": {
                   "left": {
@@ -404,7 +404,7 @@
           ],
           "effects": [
             {
-              "name": "Pact Augmentation",
+              "name": "pact augmentation",
               "active": {
                 "conditional": {
                   "left": {
@@ -627,7 +627,7 @@
               ]
             },
             {
-              "name": "Pact Augmentation (DR)",
+              "name": "pact augmentation (DR)",
               "active": {
                 "all": [
                   {
@@ -665,7 +665,7 @@
               ]
             },
             {
-              "name": "Pact Augmentation (Acid Resistance)",
+              "name": "pact augmentation (acid resistance)",
               "active": {
                 "all": [
                   {
@@ -703,7 +703,7 @@
               ]
             },
             {
-              "name": "Pact Augmentation (Cold Resistance)",
+              "name": "pact augmentation (cold resistance)",
               "active": {
                 "all": [
                   {
@@ -741,7 +741,7 @@
               ]
             },
             {
-              "name": "Pact Augmentation (Electricity Resistance)",
+              "name": "pact augmentation (electricity resistance)",
               "active": {
                 "all": [
                   {
@@ -779,7 +779,7 @@
               ]
             },
             {
-              "name": "Pact Augmentation (Fire Resistance)",
+              "name": "pact augmentation (fire resistance)",
               "active": {
                 "all": [
                   {
@@ -817,7 +817,7 @@
               ]
             },
             {
-              "name": "Pact Augmentation (Sonic Resistance)",
+              "name": "pact augmentation (sonic resistance)",
               "active": {
                 "all": [
                   {
@@ -878,7 +878,7 @@
           "description": "While bound to at least one vestige, you are immune to fear effects.",
           "effects": [
             {
-              "name": "Soul Guardian (Immune to Fear)",
+              "name": "soul guardian (immune to fear)",
               "active": {
                 "conditional": {
                   "left": {
@@ -913,7 +913,7 @@
           "description": "While bound to at least one vestige, if you fail a saving throw against an enchantment spell or effect, you can attempt a second save 1 round later at the same DC.",
           "effects": [
             {
-              "name": "Soul Guardian (Slippery Mind)",
+              "name": "soul guardian (slippery mind)",
               "active": {
                 "conditional": {
                   "left": {
@@ -956,7 +956,7 @@
           "description": "While bound to at least one vestige, you are immune to energy drain and negative levels.",
           "effects": [
             {
-              "name": "Soul Guardian (Immune to Energy Drain and Negative Levels)",
+              "name": "soul guardian (immune to energy drain and negative levels)",
               "active": {
                 "conditional": {
                   "left": {
@@ -1006,7 +1006,7 @@
           "description": "While bound to at least one vestige, you are immune to all mind-affecting spells and abilities.",
           "effects": [
             {
-              "name": "Soul Guardian (Mind Blank)",
+              "name": "soul guardian (mind blank)",
               "active": {
                 "conditional": {
                   "left": {
@@ -2287,7 +2287,7 @@
           "description": "Your land speed increases by +10 feet when wearing no armor, light armor, or medium armor and not carrying a heavy load. Apply this bonus before modifying speed for load carried or armor worn.",
           "effects": [
             {
-              "name": "Fast movement",
+              "name": "fast movement",
               "active": {
                 "all": [
                   {
@@ -2335,7 +2335,7 @@
           "description": "You do not automatically know how to read and write. You may spend 2 skill points to gain literacy in all languages you can speak, or gain a level in any other class to become literate automatically.",
           "effects": [
             {
-              "name": "Illiteracy",
+              "name": "illiteracy",
               "text": [
                 {
                   "category": "Languages",
@@ -2370,7 +2370,7 @@
           ],
           "effects": [
             {
-              "name": "Rage uses",
+              "name": "rage uses",
               "modifiers": [
                 {
                   "affects": "Rage uses",
@@ -2400,7 +2400,7 @@
               ]
             },
             {
-              "name": "Rage duration",
+              "name": "rage duration",
               "modifiers": [
                 {
                   "affects": "Rage duration",
@@ -2419,7 +2419,7 @@
               ]
             },
             {
-              "name": "Rage",
+              "name": "rage",
               "active": {
                 "all": [
                   {
@@ -2475,7 +2475,7 @@
               ]
             },
             {
-              "name": "Rage",
+              "name": "rage",
               "active": {
                 "flag": "Rage"
               },
@@ -2508,7 +2508,7 @@
           "description": "Retain your Dexterity bonus to AC even if caught flat-footed or struck by an invisible attacker (still lost if immobilized). If you already have uncanny dodge from another class, you automatically gain improved uncanny dodge instead.",
           "effects": [
             {
-              "name": "Uncanny dodge",
+              "name": "uncanny dodge",
               "flags": [
                 "Uncanny dodge"
               ],
@@ -2529,7 +2529,7 @@
           "description": "Gain a +1 bonus on Reflex saves made to avoid traps and a +1 dodge bonus to AC against attacks made by traps (+1 every three barbarian levels thereafter; stacks with trap sense from other classes).",
           "effects": [
             {
-              "name": "Trap sense",
+              "name": "trap sense",
               "modifiers": [
                 {
                   "affects": "Trap sense",
@@ -2605,7 +2605,7 @@
           "description": "You can no longer be flanked. Denies a rogue sneak attack by flanking unless the attacker has at least 4 more rogue levels than your total levels in classes granting uncanny dodge.",
           "effects": [
             {
-              "name": "Improved uncanny dodge",
+              "name": "improved uncanny dodge",
               "text": [
                 {
                   "category": "Def Options",
@@ -2630,7 +2630,7 @@
           "description": "Subtract 1 from the damage you take each time you are dealt damage from a weapon or a natural attack (cannot reduce damage below 0). Increases by 1 every three barbarian levels thereafter.",
           "effects": [
             {
-              "name": "Damage reduction",
+              "name": "damage reduction",
               "modifiers": [
                 {
                   "affects": "Barbarian DR",
@@ -2694,7 +2694,7 @@
           "description": "Your bonuses while raging increase to +6 Strength, +6 Constitution, and a +3 morale bonus on Will saves (AC penalty remains -2).",
           "effects": [
             {
-              "name": "Greater rage",
+              "name": "greater rage",
               "active": {
                 "all": [
                   {
@@ -2777,7 +2777,7 @@
           "description": "While raging, gain a +4 bonus on Will saves to resist enchantment spells (stacks with all other modifiers, including the rage morale bonus on Will saves).",
           "effects": [
             {
-              "name": "Indomitable will",
+              "name": "indomitable will",
               "active": {
                 "flag": "Rage"
               },
@@ -2855,7 +2855,7 @@
           "description": "Your bonuses while raging increase to +8 Strength, +8 Constitution, and a +4 morale bonus on Will saves (AC penalty remains -2).",
           "effects": [
             {
-              "name": "Mighty rage",
+              "name": "mighty rage",
               "active": {
                 "flag": "Rage"
               },

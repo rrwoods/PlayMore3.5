@@ -1,7 +1,7 @@
 [
   {
     "id": "spiritual_totem",
-    "name": "Spiritual Totem",
+    "name": "spiritual totem",
     "is_feature_variant": false,
     "classes": [
       "Barbarian"
@@ -37,7 +37,7 @@
   },
   {
     "id": "whirling_frenzy",
-    "name": "Whirling Frenzy",
+    "name": "whirling frenzy",
     "is_feature_variant": true,
     "classes": [
       "Barbarian"
@@ -72,7 +72,7 @@
   },
   {
     "id": "elemental_companion",
-    "name": "Elemental Companion",
+    "name": "elemental companion",
     "is_feature_variant": false,
     "classes": [
       "Druid"
@@ -109,7 +109,7 @@
   },
   {
     "id": "dragonscale_husk",
-    "name": "Dragonscale Husk",
+    "name": "dragonscale husk",
     "is_feature_variant": false,
     "levels": [
       1
@@ -132,7 +132,7 @@
   },
   {
     "id": "skilled_city_dweller_ride",
-    "name": "Skilled City-Dweller (Ride → Tumble)",
+    "name": "skilled city-dweller (Ride → Tumble)",
     "is_feature_variant": false,
     "levels": [
       1
@@ -147,7 +147,7 @@
   },
   {
     "id": "skilled_city_dweller_handle_animal",
-    "name": "Skilled City-Dweller (Handle Animal → Gather Information)",
+    "name": "skilled city-dweller (Handle Animal → Gather Information)",
     "is_feature_variant": false,
     "levels": [
       1
@@ -162,7 +162,7 @@
   },
   {
     "id": "skilled_city_dweller_knowledge_nature",
-    "name": "Skilled City-Dweller (Knowledge (nature) → Knowledge (local))",
+    "name": "skilled city-dweller (Knowledge (nature) → Knowledge (local))",
     "is_feature_variant": false,
     "levels": [
       1
@@ -177,7 +177,7 @@
   },
   {
     "id": "skilled_city_dweller_survival",
-    "name": "Skilled City-Dweller (Survival → Sense Motive)",
+    "name": "skilled city-dweller (Survival → Sense Motive)",
     "is_feature_variant": false,
     "levels": [
       1
@@ -192,7 +192,7 @@
   },
   {
     "id": "shadow_shaper",
-    "name": "Shadow Shaper",
+    "name": "shadow shaper",
     "is_feature_variant": false,
     "classes": [
       "Wizard"
@@ -253,7 +253,7 @@
   },
   {
     "id": "social_proficiency",
-    "name": "Social Proficiency",
+    "name": "social proficiency",
     "is_feature_variant": false,
     "classes": [
       "Wizard"

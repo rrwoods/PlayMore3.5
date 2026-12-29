@@ -21,7 +21,7 @@ namespace PlayMore35.Tests {
         [TestMethod]
         public void Catalog_LoadsSpiritualTotemAcfWithChoiceBearingFeature() {
             Assert.IsTrue(SharedCatalog.TryGetFeatureModification("spiritual_totem", out var mod));
-            Assert.AreEqual("Spiritual Totem", mod.Name);
+            Assert.AreEqual("spiritual totem", mod.Name);
             Assert.IsFalse(mod.IsFeatureVariant);
             CollectionAssert.Contains(mod.Classes.ToList(), "Barbarian");
             CollectionAssert.Contains(mod.Levels.ToList(), 1);
@@ -50,7 +50,7 @@ namespace PlayMore35.Tests {
         [TestMethod]
         public void Catalog_LoadsWhirlingFrenzyCfvForBarbarianLevel1() {
             Assert.IsTrue(SharedCatalog.TryGetFeatureModification("whirling_frenzy", out var mod));
-            Assert.AreEqual("Whirling Frenzy", mod.Name);
+            Assert.AreEqual("whirling frenzy", mod.Name);
             Assert.IsTrue(mod.IsFeatureVariant);
             CollectionAssert.Contains(mod.Classes.ToList(), "Barbarian");
             CollectionAssert.Contains(mod.Levels.ToList(), 1);
@@ -106,7 +106,7 @@ namespace PlayMore35.Tests {
             Assert.IsTrue(resolved.HasFeature("Spiritual Totem"));
             var totem = lvl.Features.Single(f => f.Feature.Id == "Spiritual Totem");
             Assert.AreEqual("spiritual_totem", totem.SourceModificationId);
-            Assert.AreEqual("Spiritual Totem", totem.SourceModificationName);
+            Assert.AreEqual("spiritual totem", totem.SourceModificationName);
             Assert.IsFalse(totem.IsFeatureVariant);
             Assert.IsTrue(totem.CanRestore);
             CollectionAssert.AreEqual(new[] { "fast movement" }, totem.ReplacedFeatureNames.ToList());

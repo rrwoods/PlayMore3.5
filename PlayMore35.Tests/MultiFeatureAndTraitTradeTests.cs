@@ -56,7 +56,7 @@ namespace PlayMore35.Tests {
         [TestMethod]
         public void Catalog_LoadsElementalCompanionMultiFeatureAcf() {
             Assert.IsTrue(SharedCatalog.TryGetFeatureModification("elemental_companion", out var mod));
-            Assert.AreEqual("Elemental Companion", mod.Name);
+            Assert.AreEqual("elemental companion", mod.Name);
             Assert.IsFalse(mod.IsFeatureVariant);
             CollectionAssert.Contains(mod.Classes.ToList(), "Druid");
             CollectionAssert.Contains(mod.Levels.ToList(), 1);
@@ -71,7 +71,7 @@ namespace PlayMore35.Tests {
         [TestMethod]
         public void Catalog_LoadsDragonscaleHuskWithProficiencyTradeFieldsAndRoundTrips() {
             Assert.IsTrue(SharedCatalog.TryGetFeatureModification("dragonscale_husk", out var mod));
-            Assert.AreEqual("Dragonscale Husk", mod.Name);
+            Assert.AreEqual("dragonscale husk", mod.Name);
             Assert.IsFalse(mod.IsFeatureVariant);
             Assert.AreEqual(0, mod.Classes.Count, "Dragonscale Husk is class-agnostic (any class granting heavy armor at 1st).");
             CollectionAssert.AreEqual(new[] { 1 }, mod.Levels.ToList());
@@ -326,14 +326,14 @@ namespace PlayMore35.Tests {
 
             var cards = GetVisibleDetailedCards(drawer);
             // With HideInvalidChoices = true (default), Dragonscale Husk is filtered out until unchecked
-            Assert.IsFalse(cards.Any(c => c.TitleText == "Dragonscale Husk"),
+            Assert.IsFalse(cards.Any(c => c.TitleText == "dragonscale husk"),
                 "Dragonscale Husk requires Dragonblood subtype and should be filtered when Hide invalid is checked.");
-            var rideCard = cards.Single(c => c.TitleText == "Skilled City-Dweller (Ride → Tumble)");
+            var rideCard = cards.Single(c => c.TitleText == "skilled city-dweller (Ride → Tumble)");
             Assert.AreEqual("Replaces Ride class skill", rideCard.MetadataText);
 
             drawer.HideInvalidChoices = false;
             cards = GetVisibleDetailedCards(drawer);
-            var huskCard = cards.Single(c => c.TitleText == "Dragonscale Husk");
+            var huskCard = cards.Single(c => c.TitleText == "dragonscale husk");
             Assert.AreEqual("Replaces all armor proficiencies", huskCard.MetadataText);
 
             // Select Dragonscale Husk from picker
@@ -347,7 +347,7 @@ namespace PlayMore35.Tests {
             Assert.AreEqual(1, updatedProj.TopStrip.AppliedTrades.Count);
             Assert.AreEqual("dragonscale_husk", updatedProj.TopStrip.AppliedTrades[0].ModificationId);
             Assert.AreEqual("all armor proficiencies", updatedProj.TopStrip.AppliedTrades[0].ReplacedTraitText);
-            Assert.AreEqual("Dragonscale Husk", updatedProj.TopStrip.AppliedTrades[0].ModificationName);
+            Assert.AreEqual("dragonscale husk", updatedProj.TopStrip.AppliedTrades[0].ModificationName);
             Assert.IsTrue(updatedProj.TopStrip.AppliedTrades[0].CanRestore);
             Assert.AreEqual(1, updatedProj.TopStrip.AppliedTrades[0].Warnings.Count);
         }
@@ -397,7 +397,7 @@ namespace PlayMore35.Tests {
             Assert.AreEqual(1, details.TopStripTradeRows.Count);
             var huskRow = details.TopStripTradeRows[0];
             Assert.AreEqual("all armor proficiencies", huskRow.ReplacedTraitText);
-            Assert.AreEqual("Dragonscale Husk", huskRow.ModificationNameText);
+            Assert.AreEqual("dragonscale husk", huskRow.ModificationNameText);
             Assert.IsNotNull(huskRow.WarningBadge);
             Assert.IsTrue(huskRow.WarningBadge!.Visible);
             Assert.AreEqual("⚠", huskRow.WarningBadge.Text);
@@ -452,7 +452,7 @@ namespace PlayMore35.Tests {
             Assert.IsTrue(drawer.Visible);
             drawer.HideInvalidChoices = false;
             var elemCard = GetVisibleDetailedCards(drawer)
-                .Single(c => c.TitleText == "Elemental Companion");
+                .Single(c => c.TitleText == "elemental companion");
             Assert.AreEqual("Replaces animal companion + wild empathy", elemCard.MetadataText);
 
             drawer.SearchText = "Elemental";

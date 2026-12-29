@@ -45,7 +45,7 @@ Present the proposed configuration for human verification:
 
 1. **Class Chassis & Subsystems**: Show the exact proposed top-level `CharacterClass` JSON and `subsystems` wiring (for existing classes, highlight changes from the current entry).
 2. **Per-Feature Proposals (Grouped by Level)**: For every level and class feature, show:
-   - The **exact proposed JSON block** (`ClassFeature`).
+   - The **exact proposed JSON block** (`ClassFeature`), following the lowercase naming convention in `CODING_STANDARDS.md`.
    - A brief **mechanical mapping note** citing `docs/rules/` (flagging narrative/DM-adjudicated text-only `effects` and, for existing classes, whether each feature is added, updated, or unchanged).
 3. **Small Cross-Catalog Additions** (if approved in Gate 1): Show the exact proposed JSON blocks for any other `PlayMore35/Resources/*.json` files.
 

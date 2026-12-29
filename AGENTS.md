@@ -22,7 +22,7 @@ Product destination, architectural invariants, capability frontiers, and anti-go
 
 ### Coding standards
 
-Sole source of truth for code review: `CODING_STANDARDS.md` (C# architecture, WinForms layout and `Designer.cs` conventions, `.csproj` `<SubType>` rules, and testing practices).
+Sole source of truth for code review: `CODING_STANDARDS.md` (C# architecture, WinForms layout and `Designer.cs` conventions, `.csproj` `<SubType>` rules, testing practices, and content JSON conventions).
 
 ### Planning and pre-commit gates
 

@@ -94,20 +94,20 @@ namespace PlayMore35.Tests {
             // Unbound: no Suppress Sign
             Assert.AreEqual(0, session.GetStatistic("bound vestiges").Value);
             Assert.AreEqual(0, session.GetStatistic("good pacts").Value);
-            Assert.IsFalse(session.GetTextEffects()[SPECIAL_ACTIONS].Any(t => t.Name == "Suppress Sign"));
+            Assert.IsFalse(session.GetTextEffects()[SPECIAL_ACTIONS].Any(t => t.Name == "suppress sign"));
 
             // Poor pact: bound vestiges == 1, good pacts == 0 -> still no Suppress Sign
             BindVestige(session, "Amon", "bind_poor_pact", 0);
             Assert.AreEqual(1, session.GetStatistic("bound vestiges").Value);
             Assert.AreEqual(0, session.GetStatistic("good pacts").Value);
-            Assert.IsFalse(session.GetTextEffects()[SPECIAL_ACTIONS].Any(t => t.Name == "Suppress Sign"));
+            Assert.IsFalse(session.GetTextEffects()[SPECIAL_ACTIONS].Any(t => t.Name == "suppress sign"));
 
             // Good pact: good pacts == 1 -> Suppress Sign appears in Special Actions
             UnbindVestige(session, 0);
             BindVestige(session, "Amon", "bind_good_pact", 0);
             Assert.AreEqual(1, session.GetStatistic("bound vestiges").Value);
             Assert.AreEqual(1, session.GetStatistic("good pacts").Value);
-            var suppress = session.GetTextEffects()[SPECIAL_ACTIONS].FirstOrDefault(t => t.Name == "Suppress Sign");
+            var suppress = session.GetTextEffects()[SPECIAL_ACTIONS].FirstOrDefault(t => t.Name == "suppress sign");
             Assert.IsNotNull(suppress);
             Assert.IsNotNull(suppress.Resource);
             Assert.AreEqual("swift", suppress.Resource.ActionType);
@@ -184,7 +184,7 @@ namespace PlayMore35.Tests {
             // Unbound: none of the Soul Guardian effects are active
             var unboundText = session.GetTextEffects();
             Assert.IsFalse(unboundText[IMMUNE].Any(t => t.Description == "fear"));
-            Assert.IsFalse(unboundText[SAVES].Any(t => t.Name == "Soul Guardian (Slippery Mind)"));
+            Assert.IsFalse(unboundText[SAVES].Any(t => t.Name == "soul guardian (slippery mind)"));
             Assert.IsFalse(unboundText[IMMUNE].Any(t => t.Description == "energy drain and negative levels"));
             Assert.IsFalse(unboundText[IMMUNE].Any(t => t.Description == "mind-affecting spells and abilities"));
 
@@ -192,7 +192,7 @@ namespace PlayMore35.Tests {
             BindVestige(session, "Amon", "bind_poor_pact", 0);
             var boundText = session.GetTextEffects();
             Assert.IsTrue(boundText[IMMUNE].Any(t => t.Description == "fear"));
-            Assert.IsTrue(boundText[SAVES].Any(t => t.Name == "Soul Guardian (Slippery Mind)"));
+            Assert.IsTrue(boundText[SAVES].Any(t => t.Name == "soul guardian (slippery mind)"));
             Assert.IsTrue(boundText[IMMUNE].Any(t => t.Description == "energy drain and negative levels"));
             Assert.IsTrue(boundText[IMMUNE].Any(t => t.Description == "mind-affecting spells and abilities"));
         }

@@ -98,7 +98,7 @@ namespace PlayMore35.Tests {
         public void Barbarian_Level1_GrantsIlliteracyText() {
             var session = CreateBarbarian(1);
             var languages = session.GetTextEffects()[Constants.LANGUAGES];
-            Assert.IsTrue(languages.Any(t => t.Name == "Illiteracy" && t.Description.Contains("Illiterate")));
+            Assert.IsTrue(languages.Any(t => t.Name == "illiteracy" && t.Description.Contains("Illiterate")));
         }
 
         // Source: Player's Handbook, p. 25 (Table 3–3, Rage uses/day & Atk Options)
@@ -215,7 +215,7 @@ namespace PlayMore35.Tests {
 
             var lvl5 = CreateBarbarian(5, dex: 16);
             var defOptions = lvl5.GetTextEffects()[Constants.DEF_OPTIONS];
-            Assert.IsTrue(defOptions.Any(t => t.Name == "Improved uncanny dodge" && t.Description.Contains("Barbarian 5")));
+            Assert.IsTrue(defOptions.Any(t => t.Name == "improved uncanny dodge" && t.Description.Contains("Barbarian 5")));
         }
 
         // Source: Player's Handbook, p. 26 (Trap Sense)

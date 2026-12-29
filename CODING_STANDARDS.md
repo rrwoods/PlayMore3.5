@@ -31,3 +31,8 @@
 
 - **Applies to mechanics only**: Binds actual game rules logic (math formulas, stacking, prerequisites, modifiers, subsystem interactions, and `rules.json` entries). Does not apply to application presentation schema or UI layout categorization.
 - **Never fabricate citations**: Citations must come exclusively from user-supplied primary sources in the plan or issue. Unit tests validating a game rule must cite the user-supplied primary source (book and page) in test comments or names.
+
+## Content JSON Conventions
+
+- **Lowercase feature, effect, and ACF names**: Default JSON `name` fields to lowercase for `ClassFeature` entries, nested `Effect` entries inside class features, and top-level `FeatureModification` entries (e.g., `"shadow shaper (Int to Hide)"`, `"skilled city-dweller (Ride → Tumble)"`). Retain capitalization for proper nouns, D&D abbreviations (`DR`, `DC`, `AC`, `SR`, `Int`, `Wis`), and proper-cased game terms (feats like `"Improved Trip"`, skills like `"Hide"`). Keep top-level `CharacterClass`, `ClassVariant`, and `SubstitutionLevel` names in Title Case.
+- **Omit redundant `ClassFeature.id`**: Omit `id` on new `ClassFeature` entries unless disambiguation is required (e.g., `"Rage 1"`).
