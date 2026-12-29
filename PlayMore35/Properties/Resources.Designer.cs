@@ -103,6 +103,16 @@ namespace PlayMore35.Properties {
         /// <summary>
         ///   Looks up a localized resource of type System.Byte[].
         /// </summary>
+        internal static byte[] substitution_levels {
+            get {
+                object obj = ResourceManager.GetObject("substitution_levels", resourceCulture);
+                return ((byte[])(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Byte[].
+        /// </summary>
         internal static byte[] external {
             get {
                 object obj = ResourceManager.GetObject("external", resourceCulture);

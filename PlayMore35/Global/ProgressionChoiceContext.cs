@@ -7,7 +7,8 @@ namespace PlayMore35.Global {
         Feat,
         Subsystem,
         Class,
-        ClassFeature
+        ClassFeature,
+        ClassModification
     }
 
     public class ProgressionChoiceContext {

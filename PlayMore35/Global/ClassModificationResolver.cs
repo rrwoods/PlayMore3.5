@@ -63,6 +63,8 @@ namespace PlayMore35.Global {
         public string BaseClassName { get; }
         public string DisplayName { get; }
         public string? VariantId { get; }
+        public string? SubstitutionLevelId { get; }
+        public string? SubstitutionLevelName { get; }
         public int ClassLevel { get; }
         public int HitDie { get; }
         public int SkillPoints { get; }
@@ -81,12 +83,16 @@ namespace PlayMore35.Global {
             IEnumerable<string>? classSkills,
             IEnumerable<ResolvedClassFeature>? features,
             bool isEmpty = false,
-            string? variantId = null) {
+            string? variantId = null,
+            string? substitutionLevelId = null,
+            string? substitutionLevelName = null) {
             LevelIndex = levelIndex;
             Slot = slot;
             BaseClassName = baseClassName ?? "";
             DisplayName = displayName ?? "";
             VariantId = string.IsNullOrWhiteSpace(variantId) ? null : variantId;
+            SubstitutionLevelId = string.IsNullOrWhiteSpace(substitutionLevelId) ? null : substitutionLevelId;
+            SubstitutionLevelName = string.IsNullOrWhiteSpace(substitutionLevelName) ? null : substitutionLevelName;
             ClassLevel = classLevel;
             HitDie = hitDie;
             SkillPoints = skillPoints;
@@ -362,7 +368,10 @@ namespace PlayMore35.Global {
                 activeVariantId: null,
                 activeVariantName: null,
                 isLockedToVariant: false,
-                eligibleVariants: Array.Empty<ClassVariant>());
+                eligibleVariants: Array.Empty<ClassVariant>(),
+                activeSubstitutionLevelId: null,
+                activeSubstitutionLevelName: null,
+                eligibleSubstitutionLevels: Array.Empty<SubstitutionLevelSet>());
 
         public int LevelIndex { get; }
         public string BaseClassName { get; }
@@ -371,6 +380,9 @@ namespace PlayMore35.Global {
         public string? ActiveVariantName { get; }
         public bool IsLockedToVariant { get; }
         public IReadOnlyList<ClassVariant> EligibleVariants { get; }
+        public string? ActiveSubstitutionLevelId { get; }
+        public string? ActiveSubstitutionLevelName { get; }
+        public IReadOnlyList<SubstitutionLevelSet> EligibleSubstitutionLevels { get; }
 
         public LevelModificationOptions(
             int levelIndex,
@@ -379,7 +391,10 @@ namespace PlayMore35.Global {
             string? activeVariantId,
             string? activeVariantName,
             bool isLockedToVariant,
-            IEnumerable<ClassVariant>? eligibleVariants) {
+            IEnumerable<ClassVariant>? eligibleVariants,
+            string? activeSubstitutionLevelId = null,
+            string? activeSubstitutionLevelName = null,
+            IEnumerable<SubstitutionLevelSet>? eligibleSubstitutionLevels = null) {
             LevelIndex = levelIndex;
             BaseClassName = baseClassName ?? "";
             ClassLevel = classLevel;
@@ -387,6 +402,9 @@ namespace PlayMore35.Global {
             ActiveVariantName = string.IsNullOrWhiteSpace(activeVariantName) ? null : activeVariantName;
             IsLockedToVariant = isLockedToVariant;
             EligibleVariants = (eligibleVariants ?? Array.Empty<ClassVariant>()).ToList().AsReadOnly();
+            ActiveSubstitutionLevelId = string.IsNullOrWhiteSpace(activeSubstitutionLevelId) ? null : activeSubstitutionLevelId;
+            ActiveSubstitutionLevelName = string.IsNullOrWhiteSpace(activeSubstitutionLevelName) ? null : activeSubstitutionLevelName;
+            EligibleSubstitutionLevels = (eligibleSubstitutionLevels ?? Array.Empty<SubstitutionLevelSet>()).ToList().AsReadOnly();
         }
     }
 
@@ -405,6 +423,8 @@ namespace PlayMore35.Global {
             var activeVariants = new Dictionary<string, ClassVariant?>(StringComparer.OrdinalIgnoreCase);
             var effectiveSkillsByClass = new Dictionary<string, IReadOnlyList<string>>(StringComparer.OrdinalIgnoreCase);
             var unlockedSubsystemsByClass = new Dictionary<string, HashSet<string>>(StringComparer.OrdinalIgnoreCase);
+            var invalidatedEntries = new List<InvalidatedClassModification>();
+            var visitedSlots = new HashSet<ProgressionSlotKey>();
 
             for (int levelIndex = 0; levelIndex < character.classLevels.Count; levelIndex++) {
                 string rawClassName = character.classLevels[levelIndex] ?? "";
@@ -447,7 +467,46 @@ namespace PlayMore35.Global {
                 int skillPoints = variant?.SkillPoints ?? cls.SkillPoints;
 
                 var slot = ProgressionSlotKey.Class(canonicalName, classLevel);
-                var levelFeatures = BuildEffectiveLevelFeatures(cls, variant, canonicalName, classLevel, slot, unlockedSet);
+                visitedSlots.Add(slot);
+
+                SubstitutionLevelSet? activeSubSet = null;
+                SubstitutionLevelEntry? activeSubEntry = null;
+                if (character.substitutionLevels != null &&
+                    character.substitutionLevels.TryGetValue(slot, out var subId) &&
+                    !string.IsNullOrWhiteSpace(subId)) {
+                    if (variant != null) {
+                        invalidatedEntries.Add(new InvalidatedClassModification(
+                            slot,
+                            subId,
+                            $"Substitution level '{subId}' cannot be used on class variant '{variant.Name}'."));
+                    } else if (!catalog.TryGetSubstitutionLevel(subId, out var candidateSet) ||
+                               !string.Equals(candidateSet.BaseClass, canonicalName, StringComparison.OrdinalIgnoreCase) ||
+                               !candidateSet.TryGetLevel(classLevel, out var candidateEntry)) {
+                        invalidatedEntries.Add(new InvalidatedClassModification(
+                            slot,
+                            subId,
+                            $"Substitution level '{subId}' is not valid for {canonicalName} {classLevel}."));
+                    } else {
+                        activeSubSet = candidateSet;
+                        activeSubEntry = candidateEntry;
+                    }
+                }
+
+                if (activeSubEntry != null) {
+                    if (activeSubEntry.HitDie.HasValue) {
+                        hitDie = activeSubEntry.HitDie.Value;
+                    }
+                    if (activeSubEntry.SkillPoints.HasValue) {
+                        skillPoints = activeSubEntry.SkillPoints.Value;
+                    }
+                }
+
+                IReadOnlyList<string> levelSkills = activeSubEntry != null
+                    ? ApplySkillDelta(effectiveSkills, activeSubEntry.AddClassSkills, activeSubEntry.RemoveClassSkills)
+                    : effectiveSkills;
+
+                var levelFeatures = BuildEffectiveLevelFeatures(
+                    cls, variant, activeSubEntry, canonicalName, classLevel, slot, unlockedSet);
 
                 resolvedLevels.Add(new ResolvedClassLevel(
                     levelIndex: levelIndex,
@@ -457,10 +516,23 @@ namespace PlayMore35.Global {
                     classLevel: classLevel,
                     hitDie: hitDie,
                     skillPoints: skillPoints,
-                    classSkills: effectiveSkills,
+                    classSkills: levelSkills,
                     features: levelFeatures,
                     isEmpty: false,
-                    variantId: variant?.Id));
+                    variantId: variant?.Id,
+                    substitutionLevelId: activeSubSet?.Id,
+                    substitutionLevelName: activeSubSet?.Name));
+            }
+
+            if (character.substitutionLevels != null) {
+                foreach (var kvp in character.substitutionLevels) {
+                    if (!visitedSlots.Contains(kvp.Key)) {
+                        invalidatedEntries.Add(new InvalidatedClassModification(
+                            kvp.Key,
+                            kvp.Value ?? "",
+                            $"Substitution level slot '{kvp.Key}' is no longer present in class progression."));
+                    }
+                }
             }
 
             var resolvedClasses = new Dictionary<string, ResolvedClassChassis>(StringComparer.OrdinalIgnoreCase);
@@ -498,7 +570,7 @@ namespace PlayMore35.Global {
                 resolvedClasses,
                 resolvedLevels,
                 Array.Empty<FutureFeatureReservation>(),
-                Array.Empty<InvalidatedClassModification>());
+                invalidatedEntries);
         }
 
         public static LevelModificationOptions GetLevelOptions(
@@ -522,6 +594,10 @@ namespace PlayMore35.Global {
                 ? catalog.GetClassVariantsForClass(level.BaseClassName)
                 : Array.Empty<ClassVariant>();
 
+            IReadOnlyList<SubstitutionLevelSet> eligibleSubLevels = isLockedToVariant
+                ? Array.Empty<SubstitutionLevelSet>()
+                : catalog.GetSubstitutionLevelsForClassAtLevel(level.BaseClassName, level.ClassLevel);
+
             return new LevelModificationOptions(
                 levelIndex: levelIndex,
                 baseClassName: level.BaseClassName,
@@ -529,7 +605,10 @@ namespace PlayMore35.Global {
                 activeVariantId: activeVariantId,
                 activeVariantName: activeVariantName,
                 isLockedToVariant: isLockedToVariant,
-                eligibleVariants: eligibleVariants);
+                eligibleVariants: eligibleVariants,
+                activeSubstitutionLevelId: level.SubstitutionLevelId,
+                activeSubstitutionLevelName: level.SubstitutionLevelName,
+                eligibleSubstitutionLevels: eligibleSubLevels);
         }
 
         private static ClassVariant? ResolveActiveVariant(Character character, IRulesCatalog catalog, string canonicalBaseClass) {
@@ -556,11 +635,18 @@ namespace PlayMore35.Global {
         }
 
         private static IReadOnlyList<string> ComputeEffectiveClassSkills(IEnumerable<string> baseSkills, ClassVariant? variant) {
+            return ApplySkillDelta(baseSkills, variant?.AddClassSkills, variant?.RemoveClassSkills);
+        }
+
+        private static IReadOnlyList<string> ApplySkillDelta(
+            IEnumerable<string> baseSkills,
+            IReadOnlyList<string>? addSkills,
+            IReadOnlyList<string>? removeSkills) {
             var skills = new List<string>();
             var seen = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
             HashSet<string>? removed = null;
-            if (variant != null && variant.RemoveClassSkills.Count > 0) {
-                removed = new HashSet<string>(variant.RemoveClassSkills, StringComparer.OrdinalIgnoreCase);
+            if (removeSkills != null && removeSkills.Count > 0) {
+                removed = new HashSet<string>(removeSkills, StringComparer.OrdinalIgnoreCase);
             }
 
             foreach (var skill in baseSkills) {
@@ -571,8 +657,8 @@ namespace PlayMore35.Global {
                 }
             }
 
-            if (variant != null) {
-                foreach (var skill in variant.AddClassSkills) {
+            if (addSkills != null) {
+                foreach (var skill in addSkills) {
                     if (string.IsNullOrWhiteSpace(skill)) continue;
                     if (seen.Add(skill)) {
                         skills.Add(skill);
@@ -586,6 +672,7 @@ namespace PlayMore35.Global {
         private static List<ResolvedClassFeature> BuildEffectiveLevelFeatures(
             CharacterClass cls,
             ClassVariant? variant,
+            SubstitutionLevelEntry? substitutionLevel,
             string canonicalName,
             int classLevel,
             ProgressionSlotKey slot,
@@ -595,6 +682,12 @@ namespace PlayMore35.Global {
             HashSet<string>? removedIds = null;
             if (variant != null && variant.RemoveFeaturesByLevel.TryGetValue(classLevel, out var remList) && remList.Count > 0) {
                 removedIds = new HashSet<string>(remList, StringComparer.OrdinalIgnoreCase);
+            }
+            if (substitutionLevel != null && substitutionLevel.RemoveFeatures.Count > 0) {
+                removedIds ??= new HashSet<string>(StringComparer.OrdinalIgnoreCase);
+                foreach (var rem in substitutionLevel.RemoveFeatures) {
+                    removedIds.Add(rem);
+                }
             }
 
             int featureLevelIdx = classLevel - 1;
@@ -616,6 +709,18 @@ namespace PlayMore35.Global {
 
             if (variant != null && variant.AddFeaturesByLevel.TryGetValue(classLevel, out var addList)) {
                 foreach (var feature in addList) {
+                    if (feature == null) continue;
+                    levelFeatures.Add(new ResolvedClassFeature(slot, canonicalName, classLevel, feature));
+                    foreach (var subId in feature.Subsystems) {
+                        if (!string.IsNullOrWhiteSpace(subId)) {
+                            unlockedSet.Add(subId);
+                        }
+                    }
+                }
+            }
+
+            if (substitutionLevel != null && substitutionLevel.AddFeatures.Count > 0) {
+                foreach (var feature in substitutionLevel.AddFeatures) {
                     if (feature == null) continue;
                     levelFeatures.Add(new ResolvedClassFeature(slot, canonicalName, classLevel, feature));
                     foreach (var subId in feature.Subsystems) {

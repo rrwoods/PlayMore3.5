@@ -78,6 +78,7 @@ namespace PlayMore35.Global {
                 assignedAbilityScores = new Dictionary<string, int>(character.assignedAbilityScores),
                 classLevels = character.classLevels.Take(level).ToList(),
                 classVariants = new Dictionary<string, string>(StringComparer.OrdinalIgnoreCase),
+                substitutionLevels = new Dictionary<ProgressionSlotKey, string>(),
                 abilityScoreIncrements = character.abilityScoreIncrements
                     .Where(kvp => kvp.Key <= level)
                     .ToDictionary(kvp => kvp.Key, kvp => kvp.Value),
@@ -147,6 +148,13 @@ namespace PlayMore35.Global {
             foreach (var kvp in character.classVariants) {
                 if (slicedClassLevelCounts.ContainsKey(kvp.Key)) {
                     sliced.classVariants[kvp.Key] = kvp.Value;
+                }
+            }
+
+            foreach (var kvp in character.substitutionLevels) {
+                int slotLevel = DynamicState.GetSlotLevel(character, catalog, kvp.Key);
+                if (slotLevel > 0 && slotLevel <= level) {
+                    sliced.substitutionLevels[kvp.Key] = kvp.Value;
                 }
             }
 

@@ -1,0 +1,65 @@
+[
+  {
+    "id": "goliath_barbarian",
+    "name": "Goliath Barbarian",
+    "base_class": "Barbarian",
+    "prerequisites": "Race: Goliath",
+    "description": "Goliath barbarian racial substitution levels at 1st, 5th, and 7th level (Races of Stone, pp. 150-151).",
+    "levels": [
+      {
+        "level": 1,
+        "hit_die": 12,
+        "skill_points": 4,
+        "add_class_skills": [
+          "Knowledge (nature)"
+        ],
+        "remove_features": [
+          "Rage 1"
+        ],
+        "add_features": [
+          {
+            "id": "Mountain Rage",
+            "name": "mountain rage",
+            "description": "Replaces rage (all daily rage uses become mountain rage uses). While raging, size increases to Large (space/reach 10 ft., -1 attack and -1 AC) and Strength increases by an additional +2 (stacks with greater rage)."
+          }
+        ]
+      },
+      {
+        "level": 5,
+        "hit_die": 12,
+        "skill_points": 4,
+        "add_class_skills": [
+          "Knowledge (nature)"
+        ],
+        "remove_features": [
+          "improved uncanny dodge"
+        ],
+        "add_features": [
+          {
+            "id": "Fortification",
+            "name": "fortification",
+            "description": "Replaces improved uncanny dodge. 25% chance to negate critical hits and sneak attacks (damage rolled normally)."
+          }
+        ]
+      },
+      {
+        "level": 7,
+        "hit_die": 12,
+        "skill_points": 4,
+        "add_class_skills": [
+          "Knowledge (nature)"
+        ],
+        "remove_features": [
+          "Damage reduction 1"
+        ],
+        "add_features": [
+          {
+            "id": "Skin of Stone",
+            "name": "skin of stone",
+            "description": "Replaces barbarian DR at 7th level and higher. Gains DR 2/adamantine, increasing by +2 at 10th, 13th, 16th, and 19th level."
+          }
+        ]
+      }
+    ]
+  }
+]

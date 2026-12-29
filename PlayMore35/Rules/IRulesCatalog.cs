@@ -12,6 +12,7 @@ namespace PlayMore35.Rules {
         IReadOnlyDictionary<string, Race> Races { get; }
         IReadOnlyDictionary<string, CharacterClass> Classes { get; }
         IReadOnlyDictionary<string, ClassVariant> ClassVariants { get; }
+        IReadOnlyDictionary<string, SubstitutionLevelSet> SubstitutionLevels { get; }
         IReadOnlyDictionary<string, SubsystemElement> Feats { get; }
         IReadOnlyDictionary<string, Weapon> Weapons { get; }
         IReadOnlyDictionary<string, Armor> Armors { get; }
@@ -25,6 +26,7 @@ namespace PlayMore35.Rules {
         Race GetRace(string name);
         CharacterClass GetClass(string name);
         ClassVariant GetClassVariant(string id);
+        SubstitutionLevelSet GetSubstitutionLevel(string id);
         SubsystemElement GetFeat(string name);
         Weapon GetWeapon(string name);
         Armor GetArmor(string name);
@@ -39,6 +41,8 @@ namespace PlayMore35.Rules {
         bool TryGetClass(string name, [NotNullWhen(true)] out CharacterClass? result);
         bool TryGetClassVariant(string id, [NotNullWhen(true)] out ClassVariant? result);
         IReadOnlyList<ClassVariant> GetClassVariantsForClass(string baseClassName);
+        bool TryGetSubstitutionLevel(string id, [NotNullWhen(true)] out SubstitutionLevelSet? result);
+        IReadOnlyList<SubstitutionLevelSet> GetSubstitutionLevelsForClassAtLevel(string baseClassName, int classLevel);
         bool TryGetFeat(string name, [NotNullWhen(true)] out SubsystemElement? result);
         bool TryGetWeapon(string name, [NotNullWhen(true)] out Weapon? result);
         bool TryGetArmor(string name, [NotNullWhen(true)] out Armor? result);

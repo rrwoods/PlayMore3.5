@@ -185,6 +185,7 @@ namespace PlayMore35.Global {
 
         private void CommitMutation(bool reconcileSlots = false) {
             SyncCollectionInvariants();
+            PruneInvalidatedClassModifications();
             ReconcileClassFeatureChoices();
             if (_batchDepth > 0) {
                 _batchDirty = true;
@@ -277,6 +278,56 @@ namespace PlayMore35.Global {
 
             character.classVariants[canonicalBase] = variant.Id;
             CommitMutation(reconcileSlots: true);
+        }
+
+        public void SetSubstitutionLevel(ProgressionSlotKey slot, string? substitutionLevelId) {
+            if (slot == null) {
+                throw new ArgumentNullException(nameof(slot));
+            }
+            if (slot.Kind != SlotKind.Class || string.IsNullOrWhiteSpace(slot.Source) || slot.Level < 1) {
+                throw new ArgumentException($"Substitution level slot must be a valid Class slot (got '{slot}').", nameof(slot));
+            }
+
+            string canonicalBase = catalog.TryGetClass(slot.Source, out var cls) && !string.IsNullOrWhiteSpace(cls.Name)
+                ? cls.Name
+                : slot.Source;
+            var canonicalSlot = ProgressionSlotKey.Class(canonicalBase, slot.Level);
+
+            if (string.IsNullOrWhiteSpace(substitutionLevelId)) {
+                character.substitutionLevels.Remove(canonicalSlot);
+                CommitMutation(reconcileSlots: true);
+                return;
+            }
+
+            if (!catalog.TryGetSubstitutionLevel(substitutionLevelId!, out var subSet)) {
+                throw new ArgumentException($"Substitution level '{substitutionLevelId}' was not found in the rules catalog.", nameof(substitutionLevelId));
+            }
+            if (!string.Equals(subSet.BaseClass, canonicalBase, StringComparison.OrdinalIgnoreCase)) {
+                throw new ArgumentException(
+                    $"Substitution level '{subSet.Id}' targets '{subSet.BaseClass}', not '{canonicalBase}'.",
+                    nameof(substitutionLevelId));
+            }
+            if (!subSet.TryGetLevel(slot.Level, out _)) {
+                throw new ArgumentException(
+                    $"Substitution level '{subSet.Id}' does not define an override for {canonicalBase} level {slot.Level}.",
+                    nameof(substitutionLevelId));
+            }
+
+            character.substitutionLevels[canonicalSlot] = subSet.Id;
+            CommitMutation(reconcileSlots: true);
+        }
+
+        private void PruneInvalidatedClassModifications() {
+            if (character.substitutionLevels.Count == 0) {
+                return;
+            }
+            var resolved = ClassModificationResolver.Resolve(character, catalog);
+            if (resolved.InvalidatedEntries.Count == 0) {
+                return;
+            }
+            foreach (var invalid in resolved.InvalidatedEntries) {
+                character.substitutionLevels.Remove(invalid.Slot);
+            }
         }
 
         public LevelModificationOptions GetLevelModificationOptions(int levelIndex) {
@@ -904,6 +955,10 @@ namespace PlayMore35.Global {
                 return ValidateClassProgressionChoice(context);
             }
 
+            if (context.Domain == ProgressionChoiceDomain.ClassModification) {
+                return ValidateClassModificationChoice(context);
+            }
+
             if (context.Domain == ProgressionChoiceDomain.ClassFeature && context.Descriptor == null) {
                 return Array.Empty<ValidationWarning>();
             }
@@ -1026,6 +1081,30 @@ namespace PlayMore35.Global {
                                 physical, catalog, evalLevel, includeEquipped: true, includeFeats: true, classOverlay);
                         }
                         var equippedWarnings = ClassPrerequisiteEvaluator.Evaluate(classEquippedP, classEquippedD, catalog, value);
+                        results[value] = MergeDualPassWarnings(intrinsicWarnings, equippedWarnings);
+                    }
+                }
+                return results;
+            }
+
+            if (templateContext.Domain == ProgressionChoiceDomain.ClassModification) {
+                int evalLevel = GetClassEvalLevel(templateContext);
+                var modOverlay = new SnapshotOverlay(validatingSlot: templateContext.Slot);
+                var (modIntrinsicP, modIntrinsicD) = LevelSnapshotSlicer.DeriveSnapshot(
+                    physical, catalog, evalLevel, includeEquipped: false, includeFeats: true, modOverlay);
+                PhysicalState? modEquippedP = null;
+                DynamicState? modEquippedD = null;
+
+                foreach (var value in distinctValues) {
+                    var intrinsicWarnings = ClassPrerequisiteEvaluator.EvaluateModification(modIntrinsicP, modIntrinsicD, catalog, value);
+                    if (intrinsicWarnings.Count == 0) {
+                        results[value] = Array.Empty<ValidationWarning>();
+                    } else {
+                        if (modEquippedP == null || modEquippedD == null) {
+                            (modEquippedP, modEquippedD) = LevelSnapshotSlicer.DeriveSnapshot(
+                                physical, catalog, evalLevel, includeEquipped: true, includeFeats: true, modOverlay);
+                        }
+                        var equippedWarnings = ClassPrerequisiteEvaluator.EvaluateModification(modEquippedP, modEquippedD, catalog, value);
                         results[value] = MergeDualPassWarnings(intrinsicWarnings, equippedWarnings);
                     }
                 }
@@ -1262,6 +1341,14 @@ namespace PlayMore35.Global {
             return EvaluateDualPass(
                 evalLevel,
                 (p, d) => ClassPrerequisiteEvaluator.Evaluate(p, d, catalog, context.ChoiceValue),
+                new SnapshotOverlay(validatingSlot: context.Slot));
+        }
+
+        private IReadOnlyList<ValidationWarning> ValidateClassModificationChoice(ProgressionChoiceContext context) {
+            int evalLevel = GetClassEvalLevel(context);
+            return EvaluateDualPass(
+                evalLevel,
+                (p, d) => ClassPrerequisiteEvaluator.EvaluateModification(p, d, catalog, context.ChoiceValue),
                 new SnapshotOverlay(validatingSlot: context.Slot));
         }
 

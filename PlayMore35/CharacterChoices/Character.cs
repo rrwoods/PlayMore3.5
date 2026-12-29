@@ -28,6 +28,7 @@ namespace PlayMore35.CharacterChoices {
         public string race = ""; // templates later
         public List<string> classLevels = new List<string> { DEFAULT_CLASS };
         public Dictionary<string, string> classVariants = new Dictionary<string, string>(StringComparer.OrdinalIgnoreCase);
+        public Dictionary<ProgressionSlotKey, string> substitutionLevels = new Dictionary<ProgressionSlotKey, string>();
         public Dictionary<int, string> abilityScoreIncrements = new Dictionary<int, string>();
         public List<int> rolledHitDice = new List<int>();
         public Dictionary<string, List<int>> skillRanks = new Dictionary<string, List<int>>(); // {skill name -> ranks at each level}
@@ -63,6 +64,9 @@ namespace PlayMore35.CharacterChoices {
                 new JProperty("race", race),
                 new JProperty("classes", new JArray(classLevels)),
                 new JProperty("class variants", new JObject(classVariants.Select(x => new JProperty(x.Key, x.Value)))),
+                new JProperty("substitution levels", new JArray(substitutionLevels.Select(x => new JObject(
+                    new JProperty("slot", x.Key.ToJson()),
+                    new JProperty("id", x.Value))))),
                 new JProperty("incremented", new JObject(abilityScoreIncrements.Select(x => new JProperty("" + x.Key, x.Value)))),
                 new JProperty("hit die rolls", new JArray(rolledHitDice)),
                 new JProperty("skill ranks", new JObject(skillRanks
@@ -119,6 +123,19 @@ namespace PlayMore35.CharacterChoices {
                     string? val = (string?)prop.Value;
                     if (!string.IsNullOrWhiteSpace(prop.Name) && !string.IsNullOrWhiteSpace(val)) {
                         classVariants[prop.Name] = val!;
+                    }
+                }
+            }
+
+            substitutionLevels = new Dictionary<ProgressionSlotKey, string>();
+            if (json["substitution levels"] is JArray subLevelsArr) {
+                foreach (var item in subLevelsArr.OfType<JObject>()) {
+                    if (item["slot"] is JObject slotObj) {
+                        var slot = new ProgressionSlotKey(slotObj);
+                        string? id = (string?)item["id"];
+                        if (!string.IsNullOrWhiteSpace(id)) {
+                            substitutionLevels[slot] = id!;
+                        }
                     }
                 }
             }

@@ -14,6 +14,7 @@ namespace PlayMore35.CharacterChoices {
         IReadOnlyList<string> bonusLanguages { get; }
         IReadOnlyList<string> classLevels { get; }
         IReadOnlyDictionary<string, string> classVariants { get; }
+        IReadOnlyDictionary<ProgressionSlotKey, string> substitutionLevels { get; }
         IReadOnlyDictionary<int, string> abilityScoreIncrements { get; }
         IReadOnlyList<int> rolledHitDice { get; }
         IReadOnlyDictionary<string, List<int>> skillRanks { get; }

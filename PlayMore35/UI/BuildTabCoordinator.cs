@@ -66,6 +66,7 @@ namespace PlayMore35.UI {
         public string BaseClassName { get; }
         public int ClassLevel { get; }
         public IReadOnlyList<HeaderModificationOption> Options { get; }
+        public IReadOnlyList<ValidationWarning> ActiveWarnings { get; }
 
         public HeaderModificationProjection(
             HeaderModificationMode mode,
@@ -74,7 +75,8 @@ namespace PlayMore35.UI {
             string? activeDisplayName,
             string baseClassName,
             int classLevel,
-            IEnumerable<HeaderModificationOption>? options) {
+            IEnumerable<HeaderModificationOption>? options,
+            IEnumerable<ValidationWarning>? activeWarnings = null) {
             Mode = mode;
             ActiveKind = activeKind;
             ActiveModificationId = string.IsNullOrWhiteSpace(activeModificationId) ? null : activeModificationId;
@@ -82,6 +84,7 @@ namespace PlayMore35.UI {
             BaseClassName = baseClassName ?? "";
             ClassLevel = classLevel;
             Options = (options ?? Array.Empty<HeaderModificationOption>()).ToList().AsReadOnly();
+            ActiveWarnings = (activeWarnings ?? Array.Empty<ValidationWarning>()).ToList().AsReadOnly();
         }
     }
 
@@ -447,7 +450,7 @@ namespace PlayMore35.UI {
                         options: Array.Empty<HeaderModificationOption>()));
             }
 
-            if (opts.EligibleVariants.Count == 0) {
+            if (opts.EligibleVariants.Count == 0 && opts.EligibleSubstitutionLevels.Count == 0) {
                 return new LevelModificationProjection(levelIndex, HeaderModificationProjection.Hidden);
             }
 
@@ -461,18 +464,46 @@ namespace PlayMore35.UI {
                     $"{variant.Name} (Variant)",
                     "Class Variants"));
             }
+            foreach (var sub in opts.EligibleSubstitutionLevels) {
+                options.Add(new HeaderModificationOption(
+                    HeaderModificationKind.SubstitutionLevel,
+                    sub.Id,
+                    sub.Name,
+                    "Substitution Levels"));
+            }
 
             bool hasActiveVariant = !string.IsNullOrWhiteSpace(opts.ActiveVariantId);
+            bool hasActiveSub = !hasActiveVariant && !string.IsNullOrWhiteSpace(opts.ActiveSubstitutionLevelId);
+            HeaderModificationKind activeKind = hasActiveVariant
+                ? HeaderModificationKind.ClassVariant
+                : (hasActiveSub ? HeaderModificationKind.SubstitutionLevel : HeaderModificationKind.Standard);
+            string? activeId = hasActiveVariant
+                ? opts.ActiveVariantId
+                : (hasActiveSub ? opts.ActiveSubstitutionLevelId : null);
+            string? activeName = hasActiveVariant
+                ? opts.ActiveVariantName
+                : (hasActiveSub ? opts.ActiveSubstitutionLevelName : null);
+
+            IReadOnlyList<ValidationWarning> activeWarnings = Array.Empty<ValidationWarning>();
+            if (hasActiveSub) {
+                activeWarnings = _session.ValidateProgressionChoice(new ProgressionChoiceContext(
+                    ProgressionChoiceDomain.ClassModification,
+                    opts.ActiveSubstitutionLevelId!,
+                    acquisitionLevel: levelIndex + 1,
+                    slot: ProgressionSlotKey.Class(opts.BaseClassName, opts.ClassLevel)));
+            }
+
             return new LevelModificationProjection(
                 levelIndex,
                 new HeaderModificationProjection(
                     mode: HeaderModificationMode.Selector,
-                    activeKind: hasActiveVariant ? HeaderModificationKind.ClassVariant : HeaderModificationKind.Standard,
-                    activeModificationId: opts.ActiveVariantId,
-                    activeDisplayName: opts.ActiveVariantName,
+                    activeKind: activeKind,
+                    activeModificationId: activeId,
+                    activeDisplayName: activeName,
                     baseClassName: opts.BaseClassName,
                     classLevel: opts.ClassLevel,
-                    options: options));
+                    options: options,
+                    activeWarnings: activeWarnings));
         }
 
         public void ApplyHeaderModification(int levelIndex, HeaderModificationKind kind, string? modificationId) {
@@ -492,6 +523,9 @@ namespace PlayMore35.UI {
                         if (level.ClassLevel == 1) {
                             session.SetClassVariant(level.BaseClassName, null);
                         }
+                        if (level.Slot != null) {
+                            session.SetSubstitutionLevel(level.Slot, null);
+                        }
                         break;
                     case HeaderModificationKind.ClassVariant:
                         if (level.ClassLevel != 1) {
@@ -501,6 +535,12 @@ namespace PlayMore35.UI {
                         session.SetClassVariant(level.BaseClassName, modificationId);
                         break;
                     case HeaderModificationKind.SubstitutionLevel:
+                        if (level.ClassLevel == 1) {
+                            session.SetClassVariant(level.BaseClassName, null);
+                        }
+                        if (level.Slot != null) {
+                            session.SetSubstitutionLevel(level.Slot, modificationId);
+                        }
                         break;
                 }
             }

@@ -20,6 +20,7 @@ namespace PlayMore35.Rules {
         public IReadOnlyDictionary<string, Race> Races { get; private set; } = new Dictionary<string, Race>();
         public IReadOnlyDictionary<string, CharacterClass> Classes { get; private set; } = new Dictionary<string, CharacterClass>();
         public IReadOnlyDictionary<string, ClassVariant> ClassVariants { get; private set; } = new Dictionary<string, ClassVariant>(StringComparer.OrdinalIgnoreCase);
+        public IReadOnlyDictionary<string, SubstitutionLevelSet> SubstitutionLevels { get; private set; } = new Dictionary<string, SubstitutionLevelSet>(StringComparer.OrdinalIgnoreCase);
         public IReadOnlyDictionary<string, SubsystemElement> Feats { get; private set; } = new Dictionary<string, SubsystemElement>();
         public IReadOnlyDictionary<string, Weapon> Weapons { get; private set; } = new Dictionary<string, Weapon>();
         public IReadOnlyDictionary<string, Armor> Armors { get; private set; } = new Dictionary<string, Armor>();
@@ -53,6 +54,7 @@ namespace PlayMore35.Rules {
                 Races = def.Races;
                 Classes = def.Classes;
                 ClassVariants = def.ClassVariants;
+                SubstitutionLevels = def.SubstitutionLevels;
                 Feats = def.Feats;
                 Weapons = def.Weapons;
                 Armors = def.Armors;
@@ -122,6 +124,19 @@ namespace PlayMore35.Rules {
                 }
             }
             ClassVariants = new ReadOnlyDictionary<string, ClassVariant>(variants);
+
+            // 3c. Substitution Levels
+            var subLevels = new Dictionary<string, SubstitutionLevelSet>(StringComparer.OrdinalIgnoreCase);
+            var subLevelsToken = GetResource(Properties.Resources.substitution_levels, "substitution_levels.json");
+            if (subLevelsToken is JArray subLevelsArr) {
+                foreach (var sObj in subLevelsArr.OfType<JObject>()) {
+                    var subSet = new SubstitutionLevelSet(sObj);
+                    if (!string.IsNullOrWhiteSpace(subSet.Id)) {
+                        subLevels[subSet.Id] = subSet;
+                    }
+                }
+            }
+            SubstitutionLevels = new ReadOnlyDictionary<string, SubstitutionLevelSet>(subLevels);
 
             // 4. Feats
             var feats = GetResource(Properties.Resources.feats, "feats.json")
@@ -280,6 +295,34 @@ namespace PlayMore35.Rules {
             return ClassVariants.Values
                 .Where(v => string.Equals(v.BaseClass, baseClassName, StringComparison.OrdinalIgnoreCase))
                 .OrderBy(v => v.Name, StringComparer.OrdinalIgnoreCase)
+                .ToList()
+                .AsReadOnly();
+        }
+
+        public bool TryGetSubstitutionLevel(string id, [NotNullWhen(true)] out SubstitutionLevelSet? result) {
+            if (!string.IsNullOrWhiteSpace(id) && SubstitutionLevels.TryGetValue(id, out var exact)) {
+                result = exact;
+                return true;
+            }
+            result = null;
+            return false;
+        }
+
+        public SubstitutionLevelSet GetSubstitutionLevel(string id) {
+            if (TryGetSubstitutionLevel(id, out var subSet)) {
+                return subSet;
+            }
+            throw new KeyNotFoundException($"SubstitutionLevelSet '{id}' was not found in the rules catalog.");
+        }
+
+        public IReadOnlyList<SubstitutionLevelSet> GetSubstitutionLevelsForClassAtLevel(string baseClassName, int classLevel) {
+            if (string.IsNullOrWhiteSpace(baseClassName) || classLevel < 1) {
+                return Array.Empty<SubstitutionLevelSet>();
+            }
+            return SubstitutionLevels.Values
+                .Where(s => string.Equals(s.BaseClass, baseClassName, StringComparison.OrdinalIgnoreCase) &&
+                            s.Levels.ContainsKey(classLevel))
+                .OrderBy(s => s.Name, StringComparer.OrdinalIgnoreCase)
                 .ToList()
                 .AsReadOnly();
         }

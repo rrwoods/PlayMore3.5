@@ -46,13 +46,65 @@ namespace PlayMore35.Global {
                 return Array.Empty<ValidationWarning>();
             }
 
+            return EvaluatePrerequisites(physical, dynamic, classDef.Prerequisites);
+        }
+
+        public static IReadOnlyList<ValidationWarning> EvaluateModification(
+            PhysicalState physical,
+            DynamicState dynamic,
+            IRulesCatalog catalog,
+            string modificationId) {
+            if (physical == null) throw new ArgumentNullException(nameof(physical));
+            if (dynamic == null) throw new ArgumentNullException(nameof(dynamic));
+            if (catalog == null) throw new ArgumentNullException(nameof(catalog));
+
+            if (string.IsNullOrWhiteSpace(modificationId)) {
+                return Array.Empty<ValidationWarning>();
+            }
+
+            if (catalog.TryGetSubstitutionLevel(modificationId, out var subSet)) {
+                return EvaluatePrerequisites(physical, dynamic, subSet.Prerequisites);
+            }
+
+            return Array.Empty<ValidationWarning>();
+        }
+
+        public static IReadOnlyList<ValidationWarning> EvaluatePrerequisites(
+            PhysicalState physical,
+            DynamicState dynamic,
+            string? prerequisites) {
+            if (string.IsNullOrWhiteSpace(prerequisites)) {
+                return Array.Empty<ValidationWarning>();
+            }
+
             Character character = physical.Character;
             var warnings = new List<ValidationWarning>();
-            var clauses = classDef.Prerequisites.Split(new[] { ',', ';' }, StringSplitOptions.RemoveEmptyEntries);
+            var clauses = prerequisites!.Split(new[] { ',', ';' }, StringSplitOptions.RemoveEmptyEntries);
 
             foreach (var rawClause in clauses) {
                 string clause = rawClause.Trim();
                 if (string.IsNullOrEmpty(clause)) continue;
+
+                var raceMatch = Regex.Match(clause, @"^race\s*:?\s*(.+)$", RegexOptions.IgnoreCase);
+                if (raceMatch.Success) {
+                    string requiredRace = raceMatch.Groups[1].Value.Trim();
+                    string actualRace = (character.race ?? "").Trim();
+                    if (!string.Equals(actualRace, requiredRace, StringComparison.OrdinalIgnoreCase)) {
+                        warnings.Add(new ValidationWarning($"Requires race: {requiredRace}.", ValidationCategory.Prerequisite));
+                    }
+                    continue;
+                }
+
+                var subtypeMatch = Regex.Match(clause, @"^subtype\s*:?\s*(.+)$", RegexOptions.IgnoreCase);
+                if (subtypeMatch.Success) {
+                    string requiredSubtype = subtypeMatch.Groups[1].Value.Trim();
+                    bool hasSubtype = dynamic.Effects.SubTypes.Any(s =>
+                        string.Equals(s, requiredSubtype, StringComparison.OrdinalIgnoreCase));
+                    if (!hasSubtype) {
+                        warnings.Add(new ValidationWarning($"Requires subtype: {requiredSubtype}.", ValidationCategory.Prerequisite));
+                    }
+                    continue;
+                }
 
                 var babMatch = Regex.Match(clause, @"^(?:base attack bonus|bab)\s*\+?(\d+)$", RegexOptions.IgnoreCase);
                 if (babMatch.Success) {
