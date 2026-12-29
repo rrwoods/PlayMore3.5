@@ -1,6 +1,7 @@
 using System.Collections.Generic;
 using System.Linq;
 using Newtonsoft.Json.Linq;
+using PlayMore35.CharacterChoices;
 
 namespace PlayMore35.Effects {
     // A toggle that is active if one of its child toggles are active.
@@ -25,6 +26,10 @@ namespace PlayMore35.Effects {
 
         public IToggle ApplyChoices(string[] choices) {
             return new AnyToggle(toggles.Select(x => x.ApplyChoices(choices)).ToArray());
+        }
+
+        public IToggle ApplyBindings(ChoiceBindingIndex bindings, ChoiceBindingScope? originScope) {
+            return new AnyToggle(toggles.Select(x => x.ApplyBindings(bindings, originScope)).ToArray());
         }
     }
 }

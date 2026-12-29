@@ -1,6 +1,7 @@
 using System.Collections.Generic;
 using System.Linq;
 using Newtonsoft.Json.Linq;
+using PlayMore35.CharacterChoices;
 
 namespace PlayMore35.Effects {
     public class SmallestAmount : IAmount {
@@ -12,6 +13,15 @@ namespace PlayMore35.Effects {
 
         public SmallestAmount(JArray array) {
             Amounts.AddRange(array.Select(x => Amount.FromJson(x)!));
+        }
+
+        public SmallestAmount(IEnumerable<IAmount> amounts) {
+            Amounts.AddRange(amounts);
+        }
+
+        public SmallestAmount BindScope(ChoiceBindingScope? originScope) {
+            var bound = Amounts.Select(a => Amount.BindScope(a, originScope)).ToList();
+            return new SmallestAmount(bound);
         }
 
         public int Get(EffectPool pool, Items.Equipped items) {

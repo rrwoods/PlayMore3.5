@@ -1,6 +1,7 @@
 using System;
 using System.Collections.Generic;
 using System.Linq;
+using PlayMore35.CharacterChoices;
 using PlayMore35.Items;
 using Newtonsoft.Json.Linq;
 
@@ -25,7 +26,11 @@ namespace PlayMore35.Effects {
                 if (prop.Name.Equals("name")) {
                     matchers.Add(new NameMatcher(((JArray)prop.Value).Select(x => (string)x!).ToList()));
                 } else if (prop.Name.Equals("tag")) {
-                    matchers.Add(new TagMatcher((string)prop.Value!));
+                    if (prop.Value is JArray tagArr) {
+                        matchers.Add(new TagMatcher(tagArr.Select(x => (string)x!).ToList()));
+                    } else {
+                        matchers.Add(new TagMatcher((string)prop.Value!));
+                    }
                 } else if (prop.Name.Equals("size")) {
                     matchers.Add(new SizeMatcher((int)prop.Value));
                 } else if (prop.Name.Equals("proficiency")) {
@@ -62,6 +67,15 @@ namespace PlayMore35.Effects {
             };
         }
 
+        public ISubjectMatcher<Attack> ApplyBindings(ChoiceBindingIndex bindings, ChoiceBindingScope? originScope) {
+            if (bindings == null) {
+                return this;
+            }
+            return new AttackMatcher {
+                matchers = matchers.Select(x => x.ApplyBindings(bindings, originScope)).ToList()
+            };
+        }
+
         public AttackMatcher() {
 
         }
@@ -83,6 +97,7 @@ namespace PlayMore35.Effects {
     interface IMatcher : IJsonable {
         bool Matches(Attack attack);
         IMatcher ApplyChoices(string[] choices);
+        IMatcher ApplyBindings(ChoiceBindingIndex bindings, ChoiceBindingScope? originScope);
     }
 
     class NameMatcher : IMatcher {
@@ -97,31 +112,59 @@ namespace PlayMore35.Effects {
         }
 
         public bool Matches(Attack attack) {
-            return Names.Contains(attack.WeaponName);
+            return Names.Any(n => string.Equals(n, attack.WeaponName, StringComparison.OrdinalIgnoreCase));
         }
 
         public IMatcher ApplyChoices(string[] choices) { 
             return new NameMatcher(Names.Select(x => Effect.ExpandChoices(x, choices)).ToList());
         }
+
+        public IMatcher ApplyBindings(ChoiceBindingIndex bindings, ChoiceBindingScope? originScope) {
+            var expanded = Names.SelectMany(x => bindings.ExpandMultiValue(x, originScope)).ToList();
+            return new NameMatcher(expanded);
+        }
     }
 
     class TagMatcher : IMatcher {
-        private readonly string Tag;
+        private readonly List<string> Tags;
 
         public JToken ToJson() {
-            return new JProperty("tag", Tag);
+            if (Tags.Count == 1) {
+                return new JProperty("tag", Tags[0]);
+            }
+            return new JProperty("tag", new JArray(Tags));
         }
 
         public TagMatcher(string tag) {
-            Tag = tag;
+            Tags = new List<string> { tag ?? "" };
+        }
+
+        public TagMatcher(List<string> tags) {
+            Tags = tags ?? new List<string>();
         }
 
         public bool Matches(Attack attack) {
-            return attack.WeaponTags.Contains(Tag);
+            if (Tags.Count == 0 || attack.WeaponTags == null || attack.WeaponTags.Count == 0) {
+                return false;
+            }
+            for (int i = 0; i < Tags.Count; i++) {
+                string tag = Tags[i];
+                for (int j = 0; j < attack.WeaponTags.Count; j++) {
+                    if (string.Equals(attack.WeaponTags[j], tag, StringComparison.OrdinalIgnoreCase)) {
+                        return true;
+                    }
+                }
+            }
+            return false;
         }
 
         public IMatcher ApplyChoices(string[] choices) { 
-            return new TagMatcher(Effect.ExpandChoices(Tag, choices));
+            return new TagMatcher(Tags.Select(x => Effect.ExpandChoices(x, choices)).ToList());
+        }
+
+        public IMatcher ApplyBindings(ChoiceBindingIndex bindings, ChoiceBindingScope? originScope) {
+            var expanded = Tags.SelectMany(x => bindings.ExpandMultiValue(x, originScope)).ToList();
+            return new TagMatcher(expanded);
         }
     }
 
@@ -141,6 +184,10 @@ namespace PlayMore35.Effects {
         }
 
         public IMatcher ApplyChoices(string[] choices) {
+            return this;
+        }
+
+        public IMatcher ApplyBindings(ChoiceBindingIndex bindings, ChoiceBindingScope? originScope) {
             return this;
         }
     }
@@ -168,6 +215,10 @@ namespace PlayMore35.Effects {
         public IMatcher ApplyChoices(string[] choices) {
             return this;
         }
+
+        public IMatcher ApplyBindings(ChoiceBindingIndex bindings, ChoiceBindingScope? originScope) {
+            return this;
+        }
     }
 
     class EffortMatcher : IMatcher {
@@ -191,6 +242,10 @@ namespace PlayMore35.Effects {
         }
 
         public IMatcher ApplyChoices(string[] choices) {
+            return this;
+        }
+
+        public IMatcher ApplyBindings(ChoiceBindingIndex bindings, ChoiceBindingScope? originScope) {
             return this;
         }
     }
@@ -218,6 +273,10 @@ namespace PlayMore35.Effects {
         public IMatcher ApplyChoices(string[] choices) {
             return this;
         }
+
+        public IMatcher ApplyBindings(ChoiceBindingIndex bindings, ChoiceBindingScope? originScope) {
+            return this;
+        }
     }
 
     class RangeMatcher : IMatcher {
@@ -241,6 +300,10 @@ namespace PlayMore35.Effects {
         }
 
         public IMatcher ApplyChoices(string[] choices) {
+            return this;
+        }
+
+        public IMatcher ApplyBindings(ChoiceBindingIndex bindings, ChoiceBindingScope? originScope) {
             return this;
         }
     }

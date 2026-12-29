@@ -1,6 +1,7 @@
 using System.Collections.Generic;
 using System.Linq;
 using Newtonsoft.Json.Linq;
+using PlayMore35.CharacterChoices;
 
 namespace PlayMore35.Effects {
     public class LookupAmount : IAmount {
@@ -48,6 +49,13 @@ namespace PlayMore35.Effects {
                 table[int.Parse(p.Name)] = (int)p.Value;
             }
             return table;
+        }
+
+        public LookupAmount BindScope(ChoiceBindingScope? originScope) {
+            var bound = Amount.BindScope(Value, originScope);
+            return ReferenceEquals(bound, Value)
+                ? this
+                : new LookupAmount(bound, Table, MissLookupAdjust, MissValueFactor);
         }
 
         public int Get(EffectPool pool, Items.Equipped items) {

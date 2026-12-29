@@ -58,6 +58,24 @@ namespace PlayMore35.CharacterChoices {
             string featureId,
             string? source = null) =>
             new ChoiceBindingScope(ChoiceScopeKind.Local, source ?? slot?.Source, slot, featureId, null, null, null);
+
+        public static ChoiceBindingScope EmptyLocal =>
+            new ChoiceBindingScope(ChoiceScopeKind.Local, null, null, null, null, null, null);
+
+        public ChoiceBindingScope ToScopeKind(ChoiceScopeKind kind, string? explicitSource = null) {
+            switch (kind) {
+                case ChoiceScopeKind.Local:
+                    return Slot != null
+                        ? new ChoiceBindingScope(ChoiceScopeKind.Local, Source ?? Slot.Source, Slot, FeatureId, AsOfLevel, ExcludeSlot, ExcludeChoiceId)
+                        : EmptyLocal;
+                case ChoiceScopeKind.Source:
+                    string? src = !string.IsNullOrEmpty(explicitSource) ? explicitSource : Source;
+                    return new ChoiceBindingScope(ChoiceScopeKind.Source, src, null, null, AsOfLevel, ExcludeSlot, ExcludeChoiceId);
+                case ChoiceScopeKind.Character:
+                default:
+                    return new ChoiceBindingScope(ChoiceScopeKind.Character, null, null, null, AsOfLevel, ExcludeSlot, ExcludeChoiceId);
+            }
+        }
     }
 
     public sealed class ChoiceBinding {
@@ -98,6 +116,9 @@ namespace PlayMore35.CharacterChoices {
     /// </summary>
     public sealed class ChoiceBindingIndex {
         public static readonly ChoiceBindingIndex Empty = new ChoiceBindingIndex(Array.Empty<ChoiceBinding>());
+
+        private static readonly System.Text.RegularExpressions.Regex ChoiceExpressionRegex =
+            new System.Text.RegularExpressions.Regex(@"\$\{choice:([^}]+)\}", System.Text.RegularExpressions.RegexOptions.Compiled);
 
         private readonly IReadOnlyList<ChoiceBinding> _bindings;
 
@@ -294,6 +315,133 @@ namespace PlayMore35.CharacterChoices {
             }
 
             return results.Count == 0 ? (IReadOnlyList<string>)Array.Empty<string>() : results.AsReadOnly();
+        }
+
+        public static ChoiceScopeKind ParseScopeKind(string? scope) {
+            if (string.IsNullOrWhiteSpace(scope)) {
+                return ChoiceScopeKind.Character;
+            }
+            if (string.Equals(scope!.Trim(), "local", StringComparison.OrdinalIgnoreCase)) {
+                return ChoiceScopeKind.Local;
+            }
+            if (string.Equals(scope.Trim(), "source", StringComparison.OrdinalIgnoreCase)) {
+                return ChoiceScopeKind.Source;
+            }
+            return ChoiceScopeKind.Character;
+        }
+
+        public static ChoiceBindingScope ResolveEffectiveScope(
+            ChoiceScopeKind kind,
+            ChoiceBindingScope? originScope,
+            string? explicitSource = null) {
+            switch (kind) {
+                case ChoiceScopeKind.Local:
+                    return originScope.HasValue ? originScope.Value.ToScopeKind(ChoiceScopeKind.Local) : ChoiceBindingScope.EmptyLocal;
+                case ChoiceScopeKind.Source:
+                    if (!string.IsNullOrEmpty(explicitSource)) {
+                        return ChoiceBindingScope.ForSource(explicitSource!);
+                    }
+                    return originScope.HasValue
+                        ? originScope.Value.ToScopeKind(ChoiceScopeKind.Source)
+                        : ChoiceBindingScope.ForSource("");
+                case ChoiceScopeKind.Character:
+                default:
+                    return ChoiceBindingScope.Character();
+            }
+        }
+
+        public IReadOnlyList<string> ResolveExpression(string expression, ChoiceBindingScope? originScope = null) {
+            if (string.IsNullOrWhiteSpace(expression)) {
+                return Array.Empty<string>();
+            }
+
+            string trimmed = expression.Trim();
+            ChoiceScopeKind kind = ChoiceScopeKind.Character;
+            string innerExpr = trimmed;
+
+            int colonIdx = trimmed.IndexOf(':');
+            if (colonIdx > 0) {
+                string prefix = trimmed.Substring(0, colonIdx).Trim();
+                if (string.Equals(prefix, "local", StringComparison.OrdinalIgnoreCase)) {
+                    kind = ChoiceScopeKind.Local;
+                    innerExpr = trimmed.Substring(colonIdx + 1).Trim();
+                } else if (string.Equals(prefix, "source", StringComparison.OrdinalIgnoreCase)) {
+                    kind = ChoiceScopeKind.Source;
+                    innerExpr = trimmed.Substring(colonIdx + 1).Trim();
+                } else if (string.Equals(prefix, "character", StringComparison.OrdinalIgnoreCase)) {
+                    kind = ChoiceScopeKind.Character;
+                    innerExpr = trimmed.Substring(colonIdx + 1).Trim();
+                }
+            }
+
+            if (string.IsNullOrWhiteSpace(innerExpr)) {
+                return Array.Empty<string>();
+            }
+
+            ChoiceBindingScope scope = ResolveEffectiveScope(kind, originScope);
+            return Resolve(innerExpr, scope);
+        }
+
+        public string ExpandTemplate(string? template, ChoiceBindingScope? originScope = null) {
+            if (string.IsNullOrEmpty(template)) {
+                return "";
+            }
+            if (template!.IndexOf("${choice:", StringComparison.Ordinal) < 0) {
+                return template;
+            }
+            return ChoiceExpressionRegex.Replace(template, match => {
+                string expr = match.Groups[1].Value;
+                var values = ResolveExpression(expr, originScope);
+                if (values.Count == 0) {
+                    return "";
+                }
+                return string.Join(", ", values);
+            });
+        }
+
+        public IReadOnlyList<string> ExpandMultiValue(string? template, ChoiceBindingScope? originScope = null) {
+            if (template == null) {
+                return Array.Empty<string>();
+            }
+            if (template.IndexOf("${choice:", StringComparison.Ordinal) < 0) {
+                return new[] { template };
+            }
+
+            var matches = ChoiceExpressionRegex.Matches(template);
+            if (matches.Count == 0) {
+                return new[] { template };
+            }
+
+            var accumulator = new List<string> { "" };
+            int cursor = 0;
+
+            foreach (System.Text.RegularExpressions.Match match in matches) {
+                string literal = template.Substring(cursor, match.Index - cursor);
+                string expr = match.Groups[1].Value;
+                var values = ResolveExpression(expr, originScope);
+                if (values.Count == 0) {
+                    return Array.Empty<string>();
+                }
+
+                var next = new List<string>(accumulator.Count * values.Count);
+                for (int i = 0; i < accumulator.Count; i++) {
+                    string prefix = accumulator[i] + literal;
+                    for (int j = 0; j < values.Count; j++) {
+                        next.Add(prefix + values[j]);
+                    }
+                }
+                accumulator = next;
+                cursor = match.Index + match.Length;
+            }
+
+            string tail = template.Substring(cursor);
+            if (tail.Length > 0) {
+                for (int i = 0; i < accumulator.Count; i++) {
+                    accumulator[i] += tail;
+                }
+            }
+
+            return accumulator.AsReadOnly();
         }
 
         private static bool MatchesScope(ChoiceBinding binding, ChoiceBindingScope scope) {

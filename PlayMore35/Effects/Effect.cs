@@ -20,6 +20,7 @@ namespace PlayMore35.Effects {
         public string Parameter { get; set; } = "";
         public string ParameterName => string.IsNullOrEmpty(Parameter) ? "" : $"{Name} {Parameter}";
         public IToggle Toggle = AlwaysOn.Instance;
+        public ChoiceBindingScope? OriginScope { get; private set; }
 
         private readonly List<Alterer<ExtraAttack, Attack>> ExtraAttacks = new List<Alterer<ExtraAttack, Attack>>();
         private readonly List<Alterer<Modifier, Attack>> AttackModifiers = new List<Alterer<Modifier, Attack>>();
@@ -245,7 +246,8 @@ namespace PlayMore35.Effects {
             string[] safeChoices = choices ?? Array.Empty<string>();
             Effect copy = new Effect(Name) {
                 Parameter = ExpandChoices(Parameter, safeChoices),
-                Toggle = Toggle.ApplyChoices(safeChoices)
+                Toggle = Toggle.ApplyChoices(safeChoices),
+                OriginScope = OriginScope
             };
 
             copy.ExtraAttacks.AddRange(ExtraAttacks.Select(x => x.ApplyChoices(safeChoices)));
@@ -270,6 +272,47 @@ namespace PlayMore35.Effects {
             copy.Text.AddRange(Text.Select(x => x.ApplyChoices(safeChoices)));
             copy.associatedAction.AddRange(associatedAction);
             copy.Slots.AddRange(Slots.Select(x => x.ApplyChoices(safeChoices)));
+            copy.Choices.AddRange(Choices);
+
+            return copy;
+        }
+
+        /// <summary>
+        /// Returns a copy of this <see cref="Effect"/> with all <c>${choice:...}</c> expressions expanded
+        /// and runtime toggles/amounts bound to <paramref name="originScope"/>.
+        /// </summary>
+        public Effect ApplyBindings(ChoiceBindingIndex? bindings, ChoiceBindingScope? originScope = null) {
+            ChoiceBindingIndex safeBindings = bindings ?? ChoiceBindingIndex.Empty;
+            ChoiceBindingScope? effectiveOrigin = originScope ?? OriginScope;
+
+            Effect copy = new Effect(Name) {
+                Parameter = safeBindings.ExpandTemplate(Parameter, effectiveOrigin),
+                Toggle = Toggle.ApplyBindings(safeBindings, effectiveOrigin),
+                OriginScope = effectiveOrigin
+            };
+
+            copy.ExtraAttacks.AddRange(ExtraAttacks.Select(x => x.ApplyBindings(safeBindings, effectiveOrigin)));
+            copy.AttackModifiers.AddRange(AttackModifiers.Select(x => x.ApplyBindings(safeBindings, effectiveOrigin)));
+            copy.DamageModifiers.AddRange(DamageModifiers.Select(x => x.ApplyBindings(safeBindings, effectiveOrigin)));
+            copy.ExtraDice.AddRange(ExtraDice.Select(x => x.ApplyBindings(safeBindings, effectiveOrigin)));
+            copy.ThreatModifiers.AddRange(ThreatModifiers.Select(x => x.ApplyBindings(safeBindings, effectiveOrigin)));
+            copy.RangeMultipliers.AddRange(RangeMultipliers.Select(x => x.ApplyBindings(safeBindings, effectiveOrigin)));
+            copy.Modifiers.AddRange(Modifiers.Select(x => x.ApplyBindings(safeBindings, effectiveOrigin)));
+            copy.Multipliers.AddRange(Multipliers.Select(x => x.ApplyBindings(safeBindings, effectiveOrigin)));
+
+            copy.WeaponFamiliarity.AddRange(WeaponFamiliarity.SelectMany(x => safeBindings.ExpandMultiValue(x, effectiveOrigin)));
+            copy.WeaponProficiencies.AddRange(WeaponProficiencies.Select(x => (AttackMatcher)x.ApplyBindings(safeBindings, effectiveOrigin)));
+
+            copy.ArmorProficiencies.AddRange(ArmorProficiencies);
+            copy.ExoticArmorProficiencies.AddRange(ExoticArmorProficiencies.SelectMany(x => safeBindings.ExpandMultiValue(x, effectiveOrigin)));
+
+            copy.ShieldProficiencies.AddRange(ShieldProficiencies);
+            copy.ExoticShieldProficiencies.AddRange(ExoticShieldProficiencies.SelectMany(x => safeBindings.ExpandMultiValue(x, effectiveOrigin)));
+
+            copy.Flags.AddRange(Flags.SelectMany(x => safeBindings.ExpandMultiValue(x, effectiveOrigin)));
+            copy.Text.AddRange(Text.Select(x => x.ApplyBindings(safeBindings, effectiveOrigin)));
+            copy.associatedAction.AddRange(associatedAction);
+            copy.Slots.AddRange(Slots.Select(x => x.ApplyBindings(safeBindings, effectiveOrigin)));
             copy.Choices.AddRange(Choices);
 
             return copy;

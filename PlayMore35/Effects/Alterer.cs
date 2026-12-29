@@ -1,4 +1,5 @@
 using Newtonsoft.Json.Linq;
+using PlayMore35.CharacterChoices;
 
 namespace PlayMore35.Effects {
     public class Alterer<AlterType, SubjectType> : IJsonable where AlterType : IJsonable {
@@ -22,6 +23,17 @@ namespace PlayMore35.Effects {
                 mod = mod,
                 affects = affects.ApplyChoices(choices),
                 Toggle = Toggle.ApplyChoices(choices)
+            };
+        }
+
+        public Alterer<AlterType, SubjectType> ApplyBindings(ChoiceBindingIndex bindings, ChoiceBindingScope? originScope) {
+            AlterType boundMod = mod is Modifier modifier
+                ? (AlterType)(object)modifier.BindScope(originScope)
+                : mod;
+            return new Alterer<AlterType, SubjectType> {
+                mod = boundMod,
+                affects = affects.ApplyBindings(bindings, originScope),
+                Toggle = Toggle.ApplyBindings(bindings, originScope)
             };
         }
     }

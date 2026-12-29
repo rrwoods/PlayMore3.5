@@ -1,4 +1,5 @@
 using Newtonsoft.Json.Linq;
+using PlayMore35.CharacterChoices;
 
 namespace PlayMore35.Effects {
     public class ComputingToggle : IToggle {
@@ -22,6 +23,10 @@ namespace PlayMore35.Effects {
 
         public IToggle ApplyChoices(string[] choices) {
             return new ComputingToggle((StatisticMatcher)matcher.ApplyChoices(choices));
+        }
+
+        public IToggle ApplyBindings(ChoiceBindingIndex bindings, ChoiceBindingScope? originScope) {
+            return new ComputingToggle((StatisticMatcher)matcher.ApplyBindings(bindings, originScope));
         }
     }
 }

@@ -144,6 +144,16 @@ namespace PlayMore35.Subsystems {
             );
         }
 
+        public SubsystemSlotGrant ApplyBindings(ChoiceBindingIndex bindings, ChoiceBindingScope? originScope) {
+            if (bindings == null) return this;
+            return new SubsystemSlotGrant(
+                bindings.ExpandTemplate(Subsystem, originScope),
+                bindings.ExpandTemplate(SlotGroup, originScope),
+                bindings.ExpandTemplate(Element, originScope),
+                bindings.ExpandTemplate(Source, originScope)
+            );
+        }
+
         public bool Equals(SubsystemSlotGrant? other) {
             if (ReferenceEquals(null, other)) return false;
             if (ReferenceEquals(this, other)) return true;

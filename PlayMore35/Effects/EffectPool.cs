@@ -404,7 +404,7 @@ namespace PlayMore35.Effects {
         public void GenerateExternalEffect(ExternalEffect effect) {
             effect.Flags.ForEach(x => AddFlag(x));
             effect.Params.ForEach(x => controllableParameters[x.Name] = new ControllableParameter(x, character));
-            AddEffect(effect.Effect);
+            AddEffect(effect.Effect.ApplyBindings(ChoiceBindings, ChoiceBindingScope.Character()));
         }
 
         public void GenerateRaceEffects(Race race) {
@@ -426,7 +426,7 @@ namespace PlayMore35.Effects {
                 effect.AddFamiliarity(weapon);
             }
             AddEffect(effect);
-            race.Effects.ForEach(x => AddEffect(x));
+            race.Effects.ForEach(x => AddEffect(x.ApplyBindings(ChoiceBindings, ChoiceBindingScope.Character())));
             race.Flags.ForEach(x => AddFlag(x));
             AddStats(race.NewStats);
         }
@@ -500,8 +500,9 @@ namespace PlayMore35.Effects {
             foreach (var kvp in @class.Subsystems) {
                 if (!@class.IsSubsystemUnlocked(kvp.Key, level)) continue;
                 AddStats(kvp.Value.Stats.Select(x => new Statistic(x)));
+                var sourceScope = ChoiceBindingScope.ForSource(@class.Name);
                 foreach (Effect e in kvp.Value.Effects) {
-                    AddEffect(e);
+                    AddEffect(e.ApplyBindings(ChoiceBindings, sourceScope));
                 }
             }
         }
@@ -536,7 +537,7 @@ namespace PlayMore35.Effects {
                 Effect applied = activeChoices != null && activeChoices.Length > 0
                     ? rawEffect.ApplyChoices(activeChoices)
                     : rawEffect;
-                AddEffect(applied);
+                AddEffect(applied.ApplyBindings(ChoiceBindings, ChoiceBindingScope.Character()));
             }
             foreach (var flag in flags) {
                 AddFlag(flag);

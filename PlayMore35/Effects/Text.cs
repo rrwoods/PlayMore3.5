@@ -1,4 +1,5 @@
 using Newtonsoft.Json.Linq;
+using PlayMore35.CharacterChoices;
 using PlayMore35.Global;
 using PlayMore35.Items;
 using System.Collections.Generic;
@@ -69,6 +70,11 @@ namespace PlayMore35.Effects {
 
         public Text ApplyChoices(string[] choices) {
             return new Text(this).SetDescription(Effect.ExpandChoices(Description, choices));
+        }
+
+        public Text ApplyBindings(ChoiceBindingIndex bindings, ChoiceBindingScope? originScope) {
+            if (bindings == null) return this;
+            return new Text(this).SetDescription(bindings.ExpandTemplate(Description, originScope));
         }
 
         public Text FillStatValues(EffectPool effects, Equipped items, string name) {

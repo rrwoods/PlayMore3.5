@@ -73,15 +73,18 @@ namespace PlayMore35.Global {
                     var classSlot = ProgressionSlotKey.Class(classAndLevel.Key, level + 1);
                     foreach (ClassFeature feature in @class.ClassFeatures[level]) {
                         var assignment = FindClassFeatureAssignment(character, classSlot, feature.Id);
+                        var originScope = ChoiceBindingScope.Local(classSlot, feature.Id, @class.Name);
+                        string[]? choiceArray = null;
                         if (feature.Choices.Any() || (assignment != null && assignment.Choices.Count > 0)) {
                             var (_, choiceValues) = BuildChoiceDictionary(character, catalog, classSlot, feature.Choices, assignment?.Choices);
-                            foreach (Effect effect in feature.Effects) {
-                                effects.AddEffect(choiceValues.Count > 0 ? effect.ApplyChoices(choiceValues.ToArray()) : effect);
+                            if (choiceValues.Count > 0) {
+                                choiceArray = choiceValues.ToArray();
                             }
-                        } else {
-                            foreach (Effect effect in feature.Effects) {
-                                effects.AddEffect(effect);
-                            }
+                        }
+                        foreach (Effect effect in feature.Effects) {
+                            Effect applied = choiceArray != null ? effect.ApplyChoices(choiceArray) : effect;
+                            applied = applied.ApplyBindings(choiceBindings, originScope);
+                            effects.AddEffect(applied);
                         }
                         foreach (FlagDefinition flag in feature.Flags) {
                             effects.AddFlag(flag);

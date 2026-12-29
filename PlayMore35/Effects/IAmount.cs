@@ -1,4 +1,5 @@
 using Newtonsoft.Json.Linq;
+using PlayMore35.CharacterChoices;
 
 namespace PlayMore35.Effects {
     public interface IAmount : IJsonable {
@@ -8,6 +9,9 @@ namespace PlayMore35.Effects {
     public static class Amount {
         public static IAmount? FromJson(JToken? json) {
             if (json == null) return null;
+            if (json["choice binding count"] != null) {
+                return new ChoiceBindingCountAmount((JObject)json["choice binding count"]!);
+            }
             if (json["choice count"] != null) {
                 return new ChoiceCountAmount((JObject)json["choice count"]!);
             }
@@ -36,6 +40,25 @@ namespace PlayMore35.Effects {
                 return new VariableAmount((string)json["stat value"]!);
             }
             return null;
+        }
+
+        public static IAmount BindScope(IAmount amount, ChoiceBindingScope? originScope) {
+            if (amount is ChoiceBindingCountAmount bindingCount) {
+                return bindingCount.BindScope(originScope);
+            }
+            if (amount is MultiplyAmount multiply) {
+                return multiply.BindScope(originScope);
+            }
+            if (amount is LargestAmount largest) {
+                return largest.BindScope(originScope);
+            }
+            if (amount is SmallestAmount smallest) {
+                return smallest.BindScope(originScope);
+            }
+            if (amount is LookupAmount lookup) {
+                return lookup.BindScope(originScope);
+            }
+            return amount;
         }
     }
 }

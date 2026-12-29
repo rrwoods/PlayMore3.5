@@ -1,4 +1,5 @@
 using Newtonsoft.Json.Linq;
+using PlayMore35.CharacterChoices;
 
 namespace PlayMore35.Effects {
     class UnToggle : IToggle {
@@ -21,6 +22,10 @@ namespace PlayMore35.Effects {
 
         public IToggle ApplyChoices(string[] choices) {
             return new UnToggle(basis.ApplyChoices(choices));
+        }
+
+        public IToggle ApplyBindings(ChoiceBindingIndex bindings, ChoiceBindingScope? originScope) {
+            return new UnToggle(basis.ApplyBindings(bindings, originScope));
         }
     }
 }

@@ -1,5 +1,6 @@
 using System;
 using Newtonsoft.Json.Linq;
+using PlayMore35.CharacterChoices;
 
 namespace PlayMore35.Effects {
     public class MultiplyAmount : IAmount {
@@ -16,6 +17,16 @@ namespace PlayMore35.Effects {
         public MultiplyAmount(JObject json) {
             Variable = Amount.FromJson(json["variable"]!)!;
             Scalar = (decimal)json["scalar"]!;
+        }
+
+        public MultiplyAmount(IAmount variable, decimal scalar) {
+            Variable = variable;
+            Scalar = scalar;
+        }
+
+        public MultiplyAmount BindScope(ChoiceBindingScope? originScope) {
+            var bound = Amount.BindScope(Variable, originScope);
+            return ReferenceEquals(bound, Variable) ? this : new MultiplyAmount(bound, Scalar);
         }
 
 

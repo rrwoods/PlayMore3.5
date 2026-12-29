@@ -1,6 +1,7 @@
 using System.Collections.Generic;
 using System.Linq;
 using Newtonsoft.Json.Linq;
+using PlayMore35.CharacterChoices;
 
 namespace PlayMore35.Effects {
     public class Modifier : IJsonable {
@@ -39,6 +40,10 @@ namespace PlayMore35.Effects {
         
         public Modifier(string stat, string type)
             : this(type, new IAmount[] { new VariableAmount(stat) }) {
+        }
+
+        public Modifier BindScope(ChoiceBindingScope? originScope) {
+            return new Modifier(Type, Amounts.Select(a => Amount.BindScope(a, originScope)), Name);
         }
 
         public int ComputeAmount(EffectPool pool, Items.Equipped items) {

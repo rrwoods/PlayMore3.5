@@ -1,9 +1,11 @@
 using Newtonsoft.Json.Linq;
+using PlayMore35.CharacterChoices;
 
 namespace PlayMore35.Effects {
     public interface IToggle : IJsonable {
         bool On(EffectPool pool, Items.Equipped items);
         IToggle ApplyChoices(string[] choices);
+        IToggle ApplyBindings(ChoiceBindingIndex bindings, ChoiceBindingScope? originScope);
     }
 
     public static class Toggle {
@@ -19,6 +21,9 @@ namespace PlayMore35.Effects {
                 return new AnyToggle((JArray)json["any"]!);
             }
             if (json["choice"] != null) {
+                if (json["choice"] is JObject choiceObj) {
+                    return new ChoiceToggle(choiceObj);
+                }
                 return new ChoiceToggle((string)json["choice"]!);
             }
             if (json["computing"] != null) {
@@ -50,6 +55,10 @@ namespace PlayMore35.Effects {
         }
 
         public IToggle ApplyChoices(string[] choices) {
+            return this;
+        }
+
+        public IToggle ApplyBindings(ChoiceBindingIndex bindings, ChoiceBindingScope? originScope) {
             return this;
         }
 
