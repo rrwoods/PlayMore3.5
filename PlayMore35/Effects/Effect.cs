@@ -63,9 +63,6 @@ namespace PlayMore35.Effects {
             if (Toggle != AlwaysOn.Instance) {
                 json.Add("active", Toggle.ToJson());
             }
-            if (ExtraAttacks.Any()) {
-                json.Add("extra attacks", new JArray(ExtraAttacks.Select(x => x.ToJson())));
-            }
             json.AddList("extra attacks", ExtraAttacks);
             json.AddList("attack", AttackModifiers);
             json.AddList("damage", DamageModifiers);

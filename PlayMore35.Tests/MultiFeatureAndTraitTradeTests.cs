@@ -49,13 +49,47 @@ namespace PlayMore35.Tests {
                 addsFeatures: new[] { new ClassFeature("Urban Companion", id: "Urban Companion") });
             catalog.FeatureModificationsMap[urbanCompanion.Id] = urbanCompanion;
 
+            var elementalCompanion = CreateSyntheticElementalCompanion();
+            catalog.FeatureModificationsMap[elementalCompanion.Id] = elementalCompanion;
+
             return catalog;
+        }
+
+        private static FeatureModification CreateSyntheticElementalCompanion() {
+            return new FeatureModification(JObject.Parse(@"{
+                ""id"": ""elemental_companion"",
+                ""name"": ""elemental companion"",
+                ""is_feature_variant"": false,
+                ""classes"": [ ""Druid"" ],
+                ""levels"": [ 1 ],
+                ""prerequisites"": ""Knowledge (the planes) 1 rank"",
+                ""description"": ""Replaces animal companion and wild empathy (Complete Mage, pp. 33-34)."",
+                ""replaces_features"": [ ""animal companion"", ""wild empathy"" ],
+                ""adds_features"": [
+                    {
+                        ""id"": ""Elemental Companion"",
+                        ""name"": ""elemental companion"",
+                        ""description"": ""Gain a Small elemental companion."",
+                        ""choices"": [
+                            {
+                                ""id"": ""element"",
+                                ""label"": ""Choose element"",
+                                ""domain"": ""Options"",
+                                ""options"": [ ""Air Elemental"", ""Earth Elemental"", ""Fire Elemental"", ""Water Elemental"" ]
+                            }
+                        ]
+                    }
+                ]
+            }"));
         }
 
         // Source: Complete Mage, pp. 33-34
         [TestMethod]
-        public void Catalog_LoadsElementalCompanionMultiFeatureAcf() {
-            Assert.IsTrue(SharedCatalog.TryGetFeatureModification("elemental_companion", out var mod));
+        public void FeatureModification_ParsesElementalCompanionMultiFeatureAcfFromJson() {
+            Assert.IsFalse(SharedCatalog.TryGetFeatureModification("elemental_companion", out _),
+                "Unimplemented base class ACF elemental_companion must not be shipped in production feature_modifications.json.");
+            var catalog = CreateDruidCatalog();
+            Assert.IsTrue(catalog.TryGetFeatureModification("elemental_companion", out var mod));
             Assert.AreEqual("elemental companion", mod.Name);
             Assert.IsFalse(mod.IsFeatureVariant);
             CollectionAssert.Contains(mod.Classes.ToList(), "Druid");

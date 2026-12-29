@@ -20,7 +20,196 @@
           {
             "id": "Mountain Rage",
             "name": "mountain rage",
-            "description": "Replaces rage (all daily rage uses become mountain rage uses). While raging, size increases to Large (space/reach 10 ft., -1 attack and -1 AC) and Strength increases by an additional +2 (stacks with greater rage)."
+            "description": "Replaces rage (all daily rage uses become mountain rage uses). While raging, size increases to Large (space/reach 10 ft., -1 attack and -1 AC) and Strength increases by an additional +2 (stacks with greater rage).",
+            "flags": [
+              {
+                "name": "Mountain Rage",
+                "category": "Atk Options",
+                "description": "Once per encounter on your turn ({{Rage duration}} rounds). Size increases to Large (10 ft. space/reach, -1 attack, -1 AC), +6/+8/+10 Str, +4/+6/+8 Con, +2/+3/+4 morale Will, -2 AC. Fatigued for the encounter afterward.",
+                "resource": {
+                  "action": "free",
+                  "recharge": "1 day",
+                  "duration": "{{Rage duration}} rounds",
+                  "after": {
+                    "name": "Rage fatigue",
+                    "duration": "encounter",
+                    "adjust": {
+                      "fatigue effects": 1
+                    }
+                  }
+                }
+              }
+            ],
+            "effects": [
+              {
+                "name": "mountain rage uses",
+                "modifiers": [
+                  {
+                    "affects": "Mountain Rage uses",
+                    "mod": {
+                      "type": "base",
+                      "amounts": [
+                        {
+                          "lookup": {
+                            "value": {
+                              "stat value": "Barbarian level"
+                            },
+                            "table": {
+                              "1": 1,
+                              "4": 2,
+                              "8": 3,
+                              "12": 4,
+                              "16": 5,
+                              "20": 6
+                            },
+                            "miss adjust": -1,
+                            "miss factor": 1
+                          }
+                        }
+                      ]
+                    }
+                  }
+                ]
+              },
+              {
+                "name": "rage duration",
+                "modifiers": [
+                  {
+                    "affects": "Rage duration",
+                    "mod": {
+                      "type": "base",
+                      "amounts": [
+                        {
+                          "fixed": 3
+                        },
+                        {
+                          "stat value": "CON modifier"
+                        }
+                      ]
+                    }
+                  }
+                ]
+              },
+              {
+                "name": "Mountain Rage",
+                "active": {
+                  "flag": "Mountain Rage"
+                },
+                "modifiers": [
+                  {
+                    "affects": "STR score",
+                    "mod": {
+                      "type": "untyped",
+                      "amounts": [
+                        {
+                          "lookup": {
+                            "value": {
+                              "stat value": "Barbarian level"
+                            },
+                            "table": {
+                              "1": 6,
+                              "11": 8,
+                              "20": 10
+                            },
+                            "miss adjust": -1,
+                            "miss factor": 1
+                          }
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "affects": "CON score",
+                    "mod": {
+                      "type": "untyped",
+                      "amounts": [
+                        {
+                          "lookup": {
+                            "value": {
+                              "stat value": "Barbarian level"
+                            },
+                            "table": {
+                              "1": 4,
+                              "11": 6,
+                              "20": 8
+                            },
+                            "miss adjust": -1,
+                            "miss factor": 1
+                          }
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "affects": "Will saves",
+                    "mod": {
+                      "type": "morale",
+                      "amounts": [
+                        {
+                          "lookup": {
+                            "value": {
+                              "stat value": "Barbarian level"
+                            },
+                            "table": {
+                              "1": 2,
+                              "11": 3,
+                              "20": 4
+                            },
+                            "miss adjust": -1,
+                            "miss factor": 1
+                          }
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "affects": "AC",
+                    "mod": {
+                      "type": "untyped",
+                      "amounts": [
+                        {
+                          "fixed": -2
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "affects": "AC",
+                    "mod": {
+                      "type": "size",
+                      "amounts": [
+                        {
+                          "fixed": -1
+                        }
+                      ]
+                    }
+                  }
+                ],
+                "attack": [
+                  {
+                    "affects": {},
+                    "mod": {
+                      "type": "size",
+                      "amounts": [
+                        {
+                          "fixed": -1
+                        }
+                      ]
+                    }
+                  }
+                ],
+                "text": [
+                  {
+                    "category": "Atk Options",
+                    "text": "Size increases to Large (10 ft. space/reach)."
+                  },
+                  {
+                    "category": "Def Options",
+                    "text": "Size increases to Large (10 ft. space/reach)."
+                  }
+                ]
+              }
+            ]
           }
         ]
       },
@@ -38,7 +227,18 @@
           {
             "id": "Fortification",
             "name": "fortification",
-            "description": "Replaces improved uncanny dodge. 25% chance to negate critical hits and sneak attacks (damage rolled normally)."
+            "description": "Replaces improved uncanny dodge. 25% chance to negate critical hits and sneak attacks (damage rolled normally).",
+            "effects": [
+              {
+                "name": "Fortification",
+                "text": [
+                  {
+                    "category": "Def Options",
+                    "text": "25% chance to negate critical hits and sneak attacks (damage rolled normally)."
+                  }
+                ]
+              }
+            ]
           }
         ]
       },
@@ -56,10 +256,51 @@
           {
             "id": "Skin of Stone",
             "name": "skin of stone",
-            "description": "Replaces barbarian DR at 7th level and higher. Gains DR 2/adamantine, increasing by +2 at 10th, 13th, 16th, and 19th level."
+            "description": "Replaces barbarian DR at 7th level and higher. Gains DR 2/adamantine, increasing by +2 at 10th, 13th, 16th, and 19th level.",
+            "effects": [
+              {
+                "name": "Skin of Stone",
+                "modifiers": [
+                  {
+                    "affects": "Barbarian DR",
+                    "mod": {
+                      "type": "untyped",
+                      "amounts": [
+                        {
+                          "lookup": {
+                            "value": {
+                              "stat value": "Barbarian level"
+                            },
+                            "table": {
+                              "7": 2,
+                              "10": 4,
+                              "13": 6,
+                              "16": 8,
+                              "19": 10
+                            },
+                            "miss adjust": -1,
+                            "miss factor": 1
+                          }
+                        }
+                      ]
+                    }
+                  }
+                ],
+                "text": [
+                  {
+                    "category": "DR",
+                    "text": "{{Barbarian DR}}/adamantine"
+                  }
+                ]
+              }
+            ]
           }
         ]
       }
-    ]
+    ],
+    "source": {
+      "book": "Races of Stone",
+      "page": 150
+    }
   }
 ]

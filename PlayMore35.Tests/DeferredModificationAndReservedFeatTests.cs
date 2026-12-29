@@ -36,10 +36,52 @@ namespace PlayMore35.Tests {
             Assert.AreEqual("Evasion (Whirling Frenzy)", roundTripped.DeferredReplacements[0].AddsFeatures[0].Id);
         }
 
+        private static FeatureModification CreateSyntheticShadowShaper() {
+            return new FeatureModification(JObject.Parse(@"{
+                ""id"": ""shadow_shaper"",
+                ""name"": ""shadow shaper"",
+                ""is_feature_variant"": false,
+                ""classes"": [ ""Wizard"" ],
+                ""levels"": [ 1 ],
+                ""description"": ""Illusion specialist wizard (Unearthed Arcana, p. 63)."",
+                ""adds_class_skills"": [ ""Hide"" ],
+                ""deferred_replacements"": [
+                    { ""target_class_level"": 5, ""replaces_feature"": ""bonus feat"", ""adds_features"": [ { ""id"": ""Shadow Shaper (5th)"", ""name"": ""shadow shaper (Int to Hide)"" } ] },
+                    { ""target_class_level"": 10, ""replaces_feature"": ""bonus feat"", ""adds_features"": [ { ""id"": ""Shadow Shaper (10th)"", ""name"": ""shadow shaper (+1 illusion DC)"" } ] },
+                    { ""target_class_level"": 15, ""replaces_feature"": ""bonus feat"", ""adds_features"": [ { ""id"": ""Shadow Shaper (15th)"", ""name"": ""hide in plain sight"" } ] },
+                    { ""target_class_level"": 20, ""replaces_feature"": ""bonus feat"", ""adds_features"": [ { ""id"": ""Shadow Shaper (20th)"", ""name"": ""shadow shaper (total concealment)"" } ] }
+                ]
+            }"));
+        }
+
+        private static FeatureModification CreateSyntheticSocialProficiency() {
+            return new FeatureModification(JObject.Parse(@"{
+                ""id"": ""social_proficiency"",
+                ""name"": ""social proficiency"",
+                ""is_feature_variant"": false,
+                ""classes"": [ ""Wizard"" ],
+                ""levels"": [ 1 ],
+                ""description"": ""Enchantment specialist wizard (Unearthed Arcana, p. 61)."",
+                ""adds_class_skills"": [ ""Bluff"", ""Diplomacy"", ""Gather Information"", ""Intimidate"", ""Sense Motive"" ],
+                ""deferred_replacements"": [
+                    { ""target_class_level"": 5, ""replaces_feature"": ""bonus feat"", ""adds_features"": [ { ""id"": ""Social Proficiency (5th)"", ""name"": ""social proficiency (+2 skill bonus)"" } ] },
+                    { ""target_class_level"": 10, ""replaces_feature"": ""bonus feat"", ""adds_features"": [ { ""id"": ""Social Proficiency (10th)"", ""name"": ""social proficiency (+2 skill bonus)"" } ] },
+                    { ""target_class_level"": 15, ""replaces_feature"": ""bonus feat"", ""adds_features"": [ { ""id"": ""Social Proficiency (15th)"", ""name"": ""social proficiency (+2 skill bonus)"" } ] },
+                    { ""target_class_level"": 20, ""replaces_feature"": ""bonus feat"", ""adds_features"": [ { ""id"": ""Social Proficiency (20th)"", ""name"": ""social proficiency (+2 skill bonus)"" } ] }
+                ]
+            }"));
+        }
+
         // Source: Unearthed Arcana, pp. 61, 63
         [TestMethod]
-        public void Catalog_LoadsShadowShaperAndSocialProficiencyAsFutureOnlyTopStripAcfsAndRoundTrips() {
-            Assert.IsTrue(SharedCatalog.TryGetFeatureModification("shadow_shaper", out var shadow));
+        public void FeatureModification_ParsesShadowShaperAndSocialProficiencyAsFutureOnlyTopStripAcfsAndRoundTrips() {
+            Assert.IsFalse(SharedCatalog.TryGetFeatureModification("shadow_shaper", out _),
+                "Unimplemented base class ACF shadow_shaper must not be shipped in production feature_modifications.json.");
+            Assert.IsFalse(SharedCatalog.TryGetFeatureModification("social_proficiency", out _),
+                "Unimplemented base class ACF social_proficiency must not be shipped in production feature_modifications.json.");
+
+            var catalog = CreateWizardCatalog();
+            Assert.IsTrue(catalog.TryGetFeatureModification("shadow_shaper", out var shadow));
             Assert.AreEqual("shadow shaper", shadow.Name);
             Assert.IsFalse(shadow.IsFeatureVariant);
             Assert.IsTrue(shadow.IsTopStripTrade);
@@ -52,7 +94,7 @@ namespace PlayMore35.Tests {
             Assert.IsTrue(shadow.DeferredReplacements.All(d =>
                 string.Equals(d.ReplacesFeature, "bonus feat", StringComparison.OrdinalIgnoreCase)));
 
-            Assert.IsTrue(SharedCatalog.TryGetFeatureModification("social_proficiency", out var social));
+            Assert.IsTrue(catalog.TryGetFeatureModification("social_proficiency", out var social));
             Assert.AreEqual("social proficiency", social.Name);
             Assert.IsFalse(social.IsFeatureVariant);
             Assert.IsTrue(social.IsTopStripTrade);
@@ -96,6 +138,11 @@ namespace PlayMore35.Tests {
                 skillPoints: 2,
                 classSkills: new[] { "Concentration", "Craft", "Decipher Script", "Knowledge (arcana)", "Profession", "Spellcraft" },
                 classFeatures: levelFeatures);
+
+            var shadow = CreateSyntheticShadowShaper();
+            catalog.FeatureModificationsMap[shadow.Id] = shadow;
+            var social = CreateSyntheticSocialProficiency();
+            catalog.FeatureModificationsMap[social.Id] = social;
 
             return catalog;
         }

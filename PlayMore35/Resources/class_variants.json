@@ -1,54 +1,5 @@
 [
   {
-    "id": "cloistered_cleric",
-    "name": "Cloistered Cleric",
-    "base_class": "Cleric",
-    "description": "A scholarly cleric variant with d6 Hit Die, poor BAB, 6+Int skill points, light armor only, lore, and bonus Knowledge domain (Unearthed Arcana, pp. 50-51).",
-    "hit_die": 6,
-    "base_attack_bonus": "SLOW",
-    "skill_points": 6,
-    "add_class_skills": [
-      "Decipher Script",
-      "Speak Language",
-      "Knowledge (arcana)",
-      "Knowledge (architecture and engineering)",
-      "Knowledge (dungeoneering)",
-      "Knowledge (geography)",
-      "Knowledge (history)",
-      "Knowledge (local)",
-      "Knowledge (nature)",
-      "Knowledge (nobility and royalty)",
-      "Knowledge (psionics)",
-      "Knowledge (religion)",
-      "Knowledge (the planes)"
-    ],
-    "weapon_proficiencies": [
-      {
-        "proficiency": [
-          "SIMPLE"
-        ]
-      }
-    ],
-    "armor_proficiencies": [
-      "LIGHT"
-    ],
-    "shield_proficiencies": [],
-    "add_features": {
-      "1": [
-        {
-          "id": "Lore",
-          "name": "lore",
-          "description": "Identical to the bard's bardic knowledge class feature, using cloistered cleric class level in place of bard level."
-        },
-        {
-          "id": "Knowledge Domain (Bonus)",
-          "name": "knowledge domain (bonus)",
-          "description": "Automatically gains Knowledge as a bonus domain in addition to two regular domains."
-        }
-      ]
-    }
-  },
-  {
     "id": "wolf_totem_barbarian",
     "name": "Wolf Totem Barbarian",
     "base_class": "Barbarian",
@@ -84,16 +35,42 @@
         {
           "id": "Improved Trip",
           "name": "Improved Trip",
-          "description": "Gain Improved Trip as a bonus feat at 2nd level, even without meeting its prerequisites."
+          "description": "Gain Improved Trip as a bonus feat at 2nd level, even without meeting its prerequisites.",
+          "effects": [
+            {
+              "name": "Improved Trip",
+              "text": [
+                {
+                  "category": "Atk Options",
+                  "text": "When you attempt to trip an opponent, you don't provoke an attack of opportunity if you are unarmed, and you get a +4 bonus on the check.  When you successfully trip an opponent in melee, you may make a free melee attack against them."
+                }
+              ]
+            }
+          ]
         }
       ],
       "5": [
         {
           "id": "Track",
           "name": "Track",
-          "description": "Gain Track as a bonus feat at 5th level."
+          "description": "Gain Track as a bonus feat at 5th level.",
+          "effects": [
+            {
+              "name": "Track",
+              "text": [
+                {
+                  "category": "Exploration",
+                  "text": "You can find and follow tracks.  Check the Track feat."
+                }
+              ]
+            }
+          ]
         }
       ]
+    },
+    "source": {
+      "book": "Unearthed Arcana",
+      "page": 48
     }
   }
 ]

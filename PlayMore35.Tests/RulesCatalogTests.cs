@@ -455,14 +455,17 @@ namespace PlayMore35.Tests {
             var resourceFiles = new Dictionary<string, byte[]> {
                 { "armor.json", Properties.Resources.armor },
                 { "armorProperties.json", Properties.Resources.armorProperties },
+                { "class_variants.json", Properties.Resources.class_variants },
                 { "classes.json", Properties.Resources.classes },
                 { "external.json", Properties.Resources.external },
+                { "feature_modifications.json", Properties.Resources.feature_modifications },
                 { "feats.json", Properties.Resources.feats },
                 { "items.json", Properties.Resources.items },
                 { "maneuvers.json", Properties.Resources.maneuvers },
                 { "races.json", Properties.Resources.races },
                 { "rules.json", Properties.Resources.rules },
                 { "shields.json", Properties.Resources.shields },
+                { "substitution_levels.json", Properties.Resources.substitution_levels },
                 { "vestiges.json", Properties.Resources.vestiges },
                 { "weaponProperties.json", Properties.Resources.weaponProperties },
                 { "weapons.json", Properties.Resources.weapons }
@@ -485,6 +488,36 @@ namespace PlayMore35.Tests {
             }
             Assert.AreEqual(0, invalid.Count, $"Invalid modifier types found: {string.Join(", ", invalid)}. A missing modifier type is an unarbitrated Domain Specification requiring human arbitration to add to ModifierTypes and docs/rules/mechanics/stacking-and-modifiers.md.");
             Assert.IsTrue(checkedModifiers > 0, "Should have verified at least one modifier in the catalog.");
+        }
+
+        [TestMethod]
+        public void ClassModificationCatalogs_AllEntriesHaveSourceBookAndPage() {
+            var catalogs = new Dictionary<string, byte[]> {
+                { "class_variants.json", Properties.Resources.class_variants },
+                { "substitution_levels.json", Properties.Resources.substitution_levels },
+                { "feature_modifications.json", Properties.Resources.feature_modifications }
+            };
+
+            int entryCount = 0;
+            foreach (var kvp in catalogs) {
+                var arr = JArray.Parse(System.Text.Encoding.UTF8.GetString(kvp.Value));
+                Assert.IsTrue(arr.Count > 0, $"{kvp.Key} should contain at least one entry.");
+                foreach (JObject entry in arr.OfType<JObject>()) {
+                    string id = (string?)entry["id"] ?? "<missing id>";
+                    var source = entry["source"] as JObject;
+                    Assert.IsNotNull(source, $"{kvp.Key} entry '{id}' is missing a 'source' object.");
+                    string? book = (string?)source!["book"];
+                    Assert.IsFalse(string.IsNullOrWhiteSpace(book), $"{kvp.Key} entry '{id}' has empty source.book.");
+                    JToken? pageToken = source["page"];
+                    Assert.IsNotNull(pageToken, $"{kvp.Key} entry '{id}' is missing source.page.");
+                    Assert.IsTrue(
+                        (pageToken!.Type == JTokenType.Integer && (int)pageToken > 0) ||
+                        (pageToken.Type == JTokenType.String && !string.IsNullOrWhiteSpace((string?)pageToken)),
+                        $"{kvp.Key} entry '{id}' has invalid source.page: {pageToken}.");
+                    entryCount++;
+                }
+            }
+            Assert.IsTrue(entryCount > 0);
         }
 
         [TestMethod]

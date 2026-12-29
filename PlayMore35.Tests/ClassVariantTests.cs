@@ -16,10 +16,49 @@ namespace PlayMore35.Tests {
         private static GameRulesCatalog? _sharedCatalog;
         private static GameRulesCatalog SharedCatalog => _sharedCatalog ??= new GameRulesCatalog();
 
+        private static ClassVariant CreateSyntheticCloisteredClericVariant() {
+            return new ClassVariant(JObject.Parse(@"{
+                ""id"": ""cloistered_cleric"",
+                ""name"": ""Cloistered Cleric"",
+                ""base_class"": ""Cleric"",
+                ""description"": ""A scholarly cleric variant with d6 Hit Die, poor BAB, 6+Int skill points, light armor only, lore, and bonus Knowledge domain (Unearthed Arcana, pp. 50-51)."",
+                ""hit_die"": 6,
+                ""base_attack_bonus"": ""SLOW"",
+                ""skill_points"": 6,
+                ""add_class_skills"": [
+                    ""Decipher Script"",
+                    ""Speak Language"",
+                    ""Knowledge (arcana)"",
+                    ""Knowledge (architecture and engineering)"",
+                    ""Knowledge (dungeoneering)"",
+                    ""Knowledge (geography)"",
+                    ""Knowledge (history)"",
+                    ""Knowledge (local)"",
+                    ""Knowledge (nature)"",
+                    ""Knowledge (nobility and royalty)"",
+                    ""Knowledge (psionics)"",
+                    ""Knowledge (religion)"",
+                    ""Knowledge (the planes)""
+                ],
+                ""weapon_proficiencies"": [ { ""proficiency"": [ ""SIMPLE"" ] } ],
+                ""armor_proficiencies"": [ ""LIGHT"" ],
+                ""shield_proficiencies"": [],
+                ""add_features"": {
+                    ""1"": [
+                        { ""id"": ""Lore"", ""name"": ""lore"", ""description"": ""Identical to the bard's bardic knowledge class feature."" },
+                        { ""id"": ""Knowledge Domain (Bonus)"", ""name"": ""knowledge domain (bonus)"", ""description"": ""Automatically gains Knowledge as a bonus domain."" }
+                    ]
+                }
+            }"));
+        }
+
         // Source: Unearthed Arcana, pp. 50-51
         [TestMethod]
-        public void GameRulesCatalog_LoadsCloisteredClericVariant_WithExactChassisAndFeatureDeltas() {
-            Assert.IsTrue(SharedCatalog.TryGetClassVariant("cloistered_cleric", out var variant));
+        public void ClassVariant_ParsesCloisteredClericChassisAndFeatureDeltasFromJson() {
+            Assert.IsFalse(SharedCatalog.TryGetClassVariant("cloistered_cleric", out _),
+                "Unimplemented base class variant cloistered_cleric must not be shipped in production class_variants.json.");
+            var catalog = CreateCatalogWithCleric();
+            Assert.IsTrue(catalog.TryGetClassVariant("cloistered_cleric", out var variant));
             Assert.AreEqual("cloistered_cleric", variant.Id);
             Assert.AreEqual("Cloistered Cleric", variant.Name);
             Assert.AreEqual("Cleric", variant.BaseClass);
@@ -131,6 +170,8 @@ namespace PlayMore35.Tests {
                     new[] { new ClassFeature("Turn or Rebuke Undead") },
                     Array.Empty<ClassFeature>()
                 });
+            var cloistered = CreateSyntheticCloisteredClericVariant();
+            catalog.ClassVariantsMap[cloistered.Id] = cloistered;
             return catalog;
         }
 
@@ -265,7 +306,9 @@ namespace PlayMore35.Tests {
             Assert.AreEqual(HeaderModificationMode.Selector, proj0.Header.Mode);
             Assert.AreEqual(HeaderModificationKind.Standard, proj0.Header.ActiveKind);
             Assert.IsNull(proj0.Header.ActiveModificationId);
-            Assert.IsTrue(proj0.Header.Options.Any(o => o.Kind == HeaderModificationKind.ClassVariant && o.Id == "wolf_totem_barbarian"));
+            var variantOpt = proj0.Header.Options.Single(o => o.Kind == HeaderModificationKind.ClassVariant && o.Id == "wolf_totem_barbarian");
+            Assert.AreEqual("Wolf Totem Barbarian", variantOpt.DisplayName);
+            Assert.AreEqual("Class Variants", variantOpt.GroupLabel);
 
             // Level 1 (Barbarian 2): Hidden when Standard (no variants selectable at class level 2+)
             var proj1Before = coordinator.GetLevelModificationProjection(1);

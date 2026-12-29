@@ -31,9 +31,166 @@
               "Wolf Totem"
             ]
           }
+        ],
+        "effects": [
+          {
+            "name": "Spiritual Totem (Bear)",
+            "active": {
+              "choice": {
+                "key": "totem",
+                "scope": "local",
+                "equals": "Bear Totem"
+              }
+            },
+            "text": [
+              {
+                "category": "Atk Options",
+                "text": "Improved Grab: If you hit with a melee attack, you can attempt to start a grapple as a free action without provoking an attack of opportunity."
+              }
+            ]
+          },
+          {
+            "name": "Spiritual Totem (Eagle)",
+            "active": {
+              "choice": {
+                "key": "totem",
+                "scope": "local",
+                "equals": "Eagle Totem"
+              }
+            },
+            "modifiers": [
+              {
+                "affects": "Search",
+                "mod": {
+                  "type": "untyped",
+                  "amounts": [
+                    {
+                      "fixed": 4
+                    }
+                  ]
+                }
+              },
+              {
+                "affects": "Spot",
+                "mod": {
+                  "type": "untyped",
+                  "amounts": [
+                    {
+                      "fixed": 4
+                    }
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "name": "Spiritual Totem (Fox)",
+            "active": {
+              "choice": {
+                "key": "totem",
+                "scope": "local",
+                "equals": "Fox Totem"
+              }
+            },
+            "modifiers": [
+              {
+                "affects": "Hide",
+                "mod": {
+                  "type": "untyped",
+                  "amounts": [
+                    {
+                      "fixed": 4
+                    }
+                  ]
+                }
+              },
+              {
+                "affects": "Move Silently",
+                "mod": {
+                  "type": "untyped",
+                  "amounts": [
+                    {
+                      "fixed": 4
+                    }
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "name": "Spiritual Totem (Lion)",
+            "active": {
+              "choice": {
+                "key": "totem",
+                "scope": "local",
+                "equals": "Lion Totem"
+              }
+            },
+            "text": [
+              {
+                "category": "Atk Options",
+                "text": "When you take the charge action, make a full attack in place of the single attack."
+              }
+            ]
+          },
+          {
+            "name": "Spiritual Totem (Wolf)",
+            "active": {
+              "choice": {
+                "key": "totem",
+                "scope": "local",
+                "equals": "Wolf Totem"
+              }
+            },
+            "text": [
+              {
+                "category": "Atk Options",
+                "text": "+2 bonus on attack rolls when flanking."
+              }
+            ]
+          },
+          {
+            "name": "Spiritual Totem (Wolf flanking)",
+            "active": {
+              "all": [
+                {
+                  "choice": {
+                    "key": "totem",
+                    "scope": "local",
+                    "equals": "Wolf Totem"
+                  }
+                },
+                {
+                  "flag": "flanking"
+                }
+              ]
+            },
+            "attack": [
+              {
+                "affects": {
+                  "range": [
+                    "MELEE",
+                    "REACH_MELEE"
+                  ]
+                },
+                "mod": {
+                  "type": "untyped",
+                  "amounts": [
+                    {
+                      "fixed": 2
+                    }
+                  ]
+                }
+              }
+            ]
+          }
         ]
       }
-    ]
+    ],
+    "source": {
+      "book": "Complete Champion",
+      "page": 46
+    }
   },
   {
     "id": "whirling_frenzy",
@@ -53,7 +210,201 @@
       {
         "id": "Whirling Frenzy",
         "name": "whirling frenzy",
-        "description": "Enter a whirling frenzy (counts as rage): +4 Str, +2 dodge AC, +2 dodge Reflex; may make 1 extra attack at highest BAB with -2 to all attacks that round. Scales with Greater Rage (11th) and Mighty Rage (20th)."
+        "description": "Enter a whirling frenzy (counts as rage): +4 Str, +2 dodge AC, +2 dodge Reflex; may make 1 extra attack at highest BAB with -2 to all attacks that round. Scales with Greater Rage (11th) and Mighty Rage (20th).",
+        "flags": [
+          {
+            "name": "whirling frenzy",
+            "category": "Atk Options",
+            "description": "Enter a whirling frenzy for {{Rage duration}} rounds, gaining +4/+6/+8 Strength, +2/+3/+4 dodge to AC and Reflex saves, and an optional extra attack at -2 on all attack rolls that round. Fatigued for the encounter afterward.",
+            "resource": {
+              "action": "free",
+              "recharge": "1 day",
+              "duration": "{{Rage duration}} rounds",
+              "after": {
+                "name": "Rage fatigue",
+                "duration": "encounter",
+                "adjust": {
+                  "fatigue effects": 1
+                }
+              }
+            }
+          },
+          {
+            "name": "whirling frenzy (extra attack)",
+            "category": "Atk Options",
+            "description": "While in whirling frenzy, you can make an extra attack at your highest base attack bonus, but you take -2 on all attack rolls that round.",
+            "show": {
+              "flag": "whirling frenzy"
+            }
+          }
+        ],
+        "effects": [
+          {
+            "name": "whirling frenzy uses",
+            "modifiers": [
+              {
+                "affects": "whirling frenzy uses",
+                "mod": {
+                  "type": "base",
+                  "amounts": [
+                    {
+                      "lookup": {
+                        "value": {
+                          "stat value": "Barbarian level"
+                        },
+                        "table": {
+                          "1": 1,
+                          "4": 2,
+                          "8": 3,
+                          "12": 4,
+                          "16": 5,
+                          "20": 6
+                        },
+                        "miss adjust": -1,
+                        "miss factor": 1
+                      }
+                    }
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "name": "rage duration",
+            "modifiers": [
+              {
+                "affects": "Rage duration",
+                "mod": {
+                  "type": "base",
+                  "amounts": [
+                    {
+                      "fixed": 3
+                    },
+                    {
+                      "stat value": "CON modifier"
+                    }
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "name": "whirling frenzy",
+            "active": {
+              "flag": "whirling frenzy"
+            },
+            "modifiers": [
+              {
+                "affects": "STR score",
+                "mod": {
+                  "type": "untyped",
+                  "amounts": [
+                    {
+                      "lookup": {
+                        "value": {
+                          "stat value": "Barbarian level"
+                        },
+                        "table": {
+                          "1": 4,
+                          "11": 6,
+                          "20": 8
+                        },
+                        "miss adjust": -1,
+                        "miss factor": 1
+                      }
+                    }
+                  ]
+                }
+              },
+              {
+                "affects": "AC",
+                "mod": {
+                  "type": "dodge",
+                  "amounts": [
+                    {
+                      "lookup": {
+                        "value": {
+                          "stat value": "Barbarian level"
+                        },
+                        "table": {
+                          "1": 2,
+                          "11": 3,
+                          "20": 4
+                        },
+                        "miss adjust": -1,
+                        "miss factor": 1
+                      }
+                    }
+                  ]
+                }
+              },
+              {
+                "affects": "Ref saves",
+                "mod": {
+                  "type": "dodge",
+                  "amounts": [
+                    {
+                      "lookup": {
+                        "value": {
+                          "stat value": "Barbarian level"
+                        },
+                        "table": {
+                          "1": 2,
+                          "11": 3,
+                          "20": 4
+                        },
+                        "miss adjust": -1,
+                        "miss factor": 1
+                      }
+                    }
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "name": "whirling frenzy (extra attack)",
+            "active": {
+              "all": [
+                {
+                  "flag": "whirling frenzy"
+                },
+                {
+                  "flag": "whirling frenzy (extra attack)"
+                }
+              ]
+            },
+            "extra attacks": [
+              {
+                "affects": {
+                  "hand": [
+                    "TWO_HANDED",
+                    "ONE_HANDED",
+                    "PRIMARY_HAND_TWF",
+                    "TWO_HANDED_TWF"
+                  ]
+                },
+                "mod": {
+                  "attack penalty": 0,
+                  "bonus type": "base"
+                }
+              }
+            ],
+            "attack": [
+              {
+                "affects": {},
+                "mod": {
+                  "type": "untyped",
+                  "amounts": [
+                    {
+                      "fixed": -2
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        ]
       }
     ],
     "deferred_replacements": [
@@ -64,48 +415,29 @@
           {
             "id": "Evasion (Whirling Frenzy)",
             "name": "evasion (while in whirling frenzy)",
-            "description": "While in a whirling frenzy, if you make a successful Reflex saving throw against an attack that normally deals half damage on a successful save, you instead take no damage."
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "id": "elemental_companion",
-    "name": "elemental companion",
-    "is_feature_variant": false,
-    "classes": [
-      "Druid"
-    ],
-    "levels": [
-      1
-    ],
-    "prerequisites": "Knowledge (the planes) 1 rank",
-    "description": "Replaces animal companion and wild empathy (Complete Mage, pp. 33-34; also requires Speak Language for the chosen elemental language). Gain a Small air, earth, fire, or water elemental companion that advances with druid level.",
-    "replaces_features": [
-      "animal companion",
-      "wild empathy"
-    ],
-    "adds_features": [
-      {
-        "id": "Elemental Companion",
-        "name": "elemental companion",
-        "description": "Gain a Small elemental companion (air, earth, fire, or water; must speak its language) that grows at 4th, 10th, and 16th level.",
-        "choices": [
-          {
-            "id": "element",
-            "label": "Choose element",
-            "domain": "Options",
-            "options": [
-              "Air Elemental",
-              "Earth Elemental",
-              "Fire Elemental",
-              "Water Elemental"
+            "description": "While in a whirling frenzy, if you make a successful Reflex saving throw against an attack that normally deals half damage on a successful save, you instead take no damage.",
+            "effects": [
+              {
+                "name": "Evasion (Whirling Frenzy)",
+                "active": {
+                  "flag": "whirling frenzy"
+                },
+                "text": [
+                  {
+                    "category": "Def Options",
+                    "text": "Evasion: On a successful Reflex save against an attack that normally deals half damage, take no damage instead."
+                  }
+                ]
+              }
             ]
           }
         ]
       }
-    ]
+    ],
+    "source": {
+      "book": "Unearthed Arcana",
+      "page": 66
+    }
   },
   {
     "id": "dragonscale_husk",
@@ -126,9 +458,273 @@
       {
         "id": "Dragonscale Husk",
         "name": "dragonscale husk",
-        "description": "Extraordinary scaly hide: +6 AC (+1 per 3 heavy-armor class levels, max +12 at 18th) and acid/cold/electricity/fire resistance 5 at 5th (+5 per 5 levels, max 20); treated as medium armor (max Dex +2, ACP -4); cannot wear other armor."
+        "description": "Extraordinary scaly hide: +6 AC (+1 per 3 heavy-armor class levels, max +12 at 18th) and acid/cold/electricity/fire resistance 5 at 5th (+5 per 5 levels, max 20); treated as medium armor (max Dex +2, ACP -4); cannot wear other armor.",
+        "flags": [
+          {
+            "name": "Dragonscale Husk",
+            "category": "Def Options",
+            "description": "Manifest your scaly dragonscale husk: +6 armor AC (+1 per 3 levels, max +12 at 18th), ACP -4, and acid/cold/electricity/fire resistance 5/10/15/20 at 5th/10th/15th/20th level."
+          }
+        ],
+        "effects": [
+          {
+            "name": "Dragonscale Husk",
+            "active": {
+              "flag": "Dragonscale Husk"
+            },
+            "modifiers": [
+              {
+                "affects": "AC",
+                "mod": {
+                  "type": "armor",
+                  "amounts": [
+                    {
+                      "lookup": {
+                        "value": {
+                          "stat value": "character level"
+                        },
+                        "table": {
+                          "1": 6,
+                          "3": 7,
+                          "6": 8,
+                          "9": 9,
+                          "12": 10,
+                          "15": 11,
+                          "18": 12
+                        },
+                        "miss adjust": -1,
+                        "miss factor": 1
+                      }
+                    }
+                  ]
+                }
+              },
+              {
+                "affects": "ACP skills",
+                "mod": {
+                  "type": "untyped",
+                  "amounts": [
+                    {
+                      "fixed": -4
+                    }
+                  ]
+                }
+              },
+              {
+                "affects": "Swim",
+                "mod": {
+                  "type": "untyped",
+                  "amounts": [
+                    {
+                      "fixed": -4
+                    }
+                  ]
+                }
+              }
+            ],
+            "text": [
+              {
+                "category": "Def Options",
+                "text": "Treated as medium armor (max Dex +2, ACP -4, medium armor speed); cannot wear other armor; AC scales by heavy-armor class levels."
+              }
+            ]
+          },
+          {
+            "name": "Dragonscale Husk (Energy Resistance 5)",
+            "active": {
+              "all": [
+                {
+                  "flag": "Dragonscale Husk"
+                },
+                {
+                  "conditional": {
+                    "left": {
+                      "stat value": "character level"
+                    },
+                    "relation": "GREATER_THAN_OR_EQUAL",
+                    "right": {
+                      "fixed": 5
+                    }
+                  }
+                },
+                {
+                  "conditional": {
+                    "left": {
+                      "stat value": "character level"
+                    },
+                    "relation": "LESS_THAN",
+                    "right": {
+                      "fixed": 10
+                    }
+                  }
+                }
+              ]
+            },
+            "text": [
+              {
+                "category": "Resist",
+                "text": "acid 5"
+              },
+              {
+                "category": "Resist",
+                "text": "cold 5"
+              },
+              {
+                "category": "Resist",
+                "text": "electricity 5"
+              },
+              {
+                "category": "Resist",
+                "text": "fire 5"
+              }
+            ]
+          },
+          {
+            "name": "Dragonscale Husk (Energy Resistance 10)",
+            "active": {
+              "all": [
+                {
+                  "flag": "Dragonscale Husk"
+                },
+                {
+                  "conditional": {
+                    "left": {
+                      "stat value": "character level"
+                    },
+                    "relation": "GREATER_THAN_OR_EQUAL",
+                    "right": {
+                      "fixed": 10
+                    }
+                  }
+                },
+                {
+                  "conditional": {
+                    "left": {
+                      "stat value": "character level"
+                    },
+                    "relation": "LESS_THAN",
+                    "right": {
+                      "fixed": 15
+                    }
+                  }
+                }
+              ]
+            },
+            "text": [
+              {
+                "category": "Resist",
+                "text": "acid 10"
+              },
+              {
+                "category": "Resist",
+                "text": "cold 10"
+              },
+              {
+                "category": "Resist",
+                "text": "electricity 10"
+              },
+              {
+                "category": "Resist",
+                "text": "fire 10"
+              }
+            ]
+          },
+          {
+            "name": "Dragonscale Husk (Energy Resistance 15)",
+            "active": {
+              "all": [
+                {
+                  "flag": "Dragonscale Husk"
+                },
+                {
+                  "conditional": {
+                    "left": {
+                      "stat value": "character level"
+                    },
+                    "relation": "GREATER_THAN_OR_EQUAL",
+                    "right": {
+                      "fixed": 15
+                    }
+                  }
+                },
+                {
+                  "conditional": {
+                    "left": {
+                      "stat value": "character level"
+                    },
+                    "relation": "LESS_THAN",
+                    "right": {
+                      "fixed": 20
+                    }
+                  }
+                }
+              ]
+            },
+            "text": [
+              {
+                "category": "Resist",
+                "text": "acid 15"
+              },
+              {
+                "category": "Resist",
+                "text": "cold 15"
+              },
+              {
+                "category": "Resist",
+                "text": "electricity 15"
+              },
+              {
+                "category": "Resist",
+                "text": "fire 15"
+              }
+            ]
+          },
+          {
+            "name": "Dragonscale Husk (Energy Resistance 20)",
+            "active": {
+              "all": [
+                {
+                  "flag": "Dragonscale Husk"
+                },
+                {
+                  "conditional": {
+                    "left": {
+                      "stat value": "character level"
+                    },
+                    "relation": "GREATER_THAN_OR_EQUAL",
+                    "right": {
+                      "fixed": 20
+                    }
+                  }
+                }
+              ]
+            },
+            "text": [
+              {
+                "category": "Resist",
+                "text": "acid 20"
+              },
+              {
+                "category": "Resist",
+                "text": "cold 20"
+              },
+              {
+                "category": "Resist",
+                "text": "electricity 20"
+              },
+              {
+                "category": "Resist",
+                "text": "fire 20"
+              }
+            ]
+          }
+        ]
       }
-    ]
+    ],
+    "source": {
+      "book": "Dragon Magic",
+      "page": 12
+    }
   },
   {
     "id": "skilled_city_dweller_ride",
@@ -143,7 +739,11 @@
     ],
     "adds_class_skills": [
       "Tumble"
-    ]
+    ],
+    "source": {
+      "book": "Cityscape (Web Enhancement)",
+      "page": 1
+    }
   },
   {
     "id": "skilled_city_dweller_handle_animal",
@@ -158,7 +758,11 @@
     ],
     "adds_class_skills": [
       "Gather Information"
-    ]
+    ],
+    "source": {
+      "book": "Cityscape (Web Enhancement)",
+      "page": 1
+    }
   },
   {
     "id": "skilled_city_dweller_knowledge_nature",
@@ -173,7 +777,11 @@
     ],
     "adds_class_skills": [
       "Knowledge (local)"
-    ]
+    ],
+    "source": {
+      "book": "Cityscape (Web Enhancement)",
+      "page": 1
+    }
   },
   {
     "id": "skilled_city_dweller_survival",
@@ -188,132 +796,10 @@
     ],
     "adds_class_skills": [
       "Sense Motive"
-    ]
-  },
-  {
-    "id": "shadow_shaper",
-    "name": "shadow shaper",
-    "is_feature_variant": false,
-    "classes": [
-      "Wizard"
     ],
-    "levels": [
-      1
-    ],
-    "description": "Illusion specialist wizard (Unearthed Arcana, p. 63). Replaces 5th, 10th, 15th, and 20th-level wizard bonus feats. Adds Hide to wizard class skills at 1st; grants Int mod to Hide (5th), +1 illusion spell DC (10th), hide in plain sight (15th), and total concealment in concealment illumination (20th).",
-    "adds_class_skills": [
-      "Hide"
-    ],
-    "deferred_replacements": [
-      {
-        "target_class_level": 5,
-        "replaces_feature": "bonus feat",
-        "adds_features": [
-          {
-            "id": "Shadow Shaper (5th)",
-            "name": "shadow shaper (Int to Hide)",
-            "description": "Add your Intelligence modifier (in addition to your Dexterity modifier) to Hide checks."
-          }
-        ]
-      },
-      {
-        "target_class_level": 10,
-        "replaces_feature": "bonus feat",
-        "adds_features": [
-          {
-            "id": "Shadow Shaper (10th)",
-            "name": "shadow shaper (+1 illusion DC)",
-            "description": "Increase the saving throw DCs of your illusion spells by +1 (stacks with similar bonuses such as Spell Focus)."
-          }
-        ]
-      },
-      {
-        "target_class_level": 15,
-        "replaces_feature": "bonus feat",
-        "adds_features": [
-          {
-            "id": "Shadow Shaper (15th)",
-            "name": "hide in plain sight",
-            "description": "Gain hide in plain sight (as the ranger ability, except usable in any terrain)."
-          }
-        ]
-      },
-      {
-        "target_class_level": 20,
-        "replaces_feature": "bonus feat",
-        "adds_features": [
-          {
-            "id": "Shadow Shaper (20th)",
-            "name": "shadow shaper (total concealment)",
-            "description": "In any illumination that would normally grant you concealment, gain total concealment instead (as if invisible)."
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "id": "social_proficiency",
-    "name": "social proficiency",
-    "is_feature_variant": false,
-    "classes": [
-      "Wizard"
-    ],
-    "levels": [
-      1
-    ],
-    "description": "Enchantment specialist wizard (Unearthed Arcana, p. 61). Replaces 5th, 10th, 15th, and 20th-level wizard bonus feats. Adds Bluff, Diplomacy, Gather Information, Intimidate, and Sense Motive to wizard class skills at 1st; at 5th, 10th, 15th, and 20th level, gain a +2 competence bonus on one of these skills (each at most once).",
-    "adds_class_skills": [
-      "Bluff",
-      "Diplomacy",
-      "Gather Information",
-      "Intimidate",
-      "Sense Motive"
-    ],
-    "deferred_replacements": [
-      {
-        "target_class_level": 5,
-        "replaces_feature": "bonus feat",
-        "adds_features": [
-          {
-            "id": "Social Proficiency (5th)",
-            "name": "social proficiency (+2 skill bonus)",
-            "description": "Gain a +2 competence bonus on one of Bluff, Diplomacy, Gather Information, Intimidate, or Sense Motive (each chosen at most once)."
-          }
-        ]
-      },
-      {
-        "target_class_level": 10,
-        "replaces_feature": "bonus feat",
-        "adds_features": [
-          {
-            "id": "Social Proficiency (10th)",
-            "name": "social proficiency (+2 skill bonus)",
-            "description": "Gain a +2 competence bonus on one of Bluff, Diplomacy, Gather Information, Intimidate, or Sense Motive (each chosen at most once)."
-          }
-        ]
-      },
-      {
-        "target_class_level": 15,
-        "replaces_feature": "bonus feat",
-        "adds_features": [
-          {
-            "id": "Social Proficiency (15th)",
-            "name": "social proficiency (+2 skill bonus)",
-            "description": "Gain a +2 competence bonus on one of Bluff, Diplomacy, Gather Information, Intimidate, or Sense Motive (each chosen at most once)."
-          }
-        ]
-      },
-      {
-        "target_class_level": 20,
-        "replaces_feature": "bonus feat",
-        "adds_features": [
-          {
-            "id": "Social Proficiency (20th)",
-            "name": "social proficiency (+2 skill bonus)",
-            "description": "Gain a +2 competence bonus on one of Bluff, Diplomacy, Gather Information, Intimidate, or Sense Motive (each chosen at most once)."
-          }
-        ]
-      }
-    ]
+    "source": {
+      "book": "Cityscape (Web Enhancement)",
+      "page": 1
+    }
   }
 ]
