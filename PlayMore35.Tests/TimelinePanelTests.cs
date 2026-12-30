@@ -199,10 +199,10 @@ namespace PlayMore35.Tests {
             panel.Initialize(session);
 
             using (var host = CreateOffscreenHost(panel)) {
-                var link = panel.Controls.OfType<LinkLabel>().Single();
-                var btnAdvance = panel.Controls.OfType<Button>().Single(b => b.Text == "Advance to...");
-                var btnTurn = panel.Controls.OfType<Button>().Single(b => b.Text == "Begin Turn");
-                var btnCombat = panel.Controls.OfType<Button>().Single(b => b.Text == "Enter combat");
+                var link = GetDescendants<LinkLabel>(panel).Single();
+                var btnAdvance = GetDescendants<Button>(panel).Single(b => b.Text == "Advance to...");
+                var btnTurn = GetDescendants<Button>(panel).Single(b => b.Text == "Begin Turn");
+                var btnCombat = GetDescendants<Button>(panel).Single(b => b.Text == "Enter combat");
 
                 Assert.AreEqual("Thursday, May 14, 612, 8:15:00 PM", link.Text);
                 Assert.AreEqual(LinkBehavior.HoverUnderline, link.LinkBehavior);
@@ -224,9 +224,9 @@ namespace PlayMore35.Tests {
             panel.Initialize(session);
 
             using (var host = CreateOffscreenHost(panel)) {
-                var link = panel.Controls.OfType<LinkLabel>().Single();
-                var btnAdvance = panel.Controls.OfType<Button>().Single(b => b.Text == "Advance to...");
-                var btnTurn = panel.Controls.OfType<Button>().Single(b => b.Text == "Begin Turn");
+                var link = GetDescendants<LinkLabel>(panel).Single();
+                var btnAdvance = GetDescendants<Button>(panel).Single(b => b.Text == "Advance to...");
+                var btnTurn = GetDescendants<Button>(panel).Single(b => b.Text == "Begin Turn");
 
                 Assert.AreEqual("Round 7 of combat", link.Text);
                 Assert.AreEqual(0, link.LinkArea.Length, "Combat round readout must have no clickable link region.");
@@ -275,7 +275,7 @@ namespace PlayMore35.Tests {
             panel.Initialize(session, () => effectsRefreshCount++, () => campaignChangedCount++);
 
             using (var host = CreateOffscreenHost(panel)) {
-                var btnAdvance = panel.Controls.OfType<Button>().Single(b => b.Text == "Advance to...");
+                var btnAdvance = GetDescendants<Button>(panel).Single(b => b.Text == "Advance to...");
                 btnAdvance.PerformClick();
 
                 Assert.AreEqual(PickTimeMode.AdvanceTimeline, capturedMode);
@@ -286,7 +286,7 @@ namespace PlayMore35.Tests {
                 Assert.AreEqual(1, effectsRefreshCount);
                 Assert.AreEqual(0, campaignChangedCount);
 
-                var link = panel.Controls.OfType<LinkLabel>().Single();
+                var link = GetDescendants<LinkLabel>(panel).Single();
                 Assert.AreEqual("Friday, May 15, 612, 8:00:00 AM", link.Text);
             }
         }
@@ -313,7 +313,7 @@ namespace PlayMore35.Tests {
             panel.Initialize(session, () => effectsRefreshCount++, () => campaignChangedCount++);
 
             using (var host = CreateOffscreenHost(panel)) {
-                var link = panel.Controls.OfType<LinkLabel>().Single();
+                var link = GetDescendants<LinkLabel>(panel).Single();
                 ((IButtonControl)link).PerformClick();
 
                 Assert.AreEqual(PickTimeMode.AdjustCampaignSetting, capturedMode);
@@ -372,7 +372,7 @@ namespace PlayMore35.Tests {
                 // 2. Click the timeline readout link to adjust campaign setting to May 14, 612, 8:15:00 PM
                 // CurrentRound = 110 (11 minutes) -> RoundZero becomes 0612-05-14 20:04:00
                 // Round 100 (XP) projects to 0612-05-14 20:14, Round 110 (GP) projects to 0612-05-14 20:15
-                var link = timelinePanel.Controls.OfType<LinkLabel>().Single();
+                var link = GetDescendants<LinkLabel>(timelinePanel).Single();
                 ((IButtonControl)link).PerformClick();
 
                 Assert.AreEqual("Thursday, May 14, 612, 8:15:00 PM", link.Text);
@@ -394,9 +394,9 @@ namespace PlayMore35.Tests {
             panel.Initialize(session, () => effectsRefreshCount++, null, () => timelineChangedCount++);
 
             using (var host = CreateOffscreenHost(panel)) {
-                var link = panel.Controls.OfType<LinkLabel>().Single();
-                var btnCombat = panel.Controls.OfType<Button>().Single(b => b.Text == "Enter combat");
-                var btnTurn = panel.Controls.OfType<Button>().Single(b => b.Text == "Begin Turn");
+                var link = GetDescendants<LinkLabel>(panel).Single();
+                var btnCombat = GetDescendants<Button>(panel).Single(b => b.Text == "Enter combat");
+                var btnTurn = GetDescendants<Button>(panel).Single(b => b.Text == "Begin Turn");
 
                 // 1. Enter combat -> Round 0, off-turn, flat-footed, Begin Turn, Before Round 1 (off turn)
                 btnCombat.PerformClick();
@@ -447,11 +447,11 @@ namespace PlayMore35.Tests {
             panel.Initialize(session);
 
             using (var host = CreateOffscreenHost(panel)) {
-                var btnCombat = panel.Controls.OfType<Button>().Single(b => b.Text == "Enter combat");
-                var btnTurn = panel.Controls.OfType<Button>().Single(b => b.Text == "Begin Turn");
-                var lblStd = panel.Controls.OfType<Label>().Single(l => l.Name == "lblStdAction");
-                var lblMove = panel.Controls.OfType<Label>().Single(l => l.Name == "lblMoveAction");
-                var lblSwift = panel.Controls.OfType<Label>().Single(l => l.Name == "lblSwiftAction");
+                var btnCombat = GetDescendants<Button>(panel).Single(b => b.Text == "Enter combat");
+                var btnTurn = GetDescendants<Button>(panel).Single(b => b.Text == "Begin Turn");
+                var lblStd = GetDescendants<Label>(panel).Single(l => l.Name == "lblStdAction");
+                var lblMove = GetDescendants<Label>(panel).Single(l => l.Name == "lblMoveAction");
+                var lblSwift = GetDescendants<Label>(panel).Single(l => l.Name == "lblSwiftAction");
 
                 // Out of combat: hidden
                 Assert.IsFalse(lblStd.Visible);
@@ -564,9 +564,9 @@ namespace PlayMore35.Tests {
                 host.Controls.Add(charTab);
                 RefreshEffects();
 
-                var btnTurn = timelinePanel.Controls.OfType<Button>().Single(b => b.Text == "End Turn");
-                var lblStd = timelinePanel.Controls.OfType<Label>().Single(l => l.Name == "lblStdAction");
-                var lblMove = timelinePanel.Controls.OfType<Label>().Single(l => l.Name == "lblMoveAction");
+                var btnTurn = GetDescendants<Button>(timelinePanel).Single(b => b.Text == "End Turn");
+                var lblStd = GetDescendants<Label>(timelinePanel).Single(l => l.Name == "lblStdAction");
+                var lblMove = GetDescendants<Label>(timelinePanel).Single(l => l.Name == "lblMoveAction");
 
                 HeroStatCard SpeedCard() => charTab.Controls.Find("cardSpeed", true).OfType<HeroStatCard>().Single();
                 AttackCard StdAttackCard() => charTab.Controls.Find("cardAttack", true).OfType<AttackCard>().OrderBy(c => c.Top).First();
@@ -598,11 +598,85 @@ namespace PlayMore35.Tests {
             }
         }
 
-        private static System.Collections.Generic.IEnumerable<Label> GetDescendantLabels(Control root) {
-            foreach (Control child in root.Controls) {
-                if (child is Label lbl) yield return lbl;
-                foreach (var nested in GetDescendantLabels(child)) yield return nested;
+        [TestMethod]
+        public void TimelinePanel_QuickAdvanceButtons_AdvanceCampaignTimeOutOfCombat() {
+            var initialTime = new DateTime(2026, 5, 14, 12, 0, 0);
+            var session = CreateSessionAtTime(initialTime);
+            var panel = new TimelinePanel((_, _, _) => null);
+            panel.Initialize(session);
+
+            using (var host = CreateOffscreenHost(panel)) {
+                var btn10m = GetDescendants<Button>(panel).Single(b => b.Name == "btnQuick10m");
+                var btn1h = GetDescendants<Button>(panel).Single(b => b.Name == "btnQuick1h");
+                var btn8h = GetDescendants<Button>(panel).Single(b => b.Name == "btnQuick8h");
+
+                btn10m.PerformClick();
+                Assert.AreEqual(initialTime.AddMinutes(10), session.Timeline.CurrentTime);
+
+                btn1h.PerformClick();
+                Assert.AreEqual(initialTime.AddMinutes(70), session.Timeline.CurrentTime);
+
+                btn8h.PerformClick();
+                Assert.AreEqual(initialTime.AddMinutes(550), session.Timeline.CurrentTime);
             }
         }
+
+        [TestMethod]
+        public void TimelinePanel_TrackActionCostsToggle_HidesBadgesAndDisablesActionEconomyEnforcement() {
+            var session = CreateSessionAtTime(new DateTime(2026, 10, 6, 12, 0, 0));
+            session.StartCombat();
+            session.BeginTurn();
+
+            using (var host = new Panel { Size = new Size(1280, 720) }) {
+                var timelinePanel = new TimelinePanel((_, _, _) => null);
+                CharacterTabControl? charTab = null;
+                void RefreshEffects() {
+                    timelinePanel.RefreshTimeline();
+                    charTab?.RefreshFromSession();
+                }
+                charTab = new CharacterTabControl(session, RefreshEffects);
+                timelinePanel.Initialize(session, RefreshEffects, () => { }, () => charTab?.RefreshFromSession());
+                host.Controls.Add(timelinePanel);
+                host.Controls.Add(charTab);
+                RefreshEffects();
+
+                var chkToggle = GetDescendants<CheckBox>(timelinePanel).Single(c => c.Name == "chkTrackActionCosts");
+                var lblStd = GetDescendants<Label>(timelinePanel).Single(l => l.Name == "lblStdAction");
+                var lblUntracked = GetDescendants<Label>(timelinePanel).Single(l => l.Name == "lblUntrackedHint");
+                var speedCard = charTab.Controls.Find("cardSpeed", true).OfType<HeroStatCard>().Single();
+
+                Assert.IsTrue(session.Timeline.TrackActionCosts);
+                Assert.IsTrue(chkToggle.Checked);
+                Assert.IsTrue(lblStd.Visible);
+                Assert.IsFalse(lblUntracked.Visible);
+                Assert.AreEqual(CardActionState.Usable, speedCard.ActionState);
+
+                // Toggle OFF: badges hide, cards become NonAction, action consumption is bypassed
+                chkToggle.Checked = false;
+                Assert.IsFalse(session.Timeline.TrackActionCosts);
+                Assert.IsFalse(lblStd.Visible);
+                Assert.IsTrue(lblUntracked.Visible);
+                Assert.AreEqual(CardActionState.NonAction, speedCard.ActionState);
+                Assert.IsTrue(session.CanPayActionCost("std"));
+                Assert.IsFalse(session.ConsumeAction("std"));
+                Assert.AreEqual(1, session.Timeline.StandardActions);
+
+                // Toggle back ON: badges reappear and action tracking resumes
+                chkToggle.Checked = true;
+                Assert.IsTrue(session.Timeline.TrackActionCosts);
+                Assert.IsTrue(lblStd.Visible);
+                Assert.IsFalse(lblUntracked.Visible);
+                Assert.AreEqual(CardActionState.Usable, speedCard.ActionState);
+            }
+        }
+
+        private static System.Collections.Generic.IEnumerable<T> GetDescendants<T>(Control root) where T : Control {
+            foreach (Control child in root.Controls) {
+                if (child is T match) yield return match;
+                foreach (var nested in GetDescendants<T>(child)) yield return nested;
+            }
+        }
+
+        private static System.Collections.Generic.IEnumerable<Label> GetDescendantLabels(Control root) => GetDescendants<Label>(root);
     }
 }

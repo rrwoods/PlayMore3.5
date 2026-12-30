@@ -121,7 +121,7 @@ namespace PlayMore35.UI {
         public TabularLedgerRowViewModel? SelectedRow =>
             _selectedIndex >= 0 && _selectedIndex < _rows.Count ? _rows[_selectedIndex] : null;
 
-        public decimal TotalAmount => _rows.Count > 0 ? _rows[_rows.Count - 1].RunningBalance : 0m;
+        public decimal TotalAmount => _rows.Sum(r => r.NumericAmount);
 
         public decimal Total => TotalAmount;
 
@@ -156,7 +156,8 @@ namespace PlayMore35.UI {
                     s => {
                         _session.RemoveXpSession(s);
                         Refresh();
-                    }
+                    },
+                    newestFirst: true
                 );
             } else {
                 var transactions = _session.Character.transactions
@@ -173,7 +174,8 @@ namespace PlayMore35.UI {
                     t => {
                         _session.RemoveGpTransaction(t);
                         Refresh();
-                    }
+                    },
+                    newestFirst: true
                 );
             }
         }
@@ -235,7 +237,8 @@ namespace PlayMore35.UI {
             Func<T, string> getDescription,
             Func<T, string> getAmountText,
             Action<T>? onDelete = null,
-            Func<T, decimal>? getNumericAmount = null
+            Func<T, decimal>? getNumericAmount = null,
+            bool newestFirst = false
         ) {
             _rows.Clear();
             _selectedIndex = -1;
@@ -263,6 +266,10 @@ namespace PlayMore35.UI {
                     );
                     _rows.Add(row);
                 }
+            }
+
+            if (newestFirst && _rows.Count > 1) {
+                _rows.Reverse();
             }
 
             EntriesChanged?.Invoke(this, EventArgs.Empty);

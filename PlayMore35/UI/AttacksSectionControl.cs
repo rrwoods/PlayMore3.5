@@ -105,10 +105,11 @@ namespace PlayMore35.UI {
                 .ToList();
 
             bool inCombat = _session.Timeline.Combat;
+            bool trackActionCosts = _session.Timeline.TrackActionCosts;
             bool canPayStd = _session.CanPayActionCost("std");
             bool canPayFull = _session.CanPayActionCost("full-round");
-            CardActionState stdState = ActionStateStyler.GetActionState(inCombat, canPayStd);
-            CardActionState fullState = ActionStateStyler.GetActionState(inCombat, canPayFull);
+            CardActionState stdState = ActionStateStyler.GetActionState(inCombat, canPayStd, trackActionCosts: trackActionCosts);
+            CardActionState fullState = ActionStateStyler.GetActionState(inCombat, canPayFull, trackActionCosts: trackActionCosts);
 
             ContextMenuStrip CreateAttackMenu(bool includeAttack, bool includeFullAttack) {
                 var menu = new ContextMenuStrip();

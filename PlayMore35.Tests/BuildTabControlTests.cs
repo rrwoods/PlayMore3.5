@@ -180,9 +180,9 @@ namespace PlayMore35.Tests {
 
             Assert.AreEqual(1, session.Character.sessions.Count);
             Assert.AreEqual(1, overlay.RowCount);
-            Assert.AreEqual("Dragon hoard", session.Character.sessions[0].Description);
-            Assert.AreEqual("500", tabControl.XpHeaderStrip.TotalXpText);
-            Assert.AreEqual("500", overlay.TotalExperienceText);
+            Assert.AreEqual("Initial quest", session.Character.sessions[0].Description);
+            Assert.AreEqual("600", tabControl.XpHeaderStrip.TotalXpText);
+            Assert.AreEqual("600", overlay.TotalExperienceText);
             Assert.AreEqual(0, stateChangedCount);
             CollectionAssert.AreEqual(new[] { RefreshScope.XpOnly, RefreshScope.XpOnly }, refreshScopes);
         }

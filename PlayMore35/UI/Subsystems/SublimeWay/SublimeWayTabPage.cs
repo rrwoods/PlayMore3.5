@@ -54,9 +54,6 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
         private readonly Label _lblExpendedHeader;
         private readonly Button _btnRecoverAll;
         private readonly FlowLayoutPanel _expendedCardsPanel;
-        private readonly Panel _timelineBar;
-        private readonly TimelinePanel _timelinePanel;
-        private ICharacterSession? _timelineSession;
 
         private readonly List<StanceRowEntry> _stanceRows = new List<StanceRowEntry>();
         private readonly List<ManeuverCardControl> _readiedCards = new List<ManeuverCardControl>();
@@ -266,7 +263,8 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
                     buildCard: entry => {
                         CardActionState actionState = ActionStateStyler.GetActionState(
                             _model.IsInCombat,
-                            _model.CanPayActionCost(entry.Element));
+                            _model.CanPayActionCost(entry.Element),
+                            trackActionCosts: _model.TrackActionCosts);
                         bool highlightUsable = actionState == CardActionState.Usable;
                         return CreateManeuverCard(
                             entry,
@@ -316,30 +314,11 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
                 _lanesHost.Controls.Add(lane.CardsPanel);
             }
 
-            _timelineBar = new Panel {
-                Dock = DockStyle.Bottom,
-                AutoSize = true,
-                AutoSizeMode = AutoSizeMode.GrowAndShrink,
-                Padding = new Padding(14, 7, 14, 6),
-                BackColor = Color.Transparent
-            };
-            _timelineBar.Paint += (s, e) => {
-                using var pen = new Pen(BorderSoft);
-                e.Graphics.DrawLine(pen, 0, 0, _timelineBar.Width, 0);
-            };
-
-            _timelinePanel = new TimelinePanel {
-                Dock = DockStyle.Top,
-                BackColor = Color.Transparent
-            };
-            _timelineBar.Controls.Add(_timelinePanel);
-
             _rightColumn.Controls.Add(_lanesHost);
             _rightColumn.Controls.Add(sourceHeaderBar);
 
             Controls.Add(_rightColumn);
             Controls.Add(_leftColumn);
-            Controls.Add(_timelineBar);
 
             RefreshTab();
         }
@@ -406,16 +385,6 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
             RefreshManeuverLanes();
             if (_selectedElement != null) {
                 _detailsControl.SetManeuver(_selectedElement);
-            }
-            if (!ReferenceEquals(_timelineSession, _host.Session)) {
-                _timelineSession = _host.Session;
-                _timelinePanel.Initialize(
-                    _host.Session,
-                    _host.RequestEffectsRefresh,
-                    onCampaignTimeChanged: null,
-                    onTimelineChanged: _host.RequestTimelineRefresh);
-            } else {
-                _timelinePanel.RefreshTimeline();
             }
         }
 

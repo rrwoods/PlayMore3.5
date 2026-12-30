@@ -12,10 +12,13 @@ namespace PlayMore35.UI {
         private const int WM_NCLBUTTONDOWN = 0x00A1;
 
         private const int HORIZONTAL_PADDING = 12;
-        private const int TOP_PADDING = 2;
-        private const int CHROME_HEIGHT = 64;
+        private const int TOP_PADDING = 6;
+        private const int TOTAL_BAR_HEIGHT = 24;
+        private const int INPUT_ROW_HEIGHT = 28;
+        private const int CHROME_HEIGHT = TOP_PADDING + TOTAL_BAR_HEIGHT + 8;
 
         private readonly TabularLedgerPanel _ledgerPanel;
+        private readonly Panel _inputBar;
         private readonly DateOverridePicker _dtpRealDate;
         private readonly TextBox _txtDescription;
         private readonly TextBox _txtXp;
@@ -49,11 +52,17 @@ namespace PlayMore35.UI {
 
             _ledgerPanel = new TabularLedgerPanel {
                 Name = "ledgerXp",
-                Location = new Point(HORIZONTAL_PADDING, TOP_PADDING),
-                Size = new Size(TabularLedgerPanel.BASELINE_WIDTH, TabularLedgerPanel.HEADER_HEIGHT),
+                Location = new Point(HORIZONTAL_PADDING, TOP_PADDING + TOTAL_BAR_HEIGHT + 2),
+                Size = new Size(TabularLedgerPanel.BASELINE_WIDTH, TabularLedgerPanel.HEADER_HEIGHT + INPUT_ROW_HEIGHT),
                 AmountColumnHeader = "XP"
             };
             _ledgerPanel.ViewModel.EntriesChanged += OnLedgerEntriesChanged;
+
+            _inputBar = new Panel {
+                Name = "xpInputBar",
+                Height = INPUT_ROW_HEIGHT,
+                BackColor = BuildTabPalette.AmberBg
+            };
 
             _dtpRealDate = new DateOverridePicker {
                 Name = "dtpRealDate",
@@ -108,13 +117,15 @@ namespace PlayMore35.UI {
                 ForeColor = BuildTabPalette.Steel
             };
 
-            Controls.Add(_ledgerPanel);
-            Controls.Add(_dtpRealDate);
-            Controls.Add(_txtDescription);
-            Controls.Add(_txtXp);
-            Controls.Add(_btnAddXp);
+            _inputBar.Controls.Add(_dtpRealDate);
+            _inputBar.Controls.Add(_txtDescription);
+            _inputBar.Controls.Add(_txtXp);
+            _inputBar.Controls.Add(_btnAddXp);
+            _ledgerPanel.SetInputRow(_inputBar);
+
             Controls.Add(_lblTotalCaption);
             Controls.Add(_lblTotalValue);
+            Controls.Add(_ledgerPanel);
 
             LayoutChildControls();
 
@@ -291,29 +302,29 @@ namespace PlayMore35.UI {
 
         private void UpdateDynamicSize() {
             int entryCount = _ledgerPanel.ViewModel.RowCount;
-            int desiredLedgerHeight = TabularLedgerPanel.HEADER_HEIGHT + entryCount * TabularLedgerPanel.ROW_HEIGHT;
+            int headerAndInputHeight = TabularLedgerPanel.HEADER_HEIGHT + _ledgerPanel.InputRowHeight;
+            int desiredLedgerHeight = headerAndInputHeight + entryCount * TabularLedgerPanel.ROW_HEIGHT;
             int desiredTotalHeight = desiredLedgerHeight + CHROME_HEIGHT;
 
             int screenHeight = Screen.FromControl(this).WorkingArea.Height;
-            int maxOverlayHeight = Math.Max(TabularLedgerPanel.HEADER_HEIGHT + CHROME_HEIGHT, screenHeight - 200);
+            int maxOverlayHeight = Math.Max(headerAndInputHeight + CHROME_HEIGHT, screenHeight - 200);
             int finalHeight = Math.Min(desiredTotalHeight, maxOverlayHeight);
 
             Height = finalHeight;
-            _ledgerPanel.Height = Math.Max(TabularLedgerPanel.HEADER_HEIGHT, finalHeight - CHROME_HEIGHT);
+            _ledgerPanel.Height = Math.Max(headerAndInputHeight, finalHeight - CHROME_HEIGHT);
             LayoutChildControls();
         }
 
         private void LayoutChildControls() {
-            int inputTop = _ledgerPanel.Bottom + 6;
-            _btnAddXp.Location = new Point(_ledgerPanel.Right - _btnAddXp.Width, inputTop);
-            _ledgerPanel.AlignInputControls(_dtpRealDate, _txtDescription, _txtXp, _btnAddXp);
+            var layout = TabularLedgerPanel.GetColumnLayout(_ledgerPanel.Width, _ledgerPanel.IsOverflow);
 
-            _dtpRealDate.Top = inputTop + 2;
-            _txtDescription.Top = inputTop;
-            _txtXp.Top = inputTop;
+            _dtpRealDate.Location = new Point(layout.RealDateLeft, 5);
+            _txtDescription.SetBounds(layout.DescriptionLeft, 3, layout.DescriptionWidth, 22);
+            _txtXp.SetBounds(layout.AmountLeft, 3, layout.AmountWidth, 22);
+            _btnAddXp.Location = new Point(Math.Max(0, _ledgerPanel.Width - _btnAddXp.Width - 2), 3);
 
-            int totalTop = inputTop + 28;
-            _lblTotalValue.Location = new Point(_txtXp.Left, totalTop);
+            int totalTop = TOP_PADDING + 2;
+            _lblTotalValue.Location = new Point(_ledgerPanel.Left + layout.AmountLeft, totalTop);
             _lblTotalCaption.Location = new Point(
                 Math.Max(HORIZONTAL_PADDING, _lblTotalValue.Left - _lblTotalCaption.PreferredWidth - 10),
                 totalTop + 1);

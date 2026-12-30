@@ -116,7 +116,8 @@ namespace PlayMore35.UI {
             _speedCard.HeroTooltip = string.Join("\n", speedStat.Explanation);
             _speedCard.ActionState = ActionStateStyler.GetActionState(
                 _session.Timeline.Combat,
-                _session.CanPayActionCost("move"));
+                _session.CanPayActionCost("move"),
+                trackActionCosts: _session.Timeline.TrackActionCosts);
 
             FormUtils.LabelStat(_spaceLabel, _session, SPACE, SPACE, " ft.;", false);
             FormUtils.LabelStat(_reachLabel, _session, REACH, REACH, " ft.", false);

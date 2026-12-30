@@ -74,9 +74,9 @@ namespace PlayMore35.Tests {
         }
 
         [TestMethod]
-        public void TabularLedgerPanel_ScrollToBottom_DoesNotThrowOnEmptyOrPopulated() {
+        public void TabularLedgerPanel_ScrollToTop_DoesNotThrowOnEmptyOrPopulated() {
             var panel = new TabularLedgerPanel();
-            panel.ScrollToBottom(); // Empty should not throw
+            panel.ScrollToTop(); // Empty should not throw
 
             var t1 = new GpTransaction(10m, "item 1", 0L, new DateTime(2026, 10, 9));
             panel.SetEntries(
@@ -88,7 +88,7 @@ namespace PlayMore35.Tests {
                 t => { }
             );
 
-            panel.ScrollToBottom(); // Populated should scroll without throwing
+            panel.ScrollToTop(); // Populated should scroll without throwing
         }
 
         [TestMethod]
@@ -125,7 +125,7 @@ namespace PlayMore35.Tests {
         }
 
         [TestMethod]
-        public void TabularLedgerPanel_EmptyLedger_AnchorsHeaderToBottom() {
+        public void TabularLedgerPanel_EmptyLedger_AnchorsHeaderToTop() {
             var panel = new TabularLedgerPanel {
                 Size = new System.Drawing.Size(500, 500)
             };
@@ -140,15 +140,18 @@ namespace PlayMore35.Tests {
 
             Assert.AreEqual(0, panel.ViewModel.RowCount);
             Assert.IsFalse(panel.IsOverflow);
-            Assert.AreEqual(500 - TabularLedgerPanel.HEADER_HEIGHT, panel.HeaderTop);
-            Assert.AreEqual(500, panel.BodyTop);
+            Assert.AreEqual(0, panel.HeaderTop);
+            Assert.AreEqual(TabularLedgerPanel.HEADER_HEIGHT, panel.BodyTop);
         }
 
         [TestMethod]
-        public void TabularLedgerPanel_FewEntries_AnchorsHeaderImmediatelyAboveFirstLineAtBottom() {
+        public void TabularLedgerPanel_FewEntriesWithInputRow_PositionsInputDirectlyBelowHeader() {
             var panel = new TabularLedgerPanel {
                 Size = new System.Drawing.Size(500, 500)
             };
+            var inputBar = new Panel { Height = 28 };
+            panel.SetInputRow(inputBar);
+
             var t1 = new GpTransaction(100m, "item 1", 0L, new DateTime(2026, 10, 9));
             var t2 = new GpTransaction(50m, "item 2", 14400L, new DateTime(2026, 10, 9));
 
@@ -163,10 +166,9 @@ namespace PlayMore35.Tests {
 
             Assert.AreEqual(2, panel.ViewModel.RowCount);
             Assert.IsFalse(panel.IsOverflow);
-            int expectedContentHeight = TabularLedgerPanel.HEADER_HEIGHT + 2 * TabularLedgerPanel.ROW_HEIGHT;
-            int expectedHeaderTop = 500 - expectedContentHeight;
-            Assert.AreEqual(expectedHeaderTop, panel.HeaderTop);
-            Assert.AreEqual(expectedHeaderTop + TabularLedgerPanel.HEADER_HEIGHT, panel.BodyTop);
+            Assert.AreEqual(0, panel.HeaderTop);
+            Assert.AreEqual(TabularLedgerPanel.HEADER_HEIGHT, inputBar.Top);
+            Assert.AreEqual(TabularLedgerPanel.HEADER_HEIGHT + 28, panel.BodyTop);
         }
 
         [TestMethod]
@@ -366,8 +368,8 @@ namespace PlayMore35.Tests {
 
             Assert.AreEqual("XP", xpVm.AmountHeader);
             Assert.AreEqual(2, xpVm.RowCount);
-            Assert.AreEqual("Early session", xpVm.Rows[0].DescriptionText);
-            Assert.AreEqual("Late session", xpVm.Rows[1].DescriptionText);
+            Assert.AreEqual("Late session", xpVm.Rows[0].DescriptionText);
+            Assert.AreEqual("Early session", xpVm.Rows[1].DescriptionText);
             Assert.AreEqual(1500m, xpVm.TotalAmount);
             Assert.AreEqual("1,500", xpVm.FormattedTotal);
 
@@ -376,8 +378,8 @@ namespace PlayMore35.Tests {
 
             Assert.AreEqual("Amount", goldVm.AmountHeader);
             Assert.AreEqual(2, goldVm.RowCount);
-            Assert.AreEqual("Loot", goldVm.Rows[0].DescriptionText);
-            Assert.AreEqual("Potions", goldVm.Rows[1].DescriptionText);
+            Assert.AreEqual("Potions", goldVm.Rows[0].DescriptionText);
+            Assert.AreEqual("Loot", goldVm.Rows[1].DescriptionText);
             Assert.AreEqual(74.5m, goldVm.TotalAmount);
             Assert.AreEqual("74.5", goldVm.FormattedTotal);
         }
@@ -405,7 +407,7 @@ namespace PlayMore35.Tests {
             xpVm.Rows[0].Delete();
             Assert.AreEqual(1, session.Character.sessions.Count);
             Assert.AreEqual(1, xpVm.RowCount);
-            Assert.AreEqual(300m, xpVm.TotalAmount);
+            Assert.AreEqual(1200m, xpVm.TotalAmount);
 
             var goldVm = new TabularLedgerViewModel();
             goldVm.BindSession(session, LedgerKind.Gold);
@@ -423,7 +425,7 @@ namespace PlayMore35.Tests {
             goldVm.Rows[0].Delete();
             Assert.AreEqual(1, session.Character.transactions.Count);
             Assert.AreEqual(1, goldVm.RowCount);
-            Assert.AreEqual(-25.25m, goldVm.TotalAmount);
+            Assert.AreEqual(100.5m, goldVm.TotalAmount);
         }
     }
 }

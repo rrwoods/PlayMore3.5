@@ -90,11 +90,12 @@ namespace PlayMore35.UI {
 
         /// <summary>
         /// Resolves the 3-state card action visual mode from combat state, action-cost affordability,
-        /// and resource depletion. Out of combat, non-depleted actions render neutrally as NonAction.
+        /// resource depletion, and whether action-cost tracking is enabled. Out of combat or when
+        /// action-cost tracking is disabled, non-depleted actions render neutrally as NonAction.
         /// </summary>
-        public static CardActionState GetActionState(bool inCombat, bool usable, bool depleted = false) {
+        public static CardActionState GetActionState(bool inCombat, bool usable, bool depleted = false, bool trackActionCosts = true) {
             if (depleted) return CardActionState.Unusable;
-            if (!inCombat) return CardActionState.NonAction;
+            if (!inCombat || !trackActionCosts) return CardActionState.NonAction;
             return usable ? CardActionState.Usable : CardActionState.Unusable;
         }
 

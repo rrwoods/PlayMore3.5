@@ -25,6 +25,7 @@ namespace PlayMore35 {
             coordinator = new ShellCoordinator(this, uiRegistry);
             buildTabControl.CharacterStateChanged += (_, _) => coordinator.OnCharacterStateChanged();
             coordinator.Initialize(session, initialCharacterPath);
+            SyncTimelineHost();
         }
 
         ShellTab IShellView.SelectedTab {
@@ -42,6 +43,7 @@ namespace PlayMore35 {
                 ShellTab.Inventory => pagInventory,
                 _ => pagCharacter
             };
+            SyncTimelineHost();
         }
 
         void IShellView.BindSession(
@@ -53,13 +55,22 @@ namespace PlayMore35 {
             MountInventoryTabControl(session, onEffectsChanged);
             buildTabControl.BindSession(session);
             timelinePanel.Initialize(session, onEffectsChanged, onLedgerGameTimesChanged, onTimelineDependentsChanged);
+            SyncTimelineHost();
         }
 
         void IShellView.RefreshBuildTab() => buildTabControl?.RefreshFromSession();
         void IShellView.RefreshCharacterTab() => characterTabControl?.RefreshFromSession();
         void IShellView.RefreshInventoryTab() => inventoryTabControl?.RefreshFromSession();
         void IShellView.RefreshInventoryMoney() => inventoryTabControl?.RefreshMoneyOnly();
-        void IShellView.RefreshTimeline() => timelinePanel?.RefreshTimeline();
+        void IShellView.RefreshTimeline() {
+            timelinePanel?.RefreshTimeline();
+            if (coordinator?.Session != null && trackActionCostsToolStripMenuItem != null) {
+                bool tracked = coordinator.Session.Timeline.TrackActionCosts;
+                if (trackActionCostsToolStripMenuItem.Checked != tracked) {
+                    trackActionCostsToolStripMenuItem.Checked = tracked;
+                }
+            }
+        }
 
         bool IShellView.AddSubsystemTab(ISubsystemUI provider, ISubsystemUIHost host) {
             var tab = provider.CreateDedicatedTab(host);
@@ -169,12 +180,47 @@ namespace PlayMore35 {
             }
         }
 
+        private void SyncTimelineHost() {
+            if (timelinePanel == null || tabMain == null) {
+                return;
+            }
+            TabPage? selected = tabMain.SelectedTab;
+            if (selected == null || selected == pagBuild) {
+                if (timelinePanel.Parent == null) {
+                    timelinePanel.Dock = DockStyle.Top;
+                    pagCharacter.Controls.Add(timelinePanel);
+                    timelinePanel.SendToBack();
+                }
+                timelinePanel.Visible = false;
+                return;
+            }
+            if (timelinePanel.Parent != selected) {
+                selected.SuspendLayout();
+                try {
+                    timelinePanel.Parent?.Controls.Remove(timelinePanel);
+                    timelinePanel.Dock = DockStyle.Top;
+                    selected.Controls.Add(timelinePanel);
+                    timelinePanel.SendToBack();
+                } finally {
+                    selected.ResumeLayout(performLayout: true);
+                }
+            }
+            timelinePanel.Visible = true;
+        }
+
         private void BuildTab_Enter(object sender, EventArgs e) => coordinator.OnBuildTabEntered();
         private void BuildTab_Leave(object? sender, EventArgs e) => coordinator.OnBuildTabLeft();
-        private void TabSwitch(object sender, TabControlEventArgs e) => coordinator.OnTabSwitched();
+        private void TabSwitch(object sender, TabControlEventArgs e) {
+            SyncTimelineHost();
+            coordinator.OnTabSwitched();
+        }
         private void NewCharacter_Click(object sender, EventArgs e) => coordinator.RequestNewCharacter();
         private void LoadCharacter_Click(object sender, EventArgs e) => coordinator.RequestLoadCharacter();
         private void SaveCharacter_Click(object sender, EventArgs e) => coordinator.SaveCharacter();
+
+        private void TrackActionCosts_Click(object sender, EventArgs e) {
+            timelinePanel.Coordinator.SetTrackActionCosts(trackActionCostsToolStripMenuItem.Checked);
+        }
 
         private void ConfigureAttackRoutines_Click(object sender, EventArgs e) {
             using (var dialog = new ConfigureAttackRoutinesDialog(coordinator.Session.Character.RoutinePreferences)) {

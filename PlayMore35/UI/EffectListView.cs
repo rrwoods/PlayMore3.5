@@ -558,7 +558,11 @@ namespace PlayMore35.UI {
         ) {
             bool isAction = !string.IsNullOrWhiteSpace(actionType);
             CardActionState state = isAction
-                ? ActionStateStyler.GetActionState(_session.Timeline.Combat, _session.CanPayActionCost(actionType), depleted: !hasUsesRemaining)
+                ? ActionStateStyler.GetActionState(
+                    _session.Timeline.Combat,
+                    _session.CanPayActionCost(actionType),
+                    depleted: !hasUsesRemaining,
+                    trackActionCosts: _session.Timeline.TrackActionCosts)
                 : (hasUsesRemaining ? CardActionState.NonAction : CardActionState.Unusable);
 
             ActionStateStyler.ApplyToEffectRow(container, primaryControl, usesLabel, usedStepper, state);

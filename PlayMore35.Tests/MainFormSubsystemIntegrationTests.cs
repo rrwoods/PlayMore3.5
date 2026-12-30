@@ -52,7 +52,9 @@ namespace PlayMore35.Tests {
             host.OnEffectsRefresh = () => page.RefreshTab();
             panel.Controls.Add(page);
 
-            var pageTimeline = FindDescendants<TimelinePanel>(page).First();
+            var pageTimeline = new TimelinePanel((_, _, _) => null);
+            pageTimeline.Initialize(session, host.RequestEffectsRefresh, null, host.RequestTimelineRefresh);
+            panel.Controls.Add(pageTimeline);
 
             Assert.IsFalse(session.Timeline.Combat);
             Assert.IsTrue(HasVisibleLaneHeader(page, "Readied (5/5)"));

@@ -83,6 +83,7 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
         public int MaxActiveStances { get; private set; } = 1;
         public bool IsStancesOverCapacity => ActiveStanceCount > MaxActiveStances;
         public bool IsInCombat => _session.Timeline.Combat;
+        public bool TrackActionCosts => _session.Timeline.TrackActionCosts;
         public int ReadiedCapacity { get; private set; }
         public bool IsReadiedOverCapacity => !IsInCombat && _readiedManeuvers.Count > ReadiedCapacity;
         public IReadOnlyList<SublimeWayManeuverEntry> ReadiedManeuvers => _readiedManeuvers;

@@ -60,6 +60,24 @@ namespace PlayMore35.UI {
             NotifyTransition(result);
         }
 
+        public void AdvanceMinutes(int minutes) {
+            if (_session == null || _session.Timeline.Combat || minutes <= 0) {
+                return;
+            }
+            long rounds = minutes * (60L / Timeline.SecondsPerRound);
+            TimelineAdvanceResult result = _session.AdvanceTimeline(rounds);
+            NotifyTransition(result);
+        }
+
+        public void SetTrackActionCosts(bool enabled) {
+            if (_session == null || _session.Timeline.TrackActionCosts == enabled) {
+                return;
+            }
+            _session.Timeline.TrackActionCosts = enabled;
+            _onEffectsChanged?.Invoke();
+            _onTimelineChanged?.Invoke();
+        }
+
         public void RequestCampaignTimeAdjust() {
             if (_session == null || _session.Timeline.Combat) {
                 return;

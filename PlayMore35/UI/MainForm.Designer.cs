@@ -31,6 +31,7 @@ namespace PlayMore35 {
             this.saveCharacterToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.optionsToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.configureAttackRoutinesToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            this.trackActionCostsToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.tabMain = new System.Windows.Forms.TabControl();
             this.pagBuild = new System.Windows.Forms.TabPage();
             this.buildTabControl = new PlayMore35.UI.BuildTabControl();
@@ -91,7 +92,6 @@ namespace PlayMore35 {
             // 
             // pagCharacter
             // 
-            this.pagCharacter.Controls.Add(this.timelinePanel);
             this.pagCharacter.Location = new System.Drawing.Point(4, 26);
             this.pagCharacter.Name = "pagCharacter";
             this.pagCharacter.Padding = new System.Windows.Forms.Padding(3);
@@ -102,11 +102,10 @@ namespace PlayMore35 {
             // 
             // timelinePanel
             // 
-            this.timelinePanel.AutoSize = true;
-            this.timelinePanel.Dock = System.Windows.Forms.DockStyle.Bottom;
-            this.timelinePanel.Location = new System.Drawing.Point(3, 570);
+            this.timelinePanel.Dock = System.Windows.Forms.DockStyle.Top;
+            this.timelinePanel.Location = new System.Drawing.Point(0, 0);
             this.timelinePanel.Name = "timelinePanel";
-            this.timelinePanel.Size = new System.Drawing.Size(1275, 50);
+            this.timelinePanel.Size = new System.Drawing.Size(1275, 46);
             this.timelinePanel.TabIndex = 1;
             // 
             // menuStrip1
@@ -154,7 +153,8 @@ namespace PlayMore35 {
             // optionsToolStripMenuItem
             // 
             this.optionsToolStripMenuItem.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] {
-            this.configureAttackRoutinesToolStripMenuItem});
+            this.configureAttackRoutinesToolStripMenuItem,
+            this.trackActionCostsToolStripMenuItem});
             this.optionsToolStripMenuItem.Name = "optionsToolStripMenuItem";
             this.optionsToolStripMenuItem.Size = new System.Drawing.Size(61, 20);
             this.optionsToolStripMenuItem.Text = "Options";
@@ -165,6 +165,16 @@ namespace PlayMore35 {
             this.configureAttackRoutinesToolStripMenuItem.Size = new System.Drawing.Size(211, 22);
             this.configureAttackRoutinesToolStripMenuItem.Text = "Configure Attack Routines";
             this.configureAttackRoutinesToolStripMenuItem.Click += new System.EventHandler(this.ConfigureAttackRoutines_Click);
+            // 
+            // trackActionCostsToolStripMenuItem
+            // 
+            this.trackActionCostsToolStripMenuItem.Checked = true;
+            this.trackActionCostsToolStripMenuItem.CheckOnClick = true;
+            this.trackActionCostsToolStripMenuItem.CheckState = System.Windows.Forms.CheckState.Checked;
+            this.trackActionCostsToolStripMenuItem.Name = "trackActionCostsToolStripMenuItem";
+            this.trackActionCostsToolStripMenuItem.Size = new System.Drawing.Size(211, 22);
+            this.trackActionCostsToolStripMenuItem.Text = "Track Action Costs";
+            this.trackActionCostsToolStripMenuItem.Click += new System.EventHandler(this.TrackActionCosts_Click);
             // 
             // MainForm
             // 
@@ -205,6 +215,7 @@ namespace PlayMore35 {
         private System.Windows.Forms.ToolStripMenuItem saveCharacterToolStripMenuItem;
         private System.Windows.Forms.ToolStripMenuItem optionsToolStripMenuItem;
         private System.Windows.Forms.ToolStripMenuItem configureAttackRoutinesToolStripMenuItem;
+        private System.Windows.Forms.ToolStripMenuItem trackActionCostsToolStripMenuItem;
     }
 }
 

@@ -35,6 +35,12 @@ namespace PlayMore35.Tests {
 
             Assert.AreEqual(DockStyle.Fill, invControl.Dock);
 
+            var tblColumns = GetDescendants<TableLayoutPanel>(invControl)
+                .Single(t => t.Name == "tblInventoryColumns");
+            Assert.AreEqual(3, tblColumns.ColumnStyles.Count);
+            Assert.AreEqual(tblColumns.ColumnStyles[0].Width, tblColumns.ColumnStyles[1].Width, 0.01f);
+            Assert.AreEqual(tblColumns.ColumnStyles[1].Width, tblColumns.ColumnStyles[2].Width, 0.01f);
+
             var headers = GetDescendants<Label>(invControl)
                 .Select(l => l.Text)
                 .ToList();
@@ -346,7 +352,8 @@ namespace PlayMore35.Tests {
             var pillBackpack = GetDescendants<Button>(inv).Single(b => b.Text == "Backpack (1)");
             pillBackpack.PerformClick();
 
-            var chkCounts = GetDescendants<CheckBox>(inv).Single(c => c.Text == "Counts toward load");
+            var chkCounts = GetDescendants<CheckBox>(inv).Single(c => c.Name == "chkCountsWeight");
+            Assert.AreEqual("Backpack counts toward load", chkCounts.Text);
             Assert.IsTrue(chkCounts.Checked);
             Assert.IsTrue(session.Character.inventory["Backpack"].weighs);
             Assert.IsTrue(GetDescendants<Label>(inv).Any(l => l.Text == "5 lbs"));

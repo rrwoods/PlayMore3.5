@@ -99,9 +99,9 @@ namespace PlayMore35.UI {
                 BackColor = BuildTabPalette.BgTint,
                 Margin = Padding.Empty
             };
-            columns.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 26f));
-            columns.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 32f));
-            columns.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 42f));
+            columns.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 33.3333f));
+            columns.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 33.3333f));
+            columns.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 33.3334f));
             columns.RowStyles.Add(new RowStyle(SizeType.Percent, 100f));
 
             var eqCard = CreateColumnCard("EQUIPPED GEAR", BuildTabPalette.Crimson, hasRightGap: true, out _colEquippedBody);
@@ -154,9 +154,10 @@ namespace PlayMore35.UI {
             };
             _chkCountsWeight = new CheckBox {
                 Name = "chkCountsWeight",
-                Text = "Counts toward load",
-                AutoSize = true,
-                Location = new Point(6, 4),
+                Text = "Location counts toward load",
+                AutoSize = false,
+                AutoEllipsis = true,
+                Dock = DockStyle.Fill,
                 ForeColor = BuildTabPalette.Ink
             };
             _chkCountsWeight.CheckedChanged += (_, _) => {
@@ -297,10 +298,12 @@ namespace PlayMore35.UI {
                 Name = "txtMoneyDesc",
                 BackColor = BuildTabPalette.BgInput
             };
+            _txtMoneyDesc.KeyDown += OnMoneyInputKeyDown;
             _txtMoneyAmt = new TextBox {
                 Name = "txtMoneyAmt",
                 BackColor = BuildTabPalette.BgInput
             };
+            _txtMoneyAmt.KeyDown += OnMoneyInputKeyDown;
             var btnMoneyAdd = new Button {
                 Name = "btnMoneyAdd",
                 Text = "Add",
@@ -316,9 +319,9 @@ namespace PlayMore35.UI {
             btnMoneyAdd.Click += (_, _) => OnAddGoldClicked();
 
             _moneyInputBar = new Panel {
-                Dock = DockStyle.Bottom,
+                Name = "moneyInputBar",
                 Height = 56,
-                BackColor = BuildTabPalette.BgTint
+                BackColor = BuildTabPalette.AmberBg
             };
             btnMoneyAdd.Location = new Point(Math.Max(0, _moneyInputBar.ClientSize.Width - btnMoneyAdd.Width), 2);
             _moneyInputBar.Controls.Add(_dtpMoneyDate);
@@ -326,12 +329,12 @@ namespace PlayMore35.UI {
             _moneyInputBar.Controls.Add(_txtMoneyDesc);
             _moneyInputBar.Controls.Add(_txtMoneyAmt);
 
+            _ledgerGold.SetInputRow(_moneyInputBar);
             _ledgerGold.SizeChanged += (_, _) => AlignMoneyInputBar();
             _ledgerGold.ViewModel.EntriesChanged += (_, _) => AlignMoneyInputBar();
             _moneyInputBar.SizeChanged += (_, _) => AlignMoneyInputBar();
 
             _colMoneyBody.Controls.Add(_ledgerGold);
-            _colMoneyBody.Controls.Add(_moneyInputBar);
             _colMoneyBody.Controls.Add(totalBar);
 
             ResumeLayout(performLayout: true);
@@ -377,13 +380,21 @@ namespace PlayMore35.UI {
             _lblTotalMoney.Text = $"Total Money: {_session.Character.TotalGold():N1} gp";
         }
 
+        private void OnMoneyInputKeyDown(object? sender, KeyEventArgs e) {
+            if (e.KeyCode == Keys.Enter) {
+                e.SuppressKeyPress = true;
+                e.Handled = true;
+                OnAddGoldClicked();
+            }
+        }
+
         private void OnAddGoldClicked() {
             if (_ledgerGold.ViewModel.TryAddEntry(_txtMoneyAmt.Text, _txtMoneyDesc.Text, _dtpMoneyDate.SelectedDate)) {
                 _txtMoneyAmt.BackColor = BuildTabPalette.BgInput;
                 _txtMoneyDesc.Text = "";
                 _txtMoneyAmt.Text = "";
                 _dtpMoneyDate.Reset();
-                _ledgerGold.ScrollToBottom();
+                _ledgerGold.ScrollToTop();
                 UpdateTotalMoneyLabel();
             } else {
                 _txtMoneyAmt.BackColor = Color.MistyRose;
@@ -543,6 +554,7 @@ namespace PlayMore35.UI {
                 bool weighs = _session.Character.inventory.TryGetValue(_activeLocation, out var activeLoc)
                     ? activeLoc.weighs
                     : true;
+                _chkCountsWeight.Text = $"{_activeLocation} counts toward load";
                 _chkCountsWeight.Checked = weighs;
                 _lblLocationWeight.Text = $"{_session.WeightAtLocation(_activeLocation):0.#} lbs";
             } finally {

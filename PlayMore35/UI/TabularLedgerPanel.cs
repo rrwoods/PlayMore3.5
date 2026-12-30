@@ -9,6 +9,7 @@ namespace PlayMore35.UI {
     public class TabularLedgerPanel : UserControl {
         private readonly Panel headerPanel;
         private readonly Panel bodyPanel;
+        private Control? inputRowControl;
         private readonly Label lblHeaderGameTime;
         private readonly Label lblHeaderRealDate;
         private readonly Label lblHeaderDesc;
@@ -31,7 +32,22 @@ namespace PlayMore35.UI {
         public const int ROW_HEIGHT = 20;
         public const int MIN_THREE_ROW_HEIGHT = HEADER_HEIGHT + 3 * ROW_HEIGHT;
 
-        public bool IsOverflow => (HEADER_HEIGHT + rows.Count * ROW_HEIGHT) > ClientSize.Height;
+        public int InputRowHeight => inputRowControl?.Height ?? 0;
+
+        public bool IsOverflow => (HEADER_HEIGHT + InputRowHeight + rows.Count * ROW_HEIGHT) > ClientSize.Height;
+
+        public void SetInputRow(Control? inputRow) {
+            if (inputRowControl != null) {
+                Controls.Remove(inputRowControl);
+            }
+            inputRowControl = inputRow;
+            if (inputRowControl != null) {
+                inputRowControl.Dock = DockStyle.None;
+                Controls.Add(inputRowControl);
+                inputRowControl.BringToFront();
+            }
+            UpdateLayout();
+        }
 
         public string AmountColumnHeader {
             get => ViewModel.AmountHeader;
@@ -43,19 +59,6 @@ namespace PlayMore35.UI {
         public int BodyTop => bodyPanel.Top;
 
         public LedgerRowControl? GetRow(int index) => index >= 0 && index < rows.Count ? rows[index] : null;
-
-        public void AlignInputControls(Control datePicker, Control descInput, Control amountInput, Control addButton) {
-            Width = BASELINE_WIDTH;
-            Left = addButton.Right - BASELINE_WIDTH;
-
-            datePicker.Left = Left + COL_REALDATE_LEFT;
-
-            descInput.Left = Left + COL_DESC_LEFT;
-            descInput.Width = COL_DESC_WIDTH;
-
-            amountInput.Left = Left + BASELINE_AMOUNT_LEFT;
-            amountInput.Width = COL_AMOUNT_WIDTH;
-        }
 
         public void UpdateVerticalBounds(int minTop, int bottom) {
             int height = Math.Max(MIN_THREE_ROW_HEIGHT, bottom - minTop);
@@ -183,7 +186,7 @@ namespace PlayMore35.UI {
 
             bodyPanel.ResumeLayout(true);
             UpdateLayout();
-            ScrollToBottom();
+            ScrollToTop();
         }
 
         private void SyncSelectionFromViewModel() {
@@ -204,12 +207,13 @@ namespace PlayMore35.UI {
             base.OnResize(e);
             UpdateLayout();
             if (IsOverflow) {
-                ScrollToBottom();
+                ScrollToTop();
             }
         }
 
         public void UpdateLayout() {
-            int contentHeight = HEADER_HEIGHT + rows.Count * ROW_HEIGHT;
+            int inputHeight = InputRowHeight;
+            int contentHeight = HEADER_HEIGHT + inputHeight + rows.Count * ROW_HEIGHT;
             int totalHeight = Math.Max(0, ClientSize.Height);
             int totalWidth = Math.Max(0, ClientSize.Width);
             bool isOverflow = contentHeight > totalHeight;
@@ -223,23 +227,20 @@ namespace PlayMore35.UI {
             bodyPanel.SuspendLayout();
             SuspendLayout();
 
-            if (isOverflow) {
-                headerPanel.Location = new Point(0, 0);
-                headerPanel.Size = new Size(totalWidth, HEADER_HEIGHT);
+            headerPanel.Location = new Point(0, 0);
+            headerPanel.Size = new Size(totalWidth, HEADER_HEIGHT);
 
-                bodyPanel.Location = new Point(0, HEADER_HEIGHT);
-                bodyPanel.Size = new Size(totalWidth, Math.Max(0, totalHeight - HEADER_HEIGHT));
-                bodyPanel.AutoScroll = true;
-            } else {
-                int headerTop = Math.Max(0, totalHeight - contentHeight);
-                headerPanel.Location = new Point(0, headerTop);
-                headerPanel.Size = new Size(totalWidth, HEADER_HEIGHT);
-
-                int bodyTop = headerTop + HEADER_HEIGHT;
-                bodyPanel.Location = new Point(0, bodyTop);
-                bodyPanel.Size = new Size(totalWidth, Math.Max(0, rows.Count * ROW_HEIGHT));
-                bodyPanel.AutoScroll = false;
+            if (inputRowControl != null) {
+                inputRowControl.Location = new Point(0, HEADER_HEIGHT);
+                inputRowControl.Size = new Size(totalWidth, inputHeight);
             }
+
+            int bodyTop = HEADER_HEIGHT + inputHeight;
+            bodyPanel.Location = new Point(0, bodyTop);
+            bodyPanel.Size = new Size(
+                totalWidth,
+                isOverflow ? Math.Max(0, totalHeight - bodyTop) : Math.Max(0, rows.Count * ROW_HEIGHT));
+            bodyPanel.AutoScroll = isOverflow;
 
             AdjustColumns(isOverflow);
 
@@ -362,18 +363,16 @@ namespace PlayMore35.UI {
             base.OnVisibleChanged(e);
             if (Visible) {
                 UpdateLayout();
-                ScrollToBottom();
+                ScrollToTop();
             }
         }
 
-        public void ScrollToBottom() {
+        public void ScrollToTop() {
             if (!IsOverflow || !bodyPanel.AutoScroll || bodyPanel.Controls.Count == 0) {
                 return;
             }
-            var lastControl = bodyPanel.Controls[bodyPanel.Controls.Count - 1];
-            bodyPanel.ScrollControlIntoView(lastControl);
             try {
-                bodyPanel.AutoScrollPosition = new Point(0, Math.Max(0, bodyPanel.DisplayRectangle.Height));
+                bodyPanel.AutoScrollPosition = Point.Empty;
             } catch { }
             int scrollY = bodyPanel.DisplayRectangle.Y;
             for (int i = 0; i < rows.Count; i++) {

@@ -24,6 +24,13 @@ namespace PlayMore35.Tests {
         }
 
         [TestMethod]
+        public void GetActionState_ActionCostTrackingOff_NonDepletedReturnsNonAction_DepletedStaysUnusable() {
+            Assert.AreEqual(CardActionState.NonAction, ActionStateStyler.GetActionState(inCombat: true, usable: true, depleted: false, trackActionCosts: false));
+            Assert.AreEqual(CardActionState.NonAction, ActionStateStyler.GetActionState(inCombat: true, usable: false, depleted: false, trackActionCosts: false));
+            Assert.AreEqual(CardActionState.Unusable, ActionStateStyler.GetActionState(inCombat: true, usable: true, depleted: true, trackActionCosts: false));
+        }
+
+        [TestMethod]
         public void ResolveStyle_ReturnsDistinctBehavioralFlagsPerState() {
             ActionVisualStyle usable = ActionStateStyler.ResolveStyle(CardActionState.Usable);
             Assert.AreEqual(CardActionState.Usable, usable.State);

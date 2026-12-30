@@ -19,6 +19,7 @@ namespace PlayMore35.Global {
         public bool Combat { get; private set; } = false;
         public bool IsInTurn { get; private set; } = false;
         public bool HasStartedFirstTurn { get; private set; } = false;
+        public bool TrackActionCosts { get; set; } = true;
         public int StandardActions { get; private set; } = 0;
         public int MoveActions { get; private set; } = 0;
         public int SwiftActions { get; private set; } = 0;
@@ -59,6 +60,7 @@ namespace PlayMore35.Global {
                 new JProperty("combat", Combat),
                 new JProperty("in turn", IsInTurn),
                 new JProperty("has started first turn", HasStartedFirstTurn),
+                new JProperty("track action costs", TrackActionCosts),
                 new JProperty("standard actions", StandardActions),
                 new JProperty("move actions", MoveActions),
                 new JProperty("swift actions", SwiftActions),
@@ -83,6 +85,9 @@ namespace PlayMore35.Global {
                 }
                 if (json["has started first turn"] != null) {
                     HasStartedFirstTurn = (bool)json["has started first turn"];
+                }
+                if (json["track action costs"] != null) {
+                    TrackActionCosts = (bool)json["track action costs"];
                 }
                 if (json["standard actions"] != null) {
                     StandardActions = (int)json["standard actions"]!;
@@ -356,7 +361,7 @@ namespace PlayMore35.Global {
 
         public bool CanPayActionCost(string? actionType, ICharacterSession? session = null) {
             ActionCostType cost = NormalizeActionType(actionType);
-            if (cost == ActionCostType.None || !Combat) {
+            if (cost == ActionCostType.None || !Combat || !TrackActionCosts) {
                 return true;
             }
 
@@ -379,7 +384,7 @@ namespace PlayMore35.Global {
         }
 
         public bool ConsumeAction(string? actionType, ICharacterSession? session = null) {
-            if (!Combat) {
+            if (!Combat || !TrackActionCosts) {
                 return false;
             }
 

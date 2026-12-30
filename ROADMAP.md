@@ -77,9 +77,6 @@ Anything in this tier that turns out not to be easy should be deferred.
   - While not in combat, remove the "use" context menu items for actions.
   - Consider a background color change for when you're in combat?
 
-### Timeline UX:
-  - The date isn't lined up with the text on the buttons...
-
 ### Chain of calculation:
   - When hovering a stat on the stats page, highlight other stats it affects in one color and stats affecting it in another.  E.g., when hovering Wisdom modifier, highlight Listen and Spot in the first color and Wisdom score in the second color.
 

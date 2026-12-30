@@ -151,7 +151,7 @@ namespace PlayMore35.Tests {
         }
 
         [TestMethod]
-        public void SublimeWayTabPage_BottomTimelineBar_SpansFullWidthAndControlsTimeline() {
+        public void SublimeWayTabPage_DoesNotEmbedDuplicateTimelinePanel() {
             var session = CreateSession("Crusader");
             var host = new FakeSubsystemUIHost(session);
 
@@ -161,29 +161,9 @@ namespace PlayMore35.Tests {
                 tab.RefreshTab();
                 form.PerformLayout();
 
-                var timelinePanel = FindDescendants<TimelinePanel>(tab).FirstOrDefault();
-                Assert.IsNotNull(timelinePanel);
-                Assert.IsTrue(timelinePanel!.Visible);
-
-                var bottomBar = timelinePanel.Parent;
-                Assert.IsNotNull(bottomBar);
-                Assert.AreEqual(DockStyle.Bottom, bottomBar!.Dock);
-                Assert.AreEqual(tab.ClientSize.Width, bottomBar.Width);
-                Assert.AreEqual(tab.ClientSize.Height, bottomBar.Bottom);
-
-                var btnCombat = timelinePanel.Controls.OfType<Button>().First(b => b.Text == "Enter combat");
-                var btnAdvance = timelinePanel.Controls.OfType<Button>().First(b => b.Text == "Advance to...");
-                Assert.IsTrue(btnCombat.Visible);
-                Assert.IsTrue(btnAdvance.Visible);
-
-                btnCombat.PerformClick();
-
-                Assert.IsTrue(session.Timeline.Combat);
-                Assert.IsTrue(host.EffectsRefreshCount > 0);
-                Assert.IsTrue(host.TimelineRefreshCount > 0);
-                Assert.AreEqual("Leave combat", btnCombat.Text);
-                Assert.IsTrue(timelinePanel.Controls.OfType<Button>().Any(b => b.Text == "Begin Turn" && b.Visible));
-                Assert.IsTrue(timelinePanel.Controls.OfType<LinkLabel>().Any(l => l.Text == "Before Round 1 (off turn)"));
+                Assert.IsNull(
+                    FindDescendants<TimelinePanel>(tab).FirstOrDefault(),
+                    "SublimeWayTabPage should rely on the shell's shared top TimelinePanel rather than embedding a duplicate.");
             }
         }
 
@@ -343,8 +323,11 @@ namespace PlayMore35.Tests {
                 Assert.AreEqual(CardActionState.NonAction, FindCard("Steel Wind").ActionState);
 
                 // Enter combat -> off-turn + flat-footed -> all Available cards Unusable, but Initiate remains enabled
-                var timelinePanel = FindDescendants<TimelinePanel>(tab).First();
-                timelinePanel.Controls.OfType<Button>().First(b => b.Text == "Enter combat").PerformClick();
+                var timelinePanel = new TimelinePanel((_, _, _) => null);
+                timelinePanel.Initialize(session, host.RequestEffectsRefresh, null, host.RequestTimelineRefresh);
+                form.Controls.Add(timelinePanel);
+
+                FindDescendants<Button>(timelinePanel).First(b => b.Text == "Enter combat").PerformClick();
 
                 Assert.AreEqual(CardActionState.Unusable, FindCard("Steel Wind").ActionState);
                 Assert.AreEqual(CardActionState.Unusable, FindCard("Moment of Perfect Mind").ActionState);
@@ -352,7 +335,7 @@ namespace PlayMore35.Tests {
                 Assert.AreEqual("Initiate", FindCard("Steel Wind").ActionButtonText);
 
                 // Begin Turn -> clears flat-footed, enters turn -> all Available cards Usable
-                timelinePanel.Controls.OfType<Button>().First(b => b.Text == "Begin Turn").PerformClick();
+                FindDescendants<Button>(timelinePanel).First(b => b.Text == "Begin Turn").PerformClick();
 
                 Assert.AreEqual(CardActionState.Usable, FindCard("Steel Wind").ActionState);
                 Assert.AreEqual(CardActionState.Usable, FindCard("Sudden Leap").ActionState);
@@ -360,15 +343,16 @@ namespace PlayMore35.Tests {
 
                 // Initiate Steel Wind (standard) -> expended (Unusable), Std badge becomes 0
                 FindCard("Steel Wind").PerformActionClick();
+                timelinePanel.RefreshTimeline();
 
                 Assert.AreEqual(0, session.Timeline.StandardActions);
-                Assert.IsTrue(timelinePanel.Controls.OfType<Label>().Any(l => l.Text == "Std: 0"));
+                Assert.IsTrue(FindDescendants<Label>(timelinePanel).Any(l => l.Text == "Std: 0"));
                 Assert.AreEqual(CardActionState.Unusable, FindCard("Steel Wind").ActionState);
                 Assert.AreEqual("Expended", FindCard("Steel Wind").ActionButtonText);
                 Assert.AreEqual(CardActionState.Usable, FindCard("Sudden Leap").ActionState);
 
                 // End Turn (off-turn, not flat-footed) -> Moment of Perfect Mind (immediate) is Usable, Sudden Leap (swift) is Unusable
-                timelinePanel.Controls.OfType<Button>().First(b => b.Text == "End Turn").PerformClick();
+                FindDescendants<Button>(timelinePanel).First(b => b.Text == "End Turn").PerformClick();
 
                 Assert.AreEqual(CardActionState.Unusable, FindCard("Sudden Leap").ActionState);
                 Assert.AreEqual(CardActionState.Usable, FindCard("Moment of Perfect Mind").ActionState);
