@@ -7,6 +7,7 @@ namespace PlayMore35.Prerequisites {
     internal sealed class AllPrerequisiteNode : PrerequisiteNode {
         public override string Kind => "all";
         public IReadOnlyList<PrerequisiteNode> Clauses { get; }
+        public override bool ContainsChoicePlaceholder => Clauses.Any(c => c.ContainsChoicePlaceholder);
 
         public AllPrerequisiteNode(IEnumerable<PrerequisiteNode> clauses, string? label = null)
             : base(label) {
@@ -15,6 +16,12 @@ namespace PlayMore35.Prerequisites {
                 throw new ArgumentException("Prerequisite clause 'all' requires at least one child clause.");
             }
             Clauses = list.AsReadOnly();
+        }
+
+        public override void CollectChoiceCandidates(PrerequisiteEvaluationContext context, ISet<string> candidates) {
+            foreach (var clause in Clauses) {
+                clause.CollectChoiceCandidates(context, candidates);
+            }
         }
 
         public static AllPrerequisiteNode Parse(JObject json, string? label) {
@@ -66,6 +73,7 @@ namespace PlayMore35.Prerequisites {
     internal sealed class AnyPrerequisiteNode : PrerequisiteNode {
         public override string Kind => "any";
         public IReadOnlyList<PrerequisiteNode> Clauses { get; }
+        public override bool ContainsChoicePlaceholder => Clauses.Any(c => c.ContainsChoicePlaceholder);
 
         public AnyPrerequisiteNode(IEnumerable<PrerequisiteNode> clauses, string? label = null)
             : base(label) {
@@ -74,6 +82,12 @@ namespace PlayMore35.Prerequisites {
                 throw new ArgumentException("Prerequisite clause 'any' requires at least one child clause.");
             }
             Clauses = list.AsReadOnly();
+        }
+
+        public override void CollectChoiceCandidates(PrerequisiteEvaluationContext context, ISet<string> candidates) {
+            foreach (var clause in Clauses) {
+                clause.CollectChoiceCandidates(context, candidates);
+            }
         }
 
         public static AnyPrerequisiteNode Parse(JObject json, string? label) {
@@ -128,10 +142,15 @@ namespace PlayMore35.Prerequisites {
     internal sealed class NotPrerequisiteNode : PrerequisiteNode {
         public override string Kind => "not";
         public PrerequisiteNode Inner { get; }
+        public override bool ContainsChoicePlaceholder => Inner.ContainsChoicePlaceholder;
 
         public NotPrerequisiteNode(PrerequisiteNode inner, string? label = null)
             : base(label) {
             Inner = inner ?? throw new ArgumentNullException(nameof(inner));
+        }
+
+        public override void CollectChoiceCandidates(PrerequisiteEvaluationContext context, ISet<string> candidates) {
+            Inner.CollectChoiceCandidates(context, candidates);
         }
 
         public static NotPrerequisiteNode Parse(JObject json, string? label) {

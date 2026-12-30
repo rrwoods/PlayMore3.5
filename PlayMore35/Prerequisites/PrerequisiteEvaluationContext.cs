@@ -1,6 +1,7 @@
 using System;
 using PlayMore35.Global;
 using PlayMore35.Rules;
+using PlayMore35.Subsystems;
 
 namespace PlayMore35.Prerequisites {
     public sealed class PrerequisiteEvaluationContext {
@@ -12,6 +13,10 @@ namespace PlayMore35.Prerequisites {
             Candidate = candidate ?? CandidateContext.Empty;
         }
 
+        internal PrerequisiteEvaluationContext WithBoundChoice(string boundChoice) {
+            return new PrerequisiteEvaluationContext(State, Candidate.WithBoundChoice(boundChoice));
+        }
+
         internal static PrerequisiteEvaluationContext FromState(
             PhysicalState physical,
             DynamicState dynamic,
@@ -19,6 +24,16 @@ namespace PlayMore35.Prerequisites {
             CandidateContext? candidate = null) {
             return new PrerequisiteEvaluationContext(
                 new SessionStateView(physical, dynamic, catalog),
+                candidate);
+        }
+
+        public static PrerequisiteEvaluationContext FromSubsystem(
+            SubsystemEnvironment environment,
+            SubsystemDefinition definition,
+            SubsystemState? state,
+            CandidateContext? candidate = null) {
+            return new PrerequisiteEvaluationContext(
+                new SubsystemStateView(environment, definition, state),
                 candidate);
         }
     }

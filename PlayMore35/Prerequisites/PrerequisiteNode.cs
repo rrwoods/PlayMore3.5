@@ -1,14 +1,18 @@
 using System;
+using System.Collections.Generic;
 using Newtonsoft.Json.Linq;
 
 namespace PlayMore35.Prerequisites {
     internal abstract class PrerequisiteNode : IJsonable {
         public abstract string Kind { get; }
         public string? Label { get; }
+        public virtual bool ContainsChoicePlaceholder => false;
 
         protected PrerequisiteNode(string? label) {
             Label = string.IsNullOrWhiteSpace(label) ? null : label!.Trim();
         }
+
+        public virtual void CollectChoiceCandidates(PrerequisiteEvaluationContext context, ISet<string> candidates) { }
 
         public string FormatDisplay() {
             return Label ?? FormatDefaultDisplay();
@@ -87,6 +91,7 @@ namespace PlayMore35.Prerequisites {
                 "race" => RacePrerequisiteNode.Parse(json, label),
                 "subtype" => SubtypePrerequisiteNode.Parse(json, label),
                 "alignment" => AlignmentPrerequisiteNode.Parse(json, label),
+                "subsystem_count" => SubsystemCountPrerequisiteNode.Parse(json, label),
                 "prose" => ProsePrerequisiteNode.Parse(json, label),
                 _ => throw new ArgumentException($"Unknown prerequisite clause type '{kind}'.")
             };

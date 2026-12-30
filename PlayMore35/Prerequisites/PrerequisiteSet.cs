@@ -55,15 +55,127 @@ namespace PlayMore35.Prerequisites {
         public PrerequisiteResult Evaluate(PrerequisiteEvaluationContext context) {
             if (context == null) throw new ArgumentNullException(nameof(context));
 
-            if (_clauses.Count == 0) {
+            bool hasFloor = context.State.TryGetSubsystemFloorSpec(
+                context.Candidate,
+                out string floorSubsystem,
+                out string? floorProp,
+                out string? floorVal,
+                out string? floorUnit);
+
+            if (_clauses.Count == 0 && !hasFloor) {
                 return PrerequisiteResult.Empty;
             }
 
-            var results = new List<ClauseResult>(_clauses.Count);
-            for (int i = 0; i < _clauses.Count; i++) {
-                results.Add(_clauses[i].Evaluate(context, i.ToString()));
+            if (context.Candidate.BoundChoice == null && _clauses.Any(c => c.ContainsChoicePlaceholder)) {
+                return EvaluateUnboundChoice(context, hasFloor, floorSubsystem, floorProp, floorVal, floorUnit);
             }
+
+            return EvaluateDirect(context, hasFloor, floorSubsystem, floorProp, floorVal, floorUnit);
+        }
+
+        private PrerequisiteResult EvaluateDirect(
+            PrerequisiteEvaluationContext context,
+            bool hasFloor,
+            string floorSubsystem,
+            string? floorProp,
+            string? floorVal,
+            string? floorUnit) {
+            var results = new List<ClauseResult>(_clauses.Count + (hasFloor ? 1 : 0));
+            bool floorAppliedToExisting = false;
+
+            for (int i = 0; i < _clauses.Count; i++) {
+                if (hasFloor &&
+                    _clauses[i] is SubsystemCountPrerequisiteNode countNode &&
+                    MatchesFloor(countNode, floorSubsystem, floorProp, floorVal)) {
+                    floorAppliedToExisting = true;
+                    results.Add(countNode.EvaluateWithMinimum(context, i.ToString(), context.Candidate.MinimumPrerequisiteCount));
+                } else {
+                    results.Add(_clauses[i].Evaluate(context, i.ToString()));
+                }
+            }
+
+            if (hasFloor && !floorAppliedToExisting) {
+                var synthesized = new SubsystemCountPrerequisiteNode(
+                    floorSubsystem,
+                    context.Candidate.MinimumPrerequisiteCount,
+                    floorProp,
+                    floorVal,
+                    floorUnit);
+                results.Add(synthesized.Evaluate(context, "floor"));
+            }
+
             return new PrerequisiteResult(results);
+        }
+
+        private PrerequisiteResult EvaluateUnboundChoice(
+            PrerequisiteEvaluationContext context,
+            bool hasFloor,
+            string floorSubsystem,
+            string? floorProp,
+            string? floorVal,
+            string? floorUnit) {
+            var candidates = CollectCandidates(context);
+            if (candidates.Count == 0) {
+                return EvaluateDirect(context, hasFloor, floorSubsystem, floorProp, floorVal, floorUnit);
+            }
+
+            PrerequisiteResult? bestResult = null;
+            int bestUnmetChoiceClauses = int.MaxValue;
+
+            foreach (var candidate in candidates) {
+                var boundContext = context.WithBoundChoice(candidate);
+                var result = EvaluateDirect(boundContext, hasFloor, floorSubsystem, floorProp, floorVal, floorUnit);
+
+                int unmetChoiceClauses = 0;
+                for (int i = 0; i < _clauses.Count; i++) {
+                    if (_clauses[i].ContainsChoicePlaceholder && result.Clauses[i].Status == ClauseStatus.Unmet) {
+                        unmetChoiceClauses++;
+                    }
+                }
+
+                if (unmetChoiceClauses == 0) {
+                    return result;
+                }
+
+                if (unmetChoiceClauses < bestUnmetChoiceClauses) {
+                    bestUnmetChoiceClauses = unmetChoiceClauses;
+                    bestResult = result;
+                }
+            }
+
+            return bestResult ?? EvaluateDirect(context, hasFloor, floorSubsystem, floorProp, floorVal, floorUnit);
+        }
+
+        private static bool MatchesFloor(
+            SubsystemCountPrerequisiteNode node,
+            string floorSubsystem,
+            string? floorProp,
+            string? floorVal) {
+            return string.Equals(node.Subsystem, floorSubsystem, StringComparison.OrdinalIgnoreCase) &&
+                   string.Equals(node.Property ?? string.Empty, floorProp ?? string.Empty, StringComparison.OrdinalIgnoreCase) &&
+                   string.Equals(node.Value ?? string.Empty, floorVal ?? string.Empty, StringComparison.OrdinalIgnoreCase);
+        }
+
+        private List<string> CollectCandidates(PrerequisiteEvaluationContext context) {
+            var ordered = new List<string>();
+            var seen = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
+
+            if (context.Candidate.AvailableChoices.Count > 0) {
+                foreach (var choice in context.Candidate.AvailableChoices) {
+                    if (seen.Add(choice)) {
+                        ordered.Add(choice);
+                    }
+                }
+                return ordered;
+            }
+
+            var gathered = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
+            foreach (var clause in _clauses) {
+                clause.CollectChoiceCandidates(context, gathered);
+            }
+
+            ordered.AddRange(gathered.OrderBy(c => c, StringComparer.OrdinalIgnoreCase));
+            return ordered;
         }
     }
 }

@@ -9,6 +9,7 @@ using PlayMore35.Global;
 using PlayMore35.Items;
 using PlayMore35.Prerequisites;
 using PlayMore35.Rules;
+using PlayMore35.Subsystems;
 using static PlayMore35.Effects.Constants;
 
 namespace PlayMore35.Tests {
@@ -213,15 +214,107 @@ namespace PlayMore35.Tests {
             Assert.AreEqual(ClauseStatus.Unmet, res.Clauses[2].Status);
             Assert.AreEqual(ClauseStatus.Unmet, res.Clauses[3].Status, "Blank choice on existing Weapon Focus must not satisfy Longsword.");
 
-            // Bound $choice
-            character.feats.Add(new FeatAssignment(ProgressionSlotKey.Advancement(9), "Weapon Focus", new Dictionary<string, string> { ["weapon"] = "Longsword" }));
             var choiceDependent = PrerequisiteSet.FromJson(JArray.Parse(@"[
                 { ""type"": ""feat"", ""name"": ""Weapon Focus"", ""choice"": ""$choice"" }
             ]"));
 
+            // Blank choice alone must not satisfy unbound $choice
+            Assert.IsFalse(choiceDependent.Evaluate(CreateContext(character, CandidateContext.Empty)).IsSatisfied);
+
+            // Bound $choice
+            character.feats.Add(new FeatAssignment(ProgressionSlotKey.Advancement(9), "Weapon Focus", new Dictionary<string, string> { ["weapon"] = "Longsword" }));
+
             Assert.IsTrue(choiceDependent.Evaluate(CreateContext(character, new CandidateContext("longsword"))).IsSatisfied);
             Assert.IsFalse(choiceDependent.Evaluate(CreateContext(character, new CandidateContext("dagger"))).IsSatisfied);
-            Assert.IsFalse(choiceDependent.Evaluate(CreateContext(character, CandidateContext.Empty)).IsSatisfied);
+            Assert.IsTrue(choiceDependent.Evaluate(CreateContext(character, CandidateContext.Empty)).IsSatisfied);
+        }
+
+        [TestMethod]
+        public void Evaluate_BoundChoice_MatchesWeaponArmorShieldAndRejectsWhitespaceFeatChoice() {
+            var barb = CreateBaseCharacter(classes: new[] { "Barbarian" });
+            barb.feats.Add(new FeatAssignment(ProgressionSlotKey.Advancement(1), "Weapon Focus", new Dictionary<string, string> { ["weapon"] = "   " }));
+            barb.feats.Add(new FeatAssignment(ProgressionSlotKey.Advancement(3), "Weapon Focus", new Dictionary<string, string> { ["weapon"] = "Longsword" }));
+
+            var weaponChain = PrerequisiteSet.FromJson(JArray.Parse(@"[
+                { ""type"": ""proficiency"", ""category"": ""weapon"", ""target"": ""$choice"" },
+                { ""type"": ""feat"", ""name"": ""Weapon Focus"", ""choice"": ""$choice"" }
+            ]"));
+
+            Assert.IsTrue(weaponChain.Evaluate(CreateContext(barb, new CandidateContext("LONGSWORD"))).IsSatisfied);
+            Assert.IsFalse(weaponChain.Evaluate(CreateContext(barb, new CandidateContext("Dagger"))).IsSatisfied);
+            Assert.IsFalse(weaponChain.Evaluate(CreateContext(barb, new CandidateContext("Spiked Chain"))).IsSatisfied);
+
+            var armorChoice = PrerequisiteSet.FromJson(JArray.Parse(@"[
+                { ""type"": ""proficiency"", ""category"": ""armor"", ""target"": ""$choice"" }
+            ]"));
+            Assert.IsTrue(armorChoice.Evaluate(CreateContext(barb, new CandidateContext("light"))).IsSatisfied);
+            Assert.IsTrue(armorChoice.Evaluate(CreateContext(barb, new CandidateContext("Medium"))).IsSatisfied);
+            Assert.IsFalse(armorChoice.Evaluate(CreateContext(barb, new CandidateContext("heavy"))).IsSatisfied);
+
+            var shieldChoice = PrerequisiteSet.FromJson(JArray.Parse(@"[
+                { ""type"": ""proficiency"", ""category"": ""shield"", ""target"": ""$choice"" }
+            ]"));
+            Assert.IsTrue(shieldChoice.Evaluate(CreateContext(barb, new CandidateContext("normal"))).IsSatisfied);
+            Assert.IsFalse(shieldChoice.Evaluate(CreateContext(barb, new CandidateContext("tower"))).IsSatisfied);
+
+            // Whitespace-only feat choice must never satisfy a targeted feat prerequisite
+            var whitespaceOnly = CreateBaseCharacter(classes: new[] { "Fighter" });
+            whitespaceOnly.feats.Add(new FeatAssignment(ProgressionSlotKey.Advancement(1), "Weapon Focus", new Dictionary<string, string> { ["weapon"] = "  \t " }));
+            var literalFeat = PrerequisiteSet.FromJson(JArray.Parse(@"[{ ""type"": ""feat"", ""name"": ""Weapon Focus"", ""choice"": ""Longsword"" }]"));
+            Assert.IsFalse(literalFeat.Evaluate(CreateContext(whitespaceOnly)).IsSatisfied);
+            Assert.IsFalse(weaponChain.Evaluate(CreateContext(whitespaceOnly, new CandidateContext("Longsword"))).IsSatisfied);
+        }
+
+        [TestMethod]
+        public void Evaluate_UnboundChoice_PerformsCorrelatedExistentialUnification() {
+            // Binder has Simple weapon proficiency (e.g. Dagger) but NOT Martial (Longsword).
+            var binderWithMismatch = CreateBaseCharacter(classes: new[] { "Binder" });
+            binderWithMismatch.feats.Add(new FeatAssignment(ProgressionSlotKey.Advancement(1), "Weapon Focus", new Dictionary<string, string> { ["weapon"] = "Longsword" }));
+
+            var wrappedAll = PrerequisiteSet.FromJson(JArray.Parse(@"[
+                { ""type"": ""all"", ""clauses"": [
+                    { ""type"": ""proficiency"", ""category"": ""weapon"", ""target"": ""$choice"" },
+                    { ""type"": ""feat"", ""name"": ""Weapon Focus"", ""choice"": ""$choice"" }
+                ]}
+            ]"));
+
+            var topLevel = PrerequisiteSet.FromJson(JArray.Parse(@"[
+                { ""type"": ""proficiency"", ""category"": ""weapon"", ""target"": ""$choice"" },
+                { ""type"": ""feat"", ""name"": ""Weapon Focus"", ""choice"": ""$choice"" }
+            ]"));
+
+            // Proficient with Dagger + Weapon Focus (Longsword) must FAIL correlated existential unification
+            Assert.IsFalse(wrappedAll.Evaluate(CreateContext(binderWithMismatch, CandidateContext.Empty)).IsSatisfied);
+            Assert.IsFalse(topLevel.Evaluate(CreateContext(binderWithMismatch, CandidateContext.Empty)).IsSatisfied);
+
+            // Proficient with Longsword (Fighter) + Weapon Focus (Longsword) must PASS
+            var fighterWithMatch = CreateBaseCharacter(classes: new[] { "Fighter" });
+            fighterWithMatch.feats.Add(new FeatAssignment(ProgressionSlotKey.Advancement(1), "Weapon Focus", new Dictionary<string, string> { ["weapon"] = "Longsword" }));
+            Assert.IsTrue(wrappedAll.Evaluate(CreateContext(fighterWithMatch, CandidateContext.Empty)).IsSatisfied);
+            Assert.IsTrue(topLevel.Evaluate(CreateContext(fighterWithMatch, CandidateContext.Empty)).IsSatisfied);
+
+            // AvailableChoices constrains the candidate domain (e.g. Rapid Reload hand/light crossbow vs exotic)
+            var profOnly = PrerequisiteSet.FromJson(JArray.Parse(@"[
+                { ""type"": ""proficiency"", ""category"": ""weapon"", ""target"": ""$choice"" }
+            ]"));
+            Assert.IsTrue(profOnly.Evaluate(CreateContext(binderWithMismatch, new CandidateContext(availableChoices: new[] { "hand crossbow", "light crossbow" }))).IsSatisfied);
+            Assert.IsFalse(profOnly.Evaluate(CreateContext(binderWithMismatch, new CandidateContext(availableChoices: new[] { "spiked chain", "hand crossbow" }))).IsSatisfied);
+
+            // Armor and shield unbound $choice unification
+            var armorChoice = PrerequisiteSet.FromJson(JArray.Parse(@"[{ ""type"": ""proficiency"", ""category"": ""armor"", ""target"": ""$choice"" }]"));
+            var shieldChoice = PrerequisiteSet.FromJson(JArray.Parse(@"[{ ""type"": ""proficiency"", ""category"": ""shield"", ""target"": ""$choice"" }]"));
+            Assert.IsTrue(armorChoice.Evaluate(CreateContext(binderWithMismatch, new CandidateContext(availableChoices: new[] { "light", "heavy" }))).IsSatisfied);
+            Assert.IsFalse(armorChoice.Evaluate(CreateContext(binderWithMismatch, new CandidateContext(availableChoices: new[] { "heavy" }))).IsSatisfied);
+            Assert.IsTrue(shieldChoice.Evaluate(CreateContext(fighterWithMatch, new CandidateContext(availableChoices: new[] { "normal", "tower" }))).IsSatisfied);
+            Assert.IsFalse(shieldChoice.Evaluate(CreateContext(binderWithMismatch, new CandidateContext(availableChoices: new[] { "normal", "tower" }))).IsSatisfied);
+
+            // Unbound $choice works cleanly with CombineDualPass (intrinsic mismatch vs equipped match -> ItemDependent)
+            var intrinsicRes = topLevel.Evaluate(CreateContext(binderWithMismatch, CandidateContext.Empty));
+            var equippedRes = topLevel.Evaluate(CreateContext(fighterWithMatch, CandidateContext.Empty));
+            var combined = PrerequisiteResult.CombineDualPass(intrinsicRes, equippedRes);
+            Assert.IsTrue(combined.IsSatisfied);
+            Assert.IsFalse(combined.IsIntrinsicallySatisfied);
+            Assert.IsTrue(combined.ToWarnings().Any(w => w.Kind == WarningKind.ItemDependent));
         }
 
         [TestMethod]
@@ -448,6 +541,200 @@ namespace PlayMore35.Tests {
 
             Assert.ThrowsException<ArgumentException>(() => PrerequisiteResult.CombineDualPass(resA, resB));
             Assert.ThrowsException<ArgumentException>(() => PrerequisiteResult.CombineDualPass(resA, resC));
+        }
+
+        [TestMethod]
+        public void SubsystemCount_ParseRoundTripValidationAndFormatDisplay() {
+            var json = JArray.Parse(@"[
+                { ""type"": ""subsystem_count"", ""subsystem"": ""martial_maneuvers"", ""property"": ""discipline"", ""value"": ""Devoted Spirit"", ""min"": 1, ""unit"": ""maneuver"" },
+                { ""type"": ""subsystem_count"", ""subsystem"": ""martial_maneuvers"", ""property"": ""discipline"", ""value"": ""Iron Heart"", ""min"": 2, ""unit"": ""maneuver"" },
+                { ""type"": ""subsystem_count"", ""subsystem"": ""martial_maneuvers"", ""min"": 1, ""unit"": ""martial maneuver"" },
+                { ""type"": ""subsystem_count"", ""subsystem"": ""martial_maneuvers"", ""property"": ""discipline"", ""value"": ""Devoted Spirit"", ""min"": 1 },
+                { ""type"": ""subsystem_count"", ""subsystem"": ""martial_maneuvers"", ""min"": 2 },
+                { ""type"": ""subsystem_count"", ""subsystem"": ""martial_maneuvers"", ""min"": 1, ""label"": ""One martial maneuver"" }
+            ]");
+
+            var set = PrerequisiteSet.FromJson(json);
+            Assert.IsTrue(JToken.DeepEquals(json, set.ToJson()), $"Expected:\n{json}\nActual:\n{set.ToJson()}");
+
+            string expectedDisplay = string.Join(", ", new[] {
+                "1 Devoted Spirit maneuver",
+                "2 Iron Heart maneuvers",
+                "1 martial maneuver",
+                "1 Devoted Spirit element",
+                "2 martial_maneuvers elements",
+                "One martial maneuver"
+            });
+            Assert.AreEqual(expectedDisplay, set.FormatDisplay());
+
+            // Fail-fast on malformed subsystem_count
+            Assert.ThrowsException<ArgumentException>(() => PrerequisiteSet.FromJson(JArray.Parse(@"[{ ""type"": ""subsystem_count"", ""min"": 1 }]")));
+            Assert.ThrowsException<ArgumentException>(() => PrerequisiteSet.FromJson(JArray.Parse(@"[{ ""type"": ""subsystem_count"", ""subsystem"": ""martial_maneuvers"", ""min"": 0 }]")));
+            Assert.ThrowsException<ArgumentException>(() => PrerequisiteSet.FromJson(JArray.Parse(@"[{ ""type"": ""subsystem_count"", ""subsystem"": ""martial_maneuvers"", ""min"": -1 }]")));
+            Assert.ThrowsException<ArgumentException>(() => PrerequisiteSet.FromJson(JArray.Parse(@"[{ ""type"": ""subsystem_count"", ""subsystem"": ""martial_maneuvers"", ""property"": ""discipline"", ""min"": 1 }]")));
+            Assert.ThrowsException<ArgumentException>(() => PrerequisiteSet.FromJson(JArray.Parse(@"[{ ""type"": ""subsystem_count"", ""subsystem"": ""martial_maneuvers"", ""value"": ""Iron Heart"", ""min"": 1 }]")));
+        }
+
+        [TestMethod]
+        public void Evaluate_FromSubsystem_EvaluatesSubsystemCountExclusionsBuildableChainsAndCharacterPredicates() {
+            var maneuversDef = catalog.Subsystems["martial_maneuvers"];
+            var character = CreateBaseCharacter(str: 14, alignment: "Lawful Good", classes: new[] { "Warblade" });
+            character.feats.Add(new FeatAssignment(ProgressionSlotKey.Advancement(1), "Power Attack"));
+
+            var state = new SubsystemState();
+            var warbladeL1 = ProgressionSlotKey.Class("Warblade", 1);
+            var featL3 = ProgressionSlotKey.Advancement(3);
+            state.Slots["maneuvers"] = new List<SubsystemSlot> {
+                new SubsystemSlot("Steel Wind", "available", "Warblade", warbladeL1, 1),
+                new SubsystemSlot("Steely Strike", "available", "Warblade", warbladeL1, 1),
+                new SubsystemSlot("Crusader's Strike", "available", "Martial Study", featL3, 3)
+            };
+            character.Subsystems["martial_maneuvers"] = state;
+
+            var physical = new PhysicalState(character);
+            var dynamic = DynamicState.Derive(physical, catalog);
+            var env = new SubsystemEnvironment(
+                effects: dynamic.Effects,
+                equippedItems: dynamic.EquippedItems,
+                character: character,
+                catalog: catalog,
+                choiceBindings: dynamic.ChoiceBindings);
+
+            // 1. Property-filtered subsystem_count + character predicates via FromSubsystem
+            var radiantChargePrereqs = PrerequisiteSet.FromJson(JArray.Parse(@"[
+                { ""type"": ""subsystem_count"", ""subsystem"": ""martial_maneuvers"", ""property"": ""discipline"", ""value"": ""Devoted Spirit"", ""min"": 1, ""unit"": ""maneuver"" },
+                { ""type"": ""alignment"", ""rule"": ""good"" },
+                { ""type"": ""stat"", ""stat"": ""STR score"", ""min"": 13 },
+                { ""type"": ""feat"", ""name"": ""Power Attack"" },
+                { ""type"": ""proficiency"", ""category"": ""weapon"", ""target"": ""longsword"" },
+                { ""type"": ""race"", ""name"": ""Human"" }
+            ]"));
+
+            var subCtx = PrerequisiteEvaluationContext.FromSubsystem(env, maneuversDef, state);
+            var radiantRes = radiantChargePrereqs.Evaluate(subCtx);
+            Assert.IsTrue(radiantRes.IsSatisfied);
+
+            // 2. Unfiltered subsystem_count works via both FromSubsystem and FromState (e.g. Martial Stance feat)
+            var anyManeuverPrereq = PrerequisiteSet.FromJson(JArray.Parse(@"[
+                { ""type"": ""subsystem_count"", ""subsystem"": ""martial_maneuvers"", ""min"": 3, ""unit"": ""martial maneuver"" }
+            ]"));
+            Assert.IsTrue(anyManeuverPrereq.Evaluate(subCtx).IsSatisfied);
+            Assert.IsTrue(anyManeuverPrereq.Evaluate(CreateContext(character)).IsSatisfied);
+
+            // 3. Self-exclusion via CandidateElement
+            var ironHeart2 = PrerequisiteSet.FromJson(JArray.Parse(@"[
+                { ""type"": ""subsystem_count"", ""subsystem"": ""martial_maneuvers"", ""property"": ""discipline"", ""value"": ""Iron Heart"", ""min"": 2, ""unit"": ""maneuver"" }
+            ]"));
+            Assert.IsTrue(ironHeart2.Evaluate(subCtx).IsSatisfied);
+            var selfExcludedCtx = PrerequisiteEvaluationContext.FromSubsystem(
+                env, maneuversDef, state, new CandidateContext(candidateElement: "Steel Wind"));
+            var selfExcludedRes = ironHeart2.Evaluate(selfExcludedCtx);
+            Assert.IsFalse(selfExcludedRes.IsSatisfied);
+            Assert.AreEqual("have 1, need 2", selfExcludedRes.Clauses[0].Detail);
+
+            // 4. Slot exclusion: feat slot excludes Crusader's Strike; class slot + ExcludeSlotIndex excludes only that index
+            var featExcludedCtx = PrerequisiteEvaluationContext.FromSubsystem(
+                env, maneuversDef, state, new CandidateContext(excludeSlot: featL3));
+            Assert.IsFalse(radiantChargePrereqs.Evaluate(featExcludedCtx).IsSatisfied);
+
+            var classSlotIdx0ExcludedCtx = PrerequisiteEvaluationContext.FromSubsystem(
+                env, maneuversDef, state, new CandidateContext(excludeSlot: warbladeL1, excludeSlotGroup: "maneuvers", excludeSlotIndex: 0));
+            var classSlotIdx0Res = ironHeart2.Evaluate(classSlotIdx0ExcludedCtx);
+            Assert.IsFalse(classSlotIdx0Res.IsSatisfied);
+            Assert.AreEqual("have 1, need 2", classSlotIdx0Res.Clauses[0].Detail);
+
+            // 5. Buildable-chain cycle safety: two prereq-1 maneuvers with no prereq-0 base yield count 0
+            var circularState = new SubsystemState();
+            circularState.Slots["maneuvers"] = new List<SubsystemSlot> {
+                new SubsystemSlot("Iron Heart Surge", "available", "Warblade", ProgressionSlotKey.Class("Warblade", 3), 3),
+                new SubsystemSlot("Exorcism of Steel", "available", "Warblade", ProgressionSlotKey.Class("Warblade", 3), 3)
+            };
+            var ironHeart1 = PrerequisiteSet.FromJson(JArray.Parse(@"[
+                { ""type"": ""subsystem_count"", ""subsystem"": ""martial_maneuvers"", ""property"": ""discipline"", ""value"": ""Iron Heart"", ""min"": 1, ""unit"": ""maneuver"" }
+            ]"));
+            var circularRes = ironHeart1.Evaluate(PrerequisiteEvaluationContext.FromSubsystem(env, maneuversDef, circularState));
+            Assert.IsFalse(circularRes.IsSatisfied);
+            Assert.AreEqual("have 0, need 1", circularRes.Clauses[0].Detail);
+        }
+
+        [TestMethod]
+        public void Evaluate_SubsystemCount_MinimumPrerequisiteCountFloorSynthesisAndDualPass() {
+            var maneuversDef = catalog.Subsystems["martial_maneuvers"];
+            var character = CreateBaseCharacter(alignment: "Lawful Good", classes: new[] { "Warblade" });
+            var physical = new PhysicalState(character);
+            var dynamic = DynamicState.Derive(physical, catalog);
+            var env = new SubsystemEnvironment(
+                effects: dynamic.Effects,
+                equippedItems: dynamic.EquippedItems,
+                character: character,
+                catalog: catalog,
+                choiceBindings: dynamic.ChoiceBindings);
+
+            var emptyState = new SubsystemState();
+            var oneIronHeartState = new SubsystemState();
+            oneIronHeartState.Slots["maneuvers"] = new List<SubsystemSlot> {
+                new SubsystemSlot("Steel Wind", "available", "Warblade", ProgressionSlotKey.Class("Warblade", 1), 1)
+            };
+
+            // 1. Level-1 stance (PrerequisiteSet.None) with Martial Stance MinimumPrerequisiteCount = 1
+            var martialStanceCandidate = new CandidateContext(
+                candidateElement: "Punishing Stance",
+                minimumPrerequisiteCount: 1);
+
+            var emptyRes = PrerequisiteSet.None.Evaluate(
+                PrerequisiteEvaluationContext.FromSubsystem(env, maneuversDef, emptyState, martialStanceCandidate));
+            Assert.IsFalse(emptyRes.IsSatisfied);
+            Assert.AreEqual(1, emptyRes.Clauses.Count);
+            Assert.AreEqual("subsystem_count", emptyRes.Clauses[0].Kind);
+            Assert.AreEqual("1 Iron Heart maneuver", emptyRes.Clauses[0].DisplayText);
+            Assert.AreEqual("have 0, need 1", emptyRes.Clauses[0].Detail);
+            Assert.AreEqual("Requires 1 Iron Heart maneuver (have 0, need 1).", emptyRes.ToWarnings()[0].Message);
+
+            var metRes = PrerequisiteSet.None.Evaluate(
+                PrerequisiteEvaluationContext.FromSubsystem(env, maneuversDef, oneIronHeartState, martialStanceCandidate));
+            Assert.IsTrue(metRes.IsSatisfied);
+            Assert.AreEqual(1, metRes.Clauses.Count);
+            Assert.AreEqual(ClauseStatus.Met, metRes.Clauses[0].Status);
+
+            // 2. Existing matching subsystem_count raises effective floor without duplicating clause
+            var existingIronHeart1 = PrerequisiteSet.FromJson(JArray.Parse(@"[
+                { ""type"": ""subsystem_count"", ""subsystem"": ""martial_maneuvers"", ""property"": ""discipline"", ""value"": ""Iron Heart"", ""min"": 1, ""unit"": ""maneuver"" }
+            ]"));
+            var floor2Candidate = new CandidateContext(
+                candidateElement: "Punishing Stance",
+                minimumPrerequisiteCount: 2);
+            var raisedRes = existingIronHeart1.Evaluate(
+                PrerequisiteEvaluationContext.FromSubsystem(env, maneuversDef, oneIronHeartState, floor2Candidate));
+            Assert.IsFalse(raisedRes.IsSatisfied);
+            Assert.AreEqual(1, raisedRes.Clauses.Count);
+            Assert.AreEqual("2 Iron Heart maneuvers", raisedRes.Clauses[0].DisplayText);
+            Assert.AreEqual("have 1, need 2", raisedRes.Clauses[0].Detail);
+
+            // 3. Non-empty set without subsystem_count appends synthesized floor alongside existing clauses
+            var alignOnly = PrerequisiteSet.FromJson(JArray.Parse(@"[{ ""type"": ""alignment"", ""rule"": ""good"" }]"));
+            var combinedAlignFloor = alignOnly.Evaluate(
+                PrerequisiteEvaluationContext.FromSubsystem(env, maneuversDef, emptyState, martialStanceCandidate));
+            Assert.IsFalse(combinedAlignFloor.IsSatisfied);
+            Assert.AreEqual(2, combinedAlignFloor.Clauses.Count);
+            Assert.AreEqual(ClauseStatus.Met, combinedAlignFloor.Clauses[0].Status);
+            Assert.AreEqual(ClauseStatus.Unmet, combinedAlignFloor.Clauses[1].Status);
+
+            // 4. CombineDualPass works cleanly with both synthesized floor and explicit subsystem_count
+            var dualFloor = PrerequisiteResult.CombineDualPass(emptyRes, metRes);
+            Assert.IsTrue(dualFloor.IsSatisfied);
+            Assert.IsFalse(dualFloor.IsIntrinsicallySatisfied);
+            Assert.AreEqual(ClauseStatus.ItemDependent, dualFloor.Clauses[0].Status);
+            Assert.AreEqual(WarningKind.ItemDependent, dualFloor.ToWarnings()[0].Kind);
+
+            var explicitIntrinsic = existingIronHeart1.Evaluate(
+                PrerequisiteEvaluationContext.FromSubsystem(env, maneuversDef, emptyState));
+            var explicitEquipped = existingIronHeart1.Evaluate(
+                PrerequisiteEvaluationContext.FromSubsystem(env, maneuversDef, oneIronHeartState));
+            var dualExplicit = PrerequisiteResult.CombineDualPass(explicitIntrinsic, explicitEquipped);
+            Assert.IsTrue(dualExplicit.IsSatisfied);
+            Assert.IsFalse(dualExplicit.IsIntrinsicallySatisfied);
+            Assert.AreEqual(ClauseStatus.ItemDependent, dualExplicit.Clauses[0].Status);
+            Assert.AreEqual(WarningKind.ItemDependent, dualExplicit.ToWarnings()[0].Kind);
         }
 
         private Character CreateBaseCharacter(

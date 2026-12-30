@@ -91,11 +91,22 @@ namespace PlayMore35.Prerequisites {
         public override string Kind => "feat";
         public string Name { get; }
         public string? Choice { get; }
+        public override bool ContainsChoicePlaceholder =>
+            string.Equals(Choice, ChoicePlaceholder, StringComparison.OrdinalIgnoreCase);
 
         public FeatPrerequisiteNode(string name, string? choice = null, string? label = null)
             : base(label) {
             Name = name;
             Choice = choice;
+        }
+
+        public override void CollectChoiceCandidates(PrerequisiteEvaluationContext context, ISet<string> candidates) {
+            if (!ContainsChoicePlaceholder) {
+                return;
+            }
+            foreach (var choice in context.State.GetFeatChoices(Name)) {
+                candidates.Add(choice);
+            }
         }
 
         public static FeatPrerequisiteNode Parse(JObject json, string? label) {
@@ -169,11 +180,22 @@ namespace PlayMore35.Prerequisites {
         public override string Kind => "proficiency";
         public string Category { get; }
         public string Target { get; }
+        public override bool ContainsChoicePlaceholder =>
+            string.Equals(Target, FeatPrerequisiteNode.ChoicePlaceholder, StringComparison.OrdinalIgnoreCase);
 
         public ProficiencyPrerequisiteNode(string category, string target, string? label = null)
             : base(label) {
             Category = category;
             Target = target;
+        }
+
+        public override void CollectChoiceCandidates(PrerequisiteEvaluationContext context, ISet<string> candidates) {
+            if (!ContainsChoicePlaceholder) {
+                return;
+            }
+            foreach (var candidate in context.State.GetProficiencyCandidates(Category)) {
+                candidates.Add(candidate);
+            }
         }
 
         public static ProficiencyPrerequisiteNode Parse(JObject json, string? label) {
@@ -486,6 +508,87 @@ namespace PlayMore35.Prerequisites {
         public override JToken ToJson() {
             var obj = CreateJsonObject();
             obj["text"] = Text;
+            return obj;
+        }
+    }
+
+    internal sealed class SubsystemCountPrerequisiteNode : PrerequisiteNode {
+        public override string Kind => "subsystem_count";
+        public string Subsystem { get; }
+        public int Min { get; }
+        public string? Property { get; }
+        public string? Value { get; }
+        public string? Unit { get; }
+
+        public SubsystemCountPrerequisiteNode(
+            string subsystem,
+            int min,
+            string? property = null,
+            string? value = null,
+            string? unit = null,
+            string? label = null)
+            : base(label) {
+            if (min < 1) {
+                throw new ArgumentException("Prerequisite clause 'subsystem_count' requires 'min' >= 1.");
+            }
+            if ((property == null) != (value == null)) {
+                throw new ArgumentException("Prerequisite clause 'subsystem_count' requires both 'property' and 'value' when filtering by a property.");
+            }
+            Subsystem = subsystem;
+            Min = min;
+            Property = property;
+            Value = value;
+            Unit = unit;
+        }
+
+        public static SubsystemCountPrerequisiteNode Parse(JObject json, string? label) {
+            string subsystem = RequireString(json, "subsystem", "subsystem_count");
+            int min = RequireInt(json, "min", "subsystem_count");
+            string? property = OptionalString(json, "property", "subsystem_count");
+            string? value = OptionalString(json, "value", "subsystem_count");
+            string? unit = OptionalString(json, "unit", "subsystem_count");
+            return new SubsystemCountPrerequisiteNode(subsystem, min, property, value, unit, label);
+        }
+
+        protected override string FormatDefaultDisplay() => FormatForMin(Min);
+
+        internal string FormatForMin(int count) {
+            string baseUnit = !string.IsNullOrWhiteSpace(Unit) ? Unit! : "element";
+            string pluralUnit = count == 1 ? baseUnit : $"{baseUnit}s";
+            if (!string.IsNullOrWhiteSpace(Value)) {
+                return $"{count} {Value} {pluralUnit}";
+            }
+            if (!string.IsNullOrWhiteSpace(Unit)) {
+                return $"{count} {pluralUnit}";
+            }
+            return $"{count} {Subsystem} {pluralUnit}";
+        }
+
+        public override ClauseResult Evaluate(PrerequisiteEvaluationContext context, string clauseId) {
+            return EvaluateWithMinimum(context, clauseId, Min);
+        }
+
+        internal ClauseResult EvaluateWithMinimum(PrerequisiteEvaluationContext context, string clauseId, int effectiveMin) {
+            int required = Math.Max(Min, effectiveMin);
+            int actual = context.State.CountSubsystemElements(Subsystem, Property, Value, context.Candidate);
+            string display = required == Min ? FormatDisplay() : FormatForMin(required);
+            if (actual >= required) {
+                return new ClauseResult(clauseId, Kind, ClauseStatus.Met, display);
+            }
+            return new ClauseResult(clauseId, Kind, ClauseStatus.Unmet, display, $"have {actual}, need {required}");
+        }
+
+        public override JToken ToJson() {
+            var obj = CreateJsonObject();
+            obj["subsystem"] = Subsystem;
+            if (Property != null) {
+                obj["property"] = Property;
+                obj["value"] = Value!;
+            }
+            obj["min"] = Min;
+            if (Unit != null) {
+                obj["unit"] = Unit;
+            }
             return obj;
         }
     }
