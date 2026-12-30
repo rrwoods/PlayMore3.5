@@ -102,43 +102,6 @@
 ##### Hide in Plain Sight (Ex)
 - Can use hide in plain sight in any area, whether natural terrain or not.
 
-### Variant Barbarian
-- **Source**: *Unearthed Arcana*, pp. 58–59
-- **Base Class**: [Barbarian](../classes/barbarian.md)
-- **Gain**: Favored enemy (as ranger); archery combat style, improved archery combat style, and archery combat style mastery (as ranger).
-- **Lose**: Rage, greater rage, indomitable will, tireless rage, mighty rage.
-
-### Variant Bard
-- **Source**: *Unearthed Arcana*, pp. 58–59
-- **Base Class**: [Bard](../classes/bard.md)
-- **Gain**: Animal companion (as druid), nature sense (as druid), resist nature's lure (as druid), wild empathy (as druid).
-- **Lose**: Bardic knowledge, inspire courage, inspire competence, inspire greatness, inspire heroics.
-
-### Variant Cleric
-- **Source**: *Unearthed Arcana*, pp. 58–59
-- **Base Class**: [Cleric](../classes/cleric.md)
-- **Gain**: Smite evil (if the cleric would normally channel positive energy) or smite good (if the cleric would normally channel negative energy) (as paladin); aura of courage (as paladin).
-- **Lose**: Turn undead.
-
-### Variant Druid
-- **Source**: *Unearthed Arcana*, pp. 58–59
-- **Base Class**: [Druid](../classes/druid.md)
-- **Gain**: Bonus to AC when unarmored (as monk, including Wisdom bonus to AC), fast movement (as monk), favored enemy (as ranger), swift tracker (as ranger), Track feat (as ranger).
-- **Lose**: Armor and shield proficiency, wild shape (all versions).
-
-### Variant Fighter
-- **Source**: *Unearthed Arcana*, pp. 58–59
-- **Base Class**: [Fighter](../classes/fighter.md)
-- Can be combined with the [thug](class-variants-paladinofs-th.md#thug) variant.
-- **Gain**: Sneak attack (as rogue).
-- **Lose**: Bonus feats.
-
-### Variant Monk
-- **Source**: *Unearthed Arcana*, pp. 58–59
-- **Base Class**: [Monk](../classes/monk.md)
-- **Gain**: Damage reduction (as barbarian).
-- **Lose**: Enhancement bonus to unarmored speed, bonus to AC when unarmored (retain Wisdom bonus to AC when unarmored).
-
 ### Variant Paladin (Non-Spellcasting)
 - **Source**: *Complete Warrior*, p. 13
 - **Base Class**: [Paladin](../classes/paladin.md)
@@ -151,12 +114,6 @@
     - `5 points per condition`: Blinded, confused, dazed, dazzled, deafened, diseased, exhausted, fatigued, feebleminded, insanity, nauseated, sickened, stunned, or poisoned.
   - **Holy Sword (Sp)** (16th level): Use *holy sword* `1/day` (caster level = `1/2 paladin class level`).
 
-### Variant Paladin (Unearthed Arcana)
-- **Source**: *Unearthed Arcana*, pp. 58–59
-- **Base Class**: [Paladin](../classes/paladin.md)
-- **Gain**: Favored enemy (as ranger; may only select aberrations, dragons, giants, monstrous humanoids, evil outsiders, or undead).
-- **Lose**: Lay on hands, turn undead, remove disease.
-
 ### Variant Ranger (Non-Spellcasting)
 - **Source**: *Complete Warrior*, p. 13
 - **Base Class**: [Ranger](../classes/ranger.md)
@@ -166,30 +123,6 @@
   - **Nature's Blessing (Su)** (11th level): `1/day` as a standard action, gain a `+4` bonus to Constitution, Dexterity, or Wisdom for `1 minute/class level`.
   - **Healing Touch (Sp)** (13th level): `1/day` use either *neutralize poison* or *remove disease* (caster level = `1/2 ranger class level`).
   - **Freedom of Movement (Sp)** (16th level): `1/day` use *freedom of movement* on himself (caster level = `1/2 ranger class level`).
-
-### Variant Ranger (Unearthed Arcana)
-- **Source**: *Unearthed Arcana*, pp. 58–59
-- **Base Class**: [Ranger](../classes/ranger.md)
-- **Gain**: Wild shape (as druid; Small or Medium animals only), fast movement (as barbarian).
-- **Lose**: Combat style, improved combat style, combat style mastery.
-
-### Variant Rogue
-- **Source**: *Unearthed Arcana*, pp. 58–59
-- **Base Class**: [Rogue](../classes/rogue.md)
-- **Gain**: Bonus feats (as fighter).
-- **Lose**: Sneak attack.
-
-### Variant Sorcerer / Wizard (Unearthed Arcana)
-- **Source**: *Unearthed Arcana*, pp. 58–59
-- **Base Class**: [Sorcerer](../classes/sorcerer.md) / [Wizard](../classes/wizard.md)
-- **Gain**: Animal companion (as druid; treat sorcerer or wizard as a druid of `1/2` class level).
-- **Lose**: Familiar.
-
-### Variant Wizard
-- **Source**: *Unearthed Arcana*, pp. 58–59
-- **Base Class**: [Wizard](../classes/wizard.md)
-- **Gain**: Bonus feat list (as fighter; bonus feats gained at 1st level and every `5` levels as wizard).
-- **Lose**: Scribe Scroll, wizard bonus feat list.
 
 ### Wilderness Rogue
 - **Source**: *Unearthed Arcana*, p. 56

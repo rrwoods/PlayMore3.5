@@ -47,6 +47,22 @@
   - Once per day as an immediate action, gain a +4 insight bonus on a single attack roll, check, or saving throw.
   - Gain one additional daily use at every odd-numbered bard level (3rd, 5th, 7th, etc.).
 
+### Martial Rogue
+- **Source**: *Unearthed Arcana*, p. 58 ("Other Class Variants", unnamed)
+- **Class**: Rogue | **Level**: 1st
+- **Replaces**: Sneak attack.
+- **Prerequisites**: None.
+- **Benefit**:
+  - Gain [bonus feats](../classes/fighter.md#bonus-feats) (as fighter; 1st level, 2nd level, and every even-numbered level thereafter). Gained feature works as for its original class, including level gained.
+
+### Martial Wizard
+- **Source**: *Unearthed Arcana*, p. 59 ("Other Class Variants", unnamed)
+- **Class**: Wizard | **Level**: 1st
+- **Replaces**: Scribe Scroll and wizard bonus feat list.
+- **Prerequisites**: None.
+- **Benefit**:
+  - Gain the fighter [bonus feat](../classes/fighter.md#bonus-feats) list, gaining a bonus feat at 1st level and every `5` levels as wizard (5th, 10th, 15th, 20th).
+
 ### Metamagic Specialist
 - **Source**: *Player's Handbook II*, p. 61
 - **Class**: Sorcerer
@@ -77,6 +93,14 @@
 - **Benefit**:
   - Spell-like ability requiring 3 or more ranks in Perform; each use consumes one daily use of bardic music.
   - Grants a +2 bonus on Move Silently checks to all allies within 30 feet (including yourself), increasing by +2 for every 5 bard levels (maximum +10 at 20th level), for as long as you continue performing.
+
+### Nature Bard
+- **Source**: *Unearthed Arcana*, p. 58 ("Other Class Variants", unnamed)
+- **Class**: Bard | **Level**: 1st
+- **Replaces**: Bardic knowledge, inspire courage, inspire competence, inspire greatness, and inspire heroics.
+- **Prerequisites**: None.
+- **Benefit**: Each gained feature works as for its original class, including level gained:
+  - Gain [animal companion](../classes/druid.md#animal-companion-ex) (as druid; 1st), [nature sense](../classes/druid.md#nature-sense-ex) (as druid; 1st), [wild empathy](../classes/druid.md#wild-empathy-ex) (as druid; 1st), and [resist nature's lure](../classes/druid.md#resist-natures-lure-ex) (as druid; 4th).
 
 ### Overcome Resistance (Ex)
 - **Source**: *Unearthed Arcana*, p. 62

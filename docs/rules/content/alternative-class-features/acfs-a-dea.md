@@ -22,6 +22,14 @@
 - **Replaces**: One fighter bonus feat.
 - **Benefit**: As a free action, orient your weapon along one alignment component you possess for overcoming damage reduction, until you end/change it (free action) or no longer wield the weapon. Ammunition or thrown weapons remain aligned until hitting or missing (Su).
 
+### Animal Companion (Sorcerer/Wizard)
+- **Source**: *Unearthed Arcana*, p. 58 ("Other Class Variants", unnamed)
+- **Class**: Sorcerer or Wizard | **Level**: 1st
+- **Replaces**: Familiar.
+- **Prerequisites**: None.
+- **Benefit**:
+  - Gain [animal companion](../classes/druid.md#animal-companion-ex) (as druid, treating sorcerer or wizard level as `1/2` druid level). Gained feature works as for its original class, including level gained.
+
 ### Antiquarian
 - **Source**: *Complete Champion*, p. 51; *Complete Champion Errata*, p. 4
 - **Class**: Rogue
@@ -184,6 +192,14 @@
   - Gain *remove curse* as a spell-like ability `1/week` at 6th level, plus `1/week` per 3 paladin levels beyond 6th (`2/week` at 9th, `3/week` at 12th, etc.).
   - **12th level**: May spend two weekly uses to produce *break enchantment* as a spell-like ability.
 
+### Damage Reduction Monk
+- **Source**: *Unearthed Arcana*, p. 58 ("Other Class Variants", unnamed)
+- **Class**: Monk | **Level**: 7th (forfeits unarmored speed and AC bonus progression from 1st)
+- **Replaces**: Enhancement bonus to unarmored speed; bonus to AC when unarmored (retains Wisdom bonus to AC when unarmored).
+- **Prerequisites**: None.
+- **Benefit**:
+  - Gain [damage reduction](../classes/barbarian.md#damage-reduction-ex) (as barbarian; gained at 7th level and scaling as barbarian). Gained feature works as for its original class, including level gained.
+
 ### Dark Companion
 - **Source**: *Player's Handbook II*, p. 47
 - **Class**: Hexblade
@@ -196,6 +212,15 @@
   - Occupies a 5-foot space (any creature can enter its space, but it must occupy its own space to affect enemies). Has no substance, cannot attack or affect creatures/objects, cannot create flanking, and does not provoke attacks of opportunity from movement.
   - Immune to damage and other effects, except it can be dispelled or suppressed like a spell (treated as a spell of level `1/4` your hexblade level). If dispelled, it reforms adjacent to you `24 hours` later.
   - If more than `120 ft.` from you at the start of your turn, or if you lose line of effect to it, it instantly reappears adjacent to you.
+
+### Deadly Hunter Druid
+- **Source**: *Unearthed Arcana*, p. 58 ("Other Class Variants", unnamed)
+- **Class**: Druid | **Level**: 1st
+- **Replaces**: Armor and shield proficiency; wild shape (all versions).
+- **Prerequisites**: None.
+- **Benefit**: Each gained feature works as for its original class, including level gained:
+  - Gain [AC bonus](../classes/monk.md#ac-bonus-ex) when unarmored (as monk, including Wisdom bonus to AC) and [fast movement](../classes/monk.md#fast-movement-ex) (as monk; 3rd level).
+  - Gain [favored enemy](../classes/ranger.md#favored-enemy-ex) (as ranger; 1st, 5th, 10th, 15th, 20th), [Track](../classes/ranger.md#track--endurance) as a bonus feat (as ranger; 1st level), and [swift tracker](../classes/ranger.md#swift-tracker-ex) (as ranger; 8th level).
 
 ### Deadly Knowledge (Ex)
 - **Source**: *Drow of the Underdark*, p. 57

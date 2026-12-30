@@ -80,6 +80,24 @@
   - Sense Motive replaces Survival
   - Tumble replaces Ride
 
+### Smiting Cleric
+- **Source**: *Unearthed Arcana*, p. 58 ("Other Class Variants", unnamed)
+- **Class**: Cleric | **Level**: 1st
+- **Replaces**: Turn undead (or rebuke undead).
+- **Prerequisites**: None.
+- **Benefit**: Each gained feature works as for its original class, including level gained:
+  - Gain [smite evil](../classes/paladin.md#smite-evil-su) (if the cleric would normally channel positive energy) or smite good (if the cleric would normally channel negative energy) (as paladin; 1st level and scaling as paladin).
+  - Gain [aura of courage](../classes/paladin.md#aura-of-courage-su--divine-health-ex) (as paladin; 3rd level).
+
+### Sneak Attack Fighter
+- **Source**: *Unearthed Arcana*, p. 58 ("Other Class Variants", unnamed)
+- **Class**: Fighter | **Level**: 1st
+- **Replaces**: Bonus feats.
+- **Prerequisites**: None.
+- **Benefit**:
+  - Gain [sneak attack](../classes/rogue.md#sneak-attack) (as rogue; `+1d6` at 1st level and `+1d6` every two levels thereafter). Gained feature works as for its original class, including level gained.
+  - Can be combined with the [thug](../class-variants/class-variants-paladinofs-th.md#thug) class variant.
+
 ### Social Proficiency (Ex)
 - **Source**: *Unearthed Arcana*, p. 61
 - **Class**: Wizard (Enchanter) | **Level**: 1st

@@ -8,6 +8,11 @@
   - Spellcasting ability never stacks (even between variants of the same class).
   - Only the first version gained counts as a favored class.
 
+## Combining Class Variants and Alternative Class Features
+- **Source**: *Unearthed Arcana*, p. 58
+- **Compatibility**: Class variants of the same class are mutually exclusive as a single class choice, whereas modular feature-swapping alternative class features can be combined with a class variant (and with other ACFs) so long as the class variant retains the class feature(s) being traded away (for example, [Sneak Attack Fighter](../../content/alternative-class-features/acfs-se-spontaneousdo.md#sneak-attack-fighter) can be combined with the [Thug](../../content/class-variants/class-variants-paladinofs-th.md#thug) fighter variant).
+- **Inherited Progression**: When a feature-swapping variant grants a class feature from another class, each gained feature functions as it does for its original class, including the level at which it is gained and all other effects, unless noted otherwise.
+
 ## Racial Paragon Classes
 - **Source**: *Unearthed Arcana*, p. 32
 - **Prerequisites & Entry**: No prerequisites other than being a member of the appropriate race (half-elves and half-orcs follow their specific paragon class exceptions). Levels can be taken at any character level, including 1st level (receiving 4× normal skill points at 1st level).

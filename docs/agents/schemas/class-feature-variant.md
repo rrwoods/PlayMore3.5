@@ -1,8 +1,8 @@
 # Class Feature Variant Reference Schema
 
 **Classification Boundary**: Use `docs/rules/content/class-feature-variants/` when an option replaces a specific class feature with a **modified version of that same feature** that inherits or **counts as** the original feature (for prerequisites, feats, scaling, or subsystem rules).
-- Trades a feature for an **unrelated** feature (does not count as the original) → [`alternative-class-feature.md`](alternative-class-feature.md)
-- Replaces multiple features as a class/path package or modifies chassis (HD, BAB, saves, skills, spell list) → [`class-variant.md`](class-variant.md)
+- Trades one or more features for one or more **unrelated** features (does not count as the original; compatible with Class Variants that retain the replaced features) → [`alternative-class-feature.md`](alternative-class-feature.md)
+- Mutually exclusive full-class or path-based variant (incompatible with other Class Variants of the same class) that replaces multiple features as a package and/or modifies chassis (HD, BAB, saves, skills, spell list) → [`class-variant.md`](class-variant.md)
 - Replaces one or more designated levels of a class (potentially HD, skills, and features at those levels) → [`substitution-level.md`](substitution-level.md)
 - DM-controlled campaign-wide rule modifying a class feature across the campaign → `docs/rules/mechanics/variants/campaign-class-variants.md`
 

@@ -97,11 +97,11 @@ A named, level-indexed capability granted by a character class (encompassing pas
 _Avoid_: Class ability, class power, feature effect
 
 **Class Variant**:
-A full-class or path-based alternative to a standard base class (such as *Unearthed Arcana* class variants like Cloistered Cleric or Totem Barbarian) that replaces multiple features and/or modifies the class's core chassis (Hit Die, base bonuses, skill points, class skills, proficiencies, alignment, or spell list).
+A mutually exclusive full-class or path-based alternative to a standard base class (such as *Unearthed Arcana* class variants like Cloistered Cleric or Totem Barbarian) that replaces multiple features as a package and/or modifies the class's core chassis (Hit Die, base bonuses, skill points, class skills, proficiencies, alignment, or spell list), and is explicitly incompatible with other Class Variants of the same class.
 _Avoid_: Alternative class feature, class feature variant, substitution level, class archetype
 
 **Alternative Class Feature**:
-A modular opt-in class option (ACF) that trades one or more specific standard class features of a class for one or more unrelated features at the level(s) those features would normally be gained, without counting as the replaced feature and leaving the rest of the class unchanged.
+A modular opt-in class option (ACF) that trades one or more specific standard class features of a class for one or more unrelated features at the level(s) those features would normally be gained, without counting as the replaced feature and leaving the rest of the class unchanged. Compatible with **Class Variants** (and other ACFs) so long as the replaced feature(s) remain present.
 _Avoid_: Alternate class feature, class variant, class feature variant, substitution level
 
 **Class Feature Variant**:

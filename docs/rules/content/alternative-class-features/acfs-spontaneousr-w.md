@@ -203,6 +203,15 @@
 - **Replaces**: One weekly use of *remove disease*.
 - **Benefit**: Special mount is immune to all death spells, magical death effects, energy drain, and negative energy effects.
 
+### Wild Shape Ranger
+- **Source**: *Unearthed Arcana*, p. 58 ("Other Class Variants", unnamed)
+- **Class**: Ranger | **Level**: 1st
+- **Replaces**: Combat style, improved combat style, and combat style mastery.
+- **Prerequisites**: None.
+- **Benefit**: Each gained feature works as for its original class, including level gained:
+  - Gain [fast movement](../classes/barbarian.md#fast-movement-ex) (as barbarian; 1st level).
+  - Gain [wild shape](../classes/druid.md#wild-shape-su) (as druid; 5th level and scaling as druid, Small or Medium animals only).
+
 ### Wizard of Sun and Moon
 - **Class**: Wizard
 - **Source**: *Dungeonscape*, p. 14

@@ -180,6 +180,23 @@
 - **Benefit**: Gain a bonus feat at 4th, 8th, 11th, and 14th levels from: any [divine feat](../feats/feats-divinecl-divines.md#divine-feats), Cleave, Extra Smiting, Extra Turning, Great Cleave, Improved Smiting, Mounted Combat, Mounted Archery, Power Attack, Ride-By Attack, Skill Focus (Ride), Spirited Charge, or Trample (Ex).
 - **Special**: Cannot use scrolls, wands, or magic items requiring access to a spell list unless granted by another spellcasting class.
 
+### Hunter Barbarian
+- **Source**: *Unearthed Arcana*, p. 58 ("Other Class Variants", unnamed)
+- **Class**: Barbarian | **Level**: 1st
+- **Replaces**: Rage, greater rage, indomitable will, tireless rage, and mighty rage.
+- **Prerequisites**: None.
+- **Benefit**: Each gained feature works as for its original class, including level gained:
+  - Gain [favored enemy](../classes/ranger.md#favored-enemy-ex) (as ranger; 1st, 5th, 10th, 15th, 20th).
+  - Gain archery [combat style, improved combat style, and combat style mastery](../classes/ranger.md#combat-style-improved-combat-style--combat-style-mastery-ex) (as ranger; 2nd, 6th, 11th).
+
+### Hunter Paladin
+- **Source**: *Unearthed Arcana*, p. 58 ("Other Class Variants", unnamed)
+- **Class**: Paladin | **Level**: 1st
+- **Replaces**: Lay on hands, turn undead, and *remove disease*.
+- **Prerequisites**: None.
+- **Benefit**:
+  - Gain [favored enemy](../classes/ranger.md#favored-enemy-ex) (as ranger; 1st, 5th, 10th, 15th, 20th), restricted to aberrations, dragons, giants, monstrous humanoids, evil outsiders, or undead. Gained feature works as for its original class, including level gained.
+
 ### Hymn of Fortification
 - **Source**: *Complete Champion*, p. 47
 - **Class**: Bard
