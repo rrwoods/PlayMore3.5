@@ -141,7 +141,7 @@ namespace PlayMore35.Tests {
 
             // Lion Totem -> Pounce in Atk Options
             session.SetClassFeatureChoice(slot1, "Spiritual Totem", "totem", "Lion Totem");
-            Assert.IsTrue(GetTexts(session, Constants.ATK_OPTIONS).Any(t => t.Description.Contains("full attack in place of the single attack")));
+            Assert.IsTrue(GetTexts(session, Constants.ATK_OPTIONS).Any(t => t.Name == "pounce" && t.Description.Contains("full attack in place of the single attack")));
 
             // Bear Totem -> Improved Grab in Atk Options
             session.SetClassFeatureChoice(slot1, "Spiritual Totem", "totem", "Bear Totem");
@@ -237,6 +237,7 @@ namespace PlayMore35.Tests {
             session1.AddFeatureModification(ProgressionSlotKey.Class("Fighter", 1), "dragonscale_husk");
 
             Assert.IsTrue(session1.Dynamic.Effects.controllableFlags.ContainsKey("Dragonscale Husk"));
+            Assert.AreEqual(Constants.AC, session1.Dynamic.Effects.controllableFlags["Dragonscale Husk"].Category);
             int ac1Before = session1.GetStatistic(Constants.AC).Value;
             int climb1Before = session1.GetStatistic(Constants.CLIMB).Value;
             int swim1Before = session1.GetStatistic(Constants.SWIM).Value;
@@ -245,7 +246,7 @@ namespace PlayMore35.Tests {
             Assert.AreEqual(ac1Before + 6, session1.GetStatistic(Constants.AC).Value);
             Assert.AreEqual(climb1Before - 4, session1.GetStatistic(Constants.CLIMB).Value);
             Assert.AreEqual(swim1Before - 8, session1.GetStatistic(Constants.SWIM).Value, "Swim takes double armor check penalty.");
-            Assert.IsTrue(GetTexts(session1, Constants.DEF_OPTIONS).Any(t => t.Name == "Dragonscale Husk" && t.Description.Contains("medium armor")));
+            Assert.IsFalse(GetTexts(session1, Constants.DEF_OPTIONS).Any(t => t.Name == "Dragonscale Husk"));
             Assert.AreEqual(0, GetTexts(session1, Constants.RESIST).Count, "Energy resistance starts at 5th level.");
 
             // Level 5 Fighter: +7 armor AC, energy resistance 5

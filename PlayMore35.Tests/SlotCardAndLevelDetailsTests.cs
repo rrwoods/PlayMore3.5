@@ -140,9 +140,11 @@ namespace PlayMore35.Tests {
             Assert.IsTrue(card.SubChoiceNodes[0].IsPillVisible);
             Assert.IsTrue(card.SubChoiceNodes[0].WarningBadge.Visible);
             Assert.AreEqual("⚠", card.SubChoiceNodes[0].WarningBadge.Text);
-            Assert.IsTrue(card.Chrome.IsClearButtonVisible);
+            Assert.IsFalse(card.Chrome.IsClearButtonVisible);
+            Assert.IsNotNull(card.ClearChoiceButton);
+            Assert.IsTrue(card.ClearChoiceButton!.Visible);
 
-            card.Chrome.ClearButton!.PerformClick();
+            card.ClearChoiceButton.PerformClick();
 
             Assert.IsTrue(clearedRaised);
             Assert.AreEqual("Island of Blades", session.GetClassFeatureChoice(granted.Slot, granted.ClassFeature.Id, "stance"));
@@ -231,13 +233,14 @@ namespace PlayMore35.Tests {
             Assert.AreEqual("Undead", session.GetClassFeatureChoice(granted.Slot, "Favored Enemy", "enemy"));
             Assert.IsFalse(drawer.Visible);
 
-            // Click '×' clear button on the refreshed ClassFeatureSlotCard -> clears via PickerCoordinator
+            // Click '×' clear button next to the choice pill on the refreshed ClassFeatureSlotCard -> clears via PickerCoordinator
             var refreshedCfCard = details.ClassFeatureSlotCards[0];
-            Assert.IsTrue(refreshedCfCard.Chrome.IsClearButtonVisible);
-            refreshedCfCard.Chrome.ClearButton!.PerformClick();
+            Assert.IsFalse(refreshedCfCard.Chrome.IsClearButtonVisible);
+            Assert.IsNotNull(refreshedCfCard.ClearChoiceButton);
+            refreshedCfCard.ClearChoiceButton!.PerformClick();
 
             Assert.IsNull(session.GetClassFeatureChoice(granted.Slot, "Favored Enemy", "enemy"));
-            Assert.IsFalse(details.ClassFeatureSlotCards[0].Chrome.IsClearButtonVisible);
+            Assert.IsNull(details.ClassFeatureSlotCards[0].ClearChoiceButton);
         }
 
         [TestMethod]

@@ -13,6 +13,7 @@ namespace PlayMore35.UI {
         private readonly Label _lblTitle;
         private readonly Button? _btnSwap;
         private readonly Button? _btnRestore;
+        private readonly Button? _btnClearChoice;
         private readonly Label? _lblSubheader;
         private readonly Label? _lblDescription;
         private readonly FlowLayoutPanel _subChoicesFlow;
@@ -27,6 +28,7 @@ namespace PlayMore35.UI {
         public string DescriptionText => _lblDescription?.Text ?? "";
         public Button? SwapButton => _btnSwap;
         public Button? RestoreButton => _btnRestore;
+        public Button? ClearChoiceButton => _btnClearChoice;
         public IReadOnlyList<SubChoiceNodeControl> SubChoiceNodes => _subChoiceNodes;
 
         public event EventHandler<ChoiceDescriptor>? SubChoiceClicked;
@@ -53,16 +55,14 @@ namespace PlayMore35.UI {
             MinimumSize = new Size(220, 44);
             Margin = new Padding(0, 0, 0, 6);
 
-            _chrome = new CardChrome(this, showClearButton: true, showWarningBadge: true) {
+            _chrome = new CardChrome(this, showClearButton: false, showWarningBadge: true) {
                 UseLeftAccentStyle = true,
                 UseDashedLeftAccent = row.IsDeferred,
                 LeftAccentWidth = 2,
                 BaseBackColor = BuildTabPalette.BgCanvas,
                 AccentColor = accentColor,
-                IsSelected = hasAnyChoice,
-                IsClearButtonVisible = hasAnyChoice
+                IsSelected = hasAnyChoice
             };
-            _chrome.ClearClicked += (s, e) => Cleared?.Invoke(this, EventArgs.Empty);
 
             int cursorX = 10;
             const int titleY = 6;
@@ -165,8 +165,26 @@ namespace PlayMore35.UI {
             _subChoicesFlow = flow;
             _subChoiceNodes = nodes;
 
+            if (hasAnyChoice) {
+                _btnClearChoice = new Button {
+                    Name = "btnClearChoice",
+                    Text = "×",
+                    Size = new Size(20, 20),
+                    FlatStyle = FlatStyle.Flat,
+                    ForeColor = BuildTabPalette.InkMuted,
+                    BackColor = Color.Transparent,
+                    Cursor = Cursors.Hand,
+                    Margin = new Padding(0, 4, 0, 2),
+                    TabStop = false
+                };
+                _btnClearChoice.FlatAppearance.BorderSize = 0;
+                _btnClearChoice.FlatAppearance.MouseOverBackColor = BuildTabPalette.SelectedOptBg;
+                _btnClearChoice.Click += (s, e) => Cleared?.Invoke(this, EventArgs.Empty);
+                _subChoicesFlow.Controls.Add(_btnClearChoice);
+            }
+
             bool hasInlineNodes = nodes.Any(n => n.IsPillVisible || !string.IsNullOrWhiteSpace(n.State.ForcedInlineValue));
-            int chromeReserve = (hasAnyChoice ? 26 : 0) + (row.Warnings.Count > 0 ? 28 : 0) + 12;
+            int chromeReserve = (row.Warnings.Count > 0 ? 28 : 0) + 12;
             Width = Math.Max(hasInlineNodes ? 280 : 260, cursorX + chromeReserve);
             int contentWidth = Width - 20;
 

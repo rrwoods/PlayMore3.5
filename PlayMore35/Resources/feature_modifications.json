@@ -118,7 +118,7 @@
             ]
           },
           {
-            "name": "Spiritual Totem (Lion)",
+            "name": "pounce",
             "active": {
               "choice": {
                 "key": "totem",
@@ -462,7 +462,7 @@
         "flags": [
           {
             "name": "Dragonscale Husk",
-            "category": "Def Options",
+            "category": "AC",
             "description": "Manifest your scaly dragonscale husk: +6 armor AC (+1 per 3 levels, max +12 at 18th), ACP -4, and acid/cold/electricity/fire resistance 5/10/15/20 at 5th/10th/15th/20th level."
           }
         ],
@@ -520,12 +520,6 @@
                     }
                   ]
                 }
-              }
-            ],
-            "text": [
-              {
-                "category": "Def Options",
-                "text": "Treated as medium armor (max Dex +2, ACP -4, medium armor speed); cannot wear other armor; AC scales by heavy-armor class levels."
               }
             ]
           },
