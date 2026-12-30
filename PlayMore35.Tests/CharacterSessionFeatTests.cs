@@ -1709,6 +1709,54 @@ namespace PlayMore35.Tests {
             CollectionAssert.AreEqual(character.feats, restored.feats);
         }
 
+        [TestMethod]
+        public void OdricFixtures_UseStandardBarbarianWithSpiritualTotemLionAndWhirlingFrenzy() {
+            var repoRoot = TestEnvironment.FindRepoRoot();
+            var fixtureFiles = new[] { "Odric.json", "Odric-5.json" };
+            var barb1 = ProgressionSlotKey.Class("Barbarian", 1);
+
+            foreach (var fileName in fixtureFiles) {
+                var path = System.IO.Path.Combine(repoRoot, fileName);
+                var json = JObject.Parse(System.IO.File.ReadAllText(path));
+                var character = new Character(json);
+                var session = new CharacterSession(character, catalog);
+
+                CollectionAssert.Contains(character.classLevels, "Barbarian", $"{fileName} should use standard Barbarian.");
+                Assert.IsTrue(
+                    character.classLevels.All(c => catalog.TryGetClass(c, out _)),
+                    $"{fileName} must only reference classes present in the catalog.");
+
+                Assert.IsTrue(
+                    character.featureModifications.Any(fm => fm.Slot.Equals(barb1) && fm.ModificationId == "spiritual_totem"),
+                    $"{fileName} must apply spiritual_totem at Barbarian 1.");
+                Assert.IsTrue(
+                    character.featureModifications.Any(fm => fm.Slot.Equals(barb1) && fm.ModificationId == "whirling_frenzy"),
+                    $"{fileName} must apply whirling_frenzy at Barbarian 1.");
+                Assert.AreEqual(
+                    "Lion Totem",
+                    session.GetClassFeatureChoice(barb1, "Spiritual Totem", "totem"),
+                    $"{fileName} must select Lion Totem for Spiritual Totem.");
+
+                var textEffects = session.GetTextEffects();
+                Assert.IsTrue(
+                    textEffects.TryGetValue(Constants.ATK_OPTIONS, out var atkOptions)
+                        && atkOptions.Any(t => string.Equals(t.Name, "pounce", StringComparison.OrdinalIgnoreCase)),
+                    $"{fileName} must project pounce in Atk Options.");
+                Assert.IsTrue(
+                    session.GetControllableFlags().Any(f => f.Name == "whirling frenzy"),
+                    $"{fileName} must expose whirling frenzy controllable flag.");
+
+                var resolved = ClassModificationResolver.Resolve(character, catalog);
+                Assert.AreEqual(0, resolved.InvalidatedEntries.Count, $"{fileName} must resolve with zero invalidated modifications.");
+                var barbLevel1Features = resolved.Levels
+                    .First(cl => cl.BaseClassName == "Barbarian" && cl.ClassLevel == 1)
+                    .Features;
+                Assert.IsFalse(
+                    barbLevel1Features.Any(f => string.Equals(f.Feature.Name, "fast movement", StringComparison.OrdinalIgnoreCase)),
+                    $"{fileName} must not retain fast movement after spiritual_totem.");
+            }
+        }
+
         // Source: Tome of Battle, pp. 43-44, 86, 89-90; Player's Handbook, p. 87
         [TestMethod]
         public void ValidateProgressionChoice_SameLevelWarbladeManeuvers_GatewaySatisfiesDependent_AndRejectsCircularBootstrapping() {

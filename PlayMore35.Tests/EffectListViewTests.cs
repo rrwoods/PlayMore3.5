@@ -97,7 +97,8 @@ namespace PlayMore35.Tests {
         public void EffectListView_ToggleWithExhaustedUses_DimsWithInkFaintAndExecutesUseMenu() {
             var character = new Character { name = "Test Barbarian" };
             character.classLevels.Clear();
-            character.classLevels.Add("Barbarian w/pounce + frenzy");
+            character.classLevels.Add("Barbarian");
+            character.featureModifications.Add(new FeatureModificationAssignment(ProgressionSlotKey.Class("Barbarian", 1), "whirling_frenzy"));
             var session = new CharacterSession(character, _catalog);
 
             using var host = new Panel();

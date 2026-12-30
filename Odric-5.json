@@ -17,10 +17,30 @@
   "race": "dream dwarf",
   "classes": [
     "Binder",
-    "Barbarian w/pounce + frenzy",
+    "Barbarian",
     "Fighter",
     "Fighter",
     "Crusader"
+  ],
+  "class variants": {},
+  "substitution levels": [],
+  "feature modifications": [
+    {
+      "slot": {
+        "kind": "Class",
+        "source": "Barbarian",
+        "level": 1
+      },
+      "id": "spiritual_totem"
+    },
+    {
+      "slot": {
+        "kind": "Class",
+        "source": "Barbarian",
+        "level": 1
+      },
+      "id": "whirling_frenzy"
+    }
   ],
   "incremented": {
     "4": "CON"
@@ -110,6 +130,19 @@
       "feat": "Weapon Focus",
       "choices": {
         "weapon": "dagger"
+      }
+    }
+  ],
+  "class feature choices": [
+    {
+      "slot": {
+        "kind": "Class",
+        "source": "Barbarian",
+        "level": 1
+      },
+      "feature": "Spiritual Totem",
+      "choices": {
+        "totem": "Lion Totem"
       }
     }
   ],
@@ -262,11 +295,17 @@
     "Lethal damage": 0,
     "Nonlethal damage": 0
   },
+  "runtime choice values": {},
   "time": {
     "round zero": "2026-10-06T20:11:30.0000000",
     "encounter start round": 5,
     "current round": 28835,
     "combat": false,
+    "in turn": false,
+    "has started first turn": false,
+    "standard actions": 0,
+    "move actions": 0,
+    "swift actions": 0,
     "scheduled actions": {
       "43214": [
         {

@@ -782,6 +782,10 @@ namespace PlayMore35.Tests {
 
         [TestMethod]
         public void IdentityBlock_FormatsStatBlockClassSummary_WithNonBreakingSpacesAndZeroWidthSpaceAfterClassSlashes() {
+            var fakeCatalog = new FakeRulesCatalog(inner: _catalog);
+            fakeCatalog.ClassesMap["Battle Dancer w/Style + Flair"] = new CharacterClass(
+                name: "Battle Dancer w/Style + Flair",
+                hitDie: 10);
             var character = new Character {
                 name = "Odric Greatshield",
                 gender = "Male",
@@ -791,19 +795,19 @@ namespace PlayMore35.Tests {
             character.classLevels.Clear();
             character.classLevels.AddRange(new[] {
                 "Binder",
-                "Barbarian w/pounce + frenzy",
+                "Battle Dancer w/Style + Flair",
                 "Fighter",
                 "Fighter",
                 "Crusader"
             });
-            var session = new CharacterSession(character, _catalog);
+            var session = new CharacterSession(character, fakeCatalog);
 
             using var identity = new IdentityBlockControl();
             identity.Update(session, session.GetTextEffects());
 
             string expected = "Male dream dwarf "
                 + "binder\u00a01/\u200b"
-                + "barbarian\u00a0w/pounce\u00a0+\u00a0frenzy\u00a01/\u200b"
+                + "battle\u00a0dancer\u00a0w/style\u00a0+\u00a0flair\u00a01/\u200b"
                 + "fighter\u00a02/\u200b"
                 + "crusader\u00a01";
             Assert.AreEqual(expected, identity.RaceClassLabel.Text);
@@ -831,6 +835,10 @@ namespace PlayMore35.Tests {
 
         [TestMethod]
         public void IdentityBlock_WrapsLongLines_WithinAvailableWidth() {
+            var fakeCatalog = new FakeRulesCatalog(inner: _catalog);
+            fakeCatalog.ClassesMap["Battle Dancer w/Style + Flair"] = new CharacterClass(
+                name: "Battle Dancer w/Style + Flair",
+                hitDie: 10);
             var character = new Character {
                 name = "Odric Greatshield",
                 gender = "Male",
@@ -840,12 +848,12 @@ namespace PlayMore35.Tests {
             character.classLevels.Clear();
             character.classLevels.AddRange(new[] {
                 "Binder",
-                "Barbarian w/pounce + frenzy",
+                "Battle Dancer w/Style + Flair",
                 "Fighter",
                 "Fighter",
                 "Crusader"
             });
-            var session = new CharacterSession(character, _catalog);
+            var session = new CharacterSession(character, fakeCatalog);
 
             using var host = new Panel { Size = new Size(260, 400) };
             using var identity = new IdentityBlockControl();
@@ -864,7 +872,7 @@ namespace PlayMore35.Tests {
                 $"Expected wrapped height > {singleLineHeight}, got {identity.RaceClassLabel.Height}");
             StringAssert.Contains(identity.RaceClassLabel.Text, "/\u200b\n");
             Assert.IsFalse(identity.RaceClassLabel.Text.Contains("w/\n"),
-                "Slash inside class name 'w/pounce' must not be used as a line-break point.");
+                "Slash inside class name 'w/style' must not be used as a line-break point.");
 
             // At medium width (~420px), it should break after a class-separator slash rather than after "dwarf".
             host.Size = new Size(420, 400);

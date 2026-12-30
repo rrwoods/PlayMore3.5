@@ -127,9 +127,9 @@ namespace PlayMore35.Tests {
 
                 // Give character Track and Endurance feats
                 session.AddLevel();
-                session.SetClassLevel(1, "Barbarian w/pounce + frenzy");
+                session.SetClassLevel(1, "Barbarian");
                 session.AddLevel();
-                session.SetClassLevel(2, "Barbarian w/pounce + frenzy");
+                session.SetClassLevel(2, "Barbarian");
                 session.SetFeat(ProgressionSlotKey.Advancement(1), "Track");
                 session.SetFeat(ProgressionSlotKey.Advancement(3), "Endurance");
 
