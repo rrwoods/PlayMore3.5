@@ -1024,7 +1024,7 @@ namespace PlayMore35.Global {
 
         private IReadOnlyList<ValidationWarning> EvaluateDualPass(
             int evalLevel,
-            Func<PhysicalState, DynamicState, IReadOnlyList<ValidationWarning>> evaluate,
+            Func<PhysicalState, DynamicState, (IReadOnlyList<ValidationWarning> NonPrerequisiteWarnings, IReadOnlyList<PrerequisiteResult> PrerequisiteResults)> evaluate,
             SnapshotOverlay? overlay = null) {
             int totalLevels = character.classLevels.Count;
 
@@ -1037,21 +1037,24 @@ namespace PlayMore35.Global {
 
                 var (intrinsicPhysical, intrinsicDynamic) = LevelSnapshotSlicer.DeriveSnapshot(
                     physical, catalog, evalLevel, includeEquipped: false, includeFeats: true, effectiveOverlay);
-                var intrinsicWarnings = evaluate(intrinsicPhysical, intrinsicDynamic);
+                var intrinsic = evaluate(intrinsicPhysical, intrinsicDynamic);
 
-                if (intrinsicWarnings.Count == 0) {
-                    return Array.Empty<ValidationWarning>();
+                if (intrinsic.PrerequisiteResults.All(r => r.IsIntrinsicallySatisfied)) {
+                    return CombineValidationOutput(intrinsic.NonPrerequisiteWarnings, intrinsic.PrerequisiteResults);
                 }
 
                 var (equippedPhysical, equippedDynamic) = LevelSnapshotSlicer.DeriveSnapshot(
                     physical, catalog, evalLevel, includeEquipped: true, includeFeats: true, effectiveOverlay);
-                var equippedWarnings = evaluate(equippedPhysical, equippedDynamic);
+                var equipped = evaluate(equippedPhysical, equippedDynamic);
 
-                var results = MergeDualPassWarnings(intrinsicWarnings, equippedWarnings);
-                return results;
+                return CombineDualPassValidationOutput(
+                    intrinsic.NonPrerequisiteWarnings,
+                    intrinsic.PrerequisiteResults,
+                    equipped.PrerequisiteResults);
             }
 
-            return evaluate(physical, dynamicState);
+            var live = evaluate(physical, dynamicState);
+            return CombineValidationOutput(live.NonPrerequisiteWarnings, live.PrerequisiteResults);
         }
 
         private static bool IsClassChoiceContext(ProgressionChoiceContext context) =>
@@ -1094,8 +1097,8 @@ namespace PlayMore35.Global {
                 return Array.Empty<ValidationWarning>();
             }
 
-            if (context.Domain == ProgressionChoiceDomain.Feat && context.Descriptor == null && catalog.TryGetFeat(context.ChoiceValue, out _)) {
-                return Array.Empty<ValidationWarning>();
+            if (context.Domain == ProgressionChoiceDomain.Feat && context.Descriptor == null && catalog.TryGetFeat(context.ChoiceValue, out var featDef)) {
+                return ValidateFeatProgressionChoice(context, featDef);
             }
 
             // ProgressionChoiceDomain.ClassFeature (subsystem), Feat (subsystem), or Subsystem
@@ -1138,7 +1141,7 @@ namespace PlayMore35.Global {
             string? validatingChoiceId = context.Domain == ProgressionChoiceDomain.ClassFeature ? context.Descriptor?.Id : null;
             var warnings = EvaluateDualPass(
                 acquisitionLevel,
-                (p, d) => EvaluateProgressionWarnings(
+                (p, d) => EvaluateProgressionValidationDetailed(
                     p, d, context.Descriptor, context.ChoiceValue, effectiveTargetSource,
                     context.Slot, context.FeatureId, acquisitionLevel, context.SlotIndex, context.SlotLevel, enforceSourceAccess),
                 new SnapshotOverlay(
@@ -1265,6 +1268,58 @@ namespace PlayMore35.Global {
                 return results;
             }
 
+            if (templateContext.Domain == ProgressionChoiceDomain.Feat && templateContext.Descriptor == null) {
+                int featAcquisitionLevel = ResolveAcquisitionLevel(templateContext);
+                int featTotalLevels = character.classLevels.Count;
+                var featOverlay = new SnapshotOverlay(
+                    validatingSlot: templateContext.Slot,
+                    overlayAssignments: templateContext.OverlayAssignments,
+                    currentChoices: templateContext.CurrentChoices,
+                    excludeValidatingFeatSlot: true);
+                bool hasFeatOverlay = featOverlay.ValidatingSlot != null ||
+                    (featOverlay.OverlayAssignments != null && featOverlay.OverlayAssignments.Any()) ||
+                    (featOverlay.CurrentChoices != null && featOverlay.CurrentChoices.Any());
+                SnapshotOverlay? effectiveFeatOverlay = hasFeatOverlay ? featOverlay : null;
+
+                PhysicalState? featIntrinsicP = null;
+                DynamicState? featIntrinsicD = null;
+                PhysicalState? featEquippedP = null;
+                DynamicState? featEquippedD = null;
+
+                foreach (var value in distinctValues) {
+                    if (!catalog.TryGetFeat(value, out var batchFeatDef) || batchFeatDef.Prerequisites.IsEmpty) {
+                        results[value] = Array.Empty<ValidationWarning>();
+                        continue;
+                    }
+
+                    var candidate = BuildFeatCandidateContext(batchFeatDef, WithChoiceValue(templateContext, value));
+                    if (featAcquisitionLevel >= 0 && featAcquisitionLevel <= featTotalLevels) {
+                        if (featIntrinsicP == null || featIntrinsicD == null) {
+                            (featIntrinsicP, featIntrinsicD) = LevelSnapshotSlicer.DeriveSnapshot(
+                                physical, catalog, featAcquisitionLevel, includeEquipped: false, includeFeats: true, effectiveFeatOverlay);
+                        }
+
+                        var intrinsicResult = batchFeatDef.Prerequisites.Evaluate(
+                            PrerequisiteEvaluationContext.FromState(featIntrinsicP, featIntrinsicD, catalog, candidate));
+                        if (intrinsicResult.IsIntrinsicallySatisfied) {
+                            results[value] = intrinsicResult.ToWarnings();
+                        } else {
+                            if (featEquippedP == null || featEquippedD == null) {
+                                (featEquippedP, featEquippedD) = LevelSnapshotSlicer.DeriveSnapshot(
+                                    physical, catalog, featAcquisitionLevel, includeEquipped: true, includeFeats: true, effectiveFeatOverlay);
+                            }
+                            var equippedResult = batchFeatDef.Prerequisites.Evaluate(
+                                PrerequisiteEvaluationContext.FromState(featEquippedP, featEquippedD, catalog, candidate));
+                            results[value] = PrerequisiteResult.CombineDualPass(intrinsicResult, equippedResult).ToWarnings();
+                        }
+                    } else {
+                        results[value] = batchFeatDef.Prerequisites.Evaluate(
+                            PrerequisiteEvaluationContext.FromState(physical, dynamicState, catalog, candidate)).ToWarnings();
+                    }
+                }
+                return results;
+            }
+
             if (templateContext.Domain == ProgressionChoiceDomain.ClassFeature && templateContext.Descriptor == null) {
                 return results;
             }
@@ -1318,26 +1373,29 @@ namespace PlayMore35.Global {
 
             bool enforceSourceAccess = templateContext.Domain == ProgressionChoiceDomain.Subsystem;
             foreach (var value in distinctValues) {
-                var intrinsicWarnings = EvaluateProgressionWarnings(
+                var intrinsic = EvaluateProgressionValidationDetailed(
                     intrinsicPhysical, intrinsicDynamic, templateContext.Descriptor, value,
                     effectiveTargetSource, templateContext.Slot, templateContext.FeatureId, acquisitionLevel,
                     templateContext.SlotIndex, templateContext.SlotLevel, enforceSourceAccess);
 
                 IReadOnlyList<ValidationWarning> warnings;
-                if (intrinsicWarnings.Count == 0) {
-                    warnings = Array.Empty<ValidationWarning>();
+                if (intrinsic.PrerequisiteResults.All(r => r.IsIntrinsicallySatisfied)) {
+                    warnings = CombineValidationOutput(intrinsic.NonPrerequisiteWarnings, intrinsic.PrerequisiteResults);
                 } else if (acquisitionLevel >= 0 && acquisitionLevel <= totalLevels) {
                     if (equippedPhysical == null || equippedDynamic == null) {
                         (equippedPhysical, equippedDynamic) = LevelSnapshotSlicer.DeriveSnapshot(
                             physical, catalog, acquisitionLevel, includeEquipped: true, includeFeats: true, effectiveOverlay);
                     }
-                    var equippedWarnings = EvaluateProgressionWarnings(
+                    var equipped = EvaluateProgressionValidationDetailed(
                         equippedPhysical, equippedDynamic, templateContext.Descriptor, value,
                         effectiveTargetSource, templateContext.Slot, templateContext.FeatureId, acquisitionLevel,
                         templateContext.SlotIndex, templateContext.SlotLevel, enforceSourceAccess);
-                    warnings = MergeDualPassWarnings(intrinsicWarnings, equippedWarnings);
+                    warnings = CombineDualPassValidationOutput(
+                        intrinsic.NonPrerequisiteWarnings,
+                        intrinsic.PrerequisiteResults,
+                        equipped.PrerequisiteResults);
                 } else {
-                    warnings = intrinsicWarnings;
+                    warnings = CombineValidationOutput(intrinsic.NonPrerequisiteWarnings, intrinsic.PrerequisiteResults);
                 }
 
                 var candidateContext = WithChoiceValue(templateContext, value);
@@ -1376,19 +1434,42 @@ namespace PlayMore35.Global {
                 slotLevel: template.SlotLevel,
                 featureId: template.FeatureId);
 
-        private static IReadOnlyList<ValidationWarning> MergeDualPassWarnings(
-            IReadOnlyList<ValidationWarning> intrinsicWarnings,
-            IReadOnlyList<ValidationWarning> equippedWarnings) {
-            var results = new List<ValidationWarning>();
-            foreach (var w in intrinsicWarnings) {
-                bool satisfiedInEquipped = !equippedWarnings.Any(ew => ew.Category == w.Category && string.Equals(ew.Message, w.Message, StringComparison.Ordinal));
-                if (satisfiedInEquipped && w.Category == ValidationCategory.Prerequisite) {
-                    results.Add(new ValidationWarning(w.Message, WarningKind.ItemDependent, w.Category));
-                } else {
-                    results.Add(w);
+        private static IReadOnlyList<ValidationWarning> CombineValidationOutput(
+            IReadOnlyList<ValidationWarning> nonPrerequisiteWarnings,
+            IReadOnlyList<PrerequisiteResult> prerequisiteResults) {
+            var prereqWarnings = new List<ValidationWarning>();
+            foreach (var result in prerequisiteResults) {
+                var warnings = result.ToWarnings();
+                if (warnings.Count > 0) {
+                    prereqWarnings.AddRange(warnings);
                 }
             }
-            return results.AsReadOnly();
+            if (prereqWarnings.Count == 0) {
+                return nonPrerequisiteWarnings;
+            }
+            if (nonPrerequisiteWarnings.Count == 0) {
+                return prereqWarnings.AsReadOnly();
+            }
+            var combined = new List<ValidationWarning>(nonPrerequisiteWarnings.Count + prereqWarnings.Count);
+            combined.AddRange(nonPrerequisiteWarnings);
+            combined.AddRange(prereqWarnings);
+            return combined.AsReadOnly();
+        }
+
+        private static IReadOnlyList<ValidationWarning> CombineDualPassValidationOutput(
+            IReadOnlyList<ValidationWarning> intrinsicNonPrerequisiteWarnings,
+            IReadOnlyList<PrerequisiteResult> intrinsicPrerequisites,
+            IReadOnlyList<PrerequisiteResult> equippedPrerequisites) {
+            var combinedPrereqResults = new List<PrerequisiteResult>(intrinsicPrerequisites.Count);
+            for (int i = 0; i < intrinsicPrerequisites.Count; i++) {
+                var intrinsic = intrinsicPrerequisites[i];
+                if (i < equippedPrerequisites.Count && !intrinsic.IsIntrinsicallySatisfied) {
+                    combinedPrereqResults.Add(PrerequisiteResult.CombineDualPass(intrinsic, equippedPrerequisites[i]));
+                } else {
+                    combinedPrereqResults.Add(intrinsic);
+                }
+            }
+            return CombineValidationOutput(intrinsicNonPrerequisiteWarnings, combinedPrereqResults);
         }
 
         private bool IsSubsystemChoiceDescriptor(ChoiceDescriptor desc) {
@@ -1548,10 +1629,76 @@ namespace PlayMore35.Global {
                 new SnapshotOverlay(validatingSlot: context.Slot));
         }
 
+        private IReadOnlyList<ValidationWarning> ValidateFeatProgressionChoice(
+            ProgressionChoiceContext context,
+            SubsystemElement featDef) {
+            if (featDef.Prerequisites.IsEmpty) {
+                return Array.Empty<ValidationWarning>();
+            }
+
+            int acquisitionLevel = ResolveAcquisitionLevel(context);
+            var overlay = new SnapshotOverlay(
+                validatingSlot: context.Slot,
+                overlayAssignments: context.OverlayAssignments,
+                currentChoices: context.CurrentChoices,
+                excludeValidatingFeatSlot: true);
+            var candidate = BuildFeatCandidateContext(featDef, context);
+            return EvaluatePrerequisiteSetDualPass(acquisitionLevel, featDef.Prerequisites, overlay, candidate);
+        }
+
+        private CandidateContext BuildFeatCandidateContext(SubsystemElement featDef, ProgressionChoiceContext context) {
+            string? boundChoice = null;
+
+            if (context.CurrentChoices != null) {
+                foreach (var val in context.CurrentChoices.Values) {
+                    if (!string.IsNullOrWhiteSpace(val)) {
+                        boundChoice = val.Trim();
+                        break;
+                    }
+                }
+            }
+
+            if (boundChoice == null && context.Slot != null) {
+                var existing = (context.OverlayAssignments != null
+                    ? context.OverlayAssignments.FirstOrDefault(fa => fa.Slot.Equals(context.Slot))
+                    : null)
+                    ?? character.feats.FirstOrDefault(fa => fa.Slot.Equals(context.Slot));
+
+                if (existing != null &&
+                    string.Equals(existing.Feat, featDef.Name, StringComparison.OrdinalIgnoreCase) &&
+                    existing.Choices != null) {
+                    foreach (var val in existing.Choices.Values) {
+                        if (!string.IsNullOrWhiteSpace(val)) {
+                            boundChoice = val.Trim();
+                            break;
+                        }
+                    }
+                }
+            }
+
+            IEnumerable<string>? availableChoices = null;
+            if (boundChoice == null) {
+                string legacyChoiceKey = featDef.GetProperty<string>("choice", "");
+                if (!string.IsNullOrWhiteSpace(legacyChoiceKey)) {
+                    var choices = catalog.ChoicesForKey(legacyChoiceKey).ToList();
+                    if (choices.Count > 0) {
+                        availableChoices = choices;
+                    }
+                }
+            }
+
+            return new CandidateContext(
+                boundChoice: boundChoice,
+                availableChoices: availableChoices,
+                candidateElement: featDef.Name,
+                excludeSlot: context.Slot);
+        }
+
         private IReadOnlyList<ValidationWarning> EvaluatePrerequisiteSetDualPass(
             int evalLevel,
             PrerequisiteSet prerequisites,
-            SnapshotOverlay? overlay = null) {
+            SnapshotOverlay? overlay = null,
+            CandidateContext? candidate = null) {
             if (prerequisites.IsEmpty) {
                 return Array.Empty<ValidationWarning>();
             }
@@ -1567,7 +1714,7 @@ namespace PlayMore35.Global {
                 var (intrinsicPhysical, intrinsicDynamic) = LevelSnapshotSlicer.DeriveSnapshot(
                     physical, catalog, evalLevel, includeEquipped: false, includeFeats: true, effectiveOverlay);
                 var intrinsicResult = prerequisites.Evaluate(
-                    PrerequisiteEvaluationContext.FromState(intrinsicPhysical, intrinsicDynamic, catalog));
+                    PrerequisiteEvaluationContext.FromState(intrinsicPhysical, intrinsicDynamic, catalog, candidate));
 
                 if (intrinsicResult.IsIntrinsicallySatisfied) {
                     return intrinsicResult.ToWarnings();
@@ -1576,16 +1723,16 @@ namespace PlayMore35.Global {
                 var (equippedPhysical, equippedDynamic) = LevelSnapshotSlicer.DeriveSnapshot(
                     physical, catalog, evalLevel, includeEquipped: true, includeFeats: true, effectiveOverlay);
                 var equippedResult = prerequisites.Evaluate(
-                    PrerequisiteEvaluationContext.FromState(equippedPhysical, equippedDynamic, catalog));
+                    PrerequisiteEvaluationContext.FromState(equippedPhysical, equippedDynamic, catalog, candidate));
 
                 return PrerequisiteResult.CombineDualPass(intrinsicResult, equippedResult).ToWarnings();
             }
 
             return prerequisites.Evaluate(
-                PrerequisiteEvaluationContext.FromState(physical, dynamicState, catalog)).ToWarnings();
+                PrerequisiteEvaluationContext.FromState(physical, dynamicState, catalog, candidate)).ToWarnings();
         }
 
-        private IReadOnlyList<ValidationWarning> EvaluateProgressionWarnings(
+        private (IReadOnlyList<ValidationWarning> NonPrerequisiteWarnings, IReadOnlyList<PrerequisiteResult> PrerequisiteResults) EvaluateProgressionValidationDetailed(
             PhysicalState evalPhysical,
             DynamicState evalDynamic,
             ChoiceDescriptor? descriptor,
@@ -1602,24 +1749,24 @@ namespace PlayMore35.Global {
                     descriptor, choiceValue, slot, featureId, targetSource, acquisitionLevel, catalog)
                 : Array.Empty<ValidationWarning>();
 
-            IReadOnlyList<ValidationWarning> subsystemWarnings = (descriptor == null || IsSubsystemChoiceDescriptor(descriptor))
-                ? EvaluateSubsystemWarnings(evalPhysical, evalDynamic, descriptor, choiceValue, targetSource, slot, slotIndex, slotLevel, enforceSourceAccess)
-                : Array.Empty<ValidationWarning>();
+            var (subsystemNonPrereq, subsystemPrereqs) = (descriptor == null || IsSubsystemChoiceDescriptor(descriptor))
+                ? EvaluateSubsystemValidationDetailed(evalPhysical, evalDynamic, descriptor, choiceValue, targetSource, slot, slotIndex, slotLevel, enforceSourceAccess)
+                : (Array.Empty<ValidationWarning>(), Array.Empty<PrerequisiteResult>());
 
             if (descriptorWarnings.Count == 0) {
-                return subsystemWarnings;
+                return (subsystemNonPrereq, subsystemPrereqs);
             }
-            if (subsystemWarnings.Count == 0) {
-                return descriptorWarnings;
+            if (subsystemNonPrereq.Count == 0) {
+                return (descriptorWarnings, subsystemPrereqs);
             }
 
-            var combined = new List<ValidationWarning>(descriptorWarnings.Count + subsystemWarnings.Count);
+            var combined = new List<ValidationWarning>(descriptorWarnings.Count + subsystemNonPrereq.Count);
             combined.AddRange(descriptorWarnings);
-            combined.AddRange(subsystemWarnings);
-            return combined.AsReadOnly();
+            combined.AddRange(subsystemNonPrereq);
+            return (combined.AsReadOnly(), subsystemPrereqs);
         }
 
-        private IReadOnlyList<ValidationWarning> EvaluateSubsystemWarnings(
+        private (IReadOnlyList<ValidationWarning> NonPrerequisiteWarnings, IReadOnlyList<PrerequisiteResult> PrerequisiteResults) EvaluateSubsystemValidationDetailed(
             PhysicalState evalPhysical,
             DynamicState evalDynamic,
             ChoiceDescriptor? descriptor,
@@ -1658,15 +1805,18 @@ namespace PlayMore35.Global {
                 catalog,
                 grantSlot => DynamicState.GetGrantMinimumPrerequisite(evalCharacter, catalog, grantSlot),
                 choiceBindings: evalDynamic.ChoiceBindings);
-            var allWarnings = new List<ValidationWarning>();
+            var allNonPrereq = new List<ValidationWarning>();
+            var allPrereqs = new List<PrerequisiteResult>();
             foreach (var engine in targetEngines) {
                 evalCharacter.Subsystems.TryGetValue(engine.Id, out var state);
-                var warnings = engine.ValidateChoice(state, descriptor, choiceValue, targetSource, slot, slotIndex, slotLevel: slotLevel, env: env, enforceSourceAccess: enforceSourceAccess);
-                if (warnings != null && warnings.Count > 0) {
-                    allWarnings.AddRange(warnings);
+                var (nonPrereq, prereqResult) = engine.ValidateChoiceDetailed(
+                    state, descriptor, choiceValue, targetSource, slot, slotIndex, slotLevel: slotLevel, env: env, enforceSourceAccess: enforceSourceAccess);
+                if (nonPrereq != null && nonPrereq.Count > 0) {
+                    allNonPrereq.AddRange(nonPrereq);
                 }
+                allPrereqs.Add(prereqResult);
             }
-            return allWarnings.AsReadOnly();
+            return (allNonPrereq.AsReadOnly(), allPrereqs.AsReadOnly());
         }
 
         private Race GetRequiredRace() {

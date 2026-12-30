@@ -55,7 +55,7 @@ namespace PlayMore35.Tests {
                         ""grade"": ""least"",
                         ""equivalentLevel"": ""2nd"",
                         ""shape"": ""None"",
-                        ""prerequisites"": ""Eldritch blast"",
+                        ""prerequisites"": [ { ""type"": ""feature"", ""name"": ""Eldritch blast"" } ],
                         ""internalRank"": 1,
                         ""range"": ""250 ft."",
                         ""description"": ""Increases blast range.""

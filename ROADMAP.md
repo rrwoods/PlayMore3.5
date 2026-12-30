@@ -15,7 +15,6 @@ When starting a new feature, select the highest-priority unblocked item from thi
 Anything in this tier that turns out not to be easy should be deferred.
 
 ### Deep Prerequisites & `GiveFeat` Engine
-- Deep prerequisite module, instead of parsing strings that represent prerequisites.
 - `GiveFeat` effect: adds to an active character feat set; feat framework uses this, and effects are conditional on prerequisites via `HasFeat` check.
   - Locked bonus feats should show up as feats (that the player can't change)
 - Case-by-case prerequisite bypass: text-supported reasons (Monk bonus feats) via effect, or per-character / per-slot DM fiat waivers directly on the character sheet without requiring a campaign house-rule file (see Tier 4.4 for campaign-level house-rule prerequisite waiving).

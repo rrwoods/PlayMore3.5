@@ -7,6 +7,7 @@ using PlayMore35.CharacterChoices;
 using PlayMore35.Effects;
 using PlayMore35.Global;
 using PlayMore35.Items;
+using PlayMore35.Prerequisites;
 using PlayMore35.Rules;
 using PlayMore35.Subsystems;
 
@@ -880,7 +881,7 @@ namespace PlayMore35.Tests {
             var warningsBefore = engine.ValidateChoice(state, stanceDescriptor, "Flame's Blessing", "Feats", env: env);
             Assert.AreEqual(1, warningsBefore.Count);
             Assert.AreEqual(ValidationCategory.Prerequisite, warningsBefore[0].Category);
-            StringAssert.Contains(warningsBefore[0].Message, "Requires 1 Desert Wind maneuver, but only 0 known.");
+            StringAssert.Contains(warningsBefore[0].Message, "Requires 1 Desert Wind maneuver (have 0, need 1).");
             Assert.AreEqual(beforeJson, effects.ToJson().ToString(Newtonsoft.Json.Formatting.None), "ValidateChoice must not mutate env.Effects.");
 
             // Directly grant a Desert Wind maneuver slot to the state (declarative active slot state)
@@ -963,7 +964,7 @@ namespace PlayMore35.Tests {
             var warnings = liveSession.ValidateProgressionChoice(context);
             Assert.AreEqual(1, warnings.Count, "Validating Level 1 feat choice must fail because prerequisite feat was acquired at Level 3.");
             Assert.AreEqual(ValidationCategory.Prerequisite, warnings[0].Category);
-            StringAssert.Contains(warnings[0].Message, "Requires 1 Desert Wind maneuver, but only 0 known.");
+            StringAssert.Contains(warnings[0].Message, "Requires 1 Desert Wind maneuver (have 0, need 1).");
         }
 
         [TestMethod]
@@ -1055,11 +1056,21 @@ namespace PlayMore35.Tests {
 
             var m1 = new SubsystemElement { Name = "Shadow Skin" };
             m1.SetProperty("path", "Cloak of Shadows");
-            m1.SetProperty("prerequisiteCount", 0);
 
-            var m2 = new SubsystemElement { Name = "Shadow Veil" };
+            var m2 = new SubsystemElement {
+                Name = "Shadow Veil",
+                Prerequisites = PrerequisiteSet.FromJson(new JArray {
+                    new JObject {
+                        ["type"] = "subsystem_count",
+                        ["subsystem"] = "shadow_magic",
+                        ["property"] = "path",
+                        ["value"] = "Cloak of Shadows",
+                        ["min"] = 1,
+                        ["unit"] = "mystery"
+                    }
+                })
+            };
             m2.SetProperty("path", "Cloak of Shadows");
-            m2.SetProperty("prerequisiteCount", 1);
 
             def.Elements["Shadow Skin"] = m1;
             def.Elements["Shadow Veil"] = m2;
@@ -1071,7 +1082,7 @@ namespace PlayMore35.Tests {
             var warnings = engine.ValidateChoice(state, null, "Shadow Veil");
             Assert.AreEqual(1, warnings.Count);
             Assert.AreEqual(ValidationCategory.Prerequisite, warnings[0].Category);
-            Assert.AreEqual("Requires 1 Cloak of Shadows mystery, but only 0 known.", warnings[0].Message);
+            Assert.AreEqual("Requires 1 Cloak of Shadows mystery (have 0, need 1).", warnings[0].Message);
 
             // Learn m1 -> satisfies prerequisite
             engine.AssignSlot(state, "mysteries", 0, "Shadow Skin");
@@ -1091,10 +1102,18 @@ namespace PlayMore35.Tests {
             def.SlotGroups["utterances"] = group;
 
             var u1 = new SubsystemElement { Name = "Word of Minor Nurture" };
-            u1.SetProperty("prerequisiteCount", 0);
 
-            var u2 = new SubsystemElement { Name = "Word of Moderate Nurture" };
-            u2.SetProperty("prerequisiteCount", 2);
+            var u2 = new SubsystemElement {
+                Name = "Word of Moderate Nurture",
+                Prerequisites = PrerequisiteSet.FromJson(new JArray {
+                    new JObject {
+                        ["type"] = "subsystem_count",
+                        ["subsystem"] = "truenaming",
+                        ["min"] = 2,
+                        ["unit"] = "utterance"
+                    }
+                })
+            };
 
             def.Elements["Word of Minor Nurture"] = u1;
             def.Elements["Word of Moderate Nurture"] = u2;
@@ -1105,13 +1124,13 @@ namespace PlayMore35.Tests {
             // 0 utterances known -> requires 2 utterances (plural)
             var warnings0 = engine.ValidateChoice(state, null, "Word of Moderate Nurture");
             Assert.AreEqual(1, warnings0.Count);
-            Assert.AreEqual("Requires 2 utterances, but only 0 known.", warnings0[0].Message);
+            Assert.AreEqual("Requires 2 utterances (have 0, need 2).", warnings0[0].Message);
 
             // Learn 1 utterance -> requires 2 utterances, only 1 known
             engine.AssignSlot(state, "utterances", 0, "Word of Minor Nurture");
             var warnings1 = engine.ValidateChoice(state, null, "Word of Moderate Nurture");
             Assert.AreEqual(1, warnings1.Count);
-            Assert.AreEqual("Requires 2 utterances, but only 1 known.", warnings1[0].Message);
+            Assert.AreEqual("Requires 2 utterances (have 1, need 2).", warnings1[0].Message);
         }
 
         [TestMethod]
@@ -1733,8 +1752,7 @@ namespace PlayMore35.Tests {
             var least = new SubsystemElement(new JObject {
                 ["name"] = "Least Blast",
                 ["type"] = "invocation",
-                ["school"] = "Eldritch",
-                ["prerequisiteCount"] = 0
+                ["school"] = "Eldritch"
             });
             def.Elements[least.Name] = least;
 
@@ -1742,7 +1760,16 @@ namespace PlayMore35.Tests {
                 ["name"] = "Greater Blast",
                 ["type"] = "invocation",
                 ["school"] = "Eldritch",
-                ["prerequisiteCount"] = 1
+                ["prerequisites"] = new JArray {
+                    new JObject {
+                        ["type"] = "subsystem_count",
+                        ["subsystem"] = "custom_invocations",
+                        ["property"] = "school",
+                        ["value"] = "Eldritch",
+                        ["min"] = 1,
+                        ["unit"] = "invocation"
+                    }
+                }
             });
             def.Elements[greater.Name] = greater;
 
@@ -1756,7 +1783,7 @@ namespace PlayMore35.Tests {
             statePrereq.Slots["known"][0].MinimumPrerequisiteCount = 1;
 
             var slotPrereqWarnings = engineSlotPrereq.ValidateChoice(statePrereq, descriptor, "Greater Blast", "Feats");
-            Assert.IsTrue(slotPrereqWarnings.Any(w => w.Category == ValidationCategory.Prerequisite && w.Message.Contains("only 0 known")),
+            Assert.IsTrue(slotPrereqWarnings.Any(w => w.Category == ValidationCategory.Prerequisite && w.Message.Contains("have 0, need 1")),
                 "Slot.MinimumPrerequisiteCount=1 should prevent 0-prereq element from satisfying Greater Blast without other prerequisites.");
 
             // 2. Slot.MinimumPrerequisiteCount = 0 falls back to SubsystemEnvironment.GetGrantMinimumPrerequisite(GrantSlot).
@@ -1765,7 +1792,7 @@ namespace PlayMore35.Tests {
             engineSlotPrereq.AssignSlot(stateFallback, "known", 0, "Least Blast", source: "Feats", grantSlot: featGrantKey);
 
             var fallbackWarnings = engineSlotPrereq.ValidateChoice(stateFallback, descriptor, "Greater Blast", "Feats", env: envWithFallback);
-            Assert.IsTrue(fallbackWarnings.Any(w => w.Category == ValidationCategory.Prerequisite && w.Message.Contains("only 0 known")),
+            Assert.IsTrue(fallbackWarnings.Any(w => w.Category == ValidationCategory.Prerequisite && w.Message.Contains("have 0, need 1")),
                 "SubsystemEnvironment.GetGrantMinimumPrerequisite fallback should prevent Least Blast from counting as buildable.");
 
             // 3. When both MinimumPrerequisiteCount and fallback are 0, Least Blast IS buildable and satisfies Greater Blast.

@@ -6,6 +6,7 @@ using PlayMore35.CharacterChoices;
 using PlayMore35.Effects;
 using PlayMore35.Global;
 using PlayMore35.Items;
+using PlayMore35.Prerequisites;
 using PlayMore35.Rules;
 
 namespace PlayMore35.Subsystems {
@@ -116,8 +117,14 @@ namespace PlayMore35.Subsystems {
             new StatView(GetStatisticName(propertyName), GetProperty<int>(propertyName));
 
         private static readonly HashSet<string> DedicatedJsonKeys = new HashSet<string>(StringComparer.OrdinalIgnoreCase) {
-            "verbs", "effects", "choices", "class skills", "subsystems", "flags", "parameters", "stats", "aspects"
+            "verbs", "effects", "choices", "class skills", "subsystems", "flags", "parameters", "stats", "aspects", "prerequisites"
         };
+
+        private PrerequisiteSet _prerequisites = PrerequisiteSet.None;
+        public PrerequisiteSet Prerequisites {
+            get => _prerequisites;
+            set => _prerequisites = value ?? PrerequisiteSet.None;
+        }
 
         public Dictionary<string, List<SubsystemStep>> Verbs { get; } = new Dictionary<string, List<SubsystemStep>>(StringComparer.OrdinalIgnoreCase);
         public Dictionary<string, List<Effect>> Effects { get; } = new Dictionary<string, List<Effect>>(StringComparer.OrdinalIgnoreCase);
@@ -171,6 +178,7 @@ namespace PlayMore35.Subsystems {
             ReadJsonArray(json, "flags", Flags, x => new FlagDefinition(x));
             ReadJsonArray(json, "parameters", Parameters, x => new ParameterDefinition(x));
             ReadJsonArray(json, "stats", NewStats, x => new Statistic(x));
+            Prerequisites = PrerequisiteSet.FromJson(json["prerequisites"]);
         }
 
         private static object? NormalizeJsonValue(JToken token) {
@@ -290,6 +298,9 @@ namespace PlayMore35.Subsystems {
             json.AddList("flags", Flags);
             json.AddList("parameters", Parameters);
             json.AddList("stats", NewStats);
+            if (!Prerequisites.IsEmpty) {
+                json["prerequisites"] = Prerequisites.ToJson();
+            }
 
             return json;
         }

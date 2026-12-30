@@ -74,14 +74,10 @@ namespace PlayMore35.UI.Subsystems.SublimeWay {
 
         public static string GetCardDisciplineOrPrerequisiteText(SubsystemElement element, bool showPrerequisites) {
             if (element == null) return "";
-            string discipline = GetDiscipline(element);
-            if (showPrerequisites) {
-                int prereqCount = element.GetProperty<int>("prerequisiteCount");
-                if (prereqCount > 0 && !string.IsNullOrEmpty(discipline)) {
-                    return $"Requires {prereqCount} {discipline}";
-                }
+            if (showPrerequisites && !element.Prerequisites.IsEmpty) {
+                return $"Requires {element.Prerequisites.FormatDisplay()}";
             }
-            return discipline;
+            return GetDiscipline(element);
         }
 
         public static int GetLevel(SubsystemElement element) =>

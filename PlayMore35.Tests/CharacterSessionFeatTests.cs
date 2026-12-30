@@ -1225,7 +1225,7 @@ namespace PlayMore35.Tests {
                 descriptor: stanceDesc
             ));
             Assert.IsTrue(lvl1Warnings.Count > 0, "Level 1 slot must fail Devoted Spirit prerequisite since Crusader was not yet taken.");
-            StringAssert.Contains(lvl1Warnings[0].Message, "Requires 1 Devoted Spirit maneuver, but only 0 known");
+            StringAssert.Contains(lvl1Warnings[0].Message, "Requires 1 Devoted Spirit maneuver (have 0, need 1)");
 
             // Level 3 slot (Fighter 1 / Crusader 1 / Fighter 1): Crusader was taken at level 2 -> Devoted Spirit known = 1
             var slot3 = ProgressionSlotKey.Advancement(3);
@@ -1273,7 +1273,7 @@ namespace PlayMore35.Tests {
                 descriptor: stanceDesc
             ));
             Assert.IsTrue(lvl1Warnings.Count > 0, "Level 1 slot must prune maneuvers beyond Level 1 capacity (Slot 3) so Devoted Spirit prereq is unmet.");
-            StringAssert.Contains(lvl1Warnings[0].Message, "Requires 1 Devoted Spirit maneuver, but only 0 known");
+            StringAssert.Contains(lvl1Warnings[0].Message, "Requires 1 Devoted Spirit maneuver (have 0, need 1)");
 
             // Level 9 slot: Warblade Level 9 capacity is 8. Slot 3 is within capacity.
             var slot9 = ProgressionSlotKey.Advancement(9);
@@ -1314,7 +1314,7 @@ namespace PlayMore35.Tests {
             ));
             Assert.AreEqual(1, warningsWithMinimum.Count);
             Assert.AreEqual(ValidationCategory.Prerequisite, warningsWithMinimum[0].Category);
-            StringAssert.Contains(warningsWithMinimum[0].Message, "Requires 1 Devoted Spirit maneuver, but only 0 known");
+            StringAssert.Contains(warningsWithMinimum[0].Message, "Requires 1 Devoted Spirit maneuver (have 0, need 1)");
 
             // 2. Data-driven: With a descriptor that has minimumPrerequisiteCount = 0 (or null), selecting Martial Spirit
             // does NOT emit a prerequisite warning because Martial Spirit has intrinsic prerequisiteCount = 0.
@@ -1355,7 +1355,7 @@ namespace PlayMore35.Tests {
             ));
             Assert.AreEqual(1, warningsWithout.Count);
             Assert.AreEqual(ValidationCategory.Prerequisite, warningsWithout[0].Category);
-            StringAssert.Contains(warningsWithout[0].Message, "Requires 1 Desert Wind maneuver, but only 0 known");
+            StringAssert.Contains(warningsWithout[0].Message, "Requires 1 Desert Wind maneuver (have 0, need 1)");
 
             // 2. With in-flight CurrentChoices containing Burning Blade for Human slot, Flame's Blessing in Level 1 satisfies prerequisite
             var inFlightAssignments = new List<FeatAssignment> {
@@ -1392,7 +1392,7 @@ namespace PlayMore35.Tests {
             ));
             Assert.AreEqual(1, selfWarnings.Count, "Validating Human slot must omit its own in-flight choice so it cannot satisfy its own prerequisite.");
             Assert.AreEqual(ValidationCategory.Prerequisite, selfWarnings[0].Category);
-            StringAssert.Contains(selfWarnings[0].Message, "Requires 1 Desert Wind maneuver, but only 0 known");
+            StringAssert.Contains(selfWarnings[0].Message, "Requires 1 Desert Wind maneuver (have 0, need 1)");
         }
 
         // Source: Tome of Battle, p. 52
@@ -1520,7 +1520,7 @@ namespace PlayMore35.Tests {
 
             Assert.AreEqual(1, warnings.Count, "Pre-committed choice on the slot being validated must be excluded so it cannot satisfy itself.");
             Assert.AreEqual(ValidationCategory.Prerequisite, warnings[0].Category);
-            StringAssert.Contains(warnings[0].Message, "Requires 1 Desert Wind maneuver, but only 0 known");
+            StringAssert.Contains(warnings[0].Message, "Requires 1 Desert Wind maneuver (have 0, need 1)");
         }
 
         // Source: Tome of Battle, p. 52
@@ -1613,7 +1613,7 @@ namespace PlayMore35.Tests {
             Assert.AreEqual(1, warnings.Count);
             Assert.AreEqual(WarningKind.ItemDependent, warnings[0].Kind, "Prerequisite satisfied by combining in-flight peer choice with gear must be ItemDependent.");
             Assert.AreEqual(ValidationCategory.Prerequisite, warnings[0].Category);
-            StringAssert.Contains(warnings[0].Message, "Requires 1 Desert Wind maneuver, but only 0 known.");
+            StringAssert.Contains(warnings[0].Message, "Requires 1 Desert Wind maneuver (have 0, need 1).");
         }
 
         // Source: Tome of Battle: The Book of Nine Swords, p. 31
@@ -1822,7 +1822,7 @@ namespace PlayMore35.Tests {
             ));
             Assert.AreEqual(1, circularWarnings.Count);
             Assert.AreEqual(ValidationCategory.Prerequisite, circularWarnings[0].Category);
-            StringAssert.Contains(circularWarnings[0].Message, "Requires 1 Tiger Claw maneuver, but only 0 known");
+            StringAssert.Contains(circularWarnings[0].Message, "Requires 1 Tiger Claw maneuver (have 0, need 1)");
         }
 
         // Source: Tome of Battle, pp. 43-44, 86, 90
@@ -1868,6 +1868,225 @@ namespace PlayMore35.Tests {
                 slotIndex: 0
             ));
             Assert.AreEqual(0, strikeWarnings.Count, "Same-level Child of Shadow stance must satisfy Clinging Shadow Strike maneuver prerequisite.");
+        }
+
+        // Source: Player's Handbook, pp. 90-100; Tome of Magic, p. 73
+        [TestMethod]
+        public void ValidateProgressionChoice_Feat_StatFeatureSkillProseAndDualPass_EvaluatedAtAcquisitionLevel() {
+            var character = new Character { race = "Human" };
+            character.assignedAbilityScores["STR"] = 12;
+            character.assignedAbilityScores["DEX"] = 10;
+            character.classLevels.Clear();
+            character.classLevels.Add("Fighter");
+            character.skillRanks["Intimidate"] = new List<int> { 4 };
+
+            var session = new CharacterSession(character, catalog);
+            var slot1 = ProgressionSlotKey.Advancement(1);
+
+            // 1. STR 12 -> Power Attack (STR 13) is Unmet
+            var paUnmet = session.ValidateProgressionChoice(
+                new ProgressionChoiceContext(ProgressionChoiceDomain.Feat, "Power Attack", acquisitionLevel: 1, slot: slot1));
+            Assert.AreEqual(1, paUnmet.Count);
+            Assert.AreEqual(WarningKind.Unmet, paUnmet[0].Kind);
+            Assert.AreEqual(ValidationCategory.Prerequisite, paUnmet[0].Category);
+            StringAssert.Contains(paUnmet[0].Message, "STR 13");
+
+            // 2. Equip a +2 STR item -> Power Attack becomes ItemDependent
+            var fakeCatalog = new FakeRulesCatalog(inner: catalog);
+            fakeCatalog.ItemsMap["Gauntlets of Ogre Power"] = new Item(
+                ItemSlotKind.HANDS,
+                new Effect("Gauntlets of Ogre Power")
+                    .AddModifier(Constants.STR_SCORE, new Modifier(2, ModifierTypes.ENHANCEMENT)),
+                "+2 enhancement bonus to Strength",
+                weight: 1);
+            character.equipped.SlottedItems[Equipped.Slot.HANDS] = "Gauntlets of Ogre Power";
+            var equippedSession = new CharacterSession(character, fakeCatalog);
+
+            var paItemDep = equippedSession.ValidateProgressionChoice(
+                new ProgressionChoiceContext(ProgressionChoiceDomain.Feat, "Power Attack", acquisitionLevel: 1, slot: slot1));
+            Assert.AreEqual(1, paItemDep.Count);
+            Assert.AreEqual(WarningKind.ItemDependent, paItemDep[0].Kind);
+            Assert.AreEqual(ValidationCategory.Prerequisite, paItemDep[0].Category);
+            StringAssert.Contains(paItemDep[0].Message, "STR 13");
+
+            // 3. Improved Binding (Soul Binding + Intimidate 4 ranks): Fighter fails Soul Binding, Binder passes
+            var ibFighter = equippedSession.ValidateProgressionChoice(
+                new ProgressionChoiceContext(ProgressionChoiceDomain.Feat, "Improved Binding", acquisitionLevel: 1, slot: slot1));
+            Assert.AreEqual(1, ibFighter.Count);
+            StringAssert.Contains(ibFighter[0].Message, "Soul Binding");
+
+            var binderChar = new Character { race = "Human" };
+            binderChar.classLevels.Clear();
+            binderChar.classLevels.Add("Binder");
+            binderChar.skillRanks["Intimidate"] = new List<int> { 4 };
+            var binderSession = new CharacterSession(binderChar, catalog);
+            var ibBinder = binderSession.ValidateProgressionChoice(
+                new ProgressionChoiceContext(ProgressionChoiceDomain.Feat, "Improved Binding", acquisitionLevel: 1, slot: slot1));
+            Assert.AreEqual(0, ibBinder.Count, $"Expected Binder 1 with 4 Intimidate ranks to qualify for Improved Binding, got: {string.Join("; ", ibBinder.Select(w => w.Message))}");
+
+            // 4. Prose prerequisite (Scribe Scroll: Caster level 1st) evaluates as Advisory -> zero unmet warnings
+            var scribeWarnings = session.ValidateProgressionChoice(
+                new ProgressionChoiceContext(ProgressionChoiceDomain.Feat, "Scribe Scroll", acquisitionLevel: 1, slot: slot1));
+            Assert.AreEqual(0, scribeWarnings.Count, "Prose prerequisite clauses must evaluate as Advisory, never Unmet.");
+        }
+
+        // Source: Player's Handbook, pp. 92, 98 (Cleave, Power Attack)
+        [TestMethod]
+        public void ValidateProgressionChoice_Feat_IntraLevelCoVisibility_AndExcludesReplacedOwnSlot() {
+            var character = new Character { race = "Human" };
+            character.assignedAbilityScores["STR"] = 14;
+            character.classLevels.Clear();
+            character.classLevels.Add("Fighter");
+            var adv1 = ProgressionSlotKey.Advancement(1);
+            var ftr1 = ProgressionSlotKey.Class("Fighter", 1);
+            character.feats.Add(new FeatAssignment(adv1, "Power Attack"));
+
+            var session = new CharacterSession(character, catalog);
+
+            // Peer feat at the same acquisition level (Advancement 1 -> Fighter 1) is co-visible
+            var cleaveInPeerSlot = session.ValidateProgressionChoice(
+                new ProgressionChoiceContext(ProgressionChoiceDomain.Feat, "Cleave", acquisitionLevel: 1, slot: ftr1));
+            Assert.AreEqual(0, cleaveInPeerSlot.Count, "Peer feat Power Attack at Level 1 must satisfy Cleave in another Level 1 slot.");
+
+            // Replacing the slot that currently holds Power Attack must NOT let the replaced slot satisfy Cleave
+            var cleaveReplacingPowerAttack = session.ValidateProgressionChoice(
+                new ProgressionChoiceContext(ProgressionChoiceDomain.Feat, "Cleave", acquisitionLevel: 1, slot: adv1));
+            Assert.AreEqual(1, cleaveReplacingPowerAttack.Count);
+            Assert.AreEqual(ValidationCategory.Prerequisite, cleaveReplacingPowerAttack[0].Category);
+            StringAssert.Contains(cleaveReplacingPowerAttack[0].Message, "Power Attack");
+        }
+
+        // Source: Player's Handbook, pp. 89, 95, 102 (Augment Summoning, Greater Spell Focus, Weapon Specialization)
+        [TestMethod]
+        public void ValidateProgressionChoice_Feat_ChoiceDependentChains_BoundUnboundAndBlankRejection() {
+            var character = new Character { race = "Human" };
+            character.assignedAbilityScores["STR"] = 14;
+            character.classLevels.Clear();
+            for (int i = 0; i < 4; i++) character.classLevels.Add("Fighter");
+
+            var adv1 = ProgressionSlotKey.Advancement(1);
+            var adv3 = ProgressionSlotKey.Advancement(3);
+            var ftr4 = ProgressionSlotKey.Class("Fighter", 4);
+
+            // 1. Blank choice on Weapon Focus must NOT satisfy Weapon Specialization
+            character.feats.Add(new FeatAssignment(adv1, "Weapon Focus", new Dictionary<string, string> { { "", "" } }));
+            var session = new CharacterSession(character, catalog);
+
+            var wsBlank = session.ValidateProgressionChoice(
+                new ProgressionChoiceContext(ProgressionChoiceDomain.Feat, "Weapon Specialization", acquisitionLevel: 4, slot: ftr4));
+            Assert.IsTrue(wsBlank.Any(w => w.Category == ValidationCategory.Prerequisite && w.Message.Contains("Weapon Focus")),
+                $"Blank Weapon Focus choice must be rejected, got: {string.Join("; ", wsBlank.Select(w => w.Message))}");
+
+            // 2. Bind Weapon Focus to Longsword -> Weapon Specialization passes unbound AND bound to Longsword, fails bound to Greataxe
+            session.SetFeatChoice(adv1, "", "Longsword");
+
+            var wsUnbound = session.ValidateProgressionChoice(
+                new ProgressionChoiceContext(ProgressionChoiceDomain.Feat, "Weapon Specialization", acquisitionLevel: 4, slot: ftr4));
+            Assert.AreEqual(0, wsUnbound.Count, $"Unbound Weapon Specialization should unify on Longsword, got: {string.Join("; ", wsUnbound.Select(w => w.Message))}");
+
+            var wsBoundLongsword = session.ValidateProgressionChoice(
+                new ProgressionChoiceContext(
+                    ProgressionChoiceDomain.Feat,
+                    "Weapon Specialization",
+                    acquisitionLevel: 4,
+                    slot: ftr4,
+                    currentChoices: new Dictionary<string, string> { { "", "Longsword" } }));
+            Assert.AreEqual(0, wsBoundLongsword.Count);
+
+            var wsBoundGreataxe = session.ValidateProgressionChoice(
+                new ProgressionChoiceContext(
+                    ProgressionChoiceDomain.Feat,
+                    "Weapon Specialization",
+                    acquisitionLevel: 4,
+                    slot: ftr4,
+                    currentChoices: new Dictionary<string, string> { { "", "Greataxe" } }));
+            Assert.AreEqual(1, wsBoundGreataxe.Count);
+            StringAssert.Contains(wsBoundGreataxe[0].Message, "Weapon Focus");
+
+            // 3. Spell Focus -> Greater Spell Focus & Augment Summoning
+            session.SetFeat(adv3, "Spell Focus");
+            session.SetFeatChoice(adv3, "", "evocation");
+            var gsfUnbound = session.ValidateProgressionChoice(
+                new ProgressionChoiceContext(ProgressionChoiceDomain.Feat, "Greater Spell Focus", acquisitionLevel: 4, slot: ftr4));
+            Assert.AreEqual(0, gsfUnbound.Count);
+
+            var augmentFail = session.ValidateProgressionChoice(
+                new ProgressionChoiceContext(ProgressionChoiceDomain.Feat, "Augment Summoning", acquisitionLevel: 4, slot: ftr4));
+            Assert.AreEqual(1, augmentFail.Count);
+            StringAssert.Contains(augmentFail[0].Message, "Spell Focus (conjuration)");
+
+            session.SetFeatChoice(adv3, "", "conjuration");
+            var augmentPass = session.ValidateProgressionChoice(
+                new ProgressionChoiceContext(ProgressionChoiceDomain.Feat, "Augment Summoning", acquisitionLevel: 4, slot: ftr4));
+            Assert.AreEqual(0, augmentPass.Count);
+        }
+
+        // Source: Tome of Battle, p. 31 (Martial Stance)
+        [TestMethod]
+        public void ValidateProgressionChoice_Feat_MartialStance_RequiresOneMartialManeuver() {
+            var fighterChar = new Character { race = "Human" };
+            fighterChar.classLevels.Clear();
+            fighterChar.classLevels.Add("Fighter");
+            var fighterSession = new CharacterSession(fighterChar, catalog);
+            var slot1 = ProgressionSlotKey.Advancement(1);
+
+            var fighterWarnings = fighterSession.ValidateProgressionChoice(
+                new ProgressionChoiceContext(ProgressionChoiceDomain.Feat, "Martial Stance", acquisitionLevel: 1, slot: slot1));
+            Assert.AreEqual(1, fighterWarnings.Count);
+            Assert.AreEqual(ValidationCategory.Prerequisite, fighterWarnings[0].Category);
+            StringAssert.Contains(fighterWarnings[0].Message, "1 martial maneuver");
+
+            var warbladeChar = new Character { race = "Human" };
+            warbladeChar.classLevels.Clear();
+            warbladeChar.classLevels.Add("Warblade");
+            var warbladeSession = new CharacterSession(warbladeChar, catalog);
+            warbladeSession.SetProgressionSlot("martial_maneuvers", "maneuvers", ProgressionSlotKey.Class("Warblade", 1), 0, "Steel Wind");
+
+            var warbladeWarnings = warbladeSession.ValidateProgressionChoice(
+                new ProgressionChoiceContext(ProgressionChoiceDomain.Feat, "Martial Stance", acquisitionLevel: 1, slot: slot1));
+            Assert.AreEqual(0, warbladeWarnings.Count, $"Warblade with 1 maneuver must qualify for Martial Stance, got: {string.Join("; ", warbladeWarnings.Select(w => w.Message))}");
+        }
+
+        // Source: Player's Handbook, pp. 90-102
+        [TestMethod]
+        public void ValidateProgressionChoices_FeatBatch_MatchesSingleValidation_WithLazyEquippedDualPass() {
+            var character = new Character { race = "Human" };
+            character.assignedAbilityScores["STR"] = 12;
+            character.assignedAbilityScores["DEX"] = 10;
+            character.classLevels.Clear();
+            character.classLevels.Add("Fighter");
+            var fakeCatalog = new FakeRulesCatalog(inner: catalog);
+            fakeCatalog.ItemsMap["Gauntlets of Ogre Power"] = new Item(
+                ItemSlotKind.HANDS,
+                new Effect("Gauntlets of Ogre Power")
+                    .AddModifier(Constants.STR_SCORE, new Modifier(2, ModifierTypes.ENHANCEMENT)),
+                "+2 enhancement bonus to Strength",
+                weight: 1);
+            character.equipped.SlottedItems[Equipped.Slot.HANDS] = "Gauntlets of Ogre Power";
+
+            var session = new CharacterSession(character, fakeCatalog);
+            var slot1 = ProgressionSlotKey.Advancement(1);
+            var template = new ProgressionChoiceContext(ProgressionChoiceDomain.Feat, "", acquisitionLevel: 1, slot: slot1);
+            var candidates = new[] { "Power Attack", "Cleave", "Dodge", "Scribe Scroll", "Toughness" };
+
+            var batch = session.ValidateProgressionChoices(template, candidates);
+
+            Assert.AreEqual(candidates.Length, batch.Count);
+            Assert.AreEqual(1, batch["Power Attack"].Count);
+            Assert.AreEqual(WarningKind.ItemDependent, batch["Power Attack"][0].Kind);
+            Assert.AreEqual(2, batch["Cleave"].Count); // STR 13 (ItemDependent) + Power Attack (Unmet)
+            Assert.IsTrue(batch["Cleave"].Any(w => w.Kind == WarningKind.ItemDependent && w.Message.Contains("STR 13")));
+            Assert.IsTrue(batch["Cleave"].Any(w => w.Kind == WarningKind.Unmet && w.Message.Contains("Power Attack")));
+            Assert.AreEqual(1, batch["Dodge"].Count);
+            Assert.AreEqual(WarningKind.Unmet, batch["Dodge"][0].Kind);
+            Assert.AreEqual(0, batch["Scribe Scroll"].Count);
+            Assert.AreEqual(0, batch["Toughness"].Count);
+
+            foreach (var feat in candidates) {
+                var single = session.ValidateProgressionChoice(
+                    new ProgressionChoiceContext(ProgressionChoiceDomain.Feat, feat, acquisitionLevel: 1, slot: slot1));
+                CollectionAssert.AreEqual(single.ToList(), batch[feat].ToList(), $"Batch result for '{feat}' must match single validation.");
+            }
         }
     }
 }

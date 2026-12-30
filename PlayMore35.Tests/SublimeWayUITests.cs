@@ -88,10 +88,10 @@ namespace PlayMore35.Tests {
                 Assert.AreEqual("Iron Heart", surgeCard.DisciplineText);
 
                 Assert.AreEqual("Lvl 6 move action", moveCard.LevelTypeText);
-                Assert.AreEqual("Requires 3 Shadow Hand", moveCard.DisciplineText);
+                Assert.AreEqual("Requires 3 Shadow Hand maneuvers", moveCard.DisciplineText);
 
                 Assert.AreEqual("Lvl 9 full-rd Strike", fullRoundStrikeCard.LevelTypeText);
-                Assert.AreEqual("Requires 4 Diamond Mind", fullRoundStrikeCard.DisciplineText);
+                Assert.AreEqual("Requires 4 Diamond Mind maneuvers", fullRoundStrikeCard.DisciplineText);
 
                 Assert.AreEqual("Lvl 1 Strike", strikeCard.LevelTypeText);
                 Assert.AreEqual("Iron Heart", strikeCard.DisciplineText);

@@ -6,6 +6,7 @@ using Newtonsoft.Json.Linq;
 using PlayMore35.CharacterChoices;
 using PlayMore35.Effects;
 using PlayMore35.Global;
+using PlayMore35.Prerequisites;
 using PlayMore35.Rules;
 using PlayMore35.Subsystems;
 
@@ -343,23 +344,15 @@ namespace PlayMore35.Tests {
                 var disc = m.GetProperty<string>("discipline");
                 var level = m.GetProperty<int>("level");
                 var actionType = m.GetProperty<string>("actionType");
-                var prereqCount = m.GetProperty<int>("prerequisiteCount");
-                var prereqs = m.GetProperty<string>("prerequisites");
                 var desc = m.GetProperty<string>("description");
 
                 Assert.IsTrue(validDisciplines.Contains(disc), $"Maneuver '{m.Name}' has invalid discipline '{disc}'.");
                 Assert.IsTrue(level >= 1 && level <= 9, $"Maneuver '{m.Name}' level {level} must be between 1 and 9.");
                 Assert.IsTrue(validTypes.Contains(m.Type), $"Maneuver '{m.Name}' has invalid type '{m.Type}'.");
                 Assert.IsTrue(validActionTypes.Contains(actionType), $"Maneuver '{m.Name}' has invalid action type '{actionType}'.");
-                Assert.IsTrue(prereqCount >= 0, $"Maneuver '{m.Name}' has negative prerequisite count {prereqCount}.");
+                Assert.IsNotNull(m.Prerequisites, $"Maneuver '{m.Name}' must have non-null PrerequisiteSet.");
+                Assert.IsFalse(m.Properties.ContainsKey("prerequisiteCount"), $"Maneuver '{m.Name}' must not have retired prerequisiteCount property.");
                 Assert.IsFalse(string.IsNullOrWhiteSpace(desc), $"Maneuver '{m.Name}' must have non-empty description.");
-
-                if (prereqCount == 0) {
-                    Assert.IsTrue(string.IsNullOrEmpty(prereqs), $"Maneuver '{m.Name}' with count 0 should have empty prerequisites string.");
-                } else {
-                    Assert.IsTrue(prereqs.StartsWith(prereqCount.ToString()),
-                        $"Maneuver '{m.Name}' prerequisite string '{prereqs}' should start with count {prereqCount}.");
-                }
             }
 
             foreach (var disc in validDisciplines) {
@@ -402,8 +395,16 @@ namespace PlayMore35.Tests {
             original.SetProperty("discipline", "Iron Heart");
             original.SetProperty("level", 3);
             original.SetProperty("actionType", "standard");
-            original.SetProperty("prerequisites", "1 Iron Heart maneuver");
-            original.SetProperty("prerequisiteCount", 1);
+            original.Prerequisites = PrerequisiteSet.FromJson(new JArray {
+                new JObject {
+                    ["type"] = "subsystem_count",
+                    ["subsystem"] = "martial_maneuvers",
+                    ["property"] = "discipline",
+                    ["value"] = "Iron Heart",
+                    ["min"] = 1,
+                    ["unit"] = "maneuver"
+                }
+            });
             original.SetProperty("description", "A strike delivering special damage.");
             original.AddEffect("benefits", new Effect("Custom Strike Effect").AddModifier("Attack", new Modifier(2, "morale")));
 
@@ -415,8 +416,7 @@ namespace PlayMore35.Tests {
             Assert.AreEqual(original.GetProperty<int>("level"), restored.GetProperty<int>("level"));
             Assert.AreEqual(original.Type, restored.Type);
             Assert.AreEqual(original.GetProperty<string>("actionType"), restored.GetProperty<string>("actionType"));
-            Assert.AreEqual(original.GetProperty<string>("prerequisites"), restored.GetProperty<string>("prerequisites"));
-            Assert.AreEqual(original.GetProperty<int>("prerequisiteCount"), restored.GetProperty<int>("prerequisiteCount"));
+            Assert.AreEqual(original.Prerequisites.FormatDisplay(), restored.Prerequisites.FormatDisplay());
             Assert.AreEqual(original.GetProperty<string>("description"), restored.GetProperty<string>("description"));
             Assert.AreEqual(1, restored.GetEffects("benefits").Count);
             Assert.AreEqual("Custom Strike Effect", restored.GetEffects("benefits")[0].Name);
@@ -428,7 +428,6 @@ namespace PlayMore35.Tests {
                 ["name"] = "Martial Study",
                 ["type"] = "feat",
                 ["descriptors"] = new JArray("Fighter"),
-                ["prerequisites"] = "None",
                 ["class skills"] = new JArray("Tumble", "Jump"),
                 ["subsystems"] = new JArray("martial_maneuvers"),
                 ["choices"] = new JArray(

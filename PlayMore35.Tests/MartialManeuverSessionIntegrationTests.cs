@@ -1700,5 +1700,42 @@ namespace PlayMore35.Tests {
             Assert.IsFalse(session.CanPayActionCost(stdEntry.ActionType), "Spending standard action makes standard maneuvers unaffordable.");
             Assert.IsTrue(session.CanPayActionCost(swiftEntry.ActionType), "Swift maneuvers remain affordable after spending standard action.");
         }
+
+        // Source: Tome of Battle, pp. 58-60 (Doom Charge, Law Bearer, Radiant Charge, Tide of Chaos)
+        [TestMethod]
+        public void DevotedSpirit_AlignmentAndCountPrerequisites_EvaluatedViaUnifiedPrerequisiteSet() {
+            // Level 9 Crusader can learn 5th-level maneuvers (Doom Charge is Devoted Spirit 5: 1 Devoted Spirit maneuver + evil alignment)
+            var character = new Character { race = "Human", alignment = "Lawful Good" };
+            character.classLevels.Clear();
+            for (int i = 0; i < 9; i++) character.classLevels.Add("Crusader");
+
+            var session = new CharacterSession(character, catalog);
+            var desc = new ChoiceDescriptor("maneuvers", "Maneuvers", "martial_maneuvers", "maneuver", slotGroup: "maneuvers");
+            var slot9 = ProgressionSlotKey.Class("Crusader", 9);
+
+            // 1. Lawful Good with 0 Devoted Spirit maneuvers -> both count and alignment fail
+            var bothUnmet = session.ValidateProgressionChoice(
+                new ProgressionChoiceContext(ProgressionChoiceDomain.Subsystem, "Doom Charge", 9, "Crusader", desc, slot: slot9));
+            Assert.IsTrue(bothUnmet.Any(w => w.Category == ValidationCategory.Prerequisite && w.Message.Contains("1 Devoted Spirit maneuver")),
+                $"Expected Devoted Spirit count warning, got: {string.Join("; ", bothUnmet.Select(w => w.Message))}");
+            Assert.IsTrue(bothUnmet.Any(w => w.Category == ValidationCategory.Prerequisite && w.Message.Contains("Alignment: evil")),
+                $"Expected evil alignment warning, got: {string.Join("; ", bothUnmet.Select(w => w.Message))}");
+
+            // 2. Learn 1 Devoted Spirit maneuver at Crusader 1 -> Lawful Good still fails alignment only
+            session.SetProgressionSlot("martial_maneuvers", "maneuvers", ProgressionSlotKey.Class("Crusader", 1), 0, "Crusader's Strike");
+            var alignOnly = session.ValidateProgressionChoice(
+                new ProgressionChoiceContext(ProgressionChoiceDomain.Subsystem, "Doom Charge", 9, "Crusader", desc, slot: slot9));
+            Assert.IsFalse(alignOnly.Any(w => w.Message.Contains("Devoted Spirit maneuver")),
+                $"Expected count prerequisite satisfied, got: {string.Join("; ", alignOnly.Select(w => w.Message))}");
+            Assert.IsTrue(alignOnly.Any(w => w.Category == ValidationCategory.Prerequisite && w.Message.Contains("Alignment: evil")),
+                $"Expected evil alignment warning, got: {string.Join("; ", alignOnly.Select(w => w.Message))}");
+
+            // 3. Change alignment to Lawful Evil -> both prerequisites satisfied
+            character.alignment = "Lawful Evil";
+            var allMet = session.ValidateProgressionChoice(
+                new ProgressionChoiceContext(ProgressionChoiceDomain.Subsystem, "Doom Charge", 9, "Crusader", desc, slot: slot9));
+            Assert.AreEqual(0, allMet.Count,
+                $"Expected zero warnings for Lawful Evil Crusader with 1 Devoted Spirit maneuver, got: {string.Join("; ", allMet.Select(w => w.Message))}");
+        }
     }
 }

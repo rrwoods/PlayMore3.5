@@ -266,6 +266,7 @@ namespace PlayMore35.Tests {
         [TestMethod]
         public void PickerCoordinator_FeatCommit_SetsFeatAndClosesDrawer() {
             var character = new Character();
+            character.assignedAbilityScores["STR"] = 14;
             character.classLevels.Add("Fighter");
             var session = new CharacterSession(character, catalog);
             var tabCoordinator = new BuildTabCoordinator(session);
@@ -286,6 +287,7 @@ namespace PlayMore35.Tests {
             Assert.IsTrue(drawer.Visible);
 
             drawer.SearchText = "Power Attack";
+            Assert.IsTrue(drawer.VisibleCardCount >= 1);
             drawer.SelectVisibleCard(0);
 
             Assert.AreEqual("Power Attack", session.GetFeat(featSlot));

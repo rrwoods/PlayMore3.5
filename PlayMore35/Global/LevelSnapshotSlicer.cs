@@ -18,6 +18,7 @@ namespace PlayMore35.Global {
         public int? ValidatingSlotIndex { get; }
         public string? ValidatingFeatureId { get; }
         public string? ValidatingChoiceId { get; }
+        public bool ExcludeValidatingFeatSlot { get; }
 
         public SnapshotOverlay(
             ProgressionSlotKey? validatingSlot = null,
@@ -26,7 +27,8 @@ namespace PlayMore35.Global {
             string? validatingSlotGroup = null,
             int? validatingSlotIndex = null,
             string? validatingFeatureId = null,
-            string? validatingChoiceId = null) {
+            string? validatingChoiceId = null,
+            bool excludeValidatingFeatSlot = false) {
             ValidatingSlot = validatingSlot;
             OverlayAssignments = overlayAssignments;
             CurrentChoices = currentChoices;
@@ -34,6 +36,7 @@ namespace PlayMore35.Global {
             ValidatingSlotIndex = validatingSlotIndex;
             ValidatingFeatureId = validatingFeatureId;
             ValidatingChoiceId = validatingChoiceId;
+            ExcludeValidatingFeatSlot = excludeValidatingFeatSlot;
         }
     }
 
@@ -68,6 +71,7 @@ namespace PlayMore35.Global {
             int? validatingSlotIndex = overlay?.ValidatingSlotIndex;
             string? validatingFeatureId = overlay?.ValidatingFeatureId;
             string? validatingChoiceId = overlay?.ValidatingChoiceId;
+            bool excludeValidatingFeatSlot = overlay?.ExcludeValidatingFeatSlot ?? false;
 
             var sliced = new Character {
                 name = character.name,
@@ -104,7 +108,9 @@ namespace PlayMore35.Global {
                     int slotLevel = DynamicState.GetSlotLevel(character, catalog, fa.Slot);
                     if (slotLevel > 0 && slotLevel <= level) {
                         if (validatingSlot != null && fa.Slot.Equals(validatingSlot)) {
-                            sliced.feats.Add(new FeatAssignment(fa.Slot, fa.Feat));
+                            if (!excludeValidatingFeatSlot) {
+                                sliced.feats.Add(new FeatAssignment(fa.Slot, fa.Feat));
+                            }
                         } else {
                             sliced.feats.Add(new FeatAssignment(fa.Slot, fa.Feat, fa.Choices));
                         }

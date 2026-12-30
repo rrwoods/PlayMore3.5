@@ -286,6 +286,10 @@ namespace PlayMore35.Subsystems {
         }
 
         private string GetDisplayValue(SubsystemElement element, string property) {
+            if (string.Equals(property, "prerequisites", StringComparison.OrdinalIgnoreCase)) {
+                string prereqText = element.Prerequisites.FormatDisplay();
+                return IsOmitted(property, prereqText) ? "" : prereqText;
+            }
             if (property.StartsWith("effects.", StringComparison.OrdinalIgnoreCase)) {
                 return GetEffectsDisplayValue(element, property.Substring("effects.".Length));
             }

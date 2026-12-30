@@ -372,8 +372,10 @@ namespace PlayMore35.Prerequisites {
                         : (s.GrantSlot != null && s.GrantSlot.Kind != SlotKind.Class
                             ? env.GetGrantMinimumPrerequisite(s.GrantSlot)
                             : 0);
-                    int elemPrereq = Math.Max(grantPrereq, elem.GetProperty<int>("prerequisiteCount", 0));
                     string? ownPropVal = defPrereqProp != null ? elem.GetProperty<string>(defPrereqProp) : null;
+                    int elemPrereq = Math.Max(
+                        grantPrereq,
+                        elem.Prerequisites.GetSubsystemCountMinimum(definition.Id, defPrereqProp, ownPropVal));
                     candidates.Add((elem, elemPrereq, ownPropVal));
                 }
             }

@@ -120,13 +120,19 @@ namespace PlayMore35.UI {
                     facets["type"] = featType;
                 }
 
-                string desc = feat.GetProperty<string>("description", "") ?? "";
+                string prereqDisplay = feat.Prerequisites.FormatDisplay();
+                string baseDesc = feat.GetProperty<string>("description", "") ?? "";
+                string desc = string.IsNullOrWhiteSpace(prereqDisplay)
+                    ? baseDesc
+                    : (string.IsNullOrWhiteSpace(baseDesc)
+                        ? $"Prerequisites: {prereqDisplay}"
+                        : $"Prerequisites: {prereqDisplay}\n{baseDesc}");
                 string capturedName = name;
                 IReadOnlyList<ValidationWarning> capturedWarnings = warnings;
                 options.Add(new PickerOption(
                     id: name,
                     displayName: name,
-                    searchText: $"{name} {featType} {desc}",
+                    searchText: $"{name} {featType} {prereqDisplay} {baseDesc}",
                     cardFactory: () => new DetailedOptionCard(capturedName, featType, desc, capturedWarnings),
                     facets: facets,
                     warnings: warnings));
@@ -444,7 +450,13 @@ namespace PlayMore35.UI {
                 string subtitle = subDef.DetailsDisplay.IsExplicit
                     ? subDef.DetailsDisplay.FormatSubtitle(elem)
                     : (elem.Type ?? "");
-                string desc = elem.GetProperty<string>("description", "") ?? "";
+                string prereqDisplay = elem.Prerequisites.FormatDisplay();
+                string baseDesc = elem.GetProperty<string>("description", "") ?? "";
+                string desc = string.IsNullOrWhiteSpace(prereqDisplay)
+                    ? baseDesc
+                    : (string.IsNullOrWhiteSpace(baseDesc)
+                        ? $"Prerequisites: {prereqDisplay}"
+                        : $"Prerequisites: {prereqDisplay}\n{baseDesc}");
                 IReadOnlyList<ValidationWarning> warnings = batchWarnings.TryGetValue(elem.Name, out var w)
                     ? w
                     : Array.Empty<ValidationWarning>();
@@ -463,7 +475,7 @@ namespace PlayMore35.UI {
                 options.Add(new PickerOption(
                     id: capturedName,
                     displayName: capturedName,
-                    searchText: $"{capturedName} {capturedSubtitle} {capturedDesc}",
+                    searchText: $"{capturedName} {capturedSubtitle} {prereqDisplay} {baseDesc}",
                     cardFactory: () => new DetailedOptionCard(capturedName, capturedSubtitle, capturedDesc, capturedWarnings),
                     facets: facets,
                     warnings: warnings));

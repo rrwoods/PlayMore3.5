@@ -156,6 +156,39 @@ namespace PlayMore35.Prerequisites {
                    string.Equals(node.Value ?? string.Empty, floorVal ?? string.Empty, StringComparison.OrdinalIgnoreCase);
         }
 
+        internal int GetSubsystemCountMinimum(string subsystemId, string? propertyName, string? propertyValue) {
+            int max = 0;
+            foreach (var clause in _clauses) {
+                max = Math.Max(max, ExtractSubsystemCountMinimum(clause, subsystemId, propertyName, propertyValue));
+            }
+            return max;
+        }
+
+        private static int ExtractSubsystemCountMinimum(
+            PrerequisiteNode node,
+            string subsystemId,
+            string? propertyName,
+            string? propertyValue) {
+            if (node is SubsystemCountPrerequisiteNode countNode) {
+                if (string.Equals(countNode.Subsystem, subsystemId, StringComparison.OrdinalIgnoreCase)) {
+                    if (string.IsNullOrEmpty(countNode.Property) ||
+                        (string.Equals(countNode.Property, propertyName, StringComparison.OrdinalIgnoreCase) &&
+                         string.Equals(countNode.Value, propertyValue, StringComparison.OrdinalIgnoreCase))) {
+                        return countNode.Min;
+                    }
+                }
+                return 0;
+            }
+            if (node is AllPrerequisiteNode allNode) {
+                int max = 0;
+                foreach (var child in allNode.Clauses) {
+                    max = Math.Max(max, ExtractSubsystemCountMinimum(child, subsystemId, propertyName, propertyValue));
+                }
+                return max;
+            }
+            return 0;
+        }
+
         private List<string> CollectCandidates(PrerequisiteEvaluationContext context) {
             var ordered = new List<string>();
             var seen = new HashSet<string>(StringComparer.OrdinalIgnoreCase);

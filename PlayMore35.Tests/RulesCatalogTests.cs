@@ -993,5 +993,103 @@ namespace PlayMore35.Tests {
             Assert.AreEqual("Race: Goliath", catalog.GetSubstitutionLevel("goliath_barbarian").Prerequisites.FormatDisplay());
             Assert.AreEqual("Subtype: Dragonblood", catalog.GetFeatureModification("dragonscale_husk").Prerequisites.FormatDisplay());
         }
+
+        [TestMethod]
+        public void SubsystemElement_StoresStructuredPrerequisiteSet_FailFastOnLegacyStrings_AndOmitsWhenEmpty() {
+            // 1. Default / absent prerequisites -> PrerequisiteSet.None, omitted on ToJson()
+            var emptyElem = new SubsystemElement { Name = "Empty" };
+            Assert.AreSame(PrerequisiteSet.None, emptyElem.Prerequisites);
+            Assert.IsNull(((JObject)emptyElem.ToJson())["prerequisites"], "Empty element prerequisites must be omitted from JSON.");
+
+            // Null assignment coerces to PrerequisiteSet.None
+            emptyElem.Prerequisites = null!;
+            Assert.AreSame(PrerequisiteSet.None, emptyElem.Prerequisites);
+
+            // 2. Structured array round-trip
+            var elemJson = JObject.Parse(@"{
+                ""name"": ""Doom Charge"",
+                ""discipline"": ""Devoted Spirit"",
+                ""prerequisites"": [
+                    { ""type"": ""subsystem_count"", ""subsystem"": ""martial_maneuvers"", ""property"": ""discipline"", ""value"": ""Devoted Spirit"", ""min"": 1, ""unit"": ""maneuver"" },
+                    { ""type"": ""alignment"", ""rule"": ""evil"" }
+                ]
+            }");
+            var parsed = new SubsystemElement(elemJson);
+            Assert.AreEqual("1 Devoted Spirit maneuver, Alignment: evil", parsed.Prerequisites.FormatDisplay());
+            Assert.IsFalse(parsed.Properties.ContainsKey("prerequisites"), "Structured prerequisites must not leak into untyped Properties.");
+
+            var roundTripped = new SubsystemElement((JObject)parsed.ToJson());
+            Assert.AreEqual("1 Devoted Spirit maneuver, Alignment: evil", roundTripped.Prerequisites.FormatDisplay());
+
+            // 3. Fail-fast on legacy string prerequisites (ADR-0008)
+            var legacyJson = JObject.Parse(@"{ ""name"": ""Power Attack"", ""prerequisites"": ""STR 13"" }");
+            Assert.ThrowsException<ArgumentException>(() => new SubsystemElement(legacyJson));
+        }
+
+        // Source: Player's Handbook, pp. 89-102; Tome of Battle, pp. 31-32, 47-95; Tome of Magic, p. 73
+        [TestMethod]
+        public void FeatsAndManeuversCatalogs_LoadStructuredPrerequisites_WithZeroLegacyRemnants() {
+            var catalog = new GameRulesCatalog();
+
+            // Verify raw feats.json contains zero string-typed "prerequisites" or empty arrays
+            var featsArr = JArray.Parse(System.Text.Encoding.UTF8.GetString(Properties.Resources.feats));
+            foreach (JObject entry in featsArr.OfType<JObject>()) {
+                JToken? prereq = entry["prerequisites"];
+                if (prereq != null) {
+                    Assert.AreEqual(JTokenType.Array, prereq.Type,
+                        $"feats.json entry '{entry["name"]}' must use a JSON array for 'prerequisites', not {prereq.Type}.");
+                    Assert.IsTrue(((JArray)prereq).Count > 0,
+                        $"feats.json entry '{entry["name"]}' must omit empty 'prerequisites' arrays.");
+                }
+            }
+
+            // Verify raw maneuvers.json contains zero string-typed "prerequisites", empty arrays, or legacy "prerequisiteCount"
+            var maneuversRoot = JObject.Parse(System.Text.Encoding.UTF8.GetString(Properties.Resources.maneuvers));
+            var maneuversArr = (JArray)maneuversRoot["elements"]!;
+            foreach (JObject entry in maneuversArr.OfType<JObject>()) {
+                Assert.IsNull(entry["prerequisiteCount"],
+                    $"maneuvers.json entry '{entry["name"]}' must not contain retired 'prerequisiteCount'.");
+                JToken? prereq = entry["prerequisites"];
+                if (prereq != null) {
+                    Assert.AreEqual(JTokenType.Array, prereq.Type,
+                        $"maneuvers.json entry '{entry["name"]}' must use a JSON array for 'prerequisites', not {prereq.Type}.");
+                    Assert.IsTrue(((JArray)prereq).Count > 0,
+                        $"maneuvers.json entry '{entry["name"]}' must omit empty 'prerequisites' arrays.");
+                }
+            }
+
+            // Verify non-null PrerequisiteSet across all loaded feats and maneuvers
+            foreach (var feat in catalog.Feats.Values) {
+                Assert.IsNotNull(feat.Prerequisites);
+            }
+            Assert.IsTrue(catalog.TryGetSubsystem("martial_maneuvers", out var maneuversSub));
+            foreach (var maneuver in maneuversSub.Elements.Values) {
+                Assert.IsNotNull(maneuver.Prerequisites);
+            }
+
+            // Spot-check deterministic FormatDisplay() on migrated feats and maneuvers
+            Assert.AreEqual("STR 13", catalog.GetFeat("Power Attack").Prerequisites.FormatDisplay());
+            Assert.AreEqual("Proficiency with selected weapon, Weapon Focus (selected), Fighter level 4th",
+                catalog.GetFeat("Weapon Specialization").Prerequisites.FormatDisplay());
+            Assert.AreEqual("Spell Focus (selected)",
+                catalog.GetFeat("Greater Spell Focus").Prerequisites.FormatDisplay());
+            Assert.AreEqual("Soul Binding, Intimidate 4 ranks",
+                catalog.GetFeat("Improved Binding").Prerequisites.FormatDisplay());
+            Assert.AreEqual("1 martial maneuver",
+                catalog.GetFeat("Martial Stance").Prerequisites.FormatDisplay());
+            Assert.AreEqual("Caster level 1st",
+                catalog.GetFeat("Scribe Scroll").Prerequisites.FormatDisplay());
+
+            Assert.AreEqual("1 Iron Heart maneuver",
+                maneuversSub.Elements["Iron Heart Surge"].Prerequisites.FormatDisplay());
+            Assert.AreEqual("1 Devoted Spirit maneuver, Alignment: evil",
+                maneuversSub.Elements["Doom Charge"].Prerequisites.FormatDisplay());
+            Assert.AreEqual("1 Devoted Spirit maneuver, Alignment: lawful",
+                maneuversSub.Elements["Law Bearer"].Prerequisites.FormatDisplay());
+            Assert.AreEqual("1 Devoted Spirit maneuver, Alignment: good",
+                maneuversSub.Elements["Radiant Charge"].Prerequisites.FormatDisplay());
+            Assert.AreEqual("1 Devoted Spirit maneuver, Alignment: chaotic",
+                maneuversSub.Elements["Tide of Chaos"].Prerequisites.FormatDisplay());
+        }
     }
 }

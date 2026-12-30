@@ -6,6 +6,7 @@ using Newtonsoft.Json.Linq;
 using PlayMore35.CharacterChoices;
 using PlayMore35.Effects;
 using PlayMore35.Global;
+using PlayMore35.Prerequisites;
 using PlayMore35.Rules;
 using PlayMore35.Subsystems;
 using static PlayMore35.Effects.Constants;
@@ -21,7 +22,18 @@ namespace PlayMore35.Tests {
             };
             elem.SetProperty("discipline", discipline);
             elem.SetProperty("level", level);
-            elem.SetProperty("prerequisiteCount", prereqCount);
+            if (prereqCount > 0) {
+                elem.Prerequisites = PrerequisiteSet.FromJson(new JArray {
+                    new JObject {
+                        ["type"] = "subsystem_count",
+                        ["subsystem"] = "martial_maneuvers",
+                        ["property"] = "discipline",
+                        ["value"] = discipline,
+                        ["min"] = prereqCount,
+                        ["unit"] = "maneuver"
+                    }
+                });
+            }
             return elem;
         }
 
@@ -284,7 +296,7 @@ namespace PlayMore35.Tests {
 
             // Initially no Iron Heart maneuvers known -> warning
             var warnings = engine.ValidateChoice(state, null, "Disarming Strike", "Warblade", env: env);
-            Assert.IsTrue(warnings.Any(w => w.Message.Contains("Requires 1 Iron Heart maneuver, but only 0 known") && w.Category == ValidationCategory.Prerequisite));
+            Assert.IsTrue(warnings.Any(w => w.Message.Contains("Requires 1 Iron Heart maneuver (have 0, need 1)") && w.Category == ValidationCategory.Prerequisite));
 
             // Learn Steel Strike -> prerequisite satisfied
             engine.AssignSlot(state, "maneuvers", 0, "Steel Strike", source: "Warblade", env: env);

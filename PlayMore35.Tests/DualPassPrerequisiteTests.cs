@@ -139,7 +139,7 @@ namespace PlayMore35.Tests {
 
             Assert.AreEqual(1, warnings.Count);
             Assert.AreEqual(WarningKind.Unmet, warnings[0].Kind);
-            StringAssert.Contains(warnings[0].Message, "Requires 1 Devoted Spirit maneuver, but only 0 known");
+            StringAssert.Contains(warnings[0].Message, "Requires 1 Devoted Spirit maneuver (have 0, need 1)");
         }
 
         // Source: Tome of Battle pp. 39, 44, 149; ADR-0017
@@ -178,7 +178,7 @@ namespace PlayMore35.Tests {
 
             Assert.AreEqual(1, warnings.Count, "Must emit 1 warning.");
             Assert.AreEqual(WarningKind.ItemDependent, warnings[0].Kind, "Prerequisite satisfied by gear must be categorized as ItemDependent.");
-            Assert.AreEqual("Requires 1 Devoted Spirit maneuver, but only 0 known.", warnings[0].Message);
+            Assert.AreEqual("Requires 1 Devoted Spirit maneuver (have 0, need 1).", warnings[0].Message);
         }
 
         // Source: Tome of Battle pp. 39, 52; ADR-0017
@@ -228,6 +228,7 @@ namespace PlayMore35.Tests {
 
             // Multiclass: Level 1 Fighter, Levels 2..5 Crusader (learned Devoted Spirit at level 2), Levels 6..10 Fighter
             var character = new Character { race = "human" };
+            character.assignedAbilityScores["STR"] = 14;
             character.classLevels.Clear();
             character.classLevels.Add("Fighter");
             for (int i = 0; i < 4; i++) character.classLevels.Add("Crusader");
@@ -252,7 +253,7 @@ namespace PlayMore35.Tests {
             ));
             Assert.AreEqual(1, lvl1Warnings.Count);
             Assert.AreEqual(WarningKind.Unmet, lvl1Warnings[0].Kind, "Subsequent class levels must not leak into Level 1 snapshot.");
-            StringAssert.Contains(lvl1Warnings[0].Message, "Requires 1 Devoted Spirit maneuver, but only 0 known");
+            StringAssert.Contains(lvl1Warnings[0].Message, "Requires 1 Devoted Spirit maneuver (have 0, need 1)");
 
             // Level 3 slot: Crusader WAS acquired at level 2 -> satisfied intrinsically!
             var lvl3Warnings = session.ValidateProgressionChoice(new ProgressionChoiceContext(
@@ -476,6 +477,7 @@ namespace PlayMore35.Tests {
             var stanceDesc = martialStanceDef.Choices.First(c => c.Id == "stance");
 
             var character = new Character { race = "human" };
+            character.assignedAbilityScores["STR"] = 14;
             character.classLevels.Clear();
             character.classLevels.Add("Fighter");
             character.equipped.SlottedItems[Equipped.Slot.HEAD] = "Crown of the White Raven";
@@ -495,7 +497,7 @@ namespace PlayMore35.Tests {
             Assert.AreEqual(1, warnings.Count);
             Assert.AreEqual(WarningKind.ItemDependent, warnings[0].Kind, "Prerequisite satisfied by gear must transition to ItemDependent.");
             Assert.AreEqual(ValidationCategory.Prerequisite, warnings[0].Category);
-            StringAssert.Contains(warnings[0].Message, "Requires 1 Devoted Spirit maneuver, but only 0 known.");
+            StringAssert.Contains(warnings[0].Message, "Requires 1 Devoted Spirit maneuver (have 0, need 1).");
         }
 
         // Source: Tome of Battle pp. 39, 52; ADR-0017, ADR-0018
@@ -570,7 +572,7 @@ namespace PlayMore35.Tests {
             Assert.AreEqual(1, warnings.Count);
             Assert.AreEqual(WarningKind.ItemDependent, warnings[0].Kind, "Prerequisite satisfied by gear must transition to ItemDependent.");
             Assert.AreEqual(ValidationCategory.Prerequisite, warnings[0].Category);
-            StringAssert.Contains(warnings[0].Message, "Requires 1 Iron Heart maneuver, but only 0 known.");
+            StringAssert.Contains(warnings[0].Message, "Requires 1 Iron Heart maneuver (have 0, need 1).");
         }
 
         // Source: Tome of Battle pp. 39, 44; ADR-0017, ADR-0018
@@ -669,6 +671,7 @@ namespace PlayMore35.Tests {
         [TestMethod]
         public void ValidateProgressionChoice_StandardFeatChoice_DoesNotFallThroughToSubsystems() {
             var character = new Character { race = "human" };
+            character.assignedAbilityScores["STR"] = 14;
             character.classLevels.Clear();
             character.classLevels.Add("Fighter");
 
@@ -709,6 +712,7 @@ namespace PlayMore35.Tests {
         [TestMethod]
         public void ValidateProgressionChoice_ContextNullOrChoiceValueEmpty_ReturnsEmptyWarnings() {
             var character = new Character { race = "human" };
+            character.assignedAbilityScores["STR"] = 14;
             character.classLevels.Clear();
             character.classLevels.Add("Fighter");
 
@@ -745,7 +749,7 @@ namespace PlayMore35.Tests {
             Assert.AreEqual(1, warningsWithout.Count, "Lacking 1 Iron Heart maneuver prerequisite must emit 1 warning.");
             Assert.AreEqual(ValidationCategory.Prerequisite, warningsWithout[0].Category);
             Assert.AreEqual(WarningKind.Unmet, warningsWithout[0].Kind);
-            StringAssert.Contains(warningsWithout[0].Message, "Requires 1 Iron Heart maneuver, but only 0 known");
+            StringAssert.Contains(warningsWithout[0].Message, "Requires 1 Iron Heart maneuver (have 0, need 1)");
 
             // With an Iron Heart maneuver known in current choices, prerequisite is satisfied
             var choices = new Dictionary<string, string> {
@@ -868,6 +872,7 @@ namespace PlayMore35.Tests {
                 minimumPrerequisiteCount: 2);
 
             var character = new Character { race = "human" };
+            character.assignedAbilityScores["STR"] = 14;
             character.classLevels.Clear();
             character.classLevels.Add("Fighter");
             character.classLevels.Add("Fighter");
@@ -891,7 +896,7 @@ namespace PlayMore35.Tests {
                 overlayAssignments: overlayAssignments));
 
             Assert.AreEqual(1, warnings.Count, "Single in-flight Martial Study must grant 1 maneuver slot (not duplicates), so requiring 2 must warn.");
-            StringAssert.Contains(warnings[0].Message, "Requires 2 Iron Heart maneuvers, but only 1 known");
+            StringAssert.Contains(warnings[0].Message, "Requires 2 Iron Heart maneuvers (have 1, need 2)");
         }
 
         // Source: Tome of Battle, p. 52
@@ -932,7 +937,7 @@ namespace PlayMore35.Tests {
             Assert.AreEqual(1, warnings.Count, "Must emit 1 warning.");
             Assert.AreEqual(WarningKind.ItemDependent, warnings[0].Kind, "Prerequisite satisfied by gear must be categorized as ItemDependent on snapshot session.");
             Assert.AreEqual(ValidationCategory.Prerequisite, warnings[0].Category);
-            StringAssert.Contains(warnings[0].Message, "Requires 1 Devoted Spirit maneuver, but only 0 known");
+            StringAssert.Contains(warnings[0].Message, "Requires 1 Devoted Spirit maneuver (have 0, need 1)");
         }
 
         // Source: Complete Warrior, p. 16 ("Meeting Class Prerequisites"); ADR-0017, ADR-0037
