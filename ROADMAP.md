@@ -83,6 +83,13 @@ Anything in this tier that turns out not to be easy should be deferred.
 - Keep bullets, checkboxes, and the active rail in the gutter to the left of that baseline so toggling the active rail never shifts text horizontally, and plain, bulleted, and checkbox rows all line up cleanly.
 - Preserve relative indentation for nested sub-items (e.g., `"Search (secret doors)"` indented under `"Search"`), leave section headers at their current left edge (naturally indenting body text relative to headers), and leave structured card/grid widgets (`Abilities`, `AC`, `HP`, `Saves`, `Attacks`) on their own layouts.
 
+### Feature-Keyed Deferred ACF Trades & Benefit-Now-Pay-Later Semantics
+- **Key deferred trades by feature, not class level**: Replace the required `target_class_level` on `DeferredFeatureReplacement` with feature-ID matching so deferred trades fire whenever the class actually grants the target feature (avoiding hardcoded level tables and supporting class-agnostic or multi-class ACFs). Match the **next** future occurrence by default, with an explicit opt-in for **"all future occurrences"** (e.g., trading all future Fighter/Wizard bonus feats or full scaling chains).
+- **Graceful skip when the future feature never arrives**: Allow taking an ACF with a deferred trade even if the character will never receive that future feature (whether by multiclassing out or because a Class Variant / Substitution Level omits it); simply skip that deferred swap (neither removing the feature nor granting its swapped benefit) instead of invalidating and auto-pruning the entire originating ACF.
+- **Open investigation — benefit-now-pay-later ACFs** (to research & `/grill-me` when tackling): Determine how ACFs that grant an upfront benefit in exchange for a deferred cost (e.g., *Shadow Shaper* / *Social Proficiency* granting Wizard class skills at 1st level in exchange for 5th/10th/15th/20th bonus feats) should behave if a character never takes the deferred class level or if a Substitution Level removes the deferred cost.
+- **Open design question — multi-ACF conflicts**: Decide how two ACFs claiming the same future feature on the same class should interact (e.g., hard-blocking the second ACF vs. letting selection order consume the feature).
+- **ADR sync**: Update [ADR-0036](docs/adr/0036-class-modification-pipeline-and-schema.md) once the revised deferred-trade model is finalized.
+
 ---
 
 ## Tier 1: Odric & Core UX Priorities
