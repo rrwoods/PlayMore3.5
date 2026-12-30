@@ -113,6 +113,19 @@ Anything in this tier that turns out not to be easy should be deferred.
 - Extend `{{}}` template evaluation everywhere to support prefixed `EquipmentSlot` references (e.g., `{{slot:Armor}}`, `{{slot:Shield}}`, `{{slot:PrimaryHand}}`, `{{slot:Hands}}`, covering both combat loadout slots and magic item slots) without colliding with statistic names. Renders the equipped item's full display name (including enhancement/properties) and resolves to empty string when empty (triggering modifier `"display name"` fallback).
 - Use `{{slot:Armor}}` and `{{slot:Shield}}` as the `"display name"` on the `"equipment"` armor and shield AC bonus modifiers in `rules.json` so AC tooltips display the actual equipped armor and shield names.
 
+### Limited-Use Ability Counts on Level Details
+- For all limited-recharge class features (per-day, per-encounter, per-week), display the evaluated uses count at that level (e.g., `1/day`, `4/day` for `3 + CHA`) as a subtle badge/tag next to the class feature title on `ClassFeatureSlotCard` in `LevelDetailsControl`, with a tooltip showing the breakdown when uses are stat-derived/variable.
+- Ensure subsequent level features that grant additional uses of an existing ability (description/modifier-only follow-up features) render their uses badge/tag with the same consistent visual treatment next to the feature title.
+
+### Build Page Languages (Automatic & Bonus Languages)
+- Add a Languages area on the Build tab (in the header/identity area or below the ability rail; exact visual placement to `/wayfinder`) displaying the character's read-only racial `AutomaticLanguages` alongside `INT mod` bonus language slots.
+- Select bonus languages via the existing `Docked Picker` filtered to the race's `BonusLanguages` (persisting to `Character.bonusLanguages`), following enable-don't-enforce for out-of-list picks or exceeding the bonus language count with an advisory `Warning Badge`.
+
+### Character Tab Uniform Left-Edge Text Alignment
+- Align the left edge of all body text across text/list/skill/toggle sections on `CharacterTabControl` (`EffectListView`, `SkillsSectionControl`, `SkillTextSectionControl`, `SensesSectionControl`, `MovementSectionControl`, etc.) to a single shared horizontal baseline: the text start position of a checkbox row with the green active left rail.
+- Keep bullets, checkboxes, and the active rail in the gutter to the left of that baseline so toggling the active rail never shifts text horizontally, and plain, bulleted, and checkbox rows all line up cleanly.
+- Preserve relative indentation for nested sub-items (e.g., `"Search (secret doors)"` indented under `"Search"`), leave section headers at their current left edge (naturally indenting body text relative to headers), and leave structured card/grid widgets (`Abilities`, `AC`, `HP`, `Saves`, `Attacks`) on their own layouts.
+
 ---
 
 ## Tier 2: Current Party Members
