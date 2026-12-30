@@ -327,6 +327,16 @@
     <Compile Include="UI\ShellCoordinator.cs" />
     <Compile Include="UI\TimePickerModel.cs" />
     <Compile Include="UI\Program.cs" />
+    <Compile Include="Prerequisites\CandidateContext.cs" />
+    <Compile Include="Prerequisites\ClauseResult.cs" />
+    <Compile Include="Prerequisites\ClauseStatus.cs" />
+    <Compile Include="Prerequisites\CombinatorNodes.cs" />
+    <Compile Include="Prerequisites\IPrerequisiteStateView.cs" />
+    <Compile Include="Prerequisites\PredicateNodes.cs" />
+    <Compile Include="Prerequisites\PrerequisiteEvaluationContext.cs" />
+    <Compile Include="Prerequisites\PrerequisiteNode.cs" />
+    <Compile Include="Prerequisites\PrerequisiteResult.cs" />
+    <Compile Include="Prerequisites\PrerequisiteSet.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
     <Compile Include="Properties\NullableAttributes.cs" />
     <Compile Include="UI\TimelineCoordinator.cs" />

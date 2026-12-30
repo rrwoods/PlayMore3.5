@@ -493,6 +493,25 @@ namespace PlayMore35.Effects {
             return Toggle.On(pool, items);
         }
 
+        public bool HasArmorProficiency(EffectPool pool, Equipped items, Armor.WeightCategory category) {
+            return ArmorProficiencies.Contains(category) && Toggle.On(pool, items);
+        }
+
+        public bool HasExoticArmorProficiency(EffectPool pool, Equipped items, string armorName) {
+            return ExoticArmorProficiencies.Any(n => string.Equals(n, armorName, StringComparison.OrdinalIgnoreCase))
+                && Toggle.On(pool, items);
+        }
+
+        public bool HasShieldProficiency(EffectPool pool, Equipped items, bool tower) {
+            bool matches = tower ? ShieldProficiencies.Contains(true) : ShieldProficiencies.Any();
+            return matches && Toggle.On(pool, items);
+        }
+
+        public bool HasExoticShieldProficiency(EffectPool pool, Equipped items, string shieldName) {
+            return ExoticShieldProficiencies.Any(n => string.Equals(n, shieldName, StringComparison.OrdinalIgnoreCase))
+                && Toggle.On(pool, items);
+        }
+
         public bool HasFlag(string flag) {
             return Flags.Contains(flag);
         }

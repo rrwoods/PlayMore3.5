@@ -1,0 +1,25 @@
+using System;
+using PlayMore35.Global;
+using PlayMore35.Rules;
+
+namespace PlayMore35.Prerequisites {
+    public sealed class PrerequisiteEvaluationContext {
+        internal IPrerequisiteStateView State { get; }
+        public CandidateContext Candidate { get; }
+
+        internal PrerequisiteEvaluationContext(IPrerequisiteStateView state, CandidateContext? candidate = null) {
+            State = state ?? throw new ArgumentNullException(nameof(state));
+            Candidate = candidate ?? CandidateContext.Empty;
+        }
+
+        internal static PrerequisiteEvaluationContext FromState(
+            PhysicalState physical,
+            DynamicState dynamic,
+            IRulesCatalog catalog,
+            CandidateContext? candidate = null) {
+            return new PrerequisiteEvaluationContext(
+                new SessionStateView(physical, dynamic, catalog),
+                candidate);
+        }
+    }
+}

@@ -333,6 +333,22 @@ namespace PlayMore35.Effects {
             return effects.Select(x => x.ProficientWithShield(this, items)).Contains(true);
         }
 
+        public bool HasArmorProficiency(Equipped items, Armor.WeightCategory category) {
+            return effects.Any(x => x.HasArmorProficiency(this, items, category));
+        }
+
+        public bool HasExoticArmorProficiency(Equipped items, string armorName) {
+            return effects.Any(x => x.HasExoticArmorProficiency(this, items, armorName));
+        }
+
+        public bool HasShieldProficiency(Equipped items, bool tower) {
+            return effects.Any(x => x.HasShieldProficiency(this, items, tower));
+        }
+
+        public bool HasExoticShieldProficiency(Equipped items, string shieldName) {
+            return effects.Any(x => x.HasExoticShieldProficiency(this, items, shieldName));
+        }
+
         public bool HasFlag(string flag, Equipped items) {
             if (controllableFlags.ContainsKey(flag) && controllableFlags[flag].On) {
                 return true;
