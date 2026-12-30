@@ -10,81 +10,41 @@ When starting a new feature, select the highest-priority unblocked item from thi
 
 ---
 
-## Tier 1: Odric & Core UX Priorities
-
-Features required for the author's primary active character, alongside immediate core dashboard and ledger UX improvements prioritized alongside them.
-
-### Level 7: Traditional Spellcasting
-- **[ODRIC 7] Vancian Spellcasting System**:
-  - Support both prepared (Cleric, Wizard) and spontaneous (Sorcerer, Favored Soul) spellcasting.
-  - Tracking spell slots per day by spell level, spells known/prepared, and casting consumption.
-  - Derived caster level calculations and spell save DC stats.
-
-### Level 9: Ability Substitutions
-- **[ODRIC 9] Ability-Substitution Effects**:  Implement Deepwarden.
-  - Mechanism to tell a statistic: *"when computing value V, if you would add the value of X, instead add the value of Y"*.
-  - This should actually swap which value is added, not subtract out one and add the other.
-  - Implementation for Deepwarden 2's *Stonewarden* ("CON replaces DEX to AC"): V = AC, X = DEX to AC, Y = CON bonus.
-  - When reporting explanation tooltips, reflect the substitution cleanly (e.g. *Weapon Finesse* substituting DEX for STR should show DEX in the explanation)
-
-### Level 12: Spell Casting-Time Alterations
-- **[ODRIC 12] Casting Time Modifiers**:
-  - Support feats and effects that modify action requirements for casting spells (e.g., *Battle Blessing* reducing standard/full-round Paladin/divine spells to swift/standard actions).
-
-### Level 13: Subsystem-Advancing Prestige Classes
-- **[ODRIC 13] Hybrid Prestige Class Progression**:
-  - Support prestige classes that advance subsystem progression without advancing base class features (e.g., *Ruby Knight Vindicator* advancing both divine spellcasting and martial maneuvers).
-  - Account for specialized advancement rules (maneuvers progressing by formula vs. spellcasting progressing at standard caster level rates).
-
-### Level 18: Shield Bashing & Defense Tradeoffs
-- **[ODRIC 18] Shield Bash AC Penalty & Usage Modes**:
-  - Bashing with a shield loses its shield bonus to AC *"until your next action (usually until the next round)"*.
-  - Support feats that waive this penalty (*Improved Shield Bash*).
-  - Controller/UX state indicating whether a shield is currently wielded defensively or used offensively as an off-hand weapon (analogous to tower shield total cover vs. AC bonus).
-
-### Low-Priority Odric / Binder Mechanics
-- **[ODRIC] Vestige Special Requirements**:
-  - Store and display special requirements for binding vestiges in the Pact Magic / vestiges interface (e.g. alignment constraints, environmental conditions, or situational binding penalties from *Tome of Magic*).
-- **[ODRIC] Vestige Influence Penalties & Defiance Tracking**:
-  - Model vestige influence requirements as directives rather than hard compulsions (*Tome of Magic* p. 10). Phrasing like "must" or "can't" functions as a law with penalties for violation; binders remain free-willed and can willingly choose to disobey ("cannot or will not").
-
----
-
-## Tier 1.5: "Easy" UX and other intermediate tasks
+## Tier 0.5: "Easy" UX and other intermediate tasks
 
 Anything in this tier that turns out not to be easy should be deferred.
 
-#### Feat Prerequisites & `GiveFeat` Engine
-  - Deep prerequisite module, instead of parsing strings that represent prerequisites.
-  - `GiveFeat` effect: adds to an active character feat set; feat framework uses this, and effects are conditional on prerequisites via `HasFeat` check.
-    - Locked bonus feats should show up as feats (that the player can't change)
-  - Case-by-case prerequisite bypass: text-supported reasons (Monk bonus feats) via effect, or per-character / per-slot DM fiat waivers directly on the character sheet without requiring a campaign house-rule file (see Tier 4.4 for campaign-level house-rule prerequisite waiving).
-  - Soft prerequisites: allow individual prerequisite clauses across all prerequisite-bearing content (ACFs, feats, classes, substitution levels) to be marked `"soft"` (e.g., *Drow of the Underdark* ACFs where non-drow eligibility is debatable). Show a non-intrusive informational/soft-prereq indicator on the option card inside the `Docked Picker` while browsing/selecting, without persisting a `Warning Badge` on the assigned `Progression Slot` card once selected.
-  - Feats granting feats (e.g., *Vow of Poverty*).
+### Deep Prerequisites & `GiveFeat` Engine
+- Deep prerequisite module, instead of parsing strings that represent prerequisites.
+- `GiveFeat` effect: adds to an active character feat set; feat framework uses this, and effects are conditional on prerequisites via `HasFeat` check.
+  - Locked bonus feats should show up as feats (that the player can't change)
+- Case-by-case prerequisite bypass: text-supported reasons (Monk bonus feats) via effect, or per-character / per-slot DM fiat waivers directly on the character sheet without requiring a campaign house-rule file (see Tier 4.4 for campaign-level house-rule prerequisite waiving).
+- Soft prerequisites: allow individual prerequisite clauses across all prerequisite-bearing content (ACFs, feats, classes, substitution levels) to be marked `"soft"` (e.g., *Drow of the Underdark* ACFs where non-drow eligibility is debatable). Show a non-intrusive informational/soft-prereq indicator on the option card inside the `Docked Picker` while browsing/selecting, without persisting a `Warning Badge` on the assigned `Progression Slot` card once selected.
+- Feats granting feats (e.g., *Vow of Poverty*).
 
 ### The "next version" idiom
-  - (I need a better name for this.)
-  - The pattern of "get [effect], but if you already have it get [bigger effect]" shows up a lot.
-    - Sometimes it's a benefit (like the Two-Weapon Fighting item, or evasion), sometimes it's a hindrance (like fatigue levels or fear levels).
-  - We typically implement this pattern as a stat that tracks the "level" of the effect ("level" is overloaded and we should use a different word, even though the books sometimes say e.g. "fatigue level") plus a suite of effects that do things based on the "level" stat.
-  - Formalize this idiom, with good terminology, so that when agents implement these types of effects, they follow this pattern.
+- (I need a better name for this.)
+- The pattern of "get [effect], but if you already have it get [bigger effect]" shows up a lot.
+  - Sometimes it's a benefit (like the Two-Weapon Fighting item, or evasion), sometimes it's a hindrance (like fatigue levels or fear levels).
+- We typically implement this pattern as a stat that tracks the "level" of the effect ("level" is overloaded and we should use a different word, even though the books sometimes say e.g. "fatigue level") plus a suite of effects that do things based on the "level" stat.
+- Formalize this idiom, with good terminology, so that when agents implement these types of effects, they follow this pattern.
 
 ### Column 1 skill UX
-  - If a column 1 skill (like Diplomacy) has subskill effects (like dream dwarf's bonus to checks against earth creatures), show an indented line underneath just like we do in the skills list
+- If a column 1 skill (like Diplomacy) has subskill effects (like dream dwarf's bonus to checks against earth creatures), show an indented line underneath just like we do in the skills list
 
 ### Better out-of-combat indication:
-  - It's easy to forget to start combat before using up abilities.
-  - While not in combat, remove the "use" context menu items for actions.
-  - Consider a background color change for when you're in combat?
+- It's easy to forget to start combat before using up abilities.
+- While not in combat, remove the "use" context menu items for actions.
+- Consider a background color change for when you're in combat?
 
 ### Chain of calculation:
-  - When hovering a stat on the stats page, highlight other stats it affects in one color and stats affecting it in another.  E.g., when hovering Wisdom modifier, highlight Listen and Spot in the first color and Wisdom score in the second color.
+- When hovering a stat on the stats page, highlight other stats it affects in one color and stats affecting it in another.  E.g., when hovering Wisdom modifier, highlight Listen and Spot in the first color and Wisdom score in the second color.
 
 ### Rounding out Pact Magic:
-  - Include {{vestige save DC}} in relevant Vestige abilities
-  - Requires a way to display {{}} text in subsystem cards
-  - Savnok's DR should be a separate effect that checks for the Savnok's armor; not an effect of the armor
-  - Call Armor should produce the armor (requires enabling a "use" to create an item; plus it should probably go away when Savnok unbinds)
+- Include {{vestige save DC}} in relevant Vestige abilities
+- Requires a way to display {{}} text in subsystem cards
+- Savnok's DR should be a separate effect that checks for the Savnok's armor; not an effect of the armor
+- Call Armor should produce the armor (requires enabling a "use" to create an item; plus it should probably go away when Savnok unbinds)
 
 ### Vestiges tab cleanup
 - It's not clear that "Good" and "Poor" will bind the vestige.  Add a "Binding check:" label (moving the DC information from the header to that label), and change the button text to "Succeed" and "Fail"
@@ -122,6 +82,46 @@ Anything in this tier that turns out not to be easy should be deferred.
 - Align the left edge of all body text across text/list/skill/toggle sections on `CharacterTabControl` (`EffectListView`, `SkillsSectionControl`, `SkillTextSectionControl`, `SensesSectionControl`, `MovementSectionControl`, etc.) to a single shared horizontal baseline: the text start position of a checkbox row with the green active left rail.
 - Keep bullets, checkboxes, and the active rail in the gutter to the left of that baseline so toggling the active rail never shifts text horizontally, and plain, bulleted, and checkbox rows all line up cleanly.
 - Preserve relative indentation for nested sub-items (e.g., `"Search (secret doors)"` indented under `"Search"`), leave section headers at their current left edge (naturally indenting body text relative to headers), and leave structured card/grid widgets (`Abilities`, `AC`, `HP`, `Saves`, `Attacks`) on their own layouts.
+
+---
+
+## Tier 1: Odric & Core UX Priorities
+
+Features required for the author's primary active character, alongside immediate core dashboard and ledger UX improvements prioritized alongside them.
+
+### Level 7: Traditional Spellcasting
+- **[ODRIC 7] Vancian Spellcasting System**:
+  - Support both prepared (Cleric, Wizard) and spontaneous (Sorcerer, Favored Soul) spellcasting.
+  - Tracking spell slots per day by spell level, spells known/prepared, and casting consumption.
+  - Derived caster level calculations and spell save DC stats.
+
+### Level 9: Ability Substitutions
+- **[ODRIC 9] Ability-Substitution Effects**:  Implement Deepwarden.
+  - Mechanism to tell a statistic: *"when computing value V, if you would add the value of X, instead add the value of Y"*.
+  - This should actually swap which value is added, not subtract out one and add the other.
+  - Implementation for Deepwarden 2's *Stonewarden* ("CON replaces DEX to AC"): V = AC, X = DEX to AC, Y = CON bonus.
+  - When reporting explanation tooltips, reflect the substitution cleanly (e.g. *Weapon Finesse* substituting DEX for STR should show DEX in the explanation)
+
+### Level 12: Spell Casting-Time Alterations
+- **[ODRIC 12] Casting Time Modifiers**:
+  - Support feats and effects that modify action requirements for casting spells (e.g., *Battle Blessing* reducing standard/full-round Paladin/divine spells to swift/standard actions).
+
+### Level 13: Subsystem-Advancing Prestige Classes
+- **[ODRIC 13] Hybrid Prestige Class Progression**:
+  - Support prestige classes that advance subsystem progression without advancing base class features (e.g., *Ruby Knight Vindicator* advancing both divine spellcasting and martial maneuvers).
+  - Account for specialized advancement rules (maneuvers progressing by formula vs. spellcasting progressing at standard caster level rates).
+
+### Level 18: Shield Bashing & Defense Tradeoffs
+- **[ODRIC 18] Shield Bash AC Penalty & Usage Modes**:
+  - Bashing with a shield loses its shield bonus to AC *"until your next action (usually until the next round)"*.
+  - Support feats that waive this penalty (*Improved Shield Bash*).
+  - Controller/UX state indicating whether a shield is currently wielded defensively or used offensively as an off-hand weapon (analogous to tower shield total cover vs. AC bonus).
+
+### Low-Priority Odric / Binder Mechanics
+- **[ODRIC] Vestige Special Requirements**:
+  - Store and display special requirements for binding vestiges in the Pact Magic / vestiges interface (e.g. alignment constraints, environmental conditions, or situational binding penalties from *Tome of Magic*).
+- **[ODRIC] Vestige Influence Penalties & Defiance Tracking**:
+  - Model vestige influence requirements as directives rather than hard compulsions (*Tome of Magic* p. 10). Phrasing like "must" or "can't" functions as a law with penalties for violation; binders remain free-willed and can willingly choose to disobey ("cannot or will not").
 
 ---
 
