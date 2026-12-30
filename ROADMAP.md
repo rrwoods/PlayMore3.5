@@ -54,6 +54,20 @@ Features required for the author's primary active character, alongside immediate
 
 Anything in this tier that turns out not to be easy should be deferred.
 
+#### Feat Prerequisites & `GiveFeat` Engine
+  - Deep prerequisite module, instead of parsing strings that represent prerequisites.
+  - `GiveFeat` effect: adds to an active character feat set; feat framework uses this, and effects are conditional on prerequisites via `HasFeat` check.
+    - Locked bonus feats should show up as feats (that the player can't change)
+  - Case-by-case prerequisite bypass: text-supported reasons (Monk bonus feats) via effect, or table-supported reasons (DM fiat).
+  - Feats granting feats (e.g., *Vow of Poverty*).
+
+### The "next version" idiom
+  - (I need a better name for this.)
+  - The pattern of "get [effect], but if you already have it get [bigger effect]" shows up a lot.
+    - Sometimes it's a benefit (like the Two-Weapon Fighting item, or evasion), sometimes it's a hindrance (like fatigue levels or fear levels).
+  - We typically implement this pattern as a stat that tracks the "level" of the effect ("level" is overloaded and we should use a different word, even though the books sometimes say e.g. "fatigue level") plus a suite of effects that do things based on the "level" stat.
+  - Formalize this idiom, with good terminology, so that when agents implement these types of effects, they follow this pattern.
+
 ### Column 1 skill UX
   - If a column 1 skill (like Diplomacy) has subskill effects (like dream dwarf's bonus to checks against earth creatures), show an indented line underneath just like we do in the skills list
 
@@ -163,11 +177,9 @@ Universal engine improvements, usability enhancements, sanity refactors, and lon
 #### First-class formalized alignment
 - Prerequisites system needs to handle individual class features.  Making the effect of the feature conditional is not enough, because if you lose a feature due to not meeting its prerequisite, you lose any variant of it (e.g., a lawful barbarian can't rage, and also can't whirling frenzy)
 
-#### Feat Prerequisites & `GiveFeat` Engine
-  - Deep prerequisite module, instead of parsing strings that represent prerequisites.
-  - `GiveFeat` effect: adds to an active character feat set; feat framework uses this, and effects are conditional on prerequisites via `HasFeat` check.
-  - Case-by-case prerequisite bypass: text-supported reasons (Monk bonus feats) via effect, or table-supported reasons (DM fiat).
-  - Feats granting feats (e.g., *Vow of Poverty*).
+#### Ability typing (Na, Ex, Su, Sp, etc.)
+  - Each "kind" of source (class feature, spell, feat, etc) should have a default type, which a particular instance can override.
+  - The different ability types have different consequences; e.g., responding differently to an antimagic field or dispel magic.
 
 #### Upgrade Effects
   - "Get [benefit]; if you already had [benefit], instead get [other benefit]" (e.g. Uncanny Dodge stacking into Improved Uncanny Dodge; Leraje vestige proficiency converting to +1 competence attack bonus if already proficient).
@@ -254,7 +266,6 @@ Universal engine improvements, usability enhancements, sanity refactors, and lon
 - Best I can think of here is to store the raw json alongside every instance, and use that for filtering, but this seems very icky.
 
 #### Character Building UX
-  - Alternative Class Features (ACFs) support, replacing features or feature groups.
   - Use `TableLayoutPanel` and `FlowLayoutPanel` for class levels and feats layout.
   - Tab order and keyboard navigation across dynamic controls.
   - Lock/unlock ability score assignment (starts locked on load, clickable to unlock/respec).

@@ -369,6 +369,7 @@ namespace PlayMore35.UI {
                 cboHeaderModification.BackColor = _headerModActive ? BuildTabPalette.AmberBg : BuildTabPalette.BgCanvas;
                 cboHeaderModification.ForeColor = _headerModActive ? BuildTabPalette.Brass : BuildTabPalette.Ink;
                 cboHeaderModification.Font = _headerModActive ? AppFonts.Scala(9f, FontStyle.Bold) : AppFonts.Default;
+                UpdateHeaderModificationSelectorWidth(header.Options);
                 pnlModSelectorFrame.Invalidate();
 
                 lblModArrow.Visible = true;
@@ -453,6 +454,40 @@ namespace PlayMore35.UI {
             } finally {
                 cboHeaderModification.EndUpdate();
             }
+        }
+
+        private void UpdateHeaderModificationSelectorWidth(IReadOnlyList<HeaderModificationOption> options) {
+            const int minFrameWidth = 154;
+            var boldFont = AppFonts.Scala(9f, FontStyle.Bold);
+            var groupFont = AppFonts.Scala(8f, FontStyle.Bold);
+            int maxBoldTextWidth = 0;
+            int maxDropDownTextWidth = 0;
+
+            foreach (var opt in options) {
+                int boldW = TextRenderer.MeasureText(opt.DisplayName, boldFont).Width;
+                if (boldW > maxBoldTextWidth) {
+                    maxBoldTextWidth = boldW;
+                }
+                int indent = string.IsNullOrWhiteSpace(opt.GroupLabel) ? 4 : 10;
+                int itemW = TextRenderer.MeasureText(opt.DisplayName, AppFonts.Default).Width + indent;
+                if (itemW > maxDropDownTextWidth) {
+                    maxDropDownTextWidth = itemW;
+                }
+                if (!string.IsNullOrWhiteSpace(opt.GroupLabel)) {
+                    int groupW = TextRenderer.MeasureText(opt.GroupLabel, groupFont).Width + 4;
+                    if (groupW > maxDropDownTextWidth) {
+                        maxDropDownTextWidth = groupW;
+                    }
+                }
+            }
+
+            // Account for ComboBoxEdit left indent (4), internal edit chrome (~16), dropdown arrow, and frame border (2).
+            int chromeWidth = SystemInformation.VerticalScrollBarWidth + 24;
+            int targetFrameWidth = Math.Max(minFrameWidth, maxBoldTextWidth + chromeWidth);
+            if (pnlModSelectorFrame.Width != targetFrameWidth) {
+                pnlModSelectorFrame.Width = targetFrameWidth;
+            }
+            cboHeaderModification.DropDownWidth = Math.Max(targetFrameWidth - 2, maxDropDownTextWidth + chromeWidth);
         }
 
         private void OnHeaderModificationDrawItem(object? sender, DrawItemEventArgs e) {

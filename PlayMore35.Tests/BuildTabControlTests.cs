@@ -387,5 +387,44 @@ namespace PlayMore35.Tests {
                 $"Details pane must show vertical scrollbar when picker drawer reduces height. " +
                 $"scrollHost.ClientSize={scrollHost.ClientSize}, AutoScrollMinSize={scrollHost.AutoScrollMinSize}");
         }
+
+        [TestMethod]
+        public void DeferredRecalculation_ChoosingClassAndSwappingFeature_UpdatesLevelDetailsImmediately() {
+            var ch = new Character();
+            ch.classLevels.Clear();
+            ch.classLevels.Add("");
+            var session = new CharacterSession(ch, catalog);
+            session.DeferRecalculation = true; // Mirrors ShellCoordinator.OnBuildTabEntered()
+
+            using var host = new Panel { ClientSize = new System.Drawing.Size(1100, 760) };
+            using var tabControl = new BuildTabControl();
+            host.Controls.Add(tabControl);
+            tabControl.BindSession(session);
+
+            // Step 1: Choose Barbarian while DeferRecalculation is true
+            tabControl.Coordinator.SetClassLevel(0, "Barbarian");
+
+            var details = tabControl.LevelDetailsControl;
+            Assert.AreEqual("Barbarian", tabControl.Coordinator.GetLevelRow(0).ClassName);
+            Assert.IsTrue(
+                details.ClassFeatureSlotCards.Any(c => string.Equals(c.TitleText, "fast movement", StringComparison.OrdinalIgnoreCase)),
+                $"Choosing Barbarian must immediately render fast movement; found [{string.Join(", ", details.ClassFeatureSlotCards.Select(c => c.TitleText))}].");
+
+            // Step 2: Swap fast movement for spiritual totem while DeferRecalculation is true
+            var fastMovementCard = details.ClassFeatureSlotCards.Single(c => string.Equals(c.TitleText, "fast movement", StringComparison.OrdinalIgnoreCase));
+            Assert.IsNotNull(fastMovementCard.SwapButton);
+            fastMovementCard.SwapButton!.PerformClick();
+            Assert.IsTrue(tabControl.PickerDrawerControl.Visible);
+            tabControl.PickerDrawerControl.HideInvalidChoices = false;
+            tabControl.PickerDrawerControl.SearchText = "spiritual totem";
+            tabControl.PickerDrawerControl.SelectVisibleCard(0);
+
+            Assert.IsTrue(
+                details.ClassFeatureSlotCards.Any(c => string.Equals(c.TitleText, "spiritual totem", StringComparison.OrdinalIgnoreCase)),
+                $"Swapping feature must immediately render spiritual totem; found [{string.Join(", ", details.ClassFeatureSlotCards.Select(c => c.TitleText))}].");
+            Assert.IsFalse(
+                details.ClassFeatureSlotCards.Any(c => string.Equals(c.TitleText, "fast movement", StringComparison.OrdinalIgnoreCase)),
+                "Replaced default feature fast movement must disappear immediately.");
+        }
     }
 }

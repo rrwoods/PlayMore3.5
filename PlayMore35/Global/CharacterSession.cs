@@ -28,6 +28,7 @@ namespace PlayMore35.Global {
         private bool _batchReconcileSlots;
         private bool _deferRecalculation;
         private bool _recalculationPending;
+        private ResolvedClassProgression _classProgression;
 
         public bool DeferRecalculation {
             get => _deferRecalculation;
@@ -68,7 +69,7 @@ namespace PlayMore35.Global {
         public IReadOnlyCharacter Character => readOnlyCharacter;
         public Timeline Timeline => character.Timeline;
         public IRulesCatalog Catalog => catalog;
-        public ResolvedClassProgression ClassProgression => dynamicState.ClassProgression;
+        public ResolvedClassProgression ClassProgression => _classProgression;
         public ChoiceBindingIndex ChoiceBindings => dynamicState.ChoiceBindings;
         public IEnumerable<SubsystemEngine> Subsystems => _subsystems.Values;
 
@@ -110,6 +111,7 @@ namespace PlayMore35.Global {
             this.readOnlyCharacter = new ReadOnlyCharacter(this.character);
 
             this.dynamicState = DynamicState.Derive(this.physical, this.catalog);
+            this._classProgression = this.dynamicState.ClassProgression;
 
             if (this.catalog.Subsystems != null) {
                 foreach (var subDef in this.catalog.Subsystems.Values) {
@@ -394,6 +396,7 @@ namespace PlayMore35.Global {
                     return;
                 }
                 var resolved = ClassModificationResolver.Resolve(character, catalog);
+            _classProgression = resolved;
                 if (resolved.InvalidatedEntries.Count == 0) {
                     return;
                 }
@@ -422,7 +425,7 @@ namespace PlayMore35.Global {
             return ClassModificationResolver.GetLevelOptions(
                 character,
                 catalog,
-                dynamicState.ClassProgression,
+                _classProgression,
                 levelIndex);
         }
 
@@ -517,17 +520,21 @@ namespace PlayMore35.Global {
 
         public virtual void Recalculate() {
             _recalculationPending = false;
+            _classProgression = ClassModificationResolver.Resolve(character, catalog);
             ReconcileFeats();
             dynamicState = DynamicState.Derive(physical, catalog);
+            _classProgression = dynamicState.ClassProgression;
             for (int pass = 0; pass < 3; pass++) {
                 if (!ReconcileInactiveClassFeatureChoiceKeys(dynamicState.ChoiceBindings)) {
                     break;
                 }
                 dynamicState = DynamicState.Derive(physical, catalog);
+                _classProgression = dynamicState.ClassProgression;
             }
             if (catalog.Subsystems != null) {
                 DynamicState.ReconcileSubsystems(character, CurrentEnvironment);
                 dynamicState = DynamicState.Derive(physical, catalog);
+                _classProgression = dynamicState.ClassProgression;
             }
         }
 
@@ -733,7 +740,7 @@ namespace PlayMore35.Global {
         }
 
         public IReadOnlyList<GrantedClassFeature> GetGrantedClassFeatures(int levelIndex) =>
-            DynamicState.GetGrantedClassFeatures(character, catalog, levelIndex, dynamicState.ClassProgression);
+            DynamicState.GetGrantedClassFeatures(character, catalog, levelIndex, _classProgression);
 
         public string? GetClassFeatureChoice(ProgressionSlotKey slot, string featureId, string choiceId) {
             if (slot == null || string.IsNullOrWhiteSpace(featureId)) return null;
@@ -814,6 +821,7 @@ namespace PlayMore35.Global {
                 character.DetailClassLevels().Select(x => ProgressionSlotKey.Class(x.Item1, x.Item2)));
 
             var resolved = ClassModificationResolver.Resolve(character, catalog);
+            _classProgression = resolved;
             var grantedBySlot = new Dictionary<ProgressionSlotKey, HashSet<string>>();
             foreach (var lvl in resolved.Levels) {
                 if (lvl.IsEmpty || lvl.Slot == null) continue;
@@ -1618,8 +1626,8 @@ namespace PlayMore35.Global {
         }
 
         public bool IsClassSkill(string skill, int levelIndex) {
-            if (levelIndex >= 0 && levelIndex < dynamicState.ClassProgression.Levels.Count) {
-                var level = dynamicState.ClassProgression.Levels[levelIndex];
+            if (levelIndex >= 0 && levelIndex < _classProgression.Levels.Count) {
+                var level = _classProgression.Levels[levelIndex];
                 if (level.HasClassSkill(skill)) {
                     return true;
                 }
@@ -1645,7 +1653,7 @@ namespace PlayMore35.Global {
                     intScore++;
                 }
             }
-            var resolvedLevel = dynamicState.ClassProgression.GetLevel(levelIndex);
+            var resolvedLevel = _classProgression.GetLevel(levelIndex);
             int allowed = resolvedLevel.HitDie <= 0
                 ? 0
                 : Math.Max(1, resolvedLevel.SkillPoints + ((intScore / 2) - 5));
@@ -2058,9 +2066,9 @@ namespace PlayMore35.Global {
                 return Array.Empty<SubsystemProgressionSlotDescriptor>();
             }
 
-            var resolvedLevel = dynamicState.ClassProgression.GetLevel(levelIndex);
+            var resolvedLevel = _classProgression.GetLevel(levelIndex);
             if (resolvedLevel.IsEmpty || resolvedLevel.Slot == null ||
-                !dynamicState.ClassProgression.TryGetClass(resolvedLevel.BaseClassName, out var chassis) ||
+                !_classProgression.TryGetClass(resolvedLevel.BaseClassName, out var chassis) ||
                 chassis.Subsystems.Count == 0) {
                 return Array.Empty<SubsystemProgressionSlotDescriptor>();
             }
@@ -2075,7 +2083,7 @@ namespace PlayMore35.Global {
 
             foreach (var kvp in chassis.Subsystems) {
                 string subsystemId = kvp.Key;
-                if (!dynamicState.ClassProgression.IsSubsystemUnlocked(className, subsystemId, classLevel)) continue;
+                if (!_classProgression.IsSubsystemUnlocked(className, subsystemId, classLevel)) continue;
                 var feature = kvp.Value;
                 if (feature.Progression == null || feature.Progression.Count == 0) continue;
 

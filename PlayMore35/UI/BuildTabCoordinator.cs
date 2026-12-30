@@ -590,7 +590,7 @@ namespace PlayMore35.UI {
                 options.Add(new HeaderModificationOption(
                     HeaderModificationKind.ClassVariant,
                     variant.Id,
-                    $"{variant.Name} (Variant)",
+                    variant.Name,
                     "Class Variants"));
             }
             foreach (var sub in opts.EligibleSubstitutionLevels) {
