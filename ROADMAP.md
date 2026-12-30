@@ -58,7 +58,8 @@ Anything in this tier that turns out not to be easy should be deferred.
   - Deep prerequisite module, instead of parsing strings that represent prerequisites.
   - `GiveFeat` effect: adds to an active character feat set; feat framework uses this, and effects are conditional on prerequisites via `HasFeat` check.
     - Locked bonus feats should show up as feats (that the player can't change)
-  - Case-by-case prerequisite bypass: text-supported reasons (Monk bonus feats) via effect, or table-supported reasons (DM fiat).
+  - Case-by-case prerequisite bypass: text-supported reasons (Monk bonus feats) via effect, or per-character / per-slot DM fiat waivers directly on the character sheet without requiring a campaign house-rule file (see Tier 4.4 for campaign-level house-rule prerequisite waiving).
+  - Soft prerequisites: allow individual prerequisite clauses across all prerequisite-bearing content (ACFs, feats, classes, substitution levels) to be marked `"soft"` (e.g., *Drow of the Underdark* ACFs where non-drow eligibility is debatable). Show a non-intrusive informational/soft-prereq indicator on the option card inside the `Docked Picker` while browsing/selecting, without persisting a `Warning Badge` on the assigned `Progression Slot` card once selected.
   - Feats granting feats (e.g., *Vow of Poverty*).
 
 ### The "next version" idiom
@@ -99,6 +100,18 @@ Anything in this tier that turns out not to be easy should be deferred.
   - Fighter bonus feats need the corresponding feat descriptor.
   - Binder bonus feats are listed out explicitly.
 - Do docs/rules/content/classes research to see what other kinds of restrictions can apply to bonus feats.
+
+### Shared Class Features (`class_features.json`)
+- Extract reusable class feature definitions into a shared `class_features.json` catalog so multiple classes can reference a single definition instead of duplicating it.
+- Hybrid reference model: `classes.json`, `class_variants.json`, `feature_modifications.json`, and `substitution_levels.json` can reference shared features by ID (string or `{ "ref": "<id>", ... }` with shallow top-level field overrides such as `description`, `choices`, or `slots`, without introducing a templating DSL), while still allowing inline definitions for one-off class-unique features.
+
+### Mundane Armor vs. Body Magic Item Slot
+- Mundane armor does not occupy the magic `Body` slot and does not conflict with a `Body`-slot magic item (such as a robe); verify and update equipment slot advisory warnings so mundane armor and `Body`-slot magic items can be worn together without conflict (distinguishing mundane armor from magical armor if/when Body-slot conflict rules apply).
+
+### Modifier `"display name"` & `{{slot:...}}` Item-Name Templating
+- Optional `"display name"` on both stat `Modifier`s and `AttackModifier`s supporting `{{}}` templating: when present and non-blank, overrides the parent effect's name in stat breakdown and attack/damage breakdown tooltips (falling back to the effect name when absent or blank, leaving `Effect.Name` unchanged as canonical identity).
+- Extend `{{}}` template evaluation everywhere to support prefixed `EquipmentSlot` references (e.g., `{{slot:Armor}}`, `{{slot:Shield}}`, `{{slot:PrimaryHand}}`, `{{slot:Hands}}`, covering both combat loadout slots and magic item slots) without colliding with statistic names. Renders the equipped item's full display name (including enhancement/properties) and resolves to empty string when empty (triggering modifier `"display name"` fallback).
+- Use `{{slot:Armor}}` and `{{slot:Shield}}` as the `"display name"` on the `"equipment"` armor and shield AC bonus modifiers in `rules.json` so AC tooltips display the actual equipped armor and shield names.
 
 ---
 
@@ -197,10 +210,19 @@ Universal engine improvements, usability enhancements, sanity refactors, and lon
 #### Critical Characteristic Modifiers
   - Threat range increase (*Improved Critical*, *keen*), multiplier increase (*Deepwood Sniper*), confirmation roll bonus (*Bonecrusher* maneuver).
 
-#### Natural Attacks & Unarmed Strikes
+#### Natural Attacks, Unarmed Strikes, & Gauntlets
   - Effects generating natural attacks; races JSON specifying them.
   - Manufactured weapons vs. natural attacks (iteratives for manufactured; secondary natural attacks take -5, or -2 with Multiattack; held weapons precluding hand claws).
-  - Unarmed strikes generated when at least one hand is free; option to hide/toggle unarmed attacks to avoid flooding sheet.
+  - Inherent unarmed strike: remove `"unarmed strike"` from buyable `weapons.json` and auto-generate it as an inherent baseline attack (with an option to hide/toggle unarmed attacks to avoid flooding the sheet), while keeping `"unarmed strike"` selectable as a weapon target for feats, effects, and tags (e.g. *Weapon Focus*, *Power Attack*, discipline weapons).
+  - Gauntlets as unarmed-strike modifiers: model a gauntlet as a wearable or armor-included modifier on unarmed strikes (letting them deal lethal rather than nonlethal damage, and potentially carrying masterwork/magic/special material properties), rather than a normal weapon equipped in hand.
+  - Armor-included gauntlets: medium and heavy armor (except breastplate) automatically include gauntlets.
+  - Open design question (to `/wayfinder` or `/grill-me` when tackling): non-magical gauntlets do not conflict with `Hands`-slot magic items and do not occupy a held weapon slot (you can still hold a weapon while wearing gauntlets), so gauntlet wearability/equipping needs a model distinct from both weapon slots and magic `Hands`-slot occupancy.
+
+#### Non-Item Armor Properties & Derived Armor Statistics (Dragonscale Husk)
+  - Keep `ItemAmount` for raw equipped gear, but promote `Armor weight` (effective armor weight category) and `max DEX bonus` into first-class derived `Statistic`s in `rules.json` (with floor/ceiling or min/max aggregation) so both equipped items and non-item effects can contribute uniformly.
+  - Encode effective `Armor weight` as a 4-tier Statistic distinguishing `None (0) / Light (1) / Medium (2) / Heavy (3)` rather than conflating unarmored and light as `0`, allowing both encumbrance/medium-armor checks and unarmored checks (e.g., Monk) to read the same Statistic.
+  - Migrate existing `rules.json`, `classes.json`, and `feats.json` consumers from `"item value"` to the new derived Statistics.
+  - Complete *Dragonscale Husk* (*Dragon Magic*, p. 12) using these Statistics: treated as medium armor for speed/encumbrance and class features, max Dex `+2`, and an advisory "cannot wear other armor" warning (while keeping it *not* treated as armor for spells or abilities such as *magic vestment*).
 
 #### Tower Shield Attack Penalty
   - Enforce official rule: Tower shields impose -2 on ALL attack rolls, not just the shield hand.
@@ -307,6 +329,7 @@ Universal engine improvements, usability enhancements, sanity refactors, and lon
   - Separate house rules from core rules; ability to save/load distinct house-rule sets per campaign.
   - Combine core and extended data definitions (load core $\to$ load extended $\to$ save sorted).
   - Contentious rules arbitration: allow users to configure campaign/DM preferences for ambiguous or contentious rules calls (e.g., vestige influence mandates vs. penalties).
+  - Prerequisite waiving (depends on Tier 1.5 structured prerequisites): allow a campaign house-rule set to waive specific structured prerequisite clauses on a named feat, class, or ACF, or globally (e.g., waiving alignment prerequisites). Waived prerequisites suppress the `Warning Badge` while remaining inspectable (e.g., via tooltip or audit note). Per-character / per-slot DM fiat waivers remain separate on the character sheet (see Tier 1.5).
 
 #### [BUG] Ghost Touch Weapon Text
   - Ensure ghost touch property text renders correctly in the attack/equipment summary
