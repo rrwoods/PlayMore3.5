@@ -176,6 +176,14 @@ _Avoid_: Feat level, grant level, slot level
 An evaluative character state projection truncated to a specific acquisition level, capturing class progression, ability increments, skill ranks, and prior build choices for determining temporal prerequisites and level gating.
 _Avoid_: Level slice, historical character, build snapshot
 
+**Prerequisite Set**:
+A declarative, structured collection of prerequisite clauses attached to a cataloged game option (class, class variant, substitution level, ACF/CFV, feat, subsystem element, or class feature) evaluated uniformly without coupling to build-time or live-play consequences.
+_Avoid_: Prerequisite string, prereq list, requirement spec
+
+**Prose Prerequisite**:
+A non-evaluable, prose-only prerequisite clause (such as a roleplaying mandate, campaign event, or unimplemented game mechanic) displayed to the player as informational without generating an unmet `Warning Badge`.
+_Avoid_: Special prerequisite, text prerequisite, narrative requirement, uncheckable prereq
+
 **Monster**:
 A creature entity modeled using the unified Character representation, starting with Racial Hit Dice and capable of standard progression and advancement.
 _Avoid_: NPC statblock, mob, monster definition
