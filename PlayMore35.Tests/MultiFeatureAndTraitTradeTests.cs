@@ -487,7 +487,7 @@ namespace PlayMore35.Tests {
             drawer.HideInvalidChoices = false;
             var elemCard = GetVisibleDetailedCards(drawer)
                 .Single(c => c.TitleText == "elemental companion");
-            Assert.AreEqual("Replaces animal companion + wild empathy", elemCard.MetadataText);
+            Assert.AreEqual("Replaces Animal Companion + Wild Empathy", elemCard.MetadataText);
 
             drawer.SearchText = "Elemental";
             Assert.AreEqual(1, drawer.VisibleCardCount);

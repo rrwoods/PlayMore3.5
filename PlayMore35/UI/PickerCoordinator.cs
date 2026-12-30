@@ -192,7 +192,7 @@ namespace PlayMore35.UI {
                 string targetDisplay = targetFeature != null && !string.IsNullOrWhiteSpace(targetFeature.Feature.Name)
                     ? targetFeature.Feature.Name
                     : targetFeatureId!;
-                title = $"Swap {targetDisplay} (Level {levelNumber})";
+                title = $"Swap {targetDisplay}";
             } else {
                 eligible = opts.TopStripEligible;
                 if (eligible.Count == 0) {
@@ -212,7 +212,7 @@ namespace PlayMore35.UI {
             var options = new List<PickerOption>(eligible.Count);
             foreach (var mod in eligible) {
                 string replacedLabel = mod.ReplacesFeatures.Count > 0
-                    ? string.Join(" + ", mod.ReplacesFeatures)
+                    ? string.Join(" + ", mod.ReplacesFeatures.Select(id => ResolveFeatureDisplayName(level, id)))
                     : mod.FormatReplacedTraitSummary();
                 string subheader = mod.IsFeatureVariant
                     ? $"Variant {replacedLabel}"
@@ -774,6 +774,15 @@ namespace PlayMore35.UI {
                 }
             }
             return null;
+        }
+
+        private static string ResolveFeatureDisplayName(ResolvedClassLevel level, string featureId) {
+            var match = level.Features.FirstOrDefault(f =>
+                string.Equals(f.Feature.Id, featureId, StringComparison.OrdinalIgnoreCase) ||
+                string.Equals(f.Feature.Name, featureId, StringComparison.OrdinalIgnoreCase));
+            return match != null && !string.IsNullOrWhiteSpace(match.Feature.Name)
+                ? match.Feature.Name
+                : featureId;
         }
 
         private static IReadOnlyList<ResolvedChoiceNode> ResolveClassFeatureChoiceNodes(

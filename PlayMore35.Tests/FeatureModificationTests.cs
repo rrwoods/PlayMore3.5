@@ -445,9 +445,12 @@ namespace PlayMore35.Tests {
             var slot = ProgressionSlotKey.Class("Barbarian", 1);
             Assert.AreEqual("Lion Totem", session.GetClassFeatureChoice(slot, "Spiritual Totem", "totem"));
 
-            // Open Swap picker for Rage 1 -> apply Goliath Barbarian 1 upstream -> stale target auto-closes!
+            // Open Swap picker for Rage 1 -> verify clean title/subheader -> apply Goliath Barbarian 1 upstream -> stale target auto-closes!
             picker.OpenClassModificationPicker(0, "Rage 1");
             Assert.IsTrue(drawer.Visible);
+            Assert.AreEqual("Swap rage", drawer.TitleText);
+            var whirlingCard = FindControlsOfType<DetailedOptionCard>(drawer).Single(c => c.Visible);
+            Assert.AreEqual("Variant rage", whirlingCard.MetadataText);
             tabCoord.ApplyHeaderModification(0, HeaderModificationKind.SubstitutionLevel, "goliath_barbarian");
             Assert.IsFalse(drawer.Visible, "Stale ClassModification picker should auto-close when target feature disappears.");
             Assert.IsNull(picker.ActiveTarget);
@@ -649,6 +652,20 @@ namespace PlayMore35.Tests {
                 ProgressionChoiceDomain.Class, "ExplicitRagePrC", acquisitionLevel: 2));
             Assert.AreEqual(0, bareWarnings.Count, "Whirling Frenzy must satisfy bare 'Rage' prerequisite.");
             Assert.AreEqual(0, explicitWarnings.Count, "Whirling Frenzy must satisfy 'feature: Rage' prerequisite.");
+        }
+
+        private static List<T> FindControlsOfType<T>(Control root) where T : Control {
+            var results = new List<T>();
+            void Visit(Control ctrl) {
+                foreach (Control child in ctrl.Controls) {
+                    if (child is T match) {
+                        results.Add(match);
+                    }
+                    Visit(child);
+                }
+            }
+            Visit(root);
+            return results;
         }
     }
 }
