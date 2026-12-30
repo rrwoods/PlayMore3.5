@@ -78,7 +78,6 @@
     <Compile Include="Global\DynamicState.cs" />
     <Compile Include="Global\ClassModificationResolver.cs" />
     <Compile Include="Global\LevelSnapshotSlicer.cs" />
-    <Compile Include="Global\ClassPrerequisiteEvaluator.cs" />
     <Compile Include="Global\InventoryLoadout.cs" />
     <Compile Include="Items\EquipmentSlot.cs" />
     <Compile Include="Items\ItemSlotKind.cs" />

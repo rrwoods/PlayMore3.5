@@ -3,7 +3,12 @@
     "id": "goliath_barbarian",
     "name": "Goliath Barbarian",
     "base_class": "Barbarian",
-    "prerequisites": "Race: Goliath",
+    "prerequisites": [
+      {
+        "type": "race",
+        "name": "Goliath"
+      }
+    ],
     "description": "Goliath barbarian racial substitution levels at 1st, 5th, and 7th level (Races of Stone, pp. 150-151).",
     "levels": [
       {

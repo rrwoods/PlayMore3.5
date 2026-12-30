@@ -34,16 +34,19 @@ namespace PlayMore35.UI {
         public string Id { get; }
         public string DisplayName { get; }
         public string GroupLabel { get; }
+        public string PrerequisiteText { get; }
 
         public HeaderModificationOption(
             HeaderModificationKind kind,
             string id,
             string displayName,
-            string groupLabel = "") {
+            string groupLabel = "",
+            string prerequisiteText = "") {
             Kind = kind;
             Id = id ?? "";
             DisplayName = displayName ?? "";
             GroupLabel = groupLabel ?? "";
+            PrerequisiteText = prerequisiteText ?? "";
         }
 
         public override string ToString() => DisplayName;
@@ -591,14 +594,16 @@ namespace PlayMore35.UI {
                     HeaderModificationKind.ClassVariant,
                     variant.Id,
                     variant.Name,
-                    "Class Variants"));
+                    "Class Variants",
+                    variant.Prerequisites.FormatDisplay()));
             }
             foreach (var sub in opts.EligibleSubstitutionLevels) {
                 options.Add(new HeaderModificationOption(
                     HeaderModificationKind.SubstitutionLevel,
                     sub.Id,
                     sub.Name,
-                    "Substitution Levels"));
+                    "Substitution Levels",
+                    sub.Prerequisites.FormatDisplay()));
             }
 
             bool hasActiveVariant = !string.IsNullOrWhiteSpace(opts.ActiveVariantId);
@@ -618,6 +623,12 @@ namespace PlayMore35.UI {
                 activeWarnings = _session.ValidateProgressionChoice(new ProgressionChoiceContext(
                     ProgressionChoiceDomain.ClassModification,
                     opts.ActiveSubstitutionLevelId!,
+                    acquisitionLevel: levelIndex + 1,
+                    slot: ProgressionSlotKey.Class(opts.BaseClassName, opts.ClassLevel)));
+            } else if (hasActiveVariant) {
+                activeWarnings = _session.ValidateProgressionChoice(new ProgressionChoiceContext(
+                    ProgressionChoiceDomain.ClassModification,
+                    opts.ActiveVariantId!,
                     acquisitionLevel: levelIndex + 1,
                     slot: ProgressionSlotKey.Class(opts.BaseClassName, opts.ClassLevel)));
             }

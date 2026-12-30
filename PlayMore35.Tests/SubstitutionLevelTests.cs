@@ -6,6 +6,7 @@ using Newtonsoft.Json.Linq;
 using PlayMore35.CharacterChoices;
 using PlayMore35.Effects;
 using PlayMore35.Global;
+using PlayMore35.Prerequisites;
 using PlayMore35.Rules;
 using PlayMore35.UI;
 
@@ -22,7 +23,7 @@ namespace PlayMore35.Tests {
             Assert.AreEqual("goliath_barbarian", subSet.Id);
             Assert.AreEqual("Goliath Barbarian", subSet.Name);
             Assert.AreEqual("Barbarian", subSet.BaseClass);
-            Assert.AreEqual("Race: Goliath", subSet.Prerequisites);
+            Assert.AreEqual("Race: Goliath", subSet.Prerequisites.FormatDisplay());
 
             Assert.IsTrue(subSet.TryGetLevel(1, out var lvl1));
             Assert.AreEqual(12, lvl1.HitDie);
@@ -245,7 +246,7 @@ namespace PlayMore35.Tests {
                 id: "rank_gated_barbarian",
                 name: "Rank-Gated Barbarian",
                 baseClass: "Barbarian",
-                prerequisites: "Climb 4 ranks",
+                prerequisites: PrerequisiteSet.FromJson(JArray.Parse(@"[{""type"":""stat"",""stat"":""Climb ranks"",""min"":4}]")),
                 levels: new[] {
                     new SubstitutionLevelEntry(level: 3)
                 });
@@ -465,31 +466,31 @@ namespace PlayMore35.Tests {
         }
 
         [TestMethod]
-        public void ClassPrerequisiteEvaluator_AlignmentPrerequisites_WarnsWhenUnmetAndClearsWhenSatisfied() {
+        public void PrerequisiteSet_AlignmentPrerequisites_WarnsWhenUnmetAndClearsWhenSatisfied() {
             var catalog = new FakeRulesCatalog(inner: SharedCatalog);
             catalog.SubstitutionLevelsMap["lawful_sub"] = new SubstitutionLevelSet(
                 id: "lawful_sub",
                 name: "Lawful Sub",
                 baseClass: "Barbarian",
-                prerequisites: "Alignment: Lawful",
+                prerequisites: PrerequisiteSet.FromJson(JArray.Parse(@"[{""type"":""alignment"",""rule"":""Lawful""}]")),
                 levels: new[] { new SubstitutionLevelEntry(level: 1) });
             catalog.SubstitutionLevelsMap["non_chaotic_sub"] = new SubstitutionLevelSet(
                 id: "non_chaotic_sub",
                 name: "Non-Chaotic Sub",
                 baseClass: "Barbarian",
-                prerequisites: "Alignment: any non-chaotic",
+                prerequisites: PrerequisiteSet.FromJson(JArray.Parse(@"[{""type"":""alignment"",""rule"":""any non-chaotic""}]")),
                 levels: new[] { new SubstitutionLevelEntry(level: 1) });
             catalog.SubstitutionLevelsMap["non_good_sub"] = new SubstitutionLevelSet(
                 id: "non_good_sub",
                 name: "Non-Good Sub",
                 baseClass: "Barbarian",
-                prerequisites: "Alignment: any non-good",
+                prerequisites: PrerequisiteSet.FromJson(JArray.Parse(@"[{""type"":""alignment"",""rule"":""any non-good""}]")),
                 levels: new[] { new SubstitutionLevelEntry(level: 1) });
             catalog.SubstitutionLevelsMap["cg_sub"] = new SubstitutionLevelSet(
                 id: "cg_sub",
                 name: "Chaotic Good Sub",
                 baseClass: "Barbarian",
-                prerequisites: "Alignment: Chaotic Good",
+                prerequisites: PrerequisiteSet.FromJson(JArray.Parse(@"[{""type"":""alignment"",""rule"":""Chaotic Good""}]")),
                 levels: new[] { new SubstitutionLevelEntry(level: 1) });
 
             var character = new Character {
@@ -509,7 +510,7 @@ namespace PlayMore35.Tests {
             // Empty alignment warns on alignment prerequisites (not treated as a feat)
             var emptyWarnings = Validate("lawful_sub");
             Assert.AreEqual(1, emptyWarnings.Count);
-            StringAssert.Contains(emptyWarnings[0].Message, "alignment");
+            StringAssert.Contains(emptyWarnings[0].Message, "Alignment");
             Assert.IsFalse(emptyWarnings[0].Message.Contains("feat"), "Alignment prerequisite must not fall through to feat warning.");
 
             // Chaotic Good satisfies cg_sub, fails lawful_sub, non_chaotic_sub, non_good_sub
@@ -525,6 +526,41 @@ namespace PlayMore35.Tests {
             Assert.AreEqual(0, Validate("non_chaotic_sub").Count);
             Assert.AreEqual(0, Validate("non_good_sub").Count);
             Assert.AreEqual(1, Validate("cg_sub").Count);
+        }
+
+        // Source: Races of Stone, pp. 150-151
+        [TestMethod]
+        public void BuildTabCoordinator_HeaderModificationOptions_ExposeFormattedPrerequisitesAndValidateVariant() {
+            var catalog = new FakeRulesCatalog(inner: SharedCatalog);
+            catalog.ClassVariantsMap["gated_barbarian"] = new ClassVariant(
+                id: "gated_barbarian",
+                name: "Gated Barbarian",
+                baseClass: "Barbarian",
+                prerequisites: PrerequisiteSet.FromJson(JArray.Parse(@"[{""type"":""alignment"",""rule"":""Chaotic""}]")));
+
+            var character = new Character {
+                race = "Human",
+                alignment = "Lawful Good",
+                classLevels = new List<string> { "Barbarian" }
+            };
+            ICharacterSession session = new CharacterSession(character, catalog);
+            var coordinator = new BuildTabCoordinator(session);
+
+            var proj = coordinator.GetLevelModificationProjection(0);
+            var goliathOpt = proj.Header.Options.Single(o => o.Id == "goliath_barbarian");
+            Assert.AreEqual("Race: Goliath", goliathOpt.PrerequisiteText);
+
+            var gatedVariantOpt = proj.Header.Options.Single(o => o.Id == "gated_barbarian");
+            Assert.AreEqual("Alignment: Chaotic", gatedVariantOpt.PrerequisiteText);
+
+            var wolfOpt = proj.Header.Options.Single(o => o.Id == "wolf_totem_barbarian");
+            Assert.AreEqual("", wolfOpt.PrerequisiteText);
+
+            // Applying gated_barbarian surfaces active prerequisite warning
+            coordinator.ApplyHeaderModification(0, HeaderModificationKind.ClassVariant, "gated_barbarian");
+            var projAfter = coordinator.GetLevelModificationProjection(0);
+            Assert.AreEqual(1, projAfter.Header.ActiveWarnings.Count);
+            StringAssert.Contains(projAfter.Header.ActiveWarnings[0].Message, "Alignment: Chaotic");
         }
     }
 }

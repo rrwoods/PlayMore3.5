@@ -469,7 +469,10 @@ namespace PlayMore35.UI {
                     maxBoldTextWidth = boldW;
                 }
                 int indent = string.IsNullOrWhiteSpace(opt.GroupLabel) ? 4 : 10;
-                int itemW = TextRenderer.MeasureText(opt.DisplayName, AppFonts.Default).Width + indent;
+                string dropDownText = string.IsNullOrWhiteSpace(opt.PrerequisiteText)
+                    ? opt.DisplayName
+                    : $"{opt.DisplayName} ({opt.PrerequisiteText})";
+                int itemW = TextRenderer.MeasureText(dropDownText, AppFonts.Default).Width + indent;
                 if (itemW > maxDropDownTextWidth) {
                     maxDropDownTextWidth = itemW;
                 }
@@ -525,9 +528,12 @@ namespace PlayMore35.UI {
             int indent = (!isComboBoxEdit && item is HeaderModificationOption opt && !string.IsNullOrWhiteSpace(opt.GroupLabel))
                 ? 10
                 : 4;
+            string drawText = (!isComboBoxEdit && item is HeaderModificationOption drawOpt && !string.IsNullOrWhiteSpace(drawOpt.PrerequisiteText))
+                ? $"{drawOpt.DisplayName} ({drawOpt.PrerequisiteText})"
+                : (item.ToString() ?? "");
             TextRenderer.DrawText(
                 e.Graphics,
-                item.ToString() ?? "",
+                drawText,
                 isComboBoxEdit && _headerModActive ? AppFonts.Scala(9f, FontStyle.Bold) : AppFonts.Default,
                 new Rectangle(e.Bounds.X + indent, e.Bounds.Y, e.Bounds.Width - indent, e.Bounds.Height),
                 foreColor,

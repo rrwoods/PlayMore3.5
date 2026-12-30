@@ -80,7 +80,6 @@ namespace PlayMore35.Tests {
         public void CharacterClass_SubsystemFeature_PullFiltersAndAllowedProperties_RoundTripJson() {
             var clsJson = new JObject {
                 ["name"] = "TestCaster",
-                ["prerequisites"] = "",
                 ["hit die"] = 4,
                 ["skill points"] = 2,
                 ["base attack bonus"] = "SLOW",

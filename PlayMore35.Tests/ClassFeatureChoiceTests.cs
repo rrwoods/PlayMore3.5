@@ -7,6 +7,7 @@ using PlayMore35.CharacterChoices;
 using PlayMore35.Effects;
 using PlayMore35.Global;
 using PlayMore35.Items;
+using PlayMore35.Prerequisites;
 using PlayMore35.Rules;
 using PlayMore35.Subsystems;
 
@@ -359,7 +360,7 @@ namespace PlayMore35.Tests {
             var prestigeClass = new CharacterClass(
                 name: "MysticBlade",
                 hitDie: 8,
-                prerequisites: "Base attack bonus +6");
+                prerequisites: PrerequisiteSet.FromJson(JArray.Parse(@"[{""type"":""stat"",""stat"":""Base attack bonus"",""min"":6}]")));
 
             var customCatalog = new FakeRulesCatalog(inner: catalog);
             customCatalog.ClassesMap["ShadowKnight"] = customClass;

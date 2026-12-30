@@ -5,6 +5,7 @@ using System.Linq;
 using Newtonsoft.Json.Linq;
 using PlayMore35.Effects;
 using PlayMore35.Items;
+using PlayMore35.Prerequisites;
 
 namespace PlayMore35.CharacterChoices {
     /// <summary>
@@ -14,6 +15,7 @@ namespace PlayMore35.CharacterChoices {
         public string Id { get; }
         public string Name { get; }
         public string BaseClass { get; }
+        public PrerequisiteSet Prerequisites { get; }
         public string Description { get; }
 
         public int? HitDie { get; }
@@ -52,10 +54,12 @@ namespace PlayMore35.CharacterChoices {
             IEnumerable<bool>? shieldProficiencies = null,
             IEnumerable<string>? exoticShieldProficiencies = null,
             IDictionary<int, IEnumerable<string>>? removeFeaturesByLevel = null,
-            IDictionary<int, IEnumerable<ClassFeature>>? addFeaturesByLevel = null) {
+            IDictionary<int, IEnumerable<ClassFeature>>? addFeaturesByLevel = null,
+            PrerequisiteSet? prerequisites = null) {
             Id = id ?? throw new ArgumentNullException(nameof(id));
             Name = string.IsNullOrWhiteSpace(name) ? id : name;
             BaseClass = baseClass ?? throw new ArgumentNullException(nameof(baseClass));
+            Prerequisites = prerequisites ?? PrerequisiteSet.None;
             Description = description ?? "";
 
             HitDie = hitDie;
@@ -138,7 +142,8 @@ namespace PlayMore35.CharacterChoices {
                     ? espArr.Select(x => (string?)x ?? "")
                     : null,
                 removeFeaturesByLevel: ParseRemoveFeatures(json["remove_features"] as JObject),
-                addFeaturesByLevel: ParseAddFeatures(json["add_features"] as JObject)) {
+                addFeaturesByLevel: ParseAddFeatures(json["add_features"] as JObject),
+                prerequisites: PrerequisiteSet.FromJson(json["prerequisites"])) {
         }
 
         public JToken ToJson() {
@@ -147,6 +152,9 @@ namespace PlayMore35.CharacterChoices {
                 new JProperty("name", Name),
                 new JProperty("base_class", BaseClass)
             );
+            if (!Prerequisites.IsEmpty) {
+                json["prerequisites"] = Prerequisites.ToJson();
+            }
             if (!string.IsNullOrWhiteSpace(Description)) {
                 json["description"] = Description;
             }

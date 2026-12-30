@@ -7,6 +7,7 @@ using Microsoft.VisualStudio.TestTools.UnitTesting;
 using Newtonsoft.Json.Linq;
 using PlayMore35.CharacterChoices;
 using PlayMore35.Global;
+using PlayMore35.Prerequisites;
 using PlayMore35.Rules;
 using PlayMore35.UI;
 using PlayMore35.UI.Subsystems;
@@ -315,7 +316,7 @@ namespace PlayMore35.Tests {
                 isFeatureVariant: false,
                 classes: new[] { "TestPrereqClass" },
                 levels: new[] { 1 },
-                prerequisites: "Knowledge (arcana) 1 rank",
+                prerequisites: PrerequisiteSet.FromJson(JArray.Parse(@"[{""type"":""stat"",""stat"":""Knowledge (arcana) ranks"",""min"":1}]")),
                 replacesFeatures: new[] { "base_feat" },
                 addsFeatures: new[] { new ClassFeature("Arcane Benefit", id: "arcane_benefit") });
             var downstreamAcf = new FeatureModification(
@@ -477,7 +478,7 @@ namespace PlayMore35.Tests {
                 name: "Gated Trade",
                 classes: new[] { "FilterClass" },
                 levels: new[] { 1 },
-                prerequisites: "Knowledge (arcana) 1 rank",
+                prerequisites: PrerequisiteSet.FromJson(JArray.Parse(@"[{""type"":""stat"",""stat"":""Knowledge (arcana) ranks"",""min"":1}]")),
                 replacesFeatures: new[] { "core_feat" },
                 addsFeatures: new[] { new ClassFeature("Gated Benefit", id: "gated_benefit") });
             customCatalog.FeatureModificationsMap[validAcf.Id] = validAcf;
@@ -587,7 +588,7 @@ namespace PlayMore35.Tests {
                 name: "Arcane Replacement",
                 classes: new[] { "WarnClass" },
                 levels: new[] { 1 },
-                prerequisites: "Knowledge (arcana) 1 rank",
+                prerequisites: PrerequisiteSet.FromJson(JArray.Parse(@"[{""type"":""stat"",""stat"":""Knowledge (arcana) ranks"",""min"":1}]")),
                 replacesFeatures: new[] { "base_ab" },
                 addsFeatures: new[] { new ClassFeature("Arcane Gift", id: "arcane_gift") });
             customCatalog.FeatureModificationsMap[gatedAcf.Id] = gatedAcf;
@@ -618,11 +619,11 @@ namespace PlayMore35.Tests {
             var ragePrereqClass = new CharacterClass(
                 name: "RagePrereqPrC",
                 hitDie: 10,
-                prerequisites: "Rage");
+                prerequisites: PrerequisiteSet.FromJson(JArray.Parse(@"[{""type"":""feature"",""name"":""Rage""}]")));
             var explicitFeaturePrereqClass = new CharacterClass(
                 name: "ExplicitRagePrC",
                 hitDie: 10,
-                prerequisites: "feature: Rage");
+                prerequisites: PrerequisiteSet.FromJson(JArray.Parse(@"[{""type"":""feature"",""name"":""Rage""}]")));
             customCatalog.ClassesMap[ragePrereqClass.Name] = ragePrereqClass;
             customCatalog.ClassesMap[explicitFeaturePrereqClass.Name] = explicitFeaturePrereqClass;
 
@@ -652,6 +653,58 @@ namespace PlayMore35.Tests {
                 ProgressionChoiceDomain.Class, "ExplicitRagePrC", acquisitionLevel: 2));
             Assert.AreEqual(0, bareWarnings.Count, "Whirling Frenzy must satisfy bare 'Rage' prerequisite.");
             Assert.AreEqual(0, explicitWarnings.Count, "Whirling Frenzy must satisfy 'feature: Rage' prerequisite.");
+        }
+
+        // Source: Dragon Magic, p. 12
+        [TestMethod]
+        public void PickerCoordinator_ClassModificationAndClassPickers_RenderFormattedPrerequisites() {
+            var customCatalog = new FakeRulesCatalog(inner: SharedCatalog);
+            customCatalog.ClassesMap["PrestigeChampion"] = new CharacterClass(
+                name: "PrestigeChampion",
+                hitDie: 10,
+                prerequisites: PrerequisiteSet.FromJson(JArray.Parse(@"[{""type"":""stat"",""stat"":""Base attack bonus"",""min"":6}]")));
+
+            var classChoiceDesc = new ChoiceDescriptor(
+                id: "target_class",
+                label: "Choose Class",
+                domain: "CharacterClasses");
+            customCatalog.ClassesMap["HostClass"] = new CharacterClass(
+                name: "HostClass",
+                hitDie: 8,
+                classFeatures: new[] {
+                    new[] {
+                        new ClassFeature(new JObject {
+                            ["name"] = "Class Affinity",
+                            ["choices"] = new JArray { classChoiceDesc.ToJson() }
+                        })
+                    }
+                });
+
+            var character = new Character {
+                race = "human",
+                classLevels = new List<string> { "Fighter", "PrestigeChampion", "HostClass" }
+            };
+            ICharacterSession session = new CharacterSession(character, customCatalog);
+            var tabCoord = new BuildTabCoordinator(session);
+
+            using var drawer = new PickerDrawerControl();
+            drawer.BindCoordinator(tabCoord);
+            using var picker = new PickerCoordinator(tabCoord, drawer, SubsystemUIRegistry.CreateDefault());
+
+            // 1. ACF top-strip picker for Fighter 1 -> Dragonscale Husk renders FormatDisplay() prerequisites
+            tabCoord.SelectLevel(0);
+            picker.OpenClassModificationPicker(0);
+            drawer.HideInvalidChoices = false;
+            var dragonscaleCard = FindControlsOfType<DetailedOptionCard>(drawer)
+                .Single(c => string.Equals(c.TitleText, "dragonscale husk", StringComparison.OrdinalIgnoreCase));
+            StringAssert.Contains(dragonscaleCard.DescriptionText, "Prerequisites: Subtype: Dragonblood");
+
+            // 2. CharacterClasses choice picker -> PrestigeChampion card renders FormatDisplay() prerequisites
+            tabCoord.SelectLevel(2);
+            picker.OpenClassFeatureChoicePicker(2, ProgressionSlotKey.Class("HostClass", 1), "Class Affinity", classChoiceDesc);
+            var prcCard = FindControlsOfType<SimpleOptionCard>(drawer)
+                .Single(c => string.Equals(c.TitleText, "PrestigeChampion", StringComparison.OrdinalIgnoreCase));
+            StringAssert.Contains(prcCard.SubtitleText, "Base attack bonus +6");
         }
 
         private static List<T> FindControlsOfType<T>(Control root) where T : Control {

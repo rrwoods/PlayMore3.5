@@ -4,10 +4,12 @@ using System.Drawing;
 using System.Linq;
 using System.Windows.Forms;
 using Microsoft.VisualStudio.TestTools.UnitTesting;
+using Newtonsoft.Json.Linq;
 using PlayMore35.CharacterChoices;
 using PlayMore35.Effects;
 using PlayMore35.Global;
 using PlayMore35.Items;
+using PlayMore35.Prerequisites;
 using PlayMore35.Rules;
 using PlayMore35.Subsystems;
 using PlayMore35.UI;
@@ -286,7 +288,7 @@ namespace PlayMore35.Tests {
         [TestMethod]
         public void ValidateProgressionChoice_FirstLevelClass_PrerequisitesEvaluatedAgainstLevel0State() {
             var fakeCatalog = new FakeRulesCatalog(inner: catalog);
-            var reqClass = new CharacterClass("Berserker", prerequisites: "STR 14");
+            var reqClass = new CharacterClass("Berserker", prerequisites: PrerequisiteSet.FromJson(JArray.Parse(@"[{""type"":""stat"",""stat"":""STR score"",""min"":14}]")));
             fakeCatalog.ClassesMap["Berserker"] = reqClass;
 
             // Character with base STR 12 at level 0 (human)
@@ -325,7 +327,12 @@ namespace PlayMore35.Tests {
         [TestMethod]
         public void ValidateProgressionChoice_ClassChoiceAtLevelL_EvaluatesAgainstLevelLMinus1_NoLeakageOfLevelLBenefits() {
             var fakeCatalog = new FakeRulesCatalog(inner: catalog);
-            var prcClass = new CharacterClass("Prestige Champion", prerequisites: "Base attack bonus +4, STR 14, Power Attack, Jump 4 ranks");
+            var prcClass = new CharacterClass("Prestige Champion", prerequisites: PrerequisiteSet.FromJson(JArray.Parse(@"[
+                {""type"":""stat"",""stat"":""Base attack bonus"",""min"":4},
+                {""type"":""stat"",""stat"":""STR score"",""min"":14},
+                {""type"":""feat"",""name"":""Power Attack""},
+                {""type"":""stat"",""stat"":""Jump ranks"",""min"":4}
+            ]")));
             fakeCatalog.ClassesMap["Prestige Champion"] = prcClass;
 
             // Character has 4 levels: 3 levels Fighter, 4th level Fighter.
@@ -376,7 +383,7 @@ namespace PlayMore35.Tests {
         [TestMethod]
         public void ValidateProgressionChoice_ClassChoice_DualPassItemQualification_CategorizesAsItemDependent() {
             var fakeCatalog = new FakeRulesCatalog(inner: catalog);
-            var prcClass = new CharacterClass("Iron Mind", prerequisites: "STR 14");
+            var prcClass = new CharacterClass("Iron Mind", prerequisites: PrerequisiteSet.FromJson(JArray.Parse(@"[{""type"":""stat"",""stat"":""STR score"",""min"":14}]")));
             fakeCatalog.ClassesMap["Iron Mind"] = prcClass;
 
             var gauntlets = new Item(
@@ -417,7 +424,7 @@ namespace PlayMore35.Tests {
         [TestMethod]
         public void ValidateProgressionChoice_ClassChoice_PartialItemImprovement_RemainsUnmet() {
             var fakeCatalog = new FakeRulesCatalog(inner: catalog);
-            var prcClass = new CharacterClass("Iron Mind", prerequisites: "STR 16");
+            var prcClass = new CharacterClass("Iron Mind", prerequisites: PrerequisiteSet.FromJson(JArray.Parse(@"[{""type"":""stat"",""stat"":""STR score"",""min"":16}]")));
             fakeCatalog.ClassesMap["Iron Mind"] = prcClass;
 
             var gauntlets = new Item(
@@ -926,6 +933,96 @@ namespace PlayMore35.Tests {
             Assert.AreEqual(WarningKind.ItemDependent, warnings[0].Kind, "Prerequisite satisfied by gear must be categorized as ItemDependent on snapshot session.");
             Assert.AreEqual(ValidationCategory.Prerequisite, warnings[0].Category);
             StringAssert.Contains(warnings[0].Message, "Requires 1 Devoted Spirit maneuver, but only 0 known");
+        }
+
+        // Source: Complete Warrior, p. 16 ("Meeting Class Prerequisites"); ADR-0017, ADR-0037
+        [TestMethod]
+        public void ValidateProgressionChoices_ClassAndModifications_CombinatorDualPassAndTiming_MatchSingleEvaluation() {
+            var fakeCatalog = new FakeRulesCatalog(inner: catalog);
+
+            // Class with `any` combinator: STR 14 OR DEX 14
+            fakeCatalog.ClassesMap["AgileOrMighty"] = new CharacterClass(
+                name: "AgileOrMighty",
+                prerequisites: PrerequisiteSet.FromJson(JArray.Parse(@"[
+                    { ""type"": ""any"", ""clauses"": [
+                        { ""type"": ""stat"", ""stat"": ""STR score"", ""min"": 14 },
+                        { ""type"": ""stat"", ""stat"": ""DEX score"", ""min"": 14 }
+                    ] }
+                ]")));
+
+            // ClassVariant with STR 14 (evaluated at L - 1)
+            fakeCatalog.ClassVariantsMap["mighty_variant"] = new ClassVariant(
+                id: "mighty_variant",
+                name: "Mighty Variant",
+                baseClass: "Fighter",
+                prerequisites: PrerequisiteSet.FromJson(JArray.Parse(@"[{""type"":""stat"",""stat"":""STR score"",""min"":14}]")));
+
+            // ACF with Jump 2 ranks (evaluated at L)
+            fakeCatalog.FeatureModificationsMap["leaping_acf"] = new FeatureModification(
+                id: "leaping_acf",
+                name: "Leaping Trade",
+                classes: new[] { "Fighter" },
+                levels: new[] { 2 },
+                prerequisites: PrerequisiteSet.FromJson(JArray.Parse(@"[{""type"":""stat"",""stat"":""Jump ranks"",""min"":2}]")));
+
+            // SubstitutionLevelSet with Jump 2 ranks (evaluated at L - 1)
+            fakeCatalog.SubstitutionLevelsMap["leaping_sub"] = new SubstitutionLevelSet(
+                id: "leaping_sub",
+                name: "Leaping Sub",
+                baseClass: "Fighter",
+                prerequisites: PrerequisiteSet.FromJson(JArray.Parse(@"[{""type"":""stat"",""stat"":""Jump ranks"",""min"":2}]")),
+                levels: new[] { new SubstitutionLevelEntry(level: 2) });
+
+            fakeCatalog.ItemsMap["Gauntlets of Ogre Power"] = new Item(
+                ItemSlotKind.HANDS,
+                new Effect("Gauntlets of Ogre Power")
+                    .AddModifier(Constants.STR_SCORE, new Modifier(2, ModifierTypes.ENHANCEMENT)),
+                "+2 enhancement bonus to Strength",
+                weight: 1);
+
+            var character = new Character {
+                race = "human",
+                classLevels = new List<string> { "Fighter", "Fighter" }
+            };
+            character.assignedAbilityScores["STR"] = 12;
+            character.assignedAbilityScores["DEX"] = 10;
+            // 1 rank at level 1, 1 rank at level 2 -> 1 at L-1 (level 1), 2 at L (level 2)
+            character.skillRanks["Jump"] = new List<int> { 1, 1 };
+            character.equipped.SlottedItems[Equipped.Slot.HANDS] = "Gauntlets of Ogre Power";
+
+            ICharacterSession session = new CharacterSession(character, fakeCatalog);
+
+            // Batch class validation: AgileOrMighty satisfied via gear -> ItemDependent; Fighter -> 0 warnings
+            var classTemplate = new ProgressionChoiceContext(ProgressionChoiceDomain.Class, "", acquisitionLevel: 2);
+            var classBatch = session.ValidateProgressionChoices(classTemplate, new[] { "Fighter", "AgileOrMighty" });
+            Assert.AreEqual(0, classBatch["Fighter"].Count);
+            Assert.AreEqual(1, classBatch["AgileOrMighty"].Count);
+            Assert.AreEqual(WarningKind.ItemDependent, classBatch["AgileOrMighty"][0].Kind);
+            Assert.AreEqual(ValidationCategory.Prerequisite, classBatch["AgileOrMighty"][0].Category);
+
+            var classSingle = session.ValidateProgressionChoice(new ProgressionChoiceContext(ProgressionChoiceDomain.Class, "AgileOrMighty", acquisitionLevel: 2));
+            CollectionAssert.AreEqual(classBatch["AgileOrMighty"].ToList(), classSingle.ToList());
+
+            // Batch ClassModification validation:
+            // - mighty_variant (L-1): STR 12 intrinsic, 14 equipped -> ItemDependent
+            // - leaping_sub (L-1): Jump 1 rank at level 1 -> Unmet
+            // - leaping_acf (L): Jump 2 ranks at level 2 -> Met (0 warnings)
+            var modTemplate = new ProgressionChoiceContext(
+                ProgressionChoiceDomain.ClassModification,
+                "",
+                acquisitionLevel: 2,
+                slot: ProgressionSlotKey.Class("Fighter", 2));
+            var modBatch = session.ValidateProgressionChoices(modTemplate, new[] { "mighty_variant", "leaping_sub", "leaping_acf" });
+
+            Assert.AreEqual(1, modBatch["mighty_variant"].Count);
+            Assert.AreEqual(WarningKind.ItemDependent, modBatch["mighty_variant"][0].Kind);
+            Assert.AreEqual(1, modBatch["leaping_sub"].Count);
+            Assert.AreEqual(WarningKind.Unmet, modBatch["leaping_sub"][0].Kind);
+            Assert.AreEqual(0, modBatch["leaping_acf"].Count, "ACF evaluates at level L and must see level 2 skill ranks.");
+
+            var variantSingle = session.ValidateProgressionChoice(new ProgressionChoiceContext(
+                ProgressionChoiceDomain.ClassModification, "mighty_variant", acquisitionLevel: 2, slot: ProgressionSlotKey.Class("Fighter", 2)));
+            CollectionAssert.AreEqual(modBatch["mighty_variant"].ToList(), variantSingle.ToList());
         }
     }
 }

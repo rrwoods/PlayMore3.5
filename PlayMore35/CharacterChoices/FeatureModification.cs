@@ -3,6 +3,7 @@ using System.Collections.Generic;
 using System.Linq;
 using Newtonsoft.Json.Linq;
 using PlayMore35.Global;
+using PlayMore35.Prerequisites;
 
 namespace PlayMore35.CharacterChoices {
     /// <summary>
@@ -89,7 +90,7 @@ namespace PlayMore35.CharacterChoices {
         public bool IsFeatureVariant { get; }
         public IReadOnlyList<string> Classes { get; }
         public IReadOnlyList<int> Levels { get; }
-        public string Prerequisites { get; }
+        public PrerequisiteSet Prerequisites { get; }
         public string Description { get; }
         public IReadOnlyList<string> ReplacesFeatures { get; }
         public IReadOnlyList<ClassFeature> AddsFeatures { get; }
@@ -107,7 +108,7 @@ namespace PlayMore35.CharacterChoices {
             bool isFeatureVariant = false,
             IEnumerable<string>? classes = null,
             IEnumerable<int>? levels = null,
-            string? prerequisites = null,
+            PrerequisiteSet? prerequisites = null,
             string? description = null,
             IEnumerable<string>? replacesFeatures = null,
             IEnumerable<ClassFeature>? addsFeatures = null,
@@ -127,7 +128,7 @@ namespace PlayMore35.CharacterChoices {
                 .Where(l => l >= 1)
                 .ToList()
                 .AsReadOnly();
-            Prerequisites = prerequisites ?? "";
+            Prerequisites = prerequisites ?? PrerequisiteSet.None;
             Description = description ?? "";
             ReplacesFeatures = (replacesFeatures ?? Array.Empty<string>())
                 .Where(f => !string.IsNullOrWhiteSpace(f))
@@ -166,7 +167,7 @@ namespace PlayMore35.CharacterChoices {
                 isFeatureVariant: (bool?)json["is_feature_variant"] ?? false,
                 classes: json["classes"]?.Select(x => (string?)x ?? ""),
                 levels: json["levels"]?.Select(x => (int)x),
-                prerequisites: (string?)json["prerequisites"],
+                prerequisites: PrerequisiteSet.FromJson(json["prerequisites"]),
                 description: (string?)json["description"],
                 replacesFeatures: json["replaces_features"]?.Select(x => (string?)x ?? ""),
                 addsFeatures: json["adds_features"] is JArray addArr
@@ -291,8 +292,8 @@ namespace PlayMore35.CharacterChoices {
             if (Levels.Count > 0) {
                 json["levels"] = new JArray(Levels);
             }
-            if (!string.IsNullOrWhiteSpace(Prerequisites)) {
-                json["prerequisites"] = Prerequisites;
+            if (!Prerequisites.IsEmpty) {
+                json["prerequisites"] = Prerequisites.ToJson();
             }
             if (!string.IsNullOrWhiteSpace(Description)) {
                 json["description"] = Description;

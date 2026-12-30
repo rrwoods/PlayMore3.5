@@ -4,6 +4,7 @@ using System.Linq;
 using Newtonsoft.Json.Linq;
 using PlayMore35.Effects;
 using PlayMore35.Items;
+using PlayMore35.Prerequisites;
 using PlayMore35.Subsystems;
 
 namespace PlayMore35.CharacterChoices {
@@ -11,7 +12,7 @@ namespace PlayMore35.CharacterChoices {
         public enum BonusProgression { NONE, SLOW, MEDIUM, FAST };
 
         public string Name = "";
-        public string Prerequisites = "";
+        public PrerequisiteSet Prerequisites { get; } = PrerequisiteSet.None;
         public int HitDie = 4;
         public List<string> Tags = new List<string>();
         public List<string> ClassSkills = new List<string>();
@@ -53,7 +54,6 @@ namespace PlayMore35.CharacterChoices {
         public JToken ToJson() {
             JObject json = new JObject(
                 new JProperty("name", Name),
-                new JProperty("prerequisites", Prerequisites),
                 new JProperty("hit die", HitDie),
                 new JProperty("class skills", new JArray(ClassSkills)),
                 new JProperty("skill points", SkillPoints),
@@ -69,6 +69,9 @@ namespace PlayMore35.CharacterChoices {
                     new JArray(level.Select(feature => feature.ToJson()))
                 )))
             );
+            if (!Prerequisites.IsEmpty) {
+                json["prerequisites"] = Prerequisites.ToJson();
+            }
             if (Tags.Any()) {
                 json["tags"] = new JArray(Tags);
             }
@@ -121,7 +124,7 @@ namespace PlayMore35.CharacterChoices {
 
         public CharacterClass(
             string name = "",
-            string prerequisites = "",
+            PrerequisiteSet? prerequisites = null,
             int hitDie = 4,
             int skillPoints = 2,
             BonusProgression baseAttackBonus = BonusProgression.SLOW,
@@ -138,7 +141,7 @@ namespace PlayMore35.CharacterChoices {
             IEnumerable<string>? tags = null,
             IDictionary<string, SubsystemFeature>? subsystems = null) {
             Name = name ?? "";
-            Prerequisites = prerequisites ?? "";
+            Prerequisites = prerequisites ?? PrerequisiteSet.None;
             HitDie = hitDie;
             SkillPoints = skillPoints;
             BaseAttackBonus = baseAttackBonus;
@@ -167,7 +170,7 @@ namespace PlayMore35.CharacterChoices {
         public CharacterClass(JObject json)
             : this(
                 (string)json["name"],
-                (string)json["prerequisites"],
+                PrerequisiteSet.FromJson(json["prerequisites"]),
                 (int)json["hit die"],
                 (int)json["skill points"],
                 (BonusProgression)Enum.Parse(typeof(BonusProgression), (string)json["base attack bonus"], false),

@@ -5,6 +5,7 @@ using System.Linq;
 using PlayMore35.CharacterChoices;
 using PlayMore35.Effects;
 using PlayMore35.Items;
+using PlayMore35.Prerequisites;
 using PlayMore35.Rules;
 using PlayMore35.Subsystems;
 using static PlayMore35.Effects.Constants;
@@ -1188,22 +1189,41 @@ namespace PlayMore35.Global {
             if (IsClassChoiceContext(templateContext)) {
                 int evalLevel = GetClassEvalLevel(templateContext);
                 var classOverlay = new SnapshotOverlay(validatingSlot: templateContext.Slot);
-                var (classIntrinsicP, classIntrinsicD) = LevelSnapshotSlicer.DeriveSnapshot(
-                    physical, catalog, evalLevel, includeEquipped: false, includeFeats: true, classOverlay);
+                PhysicalState? classIntrinsicP = null;
+                DynamicState? classIntrinsicD = null;
                 PhysicalState? classEquippedP = null;
                 DynamicState? classEquippedD = null;
 
                 foreach (var value in distinctValues) {
-                    var intrinsicWarnings = ClassPrerequisiteEvaluator.Evaluate(classIntrinsicP, classIntrinsicD, catalog, value);
-                    if (intrinsicWarnings.Count == 0) {
+                    if (!catalog.TryGetClass(value, out var classDef)) {
+                        results[value] = new List<ValidationWarning> {
+                            new ValidationWarning($"Class '{value}' is not recognized.", ValidationCategory.Invalid)
+                        }.AsReadOnly();
+                        continue;
+                    }
+
+                    if (classDef.Prerequisites.IsEmpty) {
                         results[value] = Array.Empty<ValidationWarning>();
+                        continue;
+                    }
+
+                    if (classIntrinsicP == null || classIntrinsicD == null) {
+                        (classIntrinsicP, classIntrinsicD) = LevelSnapshotSlicer.DeriveSnapshot(
+                            physical, catalog, evalLevel, includeEquipped: false, includeFeats: true, classOverlay);
+                    }
+
+                    var intrinsicResult = classDef.Prerequisites.Evaluate(
+                        PrerequisiteEvaluationContext.FromState(classIntrinsicP, classIntrinsicD, catalog));
+                    if (intrinsicResult.IsIntrinsicallySatisfied) {
+                        results[value] = intrinsicResult.ToWarnings();
                     } else {
                         if (classEquippedP == null || classEquippedD == null) {
                             (classEquippedP, classEquippedD) = LevelSnapshotSlicer.DeriveSnapshot(
                                 physical, catalog, evalLevel, includeEquipped: true, includeFeats: true, classOverlay);
                         }
-                        var equippedWarnings = ClassPrerequisiteEvaluator.Evaluate(classEquippedP, classEquippedD, catalog, value);
-                        results[value] = MergeDualPassWarnings(intrinsicWarnings, equippedWarnings);
+                        var equippedResult = classDef.Prerequisites.Evaluate(
+                            PrerequisiteEvaluationContext.FromState(classEquippedP, classEquippedD, catalog));
+                        results[value] = PrerequisiteResult.CombineDualPass(intrinsicResult, equippedResult).ToWarnings();
                     }
                 }
                 return results;
@@ -1215,23 +1235,31 @@ namespace PlayMore35.Global {
                 var equippedCache = new Dictionary<int, (PhysicalState P, DynamicState D)>();
 
                 foreach (var value in distinctValues) {
+                    if (!TryResolveModificationPrerequisites(value, out var prerequisites) || prerequisites.IsEmpty) {
+                        results[value] = Array.Empty<ValidationWarning>();
+                        continue;
+                    }
+
                     int evalLevel = GetClassModificationEvalLevel(templateContext, value);
                     if (!intrinsicCache.TryGetValue(evalLevel, out var intrinsic)) {
                         intrinsic = LevelSnapshotSlicer.DeriveSnapshot(
                             physical, catalog, evalLevel, includeEquipped: false, includeFeats: true, modOverlay);
                         intrinsicCache[evalLevel] = intrinsic;
                     }
-                    var intrinsicWarnings = ClassPrerequisiteEvaluator.EvaluateModification(intrinsic.P, intrinsic.D, catalog, value);
-                    if (intrinsicWarnings.Count == 0) {
-                        results[value] = Array.Empty<ValidationWarning>();
+
+                    var intrinsicResult = prerequisites.Evaluate(
+                        PrerequisiteEvaluationContext.FromState(intrinsic.P, intrinsic.D, catalog));
+                    if (intrinsicResult.IsIntrinsicallySatisfied) {
+                        results[value] = intrinsicResult.ToWarnings();
                     } else {
                         if (!equippedCache.TryGetValue(evalLevel, out var equipped)) {
                             equipped = LevelSnapshotSlicer.DeriveSnapshot(
                                 physical, catalog, evalLevel, includeEquipped: true, includeFeats: true, modOverlay);
                             equippedCache[evalLevel] = equipped;
                         }
-                        var equippedWarnings = ClassPrerequisiteEvaluator.EvaluateModification(equipped.P, equipped.D, catalog, value);
-                        results[value] = MergeDualPassWarnings(intrinsicWarnings, equippedWarnings);
+                        var equippedResult = prerequisites.Evaluate(
+                            PrerequisiteEvaluationContext.FromState(equipped.P, equipped.D, catalog));
+                        results[value] = PrerequisiteResult.CombineDualPass(intrinsicResult, equippedResult).ToWarnings();
                     }
                 }
                 return results;
@@ -1463,15 +1491,39 @@ namespace PlayMore35.Global {
         }
 
         private IReadOnlyList<ValidationWarning> ValidateClassProgressionChoice(ProgressionChoiceContext context) {
+            if (!catalog.TryGetClass(context.ChoiceValue, out var classDef)) {
+                return new List<ValidationWarning> {
+                    new ValidationWarning($"Class '{context.ChoiceValue}' is not recognized.", ValidationCategory.Invalid)
+                }.AsReadOnly();
+            }
+
             int evalLevel = GetClassEvalLevel(context);
-            return EvaluateDualPass(
+            return EvaluatePrerequisiteSetDualPass(
                 evalLevel,
-                (p, d) => ClassPrerequisiteEvaluator.Evaluate(p, d, catalog, context.ChoiceValue),
+                classDef.Prerequisites,
                 new SnapshotOverlay(validatingSlot: context.Slot));
         }
 
+        private bool TryResolveModificationPrerequisites(string modificationId, out PrerequisiteSet prerequisites) {
+            if (catalog.TryGetClassVariant(modificationId, out var variant)) {
+                prerequisites = variant.Prerequisites;
+                return true;
+            }
+            if (catalog.TryGetSubstitutionLevel(modificationId, out var subSet)) {
+                prerequisites = subSet.Prerequisites;
+                return true;
+            }
+            if (catalog.TryGetFeatureModification(modificationId, out var featMod)) {
+                prerequisites = featMod.Prerequisites;
+                return true;
+            }
+            prerequisites = PrerequisiteSet.None;
+            return false;
+        }
+
         private int GetClassModificationEvalLevel(ProgressionChoiceContext context, string modificationId) {
-            if (catalog.TryGetSubstitutionLevel(modificationId, out _)) {
+            if (catalog.TryGetClassVariant(modificationId, out _) ||
+                catalog.TryGetSubstitutionLevel(modificationId, out _)) {
                 return GetClassEvalLevel(context);
             }
             int acquisitionLevel = context.AcquisitionLevel;
@@ -1485,11 +1537,52 @@ namespace PlayMore35.Global {
         }
 
         private IReadOnlyList<ValidationWarning> ValidateClassModificationChoice(ProgressionChoiceContext context) {
+            if (!TryResolveModificationPrerequisites(context.ChoiceValue, out var prerequisites)) {
+                return Array.Empty<ValidationWarning>();
+            }
+
             int evalLevel = GetClassModificationEvalLevel(context, context.ChoiceValue);
-            return EvaluateDualPass(
+            return EvaluatePrerequisiteSetDualPass(
                 evalLevel,
-                (p, d) => ClassPrerequisiteEvaluator.EvaluateModification(p, d, catalog, context.ChoiceValue),
+                prerequisites,
                 new SnapshotOverlay(validatingSlot: context.Slot));
+        }
+
+        private IReadOnlyList<ValidationWarning> EvaluatePrerequisiteSetDualPass(
+            int evalLevel,
+            PrerequisiteSet prerequisites,
+            SnapshotOverlay? overlay = null) {
+            if (prerequisites.IsEmpty) {
+                return Array.Empty<ValidationWarning>();
+            }
+
+            int totalLevels = character.classLevels.Count;
+            if (evalLevel >= 0 && evalLevel <= totalLevels) {
+                bool hasOverlay = overlay != null &&
+                    (overlay.ValidatingSlot != null ||
+                     (overlay.OverlayAssignments != null && overlay.OverlayAssignments.Any()) ||
+                     (overlay.CurrentChoices != null && overlay.CurrentChoices.Any()));
+                SnapshotOverlay? effectiveOverlay = hasOverlay ? overlay : null;
+
+                var (intrinsicPhysical, intrinsicDynamic) = LevelSnapshotSlicer.DeriveSnapshot(
+                    physical, catalog, evalLevel, includeEquipped: false, includeFeats: true, effectiveOverlay);
+                var intrinsicResult = prerequisites.Evaluate(
+                    PrerequisiteEvaluationContext.FromState(intrinsicPhysical, intrinsicDynamic, catalog));
+
+                if (intrinsicResult.IsIntrinsicallySatisfied) {
+                    return intrinsicResult.ToWarnings();
+                }
+
+                var (equippedPhysical, equippedDynamic) = LevelSnapshotSlicer.DeriveSnapshot(
+                    physical, catalog, evalLevel, includeEquipped: true, includeFeats: true, effectiveOverlay);
+                var equippedResult = prerequisites.Evaluate(
+                    PrerequisiteEvaluationContext.FromState(equippedPhysical, equippedDynamic, catalog));
+
+                return PrerequisiteResult.CombineDualPass(intrinsicResult, equippedResult).ToWarnings();
+            }
+
+            return prerequisites.Evaluate(
+                PrerequisiteEvaluationContext.FromState(physical, dynamicState, catalog)).ToWarnings();
         }
 
         private IReadOnlyList<ValidationWarning> EvaluateProgressionWarnings(

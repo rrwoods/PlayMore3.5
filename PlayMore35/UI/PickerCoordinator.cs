@@ -224,14 +224,19 @@ namespace PlayMore35.UI {
                 string capturedId = mod.Id;
                 string capturedName = mod.Name;
                 string capturedSubheader = subheader;
-                string capturedDesc = mod.Description;
+                string prereqDisplay = mod.Prerequisites.FormatDisplay();
+                string capturedDesc = string.IsNullOrWhiteSpace(prereqDisplay)
+                    ? mod.Description
+                    : (string.IsNullOrWhiteSpace(mod.Description)
+                        ? $"Prerequisites: {prereqDisplay}"
+                        : $"Prerequisites: {prereqDisplay}\n{mod.Description}");
                 IReadOnlyList<ValidationWarning> capturedWarnings = warnings;
                 var capturedAccent = mod.IsFeatureVariant ? BuildTabPalette.Steel : BuildTabPalette.Brass;
 
                 options.Add(new PickerOption(
                     id: capturedId,
                     displayName: capturedName,
-                    searchText: $"{capturedName} {capturedSubheader} {capturedDesc}",
+                    searchText: $"{capturedName} {capturedSubheader} {prereqDisplay} {mod.Description}",
                     cardFactory: () => new DetailedOptionCard(
                         capturedName,
                         capturedSubheader,
@@ -291,7 +296,19 @@ namespace PlayMore35.UI {
                     .OrderBy(c => c, StringComparer.OrdinalIgnoreCase)
                     .ToList();
                 var options = eligible
-                    .Select(c => new PickerOption(c, c, c, () => new SimpleOptionCard(c, "Eligible class")))
+                    .Select(c => {
+                        string subtitle = "Eligible class";
+                        if (session.Catalog.TryGetClass(c, out var clsDef) && !clsDef.Prerequisites.IsEmpty) {
+                            subtitle = $"Prerequisites: {clsDef.Prerequisites.FormatDisplay()}";
+                        }
+                        string capturedClass = c;
+                        string capturedSubtitle = subtitle;
+                        return new PickerOption(
+                            capturedClass,
+                            capturedClass,
+                            $"{capturedClass} {capturedSubtitle}",
+                            () => new SimpleOptionCard(capturedClass, capturedSubtitle));
+                    })
                     .ToList();
                 return new PickerSpec(title, options, showHideInvalidToggle: false);
             }

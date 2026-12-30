@@ -184,7 +184,6 @@ namespace PlayMore35.Tests {
             // CharacterClass: subsystems.martial_maneuvers is canonical, root martial_maneuvers is non-canonical fallback
             var classJson = new JObject(
                 new JProperty("name", "TestClass"),
-                new JProperty("prerequisites", ""),
                 new JProperty("hit die", 8),
                 new JProperty("class skills", new JArray()),
                 new JProperty("skill points", 2),

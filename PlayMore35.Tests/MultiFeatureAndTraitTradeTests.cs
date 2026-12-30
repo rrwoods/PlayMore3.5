@@ -62,7 +62,7 @@ namespace PlayMore35.Tests {
                 ""is_feature_variant"": false,
                 ""classes"": [ ""Druid"" ],
                 ""levels"": [ 1 ],
-                ""prerequisites"": ""Knowledge (the planes) 1 rank"",
+                ""prerequisites"": [ { ""type"": ""stat"", ""stat"": ""Knowledge (the planes) ranks"", ""min"": 1 } ],
                 ""description"": ""Replaces animal companion and wild empathy (Complete Mage, pp. 33-34)."",
                 ""replaces_features"": [ ""animal companion"", ""wild empathy"" ],
                 ""adds_features"": [
@@ -109,7 +109,7 @@ namespace PlayMore35.Tests {
             Assert.IsFalse(mod.IsFeatureVariant);
             Assert.AreEqual(0, mod.Classes.Count, "Dragonscale Husk is class-agnostic (any class granting heavy armor at 1st).");
             CollectionAssert.AreEqual(new[] { 1 }, mod.Levels.ToList());
-            Assert.AreEqual("Subtype: Dragonblood", mod.Prerequisites);
+            Assert.AreEqual("Subtype: Dragonblood", mod.Prerequisites.FormatDisplay());
             CollectionAssert.AreEqual(new[] { "HEAVY" }, mod.RequiresProficiencies.ToList());
             CollectionAssert.AreEqual(new[] { "all armor" }, mod.ReplacesProficiencies.ToList());
             Assert.AreEqual(0, mod.ReplacesFeatures.Count);

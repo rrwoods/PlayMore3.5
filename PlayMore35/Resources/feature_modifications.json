@@ -446,7 +446,12 @@
     "levels": [
       1
     ],
-    "prerequisites": "Subtype: Dragonblood",
+    "prerequisites": [
+      {
+        "type": "subtype",
+        "name": "Dragonblood"
+      }
+    ],
     "description": "Replaces all armor proficiencies (Dragon Magic, p. 12). Grow a scaly hide granting +6 AC (+1 per 3 heavy-armor class levels, max +12 at 18th) and energy resistance 5/10/15/20 at 5th/10th/15th/20th level (acid, cold, electricity, fire); treated as medium armor (max Dex +2, ACP -4).",
     "requires_proficiencies": [
       "HEAVY"

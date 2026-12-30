@@ -1,7 +1,6 @@
 [
   {
     "name": "Fighter",
-    "prerequisites": "",
     "hit die": 10,
     "class skills": [
       "Climb",
@@ -65,7 +64,6 @@
   },
   {
     "name": "Binder",
-    "prerequisites": "",
     "hit die": 8,
     "class skills": [
       "Bluff",
@@ -959,7 +957,6 @@
     "tags": [
       "adept"
     ],
-    "prerequisites": "",
     "hit die": 12,
     "class skills": [
       "Balance",
@@ -1303,7 +1300,6 @@
     "tags": [
       "adept"
     ],
-    "prerequisites": "",
     "hit die": 10,
     "class skills": [
       "Balance",
@@ -1697,7 +1693,6 @@
     "tags": [
       "adept"
     ],
-    "prerequisites": "",
     "hit die": 8,
     "class skills": [
       "Balance",
@@ -2027,7 +2022,6 @@
   },
   {
     "name": "Barbarian",
-    "prerequisites": "",
     "hit die": 12,
     "class skills": [
       "Climb",

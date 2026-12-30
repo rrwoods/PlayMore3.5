@@ -9,6 +9,7 @@ using PlayMore35.CharacterChoices;
 using PlayMore35.Effects;
 using PlayMore35.Global;
 using PlayMore35.Items;
+using PlayMore35.Prerequisites;
 using PlayMore35.Rules;
 using PlayMore35.Subsystems;
 using static PlayMore35.Effects.Constants;
@@ -886,6 +887,111 @@ namespace PlayMore35.Tests {
             CollectionAssert.AreEqual(
                 new[] { "Flame", "Frost" },
                 fake.ChoicesForKey("synthetic_aspects").ToList());
+        }
+
+        [TestMethod]
+        public void ClassAndModificationModels_StoreStructuredPrerequisiteSet_FailFastOnLegacyStrings_AndOmitWhenEmpty() {
+            // 1. Default / absent prerequisites -> PrerequisiteSet.None, omitted on ToJson()
+            var emptyClass = new CharacterClass("EmptyClass");
+            Assert.AreSame(PrerequisiteSet.None, emptyClass.Prerequisites);
+            Assert.IsNull(((JObject)emptyClass.ToJson())["prerequisites"], "Empty class prerequisites must be omitted from JSON.");
+
+            var emptyVariant = new ClassVariant("empty_var", "Empty Variant", "Fighter");
+            Assert.AreSame(PrerequisiteSet.None, emptyVariant.Prerequisites);
+            Assert.IsNull(((JObject)emptyVariant.ToJson())["prerequisites"], "Empty variant prerequisites must be omitted from JSON.");
+
+            var emptySub = new SubstitutionLevelSet("empty_sub", "Empty Sub", "Fighter");
+            Assert.AreSame(PrerequisiteSet.None, emptySub.Prerequisites);
+            Assert.IsNull(((JObject)emptySub.ToJson())["prerequisites"], "Empty substitution level prerequisites must be omitted from JSON.");
+
+            var emptyMod = new FeatureModification("empty_mod", "Empty Mod");
+            Assert.AreSame(PrerequisiteSet.None, emptyMod.Prerequisites);
+            Assert.IsNull(((JObject)emptyMod.ToJson())["prerequisites"], "Empty feature modification prerequisites must be omitted from JSON.");
+
+            // 2. Structured array round-trip
+            var classJson = JObject.Parse(@"{
+                ""name"": ""TestPrC"",
+                ""prerequisites"": [ { ""type"": ""stat"", ""stat"": ""Base attack bonus"", ""min"": 6 } ],
+                ""hit die"": 10,
+                ""skill points"": 2,
+                ""base attack bonus"": ""FAST"",
+                ""base fort save"": ""FAST"",
+                ""base ref save"": ""SLOW"",
+                ""base will save"": ""SLOW""
+            }");
+            var parsedClass = new CharacterClass(classJson);
+            Assert.AreEqual("Base attack bonus +6", parsedClass.Prerequisites.FormatDisplay());
+            var rtClass = new CharacterClass((JObject)parsedClass.ToJson());
+            Assert.AreEqual("Base attack bonus +6", rtClass.Prerequisites.FormatDisplay());
+
+            var variantJson = JObject.Parse(@"{
+                ""id"": ""test_var"",
+                ""name"": ""Test Variant"",
+                ""base_class"": ""Barbarian"",
+                ""prerequisites"": [ { ""type"": ""alignment"", ""rule"": ""non-lawful"" } ]
+            }");
+            var parsedVariant = new ClassVariant(variantJson);
+            Assert.AreEqual("Alignment: non-lawful", parsedVariant.Prerequisites.FormatDisplay());
+            var rtVariant = new ClassVariant((JObject)parsedVariant.ToJson());
+            Assert.AreEqual("Alignment: non-lawful", rtVariant.Prerequisites.FormatDisplay());
+
+            // 3. Fail-fast on legacy string inputs (ADR-0008)
+            var legacyClassJson = (JObject)classJson.DeepClone();
+            legacyClassJson["prerequisites"] = "Base attack bonus +6";
+            Assert.ThrowsException<ArgumentException>(() => new CharacterClass(legacyClassJson));
+
+            var legacyVariantJson = (JObject)variantJson.DeepClone();
+            legacyVariantJson["prerequisites"] = "Alignment: non-lawful";
+            Assert.ThrowsException<ArgumentException>(() => new ClassVariant(legacyVariantJson));
+
+            var legacySubJson = JObject.Parse(@"{ ""id"": ""s"", ""name"": ""S"", ""base_class"": ""Barbarian"", ""prerequisites"": ""Race: Goliath"" }");
+            Assert.ThrowsException<ArgumentException>(() => new SubstitutionLevelSet(legacySubJson));
+
+            var legacyModJson = JObject.Parse(@"{ ""id"": ""m"", ""name"": ""M"", ""prerequisites"": ""Subtype: Dragonblood"" }");
+            Assert.ThrowsException<ArgumentException>(() => new FeatureModification(legacyModJson));
+        }
+
+        // Source: Races of Stone, pp. 150-151; Dragon Magic, p. 12
+        [TestMethod]
+        public void ClassAndModificationCatalogs_LoadStructuredPrerequisites_WithZeroLegacyStringRemnants() {
+            var catalog = new GameRulesCatalog();
+
+            // Verify raw JSON files contain zero string-typed "prerequisites" values
+            var rawFiles = new Dictionary<string, byte[]> {
+                ["classes.json"] = Properties.Resources.classes,
+                ["class_variants.json"] = Properties.Resources.class_variants,
+                ["substitution_levels.json"] = Properties.Resources.substitution_levels,
+                ["feature_modifications.json"] = Properties.Resources.feature_modifications
+            };
+            foreach (var kvp in rawFiles) {
+                var arr = JArray.Parse(System.Text.Encoding.UTF8.GetString(kvp.Value));
+                foreach (JObject entry in arr.OfType<JObject>()) {
+                    JToken? prereq = entry["prerequisites"];
+                    if (prereq != null) {
+                        Assert.AreEqual(JTokenType.Array, prereq.Type,
+                            $"{kvp.Key} entry '{entry["name"] ?? entry["id"]}' must use a JSON array for 'prerequisites', not {prereq.Type}.");
+                        Assert.IsTrue(((JArray)prereq).Count > 0,
+                            $"{kvp.Key} entry '{entry["name"] ?? entry["id"]}' must omit empty 'prerequisites' arrays.");
+                    }
+                }
+            }
+
+            // Verify non-null PrerequisiteSet and deterministic FormatDisplay() across catalogs
+            foreach (var cls in catalog.Classes.Values) {
+                Assert.IsNotNull(cls.Prerequisites);
+            }
+            foreach (var variant in catalog.ClassVariants.Values) {
+                Assert.IsNotNull(variant.Prerequisites);
+            }
+            foreach (var sub in catalog.SubstitutionLevels.Values) {
+                Assert.IsNotNull(sub.Prerequisites);
+            }
+            foreach (var mod in catalog.FeatureModifications.Values) {
+                Assert.IsNotNull(mod.Prerequisites);
+            }
+
+            Assert.AreEqual("Race: Goliath", catalog.GetSubstitutionLevel("goliath_barbarian").Prerequisites.FormatDisplay());
+            Assert.AreEqual("Subtype: Dragonblood", catalog.GetFeatureModification("dragonscale_husk").Prerequisites.FormatDisplay());
         }
     }
 }
