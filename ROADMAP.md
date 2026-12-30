@@ -19,7 +19,7 @@ Anything in this tier that turns out not to be easy should be deferred.
 - `GiveFeat` effect: adds to an active character feat set; feat framework uses this, and effects are conditional on prerequisites via `HasFeat` check.
   - Locked bonus feats should show up as feats (that the player can't change)
 - Case-by-case prerequisite bypass: text-supported reasons (Monk bonus feats) via effect, or per-character / per-slot DM fiat waivers directly on the character sheet without requiring a campaign house-rule file (see Tier 4.4 for campaign-level house-rule prerequisite waiving).
-- Soft prerequisites: allow individual prerequisite clauses across all prerequisite-bearing content (ACFs, feats, classes, substitution levels) to be marked `"soft"` (e.g., *Drow of the Underdark* ACFs where non-drow eligibility is debatable). Show a non-intrusive informational/soft-prereq indicator on the option card inside the `Docked Picker` while browsing/selecting, without persisting a `Warning Badge` on the assigned `Progression Slot` card once selected.
+- Soft prerequisites: allow individual prerequisite clauses across all prerequisite-bearing content (ACFs, CFVs, feats, classes, substitution levels)—including class restrictions on ACFs and CFVs—to be marked `"soft"` (e.g., *Drow of the Underdark* ACFs where non-drow eligibility is debatable, and *Unearthed Arcana* feature-swapping ACFs and CFVs like *Whirling Frenzy* where class prerequisites like `Barbarian` are debatable when another class or variant grants the traded feature). Show a non-intrusive informational/soft-prereq indicator on the option card inside the `Docked Picker` while browsing/selecting, without persisting a `Warning Badge` on the assigned `Progression Slot` card once selected.
 - Feats granting feats (e.g., *Vow of Poverty*).
 
 ### The "next version" idiom
@@ -89,6 +89,13 @@ Anything in this tier that turns out not to be easy should be deferred.
 - **Open investigation — benefit-now-pay-later ACFs** (to research & `/grill-me` when tackling): Determine how ACFs that grant an upfront benefit in exchange for a deferred cost (e.g., *Shadow Shaper* / *Social Proficiency* granting Wizard class skills at 1st level in exchange for 5th/10th/15th/20th bonus feats) should behave if a character never takes the deferred class level or if a Substitution Level removes the deferred cost.
 - **Open design question — multi-ACF conflicts**: Decide how two ACFs claiming the same future feature on the same class should interact (e.g., hard-blocking the second ACF vs. letting selection order consume the feature).
 - **ADR sync**: Update [ADR-0036](docs/adr/0036-class-modification-pipeline-and-schema.md) once the revised deferred-trade model is finalized.
+
+### Grouped Swap Container Cards on `LevelDetailsControl`
+- **Separate swap header + undo from feature cards**: In the Class Features column on `LevelDetailsControl`, render every applied ACF and CFV that grants one or more `ClassFeature`s at that level as a grouped container card wrapping a dedicated swap header (`<replaced feature(s) / trait(s)> → <Mod Name>`, optional `⚠` badge, and a single `↩` undo button) around all of its gained `ClassFeatureSlotCard`s. This eliminates the awkward split where only the first gained feature shows a strikethrough header and additional gained features appear detached.
+- **Simplify `ClassFeatureSlotCard`**: Remove inline strikethrough replacement headers and per-card `↩` undo buttons from `ClassFeatureSlotCard`, keeping it a pure feature card (retaining inline choice pills and the quiet `⇄ Swap` trigger when eligible for further swapping).
+- **Zero-feature & deferred swaps**: Keep zero-feature trait-only swaps (such as *Skilled City-Dweller* or *Shadow Shaper* at Wizard 1) in the existing top strip alongside the `class-level trades …` trigger. Render later-level deferred swaps with the same grouped container card pattern (dashed steel accent, `via <Mod> (<Class> <Level>)` header, no local `↩` undo) wrapping their deferred gained feature cards.
+- **Complete picker card subheaders**: Update `PickerCoordinator` so ACF/CFV picker card subheaders list *all* replaced targets (same-level features, proficiencies, class skills, and deferred targets) rather than omitting non-feature/deferred targets whenever `replaces_features` is non-empty.
+- **ADR sync**: Update [ADR-0036](docs/adr/0036-class-modification-pipeline-and-schema.md) Section 7 to reflect the grouped container card UI.
 
 ---
 
