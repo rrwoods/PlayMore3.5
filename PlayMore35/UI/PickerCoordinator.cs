@@ -122,11 +122,7 @@ namespace PlayMore35.UI {
 
                 string prereqDisplay = feat.Prerequisites.FormatDisplay();
                 string baseDesc = feat.GetProperty<string>("description", "") ?? "";
-                string desc = string.IsNullOrWhiteSpace(prereqDisplay)
-                    ? baseDesc
-                    : (string.IsNullOrWhiteSpace(baseDesc)
-                        ? $"Prerequisites: {prereqDisplay}"
-                        : $"Prerequisites: {prereqDisplay}\n{baseDesc}");
+                string desc = PrependPrerequisites(prereqDisplay, baseDesc);
                 string capturedName = name;
                 IReadOnlyList<ValidationWarning> capturedWarnings = warnings;
                 options.Add(new PickerOption(
@@ -231,11 +227,7 @@ namespace PlayMore35.UI {
                 string capturedName = mod.Name;
                 string capturedSubheader = subheader;
                 string prereqDisplay = mod.Prerequisites.FormatDisplay();
-                string capturedDesc = string.IsNullOrWhiteSpace(prereqDisplay)
-                    ? mod.Description
-                    : (string.IsNullOrWhiteSpace(mod.Description)
-                        ? $"Prerequisites: {prereqDisplay}"
-                        : $"Prerequisites: {prereqDisplay}\n{mod.Description}");
+                string capturedDesc = PrependPrerequisites(prereqDisplay, mod.Description);
                 IReadOnlyList<ValidationWarning> capturedWarnings = warnings;
                 var capturedAccent = mod.IsFeatureVariant ? BuildTabPalette.Steel : BuildTabPalette.Brass;
 
@@ -452,11 +444,7 @@ namespace PlayMore35.UI {
                     : (elem.Type ?? "");
                 string prereqDisplay = elem.Prerequisites.FormatDisplay();
                 string baseDesc = elem.GetProperty<string>("description", "") ?? "";
-                string desc = string.IsNullOrWhiteSpace(prereqDisplay)
-                    ? baseDesc
-                    : (string.IsNullOrWhiteSpace(baseDesc)
-                        ? $"Prerequisites: {prereqDisplay}"
-                        : $"Prerequisites: {prereqDisplay}\n{baseDesc}");
+                string desc = PrependPrerequisites(prereqDisplay, baseDesc);
                 IReadOnlyList<ValidationWarning> warnings = batchWarnings.TryGetValue(elem.Name, out var w)
                     ? w
                     : Array.Empty<ValidationWarning>();
@@ -733,6 +721,15 @@ namespace PlayMore35.UI {
 
                 ClosePicker();
             }
+        }
+
+        private static string PrependPrerequisites(string prereqDisplay, string baseDesc) {
+            if (string.IsNullOrWhiteSpace(prereqDisplay)) {
+                return baseDesc;
+            }
+            return string.IsNullOrWhiteSpace(baseDesc)
+                ? $"Prerequisites: {prereqDisplay}"
+                : $"Prerequisites: {prereqDisplay}\n{baseDesc}";
         }
 
         private static PickerContext BuildPickerContext(

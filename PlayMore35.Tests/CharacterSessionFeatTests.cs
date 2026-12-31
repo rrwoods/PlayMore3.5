@@ -2088,5 +2088,39 @@ namespace PlayMore35.Tests {
                 CollectionAssert.AreEqual(single.ToList(), batch[feat].ToList(), $"Batch result for '{feat}' must match single validation.");
             }
         }
+
+        // Source: Player's Handbook, pp. 95, 102 (Greater Spell Focus, Weapon Specialization)
+        [TestMethod]
+        public void ValidateProgressionChoices_FeatBatch_ScopesCurrentChoicesToMatchingCandidateOnly() {
+            var character = new Character { race = "Human" };
+            character.classLevels.Clear();
+            for (int i = 0; i < 4; i++) character.classLevels.Add("Fighter");
+
+            var adv1 = ProgressionSlotKey.Advancement(1);
+            var adv3 = ProgressionSlotKey.Advancement(3);
+            var ftr4 = ProgressionSlotKey.Class("Fighter", 4);
+            character.feats.Add(new FeatAssignment(adv1, "Weapon Focus", new Dictionary<string, string> { { "", "Longsword" } }));
+            character.feats.Add(new FeatAssignment(adv3, "Spell Focus", new Dictionary<string, string> { { "", "evocation" } }));
+
+            var session = new CharacterSession(character, catalog);
+
+            // templateContext carries CurrentChoices for "Weapon Specialization" bound to "Greataxe" (which fails WF check).
+            // Unrelated candidate "Greater Spell Focus" must NOT inherit "Greataxe" and must unify unbound on "evocation".
+            var template = new ProgressionChoiceContext(
+                ProgressionChoiceDomain.Feat,
+                "Weapon Specialization",
+                acquisitionLevel: 4,
+                slot: ftr4,
+                currentChoices: new Dictionary<string, string> { { "", "Greataxe" } });
+
+            var batch = session.ValidateProgressionChoices(template, new[] { "Weapon Specialization", "Greater Spell Focus" });
+
+            Assert.AreEqual(1, batch["Weapon Specialization"].Count,
+                "Matching candidate 'Weapon Specialization' should preserve CurrentChoices ('Greataxe') and fail Weapon Focus.");
+            StringAssert.Contains(batch["Weapon Specialization"][0].Message, "Weapon Focus");
+
+            Assert.AreEqual(0, batch["Greater Spell Focus"].Count,
+                $"Unrelated candidate 'Greater Spell Focus' must evaluate unbound without inheriting 'Greataxe', got: {string.Join("; ", batch["Greater Spell Focus"].Select(w => w.Message))}");
+        }
     }
 }

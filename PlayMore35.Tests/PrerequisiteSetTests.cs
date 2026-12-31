@@ -318,6 +318,46 @@ namespace PlayMore35.Tests {
         }
 
         [TestMethod]
+        public void CombineDualPass_UnboundChoice_AlignsIntrinsicResultToEquippedWinningWitness() {
+            // Binder is proficient with Dagger (simple), NOT Bastard Sword (exotic), and has Weapon Focus (Bastard Sword).
+            // With availableChoices = ["Dagger", "Bastard Sword"], intrinsic evaluation ties at 1 unmet clause each:
+            //   - "Dagger":        proficiency = Met,   feat = Unmet
+            //   - "Bastard Sword": proficiency = Unmet, feat = Met
+            // Equipped pass grants Bastard Sword proficiency, so equipped succeeds on witness "Bastard Sword".
+            // CombineDualPass must align intrinsic to "Bastard Sword" so proficiency is ItemDependent and feat is Met.
+            var intrinsicChar = CreateBaseCharacter(classes: new[] { "Binder" });
+            intrinsicChar.feats.Add(new FeatAssignment(
+                ProgressionSlotKey.Advancement(1),
+                "Weapon Focus",
+                new Dictionary<string, string> { ["weapon"] = "Bastard Sword" }));
+
+            var equippedChar = CreateBaseCharacter(classes: new[] { "Binder" });
+            equippedChar.feats.Add(new FeatAssignment(
+                ProgressionSlotKey.Advancement(1),
+                "Weapon Focus",
+                new Dictionary<string, string> { ["weapon"] = "Bastard Sword" }));
+            equippedChar.feats.Add(new FeatAssignment(
+                ProgressionSlotKey.Advancement(3),
+                "Exotic Weapon Proficiency",
+                new Dictionary<string, string> { ["weapon"] = "Bastard Sword" }));
+
+            var prereqSet = PrerequisiteSet.FromJson(JArray.Parse(@"[
+                { ""type"": ""proficiency"", ""category"": ""weapon"", ""target"": ""$choice"" },
+                { ""type"": ""feat"", ""name"": ""Weapon Focus"", ""choice"": ""$choice"" }
+            ]"));
+
+            var candidate = new CandidateContext(availableChoices: new[] { "Dagger", "Bastard Sword" });
+            var intrinsicRes = prereqSet.Evaluate(CreateContext(intrinsicChar, candidate));
+            var equippedRes = prereqSet.Evaluate(CreateContext(equippedChar, candidate));
+            var combined = PrerequisiteResult.CombineDualPass(intrinsicRes, equippedRes);
+
+            Assert.IsTrue(combined.IsSatisfied);
+            Assert.IsFalse(combined.IsIntrinsicallySatisfied);
+            Assert.AreEqual(ClauseStatus.ItemDependent, combined.Clauses[0].Status, "Proficiency should be ItemDependent on aligned witness 'Bastard Sword'.");
+            Assert.AreEqual(ClauseStatus.Met, combined.Clauses[1].Status, "Weapon Focus (Bastard Sword) was intrinsically Met.");
+        }
+
+        [TestMethod]
         public void Evaluate_FeaturePredicate_SupportsDirectFeatureAndCfvCountsAs() {
             var fighter = CreateBaseCharacter(classes: new[] { "Fighter" });
             var barbWithWhirlingFrenzy = CreateBaseCharacter(classes: new[] { "Barbarian" });

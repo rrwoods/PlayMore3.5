@@ -49,18 +49,20 @@ namespace PlayMore35.Prerequisites {
                 childResults.Add(Clauses[i].Evaluate(context, $"{clauseId}.{i}"));
             }
 
-            ClauseStatus status;
-            if (childResults.Any(c => c.Status == ClauseStatus.Unmet)) {
-                status = ClauseStatus.Unmet;
-            } else if (childResults.Any(c => c.Status == ClauseStatus.ItemDependent)) {
-                status = ClauseStatus.ItemDependent;
-            } else if (childResults.All(c => c.Status == ClauseStatus.Advisory)) {
-                status = ClauseStatus.Advisory;
-            } else {
-                status = ClauseStatus.Met;
-            }
+            return new ClauseResult(clauseId, Kind, ReduceStatus(childResults), FormatDisplay(), null, childResults);
+        }
 
-            return new ClauseResult(clauseId, Kind, status, FormatDisplay(), null, childResults);
+        internal static ClauseStatus ReduceStatus(IReadOnlyList<ClauseResult> children) {
+            if (children.Any(c => c.Status == ClauseStatus.Unmet)) {
+                return ClauseStatus.Unmet;
+            }
+            if (children.Any(c => c.Status == ClauseStatus.ItemDependent)) {
+                return ClauseStatus.ItemDependent;
+            }
+            if (children.All(c => c.Status == ClauseStatus.Advisory)) {
+                return ClauseStatus.Advisory;
+            }
+            return ClauseStatus.Met;
         }
 
         public override JToken ToJson() {
@@ -118,18 +120,20 @@ namespace PlayMore35.Prerequisites {
                 childResults.Add(Clauses[i].Evaluate(context, $"{clauseId}.{i}"));
             }
 
-            ClauseStatus status;
-            if (childResults.Any(c => c.Status == ClauseStatus.Met)) {
-                status = ClauseStatus.Met;
-            } else if (childResults.Any(c => c.Status == ClauseStatus.ItemDependent)) {
-                status = ClauseStatus.ItemDependent;
-            } else if (childResults.Any(c => c.Status == ClauseStatus.Advisory)) {
-                status = ClauseStatus.Advisory;
-            } else {
-                status = ClauseStatus.Unmet;
-            }
+            return new ClauseResult(clauseId, Kind, ReduceStatus(childResults), FormatDisplay(), null, childResults);
+        }
 
-            return new ClauseResult(clauseId, Kind, status, FormatDisplay(), null, childResults);
+        internal static ClauseStatus ReduceStatus(IReadOnlyList<ClauseResult> children) {
+            if (children.Any(c => c.Status == ClauseStatus.Met)) {
+                return ClauseStatus.Met;
+            }
+            if (children.Any(c => c.Status == ClauseStatus.ItemDependent)) {
+                return ClauseStatus.ItemDependent;
+            }
+            if (children.Any(c => c.Status == ClauseStatus.Advisory)) {
+                return ClauseStatus.Advisory;
+            }
+            return ClauseStatus.Unmet;
         }
 
         public override JToken ToJson() {

@@ -9,6 +9,20 @@ using PlayMore35.Rules;
 using PlayMore35.Subsystems;
 
 namespace PlayMore35.Prerequisites {
+    internal readonly struct SubsystemFloorSpec {
+        public string SubsystemId { get; }
+        public string? PropertyName { get; }
+        public string? PropertyValue { get; }
+        public string? Unit { get; }
+
+        public SubsystemFloorSpec(string subsystemId, string? propertyName, string? propertyValue, string? unit) {
+            SubsystemId = subsystemId;
+            PropertyName = propertyName;
+            PropertyValue = propertyValue;
+            Unit = unit;
+        }
+    }
+
     internal interface IPrerequisiteStateView {
         int GetStatValue(string statName);
         bool HasFeat(string featName, string? choice = null);
@@ -22,12 +36,7 @@ namespace PlayMore35.Prerequisites {
         IReadOnlyList<string> Subtypes { get; }
         string Alignment { get; }
         int CountSubsystemElements(string subsystemId, string? propertyName, string? propertyValue, CandidateContext candidate);
-        bool TryGetSubsystemFloorSpec(
-            CandidateContext candidate,
-            out string subsystemId,
-            out string? propertyName,
-            out string? propertyValue,
-            out string? unit);
+        bool TryGetSubsystemFloorSpec(CandidateContext candidate, out SubsystemFloorSpec spec);
     }
 
     internal sealed class SessionStateView : IPrerequisiteStateView {
@@ -99,16 +108,8 @@ namespace PlayMore35.Prerequisites {
                 candidate);
         }
 
-        public bool TryGetSubsystemFloorSpec(
-            CandidateContext candidate,
-            out string subsystemId,
-            out string? propertyName,
-            out string? propertyValue,
-            out string? unit) {
-            subsystemId = string.Empty;
-            propertyName = null;
-            propertyValue = null;
-            unit = null;
+        public bool TryGetSubsystemFloorSpec(CandidateContext candidate, out SubsystemFloorSpec spec) {
+            spec = default;
             return false;
         }
     }
@@ -409,21 +410,8 @@ namespace PlayMore35.Prerequisites {
             return resolvedNames.Count;
         }
 
-        public static SubsystemElement? FindElement(SubsystemDefinition definition, string? elementName) {
-            if (definition == null || string.IsNullOrWhiteSpace(elementName)) {
-                return null;
-            }
-            if (definition.Elements.TryGetValue(elementName!, out var exact)) {
-                return exact;
-            }
-            foreach (var kvp in definition.Elements) {
-                if (string.Equals(kvp.Key, elementName, StringComparison.OrdinalIgnoreCase) ||
-                    string.Equals(kvp.Value.Name, elementName, StringComparison.OrdinalIgnoreCase)) {
-                    return kvp.Value;
-                }
-            }
-            return null;
-        }
+        public static SubsystemElement? FindElement(SubsystemDefinition definition, string? elementName) =>
+            FindByKeyOrName(definition?.Elements, elementName, e => e.Name);
 
         private static bool IsExcludedSlot(
             SubsystemSlot slot,
@@ -445,42 +433,28 @@ namespace PlayMore35.Prerequisites {
             return excludeSlot.Kind != SlotKind.Class;
         }
 
-        private static Weapon? FindWeapon(IRulesCatalog? catalog, string name) {
-            if (catalog == null) return null;
-            if (catalog.Weapons.TryGetValue(name, out var exact)) {
-                return exact;
-            }
-            foreach (var kvp in catalog.Weapons) {
-                if (string.Equals(kvp.Key, name, StringComparison.OrdinalIgnoreCase) ||
-                    string.Equals(kvp.Value.Name, name, StringComparison.OrdinalIgnoreCase)) {
-                    return kvp.Value;
-                }
-            }
-            return null;
-        }
+        private static Weapon? FindWeapon(IRulesCatalog? catalog, string name) =>
+            FindByKeyOrName(catalog?.Weapons, name, w => w.Name);
 
-        private static Armor? FindArmor(IRulesCatalog? catalog, string name) {
-            if (catalog == null) return null;
-            if (catalog.Armors.TryGetValue(name, out var exact)) {
-                return exact;
-            }
-            foreach (var kvp in catalog.Armors) {
-                if (string.Equals(kvp.Key, name, StringComparison.OrdinalIgnoreCase) ||
-                    string.Equals(kvp.Value.Name, name, StringComparison.OrdinalIgnoreCase)) {
-                    return kvp.Value;
-                }
-            }
-            return null;
-        }
+        private static Armor? FindArmor(IRulesCatalog? catalog, string name) =>
+            FindByKeyOrName(catalog?.Armors, name, a => a.Name);
 
-        private static Shield? FindShield(IRulesCatalog? catalog, string name) {
-            if (catalog == null) return null;
-            if (catalog.Shields.TryGetValue(name, out var exact)) {
+        private static Shield? FindShield(IRulesCatalog? catalog, string name) =>
+            FindByKeyOrName(catalog?.Shields, name, s => s.Name);
+
+        private static T? FindByKeyOrName<T>(
+            IReadOnlyDictionary<string, T>? dictionary,
+            string? name,
+            Func<T, string?> getName) where T : class {
+            if (dictionary == null || string.IsNullOrWhiteSpace(name)) {
+                return null;
+            }
+            if (dictionary.TryGetValue(name!, out var exact)) {
                 return exact;
             }
-            foreach (var kvp in catalog.Shields) {
+            foreach (var kvp in dictionary) {
                 if (string.Equals(kvp.Key, name, StringComparison.OrdinalIgnoreCase) ||
-                    string.Equals(kvp.Value.Name, name, StringComparison.OrdinalIgnoreCase)) {
+                    string.Equals(getName(kvp.Value), name, StringComparison.OrdinalIgnoreCase)) {
                     return kvp.Value;
                 }
             }

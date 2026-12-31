@@ -15,14 +15,33 @@ namespace PlayMore35.Prerequisites {
 
         public bool HasProseClauses => Clauses.Any(ContainsProse);
 
-        public PrerequisiteResult(IEnumerable<ClauseResult> clauses) {
+        internal string? ResolvedChoiceWitness { get; }
+
+        internal IReadOnlyDictionary<string, PrerequisiteResult>? UnboundWitnessResults { get; }
+
+        public PrerequisiteResult(IEnumerable<ClauseResult> clauses)
+            : this(clauses, resolvedChoiceWitness: null, unboundWitnessResults: null) {
+        }
+
+        internal PrerequisiteResult(
+            IEnumerable<ClauseResult> clauses,
+            string? resolvedChoiceWitness = null,
+            IReadOnlyDictionary<string, PrerequisiteResult>? unboundWitnessResults = null) {
             if (clauses == null) throw new ArgumentNullException(nameof(clauses));
             Clauses = clauses.ToList().AsReadOnly();
+            ResolvedChoiceWitness = resolvedChoiceWitness;
+            UnboundWitnessResults = unboundWitnessResults;
         }
 
         public static PrerequisiteResult CombineDualPass(PrerequisiteResult intrinsic, PrerequisiteResult equipped) {
             if (intrinsic == null) throw new ArgumentNullException(nameof(intrinsic));
             if (equipped == null) throw new ArgumentNullException(nameof(equipped));
+
+            if (!string.IsNullOrEmpty(equipped.ResolvedChoiceWitness) &&
+                intrinsic.UnboundWitnessResults != null &&
+                intrinsic.UnboundWitnessResults.TryGetValue(equipped.ResolvedChoiceWitness!, out var alignedIntrinsic)) {
+                intrinsic = alignedIntrinsic;
+            }
 
             if (intrinsic.Clauses.Count != equipped.Clauses.Count) {
                 throw new ArgumentException(
@@ -37,7 +56,9 @@ namespace PlayMore35.Prerequisites {
             for (int i = 0; i < intrinsic.Clauses.Count; i++) {
                 combined.Add(CombineClause(intrinsic.Clauses[i], equipped.Clauses[i]));
             }
-            return new PrerequisiteResult(combined);
+            return new PrerequisiteResult(
+                combined,
+                resolvedChoiceWitness: equipped.ResolvedChoiceWitness ?? intrinsic.ResolvedChoiceWitness);
         }
 
         public IReadOnlyList<ValidationWarning> ToWarnings() {
@@ -73,9 +94,9 @@ namespace PlayMore35.Prerequisites {
 
             ClauseStatus status;
             if (string.Equals(intrinsic.Kind, "all", StringComparison.Ordinal)) {
-                status = CombineAllStatus(combinedChildren);
+                status = AllPrerequisiteNode.ReduceStatus(combinedChildren);
             } else if (string.Equals(intrinsic.Kind, "any", StringComparison.Ordinal)) {
-                status = CombineAnyStatus(combinedChildren);
+                status = AnyPrerequisiteNode.ReduceStatus(combinedChildren);
             } else if (string.Equals(intrinsic.Kind, "not", StringComparison.Ordinal)) {
                 status = CombineDirectStatus(intrinsic.Status, equipped.Status);
             } else {
@@ -95,32 +116,6 @@ namespace PlayMore35.Prerequisites {
             }
             if (intrinsicStatus == ClauseStatus.Unmet && equippedStatus == ClauseStatus.Met) {
                 return ClauseStatus.ItemDependent;
-            }
-            return ClauseStatus.Unmet;
-        }
-
-        private static ClauseStatus CombineAllStatus(IReadOnlyList<ClauseResult> children) {
-            if (children.Any(c => c.Status == ClauseStatus.Unmet)) {
-                return ClauseStatus.Unmet;
-            }
-            if (children.Any(c => c.Status == ClauseStatus.ItemDependent)) {
-                return ClauseStatus.ItemDependent;
-            }
-            if (children.All(c => c.Status == ClauseStatus.Advisory)) {
-                return ClauseStatus.Advisory;
-            }
-            return ClauseStatus.Met;
-        }
-
-        private static ClauseStatus CombineAnyStatus(IReadOnlyList<ClauseResult> children) {
-            if (children.Any(c => c.Status == ClauseStatus.Met)) {
-                return ClauseStatus.Met;
-            }
-            if (children.Any(c => c.Status == ClauseStatus.ItemDependent)) {
-                return ClauseStatus.ItemDependent;
-            }
-            if (children.Any(c => c.Status == ClauseStatus.Advisory)) {
-                return ClauseStatus.Advisory;
             }
             return ClauseStatus.Unmet;
         }

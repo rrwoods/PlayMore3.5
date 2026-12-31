@@ -91,26 +91,17 @@ namespace PlayMore35.Prerequisites {
             return 0;
         }
 
-        public bool TryGetSubsystemFloorSpec(
-            CandidateContext candidate,
-            out string subsystemId,
-            out string? propertyName,
-            out string? propertyValue,
-            out string? unit) {
-            subsystemId = string.Empty;
-            propertyName = null;
-            propertyValue = null;
-            unit = null;
+        public bool TryGetSubsystemFloorSpec(CandidateContext candidate, out SubsystemFloorSpec spec) {
+            spec = default;
 
             if (candidate.MinimumPrerequisiteCount <= 0) {
                 return false;
             }
 
-            subsystemId = _definition.Id;
-            unit = _definition.PrerequisiteUnit;
-            propertyName = string.IsNullOrWhiteSpace(_definition.PrerequisiteProperty)
+            string? propertyName = string.IsNullOrWhiteSpace(_definition.PrerequisiteProperty)
                 ? null
                 : _definition.PrerequisiteProperty;
+            string? propertyValue = null;
 
             if (propertyName != null) {
                 var elem = PrerequisiteStateViewHelpers.FindElement(_definition, candidate.CandidateElement);
@@ -120,6 +111,7 @@ namespace PlayMore35.Prerequisites {
                 }
             }
 
+            spec = new SubsystemFloorSpec(_definition.Id, propertyName, propertyValue, _definition.PrerequisiteUnit);
             return true;
         }
     }

@@ -55,38 +55,31 @@ namespace PlayMore35.Prerequisites {
         public PrerequisiteResult Evaluate(PrerequisiteEvaluationContext context) {
             if (context == null) throw new ArgumentNullException(nameof(context));
 
-            bool hasFloor = context.State.TryGetSubsystemFloorSpec(
-                context.Candidate,
-                out string floorSubsystem,
-                out string? floorProp,
-                out string? floorVal,
-                out string? floorUnit);
+            SubsystemFloorSpec? floorSpec = context.State.TryGetSubsystemFloorSpec(context.Candidate, out var spec)
+                ? spec
+                : (SubsystemFloorSpec?)null;
 
-            if (_clauses.Count == 0 && !hasFloor) {
+            if (_clauses.Count == 0 && !floorSpec.HasValue) {
                 return PrerequisiteResult.Empty;
             }
 
             if (context.Candidate.BoundChoice == null && _clauses.Any(c => c.ContainsChoicePlaceholder)) {
-                return EvaluateUnboundChoice(context, hasFloor, floorSubsystem, floorProp, floorVal, floorUnit);
+                return EvaluateUnboundChoice(context, floorSpec);
             }
 
-            return EvaluateDirect(context, hasFloor, floorSubsystem, floorProp, floorVal, floorUnit);
+            return EvaluateDirect(context, floorSpec);
         }
 
         private PrerequisiteResult EvaluateDirect(
             PrerequisiteEvaluationContext context,
-            bool hasFloor,
-            string floorSubsystem,
-            string? floorProp,
-            string? floorVal,
-            string? floorUnit) {
-            var results = new List<ClauseResult>(_clauses.Count + (hasFloor ? 1 : 0));
+            SubsystemFloorSpec? floorSpec) {
+            var results = new List<ClauseResult>(_clauses.Count + (floorSpec.HasValue ? 1 : 0));
             bool floorAppliedToExisting = false;
 
             for (int i = 0; i < _clauses.Count; i++) {
-                if (hasFloor &&
+                if (floorSpec.HasValue &&
                     _clauses[i] is SubsystemCountPrerequisiteNode countNode &&
-                    MatchesFloor(countNode, floorSubsystem, floorProp, floorVal)) {
+                    MatchesFloor(countNode, floorSpec.Value)) {
                     floorAppliedToExisting = true;
                     results.Add(countNode.EvaluateWithMinimum(context, i.ToString(), context.Candidate.MinimumPrerequisiteCount));
                 } else {
@@ -94,13 +87,14 @@ namespace PlayMore35.Prerequisites {
                 }
             }
 
-            if (hasFloor && !floorAppliedToExisting) {
+            if (floorSpec.HasValue && !floorAppliedToExisting) {
+                var floor = floorSpec.Value;
                 var synthesized = new SubsystemCountPrerequisiteNode(
-                    floorSubsystem,
+                    floor.SubsystemId,
                     context.Candidate.MinimumPrerequisiteCount,
-                    floorProp,
-                    floorVal,
-                    floorUnit);
+                    floor.PropertyName,
+                    floor.PropertyValue,
+                    floor.Unit);
                 results.Add(synthesized.Evaluate(context, "floor"));
             }
 
@@ -109,22 +103,20 @@ namespace PlayMore35.Prerequisites {
 
         private PrerequisiteResult EvaluateUnboundChoice(
             PrerequisiteEvaluationContext context,
-            bool hasFloor,
-            string floorSubsystem,
-            string? floorProp,
-            string? floorVal,
-            string? floorUnit) {
+            SubsystemFloorSpec? floorSpec) {
             var candidates = CollectCandidates(context);
             if (candidates.Count == 0) {
-                return EvaluateDirect(context, hasFloor, floorSubsystem, floorProp, floorVal, floorUnit);
+                return EvaluateDirect(context, floorSpec);
             }
 
             PrerequisiteResult? bestResult = null;
+            string? bestWitness = null;
             int bestUnmetChoiceClauses = int.MaxValue;
+            var witnessResults = new Dictionary<string, PrerequisiteResult>(StringComparer.OrdinalIgnoreCase);
 
             foreach (var candidate in candidates) {
                 var boundContext = context.WithBoundChoice(candidate);
-                var result = EvaluateDirect(boundContext, hasFloor, floorSubsystem, floorProp, floorVal, floorUnit);
+                var result = EvaluateDirect(boundContext, floorSpec);
 
                 int unmetChoiceClauses = 0;
                 for (int i = 0; i < _clauses.Count; i++) {
@@ -134,26 +126,31 @@ namespace PlayMore35.Prerequisites {
                 }
 
                 if (unmetChoiceClauses == 0) {
-                    return result;
+                    return new PrerequisiteResult(result.Clauses, resolvedChoiceWitness: candidate);
                 }
 
+                witnessResults[candidate] = result;
                 if (unmetChoiceClauses < bestUnmetChoiceClauses) {
                     bestUnmetChoiceClauses = unmetChoiceClauses;
                     bestResult = result;
+                    bestWitness = candidate;
                 }
             }
 
-            return bestResult ?? EvaluateDirect(context, hasFloor, floorSubsystem, floorProp, floorVal, floorUnit);
+            if (bestResult != null) {
+                return new PrerequisiteResult(
+                    bestResult.Clauses,
+                    resolvedChoiceWitness: bestWitness,
+                    unboundWitnessResults: witnessResults);
+            }
+
+            return EvaluateDirect(context, floorSpec);
         }
 
-        private static bool MatchesFloor(
-            SubsystemCountPrerequisiteNode node,
-            string floorSubsystem,
-            string? floorProp,
-            string? floorVal) {
-            return string.Equals(node.Subsystem, floorSubsystem, StringComparison.OrdinalIgnoreCase) &&
-                   string.Equals(node.Property ?? string.Empty, floorProp ?? string.Empty, StringComparison.OrdinalIgnoreCase) &&
-                   string.Equals(node.Value ?? string.Empty, floorVal ?? string.Empty, StringComparison.OrdinalIgnoreCase);
+        private static bool MatchesFloor(SubsystemCountPrerequisiteNode node, SubsystemFloorSpec floorSpec) {
+            return string.Equals(node.Subsystem, floorSpec.SubsystemId, StringComparison.OrdinalIgnoreCase) &&
+                   string.Equals(node.Property ?? string.Empty, floorSpec.PropertyName ?? string.Empty, StringComparison.OrdinalIgnoreCase) &&
+                   string.Equals(node.Value ?? string.Empty, floorSpec.PropertyValue ?? string.Empty, StringComparison.OrdinalIgnoreCase);
         }
 
         internal int GetSubsystemCountMinimum(string subsystemId, string? propertyName, string? propertyValue) {
