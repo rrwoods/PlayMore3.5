@@ -9,7 +9,7 @@ using PlayMore35.Rules;
 namespace PlayMore35.Tests {
     [TestClass]
     public class AttackRoutineEvaluatorTests {
-        private CharacterSession CreateSessionWithFighter(int fighterLevel, int strScore = 14, IEnumerable<string> feats = null) {
+        private CharacterSession CreateSessionWithFighter(int fighterLevel, int strScore = 14, IEnumerable<string>? feats = null) {
             var character = new Character();
             character.classLevels.Clear();
             for (int i = 0; i < fighterLevel; i++) {
@@ -78,7 +78,7 @@ namespace PlayMore35.Tests {
             // +11 BAB + 3 STR = +14
             Assert.AreEqual(14, standard.Attacks[0].AttackBonus.bonus);
             // 2d6 + 4 (1.5x STR = 4)
-            Assert.AreEqual("2d6+4", standard.Attacks[0].BaseDamage.ToString());
+            Assert.AreEqual("2d6+4", standard.Attacks[0].BaseDamage?.ToString());
 
             // Verify Full Attack routine
             var full = routines.FirstOrDefault(r => r.ActionType == RoutineActionType.FullAttack && r.Category == RoutineCategory.PrimarySolo);
@@ -89,9 +89,9 @@ namespace PlayMore35.Tests {
             Assert.AreEqual(4, full.Attacks[2].AttackBonus.bonus);  // +4 (+14 - 10)
 
             // All attacks in full attack deal 1.5x STR
-            Assert.AreEqual("2d6+4", full.Attacks[0].BaseDamage.ToString());
-            Assert.AreEqual("2d6+4", full.Attacks[1].BaseDamage.ToString());
-            Assert.AreEqual("2d6+4", full.Attacks[2].BaseDamage.ToString());
+            Assert.AreEqual("2d6+4", full.Attacks[0].BaseDamage?.ToString());
+            Assert.AreEqual("2d6+4", full.Attacks[1].BaseDamage?.ToString());
+            Assert.AreEqual("2d6+4", full.Attacks[2].BaseDamage?.ToString());
         }
 
         // Source: Player's Handbook 3.5, p. 143, p. 160
@@ -123,8 +123,8 @@ namespace PlayMore35.Tests {
             Assert.AreEqual(1, twfRoutine.Attacks[3].AttackBonus.bonus);
 
             // Primary gets full STR (+2), Off-hand gets half STR (+1)
-            Assert.AreEqual("1d8+2", twfRoutine.Attacks[0].BaseDamage.ToString());
-            Assert.AreEqual("1d6+1", twfRoutine.Attacks[1].BaseDamage.ToString());
+            Assert.AreEqual("1d8+2", twfRoutine.Attacks[0].BaseDamage?.ToString());
+            Assert.AreEqual("1d6+1", twfRoutine.Attacks[1].BaseDamage?.ToString());
         }
 
         // Source: Player's Handbook 3.5, p. 118, p. 160
@@ -139,7 +139,7 @@ namespace PlayMore35.Tests {
             var standard = routines.FirstOrDefault(r => r.ActionType == RoutineActionType.Standard && r.Category == RoutineCategory.DoubleWeapon);
             Assert.IsNotNull(standard, "Double weapon standard routine must exist");
             Assert.AreEqual(1, standard.Attacks.Count);
-            Assert.AreEqual("1d8+3", standard.Attacks[0].BaseDamage.ToString(), "Two-handed gets 1.5x STR (+3)");
+            Assert.AreEqual("1d8+3", standard.Attacks[0].BaseDamage?.ToString(), "Two-handed gets 1.5x STR (+3)");
 
             // Double weapon TWF routine
             var twf = routines.FirstOrDefault(r => r.ActionType == RoutineActionType.FullAttack && r.Category == RoutineCategory.DoubleWeapon);
@@ -148,8 +148,8 @@ namespace PlayMore35.Tests {
             // Head 1 primary, Head 2 off-hand
             Assert.AreEqual("orc double axe", twf.Attacks[0].WeaponName);
             Assert.AreEqual("orc double axe", twf.Attacks[1].WeaponName);
-            Assert.AreEqual("1d8+2", twf.Attacks[0].BaseDamage.ToString(), "Primary head gets full STR");
-            Assert.AreEqual("1d8+1", twf.Attacks[1].BaseDamage.ToString(), "Second head treated as light gets half STR");
+            Assert.AreEqual("1d8+2", twf.Attacks[0].BaseDamage?.ToString(), "Primary head gets full STR");
+            Assert.AreEqual("1d8+1", twf.Attacks[1].BaseDamage?.ToString(), "Second head treated as light gets half STR");
         }
 
         // Source: Player's Handbook 3.5, p. 124, p. 125
@@ -235,7 +235,7 @@ namespace PlayMore35.Tests {
             var soloAttack = standard.Attacks[0];
             Assert.AreEqual(Weapon.Hand.TWO_HANDED, soloAttack.Hand, "Empty off-hand should wield one-handed weapon with two hands");
             Assert.AreEqual(Weapon.Effort.TWO_HANDED, soloAttack.Effort, "Wielding with two hands promotes effective effort to TWO_HANDED");
-            Assert.AreEqual("1d8+3", soloAttack.BaseDamage.ToString(), "Two-handed wielding gets 1.5x STR bonus (+3)");
+            Assert.AreEqual("1d8+3", soloAttack.BaseDamage?.ToString(), "Two-handed wielding gets 1.5x STR bonus (+3)");
 
             // Equipping a shield reverts morningstar to one-handed grip and effort
             EquipShield(session, "heavy wooden shield");
@@ -246,7 +246,7 @@ namespace PlayMore35.Tests {
             var shieldAttack = shieldStandard.Attacks[0];
             Assert.AreEqual(Weapon.Hand.ONE_HANDED, shieldAttack.Hand, "Shield equipped should force primary weapon to ONE_HANDED");
             Assert.AreEqual(Weapon.Effort.ONE_HANDED, shieldAttack.Effort, "Shield equipped keeps effort as ONE_HANDED");
-            Assert.AreEqual("1d8+2", shieldAttack.BaseDamage.ToString(), "One-handed wielding gets 1.0x STR bonus (+2)");
+            Assert.AreEqual("1d8+2", shieldAttack.BaseDamage?.ToString(), "One-handed wielding gets 1.0x STR bonus (+2)");
         }
 
         // Source: Implied Rule: One-Handed Weapons in Two Hands (see docs/rules/mechanics/weapons.md#2-weapon-encumbrance--handling)
@@ -264,7 +264,7 @@ namespace PlayMore35.Tests {
             var startAtk = startStandard.Attacks[0];
             Assert.AreEqual(Weapon.Hand.ONE_HANDED, startAtk.Hand);
             Assert.AreEqual(Weapon.Effort.ONE_HANDED, startAtk.Effort);
-            Assert.AreEqual("1d8+2", startAtk.BaseDamage.ToString());
+            Assert.AreEqual("1d8+2", startAtk.BaseDamage?.ToString());
 
             // Unequipping shield allows two-handing the morningstar
             session.Unequip(EquipmentSlot.Shield, "Pack");
@@ -274,7 +274,7 @@ namespace PlayMore35.Tests {
             var twoHandAtk = twoHandStandard.Attacks[0];
             Assert.AreEqual(Weapon.Hand.TWO_HANDED, twoHandAtk.Hand);
             Assert.AreEqual(Weapon.Effort.TWO_HANDED, twoHandAtk.Effort);
-            Assert.AreEqual("1d8+3", twoHandAtk.BaseDamage.ToString());
+            Assert.AreEqual("1d8+3", twoHandAtk.BaseDamage?.ToString());
         }
     }
 }

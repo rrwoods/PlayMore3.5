@@ -14,7 +14,7 @@ using static PlayMore35.Effects.Constants;
 namespace PlayMore35.Tests {
     [TestClass]
     public class MartialManeuverSessionIntegrationTests {
-        private IRulesCatalog catalog;
+        private IRulesCatalog catalog = null!;
 
         [TestInitialize]
         public void SetUp() {
@@ -265,7 +265,7 @@ namespace PlayMore35.Tests {
             // Full character serialization round-trip
             JToken json = character.ToJson();
             Assert.IsNotNull(json["subsystems"]);
-            Assert.IsNotNull(json["subsystems"]["martial_maneuvers"]);
+            Assert.IsNotNull(json["subsystems"]!["martial_maneuvers"]);
 
             var restoredChar = new Character((JObject)json);
             Assert.IsTrue(restoredChar.Subsystems.ContainsKey("martial_maneuvers"));
@@ -359,7 +359,7 @@ namespace PlayMore35.Tests {
             character.classLevels.Add("Crusader");
 
             var session = new CharacterSession(character, catalog);
-            var engine = session.GetSubsystem("martial_maneuvers");
+            var engine = session.GetSubsystem("martial_maneuvers")!;
             engine.SetRandom(new Random(42));
 
             var key = ProgressionSlotKey.Class("Crusader", 1);

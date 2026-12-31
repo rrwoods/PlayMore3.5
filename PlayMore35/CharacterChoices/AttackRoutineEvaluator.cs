@@ -31,7 +31,7 @@ namespace PlayMore35.Items {
             EffectPool rules,
             Equipped items,
             Attack primaryAttack,
-            Attack offHandAttack = null
+            Attack? offHandAttack = null
         ) {
             var primaryPenalties = GetExtraAttackPenalties(rules, items, primaryAttack);
             var offHandPenalties = offHandAttack != null
@@ -105,26 +105,26 @@ namespace PlayMore35.Items {
                 return routines;
             }
 
-            Armor armor = items.DonnedArmor;
-            Shield shield = items.OffHandShield;
-            Weapon primary = items.PrimaryHandWeapon;
-            Weapon offHand = items.OffHandWeapon;
+            Armor? armor = items.DonnedArmor;
+            Shield? shield = items.OffHandShield;
+            Weapon? primary = items.PrimaryHandWeapon;
+            Weapon? offHand = items.OffHandWeapon;
 
             bool shieldPresent = shield != null;
-            if (shieldPresent && shield.AttackRollPenalty == null) {
+            if (shield != null && shield.AttackRollPenalty == null) {
                 offHand = null;
             }
 
             int playerSizeCategory = rules.GetStat(SIZE_CATEGORY).GetValue(rules, items).value;
-            int shSizeCategory = shieldPresent ? AdjustSize(shield.SizeCategory, sizeDiscrepancy) : 0;
-            int shSizeDiscrepancy = shieldPresent ? shSizeCategory - playerSizeCategory : 0;
-            bool shieldBashAvailable = shield?.ShieldBash != null;
+            int shSizeCategory = shield != null ? AdjustSize(shield.SizeCategory, sizeDiscrepancy) : 0;
+            int shSizeDiscrepancy = shield != null ? shSizeCategory - playerSizeCategory : 0;
+            bool shieldBashAvailable = shield?.ShieldBash != null && shield.ShieldBashEffort.HasValue;
             bool spikesAvailable = armor?.ArmorSpikes != null;
-            int armSizeCategory = spikesAvailable ? AdjustSize(armor.SizeCategory, sizeDiscrepancy) : 0;
+            int armSizeCategory = armor != null && spikesAvailable ? AdjustSize(armor.SizeCategory, sizeDiscrepancy) : 0;
 
             // 1. Standalone secondary attacks (solo armor spikes, solo shield bash)
             if (spikesAvailable) {
-                Attack spikesStandard = Attack.ArmorSpikes(rules, items, Weapon.Hand.ONE_HANDED, armSizeCategory);
+                Attack? spikesStandard = Attack.ArmorSpikes(rules, items, Weapon.Hand.ONE_HANDED, armSizeCategory);
                 if (spikesStandard != null) {
                     routines.Add(new AttackRoutine(
                         RoutineActionType.Standard,
@@ -147,7 +147,7 @@ namespace PlayMore35.Items {
             }
 
             if (shieldBashAvailable) {
-                Attack shieldStandard = Attack.ShieldBash(rules, items, Weapon.Hand.ONE_HANDED, shSizeCategory, shSizeDiscrepancy);
+                Attack? shieldStandard = Attack.ShieldBash(rules, items, Weapon.Hand.ONE_HANDED, shSizeCategory, shSizeDiscrepancy);
                 if (shieldStandard != null) {
                     routines.Add(new AttackRoutine(
                         RoutineActionType.Standard,
@@ -187,7 +187,7 @@ namespace PlayMore35.Items {
                         if (primary.SecondHead != null) {
                             // Double weapon
                             if (primary.Melee != null) {
-                                Attack head1TwoHand = Attack.Melee(rules, items, primary, Weapon.Hand.TWO_HANDED, priSizeCategory, priSizeDiscrepancy, 0, true);
+                                Attack? head1TwoHand = Attack.Melee(rules, items, primary, Weapon.Hand.TWO_HANDED, priSizeCategory, priSizeDiscrepancy, 0, true);
                                 if (head1TwoHand != null) {
                                     routines.Add(new AttackRoutine(
                                         RoutineActionType.Standard,
@@ -208,7 +208,7 @@ namespace PlayMore35.Items {
                                     }
                                 }
 
-                                Attack head2TwoHand = Attack.Melee(rules, items, primary, Weapon.Hand.TWO_HANDED, priSizeCategory, priSizeDiscrepancy, 0, false);
+                                Attack? head2TwoHand = Attack.Melee(rules, items, primary, Weapon.Hand.TWO_HANDED, priSizeCategory, priSizeDiscrepancy, 0, false);
                                 if (head2TwoHand != null) {
                                     routines.Add(new AttackRoutine(
                                         RoutineActionType.Standard,
@@ -220,8 +220,8 @@ namespace PlayMore35.Items {
                                 }
 
                                 // Double weapon TWF routine
-                                Attack head1Twf = Attack.Melee(rules, items, primary, Weapon.Hand.PRIMARY_HAND_TWF, priSizeCategory, priSizeDiscrepancy, -4, true, Weapon.Effort.ONE_HANDED);
-                                Attack head2Twf = Attack.Melee(rules, items, primary, Weapon.Hand.OFF_HAND_TWF, priSizeCategory, priSizeDiscrepancy, -8, false, Weapon.Effort.LIGHT);
+                                Attack? head1Twf = Attack.Melee(rules, items, primary, Weapon.Hand.PRIMARY_HAND_TWF, priSizeCategory, priSizeDiscrepancy, -4, true, Weapon.Effort.ONE_HANDED);
+                                Attack? head2Twf = Attack.Melee(rules, items, primary, Weapon.Hand.OFF_HAND_TWF, priSizeCategory, priSizeDiscrepancy, -8, false, Weapon.Effort.LIGHT);
                                 if (head1Twf != null && head2Twf != null) {
                                     var doubleTwfAttacks = BuildProgressionTierAttacks(rules, items, head1Twf, head2Twf);
                                     routines.Add(new AttackRoutine(
@@ -237,7 +237,7 @@ namespace PlayMore35.Items {
                             // Standard single weapon (not double weapon)
                             if (primary.Melee != null) {
                                 Weapon.Hand hand = priEffort == Weapon.Effort.LIGHT ? Weapon.Hand.ONE_HANDED : Weapon.Hand.TWO_HANDED;
-                                Attack meleeAtk = Attack.Melee(rules, items, primary, hand, priSizeCategory, priSizeDiscrepancy);
+                                Attack? meleeAtk = Attack.Melee(rules, items, primary, hand, priSizeCategory, priSizeDiscrepancy);
                                 if (meleeAtk != null) {
                                     routines.Add(new AttackRoutine(
                                         RoutineActionType.Standard,
@@ -260,7 +260,7 @@ namespace PlayMore35.Items {
                             }
 
                             if (primary.Projectile != null) {
-                                Attack projAtk = Attack.Projectile(rules, items, primary, Weapon.Hand.TWO_HANDED, priSizeCategory, priSizeDiscrepancy);
+                                Attack? projAtk = Attack.Projectile(rules, items, primary, Weapon.Hand.TWO_HANDED, priSizeCategory, priSizeDiscrepancy);
                                 if (projAtk != null) {
                                     routines.Add(new AttackRoutine(
                                         RoutineActionType.Standard,
@@ -283,7 +283,7 @@ namespace PlayMore35.Items {
                             }
 
                             if (primary.CanBeThrown()) {
-                                Attack thrownAtk = Attack.Thrown(rules, items, primary, Weapon.Hand.ONE_HANDED, priSizeCategory, priSizeDiscrepancy);
+                                Attack? thrownAtk = Attack.Thrown(rules, items, primary, Weapon.Hand.ONE_HANDED, priSizeCategory, priSizeDiscrepancy);
                                 if (thrownAtk != null) {
                                     routines.Add(new AttackRoutine(
                                         RoutineActionType.Standard,
@@ -322,7 +322,7 @@ namespace PlayMore35.Items {
                                 if (thrown != null) primaryForSpikesList.Add(thrown);
                             }
 
-                            Attack spikesTwf = Attack.ArmorSpikes(rules, items, Weapon.Hand.OFF_HAND_TWF, armSizeCategory, -8);
+                            Attack? spikesTwf = Attack.ArmorSpikes(rules, items, Weapon.Hand.OFF_HAND_TWF, armSizeCategory, -8);
                             if (spikesTwf != null) {
                                 foreach (var primaryForSpikes in primaryForSpikesList) {
                                     var twfWithSpikes = BuildProgressionTierAttacks(rules, items, primaryForSpikes, spikesTwf);
@@ -339,7 +339,7 @@ namespace PlayMore35.Items {
                     } else if (priEffort < Weapon.Effort.TWO_HANDED) {
                         // One-handed primary attacks (shield present or off-hand weapon equipped)
                         if (primary.Melee != null) {
-                            Attack meleeAtk = Attack.Melee(rules, items, primary, Weapon.Hand.ONE_HANDED, priSizeCategory, priSizeDiscrepancy);
+                            Attack? meleeAtk = Attack.Melee(rules, items, primary, Weapon.Hand.ONE_HANDED, priSizeCategory, priSizeDiscrepancy);
                             if (meleeAtk != null) {
                                 routines.Add(new AttackRoutine(
                                     RoutineActionType.Standard,
@@ -362,7 +362,7 @@ namespace PlayMore35.Items {
                         }
 
                         if (primary.Projectile != null) {
-                            Attack projAtk = Attack.Projectile(rules, items, primary, Weapon.Hand.ONE_HANDED, priSizeCategory, priSizeDiscrepancy);
+                            Attack? projAtk = Attack.Projectile(rules, items, primary, Weapon.Hand.ONE_HANDED, priSizeCategory, priSizeDiscrepancy);
                             if (projAtk != null) {
                                 routines.Add(new AttackRoutine(
                                     RoutineActionType.Standard,
@@ -385,7 +385,7 @@ namespace PlayMore35.Items {
                         }
 
                         if (primary.CanBeThrown()) {
-                            Attack thrownAtk = Attack.Thrown(rules, items, primary, Weapon.Hand.ONE_HANDED, priSizeCategory, priSizeDiscrepancy);
+                            Attack? thrownAtk = Attack.Thrown(rules, items, primary, Weapon.Hand.ONE_HANDED, priSizeCategory, priSizeDiscrepancy);
                             if (thrownAtk != null) {
                                 routines.Add(new AttackRoutine(
                                     RoutineActionType.Standard,
@@ -436,13 +436,13 @@ namespace PlayMore35.Items {
                         }
 
                         // TWF with Shield Bash
-                        if (shieldBashAvailable) {
-                            Weapon.Effort offEffort = (Weapon.Effort)shield.ShieldBashEffort;
+                        if (shieldBashAvailable && shield?.ShieldBashEffort != null) {
+                            Weapon.Effort offEffort = shield.ShieldBashEffort.Value;
                             int twfPri = offEffort == Weapon.Effort.LIGHT ? -4 : -6;
                             int twfOff = offEffort == Weapon.Effort.LIGHT ? -8 : -10;
 
                             var priTwfAttacks = GetTwfWeaponAttacks(rules, items, primary, Weapon.Hand.PRIMARY_HAND_TWF, priSizeCategory, priSizeDiscrepancy, twfPri);
-                            Attack shieldTwf = Attack.ShieldBash(rules, items, Weapon.Hand.OFF_HAND_TWF, shSizeCategory, shSizeDiscrepancy, twfOff);
+                            Attack? shieldTwf = Attack.ShieldBash(rules, items, Weapon.Hand.OFF_HAND_TWF, shSizeCategory, shSizeDiscrepancy, twfOff);
                             if (shieldTwf != null) {
                                 foreach (var priTwf in priTwfAttacks) {
                                     var shieldTwfAttacks = BuildProgressionTierAttacks(rules, items, priTwf, shieldTwf);
@@ -460,7 +460,7 @@ namespace PlayMore35.Items {
                         // TWF with Armor Spikes
                         if (spikesAvailable) {
                             var priTwfAttacks = GetTwfWeaponAttacks(rules, items, primary, Weapon.Hand.PRIMARY_HAND_TWF, priSizeCategory, priSizeDiscrepancy, -4);
-                            Attack spikesTwf = Attack.ArmorSpikes(rules, items, Weapon.Hand.OFF_HAND_TWF, armSizeCategory, -8);
+                            Attack? spikesTwf = Attack.ArmorSpikes(rules, items, Weapon.Hand.OFF_HAND_TWF, armSizeCategory, -8);
                             if (spikesTwf != null) {
                                 foreach (var priTwf in priTwfAttacks) {
                                     var spikesTwfAttacks = BuildProgressionTierAttacks(rules, items, priTwf, spikesTwf);
@@ -483,7 +483,7 @@ namespace PlayMore35.Items {
                 int offSizeCategory = AdjustSize(offHand.SizeCategory, sizeDiscrepancy);
                 int offSizeDiscrepancy = offSizeCategory - playerSizeCategory;
                 if (offHand.Melee != null) {
-                    Attack offAtk = Attack.Melee(rules, items, offHand, Weapon.Hand.ONE_HANDED, offSizeCategory, offSizeDiscrepancy);
+                    Attack? offAtk = Attack.Melee(rules, items, offHand, Weapon.Hand.ONE_HANDED, offSizeCategory, offSizeDiscrepancy);
                     if (offAtk != null) {
                         routines.Add(new AttackRoutine(
                             RoutineActionType.Standard,
@@ -495,7 +495,7 @@ namespace PlayMore35.Items {
                     }
                 }
                 if (offHand.Projectile != null) {
-                    Attack offProj = Attack.Projectile(rules, items, offHand, Weapon.Hand.ONE_HANDED, offSizeCategory, offSizeDiscrepancy);
+                    Attack? offProj = Attack.Projectile(rules, items, offHand, Weapon.Hand.ONE_HANDED, offSizeCategory, offSizeDiscrepancy);
                     if (offProj != null) {
                         routines.Add(new AttackRoutine(
                             RoutineActionType.Standard,
@@ -507,7 +507,7 @@ namespace PlayMore35.Items {
                     }
                 }
                 if (offHand.CanBeThrown()) {
-                    Attack offThr = Attack.Thrown(rules, items, offHand, Weapon.Hand.ONE_HANDED, offSizeCategory, offSizeDiscrepancy);
+                    Attack? offThr = Attack.Thrown(rules, items, offHand, Weapon.Hand.ONE_HANDED, offSizeCategory, offSizeDiscrepancy);
                     if (offThr != null) {
                         routines.Add(new AttackRoutine(
                             RoutineActionType.Standard,

@@ -1751,9 +1751,10 @@ namespace PlayMore35.Global {
                 candidateEngines = candidateEngines.Where(e =>
                     string.Equals(e.Id, descriptor.Domain, StringComparison.OrdinalIgnoreCase) ||
                     string.Equals(e.Name, descriptor.Domain, StringComparison.OrdinalIgnoreCase));
-            } else if (!string.IsNullOrEmpty(targetSource) &&
-                       !string.Equals(targetSource, "Feats", StringComparison.OrdinalIgnoreCase) &&
-                       catalog.TryGetClass(targetSource, out var cls) &&
+            } else if (targetSource is string src &&
+                       src.Length > 0 &&
+                       !string.Equals(src, "Feats", StringComparison.OrdinalIgnoreCase) &&
+                       catalog.TryGetClass(src, out var cls) &&
                        cls.Subsystems != null && cls.Subsystems.Count > 0) {
                 candidateEngines = candidateEngines.Where(e => cls.Subsystems.ContainsKey(e.Id));
             }

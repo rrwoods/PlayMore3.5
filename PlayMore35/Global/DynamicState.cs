@@ -299,7 +299,7 @@ namespace PlayMore35.Global {
                 if (!catalog.TryGetWeaponProperty(property, out var prop)) {
                     throw new KeyNotFoundException($"Saved character references nonexistent weapon property '{property}'.");
                 }
-                weapon.Thrown.Properties.Add(prop);
+                weapon.Thrown?.Properties.Add(prop);
             }
             foreach (string property in choice.ProjectileProperties) {
                 if (!catalog.TryGetWeaponProperty(property, out var prop)) {
@@ -329,12 +329,14 @@ namespace PlayMore35.Global {
             }
             if (choice.Spiked) {
                 var spikes = catalog.GetWeapon("armor spikes");
-                armor.ArmorSpikes = new AttackMode(spikes.Melee?.atk);
-                foreach (string property in choice.MeleeProperties) {
-                    if (!catalog.TryGetWeaponProperty(property, out var prop)) {
-                        throw new KeyNotFoundException($"Saved character references nonexistent weapon property '{property}'.");
+                if (spikes.Melee != null) {
+                    armor.ArmorSpikes = new AttackMode(spikes.Melee.Value.atk);
+                    foreach (string property in choice.MeleeProperties) {
+                        if (!catalog.TryGetWeaponProperty(property, out var prop)) {
+                            throw new KeyNotFoundException($"Saved character references nonexistent weapon property '{property}'.");
+                        }
+                        armor.ArmorSpikes.Properties.Add(prop);
                     }
-                    armor.ArmorSpikes.Properties.Add(prop);
                 }
             }
             return armor;
@@ -361,7 +363,7 @@ namespace PlayMore35.Global {
                 if (!catalog.TryGetWeaponProperty(property, out var prop)) {
                     throw new KeyNotFoundException($"Saved character references nonexistent weapon property '{property}'.");
                 }
-                shield.ShieldBash.Properties.Add(prop);
+                shield.ShieldBash?.Properties.Add(prop);
             }
             return shield;
         }
@@ -606,7 +608,7 @@ namespace PlayMore35.Global {
                 foreach (var ch in descriptors) {
                     object? val = ResolveChoiceValue(character, catalog, slot, ch, savedChoices);
                     if (val != null) {
-                        string strVal = val.ToString();
+                        string strVal = val.ToString() ?? "";
                         if (!string.IsNullOrEmpty(strVal)) {
                             choicesDict[ch.Id] = val;
                             choiceValues.Add(strVal);
@@ -635,8 +637,8 @@ namespace PlayMore35.Global {
         }
 
         internal static void ReconcileSubsystems(Character character, SubsystemEnvironment env, bool trimToCapacity = false) {
-            IRulesCatalog catalog = env.Catalog;
-            if (catalog.Subsystems == null) return;
+            IRulesCatalog? catalog = env.Catalog;
+            if (catalog?.Subsystems == null) return;
 
             Equipped hydratedEquipped = env.EquippedItems ?? HydrateEquipped(character, catalog);
             var activeGrants = new List<(string Subsystem, string SlotGroup, string Element, string Source, ProgressionSlotKey GrantSlot, int MinimumPrerequisiteCount)>();

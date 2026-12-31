@@ -12,7 +12,7 @@ using PlayMore35.Subsystems;
 namespace PlayMore35.Tests {
     [TestClass]
     public class SyntheticSubsystemTests {
-        private (CharacterSession session, FakeRulesCatalog catalog, SubsystemEngine engine) CreateSyntheticSession(Random rng = null) {
+        private (CharacterSession session, FakeRulesCatalog catalog, SubsystemEngine engine) CreateSyntheticSession(Random? rng = null) {
             var baseCatalog = new GameRulesCatalog();
             var catalog = new FakeRulesCatalog(inner: baseCatalog);
             var syntheticDef = FakeRulesCatalog.CreateSyntheticAlchemySubsystem();
@@ -20,7 +20,7 @@ namespace PlayMore35.Tests {
 
             var character = new Character();
             var session = new CharacterSession(character, catalog);
-            var engine = session.GetSubsystem("synthetic_alchemy");
+            var engine = session.GetSubsystem("synthetic_alchemy")!;
             if (rng != null) {
                 engine.SetRandom(rng);
             }
@@ -338,12 +338,12 @@ namespace PlayMore35.Tests {
             };
 
             var jsonVerb = (JObject)verbAction.ToJson();
-            Assert.AreEqual("synthetic_alchemy", (string)jsonVerb["subsystem"]);
-            Assert.AreEqual("throw", (string)jsonVerb["verb"]);
-            Assert.AreEqual("flasks", (string)jsonVerb["slot_group"]);
-            Assert.AreEqual(1, (int)jsonVerb["slot_index"]);
-            Assert.AreEqual("Acid Flask", (string)jsonVerb["element"]);
-            Assert.AreEqual("Alchemist", (string)jsonVerb["source"]);
+            Assert.AreEqual("synthetic_alchemy", (string?)jsonVerb["subsystem"]);
+            Assert.AreEqual("throw", (string?)jsonVerb["verb"]);
+            Assert.AreEqual("flasks", (string?)jsonVerb["slot_group"]);
+            Assert.AreEqual(1, (int)jsonVerb["slot_index"]!);
+            Assert.AreEqual("Acid Flask", (string?)jsonVerb["element"]);
+            Assert.AreEqual("Alchemist", (string?)jsonVerb["source"]);
 
             var deserializedVerb = SheetAction.FromJson(jsonVerb);
             Assert.IsTrue(verbAction.Matches(deserializedVerb));

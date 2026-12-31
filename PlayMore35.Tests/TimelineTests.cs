@@ -295,7 +295,7 @@ namespace PlayMore35.Tests {
             // StartCombat -> dispatches on_combat_start -> FullReload
             var startRes = session.StartCombat();
             Assert.AreEqual(TimelineRefreshRequirement.FullReload, startRes.RefreshRequirement);
-            Assert.AreEqual("started", session.GetSubsystemSlot("lc_test", "slots", 0).State);
+            Assert.AreEqual("started", session.GetSubsystemSlot("lc_test", "slots", 0)?.State);
 
             // Advance 3 rounds in combat -> dispatches on_combat_round 3 times -> RecomputeDerived
             var roundRes = session.AdvanceTimeline(3);
@@ -306,23 +306,23 @@ namespace PlayMore35.Tests {
             session.ExecuteSubsystemStep("lc_test", SubsystemStep.Assign("slots", "spent"), new SubsystemTarget(slotIndex: 0, element: "Item1"));
             var endRes = session.EndCombat();
             Assert.AreEqual(TimelineRefreshRequirement.FullReload, endRes.RefreshRequirement);
-            Assert.AreEqual("ready", session.GetSubsystemSlot("lc_test", "slots", 0).State);
+            Assert.AreEqual("ready", session.GetSubsystemSlot("lc_test", "slots", 0)?.State);
 
             // Out of combat: < 10 rounds does not trigger on_combat_end
             session.ExecuteSubsystemStep("lc_test", SubsystemStep.Assign("slots", "spent"), new SubsystemTarget(slotIndex: 0, element: "Item1"));
             var ooc9 = session.AdvanceTimeline(9);
-            Assert.AreEqual("spent", session.GetSubsystemSlot("lc_test", "slots", 0).State);
+            Assert.AreEqual("spent", session.GetSubsystemSlot("lc_test", "slots", 0)?.State);
             Assert.AreEqual(TimelineRefreshRequirement.None, ooc9.RefreshRequirement);
 
             // Reaching 10+ rounds out of combat triggers on_combat_end once
             var ooc1 = session.AdvanceTimeline(1);
-            Assert.AreEqual("ready", session.GetSubsystemSlot("lc_test", "slots", 0).State);
+            Assert.AreEqual("ready", session.GetSubsystemSlot("lc_test", "slots", 0)?.State);
             Assert.AreEqual(TimelineRefreshRequirement.FullReload, ooc1.RefreshRequirement);
 
             // Single Advance(10) out of combat also triggers on_combat_end once
             session.ExecuteSubsystemStep("lc_test", SubsystemStep.Assign("slots", "spent"), new SubsystemTarget(slotIndex: 0, element: "Item1"));
             var ooc10 = session.AdvanceTimeline(10);
-            Assert.AreEqual("ready", session.GetSubsystemSlot("lc_test", "slots", 0).State);
+            Assert.AreEqual("ready", session.GetSubsystemSlot("lc_test", "slots", 0)?.State);
             Assert.AreEqual(TimelineRefreshRequirement.FullReload, ooc10.RefreshRequirement);
         }
 

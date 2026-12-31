@@ -104,7 +104,7 @@ namespace PlayMore35.Tests {
             }
         }
 
-        public void BuildMartialManeuversSubsystem(IEnumerable<SubsystemElement> maneuvers = null) {
+        public void BuildMartialManeuversSubsystem(IEnumerable<SubsystemElement>? maneuvers = null) {
             var def = new SubsystemDefinition("martial_maneuvers", "Martial Maneuvers") {
                 PrerequisiteUnit = "maneuver",
                 PrerequisiteProperty = "discipline",
@@ -253,7 +253,7 @@ namespace PlayMore35.Tests {
             }
         }
 
-        public void BuildPactMagicSubsystem(IEnumerable<SubsystemElement> vestiges = null) {
+        public void BuildPactMagicSubsystem(IEnumerable<SubsystemElement>? vestiges = null) {
             var def = new SubsystemDefinition("pact_magic", "Pact Magic") {
                 LevelGating = new LevelGatingDefinition("level")
             };
@@ -306,7 +306,8 @@ namespace PlayMore35.Tests {
         }
 
         public bool TryGetRace(string name, [NotNullWhen(true)] out Race? result) {
-            if (name != null && RacesMap.TryGetValue(name, out var val)) {
+            if (name == null) { result = null; return false; }
+            if (RacesMap.TryGetValue(name, out var val)) {
                 result = val;
                 return true;
             }
@@ -325,7 +326,8 @@ namespace PlayMore35.Tests {
         }
 
         public bool TryGetClass(string name, [NotNullWhen(true)] out CharacterClass? result) {
-            if (name != null && ClassesMap.TryGetValue(name, out var val)) {
+            if (name == null) { result = null; return false; }
+            if (ClassesMap.TryGetValue(name, out var val)) {
                 result = val;
                 return true;
             }
@@ -435,7 +437,8 @@ namespace PlayMore35.Tests {
         }
 
         public bool TryGetFeat(string name, [NotNullWhen(true)] out SubsystemElement? result) {
-            if (name != null && FeatsMap.TryGetValue(name, out var val)) {
+            if (name == null) { result = null; return false; }
+            if (FeatsMap.TryGetValue(name, out var val)) {
                 result = val;
                 return true;
             }
@@ -462,7 +465,8 @@ namespace PlayMore35.Tests {
         }
 
         public bool TryGetWeapon(string name, [NotNullWhen(true)] out Weapon? result) {
-            if (name != null && WeaponsMap.TryGetValue(name, out var val)) {
+            if (name == null) { result = null; return false; }
+            if (WeaponsMap.TryGetValue(name, out var val)) {
                 result = val;
                 return true;
             }
@@ -481,7 +485,8 @@ namespace PlayMore35.Tests {
         }
 
         public bool TryGetArmor(string name, [NotNullWhen(true)] out Armor? result) {
-            if (name != null && ArmorsMap.TryGetValue(name, out var val)) {
+            if (name == null) { result = null; return false; }
+            if (ArmorsMap.TryGetValue(name, out var val)) {
                 result = val;
                 return true;
             }
@@ -500,7 +505,8 @@ namespace PlayMore35.Tests {
         }
 
         public bool TryGetShield(string name, [NotNullWhen(true)] out Shield? result) {
-            if (name != null && ShieldsMap.TryGetValue(name, out var val)) {
+            if (name == null) { result = null; return false; }
+            if (ShieldsMap.TryGetValue(name, out var val)) {
                 result = val;
                 return true;
             }
@@ -519,7 +525,8 @@ namespace PlayMore35.Tests {
         }
 
         public bool TryGetWeaponProperty(string name, [NotNullWhen(true)] out WeaponProperty? result) {
-            if (name != null && WeaponPropertiesMap.TryGetValue(name, out var val)) {
+            if (name == null) { result = null; return false; }
+            if (WeaponPropertiesMap.TryGetValue(name, out var val)) {
                 result = val;
                 return true;
             }
@@ -538,7 +545,8 @@ namespace PlayMore35.Tests {
         }
 
         public bool TryGetArmorProperty(string name, [NotNullWhen(true)] out ArmorProperty? result) {
-            if (name != null && ArmorPropertiesMap.TryGetValue(name, out var val)) {
+            if (name == null) { result = null; return false; }
+            if (ArmorPropertiesMap.TryGetValue(name, out var val)) {
                 result = val;
                 return true;
             }
@@ -557,7 +565,8 @@ namespace PlayMore35.Tests {
         }
 
         public bool TryGetItem(string name, [NotNullWhen(true)] out Item? result) {
-            if (name != null && ItemsMap.TryGetValue(name, out var val)) {
+            if (name == null) { result = null; return false; }
+            if (ItemsMap.TryGetValue(name, out var val)) {
                 result = val;
                 return true;
             }
@@ -576,7 +585,8 @@ namespace PlayMore35.Tests {
         }
 
         public bool TryGetExternalEffect(string name, [NotNullWhen(true)] out ExternalEffect? result) {
-            if (name != null && ExternalEffectsMap.TryGetValue(name, out var val)) {
+            if (name == null) { result = null; return false; }
+            if (ExternalEffectsMap.TryGetValue(name, out var val)) {
                 result = val;
                 return true;
             }
@@ -595,7 +605,8 @@ namespace PlayMore35.Tests {
         }
 
         public bool TryGetSubsystem(string name, [NotNullWhen(true)] out SubsystemDefinition? result) {
-            if (name != null && SubsystemsMap.TryGetValue(name, out var val)) {
+            if (name == null) { result = null; return false; }
+            if (SubsystemsMap.TryGetValue(name, out var val)) {
                 result = val;
                 return true;
             }

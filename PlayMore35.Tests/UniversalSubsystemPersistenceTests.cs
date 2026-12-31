@@ -21,7 +21,7 @@ namespace PlayMore35.Tests {
 
             var character = new Character();
             var session = new CharacterSession(character, catalog);
-            var engine = session.GetSubsystem("synthetic_alchemy");
+            var engine = session.GetSubsystem("synthetic_alchemy")!;
             return (session, catalog, engine);
         }
 
@@ -32,12 +32,12 @@ namespace PlayMore35.Tests {
             var slotWithGrant = new SubsystemSlot("Acid Flask", "prepared", "GuildAlchemist", grantKey);
             var jsonWithGrant = (JObject)slotWithGrant.ToJson();
 
-            Assert.AreEqual("Acid Flask", (string)jsonWithGrant["element"]);
-            Assert.AreEqual("prepared", (string)jsonWithGrant["state"]);
-            Assert.AreEqual("GuildAlchemist", (string)jsonWithGrant["source"]);
+            Assert.AreEqual("Acid Flask", (string?)jsonWithGrant["element"]);
+            Assert.AreEqual("prepared", (string?)jsonWithGrant["state"]);
+            Assert.AreEqual("GuildAlchemist", (string?)jsonWithGrant["source"]);
             Assert.IsNotNull(jsonWithGrant["slot"]);
-            Assert.AreEqual("Class", (string)jsonWithGrant["slot"]!["kind"]!);
-            Assert.AreEqual("GuildAlchemist", (string)jsonWithGrant["slot"]!["source"]!);
+            Assert.AreEqual("Class", (string?)jsonWithGrant["slot"]!["kind"]);
+            Assert.AreEqual("GuildAlchemist", (string?)jsonWithGrant["slot"]!["source"]);
             Assert.AreEqual(1, (int)jsonWithGrant["slot"]!["level"]!);
 
             var restoredWithGrant = new SubsystemSlot(jsonWithGrant);
@@ -48,9 +48,9 @@ namespace PlayMore35.Tests {
             var slotWithoutGrant = new SubsystemSlot("Fire Flask", "available", "HedgeWizard");
             var jsonWithoutGrant = (JObject)slotWithoutGrant.ToJson();
 
-            Assert.AreEqual("Fire Flask", (string)jsonWithoutGrant["element"]);
-            Assert.AreEqual("available", (string)jsonWithoutGrant["state"]);
-            Assert.AreEqual("HedgeWizard", (string)jsonWithoutGrant["source"]);
+            Assert.AreEqual("Fire Flask", (string?)jsonWithoutGrant["element"]);
+            Assert.AreEqual("available", (string?)jsonWithoutGrant["state"]);
+            Assert.AreEqual("HedgeWizard", (string?)jsonWithoutGrant["source"]);
             Assert.IsNull(jsonWithoutGrant["slot"], "slot should be omitted from JSON when null.");
 
             var restoredWithoutGrant = new SubsystemSlot(jsonWithoutGrant);
@@ -66,9 +66,9 @@ namespace PlayMore35.Tests {
 
             var json = (JObject)state.ToJson();
             Assert.IsNotNull(json["pools"]);
-            var poolsObj = (JObject)json["pools"];
-            Assert.AreEqual(8, (int)poolsObj["catalyst"]);
-            Assert.AreEqual(3, (int)poolsObj["heat"]);
+            var poolsObj = json.GetRequiredObject("pools");
+            Assert.AreEqual(8, (int)poolsObj["catalyst"]!);
+            Assert.AreEqual(3, (int)poolsObj["heat"]!);
 
             var restored = new SubsystemState(json);
             Assert.AreEqual(2, restored.Pools.Count);
@@ -103,20 +103,20 @@ namespace PlayMore35.Tests {
 
             var json = (JObject)character.ToJson();
             Assert.IsNotNull(json["subsystems"]);
-            var subObj = (JObject)json["subsystems"];
+            var subObj = json.GetRequiredObject("subsystems");
             Assert.IsNotNull(subObj["synthetic_alchemy"]);
 
-            var alchemyJson = (JObject)subObj["synthetic_alchemy"];
-            Assert.IsNotNull(alchemyJson["slots"]);
-            Assert.IsNotNull(alchemyJson["pools"]);
+            var alchemyJson = subObj.GetRequiredObject("synthetic_alchemy");
+            var slotsObj = alchemyJson.GetRequiredObject("slots");
+            var poolsObj = alchemyJson.GetRequiredObject("pools");
 
-            var flasksJson = (JArray)alchemyJson["slots"]["flasks"];
+            var flasksJson = slotsObj.GetRequiredArray("flasks");
             Assert.AreEqual(2, flasksJson.Count);
-            Assert.AreEqual("Acid Flask", (string)flasksJson[0]["element"]);
-            Assert.AreEqual("Fire Flask", (string)flasksJson[1]["element"]);
+            Assert.AreEqual("Acid Flask", (string?)flasksJson[0]["element"]);
+            Assert.AreEqual("Fire Flask", (string?)flasksJson[1]["element"]);
 
-            Assert.AreEqual(7, (int)alchemyJson["pools"]["catalyst"]);
-            Assert.AreEqual(4, (int)alchemyJson["pools"]["heat"]);
+            Assert.AreEqual(7, (int)poolsObj["catalyst"]!);
+            Assert.AreEqual(4, (int)poolsObj["heat"]!);
 
             // Deserialization via explicit constructor
             var restored = new Character(json);

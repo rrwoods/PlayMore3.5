@@ -49,8 +49,8 @@ namespace PlayMore35.Tests {
             Assert.IsTrue(pactDef.EffectTemplates.ContainsKey("influence"));
 
             var template = pactDef.EffectTemplates["influence"];
-            Assert.AreEqual("${element}'s influence", (string)template["name"]);
-            Assert.AreEqual("defied", (string)template["parameter"]);
+            Assert.AreEqual("${element}'s influence", (string?)template["name"]);
+            Assert.AreEqual("defied", (string?)template["parameter"]);
 
             var naberius = pactDef.Elements["Naberius"];
             var influences = naberius.GetEffects("influence");
@@ -143,8 +143,8 @@ namespace PlayMore35.Tests {
             character.assignedAbilityScores["CHA"] = 18;
             var session = new CharacterSession(character, contentProvider);
 
-            var engine = session.GetSubsystem("pact_magic");
-            Assert.AreEqual(20, engine.GetElement("Aym").GetProperty<int>("binding DC"));
+            var engine = session.GetSubsystem("pact_magic")!;
+            Assert.AreEqual(20, engine.GetElement("Aym")!.GetProperty<int>("binding DC"));
             Assert.AreEqual(5, session.GetStatistic("binding check").Value);
         }
 
@@ -411,7 +411,7 @@ namespace PlayMore35.Tests {
 
             JToken json = character.ToJson();
             Assert.IsNotNull(json["subsystems"]);
-            Assert.IsNotNull(json["subsystems"]["pact_magic"]);
+            Assert.IsNotNull(json["subsystems"]!["pact_magic"]);
 
             var restored = new Character((JObject)json);
             Assert.IsTrue(restored.Subsystems.ContainsKey("pact_magic"));
@@ -550,7 +550,7 @@ namespace PlayMore35.Tests {
             });
 
             slot = session.GetSubsystemSlot("pact_magic", "vestiges", 0);
-            Assert.IsTrue(string.IsNullOrEmpty(slot.Element) || slot.State == "empty");
+            Assert.IsTrue(slot == null || string.IsNullOrEmpty(slot.Element) || slot.State == "empty");
             Assert.IsFalse(session.GetControllableParameters().Any(p => p.Name == "Aym's influence defied"));
         }
 
@@ -690,7 +690,7 @@ namespace PlayMore35.Tests {
             // Fallback when effects is null or omitted
             Assert.AreEqual(15, aym.GetStatistic("binding DC").Value);
             Assert.AreEqual(20, amon.GetStatistic("binding DC").Value);
-            Assert.AreEqual(15, aym.GetStatistic("binding DC", (EffectPool)null).Value);
+            Assert.AreEqual(15, aym.GetStatistic("binding DC", (EffectPool?)null).Value);
         }
 
         [TestMethod]
@@ -822,7 +822,7 @@ namespace PlayMore35.Tests {
             var session = new CharacterSession(character, new GameRulesCatalog());
 
             Assert.IsFalse(
-                session.CurrentEnvironment.Effects.stats.ContainsKey("EBL for max vestige level"),
+                session.CurrentEnvironment.Effects!.stats.ContainsKey("EBL for max vestige level"),
                 "Proxy stat 'EBL for max vestige level' must no longer exist.");
             Assert.AreEqual(2, session.GetStatistic("maximum vestige level").Value, "Improved Binding treats EBL as 1 + 2 = 3 for maximum vestige level (level 2).");
             Assert.AreEqual(1, session.GetStatistic("effective binder level").Value, "Direct effective binder level must not include Improved Binding.");

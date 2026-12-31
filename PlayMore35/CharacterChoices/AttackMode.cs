@@ -8,7 +8,7 @@ namespace PlayMore35.Items {
     public class AttackMode : IJsonable {
         public Weapon.Proficiency ProficencyCategory;
         public (int qty, int size) DamageDieMedium;
-        public string DamageType;
+        public string DamageType = "";
         public int ThreatRange = 20;
         public int CriticalMultiplier = 2;
         public int RangeIncrement = 0;
@@ -31,14 +31,14 @@ namespace PlayMore35.Items {
         }
 
         public AttackMode(JObject json) {
-            ProficencyCategory = (Weapon.Proficiency) Enum.Parse(typeof(Weapon.Proficiency), (string)json["proficiency"], false);
-            DamageDieMedium = DiceGroup.FromDNotation((string)json["damage"]);
-            DamageType = (string)json["type"];
-            ThreatRange = (int)json["threat"];
-            CriticalMultiplier = (int)json["crit"];
+            ProficencyCategory = (Weapon.Proficiency)Enum.Parse(typeof(Weapon.Proficiency), json.GetRequiredString("proficiency"), false);
+            DamageDieMedium = DiceGroup.FromDNotation(json.GetRequiredString("damage"));
+            DamageType = json.GetRequiredString("type");
+            ThreatRange = (int)json["threat"]!;
+            CriticalMultiplier = (int)json["crit"]!;
 
             if (json["range increment"] != null) {
-                RangeIncrement = (int)json["range increment"];
+                RangeIncrement = (int)json["range increment"]!;
             }
         }
 
@@ -55,7 +55,7 @@ namespace PlayMore35.Items {
         public AttackMode() { }
 
         public IEnumerable<Effect> GetGlobalEffects() {
-            return Properties.Select(x => x.GlobalEffect).Where(x => x != null);
+            return Properties.Select(x => x.GlobalEffect).OfType<Effect>();
         }
     }
 }

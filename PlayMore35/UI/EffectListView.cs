@@ -613,7 +613,7 @@ namespace PlayMore35.UI {
 
             if (text.associatedAction != null && text.associatedAction.Any()) {
                 foreach (SheetAction action in text.associatedAction) {
-                    string actionText = !string.IsNullOrEmpty(action.Name) ? action.Name : $"Use {text.Name}";
+                    string actionText = action.Name is string name && name.Length > 0 ? name : $"Use {text.Name}";
                     items.Add(CreateActionMenuItem(actionText, action));
                 }
             }
@@ -627,8 +627,8 @@ namespace PlayMore35.UI {
                 SheetAction? useCharge = null;
                 if (!flag.IsAtWill) {
                     useCharge = new SheetAction().AdjustParam(usedName, 1);
-                    if (!string.IsNullOrEmpty(flag.RechargeDuration)) {
-                        useCharge.Duration(flag.RechargeDuration);
+                    if (flag.RechargeDuration is string rechargeDur && rechargeDur.Length > 0) {
+                        useCharge.Duration(rechargeDur);
                     }
                 }
 

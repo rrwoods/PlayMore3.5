@@ -45,7 +45,7 @@ namespace PlayMore35.UI {
 
             if (hasInitialFile) {
                 LoadCharacter(initialCharacterPath!);
-            } else if (isNewCharacterStartup) {
+            } else if (isNewCharacterStartup && _session != null) {
                 _view.SelectTab(ShellTab.Build);
                 _session.DeferRecalculation = true;
             }

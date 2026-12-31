@@ -13,7 +13,7 @@ using static PlayMore35.Effects.Constants;
 namespace PlayMore35.Tests {
     [TestClass]
     public class ViewProjectionTests {
-        private IRulesCatalog catalog;
+        private IRulesCatalog catalog = null!;
 
         [TestInitialize]
         public void Setup() {
@@ -123,7 +123,7 @@ namespace PlayMore35.Tests {
             Assert.AreEqual("Jump", FormUtils.ShortName("Jump"));
             Assert.AreEqual("Int", FormUtils.ShortName("Intimidate"));
             Assert.AreEqual("Sur", FormUtils.ShortName("Survival"));
-            Assert.AreEqual("", FormUtils.ShortName(null));
+            Assert.AreEqual("", FormUtils.ShortName(null!));
         }
 
         [TestMethod]
@@ -176,7 +176,7 @@ namespace PlayMore35.Tests {
 
         [TestMethod]
         public void EffectPool_Constructor_ThrowsArgumentNullExceptionWhenCharacterIsNull() {
-            Assert.ThrowsException<ArgumentNullException>(() => new EffectPool(null));
+            Assert.ThrowsException<ArgumentNullException>(() => new EffectPool(null!));
         }
 
         [TestMethod]

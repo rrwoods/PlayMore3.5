@@ -23,7 +23,7 @@ namespace PlayMore35.Tests {
                 threatRange: 19
             );
 
-            Assert.AreEqual("1d8+4", attack.BaseDamage.ToString());
+            Assert.AreEqual("1d8+4", attack.BaseDamage?.ToString());
             Assert.AreEqual(1, attack.BonusDice.Count);
             Assert.AreEqual("1d6", attack.BonusDice[0].ToString());
             Assert.AreEqual("1d8+1d6+4", attack.TotalDamage.ToString());

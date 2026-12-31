@@ -15,7 +15,7 @@ namespace PlayMore35.UI {
         private readonly Label lblHeaderDesc;
         private readonly Label lblHeaderAmount;
         private readonly List<LedgerRowControl> rows = new List<LedgerRowControl>();
-        private LedgerRowControl selectedRow;
+        private LedgerRowControl? selectedRow;
 
         public TabularLedgerViewModel ViewModel { get; }
 
@@ -393,7 +393,7 @@ namespace PlayMore35.UI {
         private static readonly Color SelectedColor = Color.FromArgb(228, 238, 248);
         private static readonly Color NormalColor = Color.Transparent;
 
-        public event EventHandler RowSelected;
+        public event EventHandler? RowSelected;
 
         public bool IsSelected {
             get => isSelected;

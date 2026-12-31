@@ -16,7 +16,7 @@ namespace PlayMore35.Items {
         public Weapon.Hand Hand { get; private set; }
         public Weapon.Range Range { get; private set; }
         public (int bonus, List<string> explanation) AttackBonus; // XXX : {get private set} is missing because i modify the bonus directly.
-        public DiceGroup BaseDamage { get; private set; }
+        public DiceGroup? BaseDamage { get; private set; }
         public IReadOnlyList<DiceGroup> BonusDice { get; private set; } = new List<DiceGroup>();
         public IReadOnlyList<DiceGroup> CriticalBonusDice { get; private set; } = new List<DiceGroup>();
         public int CriticalMultiplier { get; private set; } = 2;
@@ -68,11 +68,11 @@ namespace PlayMore35.Items {
         public int RangeIncrement { get; private set; }
         public int StrengthRating { get; private set; } = -1; // only relevant for ranged weapons (composite bows); -1 = noncomposite
 
-        public Attack WithIterativePenalty(int penalty, string explanation = null) {
+        public Attack WithIterativePenalty(int penalty, string? explanation = null) {
             var copy = (Attack)this.MemberwiseClone();
             var expl = new List<string>(this.AttackBonus.explanation);
-            if (!string.IsNullOrEmpty(explanation)) {
-                expl.Add(explanation);
+            if (explanation is string explText && explText.Length > 0) {
+                expl.Add(explText);
             } else if (penalty != 0) {
                 expl.Add($"{penalty.ToString("+#;–#;0")} iterative attack");
             }
@@ -211,29 +211,29 @@ namespace PlayMore35.Items {
                 hand: hand) {
         }
 
-        private Attack(Armor armor, int wpnSizeCategory, Weapon.Hand hand, bool familiar)
+        private Attack(AttackMode spikes, int wpnSizeCategory, Weapon.Hand hand, bool familiar)
             : this(
                 "armor spikes",
                 0,
                 null,
-                threatRange: armor.ArmorSpikes.ThreatRange,
+                threatRange: spikes.ThreatRange,
                 weaponSizeCategory: wpnSizeCategory,
-                proficiency: familiar ? Weapon.Proficiency.MARTIAL : armor.ArmorSpikes.ProficencyCategory,
+                proficiency: familiar ? Weapon.Proficiency.MARTIAL : spikes.ProficencyCategory,
                 effort: Weapon.Effort.LIGHT,
                 hand: hand,
                 range: Weapon.Range.MELEE,
                 rangeIncrement: 0) {
         }
 
-        private Attack(Shield shield, int wpnSizeCategory, int sizeDiscrepancy, Weapon.Hand hand, bool familiar)
+        private Attack(AttackMode shieldBash, Weapon.Effort bashEffort, int wpnSizeCategory, int sizeDiscrepancy, Weapon.Hand hand, bool familiar)
             : this(
                 "shield bash",
                 0,
                 null,
-                threatRange: shield.ShieldBash.ThreatRange,
+                threatRange: shieldBash.ThreatRange,
                 weaponSizeCategory: wpnSizeCategory,
-                proficiency: familiar ? Weapon.Proficiency.MARTIAL : shield.ShieldBash.ProficencyCategory,
-                effort: (Weapon.Effort)shield.ShieldBashEffort + sizeDiscrepancy,
+                proficiency: familiar ? Weapon.Proficiency.MARTIAL : shieldBash.ProficencyCategory,
+                effort: bashEffort + sizeDiscrepancy,
                 hand: hand,
                 range: Weapon.Range.MELEE,
                 rangeIncrement: 0) {
@@ -266,7 +266,7 @@ namespace PlayMore35.Items {
         ) {
             IEnumerable<Modifier> atkModsFromProps = properties
                 .Select(x => x.AttackModifier)
-                .Where(x => x != null);
+                .OfType<Modifier>();
             IEnumerable<Modifier> attackModifiers = rules.GetAttackModifiers(items, this)
                 .Concat(atkModsFromProps);
 
@@ -307,7 +307,7 @@ namespace PlayMore35.Items {
 
             IEnumerable<Modifier> dmgModsFromProps = properties
                 .Select(x => x.DamageModifier)
-                .Where(x => x != null);
+                .OfType<Modifier>();
             IEnumerable<Modifier> damageModifiers = rules.GetDamageModifiers(items, this)
                 .Concat(dmgModsFromProps);
 
@@ -347,7 +347,7 @@ namespace PlayMore35.Items {
 
             IEnumerable<Modifier> threatModsFromProps = properties
                 .Select(x => x.ThreatModifier)
-                .Where(x => x != null);
+                .OfType<Modifier>();
             IEnumerable<Modifier> threatModifiers = rules.GetThreatModifiers(items, this)
                 .Concat(threatModsFromProps);
             (int threatIncrease, List<string> _) = StackModifiers(threatModifiers, rules, items);
@@ -368,7 +368,7 @@ namespace PlayMore35.Items {
             }
         }
 
-        public static Attack Melee(
+        public static Attack? Melee(
             EffectPool rules,
             Equipped items,
             Weapon weapon,
@@ -403,7 +403,7 @@ namespace PlayMore35.Items {
             return attack;
         }
 
-        public static Attack Projectile(
+        public static Attack? Projectile(
             EffectPool rules,
             Equipped items,
             Weapon weapon,
@@ -435,7 +435,7 @@ namespace PlayMore35.Items {
             return attack;
         }
 
-        public static Attack Thrown(
+        public static Attack? Thrown(
             EffectPool rules,
             Equipped items,
             Weapon weapon,
@@ -474,29 +474,32 @@ namespace PlayMore35.Items {
             return attack;
         }
 
-        public static Attack ArmorSpikes(
+        public static Attack? ArmorSpikes(
             EffectPool rules,
             Equipped items,
             Weapon.Hand hand,
             int armSizeCategory,
             int twfPenalty = 0
         ) {
-            Armor armor = items.DonnedArmor;
-            Attack spikes = new Attack(armor, armSizeCategory, hand, false);
+            AttackMode? armorSpikes = items.DonnedArmor?.ArmorSpikes;
+            if (armorSpikes == null) {
+                return null;
+            }
+            Attack spikes = new Attack(armorSpikes, armSizeCategory, hand, false);
             spikes.ComputeAttackBonusAndDamage(
                 rules,
                 items,
-                armor.ArmorSpikes.DamageDieMedium,
+                armorSpikes.DamageDieMedium,
                 armSizeCategory,
-                armor.ArmorSpikes.CriticalMultiplier,
-                armor.ArmorSpikes.Properties,
+                armorSpikes.CriticalMultiplier,
+                armorSpikes.Properties,
                 0,
                 twfPenalty
             );
             return spikes;
         }
 
-        public static Attack ShieldBash(
+        public static Attack? ShieldBash(
             EffectPool rules,
             Equipped items,
             Weapon.Hand hand,
@@ -504,8 +507,11 @@ namespace PlayMore35.Items {
             int sizeDiscrepancy,
             int twfPenalty = 0
         ) {
-            Shield shield = items.OffHandShield;
-            Attack shieldBash = new Attack(shield, shSizeCategory, sizeDiscrepancy, hand, false);
+            Shield? shield = items.OffHandShield;
+            if (shield?.ShieldBash == null || shield.ShieldBashEffort == null) {
+                return null;
+            }
+            Attack shieldBash = new Attack(shield.ShieldBash, shield.ShieldBashEffort.Value, shSizeCategory, sizeDiscrepancy, hand, false);
             shieldBash.ComputeAttackBonusAndDamage(
                 rules,
                 items,

@@ -100,9 +100,9 @@ namespace PlayMore35.Tests {
             var slot = new SubsystemSlot("Iron Heart Surge", "available", "Warblade");
             var json = (JObject)slot.ToJson();
 
-            Assert.AreEqual("Iron Heart Surge", (string)json["element"]);
-            Assert.AreEqual("available", (string)json["state"]);
-            Assert.AreEqual("Warblade", (string)json["source"]);
+            Assert.AreEqual("Iron Heart Surge", (string?)json["element"]);
+            Assert.AreEqual("available", (string?)json["state"]);
+            Assert.AreEqual("Warblade", (string?)json["source"]);
 
             var restored = new SubsystemSlot(json);
             Assert.AreEqual("Iron Heart Surge", restored.Element);
@@ -116,8 +116,8 @@ namespace PlayMore35.Tests {
             var slot = new SubsystemSlot("Punishing Stance", "active", "Warblade");
             var json = (JObject)slot.ToJson();
 
-            Assert.AreEqual("Punishing Stance", (string)json["element"]);
-            Assert.AreEqual("active", (string)json["state"]);
+            Assert.AreEqual("Punishing Stance", (string?)json["element"]);
+            Assert.AreEqual("active", (string?)json["state"]);
 
             var restored = new SubsystemSlot(json);
             Assert.AreEqual("Punishing Stance", restored.Element);
@@ -895,8 +895,8 @@ namespace PlayMore35.Tests {
             var action = new SheetAction { Name = "Wind Stride" }.Duration("1 round");
             var json = (JObject)action.ToJson();
 
-            Assert.AreEqual("Wind Stride", (string)json["name"]);
-            Assert.AreEqual("1 round", (string)json["duration"]);
+            Assert.AreEqual("Wind Stride", (string?)json["name"]);
+            Assert.AreEqual("1 round", (string?)json["duration"]);
 
             var deserialized = SheetAction.FromJson(json);
             Assert.IsNotNull(deserialized);

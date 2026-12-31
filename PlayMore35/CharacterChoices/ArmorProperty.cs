@@ -7,11 +7,11 @@ namespace PlayMore35.Items {
     public class ArmorProperty : IJsonable {
         public readonly string Name;
 
-        public Effect GlobalEffect = null;
-        public Modifier AcModifier = null;
-        public Modifier MaxDexModifier = null;
-        public Modifier AcpModifier = null; // ACP is negative, so a "reduction" here should be positive
-        public Modifier AsfModifier = null;
+        public Effect? GlobalEffect = null;
+        public Modifier? AcModifier = null;
+        public Modifier? MaxDexModifier = null;
+        public Modifier? AcpModifier = null; // ACP is negative, so a "reduction" here should be positive
+        public Modifier? AsfModifier = null;
 
         public JToken ToJson() {
             JObject json = new JObject(new JProperty("name", Name));
@@ -50,12 +50,12 @@ namespace PlayMore35.Items {
 
         public ArmorProperty(JObject json)
             : this(
-                (string)json["name"],
-                json["effect"] != null ? new Effect((JObject)json["effect"]) : null,
-                json["AC modifier"] != null ? new Modifier((JObject)json["AC modifier"]) : null,
-                json["max dex modifier"] != null ? new Modifier((JObject)json["max dex modifier"]) : null,
-                json["armor check penalty modifier"] != null ? new Modifier((JObject)json["armor check penalty modifier"]) : null,
-                json["spell failure modifier"] != null ? new Modifier((JObject)json["spell failure modifier"]) : null) {
+                json.GetRequiredString("name"),
+                json.GetOptionalObject("effect") is JObject effectObj ? new Effect(effectObj) : null,
+                json.GetOptionalObject("AC modifier") is JObject acObj ? new Modifier(acObj) : null,
+                json.GetOptionalObject("max dex modifier") is JObject maxDexObj ? new Modifier(maxDexObj) : null,
+                json.GetOptionalObject("armor check penalty modifier") is JObject acpObj ? new Modifier(acpObj) : null,
+                json.GetOptionalObject("spell failure modifier") is JObject asfObj ? new Modifier(asfObj) : null) {
         }
     }
 }

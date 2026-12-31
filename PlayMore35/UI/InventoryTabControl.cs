@@ -977,9 +977,9 @@ namespace PlayMore35.UI {
             }
             var pool = new EffectPool(new Character());
             var emptyEquipped = new Equipped();
-            int ac = StackingRules.StackModifiers(list.Select(p => p.AcModifier).Where(m => m != null), pool, emptyEquipped).mod;
-            int maxDex = StackingRules.StackModifiers(list.Select(p => p.MaxDexModifier).Where(m => m != null), pool, emptyEquipped).mod;
-            int acp = StackingRules.StackModifiers(list.Select(p => p.AcpModifier).Where(m => m != null), pool, emptyEquipped).mod;
+            int ac = StackingRules.StackModifiers(list.Select(p => p.AcModifier).OfType<Modifier>(), pool, emptyEquipped).mod;
+            int maxDex = StackingRules.StackModifiers(list.Select(p => p.MaxDexModifier).OfType<Modifier>(), pool, emptyEquipped).mod;
+            int acp = StackingRules.StackModifiers(list.Select(p => p.AcpModifier).OfType<Modifier>(), pool, emptyEquipped).mod;
             return (ac, maxDex, acp);
         }
 

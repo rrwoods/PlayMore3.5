@@ -49,12 +49,12 @@ namespace PlayMore35.Items {
 
         public Item(JObject json)
             : this(
-                (ItemSlotKind) Enum.Parse(typeof(ItemSlotKind), (string)json["slot"], false),
-                new Effect((JObject)json["effect"]),
-                (string)json["description"]!,
-                (decimal)json["weight"],
-                json["stats"]?.Select(x => new Statistic((JObject)x)),
-                json["flags"]?.Select(x => new FlagDefinition((JObject)x))) {
+                (ItemSlotKind)Enum.Parse(typeof(ItemSlotKind), json.GetRequiredString("slot"), false),
+                new Effect(json.GetRequiredObject("effect")),
+                json.GetRequiredString("description"),
+                (decimal)json["weight"]!,
+                json.GetOptionalArray("stats")?.Select(x => new Statistic((JObject)x)),
+                json.GetOptionalArray("flags")?.Select(x => new FlagDefinition((JObject)x))) {
         }
     }
 }

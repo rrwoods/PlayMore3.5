@@ -169,23 +169,23 @@ namespace PlayMore35.CharacterChoices {
 
         public CharacterClass(JObject json)
             : this(
-                (string)json["name"],
+                json.GetRequiredString("name"),
                 PrerequisiteSet.FromJson(json["prerequisites"]),
-                (int)json["hit die"],
-                (int)json["skill points"],
-                (BonusProgression)Enum.Parse(typeof(BonusProgression), (string)json["base attack bonus"], false),
-                (BonusProgression)Enum.Parse(typeof(BonusProgression), (string)json["base fort save"], false),
-                (BonusProgression)Enum.Parse(typeof(BonusProgression), (string)json["base ref save"], false),
-                (BonusProgression)Enum.Parse(typeof(BonusProgression), (string)json["base will save"], false),
-                json["class skills"]?.Select(x => (string)x),
-                json["weapon proficiencies"]?.Select(x => new AttackMatcher((JObject)x)),
-                json["armor proficiencies"]?.Select(x => (Armor.WeightCategory)Enum.Parse(typeof(Armor.WeightCategory), (string)x, false)),
-                json["shield proficiencies"]?.Select(x => x.Equals("tower") || (string)x == "tower"),
-                json["exotic shield proficiencies"]?.Select(x => (string)x),
-                json["class features"]?.Select(level => level.Select(feature => new ClassFeature((JObject)feature))),
-                json["stats"]?.Select(x => new Statistic((JObject)x)),
-                json["tags"]?.Select(x => (string)x!),
-                ParseSubsystems(json["subsystems"] as JObject)) {
+                (int)json["hit die"]!,
+                (int)json["skill points"]!,
+                (BonusProgression)Enum.Parse(typeof(BonusProgression), json.GetRequiredString("base attack bonus"), false),
+                (BonusProgression)Enum.Parse(typeof(BonusProgression), json.GetRequiredString("base fort save"), false),
+                (BonusProgression)Enum.Parse(typeof(BonusProgression), json.GetRequiredString("base ref save"), false),
+                (BonusProgression)Enum.Parse(typeof(BonusProgression), json.GetRequiredString("base will save"), false),
+                json.GetOptionalArray("class skills")?.Select(x => x.GetRequiredStringValue("class skills")),
+                json.GetOptionalArray("weapon proficiencies")?.Select(x => new AttackMatcher((JObject)x)),
+                json.GetOptionalArray("armor proficiencies")?.Select(x => (Armor.WeightCategory)Enum.Parse(typeof(Armor.WeightCategory), x.GetRequiredStringValue("armor proficiencies"), false)),
+                json.GetOptionalArray("shield proficiencies")?.Select(x => x.Equals("tower") || (string?)x == "tower"),
+                json.GetOptionalArray("exotic shield proficiencies")?.Select(x => x.GetRequiredStringValue("exotic shield proficiencies")),
+                json.GetOptionalArray("class features")?.Select(level => level.Select(feature => new ClassFeature((JObject)feature))),
+                json.GetOptionalArray("stats")?.Select(x => new Statistic((JObject)x)),
+                json.GetOptionalArray("tags")?.Select(x => x.GetRequiredStringValue("tags")),
+                ParseSubsystems(json.GetOptionalObject("subsystems"))) {
         }
 
         private static Dictionary<string, SubsystemFeature>? ParseSubsystems(JObject? subsJson) {
@@ -194,8 +194,12 @@ namespace PlayMore35.CharacterChoices {
             foreach (var prop in subsJson.Properties()) {
                 if (prop.Value is JObject sObj) {
                     var feature = new SubsystemFeature {
-                        Stats = sObj["stats"] != null ? sObj["stats"].Select(x => (string)x).ToList() : new List<string>(),
-                        Effects = sObj["effects"] != null ? sObj["effects"].Select(x => new Effect((JObject)x)).ToList() : new List<Effect>()
+                        Stats = sObj.GetOptionalArray("stats") is JArray statsArr
+                            ? statsArr.Select(x => x.GetRequiredStringValue("stats")).ToList()
+                            : new List<string>(),
+                        Effects = sObj.GetOptionalArray("effects") is JArray effectsArr
+                            ? effectsArr.Select(x => new Effect((JObject)x)).ToList()
+                            : new List<Effect>()
                     };
                     if (sObj["verbs"] is JObject verbsObj) {
                         foreach (var vProp in verbsObj.Properties()) {

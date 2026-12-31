@@ -26,7 +26,7 @@ namespace PlayMore35.Items {
         public int ArmorCheckPenalty; // negative number
         public int ArcaneSpellFailure; // out of 100
 
-        public AttackMode ArmorSpikes = null;
+        public AttackMode? ArmorSpikes = null;
 
         public List<ArmorProperty> Properties = new List<ArmorProperty>();
 
@@ -44,17 +44,17 @@ namespace PlayMore35.Items {
         }
 
         public Armor(JObject json) {
-            Name = (string)json["name"];
+            Name = json.GetRequiredString("name");
             SizeCategory = 0;
-            Type = (WeightCategory) Enum.Parse(typeof(WeightCategory), (string)json["type"], false);
+            Type = (WeightCategory)Enum.Parse(typeof(WeightCategory), json.GetRequiredString("type"), false);
             if (json["exotic"] != null) {
-                Exotic = (bool)json["exotic"];
+                Exotic = (bool)json["exotic"]!;
             }
-            Weight = (decimal)json["weight"];
-            ArmorBonus = (int)json["armor bonus"];
-            MaxDexBonus = (int)json["max dex"];
-            ArmorCheckPenalty = (int)json["armor check penalty"];
-            ArcaneSpellFailure = (int)json["spell failure"];
+            Weight = (decimal)json["weight"]!;
+            ArmorBonus = (int)json["armor bonus"]!;
+            MaxDexBonus = (int)json["max dex"]!;
+            ArmorCheckPenalty = (int)json["armor check penalty"]!;
+            ArcaneSpellFailure = (int)json["spell failure"]!;
         }
 
         public Armor(Armor definition) {
@@ -70,7 +70,7 @@ namespace PlayMore35.Items {
         }
 
         public IEnumerable<Effect> GetGlobalEffects() {
-            return Properties.Select(x => x.GlobalEffect).Where(x => x != null);
+            return Properties.Select(x => x.GlobalEffect).OfType<Effect>();
         }
     }
 }

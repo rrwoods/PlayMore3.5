@@ -24,11 +24,11 @@ namespace PlayMore35.CharacterChoices {
         }
 
         public InventoryLocation(JObject json) {
-            weighs = (bool)json["weighs"];
-            weapons = ((JArray)json["weapons"]).Select(x => new WeaponChoice((JObject)x)).ToList();
-            armor = ((JArray)json["armor"]).Select(x => new ArmorChoice((JObject)x)).ToList();
-            shields = ((JArray)json["shields"]).Select(x => new ArmorChoice((JObject)x) { IsShield = true }).ToList();
-            items = ((JObject)json["items"]).Properties().ToDictionary(x => x.Name, x => (int)x.Value);
+            weighs = (bool)json["weighs"]!;
+            weapons = json.GetRequiredArray("weapons").Select(x => new WeaponChoice((JObject)x)).ToList();
+            armor = json.GetRequiredArray("armor").Select(x => new ArmorChoice((JObject)x)).ToList();
+            shields = json.GetRequiredArray("shields").Select(x => new ArmorChoice((JObject)x) { IsShield = true }).ToList();
+            items = json.GetRequiredObject("items").Properties().ToDictionary(x => x.Name, x => (int)x.Value);
         }
 
         public InventoryLocation() {

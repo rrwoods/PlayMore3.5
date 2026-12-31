@@ -317,10 +317,11 @@ namespace PlayMore35.UI {
                 if (provider == null &&
                     !string.IsNullOrWhiteSpace(descriptor.Domain) &&
                     session.Catalog.TryGetSubsystem(descriptor.Domain, out var domainSubDef) &&
-                    !string.IsNullOrWhiteSpace(domainSubDef.ElementType)) {
-                    provider = _uiRegistry.GetByElementType(domainSubDef.ElementType);
+                    domainSubDef.ElementType is string domainElementType &&
+                    !string.IsNullOrWhiteSpace(domainElementType)) {
+                    provider = _uiRegistry.GetByElementType(domainElementType);
                     if (provider != null) {
-                        elementType = domainSubDef.ElementType;
+                        elementType = domainElementType;
                     }
                 }
 
@@ -450,9 +451,9 @@ namespace PlayMore35.UI {
                     : Array.Empty<ValidationWarning>();
 
                 var facets = new Dictionary<string, string>(StringComparer.OrdinalIgnoreCase);
-                if (!string.IsNullOrWhiteSpace(elem.Type)) {
-                    types.Add(elem.Type);
-                    facets["type"] = elem.Type;
+                if (elem.Type is string elemType && !string.IsNullOrWhiteSpace(elemType)) {
+                    types.Add(elemType);
+                    facets["type"] = elemType;
                 }
 
                 string capturedName = elem.Name;

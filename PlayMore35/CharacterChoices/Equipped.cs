@@ -8,12 +8,12 @@ namespace PlayMore35.Items {
             HEAD, FACE, NECK, TORSO, BODY, WAIST, SHOULDERS, ARMS, HANDS, RING1, RING2, FEET, SLOTLESS
         }
 
-        public Weapon PrimaryHandWeapon = null;
-        public Weapon OffHandWeapon = null;
+        public Weapon? PrimaryHandWeapon = null;
+        public Weapon? OffHandWeapon = null;
 
         // Donned armor will override a body-slot item.
-        public Armor DonnedArmor = null;
-        public Shield OffHandShield = null;
+        public Armor? DonnedArmor = null;
+        public Shield? OffHandShield = null;
 
         public Dictionary<Slot, Item> SlottedItems = new Dictionary<Slot, Item>();
         public List<Item> SlotlessItems = new List<Item>();

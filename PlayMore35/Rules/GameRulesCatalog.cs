@@ -82,22 +82,22 @@ namespace PlayMore35.Rules {
 
         private void LoadFromResourcesOrSaveDir() {
             // 1. Core Rules
-            var rulesJson = GetResource(Properties.Resources.rules, "rules.json");
+            var rulesJson = (JObject)GetResource(Properties.Resources.rules, "rules.json");
             CoreRulesJson = rulesJson;
 
             var featSlots = new Dictionary<string, int>();
-            foreach (JProperty featSlot in rulesJson["feats"]) {
+            foreach (JProperty featSlot in rulesJson.GetRequiredObject("feats").Properties()) {
                 featSlots[featSlot.Name] = (int)featSlot.Value;
             }
             CoreFeatSlots = new ReadOnlyDictionary<string, int>(featSlots);
 
-            CoreStats = rulesJson["stats"].Select(x => new Statistic((JObject)x)).ToList().AsReadOnly();
-            CoreEffects = rulesJson["effects"].Select(x => new Effect((JObject)x)).ToList().AsReadOnly();
+            CoreStats = rulesJson.GetRequiredArray("stats").Select(x => new Statistic((JObject)x)).ToList().AsReadOnly();
+            CoreEffects = rulesJson.GetRequiredArray("effects").Select(x => new Effect((JObject)x)).ToList().AsReadOnly();
 
-            var flags = rulesJson["flags"].Select(x => new FlagDefinition((JObject)x)).ToDictionary(x => x.Name);
+            var flags = rulesJson.GetRequiredArray("flags").Select(x => new FlagDefinition((JObject)x)).ToDictionary(x => x.Name);
             CoreFlags = new ReadOnlyDictionary<string, FlagDefinition>(flags);
 
-            var parameters = rulesJson["parameters"].Select(x => new ParameterDefinition((JObject)x)).ToDictionary(x => x.Name);
+            var parameters = rulesJson.GetRequiredArray("parameters").Select(x => new ParameterDefinition((JObject)x)).ToDictionary(x => x.Name);
             CoreParameters = new ReadOnlyDictionary<string, ParameterDefinition>(parameters);
 
             // 2. Races
@@ -477,7 +477,7 @@ namespace PlayMore35.Rules {
             if (string.IsNullOrEmpty(template)) return "";
             if (!template.Contains("${")) return template;
 
-            object GetChoice(string key) {
+            object? GetChoice(string key) {
                 if (choices == null) return null;
                 if (choices.TryGetValue(key, out var val)) return val;
                 var kvp = choices.FirstOrDefault(x => string.Equals(x.Key, key, StringComparison.OrdinalIgnoreCase));
@@ -492,7 +492,7 @@ namespace PlayMore35.Rules {
                 if (string.IsNullOrEmpty(path)) return "";
 
                 string[] parts = path.Split('.');
-                object current = GetChoice(parts[0]);
+                object? current = GetChoice(parts[0]);
                 if (current == null) return "";
 
                 for (int i = 1; i < parts.Length; i++) {

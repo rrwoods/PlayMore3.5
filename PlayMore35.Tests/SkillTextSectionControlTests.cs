@@ -13,7 +13,7 @@ using static PlayMore35.Effects.Constants;
 namespace PlayMore35.Tests {
     [TestClass]
     public class SkillTextSectionControlTests {
-        private IRulesCatalog catalog;
+        private IRulesCatalog catalog = null!;
 
         [TestInitialize]
         public void Setup() {

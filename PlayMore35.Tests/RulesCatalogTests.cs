@@ -445,7 +445,7 @@ namespace PlayMore35.Tests {
             var state = new SubsystemState();
 
             Assert.IsNotNull(engine.GetElement("Test Vestige", customCatalog), "Engine must resolve custom vestige from env.Catalog.");
-            Assert.AreEqual(22, engine.GetElement("Test Vestige", customCatalog).GetProperty<int>("binding DC"), "Engine must resolve DC from env.Catalog.");
+            Assert.AreEqual(22, engine.GetElement("Test Vestige", customCatalog)!.GetProperty<int>("binding DC"), "Engine must resolve DC from env.Catalog.");
 
             engine.AssignSlot(state, "vestiges", 0, "Test Vestige", "good_pact", "Binder", env: env);
             Assert.AreEqual("Test Vestige", engine.GetSlotElement(state, "vestiges", 0, env: env));
@@ -479,7 +479,7 @@ namespace PlayMore35.Tests {
                 var json = JToken.Parse(System.Text.Encoding.UTF8.GetString(kvp.Value));
                 foreach (var token in json.SelectTokens("$..[?(@.amounts)]")) {
                     if (token is JObject obj && obj["type"] != null) {
-                        string modType = (string)obj["type"];
+                        string modType = obj.GetOptionalString("type") ?? "";
                         if (!ModifierTypes.IsValid(modType)) {
                             invalid.Add($"{kvp.Key}: {modType}");
                         }
@@ -646,9 +646,9 @@ namespace PlayMore35.Tests {
             Assert.AreEqual("", catalog.ResolveTemplate("${maneuver.discipline.nonexistent}", choices));
 
             // Null inputs
-            Assert.AreEqual("", catalog.ResolveTemplate(null, choices));
+            Assert.AreEqual("", catalog.ResolveTemplate(null!, choices));
             Assert.AreEqual("", catalog.ResolveTemplate("", choices));
-            Assert.AreEqual("", catalog.ResolveTemplate("${class}", null));
+            Assert.AreEqual("", catalog.ResolveTemplate("${class}", null!));
         }
 
         [TestMethod]

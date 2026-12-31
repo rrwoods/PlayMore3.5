@@ -19,7 +19,7 @@ namespace PlayMore35.Items {
         public Effort EffortCategory;
 
         public (AttackMode atk, bool bow, int strengthRating)? Projectile = null;
-        public AttackMode Thrown = null;
+        public AttackMode? Thrown = null;
         public (AttackMode atk, bool reach)? Melee = null;
         public (AttackMode atk, bool reach)? SecondHead = null;
 
@@ -74,29 +74,29 @@ namespace PlayMore35.Items {
 
         public Weapon(JObject json)
             : this(
-                (string)json["name"],
-                (decimal)json["weight"],
-                (Effort)Enum.Parse(typeof(Effort), (string)json["effort"], false),
+                json.GetRequiredString("name"),
+                (decimal)json["weight"]!,
+                (Effort)Enum.Parse(typeof(Effort), json.GetRequiredString("effort"), false),
                 0,
                 null,
-                ParseMelee(json["melee"]),
-                ParseMelee(json["second head"]),
-                json["thrown"] != null ? new AttackMode((JObject)json["thrown"]) : null,
-                ParseProjectile(json["projectile"])) {
+                ParseMelee(json.GetOptionalObject("melee")),
+                ParseMelee(json.GetOptionalObject("second head")),
+                json.GetOptionalObject("thrown") is JObject thrownObj ? new AttackMode(thrownObj) : null,
+                ParseProjectile(json.GetOptionalObject("projectile"))) {
         }
 
-        private static (AttackMode atk, bool reach)? ParseMelee(JToken token) {
+        private static (AttackMode atk, bool reach)? ParseMelee(JObject? token) {
             if (token == null) return null;
-            AttackMode atk = new AttackMode((JObject)token);
-            bool reach = (token["reach"] == null) ? false : (bool)token["reach"];
+            AttackMode atk = new AttackMode(token);
+            bool reach = token["reach"] != null && (bool)token["reach"]!;
             return (atk, reach);
         }
 
-        private static (AttackMode atk, bool bow, int strengthRating)? ParseProjectile(JToken token) {
+        private static (AttackMode atk, bool bow, int strengthRating)? ParseProjectile(JObject? token) {
             if (token == null) return null;
-            AttackMode atk = new AttackMode((JObject)token);
-            int strengthRating = (token["strength rating"] == null) ? -1 : (int)token["strength rating"];
-            bool bow = (token["bow"] == null) ? true : (bool)token["bow"];
+            AttackMode atk = new AttackMode(token);
+            int strengthRating = token["strength rating"] == null ? -1 : (int)token["strength rating"]!;
+            bool bow = token["bow"] == null || (bool)token["bow"]!;
             return (atk, bow, strengthRating);
         }
 
@@ -128,30 +128,30 @@ namespace PlayMore35.Items {
         public IEnumerable<Effect> GetGlobalEffects() {
             IEnumerable<Effect> effects = Enumerable.Empty<Effect>();
             if (Projectile != null) {
-                effects = effects.Concat(Projectile?.atk.GetGlobalEffects());
+                effects = effects.Concat(Projectile.Value.atk.GetGlobalEffects());
             }
             if (Thrown != null) {
                 effects = effects.Concat(Thrown.GetGlobalEffects());
             }
             if (Melee != null) {
-                effects = effects.Concat(Melee?.atk.GetGlobalEffects());
+                effects = effects.Concat(Melee.Value.atk.GetGlobalEffects());
             }
             if (SecondHead != null) {
-                effects = effects.Concat(SecondHead?.atk.GetGlobalEffects());
+                effects = effects.Concat(SecondHead.Value.atk.GetGlobalEffects());
             }
             return effects;
         }
 
         public Proficiency GetProficiency() {
             Proficiency proficiency = Proficiency.EXOTIC;
-            if (Melee != null && Melee?.atk.ProficencyCategory < proficiency) {
-                proficiency = (Proficiency) Melee?.atk.ProficencyCategory;
+            if (Melee != null && Melee.Value.atk.ProficencyCategory < proficiency) {
+                proficiency = Melee.Value.atk.ProficencyCategory;
             }
-            if (Projectile != null && Projectile?.atk.ProficencyCategory < proficiency) {
-                proficiency = (Proficiency) Projectile?.atk.ProficencyCategory;
+            if (Projectile != null && Projectile.Value.atk.ProficencyCategory < proficiency) {
+                proficiency = Projectile.Value.atk.ProficencyCategory;
             }
-            if (Thrown != null && Thrown?.ProficencyCategory < proficiency) {
-                proficiency = (Proficiency) Thrown?.ProficencyCategory;
+            if (Thrown != null && Thrown.ProficencyCategory < proficiency) {
+                proficiency = Thrown.ProficencyCategory;
             }
             if (proficiency == Proficiency.ONE_HANDED_EXOTIC) {
                 proficiency = Proficiency.EXOTIC;

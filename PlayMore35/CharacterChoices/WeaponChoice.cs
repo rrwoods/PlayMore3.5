@@ -24,12 +24,12 @@ namespace PlayMore35.CharacterChoices {
         }
 
         public WeaponChoice(JObject json) {
-            Name = (string)json["name"];
-            SizeCategory = (int)json["size"];
-            MeleeProperties = ((JArray)json["melee properties"]).Select(x => (string)x).ToList();
-            SecondHeadProperties = ((JArray)json["second head properties"]).Select(x => (string)x).ToList();
-            ProjectileProperties = ((JArray)json["projectile properties"]).Select(x => (string)x).ToList();
-            ThrownProperties = ((JArray)json["thrown properties"]).Select(x => (string)x).ToList();
+            Name = json.GetRequiredString("name");
+            SizeCategory = (int)json["size"]!;
+            MeleeProperties = json.GetRequiredArray("melee properties").Select(x => x.GetRequiredStringValue("melee properties")).ToList();
+            SecondHeadProperties = json.GetRequiredArray("second head properties").Select(x => x.GetRequiredStringValue("second head properties")).ToList();
+            ProjectileProperties = json.GetRequiredArray("projectile properties").Select(x => x.GetRequiredStringValue("projectile properties")).ToList();
+            ThrownProperties = json.GetRequiredArray("thrown properties").Select(x => x.GetRequiredStringValue("thrown properties")).ToList();
         }
 
         public WeaponChoice() {

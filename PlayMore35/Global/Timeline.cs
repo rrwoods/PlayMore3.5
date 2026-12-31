@@ -72,22 +72,22 @@ namespace PlayMore35.Global {
             );
         }
 
-        public Timeline(JObject json) {
+        public Timeline(JObject? json) {
             if (json == null) {
                 DefaultInitialize();
             } else {
-                RoundZero = DateTime.Parse((string)json["round zero"], CultureInfo.InvariantCulture, DateTimeStyles.RoundtripKind);
-                EncounterStartRound = (long)json["encounter start round"];
-                CurrentRound = (long)json["current round"];
-                Combat = (bool)json["combat"];
+                RoundZero = DateTime.Parse(json.GetRequiredString("round zero"), CultureInfo.InvariantCulture, DateTimeStyles.RoundtripKind);
+                EncounterStartRound = (long)json["encounter start round"]!;
+                CurrentRound = (long)json["current round"]!;
+                Combat = (bool)json["combat"]!;
                 if (json["in turn"] != null) {
-                    IsInTurn = (bool)json["in turn"];
+                    IsInTurn = (bool)json["in turn"]!;
                 }
                 if (json["has started first turn"] != null) {
-                    HasStartedFirstTurn = (bool)json["has started first turn"];
+                    HasStartedFirstTurn = (bool)json["has started first turn"]!;
                 }
                 if (json["track action costs"] != null) {
-                    TrackActionCosts = (bool)json["track action costs"];
+                    TrackActionCosts = (bool)json["track action costs"]!;
                 }
                 if (json["standard actions"] != null) {
                     StandardActions = (int)json["standard actions"]!;
@@ -98,14 +98,16 @@ namespace PlayMore35.Global {
                 if (json["swift actions"] != null) {
                     SwiftActions = (int)json["swift actions"]!;
                 }
-                if (json["scheduled actions"] != null) {
-                    foreach (JProperty sched in json["scheduled actions"]) {
-                        scheduledActions[long.Parse(sched.Name)] =
-                            ((JArray)sched.Value).Select(x => SheetAction.FromJson((JObject)x)).ToList();
+                if (json.GetOptionalObject("scheduled actions") is JObject schedObj) {
+                    foreach (JProperty sched in schedObj.Properties()) {
+                        if (sched.Value is JArray schedArr) {
+                            scheduledActions[long.Parse(sched.Name)] =
+                                schedArr.OfType<JObject>().Select(x => new SheetAction(x)).ToList();
+                        }
                     }
                 }
-                if (json["encounter actions"] != null) {
-                    encounterActions.AddRange(json["encounter actions"].Select(x => SheetAction.FromJson((JObject)x)));
+                if (json.GetOptionalArray("encounter actions") is JArray encArr) {
+                    encounterActions.AddRange(encArr.OfType<JObject>().Select(x => new SheetAction(x)));
                 }
             }
         }

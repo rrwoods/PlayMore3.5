@@ -18,10 +18,10 @@ namespace PlayMore35.CharacterChoices {
         }
 
         public GpTransaction(JObject json) : this(
-            json != null ? (decimal)json["amount"] : throw new ArgumentNullException(nameof(json)),
-            (string)json["description"] ?? "",
-            (long)json["game_round"],
-            DateTime.Parse((string)json["real_date"], CultureInfo.InvariantCulture).Date
+            json != null ? (decimal)json["amount"]! : throw new ArgumentNullException(nameof(json)),
+            json.GetOptionalString("description") ?? "",
+            (long)json["game_round"]!,
+            DateTime.Parse(json.GetRequiredString("real_date"), CultureInfo.InvariantCulture).Date
         ) { }
 
         public JToken ToJson() {
@@ -33,7 +33,7 @@ namespace PlayMore35.CharacterChoices {
             );
         }
 
-        public bool Equals(GpTransaction other) {
+        public bool Equals(GpTransaction? other) {
             if (other is null) return false;
             if (ReferenceEquals(this, other)) return true;
             return Amount == other.Amount &&
@@ -42,7 +42,7 @@ namespace PlayMore35.CharacterChoices {
                    RealDate.Equals(other.RealDate);
         }
 
-        public override bool Equals(object obj) {
+        public override bool Equals(object? obj) {
             return Equals(obj as GpTransaction);
         }
 

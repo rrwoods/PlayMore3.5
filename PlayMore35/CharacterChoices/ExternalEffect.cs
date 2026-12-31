@@ -20,12 +20,12 @@ namespace PlayMore35.CharacterChoices {
         }
 
         public ExternalEffect(JObject json) {
-            Effect = new Effect((JObject)json["effect"]);
-            if (json["flags"] != null) {
-                Flags.AddRange(json["flags"].Select(x => new FlagDefinition((JObject)x)));
+            Effect = new Effect(json.GetRequiredObject("effect"));
+            if (json.GetOptionalArray("flags") is JArray flagsArr) {
+                Flags.AddRange(flagsArr.Select(x => new FlagDefinition((JObject)x)));
             }
-            if (json["params"] != null) {
-                Params.AddRange(json["params"].Select(x => new ParameterDefinition((JObject)x)));
+            if (json.GetOptionalArray("params") is JArray paramsArr) {
+                Params.AddRange(paramsArr.Select(x => new ParameterDefinition((JObject)x)));
             }
         }
     }

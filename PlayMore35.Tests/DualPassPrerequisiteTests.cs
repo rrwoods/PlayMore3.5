@@ -19,7 +19,7 @@ using PlayMore35.UI.Subsystems.SublimeWay;
 namespace PlayMore35.Tests {
     [TestClass]
     public class DualPassPrerequisiteTests {
-        private IRulesCatalog catalog;
+        private IRulesCatalog catalog = null!;
 
         [TestInitialize]
         public void Setup() {

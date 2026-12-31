@@ -20,7 +20,7 @@ namespace PlayMore35.CharacterChoices {
         public ClassFeatureAssignment(JObject json)
             : this(
                 ParseSlot(json),
-                (string?)json?["feature"] ?? "",
+                json.GetOptionalString("feature") ?? "",
                 ParseChoices(json)) {
         }
 

@@ -8,21 +8,21 @@ using System.Linq;
 
 namespace PlayMore35.Global {
     public class SheetAction : IJsonable {
-        public static SheetAction FromJson(JObject json) {
+        public static SheetAction? FromJson(JObject? json) {
             return json == null ? null : new SheetAction(json);
         }
 
-        public string Name { get; set; } = null;
+        public string? Name { get; set; } = null;
         public string? ActionType { get; set; } = null;
-        public string Subsystem { get; set; } = null;
-        public string Verb { get; set; } = null;
-        public string SlotGroup { get; set; } = null;
+        public string? Subsystem { get; set; } = null;
+        public string? Verb { get; set; } = null;
+        public string? SlotGroup { get; set; } = null;
         public int? SlotIndex { get; set; } = null;
-        public string Element { get; set; } = null;
-        public string Source { get; set; } = null;
+        public string? Element { get; set; } = null;
+        public string? Source { get; set; } = null;
         [JsonProperty("step")]
         public SubsystemStep? Step { get; set; }
-        internal string duration = null; // null for instantaneous, effect will not be reversed
+        internal string? duration = null; // null for instantaneous, effect will not be reversed
         internal readonly List<string> flagsToSet = new List<string>();
         internal readonly List<string> flagsToClear = new List<string>();
         internal readonly Dictionary<string, int> paramsToAdjust = new Dictionary<string, int>();
@@ -59,35 +59,35 @@ namespace PlayMore35.Global {
             return json;
         }
 
-        public SheetAction(JObject json) {
+        public SheetAction(JObject? json) {
             if (json == null) return;
-            if (json["name"] != null) {
-                Name = (string)json["name"];
+            if (json.GetOptionalString("name") is string name) {
+                Name = name;
             }
-            if (json["action_type"] != null) {
-                ActionType = (string?)json["action_type"];
+            if (json.GetOptionalString("action_type") is string actionType) {
+                ActionType = actionType;
             }
-            if (json["duration"] != null) {
-                duration = (string)json["duration"];
+            if (json.GetOptionalString("duration") is string dur) {
+                duration = dur;
             }
             flagsToSet.ReadJson("set", json);
             flagsToClear.ReadJson("clear", json);
-            if (json["adjust"] != null) {
-                paramsToAdjust = ((JObject)json["adjust"]).Properties()
-                    .ToDictionary(x => x.Name, x => int.Parse((string)x.Value));
+            if (json.GetOptionalObject("adjust") is JObject adjustObj) {
+                paramsToAdjust = adjustObj.Properties()
+                    .ToDictionary(x => x.Name, x => int.Parse(x.Value.GetRequiredStringValue("adjust")));
             }
-            if (json["after"] != null) {
-                actionsAfter.AddRange(json["after"].Select(x => SheetAction.FromJson((JObject)x)));
+            if (json.GetOptionalArray("after") is JArray afterArr) {
+                actionsAfter.AddRange(afterArr.OfType<JObject>().Select(x => new SheetAction(x)));
             }
 
-            if (json["subsystem"] != null) {
-                Subsystem = (string)json["subsystem"];
-                if (json["verb"] != null) Verb = (string)json["verb"];
-                if (json["slot_group"] != null) SlotGroup = (string)json["slot_group"];
-                if (json["slot_index"] != null) SlotIndex = (int)json["slot_index"];
-                if (json["element"] != null) Element = (string)json["element"];
-                if (json["source"] != null) Source = (string)json["source"];
-                if (json["step"] is JObject stepObj) Step = new SubsystemStep(stepObj);
+            if (json.GetOptionalString("subsystem") is string subsystem) {
+                Subsystem = subsystem;
+                if (json.GetOptionalString("verb") is string verb) Verb = verb;
+                if (json.GetOptionalString("slot_group") is string slotGroup) SlotGroup = slotGroup;
+                if (json["slot_index"] != null) SlotIndex = (int)json["slot_index"]!;
+                if (json.GetOptionalString("element") is string element) Element = element;
+                if (json.GetOptionalString("source") is string source) Source = source;
+                if (json.GetOptionalObject("step") is JObject stepObj) Step = new SubsystemStep(stepObj);
             }
         }
 
@@ -114,11 +114,12 @@ namespace PlayMore35.Global {
                 if (Step == null) {
                     revert.Step = null;
                 } else if (Step.IsTransition) {
-                    if (!string.IsNullOrEmpty(Step.FromState) && !string.IsNullOrEmpty(Step.ToState)) {
+                    if (Step.FromState is string fromState && fromState.Length > 0 &&
+                        Step.ToState is string toState && toState.Length > 0) {
                         revert.Step = SubsystemStep.Transition(
                             slotGroup: Step.SlotGroup,
-                            toState: Step.FromState,
-                            fromState: Step.ToState,
+                            toState: fromState,
+                            fromState: toState,
                             selector: Step.Selector,
                             countExpression: Step.CountExpression,
                             onEmptyVerb: Step.OnEmptyVerb);
@@ -126,10 +127,10 @@ namespace PlayMore35.Global {
                         revert.Step = null;
                     }
                 } else if (string.Equals(Step.Type, "pool", StringComparison.OrdinalIgnoreCase)) {
-                    string invOp = string.Equals(Step.Op, "consume", StringComparison.OrdinalIgnoreCase) ? "recharge"
-                                 : string.Equals(Step.Op, "recharge", StringComparison.OrdinalIgnoreCase) ? "consume"
-                                 : null;
-                    if (invOp != null) {
+                    string? invOp = string.Equals(Step.Op, "consume", StringComparison.OrdinalIgnoreCase) ? "recharge"
+                                  : string.Equals(Step.Op, "recharge", StringComparison.OrdinalIgnoreCase) ? "consume"
+                                  : null;
+                    if (invOp != null && Step.PoolId != null) {
                         revert.Step = SubsystemStep.Pool(Step.PoolId, invOp, Step.Amount);
                     } else {
                         revert.Step = null;
@@ -157,7 +158,7 @@ namespace PlayMore35.Global {
             return this;
         }
 
-        public SheetAction Duration(string duration) {
+        public SheetAction Duration(string? duration) {
             this.duration = duration;
             return this;
         }

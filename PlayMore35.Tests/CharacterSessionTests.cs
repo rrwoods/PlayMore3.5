@@ -15,7 +15,7 @@ using PlayMore35.UI;
 namespace PlayMore35.Tests {
     [TestClass]
     public class CharacterSessionTests {
-        private IRulesCatalog catalog;
+        private IRulesCatalog catalog = null!;
 
         [TestInitialize]
         public void Setup() {
@@ -72,7 +72,7 @@ namespace PlayMore35.Tests {
             session.Equip("Pack", EquipmentSlot.PrimaryHand, weaponChoice);
 
             Assert.AreEqual(0, session.Character.inventory["Pack"].weapons.Count);
-            Assert.AreEqual("longsword", session.Character.equipped.PrimaryHandWeapon.Name);
+            Assert.AreEqual("longsword", session.Character.equipped.PrimaryHandWeapon?.Name);
 
             Assert.IsTrue(session.GetVisibleRoutines().Any(r => r.DisplayName.IndexOf("longsword", StringComparison.OrdinalIgnoreCase) >= 0));
 
@@ -322,13 +322,13 @@ namespace PlayMore35.Tests {
         [TestMethod]
         [ExpectedException(typeof(ArgumentNullException))]
         public void CharacterSession_Constructor_ThrowsArgumentNullException_WhenCharacterIsNull() {
-            new CharacterSession(null, catalog);
+            new CharacterSession(null!, catalog);
         }
 
         [TestMethod]
         [ExpectedException(typeof(ArgumentNullException))]
         public void CharacterSession_Constructor_ThrowsArgumentNullException_WhenCatalogIsNull() {
-            new CharacterSession(new Character(), null);
+            new CharacterSession(new Character(), null!);
         }
 
         [TestMethod]

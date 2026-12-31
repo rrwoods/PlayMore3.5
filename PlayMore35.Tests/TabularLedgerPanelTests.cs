@@ -20,7 +20,7 @@ namespace PlayMore35.Tests {
             var t1 = new GpTransaction(100m, "starting gold", 0L, new DateTime(2026, 10, 9));
             var t2 = new GpTransaction(-25m, "trail rations", 190L, new DateTime(2026, 10, 9));
 
-            GpTransaction deletedItem = null;
+            GpTransaction? deletedItem = null;
             panel.SetEntries(
                 new[] { t1, t2 },
                 t => ProjectRound(t.GameRound),
@@ -35,7 +35,7 @@ namespace PlayMore35.Tests {
             Assert.AreEqual(100m, panel.ViewModel.Rows[0].RunningBalance);
             Assert.AreEqual(75m, panel.ViewModel.Rows[1].RunningBalance);
 
-            var row0 = panel.GetRow(0);
+            var row0 = panel.GetRow(0)!;
             Assert.AreEqual("2026-10-06 20:11", panel.ViewModel.Rows[0].GameTimeText);
             Assert.AreEqual("2026-10-09", panel.ViewModel.Rows[0].RealDateText);
             Assert.AreEqual("starting gold", panel.ViewModel.Rows[0].DescriptionText);
@@ -63,7 +63,7 @@ namespace PlayMore35.Tests {
             );
 
             Assert.AreEqual(1, panel.ViewModel.RowCount);
-            var row = panel.GetRow(0);
+            var row = panel.GetRow(0)!;
             Assert.IsFalse(row.IsSelected);
             Assert.IsFalse(panel.ViewModel.Rows[0].IsSelected);
 
@@ -100,7 +100,7 @@ namespace PlayMore35.Tests {
 
             var sessionEntry = new XpSessionEntry(1000, "Session 1 - Dungeon Crawl", 0L, new DateTime(2026, 10, 9));
 
-            XpSessionEntry deletedEntry = null;
+            XpSessionEntry? deletedEntry = null;
             panel.SetEntries(
                 new[] { sessionEntry },
                 s => ProjectRound(s.GameRound),
@@ -115,10 +115,10 @@ namespace PlayMore35.Tests {
             Assert.AreEqual(1, panel.ViewModel.RowCount);
             Assert.AreEqual(1000m, panel.ViewModel.TotalAmount);
 
-            var row = panel.GetRow(0);
+            var row = panel.GetRow(0)!;
             Assert.AreEqual("+1,000", panel.ViewModel.Rows[0].AmountText);
             Assert.AreEqual("Session 1 - Dungeon Crawl", panel.ViewModel.Rows[0].DescriptionText);
-            Assert.AreEqual("Delete Session 1 - Dungeon Crawl", row.ContextMenuStrip.Items[0].Text);
+            Assert.AreEqual("Delete Session 1 - Dungeon Crawl", row.ContextMenuStrip!.Items[0].Text);
 
             row.ContextMenuStrip.Items[0].PerformClick();
             Assert.AreSame(sessionEntry, deletedEntry);

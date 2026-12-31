@@ -31,11 +31,11 @@ namespace PlayMore35.Tests {
 
             JObject json = (JObject)original.ToJson();
 
-            Assert.AreEqual(1200, (int)json["xp"]);
-            Assert.AreEqual("defeated ogre chief", (string)json["description"]);
-            Assert.AreEqual(gameRound, (long)json["game_round"]);
+            Assert.AreEqual(1200, (int)json["xp"]!);
+            Assert.AreEqual("defeated ogre chief", (string?)json["description"]);
+            Assert.AreEqual(gameRound, (long)json["game_round"]!);
             Assert.IsNull(json["game_time"], "XpSessionEntry JSON must emit game_round instead of game_time.");
-            Assert.AreEqual("2026-10-09", (string)json["real_date"]);
+            Assert.AreEqual("2026-10-09", (string?)json["real_date"]);
 
             var deserialized = new XpSessionEntry(json);
 

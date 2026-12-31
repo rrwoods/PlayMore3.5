@@ -30,7 +30,7 @@ namespace PlayMore35.Effects {
                     return 0;
                 }
                 return items.DonnedArmor.ArmorBonus + StackingRules.StackModifiers(
-                    items.DonnedArmor.Properties.Select(x => x.AcModifier).Where(x => x != null),
+                    items.DonnedArmor.Properties.Select(x => x.AcModifier).OfType<Modifier>(),
                     pool,
                     items
                 ).mod;
@@ -40,7 +40,7 @@ namespace PlayMore35.Effects {
                     return 0;
                 }
                 return items.OffHandShield.ShieldBonus + StackingRules.StackModifiers(
-                    items.OffHandShield.Properties.Select(x => x.AcModifier).Where(x => x != null),
+                    items.OffHandShield.Properties.Select(x => x.AcModifier).OfType<Modifier>(),
                     pool,
                     items
                 ).mod;
@@ -60,7 +60,7 @@ namespace PlayMore35.Effects {
                     return 0;
                 }
                 return items.DonnedArmor.ArmorCheckPenalty + StackingRules.StackModifiers(
-                    items.DonnedArmor.Properties.Select(x => x.AcpModifier).Where(x => x != null),
+                    items.DonnedArmor.Properties.Select(x => x.AcpModifier).OfType<Modifier>(),
                     pool,
                     items
                 ).mod;
@@ -70,7 +70,7 @@ namespace PlayMore35.Effects {
                     return 0;
                 }
                 return items.OffHandShield.ArmorCheckPenalty + StackingRules.StackModifiers(
-                    items.OffHandShield.Properties.Select(x => x.AcpModifier).Where(x => x != null),
+                    items.OffHandShield.Properties.Select(x => x.AcpModifier).OfType<Modifier>(),
                     pool,
                     items
                 ).mod;

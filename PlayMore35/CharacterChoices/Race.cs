@@ -71,51 +71,49 @@ namespace PlayMore35.CharacterChoices {
         }
 
         public Race(JObject json) {
-            Name = (string)json["name"];
-            CreatureType = (string)json["type"];
-            if (json["subtypes"] != null) {
-                SubTypes.AddRange(json["subtypes"].Select(x => (string)x));
-            }
+            Name = json.GetRequiredString("name");
+            CreatureType = json.GetOptionalString("type") ?? "";
+            SubTypes.ReadJson("subtypes", json);
             if (json["size"] != null) {
-                SizeCategory = (int)json["size"];
+                SizeCategory = (int)json["size"]!;
             }
             if (json["speed"] != null) {
-                BaseSpeed = (int)json["speed"];
+                BaseSpeed = (int)json["speed"]!;
             }
             if (json["str"] != null) {
-                Str = (int)json["str"];
+                Str = (int)json["str"]!;
             }
             if (json["dex"] != null) {
-                Dex = (int)json["dex"];
+                Dex = (int)json["dex"]!;
             }
             if (json["con"] != null) {
-                Con = (int)json["con"];
+                Con = (int)json["con"]!;
             }
             if (json["int"] != null) {
-                Int = (int)json["int"];
+                Int = (int)json["int"]!;
             }
             if (json["wis"] != null) {
-                Wis = (int)json["wis"];
+                Wis = (int)json["wis"]!;
             }
             if (json["cha"] != null) {
-                Cha = (int)json["cha"];
+                Cha = (int)json["cha"]!;
             }
             AutomaticLanguages.ReadJson("automatic languages", json);
             BonusLanguages.ReadJson("bonus languages", json);
             FamiliarWeapons.ReadJson("weapon familiarity", json);
-            if (json["bonus feats"] != null) {
-                foreach (JProperty feat in json["bonus feats"]) {
+            if (json.GetOptionalObject("bonus feats") is JObject bonusFeatsObj) {
+                foreach (JProperty feat in bonusFeatsObj.Properties()) {
                     BonusFeats[feat.Name] = (int)feat.Value;
                 }
             }
-            if (json["flags"] != null) {
-                Flags.AddRange(json["flags"].Select(x => new FlagDefinition((JObject)x)));
+            if (json.GetOptionalArray("flags") is JArray flagsArr) {
+                Flags.AddRange(flagsArr.Select(x => new FlagDefinition((JObject)x)));
             }
-            if (json["effects"] != null) {
-                Effects.AddRange(json["effects"].Select(x => new Effect((JObject)x)));
+            if (json.GetOptionalArray("effects") is JArray effectsArr) {
+                Effects.AddRange(effectsArr.Select(x => new Effect((JObject)x)));
             }
-            if (json["stats"] != null) {
-                NewStats.AddRange(json["stats"].Select(x => new Statistic((JObject)x)));
+            if (json.GetOptionalArray("stats") is JArray statsArr) {
+                NewStats.AddRange(statsArr.Select(x => new Statistic((JObject)x)));
             }
         }
  

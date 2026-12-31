@@ -17,7 +17,7 @@ namespace PlayMore35.Tests {
             var doc = new XmlDocument();
             doc.Load(csprojPath);
 
-            var subTypesByClassName = new Dictionary<string, string>(StringComparer.Ordinal);
+            var subTypesByClassName = new Dictionary<string, string?>(StringComparer.Ordinal);
             var compileNodes = doc.GetElementsByTagName("Compile");
             foreach (XmlElement compile in compileNodes) {
                 var include = compile.GetAttribute("Include");

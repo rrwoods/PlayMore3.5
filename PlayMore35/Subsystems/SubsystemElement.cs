@@ -79,7 +79,7 @@ namespace PlayMore35.Subsystems {
             return false;
         }
 
-        public T GetProperty<T>(string key, T defaultValue = default) {
+        public T GetProperty<T>(string key, T defaultValue = default!) {
             if (string.IsNullOrEmpty(key)) return defaultValue;
             if (_properties.TryGetValue(key, out var val) && val != null) {
                 if (val is T typedVal) return typedVal;

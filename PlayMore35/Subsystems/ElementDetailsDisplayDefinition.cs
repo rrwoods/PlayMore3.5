@@ -77,7 +77,7 @@ namespace PlayMore35.Subsystems {
                     if (prop.Value is JArray arr) {
                         foreach (var item in arr) {
                             var s = item?.ToString();
-                            if (!string.IsNullOrEmpty(s)) set.Add(s);
+                            if (s != null && s.Length > 0) set.Add(s);
                         }
                     }
                     omitMap[prop.Name] = set;
@@ -101,7 +101,7 @@ namespace PlayMore35.Subsystems {
             if (json["exclude"] is JArray exclArr) {
                 foreach (var token in exclArr) {
                     var s = token?.ToString();
-                    if (!string.IsNullOrEmpty(s)) excluded.Add(s);
+                    if (s != null && s.Length > 0) excluded.Add(s);
                 }
             }
             ExcludedProperties = excluded;

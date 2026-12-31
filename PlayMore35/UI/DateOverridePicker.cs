@@ -9,7 +9,7 @@ namespace PlayMore35.UI {
 
         private DateTime selectedDate;
 
-        public event EventHandler DateChanged;
+        public event EventHandler? DateChanged;
 
         public DateTime SelectedDate {
             get => selectedDate;

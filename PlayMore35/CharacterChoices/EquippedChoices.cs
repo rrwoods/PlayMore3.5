@@ -6,16 +6,16 @@ using Newtonsoft.Json.Linq;
 
 namespace PlayMore35.CharacterChoices {
     public class EquippedChoices : IJsonable {
-        public WeaponChoice PrimaryHandWeapon = null;
-        public WeaponChoice OffHandWeapon = null;
+        public WeaponChoice? PrimaryHandWeapon = null;
+        public WeaponChoice? OffHandWeapon = null;
 
-        public ArmorChoice DonnedArmor = null;
-        public ArmorChoice OffHandShield = null;
+        public ArmorChoice? DonnedArmor = null;
+        public ArmorChoice? OffHandShield = null;
 
         public Dictionary<Items.Equipped.Slot, string> SlottedItems = new Dictionary<Items.Equipped.Slot, string>();
         public List<string> SlotlessItems = new List<string>();
 
-        private void JsonProperty(JObject json, string key, IJsonable value) {
+        private void JsonProperty(JObject json, string key, IJsonable? value) {
             if (value != null) {
                 json[key] = value.ToJson();
             }
@@ -33,24 +33,24 @@ namespace PlayMore35.CharacterChoices {
         }
 
         public EquippedChoices(JObject json) {
-            if (json["primary"] != null) {
-                PrimaryHandWeapon = new WeaponChoice((JObject)json["primary"]);
+            if (json.GetOptionalObject("primary") is JObject primaryObj) {
+                PrimaryHandWeapon = new WeaponChoice(primaryObj);
             }
-            if (json["offhand"] != null) {
-                OffHandWeapon = new WeaponChoice((JObject)json["offhand"]);
+            if (json.GetOptionalObject("offhand") is JObject offhandObj) {
+                OffHandWeapon = new WeaponChoice(offhandObj);
             }
-            if (json["armor"] != null) {
-                DonnedArmor = new ArmorChoice((JObject)json["armor"]);
+            if (json.GetOptionalObject("armor") is JObject armorObj) {
+                DonnedArmor = new ArmorChoice(armorObj);
             }
-            if (json["shield"] != null) {
-                OffHandShield = new ArmorChoice((JObject)json["shield"]) { IsShield = true };
+            if (json.GetOptionalObject("shield") is JObject shieldObj) {
+                OffHandShield = new ArmorChoice(shieldObj) { IsShield = true };
             }
 
-            SlottedItems = ((JObject)json["slots"]).Properties().ToDictionary(
+            SlottedItems = json.GetRequiredObject("slots").Properties().ToDictionary(
                 x => (Items.Equipped.Slot)Enum.Parse(typeof(Items.Equipped.Slot), x.Name, false),
-                x => (string)x.Value
+                x => x.Value.GetRequiredStringValue("slots")
             );
-            SlotlessItems = ((JArray)json["slotless"]).Select(x => (string)x).ToList();
+            SlotlessItems = json.GetRequiredArray("slotless").Select(x => x.GetRequiredStringValue("slotless")).ToList();
         }
 
         public EquippedChoices() { }

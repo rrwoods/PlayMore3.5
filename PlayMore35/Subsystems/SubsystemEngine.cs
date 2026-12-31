@@ -191,7 +191,7 @@ namespace PlayMore35.Subsystems {
         }
 
         private int ResolveStatOrParam(string? name, int defaultValue, SubsystemEnvironment env) {
-            if (string.IsNullOrEmpty(name)) return defaultValue;
+            if (name == null || name.Length == 0) return defaultValue;
             if (env.Effects != null && env.Effects.stats.ContainsKey(name)) {
                 return env.GetStatValue(name, defaultValue);
             }
@@ -341,8 +341,8 @@ namespace PlayMore35.Subsystems {
         private bool IsSourcePartitionedGroup(string groupName) {
             return !string.IsNullOrEmpty(groupName) &&
                    Definition.SlotGroups.TryGetValue(groupName, out var def) &&
-                   !string.IsNullOrEmpty(def.CapacityStat) &&
-                   def.CapacityStat.Contains("{source}");
+                   def.CapacityStat is string capStat &&
+                   capStat.Contains("{source}");
         }
 
         private bool IsLevelPartitionedGroup(string groupName) {
@@ -410,7 +410,7 @@ namespace PlayMore35.Subsystems {
                 var indices = EnsureSourceSlots(state, groupName, source, 0, null, env);
                 return indices.Select(i => raw[i]).ToList();
             }
-            if (!string.IsNullOrEmpty(def.CapacityStat) && def.CapacityStat.Contains("{source}")) {
+            if (def.CapacityStat is string capStat && capStat.Contains("{source}")) {
                 foreach (var src in GetActiveSources(env)) {
                     if (def.Levels.Count > 0) {
                         foreach (var lvl in def.Levels) {
@@ -776,8 +776,8 @@ namespace PlayMore35.Subsystems {
 
         public int GetPoolCapacity(string poolId, string? source = null, int? level = null, SubsystemEnvironment env = default) {
             if (string.IsNullOrEmpty(poolId) || !Definition.Pools.TryGetValue(poolId, out var def)) return 0;
-            if (!string.IsNullOrEmpty(def.CapacityStat) && (env.Effects != null || env.Character != null)) {
-                string statName = ExpandTokens(def.CapacityStat, source, level);
+            if (def.CapacityStat is string capStat && capStat.Length > 0 && (env.Effects != null || env.Character != null)) {
+                string statName = ExpandTokens(capStat, source, level);
                 return ResolveStatOrParam(statName, def.DefaultCapacity, env);
             }
             return def.DefaultCapacity;
@@ -1186,8 +1186,8 @@ namespace PlayMore35.Subsystems {
                     if (!string.IsNullOrEmpty(action.Subsystem) && !string.Equals(action.Subsystem, Id, StringComparison.OrdinalIgnoreCase)) {
                         continue;
                     }
-                    string elemName = !string.IsNullOrEmpty(action.Element) ? action.Element : action.Name;
-                    if (string.IsNullOrEmpty(elemName)) continue;
+                    string? elemName = !string.IsNullOrEmpty(action.Element) ? action.Element : action.Name;
+                    if (elemName == null || elemName.Length == 0) continue;
                     var elem = GetElement(elemName, env.Catalog);
                     if (elem != null) {
                         foreach (var eff in elem.GetEffects("benefits")) {
@@ -1427,8 +1427,8 @@ namespace PlayMore35.Subsystems {
                 int elemLevel = chosenElem.GetStatistic(Definition.LevelGating.ElementStatistic, env.Effects, env.EquippedItems).Value;
                 if (maxAllowed.HasValue && elemLevel > maxAllowed.Value) {
                     string srcSuffix = !string.IsNullOrWhiteSpace(effectiveSource) ? $" for {effectiveSource}" : "";
-                    string maxLabel = !string.IsNullOrEmpty(Definition.LevelGating.MaxLevelLabel)
-                        ? Definition.LevelGating.MaxLevelLabel
+                    string maxLabel = Definition.LevelGating.MaxLevelLabel is string lbl && lbl.Length > 0
+                        ? lbl
                         : "maximum";
                     warnings.Add(new ValidationWarning($"Level {elemLevel} exceeds {maxLabel} {maxAllowed.Value}{srcSuffix}.", ValidationCategory.LevelGate));
                 }

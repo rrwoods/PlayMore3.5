@@ -101,10 +101,10 @@ namespace PlayMore35.Tests {
             };
             var json = (JObject)action.ToJson();
 
-            Assert.AreEqual("pact_magic", (string)json["subsystem"]);
-            Assert.AreEqual("vestiges", (string)json["slot_group"]);
-            Assert.AreEqual(2, (int)json["slot_index"]);
-            Assert.AreEqual("unbind", (string)json["verb"]);
+            Assert.AreEqual("pact_magic", (string?)json["subsystem"]);
+            Assert.AreEqual("vestiges", (string?)json["slot_group"]);
+            Assert.AreEqual(2, (int)json["slot_index"]!);
+            Assert.AreEqual("unbind", (string?)json["verb"]);
 
             var deserialized = SheetAction.FromJson(json);
             Assert.IsNotNull(deserialized);
@@ -147,7 +147,7 @@ namespace PlayMore35.Tests {
                 new JProperty("slot_index", 3),
                 new JProperty("verb", "unbind")
             );
-            var parsed = SheetAction.FromJson(json);
+            var parsed = SheetAction.FromJson(json)!;
             Assert.AreEqual("Unbind vestige slot 3", parsed.Name);
             Assert.AreEqual(3, parsed.SlotIndex);
 
@@ -225,7 +225,7 @@ namespace PlayMore35.Tests {
                 .AdjustParam("TestParam", 1);
 
             var json = (JObject)namedAction.ToJson();
-            Assert.AreEqual("Custom Action", (string)json["name"]);
+            Assert.AreEqual("Custom Action", (string?)json["name"]);
 
             var deserialized = new SheetAction(json);
             Assert.AreEqual("Custom Action", deserialized.Name);
@@ -252,7 +252,7 @@ namespace PlayMore35.Tests {
             effect.AddText("Actions", "A test effect with $.");
 
             var json = (JObject)effect.ToJson();
-            Assert.AreEqual("counter ($)", (string)json["parameter"]);
+            Assert.AreEqual("counter ($)", (string?)json["parameter"]);
             Assert.IsNotNull(json["actions"]);
 
             var deserialized = new Effect(json);
@@ -348,7 +348,7 @@ namespace PlayMore35.Tests {
             Assert.IsNull(json["transition"], "Must NOT serialize under 'transition' key.");
             Assert.IsNull(json["pool_operation"], "Must NOT serialize under 'pool_operation' key.");
 
-            var deserialized = SheetAction.FromJson(json);
+            var deserialized = SheetAction.FromJson(json)!;
             Assert.IsNotNull(deserialized.Step);
             Assert.AreEqual("transition", deserialized.Step.Type);
             Assert.AreEqual("vestiges", deserialized.Step.SlotGroup);
@@ -369,7 +369,7 @@ namespace PlayMore35.Tests {
                     new JProperty("amount", 2)
                 ))
             );
-            var parsedLegacy = SheetAction.FromJson(legacyJson);
+            var parsedLegacy = SheetAction.FromJson(legacyJson)!;
             Assert.IsNull(parsedLegacy.Step, "Legacy fallback keys must not populate Step.");
         }
 
@@ -640,9 +640,9 @@ namespace PlayMore35.Tests {
                 .WithActionType("std");
 
             var json = (JObject)action.ToJson();
-            Assert.AreEqual("std", (string)json["action_type"]);
+            Assert.AreEqual("std", (string?)json["action_type"]);
 
-            var parsed = SheetAction.FromJson(json);
+            var parsed = SheetAction.FromJson(json)!;
             Assert.AreEqual("std", parsed.ActionType);
 
             var session = CreateTestSession();

@@ -224,7 +224,7 @@ namespace PlayMore35.Subsystems {
         public StateCapacityDefinition(JObject json)
             : this(
                 json?["states"] is JArray arr
-                    ? arr.Select(x => (string)x).Where(x => x != null).ToList()!
+                    ? arr.Select(x => (string?)x).OfType<string>().ToList()
                     : null,
                 (string?)json?["stat"] ?? string.Empty,
                 (string?)json?["label"] ?? string.Empty) {
@@ -328,9 +328,9 @@ namespace PlayMore35.Subsystems {
                 (int?)(json?["fixed_capacity"]) ?? 0,
                 json?["max_level"] is JObject mlObj ? new MaxLevelDefinition(mlObj) : null,
                 json?["effects"] is JArray effArr ? effArr.OfType<JObject>().Select(x => new Effect(x)) : null,
-                json?["states"] is JArray arr ? arr.Select(x => (string)x) : null,
+                json?["states"] is JArray arr ? arr.Select(x => (string?)x).OfType<string>() : null,
                 (string?)json?["default_state"],
-                RequireAllowDuplicates(json),
+                RequireAllowDuplicates(json!),
                 json?["levels"] is JArray lvlArr ? lvlArr.Select(x => (int)x) : null,
                 (string?)json?["occupied_stat"],
                 ParseStateStats(json?["state_stats"] as JObject),
@@ -344,9 +344,9 @@ namespace PlayMore35.Subsystems {
             }
         }
 
-        public List<Effect> GetEffectsForSource(string source) {
+        public List<Effect> GetEffectsForSource(string? source) {
             if (string.IsNullOrEmpty(source)) return new List<Effect>(Effects);
-            var norm = source.Trim().ToLowerInvariant();
+            var norm = source!.Trim().ToLowerInvariant();
             if (_effectsBySourceCache.TryGetValue(norm, out var cached) && cached.Count == Effects.Count) {
                 return cached;
             }
@@ -464,7 +464,7 @@ namespace PlayMore35.Subsystems {
             : this(
                 (string?)(json?["slot_group"]) ?? "",
                 (string?)(json?["state"]) ?? "",
-                json?["effects"] is JArray arr ? arr.Select(x => (string)x) : null) {
+                json?["effects"] is JArray arr ? arr.Select(x => (string?)x).OfType<string>() : null) {
         }
 
         public JToken ToJson() {
@@ -526,7 +526,7 @@ namespace PlayMore35.Subsystems {
                 if (prop.Value is JArray arr) {
                     foreach (var item in arr) {
                         var s = item?.ToString();
-                        if (!string.IsNullOrEmpty(s)) values.Add(s);
+                        if (s != null && s.Length > 0) values.Add(s);
                     }
                 } else if (prop.Value != null && prop.Value.Type != JTokenType.Null) {
                     var s = prop.Value.ToString();
@@ -571,7 +571,7 @@ namespace PlayMore35.Subsystems {
 
         public IReadOnlyDictionary<string, object> Properties => _properties;
 
-        public T GetProperty<T>(string key, T defaultValue = default) {
+        public T GetProperty<T>(string key, T defaultValue = default!) {
             if (string.IsNullOrEmpty(key)) return defaultValue;
             if (_properties.TryGetValue(key, out var val) && val != null) {
                 if (val is T typedVal) return typedVal;
@@ -610,7 +610,9 @@ namespace PlayMore35.Subsystems {
             var dict = new Dictionary<string, object>(StringComparer.OrdinalIgnoreCase);
             foreach (var prop in json.Properties()) {
                 if (prop.Value is JValue jv) {
-                    dict[prop.Name] = jv.Value;
+                    if (jv.Value != null) {
+                        dict[prop.Name] = jv.Value;
+                    }
                 } else if (prop.Value is JArray ja) {
                     dict[prop.Name] = ja.Select(t => t is JValue v ? v.Value : (object)t).ToList();
                 } else if (prop.Value is JObject jo) {
@@ -776,7 +778,7 @@ namespace PlayMore35.Subsystems {
                 foreach (var prop in statObj.Properties()) {
                     var tags = new List<string>();
                     if (prop.Value is JArray tagsArr) {
-                        tags.AddRange(tagsArr.Select(x => (string)x));
+                        tags.AddRange(tagsArr.Select(x => (string?)x).OfType<string>());
                     }
                     ElementStatistics[prop.Name] = tags;
                 }

@@ -16,8 +16,8 @@ namespace PlayMore35.Tests {
     public class SubsystemEngineTests {
         [TestMethod]
         public void SubsystemEngine_Constructor_ThrowsArgumentNullException_OnNullDefinition() {
-            Assert.ThrowsException<ArgumentNullException>(() => new SubsystemEngine(null));
-            Assert.ThrowsException<ArgumentNullException>(() => new SubsystemEngine(null, new Random()));
+            Assert.ThrowsException<ArgumentNullException>(() => new SubsystemEngine(null!));
+            Assert.ThrowsException<ArgumentNullException>(() => new SubsystemEngine(null!, new Random()));
         }
 
         [TestMethod]
@@ -43,10 +43,10 @@ namespace PlayMore35.Tests {
             Assert.AreEqual("${class}", grant.Source);
 
             var json = (JObject)grant.ToJson();
-            Assert.AreEqual("martial_maneuvers", (string)json["subsystem"]);
-            Assert.AreEqual("maneuvers", (string)json["slot_group"]);
-            Assert.AreEqual("${maneuver}", (string)json["element"]);
-            Assert.AreEqual("${class}", (string)json["source"]);
+            Assert.AreEqual("martial_maneuvers", (string?)json["subsystem"]);
+            Assert.AreEqual("maneuvers", (string?)json["slot_group"]);
+            Assert.AreEqual("${maneuver}", (string?)json["element"]);
+            Assert.AreEqual("${class}", (string?)json["source"]);
 
             var deserialized = new SubsystemSlotGrant(json);
             Assert.AreEqual(grant, deserialized);
@@ -66,7 +66,7 @@ namespace PlayMore35.Tests {
             Assert.AreEqual(2, effect.Slots.Count);
             var json = (JObject)effect.ToJson();
             Assert.IsNotNull(json["slots"]);
-            var slotsArr = (JArray)json["slots"];
+            var slotsArr = json.GetRequiredArray("slots");
             Assert.AreEqual(2, slotsArr.Count);
 
             var roundTripped = new Effect(json);
@@ -263,7 +263,7 @@ namespace PlayMore35.Tests {
 
         [TestMethod]
         public void SubsystemSlotGroup_NullCapacityProvider_ThrowsArgumentNullException() {
-            Assert.ThrowsException<ArgumentNullException>(() => new SubsystemSlotGroup<string>((Func<int>)null));
+            Assert.ThrowsException<ArgumentNullException>(() => new SubsystemSlotGroup<string>((Func<int>)null!));
         }
 
         [TestMethod]
@@ -298,7 +298,7 @@ namespace PlayMore35.Tests {
         }
 
         private class TestSlottedElement {
-            public string Name { get; set; }
+            public string Name { get; set; } = "";
             public int Level { get; set; }
         }
 
@@ -421,7 +421,7 @@ namespace PlayMore35.Tests {
             var serialized = (JObject)def.ToJson();
             var roundTrip = new SubsystemDefinition(serialized);
             Assert.AreEqual("level", roundTrip.LevelGating.ElementStatistic);
-            Assert.AreEqual("maximum vestige level", roundTrip.SlotGroups["vestiges"].MaxLevel.Stat);
+            Assert.AreEqual("maximum vestige level", roundTrip.SlotGroups["vestiges"].MaxLevel?.Stat);
             Assert.AreEqual(1, roundTrip.SlotGroups["vestiges"].Effects.Count);
         }
 

@@ -13,7 +13,7 @@ using PlayMore35.Subsystems;
 namespace PlayMore35.Tests {
     [TestClass]
     public class MartialAdeptProgressionTests {
-        private IRulesCatalog catalog;
+        private IRulesCatalog catalog = null!;
 
         [TestInitialize]
         public void SetUp() {

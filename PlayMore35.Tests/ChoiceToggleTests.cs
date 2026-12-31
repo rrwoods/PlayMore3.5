@@ -1,36 +1,41 @@
 ﻿using System.Linq;
 using Microsoft.VisualStudio.TestTools.UnitTesting;
 using Newtonsoft.Json.Linq;
+using PlayMore35.CharacterChoices;
 using PlayMore35.Effects;
+using PlayMore35.Items;
 
 namespace PlayMore35.Tests {
     [TestClass]
     public class ChoiceToggleTests {
+        private static readonly EffectPool EmptyPool = new EffectPool(new Character());
+        private static readonly Equipped EmptyEquipped = new Equipped();
+
         [TestMethod]
         public void ChoiceToggle_InitialState_IsInactive() {
             var toggle = new ChoiceToggle("Feats");
-            Assert.IsFalse(toggle.On(null, null));
+            Assert.IsFalse(toggle.On(EmptyPool, EmptyEquipped));
         }
 
         [TestMethod]
         public void ChoiceToggle_ApplyMatchingChoice_IsActive() {
             var toggle = new ChoiceToggle("Feats");
             var applied = toggle.ApplyChoices(new[] { "Feats" });
-            Assert.IsTrue(applied.On(null, null));
+            Assert.IsTrue(applied.On(EmptyPool, EmptyEquipped));
         }
 
         [TestMethod]
         public void ChoiceToggle_MatchingIsCaseInsensitive() {
             var toggle = new ChoiceToggle("Feats");
             var applied = toggle.ApplyChoices(new[] { "feats" });
-            Assert.IsTrue(applied.On(null, null));
+            Assert.IsTrue(applied.On(EmptyPool, EmptyEquipped));
         }
 
         [TestMethod]
         public void ChoiceToggle_ApplyDifferentChoice_IsInactive() {
             var toggle = new ChoiceToggle("Feats");
             var applied = toggle.ApplyChoices(new[] { "Warblade" });
-            Assert.IsFalse(applied.On(null, null));
+            Assert.IsFalse(applied.On(EmptyPool, EmptyEquipped));
         }
 
         [TestMethod]
@@ -39,22 +44,22 @@ namespace PlayMore35.Tests {
             var unToggle = new UnToggle(toggle);
 
             var featApplied = unToggle.ApplyChoices(new[] { "Feats" });
-            Assert.IsFalse(featApplied.On(null, null));
+            Assert.IsFalse(featApplied.On(EmptyPool, EmptyEquipped));
 
             var warbladeApplied = unToggle.ApplyChoices(new[] { "Warblade" });
-            Assert.IsTrue(warbladeApplied.On(null, null));
+            Assert.IsTrue(warbladeApplied.On(EmptyPool, EmptyEquipped));
         }
 
         [TestMethod]
         public void ChoiceToggle_JsonRoundTrip_SerializesAndDeserializes() {
             var toggle = new ChoiceToggle("Feats");
             var json = toggle.ToJson();
-            Assert.AreEqual("Feats", (string)json["choice"]);
+            Assert.AreEqual("Feats", (string?)json["choice"]);
 
             var restored = Toggle.FromJson(json);
             Assert.IsInstanceOfType(restored, typeof(ChoiceToggle));
-            Assert.IsTrue(restored.ApplyChoices(new[] { "Feats" }).On(null, null));
-            Assert.IsFalse(restored.ApplyChoices(new[] { "Warblade" }).On(null, null));
+            Assert.IsTrue(restored.ApplyChoices(new[] { "Feats" }).On(EmptyPool, EmptyEquipped));
+            Assert.IsFalse(restored.ApplyChoices(new[] { "Warblade" }).On(EmptyPool, EmptyEquipped));
         }
 
         [TestMethod]
@@ -89,19 +94,19 @@ namespace PlayMore35.Tests {
             var featsApplied = effect.ApplyChoices(new[] { "Feats" });
             var pool = new EffectPool(new PlayMore35.CharacterChoices.Character());
 
-            var featsILMods = featsApplied.GetModifiers(pool, null, statFeatsIL).ToList();
+            var featsILMods = featsApplied.GetModifiers(pool, EmptyEquipped, statFeatsIL).ToList();
             Assert.AreEqual(1, featsILMods.Count, "Expected initiator level:feats to be active when choice is Feats");
 
-            var featsKnownMods = featsApplied.GetModifiers(pool, null, statKnownFeats).ToList();
+            var featsKnownMods = featsApplied.GetModifiers(pool, EmptyEquipped, statKnownFeats).ToList();
             Assert.AreEqual(1, featsKnownMods.Count, "Expected maneuvers known:feats to be active when choice is Feats");
 
             // Apply choice "Warblade"
             var warbladeApplied = effect.ApplyChoices(new[] { "Warblade" });
 
-            var warbladeILMods = warbladeApplied.GetModifiers(pool, null, statFeatsIL).ToList();
+            var warbladeILMods = warbladeApplied.GetModifiers(pool, EmptyEquipped, statFeatsIL).ToList();
             Assert.AreEqual(0, warbladeILMods.Count, "Expected initiator level:feats to be INACTIVE when choice is Warblade");
 
-            var warbladeKnownMods = warbladeApplied.GetModifiers(pool, null, statKnownWarblade).ToList();
+            var warbladeKnownMods = warbladeApplied.GetModifiers(pool, EmptyEquipped, statKnownWarblade).ToList();
             Assert.AreEqual(1, warbladeKnownMods.Count, "Expected maneuvers known:warblade to be active when choice is Warblade");
         }
 
@@ -109,10 +114,10 @@ namespace PlayMore35.Tests {
         public void ChoiceToggle_ApplyChoices_MatchesAnyProvidedChoice() {
             var toggle = new ChoiceToggle("Shortsword");
             var applied = toggle.ApplyChoices(new[] { "Longsword", "Shortsword" });
-            Assert.IsTrue(applied.On(null, null));
+            Assert.IsTrue(applied.On(EmptyPool, EmptyEquipped));
 
             var notMatched = toggle.ApplyChoices(new[] { "Longsword", "Dagger" });
-            Assert.IsFalse(notMatched.On(null, null));
+            Assert.IsFalse(notMatched.On(EmptyPool, EmptyEquipped));
         }
 
         [TestMethod]

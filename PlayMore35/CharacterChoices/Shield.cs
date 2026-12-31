@@ -33,7 +33,7 @@ namespace PlayMore35.Items {
 
         public bool Spiked = false;
         public Weapon.Effort? ShieldBashEffort = null;
-        public AttackMode ShieldBash = null;
+        public AttackMode? ShieldBash = null;
 
         public List<ArmorProperty> Properties = new List<ArmorProperty>();
 
@@ -60,23 +60,23 @@ namespace PlayMore35.Items {
         }
 
         public Shield(JObject json) {
-            Name = (string)json["name"];
+            Name = json.GetRequiredString("name");
             if (json["exotic"] != null) {
-                Exotic = (bool)json["exotic"];
+                Exotic = (bool)json["exotic"]!;
             }
-            Weight = (decimal)json["weight"];
-            ShieldBonus = (int)json["shield bonus"];
-            Tower = (bool)json["tower"];
-            ArmorCheckPenalty = (int)json["armor check penalty"];
-            ArcaneSpellFailure = (int)json["spell failure"];
+            Weight = (decimal)json["weight"]!;
+            ShieldBonus = (int)json["shield bonus"]!;
+            Tower = (bool)json["tower"]!;
+            ArmorCheckPenalty = (int)json["armor check penalty"]!;
+            ArcaneSpellFailure = (int)json["spell failure"]!;
             if (json["max dex"] != null) {
-                MaxDexBonus = (int)json["max dex"];
+                MaxDexBonus = (int)json["max dex"]!;
             }
             if (json["attack"] != null) {
-                AttackRollPenalty = (int)json["attack"];
+                AttackRollPenalty = (int)json["attack"]!;
             }
-            if (json["effort"] != null) {
-                ShieldBashEffort = (Weapon.Effort) Enum.Parse(typeof(Weapon.Effort), (string)json["effort"], false);
+            if (json.GetOptionalString("effort") is string effortStr) {
+                ShieldBashEffort = (Weapon.Effort)Enum.Parse(typeof(Weapon.Effort), effortStr, false);
                 AddBash();
             }
         }
@@ -96,7 +96,7 @@ namespace PlayMore35.Items {
         }
 
         public IEnumerable<Effect> GetGlobalEffects() {
-            IEnumerable<Effect> all = Properties.Select(x => x.GlobalEffect).Where(x => x != null);
+            IEnumerable<Effect> all = Properties.Select(x => x.GlobalEffect).OfType<Effect>();
             if (ShieldBash != null) {
                 all = all.Concat(ShieldBash.GetGlobalEffects());
             }

@@ -15,9 +15,9 @@ namespace PlayMore35.Global {
         public string ResourceDescription { get; }
         public int MaxUses { get; }
         public IReadOnlyList<string> UsesExplanation { get; }
-        public string EffectDuration { get; }
-        public string RechargeDuration { get; }
-        public SheetAction ActionAfter { get; }
+        public string? EffectDuration { get; }
+        public string? RechargeDuration { get; }
+        public SheetAction? ActionAfter { get; }
         public string ActionType { get; }
 
         public ToggleView(
@@ -30,10 +30,10 @@ namespace PlayMore35.Global {
             bool isAtWill = false,
             string resourceDescription = "",
             int maxUses = 0,
-            IReadOnlyList<string> usesExplanation = null,
-            string effectDuration = null,
-            string rechargeDuration = null,
-            SheetAction actionAfter = null,
+            IReadOnlyList<string>? usesExplanation = null,
+            string? effectDuration = null,
+            string? rechargeDuration = null,
+            SheetAction? actionAfter = null,
             string actionType = ""
         ) {
             Name = name ?? "";
@@ -52,7 +52,7 @@ namespace PlayMore35.Global {
             ActionType = actionType ?? "";
         }
 
-        public ToggleView(string name, string category, string description, bool isActive, bool isVisible, ActionResource resource)
+        public ToggleView(string name, string category, string description, bool isActive, bool isVisible, ActionResource? resource)
             : this(
                 name,
                 category,

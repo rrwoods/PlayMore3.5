@@ -13,7 +13,7 @@ using PlayMore35.Subsystems;
 namespace PlayMore35.Tests {
     [TestClass]
     public class CharacterSessionFeatTests {
-        private IRulesCatalog catalog;
+        private IRulesCatalog catalog = null!;
 
         [TestInitialize]
         public void Setup() {
@@ -319,12 +319,12 @@ namespace PlayMore35.Tests {
             var desc = new ChoiceDescriptor("class", "Target Class", "CharacterClasses", "Adept", "Feats", "priorChoice");
             var json = (JObject)desc.ToJson();
 
-            Assert.AreEqual("class", (string)json["id"]);
-            Assert.AreEqual("Target Class", (string)json["label"]);
-            Assert.AreEqual("CharacterClasses", (string)json["domain"]);
-            Assert.AreEqual("Adept", (string)json["filter"]);
-            Assert.AreEqual("Feats", (string)json["fallback"]);
-            Assert.AreEqual("priorChoice", (string)json["dependsOn"]);
+            Assert.AreEqual("class", (string?)json["id"]);
+            Assert.AreEqual("Target Class", (string?)json["label"]);
+            Assert.AreEqual("CharacterClasses", (string?)json["domain"]);
+            Assert.AreEqual("Adept", (string?)json["filter"]);
+            Assert.AreEqual("Feats", (string?)json["fallback"]);
+            Assert.AreEqual("priorChoice", (string?)json["dependsOn"]);
 
             var restored = new ChoiceDescriptor(json);
             Assert.AreEqual("class", restored.Id);
@@ -343,7 +343,7 @@ namespace PlayMore35.Tests {
             Assert.AreEqual(1, descWithCount.MinimumPrerequisiteCount);
 
             var tokenWithCount = (JObject)descWithCount.ToJson();
-            Assert.AreEqual(1, (int)tokenWithCount["minimumPrerequisiteCount"]);
+            Assert.AreEqual(1, (int)tokenWithCount["minimumPrerequisiteCount"]!);
             var restoredFromToken = new ChoiceDescriptor(tokenWithCount);
             Assert.AreEqual(1, restoredFromToken.MinimumPrerequisiteCount);
 
@@ -853,9 +853,9 @@ namespace PlayMore35.Tests {
             Assert.AreEqual("Toughness", session.GetRememberedFeats()[fighter1Slot].Feat);
 
             // 3. Not serialized
-            var json = session.Character.ToJson();
-            var featsJson = (JArray)json["feats"];
-            Assert.IsFalse(featsJson.Any(t => string.Equals((string)t["slot"]["source"], "Fighter", StringComparison.OrdinalIgnoreCase)), "Inactive feat slot must not be serialized when saving");
+            var json = (JObject)session.Character.ToJson();
+            var featsJson = json.GetRequiredArray("feats");
+            Assert.IsFalse(featsJson.Any(t => string.Equals((string?)t["slot"]?["source"], "Fighter", StringComparison.OrdinalIgnoreCase)), "Inactive feat slot must not be serialized when saving");
 
             // 4. Restored when swapping back to Fighter
             session.SetClassLevel(0, "Fighter");
@@ -883,9 +883,9 @@ namespace PlayMore35.Tests {
             Assert.AreEqual("Weapon Focus", session.GetRememberedFeats()[fighter1Slot].Feat);
             Assert.AreEqual("Longsword", session.GetRememberedFeats()[fighter1Slot].Choices["weapon"]);
 
-            var json = session.Character.ToJson();
-            var featsJson = (JArray)json["feats"];
-            Assert.IsFalse(featsJson.Any(t => string.Equals((string)t["slot"]["source"], "Fighter", StringComparison.OrdinalIgnoreCase)));
+            var json = (JObject)session.Character.ToJson();
+            var featsJson = json.GetRequiredArray("feats");
+            Assert.IsFalse(featsJson.Any(t => string.Equals((string?)t["slot"]?["source"], "Fighter", StringComparison.OrdinalIgnoreCase)));
             Assert.IsNull(json["feat choices"]);
 
             // Swap back to Fighter
@@ -940,9 +940,9 @@ namespace PlayMore35.Tests {
             Assert.IsFalse(session.Character.feats.Any(f => f.Slot.Equals(humanSlot)));
             Assert.AreEqual("Toughness", session.GetRememberedFeats()[humanSlot].Feat);
 
-            var json = session.Character.ToJson();
-            var featsJson = (JArray)json["feats"];
-            Assert.IsFalse(featsJson.Any(t => string.Equals((string)t["slot"]["source"], "human", StringComparison.OrdinalIgnoreCase)));
+            var json = (JObject)session.Character.ToJson();
+            var featsJson = json.GetRequiredArray("feats");
+            Assert.IsFalse(featsJson.Any(t => string.Equals((string?)t["slot"]?["source"], "human", StringComparison.OrdinalIgnoreCase)));
 
             session.SetIdentity("", "", "", "human");
             Assert.AreEqual(13, session.GetStatistic(Constants.MAX_HP).Value);

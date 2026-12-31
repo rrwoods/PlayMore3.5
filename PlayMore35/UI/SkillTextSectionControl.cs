@@ -92,7 +92,7 @@ namespace PlayMore35.UI {
                 bool isLast = i == _declarations.Count - 1;
                 string separator = isLast ? "" : ",";
 
-                if (!string.IsNullOrEmpty(decl.DisableCondition) && _session.HasFlag(decl.DisableCondition)) {
+                if (decl.DisableCondition is string disableCond && disableCond.Length > 0 && _session.HasFlag(disableCond)) {
                     label.Text = $"{decl.Skill} \u2014{separator}";
                     label.ForeColor = BuildTabPalette.InkMuted;
                     FormUtils.ToolTipTextLabel(label, decl.DisableReason ?? "Disabled");

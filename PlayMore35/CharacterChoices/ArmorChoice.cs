@@ -23,11 +23,11 @@ namespace PlayMore35.CharacterChoices {
         }
 
         public ArmorChoice(JObject json) {
-            Name = (string)json["name"];
-            SizeCategory = (int)json["size"];
-            Spiked = (bool)json["spiked"];
-            ArmorProperties = ((JArray)json["properties"]).Select(x => (string)x).ToList();
-            MeleeProperties = ((JArray)json["melee properties"]).Select(x => (string)x).ToList();
+            Name = json.GetRequiredString("name");
+            SizeCategory = (int)json["size"]!;
+            Spiked = (bool)json["spiked"]!;
+            ArmorProperties = json.GetRequiredArray("properties").Select(x => x.GetRequiredStringValue("properties")).ToList();
+            MeleeProperties = json.GetRequiredArray("melee properties").Select(x => x.GetRequiredStringValue("melee properties")).ToList();
         }
 
         public ArmorChoice() {

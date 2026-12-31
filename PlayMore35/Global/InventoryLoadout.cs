@@ -408,7 +408,7 @@ namespace PlayMore35.Global {
             if (!CanSwapWeapons(character.race, character.equipped, catalog)) {
                 return false;
             }
-            WeaponChoice swap = character.equipped.PrimaryHandWeapon;
+            WeaponChoice? swap = character.equipped.PrimaryHandWeapon;
             character.equipped.PrimaryHandWeapon = character.equipped.OffHandWeapon;
             character.equipped.OffHandWeapon = swap;
             return true;
@@ -444,8 +444,8 @@ namespace PlayMore35.Global {
                     location.weapons.Add(character.equipped.OffHandWeapon);
                 }
                 character.equipped.OffHandWeapon = weaponChoice;
-                if (IsEffectivelyTwoHanded(character.race, catalog, character.equipped.PrimaryHandWeapon)) {
-                    location.weapons.Add(character.equipped.PrimaryHandWeapon!);
+                if (character.equipped.PrimaryHandWeapon != null && IsEffectivelyTwoHanded(character.race, catalog, character.equipped.PrimaryHandWeapon)) {
+                    location.weapons.Add(character.equipped.PrimaryHandWeapon);
                     character.equipped.PrimaryHandWeapon = null;
                 }
                 if (character.equipped.OffHandShield != null && IsNonBucklerShield(character.equipped.OffHandShield, catalog)) {
@@ -504,8 +504,8 @@ namespace PlayMore35.Global {
                     location.weapons.Add(character.equipped.OffHandWeapon);
                     character.equipped.OffHandWeapon = null;
                 }
-                if (IsEffectivelyTwoHanded(character.race, catalog, character.equipped.PrimaryHandWeapon)) {
-                    location.weapons.Add(character.equipped.PrimaryHandWeapon!);
+                if (character.equipped.PrimaryHandWeapon != null && IsEffectivelyTwoHanded(character.race, catalog, character.equipped.PrimaryHandWeapon)) {
+                    location.weapons.Add(character.equipped.PrimaryHandWeapon);
                     character.equipped.PrimaryHandWeapon = null;
                 }
             }

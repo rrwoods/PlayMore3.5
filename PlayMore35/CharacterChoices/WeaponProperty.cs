@@ -8,12 +8,12 @@ namespace PlayMore35.Items {
         public readonly string Name;
 
         // For effects that modify something other than the weapon, like the initiative bonus from the warning property
-        public Effect GlobalEffect = null;
+        public Effect? GlobalEffect = null;
 
-        public ExtraAttack ExtraAttack = null;
-        public Modifier AttackModifier = null;
-        public Modifier DamageModifier = null;
-        public Modifier ThreatModifier = null;
+        public ExtraAttack? ExtraAttack = null;
+        public Modifier? AttackModifier = null;
+        public Modifier? DamageModifier = null;
+        public Modifier? ThreatModifier = null;
         public (int qty, int size) ExtraDamage = (0, 0);
 
         public JToken ToJson() {
@@ -40,24 +40,24 @@ namespace PlayMore35.Items {
         }
 
         public WeaponProperty(JObject json) {
-            Name = (string)json["name"];
-            if (json["effect"] != null) {
-                GlobalEffect = new Effect((JObject)json["effect"]);
+            Name = json.GetRequiredString("name");
+            if (json.GetOptionalObject("effect") is JObject effectObj) {
+                GlobalEffect = new Effect(effectObj);
             }
-            if (json["extra attack"] != null) {
-                ExtraAttack = new ExtraAttack((JObject)json["extra attack"]);
+            if (json.GetOptionalObject("extra attack") is JObject extraAttackObj) {
+                ExtraAttack = new ExtraAttack(extraAttackObj);
             }
-            if (json["attack modifier"] != null) {
-                AttackModifier = new Modifier((JObject)json["attack modifier"]);
+            if (json.GetOptionalObject("attack modifier") is JObject attackModObj) {
+                AttackModifier = new Modifier(attackModObj);
             }
-            if (json["damage modifier"] != null) {
-                DamageModifier = new Modifier((JObject)json["damage modifier"]);
+            if (json.GetOptionalObject("damage modifier") is JObject damageModObj) {
+                DamageModifier = new Modifier(damageModObj);
             }
-            if (json["threat modifier"] != null) {
-                ThreatModifier = new Modifier((JObject)json["threat modifier"]);
+            if (json.GetOptionalObject("threat modifier") is JObject threatModObj) {
+                ThreatModifier = new Modifier(threatModObj);
             }
-            if (json["extra damage"] != null) {
-                ExtraDamage = DiceGroup.FromDNotation((string)json["extra damage"]);
+            if (json.GetOptionalString("extra damage") is string extraDamage) {
+                ExtraDamage = DiceGroup.FromDNotation(extraDamage);
             }
         }
     }
