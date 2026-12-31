@@ -10,6 +10,7 @@ namespace PlayMore35 {
     public partial class MainForm : Form, IShellView {
         private readonly ShellCoordinator coordinator;
         private readonly Dictionary<string, TabPage> activeSubsystemTabs = new Dictionary<string, TabPage>(StringComparer.OrdinalIgnoreCase);
+        private bool _isUpdatingSubsystemTabs;
 
         private CharacterTabControl? characterTabControl;
         private InventoryTabControl? inventoryTabControl;
@@ -80,27 +81,41 @@ namespace PlayMore35 {
             tab.Font = AppFonts.Default;
             const int SUBSYSTEMS_INDEX = 1;
             int insertIndex = Math.Min(SUBSYSTEMS_INDEX, tabMain.TabPages.Count);
-            if (tabMain.IsHandleCreated) {
-                tabMain.TabPages.Insert(insertIndex, tab);
-            } else {
+            activeSubsystemTabs[provider.SubsystemId] = tab;
+            _isUpdatingSubsystemTabs = true;
+            try {
                 var selected = tabMain.SelectedTab;
-                var pages = tabMain.TabPages.Cast<TabPage>().ToList();
-                pages.Insert(insertIndex, tab);
-                tabMain.TabPages.Clear();
-                tabMain.TabPages.AddRange(pages.ToArray());
-                if (selected != null && tabMain.TabPages.Contains(selected)) {
+                if (tabMain.IsHandleCreated) {
+                    tabMain.TabPages.Insert(insertIndex, tab);
+                } else {
+                    var pages = tabMain.TabPages.Cast<TabPage>().ToList();
+                    pages.Insert(insertIndex, tab);
+                    tabMain.TabPages.Clear();
+                    tabMain.TabPages.AddRange(pages.ToArray());
+                }
+                if (selected != null && tabMain.SelectedTab != selected && tabMain.TabPages.Contains(selected)) {
                     tabMain.SelectedTab = selected;
                 }
+            } finally {
+                _isUpdatingSubsystemTabs = false;
             }
-            activeSubsystemTabs[provider.SubsystemId] = tab;
             return true;
         }
 
         void IShellView.RemoveSubsystemTab(string subsystemId) {
             if (activeSubsystemTabs.TryGetValue(subsystemId, out var existingTab)) {
-                tabMain.TabPages.Remove(existingTab);
-                existingTab.Dispose();
                 activeSubsystemTabs.Remove(subsystemId);
+                _isUpdatingSubsystemTabs = true;
+                try {
+                    var selected = tabMain.SelectedTab;
+                    tabMain.TabPages.Remove(existingTab);
+                    if (selected != null && selected != existingTab && tabMain.SelectedTab != selected && tabMain.TabPages.Contains(selected)) {
+                        tabMain.SelectedTab = selected;
+                    }
+                } finally {
+                    _isUpdatingSubsystemTabs = false;
+                }
+                existingTab.Dispose();
             }
         }
 
@@ -111,10 +126,15 @@ namespace PlayMore35 {
         }
 
         void IShellView.ClearSubsystemTabs() {
-            foreach (var kvp in activeSubsystemTabs.ToList()) {
-                tabMain.TabPages.Remove(kvp.Value);
-                kvp.Value.Dispose();
-                activeSubsystemTabs.Remove(kvp.Key);
+            _isUpdatingSubsystemTabs = true;
+            try {
+                foreach (var kvp in activeSubsystemTabs.ToList()) {
+                    tabMain.TabPages.Remove(kvp.Value);
+                    kvp.Value.Dispose();
+                    activeSubsystemTabs.Remove(kvp.Key);
+                }
+            } finally {
+                _isUpdatingSubsystemTabs = false;
             }
         }
 
@@ -208,9 +228,16 @@ namespace PlayMore35 {
             timelinePanel.Visible = true;
         }
 
-        private void BuildTab_Enter(object sender, EventArgs e) => coordinator.OnBuildTabEntered();
-        private void BuildTab_Leave(object? sender, EventArgs e) => coordinator.OnBuildTabLeft();
+        private void BuildTab_Enter(object sender, EventArgs e) {
+            if (_isUpdatingSubsystemTabs) return;
+            coordinator.OnBuildTabEntered();
+        }
+        private void BuildTab_Leave(object? sender, EventArgs e) {
+            if (_isUpdatingSubsystemTabs) return;
+            coordinator.OnBuildTabLeft();
+        }
         private void TabSwitch(object sender, TabControlEventArgs e) {
+            if (_isUpdatingSubsystemTabs) return;
             SyncTimelineHost();
             coordinator.OnTabSwitched();
         }

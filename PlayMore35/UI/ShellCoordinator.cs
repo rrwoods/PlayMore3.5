@@ -89,8 +89,8 @@ namespace PlayMore35.UI {
         }
 
         public void OnCharacterStateChanged() {
-            if (_session != null && !_session.DeferRecalculation) {
-                UpdateSubsystemTabs();
+            if (_session != null) {
+                UpdateSubsystemTabs(refreshExisting: !_session.DeferRecalculation);
             }
         }
 
@@ -181,7 +181,7 @@ namespace PlayMore35.UI {
             _activeSubsystemIds.Clear();
         }
 
-        private void UpdateSubsystemTabs() {
+        private void UpdateSubsystemTabs(bool refreshExisting = true) {
             if (_session == null) {
                 return;
             }
@@ -196,7 +196,7 @@ namespace PlayMore35.UI {
                 } else if (!active && hasTab) {
                     _view.RemoveSubsystemTab(ui.SubsystemId);
                     _activeSubsystemIds.Remove(ui.SubsystemId);
-                } else if (active && hasTab) {
+                } else if (active && hasTab && refreshExisting) {
                     _view.RefreshSubsystemTab(ui.SubsystemId);
                 }
             }

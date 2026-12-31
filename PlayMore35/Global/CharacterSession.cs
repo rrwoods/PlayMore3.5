@@ -2156,7 +2156,10 @@ namespace PlayMore35.Global {
         public bool IsSubsystemActive(string subsystemId) {
             var engine = GetSubsystem(subsystemId);
             if (engine == null) return false;
-            return engine.IsActive(TryGetSubsystemState(engine.Id), CurrentEnvironment);
+            var env = _recalculationPending
+                ? new SubsystemEnvironment(null, dynamicState.EquippedItems, character, catalog, GetGrantMinimumPrerequisite, this, dynamicState.ChoiceBindings)
+                : CurrentEnvironment;
+            return engine.IsActive(TryGetSubsystemState(engine.Id), env);
         }
 
         public IReadOnlyList<string> GetSubsystemActiveSources(string subsystemId) {

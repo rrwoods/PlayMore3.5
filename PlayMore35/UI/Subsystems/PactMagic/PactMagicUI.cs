@@ -14,8 +14,10 @@ namespace PlayMore35.UI.Subsystems.PactMagic {
 
             if (session.IsSubsystemActive("pact_magic")) return true;
 
-            var capacityStat = session.GetStatistic("number of vestiges");
-            if (capacityStat != null && capacityStat.Value > 0) return true;
+            if (!session.DeferRecalculation) {
+                var capacityStat = session.GetStatistic("number of vestiges");
+                if (capacityStat != null && capacityStat.Value > 0) return true;
+            }
 
             var slots = session.GetSubsystemSlots("pact_magic", "vestiges");
             if (slots.Any(s => !string.IsNullOrEmpty(s.Element) && s.State != "empty")) {

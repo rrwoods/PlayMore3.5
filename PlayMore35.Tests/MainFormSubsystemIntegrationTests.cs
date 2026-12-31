@@ -145,6 +145,33 @@ namespace PlayMore35.Tests {
         }
 
         [TestMethod]
+        public void MainForm_BuildTabActive_ShowsManeuversAndVestigesTabsImmediatelyWithoutTabSwitch() {
+            using (var form = new MainForm()) {
+                var tabMain = GetTabControl(form);
+                var _ = tabMain.Handle;
+                var pagBuild = tabMain.TabPages.Cast<TabPage>().First(t => t.Text == "Build");
+                var buildTabControl = pagBuild.Controls.OfType<BuildTabControl>().First();
+
+                Assert.IsTrue(tabMain.IsHandleCreated);
+                Assert.AreSame(pagBuild, tabMain.SelectedTab, "New character startup must select the Build tab.");
+                Assert.IsTrue(buildTabControl.Coordinator.Session!.DeferRecalculation,
+                    "Recalculation must be deferred while on the Build tab.");
+
+                buildTabControl.Coordinator.SetClassLevel(0, "Warblade");
+                Assert.IsTrue(tabMain.TabPages.Cast<TabPage>().Any(t => t.Text == "Maneuvers"),
+                    "Selecting an initiator class on the Build tab must immediately show the Maneuvers tab.");
+                Assert.AreSame(pagBuild, tabMain.SelectedTab, "Adding Maneuvers tab must keep Build tab selected.");
+
+                buildTabControl.Coordinator.SetClassLevel(0, "Binder");
+                Assert.IsTrue(tabMain.TabPages.Cast<TabPage>().Any(t => t.Text == "Vestiges"),
+                    "Selecting Binder on the Build tab must immediately show the Vestiges tab.");
+                Assert.IsFalse(tabMain.TabPages.Cast<TabPage>().Any(t => t.Text == "Maneuvers"),
+                    "Replacing Warblade with Binder on the Build tab must immediately hide the Maneuvers tab.");
+                Assert.AreSame(pagBuild, tabMain.SelectedTab, "Swapping subsystem tabs must keep Build tab selected.");
+            }
+        }
+
+        [TestMethod]
         public void ISubsystemUI_CreateDedicatedTab_ReturnsTabPage() {
             var method = typeof(ISubsystemUI).GetMethod(nameof(ISubsystemUI.CreateDedicatedTab));
             Assert.IsNotNull(method);
