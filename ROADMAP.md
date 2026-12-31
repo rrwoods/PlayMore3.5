@@ -198,7 +198,8 @@ Features tagged specifically for the character Alth, alongside high-priority cus
   - UI for attaching (drag crystal onto weapon) and detaching (right-click).
 
 ### [ALTH] Weapon Tags in JSON Data
-  - Introduce `tags.json` to categorize weapons (e.g. `special monk weapon`, *Tome of Battle* discipline weapons like `shadow hand`, pseudo-light like `rapier`, `tripping`, `disarming`).
+  - Introduce `tags.json` (or inline `"tags"` on `weapons.json`) to categorize weapons (e.g. `special monk weapon`, *Tome of Battle* discipline weapons like `shadow hand`, pseudo-light like `rapier`, `tripping`, `disarming`), populating `Weapon.Tags` on load.
+  - Wire `weapons:tag=...` filtering into `GameRulesCatalog.QueryWeapons` so choice vectors can filter weapons by tag alongside `AttackMatcher.TagMatcher`.
 
 ---
 
@@ -207,9 +208,6 @@ Features tagged specifically for the character Alth, alongside high-priority cus
 Universal engine improvements, usability enhancements, sanity refactors, and long-term compendium goals.
 
 ### 4.1 Core Rules Engine & Mechanics
-
-#### First-class content tagging
-- Almost every piece of content that exists (classes, feats, subsystem elements, races, items, weapons, armor, properties) needs a "tags" property defined in the json, to be able to be referred to by various player choice vectors.  For example, when Martial Study asks the player to choose one of their "adept" classes, "adept" should be a tag on each of the three martial adept classes in classes.json.
 
 #### Various rules systems need to use their prerequisites to drive consequences
 - Prerequisites system needs to handle individual class features.  Making the effect of the feature conditional is not enough, because if you lose a feature due to not meeting its prerequisite, you lose any variant of it (e.g., a lawful barbarian can't rage, and also can't whirling frenzy)
