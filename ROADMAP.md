@@ -107,6 +107,7 @@ Features required for the author's primary active character, alongside immediate
   - Support both prepared (Cleric, Wizard) and spontaneous (Sorcerer, Favored Soul) spellcasting.
   - Tracking spell slots per day by spell level, spells known/prepared, and casting consumption.
   - Derived caster level calculations and spell save DC stats.
+  - Crafting feats have "Caster level: xth" as text; make them real prerequisites
 
 ### Level 9: Ability Substitutions
 - **[ODRIC 9] Ability-Substitution Effects**:  Implement Deepwarden.
@@ -358,7 +359,7 @@ Universal engine improvements, usability enhancements, sanity refactors, and lon
   - Separate house rules from core rules; ability to save/load distinct house-rule sets per campaign.
   - Combine core and extended data definitions (load core $\to$ load extended $\to$ save sorted).
   - Contentious rules arbitration: allow users to configure campaign/DM preferences for ambiguous or contentious rules calls (e.g., vestige influence mandates vs. penalties).
-  - Prerequisite waiving (depends on Tier 1.5 structured prerequisites): allow a campaign house-rule set to waive specific structured prerequisite clauses on a named feat, class, or ACF, or globally (e.g., waiving alignment prerequisites). Waived prerequisites suppress the `Warning Badge` while remaining inspectable (e.g., via tooltip or audit note). Per-character / per-slot DM fiat waivers remain separate on the character sheet (see Tier 1.5).
+  - Prerequisite waiving (depends on Tier 0.5 structured prerequisites): allow a campaign house-rule set to waive specific structured prerequisite clauses on a named feat, class, or ACF, or globally (e.g., waiving alignment prerequisites). Waived prerequisites suppress the `Warning Badge` while remaining inspectable (e.g., via tooltip or audit note). Per-character / per-slot DM fiat waivers remain separate on the character sheet (see Tier 0.5).
 
 #### [BUG] Ghost Touch Weapon Text
   - Ensure ghost touch property text renders correctly in the attack/equipment summary
