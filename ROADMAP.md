@@ -210,8 +210,14 @@ Universal engine improvements, usability enhancements, sanity refactors, and lon
 #### First-class content tagging
 - Almost every piece of content that exists (classes, feats, subsystem elements, races, items, weapons, armor, properties) needs a "tags" property defined in the json, to be able to be referred to by various player choice vectors.  For example, when Martial Study asks the player to choose one of their "adept" classes, "adept" should be a tag on each of the three martial adept classes in classes.json.
 
-#### First-class formalized alignment
+#### Various rules systems need to use their prerequisites to drive consequences
 - Prerequisites system needs to handle individual class features.  Making the effect of the feature conditional is not enough, because if you lose a feature due to not meeting its prerequisite, you lose any variant of it (e.g., a lawful barbarian can't rage, and also can't whirling frenzy)
+- Feats whose prerequisites are broken should turn off (unless the prerequisite has been waived)
+- Class prerequisites should warn when taking new levels
+
+#### Alignment shifts
+- Need a way to record an alignment shift, since the leveling restriction imposed by class prerequisites only applies at the time the level is taken.
+- E.g., a nonlawful barbarian 1 experiences an alignment shift to lawful during level 1.  The level 1 class choice was legal and shouldn't get a warning badge.  Taking barbarian levels after the shift should produce a warning badge.  (This is in addition to losing access to rage, which is a separate thing.)
 
 #### Ability typing (Na, Ex, Su, Sp, etc.)
   - Each "kind" of source (class feature, spell, feat, etc) should have a default type, which a particular instance can override.
